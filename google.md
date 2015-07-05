@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://www.kb58.cn/"
+                <!-- <td><a href="https://http://g.eeload.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://sepu.org/">https://https://sepu.org/</a></li>
-    <li><a href="https://http://g.eeload.com/">https://http://g.eeload.com/</a></li>
-    <li><a href="https://http://g.openibm.com/">https://http://g.openibm.com/</a></li>
+<li><a href="https://https://guge.info/">https://https://guge.info/</a></li>
+    <li><a href="https://http://www.googke.me/">https://http://www.googke.me/</a></li>
+    <li><a href="https://http://nan.so/">https://http://nan.so/</a></li>
     <li><a href="https://http://www.iglgoo.com/">https://http://www.iglgoo.com/</a></li>
-    <li><a href="https://https://s.ets.cc/">https://https://s.ets.cc/</a></li>
+    <li><a href="https://https://www.ggncr.com/">https://https://www.ggncr.com/</a></li>
     </ul>
