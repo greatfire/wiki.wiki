@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://https://s.bt.gg/"
+                <!-- <td><a href="https://https://cc.rrke.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://http://www.wow.com/">https://http://www.wow.com/</a></li>
-    <li><a href="https://http://www.iglgoo.com/">https://http://www.iglgoo.com/</a></li>
-    <li><a href="https://https://www.ggncr.com/">https://https://www.ggncr.com/</a></li>
-    <li><a href="https://http://www.qiasou.com/">https://http://www.qiasou.com/</a></li>
-    <li><a href="https://http://www.jwss.com/">https://http://www.jwss.com/</a></li>
+<li><a href="https://https://s.ets.cc/">https://https://s.ets.cc/</a></li>
+    <li><a href="https://http://google.ihuan.me/">https://http://google.ihuan.me/</a></li>
+    <li><a href="https://http://www.go2121.com/">https://http://www.go2121.com/</a></li>
+    <li><a href="https://https://g4w.me/">https://https://g4w.me/</a></li>
+    <li><a href="https://http://gufensoso.com/">https://http://gufensoso.com/</a></li>
     </ul>
