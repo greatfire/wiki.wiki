@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://www.go2121.com/"
+                <!-- <td><a href="https://http://www.wow.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://search.disconnect.me/">https://https://search.disconnect.me/</a></li>
-    <li><a href="https://http://banbu.cc/">https://http://banbu.cc/</a></li>
+<li><a href="https://http://www.geekgle.com/">https://http://www.geekgle.com/</a></li>
+    <li><a href="https://https://guge.io/">https://https://guge.io/</a></li>
     <li><a href="https://http://i.forbook.net/">https://http://i.forbook.net/</a></li>
-    <li><a href="https://https://safesearch.avira.com/">https://https://safesearch.avira.com/</a></li>
-    <li><a href="https://http://www.go2121.com/">https://http://www.go2121.com/</a></li>
+    <li><a href="https://http://fkdd.com/">https://http://fkdd.com/</a></li>
+    <li><a href="https://http://www.gugesou.com/">https://http://www.gugesou.com/</a></li>
     </ul>
