@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://"
+                <!-- <td><a href="https://http://g.phvb.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,5 +15,6 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://">https://</a></li>
+<li><a href="https://http://g.phvb.cn/">https://http://g.phvb.cn/</a></li>
+    <li><a href="https://http://www.go2121.com/">https://http://www.go2121.com/</a></li>
     </ul>
