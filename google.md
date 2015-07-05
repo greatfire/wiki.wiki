@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://https://search.disconnect.me/"
+                <!-- <td><a href="https://http://www.gfsswy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://search.disconnect.me/">https://https://search.disconnect.me/</a></li>
-    <li><a href="https://http://nan.so/">https://http://nan.so/</a></li>
-    <li><a href="https://http://www.gfsswy.com/">https://http://www.gfsswy.com/</a></li>
-    <li><a href="https://https://guge.io/">https://https://guge.io/</a></li>
-    <li><a href="https://http://i.forbook.net/">https://http://i.forbook.net/</a></li>
+<li><a href="https://https://s.bt.gg/">https://https://s.bt.gg/</a></li>
+    <li><a href="https://http://www.opengg.cn/">https://http://www.opengg.cn/</a></li>
+    <li><a href="https://http://www.google-en.com/">https://http://www.google-en.com/</a></li>
+    <li><a href="https://http://www.wow.com/">https://http://www.wow.com/</a></li>
+    <li><a href="https://http://g.phvb.cn/">https://http://g.phvb.cn/</a></li>
     </ul>
