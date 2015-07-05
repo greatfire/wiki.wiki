@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://http://www.googke.me/">https://http://www.googke.me/</a></li>
-    <li><a href="https://http://www.egeso.com/">https://http://www.egeso.com/</a></li>
-    <li><a href="https://https://hk.g.net.co/">https://https://hk.g.net.co/</a></li>
+<li><a href="https://https://www.57soso.com/">https://https://www.57soso.com/</a></li>
+    <li><a href="https://https://allee.science/">https://https://allee.science/</a></li>
+    <li><a href="https://http://g.eeload.com/">https://http://g.eeload.com/</a></li>
     <li><a href="https://http://g.openibm.com/">https://http://g.openibm.com/</a></li>
-    <li><a href="https://http://nan.so/">https://http://nan.so/</a></li>
+    <li><a href="https://https://cc.rrke.cc/">https://https://cc.rrke.cc/</a></li>
     </ul>
