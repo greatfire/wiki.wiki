@@ -1,0 +1,18 @@
+
+
+<img src="https://raw.githubusercontent.com/greatfire/images/master/8e0a2b81.c82003be.LanternYellow2.png" alt="蓝灯 - Lantern"/>
+<table>
+    <tr>
+                
+        
+        
+                <!-- <td><a href=""
+        target="lantern-mirror">免翻墙网页版</a></td> -->
+    </tr>
+    
+    </table>
+
+## 免翻墙镜像:
+
+<ul>
+</ul>
