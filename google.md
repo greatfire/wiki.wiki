@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://g.eeload.com/"
+                <!-- <td><a href="https://https://guge.io/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://guge.info/">https://https://guge.info/</a></li>
-    <li><a href="https://http://www.googke.me/">https://http://www.googke.me/</a></li>
-    <li><a href="https://http://nan.so/">https://http://nan.so/</a></li>
-    <li><a href="https://http://www.iglgoo.com/">https://http://www.iglgoo.com/</a></li>
-    <li><a href="https://https://www.ggncr.com/">https://https://www.ggncr.com/</a></li>
+<li><a href="https://https://hk.g.net.co/">https://https://hk.g.net.co/</a></li>
+    <li><a href="https://https://s.bt.gg/">https://https://s.bt.gg/</a></li>
+    <li><a href="https://http://www.google-en.com/">https://http://www.google-en.com/</a></li>
+    <li><a href="https://http://www.xiexingwen.com/">https://http://www.xiexingwen.com/</a></li>
+    <li><a href="https://http://muzhiso.com/">https://http://muzhiso.com/</a></li>
     </ul>
