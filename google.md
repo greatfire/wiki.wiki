@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://suche.web.de/"
+                <!-- <td><a href="https://http://www.egeso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://http://suche.web.de/">https://http://suche.web.de/</a></li>
-    <li><a href="https://http://g.phvb.cn/">https://http://g.phvb.cn/</a></li>
-    <li><a href="https://http://www.egeso.com/">https://http://www.egeso.com/</a></li>
+<li><a href="https://http://www.egeso.com/">https://http://www.egeso.com/</a></li>
     <li><a href="https://http://www.go2121.com/">https://http://www.go2121.com/</a></li>
+    <li><a href="https://http://suche.web.de/">https://http://suche.web.de/</a></li>
+    <li><a href="https://http://www.gugesou.com/">https://http://www.gugesou.com/</a></li>
     <li><a href="https://http://www.opengg.cn/">https://http://www.opengg.cn/</a></li>
     </ul>
