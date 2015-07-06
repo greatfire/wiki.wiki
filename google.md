@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://g.phvb.cn/"
+                <!-- <td><a href="https://http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://safesearch.avira.com/">https://https://safesearch.avira.com/</a></li>
-    <li><a href="https://http://www.jwss.com/">https://http://www.jwss.com/</a></li>
-    <li><a href="https://http://www.eeeke.com/">https://http://www.eeeke.com/</a></li>
-    <li><a href="https://https://g4w.me/">https://https://g4w.me/</a></li>
-    <li><a href="https://http://g.phvb.cn/">https://http://g.phvb.cn/</a></li>
+<li><a href="https://http://www.qiasou.com/">https://http://www.qiasou.com/</a></li>
+    <li><a href="https://http://suche.web.de/">https://http://suche.web.de/</a></li>
+    <li><a href="https://http://home.tb.ask.com/">https://http://home.tb.ask.com/</a></li>
+    <li><a href="https://http://www.hxgoogle.com/">https://http://www.hxgoogle.com/</a></li>
+    <li><a href="https://https://duliziyou.com/">https://https://duliziyou.com/</a></li>
     </ul>
