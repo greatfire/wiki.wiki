@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.qiasou.com/"
+                <!-- <td><a href="http://gg.cellmean.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
