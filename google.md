@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://http://home.tb.ask.com/"
+                <!-- <td><a href="https://http://g.phvb.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://www.57soso.com/">https://https://www.57soso.com/</a></li>
-    <li><a href="https://http://fkdd.com/">https://http://fkdd.com/</a></li>
-    <li><a href="https://https://guge.info/">https://https://guge.info/</a></li>
-    <li><a href="https://http://www.iglgoo.com/">https://http://www.iglgoo.com/</a></li>
-    <li><a href="https://http://www.googleforchina.com/">https://http://www.googleforchina.com/</a></li>
+<li><a href="https://https://safesearch.avira.com/">https://https://safesearch.avira.com/</a></li>
+    <li><a href="https://http://www.jwss.com/">https://http://www.jwss.com/</a></li>
+    <li><a href="https://http://www.eeeke.com/">https://http://www.eeeke.com/</a></li>
+    <li><a href="https://https://g4w.me/">https://https://g4w.me/</a></li>
+    <li><a href="https://http://g.phvb.cn/">https://http://g.phvb.cn/</a></li>
     </ul>
