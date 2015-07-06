@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.ko50.com/"
+                <!-- <td><a href="http://www.wow.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
-    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     </ul>
