@@ -32,13 +32,13 @@
 </h2>
 <p>法国出租车司机上周发起针对Uber的暴力罢工，Uber在压力下宣布暂停运营。此前法国政府已将Uber叫车服务列为非法。				Thomas Oliva/Agence France-Presse — Getty Images				美国叫车公司Uber同意从上周五晚间起，暂停在法国的最低价服务。									Charles Platiau/Reuters					6月25日，法国出租车司机联合抗议Uber。					巴黎——美国叫车公司Uber同意从上周五晚间起，暂停它在法国的低价叫车服务，这是对上周法国出租车司机罢工的妥协。罢工的司机截断道路，焚烧轮胎，有些甚至还攻击了那些他们认为是为Ub...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/world/20150706/c06okinawa/" target="nyt-mirror">冲绳反对美军基地建设声浪高涨</a>
 </h2>
 <p>安倍晋三希望推进在冲绳新建美军机场，以寻求成为美国最重要的亚洲盟友。但随着冲绳民众的本土意识增强，反对声浪也日渐高涨。				Hitoshi Maeshiro/European Pressphoto Agency				日本首相安倍晋三上个月在冲绳出席二战纪念活动时被抗议者斥为“战争贩子”。									Ko Sasaki for The New York Times					抗议者在5月举行集会，抗议已筹划了20余年的在冲绳填海建造美国海军陆战队机场的方案。										Kyodo News, via Reuters					日本冲绳岛美军施瓦布营地附近海岸的珊瑚礁					日本边...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/business/20150706/c06indiadigital/" target="nyt-mirror">印度总理誓言打造本国数字产业</a>
 </h2>
