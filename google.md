@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugesou.com/"
+                <!-- <td><a href="https://www.gotosearch.info/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
     </ul>
