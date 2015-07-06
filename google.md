@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
     <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     </ul>
