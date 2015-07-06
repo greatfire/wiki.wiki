@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://https://cc.rrke.cc/"
+                <!-- <td><a href="https://https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://https://duliziyou.com/">https://https://duliziyou.com/</a></li>
-    <li><a href="https://https://hk.g.net.co/">https://https://hk.g.net.co/</a></li>
-    <li><a href="https://https://g.wen.lu/">https://https://g.wen.lu/</a></li>
-    <li><a href="https://https://s.bt.gg/">https://https://s.bt.gg/</a></li>
+<li><a href="https://https://s.bt.gg/">https://https://s.bt.gg/</a></li>
+    <li><a href="https://https://goge.ml/">https://https://goge.ml/</a></li>
+    <li><a href="https://https://g.ftfish.com/">https://https://g.ftfish.com/</a></li>
+    <li><a href="https://http://g.openibm.com/">https://http://g.openibm.com/</a></li>
     <li><a href="https://https://guge.info/">https://https://guge.info/</a></li>
     </ul>
