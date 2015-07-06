@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://banbu.cc/"
+                <!-- <td><a href="https://www.booo.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="https://guge.info/">https://guge.info/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
     </ul>
