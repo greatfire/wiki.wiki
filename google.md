@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cellmean.com/"
+                <!-- <td><a href="https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+<li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="https://guge.info/">https://guge.info/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
     </ul>
