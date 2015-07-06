@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
+<li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
+    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
