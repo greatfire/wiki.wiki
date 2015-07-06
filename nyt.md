@@ -38,7 +38,7 @@
 </h2>
 <p>安倍晋三希望推进在冲绳新建美军机场，以寻求成为美国最重要的亚洲盟友。但随着冲绳民众的本土意识增强，反对声浪也日渐高涨。				Hitoshi Maeshiro/European Pressphoto Agency				日本首相安倍晋三上个月在冲绳出席二战纪念活动时被抗议者斥为“战争贩子”。									Ko Sasaki for The New York Times					抗议者在5月举行集会，抗议已筹划了20余年的在冲绳填海建造美国海军陆战队机场的方案。										Kyodo News, via Reuters					日本冲绳岛美军施瓦布营地附近海岸的珊瑚礁					日本边...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/business/20150706/c06indiadigital/" target="nyt-mirror">印度总理誓言打造本国数字产业</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>美国和越南的老兵以前是敌人，如今却一起坐在野餐桌上聚会。越共总书记阮富仲本周二首次访问白宫，更突显了两国关系的进展。而这背后的推动力量是中国的日益强大。				Christian Berg for The New York Times				退役海军军人戴维·克拉克在7月4日的烧烤聚会上，他说越南人“真的喜欢美国人”。									Christian Berg for The New York Times					退役海军军人拉里·维特住在越南，他组织了7月4日“中国海滩”附近的聚会。阮进（中）是越共战士，曾在战争中被美国大炮炸断了一条腿。										Christian Berg ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/business/20150706/c06yuan/" target="nyt-mirror">中国股市下跌增加全球经济风险</a>
 </h2>
