@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="https://guge.info/">https://guge.info/</a></li>
+<li><a href="https://guge.io/">https://guge.io/</a></li>
     <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     </ul>
