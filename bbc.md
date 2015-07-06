@@ -73,7 +73,7 @@
 </h2>
 <p>香港新界北区小一学额不足问题，已困扰学童及家长多年，跨境学童来港读书问题一备受社会关注。香港本地、双非家长为子女争小一学位而各出奇招。</p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_nigeria_first_lady_watch" target="bbc-mirror">尼日利亚第一夫人奢华手錶惹网民不满</a>
 </h2>
