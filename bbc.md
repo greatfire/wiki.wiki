@@ -37,7 +37,7 @@
 </h2>
 <p>美国新任的在台协会驻台办事处长梅健华正式到台上任，他是华盛顿首次派出亚裔官员到台担任此一职务。</p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150609_china_id" target="bbc-mirror">中国公安部拟建立身份证异地受理制度</a>
 </h2>
