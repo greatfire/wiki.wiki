@@ -44,7 +44,7 @@
 </h2>
 <p>上周以来，激进组织博科哈拉姆发起的一系列袭击已造成超过200人死亡。分析称这是该组织对尼日利亚政府加强打击力度的回应。				Agence France-Presse — Getty Images				周一，在中北部城市乔斯，两起爆炸事件中死亡的尼日利亚人的遗体，即将下葬。激进组织博科哈拉姆周日开展的袭击行动造成至少44名平民死亡。									Agence France-Presse — Getty Images					周日，位于尼日利亚中部城市乔斯的一座教堂遭到自杀式炸弹袭击者的攻击。					塞内加尔达喀尔——周日晚间，激进组织博科哈拉姆（Boko Haram，旧译“博科圣地”）...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/world/20150707/c07poverty/" target="nyt-mirror">联合国发布千年发展目标最终报告</a>
 </h2>
