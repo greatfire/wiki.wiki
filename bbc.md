@@ -19,7 +19,7 @@
 </h2>
 <p>中国河北肃宁县发生枪击案，两名警员和两名农民被杀，据称患有精神分裂的嫌疑人被警员当场击毙。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150609_japan_g7_china_abe" target="bbc-mirror">安倍峰会针对中国后重提改善日中关系</a>
 </h2>
