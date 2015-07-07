@@ -121,7 +121,7 @@
 </h2>
 <p>中国当局说，长江船难已找到的432具遇难者遗体确认所需的DNA样本采集工作已完成。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_china_internet_sentence" target="bbc-mirror">“中国网编因受贿删帖被判刑五年”</a>
 </h2>
