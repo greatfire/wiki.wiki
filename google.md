@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://muzhiso.com/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+<li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
