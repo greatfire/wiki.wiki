@@ -104,7 +104,7 @@
 </h2>
 <p>一份80年代的英国档案显示，1997年香港回归前夕，英国曾有学者和官员讨论将550万香港居民全部迁徙到北爱尔兰。				Pool photo by Dylan Martinez				1997年7月1日主权移交仪式标志着香港回归中国。				上世纪80年代初，当香港还是英国的殖民地、但1997年回归的期限临近时，英国官员们曾经讨论过一项计划，把香港人移居到北爱尔兰。最早由英国广播公司(the BBC)和《卫报》(The Guardian)报道，英国国家档案馆(the National Archives in Britain)周五公开的一份1983年的档案显示，这一计划似乎是个玩笑。但它却突显了...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150703/c03sino-us/" target="nyt-mirror">张艺谋新片：打怪兽打出合拍片新道路？</a>
 </h2>
