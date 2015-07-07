@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://home.tb.ask.com/"
+                <!-- <td><a href="https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.info/">https://guge.info/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     </ul>
