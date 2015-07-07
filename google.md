@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gfsswy.com/"
+                <!-- <td><a href="https://www.57soso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://nan.so/">http://nan.so/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+<li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
     <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
     </ul>
