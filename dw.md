@@ -111,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16天前</small>
+	<small> ============== 17天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1FkEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京丢脸了”</a>
 </h2>
@@ -628,7 +628,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 18天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1Fjlx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾人担忧与中国发生“武装冲突”</a>
 </h2>
