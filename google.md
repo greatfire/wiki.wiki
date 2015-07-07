@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+<li><a href="https://guge.info/">https://guge.info/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
     </ul>
