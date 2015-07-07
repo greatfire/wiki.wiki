@@ -32,7 +32,7 @@
 </h2>
 <p>摄影师、滑板玩家谢石用自己的镜头记录了新疆的滑板文化日常。在这里，滑板青年因为共同的热爱，彼此理解和包容，打破了族裔成见，成为“Aghine”（兄弟）。				Courtesy of Xie Shi				在新疆帕米尔高原玩滑板。									Courtesy of Xie Shi					新疆克拉玛依的一家鞋匠铺。“玩过的人都知道玩滑板特别费鞋子，”摄影师谢石说。										Courtesy of Xie Shi					19岁的卡迪尔耶·凯萨是乌鲁木齐的一位滑板爱好者。					多民族混居的新疆地处中国最西部，社会气氛紧张，政府的宣传标语“维汉一家亲”并未被所有人接受。但来自东...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/business/20150707/c07up-china/" target="nyt-mirror">分析：中国股市为什么暴跌</a>
 </h2>
