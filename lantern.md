@@ -6,7 +6,7 @@
                 
         
         
-        <td><a href="https://d266g1z1hs8otm.cloudfront.net" target="lantern-mirror">免翻墙网页版</a></td>        <!-- <td><a href="https://d266g1z1hs8otm.cloudfront.net"
+        <td><a href="https://d3jmakqaafh95n.cloudfront.net" target="lantern-mirror">免翻墙网页版</a></td>        <!-- <td><a href="https://d3jmakqaafh95n.cloudfront.net"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
