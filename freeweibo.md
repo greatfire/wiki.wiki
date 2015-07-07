@@ -24,13 +24,13 @@
 </h2>
 <p>发表了一篇转载博文《[转载]五毛党跟贴工作通知书曝光》http://t.cn/RL2cr7U<br><img src="http://ww2.sinaimg.cn/large/5408ee85jw1etu2vkgyzqj208c03wgma.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3861939891392989" target="freeweibo-mirror">发表了一篇转载博文《[转载]《历史的先声——半个世纪前的庄严…</a>
 </h2>
 <p>发表了一篇转载博文《[转载]《历史的先声——半个世纪前的庄严承诺》》http://t.cn/RL2cTJc</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3861913521844198" target="freeweibo-mirror">//@凤凰周刊:[吃惊][吃惊][吃惊]</a>
 </h2>
