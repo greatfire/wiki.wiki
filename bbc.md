@@ -43,7 +43,7 @@
 </h2>
 <p>中国公安部部长郭声琨主持会议，草拟建立居民身份证异地受理、挂失申报和丢失招领制度，当局认为这将是中国继户籍制度改革和车检驾考制度改革后的又一重大举措。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150609_us_army_shuts_website" target="bbc-mirror">美国陆军网站因黑客攻击暂时关闭</a>
 </h2>
