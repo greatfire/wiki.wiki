@@ -104,7 +104,7 @@
 </h2>
 <p>法国出租车司机上周发起针对Uber的暴力罢工，Uber在压力下宣布暂停运营。此前法国政府已将Uber叫车服务列为非法。				Thomas Oliva/Agence France-Presse — Getty Images				美国叫车公司Uber同意从上周五晚间起，暂停在法国的最低价服务。									Charles Platiau/Reuters					6月25日，法国出租车司机联合抗议Uber。					巴黎——美国叫车公司Uber同意从上周五晚间起，暂停它在法国的低价叫车服务，这是对上周法国出租车司机罢工的妥协。罢工的司机截断道路，焚烧轮胎，有些甚至还攻击了那些他们认为是为Ub...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/world/20150706/c06okinawa/" target="nyt-mirror">冲绳反对美军基地建设声浪高涨</a>
 </h2>
