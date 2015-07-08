@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
     <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
     </ul>
