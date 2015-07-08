@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.kb58.cn/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+<li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
     </ul>
