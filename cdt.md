@@ -1001,7 +1001,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ngo/?category=1827
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td><a href="https://d1r9fh3plk8whw.cloudfront.net" target="cdt-mirror">免翻墙网页版</a></td>        <!-- <td><a href="https://d1r9fh3plk8whw.cloudfront.net"
+        <td><a href="https://d2imef5muflh2v.cloudfront.net" target="cdt-mirror">免翻墙网页版</a></td>        <!-- <td><a href="https://d2imef5muflh2v.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -1017,6 +1017,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ngo/?category=1827
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://d1r9fh3plk8whw.cloudfront.net">https://d1r9fh3plk8whw.cloudfront.net</a></li>
+<li><a href="https://dg78j08veesp.cloudfront.net">https://dg78j08veesp.cloudfront.net</a></li>
     <li><a href="https://d2imef5muflh2v.cloudfront.net">https://d2imef5muflh2v.cloudfront.net</a></li>
     </ul>
