@@ -968,9 +968,9 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://d1gap3tvueet7c.cloudfront.net">https://d1gap3tvueet7c.cloudfront.net</a></li>
+<li><a href="https://dlcirbzrgj90v.cloudfront.net">https://dlcirbzrgj90v.cloudfront.net</a></li>
     <li><a href="https://d2967xzlyq7mvq.cloudfront.net">https://d2967xzlyq7mvq.cloudfront.net</a></li>
-    <li><a href="https://d3vjt7p44ey112.cloudfront.net">https://d3vjt7p44ey112.cloudfront.net</a></li>
+    <li><a href="https://d1gap3tvueet7c.cloudfront.net">https://d1gap3tvueet7c.cloudfront.net</a></li>
     <li><a href="https://d2zi6col239gwc.cloudfront.net">https://d2zi6col239gwc.cloudfront.net</a></li>
-    <li><a href="https://dlcirbzrgj90v.cloudfront.net">https://dlcirbzrgj90v.cloudfront.net</a></li>
+    <li><a href="https://d3vjt7p44ey112.cloudfront.net">https://d3vjt7p44ey112.cloudfront.net</a></li>
     </ul>
