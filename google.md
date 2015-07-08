@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.egeso.com/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -15,9 +15,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
     </ul>
