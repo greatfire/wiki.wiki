@@ -23,8 +23,8 @@
         alt="纽约时报 iOS 应用" /></a></td>
         
                 <td></td>
-                <td></td>
-    </tr>
+        
+            </tr>
     
     </table>
 <h2>
@@ -170,7 +170,7 @@
         alt="纽约时报 iOS 应用" /></a></td>
         
                 <td></td>
-                <td></td>
-    </tr>
+        
+            </tr>
     
     </table>
