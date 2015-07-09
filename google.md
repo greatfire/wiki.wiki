@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.ftfish.com/"
+                <!-- <td><a href="https://safesearch.avira.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://guge.info/">https://guge.info/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
     </ul>
