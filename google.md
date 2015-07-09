@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://banbu.cc/"
+                <!-- <td><a href="http://www.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+<li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     </ul>
