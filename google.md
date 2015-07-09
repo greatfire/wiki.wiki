@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
     <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     </ul>
