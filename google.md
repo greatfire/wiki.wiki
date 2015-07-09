@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/"
+                <!-- <td><a href="https://s.ets.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+<li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
     </ul>
