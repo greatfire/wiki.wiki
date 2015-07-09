@@ -28,7 +28,7 @@
 <table width="620"><tr><td>
 <b></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/china/2015/07/201507091149.shtml" target="boxun-mirror">公安部国保总局换头目孙立军或接替陈智敏</a>
 </h2>
@@ -61,7 +61,7 @@
     现年60岁的陈智敏任国保头目已经多年，亲自指挥处理了国内多宗重大全局性社会危机事件的处理，包括2000年 <a href="http://bowenpress.com/news/bowen_5824.html">博</a>
 </td></tr></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/china/2015/07/201507091200.shtml" target="boxun-mirror">公安部副部长率队到证监会联合排查恶意卖空股票请看博讯热点：股市危机</a>
 </h2>
@@ -101,7 +101,7 @@
 <table width="620"><tr><td>
 <b></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/china/2015/07/201507090404.shtml" target="boxun-mirror">流亡美国的著名“六四”学生领袖熊焱的母亲去世请看博讯热点：六四</a>
 </h2>
@@ -116,7 +116,7 @@
     <br>
     在获知熊焱母亲去世之后，湖南公民欧彪峰、何家</td></tr></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/china/2015/07/201507091412.shtml" target="boxun-mirror">视频：李克强访问美国传销公司安利沈阳分店</a>
 </h2>
@@ -145,7 +145,7 @@
     <a href="http://bowenpress.com/news/bowen_5871.html">博</a></p>
 </td></tr></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/intl/2015/07/201507090130.shtml" target="boxun-mirror">尊者答拉里金：下一世达赖喇嘛应有西藏人民来决定请看博讯热点：西藏问题</a>
 </h2>
@@ -231,7 +231,7 @@
 <table width="620"><tr><td>
 <b></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/intl/2015/07/201507091144.shtml" target="boxun-mirror">美国飞行教官狱中写信给中国使馆以情报换越狱请看博讯热点：间谍情报</a>
 </h2>
@@ -273,7 +273,7 @@
     <a href="http://bowenpress.com/news/bowen_5847.html">博</a>
 </td></tr></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/finance/2015/07/201507091028.shtml" target="boxun-mirror">股市财富缩水冲击深圳楼市：多个楼盘出现退房请看博讯热点：股市危机</a>
 </h2>
@@ -352,7 +352,7 @@
 <table width="620"><tr><td>
 <b></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.boxun.com/news/gb/finance/2015/07/201507080953.shtml" target="boxun-mirror">7月8日继续救市：被吹大的泡沫破了能再吹起？请看博讯热点：股市危机</a>
 </h2>
