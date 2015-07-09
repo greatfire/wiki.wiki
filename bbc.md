@@ -69,7 +69,7 @@
 </h2>
 <p>中国一年一度的高考拉开了帷幕，当局为防止考场作弊想出各种办法，包括使用最新高科技神器 -- 无人机。</p>
 <p>
-	<small> ============== 30天前</small>
+	<small> ============== 31天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_hk_primary_schools" target="bbc-mirror">为争小一学位 香港本地、双非家长各出奇招</a>
 </h2>
