@@ -13,7 +13,9 @@
         target="bbc-mirror">免翻墙网页版</a></td> -->
     </tr>
     
-    </table>
+    
+            </tr>
+</table>
 <h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150609_china_hebei_shooting" target="bbc-mirror">河北肃宁枪击案致五死五伤嫌疑人被击毙</a>
 </h2>
@@ -147,4 +149,6 @@
         target="bbc-mirror">免翻墙网页版</a></td> -->
     </tr>
     
-    </table>
+    
+            </tr>
+</table>

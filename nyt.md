@@ -23,10 +23,11 @@
         alt="纽约时报 iOS 应用" /></a></td>
         
                 <td></td>
-        
             </tr>
     
-    </table>
+    
+            </tr>
+</table>
 <h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/europe/20150708/c08eurogroup/" target="nyt-mirror">欧洲对希腊下达解决危机最后通牒</a>
 </h2>
@@ -38,7 +39,7 @@
 </h2>
 <p>这是纽交所近年来时间最长的一次暂停交易。官方称宕机由内部技术问题导致，未遭遇恶意的黑客攻击。白宫和财政部密切关注，突显云端化交易系统安全问题。                Andrew Renneisen for The New York Times                周三，纽交所外的一名交易员。纽交所停止交易时，并未向场内交易员发出警告。                周三，纽约证券交易所(New York Stock Exchange)关闭了几个小时，以处理技术方面的问题。这似乎是一起技术故障，而不是遭受了攻击。这是纽交所近年来时间最长的一次暂停交易，不过在纽交所上市的股票，...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150708/c08db-chinareform/" target="nyt-mirror">股市大跌可能拖累中国经济改革</a>
 </h2>
@@ -170,7 +171,8 @@
         alt="纽约时报 iOS 应用" /></a></td>
         
                 <td></td>
-        
             </tr>
     
-    </table>
+    
+            </tr>
+</table>

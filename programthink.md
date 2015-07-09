@@ -13,7 +13,9 @@
         target="programthink-mirror">免翻墙网页版</a></td> -->
     </tr>
     
-    </table>
+    
+            </tr>
+</table>
 <h2>
 	<a href="http://feedproxy.google.com/~r/programthink/~3/3crg6VgdjgM/China-Stock-Market-Reform-or-Lever.html" target="programthink-mirror">股市点评：一头伪装成“改革牛”的“杠杆牛”</a>
 </h2>
@@ -221,4 +223,6 @@
         target="programthink-mirror">免翻墙网页版</a></td> -->
     </tr>
     
-    </table>
+    
+            </tr>
+</table>
