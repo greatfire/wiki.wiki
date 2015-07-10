@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://fkdd.com/"
+                <!-- <td><a href="https://guge.io/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="https://guge.info/">https://guge.info/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
     <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
     </ul>
