@@ -99,7 +99,7 @@
 </h2>
 <p>工业七国集团（G7）峰会周日在德国南方巴伐利亚州一座古堡埃尔茂宫举行严肃会谈之余也不乏轻松时刻。</p>
 <p>
-	<small> ============== 31天前</small>
+	<small> ============== 32天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_malaysia_quake_mourning" target="bbc-mirror">马来西亚地震：新加坡、沙巴悼念遇难者</a>
 </h2>
