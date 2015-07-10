@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,5 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://">https://</a></li>
+<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
     </ul>
