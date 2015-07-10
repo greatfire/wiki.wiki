@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.ggncr.com/"
+                <!-- <td><a href="http://muzhiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
     </ul>
