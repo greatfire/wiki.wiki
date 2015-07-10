@@ -31,7 +31,7 @@
 
 <a href="https://github.com/cdtmirrors/m/"><img src="https://raw.githubusercontent.com/greatfire/images/master/cdt.png"/> 中国数字时代</a>
 
-<a href="programthink"><img src="https://raw.githubusercontent.com/greatfire/images/master/programthink.png"/> 编程随想</a>
+<a href="https://github.com/program-think/blog"><img src="https://raw.githubusercontent.com/greatfire/images/master/programthink.png"/> 编程随想</a>
 
 <a href="https://github.com/bxnews/boxun"><img src="https://raw.githubusercontent.com/greatfire/images/master/boxun.png"/> 博讯新闻</a>
 
