@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://                <div class="cf-column">"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <span class="cf-status-label" data-translate="server_status_label">Error</span>"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://              <span class="cf-error-code">522</span>">https://              <span class="cf-error-code">522</span></a><br/><a href="<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />"><meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /></a><br/><a href="https://">https://</a><br/><a href="https://                </div>">https://                </div></a><br/></td>    </tr>
+        <td><a href="https://  <span class="cf-status-label" data-translate="server_status_label">Error</span>">https://  <span class="cf-status-label" data-translate="server_status_label">Error</span></a><br/><a href="https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p>">https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p></a><br/><a href="https://</div>">https://</div></a><br/><a href="https://<!DOCTYPE html>">https://<!DOCTYPE html></a><br/><a href="https://">https://</a><br/></td>    </tr>
 </table>
