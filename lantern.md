@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://    <i class="cf-icon cf-icon-browser"></i>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p>"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://    <i class="cf-icon cf-icon-browser"></i>">https://    <i class="cf-icon cf-icon-browser"></i></a><br/><a href="https://        </div><!-- /.section -->">https://        </div><!-- /.section --></a><br/><a href="https://<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" type="text/css" media="screen,projection" />">https://<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" type="text/css" media="screen,projection" /></a><br/><a href="<meta http-equiv="refresh" content="0">"><meta http-equiv="refresh" content="0"></a><br/><a href="https://  <p>">https://  <p></a><br/></td>    </tr>
+        <td><a href="https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p>">https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p></a><br/><a href="https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]-->">https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]--></a><br/><a href="https://</div>">https://</div></a><br/><a href="https://        </div><!-- /.status-display -->">https://        </div><!-- /.status-display --></a><br/><a href="https://<head>">https://<head></a><br/></td>    </tr>
 </table>
