@@ -117,7 +117,7 @@
 </h2>
 <p>在德国举行峰会的七大主要国家领导人峰会发表了宣言，其中不指名地对东海和南海问题表达了忧虑。</p>
 <p>
-	<small> ============== 32天前</small>
+	<small> ============== 33天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_china_boat_dna" target="bbc-mirror">长江船难遗体确认所需DNA样本采集完成</a>
 </h2>
