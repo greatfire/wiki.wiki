@@ -146,7 +146,7 @@
 </h2>
 <p>亚太地区制造商为享受低关税和贸易便利，或将在TPP成员国开设新厂。日本越南则因地缘政治因素愿意更多开放市场与美国交易。                Justin Mott for The New York Times                在越南胡志明市的工厂中挑拣衣服的工人。                                    Stephen Crowley/The New York Times                    美国总统奥巴马和越共中央总书记阮富仲。                    香港——全球胸衣行业的领导者冯炜尧(Willie Fu...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
