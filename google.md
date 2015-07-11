@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.eeeke.com/"
+                <!-- <td><a href="http://www.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+<li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     </ul>
