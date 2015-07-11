@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.droider.cn/"
+                <!-- <td><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
     <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
     </ul>
