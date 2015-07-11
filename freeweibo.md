@@ -72,7 +72,7 @@
 </h2>
 <p>//@苏州顾晓峰5:杀光了公鸡天照样会亮 //@郑湘律师:转发微博<br><br>RE: 【截至7月11号凌晨2点，共计34名律师及律所人员被带走/失联/约谈/要求约谈/传唤/限制人身自由】杨名跨评：这是中国律师注定要担受的历史责任，这是盛世中国加冕于中国律师的时代荣光，该来的终究要来，各位同仁当坦然面对。 http://t.cn/R2WJTyn<br><img src="http://ww3.sinaimg.cn/large/d4050bc4jw1etyfe0qrfmj20c70fdjrt.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3863313160844486" target="freeweibo-mirror">不眠夜 //@陈以轩律师:关注他们就是关注自己[嘻嘻]//@…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>门外有客，我没让进。委托书在我哥游忠洪13709405701，13002317068那里，我坚信我无罪，你们也要坚信！我深爱着这个国家和这片土地上的人，我所做的，无非是想让这个国家和百姓生活得好一些。<br><img src="http://ww4.sinaimg.cn/large/49e990e7jw1ety72ifw1uj20m80ezglk.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3863228914674280" target="freeweibo-mirror">//@肖永泉: 说明启蒙的力量越来越大，前仆后继，体系感受到…</a>
 </h2>
