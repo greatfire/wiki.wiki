@@ -57,7 +57,7 @@
 </h2>
 <p>韩国再增一人感染中东呼吸道综合征（MERS）后死亡，当局稍早前称疫情已基本受控。</p>
 <p>
-	<small> ============== 32天前</small>
+	<small> ============== 33天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_japan_sex" target="bbc-mirror">光棍人数增多   日本开办“处男研习院”　</a>
 </h2>
