@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://    <i class="cf-icon cf-icon-server"></i>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://                <div class="cf-column">"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://    <i class="cf-icon cf-icon-server"></i>">https://    <i class="cf-icon cf-icon-server"></i></a><br/><a href="https://<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->">https://<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]--></a><br/><a href="https://            <h2 class="cf-subheadline" data-translate="error_desc">Connection timed out</h2>">https://            <h2 class="cf-subheadline" data-translate="error_desc">Connection timed out</h2></a><br/><a href="https://    <i class="cf-icon-status cf-icon-ok"></i>">https://    <i class="cf-icon-status cf-icon-ok"></i></a><br/><a href="https://<meta charset="UTF-8" />">https://<meta charset="UTF-8" /></a><br/></td>    </tr>
+        <td><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://              <span class="cf-error-code">522</span>">https://              <span class="cf-error-code">522</span></a><br/><a href="<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />"><meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /></a><br/><a href="https://">https://</a><br/><a href="https://                </div>">https://                </div></a><br/></td>    </tr>
 </table>
