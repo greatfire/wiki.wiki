@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <div class="cf-icon-error-container">"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /></a><br/><a href="https://  <p>">https://  <p></a><br/><a href="https://              <span class="cf-error-code">522</span>">https://              <span class="cf-error-code">522</span></a><br/><a href="https://            </div>">https://            </div></a><br/><a href="https://<head>">https://<head></a><br/></td>    </tr>
+        <td><a href="https://  <div class="cf-icon-error-container">">https://  <div class="cf-icon-error-container"></a><br/><a href="https://                    <h2 data-translate="what_can_i_do">What can I do?</h2>">https://                    <h2 data-translate="what_can_i_do">What can I do?</h2></a><br/><a href="https://<title>m999.greatfire.org | 522: Connection timed out</title>">https://<title>m999.greatfire.org | 522: Connection timed out</title></a><br/><a href="https://    <div id="cf-error-details" class="cf-error-details-wrapper">">https://    <div id="cf-error-details" class="cf-error-details-wrapper"></a><br/><a href="https://">https://</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E9%99%A4%E4%BA%86%E4%BE%A9%E5%AD%90%E6%89%8B%EF%BC%8C%E6%B2%A1%E6%9C%89%E4%BA%BA%E4%BC%9A%E6%80%80%E6%81%8B%E7%BA%B3%E7%B2%B9%E9%9B%86%E4%B8%AD/" target="cdt-mirror">【网络民议】除了侩子手，没有人会怀恋纳粹集中营</a>
@@ -768,7 +768,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://</head>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://<div id="cf-host-status" class="cf-column cf-status-item cf-host-status cf-error-source">"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -778,5 +778,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82
                 <td></td>
                 
         
-        <td><a href="https://</head>">https://</head></a><br/><a href="https://<meta charset="UTF-8" />">https://<meta charset="UTF-8" /></a><br/><a href="https://">https://</a><br/><a href="https://  </div>">https://  </div></a><br/><a href="https://                </div>">https://                </div></a><br/></td>    </tr>
+        <td><a href="https://<div id="cf-host-status" class="cf-column cf-status-item cf-host-status cf-error-source">">https://<div id="cf-host-status" class="cf-column cf-status-item cf-host-status cf-error-source"></a><br/><a href="https://            </div>">https://            </div></a><br/><a href="https://<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->">https://<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]--></a><br/><a href="https://<!DOCTYPE html>">https://<!DOCTYPE html></a><br/><a href="https://    <i class="cf-icon cf-icon-browser"></i>">https://    <i class="cf-icon cf-icon-browser"></i></a><br/></td>    </tr>
 </table>
