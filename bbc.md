@@ -81,7 +81,7 @@
 </h2>
 <p>尼日利亚第一夫人的一张照片最近在社交网络上闹得沸沸扬扬。照片中，第一夫人手戴昂贵手錶，因而引起一些尼日利亚人对总统穆罕穆杜·布哈里(Muhammadu Buhari) 所建立的“平民”形象产生疑问。</p>
 <p>
-	<small> ============== 32天前</small>
+	<small> ============== 33天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_china_tianjin_uni_spying" target="bbc-mirror">张浩间谍案：妻子募捐帮丈夫在美国打官司</a>
 </h2>
