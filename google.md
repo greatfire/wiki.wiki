@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.opengg.cn/"
+                <!-- <td><a href="http://fkdd.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
     <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
     </ul>
