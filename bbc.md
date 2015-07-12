@@ -87,7 +87,7 @@
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，他的妻子范莉萍呼吁社会捐助，帮助支付美国高昂的律师费用。</p>
 <p>
-	<small> ============== 33天前</small>
+	<small> ============== 34天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_baipishu" target="bbc-mirror">人权白皮书引众多中国网民议论</a>
 </h2>
