@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://sepu.org/"
+                <!-- <td><a href="http://g.phvb.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://guge.info/">https://guge.info/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
     <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
     </ul>
