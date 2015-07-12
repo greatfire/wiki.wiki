@@ -66,7 +66,7 @@
 </h2>
 <p>#亚蒙看法#「严打＂死磕＂律师」7.10至7.11凌晨，一天之内，全国有34名律师失联或被警方约谈。严打＂死磕＂律师，在行动。。。<br><img src="http://ww3.sinaimg.cn/large/681521d1jw1etyglik3wdj20hs0qo439.jpg"></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3863314889666335" target="freeweibo-mirror">//@苏州顾晓峰5:杀光了公鸡天照样会亮 //@郑湘律师:转…</a>
 </h2>
