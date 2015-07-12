@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.qiasou.com/"
+                <!-- <td><a href="http://www.gfsswy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+<li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
     </ul>
