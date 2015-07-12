@@ -72,7 +72,7 @@
 </h2>
 <p>//@苏州顾晓峰5:杀光了公鸡天照样会亮 //@郑湘律师:转发微博<br><br>RE: 【截至7月11号凌晨2点，共计34名律师及律所人员被带走/失联/约谈/要求约谈/传唤/限制人身自由】杨名跨评：这是中国律师注定要担受的历史责任，这是盛世中国加冕于中国律师的时代荣光，该来的终究要来，各位同仁当坦然面对。 http://t.cn/R2WJTyn<br><img src="http://ww3.sinaimg.cn/large/d4050bc4jw1etyfe0qrfmj20c70fdjrt.jpg"></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3863313160844486" target="freeweibo-mirror">不眠夜 //@陈以轩律师:关注他们就是关注自己[嘻嘻]//@…</a>
 </h2>
