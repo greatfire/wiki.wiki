@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.886404.org/"
+                <!-- <td><a href="http://free123.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+<li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="https://guge.info/">https://guge.info/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
+    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
     </ul>
