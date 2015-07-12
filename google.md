@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+<li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
     </ul>
