@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.57soso.com/"
+                <!-- <td><a href="https://g4w.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://allee.science/">https://allee.science/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+<li><a href="https://guge.info/">https://guge.info/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
     <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
     </ul>
