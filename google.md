@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
