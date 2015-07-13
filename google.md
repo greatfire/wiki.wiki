@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://muzhiso.com/"
+                <!-- <td><a href="http://www.jwss.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
     <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
-    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
     <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
     </ul>
