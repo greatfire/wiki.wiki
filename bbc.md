@@ -63,7 +63,7 @@
 </h2>
 <p>日本近年来经济不景气被认为是越来越多大龄男子仍然是处男的原因。</p>
 <p>
-	<small> ============== 34天前</small>
+	<small> ============== 35天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_henan_drone_exam" target="bbc-mirror">高考防作弊　河南洛阳出动无人机</a>
 </h2>
