@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM @范忠信：这一系列针对律师的行动，有五个显著特征……大规模销号、删贴、禁言，对所有质疑运动式整肃律师的言论厉行禁止，同时组织网评员围辱咒骂所有发文质疑的人士，尤其是律师和学者……我认为这已经不是正常执法行动，已经是一场以律师为斗争对象的政治整肃运动。http://t.cn/RLq7U6E</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3864215691211756" target="freeweibo-mirror">沈阳中街据说发生枪战，暴徒砍人事件，不知道是不是真的啊，好可…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>SPAM //@章文的文章: 看过便不会忘记。<br><br>RE: 我预计，这张图片将载入人类文明的史册。<br><img src="http://ww4.sinaimg.cn/large/41693645jw1eu19an8hfaj20k00k0gof.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3864200084926372" target="freeweibo-mirror">//@-开心的雪:话真糙，理真对[doge]</a>
 </h2>
