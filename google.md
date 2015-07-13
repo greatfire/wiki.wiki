@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.886404.org/"
+                <!-- <td><a href="http://muzhiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
     </ul>
