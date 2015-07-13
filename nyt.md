@@ -104,7 +104,7 @@
 </h2>
 <p>国际社会警告称这些维吾尔人在中国可能受到严厉惩罚。另有数百维吾尔人被送至土耳其。中泰驻土耳其使领馆近期均因此事遭攻击。北京——泰国政府的一名发言人周四表示，泰国已将约100名逃到该国的维吾尔人遣送回中国。尽管国际社会警告这些人可能会在中国遭到严厉惩罚，并且呼吁泰国允许他们到别的地方定居，泰国还是采取了这一举动。联合国难民事务高级专员公署(Office of the United Nations High Commissioner for Refugees)称，泰国驱逐这些维吾尔人的行为“公然违反了国际法”。泰国政府发言人威拉冲·素空他帕迪帕少将(Maj. Gen. Weerachon Sukh...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150710/c10greece/" target="nyt-mirror">新救援方案缓解希腊债务危机</a>
 </h2>
