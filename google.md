@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://nan.so/">http://nan.so/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+<li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
     <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
     </ul>
