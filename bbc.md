@@ -27,7 +27,7 @@
 </h2>
 <p>在德国出席G7峰会时积极活动各国首脑一致针对中国企图用力量改变海洋现状的日本首相安倍晋三，在接受日本官媒专访时，又再次强调不断与中韩首脑对话、改善关系的立场。</p>
 <p>
-	<small> ============== 34天前</small>
+	<small> ============== 35天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150609_china_n-ireland_consulate" target="bbc-mirror">中国驻北爱尔兰总领事馆揭幕</a>
 </h2>
