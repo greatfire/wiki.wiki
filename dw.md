@@ -380,7 +380,7 @@ rechts
 几个月后，纽约的出租车新规还将进行进一步的修订。</p>
 </p>
 <p>
-	<small> ============== 23天前</small>
+	<small> ============== 24天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1FiuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国啤酒商：不开啤酒展，倒开摄影展</a>
 </h2>
