@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
     </ul>
