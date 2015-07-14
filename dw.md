@@ -146,7 +146,7 @@ rechts
 <em style="color: rgb(62, 62, 62); font-family: 'MS Song', 'MS Hei'; font-size: 16.7999992370605px; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: 25px; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255);">[本文摘自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 23天前</small>
+	<small> ============== 24天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1FkDZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“德国必须为难民做更多事”</a>
 </h2>
