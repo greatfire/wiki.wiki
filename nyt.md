@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150714/c14iran/" target="nyt-mirror">伊朗与六国集团正式达成核协议</a>
+</h2>
+<p>伊朗与以美国为首的六国集团周二达成核协议，协议将限制伊朗在未来超过十年内的核武能力，对伊朗的长期制裁将取消。奥巴马称协议是建立在对事实的查证上。维也纳——周二，伊朗和由美国领导的六国集团称他们已达成了历史性协议，限制德黑兰超过十年内的核能力，同时解除对伊朗石油和金融领域的国际制裁。协议使持续20个月的谈判终于修成正果。总统贝拉克·奥巴马(Barack Obama)一直寻求达成该协议，以作为其总统任期内的最大外交成就。 在政变、人质劫持、恐怖主义和制裁笼罩伊朗数十年后，这项协议是否预示美国和伊朗之间形成新的关系成为更大的疑问。奥巴马在白宫的露面在伊朗国内得到直播，在讲话的开始，他承诺将做出艰难的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
 <p>科学家制成一种埃博拉病毒疫苗喷剂，接受了这种新疫苗的恒河猴成功抵抗了高剂量的病毒。但疫苗是否适用于人类还不清楚。研究人员周一通报称，已发现一种新的可吸入型埃博拉疫苗，只需一剂便可抵御猴子体内的致命性病毒。发表在《临床调查杂志》(Journal of Clinical Investigation)上的该论文证明，该气雾型埃博拉疫苗激活了恒河猴呼吸系统内的免疫细胞，提供了针对该疫苗的完全防护。进行研究的是德克萨斯大学加尔维斯顿医学分部(University of Texas Medical Branch in Galveston)和位于马里兰州贝塞斯达的美国国家卫生研究院(National Ins...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/cc14winton/" target="nyt-mirror">温顿的孩子（英文）</a>
 </h2>
 <p>摘要：被称为“英国辛德勒”的尼古拉斯·温顿在7月1日去世，享年106岁。他在二战开始前夕从捷克解救出了669名犹太儿童，让他们免于被纳粹送入集中营。《纽约时报》采访了其中一些人和他们的后代。他们之中，有的人此生再也未能见过亲人；有的人则幸运地在异国和父母重逢；也有一些人不愿面对那段充满绝望和恐惧的逃亡。但有一点对他们来说是共通的，那就是温顿给了他们新的生命，他们永远是“温顿的孩子”。Nicholas Winton organized the escape of 669 children, mostly Jews, from Czechoslovakia on the eve of World ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150714/cc14greekmerchants/" target="nyt-mirror">希腊人担忧传统生活方式不保（英文）</a>
-</h2>
-<p>摘要：周一，欧元区与希腊达成新的救助协议，希腊被要求实行更严格的财政紧缩政策。这一结果对希腊民众来说，并非一个皆大欢喜的结局，尤其是经营传统糕点店、社区药房、蔬果店等的小生意人而言，这个协议实际上意味着大型连锁店的竞争、薪水降低的压力、“周日不开店”的特权消失。对他们来说，传统的希腊生活方式很可能将就此消亡。ATHENS — Fifteen years ago, Spyros Kyriakopoulos and his partner took over a small pastry shop on a side street near downtown Athens and began se...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
