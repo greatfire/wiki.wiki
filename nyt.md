@@ -68,7 +68,7 @@
 </h2>
 <p>中国官方斥资推行的牧民安置工程说服数百万边疆牧民抛弃传统的放牧生活，到城镇中居住。但政府承诺的补贴不到位，对游牧文化的轻视也引发了不满，甚至集体性抗议。                Gilles Sabrie for The New York Times                新疆的一名牧民。中国希望重新安置牧民，以保护草原。                                    Gilles Sabrie for The New York Times                    新疆的牧民。                                 ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150714/c14schell/" target="nyt-mirror">中美可以友好相处吗？</a>
 </h2>
