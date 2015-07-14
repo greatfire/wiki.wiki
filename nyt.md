@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
+</h2>
+<p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
 <p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150710/c10breach/" target="nyt-mirror">美国再曝政府雇员信息被中国黑客窃取，涉2150万人</a>
 </h2>
 <p>周四美国政府透露在去年一次针对政府电脑系统的攻击中，有2150万人的信息外泄，此事和上月曝光的雇员信息被窃事件有关联。华盛顿——周四，奥巴马政府透露，有2150万人的信息在一次针对政府电脑系统的攻击中外泄。这次入侵始于去年，窃取的个人信息包括社保号码，以及一些人的指纹。美国政府人事管理办公室(Office of Personnel Management)表示，对一起网络入侵的取证调查确定，黑客窃取了大量人员的“敏感信息”，包括他们的地址、就医记录和财务记录，以及其他私人细节。受影响的人包括曾经申请背景调查的1970万人，以及另外180万人，比如他们的家人和朋友。此前该机构就知道遭到了入侵，但不...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150710/c10family/" target="nyt-mirror">抛妻别子，缅甸罗辛亚人的苦难逃亡</a>
-</h2>
-<p>为了逃离宗教迫害，缅甸罗辛亚人冒着生命危险和被卖为奴的可能性，向马来西亚逃亡。有的家庭因此妻离子散。逃亡中，伊扎尔经历了作为母亲的痛苦抉择。                Tomas Munita for The New York Times                母亲和兄弟姐妹都从缅甸逃到了马来西亚，只留下13岁的朱贝尔。                马来西亚牛汝莪——哈西娜·伊扎尔(Hasinah Izhar)带着三个孩子——胳膊下面夹着一个，背上背着一个，手里还牵着一个——走过一片齐腰深的红树林沼泽地，进入孟加拉湾，走向一条隐没在黄昏里的渔船。“军队来了，军队来了，”蛇头说道。...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
