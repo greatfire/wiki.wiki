@@ -751,7 +751,7 @@ rechts
 根据莫斯科的一项计划，从2020年起，俄罗斯将不再经由乌克兰向西欧输气。莫斯科认为乌克兰不可靠，指控该国过去曾非法从管道偷窃天然气。此外，两国间就供应价和天然气债务持续发生争议。</p>
 </p>
 <p>
-	<small> ============== 24天前</small>
+	<small> ============== 25天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1Fjfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“没有真正民主，香港社会矛盾无从化解”</a>
 </h2>
