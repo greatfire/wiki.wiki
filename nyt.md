@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
@@ -62,7 +62,13 @@
 </h2>
 <p>据估计，美军中约有1.5万名跨性别者，根据现行的政策，他们必须保守自己的性别秘密。改革计划将终结这种歧视性规则。                Zach Gibson/The New York Times                上周，国防部长阿什顿·B·卡特（左）在华盛顿一个听证会上。本周一他表示，五角大楼正在敲定一项计划，让跨性别者能够公开服兵役。                本周一，美国国防部长阿什顿·B·卡特(Ashton B.Carter)表示，五角大楼正在敲定一项计划：从明年年初开始，让跨性别者能够公开服役。此计划将终结部队在征兵和授衔中遵守的最后一项歧视性规则。也代表着对...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/technology/20150714/c14chinatech/" target="nyt-mirror">亚洲科技初创公司成投资者新宠</a>
+</h2>
+<p>国际科技投资领域去中心化趋势日益加强，亚洲，特别是中国和印度，正在成为新的投资热点。但中国股市的暴跌可能影响其持续性。                Gilles Sabrie for The New York Times                Apus创始人李涛（右）在公司位于的北京办公室里。他在45天内接触了十几家投资方，最终从三家风投公司融得1亿美元。                香港——在第一个产品发布仅一年多以后，一家移动软件公司就从一无所有变成了一家估值10亿美元的企业。通常情况下，这样一家公司肯定会在硅谷内引起广泛的关注和嫉妒。然而，硅谷却基本没人知道发展速度如此之快的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150714/c14nomads/" target="nyt-mirror">从草原赶向砖房，中国牧民安置工程引争议</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150714/cc14greekmerchants/" target="nyt-mirror">希腊人担忧传统生活方式不保（英文）</a>
 </h2>
 <p>摘要：周一，欧元区与希腊达成新的救助协议，希腊被要求实行更严格的财政紧缩政策。这一结果对希腊民众来说，并非一个皆大欢喜的结局，尤其是经营传统糕点店、社区药房、蔬果店等的小生意人而言，这个协议实际上意味着大型连锁店的竞争、薪水降低的压力、“周日不开店”的特权消失。对他们来说，传统的希腊生活方式很可能将就此消亡。ATHENS — Fifteen years ago, Spyros Kyriakopoulos and his partner took over a small pastry shop on a side street near downtown Athens and began se...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/science/20150713/c13pluto/" target="nyt-mirror">NASA探测器周二飞掠冥王星</a>
-</h2>
-<p>30亿英里之外，NASA的“新视野号”飞行器周二将高速掠过冥王星。航程中，飞行器利用引力抛射的效果在木星加速，飞往目标区域的误差范围仅几十英里。经过九年半、30亿英里（约合48亿公里）的飞行，NASA的“新视野号”(New Horizons)探测器将在周二掠过冥王星。此次探测任务的管理人员相信，他们已经瞄准得足够精确，时速3.1万英里的探测器将在飞经一个90英里长、60英里宽的矩形区域时，与冥王星的距离达到最近。就准确度而言，这就像是开车从纽约去旧金山，最终抵达的地点离出发前选定的停车位误差不到5英尺。一个电脑程序计算了必要的飞行轨迹，包括借助木星引力获得加速度。这个过程和数十年前以类似方式探...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
