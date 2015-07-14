@@ -44,13 +44,13 @@
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
 <p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
