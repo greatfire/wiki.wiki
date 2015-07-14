@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://sepu.org/"
+                <!-- <td><a href="https://guge.info/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
