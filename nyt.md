@@ -56,7 +56,7 @@
 </h2>
 <p>科学家制成一种埃博拉病毒疫苗喷剂，接受了这种新疫苗的恒河猴成功抵抗了高剂量的病毒。但疫苗是否适用于人类还不清楚。研究人员周一通报称，已发现一种新的可吸入型埃博拉疫苗，只需一剂便可抵御猴子体内的致命性病毒。发表在《临床调查杂志》(Journal of Clinical Investigation)上的该论文证明，该气雾型埃博拉疫苗激活了恒河猴呼吸系统内的免疫细胞，提供了针对该疫苗的完全防护。进行研究的是德克萨斯大学加尔维斯顿医学分部(University of Texas Medical Branch in Galveston)和位于马里兰州贝塞斯达的美国国家卫生研究院(National Ins...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/c14military/" target="nyt-mirror">美军将允许跨性别者公开服役</a>
 </h2>
