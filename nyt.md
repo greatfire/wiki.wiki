@@ -32,7 +32,7 @@
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
-	<small> ============== 0分钟前</small>
+	<small> ============== 5分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
