@@ -32,7 +32,7 @@
 </h2>
 <p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>中国官方斥资推行的牧民安置工程说服数百万边疆牧民抛弃传统的放牧生活，到城镇中居住。但政府承诺的补贴不到位，对游牧文化的轻视也引发了不满，甚至集体性抗议。                Gilles Sabrie for The New York Times                新疆的一名牧民。中国希望重新安置牧民，以保护草原。                                    Gilles Sabrie for The New York Times                    新疆的牧民。                                 ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150714/c14schell/" target="nyt-mirror">中美可以友好相处吗？</a>
 </h2>
