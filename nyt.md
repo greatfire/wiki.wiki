@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150714/cc14irannuclear/" target="nyt-mirror">伊核谈判：充满变数的“一步之遥”（英文）</a>
+</h2>
+<p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150611/c11breach/" target="nyt-mirror">美国官员中国亲友名单或遭泄露</a>
 </h2>
 <p>入侵美国政府人事管理办公室的中国黑客或已取得美官员的中国亲友及频繁联系人名单。官员称黑客行动隐蔽，加密措施难见效。华盛顿——调查人员称，侵入美国政府人事管理办公室(Office of Personnel Management，下文简称人事管理办公室)数据库的中国黑客可能获取了美国外交官等政府官员的中国亲属、朋友及频繁联系人的姓名，而这些信息可能会被北京方面用来展开要挟和报复。负责处理国家安全信息的联邦雇员必须列出部分或所有（取决于机构）外国联系人的名单，以获得接触机密信息的高级权限。调查人员表示黑客获取了大量的此类名单，而他们正在努力确定这千千万万个姓名中究竟有多少遭到了泄露。在近日为国会议员...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150710/c10breach/" target="nyt-mirror">美国再曝政府雇员信息被中国黑客窃取，涉2150万人</a>
-</h2>
-<p>周四美国政府透露在去年一次针对政府电脑系统的攻击中，有2150万人的信息外泄，此事和上月曝光的雇员信息被窃事件有关联。华盛顿——周四，奥巴马政府透露，有2150万人的信息在一次针对政府电脑系统的攻击中外泄。这次入侵始于去年，窃取的个人信息包括社保号码，以及一些人的指纹。美国政府人事管理办公室(Office of Personnel Management)表示，对一起网络入侵的取证调查确定，黑客窃取了大量人员的“敏感信息”，包括他们的地址、就医记录和财务记录，以及其他私人细节。受影响的人包括曾经申请背景调查的1970万人，以及另外180万人，比如他们的家人和朋友。此前该机构就知道遭到了入侵，但不...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
