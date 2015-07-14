@@ -32,7 +32,7 @@
 </h2>
 <p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
