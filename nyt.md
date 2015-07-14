@@ -32,13 +32,13 @@
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
