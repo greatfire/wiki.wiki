@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
+</h2>
+<p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
 <p>科学家制成一种埃博拉病毒疫苗喷剂，接受了这种新疫苗的恒河猴成功抵抗了高剂量的病毒。但疫苗是否适用于人类还不清楚。研究人员周一通报称，已发现一种新的可吸入型埃博拉疫苗，只需一剂便可抵御猴子体内的致命性病毒。发表在《临床调查杂志》(Journal of Clinical Investigation)上的该论文证明，该气雾型埃博拉疫苗激活了恒河猴呼吸系统内的免疫细胞，提供了针对该疫苗的完全防护。进行研究的是德克萨斯大学加尔维斯顿医学分部(University of Texas Medical Branch in Galveston)和位于马里兰州贝塞斯达的美国国家卫生研究院(National Ins...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150710/c10family/" target="nyt-mirror">抛妻别子，缅甸罗辛亚人的苦难逃亡</a>
 </h2>
 <p>为了逃离宗教迫害，缅甸罗辛亚人冒着生命危险和被卖为奴的可能性，向马来西亚逃亡。有的家庭因此妻离子散。逃亡中，伊扎尔经历了作为母亲的痛苦抉择。                Tomas Munita for The New York Times                母亲和兄弟姐妹都从缅甸逃到了马来西亚，只留下13岁的朱贝尔。                马来西亚牛汝莪——哈西娜·伊扎尔(Hasinah Izhar)带着三个孩子——胳膊下面夹着一个，背上背着一个，手里还牵着一个——走过一片齐腰深的红树林沼泽地，进入孟加拉湾，走向一条隐没在黄昏里的渔船。“军队来了，军队来了，”蛇头说道。...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150710/c10uighur/" target="nyt-mirror">泰国向中国遣返百余维吾尔人引发争议</a>
-</h2>
-<p>国际社会警告称这些维吾尔人在中国可能受到严厉惩罚。另有数百维吾尔人被送至土耳其。中泰驻土耳其使领馆近期均因此事遭攻击。北京——泰国政府的一名发言人周四表示，泰国已将约100名逃到该国的维吾尔人遣送回中国。尽管国际社会警告这些人可能会在中国遭到严厉惩罚，并且呼吁泰国允许他们到别的地方定居，泰国还是采取了这一举动。联合国难民事务高级专员公署(Office of the United Nations High Commissioner for Refugees)称，泰国驱逐这些维吾尔人的行为“公然违反了国际法”。泰国政府发言人威拉冲·素空他帕迪帕少将(Maj. Gen. Weerachon Sukh...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
