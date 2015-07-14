@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://nan.so/">http://nan.so/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
+    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
     <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
     </ul>
