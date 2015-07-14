@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>据估计，美军中约有1.5万名跨性别者，根据现行的政策，他们必须保守自己的性别秘密。改革计划将终结这种歧视性规则。                Zach Gibson/The New York Times                上周，国防部长阿什顿·B·卡特（左）在华盛顿一个听证会上。本周一他表示，五角大楼正在敲定一项计划，让跨性别者能够公开服兵役。                本周一，美国国防部长阿什顿·B·卡特(Ashton B.Carter)表示，五角大楼正在敲定一项计划：从明年年初开始，让跨性别者能够公开服役。此计划将终结部队在征兵和授衔中遵守的最后一项歧视性规则。也代表着对...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150714/c14nomads/" target="nyt-mirror">从草原赶向砖房，中国牧民安置工程引争议</a>
 </h2>
