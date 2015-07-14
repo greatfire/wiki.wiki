@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150714/cc14princewilliam/" target="nyt-mirror">威廉王子上班了：加盟空中急救队（英文）</a>
+</h2>
+<p>摘要：英国威廉王子本周一正式开始了自己的新工作：担任东安格利亚空中急救队的飞行员。这份工作也将是威廉王子的主要工作，而身为英国王位的第二继承人，其工作安排也会考虑王室活动。此外，刚刚迎来小公主出生的威廉说，自己将尽可能平衡好工作和照顾家庭。此前威廉王子曾在皇家空军担任海上搜救队的直升机飞行员。Prince William, second in line to the British throne, started a new job as an air ambulance pilot on Monday, describing what many parents might feel on t...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/cc14winton/" target="nyt-mirror">温顿的孩子（英文）</a>
 </h2>
 <p>摘要：被称为“英国辛德勒”的尼古拉斯·温顿在7月1日去世，享年106岁。他在二战开始前夕从捷克解救出了669名犹太儿童，让他们免于被纳粹送入集中营。《纽约时报》采访了其中一些人和他们的后代。他们之中，有的人此生再也未能见过亲人；有的人则幸运地在异国和父母重逢；也有一些人不愿面对那段充满绝望和恐惧的逃亡。但有一点对他们来说是共通的，那就是温顿给了他们新的生命，他们永远是“温顿的孩子”。Nicholas Winton organized the escape of 669 children, mostly Jews, from Czechoslovakia on the eve of World ...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/business/20150710/c10stewart/" target="nyt-mirror">违反经济常识，中国救市能否成功？</a>
 </h2>
 <p>按金融市场的普遍规律，中国政府正在做的事情似乎没有成功救市的希望。但这里是中国，常识也可能失效，至少在一定时期内。在中国以外，经济学家们的共识几乎是一致的：面对股市暴跌，该国托市的努力注定将会失败。这相当于是在金融领域重现克努特国王(King Canute)试图阻止涌来的潮水之举。然而这是在中国，传统智慧可能会出错。令人不安的抛盘形势，一度让中国主要股市蒸发了近3万亿美元市值。对此，中国宣布了一系列稳定股价的措施，包括建立一个1200亿元人民币的基金，让全国最大的券商买入股票。迄今为止，很难说政府的干预措施产生了多大的影响。政府的计划宣布后，股市周一出现了小幅上扬，周二又恢复跌势，周三，跌势从...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150713/c13greecedeal/" target="nyt-mirror">欧元区首脑通过新希腊救援方案</a>
-</h2>
-<p>欧元区首脑周一早上宣布全票通过了新的希腊救援方案，新方案将包含“严肃的改革措施和财政支持”，旨在避免欧元区发生历史性的分裂和倒退。布鲁塞尔——欧洲领导人于周一早上称，他们已经达成协议，解决希腊债务危机，并避免欧洲大陆的共同货币出现历史性挫折。“欧盟峰会(EuroSummit)已经一致达成了一项协议。” 周一早上9点前不久，欧洲理事会(European Council)主席唐纳德·图斯克(Donald Tusk)在他的Twitter账号上写道。这一针对希腊的新的紧急援助计划将涉及“严肃的改革和金融援助，”图斯克写道。马耳他总理约瑟夫·穆斯卡特(Joseph Muscat)，在布鲁塞尔长达17个小...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
