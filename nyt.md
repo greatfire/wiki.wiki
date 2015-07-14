@@ -44,7 +44,13 @@
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/opinion/20150715/c15pools/" target="nyt-mirror">拉斯维加斯泳池派对里的歧视</a>
+</h2>
+<p>数以千计的男女每年1月身着泳装在拉斯维加斯应聘泳池派对服务员。在高额的报酬面前，性别歧视竟然没有引起大多数年轻女孩们的愤怒。拉斯维加斯——想象一下：在面试之前，你与竞争对手在一个房间里要等五个小时，但你穿的不是正装，而是比基尼和泳装，正在擦美黑乳液，而不是针对可能出现的面试问题做准备。当轮到你去见招聘人员的时候，他们要求你走两步，转身，然后在相机前摆个姿势。幸运的话，他们可能还会问你之前的工作经历。不到一分钟，你的面试就结束了。然后从舞台右侧退出。通过面试后，就可能获得很多人心中最让人垂涎的拉斯维加斯的服务工作：在赌场泳池和“海滩俱乐部”工作。在每年1月份中的三天时间里，数以千计的男男女女挤在...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14mexico/" target="nyt-mirror">墨西哥毒枭越狱，政府公信力遭致命打击</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/cc14prisonescapes/" target="nyt-mirror">史上最强五大越狱事件（英文）</a>
 </h2>
 <p>墨西哥毒枭古兹曼本周在洗澡时通过地道成功越狱，让他和历史上的“头号公敌”狄林杰、“浪荡子”卡萨诺瓦等人一样，在越狱世界纪录上写下重要一笔。《纽约时报》回顾了历史上最著名的几个越狱事件。摘要：墨西哥毒枭古兹曼本周在洗澡时通过地道成功越狱，让他和“头号公敌”狄林杰、“浪荡子”卡萨诺瓦等人一样，在越狱事件簿上写下重要一笔。《纽约时报》回顾了历史上最著名的一系列越狱事件。The escape of a notorious drug cartel chieftain from Mexico’s most secure penitentiary over the weekend instantly ran...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150714/cc14princewilliam/" target="nyt-mirror">威廉王子上班了：加盟空中急救队（英文）</a>
-</h2>
-<p>摘要：英国威廉王子本周一正式开始了自己的新工作：担任东安格利亚空中急救队的飞行员。这份工作也将是威廉王子的主要工作，而身为英国王位的第二继承人，其工作安排也会考虑王室活动。此外，刚刚迎来小公主出生的威廉说，自己将尽可能平衡好工作和照顾家庭。此前威廉王子曾在皇家空军担任海上搜救队的直升机飞行员。Prince William, second in line to the British throne, started a new job as an air ambulance pilot on Monday, describing what many parents might feel on t...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
