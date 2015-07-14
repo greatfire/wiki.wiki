@@ -32,13 +32,13 @@
 </h2>
 <p>科学家制成一种埃博拉病毒疫苗喷剂，接受了这种新疫苗的恒河猴成功抵抗了高剂量的病毒。但疫苗是否适用于人类还不清楚。研究人员周一通报称，已发现一种新的可吸入型埃博拉疫苗，只需一剂便可抵御猴子体内的致命性病毒。发表在《临床调查杂志》(Journal of Clinical Investigation)上的该论文证明，该气雾型埃博拉疫苗激活了恒河猴呼吸系统内的免疫细胞，提供了针对该疫苗的完全防护。进行研究的是德克萨斯大学加尔维斯顿医学分部(University of Texas Medical Branch in Galveston)和位于马里兰州贝塞斯达的美国国家卫生研究院(National Ins...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/c14military/" target="nyt-mirror">美军将允许跨性别者公开服役</a>
 </h2>
 <p>据估计，美军中约有1.5万名跨性别者，根据现行的政策，他们必须保守自己的性别秘密。改革计划将终结这种歧视性规则。                Zach Gibson/The New York Times                上周，国防部长阿什顿·B·卡特（左）在华盛顿一个听证会上。本周一他表示，五角大楼正在敲定一项计划，让跨性别者能够公开服兵役。                本周一，美国国防部长阿什顿·B·卡特(Ashton B.Carter)表示，五角大楼正在敲定一项计划：从明年年初开始，让跨性别者能够公开服役。此计划将终结部队在征兵和授衔中遵守的最后一项歧视性规则。也代表着对...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150714/c14nomads/" target="nyt-mirror">从草原赶向砖房，中国牧民安置工程引争议</a>
 </h2>
