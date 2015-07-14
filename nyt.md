@@ -32,13 +32,13 @@
 </h2>
 <p>《人民日报》详细报道了官方对周世锋等维权律师的指控，说他们与访民勾结，利用敏感案件和公众不满情绪抹黑中共，涉嫌犯罪。中国警方近日拘留了数十名律师，对那些通过诉讼和宣传来扩大公民权利的“维权”活动发起了沉重打击。这次打击的中心是北京一家律所的至少五名律师，他们已被刑事拘留，并被指控利用公众不满情绪来破坏中共的领导。上周末，中国官方媒体报道了对他们的指控，指责他们经营一个“黑社会性质的组织”，其中包括负责招募示威者、对法院施压的活动人士。人权组织和这些律师的支持者说，中国政府正在利用这种指控，将整个维权运动非法化。以下是党报《人民日报》周日一篇报道的摘录：“黑龙江庆安、江西南昌、山东潍坊、河南郑州...</p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150714/cc14irannuclear/" target="nyt-mirror">伊核谈判：充满变数的“一步之遥”（英文）</a>
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
