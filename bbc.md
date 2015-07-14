@@ -33,7 +33,7 @@
 </h2>
 <p>正在英国访问的中国外交部长王毅在北爱尔兰首席部长罗宾逊会面，并与一众高级官员共同为总领事馆揭幕。</p>
 <p>
-	<small> ============== 35天前</small>
+	<small> ============== 36天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150609_taiwan_us_ait_kin-moy" target="bbc-mirror">美国首次派出亚裔官员出任驻台代表</a>
 </h2>
