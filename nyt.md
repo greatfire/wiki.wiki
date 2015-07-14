@@ -32,7 +32,7 @@
 </h2>
 <p>《人民日报》详细报道了官方对周世锋等维权律师的指控，说他们与访民勾结，利用敏感案件和公众不满情绪抹黑中共，涉嫌犯罪。中国警方近日拘留了数十名律师，对那些通过诉讼和宣传来扩大公民权利的“维权”活动发起了沉重打击。这次打击的中心是北京一家律所的至少五名律师，他们已被刑事拘留，并被指控利用公众不满情绪来破坏中共的领导。上周末，中国官方媒体报道了对他们的指控，指责他们经营一个“黑社会性质的组织”，其中包括负责招募示威者、对法院施压的活动人士。人权组织和这些律师的支持者说，中国政府正在利用这种指控，将整个维权运动非法化。以下是党报《人民日报》周日一篇报道的摘录：“黑龙江庆安、江西南昌、山东潍坊、河南郑州...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150714/cc14irannuclear/" target="nyt-mirror">伊核谈判：充满变数的“一步之遥”（英文）</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14mexico/" target="nyt-mirror">墨西哥毒枭越狱，政府公信力遭致命打击</a>
+</h2>
+<p>年近六十的古兹曼是墨西哥境内最大的贩毒头目，他的第二次神奇越狱让墨西哥政府陷入非议，民众认为事件归咎于该国无处不在且根深蒂固的腐败，是对政府威信的新的打击。墨西哥城——墨西哥当局周一继续对该国最臭名昭著的毒枭乔奎因·古兹曼·洛埃拉(Joaquín Guzmán Loera)进行搜捕。许多墨西哥人对他惊人的越狱行为表示难以置信，并且想知道政府本已日渐消退的公信力又有多少顺着那条令他通向自由的隧道溜走了。“他们都一起参与了，他们都是同伙，” 墨西哥城一家生鲜店61岁的老板何塞·曼努埃尔·吉尔(José Manuel Gil)说。“这些无所不能的罪犯这么有势力，我觉得他们可以和总统直接交流，告知总统...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150714/cc14princewilliam/" target="nyt-mirror">威廉王子上班了：加盟空中急救队（英文）</a>
 </h2>
 <p>摘要：英国威廉王子本周一正式开始了自己的新工作：担任东安格利亚空中急救队的飞行员。这份工作也将是威廉王子的主要工作，而身为英国王位的第二继承人，其工作安排也会考虑王室活动。此外，刚刚迎来小公主出生的威廉说，自己将尽可能平衡好工作和照顾家庭。此前威廉王子曾在皇家空军担任海上搜救队的直升机飞行员。Prince William, second in line to the British throne, started a new job as an air ambulance pilot on Monday, describing what many parents might feel on t...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/cc14winton/" target="nyt-mirror">温顿的孩子（英文）</a>
-</h2>
-<p>摘要：被称为“英国辛德勒”的尼古拉斯·温顿在7月1日去世，享年106岁。他在二战开始前夕从捷克解救出了669名犹太儿童，让他们免于被纳粹送入集中营。《纽约时报》采访了其中一些人和他们的后代。他们之中，有的人此生再也未能见过亲人；有的人则幸运地在异国和父母重逢；也有一些人不愿面对那段充满绝望和恐惧的逃亡。但有一点对他们来说是共通的，那就是温顿给了他们新的生命，他们永远是“温顿的孩子”。Nicholas Winton organized the escape of 669 children, mostly Jews, from Czechoslovakia on the eve of World ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
