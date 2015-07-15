@@ -463,7 +463,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25天前</small>
+	<small> ============== 26天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1Fk53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马英九政治献金案侦结，名嘴不放手</a>
 </h2>
