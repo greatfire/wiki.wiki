@@ -23,21 +23,19 @@
 
 <a href="https://github.com/paopaonetizen/website"><img src="https://raw.githubusercontent.com/greatfire/images/master/paopao.png"/> 泡泡</a>
 
-<a href="bbc"><img src="https://raw.githubusercontent.com/greatfire/images/master/bbc.png"/> BBC</a>
-
-<a href="google"><img src="https://raw.githubusercontent.com/greatfire/images/master/google.png"/> Google</a>
-
 <a href="https://github.com/getlantern/mirror"><img src="https://raw.githubusercontent.com/greatfire/images/master/lantern.png"/> 蓝灯 - Lantern</a>
 
 <a href="https://github.com/cdtmirrors/m/"><img src="https://raw.githubusercontent.com/greatfire/images/master/cdt.png"/> 中国数字时代</a>
 
 <a href="https://github.com/program-think/blog"><img src="https://raw.githubusercontent.com/greatfire/images/master/programthink.png"/> 编程随想</a>
 
-<a href="https://github.com/bxnews/boxun"><img src="https://raw.githubusercontent.com/greatfire/images/master/boxun.png"/> 博讯新闻</a>
-
-<a href="renminjianduwang"><img src="https://raw.githubusercontent.com/greatfire/images/master/renminjianduwang.png"/> 人民监督网</a>
+<a href="bbc"><img src="https://raw.githubusercontent.com/greatfire/images/master/bbc.png"/> BBC</a>
 
 <a href="https://github.com/freeweibo/s"><img src="https://raw.githubusercontent.com/greatfire/images/master/freeweibo.png"/> 自由微博</a>
+
+<a href="google"><img src="https://raw.githubusercontent.com/greatfire/images/master/google.png"/> Google</a>
+
+<a href="https://github.com/bxnews/boxun"><img src="https://raw.githubusercontent.com/greatfire/images/master/boxun.png"/> 博讯新闻</a>
 
 <a href="open-source"><img src="https://raw.githubusercontent.com/greatfire/images/master/open-source.png"/> 开源项目</a>
 
