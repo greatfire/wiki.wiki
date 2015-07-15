@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
+</h2>
+<p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150715/c15sino-student/" target="nyt-mirror">香港学运领袖被控妨碍警方执行公务</a>
 </h2>
 <p>历次抗议活动中的学生领袖黄之锋和罗冠聪被香港警方逮捕，他们被指控的罪名是在一年前的一次集会示威中妨碍警方执行公务。本周二，两名香港民运学生领袖被指控在去年的抗议活动中妨碍警方行动。当时，他们对一部宣示北京对香港拥有完全权威的中国政策“白皮书”进行了抗议。18岁的黄之锋是学生活动团体学民思潮(Scholarism)的领袖，22岁的罗冠聪是香港专上学生联会(Hong Kong Federation of Students)的秘书长，去年6月11日，在香港的中央政府联络办公室门外，他们曾放火焚烧代表该政策的纸板道具。该政策表示，这个前英国殖民地的“治理者”，包括政府领导人和法官，必须满足“爱国”这个...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150714/c14europe/" target="nyt-mirror">希腊救助协议无益于裂痕渐深的欧洲</a>
 </h2>
 <p>协议无助于巩固欧元的未来，可能还会延长痛苦、加深分歧。移民危机、俄罗斯的野心和英国退出的可能性更加威胁欧洲的未来。各国政府需着眼欧洲，搁置狭隘的本国议题。伦敦——德国总理安格拉·默克尔周日说起希腊时称，“最重要的货币已经不存在了，那就是信任和可靠”。但很多德国人认为，失去的最重要的货币其实是德国马克。作为正直和信心的符号，它象征着西德从二战灰烬中的崛起。面对雄心壮志受到的限制，欧盟也非常缺乏这种稳固感，而周一早上就希腊问题达成的令人痛苦的协议，似乎不太可能恢复这种感觉。为保留希腊的欧元区成员身份而采取的最新行动，只是加深了欧盟内部北方和南方、先进经济体和发展中国家、大国和较小的国家、债主和债务...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150612/c12ebola/" target="nyt-mirror">中国造埃博拉救命药卷入专利纠纷</a>
-</h2>
-<p>美国和加拿大持有专利的ZMapp药物治疗埃博拉效用显著却极稀缺，北京一家小型制药公司几乎原样复制了该药，却涉嫌侵犯专利。                Adam Dean for The New York Times                北京天广实生物技术有限公司的实验室。该公司开发了被用来治疗埃博拉的实验性药物。                在塞拉利昂感染埃博拉病毒的一位护士周三从罗马一家医院出院，该院一位医生形容病患接受的试验治疗的效果“绝对如奇迹一般”。治疗中使用了中国生产的MIL77，伦敦一家医院在三月也用这个药品治疗了一位感染埃博拉的英国陆军护士，现已治愈。该药几乎原样复...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
