@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gfsswy.com/"
+                <!-- <td><a href="https://"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,6 +17,5 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
+<li><a href="https://">https://</a></li>
     </ul>
