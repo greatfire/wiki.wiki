@@ -32,7 +32,7 @@
 </h2>
 <p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150715/c15sino-student/" target="nyt-mirror">香港学运领袖被控妨碍警方执行公务</a>
 </h2>
