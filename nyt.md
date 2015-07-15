@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>摘要：美国与伊朗核问题谈判达成协议，更多伊朗石油最终将销往世界。但短期内，国际油价不太可能受其影响。HOUSTON — The nuclear agreement with Iran opens the way for a flood of new oil eventually to pour onto world markets, setting up a potential windfall for energy giants.But it will take a year or more before Iran can increase production significantly,...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150715/c15tibet/" target="nyt-mirror">四川数千人示威要求归还藏人精神领袖遗体</a>
 </h2>
