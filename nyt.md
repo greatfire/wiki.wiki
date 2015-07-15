@@ -44,7 +44,7 @@
 </h2>
 <p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150715/c15taipei/" target="nyt-mirror">从“二二八纪念馆”看台湾民主</a>
+</h2>
+<p>有2.8万人遇难的“二二八事件”是台湾历史上最黑暗的一页。1997年以政府资金设立的这家纪念馆，记录了一段令国民党尴尬的历史，亦成为台湾民主革新进程的写照。                Sean Marc Lee for The New York Times                台北二二八纪念公园，其中设有纪念1947年二二八事件遇难者的纪念碑。国民党领导人蒋介石派军队镇压，最多可能杀害了2.8万人。                                    Sean Marc Lee for The New York Times                    ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150715/c15sino-student/" target="nyt-mirror">香港学运领袖被控妨碍警方执行公务</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>数以千计的男女每年1月身着泳装在拉斯维加斯应聘泳池派对服务员。在高额的报酬面前，性别歧视竟然没有引起大多数年轻女孩们的愤怒。拉斯维加斯——想象一下：在面试之前，你与竞争对手在一个房间里要等五个小时，但你穿的不是正装，而是比基尼和泳装，正在擦美黑乳液，而不是针对可能出现的面试问题做准备。当轮到你去见招聘人员的时候，他们要求你走两步，转身，然后在相机前摆个姿势。幸运的话，他们可能还会问你之前的工作经历。不到一分钟，你的面试就结束了。然后从舞台右侧退出。通过面试后，就可能获得很多人心中最让人垂涎的拉斯维加斯的服务工作：在赌场泳池和“海滩俱乐部”工作。在每年1月份中的三天时间里，数以千计的男男女女挤在...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14mexico/" target="nyt-mirror">墨西哥毒枭越狱，政府公信力遭致命打击</a>
-</h2>
-<p>年近六十的古兹曼是墨西哥境内最大的贩毒头目，他的第二次神奇越狱让墨西哥政府陷入非议，民众认为事件归咎于该国无处不在且根深蒂固的腐败，是对政府威信的新的打击。墨西哥城——墨西哥当局周一继续对该国最臭名昭著的毒枭乔奎因·古兹曼·洛埃拉(Joaquín Guzmán Loera)进行搜捕。许多墨西哥人对他惊人的越狱行为表示难以置信，并且想知道政府本已日渐消退的公信力又有多少顺着那条令他通向自由的隧道溜走了。“他们都一起参与了，他们都是同伙，” 墨西哥城一家生鲜店61岁的老板何塞·曼努埃尔·吉尔(José Manuel Gil)说。“这些无所不能的罪犯这么有势力，我觉得他们可以和总统直接交流，告知总统...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
