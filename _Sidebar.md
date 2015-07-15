@@ -21,6 +21,8 @@
 
 <a href="dw"><img src="https://raw.githubusercontent.com/greatfire/images/master/dw.png"/> 德国之声</a>
 
+<a href="rmjd"><img src="https://raw.githubusercontent.com/greatfire/images/master/rmjd.png"/> 人民监督网</a>
+
 <a href="https://github.com/paopaonetizen/website"><img src="https://raw.githubusercontent.com/greatfire/images/master/paopao.png"/> 泡泡</a>
 
 <a href="https://github.com/getlantern/mirror"><img src="https://raw.githubusercontent.com/greatfire/images/master/lantern.png"/> 蓝灯 - Lantern</a>
