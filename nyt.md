@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150716/c16china/" target="nyt-mirror">中国警方逮捕九名外籍游客</a>
+</h2>
+<p>被捕游客来自南非、英国和印度，来自一个由多数南亚后裔穆斯林组成的20人旅游团。他们周五在内蒙古鄂尔多斯被捕，亲友否认他们为极端分子。北京——据领事官员和游客亲属说，一批外国游客自上周五起一直被关在中国北部一所监狱里，其中包括一位来自南非的反种族隔离老活动家，警方指控他们在酒店观看“恐怖宣传视频”。这九名被拘留者中有五名南非人、三名英国人和一名印度人，他们属于一个20人的旅游团，该团在内蒙古地区鄂尔多斯市的机场被扣留，当时他们正准备登机前往以兵马俑著名的中国城市西安，据领事官员和游客亲属说。这些游客中有不少富裕的南亚裔穆斯林，他们参加了一个订制的47天中国游。据伦敦的外交和联邦事务部发言人说，周...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15puertorico/" target="nyt-mirror">厄尔尼诺发威，波多黎各大旱（英文）</a>
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
 <p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/opinion/20150715/c15pools/" target="nyt-mirror">拉斯维加斯泳池派对里的歧视</a>
-</h2>
-<p>数以千计的男女每年1月身着泳装在拉斯维加斯应聘泳池派对服务员。在高额的报酬面前，性别歧视竟然没有引起大多数年轻女孩们的愤怒。拉斯维加斯——想象一下：在面试之前，你与竞争对手在一个房间里要等五个小时，但你穿的不是正装，而是比基尼和泳装，正在擦美黑乳液，而不是针对可能出现的面试问题做准备。当轮到你去见招聘人员的时候，他们要求你走两步，转身，然后在相机前摆个姿势。幸运的话，他们可能还会问你之前的工作经历。不到一分钟，你的面试就结束了。然后从舞台右侧退出。通过面试后，就可能获得很多人心中最让人垂涎的拉斯维加斯的服务工作：在赌场泳池和“海滩俱乐部”工作。在每年1月份中的三天时间里，数以千计的男男女女挤在...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
