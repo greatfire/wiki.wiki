@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -81,6 +81,12 @@
 <p>被中国政府关押的丹增德勒仁波切死于狱中后，四川雅江县发生暴力示威，抗议者要求官方把死者遗体交还亲属。据悉警方殴打抗议者致多人受伤。香港——据新闻报道和一个倡导团体称，一名藏人精神领袖在中国监狱死亡一事引发了藏人的暴力抗议，要求将其遗体交还给家人。丹增德勒仁波切(Tenzin Delek Rinpoche)是被中国当局关押的藏人精神领袖中身份最显要的一位。2002年因四川省会成都发生的一系列爆炸事件而被判有罪后，丹增德勒仁波切一直在该省服20年的有期徒刑。家人是在周日获悉这名僧人的死讯的。据总部位于伦敦的倡导团体自由西藏(Free Tibet)的一则声明称，第二天，数千人聚集在四川西部雅江县一政...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/c15assess/" target="nyt-mirror">伊朗核协议能否推动中东和平尚存变数</a>
+</h2>
+<p>伊朗核协议被奥巴马当作总统任期内的最大外交成就，但核武限制仅为十余年，虽然为下一任争取了时间，但仍可能出现不可预知的后果。奥巴马是在赌博。维也纳——四十多年前，向中国敞开大门的理查德·M·尼克松(Richard M. Nixon)是在进行一场冷战豪赌，他希望能与这个共产主义国家建立正常的关系。当时中国已经建起了小型核武库，而且明显有着建立全球影响力的远大目标。对奥巴马总统而言，周二上午与伊朗达成的协议，代表着一种与之类似的坚定信念，他赌的是通过缓解伊朗的核威胁——哪怕仅是十年左右的时间——他和继任者将有时间和空间来重塑与伊朗的关系。该国是对美国最具敌意的国家之一。至于这次的冒险成功与否，要很久...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150714/c14tibetan/" target="nyt-mirror">西藏宗教领袖丹增德勒在狱中去世</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
 </h2>
 <p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150714/c14iran/" target="nyt-mirror">伊朗与六国集团正式达成核协议</a>
-</h2>
-<p>伊朗与以美国为首的六国集团周二达成核协议，协议将限制伊朗在未来超过十年内的核武能力，对伊朗的长期制裁将取消。奥巴马称协议是建立在对事实的查证上。维也纳——周二，伊朗和由美国领导的六国集团称他们已达成了历史性协议，限制德黑兰超过十年内的核能力，同时解除对伊朗石油和金融领域的国际制裁。协议使持续20个月的谈判终于修成正果。总统贝拉克·奥巴马(Barack Obama)一直寻求达成该协议，以作为其总统任期内的最大外交成就。 在政变、人质劫持、恐怖主义和制裁笼罩伊朗数十年后，这项协议是否预示美国和伊朗之间形成新的关系成为更大的疑问。奥巴马在白宫的露面在伊朗国内得到直播，在讲话的开始，他承诺将做出艰难的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
