@@ -56,7 +56,7 @@
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
 </h2>
