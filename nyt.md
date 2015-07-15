@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -87,6 +87,12 @@
 <p>警方称，周一在三名蒙面持刀人士试图袭击并阻挠进入一处民宅的警察后，双方对峙后三人被击毙。海外维族权益组织质疑了官方说法。 香港——中国东北城市沈阳的警方周二说，他们开枪打死了被他们称为属于一个恐怖组织的三名男子，警察还说在试图进入这三名男子的公寓时，这些人持刀袭警，并高呼圣战口号。沈阳警方在一份声明中说，这些被打死的男子来自偏远西部地区新疆。据声明描述，一名女子被警察开枪打伤，另有一名据认来自新疆的维吾尔族女子、以及三个孩子被警方带走。警方周二没有回应采访要求，海外的维吾尔维权组织质疑官方对这一事件的描述。警方的声明说，冲突发生在对一个案子进行调查的过程中，案子涉及一个鲜为人知的、名为“希吉拉...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故致数十人死亡（英文）</a>
+</h2>
+<p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成29人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150714/c14sino-lawyers/" target="nyt-mirror">《人民日报》揭载维权律师刑事指控细节</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/c14military/" target="nyt-mirror">美军将允许跨性别者公开服役</a>
 </h2>
 <p>据估计，美军中约有1.5万名跨性别者，根据现行的政策，他们必须保守自己的性别秘密。改革计划将终结这种歧视性规则。                Zach Gibson/The New York Times                上周，国防部长阿什顿·B·卡特（左）在华盛顿一个听证会上。本周一他表示，五角大楼正在敲定一项计划，让跨性别者能够公开服兵役。                本周一，美国国防部长阿什顿·B·卡特(Ashton B.Carter)表示，五角大楼正在敲定一项计划：从明年年初开始，让跨性别者能够公开服役。此计划将终结部队在征兵和授衔中遵守的最后一项歧视性规则。也代表着对...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/technology/20150714/c14chinatech/" target="nyt-mirror">亚洲科技初创公司成投资者新宠</a>
-</h2>
-<p>国际科技投资领域去中心化趋势日益加强，亚洲，特别是中国和印度，正在成为新的投资热点。但中国股市的暴跌可能影响其持续性。                Gilles Sabrie for The New York Times                Apus创始人李涛（右）在公司位于的北京办公室里。他在45天内接触了十几家投资方，最终从三家风投公司融得1亿美元。                香港——在第一个产品发布仅一年多以后，一家移动软件公司就从一无所有变成了一家估值10亿美元的企业。通常情况下，这样一家公司肯定会在硅谷内引起广泛的关注和嫉妒。然而，硅谷却基本没人知道发展速度如此之快的...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
