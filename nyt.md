@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150715/c15sino-movies/" target="nyt-mirror">北京被禁独立影展在纽约举办巡展</a>
+</h2>
+<p>这个中国最著名的独立影展之一去年被政府叫停，两名组织者被临时逮捕。在纽约放映的28部影片中包括带有政治意味的纪录片，如艾未未的《平安乐清》和胡杰的《星火》等。去年8月，数十名警察和地方官员突然来到北京独立影像展(Beijing Independent Film Festival)的组织者栗宪庭，位于北京东郊的宋庄的办公室。他们没收了文件、电脑和影片，还暂时羁押了电影节的两名组织者，事实上叫停了中国最著名的独立影展之一。“他们的架子上曾经摆着许多实验电影的DVD光盘和印刷材料的存档，看到这些架子现在空荡荡的，实在令人震惊，”曾于去年到访事发现场的谢枫(Shelly Kraicer)表示。“这件事...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15oil/" target="nyt-mirror">美伊核谈将怎样影响国际油价？（英文）</a>
 </h2>
 <p>摘要：美国与伊朗核问题谈判达成协议，更多伊朗石油最终将销往世界。但短期内，国际油价不太可能受其影响。HOUSTON — The nuclear agreement with Iran opens the way for a flood of new oil eventually to pour onto world markets, setting up a potential windfall for energy giants.But it will take a year or more before Iran can increase production significantly,...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14mexico/" target="nyt-mirror">墨西哥毒枭越狱，政府公信力遭致命打击</a>
 </h2>
 <p>年近六十的古兹曼是墨西哥境内最大的贩毒头目，他的第二次神奇越狱让墨西哥政府陷入非议，民众认为事件归咎于该国无处不在且根深蒂固的腐败，是对政府威信的新的打击。墨西哥城——墨西哥当局周一继续对该国最臭名昭著的毒枭乔奎因·古兹曼·洛埃拉(Joaquín Guzmán Loera)进行搜捕。许多墨西哥人对他惊人的越狱行为表示难以置信，并且想知道政府本已日渐消退的公信力又有多少顺着那条令他通向自由的隧道溜走了。“他们都一起参与了，他们都是同伙，” 墨西哥城一家生鲜店61岁的老板何塞·曼努埃尔·吉尔(José Manuel Gil)说。“这些无所不能的罪犯这么有势力，我觉得他们可以和总统直接交流，告知总统...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/science/20150714/cc14flyby/" target="nyt-mirror">冥王星，我们来了！（英文）</a>
-</h2>
-<p>摘要：“新视野号”探测器将于美国东部时间周二早晨7点50分飞掠冥王星，让人类一睹这颗“矮行星”的真容。“新视野号”2006年发射，已经飞越了48亿公里。Almost there.After nine and a half years and three billion miles, NASA’s New Horizons spacecraft was on course to take the first close-up look at Pluto on Tuesday morning.“Fasten your seatbelts,” S. Alan Stern, the mission’s...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
