@@ -32,7 +32,7 @@
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150715/cc15netanyahu/" target="nyt-mirror">以色列谴责伊核协议为“历史性错误”（英文）</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>历次抗议活动中的学生领袖黄之锋和罗冠聪被香港警方逮捕，他们被指控的罪名是在一年前的一次集会示威中妨碍警方执行公务。本周二，两名香港民运学生领袖被指控在去年的抗议活动中妨碍警方行动。当时，他们对一部宣示北京对香港拥有完全权威的中国政策“白皮书”进行了抗议。18岁的黄之锋是学生活动团体学民思潮(Scholarism)的领袖，22岁的罗冠聪是香港专上学生联会(Hong Kong Federation of Students)的秘书长，去年6月11日，在香港的中央政府联络办公室门外，他们曾放火焚烧代表该政策的纸板道具。该政策表示，这个前英国殖民地的“治理者”，包括政府领导人和法官，必须满足“爱国”这个...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15oil/" target="nyt-mirror">美伊核谈将怎样影响国际油价？（英文）</a>
 </h2>
