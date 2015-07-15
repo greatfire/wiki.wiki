@@ -32,13 +32,13 @@
 </h2>
 <p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>历次抗议活动中的学生领袖黄之锋和罗冠聪被香港警方逮捕，他们被指控的罪名是在一年前的一次集会示威中妨碍警方执行公务。本周二，两名香港民运学生领袖被指控在去年的抗议活动中妨碍警方行动。当时，他们对一部宣示北京对香港拥有完全权威的中国政策“白皮书”进行了抗议。18岁的黄之锋是学生活动团体学民思潮(Scholarism)的领袖，22岁的罗冠聪是香港专上学生联会(Hong Kong Federation of Students)的秘书长，去年6月11日，在香港的中央政府联络办公室门外，他们曾放火焚烧代表该政策的纸板道具。该政策表示，这个前英国殖民地的“治理者”，包括政府领导人和法官，必须满足“爱国”这个...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15oil/" target="nyt-mirror">美伊核谈将怎样影响国际油价？（英文）</a>
 </h2>
