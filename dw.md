@@ -113,7 +113,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24天前</small>
+	<small> ============== 25天前</small>
 </p><h2>
 	<a href="http://dw.de/p/1FkEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京丢脸了”</a>
 </h2>
