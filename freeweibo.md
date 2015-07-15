@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 想當帶路黨，還得不怕熱才行。「一帶一路」，捨我其誰。//@我愛夏天在台灣: ……台灣還有我這個老兵……一旦解放軍在炎夏登陸台灣，我將英勇趨前，並大聲斥責他們：「幹，你們走錯啦！總捅府不是往那啦！我來帶路啦！馬的好熱！」</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3864979507733294" target="freeweibo-mirror">SPAM  //@白发萧萧法律人:这倒是一份最好的判决书[泪…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>“为了不死在监狱，为了与相濡与沬的老妻厮守残年，我愿向党和政府低头认罪，接受法庭的判决。”<br><img src="http://ww1.sinaimg.cn/large/65cfb01djw1eu3mtyemh0j20b71qhdlh.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3864933265896096" target="freeweibo-mirror">【也说优衣库】7月15日凌晨，在网页、微信、微博等疯传试衣间…</a>
 </h2>
