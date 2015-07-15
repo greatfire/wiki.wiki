@@ -74,13 +74,19 @@
 </h2>
 <p>摘要：美国与伊朗核问题谈判达成协议，更多伊朗石油最终将销往世界。但短期内，国际油价不太可能受其影响。HOUSTON — The nuclear agreement with Iran opens the way for a flood of new oil eventually to pour onto world markets, setting up a potential windfall for energy giants.But it will take a year or more before Iran can increase production significantly,...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150715/c15tibet/" target="nyt-mirror">四川数千人示威要求归还藏人精神领袖遗体</a>
 </h2>
 <p>被中国政府关押的丹增德勒仁波切死于狱中后，四川雅江县发生暴力示威，抗议者要求官方把死者遗体交还亲属。据悉警方殴打抗议者致多人受伤。香港——据新闻报道和一个倡导团体称，一名藏人精神领袖在中国监狱死亡一事引发了藏人的暴力抗议，要求将其遗体交还给家人。丹增德勒仁波切(Tenzin Delek Rinpoche)是被中国当局关押的藏人精神领袖中身份最显要的一位。2002年因四川省会成都发生的一系列爆炸事件而被判有罪后，丹增德勒仁波切一直在该省服20年的有期徒刑。家人是在周日获悉这名僧人的死讯的。据总部位于伦敦的倡导团体自由西藏(Free Tibet)的一则声明称，第二天，数千人聚集在四川西部雅江县一政...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150715/c15db-chinahedge/" target="nyt-mirror">股市大跌之后，国际对冲基金重新评估中国市场</a>
+</h2>
+<p>过去几周中国股市大幅下挫，在政府强力介入后又明显回升。中国市场的风云变幻令一度看好中国股市发展前景的外资无所适从，对冲基金质疑政府的作用，正在重新考虑仓位。不久前，对冲基金还在为多年来最大的一次进军中国行动做准备。去年11月，外国投资者首次可以直接购买和出售上交所上市的股票。这是一个赶上中国大牛市的机会。形势变化得太快。在过去的一个月中，中国股市跌幅超过了三分之一，蒸发了数以万亿美元计的市值。中国政府已经介入，宣布了一系列越来越激烈的托市措施。对冲基金正在重新考虑仓位，并质疑政府在中国股市中的作用。瑞银(UBS)旗下拥有56亿美元资产的对冲基金奥康纳(O’Connor)就是这样的投资者。中国政...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150715/c15china/" target="nyt-mirror">沈阳警方称击毙三名新疆暴恐分子</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150714/c14vaccine/" target="nyt-mirror">埃博拉疫苗气雾剂成功通过动物实验</a>
 </h2>
 <p>科学家制成一种埃博拉病毒疫苗喷剂，接受了这种新疫苗的恒河猴成功抵抗了高剂量的病毒。但疫苗是否适用于人类还不清楚。研究人员周一通报称，已发现一种新的可吸入型埃博拉疫苗，只需一剂便可抵御猴子体内的致命性病毒。发表在《临床调查杂志》(Journal of Clinical Investigation)上的该论文证明，该气雾型埃博拉疫苗激活了恒河猴呼吸系统内的免疫细胞，提供了针对该疫苗的完全防护。进行研究的是德克萨斯大学加尔维斯顿医学分部(University of Texas Medical Branch in Galveston)和位于马里兰州贝塞斯达的美国国家卫生研究院(National Ins...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/c14military/" target="nyt-mirror">美军将允许跨性别者公开服役</a>
-</h2>
-<p>据估计，美军中约有1.5万名跨性别者，根据现行的政策，他们必须保守自己的性别秘密。改革计划将终结这种歧视性规则。                Zach Gibson/The New York Times                上周，国防部长阿什顿·B·卡特（左）在华盛顿一个听证会上。本周一他表示，五角大楼正在敲定一项计划，让跨性别者能够公开服兵役。                本周一，美国国防部长阿什顿·B·卡特(Ashton B.Carter)表示，五角大楼正在敲定一项计划：从明年年初开始，让跨性别者能够公开服役。此计划将终结部队在征兵和授衔中遵守的最后一项歧视性规则。也代表着对...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
