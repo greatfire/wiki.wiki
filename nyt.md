@@ -38,7 +38,7 @@
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>数以千计的男女每年1月身着泳装在拉斯维加斯应聘泳池派对服务员。在高额的报酬面前，性别歧视竟然没有引起大多数年轻女孩们的愤怒。拉斯维加斯——想象一下：在面试之前，你与竞争对手在一个房间里要等五个小时，但你穿的不是正装，而是比基尼和泳装，正在擦美黑乳液，而不是针对可能出现的面试问题做准备。当轮到你去见招聘人员的时候，他们要求你走两步，转身，然后在相机前摆个姿势。幸运的话，他们可能还会问你之前的工作经历。不到一分钟，你的面试就结束了。然后从舞台右侧退出。通过面试后，就可能获得很多人心中最让人垂涎的拉斯维加斯的服务工作：在赌场泳池和“海滩俱乐部”工作。在每年1月份中的三天时间里，数以千计的男男女女挤在...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
