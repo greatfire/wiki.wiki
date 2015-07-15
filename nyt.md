@@ -56,7 +56,7 @@
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
