@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
+</h2>
+<p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/cc14kato/" target="nyt-mirror">对日本来说，TPP为何重要？</a>
 </h2>
 <p>中国主导的亚投行和日美主导的TPP牵涉到中国和日美分别有多大的能力通过协调国内外的利益冲突与价值鸿沟，有原则但灵活地面对形势，制定规则，推动议题。                Justin Mott for The New York Times                在越南胡志明市的工厂中挑拣衣服的工人。                “TPP，是一定要推行的。我们正在做，也差不多做好了接下来与美方谈判的有关清单和内容。下周与美方代表的谈判很重要，我们一边与美方推进谈判，协调好至今未解决的领域，一边在国内设置好相关必要的法律。”7月5日，一名在日本经济产业省负责环太平洋经贸协定（Tr...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14greece/" target="nyt-mirror">欧元区与希腊达成新救助协议</a>
-</h2>
-<p>欧元区首脑周一宣布与希腊达成一致协议，希腊得以留在欧元区，但被要求实行更多的财政紧缩措施。这增加了总理说服希腊民众和议会接受该方案的难度。布鲁塞尔——希腊及其欧洲债权人周一在此地宣布达成一项协议，协议达到了解决希腊债务危机、将该国留在欧元区的目的，但需要进一步的财政紧缩，这让亚历克西斯·齐普拉斯(Alexis Tsipras)总理在说服雅典接受协议上可能会有麻烦。协议并不保证希腊将得到五年中的第三次救助，但将允许就向希腊提供新的一揽子援助计划的具体问题展开谈判。一个有待确定的问题是，协议是否给予欧洲央行足够的信心，使其继续让急需的应急资金流入希腊银行。长期的经济低迷，加上储户在近几个月中提取了...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
