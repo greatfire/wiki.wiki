@@ -32,13 +32,13 @@
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150715/cc15netanyahu/" target="nyt-mirror">以色列谴责伊核协议为“历史性错误”（英文）</a>
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150715/c15sino-student/" target="nyt-mirror">香港学运领袖被控妨碍警方执行公务</a>
 </h2>
