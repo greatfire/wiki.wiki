@@ -32,7 +32,7 @@
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150715/cc15netanyahu/" target="nyt-mirror">以色列谴责伊核协议为“历史性错误”（英文）</a>
 </h2>
