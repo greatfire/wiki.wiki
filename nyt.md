@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15oil/" target="nyt-mirror">美伊核谈将怎样影响国际油价？（英文）</a>
+</h2>
+<p>摘要：美国与伊朗核问题谈判达成协议，更多伊朗石油最终将销往世界。但短期内，国际油价不太可能受其影响。HOUSTON — The nuclear agreement with Iran opens the way for a flood of new oil eventually to pour onto world markets, setting up a potential windfall for energy giants.But it will take a year or more before Iran can increase production significantly,...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150715/c15tibet/" target="nyt-mirror">四川数千人示威要求归还藏人精神领袖遗体</a>
 </h2>
 <p>被中国政府关押的丹增德勒仁波切死于狱中后，四川雅江县发生暴力示威，抗议者要求官方把死者遗体交还亲属。据悉警方殴打抗议者致多人受伤。香港——据新闻报道和一个倡导团体称，一名藏人精神领袖在中国监狱死亡一事引发了藏人的暴力抗议，要求将其遗体交还给家人。丹增德勒仁波切(Tenzin Delek Rinpoche)是被中国当局关押的藏人精神领袖中身份最显要的一位。2002年因四川省会成都发生的一系列爆炸事件而被判有罪后，丹增德勒仁波切一直在该省服20年的有期徒刑。家人是在周日获悉这名僧人的死讯的。据总部位于伦敦的倡导团体自由西藏(Free Tibet)的一则声明称，第二天，数千人聚集在四川西部雅江县一政...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150714/c14tibetan/" target="nyt-mirror">西藏宗教领袖丹增德勒仁波切在狱中去世</a>
 </h2>
 <p>丹增德勒终年65岁，去世时在成都服刑。2002年，他因涉及一系列在成都发生的爆炸案被捕。起初被判死缓，后减刑至20年。香港——据其家人和藏人流亡团体周一透露，受到中国官方监禁的一名著名西藏宗教领袖在狱中去世。宗教领袖丹增德勒仁波切(Tenzin Delek Rinpoche)终年65岁，他被控“恐怖主义和煽动分裂罪”，去世时正在四川省服20年有期徒刑，他在印度达兰萨拉的表兄弟格西尼玛(Geshe Nyima)在电话中说。位于纽约的藏人流亡团体自由西藏学生运动(Students for a Free Tibet)也引述其家人及其他与之关系亲密的人的话，公布了丹增德勒去世的消息。格西尼玛说，中国政...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150714/c14sino-tsinghua/" target="nyt-mirror">清华经管学院毕业口号无关A股</a>
-</h2>
-<p>早前有报道说，清华大学经管学院拟定的毕业典礼口号是“振兴A股，经世济民”。他们最终没有喊振兴A股，有学生说那是开玩笑。                Cecilia Li/The New York Times                周日，清华大学经管学院毕业生拍摄集体照。                                    Cecilia Li/The New York Times                    家长们在清华大学校园内观看直播的毕业典礼。                    在中国股市经历了剧烈动荡的几周后，一批清华大学的年轻商学英才周日在北...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
