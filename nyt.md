@@ -32,13 +32,13 @@
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
 <p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>被中国政府关押的丹增德勒仁波切死于狱中后，四川雅江县发生暴力示威，抗议者要求官方把死者遗体交还亲属。据悉警方殴打抗议者致多人受伤。香港——据新闻报道和一个倡导团体称，一名藏人精神领袖在中国监狱死亡一事引发了藏人的暴力抗议，要求将其遗体交还给家人。丹增德勒仁波切(Tenzin Delek Rinpoche)是被中国当局关押的藏人精神领袖中身份最显要的一位。2002年因四川省会成都发生的一系列爆炸事件而被判有罪后，丹增德勒仁波切一直在该省服20年的有期徒刑。家人是在周日获悉这名僧人的死讯的。据总部位于伦敦的倡导团体自由西藏(Free Tibet)的一则声明称，第二天，数千人聚集在四川西部雅江县一政...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150715/c15china/" target="nyt-mirror">沈阳警方称击毙三名新疆暴恐分子</a>
 </h2>
