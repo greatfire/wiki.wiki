@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/opinion/20150716/c16friedman/" target="nyt-mirror">奥巴马总统谈伊朗核协议</a>
+</h2>
+<p>奥巴马在接受我的专访时阐明，不要用过多指标评价他的政治遗产，只需判断要避免伊朗发展核武器，该协议是否谈判桌上的最优选项。                Zach Gibson/The New York Times                周二，总统奥巴马与托马斯·L·弗里德曼。                                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     在与伊朗达成协议的那天上午，奥巴马总统对自己达成的这项协议，没有表现出丝毫的怀疑。根...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150716/c16china/" target="nyt-mirror">中国警方逮捕九名外籍游客</a>
 </h2>
 <p>被捕游客来自南非、英国和印度，来自一个由多数南亚后裔穆斯林组成的20人旅游团。他们周五在内蒙古鄂尔多斯被捕，亲友否认他们为极端分子。北京——据领事官员和游客亲属说，一批外国游客自上周五起一直被关在中国北部一所监狱里，其中包括一位来自南非的反种族隔离老活动家，警方指控他们在酒店观看“恐怖宣传视频”。这九名被拘留者中有五名南非人、三名英国人和一名印度人，他们属于一个20人的旅游团，该团在内蒙古地区鄂尔多斯市的机场被扣留，当时他们正准备登机前往以兵马俑著名的中国城市西安，据领事官员和游客亲属说。这些游客中有不少富裕的南亚裔穆斯林，他们参加了一个订制的47天中国游。据伦敦的外交和联邦事务部发言人说，周...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15puertorico/" target="nyt-mirror">厄尔尼诺发威，波多黎各大旱（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150714/cc14irannuclear/" target="nyt-mirror">伊核谈判：充满变数的“一步之遥”（英文）</a>
 </h2>
 <p>摘要：在经过漫长的数十天谈判后，伊朗核谈判在周一取得重大突破，美国和伊朗已将分歧进一步缩小，就距离达成一个“历史性的”核协议看起来只有一步之遥。但美伊参与谈判的高级官员在最后时刻对谈判的最终前景避而不谈，又令人担忧双方在铀浓缩和武器禁运等关键问题上是否能最终达成一致。VIENNA — Iranian and American negotiators made significant progress on Monday toward a historic nuclear agreement and have narrowed the list of final issues, several ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150714/cc14garner/" target="nyt-mirror">纽约警方过失杀人案590万美元和解（英文）</a>
-</h2>
-<p>摘要：纽约市与去年7月被警方锁喉窒息而死的埃里克·加纳的家属达成和解，同意为过失杀人的诉讼赔偿590万美元。New York City reached a settlement with the family of Eric Garner on Monday, agreeing to pay $5.9 million to resolve a wrongful death claim over his killing by the police on Staten Island last July, the city comptroller and a lawyer for the famil...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
