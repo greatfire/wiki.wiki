@@ -32,13 +32,13 @@
 </h2>
 <p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
 </h2>
 <p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
 </h2>
