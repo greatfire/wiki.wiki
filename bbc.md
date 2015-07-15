@@ -93,7 +93,7 @@
 </h2>
 <p>中国当局在最新发表的人权白皮书中称赞了在维护本国公民人权方面做出的努力，引起众多网民议论。</p>
 <p>
-	<small> ============== 36天前</small>
+	<small> ============== 37天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/multimedia/2015/06/150608_vid_g7_comp" target="bbc-mirror">视频：G7峰会的直升机、合家欢和示威</a>
 </h2>
