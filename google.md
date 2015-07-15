@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.info/"
+                <!-- <td><a href="https://sepu.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>
