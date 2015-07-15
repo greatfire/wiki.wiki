@@ -32,13 +32,13 @@
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150715/cc15netanyahu/" target="nyt-mirror">以色列谴责伊核协议为“历史性错误”（英文）</a>
 </h2>
 <p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
@@ -86,7 +86,7 @@
 </h2>
 <p>警方称，周一在三名蒙面持刀人士试图袭击并阻挠进入一处民宅的警察后，双方对峙后三人被击毙。海外维族权益组织质疑了官方说法。 香港——中国东北城市沈阳的警方周二说，他们开枪打死了被他们称为属于一个恐怖组织的三名男子，警察还说在试图进入这三名男子的公寓时，这些人持刀袭警，并高呼圣战口号。沈阳警方在一份声明中说，这些被打死的男子来自偏远西部地区新疆。据声明描述，一名女子被警察开枪打伤，另有一名据认来自新疆的维吾尔族女子、以及三个孩子被警方带走。警方周二没有回应采访要求，海外的维吾尔维权组织质疑官方对这一事件的描述。警方的声明说，冲突发生在对一个案子进行调查的过程中，案子涉及一个鲜为人知的、名为“希吉拉...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150714/c14sino-lawyers/" target="nyt-mirror">《人民日报》揭载维权律师刑事指控细节</a>
 </h2>
