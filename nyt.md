@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150715/c15sino-student/" target="nyt-mirror">香港学运领袖被控妨碍警方执行公务</a>
+</h2>
+<p>历次抗议活动中的学生领袖黄之锋和罗冠聪被香港警方逮捕，他们被指控的罪名是在一年前的一次集会示威中妨碍警方执行公务。本周二，两名香港民运学生领袖被指控在去年的抗议活动中妨碍警方行动。当时，他们对一部宣示北京对香港拥有完全权威的中国政策“白皮书”进行了抗议。18岁的黄之锋是学生活动团体学民思潮(Scholarism)的领袖，22岁的罗冠聪是香港专上学生联会(Hong Kong Federation of Students)的秘书长，去年6月11日，在香港的中央政府联络办公室门外，他们曾放火焚烧代表该政策的纸板道具。该政策表示，这个前英国殖民地的“治理者”，包括政府领导人和法官，必须满足“爱国”这个...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15oil/" target="nyt-mirror">美伊核谈将怎样影响国际油价？（英文）</a>
 </h2>
 <p>摘要：美国与伊朗核问题谈判达成协议，更多伊朗石油最终将销往世界。但短期内，国际油价不太可能受其影响。HOUSTON — The nuclear agreement with Iran opens the way for a flood of new oil eventually to pour onto world markets, setting up a potential windfall for energy giants.But it will take a year or more before Iran can increase production significantly,...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150612/c12ebola/" target="nyt-mirror">中国造埃博拉救命药卷入专利纠纷</a>
 </h2>
 <p>美国和加拿大持有专利的ZMapp药物治疗埃博拉效用显著却极稀缺，北京一家小型制药公司几乎原样复制了该药，却涉嫌侵犯专利。                Adam Dean for The New York Times                北京天广实生物技术有限公司的实验室。该公司开发了被用来治疗埃博拉的实验性药物。                在塞拉利昂感染埃博拉病毒的一位护士周三从罗马一家医院出院，该院一位医生形容病患接受的试验治疗的效果“绝对如奇迹一般”。治疗中使用了中国生产的MIL77，伦敦一家医院在三月也用这个药品治疗了一位感染埃博拉的英国陆军护士，现已治愈。该药几乎原样复...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150714/c14tibetan/" target="nyt-mirror">西藏宗教领袖丹增德勒仁波切在狱中去世</a>
-</h2>
-<p>丹增德勒终年65岁，去世时在成都服刑。2002年，他因涉及一系列在成都发生的爆炸案被捕。起初被判死缓，后减刑至20年。香港——据其家人和藏人流亡团体周一透露，受到中国官方监禁的一名著名西藏宗教领袖在狱中去世。宗教领袖丹增德勒仁波切(Tenzin Delek Rinpoche)终年65岁，他被控“恐怖主义和煽动分裂罪”，去世时正在四川省服20年有期徒刑，他在印度达兰萨拉的表兄弟格西尼玛(Geshe Nyima)在电话中说。位于纽约的藏人流亡团体自由西藏学生运动(Students for a Free Tibet)也引述其家人及其他与之关系亲密的人的话，公布了丹增德勒去世的消息。格西尼玛说，中国政...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
