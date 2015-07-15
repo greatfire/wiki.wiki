@@ -56,7 +56,7 @@
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
@@ -86,7 +86,7 @@
 </h2>
 <p>警方称，周一在三名蒙面持刀人士试图袭击并阻挠进入一处民宅的警察后，双方对峙后三人被击毙。海外维族权益组织质疑了官方说法。 香港——中国东北城市沈阳的警方周二说，他们开枪打死了被他们称为属于一个恐怖组织的三名男子，警察还说在试图进入这三名男子的公寓时，这些人持刀袭警，并高呼圣战口号。沈阳警方在一份声明中说，这些被打死的男子来自偏远西部地区新疆。据声明描述，一名女子被警察开枪打伤，另有一名据认来自新疆的维吾尔族女子、以及三个孩子被警方带走。警方周二没有回应采访要求，海外的维吾尔维权组织质疑官方对这一事件的描述。警方的声明说，冲突发生在对一个案子进行调查的过程中，案子涉及一个鲜为人知的、名为“希吉拉...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故致数十人死亡（英文）</a>
 </h2>
