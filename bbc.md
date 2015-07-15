@@ -51,7 +51,7 @@
 </h2>
 <p>美国陆军官方网站因遭到黑客攻击而暂时关闭。美国陆军发言人说，陆军army.mil官网的部分页面遭到黑客攻击，军方已采取必要措施，以确保军方数据不会被入侵。</p>
 <p>
-	<small> ============== 36天前</small>
+	<small> ============== 37天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150609_mers_south_korea" target="bbc-mirror">MERS疫情：韩国再增死亡病例　新感染减少</a>
 </h2>

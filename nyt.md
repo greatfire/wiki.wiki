@@ -50,7 +50,7 @@
 </h2>
 <p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
 </h2>
