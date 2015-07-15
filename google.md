@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://"
+                <!-- <td><a href="https://g4w.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,5 +17,5 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://">https://</a></li>
+<li><a href="https://g4w.me/">https://g4w.me/</a></li>
     </ul>
