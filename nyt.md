@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
+</h2>
+<p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
 <p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
@@ -56,7 +62,7 @@
 </h2>
 <p>警方称，周一在三名蒙面持刀人士试图袭击并阻挠进入一处民宅的警察后，双方对峙后三人被击毙。海外维族权益组织质疑了官方说法。 香港——中国东北城市沈阳的警方周二说，他们开枪打死了被他们称为属于一个恐怖组织的三名男子，警察还说在试图进入这三名男子的公寓时，这些人持刀袭警，并高呼圣战口号。沈阳警方在一份声明中说，这些被打死的男子来自偏远西部地区新疆。据声明描述，一名女子被警察开枪打伤，另有一名据认来自新疆的维吾尔族女子、以及三个孩子被警方带走。警方周二没有回应采访要求，海外的维吾尔维权组织质疑官方对这一事件的描述。警方的声明说，冲突发生在对一个案子进行调查的过程中，案子涉及一个鲜为人知的、名为“希吉拉...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150714/c14sino-lawyers/" target="nyt-mirror">《人民日报》揭载维权律师刑事指控细节</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150714/c14greece/" target="nyt-mirror">欧元区与希腊达成新救助协议</a>
 </h2>
 <p>欧元区首脑周一宣布与希腊达成一致协议，希腊得以留在欧元区，但被要求实行更多的财政紧缩措施。这增加了总理说服希腊民众和议会接受该方案的难度。布鲁塞尔——希腊及其欧洲债权人周一在此地宣布达成一项协议，协议达到了解决希腊债务危机、将该国留在欧元区的目的，但需要进一步的财政紧缩，这让亚历克西斯·齐普拉斯(Alexis Tsipras)总理在说服雅典接受协议上可能会有麻烦。协议并不保证希腊将得到五年中的第三次救助，但将允许就向希腊提供新的一揽子援助计划的具体问题展开谈判。一个有待确定的问题是，协议是否给予欧洲央行足够的信心，使其继续让急需的应急资金流入希腊银行。长期的经济低迷，加上储户在近几个月中提取了...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150714/c14europe/" target="nyt-mirror">希腊救助协议无益于裂痕渐深的欧洲</a>
-</h2>
-<p>协议无助于巩固欧元的未来，可能还会延长痛苦、加深分歧。移民危机、俄罗斯的野心和英国退出的可能性更加威胁欧洲的未来。各国政府需着眼欧洲，搁置狭隘的本国议题。伦敦——德国总理安格拉·默克尔周日说起希腊时称，“最重要的货币已经不存在了，那就是信任和可靠”。但很多德国人认为，失去的最重要的货币其实是德国马克。作为正直和信心的符号，它象征着西德从二战灰烬中的崛起。面对雄心壮志受到的限制，欧盟也非常缺乏这种稳固感，而周一早上就希腊问题达成的令人痛苦的协议，似乎不太可能恢复这种感觉。为保留希腊的欧元区成员身份而采取的最新行动，只是加深了欧盟内部北方和南方、先进经济体和发展中国家、大国和较小的国家、债主和债务...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
