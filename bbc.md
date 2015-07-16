@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_nkorea_china_refugees" target="bbc-mirror">朝鲜脱北者：大饥荒改变了朝鲜人对中国看法</a>
+</h2>
+<p>在李晛瑞（Hyeonseo Lee）的个人网站首页，她一头披肩黑发，一身白色连衣裙，对着镜头微微抿嘴一笑，看起来就像一个当红的韩国女明星。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本通过修改安保法案向解放自卫权迈进</a>
+</h2>
+<p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_japan_china_relations" target="bbc-mirror">日本战争孤儿访华受到官方高规格接待</a>
 </h2>
 <p>中国国家副主席李源潮周三（7月15日）在北京与日本战争孤儿访华团约50名成员见面。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150715_fooc_free_to_pray" target="bbc-mirror">记者来鸿：不许发言、可以祈祷的怪地方</a>
 </h2>
 <p>人权纪录很糟糕；言论媒体遭打压；活动人士锒铛入狱。这座穆斯林城市却也是宽容宗教信仰的避风港。不过，自由是有条件的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150715_coc_high_temperature_allowance" target="bbc-mirror">大家谈中国：高温补贴《通知》为啥不能“通吃”？</a>
-</h2>
-<p>高温补贴既然上升为打响“生命保卫战”的“硬杠杠”，就要上升到法律刑责“硬杠杠”强制执行到底。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_inner_mongolia_tourists" target="bbc-mirror">内蒙古6名被捕英国人“将被驱逐出境”</a>
-</h2>
-<p>英国驻华外交官告知BBC，在鄂尔多斯被捕的一个外国人团队中，6名英国公民将被中国驱逐出境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
