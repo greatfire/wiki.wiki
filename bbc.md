@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
+</h2>
+<p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>附属于伊斯兰国的西奈武装分子说他们对地中海的埃及军舰发动了导弹攻击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_eurozone_greece_loan" target="bbc-mirror">欧元区国家将向希腊提供70亿过渡贷款</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国官方新华社发文谈论正在广东审理的华藏宗门邪教案，主被告人吴泽衡的律师指斥内容“虚假”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
-</h2>
-<p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
