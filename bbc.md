@@ -51,13 +51,13 @@
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
 </h2>
@@ -87,25 +87,25 @@
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
 </h2>
 <p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
