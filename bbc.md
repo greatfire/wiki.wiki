@@ -87,19 +87,19 @@
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，他的妻子范莉萍呼吁社会捐助，帮助支付美国高昂的律师费用。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_baipishu" target="bbc-mirror">人权白皮书引众多中国网民议论</a>
 </h2>
 <p>中国当局在最新发表的人权白皮书中称赞了在维护本国公民人权方面做出的努力，引起众多网民议论。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/multimedia/2015/06/150608_vid_g7_comp" target="bbc-mirror">视频：G7峰会的直升机、合家欢和示威</a>
 </h2>
 <p>工业七国集团（G7）峰会周日在德国南方巴伐利亚州一座古堡埃尔茂宫举行严肃会谈之余也不乏轻松时刻。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_malaysia_quake_mourning" target="bbc-mirror">马来西亚地震：新加坡、沙巴悼念遇难者</a>
 </h2>
