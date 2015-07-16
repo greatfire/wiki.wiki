@@ -33,19 +33,19 @@
 </h2>
 <p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本通过修改安保法案向解放自卫权迈进</a>
 </h2>
 <p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_japan_china_relations" target="bbc-mirror">日本战争孤儿访华受到官方高规格接待</a>
 </h2>
 <p>中国国家副主席李源潮周三（7月15日）在北京与日本战争孤儿访华团约50名成员见面。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_greece_debt_finance_conference" target="bbc-mirror">希腊债务危机：欧盟财长稍后将举行会议</a>
 </h2>
