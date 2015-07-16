@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">暴跌祸首到底是谁？官方民间莫衷一是</a>
 </h2>
