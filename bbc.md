@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150716_vid_hu_run_hoogewerf" target="bbc-mirror">视频专访：胡润看中国富豪</a>
+</h2>
+<p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_hk_bookfair_sensitive_books" target="bbc-mirror">香港书展的“政治敏感书籍”</a>
 </h2>
 <p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
-</h2>
-<p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/asia-pacific/20150717/c17japan/" target="nyt-mirror">日本众议院通过解禁自卫权安保法案</a>
+</h2>
+<p>新安保法将准许日本自卫军在海外作战，并加强美日军事同盟的联合行动。参议院将在60天内表决。法案在日本国内引发强烈抗议，担心卷入不必要的战争。东京——日本国会众议院周四通过法案，赋予日本军队在国外冲突中有限的战斗权力，这是二次世界大战以来日本从未做过的事情。尽管公众普遍反对这一法案，但立法者仍通过了该法，法案曾引起自从四年前福岛核事故发生后的日本最大的公共抗议活动。反对派议员以退出会场的形式，对这一包括11条有关安全法律的议案作出象征性抗议，法律议案得到了保守党首相安倍晋三、以及日本的长期盟友和保护者美国的支持。尽管台风正在袭来，示威者仍呆在国会外高呼抗议口号。这些法律代表了与日本战后几十年中所...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/science/20150716/c16pluto/" target="nyt-mirror">人类首次近窥冥王星</a>
 </h2>
 <p>“新视野号”让人类史上第一次如此真切地看到了这颗神秘的矮行星。科学家看到了高耸的山脉和火山，而且还有固态水。冥王星上藏着有关行星和生命起源的秘密。马里兰州劳雷尔——在冥王星的第一张特写照片中，可以看到高度类似落基山脉的高山，而且完全没有陨石坑——这些发现令美国国家航空航天局(NASA)“新视野号”(New Horizons)任务的科学家们狂喜而迷惑，也为这个耗时九年半、航程接近30亿英里的任务写下了浓墨重彩的一笔。几周前，冥王星还是一个模糊的点，尽管我们已知它有亮区和暗区。在过去数天中，它已经变得清晰起来，成为了一个动态的世界，有多样的地貌，新的发现显示可能会有冰火山存在，并且里面有地质构造处...</p>
@@ -49,6 +55,12 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150716/cc16ebola/" target="nyt-mirror">利比里亚新增埃博拉死亡病例（英文）</a>
 </h2>
 <p>利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者。（中文网欢迎读者试译本文）摘要：利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者，也是第二个死亡病例。MONROVIA, Liberia — A young woman who died hours after being admitted to an Ebola treatment unit on Sunday became the second Ebola fatal...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150713/c13japanarms/" target="nyt-mirror">日本军工企业谨慎扩张海外市场</a>
+</h2>
+<p>日本政府解除武器出口禁令后，其军工企业开始探索海外市场，首选目标是亚太对中国心怀戒备的国家。输出产品包括攻击型潜艇等。日本横滨——一些以生产摩托车、洗衣机和笔记本电脑闻名的日本大公司，正在向全球推销另一种产品：重型军事装备。悄无声息的攻击型潜艇。两栖搜救飞机。用激光精确定位正在靠近的敌人的船载雷达系统。在日本政府坚守武器出口禁令近50年之后，这个半和平主义国家的三菱(Mitsubishi)、川崎(Kawasaki)、日立(Hitachi)、东芝(Toshiba)及其他军事承包商，正在小心翼翼却明白无误地告诉世界，它们在做这门生意。横滨今年5月举行了一个海上安全博览会，其组织者和参与者说，这是日...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15puertorico/" target="nyt-mirror">厄尔尼诺发威，波多黎各大旱（英文）</a>
 </h2>
 <p>                Dennis M. Rivera Pichardo for The New York Times                因为断水，卡利·达维拉只能用马桶水箱里的水来洗手。                                    Dennis M. Rivera Pichardo for The New York Times                    阿纳丁·萨尔达在厨房里用各种容器储水，保证他和妻子在48小时的停水期内有水可用。                    摘要：厄尔尼诺肆虐加勒比海地区。岛国波多黎各的严重旱情已持续了...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150715/cc15netanyahu/" target="nyt-mirror">以色列谴责伊核协议为“历史性错误”（英文）</a>
-</h2>
-<p>摘要：伊朗和伊核六国正式宣布就核问题达成全面协议。以色列反应强烈，总理内塔尼亚胡称该协议为“历史性的错误”，并说以色列不会受该协议约束，并警告称这可能会对原本紧张的地区局势产生更加负面的影响。JERUSALEM — Furiously denouncing the accord to limit Iran’s nuclear program on Tuesday as a “historic mistake,” Prime MinisterBenjamin Netanyahu said that Israel would not be bound by the agreement and wa...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
-</h2>
-<p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
