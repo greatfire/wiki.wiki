@@ -146,7 +146,7 @@
 </h2>
 <p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
