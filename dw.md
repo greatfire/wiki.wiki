@@ -657,7 +657,7 @@ rechts
 瑞士检方同时对俄罗斯和卡塔尔被选为2018年及2022年世界杯主办国的过程展开刑事调查。</p>
 </p>
 <p>
-	<small> ============== 9天前</small>
+	<small> ============== 10天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FtWu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">明治工业遗址：日本承认强征朝鲜劳工</a>
 </h2>
