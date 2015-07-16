@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
+</h2>
+<p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_germany_nazi" target="bbc-mirror">“奥斯威辛集中营帐房”格勒宁被判刑</a>
 </h2>
 <p>德国的一个法庭判决曾担任二战纳粹奥斯威辛死亡集中营卫兵的奥斯卡·格勒宁4年有期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_tibet_gyalo_thondup_memoir" target="bbc-mirror">透视中国：达赖兄长与国际政治漩涡中的西藏</a>
-</h2>
-<p>达赖喇嘛的二哥嘉乐敦珠写回忆录（《噶伦堡的面条商：我为西藏奋斗的历程》）首次讲述为西藏奔走的经历和内幕为西藏问题讨论中加入更多现实政治内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

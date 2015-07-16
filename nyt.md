@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150716/c16micron/" target="nyt-mirror">清华紫光收购美芯片厂商障碍重重</a>
+</h2>
+<p>被估价230亿美元的美光拒绝置评。分析称此收购因涉及信息安全、中美产业竞争等问题将面临美国政府监管高墙，可能无法获批。香港——这要么是中国企业收购美国企业金额最大的一宗行动中的第一步，要么是美中两国日益加剧的技术冷战中的新的一章。知情人士透露，清华紫光集团准备以230亿美元（约合1400亿元人民币）的出价收购美光科技(Micron Technology)。国有的紫光集团是中国顶尖的芯片生产商，美光则是制造存储芯片的美国企业。此次收购要约的金额远远超出了最为接近的类似并购案，即中国企业双汇国际控股有限公司在2013年以47亿美元收购美国猪肉生产商史密斯菲尔德(Smithfield)的金额。不过清...</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150716/c16yuan/" target="nyt-mirror">中国经济企稳，二季度增长7%</a>
 </h2>
 <p>尽管各方对中国经济放缓感到担忧，但官方公布的第二季度增长数据却好于预期，显示经济趋稳迹象，受益于降息等政策措施。香港——增长放缓的中国经济似乎在第二季度稳定了下来，与中国老工业基地出现颓势和近期股市动荡的迹象并不相符。本周三，中国官方统计机构表示，4月至7月的国内生产总值较去年第二季度增长了7%，超出了经济学家的预期值6.8%。这与中国第一季度的表现相符，没有偏离通向政府全年增长目标的轨道。“国民经济运行处在合理区间，主要指标逐步回暖，”中国国家统计局周三在一份声明中称。中国正在“呈现缓中趋稳、稳中有好的发展态势”。虽然经济学家多年来一直表示对中国经济数据的质量感到担忧，但本周三公布的第二季度...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15mexico/" target="nyt-mirror">墨西哥拒绝美国帮忙抓逃犯（英文）</a>
 </h2>
 <p>摘要：墨西哥大毒枭古兹曼再次成功越狱后，美国警方已经为向墨西哥提供帮助做好了一切准备：指挥官、无人机甚至一支特别行动队。但除了在两国边境沉默地等待外，美方至今未从邻国政府得到任何明确的答案。美墨之间曾经因为共同打击贩毒集团形成的合作关系如今正在淡化，双方在引渡条款、执法机构运作方式等问题上的分歧正在加剧彼此间的不信任。MEXICO CITY — Hours after the world’s most infamous drug lord,Joaquín Guzmán Loera, escaped Mexico’s highest security prison over the weeken...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
-</h2>
-<p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
