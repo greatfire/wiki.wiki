@@ -87,7 +87,7 @@
 </h2>
 <p>菲律宾在1999年把“马德雷山脉号”开往“仁爱礁”，以宣誓主权，并在军舰搁浅后继续向舰上派出军人驻守。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革计划</a>
 </h2>
