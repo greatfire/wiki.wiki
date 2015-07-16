@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
+</h2>
+<p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wanglin_arrest" target="bbc-mirror">中国“气功大师”王林被警方带走 或涉命案</a>
 </h2>
 <p>颇受争议的中国“气功大师”王林周四（7月16日）被警方带走，中国官方媒体说，王林或涉及一起杀人案。</p>
@@ -28,6 +34,12 @@
 <p>菲律宾在1999年把“马德雷山脉号”开往“仁爱礁”，以宣誓主权，并在军舰搁浅后继续向舰上派出军人驻守。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革计划</a>
+</h2>
+<p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_tibet_gyalo_thondup_memoir" target="bbc-mirror">透视中国：达赖兄长与国际政治漩涡中的西藏</a>
 </h2>
 <p>达赖喇嘛的二哥嘉乐敦珠写回忆录（《噶伦堡的面条商：我为西藏奋斗的历程》）首次讲述为西藏奔走的经历和内幕为西藏问题讨论中加入更多现实政治内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_greece_parliament_debate" target="bbc-mirror">希腊债务危机：希腊议会通过欧元区救援方案</a>
-</h2>
-<p>希腊议会议员投票通过了欧元区集团提供860亿欧元救援方案所需执行的有关经济措施。早些时候，在议会附近示威的抗议者向警察投掷燃烧弹，警察向示威者释放催泪瓦斯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_afghan_omar" target="bbc-mirror">阿富汗塔利班领袖奥马尔支持同政府和谈</a>
-</h2>
-<p>分析人士指出，塔利班发表这份声明是为了打消有关奥马尔已经不在领导这次和谈的猜测。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
