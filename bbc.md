@@ -105,19 +105,19 @@
 </h2>
 <p>新加坡和马来西亚沙巴对兰瑙周五地震的遇难者展开悼念。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_australian_own_home" target="bbc-mirror">为何一些澳洲人或无法拥有属于自己的家？</a>
 </h2>
 <p>创记录的低利率、投资者的巨大需求以及长期的供应短缺使价格居高不下，澳大利亚的房地产市场也因此极热。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/world/2015/06/150608_g7_declear" target="bbc-mirror">G7峰会呼吁“和平解决世界海疆纷争”</a>
 </h2>
 <p>在德国举行峰会的七大主要国家领导人峰会发表了宣言，其中不指名地对东海和南海问题表达了忧虑。</p>
 <p>
-	<small> ============== 37天前</small>
+	<small> ============== 38天前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/zhongwen/simp/china/2015/06/150608_china_boat_dna" target="bbc-mirror">长江船难遗体确认所需DNA样本采集完成</a>
 </h2>
