@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_philippines_ship" target="bbc-mirror">中国抗议菲律宾整固“仁爱礁”搁浅军舰</a>
+</h2>
+<p>菲律宾在1999年把“马德雷山脉号”开往“仁爱礁”，以宣誓主权，并在军舰搁浅后继续向舰上派出军人驻守。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_uniqlo_video_incident" target="bbc-mirror">优衣库试衣间不雅视频 新浪腾讯被约谈</a>
 </h2>
 <p>优衣库（Uniqlo）试衣间不雅视频发酵，北京警方和中国互联网监管方介入，两大门户网站被约谈警告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150715_press_china_market" target="bbc-mirror">英媒：中国政府不应该努力维持股市泡沫</a>
-</h2>
-<p>《金融时报》的署名文章说，中国政府应该让市场来对付那些炒股的人，不需要帮助他们，也不需要训诫他们。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
