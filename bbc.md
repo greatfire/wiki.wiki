@@ -75,13 +75,13 @@
 </h2>
 <p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wanglin_arrest" target="bbc-mirror">中国“气功大师”王林被警方带走 或涉命案</a>
 </h2>
 <p>颇受争议的中国“气功大师”王林周四（7月16日）被警方带走，中国官方媒体说，王林或涉及一起杀人案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_philippines_ship" target="bbc-mirror">中国抗议菲律宾整固“仁爱礁”搁浅军舰</a>
 </h2>
