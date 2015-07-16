@@ -99,25 +99,25 @@
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
 </h2>
 <p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
 </h2>
