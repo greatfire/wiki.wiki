@@ -57,7 +57,7 @@
 </h2>
 <p>菲律宾将在明年初开始在苏比克湾以前美国海军基地部署喷气战斗机和两艘护卫舰。苏比克湾间隔23年再次成为军事基地。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_hk_ivory_trade" target="bbc-mirror">保育组织：香港象牙贸易是大象生存主要威胁</a>
 </h2>
