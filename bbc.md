@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_cult_trial" target="bbc-mirror">新华社发文谈广东华藏宗门案　律师斥抹黑</a>
+</h2>
+<p>中国官方新华社发文谈论正在广东审理的华藏宗门邪教案，主被告人吴泽衡的律师指斥内容“虚假”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
 </h2>
 <p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_detention" target="bbc-mirror">中国正式逮捕包括英国人在内9名外籍游客</a>
 </h2>
 <p>中国外交部和南非一个慈善机构星期三说，中国正式逮捕包括南非、英国以及印度三国的9名游客。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_wanli_profile" target="bbc-mirror">人物：中共元老万里</a>
-</h2>
-<p>万里在中共宦海沉浮70多载，曾是邓小平的“四大金刚” 、“八老”之一。退休后则坚持“三打”和“三不”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
