@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wanglin_arrest" target="bbc-mirror">中国“气功大师”王林被警方带走 或涉命案</a>
+</h2>
+<p>颇受争议的中国“气功大师”王林周四（7月16日）被警方带走，中国官方媒体说，王林或涉及一起杀人案。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_philippines_ship" target="bbc-mirror">中国抗议菲律宾整固“仁爱礁”搁浅军舰</a>
 </h2>
 <p>菲律宾在1999年把“马德雷山脉号”开往“仁爱礁”，以宣誓主权，并在军舰搁浅后继续向舰上派出军人驻守。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
 </h2>
 <p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>在李晛瑞（Hyeonseo Lee）的个人网站首页，她一头披肩黑发，一身白色连衣裙，对着镜头微微抿嘴一笑，看起来就像一个当红的韩国女明星。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本众议院投票通过修改安保法案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_afghan_omar" target="bbc-mirror">阿富汗塔利班领袖奥马尔支持同政府和谈</a>
 </h2>
 <p>分析人士指出，塔利班发表这份声明是为了打消有关奥马尔已经不在领导这次和谈的猜测。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_uniqlo_video_incident" target="bbc-mirror">优衣库试衣间不雅视频 新浪腾讯被约谈</a>
-</h2>
-<p>优衣库（Uniqlo）试衣间不雅视频发酵，北京警方和中国互联网监管方介入，两大门户网站被约谈警告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
