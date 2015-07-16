@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_eurozone_greece_loan" target="bbc-mirror">欧元区国家将向希腊提供70亿过渡贷款</a>
+</h2>
+<p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_philippines_subic_military" target="bbc-mirror">菲律宾将在苏比克湾部署战斗机和军舰</a>
+</h2>
+<p>菲律宾将在明年初开始在苏比克湾以前美国海军基地部署喷气战斗机和两艘护卫舰。苏比克湾间隔23年再次成为军事基地。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_hk_ivory_trade" target="bbc-mirror">保育组织：香港象牙贸易是大象生存主要威胁</a>
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
@@ -124,18 +136,6 @@
 <p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_japan_china_relations" target="bbc-mirror">日本战争孤儿访华受到官方高规格接待</a>
-</h2>
-<p>中国国家副主席李源潮周三（7月15日）在北京与日本战争孤儿访华团约50名成员见面。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_greece_debt_finance_conference" target="bbc-mirror">希腊债务危机：欧盟财长稍后将举行会议</a>
-</h2>
-<p>欧元区财长将在稍后举行电话会议，商讨对希腊五年来的第三轮财政援助措施；在此之前，援助方案还要先经过另外几个欧盟国家的国会表决通过。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
