@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
+</h2>
+<p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_nkorea_china_refugees" target="bbc-mirror">朝鲜脱北者：大饥荒改变了朝鲜人对中国看法</a>
 </h2>
 <p>在李晛瑞（Hyeonseo Lee）的个人网站首页，她一头披肩黑发，一身白色连衣裙，对着镜头微微抿嘴一笑，看起来就像一个当红的韩国女明星。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本众议院投票通过修改安保法案</a>
+</h2>
+<p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本通过修改安保法案向解放自卫权迈进</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_wanli_death" target="bbc-mirror">中共元老万里去世享年99岁</a>
 </h2>
 <p>在中共宦海沉浮70多载，曾是邓小平的“四大金刚” 、“八老”之一的中共前人大委员长万里去世。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_malaysia_theft" target="bbc-mirror">偷窃事件引发骚乱 马国种族情绪一触即发</a>
-</h2>
-<p>马来西亚首都吉隆坡上周末在著名购物区内发生纠众闹事件最后演变成涉及种族情绪的骚乱，引起民众广泛关注，而种族之间的矛盾又再次浮上台面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150715_fooc_free_to_pray" target="bbc-mirror">记者来鸿：不许发言、可以祈祷的怪地方</a>
-</h2>
-<p>人权纪录很糟糕；言论媒体遭打压；活动人士锒铛入狱。这座穆斯林城市却也是宽容宗教信仰的避风港。不过，自由是有条件的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
