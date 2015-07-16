@@ -75,7 +75,7 @@
 </h2>
 <p>中国官方新华社发文谈论正在广东审理的华藏宗门邪教案，主被告人吴泽衡的律师指斥内容“虚假”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>欧元区财长将在稍后举行电话会议，商讨对希腊五年来的第三轮财政援助措施；在此之前，援助方案还要先经过另外几个欧盟国家的国会表决通过。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_" target="bbc-mirror">一男子将起诉香港特区政府保护奴工不力</a>
 </h2>
