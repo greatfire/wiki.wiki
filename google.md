@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.gotosearch.info/"
+                <!-- <td><a href="http://home.tb.ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
     </ul>
