@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_hk_bookfair_sensitive_books" target="bbc-mirror">香港书展的“政治敏感书籍”</a>
+</h2>
+<p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
 <p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_wanli_profile" target="bbc-mirror">人物：中共元老万里</a>
 </h2>
 <p>万里在中共宦海沉浮70多载，曾是邓小平的“四大金刚” 、“八老”之一。退休后则坚持“三打”和“三不”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_lead" target="bbc-mirror">香港陷入食水含铅危机 公众质疑港府护国企</a>
-</h2>
-<p>香港多个公共屋邨发现食水样本含铅超标，事件越演越烈，港府指不排除于全港公共屋邨抽取食水样本。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
