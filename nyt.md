@@ -62,7 +62,7 @@
 </h2>
 <p>研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。摘要：研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。Would soccer be safer if young players were not allowed to head the ball?According to a new study of heading and concussions in youth soccer, the answer to that question is not the ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150716/c16yuan/" target="nyt-mirror">中国经济企稳，二季度增长7%</a>
 </h2>
