@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="https://www.ggncr.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
     </ul>

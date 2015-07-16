@@ -21,7 +21,7 @@
 </h2>
 <p>田纳西州海军陆战队后备役中心和招募办公室遭枪击，枪手已经被警方击毙。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
 </h2>
