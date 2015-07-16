@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://iustudio.science/"
+                <!-- <td><a href="http://www.googto.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
     </ul>
