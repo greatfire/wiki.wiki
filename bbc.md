@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_hk_ivory_trade" target="bbc-mirror">保育组织：香港象牙贸易是大象生存主要威胁</a>
+</h2>
+<p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国移民局正式对外发布移民条例新的重大变更。此次政策修改主要是针对英国境内的Tier 4学生签证持有人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_hk_bookfair_sensitive_books" target="bbc-mirror">香港书展的“政治敏感书籍”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>欧元区财长将在稍后举行电话会议，商讨对希腊五年来的第三轮财政援助措施；在此之前，援助方案还要先经过另外几个欧盟国家的国会表决通过。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_" target="bbc-mirror">一男子将起诉香港特区政府保护奴工不力</a>
-</h2>
-<p>一名人口贩运受害者将于明年初起诉特区政府未能通过法律保护奴工。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
