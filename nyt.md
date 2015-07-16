@@ -62,7 +62,7 @@
 </h2>
 <p>研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。摘要：研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。Would soccer be safer if young players were not allowed to head the ball?According to a new study of heading and concussions in youth soccer, the answer to that question is not the ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150716/c16yuan/" target="nyt-mirror">中国经济企稳，二季度增长7%</a>
 </h2>
@@ -86,7 +86,7 @@
 </h2>
 <p>被捕游客来自南非、英国和印度，来自一个由多数南亚后裔穆斯林组成的20人旅游团。他们周五在内蒙古鄂尔多斯被捕，亲友否认他们为极端分子。北京——据领事官员和游客亲属说，一批外国游客自上周五起一直被关在中国北部一所监狱里，其中包括一位来自南非的反种族隔离老活动家，警方指控他们在酒店观看“恐怖宣传视频”。这九名被拘留者中有五名南非人、三名英国人和一名印度人，他们属于一个20人的旅游团，该团在内蒙古地区鄂尔多斯市的机场被扣留，当时他们正准备登机前往以兵马俑著名的中国城市西安，据领事官员和游客亲属说。这些游客中有不少富裕的南亚裔穆斯林，他们参加了一个订制的47天中国游。据伦敦的外交和联邦事务部发言人说，周...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/asia-pacific/20150716/c16sino-google/" target="nyt-mirror">谷歌地图更改南海争议岛屿名称</a>
 </h2>
