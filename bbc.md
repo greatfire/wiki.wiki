@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_us_shootings" target="bbc-mirror">美国田纳西州四名海军陆战队员被枪杀</a>
+</h2>
+<p>田纳西州海军陆战队后备役中心和招募办公室遭枪击，枪手已经被警方击毙。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
 </h2>
 <p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>附属于伊斯兰国的西奈武装分子说他们对地中海的埃及军舰发动了导弹攻击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_eurozone_greece_loan" target="bbc-mirror">欧元区国家将向希腊提供70亿过渡贷款</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
 <p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_cult_trial" target="bbc-mirror">新华社发文谈广东华藏宗门案　律师斥抹黑</a>
-</h2>
-<p>中国官方新华社发文谈论正在广东审理的华藏宗门邪教案，主被告人吴泽衡的律师指斥内容“虚假”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
