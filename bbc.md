@@ -33,7 +33,7 @@
 </h2>
 <p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
 </h2>
