@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Fzy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：万里改革亦枉然</a>
 </h2>
@@ -97,7 +97,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">暴跌祸首到底是谁？官方民间莫衷一是</a>
 </h2>
