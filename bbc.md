@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
+</h2>
+<p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
 </h2>
 <p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_" target="bbc-mirror">一男子将起诉香港特区政府保护奴工不力</a>
 </h2>
 <p>一名人口贩运受害者将于明年初起诉特区政府未能通过法律保护奴工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_obama_iran_nuclear_deal" target="bbc-mirror">奥巴马：同伊朗达成协议减少了战争风险</a>
-</h2>
-<p>美国总统奥巴马警告说，如果没有同伊朗达成核协议，世界就会面临更大风险，“中东会发生更多战争”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
