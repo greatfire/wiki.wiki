@@ -45,7 +45,7 @@
 </h2>
 <p>英国移民局正式对外发布移民条例新的重大变更。此次政策修改主要是针对英国境内的Tier 4学生签证持有人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_hk_bookfair_sensitive_books" target="bbc-mirror">香港书展的“政治敏感书籍”</a>
 </h2>

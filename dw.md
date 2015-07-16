@@ -46,7 +46,7 @@
 到8月中旬，希腊需要约120亿欧元，以支付帐单和偿还贷款。下周一，雅典即须向欧洲央行支付35亿欧元，此外，还赊欠国际货币基金组织的款项。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议不断 丹增德勒仁波切的妹妹遭拘留</a>
 </h2>
@@ -265,7 +265,7 @@ rechts
 希腊议会表决前，雅典发生抗议者与警察之间的冲突。在议会门前，数十名反对改革条件的抗议者向警方投掷燃烧物。警方则使用催泪瓦斯应对。此前，约12500名希腊人举行和平抗议，反对齐普拉斯签署的节约方案。该方案包括增税、退休改革等内容。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzAf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国向希腊援助计划亮出“绿灯”</a>
 </h2>
