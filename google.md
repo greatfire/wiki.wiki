@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://webwebweb.com/"
+                <!-- <td><a href="http://google.mjisu.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
-    <li><a href="http://nan.so/">http://nan.so/</a></li>
-    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
-    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     </ul>
