@@ -32,13 +32,13 @@
 </h2>
 <p>研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。摘要：研究发现，青年足球运动员发生脑震荡的病例中，仅有17-29%是头顶球造成的，绝大多数脑震荡则是发生在两名球员相撞时。Would soccer be safer if young players were not allowed to head the ball?According to a new study of heading and concussions in youth soccer, the answer to that question is not the ...</p>
 <p>
-	<small> ============== 0分钟前</small>
+	<small> ============== 5分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150716/c16yuan/" target="nyt-mirror">中国经济企稳，二季度增长7%</a>
 </h2>
 <p>尽管各方对中国经济放缓感到担忧，但官方公布的第二季度增长数据却好于预期，显示经济趋稳迹象，受益于降息等政策措施。香港——增长放缓的中国经济似乎在第二季度稳定了下来，与中国老工业基地出现颓势和近期股市动荡的迹象并不相符。本周三，中国官方统计机构表示，4月至7月的国内生产总值较去年第二季度增长了7%，超出了经济学家的预期值6.8%。这与中国第一季度的表现相符，没有偏离通向政府全年增长目标的轨道。“国民经济运行处在合理区间，主要指标逐步回暖，”中国国家统计局周三在一份声明中称。中国正在“呈现缓中趋稳、稳中有好的发展态势”。虽然经济学家多年来一直表示对中国经济数据的质量感到担忧，但本周三公布的第二季度...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150716/c16greekdebt/" target="nyt-mirror">希腊国会接受紧缩与经济改革方案</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>奥巴马在接受我的专访时阐明，不要用过多指标评价他的政治遗产，只需判断要避免伊朗发展核武器，该协议是否谈判桌上的最优选项。                Zach Gibson/The New York Times                周二，总统奥巴马与托马斯·L·弗里德曼。                                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     在与伊朗达成协议的那天上午，奥巴马总统对自己达成的这项协议，没有表现出丝毫的怀疑。根...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150716/c16china/" target="nyt-mirror">中国警方逮捕九名外籍游客</a>
 </h2>
