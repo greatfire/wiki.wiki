@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
+</h2>
+<p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
+</h2>
+<p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_egypt_warship_sinai_province" target="bbc-mirror">埃及军舰被西奈武装分子发射的导弹重创</a>
 </h2>
 <p>附属于伊斯兰国的西奈武装分子说他们对地中海的埃及军舰发动了导弹攻击。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
 </h2>
@@ -75,25 +87,25 @@
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
 </h2>
 <p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_nkorea_china_refugees" target="bbc-mirror">朝鲜脱北者：大饥荒改变了朝鲜人对中国看法</a>
-</h2>
-<p>在李晛瑞（Hyeonseo Lee）的个人网站首页，她一头披肩黑发，一身白色连衣裙，对着镜头微微抿嘴一笑，看起来就像一个当红的韩国女明星。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本众议院投票通过修改安保法案</a>
-</h2>
-<p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
