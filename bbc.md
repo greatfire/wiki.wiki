@@ -105,7 +105,7 @@
 </h2>
 <p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_nkorea_china_refugees" target="bbc-mirror">朝鲜脱北者：大饥荒改变了朝鲜人对中国看法</a>
 </h2>
