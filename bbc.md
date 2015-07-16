@@ -123,7 +123,7 @@
 </h2>
 <p>2015香港书展周三起在湾仔香港会议展览中心开幕。在中国无法出版的“政治敏感书籍”，一直是香港书展的热门话题之一。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
 </h2>
