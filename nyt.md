@@ -38,7 +38,7 @@
 </h2>
 <p>俄罗斯已经迅速开始谋划如何从这份协议中获得最大利益，诸如参与伊朗的核建设、对伊军售以及获取反对美国在欧洲建立导弹防御系统的更大筹码。（中文网欢迎读者试译本文。）摘要：伊朗与六国集团就核问题达成协议后，俄罗斯总统普京及外交部长拉夫罗夫在不同场合表达了对协议的极大欢迎和热忱，并强调俄罗斯就推动协议达成发挥的中坚作用。实际上，俄罗斯已经迅速开始谋划如何从这份协议中获得最大利益，诸如参与伊朗的核建设、对伊军售以及获取反对美国在欧洲建立导弹防御系统的更大筹码。MOSCOW — Sergey V. Lavrov, the Russian foreign minister, lost no time in ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150716/cc16fifa/" target="nyt-mirror">FIFA腐败调查聚焦卡塔尔人权问题（英文）</a>
 </h2>
@@ -80,7 +80,7 @@
 </h2>
 <p>奥巴马在接受我的专访时阐明，不要用过多指标评价他的政治遗产，只需判断要避免伊朗发展核武器，该协议是否谈判桌上的最优选项。                Zach Gibson/The New York Times                周二，总统奥巴马与托马斯·L·弗里德曼。                                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     在与伊朗达成协议的那天上午，奥巴马总统对自己达成的这项协议，没有表现出丝毫的怀疑。根...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150716/c16china/" target="nyt-mirror">中国警方逮捕九名外籍游客</a>
 </h2>

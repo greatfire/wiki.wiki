@@ -33,7 +33,7 @@
 </h2>
 <p>一名人口贩运受害者将于明年初起诉特区政府未能通过法律保护奴工。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_obama_iran_nuclear_deal" target="bbc-mirror">奥巴马：同伊朗达成协议减少了战争风险</a>
 </h2>
