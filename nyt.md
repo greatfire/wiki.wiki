@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/asia-pacific/20150716/c16sino-google/" target="nyt-mirror">谷歌地图更改南海争议岛屿名称</a>
+</h2>
+<p>为保持中立，谷歌地图周二宣布将曾经标注为“黄岩岛”的区域更为旧名“斯卡伯勒浅滩”。相关请愿活动的组织者称之为请愿胜利。                Jes Aznar for The New York Times                军演期间，一艘准备停靠在菲律宾苏比克湾的美国潜艇。                这座浅滩没有淡水、人类居民，甚至连土地都无从谈起，涨潮时，浅滩的最高点高出海平面的距离不到六英尺（约合1.8米）。然而，多个国家对它提出了领土声张，还给它起了五花八门的名字：斯卡伯勒浅滩(Scarborough Shoal)、黄岩岛、民主礁(Democracy Reef)...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150716/c16disney/" target="nyt-mirror">上海迪士尼乐园计划揭晓，海盗公园成重头戏</a>
 </h2>
 <p>内地的首座迪士尼乐园将设六大主题园区，强调中国和科技元素。迪士尼希望借由推广西方娱乐和休闲旅游方式来扩展中国市场。预计三小时到达上海迪士尼的人有3.3亿。上海——华特·迪士尼公司(The Walt Disney Company)在周三公布了一座新的迪士尼综合乐园的设计和游乐项目。这片度假区将于明年春天在上海开幕，是中国大陆的第一座迪士尼主题乐园。迪士尼公司表示，即将完成占地1.5平方英里（约合390公顷）的上海迪士尼度假区的建设工作。该乐园包括6大主题园区，其中一个将围绕热门系列电影《加勒比海盗》展开，此外还包括多处现场娱乐场所、一家百老汇风格的剧院、两家宾馆，以及“一座全球迪士尼乐园中最高、...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150715/cc15indian/" target="nyt-mirror">印度宗教节日踩踏事故至少27人死亡（英文）</a>
 </h2>
 <p>摘要：印度南都安德拉邦的宗教节日现场发生大规模踩踏事故。当时数万人在当地圣河戈达瓦里河沐浴，庆祝传统宗教节日普什喀拉鲁节。目前已造成27人死亡，数十人受伤，死者中多数为妇女，还有一名儿童。踩踏事故在印度时有发生，自2008年以来，共计有七起事故死亡人数超过20人，两起事故遇难者过百。MUMBAI, India — At least 27 people were killed on Tuesday in a stampede in southern India, just hours after the start of a religious festival, an official sai...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
-</h2>
-<p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
