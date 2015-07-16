@@ -32,7 +32,7 @@
 </h2>
 <p>“新视野号”让人类史上第一次如此真切地看到了这颗神秘的矮行星。科学家看到了高耸的山脉和火山，而且还有固态水。冥王星上藏着有关行星和生命起源的秘密。马里兰州劳雷尔——在冥王星的第一张特写照片中，可以看到高度类似落基山脉的高山，而且完全没有陨石坑——这些发现令美国国家航空航天局(NASA)“新视野号”(New Horizons)任务的科学家们狂喜而迷惑，也为这个耗时九年半、航程接近30亿英里的任务写下了浓墨重彩的一笔。几周前，冥王星还是一个模糊的点，尽管我们已知它有亮区和暗区。在过去数天中，它已经变得清晰起来，成为了一个动态的世界，有多样的地貌，新的发现显示可能会有冰火山存在，并且里面有地质构造处...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150716/cc16russia/" target="nyt-mirror">俄罗斯成伊核协议赢家？（英文）</a>
 </h2>
@@ -50,13 +50,13 @@
 </h2>
 <p>利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者。（中文网欢迎读者试译本文）摘要：利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者，也是第二个死亡病例。MONROVIA, Liberia — A young woman who died hours after being admitted to an Ebola treatment unit on Sunday became the second Ebola fatal...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150716/cc16auschwitz/" target="nyt-mirror">94岁前纳粹党卫军因大屠杀获刑（英文）</a>
 </h2>
 <p>1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。摘要：1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。在周三的审判中，德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。“你有思考的自由，但你却申请加入党卫军，”法官在宣判时说。LÜNEBURG, Germany — In what is likely to be among the last chances to bring justice for the Holocaust, a German court ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150716/cc16soccer/" target="nyt-mirror">禁止头球，足球运动会更安全吗？（英文）</a>
 </h2>
