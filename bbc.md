@@ -51,13 +51,13 @@
 </h2>
 <p>欧元区财长将在稍后举行电话会议，商讨对希腊五年来的第三轮财政援助措施；在此之前，援助方案还要先经过另外几个欧盟国家的国会表决通过。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_" target="bbc-mirror">一男子将起诉香港特区政府保护奴工不力</a>
 </h2>
 <p>一名人口贩运受害者将于明年初起诉特区政府未能通过法律保护奴工。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_obama_iran_nuclear_deal" target="bbc-mirror">奥巴马：同伊朗达成协议减少了战争风险</a>
 </h2>
