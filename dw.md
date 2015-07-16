@@ -87,7 +87,7 @@ rechts
 <a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%9D%83%E7%A4%BA%E5%BC%B1/a-18574115">股市的干预政策</a>有关，不能完全怪股民。影响股市起落的宏观指标，主要有利息率、货币供应量、流动性的释放（如银行准备金比例）。这些宏观调控手段都会整体上影响股市走向。但是它们的的主要调控对象不是股市，而是经济增长率。政府切不可拿这些手段去调控股市；股民们依据这些指标一起买进卖出，肯定是被误导了。"</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzY0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本众议院批准争议安全法案</a>
 </h2>
