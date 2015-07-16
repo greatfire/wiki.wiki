@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://suche.web.de/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+<li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
+    <li><a href="https://guge.info/">https://guge.info/</a></li>
     </ul>
