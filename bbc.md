@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
+</h2>
+<p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
 </h2>
 <p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_obama_iran_nuclear_deal" target="bbc-mirror">奥巴马：同伊朗达成协议减少了战争风险</a>
 </h2>
 <p>美国总统奥巴马警告说，如果没有同伊朗达成核协议，世界就会面临更大风险，“中东会发生更多战争”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_germany_nazi" target="bbc-mirror">“奥斯威辛集中营帐房”格勒宁被判刑</a>
-</h2>
-<p>德国的一个法庭判决曾担任二战纳粹奥斯威辛死亡集中营卫兵的奥斯卡·格勒宁4年有期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
