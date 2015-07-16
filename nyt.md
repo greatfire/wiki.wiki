@@ -56,7 +56,7 @@
 </h2>
 <p>1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。摘要：1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。在周三的审判中，德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。“你有思考的自由，但你却申请加入党卫军，”法官在宣判时说。LÜNEBURG, Germany — In what is likely to be among the last chances to bring justice for the Holocaust, a German court ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150716/cc16soccer/" target="nyt-mirror">禁止头球，足球运动会更安全吗？（英文）</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>尽管各方对中国经济放缓感到担忧，但官方公布的第二季度增长数据却好于预期，显示经济趋稳迹象，受益于降息等政策措施。香港——增长放缓的中国经济似乎在第二季度稳定了下来，与中国老工业基地出现颓势和近期股市动荡的迹象并不相符。本周三，中国官方统计机构表示，4月至7月的国内生产总值较去年第二季度增长了7%，超出了经济学家的预期值6.8%。这与中国第一季度的表现相符，没有偏离通向政府全年增长目标的轨道。“国民经济运行处在合理区间，主要指标逐步回暖，”中国国家统计局周三在一份声明中称。中国正在“呈现缓中趋稳、稳中有好的发展态势”。虽然经济学家多年来一直表示对中国经济数据的质量感到担忧，但本周三公布的第二季度...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150716/c16greekdebt/" target="nyt-mirror">希腊国会接受紧缩与经济改革方案</a>
 </h2>
@@ -87,6 +87,12 @@
 <p>被捕游客来自南非、英国和印度，来自一个由多数南亚后裔穆斯林组成的20人旅游团。他们周五在内蒙古鄂尔多斯被捕，亲友否认他们为极端分子。北京——据领事官员和游客亲属说，一批外国游客自上周五起一直被关在中国北部一所监狱里，其中包括一位来自南非的反种族隔离老活动家，警方指控他们在酒店观看“恐怖宣传视频”。这九名被拘留者中有五名南非人、三名英国人和一名印度人，他们属于一个20人的旅游团，该团在内蒙古地区鄂尔多斯市的机场被扣留，当时他们正准备登机前往以兵马俑著名的中国城市西安，据领事官员和游客亲属说。这些游客中有不少富裕的南亚裔穆斯林，他们参加了一个订制的47天中国游。据伦敦的外交和联邦事务部发言人说，周...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150716/c16sino-gap/" target="nyt-mirror">盟军空袭台北，被遗忘的二战历史</a>
+</h2>
+<p>美军轰炸机在1945年空袭台北导致大量伤亡，但在纪念抗战结束70周年之际，台湾官方没有举行任何纪念活动来悼亡死难者。批评者称台湾本土的战争遭遇没有得到足够重视。                    Sean Marc Lee for The New York Times                    在最近出版的一本回忆录中，退休哲学教授李日章回忆了1945年5月31日台北大空袭的状况。                    本月，台湾举行了一场阅兵仪式，参与阅兵的有骑摩托车和山地自行车的部队，还有阿帕奇攻击直升机编队飞行，以及在卡车上挥舞着桨片的赤膊蛙人。阅兵结束后，台湾总统马英九...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150716/c16prexy/" target="nyt-mirror">奥巴马敦促国会通过伊朗核协议</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
 </h2>
 <p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150715/c15taipei/" target="nyt-mirror">从“二二八纪念馆”看台湾民主</a>
-</h2>
-<p>有2.8万人遇难的“二二八事件”是台湾历史上最黑暗的一页。1997年以政府资金设立的这家纪念馆，记录了一段令国民党尴尬的历史，亦成为台湾民主革新进程的写照。                Sean Marc Lee for The New York Times                台北二二八纪念公园，其中设有纪念1947年二二八事件遇难者的纪念碑。国民党领导人蒋介石派军队镇压，最多可能杀害了2.8万人。                                    Sean Marc Lee for The New York Times                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
