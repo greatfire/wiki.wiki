@@ -86,7 +86,13 @@
 </h2>
 <p>被捕游客来自南非、英国和印度，来自一个由多数南亚后裔穆斯林组成的20人旅游团。他们周五在内蒙古鄂尔多斯被捕，亲友否认他们为极端分子。北京——据领事官员和游客亲属说，一批外国游客自上周五起一直被关在中国北部一所监狱里，其中包括一位来自南非的反种族隔离老活动家，警方指控他们在酒店观看“恐怖宣传视频”。这九名被拘留者中有五名南非人、三名英国人和一名印度人，他们属于一个20人的旅游团，该团在内蒙古地区鄂尔多斯市的机场被扣留，当时他们正准备登机前往以兵马俑著名的中国城市西安，据领事官员和游客亲属说。这些游客中有不少富裕的南亚裔穆斯林，他们参加了一个订制的47天中国游。据伦敦的外交和联邦事务部发言人说，周...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150716/c16disney/" target="nyt-mirror">上海迪士尼乐园计划揭晓，海盗公园成重头戏</a>
+</h2>
+<p>内地的首座迪士尼乐园将设六大主题园区，强调中国和科技元素。迪士尼希望借由推广西方娱乐和休闲旅游方式来扩展中国市场。预计三小时到达上海迪士尼的人有3.3亿。上海——华特·迪士尼公司(The Walt Disney Company)在周三公布了一座新的迪士尼综合乐园的设计和游乐项目。这片度假区将于明年春天在上海开幕，是中国大陆的第一座迪士尼主题乐园。迪士尼公司表示，即将完成占地1.5平方英里（约合390公顷）的上海迪士尼度假区的建设工作。该乐园包括6大主题园区，其中一个将围绕热门系列电影《加勒比海盗》展开，此外还包括多处现场娱乐场所、一家百老汇风格的剧院、两家宾馆，以及“一座全球迪士尼乐园中最高、...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150716/c16sino-gap/" target="nyt-mirror">盟军空袭台北，被遗忘的二战历史</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150715/cc15pluto/" target="nyt-mirror">“新视野号”首探冥王星（英文）</a>
 </h2>
 <p>摘要：美国东部时间周二晚8点53分，NASA探测器“新视野号”传回信号，成功飞掠冥王星。为了这一刻，新视野号已在太空中飞行了漫长的时间，飞行距离超过50亿公里。NASA发布了新视野号拍下的史上最清晰的冥王星照片，人类终于完成了对这颗太阳系中最神秘的星球之一的首次探测。LAUREL, Md. — After a long day celebrating the arrival of NASA’s New Horizons spacecraft at Pluto and wondering about its fate while it was out of radio contact, miss...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15imf/" target="nyt-mirror">IMF要求为希腊减免债务（英文）</a>
-</h2>
-<p>摘要：国际货币基金组织周二表达强硬立场，要求各国为希腊减免债务，并以退出支持纾困计划相威胁。希腊债务已超3000亿欧元。但德国、芬兰等债权国担心本国阻力，反对债务减记。The International Monetary Fund threatened to withdraw support for Greece’s bailout on Tuesday unless European leaders agree to substantial debt relief, an immediate challenge to the region’s plan to rescue the count...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
