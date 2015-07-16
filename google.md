@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+<li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
+    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
     <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="https://guge.info/">https://guge.info/</a></li>
     </ul>
