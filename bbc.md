@@ -27,7 +27,7 @@
 </h2>
 <p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150716_vid_hu_run_hoogewerf" target="bbc-mirror">视频专访：胡润看中国富豪</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_egypt_warship_sinai_province" target="bbc-mirror">埃及军舰被西奈武装分子发射的导弹重创</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_philippines_subic_military" target="bbc-mirror">菲律宾将在苏比克湾部署战斗机和军舰</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wanglin_arrest" target="bbc-mirror">中国“气功大师”王林被警方带走 或涉命案</a>
 </h2>
 <p>颇受争议的中国“气功大师”王林周四（7月16日）被警方带走，中国官方媒体说，王林或涉及一起杀人案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_philippines_ship" target="bbc-mirror">中国抗议菲律宾整固“仁爱礁”搁浅军舰</a>
 </h2>
