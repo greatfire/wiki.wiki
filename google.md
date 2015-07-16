@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugesou.com/"
+                <!-- <td><a href="http://www.googke.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
-    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+<li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
     </ul>
