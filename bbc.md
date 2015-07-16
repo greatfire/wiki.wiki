@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_japan_china_relations" target="bbc-mirror">日本战争孤儿访华受到官方高规格接待</a>
+</h2>
+<p>中国国家副主席李源潮周三（7月15日）在北京与日本战争孤儿访华团约50名成员见面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_greece_debt_finance_conference" target="bbc-mirror">希腊债务危机：欧盟财长稍后将举行会议</a>
 </h2>
 <p>欧元区财长将在稍后举行电话会议，商讨对希腊五年来的第三轮财政援助措施；在此之前，援助方案还要先经过另外几个欧盟国家的国会表决通过。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_inner_mongolia_tourists" target="bbc-mirror">内蒙古6名被捕英国人“将被驱逐出境”</a>
 </h2>
 <p>英国驻华外交官告知BBC，在鄂尔多斯被捕的一个外国人团队中，6名英国公民将被中国驱逐出境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_leiyang_xiongaichun" target="bbc-mirror">湖南耒阳市砸社区电脑文联主席被停职</a>
-</h2>
-<p>湖南耒阳文联主席熊艾春网上晒诗遭差评，怒砸网站办公室。这一奇葩新闻，引发热议。当地媒体红网耒阳报道称，熊艾春现已被停职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
