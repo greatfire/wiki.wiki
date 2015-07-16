@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
+</h2>
+<p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
+</h2>
+<p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
 </h2>
 <p>英国移民局正式对外发布移民条例新的重大变更。此次政策修改主要是针对英国境内的Tier 4学生签证持有人。</p>
@@ -57,19 +69,19 @@
 </h2>
 <p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本通过修改安保法案向解放自卫权迈进</a>
 </h2>
 <p>虽然在东京有抗议反对的声音，但日本下议院表决通过了两项将会改变日本安保法律的争议性法案，这些修改将允许日本军队自二战结束以来首次在海外参与战斗；中国外交部表示有理由质疑日本是否要改变战后的防卫政策。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_japan_china_relations" target="bbc-mirror">日本战争孤儿访华受到官方高规格接待</a>
 </h2>
 <p>中国国家副主席李源潮周三（7月15日）在北京与日本战争孤儿访华团约50名成员见面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_greece_debt_finance_conference" target="bbc-mirror">希腊债务危机：欧盟财长稍后将举行会议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150715_press_china_market" target="bbc-mirror">英媒：中国政府不应该努力维持股市泡沫</a>
 </h2>
 <p>《金融时报》的署名文章说，中国政府应该让市场来对付那些炒股的人，不需要帮助他们，也不需要训诫他们。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_hongkong_bookfair_2015d" target="bbc-mirror">第26届香港书展开幕 　两岸三地世界文化荟萃</a>
-</h2>
-<p>今年迈入第26年的香港书展在湾仔香港会议展览中心揭幕，将带给全港民众和游客一系列结合展览、讲座、签书会、舞台表演的文化飨宴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_detention" target="bbc-mirror">中国正式逮捕包括英国人在内9名外籍游客</a>
-</h2>
-<p>中国外交部和南非一个慈善机构星期三说，中国正式逮捕包括南非、英国以及印度三国的9名游客。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

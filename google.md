@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.jizhiso.org/"
+                <!-- <td><a href="http://www.gugesou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
     <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
     </ul>
