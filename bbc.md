@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150716_fooc_ukraine_soviet" target="bbc-mirror">记者来鸿：爱恨俄罗斯</a>
+</h2>
+<p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
 </h2>
 <p>全球休闲服装连锁店优衣库（Uniqlo）北京三里屯分店“试衣间不雅视频”事件发酵，引发中国媒体和网友的持续关注。中国媒体报道网友曝光视频男女主角个人信息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_nzeland_china_racism" target="bbc-mirror">新西兰工党称中国人抬高房价并非种族言论</a>
 </h2>
 <p>新西兰主要反对党工党星期三在指责中国投资者抬高了奥克兰市最热的房地产价之后否认种族主义的指称。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150715_china_wanli_death" target="bbc-mirror">中共元老万里去世享年99岁</a>
-</h2>
-<p>在中共宦海沉浮70多载，曾是邓小平的“四大金刚” 、“八老”之一的中共前人大委员长万里去世。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
