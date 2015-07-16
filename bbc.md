@@ -21,7 +21,7 @@
 </h2>
 <p>在李晛瑞（Hyeonseo Lee）的个人网站首页，她一头披肩黑发，一身白色连衣裙，对着镜头微微抿嘴一笑，看起来就像一个当红的韩国女明星。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security_bill" target="bbc-mirror">日本通过修改安保法案向解放自卫权迈进</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>一名人口贩运受害者将于明年初起诉特区政府未能通过法律保护奴工。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150715_obama_iran_nuclear_deal" target="bbc-mirror">奥巴马：同伊朗达成协议减少了战争风险</a>
 </h2>
