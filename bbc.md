@@ -21,13 +21,13 @@
 </h2>
 <p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_philippines_subic_military" target="bbc-mirror">菲律宾将在苏比克湾部署战斗机和军舰</a>
 </h2>
 <p>菲律宾将在明年初开始在苏比克湾以前美国海军基地部署喷气战斗机和两艘护卫舰。苏比克湾间隔23年再次成为军事基地。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_hk_ivory_trade" target="bbc-mirror">保育组织：香港象牙贸易是大象生存主要威胁</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国官方新华社发文谈论正在广东审理的华藏宗门邪教案，主被告人吴泽衡的律师指斥内容“虚假”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_uniqlo_privacy_law" target="bbc-mirror">网友曝光优衣库“不雅视频”主角信息引争议</a>
 </h2>
