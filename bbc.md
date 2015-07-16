@@ -129,7 +129,7 @@
 </h2>
 <p>原来是一家人，现在成了邻居。战火连绵，同志反目。记者在乌克兰东部小城遇到一位老妪，她对列宁、普京的感情就很纠结。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_cult_trial" target="bbc-mirror">新华社发文谈广东华藏宗门案　律师斥抹黑</a>
 </h2>
