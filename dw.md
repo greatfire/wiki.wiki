@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G06u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名FIFA高官已被引渡至美国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞士已经向美国引渡了此前在苏黎世被捕的国际足联一名高层官员。瑞士司法部门已经证实，引渡工作已在本周三（7月15日）完成，不过并没有透露此人的姓名。许多美国媒体猜测，被引渡的是来自开曼群岛的国际足联副主席杰弗里·韦伯（Jeffrey Webb）。他还曾经担任过中北美及加勒比海地区足联主席。今年5月末，就在国际足联大会召开的前夕，
+<a href="http://dw.com/zh/fifa-%E5%A4%9A%E4%BA%8B%E4%B9%8B%E5%91%A8%E5%A4%A7%E4%BA%8B%E8%AE%B0/a-18486719">瑞士警方在苏黎世逮捕了7名国际足联高层</a>。</p>
+<p>
+另外6名被捕嫌犯反对被引渡到美国。</p>
+<p>
+这次引渡按照程序规定进行。瑞士司法部门表示："此人在苏黎世被交送给三名美国警方代表，在他们的护送被带到了纽约。"这名FIFA官员之前已经同意这项引渡措施。</p>
+<p>
+韦伯将会是一个宝贵的证人。这名前银行家在2012年接任杰克·沃纳（Jack Warner），成为中北美及加勒比海地区足联主席。直到他在苏黎世被捕，他被认为是争议人物、国际足联主席布拉特的一位支持者。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18590012/18478475" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18478475_404,00.jpg" alt="Jeffrey Webb " title="杰弗里·韦伯（Jeffrey Webb）被认为是布拉特的一位支持者"></a>
+<p>杰弗里·韦伯（Jeffrey Webb）被认为是布拉特的一位支持者</p>
+</div>
+<p>布拉特今年再次当选国际足联主席的四日后宣布辞去职务。国际足联执行委员会召开紧急会议后决定，新一届足联主席选举将于7月20日在苏黎世举行。</p>
+<p>
+5月27日被逮捕的7名FIFA高官中还包括国际足联副主席菲格雷多（Eugenio Figueredo）、哥斯达黎加足协华裔主席爱德华多·李（Eduardo Li）、尼加拉瓜足协前主席胡里奥·罗恰（Julio Rocha ）、中北美及加勒比海足联主席前助理、考斯塔斯·塔卡斯（Costas Takkas ）、委内瑞拉足协主席拉法埃尔·埃斯基维尔（Rafael Esquivel ）和巴西足协前主席若泽·马利亚·马林（Jose Maria Marin ）。逮捕行动是应美国司法当局及检察官要求进行。美方指控被捕的7人以及另外8名嫌疑人涉嫌受贿1.5亿美元。本月初，美国向瑞士发出了引渡这七名国际足联官员的请求。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G03M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">雅典的决定：漫漫长路第一步</a>
 </h2>
 <p>
@@ -698,91 +726,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1FxvL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦议院加紧备战特别会议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"别游的太远了"。这是德国联邦议院议长拉默特（Norbert Lammert）曾经于7月3日，也就是夏日休会时间开始之前，向各位议员们发出的提醒，告诉他们要做好回来参加特别会议的准备。现在，如果想就在欧洲稳定机制（ESM）的框架下推出援助项目展开谈判的话，就必须得到欧元区六个国家议会的批准。德国就是其中之一。</p>
-<p>
-眼下，那些已经外出度假的联邦议员们必须以最快的速度订回程机票。没有任何借口，他们有返回柏林的义务。德国总理默克尔虽然表示，只有在希腊议会认可布鲁塞尔峰会整体谈判结果，并通过一系列具体改革措施的情况下，才会招集联邦议院开会。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%80%9A%E5%AE%B5%E5%B3%B0%E4%BC%9A%E6%88%90%E6%AD%A3%E6%9E%9C-%E8%BF%9C%E6%B0%B4%E5%B0%9A%E9%9A%BE%E6%95%91%E8%BF%91%E7%81%AB/a-18580405" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">通宵峰会成正果 远水尚难救近火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>从周日下午四时起，欧元区19国首脑就在布鲁塞尔召开峰会，讨论希腊债务危机问题。周一早晨九时，欧洲理事会主席图斯克宣布，峰会在召开了17个小时后达成了共识。不过，希腊如何解决短期内的资金紧缺问题，还有待各国财长讨论。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E9%9B%86%E5%9B%A2%E5%9C%A8%E5%B8%8C%E8%85%8A%E9%97%AE%E9%A2%98%E4%B8%8A%E7%9A%84%E6%8C%A3%E6%89%8E%E4%B8%8E%E5%88%86%E5%8C%96/a-18580074" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元集团在希腊问题上的挣扎与分化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在是否再给希腊机会、与雅典开启新一轮谈判的问题上，欧元集团内部存在严重的分歧。德国已经开始考虑希腊暂时退出欧元区的可能，而法国、意大利等国则强烈反对，表示这将破坏欧洲的团结和一体化进程。 (12.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E5%8C%BA%E8%B4%A2%E9%95%BF%E5%86%8D%E8%81%9A%E9%A6%96-%E5%B8%8C%E8%85%8A%E9%97%AE%E9%A2%98%E6%80%8E%E4%B9%88%E8%B5%B0/a-18579353" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元区财长再聚首 希腊问题怎么走？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊政府向其它欧元区国家提交了其改革建议，希望出资国继续提供巨额贷款。柏林政府显然在考虑，一旦布鲁塞尔峰会失败，建议希腊暂时退出欧元区。
-(12.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>联邦议院议长拉默特表示，德国联邦议院预计将于本周五就是否与希腊展开正式谈判作出表态。拉默特本周一在柏林向法新社表示："看起来事情就是这样的"。但他强调，所有一切的前提是：希腊届时必须就有关问题已经作出定夺。</p>
-<p>
-<b>基社盟取消内部会议</b></p>
-<p>
-大部分议员反正也得尽快赶往柏林。因为他们如今的任务是，仔细研究布鲁塞尔峰会于本周一（7月13日）晨间达成的协议，并了解这份协议所可能带来的各种后果。在这个过程中，开展对话就很有必要。各党派也会召开会议。联邦议院中的基社盟（CSU）地方党团已经有所反应，取消了原定于本周二至周三在巴伐利亚州召开的党派内部会议。</p>
-<p>
-各方对拯救希腊政策的第一反应褒贬不一。德国总理府部长阿尔特迈耶（Peter Altmaier）认为"这对于欧洲和欧元来说，真的是一个很好的结果。因为这讲清楚了只有在自己付出艰巨努力的情况下，才能获得别人的帮助。"他将谈判结果视为具有实质意义的妥协方案。"一个可以帮助重塑信任的方案"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18581607/18501413" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18501413_401,00.jpg" alt="Deutschland Bundesparteitag Die Linke Bartsch und Wagenknecht" title="巴尔迟（Dietmar Bartsch）和瓦根克内希特(Sahra Wagenknecht)"></a>
-<p>巴尔迟（Dietmar Bartsch）和瓦根克内希特(Sahra Wagenknecht)</p>
-</div> <p>
-<b>左翼党很不满意</b></p>
-<p>
-与此相对照的是，左翼党发出的批评声音不断。两位选定的议会党团主席巴尔迟（Dietmar Bartsch）和瓦根克内希特(Sahra Wagenknecht)建议希腊不要接受布鲁塞尔提供进一步援助的协议。该党在一份声明中表示："在全民公投中说'不'，拒绝那些的那些命令式的节约政策的人，现在不会说'是'。"该党表示，德国总理默克尔、 财政部长朔伊布勒和欧洲央行不仅没有接受希腊民众在全民公投中的表态，而是继续"毫不留情的压榨"雅典政府。</p>
-<p>
-<b>联盟党将作何反应？</b></p>
-<p>
-如今，德国联盟党党团的态度相当关键。最近，反对继续向希腊提供援助的声音来自党团内的基社盟。德国花边报纸《图片报》报道称，在过去的几天内，慕尼黑的基社盟党员被告知不要再公开发表负面言论，只需要说相信总理的谈判技巧就好。</p>
-<p>
-今年2月，基民盟(CDU)和基社盟的29名议员向延长第二批援助希腊计划投下了反对票。如今，基民盟中有更多议员不仅个人对援助希腊持怀疑态度，而且也不得不看到自己的选民愈发反对向希腊提供进一步援助。德国总理默克尔也知道这一点。她在布鲁塞尔完成了通宵达旦的谈判后，就马不停蹄的赶往柏林基民盟总部，为联邦议院即将举行的投票摇旗助威。</p>
-<p>
-<b>默克尔和信任案</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18581607/18580589" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18580589_404,00.jpg" alt="Belgien Euro-Gipfel erzielt Einigung bei Griechenland Pressekonferenz" title="联盟党会追随默克尔吗？"></a>
-<p>联盟党会追随默克尔吗？</p>
-</div>
-<p>德国总理的忠臣们早已经做好了准备。基民盟副主席拉舍特（Armin Laschet）宣称："我确信，联邦议院会形成多数。"他甚至认为，支持援助希腊协议的声音在联盟党内部也会形成多数。"谁要是了解到朔伊布勒和默克尔如今在布鲁塞尔的谈判过程中下了多大的力气，他也会承认他们的劳动成果。我难以想象联盟党中会有许多人对此说不。"</p>
-<p>
-绿党党团主席霍夫莱特（Anton Hofreiter）呼吁德国总理在联邦议院中接受不信任投票。霍夫莱特在接受《帕绍新报》（Passauer Neue Presse）采访时表示："对于默克尔来说，如果她无法在自己的党团中获得多数，就不仅仅是一件丢脸的事情。"霍夫莱特表示，默克尔如今终于应该从掩体中走出来，证明自己的领导能力，在万不得已的时候通过发起不信任投票来集结盟友。但默克尔可不愿意去考虑这些。她相信能在前期就说服自己的党派。她在布鲁塞尔就强调说，不会发起不信任投票。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
