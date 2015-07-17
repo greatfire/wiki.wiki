@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wang-lin_profile" target="bbc-mirror">人物：走红中国政经名人圈的“大师”王林</a>
+</h2>
+<p>周四（16日）晚上，中国江西萍乡市警方称，著名“气功大师”王林因为涉嫌与一起杀人案有关已被抓接受调查，让这位受到不少中国官员及名人追捧的传奇人物再次成为关注焦点。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
 </h2>
 <p>正在中国访问的日本国安保障局长谷内正太郎7月16日与中国国务委员杨洁篪会谈。据日方事后透露，双方“相当激烈地争议了东海、南海、历史认识、环保等问题”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革计划</a>
-</h2>
-<p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
 <p>
