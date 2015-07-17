@@ -39,7 +39,7 @@
 </h2>
 <p>针对中国警方近日拘捕多名维权律师，香港和英国法律界代表发表声明“强烈关注”事件，联合国人权专家亦呼吁中国释放有关维权律师。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
