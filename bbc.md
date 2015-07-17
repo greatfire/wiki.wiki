@@ -39,7 +39,7 @@
 </h2>
 <p>创立76年，曾是香港销量最高的报纸《成报》，周五（17日）受到母公司“成报传媒集团”财务问题影响，纸质版暂停出刊。杂志《壹周刊》及《忽然一周》管理层也坦言面临经营困境。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_beijing_tongzhou_plans_second_administrative_center" target="bbc-mirror">北京建“行政副中心”如何避免重蹈“睡城”覆辙</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>田纳西州海军陆战队后备役中心和招募办公室遭枪击，枪手已经被警方击毙。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
 </h2>
