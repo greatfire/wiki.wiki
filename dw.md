@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G0Np?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"蝙蝠侠"首映枪击案被告谋杀罪名成立</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2012年7月20日，詹姆斯·霍尔姆斯（James Holmes）趁美国科罗拉多州奥罗拉市（Aurora）播放《黑暗骑士：黎明升起》首映之际，向观众发起"屠杀"。他先是用猎枪，然后用突击步枪，最后用手枪进行谋杀。三年后的今天，27岁的霍尔姆斯被控谋杀罪名成立，最重可被判死刑。</p>
+<p>
+<b>可杀死400人的"武器库"</b></p>
+<p>
+袭击甚至可能酿成更大的惨剧。检察官的起诉书上认为，霍尔姆斯的"武器库"足够杀死电影院内约400名观众。最终，这场惨剧造成12人死亡，数十人受伤。</p>
+<p>
+美国检方判定霍尔姆斯165项被控罪名全部成立，其中包括谋杀、谋杀未遂、持有爆炸物。美国检方曾要求判嫌犯死刑，但辩护人当时以霍尔姆斯是精神病为由，认为其不应承担任何刑事责任。</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18590948_4,00.jpg" alt="Batman-Attentäter Holmes vor Gericht" title="7月16日法庭审判画面"><p>7月16日法庭审判画面</p>
+</div> <p>
+<b>进入量刑阶段</b></p>
+<p>
+然而，检方在历经多月的审判时发现，霍尔姆斯犯案时心态正常，而且精心策划"屠杀"，因此有能力承担刑责。</p>
+<p>
+根据科罗拉多州法律，此案的审理现在将进入量刑阶段，陪审团将确定霍尔姆斯是终身监禁还是死刑，估计结果将在下月做出。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G0Jr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：齐普拉斯的“蜜月期”结束了</a>
 </h2>
 <p>
@@ -664,46 +693,6 @@ rechts
 <p>
 经过今年上半年的牛市之后，中国
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533">股市最近几周下跌</a>近三分之一。政府采取了紧急救市措施。大约一半的股票停止交易。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1FyZD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗制裁有望取消 德企摩拳擦掌</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E6%A0%B8%E4%BA%89%E8%AE%AE%E5%B0%98%E5%9F%83%E8%90%BD%E5%AE%9A/a-18583287" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗核争议尘埃落定</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>核协议的签署为多年的伊朗核争议划上句号。欧盟专员莫盖里尼称，这“向全世界发出希望的信号”。 (14.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网)德国商会(DIHK)对外经济部门主任特莱尔(Volker Treier)周二表示，如果一切顺利，德国经济界有望在三四年的时间内将对伊朗的出口贸易额提升到100亿欧元。去年，德国企业向伊朗总共出口了23.9亿的产品与服务。由于西方国家对伊朗的制裁，许多企业无法与该国进行正常的业务往来。</p>
-<p>
-特莱尔估计，两年后，德国对伊朗的出口额就将翻番，达到50亿欧元。他说，伊朗现在有着巨大的补偿性投资需求，对石油天然气开采设备、化工装置、消费品、纺织品、食品等德国产品都有着潜在的巨大需求。据德国商会的统计，目前，大约有80家德国企业在伊朗设有分部，此外还有约1000家德企在伊朗设有销售代表。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18584079/18233704" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18233704_404,00.jpg" alt="Erdölraffinerie Abadan in Iran" title="伊朗阿巴丹的炼油厂"></a>
-<p>伊朗阿巴丹的炼油厂</p>
-</div> <p>
-德国工业联合会(BDI)主席格里洛(Ulrich Grillo)认为，伊核谈判达成协议，是对整个中东地区的和平与安全作出的巨大贡献。格里洛说，伊朗有着受过良好教育的年轻中产阶级，他们正寻求在政治上以及经济上与国际接轨。他还指出，8000万人口的伊朗是一个重要的销售市场，而且，伊朗的工业基础设施也亟待现代化，存在着巨大的需求。</p>
-<p>
-德国外贸协会(BGA)主席伯尔纳(Anton Börner)则强调，欧盟与美国应当推动取消对伊朗的制裁；尤其是在汽车、机械制造、化工、能源等领域，伊朗有着巨大的潜力。伯尔纳呼吁德国政府向美国施压，尽快松动对伊朗的资金管制等制裁措施。他指出，在与伊朗的贸易活动中，德国企业现在急需法律上的稳定性。</p>
 
 </p>
 <p>
