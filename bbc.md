@@ -63,7 +63,7 @@
 </h2>
 <p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_egypt_warship_sinai_province" target="bbc-mirror">埃及军舰被西奈武装分子发射的导弹重创</a>
 </h2>
