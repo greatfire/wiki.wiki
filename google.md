@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.wen.lu/"
+                <!-- <td><a href="http://i.forbook.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+<li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
     </ul>

@@ -21,7 +21,7 @@
 </h2>
 <p>中国官方媒体证实，曾经在2013年初被指修改《南方周末》新年献词的原中共广东省委宣传部长庹震已经调任中宣部副部长。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wang-lin_profile" target="bbc-mirror">人物：走红中国政经名人圈的“大师”王林</a>
 </h2>
