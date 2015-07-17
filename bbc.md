@@ -87,7 +87,7 @@
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
 </h2>
