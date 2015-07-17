@@ -33,7 +33,7 @@
 </h2>
 <p>新一轮关于功夫巨星李小龙的收藏品展览在香港文化博物馆开幕，在两年前启动的李小龙展览基础上，新加入的展览部分是一名来自美国旧金山的收藏家超过40年的累积和人生经历。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>星期四（16日），宁夏石嘴山市平罗县、大武口区人民法院对去年11月抓获的148名门徒会教派组织人员进行一审公开宣判。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_mh17_momerials" target="bbc-mirror">马航MH17事件一周年各国举行纪念活动</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国人开车上路各个“绅士”？！听说过“路怒”一词吗？那可是英文的舶来品。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security-law_reax" target="bbc-mirror">众议院通过安保法案：政治台风席卷日本</a>
 </h2>
