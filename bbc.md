@@ -39,7 +39,7 @@
 </h2>
 <p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
