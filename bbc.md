@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150717_science_pluto" target="bbc-mirror">“新视野”探测器传回冥王星近距照</a>
+</h2>
+<p>美国宇航局“新视野”探测器又发回冥王星更多图像，包括矮行星的冰封平原视图。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_bailout_go_ahead" target="bbc-mirror">希腊债务危机：细节谈判时间紧迫</a>
+</h2>
+<p>各国议会相继通过最新希腊援助协议之后，落实协议的细节谈判所剩时间已不多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_bookfair_forum_carolthatcher" target="bbc-mirror">“铁娘子”女儿香港书展与读者对话</a>
 </h2>
 <p>已故英国首相撒切尔女男爵之女卡洛在香港书展上与读者分享写作和人生体验。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>日本自卫队最高指挥官河野胜年表示，中国在南海问题上态度日益强硬之际，日本未来可能向相关地区进行巡逻监视活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>星期四（16日），宁夏石嘴山市平罗县、大武口区人民法院对去年11月抓获的148名门徒会教派组织人员进行一审公开宣判。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_mh17_momerials" target="bbc-mirror">马航MH17事件一周年各国举行纪念活动</a>
-</h2>
-<p>马航MH17失事一周年之际，乌克兰、荷兰、澳大利等地举行纪念仪式。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150717_fooc_love_conflict" target="bbc-mirror">记者来鸿：战火中的初吻</a>
-</h2>
-<p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
