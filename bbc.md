@@ -27,7 +27,7 @@
 </h2>
 <p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国官方媒体证实，曾经在2013年初被指修改《南方周末》新年献词的原中共广东省委宣传部长庹震已经调任中宣部副部长。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wang-lin_profile" target="bbc-mirror">人物：走红中国政经名人圈的“大师”王林</a>
 </h2>

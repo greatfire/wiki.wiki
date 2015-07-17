@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寻求在南海承担更大责任 日本告别专守防卫?</a>
 </h2>
@@ -111,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Np?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"蝙蝠侠"首映枪击案被告谋杀罪名成立</a>
 </h2>
