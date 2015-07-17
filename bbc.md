@@ -21,7 +21,7 @@
 </h2>
 <p>周四（16日）晚上，中国江西萍乡市警方称，著名“气功大师”王林因为涉嫌与一起杀人案有关已被抓接受调查，让这位受到不少中国官员及名人追捧的传奇人物再次成为关注焦点。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>针对中国警方近日拘捕多名维权律师，香港和英国法律界代表发表声明“强烈关注”事件，联合国人权专家亦呼吁中国释放有关维权律师。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
