@@ -141,7 +141,7 @@
 值得注意的是，媒体证实庹震职务调动的消息来自中国作家协会主办的《中国作家网》，消息称在由中央宣传部和中国作家协会联合举办的"全国儿童文学创作出版座谈会"上，庹震以中宣部副部长身份出席并讲话。中共洗脑从幼儿抓起，这并不是什么秘密。但是，那些不愿意参与甚至反感南周事件街头抗议活动的中产阶级，恐怕从来没有想过庹震先生和自己孩子看的童书之间有什么关系。</p>
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布内阁改组</a>
 </h2>
@@ -155,7 +155,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">细说德国的战后赔偿</a>
 </h2>
@@ -196,7 +196,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>
@@ -335,7 +335,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0VA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默嫂的安慰惹怒德国人？</a>
 </h2>
