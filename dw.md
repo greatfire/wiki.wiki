@@ -44,7 +44,7 @@
 五年来，我们看到的一直是希腊政治体系在处理国家危机时的无能。固执、紧急时就重新洗牌，这是人尽皆知的办法。这一回，齐普拉斯也会先坚定不移，然后采取重新选举的战略。希望这一切不会在今年秋天就到来。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Bc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国外长首访古巴</a>
 </h2>
