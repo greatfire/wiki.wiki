@@ -211,7 +211,7 @@ rechts
 值得注意的是，媒体证实庹震职务调动的消息来自中国作家协会主办的《中国作家网》，消息称在由中央宣传部和中国作家协会联合举办的"全国儿童文学创作出版座谈会"上，庹震以中宣部副部长身份出席并讲话。中共洗脑从幼儿抓起，这并不是什么秘密。但是，那些不愿意参与甚至反感南周事件街头抗议活动的中产阶级，恐怕从来没有想过庹震先生和自己孩子看的童书之间有什么关系。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布内阁改组</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0b1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为“稳定”担忧？</a>
 </h2>
