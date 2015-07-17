@@ -87,7 +87,7 @@
 </h2>
 <p>中国新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利最近被其情人举报。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_merkel_reem" target="bbc-mirror">视频：默克尔言语直率 难民当场飙泪</a>
 </h2>
