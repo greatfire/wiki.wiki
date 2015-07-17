@@ -21,7 +21,7 @@
 </h2>
 <p>美国宇航局“新视野”探测器又发回冥王星更多图像，包括矮行星的冰封平原视图。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_bailout_go_ahead" target="bbc-mirror">希腊债务危机：细节谈判时间紧迫</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_japan_drug_death" target="bbc-mirror">又一名日本毒贩在中国被处死</a>
 </h2>
