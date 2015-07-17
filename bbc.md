@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
+</h2>
+<p>一对青年男女在北京一家优衣库商店的试衣间内做爱的视频被网管拿下了。但中国青年对性自由的追求不会停止。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国议会辩论拯救方案</a>
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150716_vid_hu_run_hoogewerf" target="bbc-mirror">视频专访：胡润看中国富豪</a>
 </h2>
 <p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
-</h2>
-<p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
