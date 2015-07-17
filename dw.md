@@ -17,6 +17,132 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G0pi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：打压媒体者仕途畅通</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管戈培尔的名言"谎言重复千遍即是真理"、奥威尔《1984》里描述的真理部都臭名昭著，但是中共宣传部还没有得到应有的重视，其副部长职位调整几乎无人问津。庹震先生是一个例外。在他任职之前，网络上就有消息传播。最近媒体从一则官方会议消息中发现，他的头衔的确改变了，从此前的中共广东省委宣传部长变成了中宣部副部长。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%83%AD%E9%A3%9E%E9%9B%84%E5%AD%99%E5%BE%B7%E8%83%9C%E6%A1%88%E9%80%9A%E5%AE%B5%E5%BA%AD%E5%AE%A1%E7%BB%93%E6%9D%9F/a-18101097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">郭飞雄、孙德胜案通宵庭审结束</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国维权人士郭飞雄、孙德胜“聚众扰乱秩序”案于周五（11月28日）开庭审理。据郭飞雄辩护律师称，为其当事人进行的是无罪辩护，庭审一直进行到周六的凌晨，没有当庭宣判。 (29.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%81%E5%87%BA%E5%8D%96%E4%BA%86%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E7%9A%84%E5%A3%B0%E6%8F%B4%E8%80%85/a-17328425" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁出卖了“南周事件”的声援者？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>年初“南周新年特刊”事件引爆了广州的一场社会声援和抗议运动。中共当局秋后算帐，多位声援者被控。日前《南方日报》做出对声援者不利的证明，多位记者挺身为声援者作证。 (28.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%96%B9%E6%8A%A5%E4%B8%9A%E6%95%A2%E8%A8%80%E4%BC%A0%E7%BB%9F%E5%AF%BF%E7%BB%88%E6%AD%A3%E5%AF%9D/a-16730937" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南方报业敢言传统寿终正寝？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>广东省委宣传部副部长杨健出任南方报业集团董事长，被认为是中共彻底完成对大胆敢言的南方报业集团的控制的标志。
+(09.04.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%89%8D%E5%8D%97%E5%91%A8%E9%98%85%E8%AF%84%E5%91%98%E5%8E%BB%E4%B8%96%E5%BC%95%E5%8F%91%E6%82%BC%E5%BF%B5%E6%BD%AE/a-16722748" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">前南周阅评员去世引发悼念潮</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因为揭露宣传部门对媒体的审查内幕而被解职的前南方周末审读员曾礼，于4月3日在广东湛江去世，网民们纷纷表达悼念之情，并再次引发中国新闻审查制度的话题。 (05.04.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A8%E5%9C%A8%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E7%9A%84%E6%8A%97%E4%BA%89%E8%BF%9C%E6%9C%AA%E7%BB%93%E6%9D%9F/a-16510516" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旨在新闻自由的抗争远未结束</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《南方周报》1月10日恢复出版，审查纠纷暂告一段落。不过，该报编辑部当天有意部分转发中央喉舌《人民日报》的一篇评论，并在“推荐理由”中提出，党管媒体的方式要“与时俱进”，“刷新舆论管理方式”。它显示出，围绕中国是否应存在独立媒体的核心纠纷远未解决。德语报刊今天继续对南周事件表达了关注。 (10.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%96%B0%E9%A2%86%E5%AF%BC%E5%B1%82/a-16508245" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周事件与新领导层</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“南周事件”引起德语媒体广泛关注。周三（1月9日）的德语报刊在报道相关事件时强调，记者们集体抗争，数十年来在中国还是首次，南周事件结局如何是对中国新领导层的一次考验。
+(09.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E5%B2%B8%E5%AD%A6%E8%80%85%E8%81%94%E7%BD%B2%E5%85%B3%E4%BA%8E%E7%BD%A2%E5%85%8D%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%AE%A3%E4%BC%A0%E9%83%A8%E9%95%BF%E5%BA%B9%E9%9C%87%E7%9A%84%E5%85%AC%E5%BC%80%E5%BB%BA%E8%AE%AE%E4%B9%A6/a-16505371" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两岸学者联署“关于罢免广东省宣传部长庹震的公开建议书”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近日，一份由20多名大陆和港台学者联署的要求罢免广东省宣传部长庹震的公开建议书在微博上流传。以下为公开建议书全文：
+(08.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E6%BC%94%E5%8C%96%E4%B8%BA%E7%A4%BE%E4%BC%9A%E6%8A%97%E8%AE%AE/a-16504515" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周事件演化为社会抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一次报社内部对强化审查的抗议活动，经过揭露内幕、公开抗争，已然发展成为2013年第一场公众广泛参与者的社会运动。 (08.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%B9%E9%9C%87%E5%88%B0%E4%BA%86%E8%AF%A5%E4%BD%A0%E9%9C%B2%E5%A4%B4%E7%9A%84%E6%97%B6%E5%80%99/a-16503396" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">庹震，到了该你露头的时候</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“南周事件”直接曝光了广东省委宣传部部长庹震的丑闻，越发一波三折，显现出党官利用传媒公器继续干涉新闻出版自由，不惜将事情越闹越大的党霸作风。 (07.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%91%E7%BB%9C%E8%88%86%E8%AE%BA%E5%A3%B0%E6%8F%B4%E5%8D%97%E5%91%A8%E6%8A%97%E8%AE%AE-%E5%AA%92%E4%BD%93%E4%BA%BA%E8%B5%B7%E4%B9%89%E5%88%B0%E6%9D%A5/a-16502088" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网络舆论声援南周抗议 媒体人“起义”到来？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南周记者开始罢工抗议，民众跟进声援并提出“新闻自主、开放报禁”等，中国新媒体人北风表示：路能走多远，看记者的决心和勇气？ (06.01.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+庹震先生之所以引人注目，是因为2013年发生了轰动一时的南方周末新年献词修改事件。新年献词是这份知名报纸一年一度表达立场和情怀的传统产品，曾经拥有大量读者。宣传部门对此自然不会放过，审查越来越严格，到最后几乎对每一个字都反复探照，文章也越来越难写。2013年初始，南方周末编辑部就当年的新年献词被修改得体无完肤表达集体抗议，引发了来自全社会的街头及网络抗议活动，抗议矛头指向中共体制下的新闻审查，呼吁言论自由。当时的广东省委宣传部部长，正是庹震先生。</p>
+<p>
+一度传言庹震亲自捉笔删改社论，但后来官方媒体称事实并非如此。尽管如此，他上任之后严格执行宣传审查制度，甚至令媒体人感到更加窒息，却是不争的事实。因此，要求他下台谢罪，是那场抗议活动的诉求之一。</p>
+<p>
+那是一场自1989年以后中国难得一见的针对新闻审查的公开抗议。抗议的结果，不仅庹震没有下台，总编没有辞职，而且一位反水揭露审查黑幕的审读员被辞退（并于离职数日后酒醉致死），南方周末编辑部遭致更多打压，南方集团诸多优秀编辑记者被逼离职。</p>
+<p>
+此事件中街头抗议的主要参与者、著名人权活动家杨茂东（网名郭飞雄）和刘远东，则于2013年8月遭到抓捕，拘禁至今。有报道指称，南方报业传媒集团做出了对二人不利的证词，称他们的行为"满足聚众扰乱公共场所秩序罪的后果要件"。</p>
+<p>
+抗议的主要对象庹震显然打压立功，管制有方，受到高层肯定，不仅毫毛未损，反而仕途畅通，终于调任中央。</p>
+<p>
+<b>规模空间的媒体打压仍在继续</b></p>
+<p>
+回顾习近平上台之后对媒体及网络的严格管制，这并不让人感到意外，不过是当局空前强化舆论控制的又一个例证而已。2010年底，我因为撰写批评当局的时评文章，被迫从南方报业集团离职。据媒体报道，幕后指挥者是曾经多次亲赴广东打压媒体的宣传部副部长蔡名照。如今蔡名照已出任中共最大宣传喉舌新华社社长。人权律师浦志强曾经多次为被打压的媒体及媒体人辩护，如今他被冠以莫须有的罪名，身陷囹圄。</p>
+<p>
+一份在网络传播的最新中央宣传工作会议文件称，必须坚持媒体的"喉舌论"，即"在中国的媒体，不管是传统纸媒还是新媒体，都应当是党的喉舌"，"今后不能允许反马列毛言论公开地堂而皇之地在媒体上出现"。会议的重点是全面清理"新三反（反党、反国家、反民族立场）人员"，"这些人不能继续呆在媒体，不能从事舆论宣传工作"，也"不能在高校从事新闻人才的培养"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18592790/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div> <p>
+值得注意的是，媒体证实庹震职务调动的消息来自中国作家协会主办的《中国作家网》，消息称在由中央宣传部和中国作家协会联合举办的"全国儿童文学创作出版座谈会"上，庹震以中宣部副部长身份出席并讲话。中共洗脑从幼儿抓起，这并不是什么秘密。但是，那些不愿意参与甚至反感南周事件街头抗议活动的中产阶级，恐怕从来没有想过庹震先生和自己孩子看的童书之间有什么关系。</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G0q9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布内阁改组</a>
 </h2>
 <p>
@@ -29,7 +155,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">细说德国的战后赔偿</a>
 </h2>
@@ -70,7 +196,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>
@@ -398,7 +524,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Np?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"蝙蝠侠"首映枪击案被告谋杀罪名成立</a>
 </h2>
@@ -743,46 +869,6 @@ rechts
 <p>
 他继续总结说："所以中国股市的激烈动荡和政府对
 <a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%9D%83%E7%A4%BA%E5%BC%B1/a-18574115">股市的干预政策</a>有关，不能完全怪股民。影响股市起落的宏观指标，主要有利息率、货币供应量、流动性的释放（如银行准备金比例）。这些宏观调控手段都会整体上影响股市走向。但是它们的的主要调控对象不是股市，而是经济增长率。政府切不可拿这些手段去调控股市；股民们依据这些指标一起买进卖出，肯定是被误导了。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1FzY0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本众议院批准争议安全法案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本执政联盟凭借在众议院的三分之二多数，通过了扩大自卫队海外行动权限的有争议法案。此前，一个特别委员会经过延续数月、长达117个小时的辩论后，通过了这一法案。首相安倍晋三希望日本告别战后严格的和平主义原则。</p>
-<p>
-许多名在野党议员在表决中高声抗议，手举"反对强行表决"的标语。一名议员称这是"历史性的罪行"。此前一天，约2万名民众在东京抗议该法案。</p>
-<p>
-保守派首相安倍希望在二战战败70年后，重新恢复日本的完全主权，正如德国在两德统一后所实现的。但在日本，无论是司法上还是政治上，都比德国的情况更为复杂。早在一年前，安倍内阁就对战后宪法中规定日本无权参战的第九条作出重新解释。内阁决定，日本拥有"集体自卫权"。安倍希望由此绕过修宪的难关，无须议会表决及全民公投。</p>
-<p>
-<b>并无深远变化</b></p>
-<p>
-今年4月，安倍晋三在华盛顿向美国国会发表演说，宣布今夏将对法律作出"意义深远的修改"。其目标是：倘若"日本的生死存亡受到严重威胁"，日本自卫队将有权与军事同盟美国及其它国家共同作战。按照迄今为止对宪法的解读，即便日本受到攻击，这样的共同军事行动也是不可能的。不过，与安倍宣布的内容相比，新安全法案的变化相对较小。</p>
-<p>
-如今，日本与美国及其它该地区国家、如澳大利亚的更紧密军事合作成为可能。批评人士担心，日本未来将卷入美国的所有军事冲突中，但日本天普大学政治学者杜亚里克（Robert Dujarric）认为，这是不现实的。除此之外，日本未来还可参与联合国维和使命，但仍不能派遣战斗部队。尽管如此，日本最大的私有电视台Nihon TV进行的一项调查仍显示，59%的受访者反对新法案，只有24%的人支持。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18587848/18586675" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18586675_401,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="周四日本议会门前的抗议"></a>
-<p>周四日本议会门前的抗议</p>
-</div> <p>
-<b>难获公众理解</b></p>
-<p>
-安倍晋三的支持率也降至任期以来的最低点。执政党政治家石破茂承认："我们尚未能获得公众的理解。"特别是专业人士作出消极评价。"98%的专家认为新法案违宪，"东京早稻田大学教授长谷部恭男说道。东京大学的石川贤治称之为一场"政变"。东京城市大学宪法专家木村宗太认为，法治国家受到严重威胁。著名导演宫崎骏表示："安倍晋三希望以军事实力压制中国的军事实力，但这是不可能的。"</p>
-<p>
-宫崎骏的表态正中保守派政府的要害：安倍晋三的确希望凭借新的国防路线，与美国共同对中国在亚洲日益增长的权力构成制衡。此外，日本希望，一旦与中国围绕尖阁诸岛（中国称钓鱼岛）发生军事冲突，美国将有更大的意愿与日本共同作战。但在公开讨论中，安倍避免提及中国，以避免与邻国的关系进一步恶化。</p>
-<p>
-迄今为止，安倍晋三仅提及一种日本自卫队海外行动的可能性：如果日本在霍尔木兹海峡的石油供应受阻。但日本对阿拉伯国家石油的依赖性已大大减少，因此，这种情形并不现实。安倍在本党内也受到阻力：不久前，自民党议员要求修改年度国防白皮书，更明确地提及中国在南中国海的填海造地行为。</p>
-<p>
-<strong>中国强烈反对</strong></p>
-<p>
-<br>
-中国外交部发言人华春莹周四表示：”人们有理由质疑日本是否要放弃专守防卫政策？是否要改变战后长期坚持的和平发展道路？我们注意到日本国内对新安保法案也有强烈反对意见。...我们郑重敦促日方切实汲取历史教训，坚持和平发展道路，尊重亚洲邻国的重大安全关切，不要做损害中国的主权和安全利益、危害地区和平稳定的事。”</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
