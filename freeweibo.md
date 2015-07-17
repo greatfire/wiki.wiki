@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM 习近平今日到中车长客股份考察，中国中车午后快速拉涨，目前涨6%。<br><br>RE: 大大今天到中车长客股份看望大家了[嘻嘻][嘻嘻]<br><img src="http://ww3.sinaimg.cn/large/0068cZQ1jw1eu5nw4xkj1j30no0hsmye.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3865584569162606" target="freeweibo-mirror">SPAM →_→ //@微博股票:→_→//@古明:微博也能…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM 回复@鱼儿amtf918: 股神呀[嘻嘻] //@鱼儿amtf918:周老师，昨晚学习您的文章，挑选了几个股票今天又都涨停了，尝试大胆买了一部分2339，竟然成功了，谢谢您谢谢 //@周思CIO:上证3740开了一枪，现在3900了，快200点了，周三尾盘周四早盘3688割肉的，很痛苦，追还是不追[哈哈]</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3865554689839284" target="freeweibo-mirror">//@建筑史教师万谦: @战争史研究WHS: 够阴坏的//@…</a>
 </h2>
