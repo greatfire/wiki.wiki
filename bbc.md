@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
+</h2>
+<p>美国当红乐队魔力红（Maroon 5）原定于今年9月12号的全球巡回演唱会上海站因故取消。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_taiwan_kmt_hung_hsiu-chu" target="bbc-mirror">国民党全代会将通过洪秀柱为总统参选人</a>
 </h2>
 <p>国民党第19届全国代表大会第3次会议将于19日在台北登场，正式提名立法院副院长洪秀柱为总统参选人，代表国民党角逐2016年总统大选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_hk_ivory_trade" target="bbc-mirror">保育组织：香港象牙贸易是大象生存主要威胁</a>
 </h2>
 <p>保育人士说， 香港兴旺的象牙制品市场正在把大象推向灭绝的边缘。 根据最新报告，香港的象牙市场比世界任何其他城市的销售量都要高。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
-</h2>
-<p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
