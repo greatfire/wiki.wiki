@@ -99,7 +99,7 @@
 </h2>
 <p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_taiwan_central-america_ma" target="bbc-mirror">马英九结束中美洲“久谊”震撼之旅</a>
 </h2>
