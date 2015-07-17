@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_health_sugar" target="bbc-mirror">视频：科学家提出饮食加糖限量新规定</a>
+</h2>
+<p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
+</h2>
+<p>新一轮关于功夫巨星李小龙的收藏品展览在香港文化博物馆开幕，在两年前启动的李小龙展览基础上，新加入的展览部分是一名来自美国旧金山的收藏家超过40年的累积和人生经历。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
@@ -87,13 +99,13 @@
 </h2>
 <p>马航MH17失事一周年之际，乌克兰、荷兰、澳大利等地举行纪念仪式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150717_fooc_love_conflict" target="bbc-mirror">记者来鸿：战火中的初吻</a>
 </h2>
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_britain_focus_uk_drivers" target="bbc-mirror">漫话英伦：也说英国司机的“绅士风度”</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>创立76年，曾是香港销量最高的报纸《成报》，周五（17日）受到母公司“成报传媒集团”财务问题影响，纸质版暂停出刊。杂志《壹周刊》及《忽然一周》管理层也坦言面临经营困境。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_beijing_tongzhou_plans_second_administrative_center" target="bbc-mirror">北京建“行政副中心”如何避免重蹈“睡城”覆辙</a>
-</h2>
-<p>中港两地多位城建专家指出，北京行政副中心建设一定要吸取国内外新城建设的经验和教训，为中国众多大城市新区建设树立典范。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_communist-party_propoganda_chief" target="bbc-mirror">《南周》新年献词主角庹震调任中宣部副部长</a>
-</h2>
-<p>中国官方媒体证实，曾经在2013年初被指修改《南方周末》新年献词的原中共广东省委宣传部长庹震已经调任中宣部副部长。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
