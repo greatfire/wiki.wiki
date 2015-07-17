@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_bookfair_forum_carolthatcher" target="bbc-mirror">“铁娘子”女儿香港书展与读者对话</a>
+</h2>
+<p>已故英国首相撒切尔女男爵之女卡洛在香港书展上与读者分享写作和人生体验。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150717_business_google" target="bbc-mirror">谷歌市值上扬 猛增500亿美元</a>
+</h2>
+<p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
+</h2>
+<p>“星球大战”电影专利方批评男士杂志《GQ》出版谐星艾米·舒默的讽刺搞笑“星球大战”照片。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_uk_strikes_syria" target="bbc-mirror">英国战机“未经授权”空袭叙利亚</a>
+</h2>
+<p>英国国防部承认，尽管未经议会授权，皇家空军仍已参加空袭叙利亚伊斯兰国目标的行动。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_health_sugar" target="bbc-mirror">视频：科学家提出饮食加糖限量新规定</a>
 </h2>
 <p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
@@ -51,7 +75,7 @@
 </h2>
 <p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
 </h2>
@@ -112,30 +136,6 @@
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_britain_focus_uk_drivers" target="bbc-mirror">漫话英伦：也说英国司机的“绅士风度”</a>
-</h2>
-<p>英国人开车上路各个“绅士”？！听说过“路怒”一词吗？那可是英文的舶来品。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security-law_reax" target="bbc-mirror">众议院通过安保法案：政治台风席卷日本</a>
-</h2>
-<p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
-</h2>
-<p>美国当红乐队魔力红（Maroon 5）原定于今年9月12号的全球巡回演唱会上海站因故取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_taiwan_kmt_hung_hsiu-chu" target="bbc-mirror">国民党全代会将通过洪秀柱为总统参选人</a>
-</h2>
-<p>国民党第19届全国代表大会第3次会议将于19日在台北登场，正式提名立法院副院长洪秀柱为总统参选人，代表国民党角逐2016年总统大选。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
