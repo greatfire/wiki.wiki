@@ -63,7 +63,7 @@
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国国会辩论拯救方案</a>
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
