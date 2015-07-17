@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G0pU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：排毒净化</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这种情况已经很久没有出现了：欧洲汽车市场在今年上半年以7%的增长率显著超越了中国市场的4%。而从人均汽车拥有量来看，这只是一个暂时性的问题。目前，德国每千人汽车保有量为500辆，在中国则是171辆。与去年同期相比，中国汽车销量甚至下滑了3.4%。这是两年多来，中国汽车销量首次出现下滑。</p>
+<p>
+尽管不严重，但德国汽车厂商也受到了这一趋势的一定影响。今年上半年，奥迪销量为27.4万，宝马为23万，奔驰则卖出了16.5万辆。对于德国车企而言，其在华业绩目前进入了最低谷。总体而言，这种批评可以被认为是吹毛求疵：从前的鸭子可以自己飞进嘴里，如今却需要自己动手去领取自助餐。但从另一方面而言，德国汽车厂商也应该好好思考一下。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18592776/18230216" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18230216_404,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China"></a>
+
+</div> <p>
+<b>德国经济依赖中国汽车市场</b></p>
+<p>
+这是因为，不仅仅是德国汽车产业，整个德国经济都以来中国汽车市场。目前，德国大众在华汽车销量超过其全球总量的1/3，在今后四年内，大众集团将和中国合资伙伴共同在中国市场投资220亿欧元。因此，思考一下危机的成因，就变得非常重要。目前火热的中国证券市场可能是一个原因：那些把钱用于投机的人，不再有钱来买德国车，而只买得起韩国车。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%88%91%E7%9A%84%E6%B3%95%E6%8B%89%E5%88%A9%E6%88%91%E7%9A%84%E5%85%9A%E7%AB%A0%E5%92%8C%E6%88%91/a-18579278" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：“我的法拉利、我的党章和我”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语媒体本周末继续关注中国股市的巨幅震荡。同时，中国各大城市中“富二代”奢华、任性的生活方式，也是德语媒体关注的对象。 (11.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A5%BF%E6%96%B9%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%95%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%90%E7%82%B9/a-18561201" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西方汽车厂商的中国拐点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于西方汽车厂商而言，中国市场十多年来一直是流淌着蜜与奶的商业乐土。然而，现在他们却面临着幻灭，销售数据不再增长，甚至还出现了下滑趋势。 (05.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+不过，这一人群其实并不大。那些能买德国高档车的人，即便在股市略有失手，手头资金也不至于紧张。而且，此前在股市暴涨的14个月里，汽车销售也没有出现急剧上涨。相对而言，汽车市场转冷更重要的因素是习近平的反腐运动。对于官员而言，暴露在公众视野下的豪车是危险的。车企的官员客户将来会被富有进取心的中产阶级客户取代，但这还需要时间。况且，中国的中小企业并没有获得中国银行的优惠待遇。</p>
+<p>
+<b>反腐运动抑制汽车销量</b></p>
+<p>
+企业家客户尚不足，反腐运动方兴未艾。这应该就是中国汽车销售疲软的主要原因。去年，一辆新车抵达经销商处之后，平均只需36天就会被出售；而现在，这一时间被拉长到了3个月。在过去的四星期，中国汽车经销商的客户数量也减少了近1/3。为了应对这一局面，汽车厂商必须加大折扣力度，才能促进新车的销售。而就在去年，某德国大厂还规定经销商必须在销量达到原计划的110%后，方能获得折扣。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18592776/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林(Frank Sieren)已经在北京生活了二十多年。"></a>
+<p>德国之声专栏作者泽林(Frank Sieren)已经在北京生活了二十多年。</p>
+</div> <p>
+这个数字在今年6月被下调至85%。如果折扣力度连八五折都达不到，中国人是不会买车的。当然，从人均汽车保有量来看，这一情况一定会有所改变。全球最好的汽车不会就这么变的不好卖。但是，什么时候出现转机，则很难预测。无论怎样，中国的汽车行业还没有到风烛残年，它只是正在经历排毒疗法而已。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G0pi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：打压媒体者仕途畅通</a>
 </h2>
 <p>
@@ -141,7 +211,7 @@
 值得注意的是，媒体证实庹震职务调动的消息来自中国作家协会主办的《中国作家网》，消息称在由中央宣传部和中国作家协会联合举办的"全国儿童文学创作出版座谈会"上，庹震以中宣部副部长身份出席并讲话。中共洗脑从幼儿抓起，这并不是什么秘密。但是，那些不愿意参与甚至反感南周事件街头抗议活动的中产阶级，恐怕从来没有想过庹震先生和自己孩子看的童书之间有什么关系。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布内阁改组</a>
 </h2>
@@ -155,7 +225,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">细说德国的战后赔偿</a>
 </h2>
@@ -196,7 +266,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>
@@ -282,7 +352,7 @@
 迄今为止，中共维持其执政合法地位的一个条件是，保障民众的经济生活水平不断提高，而且是在广泛的基础上。而今后几年，中国政府要兑现这个核心承诺将越来越难。显然中共领导层清楚地认识到了这一挑战。如何在经济告别高速增长的时代在国内实现"维稳"，党已经以行动表明，那就是运用威慑，并将可能的反抗扼杀在萌芽状态。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0dY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兹坦会议决定德国新秩序</a>
 </h2>
@@ -797,78 +867,6 @@ rechts
 长平是中国资深媒体人、时事评论作家，现居德国。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1FzuO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">暴跌祸首到底是谁？官方民间莫衷一是</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继7月10日《证券日报》披露恶意做空内幕和新特点后，该报副总编辑董少鹏14日又发文指出，四大恶意做空中国股市的力量分别是：境外机构、内部投机力量、一部分跟风的中小机构和在境内配合、跟随外部做空者的机构和个人。</p>
-<p>
-作者的逐条解释似乎并没有引起网民的共鸣。文章下面不少评论认为这是在"自导自演"、"贼喊捉贼"，"证监会才是做空元凶"。</p>
-<p>
-网民gxfc补充道："还有第五点，也是最重要的一点，交易规则的漏洞、不公平……只有在制度和交易规则层面建立防护网才是根本。"</p>
-<p>
-网民" 正义"也持类似观点："说到底就是中国股市监管无力，股市制度漏洞百出。"</p>
-<p>
-"不要把责任推给别人。这次股灾完全是有证监委误判形势，处置失当，汇金公司减持引发恐慌造成的。做错了事还要挖空心思找替罪羊！可恨！" 网民"被套中国"斥责道。</p>
-<p>
-<b> "</b><b>恶意做空</b><b>"</b><b>如何界定？</b></p>
-<p>
-"恶意做空"一词近日频频出现在各大媒体。拥有超过33万粉丝、新浪认证为"知名网络作家和投资人安普若"的微博帐号16日发问道："如何界定一个做空行为是善意的还是恶意的？做空是不是违法的？如果做空不违 法，那么恶意做空违法吗？如果做空是违法的，那么善意做空是不是就可以就不受到法律惩罚了？"</p>
-<p>
-上海师范大学副教授黄建中此前对《第一财经日报》表示，恶意做空只是坊间说法，并不妥当。"做多与做空，是两种投资方向的选择，本身并不涉及违法的问题，且市场正是因为有多头和空头的同时存在才有成交，两者都是证监会保护的投资者范畴。"</p>
-<p>
-证监会发言人邓舸的解释是：跨市场和跨期现市场操纵就是恶意做空。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18589236/18200250" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18200250_404,00.jpg" alt="China Aktienmärkte Absturz" title="茅于轼：中国股市的激烈动荡和政府对股市的干预政策有关，不能完全怪股民。"></a>
-<p>茅于轼：中国股市的激烈动荡和政府对股市的干预政策有关，不能完全怪股民。</p>
-</div>
-<p>北京未名律师事务所合伙人张洪明从法律角度向界面新闻介绍，"恶意做空"本身并不是一个罪名，《证券法》和条例中也没有"恶意做空"的概念解释，因此，对"恶意做空"的司法界定，主要适用《刑法》中的操纵市场罪，要看做空的具体行为是不是构成了操纵市场罪的要件。</p>
-<p>
-<b>网友自有解释</b></p>
-<p>
-不少网友对"恶意做空"的理解则是"具有中国特色"。网民"周颖子"分析："此次下跌，各种解释都有，但是这套解释更加适合我国国情，充分体现了我国把丧事当喜事办的优良传统。树立一个我说你有就有的众矢之的，政府可以转移目标，证监会可以当回裁判，代表广大正义的散户主持公道，各路赚钱的券商机构出来表态划清界限，散户们纷纷表示，为国接盘。"</p>
-<p>
-知乎用户"什么都略懂一点"则认为："从散户角度说出来，损害其利益，就是'恶意'，没有损害，就是'善意'。只要按市场规则行事，就没有什么恶意和非恶意，恶意或善意的措辞，都来自利益立场而已。"</p>
-<p>
-<b>"</b><b>外资做空</b><b>"</b><b>论遭遇否认和质疑</b></p>
-<p>
-不少有关"恶意做空"的言论剑指外资。目前，
-<a href="http://dw.com/zh/%E5%85%AC%E5%AE%89%E9%83%A8%E5%BC%BA%E5%8A%9B%E4%BB%8B%E5%85%A5%E8%82%A1%E5%B8%82-%E6%9E%AA%E6%9D%86%E5%AD%90%E9%87%8C%E9%9D%A2%E5%87%BA%E8%AF%81%E5%88%B8/a-18575502">中国公安部正在对涉嫌恶意做空股市的证券公司进行调查</a>。据《华夏时报》16日报道，上海公安部门一位不愿透露姓名的人士表示："我们确实正调查在上海的贸易公司恶意做空A股的犯罪线索，也已经确定了对象，但是我不能告诉你具体是哪家公司。"</p>
-<p>
-该报还指出，由于绝大部分贸易公司都是注册资金很小的皮包公司，如果真的有贸易公司打压股指，那么其很有可能是境外资金参与做空A股的"马甲"。</p>
-<p>
-此前中国央行喉舌《金融时报》等官媒也曾发文声讨外资做空中国股市。美国财政部亚洲事务副助理部长罗伯特·多纳（Robert Dohner）否认美国投资者做空中国股市的指控。他指出，中国股市下跌是中国国内抛售的结果。他还称，外资在中国金融市场，包括中国股市，所占的比例非常小。所以外国投资者抛售中国股票在中国股市大跌的时候产生的影响也非常小。</p>
-<p>
-国际金融问题专家赵庆明也向网易财经表达类似观点，外资做空A股尤其是在境内的空间是比较有限的，一是渠道有限，二是规模比较清楚，买卖行为都是能够监测到的，无论是存量还是交易量，应该都是非常小的。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18589236/17223476" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17223476_404,00.jpg" alt="China Sitzung Zentralkomitee 12.11.2013" title="网友戏称恶意做空一词具有中国特色"></a>
-<p>网友戏称"恶意做空"一词具有中国特色</p>
-</div>
-<p>《法兰克福汇报》就中国《金融时报》将股市下跌归罪于美国投行摩根士丹利发表评论："这个国家震惊了，开始胡乱寻找臆想出来的罪魁祸首……最近每晚9点至11点，中国政府都玩'谴责游戏'。究竟把导致这个灾难的责任推给谁？"</p>
-<p>
-<b>中国股市动荡之因</b></p>
-<p>
-就在中国官媒寻找"元凶"的同时，不少意见认为，追根溯源，
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E5%88%B6%E9%80%A0%E6%B3%A1%E6%B2%AB%E8%82%A1%E5%B8%82%E5%B4%A9%E7%9B%98%E5%92%8E%E7%94%B1%E8%87%AA%E5%8F%96/a-18566686">中共才是股市泡沫的始作俑者</a>，所以股市崩盘属咎由自取。</p>
-<p>
-中国经济学家茅于轼15日撰文分析中国股市动荡原因："投机股民决定股票买卖的不是企业本身的好坏，而是股市的总体趋势。上市公司有好有坏，不会影响股民一起买进卖出。而股市的总体趋势只有一个，所以投机股民买进时大家都买进，卖出时大家都卖出，即所谓的'政策市'，造成股市大起大落。</p>
-<p>
-他继续总结说："所以中国股市的激烈动荡和政府对
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%9D%83%E7%A4%BA%E5%BC%B1/a-18574115">股市的干预政策</a>有关，不能完全怪股民。影响股市起落的宏观指标，主要有利息率、货币供应量、流动性的释放（如银行准备金比例）。这些宏观调控手段都会整体上影响股市走向。但是它们的的主要调控对象不是股市，而是经济增长率。政府切不可拿这些手段去调控股市；股民们依据这些指标一起买进卖出，肯定是被误导了。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
