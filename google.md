@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.iyism.com/"
+                <!-- <td><a href="http://www.886404.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
+<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     </ul>
