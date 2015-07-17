@@ -45,7 +45,7 @@
 </h2>
 <p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_german_vote_yes" target="bbc-mirror">希腊危机：德国国会通过最新援救案</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>马航MH17失事一周年之际，乌克兰、荷兰、澳大利等地举行纪念仪式。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150717_fooc_love_conflict" target="bbc-mirror">记者来鸿：战火中的初吻</a>
 </h2>
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
