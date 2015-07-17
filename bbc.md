@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
+</h2>
+<p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_taiwan_central-america_ma" target="bbc-mirror">马英九结束中美洲“久谊”震撼之旅</a>
 </h2>
 <p>寻求“久谊”的出访不仅可能成为马英九的毕业之旅，更极可能在2016年大选再度政党轮替的风险下，成为台湾总统的拉丁美洲告别之旅。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
 </h2>
 <p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_uk_students_visa" target="bbc-mirror">英国学生签证政策发生重大调整</a>
-</h2>
-<p>英国移民局正式对外发布移民条例新的重大变更。此次政策修改主要是针对英国境内的Tier 4学生签证持有人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
