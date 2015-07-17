@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0VG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MH17真相若何？</a>
 </h2>
@@ -108,7 +108,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Tc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">各地纪念MH17坠机事件遇难者</a>
 </h2>
