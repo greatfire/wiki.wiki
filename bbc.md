@@ -21,7 +21,7 @@
 </h2>
 <p>创立76年，曾是香港销量最高的报纸《成报》，周五（17日）受到母公司“成报传媒集团”财务问题影响，纸质版暂停出刊。杂志《壹周刊》及《忽然一周》管理层也坦言面临经营困境。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_communist-party_propoganda_chief" target="bbc-mirror">《南周》新年献词主角庹震调任中宣部副部长</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>寻求“久谊”的出访不仅可能成为马英九的毕业之旅，更极可能在2016年大选再度政党轮替的风险下，成为台湾总统的拉丁美洲告别之旅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_us_shootings" target="bbc-mirror">美国田纳西州四名海军陆战队员被枪杀</a>
 </h2>
