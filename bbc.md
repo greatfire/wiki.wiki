@@ -51,7 +51,7 @@
 </h2>
 <p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
 </h2>
