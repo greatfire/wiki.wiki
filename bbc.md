@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security-law_reax" target="bbc-mirror">众议院通过安保法案：政治台风席卷日本</a>
+</h2>
+<p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_taiwan_kmt_hung_hsiu-chu" target="bbc-mirror">国民党全代会将通过洪秀柱为总统参选人</a>
 </h2>
 <p>国民党第19届全国代表大会第3次会议将于19日在台北登场，正式提名立法院副院长洪秀柱为总统参选人，代表国民党角逐2016年总统大选。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国官方媒体证实，曾经在2013年初被指修改《南方周末》新年献词的原中共广东省委宣传部长庹震已经调任中宣部副部长。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wang-lin_profile" target="bbc-mirror">人物：走红中国政经名人圈的“大师”王林</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150716_press_review_xijinping" target="bbc-mirror">英媒：习近平帝王式风格令政策机制瘫痪</a>
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
-</h2>
-<p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
