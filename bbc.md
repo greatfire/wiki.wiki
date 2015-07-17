@@ -21,13 +21,13 @@
 </h2>
 <p>正在中国访问的日本国安保障局长谷内正太郎7月16日与中国国务委员杨洁篪会谈。据日方事后透露，双方“相当激烈地争议了东海、南海、历史认识、环保等问题”。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
 <p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_taiwan_central-america_ma" target="bbc-mirror">马英九结束中美洲“久谊”震撼之旅</a>
 </h2>
