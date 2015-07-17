@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
+</h2>
+<p>日本自卫队最高指挥官河野胜年表示，中国在南海问题上态度日益强硬之际，日本未来可能向相关地区进行巡逻监视活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
 </h2>
 <p>一对青年男女在北京一家优衣库商店的试衣间内做爱的视频被网管拿下了。但中国青年对性自由的追求不会停止。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
 </h2>
 <p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150716_vid_hu_run_hoogewerf" target="bbc-mirror">视频专访：胡润看中国富豪</a>
-</h2>
-<p>胡润富豪榜创办人Rupert Hoogewerf向BBC中文网分享他的创业经历以及他对中国富豪的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
