@@ -27,7 +27,7 @@
 </h2>
 <p>尽管面对民间和政界强烈不满，总理默克尔仍成功说服德国国会通过希腊援助案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>一对青年男女在北京一家优衣库商店的试衣间内做爱的视频被网管拿下了。但中国青年对性自由的追求不会停止。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国议会辩论拯救方案</a>
 </h2>
