@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这9人（5名南非人、3名英国人、1名印度人）的获释意味着这一引起国际哗然的事件画上了句点，路透社这样报道说。</p>
+<p>
+上周末在内蒙被逮捕的20人当时正在中国进行为期47天的旅行。当局表示，这些人有触犯法律嫌疑。被逮捕后，11人随后获释，并于本周被驱逐出境。其中较为年长的9人被拘留。当时有担心这9人可能面临刑事起诉。</p>
+<p>
+南非慈善机构"赠物者基金会"（Gift of the Givers Foundation）代表被拘者家属向媒体表示，中国执法部门早些时候通知被拘者所属国政府，一行人中的几名在酒店观看了涉及被禁组织的"恐怖主义"视频。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18592090/16105028" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16105028_404,00.jpg" alt="Moderne Geisterstädte"></a>
+
+</div> <p>
+该慈善机构发言人苏里曼（Sooliman）此前向媒体表示，被拘者中包括数名医生和商人，与其所在慈善机构没有直接关系。其中一名被拘者家属向他们请求帮助。</p>
+<p>
+苏里曼说，没有得到有关所谓该组织成员观看视频的信息。</p>
+<p>
+"这些人与恐怖主义没有关联，在他们自己国家也没有犯罪记录"，"赠物者基金会"在本周的一份声明中说。 该基金会在社交媒体上表示，南非5人将于周五返程。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">China detains South African tour group. Five South Africans returning tomorrow. Details here: <a href="https://t.co/fFXKOkQzGc">https://t.co/fFXKOkQzGc</a></p>— Gift of the Givers (@GiftoftheGivers) <a href="https://twitter.com/GiftoftheGivers/status/621667531963662337">July 16, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+路透社援引南非国际关系与合作部发言人基奎特（Nelson Kgwete）称，这5名南非人将于周六离开中国。他说，中国政府没有给出这组人被拘原因的任何解释。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G0V0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会同意就“希腊援助3.0”展开谈判</a>
 </h2>
 <p>
@@ -37,7 +75,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0b1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为“稳定”担忧？</a>
 </h2>
@@ -248,7 +286,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Sk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寻求在南海承担更大责任 日本告别专守防卫?</a>
 </h2>
@@ -734,25 +772,6 @@ rechts
 虽然瓦尔斯对德国和法国在希腊危机上的合作表示赞扬，但同时言辞激烈地批评称，柏林财政部不应在与雅典达成一致之前设想过渡性的"希腊退出欧元"方案。法国总理表示，这是一个"荒谬和危险的主意"。</p>
 <p>
 今后几天内，其他欧元区国家的议会也将陆续就布鲁塞尔达成的协议作出决定，德国联邦议院预计将在周五就此进行表决。而希腊议会则在当地时间周三晚间决定，是否愿意为这笔新的贷款接受财政紧缩和改革措施。只有所有欧元区国家议会均表决通过，才能就第三份援助计划展开实质协商。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Fz2T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊政策：超半数德国人力挺默克尔</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）福尔萨（Forsa）民意研究受《明星》杂志委托进行此项民意调查。55％的受访者认为，默克尔在希腊救助协议上的立场是正确的。共有1001人参加了这次民调，其中近1/3人表示，他们更希望这位德国总理能迫使希腊退出欧元区。</p>
-<p>
-默克尔的希腊政策尤其受到在野党绿党支持者的欢迎，有三分之二的绿党选民表达了对她的支持，与之相比，她所属的基民盟（CDU）阵营的支持率为66%，而执政伙伴社民党中，约62%的人认同默克尔的立场。</p>
-<p>
-约有81％的受访者表示，他们十分怀疑希腊是否将实施改革措施，只有14％的人说他们相信希腊会信守诺言。</p>
-<p>
-本周一，欧元区国家就是否向希腊提供第三个拯救计划
-<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E6%88%91%E4%B8%8D%E8%BE%9E%E8%81%8C/a-18582697">达成了协议</a>。而作为获得援助资金的条件，希腊总理齐普拉斯必须尽快让紧缩改革法案在议会得到通过。</p>
-<p>
-媒体报道称，默克尔和德国财长朔伊布勒在这场马拉松式的谈判中均采取强硬立场，与希腊在数个问题上都出现冲突。朔伊布勒公开批评齐普拉斯的谈判方式，说他的政府已经"摧毁了所有的信心。"</p>
 
 </p>
 <p>
