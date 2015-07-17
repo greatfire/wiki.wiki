@@ -140,7 +140,7 @@
 </h2>
 <p>墨西哥大毒枭古兹曼的越狱逃亡仍在继续，而警方在古兹曼牢房的垃圾桶内发现一只小鸟的尸体，被认为是他用来探测逃亡地道内的空气状况。（中文网欢迎读者试译本文。）摘要：墨西哥大毒枭古兹曼的越狱逃亡仍在继续，而警方调查发现诸多线索显示他有许多帮手，其中还包括动物。在古兹曼牢房的垃圾桶内，警方发现一只小鸟的尸体，被认为是他用来探测逃亡地道内的空气状况。此外，监狱内的摄像头还全程拍下了古兹曼从牢房离开，前往浴室并最终消失的过程。MEXICO CITY — To plot his escape from the most secure prison inMexico, Joaquín Guzmán Loera...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150715/cc15puertorico/" target="nyt-mirror">厄尔尼诺发威，波多黎各大旱（英文）</a>
 </h2>
