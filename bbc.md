@@ -99,7 +99,7 @@
 </h2>
 <p>中国新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利最近被其情人举报。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_merkel_reem" target="bbc-mirror">视频：默克尔言语直率 难民当场飙泪</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>一对青年男女在北京一家优衣库商店的试衣间内做爱的视频被网管拿下了。但中国青年对性自由的追求不会停止。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国议会辩论拯救方案</a>
 </h2>
