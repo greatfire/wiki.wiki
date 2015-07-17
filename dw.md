@@ -41,7 +41,7 @@
 迄今为止，中共维持其执政合法地位的一个条件是，保障民众的经济生活水平不断提高，而且是在广泛的基础上。而今后几年，中国政府要兑现这个核心承诺将越来越难。显然中共领导层清楚地认识到了这一挑战。如何在经济告别高速增长的时代在国内实现"维稳"，党已经以行动表明，那就是运用威慑，并将可能的反抗扼杀在萌芽状态。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0dY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兹坦会议决定德国新秩序</a>
 </h2>
@@ -94,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0VA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默嫂的安慰惹怒德国人？</a>
 </h2>
@@ -283,7 +283,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0Np?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"蝙蝠侠"首映枪击案被告谋杀罪名成立</a>
 </h2>
