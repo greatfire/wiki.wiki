@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_rights_lawyers_reax" target="bbc-mirror">多方强烈关注中国维权律师被捕事件</a>
+</h2>
+<p>针对中国警方近日拘捕多名维权律师，香港和英国法律界代表发表声明“强烈关注”事件，联合国人权专家亦呼吁中国释放有关维权律师。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
 <p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府对BBC提出“大刀阔斧”改革建议</a>
 </h2>
 <p>英国政府文化大臣惠廷戴尔在议会下议院，就有关BBC未来的“绿皮书”发言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
-</h2>
-<p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
