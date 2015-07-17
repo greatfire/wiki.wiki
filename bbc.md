@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
+</h2>
+<p>日本政府决定不再使用颇受争议的2020年奥运会和残奥会主会场设计方案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_merkel_reem" target="bbc-mirror">视频：默克尔言语直率 难民当场飙泪</a>
+</h2>
+<p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
 <p>日本自卫队最高指挥官河野胜年表示，中国在南海问题上态度日益强硬之际，日本未来可能向相关地区进行巡逻监视活动。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_taiwan_central-america_ma" target="bbc-mirror">马英九结束中美洲“久谊”震撼之旅</a>
 </h2>
 <p>寻求“久谊”的出访不仅可能成为马英九的毕业之旅，更极可能在2016年大选再度政党轮替的风险下，成为台湾总统的拉丁美洲告别之旅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_us_shootings" target="bbc-mirror">美国田纳西州四名海军陆战队员被枪杀</a>
-</h2>
-<p>田纳西州海军陆战队后备役中心和招募办公室遭枪击，枪手已经被警方击毙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_dinosaur" target="bbc-mirror">中国首次发现有羽毛恐龙——振元龙</a>
-</h2>
-<p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
