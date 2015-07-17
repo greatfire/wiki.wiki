@@ -39,7 +39,7 @@
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国国会辩论拯救方案</a>
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
 </h2>
