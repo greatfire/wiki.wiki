@@ -81,7 +81,7 @@
 </h2>
 <p>《金融时报》记者汤姆•米切尔评论说，习近平的帝王式的统治风格增加了政策瘫痪的风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
 </h2>
