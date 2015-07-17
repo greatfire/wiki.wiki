@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wow.com/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
     <li><a href="http://nan.so/">http://nan.so/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>
