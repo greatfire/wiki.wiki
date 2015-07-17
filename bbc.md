@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_taiwan_kmt_hung_hsiu-chu" target="bbc-mirror">国民党全代会将通过洪秀柱为总统参选人</a>
+</h2>
+<p>国民党第19届全国代表大会第3次会议将于19日在台北登场，正式提名立法院副院长洪秀柱为总统参选人，代表国民党角逐2016年总统大选。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_newspaper_singpao_suspended" target="bbc-mirror">纸媒面临寒冬：香港老字号《成报》停刊</a>
 </h2>
 <p>创立76年，曾是香港销量最高的报纸《成报》，周五（17日）受到母公司“成报传媒集团”财务问题影响，纸质版暂停出刊。杂志《壹周刊》及《忽然一周》管理层也坦言面临经营困境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_beijing_tongzhou_plans_second_administrative_center" target="bbc-mirror">北京建“行政副中心”如何避免重蹈“睡城”覆辙</a>
+</h2>
+<p>中港两地多位城建专家指出，北京行政副中心建设一定要吸取国内外新城建设的经验和教训，为中国众多大城市新区建设树立典范。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>周四（16日）晚上，中国江西萍乡市警方称，著名“气功大师”王林因为涉嫌与一起杀人案有关已被抓接受调查，让这位受到不少中国官员及名人追捧的传奇人物再次成为关注焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_tibet_monk_tenzin" target="bbc-mirror">中国当局火化狱中去世藏僧丹增德勒遗体</a>
 </h2>
 <p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
-</h2>
-<p>联合国人权调查员星期四发表声明，要求中国停止打压律师。上周，中国有100多名律师遭到拘留、受到威胁或者“失踪”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wanglin_arrest" target="bbc-mirror">中国“气功大师”王林被警方带走 或涉命案</a>
-</h2>
-<p>颇受争议的中国“气功大师”王林周四（7月16日）被警方带走，中国官方媒体说，王林或涉及一起杀人案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
