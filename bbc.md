@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
+</h2>
+<p>正在中国访问的日本国安保障局长谷内正太郎7月16日与中国国务委员杨洁篪会谈。据日方事后透露，双方“相当激烈地争议了东海、南海、历史认识、环保等问题”。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
 <p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>附属于伊斯兰国的西奈武装分子说他们对地中海的埃及军舰发动了导弹攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_eurozone_greece_loan" target="bbc-mirror">欧元区国家将向希腊提供70亿过渡贷款</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150716_bbc_green_paper_rreview" target="bbc-mirror">英政府绿皮书促BBC“大刀阔斧”改革</a>
 </h2>
 <p>随着英国广播公司（BBC）皇家宪章将在2016年底到期，英国政府将对BBC进行“大刀阔斧”的全面评审和改革。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150716_coc_peasants_respect" target="bbc-mirror">大家谈中国：“农民就是农民”回执点燃公众情绪</a>
-</h2>
-<p>“农民就是农民”的言语背后是对农村人的一种鄙夷和轻视，在传统的二元社会结构中，吃商品粮的城市人有一种得天独厚的优越感。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
