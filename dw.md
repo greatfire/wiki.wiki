@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">细说德国的战后赔偿</a>
 </h2>
@@ -70,7 +70,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>
