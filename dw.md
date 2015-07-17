@@ -437,7 +437,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Fz5N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京政府日益自大</a>
 </h2>
@@ -464,7 +464,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的观点]</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FyzD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加布里尔：“社会需要呼吸空气”</a>
 </h2>
