@@ -21,7 +21,7 @@
 </h2>
 <p>日本自卫队最高指挥官河野胜年表示，中国在南海问题上态度日益强硬之际，日本未来可能向相关地区进行巡逻监视活动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
 </h2>
