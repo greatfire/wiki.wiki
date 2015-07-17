@@ -33,7 +33,7 @@
 </h2>
 <p>美国当红乐队魔力红（Maroon 5）原定于今年9月12号的全球巡回演唱会上海站因故取消。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_taiwan_kmt_hung_hsiu-chu" target="bbc-mirror">国民党全代会将通过洪秀柱为总统参选人</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>正在中国访问的日本国安保障局长谷内正太郎7月16日与中国国务委员杨洁篪会谈。据日方事后透露，双方“相当激烈地争议了东海、南海、历史认识、环保等问题”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_rights_lawyers_reax" target="bbc-mirror">多方强烈关注中国维权律师被捕事件</a>
 </h2>
