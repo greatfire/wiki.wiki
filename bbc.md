@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_investigation" target="bbc-mirror">中国又一名高官被情人举报遭调查</a>
+</h2>
+<p>中国新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利最近被其情人举报。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_merkel_reem" target="bbc-mirror">视频：默克尔言语直率 难民当场飙泪</a>
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
@@ -130,12 +136,6 @@
 <p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_taiwan_central-america_ma" target="bbc-mirror">马英九结束中美洲“久谊”震撼之旅</a>
-</h2>
-<p>寻求“久谊”的出访不仅可能成为马英九的毕业之旅，更极可能在2016年大选再度政党轮替的风险下，成为台湾总统的拉丁美洲告别之旅。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
