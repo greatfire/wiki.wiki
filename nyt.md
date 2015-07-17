@@ -74,7 +74,7 @@
 </h2>
 <p>利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者。（中文网欢迎读者试译本文）摘要：利比里亚政府官员周三确认，一名年轻女性周日在接受埃博拉治疗数小时后不治身亡。这是自5月9日利比里亚埃博拉疫情解除后该国发现的第六名感染者，也是第二个死亡病例。MONROVIA, Liberia — A young woman who died hours after being admitted to an Ebola treatment unit on Sunday became the second Ebola fatal...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150713/c13japanarms/" target="nyt-mirror">日本军工企业谨慎扩张海外市场</a>
 </h2>
