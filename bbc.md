@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
+</h2>
+<p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
+</h2>
+<p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_japan_drug_death" target="bbc-mirror">又一名日本毒贩在中国被处死</a>
+</h2>
+<p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
 </h2>
 <p>日本政府决定不再使用颇受争议的2020年奥运会和残奥会主会场设计方案。</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>日本自卫队最高指挥官河野胜年表示，中国在南海问题上态度日益强硬之际，日本未来可能向相关地区进行巡逻监视活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>周四（16日）晚上，中国江西萍乡市警方称，著名“气功大师”王林因为涉嫌与一起杀人案有关已被抓接受调查，让这位受到不少中国官员及名人追捧的传奇人物再次成为关注焦点。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
-</h2>
-<p>正在中国访问的日本国安保障局长谷内正太郎7月16日与中国国务委员杨洁篪会谈。据日方事后透露，双方“相当激烈地争议了东海、南海、历史认识、环保等问题”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_rights_lawyers_reax" target="bbc-mirror">多方强烈关注中国维权律师被捕事件</a>
-</h2>
-<p>针对中国警方近日拘捕多名维权律师，香港和英国法律界代表发表声明“强烈关注”事件，联合国人权专家亦呼吁中国释放有关维权律师。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
-</h2>
-<p>在去年香港“占领中环”抗议运动的组织中担当重要角色的学生领袖黄之锋和罗冠聪就去年6月在中联办外焚烧“一国两制”白皮书事件于7月17日在香港东区裁判法院出庭应讯，庭审前有组织在法院门外声援。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
