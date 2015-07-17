@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国议会辩论拯救方案</a>
+</h2>
+<p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
 </h2>
 <p>星期四（16日），宁夏石嘴山市平罗县、大武口区人民法院对去年11月抓获的148名门徒会教派组织人员进行一审公开宣判。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_india_suiside" target="bbc-mirror">宗教界限难逾越 印度情侣泰姬陵自杀</a>
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
-</h2>
-<p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
