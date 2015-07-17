@@ -63,7 +63,7 @@
 </h2>
 <p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_philippines_subic_military" target="bbc-mirror">菲律宾将在苏比克湾部署战斗机和军舰</a>
 </h2>
