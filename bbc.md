@@ -45,7 +45,7 @@
 </h2>
 <p>门不当、户不对——印度一对情侣选择在闻名世界的象征爱情的古迹泰姬陵自杀未遂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>丹增德勒的妹妹卓嘎说，中国政府官员没有同意她按照藏传佛教传统提出的保留遗体15天的要求。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_china_un_human_rights" target="bbc-mirror">联合国调查员要求中国停止打压律师</a>
 </h2>
