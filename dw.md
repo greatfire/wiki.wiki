@@ -495,7 +495,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FyzK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁中国行：“我们来晚了，但我们全速而来”</a>
 </h2>
@@ -542,7 +542,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Fyvd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：伊朗核协议的签署为西方赢得时间</a>
 </h2>
