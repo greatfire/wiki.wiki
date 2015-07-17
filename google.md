@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.ko50.com/"
+                <!-- <td><a href="https://s.bt.gg/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
     </ul>
