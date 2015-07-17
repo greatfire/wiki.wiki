@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
+</h2>
+<p>星期四（16日），宁夏石嘴山市平罗县、大武口区人民法院对去年11月抓获的148名门徒会教派组织人员进行一审公开宣判。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_mh17_momerials" target="bbc-mirror">马航MH17事件一周年各国举行纪念活动</a>
+</h2>
+<p>马航MH17失事一周年之际，乌克兰、荷兰、澳大利等地举行纪念仪式。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150717_fooc_love_conflict" target="bbc-mirror">记者来鸿：战火中的初吻</a>
 </h2>
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_obama_prison" target="bbc-mirror">推动改革 美国总统奥巴马视察联邦监狱</a>
 </h2>
 <p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_egypt_warship_sinai_province" target="bbc-mirror">埃及军舰被西奈武装分子发射的导弹重创</a>
-</h2>
-<p>附属于伊斯兰国的西奈武装分子说他们对地中海的埃及军舰发动了导弹攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_eurozone_greece_loan" target="bbc-mirror">欧元区国家将向希腊提供70亿过渡贷款</a>
-</h2>
-<p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
