@@ -51,7 +51,7 @@
 </h2>
 <p>英国国防部承认，尽管未经议会授权，皇家空军仍已参加空袭叙利亚伊斯兰国目标的行动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_health_sugar" target="bbc-mirror">视频：科学家提出饮食加糖限量新规定</a>
 </h2>
