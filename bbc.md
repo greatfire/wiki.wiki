@@ -33,7 +33,7 @@
 </h2>
 <p>寻求“久谊”的出访不仅可能成为马英九的毕业之旅，更极可能在2016年大选再度政党轮替的风险下，成为台湾总统的拉丁美洲告别之旅。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_us_shootings" target="bbc-mirror">美国田纳西州四名海军陆战队员被枪杀</a>
 </h2>
