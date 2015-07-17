@@ -21,7 +21,7 @@
 </h2>
 <p>星期四（16日），宁夏石嘴山市平罗县、大武口区人民法院对去年11月抓获的148名门徒会教派组织人员进行一审公开宣判。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_mh17_momerials" target="bbc-mirror">马航MH17事件一周年各国举行纪念活动</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国人开车上路各个“绅士”？！听说过“路怒”一词吗？那可是英文的舶来品。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_japan_security-law_reax" target="bbc-mirror">众议院通过安保法案：政治台风席卷日本</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>针对中国警方近日拘捕多名维权律师，香港和英国法律界代表发表声明“强烈关注”事件，联合国人权专家亦呼吁中国释放有关维权律师。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_court_nathan-law_joshua-wong" target="bbc-mirror">香港“占中”学生领袖黄之锋与罗冠聪出庭应讯</a>
 </h2>
