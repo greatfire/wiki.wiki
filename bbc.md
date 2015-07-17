@@ -57,7 +57,7 @@
 </h2>
 <p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_german_vote_yes" target="bbc-mirror">希腊危机：德国国会通过最新援救案</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国国会辩论拯救方案</a>
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
 </h2>
