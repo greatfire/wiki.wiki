@@ -33,7 +33,7 @@
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>马航MH17失事一周年之际，乌克兰、荷兰、澳大利等地举行纪念仪式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150717_fooc_love_conflict" target="bbc-mirror">记者来鸿：战火中的初吻</a>
 </h2>
 <p>战场也是情场。加沙总是和打仗连在一起，但是，年轻人同样浪漫，最上心的话题，同样是谈恋爱。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_britain_focus_uk_drivers" target="bbc-mirror">漫话英伦：也说英国司机的“绅士风度”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本经过半天国会众议院在执政党强行通过《安全保障法案》后，周五（7月17日）在东京政治集中地-永田町的国会大楼里异常冷清。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_maroon5_shanghai_cancel" target="bbc-mirror">美乐队取消上海演唱：疑涉达赖喇嘛推文</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国官方媒体证实，曾经在2013年初被指修改《南方周末》新年献词的原中共广东省委宣传部长庹震已经调任中宣部副部长。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_wang-lin_profile" target="bbc-mirror">人物：走红中国政经名人圈的“大师”王林</a>
 </h2>
