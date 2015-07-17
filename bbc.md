@@ -33,7 +33,7 @@
 </h2>
 <p>科学家在中国东北辽宁省发现了一种体型大、前肢短且有羽毛的驰龙类恐龙，并将其命名为振元龙。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150716_vid_hu_run_hoogewerf" target="bbc-mirror">视频专访：胡润看中国富豪</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>奥巴马成为有史以来第一位视察美国联邦监狱的在任总统，旨在改革美国的刑事司法系统。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_egypt_warship_sinai_province" target="bbc-mirror">埃及军舰被西奈武装分子发射的导弹重创</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>欧元区国家财政部长同意向希腊提供70亿欧元“过渡性”贷款，以便保证希腊在新救助资金获得批准之前的金融运作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150716_philippines_subic_military" target="bbc-mirror">菲律宾将在苏比克湾部署战斗机和军舰</a>
 </h2>
