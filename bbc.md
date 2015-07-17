@@ -51,7 +51,7 @@
 </h2>
 <p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_trial" target="bbc-mirror">宁夏11名门徒会教派组织成员被判刑</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>周四（16日）晚上，中国江西萍乡市警方称，著名“气功大师”王林因为涉嫌与一起杀人案有关已被抓接受调查，让这位受到不少中国官员及名人追捧的传奇人物再次成为关注焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150716_china_japan_relations" target="bbc-mirror">中日高官北京绸缪第三轮“习安会”</a>
 </h2>
