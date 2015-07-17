@@ -14,6 +14,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//jiaodianwangtan/20150717/15132.html" target="rmjd-mirror">乌鲁木齐警备区政委穆海利被情人举报 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="357" src="http://www.rmjdw.com/uploads/allimg/150717/1630095G2-0.jpg" width="268"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">穆海利（资料图）</span></p>
+<p>
+	<span style="font-size:18px;">    近日，新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利被其情人举报。据《财经》记者获得的穆海利情人亲笔签名的举报信称，穆海利使用各种手段欺骗、利诱和玩弄女性，涉嫌实施人身、财产损害等。</span></p>
+<p>
+	<span style="font-size:18px;">    举报者钱月（化名）称，她今年33岁，跟穆海利保持不正当关系前后达6年之久。钱月在举报信中写道，自2008年开始，穆海利通过以带她外出旅游、甜言蜜语哄骗和亲笔写《保证书》等方式，诱骗其情感，对她身心造成巨大伤害。</span></p>
+<p>
+	<span style="font-size:18px;">    据钱月提供的一份其称为穆海利亲笔所写的保证书显示：“本人穆海利向钱月保证：从今天起到2014年6月1日之前，解除原婚姻关系，和钱月结婚。保证一生一世只爱钱月一个人。如做不到，任由钱月处置。”</span></p>
+<p>
+	<span style="font-size:18px;">    保证书右下角落款为：“保证人穆海利”，“证件号是05030606”，时间为“二〇一三年六月十一日”。</span></p>
+<p>
+	<span style="font-size:18px;">    公开资料显示，现年55岁的穆海利是陕西黄龙人，1978年12月参加工作，1982年4月入党，在职研究生学历（2000年7月，首都师范大学思想政治专业毕业）。2006年起，任现职至今，为大校级别。</span></p>
+<p>
+	<span style="font-size:18px;">    举报信中还写道，2014年4月10日12时许，穆海利组织、指挥司机、亲友等5人先在楼道里对钱月进行殴打，并从二楼拖拽其头发至六楼家中。为销毁相关证据，穆海利等人砸坏她家中电脑、手机等物品，并盗走两部手机。</span></p>
+<p>
+	<span style="font-size:18px;">    “5人中有他的妻子、表妹、司机等人。”钱月说，事情发生时，邻居报警，这些人被带至辖区派出所，后经了解，案件被移交至乌鲁木齐警备区保卫科。</span></p>
+<p>
+	<span style="font-size:18px;">    钱月一名邻居在2014年9月13日亲笔所写的“证明”，证实了报警经过和钱月受伤的事实。据日期为2014年4月14日的“法医活体损伤检验鉴定书”显示，钱月的损伤程度构成轻微伤。</span></p>
+<p>
+	<span style="font-size:18px;">    7月15日下午、16日下午，穆海利两部办公电话及三部手机均无人接听或暂时无法接通，就《财经》记者给其三部手机所发采访请求，至发稿时其也未做回复。</span></p>
+<p>
+	<span style="font-size:18px;">    根据《中国共产党纪律处分条例》第一百五十条规定，重婚或者包养情妇（夫）的，给予开除党籍处分。</span></p>
+<p>
+	<span style="font-size:18px;">    钱月是否系穆海利情人，又是否组织和指挥了对钱月的殴打等行为，目前尚无定论，但有关部门已经介入调查。</span></p>
+<p>
+	<span style="font-size:18px;">    新疆军区政治部纪检处处长罗琼毅告诉《财经》记者，他已了解到钱月举报内容，“军区已着手调查，调查结果还没出来。”罗琼毅表示，最终会有一个结果。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    穆海利简历</strong></span></p>
+<p>
+	<span style="font-size:18px;">    穆海利，男，汉族，1960年11月生（50岁），陕西黄龙人，1978年12月参加工作，1982年4月入党， 在职研究生学历（2000年7月首都师范大学思想政治专业毕业）。现任乌鲁木齐市委常委、乌鲁木齐警备区党委书记、政治委员。</span></p>
+<p>
+	<span style="font-size:18px;">    1978.12 解放军36147部队通信连战士；</span></p>
+<p>
+	<span style="font-size:18px;">    1981.05 乌鲁木齐陆军学校学员；</span></p>
+<p>
+	<span style="font-size:18px;">    1984.04 乌鲁木齐陆军学校军务处参谋；</span></p>
+<p>
+	<span style="font-size:18px;">    1984.09 乌鲁木齐陆军学校警通连副指导员；</span></p>
+<p>
+	<span style="font-size:18px;">    1985.03 乌鲁木齐陆军学校军务处副连职参谋；</span></p>
+<p>
+	<span style="font-size:18px;">    1985.09 新疆军区政治部干部处正连职干事；</span></p>
+<p>
+	<span style="font-size:18px;">    1990.11 新疆军区政治部干部处副营职干事；</span></p>
+<p>
+	<span style="font-size:18px;">    1993.02 新疆军区政治部秘书处副营职秘书；</span></p>
+<p>
+	<span style="font-size:18px;">    1993.11 新疆军区政治部秘书处正营职秘书；</span></p>
+<p>
+	<span style="font-size:18px;">    1995.03 新疆军区政治部干部处计划调配科副科长；</span></p>
+<p>
+	<span style="font-size:18px;">    1995.11 新疆军区政治部干部处计划调配科科长；</span></p>
+<p>
+	<span style="font-size:18px;">    1998.09 新疆军区政治部干部处党支部副书记、副处长（正团职）；</span></p>
+<p>
+	<span style="font-size:18px;">    （其间：1998.092000.07在首都师范大学思想政治专业学习）；</span></p>
+<p>
+	<span style="font-size:18px;">    2002.02 新疆博尔塔拉军分区党委常委、政治部主任；</span></p>
+<p>
+	<span style="font-size:18px;">    2002.10 新疆军区联勤部党委常委、政治部主任；</span></p>
+<p>
+	<span style="font-size:18px;">    2006.08 乌鲁木齐警备区党委书记、政治委员；</span></p>
+<p>
+	<span style="font-size:18px;">    2006.10 任现职。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150716/15131.html" target="rmjd-mirror">优衣库试衣间不雅视频网络疯传 </a>
 </h2>
 <p>
@@ -1408,35 +1483,6 @@
       </p>
 <p>
 	<small> ============== 170天前</small>
-</p><h2>
-	<a href="http://96.43.108.35/tebiebaodao/20150129/5770.html" target="rmjd-mirror">中国山东现“行贿日记” 曝百名官员受贿</a>
-</h2>
-<p>
-	  <p style="text-align: center">
-	<span style="font-size:18px;"><img src="http://96.43.108.35/uploads/allimg/150327/12321IU5-0.jpg"></span></p>
-<p style="text-align: center">
-	<span style="font-size:18px;"><strong>山东德州惊现行贿日记，逐笔纪录行贿官员经过，数额达上千万元。（图片）</strong></span></p>
-<p>
-	<span style="font-size:18px;"><span><span>    【<strong>美国之音 记者东方 北京报道</strong>】山东省德州一名商人的行贿日记近日曝光，行贿记录的总额达上千万人民币，牵涉当地近百名贪官，从一个侧面折射出“扎根腐败”的现象在中国基层严重的程度。</span></span></span></p>
-<p>
-	<span style="font-size:18px;">    一份涉及中国山东省德州市近百名官员的行贿日记最近在网上曝光。这些日记是山东德州福源生物淀粉有限公司总经理张雷达所写。在近二十本日记中，他记录了向当地近百名贪官行贿上千万元人民币的详细内容。</span></p>
-<p>
-	<span style="font-size:18px;">    从网上曝光的照片可以看到，他行贿的范围很广，上至山东省多名厅局级官员，下至基层公务员，遍及党政、国企、银行、公检法等机构和体系。他行贿的手段也花样百出，除了现金，还有烟酒、银行卡、购物卡、轿车、房产、境外旅游、贷款回扣等等。</span></p>
-<p>
-	<span style="font-size:18px;">    这起行贿受贿案的实名举报人是山东照东方纸业集团的老板赵传水，张雷达所在的公司也是该集团旗下企业。赵传水在举报信中称，“德州市政府副市长董绍辉、中共平原县委书记马善军、平原县副县长于建华、平原县财政局长宋振兴收取张雷达巨额贿赂。”</span></p>
-<p>
-	<span style="font-size:18px;">    目前，向山东德州党政干部行贿的张雷达未受任何法律的处置，收受贿赂的当地官员也继续充当其“保护伞”的角色。</span></p>
-<p>
-	<span style="font-size:18px;">    习近平最近针对反腐的讲话释出新的信号。习近平说，“不能底下案件成串，他还当着太平官，好官我自为之，有问题不报告、不反映、也不惊动，这不行。”  但观察人士指出，即使在目前的严厉打击之下，仍然难以扫贪腐之弊、祛腐败之垢。与以往相比，现在官员行贿受贿的渠道更加隐蔽、手段更丰富。</span><br><br><strong style="color: rgb(255, 0, 0); font-size: 18px;">    相关报道：</strong></p>
-<p>
-	<span style="font-size:18px;"><span style="color: #ff0000"><strong>    山东德州：一场被中断调查的官场窝案</strong></span></span></p>
-<p>
-	<span style="font-size:18px;">    <a href="http://www.rmjdw205.com%5BInstallDir_ChannelDir%5Dhtml/10407.html">http://www.rmjdw205.com[InstallDir_ChannelDir]html/10407.html</a>  </span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 185天前</small>
 </p>
 <table>
     <tr>
