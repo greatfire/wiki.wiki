@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lung_ying_tai" target="bbc-mirror">龙应台香港演讲：历史不能永远被掩盖</a>
+</h2>
+<p>台湾前文化部部长龙应台在香港演讲，指政权不能永远掩盖历史，如果没有智慧处理历史的话，将来可能付出更大的代价。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
 </h2>
 <p>伊拉克官员说，该国一座城镇发生汽车爆炸，炸死120人，至少130人受伤。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
 </h2>
 <p>新一轮关于功夫巨星李小龙的收藏品展览在香港文化博物馆开幕，在两年前启动的李小龙展览基础上，新加入的展览部分是一名来自美国旧金山的收藏家超过40年的累积和人生经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
-</h2>
-<p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
