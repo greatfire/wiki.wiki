@@ -63,7 +63,7 @@
 </h2>
 <p>美国宇航局“新视野”探测器又发回冥王星更多图像，包括矮行星的冰封平原视图。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_bailout_go_ahead" target="bbc-mirror">希腊债务危机：细节谈判时间紧迫</a>
 </h2>
