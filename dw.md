@@ -93,7 +93,7 @@
 在此期间，各大银行裁去了数千个工作岗位，关闭了不少分支，并且减少了对非战略性企业的资金参与。花旗银行称，近一年来，公司在北美地区关闭了约15%的分支。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0w7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德财长称自己“不恋栈”</a>
 </h2>
@@ -130,7 +130,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FyRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国富豪在国外掀起购房热</a>
 </h2>

@@ -21,7 +21,7 @@
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
