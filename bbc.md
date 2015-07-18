@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
+</h2>
+<p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooter_war_text" target="bbc-mirror">美海军枪击案凶手案前发布圣战短信</a>
 </h2>
 <p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>沙特国王萨尔曼罕见会见了巴勒斯坦激进组织哈马斯领导人梅沙尔，章显中东格局变迁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_france_scouts_15000_rescue" target="bbc-mirror">法东1.5万野营青少年风暴中获救</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150717_science_pluto" target="bbc-mirror">“新视野”探测器传回冥王星近距照</a>
 </h2>
 <p>美国宇航局“新视野”探测器又发回冥王星更多图像，包括矮行星的冰封平原视图。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_bailout_go_ahead" target="bbc-mirror">希腊债务危机：细节谈判时间紧迫</a>
-</h2>
-<p>各国议会相继通过最新希腊援助协议之后，落实协议的细节谈判所剩时间已不多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
