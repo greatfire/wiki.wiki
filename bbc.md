@@ -33,7 +33,7 @@
 </h2>
 <p>英国《太阳报》公布女王伊丽莎白二世1930年代初做出纳粹敬礼动作的视频，白金汉宫表示失望。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
