@@ -51,7 +51,7 @@
 </h2>
 <p>就在希腊政府与债权国正式将就如何落实援助协议的细节展开谈判之际，前财长雅尼斯·瓦鲁法基斯表示，希腊的经济改革“将失败”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_california_fire_cajon-pass" target="bbc-mirror">美国加州山林大火州际高速部分关闭</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>波利维亚官员说，波利维亚足球协会主席卡洛斯·查韦斯因涉腐败指控而被当局逮捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
 </h2>

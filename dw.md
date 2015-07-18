@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G10M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德中法治国家对话“毫无意义”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月9日午夜开始，上百名中国维权律师和其他周边人士遭到警方逮捕或问话。而此时，德国副总理加布里尔正要前往中国进行访问。当加布里尔离开中国时，这一数字已经超过200。德国新闻周刊《明镜》（Der Spiegel）发表评论称，</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E6%96%B0%E5%87%BA%E5%8F%B0%E5%AE%89%E5%85%A8%E6%B3%95%E8%A1%A8%E7%A4%BA%E6%8B%85%E5%BF%A7/a-18572657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国司法部长对中国新出台安全法表示担忧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国司法部长马斯对中国新近出台和正在酝酿的一系列安全法执行过程中有可能对社会产生的负面影响表示担忧。 (09.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BC%94%E9%80%A0%E4%BC%9F%E5%A4%A7%E5%BE%8B%E5%B8%88%E7%9A%84%E6%97%B6%E4%BB%A3/a-18592696" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：缔造伟大律师的时代</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国第二季度的经济数据是当前德语媒体关注的焦点之一。此外，《时代周报》记者科克里茨则以当事人的身份，回顾了上周张淼获释以及律师周世锋被抓捕的事件。 (17.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%93%E5%AE%B6%E8%A6%81%E6%B1%82%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E5%81%9C%E6%AD%A2%E9%AA%9A%E6%89%B0%E5%BE%8B%E5%B8%88/a-18590153" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国专家要求中国当局停止骚扰律师</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多名联合国人权专家周四发表联合声明，要求中国当局停止对律师的打压行为。自从上周五以来，已经有100多名中国维权律师遭到当局的拘捕或者传唤质询。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%8D%B3%E6%AD%BB%E7%A3%95%E4%B8%AD%E5%9B%BD%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%84%E5%A2%83%E6%81%B6%E5%8C%96/a-18580990" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权即“死磕”？中国维权律师处境恶化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国维权律师这个团体正在遭受规模空前的打压，同时被官媒描述为胆大、无赖的“死磕派”。有观察组织担心中国当局或要“除掉整个社群”，“大赦国际”等则呼吁本周访华的德国副总理对被捕者进行声援。 (13.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E5%A4%B1%E8%B8%AA%E9%80%AE%E6%8D%95%E8%AF%B7%E5%96%9D%E8%8C%B6/a-18579671" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的维权律师——被“失踪”、逮捕、请喝茶</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>处于重压之下的中国当局开始了新一轮的维稳——北京称，近日逮捕多名律师是在“打击犯罪”。对此，大赦国际等国际组织提出严厉批评，称这是北京“令人不安的新策略”。
+(12.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%A2%A6%E7%9A%84%E6%B3%A1%E5%BD%B1/a-17200473" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国梦的泡影”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《新苏黎世报》周四发表的文章对比了中国80后的文学领袖韩寒和郭敬明，分析了两人不同的公共角色及其鲜明的时代特征。 (02.11.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>"加布里尔与国家主席习近平会晤时谈到了几个具体案例，此后还接见四位仍有自由的维权人士。为避免对与习近平的会晤造成持久性的影响，他显然无法做的更多。但是，德国作为一个法治国家必须做的更多。"</p>
+<p>
+《明镜》作者指出，德中法治国家对话已经进入第15个年头，双方部长级人物每年就刑法、民法和行政法等问题展开讨论。但是，德国政府现在应该暂停这一对话。</p>
+<p>
+"中国领导人毫不关心，德国人所理解的法律和法治国家究竟是什么。习近平掌权近三年来，他关押的维权人士比几位前任历年以来还要多。其中包括浦志强这样的勇敢律师，毛主义批判者铁流这样的老人，还有像曹顺利这样重病在身的维权人士，因为官方拒绝医治而死在狱中。在这样的情况之下，还与北京讨论法治国家毫无意义。因为，在这个'法治国家'只有政府才是唯一正确的。欧洲需要与北京展开对话，但不能以自我压抑为代价。德国的立场在中国自有分量。针对律师的逮捕浪潮为（德国）展现这一立场提供了一个迫切理由。 "<br><b>"小时代4"所引发的思考</b><br>
+在习近平多次进行道德宣讲，号召中共党员和民众"艰苦朴素"的时候，一部情节极其简单、颇具炫富意味的电影"小时代4"却在中国票房大卖。《法兰克福汇报》（Frankfurter Allgemeine Zeitung）作者对这一现象进行分析。<br>
+"尽管'小时代'系列电影在中国电影评分网站'豆瓣'上只得到了满分10分里的4.6分。但年轻一代中国人却不会轻易放弃金钱梦。而改革家邓小平曾比任何人都更为积极地将致富作为国家目标加以宣扬，比如他曾说过，一部分人要先富起来。"<br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18593450/16899203" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16899203_404,00.jpg" alt="Reichtum in der Welt" title="年轻一代中国人不会轻易放弃金钱梦"></a>
+<p>年轻一代中国人不会轻易放弃金钱梦</p>
+</div>
+<p>"美国道德哲学家桑德尔（Michael Sandel）在中国各地进行系列演讲之后得出这一结论：世界上没有其他地方的年轻族群比中国人更为迷信市场。除了宣扬社会主义核心价值观，中国政府在股市崩盘后重新鼓吹老套的计划经济方法，突然开始打击证券商。有鉴于此，中国年轻人应该尽快前往影院，赶在'小时代'也许不知什么时候真的被禁之前。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G10p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维吾尔人被遣返、上央视 人权组织谴责</a>
 </h2>
 <p>
@@ -37,7 +123,7 @@
 北京方面还表示，许多试图逃离中国的维吾尔人都是试图前往伊拉克、叙利亚参与"圣战"的极端分子。与此同时，中国当局也否认在新疆对维吾尔人采取压制政策。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0y8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">另辟蹊径声索主权 台湾打造低碳自然岛</a>
 </h2>
@@ -866,35 +952,6 @@ rechts
 据该社报道，杨洁篪将此次会面称为"中日高级别政治对话的第一轮"，他承诺，将应谷内邀请，赴日参加下一轮对话，就重大外交及安全问题展开磋商。</p>
 <p>
 此外，双方在会谈中也谈及安倍受邀参加9月3日在北京举行的抗战胜利70周年纪念活动一事。此前的报道称，安倍计划9月访华，但考虑到参加9月3日的活动可能引起日本国内政治力量的反对，更倾向于避开这一敏感日期、选择在其前后访华。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0Np?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"蝙蝠侠"首映枪击案被告谋杀罪名成立</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2012年7月20日，詹姆斯·霍尔姆斯（James Holmes）趁美国科罗拉多州奥罗拉市（Aurora）播放《黑暗骑士：黎明升起》首映之际，向观众发起"屠杀"。他先是用猎枪，然后用突击步枪，最后用手枪进行谋杀。三年后的今天，27岁的霍尔姆斯被控谋杀罪名成立，最重可被判死刑。</p>
-<p>
-<b>可杀死400人的"武器库"</b></p>
-<p>
-袭击甚至可能酿成更大的惨剧。检察官的起诉书上认为，霍尔姆斯的"武器库"足够杀死电影院内约400名观众。最终，这场惨剧造成12人死亡，数十人受伤。</p>
-<p>
-美国检方判定霍尔姆斯165项被控罪名全部成立，其中包括谋杀、谋杀未遂、持有爆炸物。美国检方曾要求判嫌犯死刑，但辩护人当时以霍尔姆斯是精神病为由，认为其不应承担任何刑事责任。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,18590948_4,00.jpg" alt="Batman-Attentäter Holmes vor Gericht" title="7月16日法庭审判画面"><p>7月16日法庭审判画面</p>
-</div> <p>
-<b>进入量刑阶段</b></p>
-<p>
-然而，检方在历经多月的审判时发现，霍尔姆斯犯案时心态正常，而且精心策划"屠杀"，因此有能力承担刑责。</p>
-<p>
-根据科罗拉多州法律，此案的审理现在将进入量刑阶段，陪审团将确定霍尔姆斯是终身监禁还是死刑，估计结果将在下月做出。</p>
 
 </p>
 <p>
