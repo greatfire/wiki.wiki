@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://s.bt.gg/"
+                <!-- <td><a href="http://www.wow.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
+<li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>
