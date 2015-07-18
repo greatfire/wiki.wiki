@@ -21,7 +21,7 @@
 </h2>
 <p>一个由中国投资者为主体的国际投资集团在西班牙雷阿尔机场破产拍卖中以1万欧元（7,000英镑）的出价胜出。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_saudi_is_suspects_held" target="bbc-mirror">沙特阿拉伯逮捕431名伊斯兰国嫌疑人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国人民银行等十个部委在7月18日发布互联网金融发展指导意见，表示会鼓励金融机构设立互联网银行、证券、保险等业务平台。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lead_water" target="bbc-mirror">香港政府成立委员会调查“铅水事件”</a>
 </h2>
