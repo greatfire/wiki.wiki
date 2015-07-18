@@ -21,7 +21,7 @@
 </h2>
 <p>中国人民银行等十个部委在7月18日发布互联网金融发展指导意见，表示会鼓励金融机构设立互联网银行、证券、保险等业务平台。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lead_water" target="bbc-mirror">香港政府成立委员会调查“铅水事件”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_sa_trains" target="bbc-mirror">南非约翰内斯堡火车相撞300伤</a>
 </h2>
