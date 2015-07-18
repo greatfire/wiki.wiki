@@ -21,7 +21,7 @@
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_sa_trains" target="bbc-mirror">南非约翰内斯堡火车相撞300伤</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>新一轮关于功夫巨星李小龙的收藏品展览在香港文化博物馆开幕，在两年前启动的李小龙展览基础上，新加入的展览部分是一名来自美国旧金山的收藏家超过40年的累积和人生经历。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
 </h2>
