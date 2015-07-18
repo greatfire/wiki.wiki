@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.eeload.com/"
+                <!-- <td><a href="https://s.bt.gg/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     </ul>
