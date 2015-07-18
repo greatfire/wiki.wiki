@@ -39,7 +39,7 @@
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_sa_trains" target="bbc-mirror">南非约翰内斯堡火车相撞300伤</a>
 </h2>
