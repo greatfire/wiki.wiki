@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.egeso.com/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+<li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
     </ul>
