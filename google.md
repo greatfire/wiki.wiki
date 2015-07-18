@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.randomk.org/"
+                <!-- <td><a href="http://www.qiasou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
+<li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
     <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
     </ul>
