@@ -51,7 +51,7 @@
 </h2>
 <p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
 </h2>
