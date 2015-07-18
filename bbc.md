@@ -125,15 +125,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_world_outlook_india_iran" target="bbc-mirror">国际纵横：伊朗核协议给印度带来什么？</a>
 </h2>
-<p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
+<p>伊朗同其他五大国签署了具有历史意义的协议，令德黑兰能够恢复同其他国家正常的贸易。但对印度来说，有喜有忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_japan_drug_death" target="bbc-mirror">又一名日本毒贩在中国被处死</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
 </h2>
-<p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
+<p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
