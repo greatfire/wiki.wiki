@@ -14,6 +14,205 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150718/15133.html" target="rmjd-mirror">令计划父母今年3月相继离世 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="412" src="http://www.rmjdw.com/uploads/allimg/150718/1F341G91-0.jpg" width="550"></span></p>
+<p class="picIntro">
+	<span style="font-size:18px;">    2014年12月，山西运城，令计划父亲令狐野的病房门口。</span></p>
+<p>
+	<span style="font-size:18px;">    令计划落马将近7个月后，他的姐夫王健康再次从公众视野“消失”。</span></p>
+<p>
+	<span style="font-size:18px;">    近日，多个消息源对澎湃新闻透露，山西省运城市副市长王健康7月10日被山西省有关部门带走，但目前不确定是简单问话、协助调查还是已经落马。</span></p>
+<p>
+	<span style="font-size:18px;">    该消息一直未得到官方证实，多位运城市有关领导以“不知道”、“不清楚”为由拒绝进一步回答。一位王健康身边的工作人员则对澎湃新闻坚称，王仍在正常工作。</span></p>
+<p>
+	<span style="font-size:18px;">    不过，从7月13日至发稿前，澎湃新闻多次拨打王健康的手机，语音提示始终为“已呼转至来电提醒平台”。</span></p>
+<p>
+	<span style="font-size:18px;">    在运城市政府公众信息网上，王健康的信息一直停留在7月9日。当天，运城市委副书记、市长王清宪与山西省检验检疫局局长于洋座谈，王健康参加。</span></p>
+<p>
+	<span style="font-size:18px;">    这也令人想起去年夏天，令计划的哥哥令政策落马后，王健康也曾“消失”54天。不知这一次，他是否会泰然归来。</span></p>
+<p>
+	<strong><span style="font-size:18px;">    令计划的姐夫</span></strong></p>
+<p>
+	<span style="font-size:18px;">    如果不是令计划，王健康本不会受到如此多的关注。</span></p>
+<p>
+	<span style="font-size:18px;">    这名出生于1955年10月的运城市副市长，参加工作后起先在运城汽车运输公司保修厂当工人。上世纪80年代从西安公路学院汽车系毕业，他曾先后在山西交通学校、运城汽运公司工作，担任过运城汽运公司保修厂技术员、保修厂厂长、汽运公司副经理等职。</span></p>
+<p>
+	<span style="font-size:18px;">    也是在此期间，他经人介绍认识了医务工作者令狐路线。</span></p>
+<p>
+	<span style="font-size:18px;">    那是一名低调务实、要求上进的姑娘，比王健康大1岁。1976年，令狐路线曾以工农兵大学生的身份进入山西医科大学临床医学专业学习，毕业后分配到运城市医院工作，之后又调入级别更高的运城市中心医院。</span></p>
+<p>
+	<span style="font-size:18px;">    在当时，令狐路线的家境非常不错。</span></p>
+<p>
+	<span style="font-size:18px;">    她的父亲令狐野、母亲王黎明都是早年投奔延安的“老革命”。上世纪60年代，父母带着5个孩子回到故乡平陆，享受的是“十三级干部”待遇。</span></p>
+<p>
+	<span style="font-size:18px;">    在家里，令狐路线排行老三，还有两个哥哥和两个弟弟。</span></p>
+<p>
+	<span style="font-size:18px;">    和她不同的是，哥哥、弟弟后来都改姓“令”——分别叫做令方针、令政策、令计划和令完成。</span></p>
+<p>
+	<span style="font-size:18px;">    多年以后，她的二哥令政策曾向媒体解释，父亲当年特别喜欢看报纸，他们出生时，父亲就地取材，在报纸上找一些当时见报率较高的词汇如路线、政策、方针等为他们取名，这就是他们兄妹5人姓名的由来。</span></p>
+<p>
+	<span style="font-size:18px;">    不过，上世纪80年代初，令狐路线一家还没有如此受外界瞩目。</span></p>
+<p>
+	<span style="font-size:18px;">    那时，令政策只是山西省委办公厅机要处的一名普通干事。令计划从平陆县团委调到了团中央，先后在团中央宣传部办公室、宣传处、报刊处工作。</span></p>
+<p>
+	<span style="font-size:18px;">    年纪最小的弟弟令完成在吉林大学经济系读书，毕业后进入新华社旗下的《瞭望》杂志社当记者。</span></p>
+<p>
+	<span style="font-size:18px;">    他们的大哥令方针，上世纪70年代后期遭遇意外从高处坠落丧生，留下了两个孩子令狐剑和令狐燕。</span></p>
+<p>
+	<span style="font-size:18px;">    和令狐路线相比，王健康家境一般。有知情人士对澎湃新闻透露，他祖籍山西沁源，从小跟着父母在运城长大，家里还有一个兄弟。“老爷子”令狐野一开始不同意两人的婚姻，但最终没有拗过女儿的坚持。</span></p>
+<p>
+	<strong><span style="font-size:18px;">    王玲和三个舅舅</span></strong></p>
+<p>
+	<span style="font-size:18px;">    1985年，王健康和令狐路线的女儿王玲出生。她曾就读于运城当地最好的学校康杰中学，学习成绩却很一般。</span></p>
+<p>
+	<span style="font-size:18px;">    这似乎并不重要。上世纪90年代中期，她的父亲王健康从运城汽车运输公司调入运城市交通局担任副局长，并在2001年升任运城市交通局党组书记、局长。</span></p>
+<p>
+	<span style="font-size:18px;">    和一般处级领导的孩子不同，王玲还有三名身份显赫的舅舅。</span></p>
+<p>
+	<span style="font-size:18px;">    昔日山西省委办公厅的小干事令政策，从上世纪90年代后期开始，先后担任过山西省粮食厅副厅长、山西省发改委主任、山西省政协副主席等重要职务。</span></p>
+<p>
+	<span style="font-size:18px;">    曾在团中央任职的令计划，1995年调入中央办公厅，历任中央办公厅调研室主任，中央办公厅副主任，中央书记处书记、中央办公厅主任，十二届全国政协副主席、中央统战部部长等职，官至副国级。</span></p>
+<p>
+	<span style="font-size:18px;">    2000年以后，热衷经商的令完成离开新华社。更多时候，他以“王诚”之名活跃于汽车、通信、创投、高尔夫等多个商业领域，身份神秘且能量巨大。</span></p>
+<p>
+	<span style="font-size:18px;">     2007年，从西安一所普通院校毕业后，王玲前往北京投奔小舅舅令完成。</span></p>
+<p>
+	<span style="font-size:18px;">    她在北京的第一份工作是北京吉芙德信息技术有限公司的办公室主任。令完成曾是这家公司的董事长和法定代表人。</span></p>
+<p>
+	<span style="font-size:18px;">    两年后，王玲受让令完成在北京汇金立方投资管理中心(有限合伙)(以下简称“汇金立方”)2万元的出资额，成为汇金立方最年轻的合伙人。</span></p>
+<p>
+	<span style="font-size:18px;">    之后，随着汇金立方参股的乐视网在创业板成功上市，年仅24岁的王玲在资本市场引发瞩目和猜测。</span></p>
+<p>
+	<span style="font-size:18px;">    当王玲跟着舅舅在资本市场初尝甜头时，王健康的仕途也一路顺遂。</span></p>
+<p>
+	<span style="font-size:18px;">    2009年9月，他被任命为运城市副市长，协助市长分管住建、交通等方面的工作。</span></p>
+<p>
+	<span style="font-size:18px;">    2012年十八大召开前夕，王健康还曾赴成都挂职数月，任龙泉驿区委副书记。之后他又回到运城，继续担任副市长，分管农业、发改、物价、外事、旅游等工作。</span></p>
+<p>
+	<span style="font-size:18px;">运城“公子哥儿”</span></p>
+<p>
+	<span style="font-size:18px;">    如果不是2014年的风波，王健康很可能就安安稳稳当他的副市长，直至年满60岁退休。王玲也许还会呆在北京，在舅舅的提点下学习经商。</span></p>
+<p>
+	<span style="font-size:18px;">    但所谓“山雨欲来风满楼”，2014年6月19日，时任山西省政协副主席的令政策涉嫌严重违纪违法，接受组织调查。</span></p>
+<p>
+	<span style="font-size:18px;">    当天晚上，时任运城市委书记的王茂设被有关人员带走。</span></p>
+<p>
+	<span style="font-size:18px;">    此前的2012年3月，令计划的儿子令谷驾驶法拉利途中遭遇车祸。令计划的妻子谷丽萍深受打击，她于2013年初辞去瀛公益基金会常务副理事长和中国青年创业国际计划（YBC）总干事的职务，之后再未公开露面。</span></p>
+<p>
+	<span style="font-size:18px;">    2014年6月25日，也就是在令政策落马6天后，王健康也从公众视野中消失了。对此，运城市政府方面工作人员当时曾回应，王健康“请假了”，但并未透露“请假”原因。</span></p>
+<p>
+	<span style="font-size:18px;">    敏感时刻，消失也引发外界诸多揣测，他担任运城市交通局时的一些问题也被揭露。</span></p>
+<p>
+	<span style="font-size:18px;">    有知情人士对澎湃新闻透露，已判死缓的运城“公子哥儿”仝霄，很长一段时间是王健康在市交通局的下属。</span></p>
+<p>
+	<span style="font-size:18px;">    有关信息显示，仝霄出生于1973年，曾担任运城市交通局运管处副处长、驾校科科长。他的父亲过去担任运城市委副书记。</span></p>
+<p>
+	<span style="font-size:18px;">    2011年12月26日，运城市中级人民法院对仝霄作出一审判决，决定执行死刑，缓期两年执行，剥夺政治权利终身，没收个人全部财产，并对其限制减刑。</span></p>
+<p>
+	<span style="font-size:18px;">    仝霄的罪名包括组织、领导黑社会性质组织罪，受贿罪，故意杀人罪，故意伤害罪，非法买卖枪支罪，聚众斗殴罪，开设赌场罪，容留他人吸食毒品罪，强奸罪。</span></p>
+<p>
+	<span style="font-size:18px;">    另据新华网报道，仝霄此前已多次因违法乱纪而入狱，但都刑期未满便被释放。仝父利用权力及人事关系，为儿子修改档案、调动岗位、转干升职等，将仝霄安排入运城市交通局运管处工作。</span></p>
+<p>
+	<span style="font-size:18px;">    2005年4月至2010年4月，仝霄利用其担任市交通局运管处驾校科负责人的职务之便，索取或收受各驾校负责人现金共2152.7万元。</span></p>
+<p>
+	<span style="font-size:18px;">    亦有知情人士对澎湃新闻回忆，王健康担任运城市交通局长时，曾为了赶工程，自行找来工程队跑到运城市中条山下的白峪口村开凿隧道。</span></p>
+<p>
+	<span style="font-size:18px;">    当时，中条山隧道方案尚未敲定，王健康却带来上百人的工程队在山下打洞，隧道挖了100多米，工程又戛然而止。之后，隧道改到隔壁村开凿，原来百米长的隧道至今闲置。</span></p>
+<p>
+	<span style="font-size:18px;">    也是在运城交通局长任上，他还牵涉到针对海鑫集团的一笔借款。</span></p>
+<p>
+	<span style="font-size:18px;">    海鑫集团全名山西海鑫钢铁集团有限公司，曾是山西第二大钢铁企业以及山西省规模最大的民营企业。从2008年起，该企业持续亏损，2014年11月宣告破产，负债超过百亿。</span></p>
+<p>
+	<span style="font-size:18px;">    澎湃新闻了解到，2008年底，海鑫集团出现资金困难时，运城市政府曾为帮助企业渡过难关，通过市交通局向海鑫集团支付1亿元资金。</span></p>
+<p>
+	<span style="font-size:18px;">    这1亿元资金由海鑫集团所在地运城市闻喜县财政局借支，要求海鑫集团在1年时间内，用钢材抵押此款（借款1亿元，应付利息900万，共计10900万元）。</span></p>
+<p>
+	<span style="font-size:18px;">    但直到2013年5月，一份由王健康签发的《运城市人民政府协调会议议定事项》显示，截至2013年5月6日，海鑫集团为市交通局供货29195.14吨，结算金额约10316万元，尚有584万元钢材未供货。</span></p>
+<p>
+	<span style="font-size:18px;">    多位受访专家向澎湃新闻分析，政府财政向企业的拨款一般都已纳入预算中，且只能采用无偿的方式，财政资金不能借贷给企业。</span></p>
+<p>
+	<span style="font-size:18px;">    因此，由闻喜县财政局借支1亿元给海鑫集团，约定1年内以货物形式偿还借款额及900万元利息，无论是政府财政拨款还是借贷给企业，都存在违规之处。</span></p>
+<p>
+	<strong><span style="font-size:18px;">    “难伺候”的副市长</span></strong></p>
+<p>
+	<span style="font-size:18px;">    7月15日，新京报曾引述知情人士的话透露，王健康最近一年很低调。“他是性格很着急的一个人，以前很喜欢批评下属，家人相继出事（落马）后，就不太批评人了。 ”</span></p>
+<p>
+	<span style="font-size:18px;">    王健康的爆脾气也曾给人们留下过“话柄”。</span></p>
+<p>
+	<span style="font-size:18px;">    一位接近运城市政府的知情人士对澎湃新闻透露，他听闻市政府秘书六科的工作人员在饭桌上诉苦，称王健康这个领导太难伺候了。</span></p>
+<p>
+	<span style="font-size:18px;">    秘书六科正是对应王健康副市长的工作部门。</span></p>
+<p>
+	<span style="font-size:18px;">    上述知情人士表示，有一次王健康到距离市区20公里左右的夏县开会，开完会时已近晚上11时。因为有事，王健康需要返回市政府，要求司机7分钟内开到。</span></p>
+<p>
+	<span style="font-size:18px;">    后来，司机用了20分钟才开到市政府，王健康在车里把司机打了一顿。</span></p>
+<p>
+	<span style="font-size:18px;">    随后，王健康又要其秘书通知各县分管城建的副县长到市政府召开城建会议。秘书为难地答道，这么晚，副县长们估计都休息了。</span></p>
+<p>
+	<span style="font-size:18px;">    他于是改口道，“行，那明早7点赶到，但现在必须通知到。”</span></p>
+<p>
+	<span style="font-size:18px;">    2010年，王健康到运城市区东部调研市政工程建设，司机不小心将车停在水坑旁，导致他下车时一脚踩进水里。王健康立马回到车上，打了司机一巴掌。</span></p>
+<p>
+	<span style="font-size:18px;">     2014年，王健康分管的运城市重点项目生态智慧城，也因违规建设高尔夫球场陷入争议。</span></p>
+<p>
+	<span style="font-size:18px;">    公开资料显示，生态智慧城位于运城南部的中条山脚下，毗邻盐湖风景区。据《运城日报》报道，2013年4月，时任山西省委主要领导在运城调研期间，针对盐湖生态保护开发作出重要指示：要以“绿坡、治湖、兴业”为重点，建设运城生态智慧城。</span></p>
+<p>
+	<span style="font-size:18px;">    与生态智慧城同时推进的，是位于该区域的运城南山高尔夫球场。</span></p>
+<p>
+	<span style="font-size:18px;">    2014年7月，澎湃新闻曾实地探访该高尔夫球场，发现球场正常营业，球场旁边的配套别墅也在火热销售。</span></p>
+<p>
+	<span style="font-size:18px;">    售楼人员介绍，生态智慧城首期启动区占地约5500亩，其中有两块总面积约为3500亩的高尔夫球场，分别叫做银湖球场和凤凰球场。</span></p>
+<p>
+	<span style="font-size:18px;">    事实上，这个球场本不应该存在。</span></p>
+<p>
+	<span style="font-size:18px;">    早在2004年1月，国务院办公厅曾下达《关于暂停新建高尔夫球场的通知》。其中明确提到，新的政策规定出台前，地方各级人民政府、国务院各部门一律不得批准建设新的高尔夫球场项目。</span></p>
+<p>
+	<span style="font-size:18px;">     但运城市有关部门一直都在着手推进球场的开发和建设。</span></p>
+<p>
+	<span style="font-size:18px;">     尤其是2007年，中国融亿达创业投资有限公司和北京天海兆业房地产开发有限公司多次与时任运城市有关领导接触，商讨有关南山国际高尔夫俱乐部的整体规划。</span></p>
+<p>
+	<span style="font-size:18px;">    当时，令完成正是上述两家公司的主要成员。</span></p>
+<p>
+	<span style="font-size:18px;">    但最后真正投资把球场建起来的人是新加坡商人王海荣。</span></p>
+<p>
+	<span style="font-size:18px;">     王海荣祖籍运城市万荣县，曾任中国石油天然气集团公司青海油田管理局项目经理。他的生意以能源为主，旗下的RH能源有限公司（RH Energy Ltd）2007年在新加坡股票交易所(SGX)主板上市。</span></p>
+<p>
+	<span style="font-size:18px;">    2011年5月，南山高尔夫球场以“生态体育公园”的名义开建，两年多后，球场开始对外营业。</span></p>
+<p>
+	<span style="font-size:18px;">     2014年6月，国土部针对运城南山高尔夫球场下达整改令，要求相关工程停工。9个月后，环保部公布全国66处已取缔的违建高尔夫球场，运城南山高尔夫球场位列其中。</span></p>
+<p>
+	<strong><span style="font-size:18px;">     平陆令狐家再起波澜</span></strong></p>
+<p>
+	<span style="font-size:18px;">     时光回到去年夏天，就在人们以为王健康的仕途“凶多吉少”时，2014年8月18日，“消失”54天的他重回工作岗位，参加了运城市长王清宪主持召开的第23次市长办公会。</span></p>
+<p>
+	<span style="font-size:18px;">    此后，王健康正常工作，他身后的令氏家族却风波不断。</span></p>
+<p>
+	<span style="font-size:18px;">    2014年10月，香港《南华早报》曾援引消息人士的说法，称令计划的弟弟、内地商人令完成(化名王诚)正在接受调查。</span></p>
+<p>
+	<span style="font-size:18px;">     此消息未经官方证实，却成功引起外界对令完成的关注。随着媒体曝光，令完成诸多生意停摆，王玲也回到了运城父母身边。</span></p>
+<p>
+	<span style="font-size:18px;">     2014年12月21日，令家身份最显赫的人物令计划因涉嫌严重违纪违法接受调查。紧跟着，谷丽萍的弟弟谷源旭、弟媳罗芳华相继被带走。</span></p>
+<p>
+	<span style="font-size:18px;">    身处风暴中心的令狐路线是令家难得没有受到太多影响的人。</span></p>
+<p>
+	<span style="font-size:18px;">    担任运城市中心医院副院长的她愈发低调，跟昔日同学几乎断了联系。平时除了工作，她的主要精力就是照料年事已高的父母。</span></p>
+<p>
+	<span style="font-size:18px;">     从上世纪80年代起，令狐野和王黎明就从平陆搬到运城生活。多名知情人士对澎湃新闻透露，令政策、令计划出事时，令狐野的意识已不太清醒，平时就住在医院，靠女儿和保姆轮流伺候。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    2015年3月20日，王黎明因病去世，享年95岁。9天后，令狐野去世，享年105岁。</strong></span></p>
+<p>
+	<span style="font-size:18px;">    平陆令狐一家的故事原本可以暂告段落，直到王健康这次“消失”再掀波澜。</span></p>
+<p>
+	 </p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150717/15132.html" target="rmjd-mirror">乌鲁木齐警备区政委穆海利被情人举报 </a>
 </h2>
 <p>
@@ -1291,194 +1490,6 @@
 <p><span style="color: #0000ff"><span style="font-size: small"><strong>真相的喉舌——人民监督网简介</strong></span></span></p>
 <p><a href="http://www.jdwsy.com/support/declare.asp"><span style="color: #0000ff"><span style="font-size: small"><strong>http://www.jdwsy.com/support/declare.asp</strong></span></span></a></p>
 </span></p>
-      
-      </p>
-<p>
-	<small> ============== 171天前</small>
-</p><h2>
-	<a href="http://96.43.108.35/fazhizhongguo/20150129/4809.html" target="rmjd-mirror">病入膏肓的淳安县法院和不可救药的法官</a>
-</h2>
-<p>
-	  <p>
-	<span style="font-size:18px;"><font face="宋体">    我就违法了，我就不接受监督，我就不跟你见面。这是记者电话采访浙江省淳安县人民法院院长罗鑫时，罗鑫法官口出惊世之言。</font></span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;">  <img align="absMiddle" alt="" border="0" height="208" src="http://96.43.108.35/uploads/allimg/150422/23495130R-0.jpg" style="CURSOR: pointer" width="250"></span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><b><font color="#113dee">  本图：浙江省杭州市淳安县人民法院院长罗鑫</font></b></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><img align="absMiddle" alt="" border="0" height="600" src="http://96.43.108.35/uploads/allimg/150422/23495133Y-1.jpg" style="CURSOR: pointer; WIDTH: 600px" width="800"></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><font color="#0033ff" face="宋体"><b> 图：人民群众强烈要求罢免淳安县人民法院院长罗鑫</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    遵守国家法律法规是法官应该具备的素质和道德。人民法院的院长和法官，本是一个神圣的职业，背负着法律的庄严，肩扛着社会的公正。秉持公平正义，维护法律权威，做事光明磊落，是社会公众对法官群体最基本的形象期待。 </font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    然而，浙江省淳安县人民法院的院长罗鑫和他的法官们却是法官里的另类。该院违反国家的法律法规，倒卖法庭牟利、非法侵占基本农田保护区内的农田建造豪华法庭。执行局长姚春妹殴打案外人、伪造国家公文非法剥夺公民财产为亲属牟利。行政庭长郑红进将案外妇女打残并投进大牢。法官刘忆淳、余小平炮制判决书帮助腐败官员抢夺公民的店铺。法庭审判长洪来兵枉法裁判，非法剥夺公民伤害赔偿合法权益。法官唐高、席维花勾结被告枉法判决。立案庭长杜伟明指使法警公然在人民法院对68岁老翁鲍庆洪拳打脚踢致多处受伤，还对依法申诉案件的57岁妇女进行辱骂殴打。</font></span><br><br><span style="font-size: 18px;">    淳安县人民法院的院长和他的法官们丧失人性、鱼肉乡亲、无恶不作，创司法腐败史之最。</span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><img align="absMiddle" alt="" border="0" height="450" src="http://96.43.108.35/uploads/allimg/150422/234951I94-2.jpg" style="CURSOR: pointer; WIDTH: 600px" width="600"></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><img alt="" border="0" height="450" src="http://96.43.108.35/uploads/allimg/150422/2349511L4-3.jpg" style="CURSOR: pointer; WIDTH: 600px" width="600"></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><font color="#0909f7" face="宋体"><b>上图：淳安法院法官对68岁老翁鲍庆洪拳打脚踢致多处受伤</b></font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体">     </font><font face="宋体"><b>建在基本农田保护区上的审判法庭</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    矗立在基本农田保护区内的一幢豪华违章建筑竟然是淳安县法院汾口法庭。汾口法庭原来就建在农民的农田上，建了没几年,又要建了。建房需要土地，汾口镇的董贤泽镇长暗暗自喜，只要法院的旧法庭廉价卖给镇政府，土地董贤泽镇长免费送了，董镇长很慷慨。双方狼狈为奸，一拍即合。汾口的旧法庭就这样以100万元卖给了汾口镇政府，镇政府又倒卖给房产开发商得款296万，净赚196万元。</font></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><img align="absMiddle" alt="" border="0" height="450" src="http://96.43.108.35/uploads/allimg/150422/2349515035-4.jpg" style="CURSOR: pointer; WIDTH: 600px" width="600"></span></p>
-<p style="text-align: center;">
-	<span style="font-family: 宋体; font-size: 18px;">    董贤泽镇长为了兑现承诺给法院弄几亩地，又对农民下手了。绿油油的庄稼地象贴了一块膏药，5亩多基本农田又被抢占了，几家农户，几十农民的心又在滴血了，扔给农民的补偿只有5万余元钞票。一幢豪华的人民法院法庭办公楼就在农民的粮田拔地而起了。这是一座地地道道的未办理任何建设手续的违章建筑。</span><span style="font-size:18px;"><img alt="" border="0" height="450" src="http://96.43.108.35/uploads/allimg/150422/234951I10-5.jpg" style="CURSOR: pointer; WIDTH: 600px" width="600"></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    在这土管看了不敢响，纪委听了不敢讲的汾口镇，就因为董贤泽镇长的妻舅舅余永青原是淳安县掌管官帽的副书记，现在是淳安县人大常委会主任。加之经常炮制冤假错案，无法无天的淳安县人民法院，让失地农民哭天无泪。</font></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><img align="absMiddle" alt="" border="0" height="450" src="http://96.43.108.35/uploads/allimg/150422/234951OJ-6.jpg" style="CURSOR: pointer; WIDTH: 600px" width="600"></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>史上最牛的人民法院院长罗鑫</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    近日，人民监督网记者前往浙江省千岛湖淳安县采访淳安县人民法院“首席大法官”罗鑫院长大人。在淳安县人民法院大门口记者被法院的衙役（保安）挡住了通往人民法院的道路。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    记者随即拨通了淳安县人民法院院长罗鑫的手机号码13506810226 </font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    手机铃声：</b>嘟、嘟、嘟、嘟、嘟……</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>您好！罗院长。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哪位？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>我是从北京来的。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎，什么事情啊？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>想拜访一下您。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>什么事情啊？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰</b>：我是人民监督网的记者朱瑞峰。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>啊（惊讶）。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>接到人民群众举报，你们法院汾口法庭建在基本农田保护区内的农民农田上，你们法院有没有征地手续？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫</b>：哎。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>汾口法庭办公楼有没有用地手续？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎，——（沉默）——哎。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>我咨询一下你们汾口法庭有没有办理征地批文？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>咨询什么？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰</b>：汾口镇法庭有没有征地手续或者用地批准文件？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>你这个，问土管部门吧，我怎么知道呀。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>你作为法院院长就不知道你的法庭有没有用地手续吗？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>我不知道。办没办我怎么知道。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>你作为一院之长难道说，不知道你的法庭有没有合法的征地手续？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎——（长声）沉默……</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>罗院长，我现在就在淳安法院的大门口，我能不能见见您？进去拜访您一下？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>没有必要，我有事情，我在外面。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>约个时间，我登门去拜访您一下。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>没有必要吧！</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>呵呵，没有必要？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>其他部门都查过的了，你你你，哎，这个，其他部门已经查过的，要的吆，纪检部门已经查过的嘛。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>纪检部门已经调查你们法院非法用地的事情了？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>对对对。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>是淳安县纪检委调查的？还是杭州市纪检委调查的？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎，你去了解吧，好吧。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>你们法庭用地没有任何手续了？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>你该去其他部门了解，去吧。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>我正在质询你呢。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>你质询我干嘛呢。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>依据《中华人民共和国宪法》第41条之规定，我应该质询你，更应该监督你。因为你是人民法院的院长，确切的说，你是国家机关工作人员。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>你是什么人啊。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>我是中华人民共和国的公民朱瑞峰。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>我知道你是什么人呀！</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>咱们见个面，您验证一下我的中华人民共和国护照和中国公民往来港澳通行证。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>不见，不见，不跟你见面。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>不跟我见面吗？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>哎哎哎，我不知道你是不是中华人民共和国的公民。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>你现在是拒绝人民群众的监督了？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫</b>：我拒绝你的监督。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>拒绝中华人民共和国公民的监督就是违反《宪法》，拒绝人民群众的监督就是违背《中国共产党党内监督条例》。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>我就违法了，好不好啊。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰</b>：你不跟我见面呀？</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>对对对，我就不跟你见面</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    记者朱瑞峰：</b>你的行为现在已经触犯了神圣的《中华人民共和国宪法》第41条。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><b>    法院院长罗鑫：</b>我违反就违反吧！我就不接受监督，听清楚了，就这样啊。</font></span></p>
-<p>
-	<span style="font-size:18px;"><font color="#ee1169" face="宋体"><b>    人民监督网相关报道：</b></font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>吴燕青妨害公务罪冤狱案</b></font></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><font face="宋体"> <img align="absMiddle" alt="" border="0" height="313" src="http://96.43.108.35/uploads/allimg/150422/2349515427-7.jpg" style="CURSOR: pointer" width="355"></font></span></p>
-<p style="TEXT-ALIGN: center">
-	<span style="font-size:18px;"><b><font color="#0938f7">    本图：淳安县法院现任行政庭长郑红进</font></b></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    淳安县法院法官郑红进等人在执行吴念丽民事案件时违法执法，滥用职权，把被执行人吴念丽非法拘留，把案外人吴燕青强行带到法院后又遭原执行局局长姚春妹等人暴力殴打致残，并陷害吴燕青妨害公务，吴燕青被判刑一年。</font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>姚春妹非法剥夺吕小花房产案</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">                                 <img align="absMiddle" alt="" border="0" height="169" src="http://96.43.108.35/uploads/allimg/150422/2349515B2-8.jpg" style="CURSOR: pointer" width="158"></font></span></p>
-<div>
-	<span style="font-size:18px;"><b><font color="#0938f7">                                                                  本图：淳安县法院现任执行局局长姚春妹</font></b></span>
-</div>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    淳安法院执行局局长姚春妹在执行冯承光民事案件时，伪造国家公文非法剥夺案外人吕小花的合法房产，后将非法剥夺的财产过户给亲属。</font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>唐高非法剥夺余建英劳动报酬案</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    淳安县法院法官唐高、席维花在审理余建英起诉劳动工资纠纷一案中，与被告相互勾结，故意采信假证，枉法裁判，使余建英合法的劳动报酬得不到保护。因惧怕舆论曝光，法官与被告无奈补偿余建英5000元钱。</font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>洪来兵非法剥夺郑翀伤害赔偿案</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    淳安县法院法官洪来兵在审理郑翀被伤害赔偿一案中，不顾事实和法律，枉法裁判，非法剥夺郑翀伤害赔偿权益。</font></span></p>
-<p align="center">
-	<span style="font-size:18px;"><font face="宋体"><b>政府官员董贤泽霸占公民物权案</b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体">    政府官员董贤泽、王新华利用行政审批权力要挟百姓，设置陷阱，强签协议，淳安县纪委强行插手民事纠纷，土管部门出具“情况说明”，淳安县法院副院长刘忆淳亲自担任审判长。四部门联手制造黑案，最终通过诉讼手段，孙朝红手续合法、三证齐备的个人房产，就这样被董、王二位政府官员霸占了139平方米。</font></span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" border="0" height="600" src="http://96.43.108.35/uploads/allimg/150422/2349511522-9.jpg" style="CURSOR: pointer; WIDTH: 600px" width="800"></span></p>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><font face="宋体"><b><font face="宋体"><font color="#ee11ee">——做了腐败官员的牢房，感到无比的光荣和荣耀。</font></font></b></font></span></p>
-<p>
-	<span style="font-size:18px;"><font face="宋体"><font color="#ee11ee"><b>    图：依法罢免浙江省淳安县人民法院院长罗鑫的中国千岛湖公民遭牢狱之灾（左起）余富根、徐美元、吕小花、吴燕青、吴万根、郑学敏</b></font></font></span></p>
-
       
       </p>
 <p>
