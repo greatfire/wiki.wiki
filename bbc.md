@@ -105,7 +105,7 @@
 </h2>
 <p>日本政府决定不再使用颇受争议的2020年奥运会和残奥会主会场设计方案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_investigation" target="bbc-mirror">中国又一名高官被情人举报遭调查</a>
 </h2>

@@ -787,7 +787,7 @@ rechts
 到8月中旬，希腊需要约120亿欧元，以支付帐单和偿还贷款。下周一，雅典即须向欧洲央行支付35亿欧元，此外，还赊欠国际货币基金组织的款项。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FzxT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抗议不断 丹增德勒仁波切的妹妹遭拘留</a>
 </h2>
