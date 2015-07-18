@@ -27,7 +27,7 @@
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150718_queen_nazi_video" target="bbc-mirror">英女王“纳粹敬礼”视频曝光 白金汉宫“失望”</a>
 </h2>
