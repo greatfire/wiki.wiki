@@ -51,7 +51,7 @@
 </h2>
 <p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
 </h2>
