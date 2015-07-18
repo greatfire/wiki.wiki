@@ -69,7 +69,7 @@
 </h2>
 <p>“星球大战”电影专利方批评男士杂志《GQ》出版谐星艾米·舒默的讽刺搞笑“星球大战”照片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_uk_strikes_syria" target="bbc-mirror">英国战机“未经授权”空袭叙利亚</a>
 </h2>
