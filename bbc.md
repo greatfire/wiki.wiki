@@ -21,7 +21,7 @@
 </h2>
 <p>美国加利福尼亚州南部发生森林火灾，山火迅速蔓延，迫使部分司机弃车逃离高速公路。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_bolivian_football_chief_arrested" target="bbc-mirror">波利维亚足协主席查韦斯因涉贪被捕</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
 </h2>
