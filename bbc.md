@@ -87,7 +87,7 @@
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>默克尔表示理解面临遣返威胁的巴勒斯坦女孩雷姆的处境，但同时形容“政治有时候很艰难”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_us_south_china_sea" target="bbc-mirror">“日本自卫队或在南海进行巡逻监视活动”</a>
 </h2>
