@@ -21,7 +21,7 @@
 </h2>
 <p>伊拉克官员说，该国一座城镇发生汽车爆炸，炸死120人，至少130人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_kenya_shopping_centre_reopen" target="bbc-mirror">肯尼亚购物中心遇袭两年后重新开幕</a>
 </h2>
