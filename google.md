@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://search.disconnect.me/"
+                <!-- <td><a href="http://www.gfsswy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
     </ul>
