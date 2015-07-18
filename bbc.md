@@ -45,7 +45,7 @@
 </h2>
 <p>波利维亚官员说，波利维亚足球协会主席卡洛斯·查韦斯因涉腐败指控而被当局逮捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
 </h2>
