@@ -27,7 +27,7 @@
 </h2>
 <p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_middleeast_saudi_hamas" target="bbc-mirror">沙特国王罕见会见哈马斯领导人</a>
 </h2>
