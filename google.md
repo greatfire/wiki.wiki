@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
