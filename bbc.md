@@ -27,7 +27,7 @@
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>各国议会相继通过最新希腊援助协议之后，落实协议的细节谈判所剩时间已不多。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_bookfair_forum_carolthatcher" target="bbc-mirror">“铁娘子”女儿香港书展与读者对话</a>
 </h2>
