@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/"
+                <!-- <td><a href="http://www.google-en.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="https://s.ets.cc/">https://s.ets.cc/</a></li>
-    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
+<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
     </ul>
