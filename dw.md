@@ -225,7 +225,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">细说德国的战后赔偿</a>
 </h2>
@@ -266,7 +266,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>

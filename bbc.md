@@ -27,7 +27,7 @@
 </h2>
 <p>美国加利福尼亚州南部发生森林火灾，山火迅速蔓延，迫使部分司机弃车逃离高速公路。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_bolivian_football_chief_arrested" target="bbc-mirror">波利维亚足协主席查韦斯因涉贪被捕</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>已故英国首相撒切尔女男爵之女卡洛在香港书展上与读者分享写作和人生体验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150717_business_google" target="bbc-mirror">谷歌市值上扬 猛增500亿美元</a>
 </h2>
