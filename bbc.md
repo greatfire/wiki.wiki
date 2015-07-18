@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
+</h2>
+<p>伊拉克官员说，该国一座城镇发生汽车爆炸，炸死120人，至少130人受伤。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_kenya_shopping_centre_reopen" target="bbc-mirror">肯尼亚购物中心遇袭两年后重新开幕</a>
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150718_queen_nazi_video" target="bbc-mirror">英女王“纳粹敬礼”视频曝光 白金汉宫“失望”</a>
+</h2>
+<p>英国《太阳报》公布女王伊丽莎白二世1930年代初做出纳粹敬礼动作的视频，白金汉宫表示失望。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_ji_baocheng" target="bbc-mirror">人民大学原校长纪宝成被留党察看</a>
 </h2>
 <p>中国人民大学原校长纪宝成因违纪已被内部通报，给予留党察看两年处分，并被取消副部级待遇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_world_outlook_india_iran" target="bbc-mirror">国际纵横：伊朗核协议给印度带来什么？</a>
-</h2>
-<p>伊朗同其他五大国签署了具有历史意义的协议，令德黑兰能够恢复同其他国家正常的贸易。但对印度来说，有喜有忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_indonesia_volcanos_airports" target="bbc-mirror">开斋节前夕印尼火山灰造成机场关闭</a>
-</h2>
-<p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
