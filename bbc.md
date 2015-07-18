@@ -21,7 +21,7 @@
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_sa_trains" target="bbc-mirror">南非约翰内斯堡火车相撞300伤</a>
 </h2>

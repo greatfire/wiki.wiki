@@ -17,6 +17,121 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G0wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊危机 中国疲软 美国银行依然赚得动</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%BA%E4%BA%86%E6%95%91%E5%B8%82%E4%B8%AD%E5%9B%BD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18584903" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为了救市，中国付出高昂的代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在股市急跌中，中国政府出手救市，暂时遏制住股指跳水，但也为此付出高昂的代价。现在，中国需要更长时间来修复受损的改革信誉，以及因为国家重拳干预而受冲击的投资情绪。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E9%80%80%E6%AC%A7%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%93%8D%E6%9C%89%E5%A4%9A%E5%A4%A7/a-18551536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊退欧的中国影响有多大？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊债务危机进入最危险，最关键的阶段。德国经济专家指出，如今希腊退出欧元区的可能性比以往任何时候都要大。如果希腊退出欧元，对中国会产生何种影响呢？ (30.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网)受到不利因素影响最严重的是高盛。该行今年第二季度的债券、外汇以及大宗商品贸易利润下跌了28%。高盛首席财务官施瓦茨(Harvey Schwartz)说，"很显然，希腊一直占据着新闻头条；像贷款、抵押这类的敏感业务，当然会受其影响。因此，第二季度的客户活动减少也就不足为怪了。"施瓦茨还指出，6月中旬以来中国股市跳水，也对投资者信心造成了影响。</p>
+<p>
+摩根大通则指出，该行债券以及外汇交易量下滑10%，其中希腊是主要因素。此外，美国银行在此领域交易量也下滑了9%，花旗银行则小幅下跌1%。</p>
+<p>
+摩根大通首席财务官雷克(Marianne Lake)表示，今年第二季度主要受到欧洲、中东以及非洲局势影响，导致债券抛售；而以希腊为主的政治及经济上的不确定性也构成了不利因素。银行界高管暗示，在这种环境下，很少有客户愿意入市并增加流动性、促进交易。</p>
+<p>
+<b>削减开支，利润不缩水</b></p>
+<p>
+不过，虽然都在不同程度上受到了不利影响，五家美国大型银行中，有四家的第二季度利润都不低于专家此前预期。其中，花旗银行的利润达48亿美元，远远超过去年同期的1.81亿美元。据了解，去年第二季度，花旗银行支出了37亿美元的律师费用，用于解决抵押贷款债券诉讼问题。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18593192/16430410" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16430410_404,00.jpg" alt="Citigroup Hauptquartier"></a>
+
+</div> <p>
+为了应对交易量下滑的局面，各大银行都采取了削减成本、提高消费者贷款等方法。与去年同期相比，花旗银行的开支缩减了三成；即便去除2014年巨额法律开支的因素，其开支也缩减了7%。美国银行的开支也缩减了25%。</p>
+<p>
+在此期间，各大银行裁去了数千个工作岗位，关闭了不少分支，并且减少了对非战略性企业的资金参与。花旗银行称，近一年来，公司在北美地区关闭了约15%的分支。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G0w7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德财长称自己“不恋栈”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因在希腊问题上持强硬立场而广受抨击的德国财政部长朔伊布勒（基民盟籍）对周六（7月18日）一期《明镜》周刊表示，他已做好在最极端情况下辞职的准备。他说，"政治家的责任源自职务，没有人能强迫他们"， "若有人尝试这么做，那么，我可以去见联邦总统，请求解职"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18593187/18583471" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18583471_404,00.jpg" alt="Belgien PK EZB Ecofin-Treffen der Finanzminister Wolfgang Schäuble" title="“若有必要，可以辞职”"></a>
+<p>“若有必要，可以辞职”</p>
+</div>
+<p>朔伊布勒同时明确表示，眼下他还未考虑走人。在回答明镜周刊的相关提问时，他反问记者，何以会提出这样的问题？近期来，因在有关如何解决濒临国家财政崩溃的希腊财政危机的谈判中立场强硬，这位德国财长受到激烈抨击。批评的声音不仅出自反对派，也来自执政伙伴-社民党。 </p>
+<p>
+朔伊布勒在《明镜》周刊登载的这一采访稿中承认，数星期来，在希腊问题上，他和默克尔总理的观点并不总是一致。不过，这位现年72岁的政治家指出，各人有不同观点，这属于民主，另外，在他和默克尔总理之间有一种处变不惊的关系，即：两人都知道，可以信赖对方。</p>
+<p>
+过去数天里，默克尔总理义无反顾，极力说服大家同意与希腊就第三个一揽子救助计划展开谈判；朔伊布勒则持谨慎态度。在此背景下，联邦财政部的一份文件引起轩然大波。该文件建议，作为一种解决方案，可考虑让希腊暂时退出欧元区。在联邦议院就是否同希腊展开相关谈判进行表决前一天，朔伊布勒本周四又作了类似表态。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18593187/18556347" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18556347_404,00.jpg" alt="Deutschland Bundestagsdebatte zu Griechenland Merkel und Schäuble" title="总理和财长的观点并不总相一致"></a>
+<p>总理和财长的观点并不总相一致</p>
+</div> <p>
+在《明镜》周刊的采访中，朔伊布勒再度为这一建议作了辩护。他表示，他从未说过，希腊应退出欧元区，而只是指出了一种可能性，即：雅典可以自主决定暂时退出问题。他强调，欧元区内减免债务决无可能，因为现行欧盟各协议不允许这么做。</p>
+<p>
+许多经济专家和政界人士认为，减免债务是使希腊从债务重负下脱身的唯一途径。</p>
+<p>
+昨天，德国联邦议院表决通过了关于向希腊提供第3个一揽子巨额救助计划谈判法案。朔伊布勒在表决前的议会辩论中表示，他将此视为给予希腊的最后一次机会。他对议员们说，"这是完成这个极其困难任务的最后一次尝试"。他同时强调，还存在着"我们能让谈判成功作结的机会"。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1FyRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国富豪在国外掀起购房热</a>
 </h2>
 <p>
@@ -813,50 +928,6 @@ rechts
 人权组织要求施泰因迈尔也谈及对民主的不同看法问题。"记者无疆界"组织表示，"虽然古巴的外交冰冻期解冻，但是迄今对媒体的控制和新闻检查丝毫没有放松。"施泰因迈尔应该利用与古巴接近的机会，提请注意被逮捕记者和博客作者的处境。</p>
 <p>
 德国外长结束访问，离开哈瓦那2天之后的7月20日，美国驻古巴大使馆将在两国关系冷冻54年之后重新开设。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0Bk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟财长向希腊援助亮出"绿灯"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社援引欧盟委员会主席容克(Jean-Claude Juncker)周四（7月16日）表示，欧盟财长理事会就欧委会提出的建议达成了共识。这笔援助资金最高额度为70亿欧元。雅典可以利用这笔资金向国际债权人偿还即将到期的拖欠款项。</p>
-<p>
-由此，希腊第三笔救助资金的谈判赢得了时间。</p>
-<p>
-欧洲央行也伸出了援助之手，向雅典再次提供紧急贷款。欧洲央行行长德拉吉（Mario Draghi）在法兰克福表示，欧洲央行对希腊的紧急流动性援助(ELA)上限将提高9亿欧元，这项政策的有效期为一个星期。他表示："在希腊问题上，如果未来走势依然如过去两天那么积极，我们愿意与希腊央行进行更为紧密地沟通，为希腊经济提供流动资金，同时削减希腊银行业的挤兑风险。"</p>
-<p>
-根据德新社的报道，希腊银行有望在近日恢复营业。根希腊国家电台援引业内人士称，各大银行可能将在下周一（7月20日）重新开门，不过部分资本管制措施将会保留。目前每个希腊人取现金额限制在每天60欧元。向国外汇款需要得到希腊央行和该国财政部的批准。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G06u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名FIFA高官已被引渡至美国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）瑞士已经向美国引渡了此前在苏黎世被捕的国际足联一名高层官员。瑞士司法部门已经证实，引渡工作已在本周三（7月15日）完成，不过并没有透露此人的姓名。许多美国媒体猜测，被引渡的是来自开曼群岛的国际足联副主席杰弗里·韦伯（Jeffrey Webb）。他还曾经担任过中北美及加勒比海地区足联主席。今年5月末，就在国际足联大会召开的前夕，
-<a href="http://dw.com/zh/fifa-%E5%A4%9A%E4%BA%8B%E4%B9%8B%E5%91%A8%E5%A4%A7%E4%BA%8B%E8%AE%B0/a-18486719">瑞士警方在苏黎世逮捕了7名国际足联高层</a>。</p>
-<p>
-另外6名被捕嫌犯反对被引渡到美国。</p>
-<p>
-这次引渡按照程序规定进行。瑞士司法部门表示："此人在苏黎世被交送给三名美国警方代表，在他们的护送被带到了纽约。"这名FIFA官员之前已经同意这项引渡措施。</p>
-<p>
-韦伯将会是一个宝贵的证人。这名前银行家在2012年接任杰克·沃纳（Jack Warner），成为中北美及加勒比海地区足联主席。直到他在苏黎世被捕，他被认为是争议人物、国际足联主席布拉特的一位支持者。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18590012/18478475" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18478475_404,00.jpg" alt="Jeffrey Webb " title="杰弗里·韦伯（Jeffrey Webb）被认为是布拉特的一位支持者"></a>
-<p>杰弗里·韦伯（Jeffrey Webb）被认为是布拉特的一位支持者</p>
-</div>
-<p>布拉特今年再次当选国际足联主席的四日后宣布辞去职务。国际足联执行委员会召开紧急会议后决定，新一届足联主席选举将于7月20日在苏黎世举行。</p>
-<p>
-5月27日被逮捕的7名FIFA高官中还包括国际足联副主席菲格雷多（Eugenio Figueredo）、哥斯达黎加足协华裔主席爱德华多·李（Eduardo Li）、尼加拉瓜足协前主席胡里奥·罗恰（Julio Rocha ）、中北美及加勒比海足联主席前助理、考斯塔斯·塔卡斯（Costas Takkas ）、委内瑞拉足协主席拉法埃尔·埃斯基维尔（Rafael Esquivel ）和巴西足协前主席若泽·马利亚·马林（Jose Maria Marin ）。逮捕行动是应美国司法当局及检察官要求进行。美方指控被捕的7人以及另外8名嫌疑人涉嫌受贿1.5亿美元。本月初，美国向瑞士发出了引渡这七名国际足联官员的请求。</p>
 
 </p>
 <p>
