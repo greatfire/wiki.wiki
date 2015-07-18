@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://goge.ml/"
+                <!-- <td><a href="http://g.openibm.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
-    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
     </ul>
