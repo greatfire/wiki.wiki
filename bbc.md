@@ -21,7 +21,7 @@
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>波利维亚官员说，波利维亚足球协会主席卡洛斯·查韦斯因涉腐败指控而被当局逮捕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
 </h2>
