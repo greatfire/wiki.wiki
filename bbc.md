@@ -33,7 +33,7 @@
 </h2>
 <p>就在希腊政府与债权国正式将就如何落实援助协议的细节展开谈判之际，前财长雅尼斯·瓦鲁法基斯表示，希腊的经济改革“将失败”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_california_fire_cajon-pass" target="bbc-mirror">美国加州山林大火州际高速部分关闭</a>
 </h2>
