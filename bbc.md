@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_spain_ghost_airport_sale" target="bbc-mirror">西班牙“幽灵机场”1万欧元低价拍卖</a>
+</h2>
+<p>一个由中国投资者为主体的国际投资集团在西班牙雷阿尔机场破产拍卖中以1万欧元（7,000英镑）的出价胜出。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_saudi_is_suspects_held" target="bbc-mirror">沙特阿拉伯逮捕431名伊斯兰国嫌疑人</a>
 </h2>
 <p>沙特阿拉伯官员表示，安全部队逮捕了431名涉嫌策划攻击清真寺的伊斯兰国激进分子。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_uk_strikes_syria" target="bbc-mirror">英国战机“未经授权”空袭叙利亚</a>
 </h2>
 <p>英国国防部承认，尽管未经议会授权，皇家空军仍已参加空袭叙利亚伊斯兰国目标的行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_health_sugar" target="bbc-mirror">视频：科学家提出饮食加糖限量新规定</a>
-</h2>
-<p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
