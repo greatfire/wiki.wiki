@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://goge.ml/"
+                <!-- <td><a href="http://gl.impress.pw/page?q="
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
     </ul>

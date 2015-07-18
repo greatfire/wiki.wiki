@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_kenya_shopping_centre_reopen" target="bbc-mirror">肯尼亚购物中心遇袭两年后重新开幕</a>
+</h2>
+<p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
 <p>中国人民银行等十个部委在7月18日发布互联网金融发展指导意见，表示会鼓励金融机构设立互联网银行、证券、保险等业务平台。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_japan_drug_death" target="bbc-mirror">又一名日本毒贩在中国被处死</a>
 </h2>
 <p>一名60多岁的日本男子因贩毒在中国广东被执行死刑。这是过去4年来第6名日本人因在中国贩毒被处死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_japan_olympics" target="bbc-mirror">日本放弃2020东京奥运会主会场设计方案</a>
-</h2>
-<p>日本政府决定不再使用颇受争议的2020年奥运会和残奥会主会场设计方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
