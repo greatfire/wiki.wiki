@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_saudi_is_suspects_held" target="bbc-mirror">沙特阿拉伯逮捕431名伊斯兰国嫌疑人</a>
+</h2>
+<p>沙特阿拉伯官员表示，安全部队逮捕了431名涉嫌策划攻击清真寺的伊斯兰国激进分子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lung_ying_tai" target="bbc-mirror">龙应台香港演讲：历史不能永远被掩盖</a>
 </h2>
 <p>台湾前文化部部长龙应台在香港演讲，指政权不能永远掩盖历史，如果没有智慧处理历史的话，将来可能付出更大的代价。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_health_sugar" target="bbc-mirror">视频：科学家提出饮食加糖限量新规定</a>
 </h2>
 <p>英国科学家提出公众饮食最新建议，在饮食中加入糖的成分不能超过人体总卡路里摄入量的5%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_german_vote_yes" target="bbc-mirror">希腊危机：德国国会通过最新援救案</a>
-</h2>
-<p>尽管面对民间和政界强烈不满，总理默克尔仍成功说服德国国会通过希腊援助案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
