@@ -21,7 +21,7 @@
 </h2>
 <p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooter_war_text" target="bbc-mirror">美海军枪击案凶手案前发布圣战短信</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国《太阳报》公布女王伊丽莎白二世1930年代初做出纳粹敬礼动作的视频，白金汉宫表示失望。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
