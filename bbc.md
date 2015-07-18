@@ -45,7 +45,7 @@
 </h2>
 <p>沙特阿拉伯官员表示，安全部队逮捕了431名涉嫌策划攻击清真寺的伊斯兰国激进分子。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lung_ying_tai" target="bbc-mirror">龙应台香港演讲：历史不能永远被掩盖</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150718_queen_nazi_video" target="bbc-mirror">英女王“纳粹敬礼”视频曝光 白金汉宫“失望”</a>
 </h2>
