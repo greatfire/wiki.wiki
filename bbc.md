@@ -21,7 +21,13 @@
 </h2>
 <p>台湾前文化部部长龙应台在香港演讲，指政权不能永远掩盖历史，如果没有智慧处理历史的话，将来可能付出更大的代价。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_foreigners_terror_video" target="bbc-mirror">被捕外国游客“看的是成吉思汗纪录片”</a>
+</h2>
+<p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民的发言人表示，他们其实只是在观看成吉思汗纪录片而已。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_greece_german_vote_yes" target="bbc-mirror">希腊危机：德国国会通过最新援救案</a>
 </h2>
 <p>尽管面对民间和政界强烈不满，总理默克尔仍成功说服德国国会通过希腊援助案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
-</h2>
-<p>新一轮关于功夫巨星李小龙的收藏品展览在香港文化博物馆开幕，在两年前启动的李小龙展览基础上，新加入的展览部分是一名来自美国旧金山的收藏家超过40年的累积和人生经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
