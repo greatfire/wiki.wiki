@@ -57,7 +57,7 @@
 </h2>
 <p>“星球大战”电影专利方批评男士杂志《GQ》出版谐星艾米·舒默的讽刺搞笑“星球大战”照片。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_uk_strikes_syria" target="bbc-mirror">英国战机“未经授权”空袭叙利亚</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>尽管面对民间和政界强烈不满，总理默克尔仍成功说服德国国会通过希腊援助案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利最近被其情人举报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150717_vid_merkel_reem" target="bbc-mirror">视频：默克尔言语直率 难民当场飙泪</a>
 </h2>
