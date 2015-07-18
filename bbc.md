@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_bolivian_football_chief_arrested" target="bbc-mirror">波利维亚足协主席查韦斯因涉贪被捕</a>
+</h2>
+<p>波利维亚官员说，波利维亚足球协会主席卡洛斯·查韦斯因涉腐败指控而被当局逮捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150717_press" target="bbc-mirror">&quot;中国年轻人说话了：他们渴望性”</a>
 </h2>
 <p>一对青年男女在北京一家优衣库商店的试衣间内做爱的视频被网管拿下了。但中国青年对性自由的追求不会停止。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_merkal_greece_mp_depbate" target="bbc-mirror">希腊债务危机：德国议会辩论拯救方案</a>
-</h2>
-<p>德国议员开始辩论一项是否允许同希腊就860亿欧元拯救计划进行谈判的动议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
