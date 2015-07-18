@@ -27,7 +27,7 @@
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
