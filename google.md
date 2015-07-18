@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://gg.avpn.cc/"
+                <!-- <td><a href="http://fkdd.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
     <li><a href="https://www.sssis.org/">https://www.sssis.org/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
