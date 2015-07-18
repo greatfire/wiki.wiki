@@ -66,7 +66,7 @@
 经济学家辛恩（Hans-Werner Sinn）对《帕绍新报》（Passauer Neue Presse）表示，所有的新一轮救助行动都将"毫无价值"，并且"永远不会偿还"。　</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G10M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德中法治国家对话“毫无意义”</a>
 </h2>
@@ -286,7 +286,7 @@
 在此期间，各大银行裁去了数千个工作岗位，关闭了不少分支，并且减少了对非战略性企业的资金参与。花旗银行称，近一年来，公司在北美地区关闭了约15%的分支。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0w7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德财长称自己“不恋栈”</a>
 </h2>
@@ -323,7 +323,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1FyRs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国富豪在国外掀起购房热</a>
 </h2>
