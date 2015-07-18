@@ -93,7 +93,7 @@
 </h2>
 <p>穆斯林开斋节假期前夕，印度尼西亚两座火山爆发带来的火山灰造成五座机场关闭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_japan_drug_death" target="bbc-mirror">又一名日本毒贩在中国被处死</a>
 </h2>
