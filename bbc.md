@@ -33,13 +33,13 @@
 </h2>
 <p>台湾前文化部部长龙应台在香港演讲，指政权不能永远掩盖历史，如果没有智慧处理历史的话，将来可能付出更大的代价。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_foreigners_terror_video" target="bbc-mirror">被捕外国游客“看的是成吉思汗纪录片”</a>
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民的发言人表示，他们其实只是在观看成吉思汗纪录片而已。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>就在希腊政府与债权国正式将就如何落实援助协议的细节展开谈判之际，前财长雅尼斯·瓦鲁法基斯表示，希腊的经济改革“将失败”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_california_fire_cajon-pass" target="bbc-mirror">美国加州山林大火州际高速部分关闭</a>
 </h2>
