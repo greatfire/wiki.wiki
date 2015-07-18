@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_middleeast_saudi_hamas" target="bbc-mirror">沙特国王罕见会见哈马斯领导人</a>
+</h2>
+<p>沙特国王萨尔曼罕见会见了巴勒斯坦激进组织哈马斯领导人梅沙尔，章显中东格局变迁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_france_scouts_15000_rescue" target="bbc-mirror">法东1.5万野营青少年风暴中获救</a>
+</h2>
+<p>在法国参加童子军宿营活动的15000名青少年，经历一夜风暴雷电侵袭后获救。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooting_death_5" target="bbc-mirror">美国海军枪击案死亡数字升至五人</a>
+</h2>
+<p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_spain_ghost_airport_sale" target="bbc-mirror">西班牙“幽灵机场”1万欧元低价拍卖</a>
 </h2>
 <p>一个由中国投资者为主体的国际投资集团在西班牙雷阿尔机场破产拍卖中以1万欧元（7,000英镑）的出价胜出。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_hk_bookfair_forum_carolthatcher" target="bbc-mirror">“铁娘子”女儿香港书展与读者对话</a>
 </h2>
 <p>已故英国首相撒切尔女男爵之女卡洛在香港书展上与读者分享写作和人生体验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150717_business_google" target="bbc-mirror">谷歌市值上扬 猛增500亿美元</a>
-</h2>
-<p>美国科技巨头谷歌（Google）股价在华尔街上扬，市值猛增500亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/07/150717_ent_starwar_gq" target="bbc-mirror">《GQ》拍谐星搞笑不成反被批侵权</a>
-</h2>
-<p>“星球大战”电影专利方批评男士杂志《GQ》出版谐星艾米·舒默的讽刺搞笑“星球大战”照片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150717_uk_strikes_syria" target="bbc-mirror">英国战机“未经授权”空袭叙利亚</a>
-</h2>
-<p>英国国防部承认，尽管未经议会授权，皇家空军仍已参加空袭叙利亚伊斯兰国目标的行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
