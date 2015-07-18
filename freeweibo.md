@@ -120,7 +120,7 @@
 </h2>
 <p>//@一品泥人:转发微博</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3865717063025554" target="freeweibo-mirror">分享图片这又咋了？？[群体围观][群体围观][群体围观][群…</a>
 </h2>
