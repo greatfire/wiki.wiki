@@ -21,7 +21,7 @@
 </h2>
 <p>美国加利福尼亚州南部发生森林火灾，山火迅速蔓延，迫使部分司机弃车逃离高速公路。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_bolivian_football_chief_arrested" target="bbc-mirror">波利维亚足协主席查韦斯因涉贪被捕</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>尽管面对民间和政界强烈不满，总理默克尔仍成功说服德国国会通过希腊援助案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_bruce_lee_exhibition_hk" target="bbc-mirror">李小龙展览：美籍华人收藏家的40年珍品</a>
 </h2>
