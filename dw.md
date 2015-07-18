@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G14t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“Super Bayern”访华首战告捷</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在访华期间进行的首场比赛中，拜仁慕尼黑没有让诸多中国粉丝失望。当地时间周六晚间，拜仁在"鸟巢"体育场49000名观众的注视下4：1大胜西班牙瓦伦西亚队，其中德国国脚穆勒梅开二度，蒂亚戈和莱万多夫斯基也分别获得入球。此外，拜仁还曾获得多次破门良机，如果善加把握，比分差距可能会更大。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18593731/18593534" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18593534_404,00.jpg" alt="FC Bayern München in China"></a>
+
+</div>
+<p>拜仁主教练瓜迪奥拉赛后表示，天气和场地条件都很理想，球队表现也很棒。本场比赛瓜迪奥拉先后派遣20名球员上场，但主力门将诺伊尔因为轻伤而没有出赛。队长拉姆在右路替代同样因伤休战的罗本，表现亮眼。而本赛季新近加盟的道格拉斯·科斯塔在左翼也有不俗表现，瓜迪奥拉对这名巴西新援赞赏有加。</p>
+<p>
+<b>中国粉丝力挺拜仁</b></p>
+<p>
+由于目前正值德甲夏休期间，因此德国媒体对拜仁慕尼黑的热身赛旅程也颇为关注。德国专业足球媒体《踢球者》（Kicker）甚至派出首席记者威尔德（Karlheinz Wild）专程随行报道。</p>
+<p>
+相对于场内竞技层面而言，德国媒体更为感兴趣的是拜仁在中国的受欢迎程度。中国球迷在球场内外追逐拜仁球星的热情，让拜仁队长拉姆印象深刻。他对《踢球者》表示，连球队安顿的宾馆里都气氛热烈。此外，中国球迷在球场内用德语集体高呼"Super Bayern! Super Bayern!"(超级拜仁！超级拜仁！)的画面也登上了拜仁慕尼黑的官方推特。</p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="de" dir="ltr">Super Bayern, Super Bayern, hey, hey! <a href="https://twitter.com/hashtag/FCBVCF?src=hash">#FCBVCF</a> 3-1 (65') <a href="https://twitter.com/hashtag/AudiFCBtour?src=hash">#AudiFCBtour</a>
+<a href="https://t.co/uCVVE3XA1S">https://t.co/uCVVE3XA1S</a></p>— FC Bayern München (@FCBayern) <a href="https://twitter.com/FCBayern/status/622390084076089344">July 18, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+德国媒体普遍认为，拜仁慕尼黑本次赛季备战阶段前往中国是出于公关宣传目的。但如何在商业活动和赛季准备之间达到良好平衡，不少人对此颇有疑虑。尽管如此，拜仁俱乐部主席鲁梅尼格认为，全队迄今为止在球场内外的表现和状态都不错。</p>
+<p>
+拜仁慕尼黑全队将在周日前往上海，周二在当地与意甲球队国际米兰进行一场比赛。两天后，拜仁将在广州迎来本次中国之行的最后一场比赛，对手是东道主广州恒大。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G13m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">银行停业导致希腊损失30亿欧元</a>
 </h2>
 <p>
@@ -66,7 +103,7 @@
 经济学家辛恩（Hans-Werner Sinn）对《帕绍新报》（Passauer Neue Presse）表示，所有的新一轮救助行动都将"毫无价值"，并且"永远不会偿还"。　</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G10M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德中法治国家对话“毫无意义”</a>
 </h2>
@@ -357,7 +394,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0t2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈梅内伊又发狠话</a>
 </h2>
@@ -907,45 +944,6 @@ rechts
 <strong>如何最终澄清事实？</strong></p>
 <p>
 马来西亚要求，将MH17坠落事件交由一个联合国特别法庭审理。上周，该国为此向联合国安理会提交了一份决议草案。该草案要求依据联合国宪章第7条设立特别法庭，并规定，若出现对该法庭澄清努力的抗拒行为，联合国可以采取制裁，使特别法庭的工作能够继续。荷兰已表示支持这一建议。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0Tc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">各地纪念MH17坠机事件遇难者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"大量物体以极高的速度"从外部穿透机身，--这是来自荷兰的调查人员正在撰写的报告初稿对飞机坠落原因极为中性的描述。如果用更直接的语言说，这表明一年前在乌克兰东部失事的马航MH17客机是被击落的。这架航班当时正在从阿姆斯特丹飞往吉隆坡的途中，机上298人全部遇难，其中荷兰人居多。</p>
-<p>
-在这一悲剧发生一周年的日子，哀伤和愤怒再次涌上人们心头。荷兰本周五为遇难者举行了悼念活动。荷兰首相吕特（Mark Rutte）以及其他遇难者原籍国家驻荷兰的大使出席活动。</p>
-<p>
-<b>"</b><b>蓄意击落</b><b>"</b></p>
-<p>
-遇难者中有38名澳大利亚人。该国总理阿博特（Tony Abbot）为一座特为此次坠机事件遇难者修建的纪念碑揭幕。阿博特在仪式前对美国广播公司（ABC）表示，MH17客机是被得到俄罗斯方面支持的乌克兰反叛武装"蓄意击落"的。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18591420/18581625" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18581625_401,00.jpg" alt="Ukraine Absturzort der MH17 " title="MH17残骸（2014年7月图片资料）"></a>
-<p>MH17残骸（2014年7月图片资料）</p>
-</div> <p>
-在悼念的同时，始终困扰人们的问题依然是，谁应该为这一灾难承担责任？事情究竟是如何发生的？时至今日，有关细节仍在不时被披露。澳大利亚媒体周五公开一段视频，据称是亲俄罗斯的乌克兰分离武装分子在飞机坠落后不久在失事现场的镜头。</p>
-<p>
-<b>"</b><b>谁让他们从这里飞的？</b><b>"</b></p>
-<p>
-在这段显然是用手机拍摄的视频里，可以看到仍在燃烧的飞机残骸和乘客的行李箱。几名看似分离武装成员的男子打开散落在地上的背包，从中拿出衣物，还拿起一些小电器。其间还能听到有人在打电话，一名对话者说，这是一架民航飞机，死者都是外国人。一个声音说："谁允许他们从这条通道飞行的？"澳大利亚外长毕晓普（Julie Bishop）表示："这些画面让人作呕。"但她也承认，无法核实有关视频的真实性。</p>
-<p>
-<b>"</b><b>理应得到公正的说法</b><b>"</b></p>
-<p>
-德国外长施泰因迈尔（Frank-Walter Steinmeier）要求对这一空难进行全面彻底的调查。他表示，无论是直接还是间接造成这一后果的人都应该为此承担法律责任。在遇难者中也有4名德国公民。</p>
-<p>
-多个国家要求联合国设立特别法庭，调查MH17失事的背景原因。这一建议首先由马来西亚提出，之后得到荷兰的支持，现在英国也表达了同样的态度。英国外交大臣哈蒙德（Philip Hammond）认为，"298名无辜被夺去生命的人"理应得到一个公正的说法。</p>
-<p>
-俄罗斯总统普京在周四同荷兰首相吕特通话时，则强烈反对设立联合国特别法庭的计划。克里姆林宫表示，这一建议"为时过早，是非建设性的"。在乌克兰冲突的背景下，莫斯科和西方在这一事件的调查过程中的立场分歧显而易见。</p>
-<p>
-到目前为止的调查显示，这架波音777客机是被一枚防空导弹击中坠毁的。乌克兰政府和西方认为导弹系乌境内的亲俄罗斯反叛武装发射，而莫斯科则称乌克兰政府军应为此负责。</p>
 
 </p>
 <p>
