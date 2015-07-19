@@ -45,7 +45,7 @@
 </h2>
 <p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
 </h2>
