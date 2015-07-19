@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.qiasou.com/"
+                <!-- <td><a href="https://guge.droider.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+<li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
     <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     </ul>
