@@ -69,7 +69,7 @@
 </h2>
 <p>美军太平洋舰队新任司令斯威夫特乘坐美军P8A海神式反潜侦察机在南海空域巡航，历时7小时，以了解这款巡侦察机的性能.</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_south_korea_hacking" target="bbc-mirror">韩国电话窃听丑闻发酵 情报局特工自杀</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国首相卡梅伦表示，英国将致力于与美国联手，摧毁极端组织“伊斯兰国”在伊拉克和叙利亚建立的“哈利法”政权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_kmt_nomination" target="bbc-mirror">洪秀柱﹕若当选台湾总统将遵循九二共识</a>
 </h2>
