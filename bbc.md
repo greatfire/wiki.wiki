@@ -33,7 +33,7 @@
 </h2>
 <p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>韩国警方证实，在山间公路的汽车内发现一名韩国国家情报局雇员的尸体，显然是自杀身亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
 </h2>
