@@ -33,7 +33,7 @@
 </h2>
 <p>沙特国王萨尔曼罕见会见了巴勒斯坦激进组织哈马斯领导人梅沙尔，章显中东格局变迁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_france_scouts_15000_rescue" target="bbc-mirror">法东1.5万野营青少年风暴中获救</a>
 </h2>
