@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1Fr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">DW记者72变 探班《国土安全》</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）我已经崩溃了。来来去去87封邮件，网上查了大量资料，打了无数个电话，我还是无法去探访《国土安全》摄制组。今年6月起，《国土安全》第5季在柏林拍摄。这是美国电视剧首次全季在德国境内拍摄。</p>
+<p>
+《国土安全》对于美剧爱好者们是"必赏之物"。金球奖和艾美奖尽悉被它摘取。剧中女主中情局躁郁症女探员Carrie Mathison让人过目不忘。我想进入剧组跟Carrie Mathison的扮演者Claire Danes做个采访，我想和她聊聊。可是！我的采访提纲遭拒了。</p>
+<p>
+作为记者我就靠着信息活呢。通常情况下，整理信息比调查信息费事得多。但遇到《国土安全》之后，情况来了个180度大转弯。</p>
+<p>
+我的调查工作最先从Google开始，凡是跟《国土安全》沾边的信息，Google都会通过邮件的形式发给我。自从订阅后，我的手机就"叮叮"地响个没完。</p>
+<p>
+后来我在地方报纸上看到一则报道，说是《国土安全》剧组招募大约1000名群众演员。然后我就给招募群众演员的中介公司打电话，结果他们非说不是给《国土安全》找演员。</p>
+<p>
+在网上写的也只是给一部"合拍片"找路人甲乙丙丁。德国一家电影学院的老师Timo Gößler说，这种做法也不是不常见，省得招来的全是粉丝。</p>
+<p>
+试镜的时间，我跑去和那些参与者聊天。其实这些来试镜的也都在下面传，说是要拍摄的是个美国片。</p>
+<p>
+不过话说《国土安全》第5季到底在哪儿拍呢？我看见有人在Twitter上写，说是《国土安全》正在柏林施特格利茨（Steglitz）拍。然后我就在Twitter上问这个人，拍摄工作是不是会延续几天？等啊等啊等，等了好几天也没人回应我。我觉得挺丢人也挺沮丧的，就把这条问询赶紧删了。</p>
+<p>
+我觉得这种情况下我跟女主Carrie有一拼。恐怖分子就在眼前了，但是还是让他们跑了。</p>
+<p>
+电影学院老师Timo Gößler说，《国土安全》前几季都是取材现实政治生活。如果在拍摄制作过程中发现剧本内容和现实重叠了，那么就得重写剧本。所以这也是为什么尽可能少地向外界透露剧情的原因之一。</p>
+<p>
+过了几天，一个同事告诉我柏林夏洛滕堡宫区一条街上正在拍电影。如果是平常，我绝不会在意这条消息，因为柏林街头经常可以看到形形色色的摄制组。不过这一次情况完全不同。</p>
+<p>
+那条正在拍电影的大街克拉梅尔大街（Cramerstraße）是一条相当幽静的街道。附近都是住宅楼。我跑去那条街一探究竟。街边停着好几辆涂着"Catering"字样的大卡车。有一栋楼的对面摆放着巨大的聚光灯。这儿是不是正在拍《国土安全》呢？我坐在街边，吃着手上的冰淇淋，等了半天，但是没看到熟脸。</p>
+<p>
+突然，我看见扮演Carrie上司Saul Berenson的演员Mandy Patinkin。老头一闪而过，前后也就只有几秒钟的时间。我来不及拍照，但绝对认清了他的脸。</p>
+<p>
+紧跟着女主Carrie也出现了，距离我不过10米。我正要按相机的快门，剧组的一个工作人员突然站到我身后，我还是按下快门。那个工作人员恶狠狠地瞪了我一眼。</p>
+<p>
+这一段戏究竟怎么拍的，我当然没机会看见。因为大部分内容都是在楼里拍得，我看到的唯一一幕，就是女主Carrie从楼门里走出来，短暂停留片刻，然后继续往前走。这一场景重复拍摄了几次。拍完之后，排演Carrie的Claire Danes乘坐一辆黑色SUV绝尘而去。</p>
+<p>
+我的手机到现在为止还经常"叮叮"地响。《国土安全》再次被艾美奖提名。</p>
+<p>
+各位读者朋友，如果您掌握了有关《国土安全》第5季秘密拍摄的内幕，欢迎向我们曝料啊！</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成吉思汗纪录片惹误会？</a>
 </h2>
 <p>
@@ -49,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1CQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾总统大选  "小辣椒"PK"小英"</a>
 </h2>
@@ -858,44 +899,6 @@ rechts
 </div>
 <p>
 路透社援引南非国际关系与合作部发言人基奎特（Nelson Kgwete）称，这5名南非人将于周六离开中国。他说，中国政府没有给出这组人被拘原因的任何解释。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这9人（5名南非人、3名英国人、1名印度人）的获释意味着这一引起国际哗然的事件画上了句点，路透社这样报道说。</p>
-<p>
-上周末在内蒙被逮捕的20人当时正在中国进行为期47天的旅行。当局表示，这些人有触犯法律嫌疑。被逮捕后，11人随后获释，并于本周被驱逐出境。其中较为年长的9人被拘留。当时有担心这9人可能面临刑事起诉。</p>
-<p>
-南非慈善机构"赠物者基金会"（Gift of the Givers Foundation）代表被拘者家属向媒体表示，中国执法部门早些时候通知被拘者所属国政府，一行人中的几名在酒店观看了涉及被禁组织的"恐怖主义"视频。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18592090/16105028" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16105028_404,00.jpg" alt="Moderne Geisterstädte"></a>
-
-</div> <p>
-该慈善机构发言人苏里曼（Sooliman）此前向媒体表示，被拘者中包括数名医生和商人，与其所在慈善机构没有直接关系。其中一名被拘者家属向他们请求帮助。</p>
-<p>
-苏里曼说，没有得到有关所谓该组织成员观看视频的信息。</p>
-<p>
-"这些人与恐怖主义没有关联，在他们自己国家也没有犯罪记录"，"赠物者基金会"在本周的一份声明中说。 该基金会在社交媒体上表示，南非5人将于周五返程。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">China detains South African tour group. Five South Africans returning tomorrow. Details here: <a href="https://t.co/fFXKOkQzGc">https://t.co/fFXKOkQzGc</a></p>— Gift of the Givers (@GiftoftheGivers) <a href="https://twitter.com/GiftoftheGivers/status/621667531963662337">July 16, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-路透社援引南非国际关系与合作部发言人基奎特（Nelson Kgwete）称，这5名南非人将于周六离开中国。他说，中国政府没有给出这组人被拘原因的任何解释。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
