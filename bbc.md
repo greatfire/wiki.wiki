@@ -21,7 +21,7 @@
 </h2>
 <p>比赛开始不久，澳洲选手、曾经三次落得世界冠军的范宁遭遇鲨鱼攻击落水，当时，电视正在直播.....</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_mitsubishi_apology_pow" target="bbc-mirror">日本三菱公司将向二战美国战俘道歉</a>
 </h2>
