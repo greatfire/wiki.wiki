@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://luoli.science/"
+                <!-- <td><a href="http://www.googke.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+<li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
     </ul>
