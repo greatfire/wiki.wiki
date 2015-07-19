@@ -51,7 +51,7 @@
 </h2>
 <p>国际足球联合会（FIFA）前副主席杰弗吉·韦伯（Jeffrey Webb）否认与国际足联管理层间规模庞大的贪污丑闻有关。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_ana_taiwan_kmt_nomination" target="bbc-mirror">特稿：洪秀柱成为国民党总统候选人之后</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
 </h2>
