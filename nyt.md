@@ -92,7 +92,7 @@
 </h2>
 <p>1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。摘要：1942到1944年，奥斯卡•格勒宁在奥斯威辛集中营为纳粹党效力。在周三的审判中，德国法院认定他对30万犹太人被屠杀负有责任，因为每个德国人都有能力做出选择。“你有思考的自由，但你却申请加入党卫军，”法官在宣判时说。LÜNEBURG, Germany — In what is likely to be among the last chances to bring justice for the Holocaust, a German court ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/health/20150716/cc16soccer/" target="nyt-mirror">禁止头球，足球运动会更安全吗？（英文）</a>
 </h2>
