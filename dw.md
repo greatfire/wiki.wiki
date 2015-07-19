@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1Gw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民少女引发移民问题讨论</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧波曼（Thomas Oppermann）接受《世界报》周日版采访时表示："如果我们一方面需要更多的年轻人，而另一方面，年轻的、已融入德国社会的难民又面临驱逐出境的危险，那么德国的一些做法从根本上就是错的。"</p>
+<p>
+他还说："因此我希望德国能够出台《移民法》，让移民们能迅速、清楚地知道自己是否有资格留在德国。勤奋的、愿意融入到德国社会的年轻人，我们必须对他们敞开欢迎的怀抱，而不是设置阻碍。"</p>
+<p>
+这位社民党人士还表示，在学校学习了流利德语的儿童应留在德国。</p>
+<p>
+本周三（7月15日），默克尔与一名14岁的巴勒斯坦少女丽姆（Reem）进行了对话。在这场"公民对话"中，4年前从黎巴嫩来到德国的丽姆表达了自己对可能无法留在德国的担忧。默克尔对此表示理解，但同时也明确的指出，有时，政治就是很残酷，黎巴嫩的巴勒斯坦难民营里有成千上万的人。如果我们说"你们都来吧"、"包括非洲的难民"，德国将无法承受。这名少女随后悲伤地啜泣。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/Ji0D_aSUG8A" frameborder="0" allowfullscreen></iframe></div> <p>
+基社盟和基民盟都对《移民法》持有保留意见。德国联邦家庭部长施威斯希（Manuela Schwesig，社民党）表示自己深受丽姆的震动。她说："这个女孩的命运让我感动，这个事情也展示了难民儿童在德国的绝望情况。所以我们应该修改滞留法案。我们也应该给在德国上学，结交了新朋友的孩子提供一个未来。"</p>
+<p>
+德国雇主联合会（BDA）的一名发言人向媒体表示，经济景气也给难民提供了工作机会。许多企业都缺少学徒人员："难民如果能尽快实现经济独立，这将给所有人都带来益处。"</p>
+<p>
+德国联邦劳工局领导层的莱蒙特·贝克（Raimund Becker）表示，在难民中不乏医生、工程师等高学历人才。他们可以申请蓝卡，获得德国的居留许可。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1Fr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">DW记者72变 探班《国土安全》</a>
 </h2>
 <p>
@@ -56,7 +78,7 @@
 各位读者朋友，如果您掌握了有关《国土安全》第5季秘密拍摄的内幕，欢迎向我们曝料啊！</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1EC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成吉思汗纪录片惹误会？</a>
 </h2>
@@ -187,7 +209,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0q9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊内阁改组 齐普拉斯排除“极左派”</a>
 </h2>
@@ -870,35 +892,6 @@ rechts
 <p>
 作者：Michael Marek</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“违禁视频”外国游客称观看了成吉思汗纪录片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这9人（5名南非人、3名英国人、1名印度人）的获释意味着这一引起国际哗然的事件画上了句点，路透社这样报道说。</p>
-<p>
-上周末在内蒙被逮捕的20人当时正在中国进行为期47天的旅行。当局表示，这些人有触犯法律嫌疑。被逮捕后，11人随后获释，并于本周被驱逐出境。其中较为年长的9人被拘留。当时有担心这9人可能面临刑事起诉。</p>
-<p>
-南非慈善机构"赠物者基金会"（Gift of the Givers Foundation）代表被拘者家属向媒体表示，中国执法部门早些时候通知被拘者所属国政府，一行人中的几名在酒店观看了涉及被禁组织的"恐怖主义"视频。</p>
-<p>
-该慈善机构发言人苏里曼（Sooliman）此前向媒体表示，被拘者中包括数名医生和商人，与其所在慈善机构没有直接关系。其中一名被拘者家属向他们请求帮助。</p>
-<p>
-苏里曼说，没有得到有关所谓该组织成员观看视频的信息。</p>
-<p>
-"这些人与恐怖主义没有关联，在他们自己国家也没有犯罪记录"，"赠物者基金会"在本周的一份声明中说。 该基金会在社交媒体上表示，南非5人将于周五返程。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">China detains South African tour group. Five South Africans returning tomorrow. Details here: <a href="https://t.co/fFXKOkQzGc">https://t.co/fFXKOkQzGc</a></p>— Gift of the Givers (@GiftoftheGivers) <a href="https://twitter.com/GiftoftheGivers/status/621667531963662337">July 16, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-路透社援引南非国际关系与合作部发言人基奎特（Nelson Kgwete）称，这5名南非人将于周六离开中国。他说，中国政府没有给出这组人被拘原因的任何解释。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

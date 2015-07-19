@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/"
+                <!-- <td><a href="http://banbu.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+<li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
-    <li><a href="http://www.geekgle.com/schhp">http://www.geekgle.com/schhp</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
     </ul>
