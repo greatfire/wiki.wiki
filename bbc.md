@@ -57,7 +57,7 @@
 </h2>
 <p>沙特阿拉伯官员表示，安全部队逮捕了431名涉嫌策划攻击清真寺的伊斯兰国激进分子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lung_ying_tai" target="bbc-mirror">龙应台香港演讲：历史不能永远被掩盖</a>
 </h2>

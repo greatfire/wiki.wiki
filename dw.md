@@ -29,7 +29,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G14t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“Super Bayern”访华首战告捷</a>
 </h2>
@@ -729,7 +729,7 @@ rechts
 路透社援引南非国际关系与合作部发言人基奎特（Nelson Kgwete）称，这5名南非人将于周六离开中国。他说，中国政府没有给出这组人被拘原因的任何解释。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0eQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">九名外国游客获释 “违禁视频”事件告终</a>
 </h2>
@@ -767,7 +767,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G0V0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会同意就“希腊援助3.0”展开谈判</a>
 </h2>
