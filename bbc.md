@@ -57,7 +57,7 @@
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民，其中一人发表声明反驳中国警方“恐怖活动”指控。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_film_taoism" target="bbc-mirror">文艺创作引争议 《道士下山》被谴责</a>
 </h2>
