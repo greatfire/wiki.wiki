@@ -51,7 +51,7 @@
 </h2>
 <p>日本三菱公司一名高层在洛杉矶举行的一个仪式上，将向二战期间服劳役的美国战俘道歉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>韩国警方证实，在山间公路的汽车内发现一名韩国国家情报局雇员的尸体，显然是自杀身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
 </h2>
