@@ -680,7 +680,7 @@
       
       </p>
 <p>
-	<small> ============== 14天前</small>
+	<small> ============== 15天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150701/15116.html" target="rmjd-mirror">福州版“雷政富事件”迷局待解</a>
 </h2>
