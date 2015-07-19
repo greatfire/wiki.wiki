@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
+</h2>
+<p>德国总理默克尔表示，一旦最新的救助方案具体计划得到落实，并不排除减免更多希腊债务的可能性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_moore_pool_death" target="bbc-mirror">一男子在黛米·摩尔家中游泳池溺水身亡</a>
 </h2>
 <p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党将召开全代会　洪秀柱提名成焦点</a>
 </h2>
 <p>台湾中国国民党将举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_henan_shooting" target="bbc-mirror">河南洛阳枪击致一死一伤　警方称遭暴力围攻</a>
-</h2>
-<p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
