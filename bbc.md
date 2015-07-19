@@ -69,7 +69,7 @@
 </h2>
 <p>中国道教界人士发表声明，谴责陈凯歌导演的《道士下山》肆意丑化道教，要求公开道歉，引发对文艺创作的讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_us_military_south_china_sea" target="bbc-mirror">美太平洋舰队司令乘P8A侦察机南海巡航</a>
 </h2>
