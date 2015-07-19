@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_french_saudi_beach" target="bbc-mirror">沙特国王欲“占领”法国蔚蓝海岸惹众怒</a>
+</h2>
+<p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
 </h2>
 <p>藏人高僧丹增德勒仁波切上在成都监狱去世，人权组织和他的家人都对中国政府的处理方式做出了谴责，不过中国官媒做出了辩护。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民，其中一人发表声明反驳中国警方“恐怖活动”指控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_film_taoism" target="bbc-mirror">文艺创作引争议 《道士下山》被谴责</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
 <p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
-</h2>
-<p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
