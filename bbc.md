@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党全代会通过提名洪秀柱竞选总统</a>
+</h2>
+<p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱顺利获得2016年总统候选人提名。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党召开全代会　洪秀柱提名成焦点</a>
 </h2>
 <p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
 </h2>
 <p>中国人民银行等十个部委在7月18日发布互联网金融发展指导意见，表示会鼓励金融机构设立互联网银行、证券、保险等业务平台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lead_water" target="bbc-mirror">香港政府成立委员会调查“铅水事件”</a>
-</h2>
-<p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
