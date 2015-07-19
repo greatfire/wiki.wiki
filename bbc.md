@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
+</h2>
+<p>国际足球联合会（FIFA）前副主席杰弗吉·韦伯（Jeffrey Webb）否认与国际足联管理层间规模庞大的贪污丑闻有关。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
+</h2>
+<p>法航一架777客机的起落架舱门部件坠落上海市区一个厂房之后，美国飞机制造商波音公司（Boeing）发布了服务通告，提请所有航空公司关注飞机维护隐患。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_lawyers_family" target="bbc-mirror">中国官媒发布维权律师“认罪”言论</a>
 </h2>
 <p>中国官方媒体发布北京律师周世锋的“认罪”言论，另一名被抓律师的家属则声称将起诉官媒。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_kenya_shopping_centre_reopen" target="bbc-mirror">肯尼亚购物中心遇袭两年后重新开幕</a>
 </h2>
 <p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150718_queen_nazi_video" target="bbc-mirror">英女王“纳粹敬礼”视频曝光 白金汉宫“失望”</a>
-</h2>
-<p>英国《太阳报》公布女王伊丽莎白二世1930年代初做出纳粹敬礼动作的视频，白金汉宫表示失望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_internet_finance" target="bbc-mirror">中国央行等十部委发互联网金融指导意见</a>
-</h2>
-<p>中国人民银行等十个部委在7月18日发布互联网金融发展指导意见，表示会鼓励金融机构设立互联网银行、证券、保险等业务平台。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
