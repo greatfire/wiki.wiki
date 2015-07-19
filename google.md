@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://cc.rrke.cc/"
+                <!-- <td><a href="http://muzhiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.kb58.cn/">http://www.kb58.cn/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+<li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
     </ul>

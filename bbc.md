@@ -45,7 +45,7 @@
 </h2>
 <p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_spain_ghost_airport_sale" target="bbc-mirror">西班牙“幽灵机场”1万欧元低价拍卖</a>
 </h2>
