@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党将召开全代会　洪秀柱提名成焦点</a>
+</h2>
+<p>台湾中国国民党将举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
+</h2>
+<p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
 </h2>
 <p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_spain_ghost_airport_sale" target="bbc-mirror">西班牙“幽灵机场”1万欧元低价拍卖</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
 </h2>
 <p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150717_sa_trains" target="bbc-mirror">南非约翰内斯堡火车相撞300伤</a>
-</h2>
-<p>南非最大的城市约翰内斯堡两列火车相撞，造成约300人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150717_science_pluto" target="bbc-mirror">“新视野”探测器传回冥王星近距照</a>
-</h2>
-<p>美国宇航局“新视野”探测器又发回冥王星更多图像，包括矮行星的冰封平原视图。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
