@@ -21,7 +21,7 @@
 </h2>
 <p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国道教界人士发表声明，谴责陈凯歌导演的《道士下山》肆意丑化道教，要求公开道歉，引发对文艺创作的讨论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_us_military_south_china_sea" target="bbc-mirror">美太平洋舰队司令乘P8A侦察机南海巡航</a>
 </h2>
