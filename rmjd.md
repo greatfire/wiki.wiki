@@ -211,7 +211,7 @@
       
       </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150717/15132.html" target="rmjd-mirror">乌鲁木齐警备区政委穆海利被情人举报 </a>
 </h2>
@@ -286,7 +286,7 @@
       
       </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150716/15131.html" target="rmjd-mirror">优衣库试衣间不雅视频网络疯传 </a>
 </h2>
