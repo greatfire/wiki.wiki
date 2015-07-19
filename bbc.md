@@ -45,7 +45,7 @@
 </h2>
 <p>美军太平洋舰队新任司令斯威夫特乘坐美军P8A海神式反潜侦察机在南海空域巡航，历时7小时，以了解这款巡侦察机的性能.</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_south_korea_hacking" target="bbc-mirror">韩国电话窃听丑闻发酵 情报局特工自杀</a>
 </h2>
