@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_kmt_nomination" target="bbc-mirror">洪秀柱﹕若当选台湾总统将遵循九二共识</a>
+</h2>
+<p>获得中国国民党提名参选台湾总统的洪秀柱说，她当选后将在“九二共识”基础上推动两岸和平发展。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
 </h2>
 <p>国际足球联合会（FIFA）前副主席杰弗吉·韦伯（Jeffrey Webb）否认与国际足联管理层间规模庞大的贪污丑闻有关。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_ana_taiwan_kmt_nomination" target="bbc-mirror">特稿：洪秀柱成为国民党总统候选人之后</a>
+</h2>
+<p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lung_ying_tai" target="bbc-mirror">龙应台香港演讲：历史不能永远被掩盖</a>
 </h2>
 <p>台湾前文化部部长龙应台在香港演讲，指政权不能永远掩盖历史，如果没有智慧处理历史的话，将来可能付出更大的代价。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_foreigners_terror_video" target="bbc-mirror">被捕外国游客“看的是成吉思汗纪录片”</a>
-</h2>
-<p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民的发言人表示，他们其实只是在观看成吉思汗纪录片而已。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
-</h2>
-<p>伊拉克官员说，该国一座城镇发生汽车爆炸，炸死120人，至少130人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
