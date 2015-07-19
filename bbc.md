@@ -39,7 +39,7 @@
 </h2>
 <p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
