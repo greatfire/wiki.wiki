@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
+</h2>
+<p>角逐美国共和党候选人提名的特朗普因为抨击资深参议员麦凯恩不是越战英雄而引发了很多不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_french_saudi_beach" target="bbc-mirror">沙特国王欲“占领”法国蔚蓝海岸惹众怒</a>
 </h2>
 <p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>日本三菱公司一名高层在洛杉矶举行的一个仪式上，将向二战期间服劳役的美国战俘道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
 </h2>
 <p>中国湖南衡阳市人大常委会副主任朱玉萍据报堕楼身亡。她是在1.1亿元贿选案后调任市人大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
-</h2>
-<p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
