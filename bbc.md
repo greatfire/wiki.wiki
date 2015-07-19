@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_sa_sufer_shark" target="bbc-mirror">南非冲浪赛：世界级顶尖选手鲨口脱险</a>
+</h2>
+<p>比赛开始不久，澳洲选手、曾经三次落得世界冠军的范宁遭遇鲨鱼攻击落水，当时，电视正在直播.....</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_mitsubishi_apology_pow" target="bbc-mirror">日本三菱公司将向二战美国战俘道歉</a>
+</h2>
+<p>日本三菱公司一名高层在洛杉矶举行的一个仪式上，将向二战期间服劳役的美国战俘道歉。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民，其中一人发表声明反驳中国警方“恐怖活动”指控。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_film_taoism" target="bbc-mirror">文艺创作引争议 《道士下山》被谴责</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooter_war_text" target="bbc-mirror">美海军枪击案凶手案前发布圣战短信</a>
 </h2>
 <p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_middleeast_saudi_hamas" target="bbc-mirror">沙特国王罕见会见哈马斯领导人</a>
-</h2>
-<p>沙特国王萨尔曼罕见会见了巴勒斯坦激进组织哈马斯领导人梅沙尔，章显中东格局变迁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_france_scouts_15000_rescue" target="bbc-mirror">法东1.5万野营青少年风暴中获救</a>
-</h2>
-<p>在法国参加童子军宿营活动的15000名青少年，经历一夜风暴雷电侵袭后获救。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
