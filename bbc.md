@@ -21,7 +21,7 @@
 </h2>
 <p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>韩国警方证实，在山间公路的汽车内发现一名韩国国家情报局雇员的尸体，显然是自杀身亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
 </h2>
 <p>法航一架777客机的起落架舱门部件坠落上海市区一个厂房之后，美国飞机制造商波音公司（Boeing）发布了服务通告，提请所有航空公司关注飞机维护隐患。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_lawyers_family" target="bbc-mirror">中国官媒发布维权律师“认罪”言论</a>
 </h2>
