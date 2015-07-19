@@ -81,7 +81,7 @@
 </h2>
 <p>中国湖南衡阳市人大常委会副主任朱玉萍据报堕楼身亡。她是在1.1亿元贿选案后调任市人大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
