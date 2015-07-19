@@ -21,7 +21,13 @@
 </h2>
 <p>中国官方媒体发布北京律师周世锋的“认罪”言论，另一名被抓律师的家属则声称将起诉官媒。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党召开全代会　洪秀柱提名成焦点</a>
+</h2>
+<p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党将召开全代会　洪秀柱提名成焦点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
 </h2>
 <p>就在希腊政府与债权国正式将就如何落实援助协议的细节展开谈判之际，前财长雅尼斯·瓦鲁法基斯表示，希腊的经济改革“将失败”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_california_fire_cajon-pass" target="bbc-mirror">美国加州山林大火州际高速部分关闭</a>
-</h2>
-<p>美国加利福尼亚州南部发生森林火灾，山火迅速蔓延，迫使部分司机弃车逃离高速公路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
