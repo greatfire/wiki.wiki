@@ -21,7 +21,7 @@
 </h2>
 <p>角逐美国共和党候选人提名的特朗普因为抨击资深参议员麦凯恩不是越战英雄而引发了很多不满。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_french_saudi_beach" target="bbc-mirror">沙特国王欲“占领”法国蔚蓝海岸惹众怒</a>
 </h2>
