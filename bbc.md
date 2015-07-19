@@ -75,7 +75,7 @@
 </h2>
 <p>英国首相卡梅伦表示，英国将致力于与美国联手，摧毁极端组织“伊斯兰国”在伊拉克和叙利亚建立的“哈利法”政权。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_kmt_nomination" target="bbc-mirror">洪秀柱﹕若当选台湾总统将遵循九二共识</a>
 </h2>
