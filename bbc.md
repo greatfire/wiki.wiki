@@ -63,13 +63,13 @@
 </h2>
 <p>法航一架777客机的起落架舱门部件坠落上海市区一个厂房之后，美国飞机制造商波音公司（Boeing）发布了服务通告，提请所有航空公司关注飞机维护隐患。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_lawyers_family" target="bbc-mirror">中国官媒发布维权律师“认罪”言论</a>
 </h2>
 <p>中国官方媒体发布北京律师周世锋的“认罪”言论，另一名被抓律师的家属则声称将起诉官媒。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党全代会通过提名洪秀柱竞选总统</a>
 </h2>
