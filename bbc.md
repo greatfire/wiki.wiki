@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
+</h2>
+<p>英国首相卡梅伦表示，英国将致力于与美国联手，摧毁极端组织“伊斯兰国”在伊拉克和叙利亚建立的“哈利法”政权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
 </h2>
 <p>国际足球联合会（FIFA）前副主席杰弗吉·韦伯（Jeffrey Webb）否认与国际足联管理层间规模庞大的贪污丑闻有关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_iraq_car_bombing" target="bbc-mirror">伊拉克城镇汽车爆炸120人死亡</a>
 </h2>
 <p>伊拉克官员说，该国一座城镇发生汽车爆炸，炸死120人，至少130人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_kenya_shopping_centre_reopen" target="bbc-mirror">肯尼亚购物中心遇袭两年后重新开幕</a>
-</h2>
-<p>两年前受到索马里青年党武装分子攻击造成67人死亡的肯尼亚首都内罗毕的韦斯特盖特购物中心现在重新开门营业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
