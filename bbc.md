@@ -57,7 +57,7 @@
 </h2>
 <p>在法国参加童子军宿营活动的15000名青少年，经历一夜风暴雷电侵袭后获救。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooting_death_5" target="bbc-mirror">美国海军枪击案死亡数字升至五人</a>
 </h2>
