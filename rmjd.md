@@ -917,7 +917,7 @@
       
       </p>
 <p>
-	<small> ============== 19天前</small>
+	<small> ============== 20天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150628/15110.html" target="rmjd-mirror">新疆自治区政府秘书长被查</a>
 </h2>
