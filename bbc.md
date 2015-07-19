@@ -21,7 +21,7 @@
 </h2>
 <p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>藏人高僧丹增德勒仁波切上在成都监狱去世，人权组织和他的家人都对中国政府的处理方式做出了谴责，不过中国官媒做出了辩护。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_sa_sufer_shark" target="bbc-mirror">南非冲浪赛：世界级顶尖选手鲨口脱险</a>
 </h2>
 <p>比赛开始不久，澳洲选手、曾经三次落得世界冠军的范宁遭遇鲨鱼攻击落水，当时，电视正在直播.....</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_mitsubishi_apology_pow" target="bbc-mirror">日本三菱公司将向二战美国战俘道歉</a>
 </h2>
