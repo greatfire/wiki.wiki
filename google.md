@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.itechzero.com/"
+                <!-- <td><a href="http://muzhiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+<li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     <li><a href="https://www.gotosearch.info/">https://www.gotosearch.info/</a></li>
-    <li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
     </ul>
