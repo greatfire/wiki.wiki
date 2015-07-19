@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_henan_shooting" target="bbc-mirror">河南洛阳枪击致一死一伤　警方称遭暴力围攻</a>
+</h2>
+<p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
 <p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_bolivian_football_chief_arrested" target="bbc-mirror">波利维亚足协主席查韦斯因涉贪被捕</a>
 </h2>
 <p>波利维亚官员说，波利维亚足球协会主席卡洛斯·查韦斯因涉腐败指控而被当局逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150717_china_foreign_terror_deportation" target="bbc-mirror">中国遣送20名涉看恐暴视频外国人离境</a>
-</h2>
-<p>20名涉嫌在旅游期间观看“恐暴视频”的南非、英国和印度公民，已被中国遣送出境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
