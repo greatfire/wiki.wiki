@@ -66,7 +66,7 @@
 拜仁慕尼黑全队将在周日前往上海，周二在当地与意甲球队国际米兰进行一场比赛。两天后，拜仁将在广州迎来本次中国之行的最后一场比赛，对手是东道主广州恒大。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G13m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">银行停业导致希腊损失30亿欧元</a>
 </h2>
