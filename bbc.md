@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
+</h2>
+<p>中国湖南衡阳市人大常委会副主任朱玉萍据报堕楼身亡。她是在1.1亿元贿选案后调任市人大。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
 <p>北京锋锐律师事务所9名律师、数名助理及相关人士被“依法采取刑事强制措施”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_hongkong_lead_water" target="bbc-mirror">香港政府成立委员会调查“铅水事件”</a>
 </h2>
 <p>食水含铅超标令香港陷入恐慌，香港政府周五宣布成立调查委员会，就事件进行独立调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_greece-debt-crisis_reforms" target="bbc-mirror">希腊债务危机：前财长称“改革将失败”</a>
-</h2>
-<p>就在希腊政府与债权国正式将就如何落实援助协议的细节展开谈判之际，前财长雅尼斯·瓦鲁法基斯表示，希腊的经济改革“将失败”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
