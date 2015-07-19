@@ -45,7 +45,7 @@
 </h2>
 <p>获得中国国民党提名参选台湾总统的洪秀柱说，她当选后将在“九二共识”基础上推动两岸和平发展。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
 </h2>
