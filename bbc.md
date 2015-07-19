@@ -21,7 +21,7 @@
 </h2>
 <p>台湾中国国民党将举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150718_china_lawyers" target="bbc-mirror">中国确认锋锐律师所9名律师被捕</a>
 </h2>
