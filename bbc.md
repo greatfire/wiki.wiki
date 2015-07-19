@@ -45,7 +45,7 @@
 </h2>
 <p>获得中国国民党提名参选台湾总统的洪秀柱说，她当选后将在“九二共识”基础上推动两岸和平发展。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
 </h2>
