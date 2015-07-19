@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://carbyne.net.cn/"
+                <!-- <td><a href="http://google.ihuan.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://www.gfsswy.com/">http://www.gfsswy.com/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
+    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
     </ul>
