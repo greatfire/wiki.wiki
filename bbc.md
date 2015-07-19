@@ -51,7 +51,7 @@
 </h2>
 <p>一个由中国投资者为主体的国际投资集团在西班牙雷阿尔机场破产拍卖中以1万欧元（7,000英镑）的出价胜出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_saudi_is_suspects_held" target="bbc-mirror">沙特阿拉伯逮捕431名伊斯兰国嫌疑人</a>
 </h2>
