@@ -203,7 +203,7 @@
 [摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G10p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维吾尔人被遣返、上央视 人权组织谴责</a>
 </h2>
