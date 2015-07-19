@@ -33,7 +33,7 @@
 </h2>
 <p>韩国警方证实，在山间公路的汽车内发现一名韩国国家情报局雇员的尸体，显然是自杀身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
 </h2>
