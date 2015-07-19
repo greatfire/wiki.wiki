@@ -33,7 +33,7 @@
 </h2>
 <p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooter_war_text" target="bbc-mirror">美海军枪击案凶手案前发布圣战短信</a>
 </h2>
