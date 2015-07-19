@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔表示，一旦最新的救助方案具体计划得到落实，并不排除减免更多希腊债务的可能性。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_moore_pool_death" target="bbc-mirror">一男子在黛米·摩尔家中游泳池溺水身亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美军太平洋舰队新任司令斯威夫特乘坐美军P8A海神式反潜侦察机在南海空域巡航，历时7小时，以了解这款巡侦察机的性能.</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_south_korea_hacking" target="bbc-mirror">韩国电话窃听丑闻发酵 情报局特工自杀</a>
 </h2>
