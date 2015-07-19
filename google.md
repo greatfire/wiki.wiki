@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.booo.so/"
+                <!-- <td><a href="https://www.gotosearch.info/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="https://sepu.org/">https://sepu.org/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+<li><a href="http://www.jwss.com/">http://www.jwss.com/</a></li>
+    <li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
     </ul>
