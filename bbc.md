@@ -75,19 +75,19 @@
 </h2>
 <p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱顺利获得2016年总统候选人提名。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党召开全代会　洪秀柱提名成焦点</a>
 </h2>
 <p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党将召开全代会　洪秀柱提名成焦点</a>
 </h2>
 <p>台湾中国国民党将举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_henan_shooting" target="bbc-mirror">河南洛阳枪击致一死一伤　警方称遭暴力围攻</a>
 </h2>
