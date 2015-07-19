@@ -27,7 +27,7 @@
 </h2>
 <p>台湾中国国民党将举行全国代表大会，立法院副院长洪秀柱会否顺利获得总统候选人提名成关注焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_henan_shooting" target="bbc-mirror">河南洛阳枪击致一死一伤　警方称遭暴力围攻</a>
 </h2>
