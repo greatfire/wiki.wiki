@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_moore_pool_death" target="bbc-mirror">一男子在黛米·摩尔家中游泳池溺水身亡</a>
+</h2>
+<p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
 <p>角逐美国共和党候选人提名的特朗普因为抨击资深参议员麦凯恩不是越战英雄而引发了很多不满。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>日本三菱公司一名高层在洛杉矶举行的一个仪式上，将向二战期间服劳役的美国战俘道歉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_henan_shooting" target="bbc-mirror">河南洛阳枪击致一死一伤　警方称遭暴力围攻</a>
 </h2>
 <p>河南洛阳警方称，当地民警处理一起工地纠纷时“遭暴力围攻抢枪”，警员开枪致一死一伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_hunan_legislator_death" target="bbc-mirror">湖南衡阳人大副主任朱玉萍坠亡原因未明</a>
-</h2>
-<p>中国湖南衡阳市人大常委会副主任朱玉萍据报堕楼身亡。她是在1.1亿元贿选案后调任市人大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
