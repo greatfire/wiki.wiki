@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
+</h2>
+<p>藏人高僧丹增德勒仁波切上在成都监狱去世，人权组织和他的家人都对中国政府的处理方式做出了谴责，不过中国官媒做出了辩护。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_sa_sufer_shark" target="bbc-mirror">南非冲浪赛：世界级顶尖选手鲨口脱险</a>
 </h2>
 <p>比赛开始不久，澳洲选手、曾经三次落得世界冠军的范宁遭遇鲨鱼攻击落水，当时，电视正在直播.....</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民，其中一人发表声明反驳中国警方“恐怖活动”指控。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_film_taoism" target="bbc-mirror">文艺创作引争议 《道士下山》被谴责</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/07/150718_tourdefrance_froome" target="bbc-mirror">英国环法车队队长：赛时遭人泼尿</a>
 </h2>
 <p>英国环法自行车赛车队领队弗洛姆说，在受到服用禁药指责后，他在比赛中曾遭人泼尿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150718_us_shooter_war_text" target="bbc-mirror">美海军枪击案凶手案前发布圣战短信</a>
-</h2>
-<p>枪手阿卜杜阿奇兹7月16日扫射田纳西州两处海军办事处造成的死亡数字升至五人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
