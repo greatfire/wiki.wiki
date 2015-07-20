@@ -51,7 +51,7 @@
 </h2>
 <p>英国天文学家史蒂芬-霍金周一启动了人类历史上规模最大的外星智慧生命的搜索行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_xijinping_army_xucaihou" target="bbc-mirror">习近平视察军队 再提徐才厚和军队反腐</a>
 </h2>
