@@ -27,7 +27,7 @@
 </h2>
 <p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_market_officials" target="bbc-mirror">中国部委及财经高官就股市密集“表态”</a>
 </h2>
