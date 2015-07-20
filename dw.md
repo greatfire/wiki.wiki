@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1iT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国央行提醒注意中国景气趋冷后果</a>
+</h2>
+<p>
+<p>
+德国之声中文网）德国联邦银行在周一（7月20日）发表的一份月度报告中警告说，如果在包括中国在内的新兴国家景气大幅度趋冷，“德国也将感受到其辐射作用”。报告称，工业发达国家向这些国家的出口速度将出现回落。报告强调，德国在对外经济上同中国的交织尤为密切，而且，这种密切关系还会增加。2014年，德国向中国出口的商品总值为750亿欧元，占商品出口总量的6.5%。</p>
+<p>
+去年，中国经济增长率下降至7.4%，创下24年以来的最低增长纪录。今年，经济预期增长值为7%。包括宝马和大众等在内的德国企业已感受到中国景气降温的影响。此外，新近中国股市暴跌现象亦引起广泛忧虑。市场担心，这个仅次于美国的全球第二大经济体有可能进入景气冷却螺旋。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18596185/18071021" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18071021_404,00.jpg" alt="Negative Preisentwicklung auf dem Wohnungsmarkt in China 18.11.2014 Peking" title="房市降温"></a>
+<p>房市降温</p>
+</div> <p>
+德国联邦银行在月度报告中估计，中国经济因国内债务大量增加等因素变得更加脆弱。在建筑和房地产领域，贷款债务大幅上升，房市的剧烈降温将引发广泛违约，从而掣肘金融系统，并可能强力制约经济增长。</p>
+<p>
+德国联邦银行的月度报告指出，对新兴国家而言，美国将出现的利息政策转折也意味着风险。未来，流向新兴国家的资金将减少，因为，较高的利息使得美国对投资人更具吸引力。</p>
+<p>
+增长模式</p>
+<p>
+另据中国官方媒体报道，中共中央18届5中全会将于今年10月举行，其核心议题是为国家经济的下一步发展确定大政方针。全会将研究制定国民经济和社会发展的下一个五年规划（2016—2020，俗称“第十三五”）的建议。经多年快速发展，中国经济景气明显降温。政府和央行正寻求解决之道。</p>
+<p>
+去年召开的四中全会的主题是法治建设。2013年举行的三中全会的核心议题是改建经济模式。最高领导人习近平确定了新方向，减少对容易波动的出口经济的依赖，加强对内经济，尤其是刺激民众消费。在18届5中全会上，将讨论如何在不冒经济硬着陆风险的前提下，继续这一模式。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1ft?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师会见浦志强受到限制</a>
 </h2>
 <p>
@@ -706,84 +735,6 @@ rechts
 <p>
 中国声称台湾是该国的一部分，并且运用经济影响力阻止其他国家和台北建立外交关系。而台湾政府则选择依靠软实力增加国际认可。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊危机 中国疲软 美国银行依然赚得动</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BA%E4%BA%86%E6%95%91%E5%B8%82%E4%B8%AD%E5%9B%BD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18584903" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为了救市，中国付出高昂的代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在股市急跌中，中国政府出手救市，暂时遏制住股指跳水，但也为此付出高昂的代价。现在，中国需要更长时间来修复受损的改革信誉，以及因为国家重拳干预而受冲击的投资情绪。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E9%80%80%E6%AC%A7%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%93%8D%E6%9C%89%E5%A4%9A%E5%A4%A7/a-18551536" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊退欧的中国影响有多大？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊债务危机进入最危险，最关键的阶段。德国经济专家指出，如今希腊退出欧元区的可能性比以往任何时候都要大。如果希腊退出欧元，对中国会产生何种影响呢？ (30.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网)受到不利因素影响最严重的是高盛。该行今年第二季度的债券、外汇以及大宗商品贸易利润下跌了28%。高盛首席财务官施瓦茨(Harvey Schwartz)说，"很显然，希腊一直占据着新闻头条；像贷款、抵押这类的敏感业务，当然会受其影响。因此，第二季度的客户活动减少也就不足为怪了。"施瓦茨还指出，6月中旬以来中国股市跳水，也对投资者信心造成了影响。</p>
-<p>
-摩根大通则指出，该行债券以及外汇交易量下滑10%，其中希腊是主要因素。此外，美国银行在此领域交易量也下滑了9%，花旗银行则小幅下跌1%。</p>
-<p>
-摩根大通首席财务官雷克(Marianne Lake)表示，今年第二季度主要受到欧洲、中东以及非洲局势影响，导致债券抛售；而以希腊为主的政治及经济上的不确定性也构成了不利因素。银行界高管暗示，在这种环境下，很少有客户愿意入市并增加流动性、促进交易。</p>
-<p>
-<b>削减开支，利润不缩水</b></p>
-<p>
-不过，虽然都在不同程度上受到了不利影响，五家美国大型银行中，有四家的第二季度利润都不低于专家此前预期。其中，花旗银行的利润达48亿美元，远远超过去年同期的1.81亿美元。据了解，去年第二季度，花旗银行支出了37亿美元的律师费用，用于解决抵押贷款债券诉讼问题。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18593192/16430410" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16430410_404,00.jpg" alt="Citigroup Hauptquartier"></a>
-
-</div> <p>
-为了应对交易量下滑的局面，各大银行都采取了削减成本、提高消费者贷款等方法。与去年同期相比，花旗银行的开支缩减了三成；即便去除2014年巨额法律开支的因素，其开支也缩减了7%。美国银行的开支也缩减了25%。</p>
-<p>
-在此期间，各大银行裁去了数千个工作岗位，关闭了不少分支，并且减少了对非战略性企业的资金参与。花旗银行称，近一年来，公司在北美地区关闭了约15%的分支。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
