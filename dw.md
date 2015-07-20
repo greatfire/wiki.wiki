@@ -44,7 +44,7 @@
 不过，奥巴马的对古巴新政策也遭到了在野的共和党以及在美流亡古巴人士的猛烈抨击。有意代表共和党参选美国总统的佛罗里达州参议员鲁比奥(Marco Rubio)就是最为激烈的反对者之一。目前，古巴的人权状况依然是两国关系中的敏感话题。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1LE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长赴伊朗商谈合作</a>
 </h2>
