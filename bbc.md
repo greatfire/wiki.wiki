@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
+</h2>
+<p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_iran_security_council_deal" target="bbc-mirror">安理会通过支持六方达成伊朗核协议的决议</a>
+</h2>
+<p>联合国安理会一致通过了上周六方会谈就伊朗核问题达成的协议。与此同时伊朗批评美国在达成协议后仍然拒绝对伊朗放弃军事行动威胁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
+</h2>
+<p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少30人死亡，100多人受伤。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  28人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
@@ -118,24 +136,6 @@
 <p>在债务危机迫使希腊银行关闭三周之后， 今天银行重新开门，但民众面临物价上涨和附加税上升。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150720_fooc_german_european_solidarity" target="bbc-mirror">记者来鸿：德国秀肌肉威胁欧洲梦？</a>
-</h2>
-<p>欧盟这出戏还没完呢。也许，刚刚看到的那一幕群情激昂不过是悲剧的前奏？谁能指望德国永远草木皆兵？永远顾全大局？</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_cuba" target="bbc-mirror">古巴与美国正式恢复外交关系</a>
-</h2>
-<p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150720_coc_skorea_driving_licence" target="bbc-mirror">大家谈中国：对赴韩“考驾照+观光”风不可姑息</a>
-</h2>
-<p>风靡多年的赴韩整容风方兴未艾之际，时下又刮起赴韩“考驾照”风。拿国外驾照开国内的车，拿地容易，但潜在的安全风险不言自明。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
