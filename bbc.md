@@ -123,7 +123,7 @@
 </h2>
 <p>中国官方媒体称，警方抓获一名试图在河北石家庄策动袭击的“恐怖分子”，并称他曾在叙利亚受训。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150720_us_china_lending" target="bbc-mirror">美联储副主席：中国鼓励放贷美国不推荐</a>
 </h2>
