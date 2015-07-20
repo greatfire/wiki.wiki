@@ -57,7 +57,7 @@
 </h2>
 <p>藏人高僧丹增德勒仁波切上在成都监狱去世，人权组织和他的家人都对中国政府的处理方式做出了谴责，不过中国官媒做出了辩护。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_sa_sufer_shark" target="bbc-mirror">南非冲浪赛：世界级顶尖选手鲨口脱险</a>
 </h2>
