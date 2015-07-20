@@ -27,7 +27,7 @@
 </h2>
 <p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
