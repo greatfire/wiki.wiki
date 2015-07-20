@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.wen.lu/"
+                <!-- <td><a href="http://www.egeso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://www.google-en.com/">http://www.google-en.com/</a></li>
-    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://google.ihuan.me/">http://google.ihuan.me/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
