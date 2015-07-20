@@ -21,7 +21,7 @@
 </h2>
 <p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
