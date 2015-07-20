@@ -33,7 +33,7 @@
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
