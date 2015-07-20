@@ -27,7 +27,7 @@
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
