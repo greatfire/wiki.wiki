@@ -75,7 +75,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1iT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国央行提醒注意中国景气趋冷后果</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1YN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁中国热身 “二娃”穆勒最受欢迎</a>
 </h2>

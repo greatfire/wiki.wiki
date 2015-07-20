@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d1v7vfb27iecx3.cloudfront.net">https://d1v7vfb27iecx3.cloudfront.net</a><br/><a href="https://d3iuumsa3c87de.cloudfront.net">https://d3iuumsa3c87de.cloudfront.net</a><br/><a href="https://dwha80lyae1yk.cloudfront.net">https://dwha80lyae1yk.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1v7vfb27iecx3.cloudfront.net">https://d1v7vfb27iecx3.cloudfront.net</a><br/><a href="https://dwha80lyae1yk.cloudfront.net">https://dwha80lyae1yk.cloudfront.net</a><br/><a href="https://d3iuumsa3c87de.cloudfront.net">https://d3iuumsa3c87de.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E5%8D%9A%E8%B0%88%E7%BD%91-%E6%BB%95%E5%BD%AA%EF%BC%9A%E5%9C%A8%E4%B8%AD%E5%9B%BD%E9%95%87%E5%8E%8B%E4%B8%8D%E4%BD%8F%E7%9A%84%E5%BE%8B%E5%B8%88%E4%BB%AC/" target="cdt-mirror">博谈网 | 滕彪：在中国镇压不住的律师们</a>
@@ -51,7 +51,7 @@
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E4%BA%A7/?category=18271" rel="tag">中产</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%B3%95%E5%BE%8B/?category=18271" rel="tag">中国法律</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%9D%83/?category=18271" rel="tag">人权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%9D%83%E6%B4%BB%E5%8A%A8/?category=18271" rel="tag">人权活动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BC%8A%E5%8A%9B%E5%93%88%E6%9C%A8/?category=18271" rel="tag">伊力哈木</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E6%B3%95/?category=18271" rel="tag">国家安全法</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83/?category=18271" rel="tag">维权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88/?category=18271" rel="tag">维权律师</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%A7%E6%8A%93%E6%8D%95/?category=18271" rel="tag">维权律师大抓捕</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1/?category=18271" rel="tag">自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%95%87%E5%8E%8B/?category=18271" rel="tag">镇压</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E5%82%85%E9%9B%AA%E5%B3%B0-%E4%B8%AD%E5%9B%BD%E4%B8%80%E5%B9%B4%E8%BD%A6%E7%A5%B8%E7%A9%B6%E7%AB%9F%E6%AD%BB%E4%BA%A1%E5%A4%9A%E5%B0%91%E4%BA%BA%EF%BC%9F/" target="cdt-mirror">傅雪峰 | 中国一年车祸究竟死亡多少人？</a>
 </h2>
@@ -679,7 +679,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1v7vfb27iecx3.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dwha80lyae1yk.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -689,5 +689,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
                 <td></td>
                 
         
-        <td><a href="https://d1v7vfb27iecx3.cloudfront.net">https://d1v7vfb27iecx3.cloudfront.net</a><br/><a href="https://d3iuumsa3c87de.cloudfront.net">https://d3iuumsa3c87de.cloudfront.net</a><br/><a href="https://dwha80lyae1yk.cloudfront.net">https://dwha80lyae1yk.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dwha80lyae1yk.cloudfront.net">https://dwha80lyae1yk.cloudfront.net</a><br/><a href="https://d1v7vfb27iecx3.cloudfront.net">https://d1v7vfb27iecx3.cloudfront.net</a><br/><a href="https://d3iuumsa3c87de.cloudfront.net">https://d3iuumsa3c87de.cloudfront.net</a><br/></td>    </tr>
 </table>
