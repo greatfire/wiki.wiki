@@ -39,13 +39,13 @@
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少30人死亡，100多人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  28人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_column_family_policy_change" target="bbc-mirror">点评中国：“普遍二孩”政策何时可以实施？</a>
 </h2>
