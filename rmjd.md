@@ -14,6 +14,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
+</h2>
+<p>
+	  <div class="searchDiv02 js_titleName ss_none">
+	<!--/s_news_content_ad_label_pdgm_120x25-->
+	<div class="navFind" id="js_search" style="position: relative; z-index: 80;">
+		<span id="cke_bm_273S" style="display: none;"> </span><span id="cke_bm_274S" style="display: none;"> </span><span id="cke_bm_275S" style="display: none;"> </span><span id="cke_bm_276S" style="display: none;"> </span>
+</div>
+</div>
+<div class="main" itemscope="" itemtype="http://schema.org/NewsArticle">
+	<div class="left">
+		<div id="artical">
+			<div class="clearfix" id="artical_sth">
+				<div class="share ipad_block" style="z-index: 1000;">
+					<div class="js_weixin" style="left: -36px; width: 232px; height: 0px; bottom: 30px; overflow: hidden; position: absolute; z-index: 103;">
+						<div class="ts_wx" style="height: 112px; z-index: 1000; cursor: auto; background-image: url(http://y0.ifengimg.com/commonpage/0304/arrow.gif); background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">
+							<div style="padding: 6px; width: 100%; height: 100%; position: relative; z-index: 1000;">
+								<img class="js_wx_qrcod" src="http://www.rmjdw.com/uploads/allimg/150720/11211I1N-0.png" style="width: 86px; height: 86px; margin-right: 14px; float: left;"><a class="js_cmtUrl js_commentNumber" href="http://comment.ifeng.com/view.php?docUrl=http%3A%2F%2Fnews.ifeng.com%2Fa%2F20150719%2F44199251_0.shtml&docName=%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%A7%86%E5%AF%9F%E7%AC%AC16%E9%9B%86%E5%9B%A2%E5%86%9B%EF%BC%9A%E8%82%83%E6%B8%85%E5%BE%90%E6%89%8D%E5%8E%9A%E6%A1%88%E5%BD%B1%E5%93%8D(%E5%9B%BE)&skey=732fac" style="line-height: 24px;" target="_blank"><em class="js_cmtNum">216</em><span class="ss_none">评论</span></a>
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="js_img_share_area" id="artical_real">
+				<div class="js_selection_area" id="main_content">
+					<!--mainContent begin-->
+					<p class="detailPic" style="text-align: center;">
+						<img alt="" height="411" src="http://www.rmjdw.com/uploads/allimg/150720/11211KH6-1.jpg" width="574"></p>
+					<p class="picIntro">
+						<span style="font-size:18px;">八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。这是习近平亲切接见集团军机关处以上领导干部、师旅单位主官和驻长春部队师以上领导干部、建制团单位主官。（记者冯凯旋摄）</span></p>
+					<p class="detailPic" style="text-align: center;">
+						<img alt="" height="409" src="http://y1.ifengimg.com/a/2015_30/a811294749b5334.jpg" style="text-indent: 2em;" width="573"></p>
+					<p class="picIntro">
+						<span style="font-size:18px;">八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。这是习近平听取第16集团军工作汇报后发表重要讲话。（记者冯凯旋摄）</span></p>
+					<p>
+						<span style="font-size:18px;">    八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。他强调，要坚持思想领先、坚持练兵备战、坚持严字当头、坚持以身作则，适应新形势新任务管好部队带好兵，着力培养“四有”新一代革命军人，推动强军目标在基层落地生根。</span></p>
+					<p>
+						<span style="font-size:18px;">    下午3时许，习近平来到第16集团军机关，亲切接见集团军机关处以上领导干部、师旅单位主官和驻长春部队师以上领导干部、建制团单位主官，并同大家合影留念。</span></p>
+					<p>
+						<span style="font-size:18px;">    习近平认真听取了集团军的工作汇报，并发表重要讲话。习近平指出，第16集团军是一支传承着红军血脉的老部队，参加过许多战役战斗，立下了赫赫战功。他充分肯定党的十八大以来集团军部队全面建设取得的新进步，要求集团军全体官兵牢记使命、振奋精神、苦干实干，努力创造新的更大的成绩。</span></p>
+					<p>
+						<span style="font-size:18px;">    习近平强调，要坚持思想领先，在固本培元、凝魂聚气上下功夫。坚持不懈用党的创新理论建连育人，深入抓好军魂教育，引导官兵坚定理想信念、筑牢思想防线、增强政治免疫力，在任何时候任何情况下都牢牢坚持党对军队绝对领导的根本原则和制度，坚决听从党中央、中央军委指挥。广大党员、干部要严守政治纪律和政治规矩，在重大原则问题上绝不能有丝毫含糊。<strong>徐才厚的违纪违法活动对部队建设的损害是全面的、深层次的。要坚决贯彻全军政治工作会议精神，按照军委关于抓整顿的部署，从思想上、政治上、组织上、作风上彻底肃清徐才厚案件的影响，把老红军光荣传统和优良作风恢复好、保持好、发扬好，把部队搞得更加纯洁巩固，把广大官兵紧紧凝聚在党的旗帜下。</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    习近平指出，要坚持练兵备战，在提高本领、砥砺血性上下功夫。针对不同作战任务从难从严抓训练，在实战条件下摔打磨练官兵，砥砺过硬的军事素质，培养一不怕苦、二不怕死的战斗精神。要认真研究训练融合、训练保障、训练器材、训练场地和组训能力等方面存在的问题，拿出有效对策，以时不我待的精神抓紧解决。</span></p>
+					<p>
+						<span style="font-size:18px;">    习近平强调，要坚持严字当头，在从严管理、依法带兵上下功夫。严才能正纲纪，严才能肃军威，严才能出战斗力。要强化法治思维，依据条令条例和规章制度办事，提高依法带兵的能力和水平。要按照军队基层建设纲要抓好经常性、基础性工作的落实，把一线指挥部、一线战斗堡垒、一线带兵人队伍搞坚强。要抓好《关于进一步规范基层工作指导和管理秩序若干规定》的落实，重视解决基层官兵实际困难，维护官兵合法权益，为基层减负，激活基层建设内在动力。</span></p>
+					<p>
+						<span style="font-size:18px;">    习近平指出，要坚持以身作则，在修身养德、正风肃纪上下功夫。各级带兵人特别是领导干部要带头践行“三严三实”要求，带头遵守廉洁自律各项规定，带头反对腐败，树起好形象，立起好样子。作风建设永远在路上。对“四风”问题及其各种变异表现，必须保持高度警惕，继续保持高压态势，寸步不让，一抓到底。要以坚强的意志品质持续努力，推动形成良好风气和良好政治生态，不断凝聚推进部队建设改革的强大正能量。</span></p>
+					<p>
+						<span style="font-size:18px;">    范长龙等参加有关活动。</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    凤凰多知道</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    中国人民解放军第16集团军，隶属沈阳军区，被誉为“长白猛虎”。其前身为晋冀鲁豫军区第1纵队。属沈阳军区，军部驻地为吉林省省会长春市。</span></p>
+					<p>
+						<span style="font-size:18px;">    第16集团军军长谭民，生于1961年，长期在济南军区服役，曾任军区司令部军训和兵种部部长。公开资料显示，谭民曾任济南军区军区司令部军训和兵种部部长，2008年任第54集团军副军长，2013年1月接替马宜明（升任济南军区参谋长）任第26集团军军长，2009年7月晋升少将军衔。</span></p>
+					<p>
+						<span style="font-size:18px;">    沈阳军区第16集团军前任军长高光辉，出生于1963年4月，吉林东丰人，国防大学军事学硕士，曾由排长直接提拔为代理连长、连长，由连长直接提拔为营长，2009年接替侯继振（升任沈阳军区参谋长）由师长直接提拔为集团军军长，从而成为当时最年轻的集团军军长，是第十二届全国人大代表。</span></p>
+					<p>
+						<span style="font-size:18px;">    第16集团军隶属沈阳军区，中央军委副主席范长龙曾任该集团军军长（1995年至2000年），此前被开除党籍的原中央军委副主席徐才厚曾任该集团军政委（1990年至1992年）。</span></p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<span id="cke_bm_272E" style="display: none;"> </span><span id="cke_bm_273E" style="display: none;"> </span><span id="cke_bm_274E" style="display: none;"> </span><span id="cke_bm_275E" style="display: none;"> </span><span id="cke_bm_276E" style="display: none;"> </span><br></p>
+<p>
+	<small> ============== -1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150718/15133.html" target="rmjd-mirror">令计划父母今年3月相继离世 </a>
 </h2>
 <p>
@@ -1418,78 +1487,6 @@
 	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/2355532392-5.jpg"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/23555342F-6.jpg"></span>
 </div>
 
-      
-      </p>
-<p>
-	<small> ============== 172天前</small>
-</p><h2>
-	<a href="http://96.43.108.35/fazhizhongguo/20150129/4552.html" target="rmjd-mirror">VOA专访：网曝官员不雅视频“扳倒”雷书记过程</a>
-</h2>
-<p>
-	  <p style="margin: 0cm 0cm 0pt"><span lang="EN-US" style="font-size: 14pt"><p><span style="font-size: small"> 【<span style="color: #0000ff"><strong>美国之音记者叶兵 华盛顿报导</strong></span>】中共十八大推出的新一代领导人习近平承诺大力反腐肃贪之后，近日在网络空间引起广泛关注的一段中国官员“淫乱”视频在三天之内致使当局决定，将视频曝光的重庆市北碚区中共党委书记雷政富免职，并立案调查。美国之音记者叶兵电话采访了最先上传视频揭发雷书记腐败行为的人民监督网创办人朱瑞峰，请他介绍在揭发雷书记事件过程中发生的一些情况。 </span></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰谈到，他和一些官方媒体内忠于职守的记者在揭露此案过程中受到了一些特别“关照”，不过，他主持的监督网站没有像以往那样遭到当局封锁关闭，让他有“变天”之感。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    （以下对话内容根据电话录音整理）</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：现在官方对你有没有什么反应？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：官方这次很奇怪。我每次发一些东西，我的网站都会受到封杀，或者受到一些不明的攻击什么的。这次，我觉得可能天变了。我至今没受到封杀（笑）。也没人来阻止我呀。我觉得，嗨，挺好，这一段(时间)。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：任你网站继续自由地存在是吧？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：（笑）可能还不会这样。我发的东西可能是网监不管呗。没来封杀我。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：你第一次爆料，就是关于这个视频，是什么时候？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：最早我是在本月20号，也就是孙书记（孙政才）上任的第一天，我就发了。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：不管是重庆地方，还是北京中央的这些官方，或者是负责新闻、宣传、网络等这些单位都没有找过你麻烦是吧？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：没有找麻烦。就只有说情的。这次觉得不一样。可能是天亮了吗（笑）？就是有说情的，高层说情的。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：高层说情的是重庆的呢，还是北京的？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：北京的，北京的。雷政富找了一个北京最大的KTV老板，这个人活动能量很大，以说情的方式（找我）。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰介绍说，他主持的人民监督网在香港注册，该网站自2006年开办以来所揭露的各地贪腐案件已经扳倒了多名厅局级官员。这个多次遭到当局关闭封杀的反腐监督网站负责人对美国之音表示，他在曝光雷政富被偷拍的视频之后意外地受到特殊关照。他说，“中央级、全世界最大媒体”的一位副总托朋友来找他说情。但是朱瑞峰不肯透露那位副总属于哪家中央级媒体。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：（笑）毛主席说了嘛，要把地球管起来。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：他们这个是关照，应该不是代表官方来关照的，还是通过私人关系吧。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：不是，不是（代表官方）。私人关系，私人关系。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：但是这个人所处的位置还是蛮高的，是不是这个意思？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：对对对。因为KTV老板…… 新京报当时去采访嘛，KTV老板马上打电话给新京报记者冯军就说了，‘你发不出来，所有中央级的媒体都发不出来，我一个电话。’那太猖狂了。把那个记者气得肚子都疼了，马上就写稿，传过去，就是没发出来。新京报马上给封杀了。当天晚上没发表。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：是这样，也经过了一番曲折是吧？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：对。网上冯军记者的博客今天（11月25日）可以发出来了。其实我没发之前，就先让冯军记者（看过）。因为他是年轻记者，最好我配合他，同步进行嘛。(预定)等到凌晨两点，他那开始印刷，我就开始发。我要配合（主流媒体）嘛。结果他就没办成。因为他要采访嘛，一打电话，马上说情的就来了。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：但是现在已经有了转机了嘛，有很大的转机。不仅是可以发出去了，而且现在我看中国的一些大报，中央级的那些媒体，包括中央电视台，都在报了嘛。这个你注意到了吗？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：但是，我个人认为，我接触的新闻线人，我掌握的这些东西，最公正的报导也就是有几家吧。余下的，像中央电视台，我觉得它那个假大空，开始报的那些东西。有些东西都不真实。你作为一个这么大的新闻媒体，你播的时候用我的图片，我那上面有水印，它就把这上面盖得不像样子。你作为中央电视台，你丢人不丢人？采访的一些东西都不是事实，你有没有去调查采访？找东方时空董倩在那连线，很可笑，让人看着。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    住在北京的独立媒体人朱瑞峰在评论中国媒体报导雷政富事件的客观公正性时指出，上海东方早报做得最好，北京的新京报也行，而中央电视台在短短的报导中还抓紧时间站在歌功颂德的角度表扬吹捧。朱瑞峰还披露，在雷书记视频在网上蹿红窜红之前，中国的一家门户网站新浪网曾一再删除他发出的雷政富视频信息。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰：压制在一开始，刚发到新浪的时候，可能雷书记找了人，新浪一直删，一直删。当天晚上我们发出的时候，它就开始删。但是短短的几个小时之内，大量的博客还有微博开始推了。它已经封杀不了了。已经不行了。第二天，腾讯微博又进行了访谈以后，全面铺开了，已经封杀不了了。就没再封杀……</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    叶兵：能不能看出点迹象来呢？</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>   朱瑞峰：我看出的迹象说明现在报导重庆的，揭露这些腐败问题，中央是不进行封锁的。我为什么（中共重庆市委）孙政才书记上午上任我下午就发，其实就是送给孙政才书记，还有（中纪委）王岐山书记一份厚礼。这就是一份厚礼。很多网友评论这就叫祭旗嘛。我认为，这就是一份厚礼。新官上任三把火。我们先开一火吧。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    朱瑞峰还表示，他在中国新一代领导人习近平接任中共总书记之后强调反腐之际揭露牵涉薄熙来、王立军的雷政富接受性贿赂案，虽然自己目前没受到压制，但是并 不能保证他今后继续走的新闻调查和公民监督之路不再遭遇风险。</p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p> </p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p style="margin: 0cm 0cm 0pt"><span style="font-size: small"><span lang="EN-US"><p>    他指出，雷政富打电话企图拉拢他不成之后，其小弟给他发了两条威胁恐吓信息，与此同时，提供视频证据的重庆市公安人员的真实身份还在受到当地警方追查，其作为新闻线索提供 者的个人隐私和人身安全都必须得到保护。（未完待续）<br></p></span></span><span lang="EN-US" style="font-size: 14pt"><p></p></span></p>
-<p><span lang="EN-US" style="font-size: 14pt">
-<p><span style="color: #0000ff"><strong><span style="font-size: small">人民监督网相关报道链接：</span></strong></span></p>
-<p><span style="color: #ff0000"><span style="font-size: small"><strong>重庆北碚区委书记雷政富淫乱视频门 专题</strong></span></span></p>
-<p><a href="http://www.jdwsy.com%5BInstallDir_ChannelDir%5Dhtml/special-035-1.html"><span style="color: #ff0000"><span style="font-size: small"><strong>http://www.jdwsy.com[InstallDir_ChannelDir]html/special-035-1.html</strong></span></span></a></p>
-<p><span style="color: #0000ff"><span style="font-size: small"><strong>真相的喉舌——人民监督网简介</strong></span></span></p>
-<p><a href="http://www.jdwsy.com/support/declare.asp"><span style="color: #0000ff"><span style="font-size: small"><strong>http://www.jdwsy.com/support/declare.asp</strong></span></span></a></p>
-</span></p>
       
       </p>
 <p>

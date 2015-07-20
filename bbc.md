@@ -21,7 +21,7 @@
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>欧盟这出戏还没完呢。也许，刚刚看到的那一幕群情激昂不过是悲剧的前奏？谁能指望德国永远草木皆兵？永远顾全大局？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_cuba" target="bbc-mirror">古巴与美国正式恢复外交关系</a>
 </h2>
