@@ -99,7 +99,7 @@
 </h2>
 <p>韩国最高情治单位“国家情报院“(国情院)近日爆出采购黑客程序，疑似非法监控本国人士与干预选举的疑云。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>缅甸军总司令敏昂莱罕见地接受访问。他向BBC记者乔纳.费希尔谈到国家改革，以及他是否参选总统。这是他第一次接受西方媒体的采访。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
