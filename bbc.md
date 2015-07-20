@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150720_fooc_german_european_solidarity" target="bbc-mirror">记者来鸿：德国秀肌肉威胁欧洲梦？</a>
+</h2>
+<p>欧盟这出戏还没完呢。也许，刚刚看到的那一幕群情激昂不过是悲剧的前奏？谁能指望德国永远草木皆兵？永远顾全大局？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_cuba" target="bbc-mirror">古巴与美国正式恢复外交关系</a>
 </h2>
 <p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150720_coc_skorea_driving_licence" target="bbc-mirror">大家谈中国：对赴韩“考驾照+观光”风不可姑息</a>
+</h2>
+<p>风靡多年的赴韩整容风方兴未艾之际，时下又刮起赴韩“考驾照”风。拿国外驾照开国内的车，拿地容易，但潜在的安全风险不言自明。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_us_military_south_china_sea" target="bbc-mirror">美太平洋舰队司令乘P8A侦察机南海巡航</a>
 </h2>
 <p>美军太平洋舰队新任司令斯威夫特乘坐美军P8A海神式反潜侦察机在南海空域巡航，历时7小时，以了解这款巡侦察机的性能.</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_south_korea_hacking" target="bbc-mirror">韩国电话窃听丑闻发酵 情报局特工自杀</a>
-</h2>
-<p>韩国警方证实，在山间公路的汽车内发现一名韩国国家情报局雇员的尸体，显然是自杀身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
-</h2>
-<p>英国首相卡梅伦表示，英国将致力于与美国联手，摧毁极端组织“伊斯兰国”在伊拉克和叙利亚建立的“哈利法”政权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
