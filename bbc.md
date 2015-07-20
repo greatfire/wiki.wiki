@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
+</h2>
+<p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少27人死亡，还有很多人受伤。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国官方媒体称，警方抓获一名试图在河北石家庄策动袭击的“恐怖分子”，并称他曾在叙利亚受训。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150720_us_china_lending" target="bbc-mirror">美联储副主席：中国鼓励放贷美国不推荐</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_moore_pool_death" target="bbc-mirror">一男子在黛米·摩尔家中游泳池溺水身亡</a>
 </h2>
 <p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
-</h2>
-<p>角逐美国共和党候选人提名的特朗普因为抨击资深参议员麦凯恩不是越战英雄而引发了很多不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
