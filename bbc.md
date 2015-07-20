@@ -21,7 +21,7 @@
 </h2>
 <p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_greek_banks_reopens" target="bbc-mirror">希腊银行重新开门  民众面临物价上涨</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中石油原副总经理王永春受贿案在湖北省襄阳市中级法院开审。王永春被视为与周永康利益集团有所关联。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_terror_suspect" target="bbc-mirror">“中国抓获恐怖分子欲炸石家庄商场”</a>
 </h2>
