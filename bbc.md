@@ -21,7 +21,7 @@
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
