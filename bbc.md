@@ -75,13 +75,13 @@
 </h2>
 <p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
 </h2>
 <p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
