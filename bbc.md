@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
+</h2>
+<p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
 </h2>
 <p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
-</h2>
-<p>德国总理默克尔表示，一旦最新的救助方案具体计划得到落实，并不排除减免更多希腊债务的可能性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
