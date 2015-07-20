@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150720_intelligent_life_search" target="bbc-mirror">霍金领衔富翁出钱 十年搜寻外星生命</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wwii_taiwan_dilemma" target="bbc-mirror">台湾的抗战：在被抗战的地方纪念抗战</a>
 </h2>

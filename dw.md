@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1k4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令计划被双开 移送司法机关处理</a>
 </h2>
@@ -177,7 +177,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1bZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍首相民意支持率创新低</a>
 </h2>
@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴重开驻美大使馆</a>
 </h2>
