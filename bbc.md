@@ -21,7 +21,7 @@
 </h2>
 <p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
 </h2>
