@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wwii_taiwan_dilemma" target="bbc-mirror">台湾的抗战：在被抗战的地方纪念抗战</a>
 </h2>
