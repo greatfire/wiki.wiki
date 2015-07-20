@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_xijinping_army_xucaihou" target="bbc-mirror">习近平视察军队 再提徐才厚和军队反腐</a>
+</h2>
+<p>中国最高领导人习近平在最近视察军队时提及军队最严重的腐败案徐才厚案，呼吁彻底肃清这一案件的影响。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
 </h2>
 <p>中共前统战部长令计划被查实的罪名包括违反党内多项纪律、以权谋私、与多名女性通奸。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
 <p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
-</h2>
-<p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
-<p>
-	<small> ============== 12小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
