@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_skorea_hacker_scandal" target="bbc-mirror">韩国情院卷入黑客监控风暴</a>
+</h2>
+<p>韩国最高情治单位“国家情报院“(国情院)近日爆出采购黑客程序，疑似非法监控本国人士与干预选举的疑云。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少27人死亡，还有很多人受伤。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wwii_taiwan_dilemma" target="bbc-mirror">台湾的抗战：在被抗战的地方纪念抗战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
 </h2>
 <p>德国总理默克尔表示，一旦最新的救助方案具体计划得到落实，并不排除减免更多希腊债务的可能性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_moore_pool_death" target="bbc-mirror">一男子在黛米·摩尔家中游泳池溺水身亡</a>
-</h2>
-<p>警方说，一名21岁的青年男子美国女星戴米·摩尔位于洛杉矶家中的游泳池不慎溺水身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
