@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_cuba" target="bbc-mirror">古巴与美国正式恢复外交关系</a>
+</h2>
+<p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_corruption_trial" target="bbc-mirror">中国反腐败：原中石油副总经理王永春受审</a>
 </h2>
 <p>中石油原副总经理王永春受贿案在湖北省襄阳市中级法院开审。王永春被视为与周永康利益集团有所关联。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150719_uk_attack_is" target="bbc-mirror">卡梅伦：英国将与美国联手打击伊斯兰国</a>
 </h2>
 <p>英国首相卡梅伦表示，英国将致力于与美国联手，摧毁极端组织“伊斯兰国”在伊拉克和叙利亚建立的“哈利法”政权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_kmt_nomination" target="bbc-mirror">洪秀柱﹕若当选台湾总统将遵循九二共识</a>
-</h2>
-<p>获得中国国民党提名参选台湾总统的洪秀柱说，她当选后将在“九二共识”基础上推动两岸和平发展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

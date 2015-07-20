@@ -134,7 +134,7 @@
 </h2>
 <p>为保持中立，谷歌地图周二宣布将曾经标注为“黄岩岛”的区域更为旧名“斯卡伯勒浅滩”。相关请愿活动的组织者称之为请愿胜利。                Jes Aznar for The New York Times                军演期间，一艘准备停靠在菲律宾苏比克湾的美国潜艇。                这座浅滩没有淡水、人类居民，甚至连土地都无从谈起，涨潮时，浅滩的最高点高出海平面的距离不到六英尺（约合1.8米）。然而，多个国家对它提出了领土声张，还给它起了五花八门的名字：斯卡伯勒浅滩(Scarborough Shoal)、黄岩岛、民主礁(Democracy Reef)...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150716/c16disney/" target="nyt-mirror">上海迪士尼乐园计划揭晓，海盗公园成重头戏</a>
 </h2>
