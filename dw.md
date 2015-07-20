@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1UG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊生活费用陡增</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今天（7月20日）起，希腊日常生活费用变得更加昂贵。</p>
+<p>
+提高基本食品和某些服务增值税率是援助贷款提供方的核心要求之一。</p>
+<p>
+上周，在经过激烈辩论后，雅典国会以明显多数通过了增税法案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18594621" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18594621_404,00.jpg" alt="Markt in Athen " title="雅典一市场（2015.6.24） "></a>
+<p>雅典一市场（2015.6.24） </p>
+</div> <p>
+根据这一法案，从大米、香肠、咖啡到糖、茶，以及其他食品，增值税都增至23%。当局指望通过这一步骤快速增加国家收入。希腊财政部预期，仅提升烤制食品增值税一项，国家一年就可增收5400万欧元，—前提是，消费不因增值税率提升而减少。</p>
+<p>
+<strong>难以预估</strong></p>
+<p>
+是否会出现这一情况？经济学教授（Panagiotis Petrakis）在接受德国之声采访时表示，希腊经济市场目前所处的是一个复杂至极的状况，让人难以做出预测。他指出，最近一段时间里，希腊国民的经济行为殊为异常，不符合任何一个现行的预估模式，因此，很难做出准确的预估。他指出，银行暂时关闭便是一个例证：因害怕储蓄尽失，很多人不是减少、而是突然明显增加了消费，并以电子方式支付，给人留下深刻印象。他警告说，恰恰在这个经济困局中，某些商品的景气不衰反增，让人不得其解。</p>
+<p>
+<strong>国家财政压力加大</strong></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18595007" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595007_404,00.jpg" alt="Griechenland Öffnung der Banken in Athen" title="强迫关门3周后，希腊银行恢复营业（2015.7.20）"></a>
+<p>强迫关门3周后，希腊银行恢复营业（2015.7.20）</p>
+</div>
+<p>据雅典零售业研究所（IELKA）的一份研究报告的结果，税率增加后，希腊每户家庭的年度负担将平均增加157欧元。根据议会通过的增税法案，作为希腊国民经济重要支柱之一的餐饮业和旅馆业也将提升增值税。此外，出租车费也将提高。事情还不止于此：小型企业将必须预付更高的所得税；另外，更高收入者将必须从年初起补交“团结税”。</p>
+<p>
+很多专家看法一致，即：提高增值税并不能使国家收入增加，相反，只会强化希腊的经济衰退趋势。经济学家阿伊里乌（Michalis Argyrou）便在Skai电视台上抱怨说，相关税收措施只会吸走经济循环资源，加重衰退。他指出，应对由此出现的更大负担，推进投资是唯一的符合理性的平衡措施，但这一措施只在中期方能见效；再者，对投资方而言，希腊方面是否会可靠遵守游戏规则是投资的前提。他强调说，当务之急是提升司法安全性、改革国家行政管理，以及有一个现代的破产法。他认为，雅典政府应更多关注是否能让希腊国民对未来数年有一种乐观的期待心理。</p>
+<p>
+<strong>岛屿不再享受减税待遇</strong></p>
+<p>
+在同供款方的谈判中，雅典放弃了一条至关重要的红线，同意取消对希腊岛屿的税收优惠待遇。长期以来，岛屿经营税率比该国其余地区低30%。这一减税待遇是作为对运输成本的一种补偿，惠及岛屿住民和游客。从今年10月起，这一优惠措施将不再实施。根据贸易联合会（ESEE）提供的数字，随着税收优惠的取消，岛屿上的生活费用将上升约12%。</p>
+<p>
+对希腊国民来说，现在多少也有一个好消息：强迫关门3周后，该国银行今起恢复营业。不过，这一决定更多的是具有象征意义。根据截止昨晚的信息，资金流动监控和严格的现金提取限额都继续有效；定期存款户头不得取消以兑现。</p>
+<p>
+<strong>默克尔重申反</strong><strong>“</strong><strong>Grexit</strong><strong>”</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18595126" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595126_404,00.jpg" alt="Griechenland Run auf Luxusgüter Schmuck" title="国家财政濒临崩溃，希腊奢侈品消费量近期却明显增加（2015年7月）"></a>
+<p>国家财政濒临崩溃，希腊奢侈品消费量近期却明显增加（2015年7月）</p>
+</div>
+<p>在解决希腊债务危机问题上居举足轻重地位的联邦德国政府领导人再度强调了反对“Grexit（希腊退出欧元区）”的立场。</p>
+<p>
+基民盟籍的默克尔总理昨天在接受德国电视一台采访时表示，虽然“Grexit”曾作为一种选项摆上过桌面，但“我们作出了别样决定”，欧元区伙伴们一致认为，要与希腊谈判一个新的一揽子救助计划，既然做出了这样的决定，“那现在就必须予以落实”。默克尔要求，结束有关希腊是否可能退出欧元区的争论。</p>
+<p>
+基民盟籍的联邦财政部长朔伊布勒上周曾提出一份书面预案，建议考虑让希腊暂时离开欧元区（暂定5年）。该文件曾在布鲁塞尔举行的欧元区财长会议讨论，由此引发联合执政伙伴社民党内部的强烈不满。社民党籍的政府副总理、联邦经济部长加布里尔昨天在德国电视二台重申了对朔伊布勒的批评，并敦促结束相关争议。他指出，在他看来，将这一建议作为德方的建议提交欧元区和欧盟层面讨论，“颇不明智”。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1Ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴重开驻美大使馆</a>
 </h2>
 <p>
@@ -768,132 +831,6 @@ rechts
 <p>德国之声专栏作者泽林(Frank Sieren)已经在北京生活了二十多年。</p>
 </div> <p>
 这个数字在今年6月被下调至85%。如果折扣力度连八五折都达不到，中国人是不会买车的。当然，从人均汽车保有量来看，这一情况一定会有所改变。全球最好的汽车不会就这么变的不好卖。但是，什么时候出现转机，则很难预测。无论怎样，中国的汽车行业还没有到风烛残年，它只是正在经历排毒疗法而已。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0pi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：打压媒体者仕途畅通</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）尽管戈培尔的名言"谎言重复千遍即是真理"、奥威尔《1984》里描述的真理部都臭名昭著，但是中共宣传部还没有得到应有的重视，其副部长职位调整几乎无人问津。庹震先生是一个例外。在他任职之前，网络上就有消息传播。最近媒体从一则官方会议消息中发现，他的头衔的确改变了，从此前的中共广东省委宣传部长变成了中宣部副部长。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%83%AD%E9%A3%9E%E9%9B%84%E5%AD%99%E5%BE%B7%E8%83%9C%E6%A1%88%E9%80%9A%E5%AE%B5%E5%BA%AD%E5%AE%A1%E7%BB%93%E6%9D%9F/a-18101097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">郭飞雄、孙德胜案通宵庭审结束</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国维权人士郭飞雄、孙德胜“聚众扰乱秩序”案于周五（11月28日）开庭审理。据郭飞雄辩护律师称，为其当事人进行的是无罪辩护，庭审一直进行到周六的凌晨，没有当庭宣判。 (29.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%81%E5%87%BA%E5%8D%96%E4%BA%86%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E7%9A%84%E5%A3%B0%E6%8F%B4%E8%80%85/a-17328425" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谁出卖了“南周事件”的声援者？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>年初“南周新年特刊”事件引爆了广州的一场社会声援和抗议运动。中共当局秋后算帐，多位声援者被控。日前《南方日报》做出对声援者不利的证明，多位记者挺身为声援者作证。 (28.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%96%B9%E6%8A%A5%E4%B8%9A%E6%95%A2%E8%A8%80%E4%BC%A0%E7%BB%9F%E5%AF%BF%E7%BB%88%E6%AD%A3%E5%AF%9D/a-16730937" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南方报业敢言传统寿终正寝？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>广东省委宣传部副部长杨健出任南方报业集团董事长，被认为是中共彻底完成对大胆敢言的南方报业集团的控制的标志。
-(09.04.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%89%8D%E5%8D%97%E5%91%A8%E9%98%85%E8%AF%84%E5%91%98%E5%8E%BB%E4%B8%96%E5%BC%95%E5%8F%91%E6%82%BC%E5%BF%B5%E6%BD%AE/a-16722748" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">前南周阅评员去世引发悼念潮</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因为揭露宣传部门对媒体的审查内幕而被解职的前南方周末审读员曾礼，于4月3日在广东湛江去世，网民们纷纷表达悼念之情，并再次引发中国新闻审查制度的话题。 (05.04.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A8%E5%9C%A8%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E7%9A%84%E6%8A%97%E4%BA%89%E8%BF%9C%E6%9C%AA%E7%BB%93%E6%9D%9F/a-16510516" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">旨在新闻自由的抗争远未结束</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《南方周报》1月10日恢复出版，审查纠纷暂告一段落。不过，该报编辑部当天有意部分转发中央喉舌《人民日报》的一篇评论，并在“推荐理由”中提出，党管媒体的方式要“与时俱进”，“刷新舆论管理方式”。它显示出，围绕中国是否应存在独立媒体的核心纠纷远未解决。德语报刊今天继续对南周事件表达了关注。 (10.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%96%B0%E9%A2%86%E5%AF%BC%E5%B1%82/a-16508245" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周事件与新领导层</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“南周事件”引起德语媒体广泛关注。周三（1月9日）的德语报刊在报道相关事件时强调，记者们集体抗争，数十年来在中国还是首次，南周事件结局如何是对中国新领导层的一次考验。
-(09.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E5%B2%B8%E5%AD%A6%E8%80%85%E8%81%94%E7%BD%B2%E5%85%B3%E4%BA%8E%E7%BD%A2%E5%85%8D%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%AE%A3%E4%BC%A0%E9%83%A8%E9%95%BF%E5%BA%B9%E9%9C%87%E7%9A%84%E5%85%AC%E5%BC%80%E5%BB%BA%E8%AE%AE%E4%B9%A6/a-16505371" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两岸学者联署“关于罢免广东省宣传部长庹震的公开建议书”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近日，一份由20多名大陆和港台学者联署的要求罢免广东省宣传部长庹震的公开建议书在微博上流传。以下为公开建议书全文：
-(08.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E5%91%A8%E4%BA%8B%E4%BB%B6%E6%BC%94%E5%8C%96%E4%B8%BA%E7%A4%BE%E4%BC%9A%E6%8A%97%E8%AE%AE/a-16504515" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南周事件演化为社会抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一次报社内部对强化审查的抗议活动，经过揭露内幕、公开抗争，已然发展成为2013年第一场公众广泛参与者的社会运动。 (08.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%B9%E9%9C%87%E5%88%B0%E4%BA%86%E8%AF%A5%E4%BD%A0%E9%9C%B2%E5%A4%B4%E7%9A%84%E6%97%B6%E5%80%99/a-16503396" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">庹震，到了该你露头的时候</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“南周事件”直接曝光了广东省委宣传部部长庹震的丑闻，越发一波三折，显现出党官利用传媒公器继续干涉新闻出版自由，不惜将事情越闹越大的党霸作风。 (07.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BD%91%E7%BB%9C%E8%88%86%E8%AE%BA%E5%A3%B0%E6%8F%B4%E5%8D%97%E5%91%A8%E6%8A%97%E8%AE%AE-%E5%AA%92%E4%BD%93%E4%BA%BA%E8%B5%B7%E4%B9%89%E5%88%B0%E6%9D%A5/a-16502088" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网络舆论声援南周抗议 媒体人“起义”到来？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南周记者开始罢工抗议，民众跟进声援并提出“新闻自主、开放报禁”等，中国新媒体人北风表示：路能走多远，看记者的决心和勇气？ (06.01.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-庹震先生之所以引人注目，是因为2013年发生了轰动一时的南方周末新年献词修改事件。新年献词是这份知名报纸一年一度表达立场和情怀的传统产品，曾经拥有大量读者。宣传部门对此自然不会放过，审查越来越严格，到最后几乎对每一个字都反复探照，文章也越来越难写。2013年初始，南方周末编辑部就当年的新年献词被修改得体无完肤表达集体抗议，引发了来自全社会的街头及网络抗议活动，抗议矛头指向中共体制下的新闻审查，呼吁言论自由。当时的广东省委宣传部部长，正是庹震先生。</p>
-<p>
-一度传言庹震亲自捉笔删改社论，但后来官方媒体称事实并非如此。尽管如此，他上任之后严格执行宣传审查制度，甚至令媒体人感到更加窒息，却是不争的事实。因此，要求他下台谢罪，是那场抗议活动的诉求之一。</p>
-<p>
-那是一场自1989年以后中国难得一见的针对新闻审查的公开抗议。抗议的结果，不仅庹震没有下台，总编没有辞职，而且一位反水揭露审查黑幕的审读员被辞退（并于离职数日后酒醉致死），南方周末编辑部遭致更多打压，南方集团诸多优秀编辑记者被逼离职。</p>
-<p>
-此事件中街头抗议的主要参与者、著名人权活动家杨茂东（网名郭飞雄）和刘远东，则于2013年8月遭到抓捕，拘禁至今。有报道指称，南方报业传媒集团做出了对二人不利的证词，称他们的行为"满足聚众扰乱公共场所秩序罪的后果要件"。</p>
-<p>
-抗议的主要对象庹震显然打压立功，管制有方，受到高层肯定，不仅毫毛未损，反而仕途畅通，终于调任中央。</p>
-<p>
-<b>规模空间的媒体打压仍在继续</b></p>
-<p>
-回顾习近平上台之后对媒体及网络的严格管制，这并不让人感到意外，不过是当局空前强化舆论控制的又一个例证而已。2010年底，我因为撰写批评当局的时评文章，被迫从南方报业集团离职。据媒体报道，幕后指挥者是曾经多次亲赴广东打压媒体的宣传部副部长蔡名照。如今蔡名照已出任中共最大宣传喉舌新华社社长。人权律师浦志强曾经多次为被打压的媒体及媒体人辩护，如今他被冠以莫须有的罪名，身陷囹圄。</p>
-<p>
-一份在网络传播的最新中央宣传工作会议文件称，必须坚持媒体的"喉舌论"，即"在中国的媒体，不管是传统纸媒还是新媒体，都应当是党的喉舌"，"今后不能允许反马列毛言论公开地堂而皇之地在媒体上出现"。会议的重点是全面清理"新三反（反党、反国家、反民族立场）人员"，"这些人不能继续呆在媒体，不能从事舆论宣传工作"，也"不能在高校从事新闻人才的培养"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18592790/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div> <p>
-值得注意的是，媒体证实庹震职务调动的消息来自中国作家协会主办的《中国作家网》，消息称在由中央宣传部和中国作家协会联合举办的"全国儿童文学创作出版座谈会"上，庹震以中宣部副部长身份出席并讲话。中共洗脑从幼儿抓起，这并不是什么秘密。但是，那些不愿意参与甚至反感南周事件街头抗议活动的中产阶级，恐怕从来没有想过庹震先生和自己孩子看的童书之间有什么关系。</p>
 </p>
 <p>
 	<small> ============== 3天前</small>

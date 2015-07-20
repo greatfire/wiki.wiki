@@ -27,7 +27,7 @@
 </h2>
 <p>中国官方媒体称，警方抓获一名试图在河北石家庄策动袭击的“恐怖分子”，并称他曾在叙利亚受训。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150720_us_china_lending" target="bbc-mirror">美联储副主席：中国鼓励放贷美国不推荐</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
 </h2>
 <p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
 </h2>
