@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2t8gzk5omwlwb.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3gmlb06ewcfng.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d2t8gzk5omwlwb.cloudfront.net">https://d2t8gzk5omwlwb.cloudfront.net</a><br/><a href="https://dn7tgit2yqu6y.cloudfront.net">https://dn7tgit2yqu6y.cloudfront.net</a><br/><a href="https://d3gmlb06ewcfng.cloudfront.net">https://d3gmlb06ewcfng.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3gmlb06ewcfng.cloudfront.net">https://d3gmlb06ewcfng.cloudfront.net</a><br/><a href="https://d2t8gzk5omwlwb.cloudfront.net">https://d2t8gzk5omwlwb.cloudfront.net</a><br/><a href="https://dn7tgit2yqu6y.cloudfront.net">https://dn7tgit2yqu6y.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E9%98%91%E5%A4%95-%E5%87%A0%E7%82%B9%E7%9C%8B%E6%B3%95%EF%BC%9A%E5%85%B3%E4%BA%8E%E8%8A%B1%E6%9C%A8%E5%85%B0%E7%9A%84%E7%A2%B0%E7%93%B7%E4%BA%8B%E4%BB%B6/" target="cdt-mirror">阑夕 | 几点看法：关于花木兰的碰瓷事件</a>
@@ -722,7 +722,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%85%E5%AE%B9
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dn7tgit2yqu6y.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2t8gzk5omwlwb.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -732,5 +732,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%85%E5%AE%B9
                 <td></td>
                 
         
-        <td><a href="https://dn7tgit2yqu6y.cloudfront.net">https://dn7tgit2yqu6y.cloudfront.net</a><br/><a href="https://d3gmlb06ewcfng.cloudfront.net">https://d3gmlb06ewcfng.cloudfront.net</a><br/><a href="https://d2t8gzk5omwlwb.cloudfront.net">https://d2t8gzk5omwlwb.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2t8gzk5omwlwb.cloudfront.net">https://d2t8gzk5omwlwb.cloudfront.net</a><br/><a href="https://d3gmlb06ewcfng.cloudfront.net">https://d3gmlb06ewcfng.cloudfront.net</a><br/><a href="https://dn7tgit2yqu6y.cloudfront.net">https://dn7tgit2yqu6y.cloudfront.net</a><br/></td>    </tr>
 </table>
