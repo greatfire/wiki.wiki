@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1Zi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世维会称央视把维吾尔人“忏悔”当作宣传工具</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国中央电视台周一（7月20日）发布视频报道《一个在叙利亚受训恐怖分子的亲历》。报道称，今年以来，警方已经抓获多名遣返回国的暴恐分子，并由此破获多起暴恐预谋案件，艾克拜尔（Aikebaier）就是在叙利亚接受东伊运组织暴恐袭击训练、返回中国境内，准备在石家庄实施犯罪的一名骨干成员。</p>
+<p>
+报道还指出，"三个多月时间，艾克拜尔接受了枪械使用和制造爆炸物的训练，并在艾力的唆使下，产生了回到中国实施恐怖袭击的想法。艾克拜尔先是以偷渡的方式回到土耳其，在今年年初回到国内。"视频中，艾克拜尔在镜头前表示："我骗了家人说是要去留学，他们对我抱着很大的希望，然而我却去了叙利亚参加（暴恐）训练，我辜负了他们对我的期望，我想对他们说，妈妈，请您原谅我。"话音未落，艾克拜尔掩面哭泣。</p>
+<p>
+世界维吾尔大会将此报道称做宣传手段。该组织发言人介绍，为了保护家人的安全，被捕的维吾尔人"别无选择"，只能充当"中国政府的宣传工具"。</p>
+<p>
+多年以来，许多维吾尔人控诉因为汉人系统性大规模迁入而在经济、文化和宗教方面遭到排挤。去年一年，新疆暴力事件明显上升。北京政府一般将暴力事件归咎于"恐怖分子"，并采取严厉手段打击此类事件。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595642/18582447" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18582447_404,00.jpg" alt="China Gewalt zwischen Uiguren und Chinescher Polizei" title="新疆暴力事件增多，北京加强防备"></a>
+<p>新疆暴力事件增多，北京加强防备</p>
+</div>
+<p>近来，有关新疆维吾尔人逃往越南和南亚其它国家的报道越来越多。
+<a href="http://dw.com/zh/%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E8%A2%AB%E9%81%A3%E8%BF%94%E4%B8%8A%E5%A4%AE%E8%A7%86-%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E8%B0%B4%E8%B4%A3/a-18593479">上周五</a>，中央电视台还在一则电视报道中讲述了两名维吾尔人被国外政府遣返后，重新回到新疆的故事。其中一名叫做马哈木提(Mexmut)的果农对电视镜头说，他之前逃离中国是因为他"困惑"和"糊涂"。他还说，他之前受到了宗教极端思想的影响。</p>
+<p>
+世界维吾尔大会发言人迪里夏提(Dilxat Raxit)对这则报道予以强烈抨击。他通过电子邮件对路透社表示，政府正在利用电视媒体来煽动中国民众仇视维吾尔人。</p>
+<p>
+世界维吾尔大会还指出，当局加强压制，迫使维吾尔人走向逃亡之路。另外，北京还限制这些穆斯林从事宗教活动、禁止其穿戴头巾。</p>
+<p>
+一年前，中国央视播出过新疆"暴力袭击者"电视忏悔，英国《金融时报》当时指出，"中国当局播出袭击者招供、或者发布此类袭击事件监控画面的做法是极为罕见的。通常而言，在此类事件中被活捉的犯罪嫌疑人在几个月后接受审判，新华社发布有关判决结果和量刑的简短报道，往往省略被判有罪者的姓名。"</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1UG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊生活费用陡增</a>
 </h2>
 <p>
@@ -78,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴重开驻美大使馆</a>
 </h2>
@@ -764,76 +797,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G0pU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：排毒净化</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这种情况已经很久没有出现了：欧洲汽车市场在今年上半年以7%的增长率显著超越了中国市场的4%。而从人均汽车拥有量来看，这只是一个暂时性的问题。目前，德国每千人汽车保有量为500辆，在中国则是171辆。与去年同期相比，中国汽车销量甚至下滑了3.4%。这是两年多来，中国汽车销量首次出现下滑。</p>
-<p>
-尽管不严重，但德国汽车厂商也受到了这一趋势的一定影响。今年上半年，奥迪销量为27.4万，宝马为23万，奔驰则卖出了16.5万辆。对于德国车企而言，其在华业绩目前进入了最低谷。总体而言，这种批评可以被认为是吹毛求疵：从前的鸭子可以自己飞进嘴里，如今却需要自己动手去领取自助餐。但从另一方面而言，德国汽车厂商也应该好好思考一下。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18592776/18230216" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18230216_404,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China"></a>
-
-</div> <p>
-<b>德国经济依赖中国汽车市场</b></p>
-<p>
-这是因为，不仅仅是德国汽车产业，整个德国经济都以来中国汽车市场。目前，德国大众在华汽车销量超过其全球总量的1/3，在今后四年内，大众集团将和中国合资伙伴共同在中国市场投资220亿欧元。因此，思考一下危机的成因，就变得非常重要。目前火热的中国证券市场可能是一个原因：那些把钱用于投机的人，不再有钱来买德国车，而只买得起韩国车。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%88%91%E7%9A%84%E6%B3%95%E6%8B%89%E5%88%A9%E6%88%91%E7%9A%84%E5%85%9A%E7%AB%A0%E5%92%8C%E6%88%91/a-18579278" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：“我的法拉利、我的党章和我”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语媒体本周末继续关注中国股市的巨幅震荡。同时，中国各大城市中“富二代”奢华、任性的生活方式，也是德语媒体关注的对象。 (11.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A5%BF%E6%96%B9%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%95%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%90%E7%82%B9/a-18561201" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西方汽车厂商的中国拐点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于西方汽车厂商而言，中国市场十多年来一直是流淌着蜜与奶的商业乐土。然而，现在他们却面临着幻灭，销售数据不再增长，甚至还出现了下滑趋势。 (05.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-不过，这一人群其实并不大。那些能买德国高档车的人，即便在股市略有失手，手头资金也不至于紧张。而且，此前在股市暴涨的14个月里，汽车销售也没有出现急剧上涨。相对而言，汽车市场转冷更重要的因素是习近平的反腐运动。对于官员而言，暴露在公众视野下的豪车是危险的。车企的官员客户将来会被富有进取心的中产阶级客户取代，但这还需要时间。况且，中国的中小企业并没有获得中国银行的优惠待遇。</p>
-<p>
-<b>反腐运动抑制汽车销量</b></p>
-<p>
-企业家客户尚不足，反腐运动方兴未艾。这应该就是中国汽车销售疲软的主要原因。去年，一辆新车抵达经销商处之后，平均只需36天就会被出售；而现在，这一时间被拉长到了3个月。在过去的四星期，中国汽车经销商的客户数量也减少了近1/3。为了应对这一局面，汽车厂商必须加大折扣力度，才能促进新车的销售。而就在去年，某德国大厂还规定经销商必须在销量达到原计划的110%后，方能获得折扣。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18592776/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林(Frank Sieren)已经在北京生活了二十多年。"></a>
-<p>德国之声专栏作者泽林(Frank Sieren)已经在北京生活了二十多年。</p>
-</div> <p>
-这个数字在今年6月被下调至85%。如果折扣力度连八五折都达不到，中国人是不会买车的。当然，从人均汽车保有量来看，这一情况一定会有所改变。全球最好的汽车不会就这么变的不好卖。但是，什么时候出现转机，则很难预测。无论怎样，中国的汽车行业还没有到风烛残年，它只是正在经历排毒疗法而已。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
