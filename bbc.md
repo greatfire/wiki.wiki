@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_corruption_trial" target="bbc-mirror">中国反腐败：原中石油副总经理王永春受审</a>
+</h2>
+<p>中石油原副总经理王永春受贿案在湖北省襄阳市中级法院开审。王永春被视为与周永康利益集团有所关联。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_terror_suspect" target="bbc-mirror">“中国抓获恐怖分子欲炸石家庄商场”</a>
+</h2>
+<p>中国官方媒体称，警方抓获一名试图在河北石家庄策动袭击的“恐怖分子”，并称他曾在叙利亚受训。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150720_us_china_lending" target="bbc-mirror">美联储副主席：中国鼓励放贷美国不推荐</a>
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_greece_german" target="bbc-mirror">希腊危机：德国“或许考虑”减免债务</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_kmt_nomination" target="bbc-mirror">洪秀柱﹕若当选台湾总统将遵循九二共识</a>
 </h2>
 <p>获得中国国民党提名参选台湾总统的洪秀柱说，她当选后将在“九二共识”基础上推动两岸和平发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_fifa_corruption_jeffrey_webb" target="bbc-mirror">FIFA贪污：前足联副主席在美国无罪申辩</a>
-</h2>
-<p>国际足球联合会（FIFA）前副主席杰弗吉·韦伯（Jeffrey Webb）否认与国际足联管理层间规模庞大的贪污丑闻有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_ana_taiwan_kmt_nomination" target="bbc-mirror">特稿：洪秀柱成为国民党总统候选人之后</a>
-</h2>
-<p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
