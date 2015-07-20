@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_viewpoint_china_lawyers" target="bbc-mirror">观点：以政乱法的律师整肃运动</a>
+</h2>
+<p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_french_saudi_beach" target="bbc-mirror">沙特国王欲“占领”法国蔚蓝海岸惹众怒</a>
 </h2>
 <p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_tibet_monk_tenzin" target="bbc-mirror">中国官媒：丹增德勒因心脏病而去世</a>
-</h2>
-<p>藏人高僧丹增德勒仁波切上在成都监狱去世，人权组织和他的家人都对中国政府的处理方式做出了谴责，不过中国官媒做出了辩护。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
