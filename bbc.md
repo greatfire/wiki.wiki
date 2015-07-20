@@ -117,7 +117,7 @@
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
 </h2>
