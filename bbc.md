@@ -21,7 +21,7 @@
 </h2>
 <p>中国最高领导人习近平在最近视察军队时提及军队最严重的腐败案徐才厚案，呼吁彻底肃清这一案件的影响。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
