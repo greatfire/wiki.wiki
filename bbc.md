@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
+</h2>
+<p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_greek_banks_reopens" target="bbc-mirror">希腊银行重新开门  民众面临物价上涨</a>
+</h2>
+<p>在债务危机迫使希腊银行关闭三周之后， 今天银行重新开门，但民众面临物价上涨和附加税上升。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150720_fooc_german_european_solidarity" target="bbc-mirror">记者来鸿：德国秀肌肉威胁欧洲梦？</a>
 </h2>
 <p>欧盟这出戏还没完呢。也许，刚刚看到的那一幕群情激昂不过是悲剧的前奏？谁能指望德国永远草木皆兵？永远顾全大局？</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150720_coc_skorea_driving_licence" target="bbc-mirror">大家谈中国：对赴韩“考驾照+观光”风不可姑息</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_market_officials" target="bbc-mirror">中国部委及财经高官就股市密集“表态”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
 <p>在内蒙古鄂尔多斯被捕后被遣送离境的20名外国公民，其中一人发表声明反驳中国警方“恐怖活动”指控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_film_taoism" target="bbc-mirror">文艺创作引争议 《道士下山》被谴责</a>
-</h2>
-<p>中国道教界人士发表声明，谴责陈凯歌导演的《道士下山》肆意丑化道教，要求公开道歉，引发对文艺创作的讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_us_military_south_china_sea" target="bbc-mirror">美太平洋舰队司令乘P8A侦察机南海巡航</a>
-</h2>
-<p>美军太平洋舰队新任司令斯威夫特乘坐美军P8A海神式反潜侦察机在南海空域巡航，历时7小时，以了解这款巡侦察机的性能.</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
