@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少27人死亡，还有很多人受伤。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
 </h2>
