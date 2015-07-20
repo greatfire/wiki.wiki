@@ -33,7 +33,7 @@
 </h2>
 <p>联合国安理会一致通过了上周六方会谈就伊朗核问题达成的协议。与此同时伊朗批评美国在达成协议后仍然拒绝对伊朗放弃军事行动威胁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>四十二年来中国政府做了两件大事，一个是通过计划生育让人口增长速度下来，另一个是通过改革开放让经济增长速度上去......</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150720_intelligent_life_search" target="bbc-mirror">霍金领衔富翁出钱 十年搜寻外星生命</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少27人死亡，还有很多人受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_viewpoint_china_lawyers" target="bbc-mirror">观点：以政乱法的律师整肃运动</a>
 </h2>
