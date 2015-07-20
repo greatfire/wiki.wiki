@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1k4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令计划被双开 移送司法机关处理</a>
 </h2>
@@ -177,7 +177,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1bZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍首相民意支持率创新低</a>
 </h2>
@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴重开驻美大使馆</a>
 </h2>
@@ -509,7 +509,7 @@ rechts
 德国《时代周报》本周发表的一篇文章中写道，"周世锋是一个理想主义者。他是维权律师，想让中国真正成为一个法治国家。自从1978年改革开放起，中国颁布了越来越多的法律，至今可谓是汗牛充栋。法律变得越来越重要，司法人员培训的要求也越来越高。以前判案的都是赤脚法官，而今天的法官都受过正规的法律教育。然而，中国至今没有分权制度，也没有独立的司法。宪法不是最高准绳，党凌驾于宪法之上。"文章说："安全机关为所欲为。当局带走周世锋的方式表明，他们现在甚至已经不再花力气去装点法治国家的门面了。或者，就像周世锋此前所说：'中国正处于一个缔造伟大律师的时代。在这里，律师需要有勇气，有智慧，有良知。'"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G177?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德甲远东行：踢球、互动、赚钱</a>
 </h2>
