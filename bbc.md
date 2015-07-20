@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
+</h2>
+<p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_market_officials" target="bbc-mirror">中国部委及财经高官就股市密集“表态”</a>
 </h2>
 <p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_lawyers_family" target="bbc-mirror">中国官媒发布维权律师“认罪”言论</a>
 </h2>
 <p>中国官方媒体发布北京律师周世锋的“认罪”言论，另一名被抓律师的家属则声称将起诉官媒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_taiwan_election_kmt" target="bbc-mirror">国民党全代会通过提名洪秀柱竞选总统</a>
-</h2>
-<p>台湾中国国民党举行全国代表大会，立法院副院长洪秀柱顺利获得2016年总统候选人提名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
