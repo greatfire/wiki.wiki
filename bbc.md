@@ -57,7 +57,7 @@
 </h2>
 <p>日本三菱公司一名高层在洛杉矶举行的一个仪式上，将向二战期间服劳役的美国战俘道歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_china_foreiners_video_terror" target="bbc-mirror">遭驱逐外国游客反驳中国警方“恐怖”指控</a>
 </h2>
