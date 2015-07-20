@@ -21,7 +21,7 @@
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_japan_mitsubishi_apology" target="bbc-mirror">日本三菱公司就强迫劳动向二战战俘道歉</a>
 </h2>
