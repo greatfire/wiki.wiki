@@ -63,13 +63,13 @@
 </h2>
 <p>中国最高领导人习近平在最近视察军队时提及军队最严重的腐败案徐才厚案，呼吁彻底肃清这一案件的影响。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_rheno_camera" target="bbc-mirror">视频：用犀牛角摄像机来拯救犀牛</a>
 </h2>
 <p>视频：用犀牛角摄像机来拯救犀牛</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
 </h2>
