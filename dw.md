@@ -206,7 +206,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Zi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世维会称央视把维吾尔人“忏悔”当作宣传工具</a>
 </h2>
@@ -490,7 +490,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Bh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官方媒体称维权律师"认罪忏悔"</a>
 </h2>

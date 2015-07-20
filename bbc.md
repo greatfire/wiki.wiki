@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
+</h2>
+<p>模样古怪且有如阳具般的象拔蚌虽然实难入得了美国本地食客的法眼，但日前中国取消对美国西海岸贝类产品的进口禁令后，“捉拿”象拔蚌就从美国当地人日常的一种乐趣，瞬间变成了“淘金”的机器。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
 </h2>
 <p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_skorea_hacker_scandal" target="bbc-mirror">韩国情院卷入黑客监控风暴</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>今年是抗日战争胜利70周年，但是台湾总统马英九大力推动的纪念活动却没有获得大多数民众的共鸣。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_greek_banks_reopens" target="bbc-mirror">希腊银行重新开门  民众面临物价上涨</a>
-</h2>
-<p>在债务危机迫使希腊银行关闭三周之后， 今天银行重新开门，但民众面临物价上涨和附加税上升。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
