@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
+</h2>
+<p>缅甸军总司令敏昂莱罕见地接受访问。他向BBC记者乔纳.费希尔谈到国家改革，以及他是否参选总统。这是他第一次接受西方媒体的采访。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
 </h2>
 <p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>风靡多年的赴韩整容风方兴未艾之际，时下又刮起赴韩“考驾照”风。拿国外驾照开国内的车，拿地容易，但潜在的安全风险不言自明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_corruption_trial" target="bbc-mirror">中国反腐败：原中石油副总经理王永春受审</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_trump" target="bbc-mirror">特朗普因抨击麦凯恩不是英雄遭到指责</a>
 </h2>
 <p>角逐美国共和党候选人提名的特朗普因为抨击资深参议员麦凯恩不是越战英雄而引发了很多不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_french_saudi_beach" target="bbc-mirror">沙特国王欲“占领”法国蔚蓝海岸惹众怒</a>
-</h2>
-<p>沙特王室前往蔚蓝海岸度假计划引发公愤。因为国王驾临期间，长长一段海岸将不再对公众开放。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

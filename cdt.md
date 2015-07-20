@@ -679,7 +679,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1smqm1s4tt6bs.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2qiv2w103sxva.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -689,5 +689,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
                 <td></td>
                 
         
-        <td><a href="https://d1smqm1s4tt6bs.cloudfront.net">https://d1smqm1s4tt6bs.cloudfront.net</a><br/><a href="https://d2qiv2w103sxva.cloudfront.net">https://d2qiv2w103sxva.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2qiv2w103sxva.cloudfront.net">https://d2qiv2w103sxva.cloudfront.net</a><br/><a href="https://d1smqm1s4tt6bs.cloudfront.net">https://d1smqm1s4tt6bs.cloudfront.net</a><br/></td>    </tr>
 </table>
