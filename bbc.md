@@ -21,7 +21,7 @@
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>缅甸军总司令敏昂莱罕见地接受访问。他向BBC记者乔纳.费希尔谈到国家改革，以及他是否参选总统。这是他第一次接受西方媒体的采访。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
 </h2>
