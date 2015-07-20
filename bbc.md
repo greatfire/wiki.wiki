@@ -21,7 +21,7 @@
 </h2>
 <p>中石油原副总经理王永春受贿案在湖北省襄阳市中级法院开审。王永春被视为与周永康利益集团有所关联。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_terror_suspect" target="bbc-mirror">“中国抓获恐怖分子欲炸石家庄商场”</a>
 </h2>
