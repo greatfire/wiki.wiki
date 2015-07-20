@@ -99,7 +99,7 @@
 </h2>
 <p>韩国最高情治单位“国家情报院“(国情院)近日爆出采购黑客程序，疑似非法监控本国人士与干预选举的疑云。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
