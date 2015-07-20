@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.ihuan.me/scholar.htm"
+                <!-- <td><a href="https://www.ggncr.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://google.ihuan.me/scholar.htm">http://google.ihuan.me/scholar.htm</a></li>
-    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
+<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
     </ul>

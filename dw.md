@@ -53,7 +53,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1bZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍首相民意支持率创新低</a>
 </h2>
@@ -82,7 +82,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1Zi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世维会称央视把维吾尔人“忏悔”当作宣传工具</a>
 </h2>

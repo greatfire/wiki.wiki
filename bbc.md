@@ -21,7 +21,7 @@
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>今年是抗日战争胜利70周年，但是台湾总统马英九大力推动的纪念活动却没有获得大多数民众的共鸣。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_greek_banks_reopens" target="bbc-mirror">希腊银行重新开门  民众面临物价上涨</a>
 </h2>
 <p>在债务危机迫使希腊银行关闭三周之后， 今天银行重新开门，但民众面临物价上涨和附加税上升。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150720_fooc_german_european_solidarity" target="bbc-mirror">记者来鸿：德国秀肌肉威胁欧洲梦？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150720_coc_skorea_driving_licence" target="bbc-mirror">大家谈中国：对赴韩“考驾照+观光”风不可姑息</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_market_officials" target="bbc-mirror">中国部委及财经高官就股市密集“表态”</a>
 </h2>
