@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
+</h2>
+<p>中共前统战部长令计划被查实的罪名包括违反党内多项纪律、以权谋私、与多名女性通奸。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150720_cameron_anti_extremism" target="bbc-mirror">英国推出打击伊斯兰极端主义新战略</a>
+</h2>
+<p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
 </h2>
 <p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>风靡多年的赴韩整容风方兴未艾之际，时下又刮起赴韩“考驾照”风。拿国外驾照开国内的车，拿地容易，但潜在的安全风险不言自明。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_corruption_trial" target="bbc-mirror">中国反腐败：原中石油副总经理王永春受审</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>日本三菱公司代表就二战时期的强迫劳动问题，于洛杉矶向美国战俘作出历史性道歉。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_market_officials" target="bbc-mirror">中国部委及财经高官就股市密集“表态”</a>
-</h2>
-<p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
-</h2>
-<p>北京警方通报对“优衣库试衣间不雅视频”调查进展，1人因涉嫌传播淫秽物品罪被刑事拘留，3人因传播淫秽信息被行政拘留</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
