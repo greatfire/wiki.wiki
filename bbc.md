@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  28人丧生</a>
+</h2>
+<p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150720_intelligent_life_search" target="bbc-mirror">霍金领衔富翁出钱 十年搜寻外星生命</a>
 </h2>
 <p>英国天文学家史蒂芬-霍金周一启动了人类历史上规模最大的外星智慧生命的搜索行动。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_skorea_hacker_scandal" target="bbc-mirror">韩国情院卷入黑客监控风暴</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>今年是抗日战争胜利70周年，但是台湾总统马英九大力推动的纪念活动却没有获得大多数民众的共鸣。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_greek_banks_reopens" target="bbc-mirror">希腊银行重新开门  民众面临物价上涨</a>
 </h2>
 <p>在债务危机迫使希腊银行关闭三周之后， 今天银行重新开门，但民众面临物价上涨和附加税上升。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150720_fooc_german_european_solidarity" target="bbc-mirror">记者来鸿：德国秀肌肉威胁欧洲梦？</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>古巴与美国交恶数十年之后，正式恢复外交关系，重开大使馆。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150720_coc_skorea_driving_licence" target="bbc-mirror">大家谈中国：对赴韩“考驾照+观光”风不可姑息</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中石油原副总经理王永春受贿案在湖北省襄阳市中级法院开审。王永春被视为与周永康利益集团有所关联。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_terror_suspect" target="bbc-mirror">“中国抓获恐怖分子欲炸石家庄商场”</a>
-</h2>
-<p>中国官方媒体称，警方抓获一名试图在河北石家庄策动袭击的“恐怖分子”，并称他曾在叙利亚受训。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
