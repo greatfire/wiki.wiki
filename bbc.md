@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150720_us_china_lending" target="bbc-mirror">美联储副主席：中国鼓励放贷美国不推荐</a>
+</h2>
+<p>美国联邦储备局副主席费舍尔间接劝告中国不要鼓励银行放贷，要注意“大而不倒”的金融机构出现。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_taiwan_election_netizens" target="bbc-mirror">洪秀柱代表国民党选总统   引发两岸网民讨论</a>
 </h2>
 <p>台湾中国国民党周日（19日）召开全国代表大会。正式提名立法院副院长洪秀柱参选2016年总统，消息一出，在中国和台湾的网络上都引发讨论。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国财政部副部长朱光耀18日在伦敦表示，本轮股市动荡已经基本结束。此前，中财办主任刘鹤也就股市发声，众多相关部委也纷纷“表态”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150719_uniqlo_arrest" target="bbc-mirror">北京优衣库不雅视频上传者被刑拘</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150719_ana_taiwan_kmt_nomination" target="bbc-mirror">特稿：洪秀柱成为国民党总统候选人之后</a>
 </h2>
 <p>曾经被形容为“B咖”的洪秀柱顺利取得了国民党的台湾总统选举提名，她和国民党接下来该怎么做？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150719_boeing_gear_fragility" target="bbc-mirror">波音客机部件坠落上海市区引安全关注</a>
-</h2>
-<p>法航一架777客机的起落架舱门部件坠落上海市区一个厂房之后，美国飞机制造商波音公司（Boeing）发布了服务通告，提请所有航空公司关注飞机维护隐患。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
