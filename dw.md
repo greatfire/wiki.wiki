@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1nK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联——新主席2月选，老主席被扔钱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据欧足联方面消息，如果普拉蒂尼（Michel Platini）参选，世界六大洲中的四个将支持他。普拉蒂尼身边人士表示，这位现任欧足联主席将在未来两周内决定是否参加明年2月26日的选举。</p>
+<p>
+此外，博彩公司也最看好这位前法国国脚。英国威廉希尔博彩公司周一（7月20日）公布，普拉蒂尼当选国际足联主席的赔率为4赔5，来自约旦的阿里王子的赔率则为4赔7。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18596486/18595837" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595837_404,00.png" alt="FIFA Sonderwahlen Präsidentschaft Michel Platini" title="知情人士透露，普拉蒂尼（最右）将于两周内公布是否参加明年FIFA主席的选举。"></a>
+<p>知情人士透露，普拉蒂尼（最右）将于两周内公布是否参加明年FIFA主席的选举。</p>
+</div> <p>
+阿里王子
+<a href="http://dw.com/zh/%E9%A3%8E%E6%9A%B4%E8%BF%87%E5%90%8E%E5%B8%83%E6%8B%89%E7%89%B9%E7%AB%9E%E9%80%89%E5%BD%93%E9%80%89%E9%A1%BA%E7%90%86%E6%88%90%E7%AB%A0/a-18484106">曾在今年5月与巴拉特竞选国际足联（FIFA）主席</a>，在第一轮布拉特票数领先的情况下，阿里王子退出竞选，布拉特因此第5次当选FIFA主席。普拉蒂尼没有参加那次竞选。</p>
+<p>
+然而在第5次上任仅4天后，在众多批评声音和腐败指责之下，
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999">布拉特宣布辞去FIFA主席一职</a>。</p>
+<p>
+<b>新闻发布会上受辱</b></p>
+<p>
+欧足联原本希望，可以尽快选出下一任FIFA主席。而布拉特则愿意选举日期后延，让他在离职前有更多时间进行改革。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18596486/18596191" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596191_404,00.jpg" alt="Schweiz, Simon Brodkin auf Pressekonferenz" title="英国喜剧演员布鲁金在苏黎世的新闻发布会上"></a>
+<p>英国喜剧演员布鲁金在苏黎世的新闻发布会上</p>
+</div> <p>
+与此同时，FIFA面临越来越大的改革压力以及针对腐败、操作不透明的批评声音。</p>
+<p>
+周一在苏黎世的新闻发布会上，英国喜剧演员布鲁金（Simon Brodkin）将大把的钞票扔向布拉特。尚未卸任的布拉特对此很是愤怒。</p>
+<p>
+布拉特称，此举与足球毫无关系。此前有传闻称，布拉特可能再次参加下届FIFA主席选举。然而在这场新闻发布会上，这位瑞士人再次强调，不会参加明年的选举。</p>
+<p>
+布拉特表示，在卸任后将重拾记者工作。"我想，我将会在广播领域工作"，现年79岁的他说。</p>
+
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1k4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令计划被双开 移送司法机关处理</a>
 </h2>
 <p>
@@ -693,28 +739,6 @@ rechts
 <p>"美国道德哲学家桑德尔（Michael Sandel）在中国各地进行系列演讲之后得出这一结论：世界上没有其他地方的年轻族群比中国人更为迷信市场。除了宣扬社会主义核心价值观，中国政府在股市崩盘后重新鼓吹老套的计划经济方法，突然开始打击证券商。有鉴于此，中国年轻人应该尽快前往影院，赶在'小时代'也许不知什么时候真的被禁之前。"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G10p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维吾尔人被遣返、上央视 人权组织谴责</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)近年来，一些生活在新疆的维吾尔人寻求通过东南亚国家逃往土耳其，而中国政府则一直在竭力阻止。据路透社报道，就在本周五，中国中央电视台的一则电视报道中，提到两名维吾尔人被国外政府遣返后，重新回到了新疆西部。电视画面展现了这两人宁静的田园生活。其中一名叫做马哈木提(Mexmut)的果农对电视镜头说，他之前逃离中国是因为他"困惑"和"糊涂"。他还说，他之前受到了宗教极端思想的影响。马哈木提对央视镜头表示，政府十分尊重合法的宗教活动。央视报道还称，他是受到了欺骗和蛊惑后，被强迫踏上逃离中国之路的。</p>
-<p>
-世界维吾尔大会发言人迪里夏提(Dilxat Raxit)对央视的这则报道予以强烈抨击。他通过电子邮件对路透社表示，政府正在利用电视媒体来煽动中国民众仇视维吾尔人，而导致维族民众逃亡的，恰恰是中国当局自己的政策。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18593479/16915133" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16915133_404,00.jpg" alt="Unruhen in China Xinjang Juni 2013" title="近年来新疆暴力事件频发，当局也加强了安保力量"></a>
-<p>近年来新疆暴力事件频发，当局也加强了安保力量</p>
-</div> <p>
-海外人权组织指出，试图逃离中国的维吾尔人，大多数是因为新疆的民族冲突以及中国当局对维吾尔文化以及宗教传统的压制。在过去3年间，新疆地区多发的暴力事件已经导致上百人伤亡。而中国当局则一概指责称，伊斯兰极端势力发起了这些暴力袭击事件。</p>
-<p>
-北京方面还表示，许多试图逃离中国的维吾尔人都是试图前往伊拉克、叙利亚参与"圣战"的极端分子。与此同时，中国当局也否认在新疆对维吾尔人采取压制政策。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
