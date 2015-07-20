@@ -117,7 +117,7 @@
 </h2>
 <p>欧盟这出戏还没完呢。也许，刚刚看到的那一幕群情激昂不过是悲剧的前奏？谁能指望德国永远草木皆兵？永远顾全大局？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_us_cuba" target="bbc-mirror">古巴与美国正式恢复外交关系</a>
 </h2>
