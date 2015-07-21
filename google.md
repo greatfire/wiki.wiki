@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://guog.org/"
+                <!-- <td><a href="http://g.banbu.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+<li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="http://jiuweisoso.com/">http://jiuweisoso.com/</a></li>
     </ul>
