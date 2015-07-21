@@ -81,7 +81,7 @@
 </h2>
 <p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
 </h2>
