@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://webwebweb.com/"
+                <!-- <td><a href="https://gg.avpn.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
+<li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
     <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>
