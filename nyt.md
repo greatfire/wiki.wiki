@@ -122,7 +122,7 @@
 </h2>
 <p>一段手机视频显示至少四人在公海被无助射杀。尽管有数十名目击者，但凶案至今未破。案件突显公海暴力频生，私人执法泛滥。                Ben Solomon/The New York Times                一位员工检查储存在“决心”号上一支步枪，它是一艘插着圣基茨和尼维斯国国旗的武器船，停泊于阿曼湾内。                                    Ben Solomon/The New York Times                    深夜，一艘小运输船离开了“决心号”。                            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150720/c20pluto/" target="nyt-mirror">15年坎坷路，“新视野号”探访冥王星的故事</a>
 </h2>
