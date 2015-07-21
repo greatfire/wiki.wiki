@@ -21,7 +21,7 @@
 </h2>
 <p>英国《每日电讯报》报道说，就在美国总统奥巴马即将访问非洲之际，五角大楼官员就中国在东部非洲的战略介入表达了严重关切。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>国际货币基金组织（IMF）周一（7月20日）表示，希腊已还清其20.5亿欧元（约140亿人民币）的债务。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_shandong_blast" target="bbc-mirror">山东单县公园爆炸案两死24伤嫌凶身亡</a>
 </h2>
