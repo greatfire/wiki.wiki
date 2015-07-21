@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150721/c21llc/" target="nyt-mirror">纽约出台新规增加高端楼市透明度</a>
+</h2>
+<p>为增加豪华房地产市场的透明度，纽约市要求购买和售出房产的空壳公司向市政机构披露其所有成员名单，以避免潜在的犯罪活动。                    Todd Heisler/The New York Times                    纽约的豪华地产对外国买家来说已经变得越来越不透明。很多地产背后都隐藏着不太可靠的公司在进行运作。                    为增加豪华房地产市场的透明度，白思豪的市政府对空壳公司在纽约买卖房产提出了新的信息披露要求。纽约市财政局局长雅克·吉哈(Jacques Jiha)表示，市政府将要求购买和售出房产的空壳公司向市政机构披露其所...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150721/c21cuba/" target="nyt-mirror">美国驻古巴大使馆50余年后重新开放</a>
 </h2>
 <p>美国在哈瓦那重新设立使馆，成为美国和古巴敌对关系发生缓和的最重要标志性事件。经历50多年的敌对之后，邦交正常化还将给古巴带来众多未知和挑战。                    Meridith Kohut for The New York Times                    在哈瓦那的一家国营商店里，66岁的奥斯瓦尔多·阿拉莫的工作是销售定量供应的食品。阿拉莫说，他支持重新建立与美国的外交关系。                                        Meridith Kohut for The New York Times               ...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150720/c20japanvoices/" target="nyt-mirror">中日韩民众激烈评论日本新安保法</a>
 </h2>
 <p>大部分日本国内民众反对新法，认为其内容及程序均违背宪法，担心日本走向军国主义。中韩读者也表达愤怒，但原因不尽相同。日本政府上周推进了一个有争议的计划，目的在于解除一项长达70年的禁令，开始允许派兵介入海外冲突。很多日本人对该计划表达了愤怒的抗议，该地区其他国家的民众也一样。上周四，相关立法在日本议会下院获得了批准，形成法律基本上已成定局。自二战结束后，日本社会采纳了和平主义。首相安倍晋三(Shinzo Abe)旨在增进该国安全、让日本在全球事务中发挥更大作用的这些举动，激发了持续多月的争论。我们邀请《纽约时报》在日本、中国、韩国以及其他地方的读者，谈谈对这个高度敏感的问题看法。对于其中一些人来...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150720/cc20bush/" target="nyt-mirror">老布什摔倒后颈部骨折，近期出院（英文）</a>
-</h2>
-<p>现年91岁的美国前总统老布什周日出院。四天前，他在家中跌倒，伤及颈部骨折。不过，医生预计他将在三至四个月后痊愈。（纽约时报中文网邀你试译这篇文章。）摘要：现年91岁的美国前总统老布什是在世的最年长的美国前总统。上周三，他在家中跌倒，颈部骨折，不过四天后在接受诊断过后出院。医生预计他将在三至四个月后完全康复。KENNEBUNKPORT, Me. — Former President George Bush was released from a hospital on Sunday, four days after he fell at his summer home and broke a b...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
