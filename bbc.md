@@ -51,7 +51,7 @@
 </h2>
 <p>联合国安理会一致通过了上周六方会谈就伊朗核问题达成的协议。与此同时伊朗批评美国在达成协议后仍然拒绝对伊朗放弃军事行动威胁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
 </h2>
