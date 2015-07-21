@@ -57,7 +57,7 @@
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_hkreview_national_security_law" target="bbc-mirror">香港观察：港人头上的达摩克利斯之剑</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150721_fooc_fear_and_fun_in_gaghdad" target="bbc-mirror">记者来鸿：中东古城的乐趣和悲哀</a>
 </h2>
