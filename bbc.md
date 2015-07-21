@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
+</h2>
+<p>澳大利亚距离向中国出口活牛更近了一步，为澳大利亚农场主开拓了新的市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中共中央政治局周一（20日）决定给予前中国全国政协副主席令计划开除党籍、开除公职处分，其中一个罪名是指他“严重违反党的政治规矩”，而“政治规矩”也因此成为中国一个新的政治词汇。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_cpc_plenary_session" target="bbc-mirror">观察：中共十八届五中全会的两大议题</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>据BBC获悉的证据显示，年仅14岁的非洲足球选手被贩卖至亚洲并被迫与球队签署合约。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_greek_imf" target="bbc-mirror">希腊偿还国际货币基金组织20亿欧元欠款</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150720_intelligent_life_search" target="bbc-mirror">霍金领衔富翁出钱 十年搜寻外星生命</a>
 </h2>
 <p>英国天文学家史蒂芬-霍金周一启动了人类历史上规模最大的外星智慧生命的搜索行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_xijinping_army_xucaihou" target="bbc-mirror">习近平视察军队 再提徐才厚和军队反腐</a>
-</h2>
-<p>中国最高领导人习近平在最近视察军队时提及军队最严重的腐败案徐才厚案，呼吁彻底肃清这一案件的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
