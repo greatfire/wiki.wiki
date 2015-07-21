@@ -99,7 +99,7 @@
 </h2>
 <p>中国外交部周二（7月21日）表示，中国国家主席习近平应约同美国总统奥巴马通电话。习近平称期待九月对美国的国事访问。奥巴马表示感激中国在伊朗核问题达成全面协议中的贡献。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_wwii_taiwan_japan_soldiers" target="bbc-mirror">台湾的抗战：为日本远征南洋的台湾兵团</a>
 </h2>
