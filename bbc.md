@@ -45,7 +45,7 @@
 </h2>
 <p>中共中央政治局周一（20日）决定给予前中国全国政协副主席令计划开除党籍、开除公职处分，其中一个罪名是指他“严重违反党的政治规矩”，而“政治规矩”也因此成为中国一个新的政治词汇。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_cpc_plenary_session" target="bbc-mirror">观察：中共十八届五中全会的两大议题</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>据BBC获悉的证据显示，年仅14岁的非洲足球选手被贩卖至亚洲并被迫与球队签署合约。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_greek_imf" target="bbc-mirror">希腊偿还国际货币基金组织20亿欧元欠款</a>
 </h2>
