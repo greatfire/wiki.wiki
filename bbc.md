@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
+</h2>
+<p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
 </h2>
 <p>角逐美国共和党候选提名的房产巨头特朗普语不惊人誓不休，竟公布对手手机号码。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>澎湃新闻有关三峡工程的系列报道周二短暂上线后被删除，原因不明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
 <p>中国外交部周二（7月21日）表示，中国国家主席习近平应约同美国总统奥巴马通电话。习近平称期待九月对美国的国事访问。奥巴马表示感激中国在伊朗核问题达成全面协议中的贡献。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_wwii_taiwan_japan_soldiers" target="bbc-mirror">台湾的抗战：为日本远征南洋的台湾兵团</a>
-</h2>
-<p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
