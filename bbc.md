@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
+</h2>
+<p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
 <p>英国财相奥斯本发起让政府部门节省200亿英镑开支的呼吁。</p>
@@ -130,12 +136,6 @@
 <p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_border" target="bbc-mirror">土耳其爆炸：总理发誓要加强边境警戒</a>
-</h2>
-<p>在土耳其城市苏鲁克发生爆炸炸死30人后，土耳其总理艾哈迈德·达武特奥卢发誓要加强土耳其和叙利亚边境警戒</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
