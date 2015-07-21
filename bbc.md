@@ -129,7 +129,7 @@
 </h2>
 <p>据BBC获悉的证据显示，年仅14岁的非洲足球选手被贩卖至亚洲并被迫与球队签署合约。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_greek_imf" target="bbc-mirror">希腊偿还国际货币基金组织20亿欧元欠款</a>
 </h2>
