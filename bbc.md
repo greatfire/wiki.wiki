@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
+</h2>
+<p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
 </h2>
 <p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_xijinping_army_xucaihou" target="bbc-mirror">习近平视察军队 再提徐才厚和军队反腐</a>
 </h2>
 <p>中国最高领导人习近平在最近视察军队时提及军队最严重的腐败案徐才厚案，呼吁彻底肃清这一案件的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_rheno_camera" target="bbc-mirror">视频：用犀牛角摄像机来拯救犀牛</a>
-</h2>
-<p>视频：用犀牛角摄像机来拯救犀牛</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
