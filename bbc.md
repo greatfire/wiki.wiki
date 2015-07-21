@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_corruption_zhong" target="bbc-mirror">广东省预防腐败局局长钟世坚因腐败被查</a>
+</h2>
+<p>中共纪律检查机关指责钟世坚“执纪违纪、知法犯法“，而且在”党的十八大后仍不收敛、不收手，性质恶劣、情节严重”。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_brics_bank" target="bbc-mirror">金砖国家在上海的新开发银行正式开业</a>
 </h2>
 <p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_taipei_mrt_stabbing" target="bbc-mirror">捷运再有伤人案：台湾社会安全亮红灯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
 </h2>
 <p>模样古怪且有如阳具般的象拔蚌虽然实难入得了美国本地食客的法眼，但日前中国取消对美国西海岸贝类产品的进口禁令后，“捉拿”象拔蚌就从美国当地人日常的一种乐趣，瞬间变成了“淘金”的机器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
-</h2>
-<p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
