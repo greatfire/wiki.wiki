@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_papers_yangtze_dam" target="bbc-mirror">澎湃新闻三峡系列报道短暂上线后被删除</a>
+</h2>
+<p>澎湃新闻有关三峡工程的系列报道周二短暂上线后被删除，原因不明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
@@ -130,12 +136,6 @@
 <p>国际货币基金组织（IMF）周一（7月20日）表示，希腊已还清其20.5亿欧元（约140亿人民币）的债务。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_shandong_blast" target="bbc-mirror">山东单县公园爆炸案两死24伤嫌凶身亡</a>
-</h2>
-<p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
