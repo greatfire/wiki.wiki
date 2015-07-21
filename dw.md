@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G1tz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸过后 土耳其警方驱散反政府示威</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是土耳其两年多来发生的最严重恐怖袭击。周一（7月20日），在土耳其靠近叙利亚边境的小镇苏鲁克发生自杀式炸弹袭击。造成至少31人死亡，其中大多数是年轻人。还有约100人受伤。尽管目前没有人声明为爆炸袭击负责，但有明显迹象表明，爆炸袭击的幕后主使是恐怖组织"伊斯兰国"。</p>
+<p>
+<b>警方驱散伊斯坦布尔的示威活动</b></p>
+<p>
+约1千名示威者在伊斯坦布尔举行抗议执政党的示威活动。其中大部分是亲库尔德示威者。他们要求土耳其总统埃尔多安和其政党"正义与发展党"对苏鲁克发生的袭击事件负责。土耳其警方用催泪瓦斯和高压水枪驱散了示威人群。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18596899/18596874" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596874_404,00.jpg" alt="Türkei Proteste in Istanbul" title="伊斯坦布尔聚集大量示威者"></a>
+<p>伊斯坦布尔聚集大量示威者</p>
+</div> <p>
+<b>政府猜测背后主谋是伊斯兰国</b></p>
+<p>
+土耳其总理达武特奥卢（Ahmet Davutoglu）在安卡拉表示，根据初步证据显示，自杀式恐怖袭击与恐怖民兵组织"伊斯兰国"有关。目前，袭击者身份仍未确定。经初步调查显示，是一名女性袭击者点燃了身上的炸弹。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18596899/18596617" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596617_404,00.jpg" alt="Türkei Explosion in Suruc" title="苏鲁克爆炸发生后调查人员赶到现场"></a>
+<p>苏鲁克爆炸发生后调查人员赶到现场</p>
+</div> <p>
+<b>对青年援助团体的袭击</b></p>
+<p>
+爆炸发生在苏鲁克镇的一座文化中心的花园内，当时有约300名来自土耳其各地的青年人在那里聚会。土耳其社会主义青年联合会的支持者准备在花园里举办一个新闻发布会。据该组织的消息称，这些年轻人正准备去叙利亚边境城市科巴尼（Kobane）为当地提供援助。</p>
+<p>
+自恐怖组织"伊斯兰国"向科巴尼发起攻击后，去年以库尔德人为主的科巴尼经历了数月战火。今年1月，在库尔德士兵以及美国为首的多国空中部队的打击下，"伊斯兰国"被迫撤离科巴尼。"伊斯兰国"几乎毁掉了科巴尼。</p>
+<p>
+土耳其边境小镇苏鲁克距离科巴尼仅10公里，当地居住的主要是库尔德人。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G1u0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本发布年度《防卫白皮书》对中国“高度忧虑”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周二(7月21日)日本防卫省发布的白皮书，比原定计划晚了一个多星期。这是因为执政党要求内阁在本年度《防卫白皮书》中加入更多中国"单边海上行为"的实例，其中主要包括中国在东海区域的海底油气勘探。</p>
+<p>
+就在上周，在执政联盟的推动下，日本众议院通过了充满争议的新安保法案。根据该法，即便在日本没有遭到攻击的情形下，自卫队也可以与外国军队协同作战，行使集体防卫权。同时，该法案还将允许自卫队在国际维和任务中扮演更重要的角色。</p>
+<p>
+但是，由于二战的缘故，许多日本民众都对军队的扩张抱有警惕的态度。反对党指责说，执政党可能夸大了威胁，其目的是争取民众对不受欢迎的新安保法案的支持。反对党还指出，不少专家已经指出，新安保法案与日本和平宪法不符。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18596900/18589265" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18589265_401,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="新安保法案上周遭致日本民众的强烈抗议"></a>
+<p>新安保法案上周遭致日本民众的强烈抗议</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%BB%E6%B1%82%E5%9C%A8%E5%8D%97%E6%B5%B7%E6%89%BF%E6%8B%85%E6%9B%B4%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E6%97%A5%E6%9C%AC%E5%91%8A%E5%88%AB%E4%B8%93%E5%AE%88%E9%98%B2%E5%8D%AB/a-18591366" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">寻求在南海承担更大责任 日本告别专守防卫?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在日本众议院通过极具争议的新安保法案后不久，该国军方高官在华盛顿表示，东京有可能在南中国海实施巡逻和监测活动。 (17.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E6%A1%88%E4%B8%BE%E8%A1%8C%E5%90%AC%E8%AF%81%E4%BC%9A-%E8%8F%B2%E6%96%B9%E6%80%81%E5%BA%A6%E4%B9%90%E8%A7%82/a-18569962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海案举行听证会 菲方态度乐观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>位于海牙的常设仲裁法院本周举行南海仲裁案的听证会，周二的会议结束后，菲律宾认为，该法庭应该介入马尼拉和北京在南中国海有关开发自然资源和捕鱼权利的争议。 (08.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>"日本安全形势全面恶化"</b></p>
+<p>
+在周二发布的全长429页的《防卫白皮书》中，着重强调了日本的安全风险正在全面恶化。其中指出，朝鲜的导弹以及核武器威胁持续存在，而"伊斯兰国"也对日本构成了恐怖主义威胁。而位列日本安全威胁之首的，则是中国。白皮书中写道："尤其在海上争端方面，中国继续其张扬的行事风格，其中包括强行更改现状、毫无妥协地实现其单边诉求。"白皮书认为，日本对中国的行为强烈担忧，因此需要密切关注。</p>
+<p>
+白皮书中还提到了南海领土争端，认为中国近期的填海造陆行为激化了地区紧张局势。目前，日本已经加强了与菲律宾的防务合作，并且在该区域举行了联合军事演习。日本防卫大臣中谷元也曾经暗示，如果议会批注，日本可以派遣侦察飞机前往南海地区。</p>
+<p>
+《防卫白皮书》中还强调，海上运输的安全对日本的国家存亡至关重要；而中国多次入侵日本在东海争议岛屿周边的领海，似已形成惯例，而且中国现在正欲动用更大型的船只(入侵)。白皮书中也明确提到，东海上的争议岛屿目前由日本实际控制，北京方面也对其提有主权诉求。</p>
+<p>
+应执政党的要求，白皮书中还特别提到了中国钻探海底油气的行为。其中指出，自2013年6月以来，在东海争议海域，中国在中间线中国一侧修建了海上钻井平台等设施，这种单边行为的趋势引发了日本的多次抗议。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G1nK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联——新主席2月选，老主席被扔钱</a>
 </h2>
 <p>
@@ -602,143 +718,6 @@ rechts
 德国媒体普遍认为，拜仁慕尼黑本次赛季备战阶段前往中国是出于公关宣传目的。但如何在商业活动和赛季准备之间达到良好平衡，不少人对此颇有疑虑。尽管如此，拜仁俱乐部主席鲁梅尼格认为，全队迄今为止在球场内外的表现和状态都不错。</p>
 <p>
 拜仁慕尼黑全队将在周日前往上海，周二在当地与意甲球队国际米兰进行一场比赛。两天后，拜仁将在广州迎来本次中国之行的最后一场比赛，对手是东道主广州恒大。</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G13m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">银行停业导致希腊损失30亿欧元</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）6月29日，雅典政府下令
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E7%9A%84%E9%92%B1%E8%BF%98%E5%A4%9F%E7%94%A8%E5%A4%9A%E4%B9%85/a-18565446">所有银行停止营业</a>，这一举措导致该国经济受损高达30亿欧元。</p>
-<p>
-周六，希腊《每日报》（Kathimerini）对
-<a href="http://dw.com/zh/%E8%B5%84%E9%87%91%E6%B5%81%E5%8A%A8%E8%AF%A5%E6%80%8E%E4%B9%88%E9%99%90%E5%88%B6/a-18546628">资本控制措施</a>所导致的经济损失进行一番估算。这些措施致使大量消费者无法兑现支票、支付帐单，每个帐户每天只能从取款机提现60欧元。</p>
-<p>
-<b>没钱消费</b></p>
-<p>
-该报引述商界专业人士表示，仅零售业便遭受6亿欧元的损失，因为当前正是盛夏销售旺季。</p>
-<p>
-消费者减少购买衣物和电子产品，更多将钱花在燃料和食物上，但《每日报》表示，后两者的销售也出现滑坡。</p>
-<p>
-该报引述出口协会数据称，希腊出口业损失总计2亿4000万欧元，其中包括精炼油、药品和食物。</p>
-<p>
-由于银行停业，许多制造商为获得生产所必需的原材料苦苦挣扎。大约4500个集装箱目前被挡在海关。</p>
-<p>
-以上数字尚不包括旅游业。尽管目前正值夏季高峰期间，希腊旅游业却面临大量国外游客取消订单。</p>
-<p>
-尽管资本控制措施并不影响外国银行卡持有者，但许多度假者依然担心在休假期间会碰到现金告罄的窘境。</p>
-<p>
-<b>放宽提现限制</b></p>
-<p>
-相关报道发表后不久，希腊政府便颁布法令，要求银行周一恢复营业。官方表示，许多资本限制措施仍然有效，但提取现金的限制将从目前的每天60欧元改变为每周420欧元，意味着单笔提现额度增加。</p>
-<p>
-大量积欠帐单可能需要几周时间才能清偿完毕。而禁止向国外汇款等限制措施将继续执行。</p>
-<p>
-欧盟周一将向雅典政府提供一笔71.6亿欧元的短期现金贷款。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18593662/18355900" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18355900_404,00.jpg" alt="Griechenland Hafen von Piräus" title="希腊出口业损失惨重"></a>
-<p>希腊出口业损失惨重</p>
-</div>
-<p>救援计划受质疑</p>
-<p>
-德国联邦议院周五（7月17日）表决同意政府就第三份希腊援助计划展开谈判，但一些德国知名经济学家对此提出警告。</p>
-<p>
-经济学家辛恩（Hans-Werner Sinn）对《帕绍新报》（Passauer Neue Presse）表示，所有的新一轮救助行动都将"毫无价值"，并且"永远不会偿还"。　</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G10M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德中法治国家对话“毫无意义”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）7月9日午夜开始，上百名中国维权律师和其他周边人士遭到警方逮捕或问话。而此时，德国副总理加布里尔正要前往中国进行访问。当加布里尔离开中国时，这一数字已经超过200。德国新闻周刊《明镜》（Der Spiegel）发表评论称，</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF%E5%AF%B9%E4%B8%AD%E5%9B%BD%E6%96%B0%E5%87%BA%E5%8F%B0%E5%AE%89%E5%85%A8%E6%B3%95%E8%A1%A8%E7%A4%BA%E6%8B%85%E5%BF%A7/a-18572657" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国司法部长对中国新出台安全法表示担忧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国司法部长马斯对中国新近出台和正在酝酿的一系列安全法执行过程中有可能对社会产生的负面影响表示担忧。 (09.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%BC%94%E9%80%A0%E4%BC%9F%E5%A4%A7%E5%BE%8B%E5%B8%88%E7%9A%84%E6%97%B6%E4%BB%A3/a-18592696" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：缔造伟大律师的时代</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国第二季度的经济数据是当前德语媒体关注的焦点之一。此外，《时代周报》记者科克里茨则以当事人的身份，回顾了上周张淼获释以及律师周世锋被抓捕的事件。 (17.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%93%E5%AE%B6%E8%A6%81%E6%B1%82%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E5%81%9C%E6%AD%A2%E9%AA%9A%E6%89%B0%E5%BE%8B%E5%B8%88/a-18590153" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国专家要求中国当局停止骚扰律师</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多名联合国人权专家周四发表联合声明，要求中国当局停止对律师的打压行为。自从上周五以来，已经有100多名中国维权律师遭到当局的拘捕或者传唤质询。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%8D%B3%E6%AD%BB%E7%A3%95%E4%B8%AD%E5%9B%BD%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%84%E5%A2%83%E6%81%B6%E5%8C%96/a-18580990" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权即“死磕”？中国维权律师处境恶化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国维权律师这个团体正在遭受规模空前的打压，同时被官媒描述为胆大、无赖的“死磕派”。有观察组织担心中国当局或要“除掉整个社群”，“大赦国际”等则呼吁本周访华的德国副总理对被捕者进行声援。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E5%A4%B1%E8%B8%AA%E9%80%AE%E6%8D%95%E8%AF%B7%E5%96%9D%E8%8C%B6/a-18579671" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国的维权律师——被“失踪”、逮捕、请喝茶</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>处于重压之下的中国当局开始了新一轮的维稳——北京称，近日逮捕多名律师是在“打击犯罪”。对此，大赦国际等国际组织提出严厉批评，称这是北京“令人不安的新策略”。
-(12.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%A2%A6%E7%9A%84%E6%B3%A1%E5%BD%B1/a-17200473" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国梦的泡影”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《新苏黎世报》周四发表的文章对比了中国80后的文学领袖韩寒和郭敬明，分析了两人不同的公共角色及其鲜明的时代特征。 (02.11.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>"加布里尔与国家主席习近平会晤时谈到了几个具体案例，此后还接见四位仍有自由的维权人士。为避免对与习近平的会晤造成持久性的影响，他显然无法做的更多。但是，德国作为一个法治国家必须做的更多。"</p>
-<p>
-《明镜》作者指出，德中法治国家对话已经进入第15个年头，双方部长级人物每年就刑法、民法和行政法等问题展开讨论。但是，德国政府现在应该暂停这一对话。</p>
-<p>
-"中国领导人毫不关心，德国人所理解的法律和法治国家究竟是什么。习近平掌权近三年来，他关押的维权人士比几位前任历年以来还要多。其中包括浦志强这样的勇敢律师，毛主义批判者铁流这样的老人，还有像曹顺利这样重病在身的维权人士，因为官方拒绝医治而死在狱中。在这样的情况之下，还与北京讨论法治国家毫无意义。因为，在这个'法治国家'只有政府才是唯一正确的。欧洲需要与北京展开对话，但不能以自我压抑为代价。德国的立场在中国自有分量。针对律师的逮捕浪潮为（德国）展现这一立场提供了一个迫切理由。 "<br><b>"小时代4"所引发的思考</b><br>
-在习近平多次进行道德宣讲，号召中共党员和民众"艰苦朴素"的时候，一部情节极其简单、颇具炫富意味的电影"小时代4"却在中国票房大卖。《法兰克福汇报》（Frankfurter Allgemeine Zeitung）作者对这一现象进行分析。<br>
-"尽管'小时代'系列电影在中国电影评分网站'豆瓣'上只得到了满分10分里的4.6分。但年轻一代中国人却不会轻易放弃金钱梦。而改革家邓小平曾比任何人都更为积极地将致富作为国家目标加以宣扬，比如他曾说过，一部分人要先富起来。"<br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18593450/16899203" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16899203_404,00.jpg" alt="Reichtum in der Welt" title="年轻一代中国人不会轻易放弃金钱梦"></a>
-<p>年轻一代中国人不会轻易放弃金钱梦</p>
-</div>
-<p>"美国道德哲学家桑德尔（Michael Sandel）在中国各地进行系列演讲之后得出这一结论：世界上没有其他地方的年轻族群比中国人更为迷信市场。除了宣扬社会主义核心价值观，中国政府在股市崩盘后重新鼓吹老套的计划经济方法，突然开始打击证券商。有鉴于此，中国年轻人应该尽快前往影院，赶在'小时代'也许不知什么时候真的被禁之前。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的观点或立场]</p>
 </p>
 <p>
 	<small> ============== 3天前</small>
