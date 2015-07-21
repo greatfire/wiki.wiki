@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_brics_bank" target="bbc-mirror">金砖国家在上海的新开发银行正式开业</a>
+</h2>
+<p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_hkreview_national_security_law" target="bbc-mirror">香港观察：港人头上的达摩克利斯之剑</a>
+</h2>
+<p>新国安法目前不适用于香港，但可能适用于中国香港人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_skorea_driving_licence_business" target="bbc-mirror">中国游客赴韩考取驾照“暴增成商机”</a>
 </h2>
 <p>事实上，不仅在济州岛，在韩国境内取得驾照的中国人，已从4年前的7,823人暴增至去年的2万5,200人，增幅近3倍。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
 </h2>
 <p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_iran_security_council_deal" target="bbc-mirror">安理会通过支持六方达成伊朗核协议的决议</a>
-</h2>
-<p>联合国安理会一致通过了上周六方会谈就伊朗核问题达成的协议。与此同时伊朗批评美国在达成协议后仍然拒绝对伊朗放弃军事行动威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
-</h2>
-<p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少30人死亡，100多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
