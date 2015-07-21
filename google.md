@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.mnsoso.com/"
+                <!-- <td><a href="https://laoshandaoshi.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="https://searchhk.googto.com/">https://searchhk.googto.com/</a></li>
+<li><a href="https://searchhk.googto.com/">https://searchhk.googto.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
     </ul>
