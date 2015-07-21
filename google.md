@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googlestable.cn/"
+                <!-- <td><a href="https://www.sslpxy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     <li><a href="https://searchhk.googto.com/">https://searchhk.googto.com/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
     <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
