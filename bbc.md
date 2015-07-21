@@ -27,7 +27,7 @@
 </h2>
 <p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_taipei_mrt_stabbing" target="bbc-mirror">捷运再有伤人案：台湾社会安全亮红灯</a>
 </h2>
