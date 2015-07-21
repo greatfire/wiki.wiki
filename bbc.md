@@ -21,7 +21,7 @@
 </h2>
 <p>台湾台北市捷运中山站周一（20日）晚间，发生随机刺人事件，造成四名乘客受伤。自去年5月男大生郑捷在捷运上随机杀人造成四死22伤后，台湾社会又陆续发生多起随机行凶事件。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
