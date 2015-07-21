@@ -105,7 +105,7 @@
 </h2>
 <p>澳大利亚距离向中国出口活牛更近了一步，为澳大利亚农场主开拓了新的市场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
 </h2>
