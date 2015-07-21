@@ -14,6 +14,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//yongguandangan/20150721/15135.html" target="rmjd-mirror">令计划开除党籍开除公职处分  </a>
+</h2>
+<p>
+	  <div>
+	<span style="font-size:18px;">    7月20日，中共中央政治局会议审议并通过中共中央纪律检查委员会《关于令计划严重违纪案的审查报告》，决定给予令计划开除党籍、开除公职处分，对其涉嫌犯罪问题及线索移送司法机关依法处理。</span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　根据中央纪委、最高人民检察院、公安部在查办案件中发现的线索，2014年12月22日，中央政治局常委会召开会议，决定对令计划立案审查。 </span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　经查，令计划严重违反党的政治纪律、政治规矩、组织纪律、保密纪律；利用职务便利为多人谋取利益，本人或通过家人收受巨额贿赂；违纪违法获取党和国家大量核心机密；严重违反廉洁自律规定，本人及其妻收受他人钱物，为其妻经营活动谋取利益；与多名女性通奸，进行权色交易；对亲属利用其职务影响力敛财牟利负有重要责任。调查中还发现令计划其他涉嫌犯罪线索。令计划的行为完全背离了党的性质和宗旨，严重违反党的纪律，极大损害党的形象，社会影响极其恶劣。</span>
+</div>
+<div>
+	 </div>
+<div>
+	<span style="font-size:18px;">　　2015年7月20日，中央政治局会议审议并通过中央纪委《关于令计划严重违纪案的审查报告》，根据《中国共产党纪律处分条例》，参照《行政机关公务员处分条例》的有关规定，决定给予令计划开除党籍、开除公职处分，将令计划涉嫌犯罪问题及线索移送司法机关依法处理。</span>
+</div>
+<div>
+	 </div>
+
+      
+      </p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
 </h2>
 <p>
@@ -1373,119 +1402,6 @@
 	<span style="font-size:18px;"><font color="#000000"><strong><span style="color: #ff0000"><span style="color: #ff0000"><font color="#000000"><span style="color: #0000ff"><strong><a href="http://jdwsy.com%5BInstallDir_ChannelDir%5Dhtml/7881.html">http://jdwsy.com[InstallDir_ChannelDir]html/7881.html</a> </strong></span></font></span></span></strong></font></span></p>
 <p>
 	 </p>
-
-      
-      </p>
-<p>
-	<small> ============== 173天前</small>
-</p><h2>
-	<a href="http://96.43.108.35/fazhizhongguo/20150129/4804.html" target="rmjd-mirror">浙江上虞：官抢民财千万富婆成穷光蛋</a>
-</h2>
-<p>
-	  <div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/2355535339-0.JPG" style="width:600px;"></span>
-</div>
-<span style="font-size:18px;"> <br>
-    十年前，王苗珍还是浙江省上虞市东关镇一个企业的女老板，事业兴隆，令人羡慕，然而时隔不久，这位东关镇商界“明星”迅速陨落，陷入了万劫不复的境地。<br>
- <br><strong>    惹人眼红 事业发展一波三折</strong><br>
- <br>
-    1996年浙江省上虞市东关镇一家倒闭多年的中外合资企业公开对外承包。王苗珍经过熟人郭美澄的介绍前去承包。由于该合资企业尚欠中国银行上虞支行贷款，时任中国银行上虞支行的金一中行长为了能回收“死帐”，同意贷给承包人王苗珍100万元作为该企业的启动资金。银行贷款的条件是王苗珍必须找一乡镇企业挂靠，王挂靠了百官镇下属的浙江百官机电集团有限公司。同年8月28日，百官机电集团对外租赁承包，王苗珍以个人名义进行了风险承包，承包期暂定为三年，双方签订了协议，承包费为65万元。至此，确定了王苗珍个人承包破产企业的事实。<br>
- <br>
-    在王苗珍承包期间，产品市场销路全部打开，公司出现了较好的市场发展前景。随着事业的逐步做大，人才和资金出现短缺，王苗珍聘用了原外贸公司退休经理施文华，施文华承诺用30万元美金贷款入厂，但此人上班后并未履行承诺，引起王苗珍的强烈不满。施文华串通了时任百官镇副镇长兼百机集团副董事长的梁小芳和百机集团总经理陈百尧，1997年9月17日，梁小芳利用手中权力突然对企业下发停产通知书，强行切断电源，拿走企业全部帐册。企业停产后，造成巨额货款无法要回。<br>
- </span>
-<div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/235553J31-1.JPG" style="width:600px;"></span>
-</div>
-<span style="font-size:18px;"> <br>
-    在王苗珍的强烈抗议下，1998年10月14日，上虞市政府组织镇政府、群众代表、百机集团承包人等召开了协调会议，确认王苗珍与百机集团原协议解除，将企业以300万元转资给王苗珍经营，同年签订了资产转让意向书。<br>
- </span>
-<div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/2355533Q4-2.jpg"> </span>
-</div>
-<span style="font-size:18px;"> </span><br><div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/23555320C-3.jpg"> </span>
-</div>
-<span style="font-size:18px;"> <br><strong>    遭人陷害  企业法人含冤入狱</strong><br>
- <br>
-    1999年4月23日，上虞市公安经侦大队突然将王苗珍刑事拘留，理由是原百机集团总经理陈百尧举报王苗珍盗卖集体财产100多万元。经侦队员吴炳洋对王拳打脚踢，做假笔录让王签字。由于证据不足，王5月28日被取保候审。陈百尧并不死心，串通浙江省检察院某检察官对此案予以干涉，再次将王苗珍刑事拘留。2000年6月21日，本是简单的个人承包的企业经济往来，却被法院以集体承包期间侵占34万元的罪名判决王苗珍有期徒刑7年。<br>
- </span>
-<div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/2355535141-4.JPG" style="width:600px;"></span>
-</div>
-<span style="font-size:18px;"> <br>
-     <strong>家财散尽 孤苦老太漫漫上访路</strong><br>
- <br>
-    王苗珍入狱，丈夫抑郁致死，家产被封。2004年，王苗珍提前出狱后，开始了漫漫的上访长路，长年奔波于省城和上虞县之间，省、市法院已经意识到这是个冤案，但要引正错误何其艰难？2008年9月25日，王苗珍再次来到省高法，法官陈汉美无奈地说：“我们已驳回你的申诉，你去最高法院去告吧”。王苗珍，一个63岁的老太太，曾经风光一时的人物，此时已形如枯稿，不知道她的上访路还有多远？<br>
- <br><strong>    检法两院“说法” </strong><br>
- <br>
-    近日，人民监督网记者前往浙江上虞调查采访，以求还原事件的真实面目。记者首先到上虞市人民检察院采访了原承办该案的检察官张金祥。<br>
- <br><strong>    记者朱瑞峰：</strong>您好！张检，我是人民监督网的记者朱瑞峰，我们想了解一下王苗珍案件的情况。<br>
- <br><strong>    检察官张金祥：</strong>很多，很多年了。<br>
- <br><strong>    记者朱瑞峰：</strong>王苗珍找过你吗？<br>
- <br><strong>    检察官张金祥：</strong>哪个？<br>
- <br><strong>    记者朱瑞峰：</strong>王苗珍。<br>
- <br><strong>    检察官张金祥：</strong>王苗珍到处告诉状对不对，我们已经答复她啦。<br>
- <br><strong>    记者朱瑞峰：</strong>你现在负责检察院哪方面的工作？<br>
- <br><strong>    检察官张金祥：</strong>我没有负责什么！我是搞内务，内务的。<br>
- <br><strong>    记者朱瑞峰：</strong>你是党组成员吧。<br>
- <br><strong>    检察官张金祥</strong>：搞搞内务的事情。<br>
- <br><strong>    记者朱瑞峰：</strong>具体是那一块？<br>
- <br><strong>    检察官张金祥：</strong>管纪律检查的。<br>
- <br><strong>    记者朱瑞峰：</strong>哎——吆，纪检小组组长，那更应该找你了。<br>
- <br><strong>    检察官张金祥：</strong>不不不，不是我。<br>
- <br><strong>    记者朱瑞峰：</strong>管纪检的，人家有冤案才应该找你。<br>
- <br><strong>    检察官张金祥：</strong>纪检是管内务的。王苗珍的事不属于我管。<br>
- <br><strong>    记者朱瑞峰：</strong>王苗珍告诉我们说，当时你是批捕科长，她“入狱”就是你批准逮捕的。她出狱后曾经找过你，你说，她老头死了，没人帮她了，不管，就是不管。<br>
- <br><strong>    检察官张金祥：</strong>我，我哪能说这话，这个话，能是随便说的吗？这是不可能的嘛？<br>
- <br><strong>    记者朱瑞峰：</strong>哎，我问一下，王苗珍他老头是干啥的？<br>
- <br><strong>    检察官张金祥：</strong>保险公司的经理。<br>
- <br><strong>    记者朱瑞峰：</strong>明白了。<br>
- <br><strong>    检察官张金祥：</strong>我哪能讲这样的话呢？<br>
- <br><strong>    记者朱瑞峰：</strong>你看一下，这是王苗珍亲笔写的。但是，我认为做一个检察官，应该是素质比较高的，不会对上访的群众持冷漠的态度。<br>
- <br><strong>    检察官张金祥：</strong>对，对，你说的对。<br>
- <br><strong>    记者朱瑞峰：</strong>张检，你能不能帮个忙？看一下王苗珍的案件是谁办的？协调一下，我们找办案人了解一下情况。<br>
- <br><strong>    检察官张金祥：</strong>这个，这个不属于我管。<br>
- <br><strong>    记者朱瑞峰：</strong>你是党组成员，我们是找党来了。<br>
- <br><strong>    检察官张金祥：</strong>我也不是党组书记。<br>
- <br><strong>    记者朱瑞峰：</strong>当时是谁办的案件？谁是办案人？就说批捕，暂且不谈起诉。就是说检察机关认为她涉嫌犯罪，批准逮捕的那个办案人。<br>
- <br><strong>    检察官张金祥：</strong>我当时不是批捕科长，我是起诉科长。<br>
- <br><strong>    记者朱瑞峰：</strong>太好了。那你就谈谈，你依据什么起诉王苗珍的？<br>
- <br><strong>    检察官张金祥：</strong>你这个记者不要听信王苗珍的话，我不可能说这种话的。<br>
- <br><strong>    记者朱瑞峰：</strong>我相信你说的话，因为你是党组成员，代表党的。你当时依据什么起诉王苗珍的？<br>
- <br><strong>    检察官张金祥：</strong>我们起诉是正确的，法院已经判了。<br>
- <br><strong>    记者朱瑞峰：</strong>先不说法院，就说你当时的起诉科，你检察机关依据什么起诉人家王苗珍的？<br>
- <br><strong>    检察官张金祥：</strong>她有罪我才起诉她的。<br>
- <br><strong>    记者朱瑞峰：</strong>有法律依据吗？<br>
- <br><strong>    检察官张金祥：</strong>当然有法律依据了，没有法律依据我能起诉她。<br>
- <br><strong>    记者朱瑞峰：</strong>什么法律依据？说出来让我听听。<br>
- <br><strong>    检察官张金祥：</strong>啊。<br>
- <br><strong>    记者朱瑞峰：</strong>依据什么起诉王苗珍的？<br>
- <br><strong>    检察官张金祥：</strong>她构成犯罪了。<br>
- <br><strong>    记者朱瑞峰：</strong>她构成什么罪了。<br>
- <br><strong>    检察官张金祥：</strong>职务侵占。<br>
- <br><strong>    记者朱瑞峰：</strong>她是什么职务？<br>
- <br><strong>    检察官张金祥：</strong>经理。<br>
- <br><strong>    记者朱瑞峰：</strong>什么地方的经理。<br>
- <br><strong>    检察官张金祥：</strong>什么地方的经理，她没有跟你说呀。<br>
- <br><strong>    记者朱瑞峰：</strong>我现在问你呢？职务侵占她得有个职务，她是什么地方的经理。<br>
- <br><strong>    检察官张金祥：</strong>他就侵占了。<br>
- <br><strong>    记者朱瑞峰：</strong>她是谁的经理？她侵占哪家的钱财？职务侵占罪要有主体的。<br>
- <br><strong>    检察官张金祥：</strong>这个，你去问中院吧，让法官跟你说吧。<br>
- <br><strong>    记者朱瑞峰：</strong>我现在问你检察官呢，作为检察院的检察官，你依据什么起诉公民的，作为记者就是记录者，提问是记者的职责。<br>
- <br><strong>    检察官张金祥：</strong>我不告诉你，我有什么义务告诉你。<br>
- <br><strong>    记者朱瑞峰：</strong>好，张检察官，你既然说到这了，那咱们就得叫叫板了。你现在必须接受我的采访，必须接受我的监督。<br>
- <br><strong>    检察官张金祥：</strong>我不接受。<br>
- <br><strong>    记者朱瑞峰：</strong>不接受监督就是违法，不接监督就是违纪。我现在给你换一个证件（将记者证装进包里，拿出中华人民共和国护照）。我现在正式告知你，第一、我以中华人民共和国公民的身份，依据《宪法》第41之规定对国家机关工作人员张金祥检察官进行监督，不得拒绝，如果拒绝，将依法向人大常委会反映你严重违宪。第二、我还依据《中国共产党党内监督条例》第5条之规定对共产党党组成员张金祥进行群众监督，不得拒绝，如果拒绝，张金祥就是个伪党员、假党员、严重违反党纪的党员，我朱瑞峰可以致信中国共产党总书记胡锦涛先生，要求开除你的党籍。<br>
- <br><strong>    检察官张金祥：</strong>我跟你说，王苗珍是百官机电厂的经理。<br>
- <br><strong>    记者朱瑞峰：</strong>这个厂是王苗珍以个人身份承包的，每年给百官机电集团缴租金就OK了。难道说王苗珍的左手侵占了王苗珍右手的钱财不成？<br>
- <br><strong>    检察官张金祥：</strong>这个，这个，都是隐私的东西没法说。<br>
- <br><strong>    记者朱瑞峰：</strong>王苗珍已经服刑出狱，该案件不是在审查起诉期间，没有秘密可言。<br>
- <br>
-    记者采访了上虞市人民法院一位不愿意公开透露姓名的高层法官。法官告诉记者，王苗珍案件整个法院系统的人都知道，我本人很同情王苗珍老太太，王苗珍案件可能在当时的那个年代能打个擦边球，现在用法律来衡量可能是个冤案。<br>
- </span>
-<div style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/2355532392-5.jpg"><img alt="" src="http://96.43.108.35/uploads/allimg/150422/23555342F-6.jpg"></span>
-</div>
 
       
       </p>
