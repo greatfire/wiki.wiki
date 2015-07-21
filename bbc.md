@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_skorea_driving_licence_business" target="bbc-mirror">中国游客赴韩考取驾照“暴增成商机”</a>
+</h2>
+<p>事实上，不仅在济州岛，在韩国境内取得驾照的中国人，已从4年前的7,823人暴增至去年的2万5,200人，增幅近3倍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150721_press_djibouti_china_us" target="bbc-mirror">英媒：中国在非洲活动威胁美国军事利益</a>
 </h2>
 <p>英国《每日电讯报》报道说，就在美国总统奥巴马即将访问非洲之际，五角大楼官员就中国在东部非洲的战略介入表达了严重关切。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少30人死亡，100多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  28人丧生</a>
-</h2>
-<p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
