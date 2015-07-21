@@ -225,7 +225,7 @@
 一周前,中国外交部表示，“中国反对菲律宾提起和推进仲裁程序的任何做法。在领土主权和海洋权益问题上，中国绝不接受强加于中国的任何方案，绝不接受单方面诉诸第三方争议解决办法”。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G25y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">借反腐之名的权力斗争</a>
 </h2>
