@@ -57,7 +57,7 @@
 </h2>
 <p>事实上，不仅在济州岛，在韩国境内取得驾照的中国人，已从4年前的7,823人暴增至去年的2万5,200人，增幅近3倍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150721_press_djibouti_china_us" target="bbc-mirror">英媒：中国在非洲活动威胁美国军事利益</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本在最新一份国防白皮书中关切中国在东海争议水域的“高压”活动，当中再次要求北京停止钻油。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
