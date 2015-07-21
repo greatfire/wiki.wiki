@@ -75,7 +75,7 @@
 </h2>
 <p>中共前统战部长令计划被查实的罪名包括违反党内多项纪律、以权谋私、与多名女性通奸。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150720_cameron_anti_extremism" target="bbc-mirror">英国推出打击伊斯兰极端主义新战略</a>
 </h2>
