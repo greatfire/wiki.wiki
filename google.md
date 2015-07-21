@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.hxgoogle.com/"
+                <!-- <td><a href="http://www.muzhiso.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://guog.org/">http://guog.org/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://jiuweisoso.com/">http://jiuweisoso.com/</a></li>
-    <li><a href="https://scholar.googto.com/">https://scholar.googto.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+<li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="https://gg.avpn.cc/">https://gg.avpn.cc/</a></li>
+    <li><a href="http://fkdd.com/">http://fkdd.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
