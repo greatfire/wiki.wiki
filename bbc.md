@@ -93,7 +93,7 @@
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_skorea_hacker_scandal" target="bbc-mirror">韩国情院卷入黑客监控风暴</a>
 </h2>
