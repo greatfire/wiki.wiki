@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_wwii_taiwan_japan_soldiers" target="bbc-mirror">台湾的抗战：为日本远征南洋的台湾兵团</a>
+</h2>
+<p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_taipei_mrt_stabbing" target="bbc-mirror">捷运再有伤人案：台湾社会安全亮红灯</a>
 </h2>
 <p>台湾台北市捷运中山站周一（20日）晚间，发生随机刺人事件，造成四名乘客受伤。自去年5月男大生郑捷在捷运上随机杀人造成四死22伤后，台湾社会又陆续发生多起随机行凶事件。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_japan_defence_china" target="bbc-mirror">日本防卫白皮书要求中国停止东海钻油</a>
+</h2>
+<p>日本在最新一份国防白皮书中关切中国在东海争议水域的“高压”活动，当中再次要求北京停止钻油。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150720_cameron_anti_extremism" target="bbc-mirror">英国推出打击伊斯兰极端主义新战略</a>
 </h2>
 <p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
-</h2>
-<p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
-</h2>
-<p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
