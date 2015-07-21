@@ -45,7 +45,7 @@
 </h2>
 <p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在经济减缓的背景下，这次五年规划可能出台稳增长的措施。反腐导致很多省部级官员职位出现空缺，人事事项也将成为全会期间讨论的重要议题。Third Plenary Session of the 18th Central</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_underage_african_footballers" target="bbc-mirror">非洲少年足球选手被“贩卖”至老挝踢球</a>
 </h2>
