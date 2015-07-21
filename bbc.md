@@ -21,7 +21,7 @@
 </h2>
 <p>中共纪律检查机关指责钟世坚“执纪违纪、知法犯法“，而且在”党的十八大后仍不收敛、不收手，性质恶劣、情节严重”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_brics_bank" target="bbc-mirror">金砖国家在上海的新开发银行正式开业</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>日本在最新一份国防白皮书中关切中国在东海争议水域的“高压”活动，当中再次要求北京停止钻油。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_border" target="bbc-mirror">土耳其爆炸：总理发誓要加强边境警戒</a>
 </h2>
