@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150721/cc21chattanooga/" target="nyt-mirror">谁是田纳西枪击案凶手（英文）</a>
+</h2>
+<p>持枪者阿卜杜勒阿奇兹生前曾滥用药品，患心理疾病，以致无法工作。官方同时发现，他和美国出生的激进派传教士安瓦尔·奥拉基有关。（纽约时报中文网邀你试译这篇文章。）摘要：造成四名美国海军陆战队员死亡的田纳西枪击案随着联邦调查局调查的深入，开始揭示有关持枪者阿卜杜勒阿奇兹的更多情况。阿卜杜勒阿奇兹生前曾滥用药品，患有心理疾病，无法工作。调查机构同时发现，他或与美国出生的激进派传教士安瓦尔·奥拉基有关。The last time family members here saw Mohammod Abdulazeez was last Tuesday, but they did not worry abo...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150721/cc21hack/" target="nyt-mirror">约会网站Ashley Madison遭黑客攻击（英文）</a>
 </h2>
 <p>标榜为寻找婚外情人士服务的网站Ashley Madison周一表示其遭到黑客攻击。黑客威胁将泄露3700万用户的个人信息。（纽约时报中文网邀你试译这篇文章。） 摘要：标榜为寻找婚外情人士服务的网站Ashley Madison周一称他们遭到了黑客攻击。黑客恐吓称，将泄露3700万用户包括真实姓名、密码、金融交易在内的个人信息，除非该公司将网站彻底关闭。The company behind Ashley Madison, a popular online dating service marketed to people trying to cheat on their spouses, said...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150720/c20korea/" target="nyt-mirror">韩国黑客专家自杀遗书否认监听本国公民</a>
 </h2>
 <p>韩国国家情报院的一名黑客专家身亡，疑似自杀。他在遗书中否认他的团队监控了韩国民众的手机或其他网络通讯。此前，韩政府被曝光购买国外黑客程序。韩国首尔——韩国警方在周日表示，韩国国家情报院(National Intelligence Service)的一名黑客专家身亡并留下自杀遗书，否认他的团队监控了韩国民众的手机或其他网络通讯。45岁的探员林某(Lim)于周六被发现死于位于首尔附近的自己车中，似乎是自杀。这起死亡事件的背景是，有人怀疑该间谍机构利用从意大利的黑客团队公司(Hacking Team)购买的软件，窃听包括政府批评者在内的韩国民众的手机及电脑通讯，政治反对党派要求对此展开调查。黑客团队...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150719/c19germany/" target="nyt-mirror">面对希腊争议，德国财长称宁愿辞职</a>
-</h2>
-<p>德国财政部长朔伊布勒在采访中首次透露，自己可能因在希腊债务问题上的立场而请辞。德政府内在救援希腊问题上分歧尖锐。柏林——德国财政部长沃尔夫冈·朔伊布勒(Wolfgang Schäuble)因为应对希腊债务危机的态度而遭到不少批评。在周六公布的采访文章中，他表示愿意辞职，而不是违背自己的信念。当《明镜》周刊(Der Spiegel)问及他在希腊问题上的强硬立场与德国总理安格拉·默克尔(Angela Merkel)展现出的更大的灵活性之间的差异时，朔伊布勒承认“有时会有不同的观点”。“然后我们一起努力寻找解决方案。在这个过程中，每个人发挥各自的作用，”他说。“安格拉·默克尔是总理，我是财长。政治人...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
