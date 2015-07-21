@@ -75,7 +75,7 @@
 </h2>
 <p>澳大利亚距离向中国出口活牛更近了一步，为澳大利亚农场主开拓了新的市场。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>故地重游，发现她变了，穿上亮丽的外衣、享受生活乐趣。没变的，是心中的不安和恐惧。巴格达，浴血重生还是在劫难逃？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
 </h2>
