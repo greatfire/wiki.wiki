@@ -21,13 +21,13 @@
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
 </h2>
 <p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在经济减缓的背景下，这次五年规划可能出台稳增长的措施。反腐导致很多省部级官员职位出现空缺，人事事项也将成为全会期间讨论的重要议题。Third Plenary Session of the 18th Central</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_underage_african_footballers" target="bbc-mirror">非洲少年足球选手被“贩卖”至老挝踢球</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在土耳其城市苏鲁克发生爆炸炸死30人后，土耳其总理艾哈迈德·达武特奥卢发誓要加强土耳其和叙利亚边境警戒</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
 </h2>
