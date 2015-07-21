@@ -45,7 +45,7 @@
 </h2>
 <p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_iran_security_council_deal" target="bbc-mirror">安理会通过支持六方达成伊朗核协议的决议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>四十二年来中国政府做了两件大事，一个是通过计划生育让人口增长速度下来，另一个是通过改革开放让经济增长速度上去......</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150720_intelligent_life_search" target="bbc-mirror">霍金领衔富翁出钱 十年搜寻外星生命</a>
 </h2>
