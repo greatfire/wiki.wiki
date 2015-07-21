@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="https://allee.science/">https://allee.science/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://nan.so/">http://nan.so/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="http://guog.org/">http://guog.org/</a></li>
     </ul>
