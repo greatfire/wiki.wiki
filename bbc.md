@@ -111,7 +111,7 @@
 </h2>
 <p>故地重游，发现她变了，穿上亮丽的外衣、享受生活乐趣。没变的，是心中的不安和恐惧。巴格达，浴血重生还是在劫难逃？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
 </h2>
