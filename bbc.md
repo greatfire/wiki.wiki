@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_greek_imf" target="bbc-mirror">希腊偿还国际货币基金组织20亿欧元欠款</a>
+</h2>
+<p>国际货币基金组织（IMF）周一（7月20日）表示，希腊已还清其20.5亿欧元（约140亿人民币）的债务。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_shandong_blast" target="bbc-mirror">山东单县公园爆炸案两死24伤嫌凶身亡</a>
+</h2>
+<p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_border" target="bbc-mirror">土耳其爆炸：总理发誓要加强边境警戒</a>
+</h2>
+<p>在土耳其城市苏鲁克发生爆炸炸死30人后，土耳其总理艾哈迈德·达武特奥卢发誓要加强土耳其和叙利亚边境警戒</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
 </h2>
 <p>模样古怪且有如阳具般的象拔蚌虽然实难入得了美国本地食客的法眼，但日前中国取消对美国西海岸贝类产品的进口禁令后，“捉拿”象拔蚌就从美国当地人日常的一种乐趣，瞬间变成了“淘金”的机器。</p>
@@ -39,13 +57,13 @@
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少30人死亡，100多人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  28人丧生</a>
 </h2>
 <p>土耳其靠近叙利亚边境城市苏鲁克发生爆炸，至少28人死亡，100多人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_column_family_policy_change" target="bbc-mirror">点评中国：“普遍二孩”政策何时可以实施？</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
 </h2>
 <p>缅甸军总司令敏昂莱罕见地接受访问。他向BBC记者乔纳.费希尔谈到国家改革，以及他是否参选总统。这是他第一次接受西方媒体的采访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_surf_shark" target="bbc-mirror">视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</a>
-</h2>
-<p>视频：世界冲浪比赛选手遭遇鲨鱼攻击瞬间</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150720_press_review" target="bbc-mirror">英媒：中国为全球高科技贸易扫清道路</a>
-</h2>
-<p>《金融时报》报道，美国、中国和欧盟预计将在本周签署关税协定，为消除200多项高科技产品的贸易壁垒扫清了道路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wwii_taiwan_dilemma" target="bbc-mirror">台湾的抗战：在被抗战的地方纪念抗战</a>
-</h2>
-<p>今年是抗日战争胜利70周年，但是台湾总统马英九大力推动的纪念活动却没有获得大多数民众的共鸣。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
