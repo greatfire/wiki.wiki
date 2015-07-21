@@ -51,7 +51,7 @@
 </h2>
 <p>新国安法目前不适用于香港，但可能适用于中国香港人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_skorea_driving_licence_business" target="bbc-mirror">中国游客赴韩考取驾照“暴增成商机”</a>
 </h2>
