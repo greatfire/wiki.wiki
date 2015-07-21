@@ -131,7 +131,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1nK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联——新主席2月选，老主席被扔钱</a>
 </h2>
