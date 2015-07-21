@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://cc.rrke.cc/"
+                <!-- <td><a href="http://www.eeeke.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://muzhiso.com/">http://muzhiso.com/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+<li><a href="http://www.886404.org/">http://www.886404.org/</a></li>
+    <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
+    <li><a href="http://guog.org/">http://guog.org/</a></li>
+    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
     </ul>
