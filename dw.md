@@ -17,6 +17,79 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G29i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金砖银行 对手还是伙伴？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)来自金砖五国的政府部长、外交官员、银行高官齐聚一堂，他们共同为一间全新的银行开幕。金砖国家新开发银行(NDB)几年前开始筹建，周三(7月21日)终于在上海正式开业。</p>
+<p>
+来自南非的副行长马斯多普(Leslie Maasdorp)说："金砖国家新开发银行将采取与以往不同的行事方法。我们将首先在已有的开发模式基础上展开一些试验。我们对银行的业务并没有提出具体的限定，所以我们将先学习其他银行的积极经验。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18597874/18597010" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18597010_404,00.jpg" alt="Symbolbild Neue BRICS-Bank eröffnet"></a>
+
+</div> <p>
+马斯多普所说的"其他银行"，指的是世界银行、国际货币基金组织等机构。在这两个机构中，欧美国家占据主导地位。而金砖国家新开发银行，则力争成为一个有力的竞争者。不过，来自中国、印度、俄罗斯、巴西、南非五国的代表也不断强调，新银行和世界银行、国际货币基金组织并非竞争关系，而是互为补充。</p>
+<p>
+中国财政部长楼继伟说："作为新兴市场国家发起建立的跨国金融机构，金砖国家新开发银行将服务于发展中国家的需求。它尊重各个国家不同的国情，这将促进国际合作，提高发展合作的效率。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%B2%A1%E6%9C%89%E5%85%B1%E5%90%8C%E4%BB%B7%E5%80%BC%E7%9A%84%E9%87%91%E7%A0%96%E5%92%8C%E4%B8%8A%E5%90%88/a-18575129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：没有共同价值的“金砖”和“上合”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>是什么将五大新兴工业国联系在一起？上合组织是如何团结在一起的？世界为此困惑久已。本台评论员Christian F. Trippe就近日召开的两大组织峰会作出评论。 (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BD%90%E5%BF%83%E5%8D%8F%E5%8A%9B%E4%BF%9D%E7%BB%8F%E6%B5%8E-%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E7%9A%86%E8%B5%9E%E6%88%90/a-18574378" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐心协力保经济 金砖国家皆赞成</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正在俄罗斯乌法市召开峰会的金砖国家表示，他们担心全球金融市场和石油价格的剧烈波动，并同意协调配合维持成员国的经济稳定。 (09.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%A5%E8%B5%84500%E4%BA%BF%E5%B8%AE%E5%8A%A9%E5%B7%B4%E8%A5%BF%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD/a-18451583" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国斥资500亿帮助巴西打造全新基础设施</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>巴西官方宣布，中国将投资500亿美元帮助巴西全面改善其基础设施建设。中国国务院总理李克强下周将对巴西进行访问。 (15.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%9A%84%E5%8F%91%E5%B1%95%E9%93%B6%E8%A1%8C%E6%9B%B4%E5%A4%9A%E8%B4%A3%E4%BB%BB%E6%9B%B4%E5%A4%9A%E5%BD%B1%E5%93%8D/a-18387137" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国新的发展银行：更多责任、更多影响</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>亚投行是北京在外交领域的一次成功操作。尽管遭到美国的反对，仍有57个国家，包括德国成为亚投行的意向创始成员国。本台记者采访了德国艾伯特基金会上海办事处负责人Catrina Schläger。 (16.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>五个出资国</b> <b>中国是最大金主</b></p>
+<p>
+按照构想，新开发银行将为贫穷国家的基础设施提供资金。初期，银行将拥有约500亿美元的资金，并在近期内增加到1000亿美元。</p>
+<p>
+金砖国家新开发银行的构想在2012年就已经提出。不过，各国起初为出资额度分配、总部地点、行长人选等问题争论不休。不过，现在这些问题都已经得到了解决：总部位于上海，行长则是来自印度的卡马特(Kundapur Vaman Kamath)。中国投入的资金最多，自然也获得最多的投票权重；出资最少的则是南非。</p>
+<p>
+新银行的支持者认为，这将是发展中国家的一个机遇。批评者则认为，相比世界银行、国际货币基金组织，金砖国家新开发银行在提供援助时，对受援国的人权状况、社会公正等状况将更为忽视。</p>
+<p>
+而它和亚投行的关系，也将十分微妙。总部位于北京的亚投行也在不久前建立，其宗旨同样也是为发展中国家提供服务。所不同的是，众多西方国家也参与到了亚投行之中，其中也包括德国。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2AM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："党的红线即是不能拉邦结派"</a>
 </h2>
 <p>
@@ -50,7 +123,7 @@
 有关这一点，中共有规定，亲属犯罪，尤其在贪腐方面，相关官员必须负责。老婆出事，老公就要担罪。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G28e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省纪委原副书记被双开</a>
 </h2>
@@ -259,7 +332,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1tz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸过后 土耳其警方驱散反政府示威</a>
 </h2>
@@ -716,28 +789,6 @@ rechts
 加布里尔接受德国媒体采访时表示，他在此次行程也会传达政治信息。他表示，伊朗在中东冲突中，尤其是与以色列的关系放还需要继续向前迈步："德国可以，也愿意在这方面扮演中间人的角色。"</p>
 <p>
 维也纳签署的核协议禁止伊朗发展核武器。伊朗核设施只允许民用，作为伊朗减少核能力的回报，原油出口禁令将被解除。若德黑兰没能兑现诺言，制裁将重新恢复。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1Gw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民少女引发移民问题讨论</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧波曼（Thomas Oppermann）接受《世界报》周日版采访时表示："如果我们一方面需要更多的年轻人，而另一方面，年轻的、已融入德国社会的难民又面临驱逐出境的危险，那么德国的一些做法从根本上就是错的。"</p>
-<p>
-他还说："因此我希望德国能够出台《移民法》，让移民们能迅速、清楚地知道自己是否有资格留在德国。勤奋的、愿意融入到德国社会的年轻人，我们必须对他们敞开欢迎的怀抱，而不是设置阻碍。"</p>
-<p>
-这位社民党人士还表示，在学校学习了流利德语的儿童应留在德国。</p>
-<p>
-本周三（7月15日），默克尔与一名14岁的巴勒斯坦少女丽姆（Reem）进行了对话。在这场"公民对话"中，4年前从黎巴嫩来到德国的丽姆表达了自己对可能无法留在德国的担忧。默克尔对此表示理解，但同时也明确的指出，有时，政治就是很残酷，黎巴嫩的巴勒斯坦难民营里有成千上万的人。如果我们说"你们都来吧"、"包括非洲的难民"，德国将无法承受。这名少女随后悲伤地啜泣。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/Ji0D_aSUG8A" frameborder="0" allowfullscreen></iframe></div> <p>
-基社盟和基民盟都对《移民法》持有保留意见。德国联邦家庭部长施威斯希（Manuela Schwesig，社民党）表示自己深受丽姆的震动。她说："这个女孩的命运让我感动，这个事情也展示了难民儿童在德国的绝望情况。所以我们应该修改滞留法案。我们也应该给在德国上学，结交了新朋友的孩子提供一个未来。"</p>
-<p>
-德国雇主联合会（BDA）的一名发言人向媒体表示，经济景气也给难民提供了工作机会。许多企业都缺少学徒人员："难民如果能尽快实现经济独立，这将给所有人都带来益处。"</p>
-<p>
-德国联邦劳工局领导层的莱蒙特·贝克（Raimund Becker）表示，在难民中不乏医生、工程师等高学历人才。他们可以申请蓝卡，获得德国的居留许可。</p>
 
 </p>
 <p>
