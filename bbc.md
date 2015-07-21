@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
+</h2>
+<p>角逐美国共和党候选提名的房产巨头特朗普语不惊人誓不休，竟公布对手手机号码。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_arafat_poisioning_case_france" target="bbc-mirror">法国：无理由为阿拉法特死因立案</a>
 </h2>
 <p>法国的检察官说，没有理由为巴勒斯坦领导人阿拉法特死因立案。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>澎湃新闻有关三峡工程的系列报道周二短暂上线后被删除，原因不明。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_wwii_taiwan_japan_soldiers" target="bbc-mirror">台湾的抗战：为日本远征南洋的台湾兵团</a>
 </h2>
 <p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_taipei_mrt_stabbing" target="bbc-mirror">捷运再有伤人案：台湾社会安全亮红灯</a>
-</h2>
-<p>台湾台北市捷运中山站周一（20日）晚间，发生随机刺人事件，造成四名乘客受伤。自去年5月男大生郑捷在捷运上随机杀人造成四死22伤后，台湾社会又陆续发生多起随机行凶事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
