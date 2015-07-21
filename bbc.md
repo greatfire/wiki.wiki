@@ -21,7 +21,7 @@
 </h2>
 <p>模样古怪且有如阳具般的象拔蚌虽然实难入得了美国本地食客的法眼，但日前中国取消对美国西海岸贝类产品的进口禁令后，“捉拿”象拔蚌就从美国当地人日常的一种乐趣，瞬间变成了“淘金”的机器。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
 </h2>
 <p>黑客自称“打击小分队”侵入以偷情为主打业务的网站艾什利·麦迪逊，要求关闭该网站。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>韩国最高情治单位“国家情报院“(国情院)近日爆出采购黑客程序，疑似非法监控本国人士与干预选举的疑云。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion" target="bbc-mirror">土耳其边境城市发生爆炸  27人丧生</a>
 </h2>
