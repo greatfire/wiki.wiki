@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://home.tb.ask.com/"
+                <!-- <td><a href="https://www.ko50.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="https://allee.science/">https://allee.science/</a></li>
     </ul>
