@@ -50,7 +50,7 @@
 有关这一点，中共有规定，亲属犯罪，尤其在贪腐方面，相关官员必须负责。老婆出事，老公就要担罪。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G28e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广东省纪委原副书记被双开</a>
 </h2>
