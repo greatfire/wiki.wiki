@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
+</h2>
+<p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
 <p>中国外交部周二（7月21日）表示，中国国家主席习近平应约同美国总统奥巴马通电话。习近平称期待九月对美国的国事访问。奥巴马表示感激中国在伊朗核问题达成全面协议中的贡献。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150720_vid_rheno_camera" target="bbc-mirror">视频：用犀牛角摄像机来拯救犀牛</a>
 </h2>
 <p>视频：用犀牛角摄像机来拯救犀牛</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
-</h2>
-<p>中共前统战部长令计划被查实的罪名包括违反党内多项纪律、以权谋私、与多名女性通奸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
