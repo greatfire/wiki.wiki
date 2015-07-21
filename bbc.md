@@ -21,19 +21,19 @@
 </h2>
 <p>国际货币基金组织（IMF）周一（7月20日）表示，希腊已还清其20.5亿欧元（约140亿人民币）的债务。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_shandong_blast" target="bbc-mirror">山东单县公园爆炸案两死24伤嫌凶身亡</a>
 </h2>
 <p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_border" target="bbc-mirror">土耳其爆炸：总理发誓要加强边境警戒</a>
 </h2>
 <p>在土耳其城市苏鲁克发生爆炸炸死30人后，土耳其总理艾哈迈德·达武特奥卢发誓要加强土耳其和叙利亚边境警戒</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
 </h2>
