@@ -21,7 +21,7 @@
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>事实上，不仅在济州岛，在韩国境内取得驾照的中国人，已从4年前的7,823人暴增至去年的2万5,200人，增幅近3倍。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150721_press_djibouti_china_us" target="bbc-mirror">英媒：中国在非洲活动威胁美国军事利益</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在经济减缓的背景下，这次五年规划可能出台稳增长的措施。反腐导致很多省部级官员职位出现空缺，人事事项也将成为全会期间讨论的重要议题。Third Plenary Session of the 18th Central</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_underage_african_footballers" target="bbc-mirror">非洲少年足球选手被“贩卖”至老挝踢球</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
