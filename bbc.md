@@ -27,13 +27,13 @@
 </h2>
 <p>中国山东单县一处公园发生爆炸案，造成两死24伤。警方认定死者之一是策动爆炸的嫌疑人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_border" target="bbc-mirror">土耳其爆炸：总理发誓要加强边境警戒</a>
 </h2>
 <p>在土耳其城市苏鲁克发生爆炸炸死30人后，土耳其总理艾哈迈德·达武特奥卢发誓要加强土耳其和叙利亚边境警戒</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_us_china_geoduck" target="bbc-mirror">美国的象拔蚌：阴茎一样的东西卖往中国</a>
 </h2>
