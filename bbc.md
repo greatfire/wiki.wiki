@@ -21,7 +21,7 @@
 </h2>
 <p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_hkreview_national_security_law" target="bbc-mirror">香港观察：港人头上的达摩克利斯之剑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150721_fooc_fear_and_fun_in_gaghdad" target="bbc-mirror">记者来鸿：中东古城的乐趣和悲哀</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾台北市捷运中山站周一（20日）晚间，发生随机刺人事件，造成四名乘客受伤。自去年5月男大生郑捷在捷运上随机杀人造成四死22伤后，台湾社会又陆续发生多起随机行凶事件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_japan_defence_china" target="bbc-mirror">日本防卫白皮书要求中国停止东海钻油</a>
 </h2>
