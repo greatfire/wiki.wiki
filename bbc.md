@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_taipei_mrt_stabbing" target="bbc-mirror">捷运再有伤人案：台湾社会安全亮红灯</a>
+</h2>
+<p>台湾台北市捷运中山站周一（20日）晚间，发生随机刺人事件，造成四名乘客受伤。自去年5月男大生郑捷在捷运上随机杀人造成四死22伤后，台湾社会又陆续发生多起随机行凶事件。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
 <p>中共中央政治局周一（20日）决定给予前中国全国政协副主席令计划开除党籍、开除公职处分，其中一个罪名是指他“严重违反党的政治规矩”，而“政治规矩”也因此成为中国一个新的政治词汇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_wanglin_lawyer" target="bbc-mirror">王林律师陈有西称王林招供报道都是谣言</a>
 </h2>
 <p>有中国媒体报道，“气功大师”王林已经间接承认了自己雇凶杀人的罪行。但他的代理律师陈有西对BBC说，这些消息都是谣言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_skorea_hacker_scandal" target="bbc-mirror">韩国情院卷入黑客监控风暴</a>
-</h2>
-<p>韩国最高情治单位“国家情报院“(国情院)近日爆出采购黑客程序，疑似非法监控本国人士与干预选举的疑云。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
