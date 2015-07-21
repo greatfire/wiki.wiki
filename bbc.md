@@ -33,13 +33,13 @@
 </h2>
 <p>英国财相奥斯本发起让政府部门节省200亿英镑开支的呼吁。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_corruption_zhong" target="bbc-mirror">广东省预防腐败局局长钟世坚因腐败被查</a>
 </h2>
 <p>中共纪律检查机关指责钟世坚“执纪违纪、知法犯法“，而且在”党的十八大后仍不收敛、不收手，性质恶劣、情节严重”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_brics_bank" target="bbc-mirror">金砖国家在上海的新开发银行正式开业</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本在最新一份国防白皮书中关切中国在东海争议水域的“高压”活动，当中再次要求北京停止钻油。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_ana_china_communist_party_political_rules" target="bbc-mirror">分析：令计划与中共的“政治规矩”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在经济减缓的背景下，这次五年规划可能出台稳增长的措施。反腐导致很多省部级官员职位出现空缺，人事事项也将成为全会期间讨论的重要议题。Third Plenary Session of the 18th Central</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_underage_african_footballers" target="bbc-mirror">非洲少年足球选手被“贩卖”至老挝踢球</a>
 </h2>
