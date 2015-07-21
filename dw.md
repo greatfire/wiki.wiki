@@ -38,7 +38,7 @@
 近年来，中国发生过多起普通人因受冤受屈而自制炸弹发动袭击的案件。就在2013年，曾遭执法人员殴打致残的冀中星在长年上访无果后，在北京首都机场航站楼引爆炸药，造成其左臂断裂，但没有造成他人伤亡。冀中星后来被法院判处6年监禁。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1xM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤拒绝效法德黑兰</a>
 </h2>
@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1tz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸过后 土耳其警方驱散反政府示威</a>
 </h2>

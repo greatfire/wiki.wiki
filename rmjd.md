@@ -41,7 +41,7 @@
       
       </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
 </h2>
@@ -489,7 +489,7 @@
       
       </p>
 <p>
-	<small> ============== 8天前</small>
+	<small> ============== 9天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150711/15129.html" target="rmjd-mirror">兰州军区联勤部原政委邓瑞华被调查</a>
 </h2>
