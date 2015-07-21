@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其总理说，土耳其致死32人的自杀炸弹攻击案的嫌疑人已经被确认。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_papers_yangtze_dam" target="bbc-mirror">澎湃新闻三峡系列报道短暂上线后被删除</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国《每日电讯报》报道说，就在美国总统奥巴马即将访问非洲之际，五角大楼官员就中国在东部非洲的战略介入表达了严重关切。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150721_fooc_fear_and_fun_in_gaghdad" target="bbc-mirror">记者来鸿：中东古城的乐趣和悲哀</a>
 </h2>
