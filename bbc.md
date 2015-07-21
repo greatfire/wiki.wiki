@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_xijinping_obama_call" target="bbc-mirror">习近平同奥巴马通电话：称期待九月访美</a>
+</h2>
+<p>中国外交部周二（7月21日）表示，中国国家主席习近平应约同美国总统奥巴马通电话。习近平称期待九月对美国的国事访问。奥巴马表示感激中国在伊朗核问题达成全面协议中的贡献。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_wwii_taiwan_japan_soldiers" target="bbc-mirror">台湾的抗战：为日本远征南洋的台湾兵团</a>
 </h2>
 <p>在台北近郊的乌来山区，有座“高砂义勇队纪念园区”，纪念的是二战期间为日军在南洋战死的原住民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_china_lingjihua_update" target="bbc-mirror">令计划被开除党籍公职移送司法处理</a>
 </h2>
 <p>中共前统战部长令计划被查实的罪名包括违反党内多项纪律、以权谋私、与多名女性通奸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150720_cameron_anti_extremism" target="bbc-mirror">英国推出打击伊斯兰极端主义新战略</a>
-</h2>
-<p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
