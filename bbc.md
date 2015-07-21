@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_underage_african_footballers" target="bbc-mirror">非洲少年足球选手被“贩卖”至老挝踢球</a>
+</h2>
+<p>据BBC获悉的证据显示，年仅14岁的非洲足球选手被贩卖至亚洲并被迫与球队签署合约。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_greek_imf" target="bbc-mirror">希腊偿还国际货币基金组织20亿欧元欠款</a>
 </h2>
 <p>国际货币基金组织（IMF）周一（7月20日）表示，希腊已还清其20.5亿欧元（约140亿人民币）的债务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150720_viewpoint_china_lawyers" target="bbc-mirror">观点：以政乱法的律师整肃运动</a>
 </h2>
 <p>中国维权律师接连被抓，时事评论员笑蜀认为，一场打着法治旗号的整肃运动，正在中国轰轰烈烈地展开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_myanmar_army_interview" target="bbc-mirror">缅甸政治强人罕见接受BBC专访</a>
-</h2>
-<p>缅甸军总司令敏昂莱罕见地接受访问。他向BBC记者乔纳.费希尔谈到国家改革，以及他是否参选总统。这是他第一次接受西方媒体的采访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
