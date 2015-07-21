@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150721/c21cuba/" target="nyt-mirror">美国驻古巴大使馆50余年后重新开放</a>
+</h2>
+<p>美国在哈瓦那重新设立使馆，成为美国和古巴敌对关系发生缓和的最重要标志性事件。经历50多年的敌对之后，邦交正常化还将给古巴带来众多未知和挑战。                    Meridith Kohut for The New York Times                    在哈瓦那的一家国营商店里，66岁的奥斯瓦尔多·阿拉莫的工作是销售定量供应的食品。阿拉莫说，他支持重新建立与美国的外交关系。                                        Meridith Kohut for The New York Times               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150721/c21sino-walder/" target="nyt-mirror">魏斐德：毛泽东时代的中国</a>
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏斐德在访谈中谈到50年代以后毛泽东的屡次失败、文化大革命暴行的主要责任人，以及毛泽东和习近平有哪些异同。魏斐德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150720/cc20bush/" target="nyt-mirror">老布什摔倒后颈部骨折，近期出院（英文）</a>
 </h2>
 <p>现年91岁的美国前总统老布什周日出院。四天前，他在家中跌倒，伤及颈部骨折。不过，医生预计他将在三至四个月后痊愈。（纽约时报中文网邀你试译这篇文章。）摘要：现年91岁的美国前总统老布什是在世的最年长的美国前总统。上周三，他在家中跌倒，颈部骨折，不过四天后在接受诊断过后出院。医生预计他将在三至四个月后完全康复。KENNEBUNKPORT, Me. — Former President George Bush was released from a hospital on Sunday, four days after he fell at his summer home and broke a b...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150720/cc20diplo/" target="nyt-mirror">联合国将就伊朗制裁投票，美国国会不满（英文）</a>
-</h2>
-<p>联合国安全理事会周一将对是否取消伊朗制裁进行投票表决，先于美国国会审阅伊核协议并对该协议表决的时间，引得美国国会不满。摘要：联合国安全理事会周一将对是否取消伊朗制裁进行投票表决，先于美国国会审阅伊核协议并对该协议表决的时间，引得美国国会不满。伊朗核协议已于周日由奥巴马政府递交至国会，国会在表决前将有60天的时间对协议进行辩论。美国在谈判中要求加入伊核协议在联合国正式对协议表示支持后的90天才可生效的规定，美国国务卿克里说，此举给了美国国会足够的审议时间。WASHINGTON — During the closed-door talks in Vienna on limiting Iran’s ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
