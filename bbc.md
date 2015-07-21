@@ -51,13 +51,13 @@
 </h2>
 <p>阿富汗官员称，至少有八名阿富汗士兵在一次美军对位于喀布尔南部洛迦省的一个军事检查站的空袭中遇难。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_iran_security_council_deal" target="bbc-mirror">安理会通过支持六方达成伊朗核协议的决议</a>
 </h2>
 <p>联合国安理会一致通过了上周六方会谈就伊朗核问题达成的协议。与此同时伊朗批评美国在达成协议后仍然拒绝对伊朗放弃军事行动威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_turkey_explosion_suicide_bomber" target="bbc-mirror">土耳其边境城市发生爆炸  30人丧生</a>
 </h2>
