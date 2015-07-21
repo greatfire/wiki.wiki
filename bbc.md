@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其总理说，土耳其致死32人的自杀炸弹攻击案的嫌疑人已经被确认。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_papers_yangtze_dam" target="bbc-mirror">澎湃新闻三峡系列报道短暂上线后被删除</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_hkreview_national_security_law" target="bbc-mirror">香港观察：港人头上的达摩克利斯之剑</a>
 </h2>
