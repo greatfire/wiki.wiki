@@ -140,7 +140,7 @@
 </h2>
 <p>中国政府启动打造京津冀一体化超大都市的计划，旨在重塑华北地区经济格局，成为现代城市发展试验田。其面积将是纽约的六倍，人口超过美国的三分之一。                Sim Chi Yin for The New York Times                燕郊居民沿着穿越潮白河的土路朝北京的方向走，一条新路正在农田上兴建。燕郊位于河北省，纳入了京津冀规划。                                    Sim Chi Yin for The New York Times                    燕郊居民区的黎明               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150720/c20korea/" target="nyt-mirror">韩国黑客专家自杀遗书否认监听本国公民</a>
 </h2>
