@@ -21,7 +21,7 @@
 </h2>
 <p>模样古怪且有如阳具般的象拔蚌虽然实难入得了美国本地食客的法眼，但日前中国取消对美国西海岸贝类产品的进口禁令后，“捉拿”象拔蚌就从美国当地人日常的一种乐趣，瞬间变成了“淘金”的机器。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_world_friendly_fire" target="bbc-mirror">阿富汗士兵在洛迦“遭美军误伤遇难”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国首相卡梅伦推出英国应对伊斯兰极端主义“毒药”的政府战略。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150720_ashley_madison_hacked" target="bbc-mirror">偷情网站被黑客入侵 敏感资料一度上网</a>
 </h2>
