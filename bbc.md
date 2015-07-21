@@ -63,7 +63,7 @@
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>这个新开发银行将向发展中国家提供贷款，以帮助基础设施建设等项目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_hkreview_national_security_law" target="bbc-mirror">香港观察：港人头上的达摩克利斯之剑</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国《每日电讯报》报道说，就在美国总统奥巴马即将访问非洲之际，五角大楼官员就中国在东部非洲的战略介入表达了严重关切。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
 </h2>
