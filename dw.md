@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G202?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国移民辩论-给难民申请者的绿卡</a>
 </h2>
@@ -278,7 +278,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G1nK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联——新主席2月选，老主席被扔钱</a>
 </h2>
