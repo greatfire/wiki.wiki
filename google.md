@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.zyz.me/"
+                <!-- <td><a href="https://gg.avpn.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
