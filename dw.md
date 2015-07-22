@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2lq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：金砖银行开业与“艾未未归来”</a>
 </h2>
@@ -300,7 +300,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“7.22”事件四周年  布雷维克展品引争议</a>
 </h2>
@@ -352,7 +352,7 @@ rechts
 <p>
 虽然个人电脑行业并不景气，不过Mac电脑成绩颇佳，第三财政季度销售额上升约9%，共卖出480万台。</p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔四年 艾未未重新领回护照</a>
 </h2>
