@@ -33,7 +33,7 @@
 </h2>
 <p>《金融时报》称，周二在上海开张的金砖国家新开发银行预计将在世界银行以外，提供更加敏捷的融资渠道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_focusonchina_stock_conspiracy" target="bbc-mirror">透视中国：为何怪罪“敌对势力”做空股市？</a>
 </h2>
