@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.zyz.me/"
+                <!-- <td><a href="https://safesearch.avira.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+<li><a href="http://jwss.wallpai.com/scholar/">http://jwss.wallpai.com/scholar/</a></li>
+    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="https://scholar.googto.com/">https://scholar.googto.com/</a></li>
+    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
     </ul>
