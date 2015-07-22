@@ -69,7 +69,7 @@
 </h2>
 <p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_journalists_defamation" target="bbc-mirror">缅甸两名记者被指诽谤总统登盛被罚款</a>
 </h2>

@@ -128,7 +128,7 @@
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏斐德在访谈中谈到50年代以后毛泽东的屡次失败、文化大革命暴行的主要责任人，以及毛泽东和习近平有哪些异同。魏斐德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150721/c21hugh/" target="nyt-mirror">刚强的希拉里和她的共和党父亲</a>
 </h2>
