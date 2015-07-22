@@ -39,13 +39,13 @@
 </h2>
 <p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
 <p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
 </h2>
