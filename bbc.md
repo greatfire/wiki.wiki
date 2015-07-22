@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
+</h2>
+<p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_apple_sales_and_shares" target="bbc-mirror">苹果第三季业绩创纪录但股价下跌</a>
 </h2>
 <p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150721_press_djibouti_china_us" target="bbc-mirror">英媒：中国在非洲活动威胁美国军事利益</a>
 </h2>
 <p>英国《每日电讯报》报道说，就在美国总统奥巴马即将访问非洲之际，五角大楼官员就中国在东部非洲的战略介入表达了严重关切。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
-</h2>
-<p>澳大利亚距离向中国出口活牛更近了一步，为澳大利亚农场主开拓了新的市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
