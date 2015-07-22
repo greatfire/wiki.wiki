@@ -21,7 +21,7 @@
       
       </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150721/15135.html" target="rmjd-mirror">令计划开除党籍开除公职处分  </a>
 </h2>
@@ -1133,7 +1133,7 @@
       
       </p>
 <p>
-	<small> ============== 25天前</small>
+	<small> ============== 26天前</small>
 </p><h2>
 	<a href="http://96.43.108.35/tebiebaodao/20150418/15009.html" target="rmjd-mirror">河南建业被指成别墅违规“专业户”</a>
 </h2>
