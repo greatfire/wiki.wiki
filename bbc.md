@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150722_nkorea_russia_labour" target="bbc-mirror">视频：俄国海参崴的朝鲜劳工</a>
+</h2>
+<p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
 </h2>
 <p>台湾《苹果日报》发布一则“空拍机冲撞击台北101”的视频，几小时内就有10多万人点阅，同时英国也发生无人机干扰机场事件，无人机的使用与飞航安全再度引发讨论。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_budget_20bn" target="bbc-mirror">英国财相要求各部削减预算40%</a>
 </h2>
 <p>保守党政府财相奥斯本大力削减公共开支，要求多部削减开支200亿英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_germanwing_parents_apologies" target="bbc-mirror">德翼罹难学童父母不满汉莎道歉赔偿</a>
-</h2>
-<p>德翼坠机事件中16名罹难学童父母对汉莎的道歉和赔偿表示极度不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
