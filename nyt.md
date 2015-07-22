@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150722/cc22fifa/" target="nyt-mirror">美国没收13处FIFA涉贪高管房产（英文）</a>
+</h2>
+<p>国际足联腐败案涉案高管的13处房产日前被查，估值在7万美元到100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。（纽约时报中文网邀你试译这篇文章。）摘要：国际足联腐败案涉案高管的13处房产日前被查，估值在约7万美元到约100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。There is a 2.74-acre estate in Loganville, Ga., that features a curvy swimming pool and an ornate gate at the head of its drive. On a...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150722/cc22qaeda/" target="nyt-mirror">叙利亚基地组织头目在空袭中身亡（英文）</a>
 </h2>
 <p>五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。（纽约时报中文网邀你试译这篇文章。）摘要：五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。美国官员称其一直在预谋对美国和欧洲发起袭击。A military drone strike this month killed the leader of a shadowy Qaeda cell in Syria that American officials say has been ...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/science/20150721/cc21disasters/" target="nyt-mirror">报告显示2014年中国受自然灾害影响严重（英文）</a>
 </h2>
 <p>挪威难民理事会周一称，中国、印度、菲律宾在2014年受台风、洪水、地震和火山爆发等自然灾害的影响最大。日益频繁的自然灾害导致逾190万人流离失所。（纽约时报中文网邀你试译这篇文章。）摘要：挪威难民理事会周一称，中国、印度、菲律宾在2014年受台风、洪水、地震和火山爆发等自然灾害的影响最大。日益频繁和严重的自然灾害导致超过190万人流离失所。Natural disasters forced more than 19 million people from their homes in 2014, mostly the result of typhoons, flooding and other ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/asia-pacific/20150721/cc21hochiminhcity/" target="nyt-mirror">资本主义光环笼罩下的西贡（英文）</a>
-</h2>
-<p>越南共产主义的胜利距今已有四十年，西贡这个名字仍被越南当地人广泛使用，指代胡志明市。它是年轻人的磁石，是机会的土壤，也是激增的财富的乐土。（纽约时报中文网邀你试译这篇文章。）                Christian Berg for The New York Times                胡志明市                                    Christian Berg for The New York Times                                                            Christi...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
