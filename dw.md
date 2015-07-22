@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G2Tq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果第三财季赚翻   中国市场成主力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）报告显示，苹果公司今年第三财政季度的总收入上升约33%，达到496亿美元，第三财季利润达到106.8亿美元，比去年同期上升约38%。尽管增势强劲，不过苹果对第四财季的营业额预期十分谨慎，估测数额为490亿美元至510亿美元之间，低于一些分析人士最近逾510亿美元的估计。这一消息导致苹果当日盘后股价暴跌约8%。</p>
+<p>
+
+<a href="http://dw.com/zh/%E5%B0%8F%E7%B1%B3%E5%8D%8E%E4%B8%BA%E5%B9%B6%E8%82%A9%E6%88%98-%E8%8B%B9%E6%9E%9C%E8%B7%83%E5%8D%87%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%AC/a-18443342">iPhone的强烈需求造就了苹果本季的成功</a>。第三财季中，苹果售出了4750万支iPhone，比去年同比上升了35%。不过这个数据要比前三个月下滑22%。苹果财务总监梅斯特里(Luca Maestri)接受路透社采访表示，美元的强劲表现是一个挑战，美元走强使得美国商品在海外更贵。尽管如此，苹果公司在中国的销售额同比增长翻了一番多。中国是苹果公司的重要支柱市场。该公司中国地区营收额逾132亿美元，超过苹果总营收的25%。自从苹果与全球最大的移动通信运营商中国移动合作后，苹果在中国的销售变得更好。</p>
+<p>
+虽然个人电脑行业并不景气，不过Mac电脑成绩颇佳，第三财政季度销售额上升约9%，共卖出480万台。</p></p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G2Ts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔四年 艾未未重新领回护照</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国知名艺术家艾未未2011年被当局以经济犯罪嫌疑拘捕了近三个月，获得保释后，其护照始终未获发还。艾未未从2013年11月起，每天在其工作室门外的自行车篮里放置一束鲜花，并将照片上传社交网络，要求当局发还护照、恢复其旅行自由的权利。</p>
+<p>
+而在本周三(7月22日)，他在其Instagram账号上发表了一张他手持中国护照的
+<a href="https://instagram.com/p/5bdSb1qD6e/" rel="nofollow" target="external" class="icon external">照片</a>，并表示"今天我拿到了护照"。</p>
+<div class="picBox" style="width:320px;">
+<iframe width="320" height="320" src="https://instagram.com/p/5bdSb1qD6e/media/?size=m" frameborder="0" allowfullscreen scrolling="no"></iframe>
+<span>艾未未Instagram账号上的照片</span>
+</div> 
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京批评日本防卫白皮书 海军南海军演</a>
 </h2>
 <p>
@@ -771,73 +800,6 @@ rechts
 律师表达了反对意见，但是没有得到回应。他们在六月下旬再次递交会面申请，但："将近一个月，一直没有音信"。</p>
 <p>
 她表示自己被看守所领导告知，只有共产党高层才能在此事上做出决定。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1YN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拜仁中国热身 “二娃”穆勒最受欢迎</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"我的中文还说得不怎么好……呃……其实是一点都不会说。当然'你好'之类的还是会的，毕竟不难。"这是德国拜仁慕尼黑队球星托马斯·穆勒(Thomas Müller)在面对中国记者有关其中文水平的问题时的回答。就像以往一样，即便是他不会的东西，也能很得体地"糊弄"过去。他的这种大大咧咧的性格，不仅仅让他在欧洲受到喜爱，在远东，也同样掀起了一股"穆勒热潮"。</p>
-<p>
-拜仁此次中国行，"小猪"施韦因施泰格(Bastian Schweinsteiger)本应是主角，如今却被托马斯·穆勒抢走了风头。周六(7月18日)，在和西班牙瓦伦西亚队的热身赛中，现场中国球迷多次高呼穆勒的名字。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18595559/17785510" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17785510_404,00.jpg" alt="WM 2014 Finale Deutschland Argentinien Jubel Müller Spieler" title="擅长搞怪的穆勒被中国球迷戏称“二娃” 。（2014年世界杯决赛资料图）"></a>
-<p>擅长搞怪的穆勒被中国球迷戏称“二娃” 。（2014年世界杯决赛资料图）</p>
-</div> <p>
-"我猜，这大概是因为我们三年前在这里举行热身赛时，我的表现给他们留下了深刻印象。不过我自己是不记得了。也可能是因为去年德国队拿到了世界杯冠军，这在全球范围内都引起了关注。"</p>
-<p>
-托马斯·穆勒受欢迎，也不仅仅是因为他的球技。队友们在闲暇时分聚精会神地玩着游戏机，穆勒则在和中国球迷积极互动。他说："最近我开设了微信以及新浪微博的账号，反响也很不错，真的要谢谢球迷！"</p>
-<p>
-一名女球迷说："我喜欢他的和善，他的球也踢得好。而且拜仁的球员们都很帅。"</p>
-<p>
-对此，穆勒的回应是："她们大概是外貌党……" </p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18595559/18393776" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18393776_404,00.jpg" alt="Thomas Müller Pressekonferenz "></a>
-
-</div> <p>
-而在周六热身赛前数小时，穆勒和拉姆(Philipp Lahm)还同中国乒乓名宿刘国梁、丁宁、王皓打了一场乒乓表演赛。穆勒说："我们也出乎对方意料地打出了几个好球，也能搞出带转的发球。蛮好玩的。"</p>
-<p>
-对于穆勒而言，他似乎一直都觉得什么都很好玩。也许，多年后，穆勒就会"玩"到中国的足球联赛去了。不过，他说："可惜现在还没有中国球队向我发出邀请。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1bZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍首相民意支持率创新低</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据日本媒体周一（7月20日）报道，最新民意调查结果显示，目前，只有37%的日本选民对安倍晋三为首的日本现内阁表示支持，持反对态度的占46%；在此前进行的一次民意测验中，持赞成和反对态度的分别为39%和42%。</p>
-<p>
-日本内阁及国会众议院上周批准一项法案，准许日本自卫队在特定情况下参与海外军事行动，向盟友提供支援。</p>
-<p>
-此举引发数千民众在政府驻地附近示威抗议，在野党在国会抵制表决。</p>
-<p>
-据《每日新闻》报道，在上月所做的一项民意调查中，61% 的选民反对政府的相关计划，持支持态度的占28%。内阁的民意支持率为42%，创下2012年12月安倍上任以来的最低纪录；对现内阁表示不支持选民的比例首次超过持支持立场的选民，由36%升至43%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595757/18589265" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18589265_404,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="国会众院批准新安保法案引发抗议浪潮（2015.7.16）"></a>
-<p>国会众院批准新安保法案引发抗议浪潮（2015.7.16）</p>
-</div> <p>
-安倍内阁的批评者中包括学者、反对派政治家和公民组织。他们指出，新安保法案违反日本现行和平宪法第9条。该条文禁止日本以武力方式解决任何国际冲突。</p>
-<p>
-根据安倍内阁和国会众议院通过的新安保法法案，日本武装力量将被允许向盟友施以援手，前提是，日本的国家利益受到间接影响。该法案目前已交国会参议院审议。由自民党和公明党构成的联合政府在参院占微弱多数。</p>
-<p>
-上星期，安倍通告说，将缩减新奥林匹克体育场预算。超过20亿美元的原定预算曾招致广泛抨击。《每日新闻》在一篇社论中指出，安倍此举可能是试图平息对安保法案的批评。</p>
 
 </p>
 <p>
