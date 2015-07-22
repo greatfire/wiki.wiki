@@ -38,7 +38,7 @@
 </h2>
 <p>《太阳报》网站发布了一段摄于1933或1934年间的王室家庭录影，伊丽莎白和母亲及伯父行了纳粹礼，此事在英国引起波澜。伦敦——在一段长约17秒、颗粒感很强的黑白家庭录影中，年轻的伊丽莎白公主，即后来的伊丽莎白女王二世，举手行了一个纳粹礼，显然是一场童趣的胡闹。做出同样姿势的还有女王的母亲以及伊丽莎白的伯父爱德华王子，即后来的英国国王爱德华八世。这段王室家庭录影拍摄于1933年或1934年间，在《太阳报》网站发布它三天之后，本周一，伊丽莎白的这些儿时影像继续在英国掀起波澜。这篇名为《殿下万岁》(Their Royal Heilnesses)的报道引发了争论：对于新闻自由和王室隐私的界限，历史透明...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150721/c21sino-walder/" target="nyt-mirror">魏昂德：毛泽东时代的中国</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>美国最高法院裁定允许同性恋结婚，这个结论会引出新问题：既然性取向已不重要，那么人数呢？未来婚姻关系也可以发生在两个以上人之间吗？芝加哥——美国最高法院对奥贝格费尔诉霍奇斯案(Obergefell v. Hodges)的判决，承认了同性婚姻的权利，如今，判决的势态正在明朗，也出现了新问题。具体地说，这一决定是否预示着宪法会赋予涉及两人以上婚姻的权利？如果在婚姻上，双方为异性不具有神奇力量的话，那么“双”这个数字具有神奇力量吗？首席大法官小约翰·G·罗伯茨(John G. Roberts Jr.)在对奥贝格费尔案的异议中就提出了这个问题，他的目的是向支持赋权判决的多数人显示，他们的决定可能是多么激...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150722/cc22greece/" target="nyt-mirror">希腊总理改头换面，接受紧缩条款（英文）</a>
+</h2>
+<p>齐普拉斯已经从左派往中间路线靠拢，试图推行他曾经反对的紧缩政策。反对他的内阁成员已被解职。（纽约时报中文网邀你试译这篇文章。）摘要：希腊总理齐普拉斯从左派往中间路线靠拢，试图推行他曾经坚决反对的紧缩政策。反对他的内阁成员已被解职。经过这场与欧洲债权人的较量，40岁的他已经从六个月前的理想主义者转变成为精明的实用主义政客。On the eve of his election in January, Prime Minister Alexis Tsipras of Greece talked with pride about how his leftist Syriza party rejecte...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150722/cc22vatican/" target="nyt-mirror">各国市长梵蒂冈承诺应对气候变化（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150721/cc21hack/" target="nyt-mirror">约会网站Ashley Madison遭黑客攻击（英文）</a>
 </h2>
 <p>标榜为寻找婚外情人士服务的网站Ashley Madison周一表示其遭到黑客攻击。黑客威胁将泄露3700万用户的个人信息。（纽约时报中文网邀你试译这篇文章。） 摘要：标榜为寻找婚外情人士服务的网站Ashley Madison周一称他们遭到了黑客攻击。黑客恐吓称，将泄露3700万用户包括真实姓名、密码、金融交易在内的个人信息，除非该公司将网站彻底关闭。The company behind Ashley Madison, a popular online dating service marketed to people trying to cheat on their spouses, said...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150721/cc21tehran/" target="nyt-mirror">伊朗军官批评联合国通过伊核协议（英文）</a>
-</h2>
-<p>伊朗革命卫队司令周一就联合国安理会的决议提出反对，称它越过伊朗国防的“红线”。贾法里的举动可能为伊朗国内政治层级的争论中带来新的论点。（纽约时报中文网邀你试译这篇文章。）摘要：伊朗革命卫队司令穆罕默德·阿里·贾法里周一就联合国安理会的决议提出反对，称它越过伊朗国防的“红线”。贾法里的举动并不会推翻上周六国领导人和伊朗达成的核协议，但可能为伊朗国内政治层级的争论中带来新的论点。The commander of Iran’s Revolutionary Guards objected on Monday to the United Nations Security Council resoluti...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
