@@ -75,7 +75,7 @@
 </h2>
 <p>大学生接触社会少，普遍社交、办事能力弱势，这也是就业难的原因之一。暑期实践服务是融入社会、实现就业的最好机会，不可耽误错过。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_xinjiang_corruption" target="bbc-mirror">新疆区公安厅副厅长谢晖被中纪委调查</a>
 </h2>
