@@ -21,7 +21,7 @@
 </h2>
 <p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>德翼坠机事件中16名罹难学童父母对汉莎的道歉和赔偿表示极度不满。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_turkey_pm_suspect" target="bbc-mirror">土耳其自杀炸弹攻击嫌疑人已被确认</a>
 </h2>
