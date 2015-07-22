@@ -75,7 +75,7 @@
 </h2>
 <p>《金融时报》称，周二在上海开张的金砖国家新开发银行预计将在世界银行以外，提供更加敏捷的融资渠道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_focusonchina_stock_conspiracy" target="bbc-mirror">透视中国：为何怪罪“敌对势力”做空股市？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_journalists_defamation" target="bbc-mirror">缅甸两名记者被指诽谤总统登盛被罚款</a>
 </h2>
