@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_wan_li_funeral" target="bbc-mirror">中共元老万里遗体火化　中国降半旗悼念</a>
+</h2>
+<p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
 <p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150721_fooc_fear_and_fun_in_gaghdad" target="bbc-mirror">记者来鸿：中东古城的乐趣和悲哀</a>
 </h2>
 <p>故地重游，发现她变了，穿上亮丽的外衣、享受生活乐趣。没变的，是心中的不安和恐惧。巴格达，浴血重生还是在劫难逃？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150721_coc_one_child_compensation" target="bbc-mirror">大家谈中国：计划生育受害者有权要求赔偿</a>
-</h2>
-<p>中国当局有意放松计划生育政策，计划生育政策的受害者有权利要求政府赔偿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
