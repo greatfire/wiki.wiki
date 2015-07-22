@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G2pH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国学者发现可兰经原始断片</a>
+</h2>
+<p>
+<div>
+<div>
+<p>
+（德国之声中文网）它极有可能是世界上最古老的可兰经手稿之一：学者们将来自伯明翰大学馆藏的两页羊皮纸的历史确定为大约公元600年。伯明翰大学通报说，手稿可能问世于公元568年至645年，准确度为95.4%。这一结果是使用放射性碳定年代法在牛津大学的一个实验里获得的。</p>
+<p>
+根据这一结果，这一古老文书有可能出自先知穆罕穆德时代（公元约570年—632年），从而跻身于现存穆斯林圣书最古老版本之列。</p>
+<p>
+伯明翰大学凯德布雷科研图书馆负责人沃勒尔（Susan Worrall）对居然在伯明翰大学发现这么一件重要的历史文件深受鼓舞，指出，这一发现对于理解可兰经最早抄写本是一重要贡献。她强调，伯明翰是联合王国的一座多元文化城市。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18600451/18599148" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18599148_401,00.jpg" alt="Universität Birmingham - Fund alter Koran-Fragmente" title="两页羊皮纸残片"></a>
+<p>两页羊皮纸残片</p>
+</div>
+<p>很长时间里，这些羊皮纸被人误同相似的可兰经手稿捆在一起，时期注为7世纪晚期。由两张羊皮纸构成的该断片的内容是可兰经的第18至20节，用最为古老的阿拉伯文字之一的赫加文（Hijazi）以墨水书写。</p>
+</div>
+<p>
+沃勒尔称，这两页手稿的分离标志着图书馆内的“一个令人惊讶的发现”。可兰经残稿是伯明翰大学明加纳（Mingana）中东手稿收藏的一部分。</p>
+<p>
+据研究这两页羊皮纸的研究人员费德利（Alba Fedeli）说，这些残稿属于收藏在巴黎国家图书馆的一份手稿。</p>
+<p>
+伯明翰大学在回答德国之声的相关询问时表示，巴黎的那份手稿尚未使用放射性碳定年代法测定。</p>
+</div>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2gZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年中国留学生占德国高校外国新生比例近三成</a>
 </h2>
 <p>
@@ -89,7 +122,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2YJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国媒体称年内可能放开二胎生育</a>
 </h2>
@@ -171,7 +204,7 @@ rechts
 <p>
 虽然个人电脑行业并不景气，不过Mac电脑成绩颇佳，第三财政季度销售额上升约9%，共卖出480万台。</p></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔四年 艾未未重新领回护照</a>
 </h2>
@@ -745,80 +778,6 @@ rechts
 自恐怖组织"伊斯兰国"向科巴尼发起攻击后，去年以库尔德人为主的科巴尼经历了数月战火。今年1月，在库尔德士兵以及美国为首的多国空中部队的打击下，"伊斯兰国"被迫撤离科巴尼。"伊斯兰国"几乎毁掉了科巴尼。</p>
 <p>
 土耳其边境小镇苏鲁克距离科巴尼仅10公里，当地居住的主要是库尔德人。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1u0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本发布年度《防卫白皮书》对中国“高度忧虑”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周二(7月21日)日本防卫省发布的白皮书，比原定计划晚了一个多星期。这是因为执政党要求内阁在本年度《防卫白皮书》中加入更多中国"单边海上行为"的实例，其中主要包括中国在东海区域的海底油气勘探。</p>
-<p>
-就在上周，在执政联盟的推动下，日本众议院通过了充满争议的新安保法案。根据该法，即便在日本没有遭到攻击的情形下，自卫队也可以与外国军队协同作战，行使集体防卫权。同时，该法案还将允许自卫队在国际维和任务中扮演更重要的角色。</p>
-<p>
-但是，由于二战的缘故，许多日本民众都对军队的扩张抱有警惕的态度。反对党指责说，执政党可能夸大了威胁，其目的是争取民众对不受欢迎的新安保法案的支持。反对党还指出，不少专家已经指出，新安保法案与日本和平宪法不符。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18596900/18589265" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18589265_401,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="新安保法案上周遭致日本民众的强烈抗议"></a>
-<p>新安保法案上周遭致日本民众的强烈抗议</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%BB%E6%B1%82%E5%9C%A8%E5%8D%97%E6%B5%B7%E6%89%BF%E6%8B%85%E6%9B%B4%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E6%97%A5%E6%9C%AC%E5%91%8A%E5%88%AB%E4%B8%93%E5%AE%88%E9%98%B2%E5%8D%AB/a-18591366" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">寻求在南海承担更大责任 日本告别专守防卫?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在日本众议院通过极具争议的新安保法案后不久，该国军方高官在华盛顿表示，东京有可能在南中国海实施巡逻和监测活动。 (17.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E6%A1%88%E4%B8%BE%E8%A1%8C%E5%90%AC%E8%AF%81%E4%BC%9A-%E8%8F%B2%E6%96%B9%E6%80%81%E5%BA%A6%E4%B9%90%E8%A7%82/a-18569962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海案举行听证会 菲方态度乐观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于海牙的常设仲裁法院本周举行南海仲裁案的听证会，周二的会议结束后，菲律宾认为，该法庭应该介入马尼拉和北京在南中国海有关开发自然资源和捕鱼权利的争议。 (08.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>"日本安全形势全面恶化"</b></p>
-<p>
-在周二发布的全长429页的《防卫白皮书》中，着重强调了日本的安全风险正在全面恶化。其中指出，朝鲜的导弹以及核武器威胁持续存在，而"伊斯兰国"也对日本构成了恐怖主义威胁。而位列日本安全威胁之首的，则是中国。白皮书中写道："尤其在海上争端方面，中国继续其张扬的行事风格，其中包括强行更改现状、毫无妥协地实现其单边诉求。"白皮书认为，日本对中国的行为强烈担忧，因此需要密切关注。</p>
-<p>
-白皮书中还提到了南海领土争端，认为中国近期的填海造陆行为激化了地区紧张局势。目前，日本已经加强了与菲律宾的防务合作，并且在该区域举行了联合军事演习。日本防卫大臣中谷元也曾经暗示，如果议会批注，日本可以派遣侦察飞机前往南海地区。</p>
-<p>
-《防卫白皮书》中还强调，海上运输的安全对日本的国家存亡至关重要；而中国多次入侵日本在东海争议岛屿周边的领海，似已形成惯例，而且中国现在正欲动用更大型的船只(入侵)。白皮书中也明确提到，东海上的争议岛屿目前由日本实际控制，北京方面也对其提有主权诉求。</p>
-<p>
-应执政党的要求，白皮书中还特别提到了中国钻探海底油气的行为。其中指出，自2013年6月以来，在东海争议海域，中国在中间线中国一侧修建了海上钻井平台等设施，这种单边行为的趋势引发了日本的多次抗议。</p>
 
 </p>
 <p>
