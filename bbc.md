@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
+</h2>
+<p>黑客组织“匿名者”在网路公布约750个伊斯兰国支持者名单，意图打击它在网路上的活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_china_japan_defence" target="bbc-mirror">人民日报：日本防卫白皮书干扰中国维权</a>
 </h2>
 <p>中共《人民日报海外版》批评日本年度《防卫白皮书》是“干扰中国正当维权”，配合美国战略。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
 </h2>
 <p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150721_fooc_fear_and_fun_in_gaghdad" target="bbc-mirror">记者来鸿：中东古城的乐趣和悲哀</a>
-</h2>
-<p>故地重游，发现她变了，穿上亮丽的外衣、享受生活乐趣。没变的，是心中的不安和恐惧。巴格达，浴血重生还是在劫难逃？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
