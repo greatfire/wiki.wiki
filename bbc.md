@@ -45,7 +45,7 @@
 </h2>
 <p>保守党政府财相奥斯本大力削减公共开支，要求多部削减开支200亿英镑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_germanwing_parents_apologies" target="bbc-mirror">德翼罹难学童父母不满汉莎道歉赔偿</a>
 </h2>
