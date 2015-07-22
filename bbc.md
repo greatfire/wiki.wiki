@@ -45,7 +45,7 @@
 </h2>
 <p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾《苹果日报》发布一则“空拍机冲撞击台北101”的视频，几小时内就有10多万人点阅，同时英国也发生无人机干扰机场事件，无人机的使用与飞航安全再度引发讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150722_coc_unistudents_summer_internship" target="bbc-mirror">大家谈中国：给大学生实践提供机会利国利民</a>
 </h2>
