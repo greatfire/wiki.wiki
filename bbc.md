@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_usa_police_abuse_black_death" target="bbc-mirror">美国黑人妇死于囚室 警方否认编辑视频</a>
+</h2>
+<p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
 </h2>
 <p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>为缓和种族矛盾、解决冲突，马来西亚政府计划推出新法案，并专门设立仲裁庭，审理涉及种族歧视以及侮辱性言行等案件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_lidaokui_china_interests" target="bbc-mirror">李稻葵：中国应再降息1到1.5个百分点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
 </h2>
 <p>黑客组织“匿名者”在网路公布约750个伊斯兰国支持者名单，意图打击它在网路上的活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_china_japan_defence" target="bbc-mirror">人民日报：日本防卫白皮书干扰中国维权</a>
-</h2>
-<p>中共《人民日报海外版》批评日本年度《防卫白皮书》是“干扰中国正当维权”，配合美国战略。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
