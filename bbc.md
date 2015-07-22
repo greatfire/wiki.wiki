@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_malaysia_insult_chinese_punished" target="bbc-mirror">马来西亚拟新法案 辱骂华人将受到起诉</a>
+</h2>
+<p>为缓和种族矛盾、解决冲突，马来西亚政府计划推出新法案，并专门设立仲裁庭，审理涉及种族歧视以及侮辱性言行等案件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_lidaokui_china_interests" target="bbc-mirror">李稻葵：中国应再降息1到1.5个百分点</a>
 </h2>
 <p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中共中央纪律检查委员会周三确认，新疆区公安厅党委委员、副厅长谢晖涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_papers_yangtze_dam" target="bbc-mirror">澎湃新闻三峡系列报道短暂上线后被删除</a>
 </h2>
 <p>澎湃新闻有关三峡工程的系列报道周二短暂上线后被删除，原因不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
-</h2>
-<p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
