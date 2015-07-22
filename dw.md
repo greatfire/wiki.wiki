@@ -17,6 +17,133 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G2PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京批评日本防卫白皮书 海军南海军演</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)这次军演为期10天。据新华社援引中国海事局官网的消息，演习期间禁止船只进入有关海域。目前正值南中国海领海争端情势紧张。除中国外，包括菲律宾、越南在内的多个亚洲国家都对南海部分海域及岛屿提出主权要求。</p>
+<p>
+尤其是中菲两国本月在南海领土争端问题上磨擦不断。海牙国际仲裁法庭召开南海问题仲裁案听证会后，上周又传出消息，菲律宾今年初开始在仁爱礁上加固"坐滩"的登陆舰。中国外交部对此提出抗议，并强调"中方保留采取进一步措施的权利"。</p>
+<p>
+上周美国太平洋舰队总司令斯威夫特（Scott Swift）乘坐巡逻机，参加了在南海上空进行的一次为时7小时的空中巡视，显示了美国对南海争议的关注和担忧。</p>
+<p>
+新华网援引中国人民解放军少将，国防大学战略教研部教授朱成虎表示，此次军演是数月前就已计划的，并非对最近与南海议题有关的争议升级的直接反应。他说："当然没有国家会毫无目的的进行军演，不过这一次没有迹象表明本次正常演练与第三方有关。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18598849/18530276" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18530276_404,00.jpg" alt="Philippinen Manöver mit Japan" title="日本和菲律宾今年六月举行联合军演"></a>
+<p>日本和菲律宾今年六月举行联合军演</p>
+</div> 
+<p>
+<b>激烈回应日本防卫白皮书</b></p>
+<p>
+日本防卫省周二发布的本年度《防卫白皮书》，将中国列为日本面临的首演安全威胁，其中还提到了南海争端。对此北京作出激烈反应。</p>
+<p>
+中国国防部新闻事务局21日表示，日防卫白皮书"老调重弹，对中国正当的国防和军队建设妄加评论，恶意炒作东海、南海、网络安全、军事透明度等问题，渲染中国军事威胁，抹黑中国军队形象。"中方对此表示强烈不满和坚决反对。</p>
+<p>
+声明认为，日本不是南海问题当事国，因此"不应搬弄是非，挑拨离间，不应破坏南海地区和平稳定。"</p>
+<p>
+北京还认为，日方"谋求通过新安保法案，大幅调整军事安全政策，解禁集体自卫权"。这种做法，"充分暴露其对外政策的两面性，对亚太地区的和平稳定将造成不利影响。"</p>
+
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G2PQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔提升希腊信用评级</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)希腊议会在上周进行的有关改革措施的投票中，总理齐普拉斯(Alexis Tsipras)失去了执政党部分议员的支持，反而是依靠反对党的赞成票通过了相关议案。而在本周三，希腊议会还将就司法以及金融法领域的改革措施进行表决。为了避免执政党阵营进一步分裂，齐普拉斯内阁搁置了充满争议的加大对农民征税力度的提议。而执政党左翼联盟内有可能"反水"的议员也受到了一一约谈，希望他们能够和内阁方针保持一致。</p>
+<p>
+虽然雅典的政治前景并不明朗，但国际金融市场却相对乐观。美国评级机构标准普尔在周二晚间将希腊信用评级连升两级，上调至CCC+。标准普尔称，一星期前各国就第三期希腊援助项目达成共识，而希腊还将获得70亿欧元的过渡纡困资金，因此希腊短期内能够避免对私人债权人违约。标准普尔进一步指出，2018年前希腊退出欧元区的几率小于50%。</p>
+<p>
+在上周三深夜的投票中，希腊议会在激烈争执后通过了退休金改革法案以及提高增值税的决定。这两项改革措施也是新一轮希腊援助资金的发放前提。在300人的希腊议会中，执政联盟共有162席，不过在上周投票中却有约40名执政党议员"反水"。内阁的改革措施依靠反对党的赞成票方才涉险过关。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18598848/18586954" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18586954_401,00.jpg" alt="Griechenland Parlament Alexis Tsipras" title="齐普拉斯失去了执政党不少议员的支持"></a>
+<p>齐普拉斯失去了执政党不少议员的支持</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E5%86%85%E9%98%81%E6%94%B9%E7%BB%84-%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E6%8E%92%E9%99%A4%E6%9E%81%E5%B7%A6%E6%B4%BE/a-18592817" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊内阁改组 齐普拉斯排除“极左派”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面临痛苦而艰难的财政紧缩改革，齐普拉斯决定依靠最为亲密的政治盟友。于是，这位希腊总理对内阁进行大幅改组。 (18.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%B4%A2%E9%95%BF%E5%90%91%E5%B8%8C%E8%85%8A%E6%8F%B4%E5%8A%A9%E4%BA%AE%E5%87%BA%E7%BB%BF%E7%81%AF/a-18590312" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟财长向希腊援助亮出"绿灯"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟财长同意在短期内给希腊提供援助资金，到8月中旬，欧洲金融稳定机制将给希腊提供过渡性贷款。欧洲央行也为希腊上调了援助上限。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9B%85%E5%85%B8%E7%9A%84%E5%86%B3%E5%AE%9A%E6%BC%AB%E6%BC%AB%E9%95%BF%E8%B7%AF%E7%AC%AC%E4%B8%80%E6%AD%A5/a-18589792" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雅典的决定：漫漫长路第一步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊议会批准改革方案，还仅是走出危机的第一步，前途障碍多多。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E6%88%91%E4%B8%8D%E8%BE%9E%E8%81%8C/a-18582697" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯：“我不辞职”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>作为欧元区提供新一轮援助资金的条件，希腊总理齐普拉斯必须尽快让改革法案在议会得到通过。但他面对的阻力不断增加。周二晚，他在接受国家电视台采访时表示，他不会辞职，不会逃避他的职责。 (14.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%80%9A%E5%AE%B5%E5%B3%B0%E4%BC%9A%E6%88%90%E6%AD%A3%E6%9E%9C-%E8%BF%9C%E6%B0%B4%E5%B0%9A%E9%9A%BE%E6%95%91%E8%BF%91%E7%81%AB/a-18580405" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">通宵峰会成正果 远水尚难救近火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>从周日下午四时起，欧元区19国首脑就在布鲁塞尔召开峰会，讨论希腊债务危机问题。周一早晨九时，欧洲理事会主席图斯克宣布，峰会在召开了17个小时后达成了共识。不过，希腊如何解决短期内的资金紧缺问题，还有待各国财长讨论。 (13.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9B%85%E5%85%B8%E4%BB%8D%E9%9C%80%E9%9D%A2%E5%AF%B9%E7%9A%84%E5%87%A0%E9%81%93%E9%9A%BE%E5%85%B3/a-18582217" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雅典仍需面对的几道难关</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在欧元区国家首脑和希腊达成一致，即将就希腊第三批援助款项进行谈判后,雅典和柏林本周都将迈过几个关键的门槛。 (13.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+而在本周三夜里，希腊议会还将就司法改革以及银行业整顿方针进行投票。执政党左翼联盟发言人费里斯(Nikos Filis)在接受媒体采访时表示，"如果届时来自执政联盟阵营的赞成票低于120票，我们将无法像现在这样继续执政。"</p>
+<p>
+周二晚间，齐普拉斯呼吁左翼联盟内的左派议员"承认并接受社会的期望"。他指出，只有在援助方案落实后，左翼联盟才可以在党内讨论意见分歧。</p>
+<p>
+<b>搁置争议 争取支持</b></p>
+<p>
+按照改革措施的构想，今后，房屋抵押贷款人如果不能按时向银行还贷，将会失去其住房。新的银行业法规还将为私人储蓄账户提供最高达10万欧元的担保，对于超出的部分，储蓄者则必须承担一定的风险。</p>
+<p>
+为了减低这两项改革措施的阻力，希腊内阁推迟了有关取消农民税收优惠的议会辩论。此前，议会中各党派来自农村地区的议员都表示要对此投反对票。</p>
+<p>
+另据政府内部人士消息，进一步的退休金改革措施也将推迟到8月初表决。</p>
+<p>
+目前，希腊财政负债额高达3130亿欧元，濒临破产。雅典政府称，如果本周三夜里的司法以及银行业改革方案能够通过，就将为新一轮援助计划谈判铺平道路。按照构想，新一轮援助计划为期三年，总额最高达860亿欧元。</p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2By?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的新病与旧疾</a>
 </h2>
 <p>
@@ -710,98 +837,6 @@ rechts
 <p>
 一年前，中国央视播出过新疆"暴力袭击者"电视忏悔，英国《金融时报》当时指出，"中国当局播出袭击者招供、或者发布此类袭击事件监控画面的做法是极为罕见的。通常而言，在此类事件中被活捉的犯罪嫌疑人在几个月后接受审判，新华社发布有关判决结果和量刑的简短报道，往往省略被判有罪者的姓名。"</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1UG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊生活费用陡增</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今天（7月20日）起，希腊日常生活费用变得更加昂贵。</p>
-<p>
-提高基本食品和某些服务增值税率是援助贷款提供方的核心要求之一。</p>
-<p>
-上周，在经过激烈辩论后，雅典国会以明显多数通过了增税法案。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18594621" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18594621_404,00.jpg" alt="Markt in Athen " title="雅典一市场（2015.6.24） "></a>
-<p>雅典一市场（2015.6.24） </p>
-</div> <p>
-根据这一法案，从大米、香肠、咖啡到糖、茶，以及其他食品，增值税都增至23%。当局指望通过这一步骤快速增加国家收入。希腊财政部预期，仅提升烤制食品增值税一项，国家一年就可增收5400万欧元，—前提是，消费不因增值税率提升而减少。</p>
-<p>
-<strong>难以预估</strong></p>
-<p>
-是否会出现这一情况？经济学教授（Panagiotis Petrakis）在接受德国之声采访时表示，希腊经济市场目前所处的是一个复杂至极的状况，让人难以做出预测。他指出，最近一段时间里，希腊国民的经济行为殊为异常，不符合任何一个现行的预估模式，因此，很难做出准确的预估。他指出，银行暂时关闭便是一个例证：因害怕储蓄尽失，很多人不是减少、而是突然明显增加了消费，并以电子方式支付，给人留下深刻印象。他警告说，恰恰在这个经济困局中，某些商品的景气不衰反增，让人不得其解。</p>
-<p>
-<strong>国家财政压力加大</strong></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18595007" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595007_404,00.jpg" alt="Griechenland Öffnung der Banken in Athen" title="强迫关门3周后，希腊银行恢复营业（2015.7.20）"></a>
-<p>强迫关门3周后，希腊银行恢复营业（2015.7.20）</p>
-</div>
-<p>据雅典零售业研究所（IELKA）的一份研究报告的结果，税率增加后，希腊每户家庭的年度负担将平均增加157欧元。根据议会通过的增税法案，作为希腊国民经济重要支柱之一的餐饮业和旅馆业也将提升增值税。此外，出租车费也将提高。事情还不止于此：小型企业将必须预付更高的所得税；另外，更高收入者将必须从年初起补交“团结税”。</p>
-<p>
-很多专家看法一致，即：提高增值税并不能使国家收入增加，相反，只会强化希腊的经济衰退趋势。经济学家阿伊里乌（Michalis Argyrou）便在Skai电视台上抱怨说，相关税收措施只会吸走经济循环资源，加重衰退。他指出，应对由此出现的更大负担，推进投资是唯一的符合理性的平衡措施，但这一措施只在中期方能见效；再者，对投资方而言，希腊方面是否会可靠遵守游戏规则是投资的前提。他强调说，当务之急是提升司法安全性、改革国家行政管理，以及有一个现代的破产法。他认为，雅典政府应更多关注是否能让希腊国民对未来数年有一种乐观的期待心理。</p>
-<p>
-<strong>岛屿不再享受减税待遇</strong></p>
-<p>
-在同供款方的谈判中，雅典放弃了一条至关重要的红线，同意取消对希腊岛屿的税收优惠待遇。长期以来，岛屿经营税率比该国其余地区低30%。这一减税待遇是作为对运输成本的一种补偿，惠及岛屿住民和游客。从今年10月起，这一优惠措施将不再实施。根据贸易联合会（ESEE）提供的数字，随着税收优惠的取消，岛屿上的生活费用将上升约12%。</p>
-<p>
-对希腊国民来说，现在多少也有一个好消息：强迫关门3周后，该国银行今起恢复营业。不过，这一决定更多的是具有象征意义。根据截止昨晚的信息，资金流动监控和严格的现金提取限额都继续有效；定期存款户头不得取消以兑现。</p>
-<p>
-<strong>默克尔重申反</strong><strong>“</strong><strong>Grexit</strong><strong>”</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18595304/18595126" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595126_404,00.jpg" alt="Griechenland Run auf Luxusgüter Schmuck" title="国家财政濒临崩溃，希腊奢侈品消费量近期却明显增加（2015年7月）"></a>
-<p>国家财政濒临崩溃，希腊奢侈品消费量近期却明显增加（2015年7月）</p>
-</div>
-<p>在解决希腊债务危机问题上居举足轻重地位的联邦德国政府领导人再度强调了反对“Grexit（希腊退出欧元区）”的立场。</p>
-<p>
-基民盟籍的默克尔总理昨天在接受德国电视一台采访时表示，虽然“Grexit”曾作为一种选项摆上过桌面，但“我们作出了别样决定”，欧元区伙伴们一致认为，要与希腊谈判一个新的一揽子救助计划，既然做出了这样的决定，“那现在就必须予以落实”。默克尔要求，结束有关希腊是否可能退出欧元区的争论。</p>
-<p>
-基民盟籍的联邦财政部长朔伊布勒上周曾提出一份书面预案，建议考虑让希腊暂时离开欧元区（暂定5年）。该文件曾在布鲁塞尔举行的欧元区财长会议讨论，由此引发联合执政伙伴社民党内部的强烈不满。社民党籍的政府副总理、联邦经济部长加布里尔昨天在德国电视二台重申了对朔伊布勒的批评，并敦促结束相关争议。他指出，在他看来，将这一建议作为德方的建议提交欧元区和欧盟层面讨论，“颇不明智”。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1Ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">古巴重开驻美大使馆</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)古巴在美国重开大使馆，可谓开启了两国关系的新纪元。相关的协议已经在周一凌晨生效。在周一白天，古巴驻美大使馆还会举行升旗仪式。</p>
-<p>
-2014年底，美国总统奥巴马与古巴国务委员会主席劳尔·卡斯特罗(Raúl Castro)表示了改善两国关系的意愿。不过，美国对古巴的大部分贸易禁运措施依然有效。</p>
-<p>
-在过去几十年间，美国和古巴两国仅在对方首都互设利益代表处，且名义上都属于中立国瑞士的大使馆。随着两国恢复外交关系，利益代表处也升级为大使馆。按照计划，当地时间周一上午10:30，古巴外长罗德里格斯(Bruno Rodríguez)将出席在华盛顿的开馆仪式，随后将与美国国务卿克里(John Kerry)会面。目前，美国驻哈瓦那大使馆何时重开，外界尚不知晓，美国大使人选也未曾公布。不过，据此前披露的消息，国务卿克里届时将飞赴哈瓦那。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18594973/18556466" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18556466_404,00.jpg" alt="Kuba Havanna Bauvorhaben US Botschaft" title="美国驻哈瓦那大使馆今后将在这座建筑内办公。"></a>
-<p>美国驻哈瓦那大使馆今后将在这座建筑内办公。</p>
-</div> <p>
-<b>奥巴马："孤立政策已经失败"</b></p>
-<p>
-7月初，奥巴马就两国重新互设大使馆表示，这是迈向邦交正常化的"历史性的一步"。1961年冷战最为紧张的时候，美国与古巴中断了外交关系。此后，美国不断加大对古巴的贸易制裁力度，美国公民前往古巴的旅行也受到限制。</p>
-<p>
-奥巴马此前表示，过去50年来，美国对古巴的孤立政策已经失败。他呼吁美国国会彻底取消对古巴的贸易禁运。事实上，奥巴马2009年刚上台出任美国时，调整对古巴关系就已经出现在他的执政纲领中；目前，两国已经采取了一些缓和关系的措施，其中包括今年5月，美国将古巴从支持恐怖主义国家名单中
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%AD%A3%E5%BC%8F%E5%B0%86%E5%8F%A4%E5%B7%B4%E4%BB%8E%E6%94%AF%E6%81%90%E5%90%8D%E5%8D%95%E4%B8%8A%E7%A7%BB%E9%99%A4/a-18486714">移除</a>。</p>
-<p>
-不过，奥巴马的对古巴新政策也遭到了在野的共和党以及在美流亡古巴人士的猛烈抨击。有意代表共和党参选美国总统的佛罗里达州参议员鲁比奥(Marco Rubio)就是最为激烈的反对者之一。目前，古巴的人权状况依然是两国关系中的敏感话题。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
