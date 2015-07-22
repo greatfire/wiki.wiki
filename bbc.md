@@ -33,7 +33,7 @@
 </h2>
 <p>法国的检察官说，没有理由为巴勒斯坦领导人阿拉法特死因立案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_bionic_eye" target="bbc-mirror">英曼城医院成功实施仿生眼移植手术</a>
 </h2>
