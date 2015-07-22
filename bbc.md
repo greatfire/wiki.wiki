@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
+</h2>
+<p>缅甸一家法院对155名中国伐木工人以违反“公共财产保护法”罪名作出判决。律师说，除了两名17岁少年被判10年有期徒刑外，其余 153人都被判无期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150722_nkorea_russia_labour" target="bbc-mirror">视频：俄国海参崴的朝鲜劳工</a>
 </h2>
 <p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_bionic_eye" target="bbc-mirror">英曼城医院成功实施仿生眼移植手术</a>
 </h2>
 <p>曼城医生成功实施世界首例仿生机器眼移植手术治疗老年视网膜黄斑变性所致失明手术。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_budget_20bn" target="bbc-mirror">英国财相要求各部削减预算40%</a>
-</h2>
-<p>保守党政府财相奥斯本大力削减公共开支，要求多部削减开支200亿英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
