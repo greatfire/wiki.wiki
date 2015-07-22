@@ -75,7 +75,7 @@
 </h2>
 <p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>大学生接触社会少，普遍社交、办事能力弱势，这也是就业难的原因之一。暑期实践服务是融入社会、实现就业的最好机会，不可耽误错过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
 </h2>
