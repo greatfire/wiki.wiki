@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
+</h2>
+<p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
+</h2>
+<p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
 </h2>
 <p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>为缓和种族矛盾、解决冲突，马来西亚政府计划推出新法案，并专门设立仲裁庭，审理涉及种族歧视以及侮辱性言行等案件。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_lidaokui_china_interests" target="bbc-mirror">李稻葵：中国应再降息1到1.5个百分点</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_china_japan_defence" target="bbc-mirror">人民日报：日本防卫白皮书干扰中国维权</a>
 </h2>
 <p>中共《人民日报海外版》批评日本年度《防卫白皮书》是“干扰中国正当维权”，配合美国战略。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_wan_li_funeral" target="bbc-mirror">中共元老万里遗体火化　中国降半旗悼念</a>
-</h2>
-<p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
-</h2>
-<p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
