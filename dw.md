@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G2gZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年中国留学生占德国高校外国新生比例近三成</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在德国的大学和大专院校，每9个大学生中就有1名外国大学生，而且还在呈增长趋势。</p>
+<p>
+2014年，外国大学生人数比前一年增加了19000人（7%），人数首次超过30万人。德国学生交流中心(DAAD) 发布的年度报告《科学大都会》（Wissenschaft weltoffen）周三（7月22日）公布了以上数据。</p>
+<p>
+目前德国270万在校大学生中，外国学生的比例在一年内从11.3%增加到11.5%。其中新入学的外国大学生人数超过10万，也创新高。</p>
+<p>
+德国联邦教育及研究部部长万卡（Johanna Wanka ）在介绍上述统计报告时说："德国大学的魅力不仅很大，而且还在继续增加。"德国联邦和州联合科学大会的目标是在2020年之前，在
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%BE%B7%E5%9B%BD%E5%A4%A7%E5%AD%A6%E6%A0%A1%E9%95%BF%E7%9C%BC%E4%B8%AD%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F/a-18523517">德国大学</a>的国际化路途中争取培养35万名外国大学生，预计这一目标将能够提前实现。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4017261_4,00.jpg" alt="Studentinnen an der Universität Leipzig" title="去年有28000名中国学生进入德国大学学习"><p>去年有28000名中国学生进入德国大学学习</p>
+</div> <p>
+<b>德国大学受欢迎程度排名第三</b></p>
+<p>
+德国大学和科学研究中心(DZHW)收集的数据也表明，德国是继美国和英国之后最受外国大学生欢迎的国家。2014年来德留学的外国大学生中，
+<a href="http://dw.com/zh/%E7%95%99%E5%BE%B7%E5%8D%8E%E4%BB%AC%E7%9A%84%E7%AB%9E%E4%BA%89%E4%BC%98%E5%8A%BF/a-18398161">中国大学生</a>达到28000人，人数最多。其次是俄罗斯大学生（11000多人）和印度大学生（9000多人），数量首次超过邻国奥地利。特别是外国大学生纷纷涌入学士学位课程，注册人数自2008年以来增加3倍，人数多达67000人。</p>
+<p>
+90%的外国大学生的学习成绩不亚于其德国同学。与此同时，愿意参加与国外大学学期交换项目、实习或者到国外学习语言的学生比例增加，从2013年的32%增加到37%。德国学术交流中心负责人温特曼特尔（Margret Wintermantel）说："德国在校大学生还从未像今天这样有如此多的人希望到国外学习一段时间。德国已经树立目标，争取在2020年之前，让50%的大学生拥有在上大学期间曾经在国外学习的经历。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2Z3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿色和平指责东京强迫居民重返福岛</a>
 </h2>
 <p>
@@ -89,7 +119,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“7.22”事件四周年  布雷维克展品引争议</a>
 </h2>
@@ -793,52 +823,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G1nK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联——新主席2月选，老主席被扔钱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据欧足联方面消息，如果普拉蒂尼（Michel Platini）参选，世界六大洲中的四个将支持他。普拉蒂尼身边人士表示，这位现任欧足联主席将在未来两周内决定是否参加明年2月26日的选举。</p>
-<p>
-此外，博彩公司也最看好这位前法国国脚。英国威廉希尔博彩公司周一（7月20日）公布，普拉蒂尼当选国际足联主席的赔率为4赔5，来自约旦的阿里王子的赔率则为4赔7。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18596486/18595837" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18595837_404,00.png" alt="FIFA Sonderwahlen Präsidentschaft Michel Platini" title="知情人士透露，普拉蒂尼（最右）将于两周内公布是否参加明年FIFA主席的选举。"></a>
-<p>知情人士透露，普拉蒂尼（最右）将于两周内公布是否参加明年FIFA主席的选举。</p>
-</div> <p>
-阿里王子
-<a href="http://dw.com/zh/%E9%A3%8E%E6%9A%B4%E8%BF%87%E5%90%8E%E5%B8%83%E6%8B%89%E7%89%B9%E7%AB%9E%E9%80%89%E5%BD%93%E9%80%89%E9%A1%BA%E7%90%86%E6%88%90%E7%AB%A0/a-18484106">曾在今年5月与巴拉特竞选国际足联（FIFA）主席</a>，在第一轮布拉特票数领先的情况下，阿里王子退出竞选，布拉特因此第5次当选FIFA主席。普拉蒂尼没有参加那次竞选。</p>
-<p>
-然而在第5次上任仅4天后，在众多批评声音和腐败指责之下，
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB-%E4%B8%BB%E5%B8%AD%E5%B8%83%E6%8B%89%E7%89%B9%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C/a-18492999">布拉特宣布辞去FIFA主席一职</a>。</p>
-<p>
-<b>新闻发布会上受辱</b></p>
-<p>
-欧足联原本希望，可以尽快选出下一任FIFA主席。而布拉特则愿意选举日期后延，让他在离职前有更多时间进行改革。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18596486/18596191" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18596191_404,00.jpg" alt="Schweiz, Simon Brodkin auf Pressekonferenz" title="英国喜剧演员布鲁金在苏黎世的新闻发布会上"></a>
-<p>英国喜剧演员布鲁金在苏黎世的新闻发布会上</p>
-</div> <p>
-与此同时，FIFA面临越来越大的改革压力以及针对腐败、操作不透明的批评声音。</p>
-<p>
-周一在苏黎世的新闻发布会上，英国喜剧演员布鲁金（Simon Brodkin）将大把的钞票扔向布拉特。尚未卸任的布拉特对此很是愤怒。</p>
-<p>
-布拉特称，此举与足球毫无关系。此前有传闻称，布拉特可能再次参加下届FIFA主席选举。然而在这场新闻发布会上，这位瑞士人再次强调，不会参加明年的选举。</p>
-<p>
-布拉特表示，在卸任后将重拾记者工作。"我想，我将会在广播领域工作"，现年79岁的他说。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
