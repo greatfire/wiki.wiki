@@ -32,13 +32,13 @@
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏昂德在访谈中谈到50年代以后毛泽东的屡次失败，以及毛泽东和习近平有哪些异同。魏昂德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和群体宗教生活。他认为，毛泽东...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150722/c22chinalend/" target="nyt-mirror">中国输出贷款和工程改变世界格局</a>
 </h2>
 <p>厄瓜多尔向中国贷款数十亿美元，而中国正利用雄厚的经济实力在世界范围内寻找外交上的盟友和可靠的自然资源供应。但是介入不稳定的新兴市场也让中国面临新的风险。                    Ivan Kashinsky for The New York Times                    近1000名中国工程师和工人一直在为一座大坝和一条15英里长的地下隧道浇灌混凝土。它们是一座投资22亿美元的水电站项目的一部分。                    厄瓜多尔埃尔查科——在安第斯山山麓延伸入亚马孙丛林的地方，将近1000名中国工程师和工人正在浇铸混凝土，用以建设一个大坝和一条...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150722/c22baude/" target="nyt-mirror">接下来轮到多配偶制合法化了吗？</a>
 </h2>
