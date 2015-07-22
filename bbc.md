@@ -27,7 +27,7 @@
 </h2>
 <p>继6月份个人展览获得当局许可后，中国异见艺术家艾未未再在个人推特账号中发布自己手持个人护照的照片，并称，“今天，我拿到了护照”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾《苹果日报》发布一则“空拍机冲撞击台北101”的视频，几小时内就有10多万人点阅，同时英国也发生无人机干扰机场事件，无人机的使用与飞航安全再度引发讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150722_coc_unistudents_summer_internship" target="bbc-mirror">大家谈中国：给大学生实践提供机会利国利民</a>
 </h2>
