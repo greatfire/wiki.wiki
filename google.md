@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="http://free123.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googto.com/">http://www.googto.com/</a></li>
-    <li><a href="http://google.jizhiso.org/">http://google.jizhiso.org/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+<li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://jwss.wallpai.com/scholar/">http://jwss.wallpai.com/scholar/</a></li>
+    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
     <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     </ul>

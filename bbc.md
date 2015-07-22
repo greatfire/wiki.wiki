@@ -27,7 +27,7 @@
 </h2>
 <p>角逐美国共和党候选提名的房产巨头特朗普语不惊人誓不休，竟公布对手手机号码。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_arafat_poisioning_case_france" target="bbc-mirror">法国：无理由为阿拉法特死因立案</a>
 </h2>
