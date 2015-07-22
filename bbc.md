@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_aiweiwei_passports" target="bbc-mirror">艾未未获当局发还护照 重获出国自由</a>
+</h2>
+<p>继6月份个人展览获得当局许可后，中国异见艺术家艾未未再在个人推特账号中发布自己手持个人护照的照片，并称，“今天，我拿到了护照”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
 </h2>
 <p>缅甸一家法院对155名中国伐木工人以违反“公共财产保护法”罪名作出判决。律师说，除了两名17岁少年被判10年有期徒刑外，其余 153人都被判无期徒刑。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中共中央纪律检查委员会周三确认，新疆区公安厅党委委员、副厅长谢晖涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_arafat_poisioning_case_france" target="bbc-mirror">法国：无理由为阿拉法特死因立案</a>
 </h2>
 <p>法国的检察官说，没有理由为巴勒斯坦领导人阿拉法特死因立案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_bionic_eye" target="bbc-mirror">英曼城医院成功实施仿生眼移植手术</a>
-</h2>
-<p>曼城医生成功实施世界首例仿生机器眼移植手术治疗老年视网膜黄斑变性所致失明手术。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
