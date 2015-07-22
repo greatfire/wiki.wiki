@@ -57,7 +57,7 @@
 </h2>
 <p>大学生接触社会少，普遍社交、办事能力弱势，这也是就业难的原因之一。暑期实践服务是融入社会、实现就业的最好机会，不可耽误错过。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
 </h2>
