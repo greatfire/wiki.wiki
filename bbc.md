@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
+</h2>
+<p>《金融时报》称，周二在上海开张的金砖国家新开发银行预计将在世界银行以外，提供更加敏捷的融资渠道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_focusonchina_stock_conspiracy" target="bbc-mirror">透视中国：为何怪罪“敌对势力”做空股市？</a>
 </h2>
 <p>原本是一次难得的反思与辩论机会，却被中国一些媒体和利益集团代言人描述成一对“敌我矛盾”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_china_art_forgery" target="bbc-mirror">广州美术学院图书馆原馆长承认掉包大师名画</a>
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
-</h2>
-<p>英国财相奥斯本发起让政府部门节省200亿英镑开支的呼吁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
