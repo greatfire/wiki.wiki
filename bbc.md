@@ -21,13 +21,13 @@
 </h2>
 <p>原本是一次难得的反思与辩论机会，却被中国一些媒体和利益集团代言人描述成一对“敌我矛盾”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150722_fooc_us_spies_iran" target="bbc-mirror">记者来鸿：深入德黑兰的“美国间谍老巢”</a>
 </h2>
 <p>马拉松核谈告一段落，世界再次聚焦伊朗美国关系何去何从。记者亲访德黑兰前美国大使馆、现在昭示美国霸权主义的博物馆。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_xinjiang_corruption" target="bbc-mirror">新疆区公安厅副厅长谢晖被中纪委调查</a>
 </h2>
