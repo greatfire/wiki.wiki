@@ -27,7 +27,7 @@
 </h2>
 <p>黑客组织“匿名者”在网路公布约750个伊斯兰国支持者名单，意图打击它在网路上的活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_china_japan_defence" target="bbc-mirror">人民日报：日本防卫白皮书干扰中国维权</a>
 </h2>

@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150722/cc22vatican/" target="nyt-mirror">各国市长梵蒂冈承诺应对气候变化（英文）</a>
+</h2>
+<p>周二，来自世界各地的60名市长，在教皇方济各组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。（纽约时报中文网邀你试译这篇文章。）摘要：周二，来自世界各地的60名市长，在教皇方济各于梵蒂冈组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。此举是为了在巴黎气候峰会前，对各国领导人施压。About 60 mayors from around the world gathered here on Tuesday and pledged to combat global warming and help the poor deal with its ef...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150722/cc22fifa/" target="nyt-mirror">美国没收13处FIFA涉贪高管房产（英文）</a>
 </h2>
 <p>国际足联腐败案涉案高管的13处房产日前被查，估值在7万美元到100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。（纽约时报中文网邀你试译这篇文章。）摘要：国际足联腐败案涉案高管的13处房产日前被查，估值在约7万美元到约100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。There is a 2.74-acre estate in Loganville, Ga., that features a curvy swimming pool and an ornate gate at the head of its drive. On a...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150721/cc21tehran/" target="nyt-mirror">伊朗军官批评联合国通过伊核协议（英文）</a>
 </h2>
 <p>伊朗革命卫队司令周一就联合国安理会的决议提出反对，称它越过伊朗国防的“红线”。贾法里的举动可能为伊朗国内政治层级的争论中带来新的论点。（纽约时报中文网邀你试译这篇文章。）摘要：伊朗革命卫队司令穆罕默德·阿里·贾法里周一就联合国安理会的决议提出反对，称它越过伊朗国防的“红线”。贾法里的举动并不会推翻上周六国领导人和伊朗达成的核协议，但可能为伊朗国内政治层级的争论中带来新的论点。The commander of Iran’s Revolutionary Guards objected on Monday to the United Nations Security Council resoluti...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/science/20150721/cc21disasters/" target="nyt-mirror">报告显示2014年中国受自然灾害影响严重（英文）</a>
-</h2>
-<p>挪威难民理事会周一称，中国、印度、菲律宾在2014年受台风、洪水、地震和火山爆发等自然灾害的影响最大。日益频繁的自然灾害导致逾190万人流离失所。（纽约时报中文网邀你试译这篇文章。）摘要：挪威难民理事会周一称，中国、印度、菲律宾在2014年受台风、洪水、地震和火山爆发等自然灾害的影响最大。日益频繁和严重的自然灾害导致超过190万人流离失所。Natural disasters forced more than 19 million people from their homes in 2014, mostly the result of typhoons, flooding and other ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
