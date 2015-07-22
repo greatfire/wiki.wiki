@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其总理说，土耳其致死32人的自杀炸弹攻击案的嫌疑人已经被确认。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150721_papers_yangtze_dam" target="bbc-mirror">澎湃新闻三峡系列报道短暂上线后被删除</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
