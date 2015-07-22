@@ -146,7 +146,7 @@
 </h2>
 <p>标榜为寻找婚外情人士服务的网站Ashley Madison周一表示其遭到黑客攻击。黑客威胁将泄露3700万用户的个人信息。（纽约时报中文网邀你试译这篇文章。） 摘要：标榜为寻找婚外情人士服务的网站Ashley Madison周一称他们遭到了黑客攻击。黑客恐吓称，将泄露3700万用户包括真实姓名、密码、金融交易在内的个人信息，除非该公司将网站彻底关闭。The company behind Ashley Madison, a popular online dating service marketed to people trying to cheat on their spouses, said...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
