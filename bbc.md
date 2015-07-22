@@ -111,7 +111,7 @@
 </h2>
 <p>中共中央纪律检查委员会周三确认，新疆区公安厅党委委员、副厅长谢晖涉嫌“严重违纪”，目前正接受调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
 </h2>
