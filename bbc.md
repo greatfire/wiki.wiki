@@ -21,7 +21,7 @@
 </h2>
 <p>中共《人民日报海外版》批评日本年度《防卫白皮书》是“干扰中国正当维权”，配合美国战略。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_wan_li_funeral" target="bbc-mirror">中共元老万里遗体火化　中国降半旗悼念</a>
 </h2>
