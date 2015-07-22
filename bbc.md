@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_greece_mp_debate" target="bbc-mirror">希腊债务危机：议员将就关键改革投票</a>
+</h2>
+<p>希腊国会议员正在辩论得到860亿欧元拯救资金必须进行的第二套改革方案，在国会外成千上万人抗议反对进一步实行财政紧缩。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_italy_mafia_raid" target="bbc-mirror">意大利警方收缴黑手党组织20亿欧元资产</a>
+</h2>
+<p>意大利警方在行动中查收了1500个赌馆、82个赌博网站、45家意大利公司、11家外国公司，以及其他资产。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_usa_police_abuse_black_death" target="bbc-mirror">美国黑人妇死于囚室 警方否认编辑视频</a>
 </h2>
 <p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_journalists_defamation" target="bbc-mirror">缅甸两名记者被指诽谤总统登盛被罚款</a>
 </h2>
 <p>除了被罚款的两名记者外，涉事报纸有另外9名员工被判无罪；维权组织指有关行动的目的是要在11月总统大选前夕对媒体施加恐吓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_apple_sales_and_shares" target="bbc-mirror">苹果第三季业绩创纪录但股价下跌</a>
-</h2>
-<p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
-</h2>
-<p>黑客组织“匿名者”在网路公布约750个伊斯兰国支持者名单，意图打击它在网路上的活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
