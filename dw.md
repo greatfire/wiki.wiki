@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2YJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国媒体称年内可能放开二胎生育</a>
 </h2>
@@ -157,7 +157,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京批评日本防卫白皮书 海军南海军演</a>
 </h2>
