@@ -27,7 +27,7 @@
 </h2>
 <p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
 </h2>
