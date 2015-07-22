@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
+</h2>
+<p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_ana_china_industry_overcapacity" target="bbc-mirror">专家：中国产能过剩到海外寻生存是短视</a>
 </h2>
 <p>英国布鲁奈尔大学高级经济讲师刘芍佳告诉BBC中文网，这种把产能过剩的企业转到国外去的思路各有利弊，但似乎问题会更多。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_xinjiang_corruption" target="bbc-mirror">新疆区公安厅副厅长谢晖被中纪委调查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
 <p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
-</h2>
-<p>角逐美国共和党候选提名的房产巨头特朗普语不惊人誓不休，竟公布对手手机号码。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
