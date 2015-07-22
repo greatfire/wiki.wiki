@@ -69,7 +69,7 @@
 </h2>
 <p>广州美术学院图书馆原馆长萧元承认从大学中偷走140幅中国大师的名画，并用他自己的假画替代这些画。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_whitehall_savings" target="bbc-mirror">英国财相：政府需要节约200亿英镑</a>
 </h2>
