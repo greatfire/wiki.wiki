@@ -50,7 +50,7 @@
 </h2>
 <p>厄瓜多尔向中国贷款数十亿美元，而中国正利用雄厚的经济实力在世界范围内寻找外交上的盟友和可靠的自然资源供应。但是介入不稳定的新兴市场也让中国面临新的风险。                    Ivan Kashinsky for The New York Times                    近1000名中国工程师和工人一直在为一座大坝和一条15英里长的地下隧道浇灌混凝土。它们是一座投资22亿美元的水电站项目的一部分。                    厄瓜多尔埃尔查科——在安第斯山山麓延伸入亚马孙丛林的地方，将近1000名中国工程师和工人正在浇铸混凝土，用以建设一个大坝和一条...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150722/c22baude/" target="nyt-mirror">接下来轮到多配偶制合法化了吗？</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>持枪者阿卜杜勒阿奇兹生前曾滥用药品，患心理疾病，以致无法工作。官方同时发现，他和美国出生的激进派传教士安瓦尔·奥拉基有关。（纽约时报中文网邀你试译这篇文章。）摘要：造成四名美国海军陆战队员死亡的田纳西枪击案随着联邦调查局调查的深入，开始揭示有关持枪者阿卜杜勒阿奇兹的更多情况。阿卜杜勒阿奇兹生前曾滥用药品，患有心理疾病，无法工作。调查机构同时发现，他或与美国出生的激进派传教士安瓦尔·奥拉基有关。The last time family members here saw Mohammod Abdulazeez was last Tuesday, but they did not worry abo...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150721/cc21hack/" target="nyt-mirror">约会网站Ashley Madison遭黑客攻击（英文）</a>
 </h2>

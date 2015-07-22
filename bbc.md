@@ -57,13 +57,13 @@
 </h2>
 <p>法国的检察官说，没有理由为巴勒斯坦领导人阿拉法特死因立案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_bionic_eye" target="bbc-mirror">英曼城医院成功实施仿生眼移植手术</a>
 </h2>
 <p>曼城医生成功实施世界首例仿生机器眼移植手术治疗老年视网膜黄斑变性所致失明手术。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150721_uk_budget_20bn" target="bbc-mirror">英国财相要求各部削减预算40%</a>
 </h2>
