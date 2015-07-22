@@ -21,7 +21,7 @@
 </h2>
 <p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_ana_china_industry_overcapacity" target="bbc-mirror">专家：中国产能过剩到海外寻生存是短视</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_journalists_defamation" target="bbc-mirror">缅甸两名记者被指诽谤总统登盛被罚款</a>
 </h2>
