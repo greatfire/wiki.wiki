@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_apple_sales_and_shares" target="bbc-mirror">苹果第三季业绩创纪录但股价下跌</a>
+</h2>
+<p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
 </h2>
 <p>黑客组织“匿名者”在网路公布约750个伊斯兰国支持者名单，意图打击它在网路上的活动。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>中共元老万里的遗体在北京八宝山公墓火化，中国下令全国包括香港、澳门特区下半旗致哀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
 <p>欧洲法庭裁决说，意大利没有为同性伴侣提供足够保护因而侵犯人权。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_us_election_trump_mobile" target="bbc-mirror">竞选骂战：特朗普公布对手手机号码</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150721_australia_china_cattle" target="bbc-mirror">澳大利亚有望从中国赚取出口活牛的巨资</a>
 </h2>
 <p>澳大利亚距离向中国出口活牛更近了一步，为澳大利亚农场主开拓了新的市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_toshiba_chief_resign" target="bbc-mirror">东芝公司总裁因虚报利润丑闻而辞职</a>
-</h2>
-<p>日本大企业东芝公司总裁田中久雄和另外两名高管因虚报利润丑闻而辞职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

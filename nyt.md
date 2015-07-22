@@ -44,7 +44,7 @@
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏昂德在访谈中谈到50年代以后毛泽东的屡次失败，以及毛泽东和习近平有哪些异同。魏昂德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和群体宗教生活。他认为，毛泽东...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150722/c22chinalend/" target="nyt-mirror">中国输出贷款和工程改变世界格局</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>美国最高法院裁定允许同性恋结婚，这个结论会引出新问题：既然性取向已不重要，那么人数呢？未来婚姻关系也可以发生在两个以上人之间吗？芝加哥——美国最高法院对奥贝格费尔诉霍奇斯案(Obergefell v. Hodges)的判决，承认了同性婚姻的权利，如今，判决的势态正在明朗，也出现了新问题。具体地说，这一决定是否预示着宪法会赋予涉及两人以上婚姻的权利？如果在婚姻上，双方为异性不具有神奇力量的话，那么“双”这个数字具有神奇力量吗？首席大法官小约翰·G·罗伯茨(John G. Roberts Jr.)在对奥贝格费尔案的异议中就提出了这个问题，他的目的是向支持赋权判决的多数人显示，他们的决定可能是多么激...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150722/cc22qaeda/" target="nyt-mirror">叙利亚基地组织头目在空袭中身亡（英文）</a>
+</h2>
+<p>五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。（纽约时报中文网邀你试译这篇文章。）摘要：五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。美国官员称其一直在预谋对美国和欧洲发起袭击。A military drone strike this month killed the leader of a shadowy Qaeda cell in Syria that American officials say has been ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150722/c22bits-uber/" target="nyt-mirror">面对欧洲监管阻力，优步态度强硬</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/asia-pacific/20150721/cc21hochiminhcity/" target="nyt-mirror">资本主义光环笼罩下的西贡（英文）</a>
 </h2>
 <p>越南共产主义的胜利距今已有四十年，西贡这个名字仍被越南当地人广泛使用，指代胡志明市。它是年轻人的磁石，是机会的土壤，也是激增的财富的乐土。（纽约时报中文网邀你试译这篇文章。）                Christian Berg for The New York Times                胡志明市                                    Christian Berg for The New York Times                                                            Christi...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150721/c21iran/" target="nyt-mirror">联合国将逐步取消对伊朗制裁，美国国会反弹</a>
-</h2>
-<p>决议规定了联合国取消制裁的步骤，周一获得安理会一致通过，此举激起了以色列激烈反应，并有可能在美国国会引发一次愤怒的对峙。决议不涉及欧美对伊制裁。联合国——本周一，联合国安理会一致通过了一项决议，为解除对伊朗的国际经济制裁奠定了基础，此举激起了以色列激烈反应，并有可能在美国国会引发一次愤怒的对峙。安理会以15比0的投票结果通过了这项决议。决议包括附件和列表一共104页，由上周在维也纳进行谈判的外交官起草，当时他们签订了一个具有里程碑意义的协议，用限制伊朗的核能力来换取对制裁的解除。伊朗已承诺，允许国际观察员在未来10年里视察其设施，并且遵循其他一些要求，来保证其核能活动完全是出于和平目的。安理会...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
