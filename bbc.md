@@ -21,7 +21,7 @@
 </h2>
 <p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_ana_china_industry_overcapacity" target="bbc-mirror">专家：中国产能过剩到海外寻生存是短视</a>
 </h2>
