@@ -57,7 +57,7 @@
 </h2>
 <p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_xinjiang_corruption" target="bbc-mirror">新疆区公安厅副厅长谢晖被中纪委调查</a>
 </h2>
