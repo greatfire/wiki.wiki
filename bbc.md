@@ -27,7 +27,7 @@
 </h2>
 <p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>缅甸一家法院对155名中国伐木工人以违反“公共财产保护法”罪名作出判决。律师说，除了两名17岁少年被判10年有期徒刑外，其余 153人都被判无期徒刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150722_nkorea_russia_labour" target="bbc-mirror">视频：俄国海参崴的朝鲜劳工</a>
 </h2>
