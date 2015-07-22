@@ -21,7 +21,7 @@
 </h2>
 <p>中共《人民日报海外版》批评日本年度《防卫白皮书》是“干扰中国正当维权”，配合美国战略。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150721_italy_gay" target="bbc-mirror">欧洲法庭：意大利保护同性伴侣不够</a>
 </h2>
