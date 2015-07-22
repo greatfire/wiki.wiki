@@ -69,13 +69,13 @@
 </h2>
 <p>原本是一次难得的反思与辩论机会，却被中国一些媒体和利益集团代言人描述成一对“敌我矛盾”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150722_fooc_us_spies_iran" target="bbc-mirror">记者来鸿：深入德黑兰的“美国间谍老巢”</a>
 </h2>
 <p>马拉松核谈告一段落，世界再次聚焦伊朗美国关系何去何从。记者亲访德黑兰前美国大使馆、现在昭示美国霸权主义的博物馆。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_malaysia_insult_chinese_punished" target="bbc-mirror">马来西亚拟新法案 辱骂华人将受到起诉</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>除了被罚款的两名记者外，涉事报纸有另外9名员工被判无罪；维权组织指有关行动的目的是要在11月总统大选前夕对媒体施加恐吓。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_apple_sales_and_shares" target="bbc-mirror">苹果第三季业绩创纪录但股价下跌</a>
 </h2>
