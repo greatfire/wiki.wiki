@@ -66,7 +66,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2pH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国学者发现古兰经原始残页</a>
 </h2>
@@ -236,7 +236,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“7.22”事件四周年  布雷维克展品引争议</a>
 </h2>
