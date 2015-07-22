@@ -28,7 +28,7 @@
 <p>
 虽然个人电脑行业并不景气，不过Mac电脑成绩颇佳，第三财政季度销售额上升约9%，共卖出480万台。</p></p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔四年 艾未未重新领回护照</a>
 </h2>
@@ -44,7 +44,7 @@
 </div> 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京批评日本防卫白皮书 海军南海军演</a>
 </h2>
