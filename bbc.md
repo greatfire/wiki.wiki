@@ -81,7 +81,7 @@
 </h2>
 <p>除了被罚款的两名记者外，涉事报纸有另外9名员工被判无罪；维权组织指有关行动的目的是要在11月总统大选前夕对媒体施加恐吓。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_apple_sales_and_shares" target="bbc-mirror">苹果第三季业绩创纪录但股价下跌</a>
 </h2>
