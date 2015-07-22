@@ -21,7 +21,7 @@
 </h2>
 <p>iPhone的需求量大增令科技公司苹果（Apple）的第三季度销售业绩比去年同期上升35%，不过有分析家表示，对中国市场的过度依赖仍然是一个令人担忧的问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_anonymous_islamic_state" target="bbc-mirror">黑客组织“匿名者”挑战伊斯兰国支持者</a>
 </h2>
