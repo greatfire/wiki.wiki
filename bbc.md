@@ -87,7 +87,7 @@
 </h2>
 <p>吃啥喝啥？如何应付机场盘查、酒店客满、交通拥堵？面对走街女郎如何坐怀不乱？奥巴马前往肯尼亚，记者提出几点忠告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_twletter_president_women" target="bbc-mirror">台湾来鸿：两个女人的总统之争</a>
 </h2>
