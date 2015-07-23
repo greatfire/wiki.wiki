@@ -63,7 +63,7 @@
 </h2>
 <p>英国布鲁奈尔大学高级经济讲师刘芍佳告诉BBC中文网，这种把产能过剩的企业转到国外去的思路各有利弊，但似乎问题会更多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_aiweiwei_passports" target="bbc-mirror">艾未未获当局发还护照 重获出国自由</a>
 </h2>
