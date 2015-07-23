@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24iht-edbalzer23/" target="nyt-mirror">俄罗斯知识分子学会了明哲保身</a>
+</h2>
+<p>普京政府对众多西方NGO下了逐客令，有的组织长期与俄罗斯学术界合作，如今也被普京视为西方威胁。令人遗憾的是，俄罗斯的学者对此保持了沉默。莫斯科发布了一份“不受欢迎组织”的初步名单，称这些组织“对俄罗斯联邦的宪法体系根基、防御实力，以及国家安全”构成了威胁。除了开放社会基金会(Open Society Foundation)、国家民主基金会(National Endowment for Democracy)、美国国际民主研究院(National Democratic Institute)、国际共和研究所(International Republican Institute)之外，这个名单里还包括...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150723/cc23trump/" target="nyt-mirror">美总统候选人特朗普坐拥百亿资产（英文）</a>
 </h2>
 <p>美国总统候选人、商人特朗普日前按竞选规定递交了财务状况报表，显示其个人资产140亿美元，不仅在世界各地拥有多处房产，还大幅持股。（纽约时报中文网邀你试译这篇文章。）                Piotr Redlinski for The New York Times                                摘要：自称“百亿富翁”的美国总统候选人唐纳德·特朗普日前按竞选规定递交了财务状况报表。周三，联邦选举委员会将其公开。商人特朗普拥有个人资产140亿美元，每次演讲收费高达25万美元。他不仅在世界各地拥有多处房产，还大幅持股。他的财务报表的厚度，超过了其他所有候选人。...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150721/c21sino-walder/" target="nyt-mirror">魏昂德：毛泽东时代的中国</a>
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏昂德在访谈中谈到50年代以后毛泽东的屡次失败，以及毛泽东和习近平有哪些异同。魏昂德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和群体宗教生活。他认为，毛泽东...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150722/c22porter/" target="nyt-mirror">应对全球变暖，各国科技创新投入不足</a>
-</h2>
-<p>各国清洁能源的研发正在放缓，无论私营部门还是政府，资金投入逐年下降，致使可再生能源在总体能耗中比例微乎其微，美国的创新努力还不及中国。在抓紧时间开发技术从而减缓气候变化的过程中，全世界都偏离了正轨。这是来自国际能源署（International Energy Agency，简称IEA）的最新评估。今年12月计划在巴黎举行的气候峰会前夕，该机构发布了一份前景惨淡的展望报告。无论贫富，各国都希望在峰会上就一项战略达成共识，以便让全球变暖减慢。即便是根据对人类技术能力较为乐观的评估，将大气变暖的速度控制在比前工业时代平均水平高出两摄氏度的水平，似乎也正在变得遥不可及。很多科学家认为，这个程度的升温将...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
