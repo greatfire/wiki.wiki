@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_wwii_taiwan_flying_tigers" target="bbc-mirror">台湾的抗战：保生大帝的日本飞行员徒弟</a>
+</h2>
+<p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
 </h2>
 <p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
-</h2>
-<p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
