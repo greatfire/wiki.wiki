@@ -57,7 +57,7 @@
 </h2>
 <p>网传备受争议的中国成都市彭州石化项目基地已经投产，四川省环境保护厅向BBC中文网表示正在调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_japan_mitsubishi_china_apology" target="bbc-mirror">三菱董事：盼与二战中国奴工达成和解</a>
 </h2>
