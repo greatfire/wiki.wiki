@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150723_press_review_macau_cia_gambling_china" target="bbc-mirror">英媒：北京担心美国用澳门赌场讹诈中国官员</a>
+</h2>
+<p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
 </h2>
 <p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_australia_tibet_protest" target="bbc-mirror">西藏示威者冲击中国驻悉尼领事馆被捕</a>
 </h2>
 <p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
-</h2>
-<p>希腊国会议员经过通宵辩论后表决通过总理提出的第二套改革方案，希望以此换取新一笔860亿欧元拯救资金。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
