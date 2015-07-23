@@ -27,13 +27,13 @@
 </h2>
 <p>国际特赦说，伊朗的死刑数字出现“前所未有的剧增”。该组织说，它相信从今年1月1日到7月15日，694人被处决，比官方承认的数字高出近三倍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_kerry_senate" target="bbc-mirror">美国务卿克里为伊朗核协议做出辩护</a>
 </h2>
 <p>美国国务卿克里在参院外交委员会为同伊朗达成的核协议辩护，他说该协议是和平解决伊朗核问题的“唯一可行的选择”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
