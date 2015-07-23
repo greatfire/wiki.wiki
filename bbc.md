@@ -33,7 +33,7 @@
 </h2>
 <p>希腊国会议员经过通宵辩论后表决通过总理提出的第二套改革方案，希望以此换取新一笔860亿欧元拯救资金。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_greece_mp_debate" target="bbc-mirror">希腊债务危机：议员将就关键改革投票</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
 </h2>
