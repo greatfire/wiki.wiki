@@ -21,7 +21,7 @@
       
       </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150721/15135.html" target="rmjd-mirror">令计划开除党籍开除公职处分  </a>
 </h2>
@@ -393,7 +393,7 @@
       
       </p>
 <p>
-	<small> ============== 5天前</small>
+	<small> ============== 6天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150716/15131.html" target="rmjd-mirror">优衣库试衣间不雅视频网络疯传 </a>
 </h2>
