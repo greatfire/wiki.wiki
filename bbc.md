@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
+</h2>
+<p>美国国防部长卡特突然访问巴格达，实地评估打击极端组织“伊斯兰国”的行动。这是卡特今年2月上任后首度访问伊拉克。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_sichuan_environment_row" target="bbc-mirror">官方称正调查成都彭州石化已投产传言</a>
 </h2>
 <p>网传备受争议的中国成都市彭州石化项目基地已经投产，四川省环境保护厅向BBC中文网表示正在调查。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_greece_mp_debate" target="bbc-mirror">希腊债务危机：议员将就关键改革投票</a>
 </h2>
 <p>希腊国会议员正在辩论得到860亿欧元拯救资金必须进行的第二套改革方案，在国会外成千上万人抗议反对进一步实行财政紧缩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_italy_mafia_raid" target="bbc-mirror">意大利警方收缴黑手党组织20亿欧元资产</a>
-</h2>
-<p>意大利警方在行动中查收了1500个赌馆、82个赌博网站、45家意大利公司、11家外国公司，以及其他资产。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
