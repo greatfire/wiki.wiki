@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
+</h2>
+<p>希腊国会议员经过通宵辩论后表决通过总理提出的第二套改革方案，希望以此换取新一笔860亿欧元拯救资金。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_greece_mp_debate" target="bbc-mirror">希腊债务危机：议员将就关键改革投票</a>
 </h2>
 <p>希腊国会议员正在辩论得到860亿欧元拯救资金必须进行的第二套改革方案，在国会外成千上万人抗议反对进一步实行财政紧缩。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国布鲁奈尔大学高级经济讲师刘芍佳告诉BBC中文网，这种把产能过剩的企业转到国外去的思路各有利弊，但似乎问题会更多。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_aiweiwei_passports" target="bbc-mirror">艾未未获当局发还护照 重获出国自由</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
 </h2>
 <p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_journalists_defamation" target="bbc-mirror">缅甸两名记者被指诽谤总统登盛被罚款</a>
-</h2>
-<p>除了被罚款的两名记者外，涉事报纸有另外9名员工被判无罪；维权组织指有关行动的目的是要在11月总统大选前夕对媒体施加恐吓。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
