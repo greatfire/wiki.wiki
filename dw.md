@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G3wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其与“伊斯兰国”发生交火</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）土耳其官方一名代表对路透社表示，"伊斯兰国"武装分子从叙利亚境内向土耳其边境开火，造成土军士兵一死一伤。土耳其军队随后开火还击。也有其他来源的报道称，交火还造成另外4人受伤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18604724/18604002" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18604002_404,00.jpg" alt="Türkei Diyarbakir Angriff auf Polizisten" title="迪亚巴克尔一名警察被枪杀。"></a>
+<p>迪亚巴克尔一名警察被枪杀。</p>
+</div> <p>
+<b>土耳其东南边境局势紧张</b></p>
+<p>
+在土耳其东南部的省会城市迪亚巴克尔，当天一名警察遭到枪杀。袭击还造成另外一人受伤。而在周三晚间，靠近叙利亚边境的杰伊兰珀纳尔市也有两名警察被杀害。库尔德工人党表示，他们发动了这些袭击，其目的是对小镇苏鲁克发生的袭击事件进行报复。</p>
+<p>
+本周一发生在苏鲁克的自杀式袭击事件共造成32人死亡。土耳其当局猜测，袭击者是一个20岁左右的库尔德人，此人去年加入了叙利亚境内一个和"伊斯兰国"有关联的组织。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E5%90%8D%E5%B9%B4%E8%BD%BB%E7%94%B7%E5%AD%90%E7%9A%84is%E8%8B%B1%E9%9B%84%E6%A2%A6/a-18572522" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名年轻男子的IS"英雄梦"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他希望自己成为人人敬佩的英雄。带着这个想法，一名在德国出生的年轻男子远赴叙利亚参加了战斗。回到德国之后他面临着涉嫌加入恐怖组织的指控。在法庭上，他回忆了在恐怖组织"伊斯兰国"（IS）据点的生活。 (09.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>加强边境安保</b></p>
+<p>
+苏鲁克袭击事件之后，土耳其当局打算加强叙土边境的安防措施。叙利亚土耳其边境全长900公里，其中150公里将修建围墙。一名政府官员对路透社表示，围墙可以随时按需拆除，并且易地重建。在部分边境区域还将部署探照灯。土耳其军方消息称还将挖设365米长的壕沟。目前，该国大约90%的侦察飞机以及无人飞机都已经部署到叙土边境，边境地区已有约2万名士兵驻守。</p>
+<p>
+"伊斯兰国"武装分子目前已经控制了叙利亚边境一侧的部分土地。土耳其政府也因此被指责没能及时采取有效的边境安保措施。据估计，近年来已经有数千名外国人偷越叙土边境进入叙利亚，加入极端组织"伊斯兰国"。而位于土耳其东南部的库尔德族人则指责土耳其政府暗中支持"伊斯兰国"，从而能够削弱库尔德人的势力。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"广州民主三剑客"煽顛案——敏感时期的敏感案件</a>
 </h2>
 <p>
@@ -107,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3Wp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霉霉"推出"1989"服饰  恐陷入政治风波</a>
 </h2>
@@ -628,98 +681,6 @@ rechts
 北京还认为，日方"谋求通过新安保法案，大幅调整军事安全政策，解禁集体自卫权"。这种做法，"充分暴露其对外政策的两面性，对亚太地区的和平稳定将造成不利影响。"</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2PQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔提升希腊信用评级</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)希腊议会在上周进行的有关改革措施的投票中，总理齐普拉斯(Alexis Tsipras)失去了执政党部分议员的支持，反而是依靠反对党的赞成票通过了相关议案。而在本周三，希腊议会还将就司法以及金融法领域的改革措施进行表决。为了避免执政党阵营进一步分裂，齐普拉斯内阁搁置了充满争议的加大对农民征税力度的提议。而执政党左翼联盟内有可能"反水"的议员也受到了一一约谈，希望他们能够和内阁方针保持一致。</p>
-<p>
-虽然雅典的政治前景并不明朗，但国际金融市场却相对乐观。美国评级机构标准普尔在周二晚间将希腊信用评级连升两级，上调至CCC+。标准普尔称，一星期前各国就第三期希腊援助项目达成共识，而希腊还将获得70亿欧元的过渡纡困资金，因此希腊短期内能够避免对私人债权人违约。标准普尔进一步指出，2018年前希腊退出欧元区的几率小于50%。</p>
-<p>
-在上周三深夜的投票中，希腊议会在激烈争执后通过了退休金改革法案以及提高增值税的决定。这两项改革措施也是新一轮希腊援助资金的发放前提。在300人的希腊议会中，执政联盟共有162席，不过在上周投票中却有约40名执政党议员"反水"。内阁的改革措施依靠反对党的赞成票方才涉险过关。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18598848/18586954" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18586954_401,00.jpg" alt="Griechenland Parlament Alexis Tsipras" title="齐普拉斯失去了执政党不少议员的支持"></a>
-<p>齐普拉斯失去了执政党不少议员的支持</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E5%86%85%E9%98%81%E6%94%B9%E7%BB%84-%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E6%8E%92%E9%99%A4%E6%9E%81%E5%B7%A6%E6%B4%BE/a-18592817" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊内阁改组 齐普拉斯排除“极左派”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面临痛苦而艰难的财政紧缩改革，齐普拉斯决定依靠最为亲密的政治盟友。于是，这位希腊总理对内阁进行大幅改组。 (18.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E8%B4%A2%E9%95%BF%E5%90%91%E5%B8%8C%E8%85%8A%E6%8F%B4%E5%8A%A9%E4%BA%AE%E5%87%BA%E7%BB%BF%E7%81%AF/a-18590312" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟财长向希腊援助亮出"绿灯"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟财长同意在短期内给希腊提供援助资金，到8月中旬，欧洲金融稳定机制将给希腊提供过渡性贷款。欧洲央行也为希腊上调了援助上限。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9B%85%E5%85%B8%E7%9A%84%E5%86%B3%E5%AE%9A%E6%BC%AB%E6%BC%AB%E9%95%BF%E8%B7%AF%E7%AC%AC%E4%B8%80%E6%AD%A5/a-18589792" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雅典的决定：漫漫长路第一步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊议会批准改革方案，还仅是走出危机的第一步，前途障碍多多。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E6%88%91%E4%B8%8D%E8%BE%9E%E8%81%8C/a-18582697" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯：“我不辞职”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>作为欧元区提供新一轮援助资金的条件，希腊总理齐普拉斯必须尽快让改革法案在议会得到通过。但他面对的阻力不断增加。周二晚，他在接受国家电视台采访时表示，他不会辞职，不会逃避他的职责。 (14.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%80%9A%E5%AE%B5%E5%B3%B0%E4%BC%9A%E6%88%90%E6%AD%A3%E6%9E%9C-%E8%BF%9C%E6%B0%B4%E5%B0%9A%E9%9A%BE%E6%95%91%E8%BF%91%E7%81%AB/a-18580405" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">通宵峰会成正果 远水尚难救近火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>从周日下午四时起，欧元区19国首脑就在布鲁塞尔召开峰会，讨论希腊债务危机问题。周一早晨九时，欧洲理事会主席图斯克宣布，峰会在召开了17个小时后达成了共识。不过，希腊如何解决短期内的资金紧缺问题，还有待各国财长讨论。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9B%85%E5%85%B8%E4%BB%8D%E9%9C%80%E9%9D%A2%E5%AF%B9%E7%9A%84%E5%87%A0%E9%81%93%E9%9A%BE%E5%85%B3/a-18582217" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雅典仍需面对的几道难关</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在欧元区国家首脑和希腊达成一致，即将就希腊第三批援助款项进行谈判后,雅典和柏林本周都将迈过几个关键的门槛。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-而在本周三夜里，希腊议会还将就司法改革以及银行业整顿方针进行投票。执政党左翼联盟发言人费里斯(Nikos Filis)在接受媒体采访时表示，"如果届时来自执政联盟阵营的赞成票低于120票，我们将无法像现在这样继续执政。"</p>
-<p>
-周二晚间，齐普拉斯呼吁左翼联盟内的左派议员"承认并接受社会的期望"。他指出，只有在援助方案落实后，左翼联盟才可以在党内讨论意见分歧。</p>
-<p>
-<b>搁置争议 争取支持</b></p>
-<p>
-按照改革措施的构想，今后，房屋抵押贷款人如果不能按时向银行还贷，将会失去其住房。新的银行业法规还将为私人储蓄账户提供最高达10万欧元的担保，对于超出的部分，储蓄者则必须承担一定的风险。</p>
-<p>
-为了减低这两项改革措施的阻力，希腊内阁推迟了有关取消农民税收优惠的议会辩论。此前，议会中各党派来自农村地区的议员都表示要对此投反对票。</p>
-<p>
-另据政府内部人士消息，进一步的退休金改革措施也将推迟到8月初表决。</p>
-<p>
-目前，希腊财政负债额高达3130亿欧元，濒临破产。雅典政府称，如果本周三夜里的司法以及银行业改革方案能够通过，就将为新一轮援助计划谈判铺平道路。按照构想，新一轮援助计划为期三年，总额最高达860亿欧元。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
