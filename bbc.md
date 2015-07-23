@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
+</h2>
+<p>美国国务院回应中国与日本最新一轮东海油气田开发争议时称，美方不采取立场，但呼吁双方和平解决。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_trial" target="bbc-mirror">唐荆陵煽动颠覆案再次在广州开审</a>
 </h2>
 <p>广州维权律师唐荆陵、维权人士袁朝阳及王清被控煽动颠覆国家政权一案再次在广州开庭。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_malaysia_insult_chinese_punished" target="bbc-mirror">马来西亚拟新法案 辱骂华人将受到起诉</a>
 </h2>
 <p>为缓和种族矛盾、解决冲突，马来西亚政府计划推出新法案，并专门设立仲裁庭，审理涉及种族歧视以及侮辱性言行等案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_lidaokui_china_interests" target="bbc-mirror">李稻葵：中国应再降息1到1.5个百分点</a>
-</h2>
-<p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
