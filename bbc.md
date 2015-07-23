@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
+</h2>
+<p>日本共同社报道，日本三菱材料公司与二战时强制劳工中国受害者达成全面和解协议，同意做出赔偿和道歉。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_execution" target="bbc-mirror">国际特赦：伊朗死刑数字剧增</a>
 </h2>
 <p>国际特赦说，伊朗的死刑数字出现“前所未有的剧增”。该组织说，它相信从今年1月1日到7月15日，694人被处决，比官方承认的数字高出近三倍。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150723_press_review_macau_cia_gambling_china" target="bbc-mirror">英媒：北京担心美国用澳门赌场讹诈中国官员</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
 <p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_china_mobile_salary_cut" target="bbc-mirror">中国移动公布降薪方案　最高降幅50%</a>
-</h2>
-<p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
