@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_sichuan_environment_row" target="bbc-mirror">官方称正调查成都彭州石化已投产传言</a>
+</h2>
+<p>网传备受争议的中国成都市彭州石化项目基地已经投产，四川省环境保护厅向BBC中文网表示正在调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_japan_mitsubishi_china_apology" target="bbc-mirror">三菱董事：盼与二战中国奴工达成和解</a>
 </h2>
 <p>日本三菱综合材料公司继早前向美国战俘道歉后，表示愿意为二战期间，被强征到日本劳役的中国人道歉。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_usa_police_abuse_black_death" target="bbc-mirror">美国黑人妇死于囚室 警方否认编辑视频</a>
 </h2>
 <p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
-</h2>
-<p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
