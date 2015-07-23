@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_lawyer" target="bbc-mirror">唐荆陵案辩护人：就法官党员身份激烈争辩</a>
+</h2>
+<p>辩护方认为，由于三人被指控“煽动颠覆国家政权”罪，法官和法庭工作人员的党员身份将妨碍他们对此案的公正审理。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
 </h2>
 <p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
-</h2>
-<p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
