@@ -81,7 +81,7 @@
 </h2>
 <p>BBC中文网记者与古巴侨民亲历古巴驻美国大使馆重开一刻，讨论对美古关系正常化的看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
 </h2>
