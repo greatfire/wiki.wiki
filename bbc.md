@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严正交涉</a>
+</h2>
+<p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150723_fooc_travel_tips_barack_obama" target="bbc-mirror">记者来鸿：来省亲  奥巴马您听好了！</a>
 </h2>
 <p>吃啥喝啥？如何应付机场盘查、酒店客满、交通拥堵？面对走街女郎如何坐怀不乱？奥巴马前往肯尼亚，记者提出几点忠告。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_ana_china_industry_overcapacity" target="bbc-mirror">专家：中国产能过剩到海外寻生存是短视</a>
 </h2>
 <p>英国布鲁奈尔大学高级经济讲师刘芍佳告诉BBC中文网，这种把产能过剩的企业转到国外去的思路各有利弊，但似乎问题会更多。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_aiweiwei_passports" target="bbc-mirror">艾未未获当局发还护照 重获出国自由</a>
-</h2>
-<p>继6月份个人展览获得当局许可后，中国异见艺术家艾未未再在个人推特账号中发布自己手持个人护照的照片，并称，“今天，我拿到了护照”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
