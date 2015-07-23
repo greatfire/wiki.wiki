@@ -116,7 +116,7 @@
 </h2>
 <p>国际足联腐败案涉案高管的13处房产日前被查，估值在7万美元到100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。（纽约时报中文网邀你试译这篇文章。）摘要：国际足联腐败案涉案高管的13处房产日前被查，估值在约7万美元到约100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。There is a 2.74-acre estate in Loganville, Ga., that features a curvy swimming pool and an ornate gate at the head of its drive. On a...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150722/cc22qaeda/" target="nyt-mirror">叙利亚基地组织头目在空袭中身亡（英文）</a>
 </h2>
