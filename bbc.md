@@ -57,7 +57,7 @@
 </h2>
 <p>美国国防部长卡特突然访问巴格达，实地评估打击极端组织“伊斯兰国”的行动。这是卡特今年2月上任后首度访问伊拉克。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_sichuan_environment_row" target="bbc-mirror">官方称正调查成都彭州石化已投产传言</a>
 </h2>
