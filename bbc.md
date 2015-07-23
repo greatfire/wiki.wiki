@@ -21,7 +21,7 @@
 </h2>
 <p>国际特赦说，伊朗的死刑数字出现“前所未有的剧增”。该组织说，它相信从今年1月1日到7月15日，694人被处决，比官方承认的数字高出近三倍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>韩国“世越号”船难后，政府至今未对他们提供积极照护，让生还者家属迫切焦虑，一位生还学生母亲对BBC中文网透露了他们的处境。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
