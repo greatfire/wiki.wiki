@@ -57,7 +57,7 @@
 </h2>
 <p>培生出版集团以12.9亿美元将旗下《金融时报》出售给日经集团。培生集团的业务近年来主要转向北美和新兴市场提供教育服务。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
 </h2>
