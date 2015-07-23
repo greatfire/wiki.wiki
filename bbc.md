@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_japan_mitsubishi_china_apology" target="bbc-mirror">三菱董事：盼与二战中国奴工达成和解</a>
+</h2>
+<p>日本三菱综合材料公司继早前向美国战俘道歉后，表示愿意为二战期间，被强征到日本劳役的中国人道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
 </h2>
 <p>阿尔茨海默病，俗称老年痴呆症，早期阶段的病人试用solanezumab后病情似乎得到控制，但还需要进一步临床证据。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_ana_china_industry_overcapacity" target="bbc-mirror">专家：中国产能过剩到海外寻生存是短视</a>
-</h2>
-<p>英国布鲁奈尔大学高级经济讲师刘芍佳告诉BBC中文网，这种把产能过剩的企业转到国外去的思路各有利弊，但似乎问题会更多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
