@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_trial" target="bbc-mirror">唐荆陵煽动颠覆案再次在广州开审</a>
+</h2>
+<p>广州维权律师唐荆陵、维权人士袁朝阳及王清被控煽动颠覆国家政权一案再次在广州开庭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_australia_tibet_protest" target="bbc-mirror">西藏示威者冲击中国驻悉尼领事馆被捕</a>
+</h2>
+<p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
 </h2>
 <p>希腊国会议员经过通宵辩论后表决通过总理提出的第二套改革方案，希望以此换取新一笔860亿欧元拯救资金。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150722_lidaokui_china_interests" target="bbc-mirror">李稻葵：中国应再降息1到1.5个百分点</a>
 </h2>
 <p>清华大学中国与世界经济研究中心主任、经济学家李稻葵接受BBC中文网独家访问。他认为中国应该在美联储加息前，抓紧时间继续降息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_xinjiang_corruption" target="bbc-mirror">新疆区公安厅副厅长谢晖被中纪委调查</a>
-</h2>
-<p>中共中央纪律检查委员会周三确认，新疆区公安厅党委委员、副厅长谢晖涉嫌“严重违纪”，目前正接受调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_corruption_sichuan" target="bbc-mirror">中国反腐败：周永康亲信郭永祥湖北受审</a>
-</h2>
-<p>曾任中共四川省委常委与四川省副省长的郭曾与与前中共政法委书记周永康共事长达18年，被广泛认为是周永康的亲信之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
