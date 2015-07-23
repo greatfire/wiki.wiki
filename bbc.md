@@ -63,7 +63,7 @@
 </h2>
 <p>意大利警方在行动中查收了1500个赌馆、82个赌博网站、45家意大利公司、11家外国公司，以及其他资产。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_usa_police_abuse_black_death" target="bbc-mirror">美国黑人妇死于囚室 警方否认编辑视频</a>
 </h2>
