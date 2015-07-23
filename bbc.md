@@ -75,7 +75,7 @@
 </h2>
 <p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
 </h2>
