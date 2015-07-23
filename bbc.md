@@ -21,7 +21,7 @@
 </h2>
 <p>日本共同社报道，日本三菱材料公司与二战时强制劳工中国受害者达成全面和解协议，同意做出赔偿和道歉。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_execution" target="bbc-mirror">国际特赦：伊朗死刑数字剧增</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>网传备受争议的中国成都市彭州石化项目基地已经投产，四川省环境保护厅向BBC中文网表示正在调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_japan_mitsubishi_china_apology" target="bbc-mirror">三菱董事：盼与二战中国奴工达成和解</a>
 </h2>
