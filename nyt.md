@@ -32,7 +32,7 @@
 </h2>
 <p>美国总统候选人、商人特朗普日前按竞选规定递交了财务状况报表，显示其个人资产140亿美元，不仅在世界各地拥有多处房产，还大幅持股。（纽约时报中文网邀你试译这篇文章。）                Piotr Redlinski for The New York Times                                摘要：自称“百亿富翁”的美国总统候选人唐纳德·特朗普日前按竞选规定递交了财务状况报表。周三，联邦选举委员会将其公开。商人特朗普拥有个人资产140亿美元，每次演讲收费高达25万美元。他不仅在世界各地拥有多处房产，还大幅持股。他的财务报表的厚度，超过了其他所有候选人。...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/opinion/20150723/c23iht-edkampf22/" target="nyt-mirror">奥巴马还能为非洲做些什么</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。（纽约时报中文网邀你试译这篇文章。）摘要：五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。美国官员称其一直在预谋对美国和欧洲发起袭击。A military drone strike this month killed the leader of a shadowy Qaeda cell in Syria that American officials say has been ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150722/c22bits-uber/" target="nyt-mirror">面对欧洲监管阻力，优步态度强硬</a>
 </h2>

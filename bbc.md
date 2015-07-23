@@ -63,7 +63,7 @@
 </h2>
 <p>英国牛津大学科学家所做的放射性碳断代鉴定发现，这份写在羊皮上的手稿产生于公元568和645年之间。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_chelsea_racist_paris" target="bbc-mirror">切尔西球迷因巴黎种族侵犯行为被禁观赛</a>
 </h2>
