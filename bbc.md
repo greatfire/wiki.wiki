@@ -21,7 +21,7 @@
 </h2>
 <p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
 </h2>
