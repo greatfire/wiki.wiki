@@ -39,7 +39,7 @@
 </h2>
 <p>希腊国会议员正在辩论得到860亿欧元拯救资金必须进行的第二套改革方案，在国会外成千上万人抗议反对进一步实行财政紧缩。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_italy_mafia_raid" target="bbc-mirror">意大利警方收缴黑手党组织20亿欧元资产</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150722_oldest_koran_pages" target="bbc-mirror">英国伯明翰大学发现“最古老”可兰经手稿</a>
 </h2>
