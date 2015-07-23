@@ -27,13 +27,13 @@
 </h2>
 <p>日本三菱综合材料公司继早前向美国战俘道歉后，表示愿意为二战期间，被强征到日本劳役的中国人道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_lawyer" target="bbc-mirror">唐荆陵案辩护人：就法官党员身份激烈争辩</a>
 </h2>
 <p>辩护方认为，由于三人被指控“煽动颠覆国家政权”罪，法官和法庭工作人员的党员身份将妨碍他们对此案的公正审理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
 </h2>
@@ -63,11 +63,17 @@
 </h2>
 <p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_wwii_taiwan_flying_tigers" target="bbc-mirror">台湾的抗战：保生大帝的日本飞行员徒弟</a>
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
+</h2>
+<p>韩国“世越号”船难后，政府至今未对他们提供积极照护，让生还者家属迫切焦虑，一位生还学生母亲对BBC中文网透露了他们的处境。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_italy_mafia_raid" target="bbc-mirror">意大利警方收缴黑手党组织20亿欧元资产</a>
 </h2>
 <p>意大利警方在行动中查收了1500个赌馆、82个赌博网站、45家意大利公司、11家外国公司，以及其他资产。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_usa_police_abuse_black_death" target="bbc-mirror">美国黑人妇死于囚室 警方否认编辑视频</a>
-</h2>
-<p>美国官员否认剪接了得克萨斯警车摄像头拍摄的视频，视频显示一位美国黑人妇女在监禁中死亡前三天被警察逮捕的情形。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
