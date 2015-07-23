@@ -110,7 +110,7 @@
 </h2>
 <p>周二，来自世界各地的60名市长，在教皇方济各组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。（纽约时报中文网邀你试译这篇文章。）摘要：周二，来自世界各地的60名市长，在教皇方济各于梵蒂冈组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。此举是为了在巴黎气候峰会前，对各国领导人施压。About 60 mayors from around the world gathered here on Tuesday and pledged to combat global warming and help the poor deal with its ef...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150722/cc22fifa/" target="nyt-mirror">美国没收13处FIFA涉贪高管房产（英文）</a>
 </h2>
