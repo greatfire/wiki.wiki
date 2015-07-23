@@ -683,7 +683,7 @@ rechts
 于特岛上的纪念馆引起的争议要少一些。纪念馆也于今天开馆。下月初，劳工青年会在岛上将重开夏令营-"7.22"事件后的第一届夏令营。一块半吨重的钢环悬挂在大树间，上面镌刻着全体被杀害者的名字。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Tq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苹果第三财季赚翻   中国市场成主力</a>
 </h2>
