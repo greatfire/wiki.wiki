@@ -27,7 +27,7 @@
 </h2>
 <p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_ft_sale_negotiation" target="bbc-mirror">日经集团12.9亿美元收购英国《金融时报》</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>日本三菱综合材料公司继早前向美国战俘道歉后，表示愿意为二战期间，被强征到日本劳役的中国人道歉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_lawyer" target="bbc-mirror">唐荆陵案辩护人：就法官党员身份激烈争辩</a>
 </h2>
 <p>辩护方认为，由于三人被指控“煽动颠覆国家政权”罪，法官和法庭工作人员的党员身份将妨碍他们对此案的公正审理。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_wwii_taiwan_flying_tigers" target="bbc-mirror">台湾的抗战：保生大帝的日本飞行员徒弟</a>
 </h2>
