@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
+</h2>
+<p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150723_press_review_macau_cia_gambling_china" target="bbc-mirror">英媒：北京担心美国用澳门赌场讹诈中国官员</a>
 </h2>
 <p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_ft_sale_negotiation" target="bbc-mirror">日经集团12.9亿美元收购英国《金融时报》</a>
+</h2>
+<p>培生出版集团以12.9亿美元将旗下《金融时报》出售给日经集团。培生集团的业务近年来主要转向北美和新兴市场提供教育服务。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国国务院回应中国与日本最新一轮东海油气田开发争议时称，美方不采取立场，但呼吁双方和平解决。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_trial" target="bbc-mirror">唐荆陵煽动颠覆案再次在广州开审</a>
-</h2>
-<p>广州维权律师唐荆陵、维权人士袁朝阳及王清被控煽动颠覆国家政权一案再次在广州开庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_australia_tibet_protest" target="bbc-mirror">西藏示威者冲击中国驻悉尼领事馆被捕</a>
-</h2>
-<p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
