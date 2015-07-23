@@ -63,7 +63,7 @@
 </h2>
 <p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_china_mobile_salary_cut" target="bbc-mirror">中国移动公布降薪方案　最高降幅50%</a>
 </h2>
