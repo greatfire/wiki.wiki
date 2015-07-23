@@ -21,7 +21,7 @@
 </h2>
 <p>日本共同社报道，日本三菱材料公司与二战时强制劳工中国受害者达成全面和解协议，同意做出赔偿和道歉。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_execution" target="bbc-mirror">国际特赦：伊朗死刑数字剧增</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>培生出版集团以12.9亿美元将旗下《金融时报》出售给日经集团。培生集团的业务近年来主要转向北美和新兴市场提供教育服务。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
 </h2>
