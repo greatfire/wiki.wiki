@@ -81,13 +81,13 @@
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严正交涉</a>
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150723_fooc_travel_tips_barack_obama" target="bbc-mirror">记者来鸿：来省亲  奥巴马您听好了！</a>
 </h2>
