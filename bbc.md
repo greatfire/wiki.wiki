@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150723_fooc_travel_tips_barack_obama" target="bbc-mirror">记者来鸿：来省亲  奥巴马您听好了！</a>
+</h2>
+<p>吃啥喝啥？如何应付机场盘查、酒店客满、交通拥堵？面对走街女郎如何坐怀不乱？奥巴马前往肯尼亚，记者提出几点忠告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_twletter_president_women" target="bbc-mirror">台湾来鸿：两个女人的总统之争</a>
+</h2>
+<p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
+</h2>
+<p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
 </h2>
 <p>缅甸一家法院对155名中国伐木工人以违反“公共财产保护法”罪名作出判决。律师说，除了两名17岁少年被判10年有期徒刑外，其余 153人都被判无期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150722_nkorea_russia_labour" target="bbc-mirror">视频：俄国海参崴的朝鲜劳工</a>
-</h2>
-<p>俄国远东地区大兴土木，但是干活的不是俄国人，而是从神秘的独裁国家朝鲜来的。他们住在有警卫的大院里。人权组织说，他们是朝鲜政府的奴工，为金正恩政权赚外汇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150722_drone_taipei101_regulation" target="bbc-mirror">无人机撞台北101事件：世界各国如何规范？</a>
-</h2>
-<p>台湾《苹果日报》发布一则“空拍机冲撞击台北101”的视频，几小时内就有10多万人点阅，同时英国也发生无人机干扰机场事件，无人机的使用与飞航安全再度引发讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150722_coc_unistudents_summer_internship" target="bbc-mirror">大家谈中国：给大学生实践提供机会利国利民</a>
-</h2>
-<p>大学生接触社会少，普遍社交、办事能力弱势，这也是就业难的原因之一。暑期实践服务是融入社会、实现就业的最好机会，不可耽误错过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
