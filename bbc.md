@@ -51,7 +51,7 @@
 </h2>
 <p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
 </h2>

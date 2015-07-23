@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150721/c21sino-beijing-police/" target="nyt-mirror">北京警方因优衣库视频拘四人</a>
+</h2>
+<p>尚不清楚被拘留者是否包含两名当事人。拘留理由为涉嫌上传或传播视频。中国政府就此事警告互联网公司“提高社会责任意识”。上周，一段优衣库试衣间性爱视频在网上疯传。目前至少有四人因涉嫌上传或传播这段视频，被北京警方拘留。目前还不清楚被拘留的人中是否包括视频的两名当事人。周日晚上，北京警方发布声明，称一名来自东北城市齐齐哈尔的19岁男子因涉嫌将淫秽内容上传至新浪微博被拘留。另有其他三人因涉嫌传播这些内容被拘留。该声明说，对于视频中的一男一女，警方正在进行“进一步处理”，但没有提供细节。中国的一些新闻报道说，警方拘留了至少五人，包括视频的两名当事人。有些人最初猜测这是日本服装零售商优衣库的营销噱头，但该...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150723/c23sino-spartans/" target="nyt-mirror">北京警方三里屯大胜“斯巴达人”</a>
+</h2>
+<p>日前，一群装扮成斯巴达人的外国男模在北京闹市区为一家沙拉店做宣传，引来围观者拍照。北京警方在收到“扰乱秩序”的抱怨后介入，警方制服外国人的照片被上传到网络。身着斯巴达勇士装扮，在北京商业街区游行的几十名外国人并未试图重演温泉关战役(Battle of Thermopylae)。但在周三，他们的出现以决定性的溃败而告终。根据当地媒体报道，北京警方拘留了数名这一群体的成员。这次集会其实是一家有机沙拉外送服务商的宣传活动。身着披风、凉鞋和轻薄短裤的模特们手里拿着装有这一商家产品的杯子。他们出现在国贸时吸引了人群聚集，许多人拍摄并上传了照片。当他们出现在三里屯时，警方的介入中断了这一展示。上传至网上的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150723/c23db-chinastocks/" target="nyt-mirror">暴富心态顽固，中国股民难去心魔</a>
 </h2>
 <p>去年的中国股市像是着了魔，成百上千万的工厂主、大学生和农民等散户投资者投身股市，追赶发横财的机会。如今，尽管钱包缩水、烦恼倍增，许多人依然不愿从股市退出。                Gilles Sabrie for The New York Times                股民在北京的一家证券营业厅里打牌。                                    Gilles Sabrie for The New York Times                    股民在北京的一家证券营业厅里下单。                    农民把村里的社区中...</p>
@@ -133,18 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150722/cc22vatican/" target="nyt-mirror">各国市长梵蒂冈承诺应对气候变化（英文）</a>
 </h2>
 <p>周二，来自世界各地的60名市长，在教皇方济各组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。（纽约时报中文网邀你试译这篇文章。）摘要：周二，来自世界各地的60名市长，在教皇方济各于梵蒂冈组织的峰会上承诺将一同对抗全球变暖，并帮助贫困人口应对全球变暖带来的影响。此举是为了在巴黎气候峰会前，对各国领导人施压。About 60 mayors from around the world gathered here on Tuesday and pledged to combat global warming and help the poor deal with its ef...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150722/cc22fifa/" target="nyt-mirror">美国没收13处FIFA涉贪高管房产（英文）</a>
-</h2>
-<p>国际足联腐败案涉案高管的13处房产日前被查，估值在7万美元到100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。（纽约时报中文网邀你试译这篇文章。）摘要：国际足联腐败案涉案高管的13处房产日前被查，估值在约7万美元到约100万美元间。由于难以转移，美国政府计划直接控制这些资产。大部分租户对此一无所知。There is a 2.74-acre estate in Loganville, Ga., that features a curvy swimming pool and an ornate gate at the head of its drive. On a...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150722/cc22qaeda/" target="nyt-mirror">叙利亚基地组织头目在空袭中身亡（英文）</a>
-</h2>
-<p>五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。（纽约时报中文网邀你试译这篇文章。）摘要：五角大楼官员周二称，本月的空袭致使叙利亚基地组织领导人穆赫辛·法德赫里身亡。法德赫里此前与本·拉登关系亲近，在911事件前便知晓计划。美国官员称其一直在预谋对美国和欧洲发起袭击。A military drone strike this month killed the leader of a shadowy Qaeda cell in Syria that American officials say has been ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
