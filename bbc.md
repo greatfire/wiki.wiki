@@ -21,13 +21,13 @@
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
 <p>日本共同社报道，日本三菱材料公司与二战时强制劳工中国受害者达成全面和解协议，同意做出赔偿和道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_execution" target="bbc-mirror">国际特赦：伊朗死刑数字剧增</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>网传备受争议的中国成都市彭州石化项目基地已经投产，四川省环境保护厅向BBC中文网表示正在调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_japan_mitsubishi_china_apology" target="bbc-mirror">三菱董事：盼与二战中国奴工达成和解</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严正交涉</a>
 </h2>
 <p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150723_fooc_travel_tips_barack_obama" target="bbc-mirror">记者来鸿：来省亲  奥巴马您听好了！</a>
 </h2>
