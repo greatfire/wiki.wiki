@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
+</h2>
+<p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
 </h2>
 <p>美国国防部长卡特突然访问巴格达，实地评估打击极端组织“伊斯兰国”的行动。这是卡特今年2月上任后首度访问伊拉克。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>八名西藏示威者在中国驻悉尼领事馆抗议期间被捕，澳大利亚警方指控他们非法闯入领事馆范围，其中一人攀爬旗杆扯下中国国旗。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_greece_reform" target="bbc-mirror">希腊债务危机：国会通过关键改革方案</a>
 </h2>
 <p>希腊国会议员经过通宵辩论后表决通过总理提出的第二套改革方案，希望以此换取新一笔860亿欧元拯救资金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_greece_mp_debate" target="bbc-mirror">希腊债务危机：议员将就关键改革投票</a>
-</h2>
-<p>希腊国会议员正在辩论得到860亿欧元拯救资金必须进行的第二套改革方案，在国会外成千上万人抗议反对进一步实行财政紧缩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
