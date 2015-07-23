@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
+</h2>
+<p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
 </h2>
 <p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
 </h2>
 <p>《金融时报》称，周二在上海开张的金砖国家新开发银行预计将在世界银行以外，提供更加敏捷的融资渠道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_focusonchina_stock_conspiracy" target="bbc-mirror">透视中国：为何怪罪“敌对势力”做空股市？</a>
-</h2>
-<p>原本是一次难得的反思与辩论机会，却被中国一些媒体和利益集团代言人描述成一对“敌我矛盾”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
