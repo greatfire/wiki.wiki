@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_obama_bbc" target="bbc-mirror">奥巴马：英国必须留在欧盟</a>
+</h2>
+<p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
 <p>日本共同社报道，日本三菱材料公司与二战时强制劳工中国受害者达成全面和解协议，同意做出赔偿和道歉。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_ft_sale_negotiation" target="bbc-mirror">日经集团12.9亿美元收购英国《金融时报》</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>日本三菱综合材料公司继早前向美国战俘道歉后，表示愿意为二战期间，被强征到日本劳役的中国人道歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_tang_lawyer" target="bbc-mirror">唐荆陵案辩护人：就法官党员身份激烈争辩</a>
 </h2>
 <p>辩护方认为，由于三人被指控“煽动颠覆国家政权”罪，法官和法庭工作人员的党员身份将妨碍他们对此案的公正审理。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>吃啥喝啥？如何应付机场盘查、酒店客满、交通拥堵？面对走街女郎如何坐怀不乱？奥巴马前往肯尼亚，记者提出几点忠告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_twletter_president_women" target="bbc-mirror">台湾来鸿：两个女人的总统之争</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
 <p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
-</h2>
-<p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
