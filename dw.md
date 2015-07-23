@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G3t3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一本护照不代表旅行自由</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%B6%E9%9A%94%E5%9B%9B%E5%B9%B4-%E8%89%BE%E6%9C%AA%E6%9C%AA%E9%87%8D%E6%96%B0%E9%A2%86%E5%9B%9E%E6%8A%A4%E7%85%A7/a-18599124" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">时隔四年 艾未未重新领回护照</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国当局周三向艺术家艾未未发还了其护照。艾未未的一名发言人也向媒体证实了这一消息。艾未未本人也在社交网站Instagram上贴出了一张他手持护照的照片。 (22.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%8D%B3%E6%AD%BB%E7%A3%95%E4%B8%AD%E5%9B%BD%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%84%E5%A2%83%E6%81%B6%E5%8C%96/a-18580990" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权即“死磕”？中国维权律师处境恶化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国维权律师这个团体正在遭受规模空前的打压，同时被官媒描述为胆大、无赖的“死磕派”。有观察组织担心中国当局或要“除掉整个社群”，“大赦国际”等则呼吁本周访华的德国副总理对被捕者进行声援。 (13.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E6%89%93%E5%8E%8B%E5%AA%92%E4%BD%93%E8%80%85%E4%BB%95%E9%80%94%E7%95%85%E9%80%9A/a-18592790" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：打压媒体者仕途畅通</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南方周末新年献词事件抗议对象庹震调任中宣部副部长。时评人长平认为，这是当局强化舆论控制的又一个例证。 (17.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网) 德国乌尔姆市出版的<b>《西南新闻报》</b>以"又一次萌生希望"为题，评论了艾未未重新拿回了他的护照一事。文章指出，艾未未手持中国护照的自拍照，不仅仅让艺术界松了一口气。</p>
+<p>
+"自从艾未未2011年被当局拘捕81天之后，就不时有消息称，这名57岁的艺术家将前往西方国家参加某个艺术展开幕式或者某场电影的首映式。就在不久前，'大赦国际'组织还曾希望能够在五月底向艾未未本人颁发'良心大使'年度人权奖。不过这一希望最终落空。现在，希望又一次萌生了，而且看上去比以前几次更可靠。艾未未有望前去柏林艺术大学，在他的护照被收走前，他就已经被任命为该校客席教授；艾未未还有望去伦敦皇家艺术学院参加其大型个人艺术展的开幕式。不过，人权组织警告称，拿回护照并不意味着真正的旅行自由。"</p>
+<p>
+文章作者最后写道："尽管这名倔强的政府批评者与当局间的关系近期有所缓和--这并不是指责艾未未态度软化或改变了立场--但是其他人权捍卫者受到的压力却急剧加大了。就在最近，200多人遭到了拘捕或者约谈。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18604529/17500047" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17500047_404,00.jpg" alt="Sina Weibo China Konzern Gruppe Marketing "></a>
+
+</div> <p>
+周四出版的<b>《时代周报》</b>则注意到了中国近年来对互联网舆论的管制日渐收紧。文章以"我们的网络很干净"为题，指出互联网一度成为中国社会迈向自由的希望，但以习近平为首的中国领导层却让这个梦想破灭。</p>
+<p>
+作者首先将2011年温州铁路追尾事故与今年长江游轮沉没事故进行了一番比较，指出在2011年的事故中，社交媒体对打破宣传机关的压制起到了重大作用，以至于那些平常畏手畏脚的纸媒也敢于拒绝刊登上级宣传机关要求发布的文章，并在版面的相应位置"开天窗"。网民的力量迫使焦头烂额的官员说出"不管你信不信，我反正是信了"这样的话。而在四年后的2015年，长江游轮沉没事故之后，网络舆论被当局精心引导，绝不会出现对当局问责的声音。党媒还广泛转载某博客作者的观点，认为没有任何其他国家能有决心和能力，通过调整三峡水量来协助救援。</p>
+<p>
+作者问道："在这两场事故之间，究竟发生了什么？连续数年，中国民众都能够在新浪微博上公开讨论那些从前不可能谈及的话题。这其中包括贪污腐败、滥用职权、社会不公等现象。网民们争相清点官员佩带的高档手表。而政府当局则首次感觉站到了好奇而充满批判的公众的对立面。"</p>
+<p>
+"2013年8月，习近平指示要'夺回网络阵地'。一个月之后，最高法院表示，谣言被转发500次或者被阅读5000次，传谣者可以被判最高3年监禁。至于究竟什么是'谣言'，则没有明确定义。这份工作显然还是由党来根据具体情况灵活掌握。"</p>
+<p>
+文章指出，在习近平治下，"互联网的管理被提升到了国家领导层的高度。短短几年前，政府负责网络问题的官员还承认他们对互联网不甚了解。而在今天，这种情况不会再发生。"</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G3wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其与“伊斯兰国”发生交火</a>
 </h2>
 <p>
@@ -68,7 +132,7 @@
 "伊斯兰国"武装分子目前已经控制了叙利亚边境一侧的部分土地。土耳其政府也因此被指责没能及时采取有效的边境安保措施。据估计，近年来已经有数千名外国人偷越叙土边境进入叙利亚，加入极端组织"伊斯兰国"。而位于土耳其东南部的库尔德族人则指责土耳其政府暗中支持"伊斯兰国"，从而能够削弱库尔德人的势力。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"广州民主三剑客"煽顛案——敏感时期的敏感案件</a>
 </h2>
@@ -649,41 +713,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京批评日本防卫白皮书 海军南海军演</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这次军演为期10天。据新华社援引中国海事局官网的消息，演习期间禁止船只进入有关海域。目前正值南中国海领海争端情势紧张。除中国外，包括菲律宾、越南在内的多个亚洲国家都对南海部分海域及岛屿提出主权要求。</p>
-<p>
-尤其是中菲两国本月在南海领土争端问题上磨擦不断。海牙国际仲裁法庭召开南海问题仲裁案听证会后，上周又传出消息，菲律宾今年初开始在仁爱礁上加固"坐滩"的登陆舰。中国外交部对此提出抗议，并强调"中方保留采取进一步措施的权利"。</p>
-<p>
-上周美国太平洋舰队总司令斯威夫特（Scott Swift）乘坐巡逻机，参加了在南海上空进行的一次为时7小时的空中巡视，显示了美国对南海争议的关注和担忧。</p>
-<p>
-新华网援引中国人民解放军少将，国防大学战略教研部教授朱成虎表示，此次军演是数月前就已计划的，并非对最近与南海议题有关的争议升级的直接反应。他说："当然没有国家会毫无目的的进行军演，不过这一次没有迹象表明本次正常演练与第三方有关。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18598849/18530276" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18530276_404,00.jpg" alt="Philippinen Manöver mit Japan" title="日本和菲律宾今年六月举行联合军演"></a>
-<p>日本和菲律宾今年六月举行联合军演</p>
-</div> 
-<p>
-<b>激烈回应日本防卫白皮书</b></p>
-<p>
-日本防卫省周二发布的本年度《防卫白皮书》，将中国列为日本面临的首演安全威胁，其中还提到了南海争端。对此北京作出激烈反应。</p>
-<p>
-中国国防部新闻事务局21日表示，日防卫白皮书"老调重弹，对中国正当的国防和军队建设妄加评论，恶意炒作东海、南海、网络安全、军事透明度等问题，渲染中国军事威胁，抹黑中国军队形象。"中方对此表示强烈不满和坚决反对。</p>
-<p>
-声明认为，日本不是南海问题当事国，因此"不应搬弄是非，挑拨离间，不应破坏南海地区和平稳定。"</p>
-<p>
-北京还认为，日方"谋求通过新安保法案，大幅调整军事安全政策，解禁集体自卫权"。这种做法，"充分暴露其对外政策的两面性，对亚太地区的和平稳定将造成不利影响。"</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

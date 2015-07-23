@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_kerry_senate" target="bbc-mirror">美国务卿克里为伊朗核协议做出辩护</a>
+</h2>
+<p>美国国务卿克里在参院外交委员会为同伊朗达成的核协议辩护，他说该协议是和平解决伊朗核问题的“唯一可行的选择”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
 <p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_china_mobile_salary_cut" target="bbc-mirror">中国移动公布降薪方案　最高降幅50%</a>
 </h2>
 <p>中国要求国企降薪后，有传中国移动高管将最高减薪50%。移动向BBC中文网证实确有此方案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
-</h2>
-<p>BBC中文网记者与古巴侨民亲历古巴驻美国大使馆重开一刻，讨论对美古关系正常化的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
