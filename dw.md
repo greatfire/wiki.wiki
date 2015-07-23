@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G3YP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">雪上加霜：尼泊尔灾民成施暴对象</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）雨季中的尼泊尔。一连数星期，大雨如注，未尝稍歇。成千上万地震的幸存者别无住所，不得不一直呆在救急营地的简陋帐篷里，另有很多人的境况更糟，竟只能露宿野外。今年4月底发生的里氏7.8级地震导致至少9000人丧生、50万间房屋毁损。据联合国计算，受灾人口达800万，占尼泊尔总人口三分之一。</p>
+<p>
+<strong>难民营内暴力</strong></p>
+<p>
+很多人尚在全力应付地震的直接后果的同时，救灾营地内性暴力攻击数量明显增加。失去家庭的姑娘和成年妇女成了牺牲品。在距首都加德满都约60公里的卡弗雷（Kavre）难民营，有关性骚扰和强奸行为的报告越来越多。卡斯拉（Preeti Khasla）介绍说，作案人来自毗邻村镇，他们常常喝得酩酊大醉，极易施暴。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18603249/18599452" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18599452_404,00.jpg" alt="Nepal Erdbeben Flüchtlingslager " title="距加德满都15公里处的一个难民营"></a>
+<p>距加德满都15公里处的一个难民营</p>
+</div> 
+<p>
+过去数星期，卡斯拉与其他数名营地女居民组建了一个取名为“受害人保护协会”的组织，立志保护营内的女性、阻止歹徒入营。</p>
+<p>
+尼泊尔国内，尤其是在乡村和偏远地区，很多妇女有着像卡斯拉所经历过的同样命运。</p>
+<p>
+<strong>儿童无依无助</strong></p>
+<p>
+受到威胁更大的还是数十万儿童，他们的身心健康堪虞。据联合国儿童基金会（UNICEF）报告，鉴于没有希望，许多妇女和儿童离开了尼泊尔，到印度从妓、或做童工。地震以来，社会弱势群体更成为人口贩子们的首选目标。</p>
+<p>
+联合国儿童基金会尼泊尔事务主任霍祖米（Tomoo Hozumi）指出，失去全部家当、生活境遇恶化，使得人口贩子们易于说服父母，把孩子交给他们。人贩许诺给孩子们提供教育、食品和更好的未来。然而，很多儿童遭受无耻剥削。</p>
+<p>
+<strong>痛苦的事实</strong></p>
+<p>
+通常，遭受最严重灾难之时，性暴力也随之增加，因为行政管理荡然无存，法律和秩序的遵守得不到监督、社会网络断裂。尼泊尔也不例外。首批现象已令人警觉。慈善组织—国际S0S儿童村主任普拉德阿南加（Shree Shankar Pradhananga）在接受德国之声采访时指出，有报告说，发生虐童事件和对妇女性攻击行为，作案人大多来自邻近的营地，“可惜，这是一个痛苦的事实”。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18603249/18599448" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18599448_404,00.jpg" alt="Nepal Kavre Erdbeben Dorf Zerstörung" title="卡弗雷镇几乎被夷为平地"></a>
+<p>卡弗雷镇几乎被夷为平地</p>
+</div>
+<p>尼泊尔人道援助协调员沙基亚（Sanjeev Shakia）对德国之声表示，有报告说，一些女孩子失踪，必须设法找到她们。他指出，向妇女和儿童提供必要的保护极其重要。</p>
+<p>
+<strong>加强监控</strong></p>
+<p>
+尚没有关于地震后遭劫持的女性和儿童的确切数字。国际救援组织报告说，自5月份以来，约有250名孤儿获得解救，得以脱离人贩子的魔爪。尼泊尔中央政府此前下达政令，16岁以下儿童只能在父母的陪同下，或征得青少年局许可的情况下，才可以离开家乡。</p>
+<p>
+然而，在1751公里长的印度—尼泊尔边界线搜集情报的准军事组织SSB找到了50多名成为人口走私贩牺牲品的男女少年。今年6月，15名试图将男女少年偷渡去印度的人贩子被抓获。当局相信，这些受害人是要被强迫从妓或做童工。SSB负责人沙尔马（B.D. Sharma）将军表示，必须保持警惕，强化对事件多发地段的监控。</p>
+<p>
+不过，地震后的尼泊尔将继续是始终在寻找新猎物的人贩子们的沃土。</p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G3Wp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霉霉"推出"1989"服饰  恐陷入政治风波</a>
 </h2>
 <p>
@@ -51,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3U5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国开发东海气田照片公布 北京称日本制造对立</a>
 </h2>
@@ -668,79 +722,6 @@ rechts
 此外，德国央行对中国人口结构问题也提出警告，表示独生子女政策导致了劳动市场的人力不足。"在德国央行看来，中国只有开始改革、允许更多市场竞争，才能再提高经济增长。然而中国领导层提出的经济结构改革却仍然进展迟缓。"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G29i?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金砖银行 对手还是伙伴？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)来自金砖五国的政府部长、外交官员、银行高官齐聚一堂，他们共同为一间全新的银行开幕。金砖国家新开发银行(NDB)几年前开始筹建，周三(7月21日)终于在上海正式开业。</p>
-<p>
-来自南非的副行长马斯多普(Leslie Maasdorp)说："金砖国家新开发银行将采取与以往不同的行事方法。我们将首先在已有的开发模式基础上展开一些试验。我们对银行的业务并没有提出具体的限定，所以我们将先学习其他银行的积极经验。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18597874/18597010" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18597010_404,00.jpg" alt="Symbolbild Neue BRICS-Bank eröffnet"></a>
-
-</div> <p>
-马斯多普所说的"其他银行"，指的是世界银行、国际货币基金组织等机构。在这两个机构中，欧美国家占据主导地位。而金砖国家新开发银行，则力争成为一个有力的竞争者。不过，来自中国、印度、俄罗斯、巴西、南非五国的代表也不断强调，新银行和世界银行、国际货币基金组织并非竞争关系，而是互为补充。</p>
-<p>
-中国财政部长楼继伟说："作为新兴市场国家发起建立的跨国金融机构，金砖国家新开发银行将服务于发展中国家的需求。它尊重各个国家不同的国情，这将促进国际合作，提高发展合作的效率。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%B2%A1%E6%9C%89%E5%85%B1%E5%90%8C%E4%BB%B7%E5%80%BC%E7%9A%84%E9%87%91%E7%A0%96%E5%92%8C%E4%B8%8A%E5%90%88/a-18575129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：没有共同价值的“金砖”和“上合”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>是什么将五大新兴工业国联系在一起？上合组织是如何团结在一起的？世界为此困惑久已。本台评论员Christian F. Trippe就近日召开的两大组织峰会作出评论。 (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BD%90%E5%BF%83%E5%8D%8F%E5%8A%9B%E4%BF%9D%E7%BB%8F%E6%B5%8E-%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E7%9A%86%E8%B5%9E%E6%88%90/a-18574378" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐心协力保经济 金砖国家皆赞成</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正在俄罗斯乌法市召开峰会的金砖国家表示，他们担心全球金融市场和石油价格的剧烈波动，并同意协调配合维持成员国的经济稳定。 (09.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%A5%E8%B5%84500%E4%BA%BF%E5%B8%AE%E5%8A%A9%E5%B7%B4%E8%A5%BF%E6%89%93%E9%80%A0%E5%85%A8%E6%96%B0%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD/a-18451583" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国斥资500亿帮助巴西打造全新基础设施</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴西官方宣布，中国将投资500亿美元帮助巴西全面改善其基础设施建设。中国国务院总理李克强下周将对巴西进行访问。 (15.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%9A%84%E5%8F%91%E5%B1%95%E9%93%B6%E8%A1%8C%E6%9B%B4%E5%A4%9A%E8%B4%A3%E4%BB%BB%E6%9B%B4%E5%A4%9A%E5%BD%B1%E5%93%8D/a-18387137" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国新的发展银行：更多责任、更多影响</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>亚投行是北京在外交领域的一次成功操作。尽管遭到美国的反对，仍有57个国家，包括德国成为亚投行的意向创始成员国。本台记者采访了德国艾伯特基金会上海办事处负责人Catrina Schläger。 (16.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>五个出资国</b> <b>中国是最大金主</b></p>
-<p>
-按照构想，新开发银行将为贫穷国家的基础设施提供资金。初期，银行将拥有约500亿美元的资金，并在近期内增加到1000亿美元。</p>
-<p>
-金砖国家新开发银行的构想在2012年就已经提出。不过，各国起初为出资额度分配、总部地点、行长人选等问题争论不休。不过，现在这些问题都已经得到了解决：总部位于上海，行长则是来自印度的卡马特(Kundapur Vaman Kamath)。中国投入的资金最多，自然也获得最多的投票权重；出资最少的则是南非。</p>
-<p>
-新银行的支持者认为，这将是发展中国家的一个机遇。批评者则认为，相比世界银行、国际货币基金组织，金砖国家新开发银行在提供援助时，对受援国的人权状况、社会公正等状况将更为忽视。</p>
-<p>
-而它和亚投行的关系，也将十分微妙。总部位于北京的亚投行也在不久前建立，其宗旨同样也是为发展中国家提供服务。所不同的是，众多西方国家也参与到了亚投行之中，其中也包括德国。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
