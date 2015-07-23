@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 污染非常严重[吃惊]@好空气保卫侠@冯永锋@何兵@微言环保<br><br>RE: 成都彭州石化运行中！这可怎么活[吃惊][吃惊][吃惊] http://t.cn/R2d4cb2<br><img src="http://ww4.sinaimg.cn/large/6b75c449jw1eubvcwllwoj20hs0nq764.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3867518722684078" target="freeweibo-mirror">SPAM  //@陈业文新大都:[围观] //@静静的雪hu…</a>
 </h2>
