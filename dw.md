@@ -168,7 +168,7 @@ rechts
 周三，美国国务院发言人柯比表示，不清楚中方是否违反了日中间达成的协议，美国方面仅重申，日中两国间"应通过和平、外交方式解决争议"。美国不会就双方主张的差异持"特定立场"。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3U5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国开发东海气田照片公布 北京称日制造对立</a>
 </h2>
@@ -193,7 +193,7 @@ rechts
 周三，美国国务院发言人柯比表示，不清楚中方是否违反了日中间达成的协议，美国方面仅重申，日中两国间"应通过和平、外交方式解决争议"。美国不会就双方主张的差异持"特定立场"。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3U5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本公布中国开发东海气田照片 中方回应称日本制造对立</a>
 </h2>
@@ -630,7 +630,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2PQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">标准普尔提升希腊信用评级</a>
 </h2>
