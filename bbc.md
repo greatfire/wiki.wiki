@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_china_myanmar_logging" target="bbc-mirror">百余伐木工被判重刑 中国向缅甸严重交涉</a>
+</h2>
+<p>缅甸北部逾百名中国工人因非法伐木被判长期监禁，中国外交部质疑判刑过重，提出交涉，要求尽快交还有关人员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150723_fooc_travel_tips_barack_obama" target="bbc-mirror">记者来鸿：来省亲  奥巴马您听好了！</a>
 </h2>
 <p>吃啥喝啥？如何应付机场盘查、酒店客满、交通拥堵？面对走街女郎如何坐怀不乱？奥巴马前往肯尼亚，记者提出几点忠告。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150722_china_aiweiwei_passports" target="bbc-mirror">艾未未获当局发还护照 重获出国自由</a>
 </h2>
 <p>继6月份个人展览获得当局许可后，中国异见艺术家艾未未再在个人推特账号中发布自己手持个人护照的照片，并称，“今天，我拿到了护照”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
-</h2>
-<p>缅甸一家法院对155名中国伐木工人以违反“公共财产保护法”罪名作出判决。律师说，除了两名17岁少年被判10年有期徒刑外，其余 153人都被判无期徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
