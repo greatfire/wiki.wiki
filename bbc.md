@@ -45,7 +45,7 @@
 </h2>
 <p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150723_press_review_macau_cia_gambling_china" target="bbc-mirror">英媒：北京担心美国用澳门赌场讹诈中国官员</a>
 </h2>
