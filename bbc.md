@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长卡特突然访问巴格达，实地评估打击极端组织“伊斯兰国”的行动。这是卡特今年2月上任后首度访问伊拉克。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_china_sichuan_environment_row" target="bbc-mirror">官方称正调查成都彭州石化已投产传言</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_china_mobile_salary_cut" target="bbc-mirror">中国移动公布降薪方案　最高降幅50%</a>
 </h2>
