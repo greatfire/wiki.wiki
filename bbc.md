@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_fast_food_wages" target="bbc-mirror">纽约大幅调高快餐店工人基本工资</a>
+</h2>
+<p>经过四年的争取，美国纽约州快餐业工人的基本时薪将从9美元大幅调高至15美元。纽约州工资委员会一致同意这项调涨方案。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
 </h2>
 <p>美国国务院回应中国与日本最新一轮东海油气田开发争议时称，美方不采取立场，但呼吁双方和平解决。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150722_fooc_us_spies_iran" target="bbc-mirror">记者来鸿：深入德黑兰的“美国间谍老巢”</a>
 </h2>
 <p>马拉松核谈告一段落，世界再次聚焦伊朗美国关系何去何从。记者亲访德黑兰前美国大使馆、现在昭示美国霸权主义的博物馆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_malaysia_insult_chinese_punished" target="bbc-mirror">马来西亚拟新法案 辱骂华人将受到起诉</a>
-</h2>
-<p>为缓和种族矛盾、解决冲突，马来西亚政府计划推出新法案，并专门设立仲裁庭，审理涉及种族歧视以及侮辱性言行等案件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
