@@ -69,7 +69,7 @@
 </h2>
 <p>广州维权律师唐荆陵、维权人士袁朝阳及王清被控煽动颠覆国家政权一案再次在广州开庭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_australia_tibet_protest" target="bbc-mirror">西藏示威者冲击中国驻悉尼领事馆被捕</a>
 </h2>
