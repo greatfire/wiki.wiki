@@ -696,7 +696,7 @@ rechts
 <p>
 虽然个人电脑行业并不景气，不过Mac电脑成绩颇佳，第三财政季度销售额上升约9%，共卖出480万台。</p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ts?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时隔四年 艾未未重新领回护照</a>
 </h2>
