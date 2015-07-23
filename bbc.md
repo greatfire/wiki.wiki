@@ -81,7 +81,7 @@
 </h2>
 <p>韩国“世越号”船难后，政府至今未对他们提供积极照护，让生还者家属迫切焦虑，一位生还学生母亲对BBC中文网透露了他们的处境。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>广州维权律师唐荆陵、维权人士袁朝阳及王清被控煽动颠覆国家政权一案再次在广州开庭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_australia_tibet_protest" target="bbc-mirror">西藏示威者冲击中国驻悉尼领事馆被捕</a>
 </h2>

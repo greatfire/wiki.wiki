@@ -140,7 +140,7 @@
 </h2>
 <p>《毛泽东时代的中国：脱轨的革命》作者魏昂德在访谈中谈到50年代以后毛泽东的屡次失败，以及毛泽东和习近平有哪些异同。魏昂德(Andrew G. Walder)是斯坦福大学(Stanford University)的社会学家，发表了诸多关于文革和毛泽东时代中国人生活的著作。哈佛大学出版社(Harvard University Press)今年出版了他的新作《毛泽东时代的中国：脱轨的革命》(China Under Mao: A Revolution Derailed)，书中融入了学者对这个动荡时代的最新了解，当时共产主义式的集体主义摧毁了中国社会的基石——尤其是私人财产和群体宗教生活。他认为，毛泽东...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150722/c22porter/" target="nyt-mirror">应对全球变暖，各国科技创新投入不足</a>
 </h2>
