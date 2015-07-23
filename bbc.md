@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_cuba_diplomacy" target="bbc-mirror">特写：在华盛顿采访美古建交的一幕</a>
+</h2>
+<p>BBC中文网记者与古巴侨民亲历古巴驻美国大使馆重开一刻，讨论对美古关系正常化的看法。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_east_china_sea_gasfield_dispute" target="bbc-mirror">美国称在中日东海气田争议上持中立</a>
 </h2>
 <p>美国国务院回应中国与日本最新一轮东海油气田开发争议时称，美方不采取立场，但呼吁双方和平解决。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150722_coc_unistudents_summer_internship" target="bbc-mirror">大家谈中国：给大学生实践提供机会利国利民</a>
 </h2>
 <p>大学生接触社会少，普遍社交、办事能力弱势，这也是就业难的原因之一。暑期实践服务是融入社会、实现就业的最好机会，不可耽误错过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150722_press_review" target="bbc-mirror">英媒：金砖国家银行开张——挑战世界银行</a>
-</h2>
-<p>《金融时报》称，周二在上海开张的金砖国家新开发银行预计将在世界银行以外，提供更加敏捷的融资渠道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
