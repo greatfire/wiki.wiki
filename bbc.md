@@ -45,7 +45,7 @@
 </h2>
 <p>英超切尔西俱乐部的4名球迷被指控拒绝让一名黑人男子上巴黎地铁，被禁止观看足球比赛长达5年。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_alzheimer_drug" target="bbc-mirror">老年痴呆症药物研究获得重大突破</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>继6月份个人展览获得当局许可后，中国异见艺术家艾未未再在个人推特账号中发布自己手持个人护照的照片，并称，“今天，我拿到了护照”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150722_myanmar_chinese_logging" target="bbc-mirror">155名中国工人因非法伐木被缅甸判刑</a>
 </h2>
