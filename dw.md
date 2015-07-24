@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4Ql?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称开发东海中间线附近油气资源“正当合法”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国外交部周五表示，中国在东海上的油气开发活动"完全正当、合法"，并且强调，中日两国在东海尚未进行正式划界，因此中国不承认日本"单方面提出的所谓中间线"。</p>
+<p>
+就在本周早些时候，日本发布了防卫白皮书，要求中国停止在东海中间线中方一侧海域的油气开发活动。日本方面担心，中国一侧的油气开发可能导致日本一侧的海底油气资源向中国方向流动。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606619/17779102" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17779102_404,00.jpg" alt="Japan China Spannungen im Chinesischen Meer Militärflugzeuge 12.06.2014" title="中日两国军机时常在东海上空对峙(2014年6月资料图，从中国军队图154飞机中拍摄日本F15战机。)"></a>
+<p>中日两国军机时常在东海上空对峙(2014年6月资料图，从中国军队图154飞机中拍摄日本F15战机。)</p>
+</div> <p>
+中国与日本在东海上存在划界争端。中国主张按照大陆架原则划分两国的专属经济区，而日本方面则主张按照中间线原则来划界。</p>
+<p>
+<b>钓鱼岛争端激化东海局势</b></p>
+<p>
+此前，日本方面公布了一组航拍照片，显示中国正在中间线中方一侧建造油气开发设施。日本方面指责中国采取单边行动，没有完全贯彻2008年两国达成的东海资源共同开发之协议。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E7%99%BB%E8%BE%89%E8%AE%BF%E6%97%A5%E7%89%B5%E5%8A%A8%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB/a-18606270" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李登辉访日牵动中日关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>虽有中国的严重关切，台湾前总统李登辉还是顺利访日，并发表一些令台湾政府难堪的言论，但他此行的主要目的为何？和安倍见了面？ (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京批评日本防卫白皮书 海军南海军演</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京方面对日本日前发布的防卫白皮书提出强烈批评。同时据中国媒体报道，中国海军周三开始在南中国海举行训练演习。 (22.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%96%B9%E5%AF%B9%E4%B8%AD%E6%96%B9%E9%AB%98%E5%BA%A6%E5%BF%A7%E8%99%91-%E4%B8%AD%E6%96%B9%E6%8C%87%E6%97%A5%E6%96%B9%E6%81%B6%E6%84%8F%E6%B8%B2%E6%9F%93/a-18596900" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日方对中方“高度忧虑” 中方指日方“恶意渲染”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在最新发布的日本2015年《防卫白皮书》中，中国被视为地区性威胁。安倍晋三内阁正试图立法扩大自卫队的权限，并增加公众对此的认同度。对此，中方指责日本“恶意渲染”。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+日本指责称，中国方面自2013年起恢复了东海的油气开发工作。在之前的2012年，日本将东海争议岛礁尖阁诸岛(中国称钓鱼岛)收归国有，激怒了中国。而在此之前，中国根据与日本达成的共同开发协议，已经暂缓油气开发工程。</p>
+<p>
+据日本防卫省一名官员透露，在中间线中方一侧，中国已经建起了一座钻井平台。</p>
+<p>
+而中国外交部则回应称，中国东海油气开发活动是在无争议的中国管辖海域进行，完全是中国主权权利和管辖权范围内的事情。</p>
+<p>
+同一天，中国外交部还对日本允许台湾前总统李登辉访问日本表示"严重关切和强烈不满"。发言人陆慷称，"李登辉是顽固台独分子。日方不顾中方严正交涉，为李登辉赴日从事台独活动放行并提供便利。"他还呼吁日本"慎重妥善处理涉台问题，避免给中日关系制造新的政治障碍。"</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长为德中法治国家对话辩护</a>
 </h2>
 <p>
@@ -241,7 +315,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国议员称中国人权状况堪比朝鲜</a>
 </h2>
@@ -302,7 +376,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Aj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京月底举行第二轮阿富汗和谈</a>
 </h2>
@@ -444,7 +518,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G41R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读 “中国8”</a>
 </h2>
@@ -730,44 +804,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"广州民主三剑客"煽顛案——敏感时期的敏感案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国维权律师唐荆陵、人权活动人士袁朝阳（笔名袁新亭）和王清营涉嫌犯"煽动颠覆国家政权罪"一案，当地时间今天 （7月23日）上午在广州中院第十二法庭开庭审理。</p>
-<p>
-唐荆陵唐曾通过推特介绍自己称，因多次参与维护人权的工作于05年被当局吊销律师执照，现为中国公民不合作运动的首倡者和积极推动者。王清营曾在广东的一所大学任教，袁朝阳曾担任出版社编辑。三人都是《零八宪章》的首批签署者，去年5月，因涉嫌"寻衅滋事罪"被警方拘留。警方表示，涉案人员传播了例如吉恩·夏普的书籍《从独裁到民主》和《自我解放》。</p>
-<p>
-上个月19日，广州市中级人民法院开庭审判不久后，三名辩护律师被当庭解雇，庭审被迫中止。</p>
-<p>
-23日的庭审下午六点左右结束。参加旁听的唐荆陵妻子汪艳芳向德国之声介绍，此次庭审明显感觉比上次戒备森严。警方设置了隔离带，严格控制进入广州中院的人员。和上次一样，记者和少数西方外交人员被拦在门外。另据路透社援引现场的外交人员和目击者称，被告人的数名支持者被警方带走。汪艳芳还说，庭审开始双方就法官和法庭工作人员的党员身份问题发生激烈争执，稍候有所缓和。她还说，目前三人的精神状态还不错，身体因为经过一年的拘押，多少有些影响。</p>
-<p>
-<b>"被定罪的可能非常非常大"</b></p>
-<p>
-袁朝阳此次庭审的辩护律师文东海告诉德国之声，今天庭审在程序上有所改善，包括当事人不用带械具等。但是，文东海稍停一下后继续说，从目前国内的整体气氛来看，这样的案子不管事实如何，最后被定罪的可能非常非常大，罪名可能也不会变，"刑期的弹性会比较大，目前无法做准确的预计，但是从我们掌握的资料看，比起唐荆陵，其它两人的介入较少一些，但是我们律师认为三人是无罪的，他们只是正常地行使了公民的言论自由、监督和批评的权利，当事人也作了无罪陈诉。"</p>
-<p>
-获悉丈夫很可能会被定罪的消息，汪艳芳表示伤心难过，但还是她希望国家能够依法办事。</p>
-<p>
-文东海还说，今日的庭审尚处在法律调查中审问被告人的阶段，明天将继续进行开庭。"按照以往的经验，不论从维稳还是从政治的角度考虑，这种案件当庭宣判的可能性都不大。"</p>
-<p>
-<b>高压下开庭</b></p>
-<p>
-6月份的第一次庭审后，律师张雪忠在网上透露："在庭审过程中，被告人和辩护律师要求法官披露自己的政治身份，并申请中共党员回避，因为由专政集团的成员审判反对一党专政的被告人，严重违反正当程序的要求。"</p>
-<p>
-此案再度开庭正值中国维权律师遭遇大规模打压之际。本月以来已有超过两百名维权律师和相关人士遭到当局的拘捕、传唤或约谈。</p>
-<p>
-目前汪艳芳的住处外仍有人在对其进行全天的监督。第一次庭审后，再次找新律师的她经过多次碰壁，最终才找到北京的律师燕薪和广东的律师葛永喜，她透露现在的律师压力很大。</p>
-<p>
-文东海也已被约谈过三次。虽然谈话中没有涉及此案，但是相关部门嘱咐过他对目前维权律师的情况保持沉默，"也有个别领导交待在这个敏感时期接受这个敏感案件要注意规范言行"。</p>
-<p>
-文东海承认，难免会有一些担心和顾虑，但不会因此而不接此案。"在中国做律师，我们无法预测自己的言行会引起哪种势力的不满。因为不确定所以担心。"</p>
-<p>
-文东海还强调："今天开庭的时候，有一部摄像机专门对着我们辩护人，没有拍检察官和法官。虽然我们无法揣测他们的目的是什么，但是可以感觉到他们的防范意识很重。实际上，我们没有那么可怕，我们所依靠的只是法律。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"广州民主三剑客"煽顛案——敏感时期的敏感案件</a>
 </h2>
 <p>
 <p>
