@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_bader_usa_china" target="bbc-mirror">前奥巴马亚洲顾问：希拉里对中国并无敌意</a>
+</h2>
+<p>曾任美国总统奥巴马亚洲事务高级顾问的贝德（Jeffrey Bader）在华盛顿接受BBC中文网独家访问时表示，民主党总统候选人希拉里并不如一些中国人想象的那样对中国怀有敌意。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
 </h2>
 <p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>国际特赦说，伊朗的死刑数字出现“前所未有的剧增”。该组织说，它相信从今年1月1日到7月15日，694人被处决，比官方承认的数字高出近三倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_kerry_senate" target="bbc-mirror">美国务卿克里为伊朗核协议做出辩护</a>
 </h2>
 <p>美国国务卿克里在参院外交委员会为同伊朗达成的核协议辩护，他说该协议是和平解决伊朗核问题的“唯一可行的选择”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
 </h2>
 <p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_wwii_taiwan_flying_tigers" target="bbc-mirror">台湾的抗战：保生大帝的日本飞行员徒弟</a>
-</h2>
-<p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
