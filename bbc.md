@@ -21,7 +21,7 @@
 </h2>
 <p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_japan_ww2" target="bbc-mirror">台湾的抗战：时代悲剧所留下的刻痕</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
