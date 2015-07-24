@@ -79,7 +79,7 @@
 文章指出，在习近平治下，"互联网的管理被提升到了国家领导层的高度。短短几年前，政府负责网络问题的官员还承认他们对互联网不甚了解。而在今天，这种情况不会再发生。"</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其与“伊斯兰国”发生交火</a>
 </h2>
