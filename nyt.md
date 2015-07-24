@@ -56,7 +56,7 @@
 </h2>
 <p>普京政府对众多西方NGO下了逐客令，有的组织长期与俄罗斯学术界合作，如今也被普京视为西方威胁。令人遗憾的是，俄罗斯的学者对此保持了沉默。莫斯科发布了一份“不受欢迎组织”的初步名单，称这些组织“对俄罗斯联邦的宪法体系根基、防御实力，以及国家安全”构成了威胁。除了开放社会基金会(Open Society Foundation)、国家民主基金会(National Endowment for Democracy)、美国国际民主研究院(National Democratic Institute)、国际共和研究所(International Republican Institute)之外，这个名单里还包括...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/c24turkey/" target="nyt-mirror">美国将使用土耳其空军基地打击ISIS</a>
 </h2>
