@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国议员称中国人权状况堪比朝鲜</a>
 </h2>
@@ -425,7 +425,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3t3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一本护照不代表旅行自由</a>
 </h2>
