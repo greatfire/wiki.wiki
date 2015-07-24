@@ -45,13 +45,13 @@
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
 <p>韩联社报道，韩国警方逮捕一名在网上威胁谋杀美国驻首尔大使李柏特的男子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">河北省委书记周本顺落马 疑涉周永康案</a>
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
 </h2>
 <p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
