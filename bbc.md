@@ -27,7 +27,7 @@
 </h2>
 <p>新津春子是二战后日本遗留在中国的战争孤儿的父亲和中国人母亲的其中一个孩子，新津春子被日本官方电视台NHK介绍为“日本第一清扫工。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
 </h2>
