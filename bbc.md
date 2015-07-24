@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
+</h2>
+<p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_kenya" target="bbc-mirror">奥巴马抵达肯尼亚开始对东非短暂访问</a>
 </h2>
 <p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>有消息称，中国安邦保险试图从中东豪门手中购入伦敦金融城第一高楼“鹭塔”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
 </h2>
@@ -75,19 +81,19 @@
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">河北省委书记周本顺落马 疑涉周永康案</a>
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
 </h2>
 <p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">历史课纲“去台湾化”争议　台湾警方逮补抗议学生 　　</a>
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150724_uk_financial_times_history" target="bbc-mirror">新闻背景：《金融时报》如何与时并进</a>
-</h2>
-<p>《金融时报》在1888年创立，培生集团在周四（7月23日）宣布将《金融时报》持有权售予日本的日经集团，未来《金融时报》能否一如以往，继续成为国际上举足轻重的媒体？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
