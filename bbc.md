@@ -21,7 +21,7 @@
 </h2>
 <p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_kenya" target="bbc-mirror">奥巴马抵达肯尼亚开始对东非短暂访问</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国把一家在新加坡的航运公司列入黑名单上，原因是该公司受到支持向北朝鲜运送走私武器的指控。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_uk_anbang_city_heron" target="bbc-mirror">英媒：安邦保险竞购伦敦金融城第一楼</a>
 </h2>
