@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
+</h2>
+<p>1989天安门学运领袖吾尔开希宣布参加2016台湾立法委员选举。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">中国河北省委书记成十八大后首位落马书记</a>
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>奥巴马欢迎中国对非洲援助，但表示必须推广美国在非洲的价值观。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">历史课纲“去台湾化”争议　台湾警方逮补抗议学生 　　</a>
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150724_uk_financial_times_history" target="bbc-mirror">新闻背景：《金融时报》如何与时并进</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>本周三（7月22日）开始在中国社交媒体广为流传的成都彭州石化冒黑烟的照片得到了官方证实。四川彭州石化基地称黑烟事件系外网停电所致。但随后遭到了成都供电公司的否认。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_bader_usa_china" target="bbc-mirror">前奥巴马亚洲顾问：希拉里对中国并无敌意</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_kerry_senate" target="bbc-mirror">美国务卿克里为伊朗核协议做出辩护</a>
 </h2>
 <p>美国国务卿克里在参院外交委员会为同伊朗达成的核协议辩护，他说该协议是和平解决伊朗核问题的“唯一可行的选择”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
-</h2>
-<p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
