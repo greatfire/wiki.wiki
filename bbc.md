@@ -21,7 +21,7 @@
 </h2>
 <p>普通话版莎翁经典戏剧《理查三世》本周在伦敦莎士比亚环球剧场上演，导演王晓鹰接受BBC专访。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150724_fooc_california_peaches" target="bbc-mirror">记者来鸿：加州大蜜桃怎么缩水了？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>随着美国总统奥巴马本周末访问东非，人们关注的问题自然是安全、反恐以及创业经济等，但是对于非洲当地的人来说，美国离得太远，其影响力也越来越多地被另一个大国所覆盖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_japan_ww2" target="bbc-mirror">台湾的抗战：时代悲剧所留下的刻痕</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
