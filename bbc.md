@@ -51,7 +51,7 @@
 </h2>
 <p>奥巴马欢迎中国对非洲援助，但表示必须推广美国在非洲的价值观。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">历史课纲“去台湾化”争议　台湾警方逮补抗议学生 　　</a>
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150724_uk_financial_times_history" target="bbc-mirror">新闻背景：《金融时报》如何与时并进</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>本周三（7月22日）开始在中国社交媒体广为流传的成都彭州石化冒黑烟的照片得到了官方证实。四川彭州石化基地称黑烟事件系外网停电所致。但随后遭到了成都供电公司的否认。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_bader_usa_china" target="bbc-mirror">前奥巴马亚洲顾问：希拉里对中国并无敌意</a>
 </h2>
