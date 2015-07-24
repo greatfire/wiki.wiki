@@ -400,7 +400,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G457?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民营频繁被攻击</a>
 </h2>
@@ -463,7 +463,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G43k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马劝英国不要脱欧</a>
 </h2>
@@ -526,7 +526,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Bd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：烟草计划</a>
 </h2>
