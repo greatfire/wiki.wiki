@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.io/"
+                <!-- <td><a href="http://discus.cf/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
