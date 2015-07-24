@@ -87,7 +87,7 @@
 </h2>
 <p>《金融时报》在1888年创立，培生集团在周四（7月23日）宣布将《金融时报》持有权售予日本的日经集团，未来《金融时报》能否一如以往，继续成为国际上举足轻重的媒体？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_pengzhou_px_row" target="bbc-mirror">彭州石化事件：官方尚未证实是否已投产</a>
 </h2>
