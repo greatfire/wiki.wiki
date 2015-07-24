@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Aj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京月底举行第二轮阿富汗和谈</a>
 </h2>
@@ -384,7 +384,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3t3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一本护照不代表旅行自由</a>
 </h2>
