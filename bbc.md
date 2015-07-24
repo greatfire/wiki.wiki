@@ -51,7 +51,7 @@
 </h2>
 <p>美国把一家在新加坡的航运公司列入黑名单上，原因是该公司受到支持向北朝鲜运送走私武器的指控。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_uk_anbang_city_heron" target="bbc-mirror">英媒：安邦保险竞购伦敦金融城第一楼</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国浙江温州市新闻办官方微博“温州发布”周五称，温州公安机关在周五凌晨抓获2名“暴恐分子”，并查获爆炸物及刀具等凶器。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">台湾学生抗议修改课纲 警方逮捕多人</a>
 </h2>
