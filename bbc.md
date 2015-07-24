@@ -27,13 +27,13 @@
 </h2>
 <p>曾任美国总统奥巴马亚洲事务高级顾问的贝德（Jeffrey Bader）在华盛顿接受BBC中文网独家访问时表示，民主党总统候选人希拉里并不如一些中国人想象的那样对中国怀有敌意。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
 </h2>
 <p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_china_influence_in_africa" target="bbc-mirror">特写：中国与美国如何争夺在非洲的影响力</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
