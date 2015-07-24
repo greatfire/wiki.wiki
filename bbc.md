@@ -63,7 +63,7 @@
 </h2>
 <p>1989天安门学运领袖吾尔开希宣布参加2016台湾立法委员选举。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_analysis_china_stocks" target="bbc-mirror">分析：A股回归理性 “粗暴”救市无奈</a>
 </h2>
