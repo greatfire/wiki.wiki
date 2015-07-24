@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长为德中法治国家对话辩护</a>
 </h2>
@@ -633,7 +633,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3zk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">吾尔开希正式起跑 参选台湾立委</a>
 </h2>
