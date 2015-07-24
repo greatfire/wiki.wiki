@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_mitsubishi_china_compensation" target="bbc-mirror">三菱与中国奴工受害者达成全面和解协议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>培生出版集团以12.9亿美元将旗下《金融时报》出售给日经集团。培生集团的业务近年来主要转向北美和新兴市场提供教育服务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
 </h2>
