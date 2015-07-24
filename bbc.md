@@ -105,7 +105,7 @@
 </h2>
 <p>中央谷是美国的菜篮子、果园子。这名日本移民后裔种的桃子非常好吃。不过近来，桃子日渐瘦身、农场命运堪忧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_wenzhou_terrors_suspect" target="bbc-mirror">浙江温州官方称警方抓获2名“暴恐分子”</a>
 </h2>

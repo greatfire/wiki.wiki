@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4G5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美财政情报网络松散 或让黑客有机可乘</a>
 </h2>
@@ -452,7 +452,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Bd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：烟草计划</a>
 </h2>
@@ -586,7 +586,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3zj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">财新首发中国制造业PMI初值 降至逾一年新低</a>
 </h2>
