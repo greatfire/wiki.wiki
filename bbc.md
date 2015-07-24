@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国浙江温州市新闻办官方微博“温州发布”周五称，温州公安机关在周五凌晨抓获2名“暴恐分子”，并查获爆炸物及刀具等凶器。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">台湾学生抗议修改课纲 警方逮捕多人</a>
 </h2>
