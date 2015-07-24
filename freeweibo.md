@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM “黑云压城城欲催”。//@张维玉律师:说句实话还能蹋天不成？<br><br>RE: 中国石油、国家电网，谁在撒谎？<br><img src="http://ww2.sinaimg.cn/large/5de2c613jw1eudis12al3j20k00ri42r.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3868103903042583" target="freeweibo-mirror">SPAM 听老歌 献爱心 雷蒙老歌会 订单义买 老区扶贫ht…</a>
 </h2>
@@ -42,7 +42,7 @@
 </h2>
 <p>[吃驚] //@baiyang_lc://@公民社会2015:天朝政权有流氓化趋势，视访民为二等人民维权律师为政权不稳定因素//@沈阳李庆: //@文刀看今朝: 又出一个新点子阻访//@冷眼看天下2830478733:MD</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3867933770239047" target="freeweibo-mirror">SPAM //@逍遥游的传说: 花开一场，岁月留香，那场盲舞…</a>
 </h2>
