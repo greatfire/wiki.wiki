@@ -32,13 +32,13 @@
 </h2>
 <p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
 </h2>
 <p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>普京政府对众多西方NGO下了逐客令，有的组织长期与俄罗斯学术界合作，如今也被普京视为西方威胁。令人遗憾的是，俄罗斯的学者对此保持了沉默。莫斯科发布了一份“不受欢迎组织”的初步名单，称这些组织“对俄罗斯联邦的宪法体系根基、防御实力，以及国家安全”构成了威胁。除了开放社会基金会(Open Society Foundation)、国家民主基金会(National Endowment for Democracy)、美国国际民主研究院(National Democratic Institute)、国际共和研究所(International Republican Institute)之外，这个名单里还包括...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150723/cc23trump/" target="nyt-mirror">美总统候选人特朗普坐拥百亿资产（英文）</a>
 </h2>
