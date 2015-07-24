@@ -51,7 +51,7 @@
 </h2>
 <p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_ft_sale_negotiation" target="bbc-mirror">日经集团12.9亿美元收购英国《金融时报》</a>
 </h2>
