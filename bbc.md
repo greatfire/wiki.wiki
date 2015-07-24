@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
+</h2>
+<p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_japan_ww2" target="bbc-mirror">台湾的抗战：时代悲剧所留下的刻痕</a>
 </h2>
 <p>二战正式爆发的时候，台湾已经被纳入日本版图四十多年，因此这场战争在台湾留下了诸多的记忆，在花莲的老屋，就曾经见证那些历史。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_wwii_taiwan_flying_tigers" target="bbc-mirror">台湾的抗战：保生大帝的日本飞行员徒弟</a>
 </h2>
 <p>台湾台南市的镇安堂供奉的“飞虎将军”是二战期间与美军战机交锋的日本飞行员杉浦茂峰，其背后的故事与台湾的经历有着类似的轨迹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
-</h2>
-<p>韩国“世越号”船难后，政府至今未对他们提供积极照护，让生还者家属迫切焦虑，一位生还学生母亲对BBC中文网透露了他们的处境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
