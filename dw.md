@@ -507,7 +507,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2pH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国学者发现可兰经原始断片</a>
 </h2>
@@ -540,7 +540,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2gZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年中国留学生占德国高校外国新生比例近三成</a>
 </h2>
