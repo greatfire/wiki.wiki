@@ -21,13 +21,13 @@
 </h2>
 <p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_jpwar_orphans_posterity" target="bbc-mirror">特写：身为战争孤儿后代的东京机场清洁工</a>
 </h2>
 <p>新津春子是二战后日本遗留在中国的战争孤儿的父亲和中国人母亲的其中一个孩子，新津春子被日本官方电视台NHK介绍为“日本第一清扫工。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
 </h2>
