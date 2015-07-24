@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>有消息称，中国安邦保险试图从中东豪门手中购入伦敦金融城第一高楼“鹭塔”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">河北省委书记周本顺落马 疑涉周永康案</a>
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
 </h2>
 <p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
