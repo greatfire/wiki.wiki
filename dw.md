@@ -23,7 +23,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Bd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：烟草计划</a>
 </h2>
@@ -181,7 +181,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3t3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一本护照不代表旅行自由</a>
 </h2>

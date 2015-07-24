@@ -140,7 +140,7 @@
 </h2>
 <p>去年的中国股市像是着了魔，成百上千万的工厂主、大学生和农民等散户投资者投身股市，追赶发横财的机会。如今，尽管钱包缩水、烦恼倍增，许多人依然不愿从股市退出。                Gilles Sabrie for The New York Times                股民在北京的一家证券营业厅里打牌。                                    Gilles Sabrie for The New York Times                    股民在北京的一家证券营业厅里下单。                    农民把村里的社区中...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150723/cc23nukes/" target="nyt-mirror">伊朗核协议核查程序遭专家质疑（英文）</a>
 </h2>
