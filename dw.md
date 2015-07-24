@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Aj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京月底举行第二轮阿富汗和谈</a>
 </h2>
@@ -130,7 +130,7 @@
 德国城市协会主席兼路德维希港市市长罗瑟（Eva Lohse）也告诫对安置难民的决定要三思而行。这位女市长在《世界报》表示，必须严厉谴责袭击难民营的行径。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G46v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：抚恤金—一种人道姿态</a>
 </h2>
@@ -333,7 +333,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3zk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">吾尔开希正式起跑 参选台湾立委</a>
 </h2>
