@@ -33,13 +33,13 @@
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
 <p>韩联社报道，韩国警方逮捕一名在网上威胁谋杀美国驻首尔大使李柏特的男子。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>《金融时报》在1888年创立，培生集团在周四（7月23日）宣布将《金融时报》持有权售予日本的日经集团，未来《金融时报》能否一如以往，继续成为国际上举足轻重的媒体？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_pengzhou_px_row" target="bbc-mirror">彭州石化事件：官方尚未证实是否已投产</a>
 </h2>
