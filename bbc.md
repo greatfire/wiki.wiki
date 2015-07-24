@@ -105,7 +105,7 @@
 </h2>
 <p>二战正式爆发的时候，台湾已经被纳入日本版图四十多年，因此这场战争在台湾留下了诸多的记忆，在花莲的老屋，就曾经见证那些历史。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_obama_bbc" target="bbc-mirror">奥巴马：英国必须留在欧盟</a>
 </h2>
