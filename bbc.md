@@ -21,13 +21,13 @@
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
 </h2>
 <p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中央谷是美国的菜篮子、果园子。这名日本移民后裔种的桃子非常好吃。不过近来，桃子日渐瘦身、农场命运堪忧。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_wenzhou_terrors_suspect" target="bbc-mirror">浙江温州官方称警方抓获2名“暴恐分子”</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>曾任美国总统奥巴马亚洲事务高级顾问的贝德（Jeffrey Bader）在华盛顿接受BBC中文网独家访问时表示，民主党总统候选人希拉里并不如一些中国人想象的那样对中国怀有敌意。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
 </h2>
 <p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_china_influence_in_africa" target="bbc-mirror">特写：中国与美国如何争夺在非洲的影响力</a>
 </h2>
