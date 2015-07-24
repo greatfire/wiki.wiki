@@ -69,7 +69,7 @@
 </h2>
 <p>在北京强力救市遭国际批评同时，也有分析认为“粗暴”救市实属中国特色的无奈之举……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">中国河北省委书记成十八大后首位落马书记</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>《泰晤士报》周五（7月24日）刊登杰尔姆·斯塔基的文章和分析说，美国总统奥巴马的东非之行的目的是与中国在非洲竞争影响力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_iv_china" target="bbc-mirror">奥巴马接受BBC专访谈中国对非援助</a>
 </h2>
