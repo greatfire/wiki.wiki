@@ -63,7 +63,7 @@
 </h2>
 <p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
 </h2>
