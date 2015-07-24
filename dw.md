@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4M7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国发生危机也将祸及世界</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)最新一期的德国《时代周报》以"下一场爆炸"为题，指出全球各界都在担心中国爆发经济危机。文章写道：</p>
+<p>
+"金融界的许多人都认为，当前全球经济的最大风险不是希腊，而是中国。……最近的股市暴跌只是众多问题中最新的一个。房地产泡沫、影子银行、不断攀升的债务、不断减速的经济。如果只是单个问题，都应该能找到解决方案。但是这些问题合在一起，就展现出了一个踉跄巨人的形象。而国家在面对股市下跌时的急切举措更是强化了这样的形象。许多观察人士都想知道，一旦上述问题失控，将会发生什么？毕竟，很长一段时间以来，世界都依赖于中国。"</p>
+<p>
+"中国的许多问题都是2008年埋下的。当时，全球的银行接二连三地崩溃，经济危机爆发。为了抵御危机的影响，北京大举投资、大兴土木。全国范围内都在修建新机场、新高楼，甚至整片整片的城区。这样的房地产扩张规模，前所未有。在这个过程中，许多'鬼城'也随之而生。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%BA%E7%A8%B3%E5%AE%9A%E6%8B%85%E5%BF%A7/a-18591879" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：为“稳定”担忧？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府加强了对民众的监控和管制。德国之声记者Philipp Bilsky认为，这表明中共意识到将在经济领域迎来艰难时刻。 (17.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B9%B3%E5%A3%A4%E6%8B%92%E7%BB%9D%E6%95%88%E6%B3%95%E5%BE%B7%E9%BB%91%E5%85%B0/a-18597108" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">平壤拒绝效法德黑兰</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜当局称，没有兴趣走伊朗式核谈判道路；并称，朝鲜是核国家，与德黑兰无可比性。
+(21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E7%A7%B0%E9%87%91%E6%AD%A3%E6%81%A9%E5%B7%B2%E5%A4%84%E5%86%B370%E5%90%8D%E5%AE%98%E5%91%98/a-18572722" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国称金正恩已处决70名官员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国向朝鲜领导人金正恩发出指责，称自金正恩2011年掌权以来，朝鲜已经处决了70名官员。朝鲜出言反驳，表示该指控"纯属无稽之谈"。 (09.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"而建设的资金，只有一部分是来自正规的银行。与此同时，特殊目的实体、基金、信托基金之类的'影子银行'应运而生，他们大量吸收私人储户的资金。据估计，'影子银行'的规模如今已经占到了中国经济总量的一半。"</p>
+<p>
+作者接着指出，围绕着这些'影子银行'、金融衍生产品的投机行为，已经大大推高了中国企业的负债率。据标准普尔的测算，中国企业负债额已经达到了经济总量的160%，而在美国以及欧元区，这个数字则分别为65%以及83%。标准普尔指出，由于中国的经济负债主要集中在企业领域，因此对全球经济也构成了巨大危险。</p>
+<p>
+文章最后写道："中国经济还没有进入衰退，官方数字显示其经济增长率依然还有7%。这个数字尽管很大，但是却是几十年来的最低值。中国经济增长率哪怕只是下挫一两个百分点，就足以波及德国。"</p>
+<p>
+<b>《法兰克福汇报》</b>则将目光投向了朝鲜。文章以"肆无忌惮的自由"为题，分析了为什么金正恩可以维系其丧心病狂的统治。</p>
+<p>
+作者写道："朝鲜尽管是一个经济落后的小国，但是它却处于一个剑拔弩张的地区，各个邻国之间都抱有极大的不信任。要是该地区的大国能够形成一致，金正恩准保在短时间内完蛋，然后朝鲜半岛就能够在国际社会的帮助下完成统一，半岛北部也会得以有序发展。当然，在初始阶段会出现一些混乱局面，朝鲜会有大量难民涌出，并在此后引发经济困难的局面。不过，总体而言，一切都有可能变好。毕竟，包括中国在内的所有大国都对朝鲜感到厌恶，而其国内的人权状况实际上也是天理难容。但是，仅仅是厌恶还不能促成行动。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18606331/18418931" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18418931_404,00.jpg" alt="Nordkorea Kim Jong Un "></a>
+
+</div> <p>
+"中国政府在内政上强化压制，并且在处处感受到敌意。维稳已经成为了中国政治最重要的目标之一。因此，北京也绝不会希望看到边境地区出现不稳定局面，毕竟在中朝边境两侧都生活有朝鲜族人。而且，朝鲜的存在也保证美国军队不会驻扎在中国边境附近。而一旦半岛统一，情况就难说了。"</p>
+<p>
+"如果朝鲜内部出现不稳定局面、甚至突然崩溃，中国可能会感到必须介入。届时，韩国、美国、日本则将会视之为侵略。这将导致一场大规模战争的风险骤然升高。……但是，不论是中国，还是其他大国，都不想引发大规模战争，所以，就算不情不愿，各方也都只好接受金正恩政权继续存在的事实。金正恩也因此拥有肆无忌惮的自由。而他也确实肆无忌惮地像一个傻瓜，总是喜欢玩火。同时也没有人愿意或者能够拿走他的火柴。整个亚太地区的未来也由此笼罩在不安之中。"</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4L8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李登辉访日牵动中日关系</a>
 </h2>
 <p>
@@ -750,42 +835,6 @@ rechts
 然而，在1751公里长的印度—尼泊尔边界线搜集情报的准军事组织SSB找到了50多名成为人口走私贩牺牲品的男女少年。今年6月，15名试图将男女少年偷渡去印度的人贩子被抓获。当局相信，这些受害人是要被强迫从妓或做童工。SSB负责人沙尔马（B.D. Sharma）将军表示，必须保持警惕，强化对事件多发地段的监控。</p>
 <p>
 不过，地震后的尼泊尔将继续是始终在寻找新猎物的人贩子们的沃土。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3Wp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霉霉"推出"1989"服饰  恐陷入政治风波</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据多家香港媒体的报道，有歌坛小天后之称的泰勒·斯威夫特即将在中国推出"1989"系列服饰，这些衣服上印有大大的"TS1989"字样。"TS"是她名字Taylor Swift的缩写，有媒体指出，这也可能会让人联想到天安门广场英文Tiananmen Square的缩写。</p>
-<p>
-根据香港《南华早报》本周三（7月22日）报道，泰勒"1989世界巡演"上海演唱会将在11月举行，在这之前，她会推出与新专辑同名的服饰品牌"1989"。文章指出，这可能会为泰勒•斯威夫特和她的合作伙伴招致麻烦。</p>
-<p>
-在中国的社交媒体上，1989年六四镇压事件是遭到屏蔽的敏感概念。据《明报》报道，为避过审查，一些网民常以迂回方式表达类似意思，例如以"5月35日"代表"6月4日"。该媒体指出，泰勒的官方网站有售印上"T.S.1989"的手带、手机套等产品。目前尚未知这些产品能否在中国发售。</p>
-<p>
-泰勒•斯威夫特在中国拥有大批的粉丝，她被中国歌迷冠以“霉霉”的外号，这有两个意思，其一是泰勒被称为小美女，美和"霉"读音相同。其二，因为每次她发布单曲冲击排行榜时都会不敌对手，非常倒霉地屈居亚军。不知道这次推出服饰品牌时，霉运是否再次会降临到她的身上。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18603151/17935489" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17935489_401,00.jpg" alt="Taylor Swift"></a>
-
-</div>
-<p>人们现在可以在京东网购买泰勒带有"T.S.1989"字样的新专辑。根据华尔街日报报道，为了清除假货，泰勒将在中国两家规模最大的电商--京东和阿里巴巴的网站上推出她自己的泰勒·斯威夫特品牌服装。Heritage66是泰勒的代理，并负责把她的系列产品引入中国。Heritage66的负责人丽格（Kate Liegey）介绍，从8月8日开始，京东和阿里巴巴集团旗下的天猫将开卖泰勒的T恤，售价合60美元。9月将在京东推出女装系列产品，售价在100美元到120美元之间。</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">.<a href="https://twitter.com/taylorswift13">@taylorswift13</a> is going to sell t-shirts with '1989' on them in China. <a href="https://twitter.com/hashtag/awkward?src=hash">#awkward</a> <a href="https://twitter.com/hashtag/tiananmen?src=hash">#tiananmen</a> <a href="http://t.co/QiJJVD08F3">pic.twitter.com/QiJJVD08F3</a></p>— Fergus Ryan (@fryan) <a href="https://twitter.com/fryan/status/623684130656514048">July 22, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-这一系列的服装设计在网络上已经得到热议。推特上可以看到泰勒系列服装的广告宣传照片。服饰均有十分明显的"1989"字样。一件黑色卫衣的正中间印有大大的白色"T.S.1989"。一位推特用户表示："<b>T.S. 1989</b> - 这是一张专辑还是一个政治观点？"还有人说："这只是宣传活动，她年纪太轻，对真正的TS 1989并不了解。"</p>
-<p>
-阿里巴巴一名发言人向媒体表示："“泰勒•斯威夫特的团队正与天猫进行紧密地合作，准备开设旗舰店，我们非常期待发行她独特、高端服饰。”</p>
 
 </p>
 <p>
