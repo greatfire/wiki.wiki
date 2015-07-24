@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_china_influence_in_africa" target="bbc-mirror">特写：中国与美国如何争夺在非洲的影响力</a>
+</h2>
+<p>随着美国总统奥巴马本周末访问东非，人们关注的问题自然是安全、反恐以及创业经济等，但是对于非洲当地的人来说，美国离得太远，其影响力也越来越多地被另一个大国所覆盖。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_japan_ww2" target="bbc-mirror">台湾的抗战：时代悲剧所留下的刻痕</a>
 </h2>
 <p>二战正式爆发的时候，台湾已经被纳入日本版图四十多年，因此这场战争在台湾留下了诸多的记忆，在花莲的老屋，就曾经见证那些历史。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_twletter_president_women" target="bbc-mirror">台湾来鸿：两个女人的总统之争</a>
 </h2>
 <p>洪秀柱呛辣敢言，蔡英文冷静内敛，谁才是台湾第一位女性国家领导人？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_east_china_sea" target="bbc-mirror">中日东海纠纷再燃“三次习安会”受瞩目</a>
-</h2>
-<p>中国与日本再次在东海油气田开发问题上争执，使习近平与安倍晋三能否实现三次会晤更受关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
