@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/cc24nigeria/" target="nyt-mirror">尼日利亚总统批评美国拒绝军事援助（英文）</a>
+</h2>
+<p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
 </h2>
 <p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
 </h2>
@@ -44,7 +50,7 @@
 </h2>
 <p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”的工作中获进展。一颗名为“开普勒452b”的行星被发现，它距地球1400光年、以385天为周期运动。美国航空航天局(NASA)开普勒行星探测飞船项目的天文学家们在寻找“地球2.0”的工作中取得了些许进展。本周四，他们宣布发现了一颗或许与地球极为接近的行星。该行星名为“开普勒452b”(Kepler 452b)，半径比地球的一倍半稍大。它环绕一颗类似于太阳的恒星运动，周期为385天，只比地球上的一年略长一点，因此确定地处在“宜居带”，温度不冷不热，表面适合液态水存在——如果它有表面的话。根据对其他此类系外行星的研究推断，以这颗新行星的大小而论...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24iht-edbalzer23/" target="nyt-mirror">俄罗斯知识分子学会了明哲保身</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150723/cc23minimum/" target="nyt-mirror">纽约计划上调快餐店员最低工资（英文）</a>
 </h2>
 <p>纽约州政府委员会周三递交建议，将州快餐店员工的最低工资标准从每小时8.75美元调至每小时15美元。该计划预计由州劳工部门实施，在几年内逐步完成。（纽约时报中文网邀你试译这篇文章。）                Chang W. Lee/The New York Times                周三在曼哈顿聚集的快餐店员工和政策支持者。                                    Chang W. Lee/The New York Times                                        摘要：由纽约州州长任命的一个委员会周三...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150723/c23lawyers/" target="nyt-mirror">中国加大打压，维权律师四面受敌</a>
-</h2>
-<p>近期有200多名律师及关联人被捕，20人仍然在押。一些律师被在电视上示众，屈辱地供认罪行，并被描绘成煽风点火、攻击政府的无耻之徒。律师职业遭受力度罕见的攻击。                Adam Dean for The New York Times                48岁的商业律师余文生说。在最近遭到逮捕后，他加入了维权律师的行列。                北京——200多名律师及其熟人遭到拘捕，其中20人仍然在押。一些律师在电视上示众，给出屈辱的口供，并被描绘成煽风点火的无耻之徒。共产党的官方报纸刊发了大量评论，谴责他们从事颠覆和欺诈活动。律师们称，这是几十年来律师...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
