@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
+</h2>
+<p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_jpwar_orphans_posterity" target="bbc-mirror">特写：身为战争孤儿后代的东京机场清洁工</a>
 </h2>
 <p>新津春子是二战后日本遗留在中国的战争孤儿的父亲和中国人母亲的其中一个孩子，新津春子被日本官方电视台NHK介绍为“日本第一清扫工。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
+</h2>
+<p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
 <p>韩联社报道，韩国警方逮捕一名在网上威胁谋杀美国驻首尔大使李柏特的男子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
 </h2>
@@ -117,25 +129,13 @@
 </h2>
 <p>《金融时报》在1888年创立，培生集团在周四（7月23日）宣布将《金融时报》持有权售予日本的日经集团，未来《金融时报》能否一如以往，继续成为国际上举足轻重的媒体？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_pengzhou_px_row" target="bbc-mirror">彭州石化事件：官方尚未证实是否已投产</a>
 </h2>
 <p>本周三（7月22日）开始在中国社交媒体广为流传的成都彭州石化冒黑烟的照片得到了官方证实。四川彭州石化基地称黑烟事件系外网停电所致。但随后遭到了成都供电公司的否认。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_bader_usa_china" target="bbc-mirror">前奥巴马亚洲顾问：希拉里对中国并无敌意</a>
-</h2>
-<p>曾任美国总统奥巴马亚洲事务高级顾问的贝德（Jeffrey Bader）在华盛顿接受BBC中文网独家访问时表示，民主党总统候选人希拉里并不如一些中国人想象的那样对中国怀有敌意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
-</h2>
-<p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
