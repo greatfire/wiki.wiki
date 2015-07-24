@@ -75,7 +75,7 @@
 </h2>
 <p>普通话版莎翁经典戏剧《理查三世》本周在伦敦莎士比亚环球剧场上演，导演王晓鹰接受BBC专访。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150724_fooc_california_peaches" target="bbc-mirror">记者来鸿：加州大蜜桃怎么缩水了？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国路易斯安那州拉法叶市一家电影院发生枪击案，警方指一名枪手在剧院内开枪，打死一人、打伤多人之后开枪自杀；警方已确认行凶者身份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_china_influence_in_africa" target="bbc-mirror">特写：中国与美国如何争夺在非洲的影响力</a>
 </h2>
