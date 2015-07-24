@@ -17,6 +17,14 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G41R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读 “中国8”</a>
+</h2>
+<p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G2Bd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：烟草计划</a>
 </h2>
 <p>
@@ -47,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2B4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：十示系列</a>
 </h2>
@@ -88,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3gQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：世间之存在皆自马大哈的一念之间</a>
 </h2>
@@ -122,7 +130,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3zk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">吾尔开希正式起跑 参选台湾立委</a>
 </h2>
@@ -673,39 +681,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2pH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国学者发现古兰经原始残页</a>
-</h2>
-<p>
-<div>
-<div>
-<p>
-（德国之声中文网）它极有可能是世界上最古老的可兰经手稿之一：学者们将来自伯明翰大学馆藏的两页羊皮纸的历史确定为大约公元600年。伯明翰大学通报说，手稿可能问世于公元568年至645年，准确度为95.4%。这一结果是使用放射性碳定年代法在牛津大学的一个实验里获得的。</p>
-<p>
-根据这一结果，这一古老文书有可能出自先知穆罕穆德时代（公元约570年—632年），从而跻身于现存穆斯林圣书最古老版本之列。</p>
-<p>
-伯明翰大学凯德布雷科研图书馆负责人沃勒尔（Susan Worrall）对居然在伯明翰大学发现这么一件重要的历史文件深受鼓舞，指出，这一发现对于理解可兰经最早抄写本是一重要贡献。她强调，伯明翰是联合王国的一座多元文化城市。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18600451/18599148" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18599148_401,00.jpg" alt="Universität Birmingham - Fund alter Koran-Fragmente" title="两页羊皮纸残片"></a>
-<p>两页羊皮纸残片</p>
-</div>
-<p>很长时间里，这些羊皮纸被人误同相似的可兰经手稿捆在一起，时期注为7世纪晚期。由两张羊皮纸构成的该断片的内容是可兰经的第18至20节，用最为古老的阿拉伯文字之一的赫加文（Hijazi）以墨水书写。</p>
-</div>
-<p>
-沃勒尔称，这两页手稿的分离标志着图书馆内的“一个令人惊讶的发现”。可兰经残稿是伯明翰大学明加纳（Mingana）中东手稿收藏的一部分。</p>
-<p>
-据研究这两页羊皮纸的研究人员费德利（Alba Fedeli）说，这些残稿属于收藏在巴黎国家图书馆的一份手稿。</p>
-<p>
-伯明翰大学在回答德国之声的相关询问时表示，巴黎的那份手稿尚未使用放射性碳定年代法测定。</p>
-</div>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2pH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国学者发现可兰经原始断片</a>
 </h2>
 <p>
 <div>
