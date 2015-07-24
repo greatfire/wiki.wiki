@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_kenya" target="bbc-mirror">奥巴马抵达肯尼亚开始对东非短暂访问</a>
+</h2>
+<p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
 <p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_jpwar_orphans_posterity" target="bbc-mirror">特写：身为战争孤儿后代的东京机场清洁工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150724_uk_financial_times_history" target="bbc-mirror">新闻背景：《金融时报》如何与时并进</a>
 </h2>
 <p>《金融时报》在1888年创立，培生集团在周四（7月23日）宣布将《金融时报》持有权售予日本的日经集团，未来《金融时报》能否一如以往，继续成为国际上举足轻重的媒体？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_pengzhou_px_row" target="bbc-mirror">彭州石化事件：官方尚未证实是否已投产</a>
-</h2>
-<p>本周三（7月22日）开始在中国社交媒体广为流传的成都彭州石化冒黑烟的照片得到了官方证实。四川彭州石化基地称黑烟事件系外网停电所致。但随后遭到了成都供电公司的否认。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
