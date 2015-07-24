@@ -137,7 +137,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国议员称中国人权状况堪比朝鲜</a>
 </h2>
@@ -198,7 +198,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Aj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京月底举行第二轮阿富汗和谈</a>
 </h2>
@@ -340,7 +340,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G41R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读 “中国8”</a>
 </h2>

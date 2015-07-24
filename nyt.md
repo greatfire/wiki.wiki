@@ -38,7 +38,7 @@
 </h2>
 <p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
 </h2>
