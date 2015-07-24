@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_iv_china" target="bbc-mirror">奥巴马接受BBC专访谈中国对非援助</a>
+</h2>
+<p>奥巴马欢迎中国对非洲援助，但表示必须推广美国在非洲的价值观。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
 </h2>
 <p>普通话版莎翁经典戏剧《理查三世》本周在伦敦莎士比亚环球剧场上演，导演王晓鹰接受BBC专访。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>二战正式爆发的时候，台湾已经被纳入日本版图四十多年，因此这场战争在台湾留下了诸多的记忆，在花莲的老屋，就曾经见证那些历史。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_obama_bbc" target="bbc-mirror">奥巴马：英国必须留在欧盟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_japan_china_chengyonghua" target="bbc-mirror">程永华称中方警惕日本或改变专守防卫政策</a>
 </h2>
 <p>中国驻日大使程永华评论日本安保法案，指中国对日本可能改变和平发展道路，以及战后专守防衞政策，感到担忧和警惕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_us_iraq_carter" target="bbc-mirror">美防长卡特突访伊拉克评估打击IS形势</a>
-</h2>
-<p>美国国防部长卡特突然访问巴格达，实地评估打击极端组织“伊斯兰国”的行动。这是卡特今年2月上任后首度访问伊拉克。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
