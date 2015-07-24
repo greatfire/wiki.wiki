@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4Rh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊向IMF正式提出新一轮援助申请</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%BA%E6%8F%B4%E5%8A%A9%E8%B0%88%E5%88%A4%E6%89%AB%E6%B8%85%E9%81%93%E8%B7%AF-%E5%B8%8C%E8%85%8A%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%E6%94%B9%E9%9D%A9%E6%96%B9%E6%A1%88/a-18602877" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为援助谈判扫清道路 希腊议会通过第二部分改革方案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>雅典向第三期援助谈判靠近了一步：经过一场马拉松式的辩论后，希腊议会周四凌晨通过了第二部分改革方案。表决前，议会大楼外聚集了约万名反对紧缩措施的示威者。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E6%8F%90%E5%8D%87%E5%B8%8C%E8%85%8A%E4%BF%A1%E7%94%A8%E8%AF%84%E7%BA%A7/a-18598848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔提升希腊信用评级</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管新一轮的援助方案还面临着诸多阻碍，但是评级机构标准普尔日前调高了希腊的信用评级。而在希腊议会，一场权力较量即将开始。 (22.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E7%94%9F%E6%B4%BB%E8%B4%B9%E7%94%A8%E9%99%A1%E5%A2%9E/a-18595304" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊生活费用陡增</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周一起，作为获得债权方提供新贷款的先决条件之一，希腊实施分阶段提升增值税步骤。专家们对相关政策是否能取得所设想的效果提出质疑。德国总理强调，在目前情况下，“Grexit（希腊退出）”争议于事无补。 (20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网)希腊正式向国际货币基金组织申请援助，这意味着新一轮援助计划的谈判也更近了一步。而在之前，希腊一直对国际货币基金组织参与援助计划持保留态度。希腊政府一名发言人周五还对媒体表示，国际货币基金组织是最难以对付的谈判对手。</p>
+<p>
+不过，在本月中旬的欧元区特别峰会上，希腊并没有能够将国际货币基金组织排除在新援助计划之外。</p>
+<p>
+作为新一轮援助的前提条件，希腊必须采取更为严格的改革与紧缩措施。就在本周四凌晨，希腊议会通过了第二批改革方案的措施。这也是债权人发放第三批860亿援助贷款的一项先决条件。</p>
+<p>
+此外，希腊现在还计划重开股市。证券交易所一名发言人透露，已经向欧洲央行提交了相应的建议书。而最终的决定权则在希腊财政部。希腊股市自6月底便关闭至今。如果希腊财政部同意该计划，股市最快有望在下周一重开。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4Ql?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称开发东海中间线附近油气资源“正当合法”</a>
 </h2>
 <p>
@@ -315,7 +364,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国议员称中国人权状况堪比朝鲜</a>
 </h2>
@@ -376,7 +425,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Aj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京月底举行第二轮阿富汗和谈</a>
 </h2>
@@ -518,7 +567,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G41R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">延展阅读 “中国8”</a>
 </h2>
@@ -799,44 +848,6 @@ rechts
 苏鲁克袭击事件之后，土耳其当局打算加强叙土边境的安防措施。叙利亚土耳其边境全长900公里，其中150公里将修建围墙。一名政府官员对路透社表示，围墙可以随时按需拆除，并且易地重建。在部分边境区域还将部署探照灯。土耳其军方消息称还将挖设365米长的壕沟。目前，该国大约90%的侦察飞机以及无人飞机都已经部署到叙土边境，边境地区已有约2万名士兵驻守。</p>
 <p>
 "伊斯兰国"武装分子目前已经控制了叙利亚边境一侧的部分土地。土耳其政府也因此被指责没能及时采取有效的边境安保措施。据估计，近年来已经有数千名外国人偷越叙土边境进入叙利亚，加入极端组织"伊斯兰国"。而位于土耳其东南部的库尔德族人则指责土耳其政府暗中支持"伊斯兰国"，从而能够削弱库尔德人的势力。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"广州民主三剑客"煽顛案——敏感时期的敏感案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国维权律师唐荆陵、人权活动人士袁朝阳（笔名袁新亭）和王清营涉嫌犯"煽动颠覆国家政权罪"一案，当地时间今天 （7月23日）上午在广州中院第十二法庭开庭审理。</p>
-<p>
-唐荆陵唐曾通过推特介绍自己称，因多次参与维护人权的工作于05年被当局吊销律师执照，现为中国公民不合作运动的首倡者和积极推动者。王清营曾在广东的一所大学任教，袁朝阳曾担任出版社编辑。三人都是《零八宪章》的首批签署者，去年5月，因涉嫌"寻衅滋事罪"被警方拘留。警方表示，涉案人员传播了例如吉恩·夏普的书籍《从独裁到民主》和《自我解放》。</p>
-<p>
-上个月19日，广州市中级人民法院开庭审判不久后，三名辩护律师被当庭解雇，庭审被迫中止。</p>
-<p>
-23日的庭审下午六点左右结束。参加旁听的唐荆陵妻子汪艳芳向德国之声介绍，此次庭审明显感觉比上次戒备森严。警方设置了隔离带，严格控制进入广州中院的人员。和上次一样，记者和少数西方外交人员被拦在门外。另据路透社援引现场的外交人员和目击者称，被告人的数名支持者被警方带走。汪艳芳还说，庭审开始双方就法官和法庭工作人员的党员身份问题发生激烈争执，稍候有所缓和。她还说，目前三人的精神状态还不错，身体因为经过一年的拘押，多少有些影响。</p>
-<p>
-<b>"被定罪的可能非常非常大"</b></p>
-<p>
-袁朝阳此次庭审的辩护律师文东海告诉德国之声，今天庭审在程序上有所改善，包括当事人不用带械具等。但是，文东海稍停一下后继续说，从目前国内的整体气氛来看，这样的案子不管事实如何，最后被定罪的可能非常非常大，罪名可能也不会变，"刑期的弹性会比较大，目前无法做准确的预计，但是从我们掌握的资料看，比起唐荆陵，其它两人的介入较少一些，但是我们律师认为三人是无罪的，他们只是正常地行使了公民的言论自由、监督和批评的权利，当事人也作了无罪陈诉。"</p>
-<p>
-获悉丈夫很可能会被定罪的消息，汪艳芳表示伤心难过，但还是她希望国家能够依法办事。</p>
-<p>
-文东海还说，今日的庭审尚处在法律调查中审问被告人的阶段，明天将继续进行开庭。"按照以往的经验，不论从维稳还是从政治的角度考虑，这种案件当庭宣判的可能性都不大。"</p>
-<p>
-<b>高压下开庭</b></p>
-<p>
-6月份的第一次庭审后，律师张雪忠在网上透露："在庭审过程中，被告人和辩护律师要求法官披露自己的政治身份，并申请中共党员回避，因为由专政集团的成员审判反对一党专政的被告人，严重违反正当程序的要求。"</p>
-<p>
-此案再度开庭正值中国维权律师遭遇大规模打压之际。本月以来已有超过两百名维权律师和相关人士遭到当局的拘捕、传唤或约谈。</p>
-<p>
-目前汪艳芳的住处外仍有人在对其进行全天的监督。第一次庭审后，再次找新律师的她经过多次碰壁，最终才找到北京的律师燕薪和广东的律师葛永喜，她透露现在的律师压力很大。</p>
-<p>
-文东海也已被约谈过三次。虽然谈话中没有涉及此案，但是相关部门嘱咐过他对目前维权律师的情况保持沉默，"也有个别领导交待在这个敏感时期接受这个敏感案件要注意规范言行"。</p>
-<p>
-文东海承认，难免会有一些担心和顾虑，但不会因此而不接此案。"在中国做律师，我们无法预测自己的言行会引起哪种势力的不满。因为不确定所以担心。"</p>
-<p>
-文东海还强调："今天开庭的时候，有一部摄像机专门对着我们辩护人，没有拍检察官和法官。虽然我们无法揣测他们的目的是什么，但是可以感觉到他们的防范意识很重。实际上，我们没有那么可怕，我们所依靠的只是法律。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
