@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_japan_ww2" target="bbc-mirror">台湾的抗战：时代悲剧所留下的刻痕</a>
+</h2>
+<p>二战正式爆发的时候，台湾已经被纳入日本版图四十多年，因此这场战争在台湾留下了诸多的记忆，在花莲的老屋，就曾经见证那些历史。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_obama_bbc" target="bbc-mirror">奥巴马：英国必须留在欧盟</a>
 </h2>
 <p>美国总统奥巴马接受BBC采访中说，英国必须留在欧盟，继续在世界舞台发挥影响力。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>国际特赦说，伊朗的死刑数字出现“前所未有的剧增”。该组织说，它相信从今年1月1日到7月15日，694人被处决，比官方承认的数字高出近三倍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_iran_kerry_senate" target="bbc-mirror">美国务卿克里为伊朗核协议做出辩护</a>
 </h2>
 <p>美国国务卿克里在参院外交委员会为同伊朗达成的核协议辩护，他说该协议是和平解决伊朗核问题的“唯一可行的选择”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150723_south_korea_sewol_survivor" target="bbc-mirror">特写：韩国“世越号”生还者的创伤</a>
 </h2>
 <p>韩国“世越号”船难后，政府至今未对他们提供积极照护，让生还者家属迫切焦虑，一位生还学生母亲对BBC中文网透露了他们的处境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_south_korea_mers_economy" target="bbc-mirror">MERS导致韩国二季度GDP大幅下跌</a>
-</h2>
-<p>韩国经济受到中东呼吸道综合征（MERS）和内需持续疲弱影响，第二季度增长率大幅下滑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
