@@ -39,7 +39,7 @@
 </h2>
 <p>新津春子是二战后日本遗留在中国的战争孤儿的父亲和中国人母亲的其中一个孩子，新津春子被日本官方电视台NHK介绍为“日本第一清扫工。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>《泰晤士报》周五（7月24日）刊登杰尔姆·斯塔基的文章和分析说，美国总统奥巴马的东非之行的目的是与中国在非洲竞争影响力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_iv_china" target="bbc-mirror">奥巴马接受BBC专访谈中国对非援助</a>
 </h2>
