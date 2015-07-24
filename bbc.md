@@ -45,7 +45,7 @@
 </h2>
 <p>美国把一家在新加坡的航运公司列入黑名单上，原因是该公司受到支持向北朝鲜运送走私武器的指控。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_uk_anbang_city_heron" target="bbc-mirror">英媒：安邦保险竞购伦敦金融城第一楼</a>
 </h2>
