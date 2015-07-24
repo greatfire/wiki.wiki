@@ -32,13 +32,13 @@
 </h2>
 <p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
 </h2>
 <p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
