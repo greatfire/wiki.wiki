@@ -32,7 +32,7 @@
 </h2>
 <p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150702/c02sino-canto/" target="nyt-mirror">粤语歌坛首现工运唱片</a>
 </h2>

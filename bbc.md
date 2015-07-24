@@ -93,7 +93,7 @@
 </h2>
 <p>中央谷是美国的菜篮子、果园子。这名日本移民后裔种的桃子非常好吃。不过近来，桃子日渐瘦身、农场命运堪忧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_wenzhou_terrors_suspect" target="bbc-mirror">浙江温州官方称警方抓获2名“暴恐分子”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>曾任美国总统奥巴马亚洲事务高级顾问的贝德（Jeffrey Bader）在华盛顿接受BBC中文网独家访问时表示，民主党总统候选人希拉里并不如一些中国人想象的那样对中国怀有敌意。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_usa_lafayette_shooting" target="bbc-mirror">美国路易斯安那发生剧院枪击案两人死亡</a>
 </h2>
