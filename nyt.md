@@ -92,7 +92,7 @@
 </h2>
 <p>罗马市长马里诺有着公认的正直和诚实。但面对罗马日益混乱的公共服务、凋敝的城市建筑、黑手党侵蚀的政治，这位市长的管理能力受到罗马人的质疑。                Nadia Shira Cohen for The New York Times                本月早些时候，在罗马具有历史意义的特拉斯泰韦雷地区，游客和当地人走过一大堆垃圾。                                    Nadia Shira Cohen for The New York Times                    罗马市长伊尼亚齐奥‧马里诺是一名品格没有污点的领...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150723/c23sino-fake/" target="nyt-mirror">中国画家伪作换真迹获利数千万元</a>
 </h2>
