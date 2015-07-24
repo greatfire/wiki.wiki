@@ -111,7 +111,7 @@
 </h2>
 <p>中国浙江温州市新闻办官方微博“温州发布”周五称，温州公安机关在周五凌晨抓获2名“暴恐分子”，并查获爆炸物及刀具等凶器。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">台湾学生抗议修改课纲 警方逮捕多人</a>
 </h2>
