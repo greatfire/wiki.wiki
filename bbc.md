@@ -99,7 +99,7 @@
 </h2>
 <p>奥巴马欢迎中国对非洲援助，但表示必须推广美国在非洲的价值观。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
 </h2>
