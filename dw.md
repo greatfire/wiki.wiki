@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4G5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美财政情报网络松散 或让黑客有机可乘</a>
 </h2>
@@ -452,7 +452,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Bd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：烟草计划</a>
 </h2>
