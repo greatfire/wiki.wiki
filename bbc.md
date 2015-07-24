@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">中国河北省委书记成十八大后首位落马书记</a>
+</h2>
+<p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
+</h2>
+<p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
 <p>《泰晤士报》周五（7月24日）刊登杰尔姆·斯塔基的文章和分析说，美国总统奥巴马的东非之行的目的是与中国在非洲竞争影响力。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150723_taiwan_china_army" target="bbc-mirror">台陆委会称抗议解放军模拟攻台总统府</a>
 </h2>
 <p>在中国人民解放军模拟攻击一栋形似台湾总统府建物的画面引起台湾社会侧目后，台陆委会称其通过了联系机制向陆方表达严正抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150723_press_review_macau_cia_gambling_china" target="bbc-mirror">英媒：北京担心美国用澳门赌场讹诈中国官员</a>
-</h2>
-<p>中国认为澳门赌场与中情局有联系，因此担心中国官员容易成为被美国讹诈的对象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150723_ft_sale_negotiation" target="bbc-mirror">日经集团12.9亿美元收购英国《金融时报》</a>
-</h2>
-<p>培生出版集团以12.9亿美元将旗下《金融时报》出售给日经集团。培生集团的业务近年来主要转向北美和新兴市场提供教育服务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
