@@ -32,7 +32,7 @@
 </h2>
 <p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>自从2011年被控逃税，艺术家艾未未一直被禁止出国。重新拿到护照的艾未未说他将申请签证，希望亲赴海外筹备艺术展。 香港——中国艺术家艾未未说，当局周三把他的护照还给了他。自从2011年在北京机场被扣留之后，当局一直禁止他出国旅行。“今天，我拿到了护照。”艾未未在Twitter和Instagram上写道的，还显示了一张他手持枣红色中国护照的照片。艾未未曾为北京被称为“鸟巢”的体育场担任设计顾问，还曾在伦敦泰特现代美术馆展出他的装置艺术作品《葵花籽》(Sunflower Seeds)，2011年他打算从北京飞往香港时，在北京机场被扣留。他被关押、审讯了81天，后被当局指控逃税。法院做出对他不利的裁...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150723/c23quran/" target="nyt-mirror">英国发现古老《古兰经》残页</a>
 </h2>
