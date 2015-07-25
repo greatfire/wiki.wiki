@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露其国务卿政治生活</a>
+</h2>
+<p>希拉里在国务院任职第一年的电子邮件公开，让人们看到她的日常工作和生活。那一年，她不断尝试在奥巴马政府中找到自己的位置。                Ian Thomas Jansen-Lonnquist for The New York Times                                                    Doug Mills/The New York Times                    2009年9月，国务卿希拉里·克林顿在联合国看奥巴马总统发表演讲。本周，克林顿担任国务卿第一年的大约3000页电子邮件被公布。           ...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/cc24nigeria/" target="nyt-mirror">尼日利亚总统批评美国拒绝军事援助（英文）</a>
 </h2>
 <p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150723/c23lawyers-interactive/" target="nyt-mirror">名单：被捕的六位著名人权律师</a>
 </h2>
 <p>中国官方发起大规模逮捕律师的活动。图片显示了已被逮捕的六位著名律师，他们曾代理著名案件。有些人因遭遇不公才转型关注人权。浦志强浦志强被捕于本次大规模律师逮捕运动开始前的2014年5月6日。他是中国最杰出的律师之一，被捕的三天前正在北京参加讨论天安门抗议事件的学者研讨会。浦志强以前是大学老师，以接手标志性的人权案件著称，曾为艾未未的逃税指控做辩护，为环境活动人士谭作人涉嫌“煽动颠覆国家政权”的指控辩护。2012年，浦志强和其他律师一起代理唐慧案。唐慧为11岁的女儿被强暴而上访，后被送入劳教所。现年50岁的浦志强可能很快面临审讯，并且几乎一定会因“寻衅滋事”和“煽动民族仇恨”的指控获罪。周世锋周世...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150723/c23burmese/" target="nyt-mirror">在缅甸，语言难以表达社会的变迁</a>
-</h2>
-<p>缅甸正经历着民主转型，但缅甸语里还没有民主这个词。长期的封闭让缅甸语缺乏新词汇来表达外面世界的事物和概念，比如计算机、隐私和制度。                Adam Dean for The New York Times                在仰光，一份缅语报纸正在印刷之中。                                    Adam Dean for The New York Times                    21岁的Android手机应用开发者埃密诺钦说，当她同母亲和母亲的朋友谈起工作时，她没法用缅语来解释。               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
