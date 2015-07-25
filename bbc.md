@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非省亲 “鼓励”中国投资</a>
+</h2>
+<p>到访父亲故里的美国总统奥巴马在聚会亲朋之余盛赞非洲“前进”，并称“鼓励”中国投资。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
 <p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_analysis_china_stocks" target="bbc-mirror">分析：A股回归理性 “粗暴”救市无奈</a>
 </h2>
 <p>在北京强力救市遭国际批评同时，也有分析认为“粗暴”救市实属中国特色的无奈之举……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">中国河北省委书记成十八大后首位落马书记</a>
-</h2>
-<p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
