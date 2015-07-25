@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googke.me/"
+                <!-- <td><a href="http://www.gool.wang/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://77jiasu.com/">http://77jiasu.com/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
