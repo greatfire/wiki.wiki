@@ -45,7 +45,7 @@
 </h2>
 <p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非“省亲” 鼓励中国投资</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">吉普软件恐被黑 在美召回140万</a>
 </h2>
