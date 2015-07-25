@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
+</h2>
+<p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/07/150725_obama_scholarship" target="bbc-mirror">国际纵横：改变了世界的一个奖学金</a>
+</h2>
+<p>美国总统奥巴马本周末到访肯尼亚——既是其父祖国，也是美国首位黑人总统传奇的起点……</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_music_streaming" target="bbc-mirror">英国音乐在线播放量突破每周五亿</a>
 </h2>
 <p>英国在线播放音乐需求飙升，首次在一周内突破5亿次。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
-</h2>
-<p>韩联社报道，韩国警方逮捕一名在网上威胁谋杀美国驻首尔大使李柏特的男子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
-</h2>
-<p>美国把一家在新加坡的航运公司列入黑名单上，原因是该公司受到支持向北朝鲜运送走私武器的指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
