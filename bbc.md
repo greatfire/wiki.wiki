@@ -51,7 +51,7 @@
 </h2>
 <p>英国在线播放音乐需求飙升，首次在一周内突破5亿次。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150725_analysis_imf_reform_china" target="bbc-mirror">IMF承诺 总裁人选不再限自欧洲</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾金门金城杯篮球邀请赛，北京大学与台湾艺术大学球员发生冲突，掀起中台网友骂战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋期间盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非省亲 “鼓励”中国投资</a>
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋之余盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
