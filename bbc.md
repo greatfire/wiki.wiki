@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
+</h2>
+<p>夺得过六枚奥运会金牌的牙买加短跑飞人尤塞恩·博尔特在沉寂一段时间之后，在国际田联钻石联赛伦敦站比赛中夺得100米冠军，为下个月在北京进行的田径世锦赛做好准备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_journalist_arrest" target="bbc-mirror">台北市长柯文哲为反课纲事件拘捕记者道歉</a>
 </h2>
 <p>台湾周四（23日）晚上几十名中学生及民众闯入教育部，抗议教育部推行新的历史课纲，台北市长柯文哲在个人脸书专页上为警方逮捕记者一事道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_louisiana_shooter" target="bbc-mirror">路易斯安那枪击案凶手“有暴力史”</a>
 </h2>
 <p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150724_fooc_california_peaches" target="bbc-mirror">记者来鸿：加州大蜜桃怎么缩水了？</a>
 </h2>
 <p>中央谷是美国的菜篮子、果园子。这名日本移民后裔种的桃子非常好吃。不过近来，桃子日渐瘦身、农场命运堪忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_wenzhou_terrors_suspect" target="bbc-mirror">浙江温州官方称警方抓获2名“暴恐分子”</a>
-</h2>
-<p>中国浙江温州市新闻办官方微博“温州发布”周五称，温州公安机关在周五凌晨抓获2名“暴恐分子”，并查获爆炸物及刀具等凶器。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
