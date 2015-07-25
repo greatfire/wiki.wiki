@@ -45,7 +45,7 @@
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
