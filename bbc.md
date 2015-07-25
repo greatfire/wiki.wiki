@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_louisiana_shooter" target="bbc-mirror">路易斯安那枪击案凶手“有暴力史”</a>
+</h2>
+<p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
 </h2>
 <p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">台湾学生抗议修改课纲 警方逮捕多人</a>
-</h2>
-<p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">历史课纲“去台湾化”争议　台湾警方逮补抗议学生 　　</a>
 </h2>
 <p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
