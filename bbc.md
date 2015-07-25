@@ -33,13 +33,13 @@
 </h2>
 <p>到访父亲祖国的美国总统奥巴马结束了安排繁紧的首日访问肯尼亚日程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
 </h2>
 <p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/07/150725_obama_scholarship" target="bbc-mirror">国际纵横：改变了世界的一个奖学金</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_china_tang_jing_ling_wife" target="bbc-mirror">唐荆陵太太：审讯过程检控方理据不足</a>
 </h2>
