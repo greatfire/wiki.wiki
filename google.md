@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.opengg.cn/"
+                <!-- <td><a href="http://i.forbook.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
