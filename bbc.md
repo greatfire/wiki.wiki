@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马本周末到访肯尼亚——既是其父祖国，也是美国首位黑人总统传奇的起点……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_music_streaming" target="bbc-mirror">英国音乐在线播放量突破每周五亿</a>
 </h2>
