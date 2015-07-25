@@ -21,7 +21,7 @@
 </h2>
 <p>美国五角大楼敦促美国民众不要在征兵中心外进行武装巡逻。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_update" target="bbc-mirror">奥巴马“省亲行”首日日程马不停蹄</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国国家打击犯罪调查局（NCA）表示，外国罪犯通过购买房产洗钱，推升英国房价。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_peking_university_match" target="bbc-mirror">陆台学生篮球赛打架收场引发口水战</a>
 </h2>
