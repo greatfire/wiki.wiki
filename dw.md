@@ -276,7 +276,7 @@ rechts
 <p>配备两套爱国者防空导弹系统的德国联邦国防军部队此前进驻土耳其卡拉曼马拉斯（Kahramanmaras），旨在保护该北约盟国免受可能来自叙利亚的导弹攻击。该部队共有400名士兵。当地距离土叙边境约100公里。德国部队迄今为止尚未投入战斗。"尽管如此我们非常仔细地审视当地局势"，冯德莱恩强调。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">辩护律师：唐荆陵等煽顛案被定罪的可能极大</a>
 </h2>
