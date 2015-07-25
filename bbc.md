@@ -69,7 +69,7 @@
 </h2>
 <p>台湾金门金城杯篮球邀请赛，北京大学与台湾艺术大学球员发生冲突，掀起中台网友骂战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
 </h2>
