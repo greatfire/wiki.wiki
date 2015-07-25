@@ -17,6 +17,104 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其继续空袭“伊斯兰国”武装</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）媒体报道称，土耳其空军战斗机周六（7月25日）再次针对叙利亚境内的"伊斯兰国"圣战组织发动空袭。CNN土耳其频道和NTV报道称，多架F16战斗机从位于该国东南部的迪亚巴吉尔（Diyarbakir）空军基地起飞执行该项使命。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。此外，安卡拉允许美国使用其重要军事基地向伊斯兰极端分子发动攻击。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：空袭“伊斯兰国”有成效</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美方表示，自国际空袭开始，“伊斯兰国”武装组织已经丢掉了其在伊拉克控制地盘的25%到30%。在叙利亚，形势则有所不同。 (14.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党领袖奥贾兰呼吁和解</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他自己仍在狱中，却从牢房里发出了和平呼吁：库尔德工人党领袖奥贾兰宣布开启“新时代”。上万库尔德人则在德国示威游行，支持和平民主。 (21.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9B%9F%E5%86%9B%E7%A9%BA%E8%A2%ADis-%E5%8D%B4%E8%87%B4%E6%95%B0%E5%8D%81%E5%90%8D%E5%B9%B3%E6%B0%91%E4%B8%A7%E7%94%9F/a-18425022" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盟军空袭IS 却致数十名平民丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自美国为首的盟军在叙利亚对“伊斯兰国”展开空袭以来，还从未造成如此严重的平民伤亡。这是空袭中的失误？还是极端分子在拿平民作为挡箭牌？ (02.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>周五凌晨土耳其便对叙利亚境内的"伊斯兰国"据点
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164">进行轰炸</a>。这是去年3月"伊斯兰国"势力控制叙利亚大片地区后，土耳其空军首次进入邻国予以打击。外界长期以来批评安卡拉的伊斯兰保守派政府在打击"伊斯兰国"极端分子方面缺乏实际行动。</p>
+<p>
+安卡拉此番政策转变的重要理由是，周一土耳其南部城市苏鲁克遭遇自杀式袭击，造成32人死亡，上百人受伤。"伊斯兰国"被视为要对本次袭击事件负责。土耳其外交部表示，"伊斯兰国"是土耳其"国家安全的最大威胁"。</p>
+<p>
+路透社报道称，土耳其政府向联合国安理会和联合国秘书长潘基文发函称，本次攻击是行使"自卫权"。</p>
+<p>
+该份信件中表示，叙利亚政府"显然既无能力也无意愿"制止从该国境内发出的针对土耳其的威胁。</p>
+<p>
+<b>空袭库尔德工人党</b></p>
+<p>
+据库尔德工人党（PKK）表示，土耳其空军同时对位于伊拉克北部的该组织军事基地发动打击。 该党发言人对法新社表示，土军轰炸了位于靠近土耳其边界库尔德自治区的五个目标。土耳其政府也已经确认这一消息。</p>
+<p>
+前分离主义组织库尔德工人党和土耳其之间的冲突已经持续超过30年，导致数万人丧生。双方目前都尝试
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319">推动和平进程</a>，但频频遭遇障碍。2013年3月，库尔德工人党呼吁实现停火，但最终破裂。本周三，库尔德工人党表示在塞兰皮纳尔（Ceylanpinar）枪杀两名警察。该党表示，此举只是对苏鲁克袭击事件的报复行动。他们认为，土耳其官员与"伊斯兰国"合谋策划苏鲁克事件。</p>
+<p>
+<b>德防长 欢迎土耳其加入打击"伊斯兰国"</b></p>
+<p>
+德国国防部长冯德莱恩对土耳其加入
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711">军事打击"伊斯兰国"</a>的做法表示赞赏。这位基民盟政治人物对《图片报》表示："该地区的各国也加入打击'伊斯兰国'恐怖份子的行列，并且跨越教派差异共同反对野蛮恐怖主义，这意义重大。"冯德莱恩称，针对"伊斯兰国 "的斗争"异常严峻"，并将长期持续。德国将通过支持伊拉克库尔德武装的方式继续参与其中。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/17518868" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17518868_401,00.jpg" alt="Ursula von der Leyen in Kahramanmaras 25.03.2014" title="冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队"></a>
+<p>冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队</p>
+</div>
+<p>配备两套爱国者防空导弹系统的德国联邦国防军部队此前进驻土耳其卡拉曼马拉斯（Kahramanmaras），旨在保护该北约盟国免受可能来自叙利亚的导弹攻击。该部队共有400名士兵。当地距离土叙边境约100公里。德国部队迄今为止尚未投入战斗。"尽管如此我们非常仔细地审视当地局势"，冯德莱恩强调。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4Rh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊向IMF正式提出新一轮援助申请</a>
 </h2>
 <p>
@@ -795,59 +893,6 @@ rechts
 "2013年8月，习近平指示要'夺回网络阵地'。一个月之后，最高法院表示，谣言被转发500次或者被阅读5000次，传谣者可以被判最高3年监禁。至于究竟什么是'谣言'，则没有明确定义。这份工作显然还是由党来根据具体情况灵活掌握。"</p>
 <p>
 文章指出，在习近平治下，"互联网的管理被提升到了国家领导层的高度。短短几年前，政府负责网络问题的官员还承认他们对互联网不甚了解。而在今天，这种情况不会再发生。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3wC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其与“伊斯兰国”发生交火</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）土耳其官方一名代表对路透社表示，"伊斯兰国"武装分子从叙利亚境内向土耳其边境开火，造成土军士兵一死一伤。土耳其军队随后开火还击。也有其他来源的报道称，交火还造成另外4人受伤。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18604724/18604002" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18604002_404,00.jpg" alt="Türkei Diyarbakir Angriff auf Polizisten" title="迪亚巴克尔一名警察被枪杀。"></a>
-<p>迪亚巴克尔一名警察被枪杀。</p>
-</div> <p>
-<b>土耳其东南边境局势紧张</b></p>
-<p>
-在土耳其东南部的省会城市迪亚巴克尔，当天一名警察遭到枪杀。袭击还造成另外一人受伤。而在周三晚间，靠近叙利亚边境的杰伊兰珀纳尔市也有两名警察被杀害。库尔德工人党表示，他们发动了这些袭击，其目的是对小镇苏鲁克发生的袭击事件进行报复。</p>
-<p>
-本周一发生在苏鲁克的自杀式袭击事件共造成32人死亡。土耳其当局猜测，袭击者是一个20岁左右的库尔德人，此人去年加入了叙利亚境内一个和"伊斯兰国"有关联的组织。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E5%90%8D%E5%B9%B4%E8%BD%BB%E7%94%B7%E5%AD%90%E7%9A%84is%E8%8B%B1%E9%9B%84%E6%A2%A6/a-18572522" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一名年轻男子的IS"英雄梦"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他希望自己成为人人敬佩的英雄。带着这个想法，一名在德国出生的年轻男子远赴叙利亚参加了战斗。回到德国之后他面临着涉嫌加入恐怖组织的指控。在法庭上，他回忆了在恐怖组织"伊斯兰国"（IS）据点的生活。 (09.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>加强边境安保</b></p>
-<p>
-苏鲁克袭击事件之后，土耳其当局打算加强叙土边境的安防措施。叙利亚土耳其边境全长900公里，其中150公里将修建围墙。一名政府官员对路透社表示，围墙可以随时按需拆除，并且易地重建。在部分边境区域还将部署探照灯。土耳其军方消息称还将挖设365米长的壕沟。目前，该国大约90%的侦察飞机以及无人飞机都已经部署到叙土边境，边境地区已有约2万名士兵驻守。</p>
-<p>
-"伊斯兰国"武装分子目前已经控制了叙利亚边境一侧的部分土地。土耳其政府也因此被指责没能及时采取有效的边境安保措施。据估计，近年来已经有数千名外国人偷越叙土边境进入叙利亚，加入极端组织"伊斯兰国"。而位于土耳其东南部的库尔德族人则指责土耳其政府暗中支持"伊斯兰国"，从而能够削弱库尔德人的势力。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
