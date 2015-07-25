@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_us_armedcivilians" target="bbc-mirror">美国军方劝诫民众不要在征兵站武装巡逻</a>
+</h2>
+<p>美国五角大楼敦促美国民众不要在征兵中心外进行武装巡逻。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_update" target="bbc-mirror">奥巴马“省亲行”首日日程马不停蹄</a>
+</h2>
+<p>到访父亲祖国的美国总统奥巴马结束了安排繁紧的首日访问肯尼亚日程。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
 </h2>
 <p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非“省亲” 鼓励中国投资</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
 <p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_jpwar_orphans_posterity" target="bbc-mirror">特写：身为战争孤儿后代的东京机场清洁工</a>
-</h2>
-<p>新津春子是二战后日本遗留在中国的战争孤儿的父亲和中国人母亲的其中一个孩子，新津春子被日本官方电视台NHK介绍为“日本第一清扫工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150724_vd_earth_2_kepler" target="bbc-mirror">视频：开普勒望远镜探测同地球类似的行星</a>
-</h2>
-<p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
