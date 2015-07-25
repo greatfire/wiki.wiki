@@ -63,7 +63,7 @@
 </h2>
 <p>夺得过六枚奥运会金牌的牙买加短跑飞人尤塞恩·博尔特在沉寂一段时间之后，在国际田联钻石联赛伦敦站比赛中夺得100米冠军，为下个月在北京进行的田径世锦赛做好准备。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_journalist_arrest" target="bbc-mirror">台北市长柯文哲为反课纲事件拘捕记者道歉</a>
 </h2>
