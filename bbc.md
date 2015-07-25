@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马敦促肯尼亚努力打击腐败，而当他谈及同性恋权益时，肯尼亚总统肯塔雅明确表示不认同。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_us_armedcivilians" target="bbc-mirror">美国军方劝诫民众不要在征兵站武装巡逻</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国国家打击犯罪调查局（NCA）表示，外国罪犯通过购买房产洗钱，推升英国房价。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_peking_university_match" target="bbc-mirror">陆台学生篮球赛打架收场引发口水战</a>
 </h2>
