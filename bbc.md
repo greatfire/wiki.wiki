@@ -27,7 +27,7 @@
 </h2>
 <p>IMF副总裁、原花旗银行总裁和美国财政部官员利普顿承诺：IMF改革——总裁人选将不再局限于欧洲人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_london_property_criminals" target="bbc-mirror">“外国罪犯势力洗钱”抬高英国房价</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_china_tang_jing_ling_wife" target="bbc-mirror">唐荆陵太太：审讯过程检控方理据不足</a>
 </h2>
