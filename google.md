@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.randomk.org/"
+                <!-- <td><a href="http://77jiasu.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://77jiasu.com/">http://77jiasu.com/</a></li>
     <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
     </ul>
