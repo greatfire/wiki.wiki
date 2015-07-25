@@ -21,7 +21,7 @@
 </h2>
 <p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
