@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4U2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马回老家不忘经济、反恐议题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间7月24日晚，美国总统奥巴马抵达肯尼亚。媒体对奥巴马的此次访问进行跟踪报道，并将焦点聚集在奥巴马在肯尼亚的家人。不过，美国政府强调，总统此次访问的目的是要突出肯尼亚与美国的关系。奥巴马议程聚焦贸易和反恐战略。</p>
+<p>
+周六（7月25日），肯尼亚和美国讨论如何打击与基地组织有密切联系的极端组织"青年党"（al-Shabab）。2013年，"青年党"在内罗毕梅龙镇购物中心制造了爆炸案，造成67人死亡。不久前，该极端组织还杀害了索马里边界附近一所大学的148名学生和老师。</p>
+<p>
+奥巴马还计划在当地举行的全球企业家峰会上进行演说，届时将有超过200名美国投资者与会。稍后，奥巴马还将与肯尼亚总统肯雅塔（Uhuru Kenyatta）举行会谈。肯雅塔曾被控为2007年肯尼亚大选后发生血腥暴力浪潮负责。但国际刑事法庭2014年12月以证据不足为由撤销对他的反人类罪指控。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606822/18606634" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18606634_401,00.jpg" alt="Barack Obama in Kenia mit Halbschwester Auma Obama" title="奥巴马和同父异母的妹妹奥玛"></a>
+<p>奥巴马和同父异母的妹妹奥玛</p>
+</div> <p>
+<b>2006年曾到访肯尼亚</b></p>
+<p>
+被称为"回家之旅"的奥巴马周五晚一下飞机便受到了肯尼亚民众的热烈欢迎。之后奥巴马与其家族成员共进晚餐。</p>
+<p>
+在奥巴马下榻的内罗毕的一家酒店，总统见到了父亲的继母萨拉"奶奶"（Sarah）。其中还有奥巴马同父异母的妹妹奥玛（Auma Obama）及30多个家族成员共同出席了当晚的家庭晚宴。</p>
+<p>
+奥玛在接受美国有线电视CNN的采访时说，"如果父亲还活着，看到他的儿子奥巴马成为美国总统一定会感到十分骄傲，会说，'做的很棒！'...."</p>
+<p>
+2006年，奥巴马作为参议员访问过肯尼亚。此次，他首次以总统身份访问肯尼亚。之后，奥巴马还将访问埃塞俄比亚。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G4Ie?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍用另类公关为新《安保法》造势</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）安倍的支持率曾一度达到60%。不过随着他改变日本战后安全政策，支持率出现下跌。上个星期，
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757">新《安保法》得到批准</a>，这项法案准许日本自卫队在特定情况下参与海外军事行动，保护盟国。这项法案得到通过后，安倍的不满意率上升到50%。</p>
+<p>
+安倍2012年12月胜选后曾经誓言要恢复日本经济。而今，他面对民众的抗议和质疑，大部分选民不理解他的安全政策，或者是感觉这会带来危险并且违反日本的和平宪法。</p>
+<p>
+有人认为安倍已经不再镇定自若。安倍所在的自民党（LDP）一名消息人士表示："支持率数据看起来并不乐观，我觉得，他们（安倍核心圈子）开始紧张不安。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606116/18589265" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18589265_404,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="新安保法案在日本引发抗议浪潮（摄于2015年7月16日）"></a>
+<p>新安保法案在日本引发抗议浪潮（摄于2015年7月16日）</p>
+</div>
+<p>这个月，自民党发布了一段动画片，其中， "Q版"日本前防卫政务官佐藤正久与一名高中女生民利在火车上聊天。佐藤正久向她保证，这个变化是必须要做出的，但是不会增加战争风险。他问道："你知道吗，有国家把导弹指向日本。如果他们发射导弹我们怎么办呢？"民利说："嗯？他们会发射导弹？不，不！请保护我们！"</p>
+<p>
+此外，这段动画片也出现了一段美国舰船冒着炮火援救一对日本母子的故事。去年安倍在一场新闻发布会上曾提及此事。</p>
+<p>
+安倍也积极利用网络渠道，在自民党网页公布的视频片断中，他设计了一个假想的事件来比喻集体自卫权，在这个事件中，"朋友麻生太郎"（日本财务大臣）挺身保护被恶霸欺负的安倍--结果自己遭到了殴打。</p>
+<p>
+安倍晋三表示，新的法律将允许他保护麻生太郎。</p>
+<p>
+反对派议员发出批评，认为安倍以高高在上的姿态对选民说话。</p>
+<p>
+本周一（7月20日），安倍出现在一个电视节目上，他带了一组模型：一幢美国房子冒起烟火，假火蔓延到一栋小型美国建筑，一栋日本房子面临被火势吞噬的危险。这个时候，安倍一边把烟火灭掉，一边说道，日本"消防员"帮助扑灭了大火。</p>
+<p>
+不过有些日本网民对他的说法并不买账，这次亮相招致不少嘲笑。</p>
+<p>
+安倍称，为应对日益增长的地区威胁，日本防卫政策的改变至关重要，他会继续推动。在周一的节目上他说："我们不是在为了赢得支持才搞政治，而是在获得支持的同时，做需要做的事情。"</p>
+<p>
+日本参议院或会在下个星期就新《安保法》启动辩论程序。假如参议院未能在60天內表决，法案会回到众院，执政联盟能凭借众议院三分之二议席的优势最终把法案付诸实施。</p>
+<p>
+消息人士透露，自民党内存有不满情绪，但是人们都保持沉默。这种情形可能会出现改变，有专家表示，自民党明年将会把重心放在赢得参议院大选上。如果安倍的支持率继续下降，可能在9月选举党魁时迎来与其竞争的挑战者。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其继续空袭“伊斯兰国”武装</a>
 </h2>
 <p>
@@ -236,7 +310,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长为德中法治国家对话辩护</a>
 </h2>
@@ -808,94 +882,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3zj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">财新首发中国制造业PMI初值 降至逾一年新低</a>
-</h2>
-<p>
-<p>
-（德国之声中文网) 财新传媒/Markit周五（7月24日）公布"财新中国制造业采购经理人指数(PMI)预览"，中国7月制造业PMI初值降至48.2，为15个月以来最低位，且连续五个月处于荣枯线下方。上月终值为49.4。这一以100点为最高水平的经济指数的分界线位于50点。</p>
-<p>
-六月底财新传媒官方宣布获得Markit公司编制的采购经理人指数在中国的冠名权。8月起，汇丰（HSBC）中国PMI正式更名为财新中国PMI。周五公布的是7月的初值，是根据样本的85-90%的统计结果发布的。终值将于8月3日发布。</p>
-<p>
-从分项数据看，制造业产出分项指数降低速度加快，跌至16个月以来的最低水平。新订单和新出口订单均有所回落。雇员指数继续下降。</p>
-<p>
-中国一季度GDP同比增长7%，是全球经济危机以来的最低增速。</p>
-<p>
-美联社指出，最新的数据凸现中共的复杂任务：在减少对贸易和投资的依赖的同时保持经济增长。前些年，贸易和投资使中国的经济蓬勃发展。现在他们想依靠较慢、但更具有持续性的国内消费发展经济。</p>
-<p>
-财新的报告显示，虽然近来当局采取了不少扶助措施，经济依旧很难恢复。经济呈现快速下降趋势后，去年11月以来，北京四次降息，向建筑施工行业注入大量资金。</p>
-<p>
-凯投宏观(Capital Economics)经济学家普里查德(Julian Evans-Pritchard)表示："我们认为，近期政策宽松尚未完全体现在较强劲的经济活动中，预计决策者们将对通过提供更多采取措施对经济疲软迹象作出回应，以防止经济增长动能进一步下滑。</p>
-<p>
-路透社报道称，方正证券首席宏观分析师郭磊倾向于从更直观一些的高频数据判断，指出7月数据没有理由比6月差那么多，预计三四季度经济将处于一轮弱复苏脉冲中。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G3t3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一本护照不代表旅行自由</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%B6%E9%9A%94%E5%9B%9B%E5%B9%B4-%E8%89%BE%E6%9C%AA%E6%9C%AA%E9%87%8D%E6%96%B0%E9%A2%86%E5%9B%9E%E6%8A%A4%E7%85%A7/a-18599124" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">时隔四年 艾未未重新领回护照</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国当局周三向艺术家艾未未发还了其护照。艾未未的一名发言人也向媒体证实了这一消息。艾未未本人也在社交网站Instagram上贴出了一张他手持护照的照片。 (22.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%8D%B3%E6%AD%BB%E7%A3%95%E4%B8%AD%E5%9B%BD%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%84%E5%A2%83%E6%81%B6%E5%8C%96/a-18580990" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权即“死磕”？中国维权律师处境恶化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国维权律师这个团体正在遭受规模空前的打压，同时被官媒描述为胆大、无赖的“死磕派”。有观察组织担心中国当局或要“除掉整个社群”，“大赦国际”等则呼吁本周访华的德国副总理对被捕者进行声援。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E6%89%93%E5%8E%8B%E5%AA%92%E4%BD%93%E8%80%85%E4%BB%95%E9%80%94%E7%95%85%E9%80%9A/a-18592790" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：打压媒体者仕途畅通</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南方周末新年献词事件抗议对象庹震调任中宣部副部长。时评人长平认为，这是当局强化舆论控制的又一个例证。 (17.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网) 德国乌尔姆市出版的<b>《西南新闻报》</b>以"又一次萌生希望"为题，评论了艾未未重新拿回了他的护照一事。文章指出，艾未未手持中国护照的自拍照，不仅仅让艺术界松了一口气。</p>
-<p>
-"自从艾未未2011年被当局拘捕81天之后，就不时有消息称，这名57岁的艺术家将前往西方国家参加某个艺术展开幕式或者某场电影的首映式。就在不久前，'大赦国际'组织还曾希望能够在五月底向艾未未本人颁发'良心大使'年度人权奖。不过这一希望最终落空。现在，希望又一次萌生了，而且看上去比以前几次更可靠。艾未未有望前去柏林艺术大学，在他的护照被收走前，他就已经被任命为该校客席教授；艾未未还有望去伦敦皇家艺术学院参加其大型个人艺术展的开幕式。不过，人权组织警告称，拿回护照并不意味着真正的旅行自由。"</p>
-<p>
-文章作者最后写道："尽管这名倔强的政府批评者与当局间的关系近期有所缓和--这并不是指责艾未未态度软化或改变了立场--但是其他人权捍卫者受到的压力却急剧加大了。就在最近，200多人遭到了拘捕或者约谈。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18604529/17500047" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17500047_404,00.jpg" alt="Sina Weibo China Konzern Gruppe Marketing "></a>
-
-</div> <p>
-周四出版的<b>《时代周报》</b>则注意到了中国近年来对互联网舆论的管制日渐收紧。文章以"我们的网络很干净"为题，指出互联网一度成为中国社会迈向自由的希望，但以习近平为首的中国领导层却让这个梦想破灭。</p>
-<p>
-作者首先将2011年温州铁路追尾事故与今年长江游轮沉没事故进行了一番比较，指出在2011年的事故中，社交媒体对打破宣传机关的压制起到了重大作用，以至于那些平常畏手畏脚的纸媒也敢于拒绝刊登上级宣传机关要求发布的文章，并在版面的相应位置"开天窗"。网民的力量迫使焦头烂额的官员说出"不管你信不信，我反正是信了"这样的话。而在四年后的2015年，长江游轮沉没事故之后，网络舆论被当局精心引导，绝不会出现对当局问责的声音。党媒还广泛转载某博客作者的观点，认为没有任何其他国家能有决心和能力，通过调整三峡水量来协助救援。</p>
-<p>
-作者问道："在这两场事故之间，究竟发生了什么？连续数年，中国民众都能够在新浪微博上公开讨论那些从前不可能谈及的话题。这其中包括贪污腐败、滥用职权、社会不公等现象。网民们争相清点官员佩带的高档手表。而政府当局则首次感觉站到了好奇而充满批判的公众的对立面。"</p>
-<p>
-"2013年8月，习近平指示要'夺回网络阵地'。一个月之后，最高法院表示，谣言被转发500次或者被阅读5000次，传谣者可以被判最高3年监禁。至于究竟什么是'谣言'，则没有明确定义。这份工作显然还是由党来根据具体情况灵活掌握。"</p>
-<p>
-文章指出，在习近平治下，"互联网的管理被提升到了国家领导层的高度。短短几年前，政府负责网络问题的官员还承认他们对互联网不甚了解。而在今天，这种情况不会再发生。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
