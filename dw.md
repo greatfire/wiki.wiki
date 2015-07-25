@@ -17,6 +17,120 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其左打“伊斯兰国”右攻“库尔德工人党”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其外长达武特奥卢（Ahmet Davutoglu）周六对外界表示，该国空军已经针对叙利亚境内的“伊斯兰国”势力和伊拉克北部库尔德武装发动第三波空袭。他强调，土耳其将会持续军事行动，直到扫清威胁。<br></p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：空袭“伊斯兰国”有成效</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美方表示，自国际空袭开始，“伊斯兰国”武装组织已经丢掉了其在伊拉克控制地盘的25%到30%。在叙利亚，形势则有所不同。 (14.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党领袖奥贾兰呼吁和解</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他自己仍在狱中，却从牢房里发出了和平呼吁：库尔德工人党领袖奥贾兰宣布开启“新时代”。上万库尔德人则在德国示威游行，支持和平民主。 (21.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9B%9F%E5%86%9B%E7%A9%BA%E8%A2%ADis-%E5%8D%B4%E8%87%B4%E6%95%B0%E5%8D%81%E5%90%8D%E5%B9%B3%E6%B0%91%E4%B8%A7%E7%94%9F/a-18425022" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盟军空袭IS 却致数十名平民丧生</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自美国为首的盟军在叙利亚对“伊斯兰国”展开空袭以来，还从未造成如此严重的平民伤亡。这是空袭中的失误？还是极端分子在拿平民作为挡箭牌？ (02.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>他在安卡拉表示，已经发出第三波攻击令，空中和地面行动均已展开。<br>
+达武特奥卢表示，占领叙利亚北部地区的“伊斯兰国”势力被清除后，该地区将成为“安全区”。遭到驱逐的民众将在那里得到重新安置。</p>
+<p>
+此前媒体报道称，土耳其空军战斗机周六（7月25日）再次针对叙利亚境内的"伊斯兰国"圣战组织发动空袭。CNN土耳其频道和NTV报道称，多架F16战斗机从位于该国东南部的迪亚巴吉尔（Diyarbakir）空军基地起飞执行该项使命。</p>
+<p>
+周五凌晨土耳其便对叙利亚境内的"伊斯兰国"据点
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164">进行轰炸</a>。这是去年3月"伊斯兰国"势力控制叙利亚大片地区后，土耳其空军首次进入邻国予以打击。外界长期以来批评安卡拉的伊斯兰保守派政府在打击"伊斯兰国"极端分子方面缺乏实际行动。</p>
+<p>
+安卡拉此番政策转变的重要理由是，周一土耳其南部城市苏鲁克遭遇自杀式袭击，造成32人死亡，上百人受伤。"伊斯兰国"被视为要对本次袭击事件负责。土耳其外交部表示，"伊斯兰国"是土耳其"国家安全的最大威胁"。</p>
+<p>
+路透社报道称，土耳其政府向联合国安理会和联合国秘书长潘基文发函称，本次攻击是行使"自卫权"。</p>
+<p>
+该份信件中表示，叙利亚政府"显然既无能力也无意愿"制止从该国境内发出的针对土耳其的威胁。</p>
+<p>
+
+</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/18605312" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18605312_401,00.jpg" alt="Türkei Istanbul Razzia IS Terrorismus Terror " title="土耳其在全境搜捕“恐怖组织”成员"></a>
+<p>土耳其在全境搜捕“恐怖组织”成员</p>
+</div>
+<p>空袭库尔德工人党</p>
+<p>
+达武特奥卢周六同时透露，在土耳其全国境内进行的搜查行动中逮捕590名疑似“伊斯兰国”和库尔德武装成员。</p>
+<p>
+另据库尔德工人党（PKK）表示，土耳其空军同时对位于伊拉克北部的该组织军事基地发动打击。 该党发言人对法新社表示，土军轰炸了位于靠近土耳其边界库尔德自治区的五个目标。土耳其政府也已经确认这一消息。</p>
+<p>
+前分离主义组织库尔德工人党和土耳其之间的冲突已经持续超过30年，导致数万人丧生。双方目前都尝试
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319">推动和平进程</a>，但频频遭遇障碍。2012年，土耳其总统埃尔多安与库尔德人展开和平谈判，但此后由于双方之间充满不信任感，对话陷于胶着状态。2013年3月，库尔德工人党呼吁实现停火，但最终破裂。本周三，库尔德工人党表示在塞兰皮纳尔（Ceylanpinar）枪杀两名警察。该党表示，此举只是对苏鲁克袭击事件的报复行动。他们认为，土耳其官员与"伊斯兰国"合谋策划苏鲁克事件。<br>
+土耳其针对库尔德地区展开空袭后，库尔德工人党发言人表示，与安卡拉之间的停战协议已经毫无意义。</p>
+<p>
+<b>德防长 欢迎土耳其加入打击"伊斯兰国"</b></p>
+<p>
+德国国防部长冯德莱恩对土耳其加入
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711">军事打击"伊斯兰国"</a>的做法表示赞赏。这位基民盟政治人物对《图片报》表示："该地区的各国也加入打击'伊斯兰国'恐怖份子的行列，并且跨越教派差异共同反对野蛮恐怖主义，这意义重大。"冯德莱恩称，针对"伊斯兰国 "的斗争"异常严峻"，并将长期持续。德国将通过支持伊拉克库尔德武装的方式继续参与其中。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/17518868" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17518868_401,00.jpg" alt="Ursula von der Leyen in Kahramanmaras 25.03.2014" title="冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队"></a>
+<p>冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队</p>
+</div>
+<p>配备两套爱国者防空导弹系统的德国联邦国防军部队此前进驻土耳其卡拉曼马拉斯（Kahramanmaras），旨在保护该北约盟国免受可能来自叙利亚的导弹攻击。该部队共有400名士兵。当地距离土叙边境约100公里。德国部队迄今为止尚未投入战斗。"尽管如此我们非常仔细地审视当地局势"，冯德莱恩强调。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G3ih?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">辩护律师：唐荆陵等煽顛案被定罪的可能极大</a>
 </h2>
 <p>
@@ -877,47 +991,6 @@ rechts
 徐冰曾旅居美国多年，他曾担任中央美院副院长。他的知名代表作包括《天书》、《凤凰》。根据“纽约时报”去年2月的相关报道，徐冰作品《天书》用活体印刷的方法，创造了几千个没人能看懂的伪汉字。</p>
 </div>
 </div>
-</div>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2B4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：十示系列</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）画作《十示2007-10》创作于2007年（见上图），在杜伊斯堡的MKM库珀斯米尔勒当代艺术博物馆（MKM Museum Küppersmühle Duisburg）展出。</p>
-<p>
-丁乙的巨幅抽象画系列《十示》已经画了二十多年。上个世纪80年年代，丁乙创作了“《十示》系列的第一幅作品。他受到了印刷品符号“十”的启示进行创作。90年代，《十示》有了新的变化，作品里的色彩和构图都较以前有了很大的改观。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18597958/18603921" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18603921_401,00.jpg" alt="Kunst vom Maler Ding Yi" title="巨幅作品《十示2013-B2》尺寸为320 x 364 cm，展出于杜塞尔多夫的北威州论坛美术馆"></a>
-<p>巨幅作品《十示2013-B2》尺寸为320 x 364 cm，展出于杜塞尔多夫的北威州论坛美术馆</p>
-</div>
-<p>作家沈嘉禄在其博客上把丁乙的《十示》”称为“十示密码”：“丁乙的画与他的名字一样很容易被人记住。他的名字极简，总共只有三划。画也极简，横七竖八，似乎妇孺皆能。但丁乙的“十示”有一种神秘感，使稍具艺术经验的观众会想得很多很远，并试图去破解它们的密码。”</p>
-<p>
-丁乙毕业于上海大学美术学院。他被认为是中国抽象派画家的先驱者之一。根据百度百科，丁乙是首位为知名品牌爱玛仕设计丝巾的中国设计师。他的作品曾在威尼斯双年展（1993）中展出。</p>
-<p>
-丁乙工作室表示，“十”字以及变体的“X”是这位艺术家主要的视觉符号，用以超越和对抗当时中国典型的政治、社会寓言绘画。从80 年代后期开始，他将这一标志作为结构和理性的代表，以及反映事物本质的图像表现的代名词。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18597958/18597982" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18597982_401,00.jpg" alt="China Maler Ding Yi" title="艺术家丁乙"></a>
-<p>艺术家丁乙</p>
-</div>
-<p>对他来说，作品不仅是过度、噪音、混乱和困惑在画布上的表现，也与他生活的城市上海所具有的刺激与特征息息相关。根据“中国艺术网”消息，去年上海泛华秋季艺术品拍卖会上，丁乙的《十示96-38》以263万元拍出。</p>
-<p>
-"中国8" MKM库珀斯米尔勒当代艺术博物馆展区90秒近距离接触</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/-RDbtzzkrWY" frameborder="0" allowfullscreen></iframe></div> </div>
-<div>
 </div>
 
 </p>
