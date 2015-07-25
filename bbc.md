@@ -75,13 +75,13 @@
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋期间盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非省亲 “鼓励”中国投资</a>
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋之余盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
