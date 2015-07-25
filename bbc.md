@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
