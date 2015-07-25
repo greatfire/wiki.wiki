@@ -77,6 +77,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">吉普软件恐被黑 在美召回140万</a>
+</h2>
+<p>菲亚特·克莱斯勒公司的吉普品牌越野车被查出有被黑客攻击安全隐患后，母公司在美召回140万辆。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
 </h2>
 <p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
 </h2>
 <p>1989天安门学运领袖吾尔开希宣布参加2016台湾立法委员选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_analysis_china_stocks" target="bbc-mirror">分析：A股回归理性 “粗暴”救市无奈</a>
-</h2>
-<p>在北京强力救市遭国际批评同时，也有分析认为“粗暴”救市实属中国特色的无奈之举……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
