@@ -21,7 +21,7 @@
 </h2>
 <p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>夺得过六枚奥运会金牌的牙买加短跑飞人尤塞恩·博尔特在沉寂一段时间之后，在国际田联钻石联赛伦敦站比赛中夺得100米冠军，为下个月在北京进行的田径世锦赛做好准备。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_journalist_arrest" target="bbc-mirror">台北市长柯文哲为反课纲事件拘捕记者道歉</a>
 </h2>
