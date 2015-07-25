@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_kenya_obama_updated" target="bbc-mirror">奥巴马促肯尼亚反腐 肯塔雅拒同性恋权</a>
+</h2>
+<p>美国总统奥巴马敦促肯尼亚努力打击腐败，而当他谈及同性恋权益时，肯尼亚总统肯塔雅明确表示不认同。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_us_armedcivilians" target="bbc-mirror">美国军方劝诫民众不要在征兵站武装巡逻</a>
 </h2>
 <p>美国五角大楼敦促美国民众不要在征兵中心外进行武装巡逻。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_kenya" target="bbc-mirror">奥巴马抵达肯尼亚开始对东非短暂访问</a>
 </h2>
 <p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_ukraine_communist_parties" target="bbc-mirror">乌克兰禁止共产党参加选举</a>
-</h2>
-<p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
