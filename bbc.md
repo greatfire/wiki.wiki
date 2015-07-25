@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/07/150725_obama_scholarship" target="bbc-mirror">国际纵横：改变了世界的一个奖学金</a>
 </h2>
