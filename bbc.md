@@ -45,13 +45,13 @@
 </h2>
 <p>美国宇航局的开普勒空间望远镜探测到的行星里面有一颗同地球很相近的星球。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_south_korea_envoy_suspect" target="bbc-mirror">韩国逮捕网上威胁谋杀美国大使嫌犯</a>
 </h2>
 <p>韩联社报道，韩国警方逮捕一名在网上威胁谋杀美国驻首尔大使李柏特的男子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>有消息称，中国安邦保险试图从中东豪门手中购入伦敦金融城第一高楼“鹭塔”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
 </h2>
