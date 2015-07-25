@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2El?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦格纳和拜罗伊特音乐节：9个赤裸事实</a>
 </h2>
@@ -289,7 +289,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Rh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊向IMF正式提出新一轮援助申请</a>
 </h2>
