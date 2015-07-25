@@ -120,7 +120,7 @@
 </h2>
 <p>其實，我也反課綱，只要說「roc」還存在的課綱，我就反對。可是，這些「口腔發音障礙弟」到底在反什麼？看http://t.cn/RLXhhLA //@阿不拉桑TW_:泥的黨娘不正是非法暴力推翻政府奪取政權的嗎……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3868409513608150" target="freeweibo-mirror">SPAM 我的个天哪！</a>
 </h2>
