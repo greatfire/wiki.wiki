@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
+</h2>
+<p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
+</h2>
+<p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_china_tang_jing_ling_wife" target="bbc-mirror">唐荆陵太太：审讯过程检控方理据不足</a>
 </h2>
 <p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
 </h2>
 <p>《泰晤士报》周五（7月24日）刊登杰尔姆·斯塔基的文章和分析说，美国总统奥巴马的东非之行的目的是与中国在非洲竞争影响力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_iv_china" target="bbc-mirror">奥巴马接受BBC专访谈中国对非援助</a>
-</h2>
-<p>奥巴马欢迎中国对非洲援助，但表示必须推广美国在非洲的价值观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
-</h2>
-<p>普通话版莎翁经典戏剧《理查三世》本周在伦敦莎士比亚环球剧场上演，导演王晓鹰接受BBC专访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
