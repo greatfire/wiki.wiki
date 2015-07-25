@@ -45,7 +45,7 @@
 </h2>
 <p>英国在线播放音乐需求飙升，首次在一周内突破5亿次。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150725_analysis_imf_reform_china" target="bbc-mirror">IMF承诺 总裁人选不再限自欧洲</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾金门金城杯篮球邀请赛，北京大学与台湾艺术大学球员发生冲突，掀起中台网友骂战。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
 </h2>
