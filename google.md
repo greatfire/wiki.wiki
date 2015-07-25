@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.zyz.me/"
+                <!-- <td><a href="https://hk.g.net.co/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
     <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     </ul>
