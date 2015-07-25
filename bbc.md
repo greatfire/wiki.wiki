@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_journalist_arrest" target="bbc-mirror">台北市长柯文哲为反课纲事件拘捕记者道歉</a>
+</h2>
+<p>台湾周四（23日）晚上几十名中学生及民众闯入教育部，抗议教育部推行新的历史课纲，台北市长柯文哲在个人脸书专页上为警方逮捕记者一事道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_louisiana_shooter" target="bbc-mirror">路易斯安那枪击案凶手“有暴力史”</a>
 </h2>
 <p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>乌克兰决定禁止共产党参加选举。在这之前，乌克兰年初时颁布了四项法律，其中包括禁止使用共产党的名称和标记。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_jpwar_orphans_posterity" target="bbc-mirror">特写：身为战争孤儿后代的东京机场清洁工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_wenzhou_terrors_suspect" target="bbc-mirror">浙江温州官方称警方抓获2名“暴恐分子”</a>
 </h2>
 <p>中国浙江温州市新闻办官方微博“温州发布”周五称，温州公安机关在周五凌晨抓获2名“暴恐分子”，并查获爆炸物及刀具等凶器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_student_protest" target="bbc-mirror">台湾学生抗议修改课纲 警方逮捕多人</a>
-</h2>
-<p>周四（23日）深夜，台湾发生学生与警方冲突事件。“反黑箱课纲行动联盟”成员聚集抗议教育部草率决定“微调”高中历史课纲。成员在求见教育部长未果后，强行进入部长室，警方破门将学生上铐带走，现场记者也被带往警局侦讯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
