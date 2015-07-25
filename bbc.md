@@ -81,7 +81,7 @@
 </h2>
 <p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
 </h2>
