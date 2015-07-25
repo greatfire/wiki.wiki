@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_music_streaming" target="bbc-mirror">英国音乐在线播放量突破每周五亿</a>
+</h2>
+<p>英国在线播放音乐需求飙升，首次在一周内突破5亿次。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150725_analysis_imf_reform_china" target="bbc-mirror">IMF承诺 总裁人选不再限自欧洲</a>
+</h2>
+<p>IMF副总裁、原花旗银行总裁和美国财政部官员利普顿承诺：IMF改革——总裁人选将不再局限于欧洲人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_london_property_criminals" target="bbc-mirror">“外国罪犯势力洗钱”抬高英国房价</a>
 </h2>
 <p>英国国家打击犯罪调查局（NCA）表示，外国罪犯通过购买房产洗钱，推升英国房价。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_singapore_us_north_korea_blacklist" target="bbc-mirror">新加坡公司因涉嫌与朝鲜合作上美黑名单</a>
 </h2>
 <p>美国把一家在新加坡的航运公司列入黑名单上，原因是该公司受到支持向北朝鲜运送走私武器的指控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_uk_anbang_city_heron" target="bbc-mirror">英媒：安邦保险竞购伦敦金融城第一楼</a>
-</h2>
-<p>有消息称，中国安邦保险试图从中东豪门手中购入伦敦金融城第一高楼“鹭塔”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_taiwan_election_wuer" target="bbc-mirror">六四学运领袖吾尔开希宣布竞选台湾立委</a>
-</h2>
-<p>1989天安门学运领袖吾尔开希宣布参加2016台湾立法委员选举。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
