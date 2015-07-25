@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_london_property_criminals" target="bbc-mirror">“外国罪犯势力洗钱”抬高英国房价</a>
+</h2>
+<p>英国国家打击犯罪调查局（NCA）表示，外国罪犯通过购买房产洗钱，推升英国房价。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_peking_university_match" target="bbc-mirror">陆台学生篮球赛打架收场引发口水战</a>
+</h2>
+<p>台湾金门金城杯篮球邀请赛，北京大学与台湾艺术大学球员发生冲突，掀起中台网友骂战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
 </h2>
 <p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非“省亲” 鼓励中国投资</a>
+</h2>
+<p>到访父亲故里的美国总统奥巴马在聚会亲朋期间盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -45,13 +63,13 @@
 </h2>
 <p>台湾周四（23日）晚上几十名中学生及民众闯入教育部，抗议教育部推行新的历史课纲，台北市长柯文哲在个人脸书专页上为警方逮捕记者一事道歉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_louisiana_shooter" target="bbc-mirror">路易斯安那枪击案凶手“有暴力史”</a>
 </h2>
 <p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">中国河北省委书记成十八大后首位落马书记</a>
 </h2>
 <p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150724_china_hebei_provincial_zhoubenshun" target="bbc-mirror">河北省委书记周本顺落马 疑涉周永康案</a>
-</h2>
-<p>周五（7月24日），河北省委书记周本顺被查，成为中共十八大后落马的首位在任省委书记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_swift_china" target="bbc-mirror">美国歌星斯威夫特赝品充斥中国市场</a>
-</h2>
-<p>美国歌星斯威夫特在中国促销，但赝品和专辑名可能都会成为困扰她的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150724_press_review" target="bbc-mirror">英媒：“奥巴马非洲之行旨在减小中国影响力”</a>
-</h2>
-<p>《泰晤士报》周五（7月24日）刊登杰尔姆·斯塔基的文章和分析说，美国总统奥巴马的东非之行的目的是与中国在非洲竞争影响力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
