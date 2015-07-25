@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_china_tang_jing_ling_wife" target="bbc-mirror">唐荆陵太太：审讯过程检控方理据不足</a>
+</h2>
+<p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
 </h2>
 <p>夺得过六枚奥运会金牌的牙买加短跑飞人尤塞恩·博尔特在沉寂一段时间之后，在国际田联钻石联赛伦敦站比赛中夺得100米冠军，为下个月在北京进行的田径世锦赛做好准备。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150724_shakespeare_richard3_chinese" target="bbc-mirror">普通话版《理查三世》登陆伦敦莎翁环球剧场</a>
 </h2>
 <p>普通话版莎翁经典戏剧《理查三世》本周在伦敦莎士比亚环球剧场上演，导演王晓鹰接受BBC专访。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150724_fooc_california_peaches" target="bbc-mirror">记者来鸿：加州大蜜桃怎么缩水了？</a>
-</h2>
-<p>中央谷是美国的菜篮子、果园子。这名日本移民后裔种的桃子非常好吃。不过近来，桃子日渐瘦身、农场命运堪忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
