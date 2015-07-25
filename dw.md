@@ -113,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4Rh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊向IMF正式提出新一轮援助申请</a>
 </h2>
@@ -895,7 +895,7 @@ rechts
 文章指出，在习近平治下，"互联网的管理被提升到了国家领导层的高度。短短几年前，政府负责网络问题的官员还承认他们对互联网不甚了解。而在今天，这种情况不会再发生。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
