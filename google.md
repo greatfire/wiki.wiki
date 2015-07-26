@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.go2121.com/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
+<li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
     </ul>
