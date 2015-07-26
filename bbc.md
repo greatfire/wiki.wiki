@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
+</h2>
+<p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_philippines_china_buoys" target="bbc-mirror">菲律宾渔民将黄岩岛中国标志浮标拖走</a>
 </h2>
 <p>中国与菲律宾在南海岛屿黄岩岛有主权争议，路透社报道，菲律宾有渔民将有中国标志的浮标由黄岩岛附近海域拖回马尼拉岸边。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>苏格兰首席部长尼古拉·斯特金访问中国，宣布一项价值300万英镑的基金，在中国市场推广苏格兰威士忌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_taiwan_lee_east_china_sea" target="bbc-mirror">台湾朝野反驳李登辉钓鱼台属日言论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150725_analysis_imf_reform_china" target="bbc-mirror">IMF承诺 总裁人选不再限自欧洲</a>
 </h2>
 <p>IMF副总裁、原花旗银行总裁和美国财政部官员利普顿承诺：IMF改革——总裁人选将不再局限于欧洲人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_london_property_criminals" target="bbc-mirror">“外国罪犯势力洗钱”抬高英国房价</a>
-</h2>
-<p>英国国家打击犯罪调查局（NCA）表示，外国罪犯通过购买房产洗钱，推升英国房价。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
