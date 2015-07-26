@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.opengg.cn/"
+                <!-- <td><a href="http://suche.web.de/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
     </ul>
