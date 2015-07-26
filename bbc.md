@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
+</h2>
+<p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_uk_eu_referendum" target="bbc-mirror">英媒：英国或明年6月举行脱欧公投</a>
+</h2>
+<p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
 <p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/07/150725_obama_scholarship" target="bbc-mirror">国际纵横：改变了世界的一个奖学金</a>
 </h2>
 <p>美国总统奥巴马本周末到访肯尼亚——既是其父祖国，也是美国首位黑人总统传奇的起点……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_music_streaming" target="bbc-mirror">英国音乐在线播放量突破每周五亿</a>
-</h2>
-<p>英国在线播放音乐需求飙升，首次在一周内突破5亿次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150725_analysis_imf_reform_china" target="bbc-mirror">IMF承诺 总裁人选不再限自欧洲</a>
-</h2>
-<p>IMF副总裁、原花旗银行总裁和美国财政部官员利普顿承诺：IMF改革——总裁人选将不再局限于欧洲人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
