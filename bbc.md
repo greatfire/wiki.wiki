@@ -45,7 +45,7 @@
 </h2>
 <p>中国与菲律宾在南海岛屿黄岩岛有主权争议，路透社报道，菲律宾有渔民将有中国标志的浮标由黄岩岛附近海域拖回马尼拉岸边。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_china_scotland_whisky" target="bbc-mirror">苏格兰首席部长访华推广特产威士忌</a>
 </h2>
