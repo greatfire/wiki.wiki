@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/science/20150726/cc26cats/" target="nyt-mirror">当心你的猫咪成为野外杀手（英文）</a>
+</h2>
+<p>家猫捕食鸟类等野生动物、威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。（中文网欢迎读者试译本文。）摘要：家猫捕食鸟类等野生动物，从而威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。Jennifer L. McDonald is an ecologist by profession and a cat person by avocation. Some years ago, Tiggy, her ginger-and-white shorthair...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
 </h2>
 <p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。（中文网欢迎读者试译本文。）摘要：用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。At the insistence of federal regulators, Fiat Chrysler is recalling about 843,000 pickup trucks because slamming the door too hard could set off the airbag mea...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>本周四，日本经济新闻社宣布达成协议，将收购英国《金融时报》所在的金融时报集团。原拥有者培生集团将把侧重点放在其核心业务教育出版上。本周四，日本传媒集团日本经济新闻社(Nikkei)宣布达成协议，将以约13亿美元的价格收购《金融时报》(Financial Times)所在的金融时报集团(FT Group)。这份粉色宽幅报纸的英国母公司培生集团(Pearson)将把侧重点放在其核心业务教育出版上。《金融时报》是全球最受尊敬和最有特色的报纸之一。它将被出售的传言已经流传了一段时间。近年来，培生在调整旗下业务，新的领导层淡化了公司对平面媒体业务的长期侧重。对日经而言，收购《金融时报》之举反映了它在更大...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150723/cc23trump/" target="nyt-mirror">美总统候选人特朗普坐拥百亿资产（英文）</a>
-</h2>
-<p>美国总统候选人、商人特朗普日前按竞选规定递交了财务状况报表，显示其个人资产140亿美元，不仅在世界各地拥有多处房产，还大幅持股。（纽约时报中文网邀你试译这篇文章。）                Piotr Redlinski for The New York Times                                摘要：自称“百亿富翁”的美国总统候选人唐纳德·特朗普日前按竞选规定递交了财务状况报表。周三，联邦选举委员会将其公开。商人特朗普拥有个人资产140亿美元，每次演讲收费高达25万美元。他不仅在世界各地拥有多处房产，还大幅持股。他的财务报表的厚度，超过了其他所有候选人。...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>

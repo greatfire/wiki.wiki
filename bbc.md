@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
+</h2>
+<p>中国官方媒体发布消息指，深圳航空ZH9648航班在7月26日凌晨降落广州白云机场过程中有旅客企图破坏机舱设施，被当场制服；央视网称航班曾发布求教信号。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_egypt_newsuezcanal" target="bbc-mirror">埃及苏伊士运河新航道试航成功</a>
 </h2>
 <p>在苏伊士运河新航道下个月正式开通前，埃及在严密的保安措施下完成了新航道的试航工作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">吉普软件恐被黑 在美召回140万</a>
 </h2>
 <p>菲亚特·克莱斯勒公司的吉普品牌越野车被查出有被黑客攻击安全隐患后，母公司在美召回140万辆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
-</h2>
-<p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
