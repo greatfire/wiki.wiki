@@ -27,7 +27,7 @@
 </h2>
 <p>奥巴马在内罗毕说，肯尼亚处于“十字路口”：充满危险、但也有巨大希望。他也是首位访问埃塞俄比亚的在任美国总统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国与菲律宾在南海岛屿黄岩岛有主权争议，路透社报道，菲律宾有渔民将有中国标志的浮标由黄岩岛附近海域拖回马尼拉岸边。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_china_scotland_whisky" target="bbc-mirror">苏格兰首席部长访华推广特产威士忌</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>代表中国二战劳工向日本索赔的律师对BBC中文网表示，他们并未与日本三菱公司达成任何赔偿协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_corruption_hebei" target="bbc-mirror">中共河北省委通报周本顺案再提政治规矩</a>
 </h2>
