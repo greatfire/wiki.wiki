@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_cameron_south_east_asia" target="bbc-mirror">英国首相亚洲行 商讨对付“共同敌人”</a>
+</h2>
+<p>卡梅伦对印尼和马来西亚的访问重在贸易，不过预计将向两国表示英国愿意帮助打击伊斯兰极端主义的行动。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_north_korea_china_kim" target="bbc-mirror">朝鲜领导人金正恩“罕有”向中国志愿军致敬</a>
 </h2>
 <p>朝鲜领导人金正恩在公开演讲中“向中国志愿军烈士表达崇高敬意”，媒体形容情况罕有。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>在苏伊士运河新航道下个月正式开通前，埃及在严密的保安措施下完成了新航道的试航工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_kenya_obama_updated" target="bbc-mirror">奥巴马促肯尼亚反腐 肯塔雅拒同性恋权</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非省亲 “鼓励”中国投资</a>
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋之余盛赞非洲“前进”，并称“鼓励”中国投资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
-</h2>
-<p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
