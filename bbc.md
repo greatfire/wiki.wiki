@@ -39,7 +39,7 @@
 </h2>
 <p>到访父亲祖国的美国总统奥巴马结束了安排繁紧的首日访问肯尼亚日程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
 </h2>
