@@ -57,7 +57,7 @@
 </h2>
 <p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_philippines_china_buoys" target="bbc-mirror">菲律宾渔民将黄岩岛中国标志浮标拖走</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>2015环法自行车赛将进入最后阶段，巴黎当局表示，有人高速驾驶一辆汽车，企图冲向环法自行车赛的一个路障，警方被迫向汽车开枪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_cameron_south_east_asia" target="bbc-mirror">英国首相亚洲行 商讨对付“共同敌人”</a>
 </h2>
