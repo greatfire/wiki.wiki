@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
+</h2>
+<p>2015环法自行车赛将进入最后阶段，巴黎当局表示，有人高速驾驶一辆汽车，企图冲向环法自行车赛的一个路障，警方被迫向汽车开枪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_cameron_south_east_asia" target="bbc-mirror">英国首相亚洲行 商讨对付“共同敌人”</a>
 </h2>
 <p>卡梅伦对印尼和马来西亚的访问重在贸易，不过预计将向两国表示英国愿意帮助打击伊斯兰极端主义的行动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非“省亲” 鼓励中国投资</a>
 </h2>
 <p>到访父亲故里的美国总统奥巴马在聚会亲朋期间盛赞非洲“前进”，并称“鼓励”中国投资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非省亲 “鼓励”中国投资</a>
-</h2>
-<p>到访父亲故里的美国总统奥巴马在聚会亲朋之余盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

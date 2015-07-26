@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4nO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：“非洲的未来掌握在非洲人手中”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马周日上午在内罗毕的室内体育场向该国民众发表演说，为此次历史性访问肯尼亚画上句点。上万名肯尼亚人聚集在内罗毕的体育场，聆听奥巴马的演说。虽然只有受邀的肯尼亚各界代表能进场，但仍阻挡不了许多肯尼亚民众涌向体育馆周围，希望能亲眼目睹美国总统的座车经过。</p>
+
+<p>
+奥巴马在演讲中提到自己的经历，以及肯尼亚自独立后50年来的发展。</p>
+
+<p>
+“作为一国的总统，我视肯尼亚为重要的伙伴。我是以朋友的身份来此，希望肯尼亚能取得成功。”在同父异母的姐姐奥玛（Auma Obama）介绍他出场后，奥巴马向台下获邀的民众发表演说。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18608022/18608105" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18608105_401,00.jpg" alt="Kenia USA Rede Präsident Barack Obama in Nairobi" title="奥巴马7月26日在内罗毕市中心的体育馆发表演说"></a>
+<p>奥巴马7月26日在内罗毕市中心的体育馆发表演说</p>
+</div> 
+
+<p>
+在观众的笑声和掌声中，他描述了自己在上世纪80年代首次前往肯尼亚，当时姐姐开着经常抛锚的老旧大众甲壳虫到机场接机。这一次他则是搭乘总统专机空军一号以及被昵称为“野兽”的总统专车。</p>
+
+<p>
+“谈到肯尼亚的民众，尤其是年轻人，我相信你们能取得的成就没有极限。”但奥巴马也对肯尼亚人表示，建立国家和经济需要的是个人的努力以及肩负责任。</p>
+
+<p>
+针对经常使投资者却步的贪腐问题，奥巴马表示，花在贿赂上的金钱不如被用于支付某人“一天诚实工作的工资”。</p>
+
+<p>
+他指出：“你们能选择发展的道路，但这需要作出一些重要抉择。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18608022/18608122" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18608122_401,00.jpg" alt="Kenia USA Rede Präsident Barack Obama in Nairobi" title="大批肯尼亚民众聚集在体育馆外，期待看见美国总统座车经过"></a>
+<p>大批肯尼亚民众聚集在体育馆外，期待看见美国总统座车经过</p>
+</div> 
+
+<p>
+奥巴马说，挑战依旧存在。他呼吁肯尼亚人，特别是该国未来的领导者，解决贪污腐败问题以及部族冲突，为所有人创造就业机会，改善教育及医疗保健，善待妇女，并且应对恐怖主义构成的威胁。</p>
+
+<p>
+奥巴马谈到肯尼亚面临索马里极端伊斯兰武装分子“青年党”（al-Shabab）的威胁，承诺美国将作为“伙伴”站在肯尼亚的身边。本周六，美方已向该国提供了额外的反恐训练协助和资金援助。</p>
+
+<p>
+2013年，“青年党”对内罗毕的一家高档购物中心发动袭击，今年四月还攻击了该国位于东北部的一家大学。迄今的攻击事件已经造成数百人身亡。肯尼亚的旅游业因此受到重创。</p>
+
+<p>
+奥巴马还表示，希望与非洲强化生意关系。中国在2009年已经取代美国，成为非洲的最大贸易伙伴。</p>
+
+<p>
+奥巴马对体育馆内的民众表示：“非洲的未来掌握在非洲人手中。”</p>
+
+<p>
+在晚间前往埃塞俄比亚访问前，奥巴马将与当地青年进行会谈，并与公民组织领导人见面。奥巴马预定于周日晚间飞抵埃塞俄比亚首都亚迪斯亚贝巴，周一将与该国总理德萨莱尼（Hailemariam Desalegn）会晤。周二启程返美前，奥巴马计划与公民社会代表会面，并造访位于亚迪斯亚贝巴的非洲联盟总部。</p>
+
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4qZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">告别“中国制造” 迎接“中国消费”</a>
 </h2>
 <p>
@@ -1127,67 +1192,6 @@ rechts
 这并非审计人员首次发现极机密的财政部系统存在漏洞。在2008年的审计工作中，检察长办公室发现财政部外国情报网在更新系统时速度缓慢，并且使用"过时的硬件及软件"。</p>
 <p>
 在2014年审计报告内附的一封信件中，美国财政部高级情报官员爱尔兰（S. Leslie Ireland）对检察长办公室的审计结果表示认同。爱尔兰在审计报告出炉约6个月后表示，财政部官员已致力减少安全漏洞，并计划在2015年4月完成这项工作。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Bq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国议员称中国人权状况堪比朝鲜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在周四（7月23日）的一次国会听证会上，美国众议院外交事务委员会资深委员、共和党议员史密斯（Chris Smith）表示，"我们需要政府和总统向中国划定有关人权问题的红线。那里的人权状况由差变得更差。"他说，在侵犯本国公民权利的问题上，中国已滑到了朝鲜的水平。"现在到了联合国应对此发声的时候。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E4%BC%9A%E4%BA%9A%E5%A4%AA%E5%B0%8F%E7%BB%84%E4%B8%BB%E5%B8%AD%E4%B9%A0%E4%B8%8E%E6%B1%9F%E8%83%A1%E6%9C%89%E4%B8%8D%E5%90%8C%E5%93%B2%E5%AD%A6/a-18441520" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国会亚太小组主席：习与江胡有“不同哲学”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>主理亚太事务的美国国会议员邵建隆近日表示，习近平掌权后，中国与美国国会的接触减少，与其历届前任形成鲜明反差。他还认为，中国与香港特区政府指责“外国势力”介入香港民主抗议运动是寻找替罪羊的卸责做法。 (09.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E6%BB%A1%E6%98%AF%E5%88%86%E6%AD%A7%E4%B8%8E%E6%9C%9F%E5%86%80/a-18526766" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略经济对话——满是分歧与期冀</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第七轮中美战略与经济对话将于下周在华盛顿举行，有猜测中国资本市场开放可能成为对话重头戏。美国表示，两国在重要领域的分歧将是对话重点。中方则称愿与美方“相向而行”、“妥善处理分歧”。 (19.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E8%A2%AB%E9%81%A3%E8%BF%94%E4%B8%8A%E5%A4%AE%E8%A7%86-%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E8%B0%B4%E8%B4%A3/a-18593479" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维吾尔人被遣返、上央视 人权组织谴责</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世维会日前抨击央视对维吾尔人被遣返的报道，认为其刻意粉饰美化事实，将被强制遣返后的生活描绘成人间天堂。就在上周，109名维吾尔难民被泰国当局遣返回中国。 (18.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%8D%B3%E6%AD%BB%E7%A3%95%E4%B8%AD%E5%9B%BD%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%84%E5%A2%83%E6%81%B6%E5%8C%96/a-18580990" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权即“死磕”？中国维权律师处境恶化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国维权律师这个团体正在遭受规模空前的打压，同时被官媒描述为胆大、无赖的“死磕派”。有观察组织担心中国当局或要“除掉整个社群”，“大赦国际”等则呼吁本周访华的德国副总理对被捕者进行声援。 (13.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-他还说，中国犯下"多项种族灭绝罪行（multiple acts of genocide）"，对此理应加以惩罚。这些罪行中包括对藏族僧侣以及新疆少数民族维吾尔人的打压，他说，这些行为已不局限打压和迫害，而且"是在消灭宗教"。他认为，中国政府对被禁宗教组织法轮功的迫害"形同纳粹"，"而这些不能不被提及"。</p>
-<p>
-共和党参议员鲁比奥（ Marco Rubio）认为，中国本月对人权活动人士的镇压是文革结束以来最为严重的事件。</p>
-<p>
-据位于香港的中国维权律师关注组的消息，本月的打压行动中，有249名包括律师在内的人权人士受到关押或训话。华盛顿对此"深表忧虑"并认为，此次抓捕行动像是实施一次系统性计划，但美国政府却因经济利益而对这一忧虑轻描淡写而遭到批评。</p>
-<p>
-参加听证会的"中国援助基金会"创办人傅希秋说，华盛顿应该采取制裁等其它措施，而不是一味地进行"无用、无牙老虎般"的对话。他还表示，白宫应该重新"审核"中国国家主席习近平9月访美事宜，并认为此次行程"应该取消，推迟"或至少加上释放以上关押者的"先决条件"。</p>
-<p>
-世界维吾尔代表大会主席、生活在美国的热比娅·卡德尔呼吁美国政府和国会必须关注中国"非法杀害民众"的事宜。她还对泰国遣返中国的109名维族人以及仍滞留在泰国的60多名维族人的命运表示忧虑。</p>
 
 </p>
 <p>
