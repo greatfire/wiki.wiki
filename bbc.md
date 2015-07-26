@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_mogadishu_blast" target="bbc-mirror">索马里首都中国使馆所在酒店外发生爆炸</a>
+</h2>
+<p>摩加迪沙一高档酒店外发生强烈爆炸，至少13人丧生，40余人受伤。中国、埃及和卡塔尔大使馆就位于这座酒店中。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_assad_syria_army" target="bbc-mirror">阿萨德罕见承认叙利亚政府军兵力匮乏</a>
+</h2>
+<p>叙利亚总统阿萨德承认，政府军在与反叛武装作战中被迫放弃一些地区。不过阿萨德说，叙利亚军队字典中没有“战败”这个词。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_salmond_scotland_referendum" target="bbc-mirror">萨蒙德：苏格兰二次独立公投“难以避免”</a>
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_kenya_obama_updated" target="bbc-mirror">奥巴马促肯尼亚反腐 肯塔雅拒同性恋权</a>
 </h2>
 <p>美国总统奥巴马敦促肯尼亚努力打击腐败，而当他谈及同性恋权益时，肯尼亚总统肯塔雅明确表示不认同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_us_armedcivilians" target="bbc-mirror">美国军方劝诫民众不要在征兵站武装巡逻</a>
-</h2>
-<p>美国五角大楼敦促美国民众不要在征兵中心外进行武装巡逻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_update" target="bbc-mirror">奥巴马“省亲行”首日日程马不停蹄</a>
-</h2>
-<p>到访父亲祖国的美国总统奥巴马结束了安排繁紧的首日访问肯尼亚日程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
