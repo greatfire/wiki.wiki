@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="http://www.geekgle.com/schhp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
+<li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
     <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
     </ul>
