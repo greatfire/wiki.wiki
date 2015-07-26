@@ -57,7 +57,7 @@
 </h2>
 <p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
