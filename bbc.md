@@ -57,7 +57,7 @@
 </h2>
 <p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾前总统李登辉日前在日本受访时再次表示，尖阁诸岛（钓鱼台列屿）是日本的，不是台湾的。钓鱼台主权争议因而再度被挑起。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
 </h2>
