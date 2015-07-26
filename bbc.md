@@ -27,7 +27,7 @@
 </h2>
 <p>美国五角大楼敦促美国民众不要在征兵中心外进行武装巡逻。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_update" target="bbc-mirror">奥巴马“省亲行”首日日程马不停蹄</a>
 </h2>
