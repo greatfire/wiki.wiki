@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150726/c26ap-china-plane-incident/" target="nyt-mirror">男子深圳航空客机舱内纵火未遂</a>
+</h2>
+<p>周日凌晨，在台州飞往广州的一架深圳航空客机上，一名男子企图放火，被乘客和机组成员制服。机长发出紧急呼救后在白云机场降落。事件过程中两人受伤。北京——周日，据航空管理部门称，一名男子试图在一架中国客机上纵火，但是被乘客和机组人员制服，现已被关押。在此之前，中国航班已经发生了一连串的危险事件，其中包括乘客扇子打开安全门，以及乘客和机组人员间发生的肢体冲突。据中国民航局称，此次纵火未遂发生在周日凌晨1点左右，在一架从台州飞往广州的深圳航空客机上。民航局称此次事件正在调查之中，但没有给出其他细节。在新闻网站上发布的照片显示，现场有一个被部分烧焦的乘客座位和一扇被烧黑的安全门。官方媒体CCTV和其他官办...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/sports/20150726/cc26fifa/" target="nyt-mirror">俄罗斯世界杯抽签揭晓，美国分组有利（英文）</a>
 </h2>
 <p>2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。（中文网欢迎读者试译本文。）摘要：2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。The first step toward the 2018 World Cup in Russia appears to be a relatively simple one for the United States men’s national team.The Americans received a favorable group...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24iht-edbalzer23/" target="nyt-mirror">俄罗斯知识分子学会了明哲保身</a>
 </h2>
 <p>普京政府对众多西方NGO下了逐客令，有的组织长期与俄罗斯学术界合作，如今也被普京视为西方威胁。令人遗憾的是，俄罗斯的学者对此保持了沉默。莫斯科发布了一份“不受欢迎组织”的初步名单，称这些组织“对俄罗斯联邦的宪法体系根基、防御实力，以及国家安全”构成了威胁。除了开放社会基金会(Open Society Foundation)、国家民主基金会(National Endowment for Democracy)、美国国际民主研究院(National Democratic Institute)、国际共和研究所(International Republican Institute)之外，这个名单里还包括...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/c24turkey/" target="nyt-mirror">美国将使用土耳其空军基地打击ISIS</a>
-</h2>
-<p>美国官员周四称两国达成了一项协议，现在美军载人和无人战机可从土耳其两个空军基地起飞，对伊斯兰国开展空袭。一名美方高官称该协议能够改变局势。伊斯坦布尔——奥巴马政府的官员本周四表示，美国和土耳其达成了一项协议，令美国的载人和无人战机现在可以从土耳其的两座空军基地起飞，对伊斯兰国（Islamic State，也称为ISIS或ISIL）开展空袭。这两座基地分别是因吉尔利克(Incirlik)和迪亚巴克尔(Diyarbakir)。奥巴马政府的一名高级官员称，该协议将“改变局势”，可以显著强化美军打击叙利亚境内的ISIS目标及广泛开展空中侦察的能力。另一名政府官员称，为了达成协议，两国经过了数月的谈判，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

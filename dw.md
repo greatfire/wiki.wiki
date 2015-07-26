@@ -17,6 +17,141 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G4Vv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：维吾尔人为何加入圣战组织？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）属于突厥语民族的维吾尔人长久以来受到中共政权的压制。尽管主体为逊尼派穆斯林的维吾尔人是中国官方认可的55个少数民族之一，但他们日益感觉受到迫害，并将北京政府视为试图削弱其文化认同、政治权益并掠夺当地自然资源的"殖民者"。</p>
+<p>
+过去数年中，中国政府严厉打击新疆地区的分离主义力量，而这却使得许多维吾尔人走上极端化和军事化的道路。而维吾尔分离主义不但是以种族为召唤的运动，同时带有宗教因素，这使得情况更加错综复杂。</p>
+<p>
+维吾尔议题被广泛视为中国内部安全问题，但一些专家认为，这一问题也应该被置入全球圣战运动和伊斯兰原教旨主义兴起的背景之下加以审视。分析人士表示，最为关键之处在于，维吾尔问题日益受到伊斯兰圣战运动的劫持。尤其是在阿富汗地区，许多维吾尔武装分子据称正与塔利班和基地组织并肩作战。</p>
+<p>
+位于布鲁塞尔的南亚民主论坛研究主任、德国海德堡大学南亚研究所学者沃尔夫（Siegfried O. Wolf）接受德国之声专访，就此议题进行一番分析。</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606939/18036285" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18036285_404,00.jpg" alt="Siegfried Wolf Südasienexperte Uni Heidelberg" title="沃尔夫：“北京担心维吾尔人利用巴基斯坦为基地，在中国西部制造混乱”"></a>
+<p>沃尔夫：“北京担心维吾尔人利用巴基斯坦为基地，在中国西部制造混乱”</p>
+</div>
+<p><b>德国之声：维吾尔分离主义运动与全球伊斯兰圣战运动之间有何联系？</b></p>
+<p>
+沃尔夫：决策者们有必要将维吾尔冲突放在伊斯兰圣战运动和原教旨主义的背景之下加以审视。很有必要研究维吾尔难民和非法移民在何种程度上加入南亚或其他地区的圣战者网络，并被恐怖组织视为潜在的招募对象。</p>
+<p>
+许多维吾尔战士被组织在一个名为"东突厥伊斯兰运动"（ETIM）的团体名下。该组织被列为"比较极端的分离主义团体"，并在2002年被美国列入恐怖组织名单。</p>
+<p>
+根据联合国的说法，ETIM与基地组织有联系。据信，其武装成员曾与基地组织共同作战，并与阿富汗塔利班一起抵抗北约部队。此外，这些维吾尔人在车臣接受战斗训练，也参与吉尔吉斯斯坦的恐怖主义活动。报道称，ETIM也派出成员在叙利亚为"伊斯兰国"效力。</p>
+<p>
+"伊斯兰国"宣布对中国展开圣战，理由是北京对维吾尔穆斯林群体的不公正待遇。在"伊斯兰国"呼吁全球圣战和在中国发动起义的视频和其他圣战者材料中都可看到这一典型的逊尼派圣战者宣传口径。</p>
+<p>
+<b>德国之声：是什么驱使维吾尔人逃离中国，加入伊斯兰圣战者行列？</b></p>
+<p>
+沃尔夫：属于突厥语民族的维吾尔人认为他们是新疆的原住民，并称这一地区为"东突厥斯坦"。许多维吾尔人感到与中亚国家更为亲近，并支持脱离中国或要求得到更多自治权利。因此，出于经济利益和地缘战略考量，中国安全机构对他们采取严厉打击，并希望将新疆置于严密控制之下，这并不令人感到惊讶。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%BB%B4%E4%BC%9A%E7%A7%B0%E5%A4%AE%E8%A7%86%E6%8A%8A%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E5%BF%8F%E6%82%94%E5%BD%93%E4%BD%9C%E5%AE%A3%E4%BC%A0%E5%B7%A5%E5%85%B7/a-18595642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世维会称央视把维吾尔人“忏悔”当作宣传工具</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周一中央电视台报道称，一名据称曾在叙利亚受训、返回中国后准备实施犯罪的维吾尔族“暴恐分子”被捕。世维会称，这些维吾尔人“别无选择”。 (20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%AD%A6%E6%96%B9%E7%A7%B0%E5%87%BB%E6%AF%99%E4%B8%89%E5%90%8D%E6%96%B0%E7%96%86%E7%B1%8D%E6%81%90%E6%80%96%E5%88%86%E5%AD%90/a-18582506" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国警方称击毙三名“新疆籍恐怖分子”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体报道，沈阳警方周一击毙三名“持刀拒捕新疆籍恐怖分子”。 (14.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%B0%E5%9B%BD%E5%B0%86%E6%B4%BE%E5%91%98%E6%8E%A2%E8%A7%86%E9%81%AD%E9%81%A3%E8%BF%94%E7%BB%B4%E5%90%BE%E5%B0%94%E9%9A%BE%E6%B0%91/a-18575333" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰国将派员探视遭遣返维吾尔难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>泰国将100多名维吾尔难民遣返中国，遭到土耳其、美国及联合国机构的严厉谴责。曼谷现在计划派遣观察员前往中国。 (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89%E4%B8%8D%E4%BB%85%E5%A8%81%E8%83%81%E8%A5%BF%E6%96%B9/a-18551824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：恐怖主义不仅威胁西方</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上星期，狂热分子不仅仅袭击了突尼斯、科威特以及法国；中国同样也面临着伊斯兰极端恐怖主义。德国之声专栏作者泽林指出，中国对待恐怖主义的方式和西方有很大不同。 (30.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E6%96%B0%E7%96%86%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6-%E8%87%B3%E5%B0%9118%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18538062" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：新疆袭击事件 至少18人死亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据自由亚洲电台英文网站周三报道，维吾尔人持刀和爆炸物袭击喀什一个警察检查站，事件造成至少18人死亡。 (24.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E6%89%93%E5%87%BB%E7%BB%B4%E6%97%8F%E4%BC%8A%E6%96%AF%E5%85%B0%E9%A3%8E%E4%BF%97%E6%98%AF%E8%AF%AF%E5%88%A4%E5%BD%A2%E5%8A%BF/a-18444653" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：打击维族伊斯兰风俗是“误判形势”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据媒体报道，中国政府下令要求新疆和田地区维族人经营的商铺和餐厅贩卖穆斯林不得触碰的烟酒。中国问题专家米尔沃德认为，中国政府此举将带来反效果，甚至无益于“一带一路”规划。 (11.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B9%B6%E8%82%A9%E5%8F%8D%E6%81%90%E4%B8%AD%E5%B7%B4%E5%BC%BA%E5%8C%96%E5%AE%89%E5%85%A8%E5%90%88%E4%BD%9C/a-18396317" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">并肩反恐：中巴强化安全合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平周二在巴基斯坦国会发表演讲，赞扬巴对中国西部边境地区安全做出的贡献。两国在周一签署了总额460亿美元的经济合作协议。 (21.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>北京对维吾尔人实施严厉管控，并增加了新疆的安全预算。维吾尔人与多数族群汉人之间的紧张关系日益严重。2009年7月，维汉爆发严重冲突，导致至少197人死亡。2012年又爆发新一轮暴力浪潮。这些都促使许多维吾尔人通过合法或非法的方式逃离中国，前往其他国家。</p>
+<p>
+<b>德国之声：不久前，100多名维吾尔人被泰国政府遣返中国。一般而言，中国当局会如何对待这些人？</b></p>
+<p>
+沃尔夫：毫无疑问，"被迫回归者"肯定会遭到残酷迫害、刑讯、虐待，甚至消失无踪。中国当局还曾处决过其中一些人。</p>
+<p>
+<b>德国之声：您提到有维吾尔武装分子在阿富汗与塔利班共同作战。中国是否能说服巴基斯坦利用其对阿富汗的影响力，促使喀布尔政府采取行动打击维吾尔极端分子？</b></p>
+<p>
+沃尔夫：伊斯兰堡政府以前曾打击过实施反华行动的军事团体。但是，仅限于巴基斯坦境内，不包括阿富汗或阿富汗的塔利班组织。在阿富汗问题上，巴基斯坦和中国似乎立场并不完全一致。</p>
+<p>
+在阿富汗实现和平并非伊斯兰堡的主要目标或关注点。巴基斯坦的阿富汗政策基调受到其与印度敌对关系的影响，巴方旨在减少新德里对于西部邻国阿富汗的影响力，并确保对巴基斯坦友好的政府在喀布尔掌权。即便伊斯兰堡决心利用其影响力保护中国利益，打击维吾尔武装力量，我并不确信巴基斯坦能够说服诸多阿富汗塔利班派系和分支团体改变策略。</p>
+<p>
+<b>德国之声：维吾尔问题会对中国与巴基斯坦的关系构成怎样的威胁？</b></p>
+<p>
+沃尔夫：事实证明，在阿富汗与巴基斯坦地区，中国维吾尔人不仅是中巴和巴阿关系中一处不同寻常的冲突点，并且也为该地区增添不稳定因素。</p>
+<p>
+在这一背景下，有必要指出直到1990年代初期，巴基斯坦政府在处理该国西北部落地区的维吾尔人时还采取较为宽容的态度，并大致对于他们的分离主义路线保持无动于衷的态度。1990年代末期，北京日益不满巴基斯坦管制不及的临近阿富汗部落地区成为维吾尔极端分子藏身之处。为安抚北京，巴基斯坦改变了此前的政策。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606939/18305684" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18305684_404,00.jpg" alt="China Soldaten in der Xinjiang Provinz" title="沃尔夫：“北京增加了新疆的安全预算”"></a>
+<p>沃尔夫：“北京增加了新疆的安全预算”</p>
+</div>
+<p>北京最主要的担心是，维吾尔人利用巴基斯坦为基地，在中国西部制造混乱局面。因此中国希望巴基斯坦在打击这些武装分子时采取更为攻击性的手段。</p>
+<p>
+<b>德国之声：维吾尔武装分子是否会对中国巴基斯坦经济走廊（</b><b>CPEC</b><b>）计划的实施构成挑战？</b></p>
+<p>
+沃尔夫：由中国出资并很可能主要由中方兴建的中巴经济走廊可能会成为该地区维吾尔武装的首要目标。伊斯兰堡需要拿出行动，防止类似事件发生。否则会对巴基斯坦与中国关系以及该国脆弱的经济造成负面影响。</p>
+<p>
+<i>希格菲尔德·沃尔夫（</i><i>Siegfried O. Wolf </i><i>）是位于布鲁塞尔的南亚民主论坛（</i><i>SADF</i><i>）研究主任，同时也是德国海德堡大学南亚研究所学者。</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4in?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2018世界杯预选赛 德国抽中上上签</a>
 </h2>
 <p>
@@ -1012,39 +1147,6 @@ rechts
 <a href="http://dw.com/zh/%E6%9B%B4%E5%A4%9A%E9%9A%BE%E6%B0%91%E6%B6%8C%E5%90%91%E5%BE%B7%E5%9B%BD/a-18583396">45万份避难申请</a>，比去年增加一倍还多。许多地区的乡镇政府报告说，其安置难民的能力已经达到极限。</p>
 <p>
 德国城市协会主席兼路德维希港市市长罗瑟（Eva Lohse）也告诫对安置难民的决定要三思而行。这位女市长在《世界报》表示，必须严厉谴责袭击难民营的行径。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G46v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：抚恤金—一种人道姿态</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）德国和欧洲其他国家的法律人士和专家们曾在3年前的一次交通司法大会上讨论给予事故罹难者家属精神赔偿金问题。时任联邦德国总统武尔夫（Christian Wulff）曾令人惊讶地表达了明确立场。他指出，制定相关规则能够使法律增加“一种人道纬度”。专家们也呼吁制定法律规定。他们指出，不妨将亡者直系家属的赔偿金称为“抚恤金”。法律专家们指出，“抚恤金”可以成为“人们理解和同情当事人精神痛苦的一种象征，传达某种公正感”。不过，由于德国立法程序十分缓慢，直至今天，事情一无进展。</p>
-</div>
-<p>
-<strong>欧洲内部规定不一</strong></p>
-<p>
-在其他欧洲国家，早有不同规定。意大利、法国、英国或奥地利都承认事故罹难者遗属的相关要求，有些精神赔偿费数额超过10万欧元。在边界开放的欧洲，此一司法领域确该实现一体化。欧盟范围，法律的互补程序如此缓慢、冗长，不能不让人感叹。很少有别的领域会遇到这么多阻力，如此强调不同传统和司法体系。在法国，相关的赔偿金支付就要大度得多—难道德国遗属的痛苦就比法国或西班牙遗属少一些？</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18605389/18543503" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18543503_404,00.jpg" alt="Barbara Wesel Studio Brüssel" title="本文作者Barbara Wesel "></a>
-<p>本文作者Barbara Wesel </p>
-</div> <p>
-<strong>不平等待遇损害公平感</strong></p>
-<p>
-尤其是不公平待遇导致遗属感觉罹难者之间有等级之分。在德国之翼坠机事件中，有两名罹难者持美国护照—德国之翼母公司汉莎便不得不应对按美国法律所提出的高赔偿金要求、支付更多的钱。美方提出的数目部分高得令人乍舌，欧洲不应效法。但是，若能制定出统一的事故赔偿金法，例如，对罹难者家属支付“抚恤金”，那会是一种进步。它有助于相关家庭。同时，如果有了明确的规定，那么，盎格鲁撒克逊人称为“急救车猎手”的那些利欲熏心律师们的生意就不会那么好做。德国境内，数家律师事务所竞相成为罹难者遗属的法律代表。其实，本来完全可以把他们通过一再增加的法律程序所赚的钱支付给遗属。</p>
-<p>
-<strong>痛苦无法赔偿</strong></p>
-<p>
-相关的讨论当然含有伦理层面。所爱之人的失去无法以钱补偿。但是，一定数量的钱可以使家属们以后的生活稍稍轻松些，并确保他们暂时无需为生计犯愁。他们可以用这笔钱支付心理咨询人员、救助者，或者迁居、暂不工作等等，有助于改善哀者最初阶段的境遇。此外，抚恤金可被视为社会或不幸事故责任方表示同情的一个信号。</p>
-<p>
-顺便指出，相关规定的最大反对者就在保险业内。保险业理应停止制造障碍。对家属们来说，如有统一的规定当然更好，它会有助于打消某些家属那里已经出现的愤怒情绪：很多人感到，汉莎的赔偿金数量过低，因而侮辱了亡者—即便儿子、女儿或夫、妻的“价值”自然永远不能以金钱衡量。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
