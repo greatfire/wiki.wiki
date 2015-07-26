@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://iustudio.science/"
+                <!-- <td><a href="http://www.eeeke.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="http://www.geekgle.com/schhp">http://www.geekgle.com/schhp</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
     </ul>
