@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.eeload.com/"
+                <!-- <td><a href="http://www.googlestable.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
+    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
     </ul>
