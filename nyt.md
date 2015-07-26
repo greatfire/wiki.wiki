@@ -50,7 +50,7 @@
 </h2>
 <p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150726/cc26ransom/" target="nyt-mirror">黑客敲诈勒索指定比特币（英文）</a>
 </h2>
