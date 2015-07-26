@@ -21,7 +21,7 @@
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_uk_eu_referendum" target="bbc-mirror">英媒：英国或明年6月举行脱欧公投</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾前总统李登辉日前在日本受访时再次表示，尖阁诸岛（钓鱼台列屿）是日本的，不是台湾的。钓鱼台主权争议因而再度被挑起。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_china_japan_potsdam_anniversary" target="bbc-mirror">中国官媒在《波茨坦公告》70周年批评日本</a>
 </h2>
 <p>二战通牒日本投降的《波茨坦公告》发表70周年纪念日之际，中国官方新华社以及《人民日报》均发文批评日本首相安倍晋三回避公布内容和试图挑战战后国际秩序，共同社则指中国国务委员曾表示希望安倍能“考虑中国人民的感情”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
 </h2>
