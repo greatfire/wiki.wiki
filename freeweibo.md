@@ -54,7 +54,7 @@
 </h2>
 <p>一个省的共青团有三万名网络宣传员<br><img src="http://ww3.sinaimg.cn/large/7d410493jw1eug5p8cx3mj20hf0drwgu.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3868859524039791" target="freeweibo-mirror">骂人即爱国？</a>
 </h2>
