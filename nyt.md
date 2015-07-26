@@ -38,7 +38,7 @@
 </h2>
 <p>家猫捕食鸟类等野生动物、威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。（中文网欢迎读者试译本文。）摘要：家猫捕食鸟类等野生动物，从而威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。Jennifer L. McDonald is an ecologist by profession and a cat person by avocation. Some years ago, Tiggy, her ginger-and-white shorthair...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>数字化时代，赎金也改变了形式。国际黑客劫走个人或公司电脑敏感信息后，不要成箱的现钞，而是要求受害人以比特币支付赎金。（中文网欢迎读者试译本文。）摘要：数字化时代，赎金也改变了形式。国际黑客攻击从个人到公司甚至警察局的电脑系统，劫略敏感信息，然后索要赎金。他们不要成箱的现钞，而是要求受害人以比特币支付。俄罗斯和乌克兰境内的一伙黑客一个月内就敲诈了价值1650万美元的比特币。In the old days, criminals liked their ransom payments in briefcases full of unmarked bills.These days, there’s a...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/sports/20150726/cc26fifa/" target="nyt-mirror">俄罗斯世界杯抽签揭晓，美国分组有利（英文）</a>
+</h2>
+<p>2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。（中文网欢迎读者试译本文。）摘要：2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。The first step toward the 2018 World Cup in Russia appears to be a relatively simple one for the United States men’s national team.The Americans received a favorable group...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露其国务卿政治生活</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>美国官员周四称两国达成了一项协议，现在美军载人和无人战机可从土耳其两个空军基地起飞，对伊斯兰国开展空袭。一名美方高官称该协议能够改变局势。伊斯坦布尔——奥巴马政府的官员本周四表示，美国和土耳其达成了一项协议，令美国的载人和无人战机现在可以从土耳其的两座空军基地起飞，对伊斯兰国（Islamic State，也称为ISIS或ISIL）开展空袭。这两座基地分别是因吉尔利克(Incirlik)和迪亚巴克尔(Diyarbakir)。奥巴马政府的一名高级官员称，该协议将“改变局势”，可以显著强化美军打击叙利亚境内的ISIS目标及广泛开展空中侦察的能力。另一名政府官员称，为了达成协议，两国经过了数月的谈判，...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150724/c24sino-turmoil/" target="nyt-mirror">中国股市动荡，“股票焦虑症”患者激增</a>
-</h2>
-<p>症状包括失眠、易怒、抑郁、沉迷于股价监测等。医生建议心理不够强大的人远离股市，培养新的兴趣，花更多时间与家人朋友相处。                Gilles Sabrie for The New York Times                北京的一间证券交易行，投资者们时刻关注着大盘波动。                据医学专家介绍，这种症状出现得极为突然，经常持续数月：失眠、易怒、抑郁以及对股价监测的着迷。最近中国股价由高点暴跌，股票市场动荡不堪，医生们反应，患有他们称之为“股票焦虑症”的患者激增。根据当地媒体报道，在一些城市，部分大学生因无法放弃追踪他们的投资而中断学业。富...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
