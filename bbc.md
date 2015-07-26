@@ -45,7 +45,7 @@
 </h2>
 <p>苏格兰首席部长尼古拉·斯特金访问中国，宣布一项价值300万英镑的基金，在中国市场推广苏格兰威士忌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_taiwan_lee_east_china_sea" target="bbc-mirror">台湾朝野反驳李登辉钓鱼台属日言论</a>
 </h2>
