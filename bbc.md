@@ -39,7 +39,7 @@
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_obama_kenya_ethiopia" target="bbc-mirror">奥巴马结束肯尼亚省亲行抵达埃塞俄比亚</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>苏格兰首席部长尼古拉·斯特金访问中国，宣布一项价值300万英镑的基金，在中国市场推广苏格兰威士忌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_taiwan_lee_east_china_sea" target="bbc-mirror">台湾朝野反驳李登辉钓鱼台属日言论</a>
 </h2>
