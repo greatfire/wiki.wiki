@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_china_scotland_whisky" target="bbc-mirror">苏格兰首席部长访华推广特产威士忌</a>
+</h2>
+<p>苏格兰首席部长尼古拉·斯特金访问中国，宣布一项价值300万英镑的基金，在中国市场推广苏格兰威士忌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_taiwan_lee_east_china_sea" target="bbc-mirror">台湾朝野反驳李登辉钓鱼台属日言论</a>
+</h2>
+<p>台湾前总统李登辉日前在日本受访时再次表示，尖阁诸岛（钓鱼台列屿）是日本的，不是台湾的。钓鱼台主权争议因而再度被挑起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
 </h2>
 <p>2015环法自行车赛将进入最后阶段，巴黎当局表示，有人高速驾驶一辆汽车，企图冲向环法自行车赛的一个路障，警方被迫向汽车开枪。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_peking_university_match" target="bbc-mirror">陆台学生篮球赛打架收场引发口水战</a>
 </h2>
 <p>台湾金门金城杯篮球邀请赛，北京大学与台湾艺术大学球员发生冲突，掀起中台网友骂战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_2015_anicomhk" target="bbc-mirror">图辑：香港动漫节Cosplay热闹登场</a>
-</h2>
-<p>2015年香港动漫电玩节共有约72家厂商，参展总摊位620摊，总面积达到21万平方尺。预估将在周四（24日）到下周二（28日），吸引超过75万名动漫爱好者前来参观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_visit" target="bbc-mirror">奥巴马东非“省亲” 鼓励中国投资</a>
-</h2>
-<p>到访父亲故里的美国总统奥巴马在聚会亲朋期间盛赞非洲“前进”，并称“鼓励”中国投资。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
