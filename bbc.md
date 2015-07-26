@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜领导人金正恩在公开演讲中“向中国志愿军烈士表达崇高敬意”，媒体形容情况罕有。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_tokyo_plane_crash" target="bbc-mirror">小型飞机坠落东京民宅致至少三人死亡</a>
 </h2>
