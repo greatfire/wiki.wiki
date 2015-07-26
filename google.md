@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://so.xspace.in/"
+                <!-- <td><a href="https://g.ftfish.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+<li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
