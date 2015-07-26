@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_iran_media_nuclear_deal" target="bbc-mirror">伊朗当局勒令媒体不准批评核协议</a>
+</h2>
+<p>伊朗主管部门传达国家安全委员会指令的秘密文件在网上曝光。文件要求媒体报道核协议正能量，避免造成政府最高层“存在分歧”的印象。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_mogadishu_blast" target="bbc-mirror">索马里首都中国使馆所在酒店外发生爆炸</a>
 </h2>
 <p>摩加迪沙一高档酒店外发生强烈爆炸，至少13人丧生，40余人受伤。中国、埃及和卡塔尔大使馆就位于这座酒店中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_egypt_newsuezcanal" target="bbc-mirror">埃及苏伊士运河新航道试航成功</a>
 </h2>
 <p>在苏伊士运河新航道下个月正式开通前，埃及在严密的保安措施下完成了新航道的试航工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_kenya_obama_updated" target="bbc-mirror">奥巴马促肯尼亚反腐 肯塔雅拒同性恋权</a>
-</h2>
-<p>美国总统奥巴马敦促肯尼亚努力打击腐败，而当他谈及同性恋权益时，肯尼亚总统肯塔雅明确表示不认同。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
