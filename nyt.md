@@ -38,7 +38,7 @@
 </h2>
 <p>家猫捕食鸟类等野生动物、威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。（中文网欢迎读者试译本文。）摘要：家猫捕食鸟类等野生动物，从而威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。Jennifer L. McDonald is an ecologist by profession and a cat person by avocation. Some years ago, Tiggy, her ginger-and-white shorthair...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
 </h2>
