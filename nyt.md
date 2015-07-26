@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
+</h2>
+<p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。（中文网欢迎读者试译本文。）摘要：用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。At the insistence of federal regulators, Fiat Chrysler is recalling about 843,000 pickup trucks because slamming the door too hard could set off the airbag mea...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
 </h2>
 <p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150726/cc26ransom/" target="nyt-mirror">黑客敲诈勒索指定比特币（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150723/cc23trump/" target="nyt-mirror">美总统候选人特朗普坐拥百亿资产（英文）</a>
 </h2>
 <p>美国总统候选人、商人特朗普日前按竞选规定递交了财务状况报表，显示其个人资产140亿美元，不仅在世界各地拥有多处房产，还大幅持股。（纽约时报中文网邀你试译这篇文章。）                Piotr Redlinski for The New York Times                                摘要：自称“百亿富翁”的美国总统候选人唐纳德·特朗普日前按竞选规定递交了财务状况报表。周三，联邦选举委员会将其公开。商人特朗普拥有个人资产140亿美元，每次演讲收费高达25万美元。他不仅在世界各地拥有多处房产，还大幅持股。他的财务报表的厚度，超过了其他所有候选人。...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150723/c23rome/" target="nyt-mirror">罗马不是一天堕落的，现任市长回天乏力</a>
-</h2>
-<p>罗马市长马里诺有着公认的正直和诚实。但面对罗马日益混乱的公共服务、凋敝的城市建筑、黑手党侵蚀的政治，这位市长的管理能力受到罗马人的质疑。                Nadia Shira Cohen for The New York Times                本月早些时候，在罗马具有历史意义的特拉斯泰韦雷地区，游客和当地人走过一大堆垃圾。                                    Nadia Shira Cohen for The New York Times                    罗马市长伊尼亚齐奥‧马里诺是一名品格没有污点的领...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
