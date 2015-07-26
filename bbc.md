@@ -21,7 +21,7 @@
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>卡梅伦对印尼和马来西亚的访问重在贸易，不过预计将向两国表示英国愿意帮助打击伊斯兰极端主义的行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_north_korea_china_kim" target="bbc-mirror">朝鲜领导人金正恩“罕有”向中国志愿军致敬</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_china_japan_potsdam_anniversary" target="bbc-mirror">中国官媒在《波茨坦公告》70周年批评日本</a>
 </h2>
 <p>二战通牒日本投降的《波茨坦公告》发表70周年纪念日之际，中国官方新华社以及《人民日报》均发文批评日本首相安倍晋三回避公布内容和试图挑战战后国际秩序，共同社则指中国国务委员曾表示希望安倍能“考虑中国人民的感情”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
 </h2>
