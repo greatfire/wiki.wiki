@@ -27,7 +27,7 @@
 </h2>
 <p>一架小型飞机在日本东京都调布市居民住宅区坠毁，多间房屋起火，至少三人死亡；警方已经对事件展开调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_japan_mitsubishi" target="bbc-mirror">中国劳工索赔案律师否认与三菱达成和解</a>
 </h2>

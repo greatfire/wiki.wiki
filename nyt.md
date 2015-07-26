@@ -50,13 +50,19 @@
 </h2>
 <p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150726/cc26ransom/" target="nyt-mirror">黑客敲诈勒索指定比特币（英文）</a>
 </h2>
 <p>数字化时代，赎金也改变了形式。国际黑客劫走个人或公司电脑敏感信息后，不要成箱的现钞，而是要求受害人以比特币支付赎金。（中文网欢迎读者试译本文。）摘要：数字化时代，赎金也改变了形式。国际黑客攻击从个人到公司甚至警察局的电脑系统，劫略敏感信息，然后索要赎金。他们不要成箱的现钞，而是要求受害人以比特币支付。俄罗斯和乌克兰境内的一伙黑客一个月内就敲诈了价值1650万美元的比特币。In the old days, criminals liked their ransom payments in briefcases full of unmarked bills.These days, there’s a...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/asia-pacific/20150726/cc26australia/" target="nyt-mirror">澳大利亚护士为ISIS效力被捕（英文）</a>
+</h2>
+<p>据澳大利亚警方公布，自称在一次空袭中受伤，并因此被迫与ISIS合作的护士亚当·布鲁克曼在悉尼机场被捕。（中文网欢迎读者试译本文。）摘要：据澳大利亚警方公布，自称在一次空袭中受伤，并因此被迫与ISIS合作的护士亚当·布鲁克曼在悉尼机场被捕。SYDNEY, Australia — A 39-year-old nurse from Melbourne who said he was forced to work with the Islamic State militant group in Syria was arrested upon returning to Australia, the au...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150726/c26ap-china-plane-incident/" target="nyt-mirror">男子深圳航空客机舱内纵火未遂</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/culture/20150724/c24sino-maxue/" target="nyt-mirror">“韩流教母”马雪：中国电视为什么青睐韩流？</a>
 </h2>
 <p>从广播到电视，马雪见证了韩流在中国的发展。韩国流行音乐和电视，都使韩国文化大量被引入到中国市场。为什么韩流可以在中国占领一席之地？马雪有自己的见解。在鸟叔(Psy)的那首《江南Style》(Gangnam Style)将韩国推向国际流行文化的巅峰之前，这个面积不大的半岛国家已经在中国拥有了一众粉丝，足以向它西面的庞大邻国出口颇具吸引力的商品。一些人宣称，“韩流”这个指代韩国流行文化的词是一家中国报纸在90年代末创造出来的。35岁的中国文化评论员、电视节目主持人和制片人马雪从一开始就见证了韩流的发展。当马雪于2001年开始在中央人民广播电台做一档有关韩国文化的节目时，“几乎没有将韩国文化引入中国...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24iht-edbalzer23/" target="nyt-mirror">俄罗斯知识分子学会了明哲保身</a>
-</h2>
-<p>普京政府对众多西方NGO下了逐客令，有的组织长期与俄罗斯学术界合作，如今也被普京视为西方威胁。令人遗憾的是，俄罗斯的学者对此保持了沉默。莫斯科发布了一份“不受欢迎组织”的初步名单，称这些组织“对俄罗斯联邦的宪法体系根基、防御实力，以及国家安全”构成了威胁。除了开放社会基金会(Open Society Foundation)、国家民主基金会(National Endowment for Democracy)、美国国际民主研究院(National Democratic Institute)、国际共和研究所(International Republican Institute)之外，这个名单里还包括...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
