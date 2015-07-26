@@ -56,7 +56,7 @@
 </h2>
 <p>数字化时代，赎金也改变了形式。国际黑客劫走个人或公司电脑敏感信息后，不要成箱的现钞，而是要求受害人以比特币支付赎金。（中文网欢迎读者试译本文。）摘要：数字化时代，赎金也改变了形式。国际黑客攻击从个人到公司甚至警察局的电脑系统，劫略敏感信息，然后索要赎金。他们不要成箱的现钞，而是要求受害人以比特币支付。俄罗斯和乌克兰境内的一伙黑客一个月内就敲诈了价值1650万美元的比特币。In the old days, criminals liked their ransom payments in briefcases full of unmarked bills.These days, there’s a...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/asia-pacific/20150726/cc26australia/" target="nyt-mirror">澳大利亚护士为ISIS效力被捕（英文）</a>
 </h2>
