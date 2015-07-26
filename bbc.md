@@ -39,13 +39,13 @@
 </h2>
 <p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_china_japan_potsdam_anniversary" target="bbc-mirror">中国官媒在《波茨坦公告》70周年批评日本</a>
 </h2>
 <p>二战通牒日本投降的《波茨坦公告》发表70周年纪念日之际，中国官方新华社以及《人民日报》均发文批评日本首相安倍晋三回避公布内容和试图挑战战后国际秩序，共同社则指中国国务委员曾表示希望安倍能“考虑中国人民的感情”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
 </h2>
