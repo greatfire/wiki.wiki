@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_obama_kenya_ethiopia" target="bbc-mirror">奥巴马结束肯尼亚省亲行抵达埃塞俄比亚</a>
+</h2>
+<p>奥巴马在内罗毕说，肯尼亚处于“十字路口”：充满危险、但也有巨大希望。他也是首位访问埃塞俄比亚的在任美国总统。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_obama_kenya_update" target="bbc-mirror">奥巴马“省亲行”首日日程马不停蹄</a>
 </h2>
 <p>到访父亲祖国的美国总统奥巴马结束了安排繁紧的首日访问肯尼亚日程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
-</h2>
-<p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
