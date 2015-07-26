@@ -21,7 +21,7 @@
 </h2>
 <p>摩加迪沙一高档酒店外发生强烈爆炸，至少13人丧生，40余人受伤。中国、埃及和卡塔尔大使馆就位于这座酒店中。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_assad_syria_army" target="bbc-mirror">阿萨德罕见承认叙利亚政府军兵力匮乏</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_uk_eu_referendum" target="bbc-mirror">英媒：英国或明年6月举行脱欧公投</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾前总统李登辉日前在日本受访时再次表示，尖阁诸岛（钓鱼台列屿）是日本的，不是台湾的。钓鱼台主权争议因而再度被挑起。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
 </h2>
