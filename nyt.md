@@ -128,7 +128,7 @@
 </h2>
 <p>南海主权争议让北京与河内的关系滑向历史低点，两国的边境贸易也几乎完全停顿。以边贸为生的老街人眼看着整车整船的货物无法过境，既焦急又无奈。                Aaron Joel Santos for The New York Times                一个越南商人推着一个装满货物的拖车从中国河口穿越边境进入越南老街。                                    Aaron Joel Santos for The New York Times                    一个男人从滑梯滑下，去到越南老街外一个小的非法越境点。中越两国...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24kristof/" target="nyt-mirror">南苏丹内战带来的饥荒</a>
 </h2>
