@@ -86,7 +86,7 @@
 </h2>
 <p>希拉里在国务院任职第一年的电子邮件公开，让人们看到她的日常工作和生活。那一年，她不断尝试在奥巴马政府中找到自己的位置。                Ian Thomas Jansen-Lonnquist for The New York Times                                                    Doug Mills/The New York Times                    2009年9月，国务卿希拉里·克林顿在联合国看奥巴马总统发表演讲。本周，克林顿担任国务卿第一年的大约3000页电子邮件被公布。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/cc24nigeria/" target="nyt-mirror">尼日利亚总统批评美国拒绝军事援助（英文）</a>
 </h2>
@@ -104,7 +104,7 @@
 </h2>
 <p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150702/c02sino-canto/" target="nyt-mirror">粤语歌坛首现工运唱片</a>
 </h2>
