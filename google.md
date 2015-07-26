@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://discus.cf/"
+                <!-- <td><a href="https://www.ggncr.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
+<li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
     </ul>
