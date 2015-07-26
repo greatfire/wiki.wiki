@@ -27,7 +27,7 @@
 </h2>
 <p>中国与菲律宾在南海岛屿黄岩岛有主权争议，路透社报道，菲律宾有渔民将有中国标志的浮标由黄岩岛附近海域拖回马尼拉岸边。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_china_scotland_whisky" target="bbc-mirror">苏格兰首席部长访华推广特产威士忌</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国官方媒体发布消息指，深圳航空ZH9648航班在7月26日凌晨降落广州白云机场过程中有旅客企图破坏机舱设施，被当场制服；央视网称航班曾发布求教信号。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_egypt_newsuezcanal" target="bbc-mirror">埃及苏伊士运河新航道试航成功</a>
 </h2>
