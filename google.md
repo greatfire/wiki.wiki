@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.qiasou.com/"
+                <!-- <td><a href="http://77jiasu.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
     <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     </ul>
