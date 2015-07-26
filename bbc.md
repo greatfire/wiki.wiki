@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_corruption_hebei" target="bbc-mirror">中共河北省委通报周本顺案再提政治规矩</a>
+</h2>
+<p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
 </h2>
 <p>中国官方媒体发布消息指，深圳航空ZH9648航班在7月26日凌晨降落广州白云机场过程中有旅客企图破坏机舱设施，被当场制服；央视网称航班曾发布求教信号。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_louisiana_shooter" target="bbc-mirror">路易斯安那枪击案凶手“有暴力史”</a>
 </h2>
 <p>法庭资料显示，美国路易安那州电影院枪击案凶手约翰·豪泽（John Houser）有精神病史，但警方指他在阿拉巴马州合法购买了行凶的枪支。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">吉普软件恐被黑 在美召回140万</a>
-</h2>
-<p>菲亚特·克莱斯勒公司的吉普品牌越野车被查出有被黑客攻击安全隐患后，母公司在美召回140万辆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
