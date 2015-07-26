@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_salmond_scotland_referendum" target="bbc-mirror">萨蒙德：苏格兰二次独立公投“难以避免”</a>
+</h2>
+<p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150725_uk_culture_richard3" target="bbc-mirror">汉语莎翁来伦敦：文化语言互文留白</a>
 </h2>
 <p>中国国家话剧院在伦敦上演汉语版莎翁话剧；学者评论文化和语言的互文与留白。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/07/150725_obama_scholarship" target="bbc-mirror">国际纵横：改变了世界的一个奖学金</a>
-</h2>
-<p>美国总统奥巴马本周末到访肯尼亚——既是其父祖国，也是美国首位黑人总统传奇的起点……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
