@@ -39,7 +39,7 @@
 </h2>
 <p>代表中国二战劳工向日本索赔的律师对BBC中文网表示，他们并未与日本三菱公司达成任何赔偿协议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_corruption_hebei" target="bbc-mirror">中共河北省委通报周本顺案再提政治规矩</a>
 </h2>
