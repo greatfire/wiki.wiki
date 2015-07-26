@@ -92,7 +92,7 @@
 </h2>
 <p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
 </h2>
