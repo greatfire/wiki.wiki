@@ -33,7 +33,7 @@
 </h2>
 <p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>卡梅伦对印尼和马来西亚的访问重在贸易，不过预计将向两国表示英国愿意帮助打击伊斯兰极端主义的行动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_north_korea_china_kim" target="bbc-mirror">朝鲜领导人金正恩“罕有”向中国志愿军致敬</a>
 </h2>
