@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_egypt_newsuezcanal" target="bbc-mirror">埃及苏伊士运河新航道试航成功</a>
+</h2>
+<p>在苏伊士运河新航道下个月正式开通前，埃及在严密的保安措施下完成了新航道的试航工作。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_kenya_obama_updated" target="bbc-mirror">奥巴马促肯尼亚反腐 肯塔雅拒同性恋权</a>
 </h2>
 <p>美国总统奥巴马敦促肯尼亚努力打击腐败，而当他谈及同性恋权益时，肯尼亚总统肯塔雅明确表示不认同。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_fiat_chrysler_recall" target="bbc-mirror">菲亚特克莱斯勒因黑客隐患召回140万辆车</a>
 </h2>
 <p>菲亚特克莱斯勒的越野车被查出有被黑客攻击的安全隐患后决定在美国召回140万辆车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150724_obama_kenya" target="bbc-mirror">奥巴马抵达肯尼亚开始对东非短暂访问</a>
-</h2>
-<p>美国总统奥巴马抵达肯尼亚，成为访问自己老家的首位美国在任总统。奥巴马的父亲出生在肯尼亚</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

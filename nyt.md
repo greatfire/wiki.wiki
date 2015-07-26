@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
+</h2>
+<p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150726/cc26ransom/" target="nyt-mirror">黑客敲诈勒索指定比特币（英文）</a>
 </h2>
 <p>数字化时代，赎金也改变了形式。国际黑客劫走个人或公司电脑敏感信息后，不要成箱的现钞，而是要求受害人以比特币支付赎金。（中文网欢迎读者试译本文。）摘要：数字化时代，赎金也改变了形式。国际黑客攻击从个人到公司甚至警察局的电脑系统，劫略敏感信息，然后索要赎金。他们不要成箱的现钞，而是要求受害人以比特币支付。俄罗斯和乌克兰境内的一伙黑客一个月内就敲诈了价值1650万美元的比特币。In the old days, criminals liked their ransom payments in briefcases full of unmarked bills.These days, there’s a...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露其国务卿政治生活</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150723/c23rome/" target="nyt-mirror">罗马不是一天堕落的，现任市长回天乏力</a>
 </h2>
 <p>罗马市长马里诺有着公认的正直和诚实。但面对罗马日益混乱的公共服务、凋敝的城市建筑、黑手党侵蚀的政治，这位市长的管理能力受到罗马人的质疑。                Nadia Shira Cohen for The New York Times                本月早些时候，在罗马具有历史意义的特拉斯泰韦雷地区，游客和当地人走过一大堆垃圾。                                    Nadia Shira Cohen for The New York Times                    罗马市长伊尼亚齐奥‧马里诺是一名品格没有污点的领...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150723/c23sino-fake/" target="nyt-mirror">中国画家伪作换真迹获利数千万元</a>
-</h2>
-<p>广州美院图书馆馆长仿作齐白石、张大千等人作品，把真迹掉包盗走拍卖。几年后，他发现自己的摹本又被更拙劣的伪作掉包。                Adam Dean for The New York Times                在香港拍卖的画作预览，其中包括张大千（右数第二幅）和齐白石（左数前三幅）的作品。萧元表示，他临摹了这两位大师的作品。                一名图书馆馆长本周向法院承认，他用自己的画作替换中国大师的作品，然后将原画拿去拍卖。他坚称自己不是唯一采取这种欺诈手段的人，只不过是其中做得最好的一个。曾出版了几本有关中国艺术的书籍的广州美术学院图书馆原馆长萧元...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
