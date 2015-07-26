@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_north_korea_china_kim" target="bbc-mirror">朝鲜领导人金正恩“罕有”向中国志愿军致敬</a>
+</h2>
+<p>朝鲜领导人金正恩在公开演讲中“向中国志愿军烈士表达崇高敬意”，媒体形容情况罕有。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_tokyo_plane_crash" target="bbc-mirror">小型飞机坠落东京民宅致至少三人死亡</a>
+</h2>
+<p>一架小型飞机在日本东京都调布市居民住宅区坠毁，多间房屋起火，至少三人死亡；警方已经对事件展开调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_japan_mitsubishi" target="bbc-mirror">中国劳工索赔案律师否认与三菱达成和解</a>
+</h2>
+<p>代表中国二战劳工向日本索赔的律师对BBC中文网表示，他们并未与日本三菱公司达成任何赔偿协议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_corruption_hebei" target="bbc-mirror">中共河北省委通报周本顺案再提政治规矩</a>
 </h2>
 <p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_turkey_air_strike_islamic_states" target="bbc-mirror">土耳其空袭“伊斯兰国”及库尔德工人党</a>
 </h2>
 <p>土耳其空军连续第二天对叙利亚境内的“伊斯兰国”组织（IS）及伊拉克的库尔德工人党武装实施空袭，总理表示这是更大规模行动的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_china_tang_jing_ling_wife" target="bbc-mirror">唐荆陵太太：审讯过程检控方理据不足</a>
-</h2>
-<p>中国维权律师唐荆陵太太接受BBC中文网电话访问，谈到唐荆陵三人一案审讯的过程时表示，没有办法去预料判决需要多少时间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_bolt_100m_london_anniversary" target="bbc-mirror">百米飞人博尔特钻石联赛伦敦站再夺冠</a>
-</h2>
-<p>夺得过六枚奥运会金牌的牙买加短跑飞人尤塞恩·博尔特在沉寂一段时间之后，在国际田联钻石联赛伦敦站比赛中夺得100米冠军，为下个月在北京进行的田径世锦赛做好准备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150725_taiwan_journalist_arrest" target="bbc-mirror">台北市长柯文哲为反课纲事件拘捕记者道歉</a>
-</h2>
-<p>台湾周四（23日）晚上几十名中学生及民众闯入教育部，抗议教育部推行新的历史课纲，台北市长柯文哲在个人脸书专页上为警方逮捕记者一事道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
