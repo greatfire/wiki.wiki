@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM Nerf的吧？//@超大欢乐多:彩色1911[不好意思]<br><br>RE: 干嘛非死活放胸口，这样不久行了<br><img src="http://ww2.sinaimg.cn/large/005uNy2ejw1euh87dmwrvj318g0wythz.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3869202463003114" target="freeweibo-mirror">SPAM 【人生智慧】三个遗憾：不会选择；不坚持选择；不断地…</a>
 </h2>
