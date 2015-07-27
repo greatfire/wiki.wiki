@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G55X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其暂不向叙利亚派遣地面部队</a>
 </h2>
@@ -107,7 +107,7 @@
 德国的态度略有不同。鉴于土耳其同库尔德人之间的冲突面临升级的危险，德国总理默克尔呼吁安卡拉保持克制。同达武特奥卢总理通话时，默克尔表示不要葬送同库尔德人自2012年以来开启的和平进程。德国国防部长冯德莱恩也对媒体说，希望安卡拉不要偏离同库尔德工人党尝试和解的轨道。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G556?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惠特尼·休斯顿女儿去世  明星表达悼念</a>
 </h2>
