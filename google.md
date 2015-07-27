@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="http://dian168.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+<li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://guog.org/">http://guog.org/</a></li>
     <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
     </ul>

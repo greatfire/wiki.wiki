@@ -21,7 +21,7 @@
 </h2>
 <p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_gurdaspur_attack" target="bbc-mirror">印度警察局遭受攻击 十人在交火中丧生</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>郭声琨说，中国政府欢迎境外非政府组织的积极作用，并支持境外非政府组织来华开展友好交流与合作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英九说海峡两岸心理距离在拉远</a>
 </h2>
