@@ -32,13 +32,13 @@
 </h2>
 <p>肯尼亚人喜欢把奥巴马称作“我们的儿子”，但奥巴马周日的讲话更像出自一个严父之口。他讲到根除腐败时，听众深以为然，认为美国总统说出了他们的心声。                Tyler Hicks/The New York Times                在内罗毕的贫民窟基贝拉，肯尼亚人在电视上观看奥巴马总统的演讲。他们要交10先令才能入场。                肯尼亚内罗毕——他们冒着清晨的寒意，经过一堆堆焚烧的垃圾，沿着肮脏的道路而行。看演讲要花费10先令（约合人民币6角），但他们想看看演讲者。上周日清晨，他们聚集在一个由锡板搭建的棚子里，在树干支撑的屋顶下，观看奥巴马...</p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
