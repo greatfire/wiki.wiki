@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugesou.com/"
+                <!-- <td><a href="https://safesearch.avira.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+<li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
     <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>
