@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G55V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国农民怒气未消</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日夜里，在斯特拉斯堡以南的皮埃尔·弗林姆兰（Pierre Pfimlin）桥上，身穿黄色安全背心的数百名法国农民在警察的警惕目光下，一度拦阻多辆货运卡车。鉴于卡车所载货物并非农产品，数分钟后，它们得以继续其行程。不过，据工会方面称，在整个地区，有十几辆来自德国的农产品货运卡车已被迫折返。</p>
+<p>
+抗议行动由当地农会联合组织，计划至少持续至周一下午。下莱茵省（Département Bas Rhin）农会主席桑德尔（Franck Sander）对法新社表示，他们只拦阻来自德国的农产品卡车。轮换参加堵路行动的农民超过一千。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18609145/18608996" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18608996_404,00.jpg" alt="Frankreich Viehzüchter Proteste Straßenblockade Grenze Deutschland" title="法国农畜业人员阻堵法德边境交通要道（2015.7.25）"></a>
+<p>法国农畜业人员阻堵法德边境交通要道（2015.7.25）</p>
+</div>
+<p>在与西班牙接壤地区的A645号高速公路，数以百计的农民拦阻了数十辆载重车，威胁要卸下运往法国市场的肉类或水果。据当地农会负责人表示，农民们将大约10台拖拉机开上高速公路，堵住卡车，形成长达4公里的塞车流。</p>
+<p>
+封路是延续数天的法国农民不满农产品价格暴跌而发动的大规模抗议行动的一部分。抗议行动发生以来，示威者已在多地封堵交通要道、城市和前往布列塔尼（Bretagne）圣米歇尔山（Mont Saint Michel）等旅游胜地的通道。尽管政府上周三已宣布将实施总额6亿欧元的减税和薪资保障紧急计划，农民抗议活动依然继续。</p>
+<p>
+据法国政府估计，约有十分之一法国农庄濒临破产，共欠债10亿欧元。奶、牛肉和猪肉价格下跌的原因在于法国人饮食方式发生变化、来自中国的需求减少，以及俄罗斯对欧盟农产品的制裁。</p>
+<p>
+下莱茵省农会主席桑德尔批评说，政府迄今未能提供解决扭曲竞争的办法。他尤其对劳动成本领域的差别表示不满。他指出，由于利用来自东欧的劳动力，德国的农业生产成本部分地要明显低于法国。他要求政府必须提供“具体解决办法”。</p>
+<p>
+农民们将在周一下午与当局的斯特拉斯堡谈判后决定，是否继续抗议行动。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G55X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其暂不向叙利亚派遣地面部队</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其在犹豫多时之后，终于同伊斯兰国恐怖组织开战。此举受到国际社会的肯定。但土耳其上周五以来展开的军事打击也包括空袭库尔德工人党（PKK）的阵地。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%A7%B0%E4%B8%8D%E5%86%8D%E9%81%B5%E5%AE%88%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE/a-18608505" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党称不再遵守停火协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两名土耳其士兵在该国东南部库尔德族人占多数的地区遭到炸弹攻击身亡。库尔德武装成员此前表示，土耳其对其发动的空袭行动或意味着2013年的停火协议告终。 (26.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B7%A6%E6%89%93%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%B3%E6%94%BB%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A/a-18606811" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其左打“伊斯兰国”右攻“库尔德工人党”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其空军周六再次向叙利亚境内的“伊斯兰国”据点发动攻击。此外，伊拉克北部的库尔德工人党基地也遭到空袭。德国对安卡拉政府出手打击“伊斯兰国”表示欢迎。 (25.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。此外，安卡拉允许美国使用其重要军事基地向伊斯兰极端分子发动攻击。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周日，土耳其军方发动了新一轮对伊拉克北部库尔德阵地的轰炸。据活动人士的消息，周一夜间土耳其军队在空袭伊斯兰国的军事基地之后，动用坦克向库尔德人位于叙利亚境内的村落进行了扫射。当日，安卡拉要求北约召开打击伊斯兰国与库尔德工人党的紧急安全会议。北约决定该会议于周二（2015.7.28）举行。</p>
+<p>
+上周，经过数月的谈判，土耳其终于同意美国以及联军使用位于该国南部因斯里克（Incirlik）空军基地。此举被看作是打击伊斯兰国进程中土耳其方面作出的重大转变。此前，伊斯兰国恐怖嫌疑人发动自杀性袭击，造成土耳其一个城市32人死亡。该事件发生后，土耳其境内警方展开大搜捕，已有上百人被抓，周一上午又有15人被捕。</p>
+<p>
+除允许美国使用空军基地外，土耳其官方没有透露此番同美国谈判中的其他重要内容。 不过，土耳其总理达武特奥卢（Ahmet Davutoglu）对媒体说，安卡拉方面竭尽全力以迫使"设立禁飞区"的提议得到认可。 他表示，空中保护同圣战极端分子交战的"自由叙利亚军队"以及其他温和力量非常重要。"我们不希望派遣地面部队。但如果我们不派遣地面部队，那么，与我们在地面进行合作的力量理应得到保护。"</p>
+<p>
+达武特奥卢总理对土耳其媒体周一作出上述表示。他还说，土耳其空袭叙利亚境内"伊斯兰国"的行动，将改变该地区的平衡格局。</p>
+<p>
+对于土耳其的"双向打击"行为，美国作出支持安卡拉的表态。奥巴马总统的安全副官洛德斯（Ben Rhodes）说，安卡拉拥有向"恐怖目标"发动攻击的权利。他也对土耳其更为坚定地打击伊斯兰国表示欢迎。</p>
+<p>
+德国的态度略有不同。鉴于土耳其同库尔德人之间的冲突面临升级的危险，德国总理默克尔呼吁安卡拉保持克制。同达武特奥卢总理通话时，默克尔表示不要葬送同库尔德人自2012年以来开启的和平进程。德国国防部长冯德莱恩也对媒体说，希望安卡拉不要偏离同库尔德工人党尝试和解的轨道。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G556?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惠特尼·休斯顿女儿去世  明星表达悼念</a>
 </h2>
 <p>
@@ -43,7 +135,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美强烈谴责</a>
 </h2>
@@ -907,146 +999,6 @@ rechts
 奥玛在接受美国有线电视CNN的采访时说，"如果父亲还活着，看到他的儿子奥巴马成为美国总统一定会感到十分骄傲，会说，'做的很棒！'...."</p>
 <p>
 2006年，奥巴马作为参议员访问过肯尼亚。此次，他首次以总统身份访问肯尼亚。之后，奥巴马还将访问埃塞俄比亚。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Ie?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍用另类公关为新《安保法》造势</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）安倍的支持率曾一度达到60%。不过随着他改变日本战后安全政策，支持率出现下跌。上个星期，
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757">新《安保法》得到批准</a>，这项法案准许日本自卫队在特定情况下参与海外军事行动，保护盟国。这项法案得到通过后，安倍的不满意率上升到50%。</p>
-<p>
-安倍2012年12月胜选后曾经誓言要恢复日本经济。而今，他面对民众的抗议和质疑，大部分选民不理解他的安全政策，或者是感觉这会带来危险并且违反日本的和平宪法。</p>
-<p>
-有人认为安倍已经不再镇定自若。安倍所在的自民党（LDP）一名消息人士表示："支持率数据看起来并不乐观，我觉得，他们（安倍核心圈子）开始紧张不安。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606116/18589265" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18589265_404,00.jpg" alt="Japan Proteste Abstimmung Sicherheitsgesetz" title="新安保法案在日本引发抗议浪潮（摄于2015年7月16日）"></a>
-<p>新安保法案在日本引发抗议浪潮（摄于2015年7月16日）</p>
-</div>
-<p>这个月，自民党发布了一段动画片，其中， "Q版"日本前防卫政务官佐藤正久与一名高中女生民利在火车上聊天。佐藤正久向她保证，这个变化是必须要做出的，但是不会增加战争风险。他问道："你知道吗，有国家把导弹指向日本。如果他们发射导弹我们怎么办呢？"民利说："嗯？他们会发射导弹？不，不！请保护我们！"</p>
-<p>
-此外，这段动画片也出现了一段美国舰船冒着炮火援救一对日本母子的故事。去年安倍在一场新闻发布会上曾提及此事。</p>
-<p>
-安倍也积极利用网络渠道，在自民党网页公布的视频片断中，他设计了一个假想的事件来比喻集体自卫权，在这个事件中，"朋友麻生太郎"（日本财务大臣）挺身保护被恶霸欺负的安倍--结果自己遭到了殴打。</p>
-<p>
-安倍晋三表示，新的法律将允许他保护麻生太郎。</p>
-<p>
-反对派议员发出批评，认为安倍以高高在上的姿态对选民说话。</p>
-<p>
-本周一（7月20日），安倍出现在一个电视节目上，他带了一组模型：一幢美国房子冒起烟火，假火蔓延到一栋小型美国建筑，一栋日本房子面临被火势吞噬的危险。这个时候，安倍一边把烟火灭掉，一边说道，日本"消防员"帮助扑灭了大火。</p>
-<p>
-不过有些日本网民对他的说法并不买账，这次亮相招致不少嘲笑。</p>
-<p>
-安倍称，为应对日益增长的地区威胁，日本防卫政策的改变至关重要，他会继续推动。在周一的节目上他说："我们不是在为了赢得支持才搞政治，而是在获得支持的同时，做需要做的事情。"</p>
-<p>
-日本参议院或会在下个星期就新《安保法》启动辩论程序。假如参议院未能在60天內表决，法案会回到众院，执政联盟能凭借众议院三分之二议席的优势最终把法案付诸实施。</p>
-<p>
-消息人士透露，自民党内存有不满情绪，但是人们都保持沉默。这种情形可能会出现改变，有专家表示，自民党明年将会把重心放在赢得参议院大选上。如果安倍的支持率继续下降，可能在9月选举党魁时迎来与其竞争的挑战者。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其继续空袭“伊斯兰国”武装</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）媒体报道称，土耳其空军战斗机周六（7月25日）再次针对叙利亚境内的"伊斯兰国"圣战组织发动空袭。CNN土耳其频道和NTV报道称，多架F16战斗机从位于该国东南部的迪亚巴吉尔（Diyarbakir）空军基地起飞执行该项使命。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。此外，安卡拉允许美国使用其重要军事基地向伊斯兰极端分子发动攻击。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：空袭“伊斯兰国”有成效</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美方表示，自国际空袭开始，“伊斯兰国”武装组织已经丢掉了其在伊拉克控制地盘的25%到30%。在叙利亚，形势则有所不同。 (14.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党领袖奥贾兰呼吁和解</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他自己仍在狱中，却从牢房里发出了和平呼吁：库尔德工人党领袖奥贾兰宣布开启“新时代”。上万库尔德人则在德国示威游行，支持和平民主。 (21.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%9B%9F%E5%86%9B%E7%A9%BA%E8%A2%ADis-%E5%8D%B4%E8%87%B4%E6%95%B0%E5%8D%81%E5%90%8D%E5%B9%B3%E6%B0%91%E4%B8%A7%E7%94%9F/a-18425022" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盟军空袭IS 却致数十名平民丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自美国为首的盟军在叙利亚对“伊斯兰国”展开空袭以来，还从未造成如此严重的平民伤亡。这是空袭中的失误？还是极端分子在拿平民作为挡箭牌？ (02.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>周五凌晨土耳其便对叙利亚境内的"伊斯兰国"据点
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164">进行轰炸</a>。这是去年3月"伊斯兰国"势力控制叙利亚大片地区后，土耳其空军首次进入邻国予以打击。外界长期以来批评安卡拉的伊斯兰保守派政府在打击"伊斯兰国"极端分子方面缺乏实际行动。</p>
-<p>
-安卡拉此番政策转变的重要理由是，周一土耳其南部城市苏鲁克遭遇自杀式袭击，造成32人死亡，上百人受伤。"伊斯兰国"被视为要对本次袭击事件负责。土耳其外交部表示，"伊斯兰国"是土耳其"国家安全的最大威胁"。</p>
-<p>
-路透社报道称，土耳其政府向联合国安理会和联合国秘书长潘基文发函称，本次攻击是行使"自卫权"。</p>
-<p>
-该份信件中表示，叙利亚政府"显然既无能力也无意愿"制止从该国境内发出的针对土耳其的威胁。</p>
-<p>
-<b>空袭库尔德工人党</b></p>
-<p>
-据库尔德工人党（PKK）表示，土耳其空军同时对位于伊拉克北部的该组织军事基地发动打击。 该党发言人对法新社表示，土军轰炸了位于靠近土耳其边界库尔德自治区的五个目标。土耳其政府也已经确认这一消息。</p>
-<p>
-前分离主义组织库尔德工人党和土耳其之间的冲突已经持续超过30年，导致数万人丧生。双方目前都尝试
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319">推动和平进程</a>，但频频遭遇障碍。2013年3月，库尔德工人党呼吁实现停火，但最终破裂。本周三，库尔德工人党表示在塞兰皮纳尔（Ceylanpinar）枪杀两名警察。该党表示，此举只是对苏鲁克袭击事件的报复行动。他们认为，土耳其官员与"伊斯兰国"合谋策划苏鲁克事件。</p>
-<p>
-<b>德防长 欢迎土耳其加入打击"伊斯兰国"</b></p>
-<p>
-德国国防部长冯德莱恩对土耳其加入
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711">军事打击"伊斯兰国"</a>的做法表示赞赏。这位基民盟政治人物对《图片报》表示："该地区的各国也加入打击'伊斯兰国'恐怖份子的行列，并且跨越教派差异共同反对野蛮恐怖主义，这意义重大。"冯德莱恩称，针对"伊斯兰国 "的斗争"异常严峻"，并将长期持续。德国将通过支持伊拉克库尔德武装的方式继续参与其中。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/17518868" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17518868_401,00.jpg" alt="Ursula von der Leyen in Kahramanmaras 25.03.2014" title="冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队"></a>
-<p>冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队</p>
-</div>
-<p>配备两套爱国者防空导弹系统的德国联邦国防军部队此前进驻土耳其卡拉曼马拉斯（Kahramanmaras），旨在保护该北约盟国免受可能来自叙利亚的导弹攻击。该部队共有400名士兵。当地距离土叙边境约100公里。德国部队迄今为止尚未投入战斗。"尽管如此我们非常仔细地审视当地局势"，冯德莱恩强调。</p>
 
 </p>
 <p>
