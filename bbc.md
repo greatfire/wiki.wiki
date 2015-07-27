@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英久说海峡两岸心理距离在拉远</a>
+</h2>
+<p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_ai_weiwei_visa" target="bbc-mirror">艾未未证实已经拿到了德国的签证</a>
+</h2>
+<p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
 </h2>
 <p>英国前首相布莱尔被指为了私人行程索阅外交密件、美国指责中国侵占南海是周一（27日）英国主流报章关注的重点。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>2015年这个炎热的夏季，中国发生的各种事件依旧令人眼花缭乱。但稍加观察，却不难发现有一个共同的特征，一个让人即使是在炎夏也要心生寒意的指向，那就是：扼杀“宽容”！</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_wuer_kaixi_global_times" target="bbc-mirror">环时质疑参选立委动机　吾尔开希：我被欺凌</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_iran_media_nuclear_deal" target="bbc-mirror">伊朗当局勒令媒体不准批评核协议</a>
 </h2>
 <p>伊朗主管部门传达国家安全委员会指令的秘密文件在网上曝光。文件要求媒体报道核协议正能量，避免造成政府最高层“存在分歧”的印象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_mogadishu_blast" target="bbc-mirror">索马里首都中国使馆所在酒店外发生爆炸</a>
-</h2>
-<p>摩加迪沙一高档酒店外发生强烈爆炸，至少13人丧生，40余人受伤。中国、埃及和卡塔尔大使馆就位于这座酒店中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_assad_syria_army" target="bbc-mirror">阿萨德罕见承认叙利亚政府军兵力匮乏</a>
-</h2>
-<p>叙利亚总统阿萨德承认，政府军在与反叛武装作战中被迫放弃一些地区。不过阿萨德说，叙利亚军队字典中没有“战败”这个词。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
