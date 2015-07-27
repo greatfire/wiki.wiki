@@ -63,7 +63,7 @@
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_obama_kenya_ethiopia" target="bbc-mirror">奥巴马结束肯尼亚省亲行抵达埃塞俄比亚</a>
 </h2>
