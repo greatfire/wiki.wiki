@@ -93,7 +93,7 @@
 </h2>
 <p>面对有人摔倒，到底扶不扶呢？我们需要法律来“说话”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
 </h2>
