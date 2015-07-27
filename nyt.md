@@ -56,7 +56,7 @@
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
