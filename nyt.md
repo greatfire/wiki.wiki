@@ -32,13 +32,13 @@
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 2分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
