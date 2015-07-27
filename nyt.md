@@ -50,13 +50,19 @@
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150727/c27china/" target="nyt-mirror">中国政府以“寻衅滋事”打压网络言论</a>
+</h2>
+<p>新的《网络安全法》草案重申了“寻衅滋事”罪，越来越多的网络言论发布者受到打压。这表明习近平政府要通过法律来压制异见者。人权律师浦志强就涉此罪名。中国敦煌——这座戈壁小城的一名油田员工在网上张贴了诗歌，纪念天安门镇压事件的遇害者。上海的一名艺术家上传了讽刺照片，把自己扭曲的面孔和中国国家主席的肖像合成了起来。北京的一位人权律师在微博上批评中共处理民族矛盾的策略。三案所涉三人皆遭拘捕，依据是对已有法律的一种全新解读，而中国当局正在利用这种新解释发起近年来规模最大的一轮针对互联网舆论的弹压行动。艺术家、杂文作家、律师、博客作者等等被视为在网上惹事生非的人，纷纷因“寻衅滋事”被带到警察局，被调查，或被...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/asia-pacific/20150726/cc26australia/" target="nyt-mirror">澳大利亚护士为ISIS效力被捕（英文）</a>
 </h2>
 <p>据澳大利亚警方公布，自称在一次空袭中受伤，并因此被迫与ISIS合作的护士亚当·布鲁克曼在悉尼机场被捕。（中文网欢迎读者试译本文。）摘要：据澳大利亚警方公布，自称在一次空袭中受伤，并因此被迫与ISIS合作的护士亚当·布鲁克曼在悉尼机场被捕。SYDNEY, Australia — A 39-year-old nurse from Melbourne who said he was forced to work with the Islamic State militant group in Syria was arrested upon returning to Australia, the au...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150726/c26ap-china-plane-incident/" target="nyt-mirror">男子深圳航空客机舱内纵火未遂</a>
-</h2>
-<p>周日凌晨，在台州飞往广州的一架深圳航空客机上，一名男子企图放火，被乘客和机组成员制服。机长发出紧急呼救后在白云机场降落。事件过程中两人受伤。北京——周日，据航空管理部门称，一名男子试图在一架中国客机上纵火，但是被乘客和机组人员制服，现已被关押。在此之前，中国航班已经发生了一连串的危险事件，其中包括乘客扇子打开安全门，以及乘客和机组人员间发生的肢体冲突。据中国民航局称，此次纵火未遂发生在周日凌晨1点左右，在一架从台州飞往广州的深圳航空客机上。民航局称此次事件正在调查之中，但没有给出其他细节。在新闻网站上发布的照片显示，现场有一个被部分烧焦的乘客座位和一扇被烧黑的安全门。官方媒体CCTV和其他官办...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
