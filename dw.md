@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G5HM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沪指周一暴跌8个百分点</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)周一(7月27日)，上证综指以3725.56点收盘，下跌8.5%。其中大部分抛售行为都发生在收盘前一小时。</p>
+<p>
+中国股市的低迷也波及到了其他地区。英国、德国、法国的股市也出现了下跌行情。而在美国，期货行情也预示华尔街将经历黯淡的一天。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E5%9D%87gdp%E5%B0%86%E8%BE%BE1%E4%B8%87%E7%BE%8E%E5%85%83-%E7%BD%91%E6%B0%91%E5%90%84%E7%A7%8D%E4%B8%8D%E7%9B%B8%E4%BF%A1/a-18608536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “人均GDP将达1万美元” 网民各种不相信</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国财政部副部长近日表示，到2020年，中国人均GDP将达到一万美元，中国将全面进入小康社会。在目前经济增长放缓、股市震荡下行的情况下，不少网民对此预测深表质疑。 (26.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%BA%E4%BA%86%E6%95%91%E5%B8%82%E4%B8%AD%E5%9B%BD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18584903" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为了救市，中国付出高昂的代价</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在股市急跌中，中国政府出手救市，暂时遏制住股指跳水，但也为此付出高昂的代价。现在，中国需要更长时间来修复受损的改革信誉，以及因为国家重拳干预而受冲击的投资情绪。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+上海股市的此轮暴跌，也是八年以来的最大单日跌幅。2007年2月27日，上证指数曾经出现过单日8.8%的跌幅。分析人士指出，此轮暴跌的主要原因是卷商限制使用贷款来进行所谓的保证金交易。</p>
+<p>
+今年6月以来，中国当局已经采取了不少强硬措施，试图稳定市场。几星期来的股市下跌行情，已经导致大盘下挫30%，大约3.2万亿市值蒸发。而市场分析人士也怀疑当局的救市行为是否可以长期持续。</p>
+<p>
+中投证券的投资顾问徐晓宇认为，证券公司连续清查保证金交易是造成周一市场大量抛售的主要原因。他还指出，最近的宏观经济数据显示，经济复苏还需要一定的时间。</p>
+<p>
+在今年6月股市开始下跌之前，中国股市经历了一年多的牛市，达到了多年来的高点。与此同时，中国的经济却在减速。而在6月的第一轮暴跌行情之后，中国政府出台了强硬的措施，一度稳定住了市场情绪。当局安排国有资本救市，还出台规定禁止大股东抛售股票。许多企业也自发地在沪深两地交易市场停牌。咨询公司"环球通视"一名分析师认为，北京当局可能会再次感受到压力，采取救市措施为股市托底。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18609880/17516376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17516376_404,00.jpg" alt="Symbolbild China Industrie Produktion" title="今年6月中国工业利润比去年同期下滑0.3%"></a>
+<p>今年6月中国工业利润比去年同期下滑0.3%</p>
+</div> <p>
+中国股市周一的抛售、下跌行情，也波及到了整个东亚地区。受上周中国制造业不利数据的影响，市场上纷纷抛售铜等大宗商品，这导致亚洲股市本周纷纷开盘走低。周一，香港恒生指数下滑3.1%，日本日经225指数下跌1%，韩国股市则小幅下挫0.4%。不过，澳大利亚股市却以上涨0.4%收盘。</p>
+<p>
+就在上周，中国国家统计局发布数据称，今年6月中国工业利润比去年同期下滑0.3%，这也是该指标连续第二个月衰退。这也意味着中国经济距离复苏还需要一定的时间。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G5FM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未获德国签证</a>
 </h2>
 <p>
@@ -922,120 +993,6 @@ rechts
 <p>
 <i>德国之声专栏作家弗朗克</i><i>·</i><i>泽林</i><i>20</i><i>年来生活在北京。</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Tr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其左打“伊斯兰国”右攻“库尔德工人党”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其外长达武特奥卢（Ahmet Davutoglu）周六对外界表示，该国空军已经针对叙利亚境内的“伊斯兰国”势力和伊拉克北部库尔德武装发动第三波空袭。他强调，土耳其将会持续军事行动，直到扫清威胁。<br></p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%88%86%E7%82%B8%E8%BF%87%E5%90%8E-%E5%9C%9F%E8%80%B3%E5%85%B6%E8%AD%A6%E6%96%B9%E9%A9%B1%E6%95%A3%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81/a-18596899" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">爆炸过后 土耳其警方驱散反政府示威</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其小镇苏鲁克（ Suruc）发生血腥自杀式袭击后，约1000人举行抗议土耳其政府的活动。抗议者指责执政的正义与发展党（AKP）与"伊斯兰国"相互勾结。 (21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国：空袭“伊斯兰国”有成效</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美方表示，自国际空袭开始，“伊斯兰国”武装组织已经丢掉了其在伊拉克控制地盘的25%到30%。在叙利亚，形势则有所不同。 (14.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党领袖奥贾兰呼吁和解</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>他自己仍在狱中，却从牢房里发出了和平呼吁：库尔德工人党领袖奥贾兰宣布开启“新时代”。上万库尔德人则在德国示威游行，支持和平民主。 (21.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%9B%9F%E5%86%9B%E7%A9%BA%E8%A2%ADis-%E5%8D%B4%E8%87%B4%E6%95%B0%E5%8D%81%E5%90%8D%E5%B9%B3%E6%B0%91%E4%B8%A7%E7%94%9F/a-18425022" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">盟军空袭IS 却致数十名平民丧生</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自美国为首的盟军在叙利亚对“伊斯兰国”展开空袭以来，还从未造成如此严重的平民伤亡。这是空袭中的失误？还是极端分子在拿平民作为挡箭牌？ (02.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>他在安卡拉表示，已经发出第三波攻击令，空中和地面行动均已展开。<br>
-达武特奥卢表示，占领叙利亚北部地区的“伊斯兰国”势力被清除后，该地区将成为“安全区”。遭到驱逐的民众将在那里得到重新安置。</p>
-<p>
-此前媒体报道称，土耳其空军战斗机周六（7月25日）再次针对叙利亚境内的"伊斯兰国"圣战组织发动空袭。CNN土耳其频道和NTV报道称，多架F16战斗机从位于该国东南部的迪亚巴吉尔（Diyarbakir）空军基地起飞执行该项使命。</p>
-<p>
-周五凌晨土耳其便对叙利亚境内的"伊斯兰国"据点
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164">进行轰炸</a>。这是去年3月"伊斯兰国"势力控制叙利亚大片地区后，土耳其空军首次进入邻国予以打击。外界长期以来批评安卡拉的伊斯兰保守派政府在打击"伊斯兰国"极端分子方面缺乏实际行动。</p>
-<p>
-安卡拉此番政策转变的重要理由是，周一土耳其南部城市苏鲁克遭遇自杀式袭击，造成32人死亡，上百人受伤。"伊斯兰国"被视为要对本次袭击事件负责。土耳其外交部表示，"伊斯兰国"是土耳其"国家安全的最大威胁"。</p>
-<p>
-路透社报道称，土耳其政府向联合国安理会和联合国秘书长潘基文发函称，本次攻击是行使"自卫权"。</p>
-<p>
-该份信件中表示，叙利亚政府"显然既无能力也无意愿"制止从该国境内发出的针对土耳其的威胁。</p>
-<p>
-
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/18605312" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18605312_401,00.jpg" alt="Türkei Istanbul Razzia IS Terrorismus Terror " title="土耳其在全境搜捕“恐怖组织”成员"></a>
-<p>土耳其在全境搜捕“恐怖组织”成员</p>
-</div>
-<p>空袭库尔德工人党</p>
-<p>
-达武特奥卢周六同时透露，在土耳其全国境内进行的搜查行动中逮捕590名疑似“伊斯兰国”和库尔德武装成员。</p>
-<p>
-另据库尔德工人党（PKK）表示，土耳其空军同时对位于伊拉克北部的该组织军事基地发动打击。 该党发言人对法新社表示，土军轰炸了位于靠近土耳其边界库尔德自治区的五个目标。土耳其政府也已经确认这一消息。</p>
-<p>
-前分离主义组织库尔德工人党和土耳其之间的冲突已经持续超过30年，导致数万人丧生。双方目前都尝试
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E9%A2%86%E8%A2%96%E5%A5%A5%E8%B4%BE%E5%85%B0%E5%91%BC%E5%90%81%E5%92%8C%E8%A7%A3/a-18332319">推动和平进程</a>，但频频遭遇障碍。2012年，土耳其总统埃尔多安与库尔德人展开和平谈判，但此后由于双方之间充满不信任感，对话陷于胶着状态。2013年3月，库尔德工人党呼吁实现停火，但最终破裂。本周三，库尔德工人党表示在塞兰皮纳尔（Ceylanpinar）枪杀两名警察。该党表示，此举只是对苏鲁克袭击事件的报复行动。他们认为，土耳其官员与"伊斯兰国"合谋策划苏鲁克事件。<br>
-土耳其针对库尔德地区展开空袭后，库尔德工人党发言人表示，与安卡拉之间的停战协议已经毫无意义。</p>
-<p>
-<b>德防长 欢迎土耳其加入打击"伊斯兰国"</b></p>
-<p>
-德国国防部长冯德莱恩对土耳其加入
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E6%9C%89%E6%88%90%E6%95%88/a-18379711">军事打击"伊斯兰国"</a>的做法表示赞赏。这位基民盟政治人物对《图片报》表示："该地区的各国也加入打击'伊斯兰国'恐怖份子的行列，并且跨越教派差异共同反对野蛮恐怖主义，这意义重大。"冯德莱恩称，针对"伊斯兰国 "的斗争"异常严峻"，并将长期持续。德国将通过支持伊拉克库尔德武装的方式继续参与其中。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606811/17518868" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17518868_401,00.jpg" alt="Ursula von der Leyen in Kahramanmaras 25.03.2014" title="冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队"></a>
-<p>冯德莱恩2014年3月视察驻扎土耳其的联邦国防军部队</p>
-</div>
-<p>配备两套爱国者防空导弹系统的德国联邦国防军部队此前进驻土耳其卡拉曼马拉斯（Kahramanmaras），旨在保护该北约盟国免受可能来自叙利亚的导弹攻击。该部队共有400名士兵。当地距离土叙边境约100公里。德国部队迄今为止尚未投入战斗。"尽管如此我们非常仔细地审视当地局势"，冯德莱恩强调。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
