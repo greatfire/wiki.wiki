@@ -144,7 +144,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5HM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沪指周一暴跌8个百分点</a>
 </h2>
@@ -215,7 +215,7 @@
 就在上周，中国国家统计局发布数据称，今年6月中国工业利润比去年同期下滑0.3%，这也是该指标连续第二个月衰退。这也意味着中国经济距离复苏还需要一定的时间。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5FM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未获德国签证</a>
 </h2>
@@ -539,7 +539,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称支持境外NGO发展</a>
 </h2>
