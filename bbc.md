@@ -33,7 +33,7 @@
 </h2>
 <p>摩加迪沙一高档酒店外发生强烈爆炸，至少13人丧生，40余人受伤。中国、埃及和卡塔尔大使馆就位于这座酒店中。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_assad_syria_army" target="bbc-mirror">阿萨德罕见承认叙利亚政府军兵力匮乏</a>
 </h2>
