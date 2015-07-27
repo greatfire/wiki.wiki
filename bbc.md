@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
+</h2>
+<p>面对有人摔倒，到底扶不扶呢？我们需要法律来“说话”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
 </h2>
 <p>中国在非洲影响力众所周知。在高速发展的埃塞俄比亚，让记者更加惊奇的是，双边关系如此亲近，中国模式渗透各个层面。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>2015年这个炎热的夏季，中国发生的各种事件依旧令人眼花缭乱。但稍加观察，却不难发现有一个共同的特征，一个让人即使是在炎夏也要心生寒意的指向，那就是：扼杀“宽容”！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_wuer_kaixi_global_times" target="bbc-mirror">环时质疑参选立委动机　吾尔开希：我被欺凌</a>
 </h2>
@@ -56,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：中国大陆人权法治不稳定</a>
+</h2>
+<p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其人权状况不稳定。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_uk_eu_referendum" target="bbc-mirror">英媒：英国或明年6月举行脱欧公投</a>
-</h2>
-<p>英国媒体报道，英国首相卡梅伦打算明年6月左右举行欧盟去留公投。但首相办公室发言人拒绝发表评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
-</h2>
-<p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
