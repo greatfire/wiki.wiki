@@ -87,7 +87,7 @@
 </h2>
 <p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
 </h2>
