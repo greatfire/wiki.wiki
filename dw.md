@@ -255,7 +255,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G59B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国仇外情绪加剧 难民不断遭袭击</a>
 </h2>
@@ -539,7 +539,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称支持境外NGO发展</a>
 </h2>
