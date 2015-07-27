@@ -60,7 +60,7 @@
 卡皮奥：如果法庭允许中国九段线的说法成立，那就意味着联合国海洋法公约在至关重要的南中国海不适用。全球一半的海运贸易需要经过这里，如果海洋法公约对其不适用，就会令人严重怀疑海洋法公约能否解决我们这个星球上其他海域与此相似的争端。这将是海洋法公约覆灭的开始。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5Ki?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国在市场和计划间摇摆</a>
 </h2>
@@ -565,7 +565,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美发表强烈谴责</a>
 </h2>
@@ -599,7 +599,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4vg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“人均GDP将达1万美元” 网民各种不相信</a>
 </h2>
