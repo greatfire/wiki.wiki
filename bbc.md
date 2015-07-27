@@ -21,7 +21,7 @@
 </h2>
 <p>正在非洲访问的美国总统奥巴马在提及打击伊斯兰武装组织青年党时，称赞埃塞俄比亚是“出色的合作伙伴”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
 </h2>
