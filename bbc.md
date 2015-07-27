@@ -57,7 +57,7 @@
 </h2>
 <p>摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸。BBC在当地记者和美联社均报道，死者中包括中国大使馆一名工作人员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_iran_media_nuclear_deal" target="bbc-mirror">伊朗当局勒令媒体不准批评核协议</a>
 </h2>
