@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G556?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惠特尼·休斯顿女儿去世  明星表达悼念</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里斯蒂娜·布朗去世的消息传出后，好莱坞明星纷纷表达悼念。74岁的美国歌后狄昂·华薇克（Dionne Warwick）在得知克里斯蒂娜·布朗去世的消息后表示，克里斯蒂娜是一个"好姑娘"。《美国周刊》报道称，惠特尼·休斯顿的表哥在美国一档脱口秀节目中表示，人们一定会怀念克里斯蒂娜·布朗的。他补充说，"她是我们的宝贝。"</p>
+<p>
+<b>与母亲死亡方式相似</b></p>
+<p>
+克里斯蒂娜·布朗是惠特尼·休斯顿唯一的女儿。周日（7月26日），她在美国佐治亚州杜鲁斯市的医院内去世。半年前，她在家中的浴缸内被发现时已经无法救治，处于昏迷状态。克里斯蒂娜·布朗和三年前母亲惠特尼·休斯顿的死亡方式相似。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18609120/15796767" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15796767_401,00.jpg" alt="Whitney Houston Tochter Bobbi Konzert Tod" title="克里斯蒂娜与母亲惠特尼·休斯顿"></a>
+<p>克里斯蒂娜与母亲惠特尼·休斯顿</p>
+</div> <p>
+61岁的美国脱口秀主持人奥普拉·温弗瑞(Oprah Winfrey)和英国流行偶像乔治男孩（Boy George）在社交网站Twitter上写道："安息吧，克里斯蒂娜。"美国44岁的饶舌歌手梅西·埃丽奥特（Missy Elliott）在Twitter上向克里斯蒂娜做最后的道别："我感到十分悲痛。愿你和母亲在天国安息。"</p>
+<p>
+克里斯蒂娜·布朗是惠特尼·休斯顿和美国男歌手鲍比·布朗（Bobby Brown）的独生女。鲍比·布朗在发表的一份声明中写道，"女儿平静的投入了上帝的怀抱。"</p>
+<p>
+据知情人透露，母亲的死对克里斯蒂娜·布朗打击很大。在母亲惠特尼·休斯顿去世后，克里斯蒂娜的恋情始终遭到父亲的反对。直到克里斯蒂娜在重症监护期间，父亲仍然反对这段恋情。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美强烈谴责</a>
 </h2>
 <p>
@@ -75,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美发表强烈谴责</a>
 </h2>
@@ -109,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4vg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“人均GDP将达1万美元” 网民各种不相信</a>
 </h2>
@@ -1023,55 +1051,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Rh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊向IMF正式提出新一轮援助申请</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BA%E6%8F%B4%E5%8A%A9%E8%B0%88%E5%88%A4%E6%89%AB%E6%B8%85%E9%81%93%E8%B7%AF-%E5%B8%8C%E8%85%8A%E8%AE%AE%E4%BC%9A%E9%80%9A%E8%BF%87%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%E6%94%B9%E9%9D%A9%E6%96%B9%E6%A1%88/a-18602877" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为援助谈判扫清道路 希腊议会通过第二部分改革方案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>雅典向第三期援助谈判靠近了一步：经过一场马拉松式的辩论后，希腊议会周四凌晨通过了第二部分改革方案。表决前，议会大楼外聚集了约万名反对紧缩措施的示威者。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A0%87%E5%87%86%E6%99%AE%E5%B0%94%E6%8F%90%E5%8D%87%E5%B8%8C%E8%85%8A%E4%BF%A1%E7%94%A8%E8%AF%84%E7%BA%A7/a-18598848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">标准普尔提升希腊信用评级</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尽管新一轮的援助方案还面临着诸多阻碍，但是评级机构标准普尔日前调高了希腊的信用评级。而在希腊议会，一场权力较量即将开始。 (22.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E7%94%9F%E6%B4%BB%E8%B4%B9%E7%94%A8%E9%99%A1%E5%A2%9E/a-18595304" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊生活费用陡增</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周一起，作为获得债权方提供新贷款的先决条件之一，希腊实施分阶段提升增值税步骤。专家们对相关政策是否能取得所设想的效果提出质疑。德国总理强调，在目前情况下，“Grexit（希腊退出）”争议于事无补。 (20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网)希腊正式向国际货币基金组织申请援助，这意味着新一轮援助计划的谈判也更近了一步。而在之前，希腊一直对国际货币基金组织参与援助计划持保留态度。希腊政府一名发言人周五还对媒体表示，国际货币基金组织是最难以对付的谈判对手。</p>
-<p>
-不过，在本月中旬的欧元区特别峰会上，希腊并没有能够将国际货币基金组织排除在新援助计划之外。</p>
-<p>
-作为新一轮援助的前提条件，希腊必须采取更为严格的改革与紧缩措施。就在本周四凌晨，希腊议会通过了第二批改革方案的措施。这也是债权人发放第三批860亿援助贷款的一项先决条件。</p>
-<p>
-此外，希腊现在还计划重开股市。证券交易所一名发言人透露，已经向欧洲央行提交了相应的建议书。而最终的决定权则在希腊财政部。希腊股市自6月底便关闭至今。如果希腊财政部同意该计划，股市最快有望在下周一重开。</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
