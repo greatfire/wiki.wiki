@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="http://scholar.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
-    <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
-    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+<li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     </ul>

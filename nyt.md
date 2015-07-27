@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
+</h2>
+<p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
 </h2>
 <p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”的工作中获进展。一颗名为“开普勒452b”的行星被发现，它距地球1400光年、以385天为周期运动。美国航空航天局(NASA)开普勒行星探测飞船项目的天文学家们在寻找“地球2.0”的工作中取得了些许进展。本周四，他们宣布发现了一颗或许与地球极为接近的行星。该行星名为“开普勒452b”(Kepler 452b)，半径比地球的一倍半稍大。它环绕一颗类似于太阳的恒星运动，周期为385天，只比地球上的一年略长一点，因此确定地处在“宜居带”，温度不冷不热，表面适合液态水存在——如果它有表面的话。根据对其他此类系外行星的研究推断，以这颗新行星的大小而论...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150626/c26laocai/" target="nyt-mirror">中越关系恶化殃及民间边境贸易</a>
-</h2>
-<p>南海主权争议让北京与河内的关系滑向历史低点，两国的边境贸易也几乎完全停顿。以边贸为生的老街人眼看着整车整船的货物无法过境，既焦急又无奈。                Aaron Joel Santos for The New York Times                一个越南商人推着一个装满货物的拖车从中国河口穿越边境进入越南老街。                                    Aaron Joel Santos for The New York Times                    一个男人从滑梯滑下，去到越南老街外一个小的非法越境点。中越两国...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
