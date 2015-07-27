@@ -56,7 +56,7 @@
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150727/c27nepal/" target="nyt-mirror">杀害男童献祭，尼泊尔11人被逮捕</a>
+</h2>
+<p>尼泊尔一个村庄的10岁男孩吉凡被人割喉而死，疑凶是男孩的邻居夏马尔。被捕后的夏马尔供述，他为了给生病的儿子驱邪，于是诱骗了吉凡，用他献祭。加德满都——在临近印度边境的村庄库迪亚的一条河边，警方找到了那名男孩的遗体。他的喉咙被割开了。这个男孩是10岁的吉凡·科哈(Jivan Kohar)，他是在周二失踪的。当天，一个邻居组织了一场村民聚会，并在聚会上称自己的儿子生病了，被恶鬼附了体，需要用活人献祭。吉凡的爷爷拉姆·巴兰·科哈(Ram Baran Kohar)参加了当时的聚会。他说，“没人把他的话当真。”吉凡的遗体是周五被发现的。周日当天，库迪亚村所在的纳瓦尔帕拉西县的警方表示，已有11人因这名男...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/health/20150727/cc27up-food/" target="nyt-mirror">美国人终于学会了节制饮食（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150724/cc24nigeria/" target="nyt-mirror">尼日利亚总统批评美国拒绝军事援助（英文）</a>
 </h2>
 <p>尼日利亚总统布哈里周三批评美国政府，称其拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里近日受到美国热烈接待。此举令华盛顿不解。（纽约时报中文网邀你试译这篇文章。）摘要：尼日利亚新总统穆罕默杜·布哈里周三在美国和平研究所发表讲话，批评美国政府拒绝对尼日利亚出售武器，以对抗博科圣地组织。布哈里此前受到美国方面的热情接待。此举令华盛顿不解。Nigeria’s new president, Muhammadu Buhari, sharply criticized the United States this week for refusing to sell his country weapons...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
-</h2>
-<p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
