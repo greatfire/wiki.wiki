@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/health/20150727/cc27up-food/" target="nyt-mirror">美国人终于学会了节制饮食（英文）</a>
+</h2>
+<p>经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降。（中文网欢迎读者试译本文。）摘要：经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降；相应地，肥胖率也停止了升高的趋势。After decades of worsening diets and sharp increases in obesity, Americans’ eating habits have begun changing for the better.Calories co...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
 </h2>
 <p>一段集合了众多采访的视频吐露了中国医生的心声。他们说他们承受巨大压力，还经常受到人身威胁。视频呼吁理性和尊重。“作为医生来讲，看到孩子高高兴兴地出院，有一种满足感，成就感，”上海长征医院儿科主任医师徐通在一段新发布的视频中说。该视频汇集了对中国医生的采访。这段视频既关注了日复一日的压力，也反映了其中的喜悦，是对中国医疗工作者所面临的工作时间长、工资低，以及来自患者及其家属的暴力威胁做出的回应。总部位于上海的媒体澎湃新闻报道，与视频一起发布的，还有一份呼吁尊重医生的尊医宣言，并且已有逾13万人签署了宣言。宣言的内容是：“尊重医生，尊重生命。理性沟通，抵制暴力。互相依赖，彼此体谅。捍卫生命，共同战...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150724/cc24iraq/" target="nyt-mirror">美伊计划联合夺回ISIS把持重镇（英文）</a>
 </h2>
 <p>美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。（纽约时报中文网邀你试译这篇文章。）摘要：美国五角大楼官员周二称，约3000名最新接受美国训练的伊拉克士兵已接到派遣任务，将力图从ISIS手中夺回伊拉克重镇拉马迪。一同参与任务的还有500名逊尼派民兵。Around 3,000 newly American-trained Iraqi troops, along with 500 trained Sunni tribal fighters, have been deployed to help in an expected ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
-</h2>
-<p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
