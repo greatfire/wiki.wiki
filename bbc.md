@@ -39,7 +39,7 @@
 </h2>
 <p>奇幻喜剧《捉妖记》成为票房最高的中国国产电影。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>面对有人摔倒，到底扶不扶呢？我们需要法律来“说话”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中国证实有一名安保人员死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：“中国人员受伤正在救治”</a>
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中方媒体否认一名使馆员工死亡，称其正在救治。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_transcript_taiwan_ma_interview" target="bbc-mirror">BBC中国总编辑凯瑞专访台湾总统马英九全文</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>塞维尔勋爵（Lord Sewel）被英国《太阳报》发布的视频披露与妓女一起吸食毒品，已经开始接受警方问讯；他还在被偷拍的视频中谈论了英国勋爵的津贴制度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_blast_chinese" target="bbc-mirror">索马里爆炸：中国使馆一名工作人员丧生</a>
 </h2>
