@@ -45,7 +45,7 @@
 </h2>
 <p>奥巴马在内罗毕说，肯尼亚处于“十字路口”：充满危险、但也有巨大希望。他也是首位访问埃塞俄比亚的在任美国总统。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_philippines_china_buoys" target="bbc-mirror">菲律宾渔民将黄岩岛中国标志浮标拖走</a>
 </h2>
