@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27nairobi/" target="nyt-mirror">肯尼亚人欣然聆听奥巴马的演讲</a>
+</h2>
+<p>肯尼亚人喜欢把奥巴马称作“我们的儿子”，但奥巴马周日的讲话更像出自一个严父之口。他讲到根除腐败时，听众深以为然，认为美国总统说出了他们的心声。                Tyler Hicks/The New York Times                在内罗毕的贫民窟基贝拉，肯尼亚人在电视上观看奥巴马总统的演讲。他们要交10先令才能入场。                肯尼亚内罗毕——他们冒着清晨的寒意，经过一堆堆焚烧的垃圾，沿着肮脏的道路而行。看演讲要花费10先令（约合人民币6角），但他们想看看演讲者。上周日清晨，他们聚集在一个由锡板搭建的棚子里，在树干支撑的屋顶下，观看奥巴马...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露国务卿时期政治生活</a>
 </h2>
 <p>希拉里在国务院任职第一年的电子邮件公开，让人们看到她的日常工作和生活。那一年，她不断尝试在奥巴马政府中找到自己的位置。                Ian Thomas Jansen-Lonnquist for The New York Times                                                    Doug Mills/The New York Times                    2009年9月，国务卿希拉里·克林顿在联合国看奥巴马总统发表演讲。本周，克林顿担任国务卿第一年的大约3000页电子邮件被公布。           ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/science/20150724/c24planet/" target="nyt-mirror">NASA宣布发现与地球相似的新行星</a>
-</h2>
-<p>美国航空航天局开普勒行星探测飞船项目寻找“地球2.0”的工作中获进展。一颗名为“开普勒452b”的行星被发现，它距地球1400光年、以385天为周期运动。美国航空航天局(NASA)开普勒行星探测飞船项目的天文学家们在寻找“地球2.0”的工作中取得了些许进展。本周四，他们宣布发现了一颗或许与地球极为接近的行星。该行星名为“开普勒452b”(Kepler 452b)，半径比地球的一倍半稍大。它环绕一颗类似于太阳的恒星运动，周期为385天，只比地球上的一年略长一点，因此确定地处在“宜居带”，温度不冷不热，表面适合液态水存在——如果它有表面的话。根据对其他此类系外行星的研究推断，以这颗新行星的大小而论...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
