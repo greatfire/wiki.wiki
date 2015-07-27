@@ -140,7 +140,7 @@
 </h2>
 <p>2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。（中文网欢迎读者试译本文。）摘要：2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。The first step toward the 2018 World Cup in Russia appears to be a relatively simple one for the United States men’s national team.The Americans received a favorable group...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露其国务卿政治生活</a>
 </h2>
