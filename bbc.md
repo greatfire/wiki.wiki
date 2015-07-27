@@ -69,7 +69,7 @@
 </h2>
 <p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
 </h2>
