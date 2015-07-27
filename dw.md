@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G56a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022冬奥会 阿拉木图奋力追赶北京</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)国际奥委会的会议尚未召开，但是来自中国以及哈萨克斯坦的高级别代表团已经提前抵达了吉隆坡。按照计划，国际奥委会将在周五（7月31日）的会议上就2022年冬奥会举办地进行秘密投票。</p>
+<p>
+目前，分析人士普遍认为北京胜出几率较大。中国方面已经派出了以姚明为代表的重量级代表团，并且还将强调其举办2008年夏季奥运会的成功经验。代表团团长、北京市长王安顺此前表示，北京携手张家口完全符合国际奥委会对候选城市的所有要求，我们对申办取得成功充满信心。</p>
+<p>
+北京资金充裕也将是一个重大的优势。对于国际奥委会而言，北京被认为是一个稳妥的选择。在计划启用的12个比赛场馆中，只有3个需要新建。如果中国胜出，北京也将成为史上首座既举办过夏季奥运会、也举办过冬奥会的城市。中国国家主席习近平此前已经表示，举办冬奥会将能够在中国年轻一代中点燃对冬季运动项目的激情。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18609212/18502548" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18502548_404,00.jpg" alt="Bildergalerie Winterolympiade Peking Almaty" title="北京市郊的南山滑雪场(不过冬奥会赛事并不在此举办)"></a>
+<p>北京市郊的南山滑雪场(不过冬奥会赛事并不在此举办)</p>
+</div> <p>
+<b>北京不差钱，但是缺雪</b></p>
+<p>
+然而，北京申奥也并非没有软肋。计划举行雪上竞技项目的张家口市崇礼县，距离北京市区将近200公里；而计划举办高山滑雪等项目的延庆县，届时也很可能需要人工造雪措施来确保比赛顺利进行。此外，华北地区的空气污染问题也令人担忧。北京方面则表示，届时将修建高铁线路连接北京与张家口，并且在比赛期间将采取机动车限行、工厂减产等措施来改善空气质量。</p>
+<p>
+阿拉木图便瞄准了北京的"缺雪"弱点，打出了"确保真实(Keeping it real)"的口号。油气资源丰富的哈萨克斯坦也是不差钱的主，该国已经承诺将以完善的设施、充足的积雪来举办一场"真实的奥运"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18609212/18502723" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18502723_404,00.jpg" alt="Bildergalerie Winterolympiade Almaty Eisstadion Medeo" title="阿拉木图市郊的麦迪奥冬季项目体育场，曾在2011年举办冬季亚运会部分赛事。"></a>
+<p>阿拉木图市郊的麦迪奥冬季项目体育场，曾在2011年举办冬季亚运会部分赛事。</p>
+</div> <p>
+一名不愿具名的奥委会委员表示，北京尽管是热门，但依然有被击败的可能。而国际奥委会主席巴赫(Thomas Bach)上周也表示，两个候选城市都很出色，届时的抉择将很艰难。</p>
+<p>
+<b>两国的人权纪录都很差</b></p>
+<p>
+2022年冬奥会起初有6座城市申办。但是，挪威奥斯陆、瑞典斯德哥尔摩、波兰克拉科夫以及乌克兰利沃夫先后退出了角逐。当地公众担心，举办冬奥会可能会导致巨额财政支出。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AD%A4%E7%94%B3%E5%A5%A5%E4%B8%8D%E5%90%8C%E5%BD%BC%E7%94%B3%E5%A5%A5-%E7%83%AD%E6%83%85%E5%8E%BB%E5%93%AA%E5%84%BF%E4%BA%86/a-18563429" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">此申奥不同彼申奥-热情去哪儿了?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>(06.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B3%E5%86%AC%E5%A5%A5%E8%BF%9B%E5%85%A5%E5%80%92%E8%AE%A1%E6%97%B6-%E5%8C%97%E4%BA%AC%E7%A7%B0%E9%9B%AA%E4%B8%8D%E6%98%AF%E9%97%AE%E9%A2%98/a-18536785" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">申冬奥进入倒计时 北京称雪不是问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>(23.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%BA2022%E5%B9%B4%E5%86%AC%E5%A5%A5%E4%BC%9A%E6%8B%89%E7%A5%A8-%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA%E5%9B%A2%E4%BD%93%E9%97%A8%E5%A4%96%E6%8A%97%E8%AE%AE/a-18507875" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京为2022年冬奥会拉票 流亡藏人团体门外抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>(10.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%83%A7%E7%83%A4%E9%9B%BE%E8%AE%A9%E4%BD%8D%E5%A5%A5%E8%BF%90%E8%93%9D/a-18436849" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">烧烤雾让位奥运蓝</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>(07.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+就在2014年的索契冬奥会上，东道主俄罗斯花费巨资，投入了500亿美元。不过，如今的国际奥委会通过了一系列改革措施，旨在降低奥运会举办成本，致力于可持续发展。</p>
+<p>
+北京和阿拉木图都许诺，举办冬奥会的预算不超过40亿美元。但是，后者的经济过于依赖石油天然气产业，奥委会担心一旦国际油气价格下滑，将对冬奥会产生不利影响。</p>
+<p>
+除了财政问题，外界还有许多其他担忧。由于只有两个候选城市，因此奥委会在选择过程中无法更多地考虑举办国的人权状况。非政府组织"人权观察"上周表示，中国和哈萨克斯坦的人权状况都很糟糕，不论是谁举办2022年冬奥会，近年来作出加强保护人权承诺的国际奥委会都将面临严峻考验。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G55V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国农民怒气未消</a>
 </h2>
 <p>
@@ -967,38 +1054,6 @@ rechts
 说法九：瓦格纳的音乐过响，作品冗长，主人公故事陈腐。</p>
 <p>
 这种看法似乎有点儿笼统。谁若是分别花上5小时，看《特里斯坦》（Tristan ）、《帕西法尔》（Parsifal）或《众神的黄昏》（Götterdämmerung），他也能享受到极美、极精妙和极细腻的瞬间。瓦格纳的歌剧情节虽采自日耳曼神话、中世纪和童话，但是，上帝或神话人物所处的危机境地，却在在充满人世味。它们涉及的是内心及外在的冲突、仇恨和爱情，忠诚与背叛。也就是说，相当现代，而且能够为人理解。谁要是愿意让音乐在自己身上起作用，就能体会到，瓦格纳所指的他作品的“动情理解”的意义。不过，要注意呦：当心上瘾！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4U2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马回老家不忘经济、反恐议题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间7月24日晚，美国总统奥巴马抵达肯尼亚。媒体对奥巴马的此次访问进行跟踪报道，并将焦点聚集在奥巴马在肯尼亚的家人。不过，美国政府强调，总统此次访问的目的是要突出肯尼亚与美国的关系。奥巴马议程聚焦贸易和反恐战略。</p>
-<p>
-周六（7月25日），肯尼亚和美国讨论如何打击与基地组织有密切联系的极端组织"青年党"（al-Shabab）。2013年，"青年党"在内罗毕梅龙镇购物中心制造了爆炸案，造成67人死亡。不久前，该极端组织还杀害了索马里边界附近一所大学的148名学生和老师。</p>
-<p>
-奥巴马还计划在当地举行的全球企业家峰会上进行演说，届时将有超过200名美国投资者与会。稍后，奥巴马还将与肯尼亚总统肯雅塔（Uhuru Kenyatta）举行会谈。肯雅塔曾被控为2007年肯尼亚大选后发生血腥暴力浪潮负责。但国际刑事法庭2014年12月以证据不足为由撤销对他的反人类罪指控。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606822/18606634" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18606634_401,00.jpg" alt="Barack Obama in Kenia mit Halbschwester Auma Obama" title="奥巴马和同父异母的妹妹奥玛"></a>
-<p>奥巴马和同父异母的妹妹奥玛</p>
-</div> <p>
-<b>2006年曾到访肯尼亚</b></p>
-<p>
-被称为"回家之旅"的奥巴马周五晚一下飞机便受到了肯尼亚民众的热烈欢迎。之后奥巴马与其家族成员共进晚餐。</p>
-<p>
-在奥巴马下榻的内罗毕的一家酒店，总统见到了父亲的继母萨拉"奶奶"（Sarah）。其中还有奥巴马同父异母的妹妹奥玛（Auma Obama）及30多个家族成员共同出席了当晚的家庭晚宴。</p>
-<p>
-奥玛在接受美国有线电视CNN的采访时说，"如果父亲还活着，看到他的儿子奥巴马成为美国总统一定会感到十分骄傲，会说，'做的很棒！'...."</p>
-<p>
-2006年，奥巴马作为参议员访问过肯尼亚。此次，他首次以总统身份访问肯尼亚。之后，奥巴马还将访问埃塞俄比亚。</p>
 
 </p>
 <p>
