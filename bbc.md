@@ -33,7 +33,7 @@
 </h2>
 <p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_turkey_is" target="bbc-mirror">“土耳其无意向叙利亚派遣地面部队”</a>
 </h2>
 <p>土耳其代总理表示，该国没有向叙利亚派出地面部队打击伊斯兰国武装组织的计划。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_whitney_houston_daughter_dies" target="bbc-mirror">已故美国歌手惠特尼·休斯顿22岁女儿过世</a>
 </h2>
