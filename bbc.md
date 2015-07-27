@@ -27,13 +27,13 @@
 </h2>
 <p>已故美国流行歌手惠特尼·休斯顿的独生女芭比·克里斯蒂娜·布朗昏迷半年后去世，得年仅22岁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：中国使馆一名武警伤重不治</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统马英九近日在台北接受BBC中国总编辑凯瑞（Carrie Gracie）专访，以下为采访全文。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_uk_lord_sewer_drug_claims" target="bbc-mirror">英国上议院副议长涉嫌吸毒嫖娼辞职</a>
 </h2>
