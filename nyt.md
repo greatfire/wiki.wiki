@@ -32,7 +32,7 @@
 </h2>
 <p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
 </h2>
