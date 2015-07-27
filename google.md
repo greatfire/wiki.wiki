@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://jwss.wallpai.com/scholar/"
+                <!-- <td><a href="http://www.muzhiso.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
+<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
     <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
     </ul>

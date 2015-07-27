@@ -56,13 +56,19 @@
 </h2>
 <p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：“试水”资金谁买单？</a>
+</h2>
+<p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150726/c26ap-china-plane-incident/" target="nyt-mirror">男子深圳航空客机舱内纵火未遂</a>
 </h2>
 <p>周日凌晨，在台州飞往广州的一架深圳航空客机上，一名男子企图放火，被乘客和机组成员制服。机长发出紧急呼救后在白云机场降落。事件过程中两人受伤。北京——周日，据航空管理部门称，一名男子试图在一架中国客机上纵火，但是被乘客和机组人员制服，现已被关押。在此之前，中国航班已经发生了一连串的危险事件，其中包括乘客扇子打开安全门，以及乘客和机组人员间发生的肢体冲突。据中国民航局称，此次纵火未遂发生在周日凌晨1点左右，在一架从台州飞往广州的深圳航空客机上。民航局称此次事件正在调查之中，但没有给出其他细节。在新闻网站上发布的照片显示，现场有一个被部分烧焦的乘客座位和一扇被烧黑的安全门。官方媒体CCTV和其他官办...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/sports/20150726/cc26fifa/" target="nyt-mirror">俄罗斯世界杯抽签揭晓，美国分组有利（英文）</a>
-</h2>
-<p>2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。（中文网欢迎读者试译本文。）摘要：2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。The first step toward the 2018 World Cup in Russia appears to be a relatively simple one for the United States men’s national team.The Americans received a favorable group...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
