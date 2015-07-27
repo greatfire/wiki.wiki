@@ -373,7 +373,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G59B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国仇外情绪加剧 难民不断遭袭击</a>
 </h2>
@@ -1095,7 +1095,7 @@ rechts
 <i>希格菲尔德·沃尔夫（</i><i>Siegfried O. Wolf </i><i>）是位于布鲁塞尔的南亚民主论坛（</i><i>SADF</i><i>）研究主任，同时也是德国海德堡大学南亚研究所学者。</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
