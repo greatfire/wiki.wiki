@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_wuer_kaixi_global_times" target="bbc-mirror">环时质疑参选立委动机　吾尔开希：我被欺凌</a>
+</h2>
+<p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_whitney_houston_daughter_dies" target="bbc-mirror">已故美国歌手惠特尼·休斯顿22岁女儿过世</a>
+</h2>
+<p>已故美国流行歌手惠特尼·休斯顿的独生女芭比·克里斯蒂娜·布朗昏迷半年后去世，得年仅22岁。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_cameron_south_east_asia" target="bbc-mirror">英国首相亚洲行 商讨对付“共同敌人”</a>
 </h2>
 <p>卡梅伦对印尼和马来西亚的访问重在贸易，不过预计将向两国表示英国愿意帮助打击伊斯兰极端主义的行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_north_korea_china_kim" target="bbc-mirror">朝鲜领导人金正恩“罕有”向中国志愿军致敬</a>
-</h2>
-<p>朝鲜领导人金正恩在公开演讲中“向中国志愿军烈士表达崇高敬意”，媒体形容情况罕有。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_tokyo_plane_crash" target="bbc-mirror">小型飞机坠落东京民宅致至少三人死亡</a>
-</h2>
-<p>一架小型飞机在日本东京都调布市居民住宅区坠毁，多间房屋起火，至少三人死亡；警方已经对事件展开调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
