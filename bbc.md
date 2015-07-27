@@ -21,7 +21,7 @@
 </h2>
 <p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_whitney_houston_daughter_dies" target="bbc-mirror">已故美国歌手惠特尼·休斯顿22岁女儿过世</a>
 </h2>
