@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
+</h2>
+<p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150626/c26laocai/" target="nyt-mirror">中越关系恶化殃及民间边境贸易</a>
 </h2>
 <p>南海主权争议让北京与河内的关系滑向历史低点，两国的边境贸易也几乎完全停顿。以边贸为生的老街人眼看着整车整船的货物无法过境，既焦急又无奈。                Aaron Joel Santos for The New York Times                一个越南商人推着一个装满货物的拖车从中国河口穿越边境进入越南老街。                                    Aaron Joel Santos for The New York Times                    一个男人从滑梯滑下，去到越南老街外一个小的非法越境点。中越两国...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/opinion/20150724/c24kristof/" target="nyt-mirror">南苏丹内战带来的饥荒</a>
-</h2>
-<p>南苏丹最需要的也许不是食物，而是通过积极的外交行动和针对性制裁措施来形成国际压力，从而达成各方妥协的和平协议，结束内战。                    Damon Winter/The New York Times                    纪思道                    南苏丹阿韦勒——南苏丹距离饥荒越来越近，我们看到的是，人们正因饥饿瘫倒在地。开车进入一座城市的时候，我看到一个女人一动不动躺在路上。她是妮安焦克·格兰(Nyanjok Garang)，已经三天没有进食。她本打算出来找工作，也许是给人洗衣服，好养活她的两个孩子。经过一天徒劳无功的寻找，她倒下了...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
