@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_blast_chinese" target="bbc-mirror">索马里爆炸：中国使馆一名工作人员丧生</a>
+</h2>
+<p>摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸。BBC在当地记者和美联社均报道，死者中包括中国大使馆一名工作人员。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_iran_media_nuclear_deal" target="bbc-mirror">伊朗当局勒令媒体不准批评核协议</a>
 </h2>
 <p>伊朗主管部门传达国家安全委员会指令的秘密文件在网上曝光。文件要求媒体报道核协议正能量，避免造成政府最高层“存在分歧”的印象。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>叙利亚总统阿萨德承认，政府军在与反叛武装作战中被迫放弃一些地区。不过阿萨德说，叙利亚军队字典中没有“战败”这个词。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_salmond_scotland_referendum" target="bbc-mirror">萨蒙德：苏格兰二次独立公投“难以避免”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
 </h2>
 <p>中国官方媒体发布消息指，深圳航空ZH9648航班在7月26日凌晨降落广州白云机场过程中有旅客企图破坏机舱设施，被当场制服；央视网称航班曾发布求教信号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150725_egypt_newsuezcanal" target="bbc-mirror">埃及苏伊士运河新航道试航成功</a>
-</h2>
-<p>在苏伊士运河新航道下个月正式开通前，埃及在严密的保安措施下完成了新航道的试航工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

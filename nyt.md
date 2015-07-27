@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
+</h2>
+<p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27nairobi/" target="nyt-mirror">肯尼亚人欣然聆听奥巴马的演讲</a>
 </h2>
 <p>肯尼亚人喜欢把奥巴马称作“我们的儿子”，但奥巴马周日的讲话更像出自一个严父之口。他讲到根除腐败时，听众深以为然，认为美国总统说出了他们的心声。                Tyler Hicks/The New York Times                在内罗毕的贫民窟基贝拉，肯尼亚人在电视上观看奥巴马总统的演讲。他们要交10先令才能入场。                肯尼亚内罗毕——他们冒着清晨的寒意，经过一堆堆焚烧的垃圾，沿着肮脏的道路而行。看演讲要花费10先令（约合人民币6角），但他们想看看演讲者。上周日清晨，他们聚集在一个由锡板搭建的棚子里，在树干支撑的屋顶下，观看奥巴马...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
@@ -56,7 +62,7 @@
 </h2>
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150702/c02sino-canto/" target="nyt-mirror">粤语歌坛首现工运唱片</a>
 </h2>
 <p>独立音乐人深入码头工人、点心师傅、保安等普通劳工之中，了解他们的故事和生活。歌曲多关乎蓝领阶级的收入、生存状况和权益斗争。创作者希望通过歌曲引发大众关注。香港——在九龙这个工人阶级汇集的地方，一幢不起眼的楼房里，有一间劳工组织的狭窄办公室。没有人会料想到音乐制作人会在这样一个地方，制作最新的粤语流行音乐。这种音乐流派以抒情歌谣、欢快的流行曲，以及上镜的明星著称。但是《野火》(WildFires)并不是一张典型的专辑，而是一张有关香港蓝领工人的歌曲集。扎着马尾辫的音乐制作人周博贤(Adrian Chow)曾经是一名律师。他在周一走进了香港职工会联盟(Hong Kong Confederation...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露国务卿时期政治生活</a>
-</h2>
-<p>希拉里在国务院任职第一年的电子邮件公开，让人们看到她的日常工作和生活。那一年，她不断尝试在奥巴马政府中找到自己的位置。                Ian Thomas Jansen-Lonnquist for The New York Times                                                    Doug Mills/The New York Times                    2009年9月，国务卿希拉里·克林顿在联合国看奥巴马总统发表演讲。本周，克林顿担任国务卿第一年的大约3000页电子邮件被公布。           ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
