@@ -75,7 +75,7 @@
 </h2>
 <p>奇幻喜剧《捉妖记》成为票房最高的中国国产电影。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
 </h2>
