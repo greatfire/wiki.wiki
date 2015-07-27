@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美强烈谴责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）索马里极端组织"青年党（ al Shabaab）"当地时间7月26日袭击位于索马里首都摩加迪沙的"半岛酒店（Jazeera Palace）"。路透社报道，袭击者驾驶着一辆装有炸药的卡车冲向酒店。截至目前导致13人死亡，其中包括1名中国大使馆的武警，40余人受伤。</p>
+<p>
+根据现场视频和图片显示，酒店的一侧被完全炸毁，地上一片狼藉。</p>
+<p>
+此次事件发生时，美国总统奥巴马正在索马里邻国肯尼亚和埃塞俄比亚进行访问。法新社报道称，这两个国家是支持非洲联盟打击基地附属组织的主要国家。</p>
+<p>
+事件发生后，白宫发表声明谴责了此次袭击，称极端组织的行径十分"可憎"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18608918/18608591" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18608591_401,00.jpg" alt="Al-Shabaab Kämpfer in Mogadishu" title="极端组织“青年党”武装分子在摩加迪沙"></a>
+<p>极端组织“青年党”武装分子在摩加迪沙</p>
+</div> <p>
+<strong>“青年党”声称对事件负责</strong></p>
+<p>
+在圣战组织网站引述的一份声明中，"青年党"宣称，是他们袭击了半岛酒店，对此负责。该酒店是索马里政府官员和外交使团经常入住的酒店，也是中国、卡塔尔和阿拉伯联合酋长国领事馆的所在地。</p>
+<p>
+中国当局周一（7月27日）证实，使馆有1人遇难三人轻伤。外交部发言人陆慷在发表的一份声明中表示，"中方对此次恐怖袭击深感震惊并予以强烈谴责....对中方人员遇难深表悲痛。"</p>
+<p>
+"青年党"声称，袭击的目的是为报复非盟驻索马里特派团和索马里政府军本周对该组织的打击行动。</p>
+<p>
+1991年索马里陷入内战后，中国驻索马里使馆撤离该国。2014年10月12日，中国驻索马里大使馆正式复馆，在半岛酒店办公。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G51r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称支持境外NGO发展</a>
 </h2>
 <p>
@@ -41,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美发表强烈谴责</a>
 </h2>
@@ -75,7 +109,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G4vg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“人均GDP将达1万美元” 网民各种不相信</a>
 </h2>
@@ -1034,80 +1068,6 @@ rechts
 作为新一轮援助的前提条件，希腊必须采取更为严格的改革与紧缩措施。就在本周四凌晨，希腊议会通过了第二批改革方案的措施。这也是债权人发放第三批860亿援助贷款的一项先决条件。</p>
 <p>
 此外，希腊现在还计划重开股市。证券交易所一名发言人透露，已经向欧洲央行提交了相应的建议书。而最终的决定权则在希腊财政部。希腊股市自6月底便关闭至今。如果希腊财政部同意该计划，股市最快有望在下周一重开。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4Ql?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称开发东海中间线附近油气资源“正当合法”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)中国外交部周五表示，中国在东海上的油气开发活动"完全正当、合法"，并且强调，中日两国在东海尚未进行正式划界，因此中国不承认日本"单方面提出的所谓中间线"。</p>
-<p>
-就在本周早些时候，日本发布了防卫白皮书，要求中国停止在东海中间线中方一侧海域的油气开发活动。日本方面担心，中国一侧的油气开发可能导致日本一侧的海底油气资源向中国方向流动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18606619/17779102" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17779102_404,00.jpg" alt="Japan China Spannungen im Chinesischen Meer Militärflugzeuge 12.06.2014" title="中日两国军机时常在东海上空对峙(2014年6月资料图，从中国军队图154飞机中拍摄日本F15战机。)"></a>
-<p>中日两国军机时常在东海上空对峙(2014年6月资料图，从中国军队图154飞机中拍摄日本F15战机。)</p>
-</div> <p>
-中国与日本在东海上存在划界争端。中国主张按照大陆架原则划分两国的专属经济区，而日本方面则主张按照中间线原则来划界。</p>
-<p>
-<b>钓鱼岛争端激化东海局势</b></p>
-<p>
-此前，日本方面公布了一组航拍照片，显示中国正在中间线中方一侧建造油气开发设施。日本方面指责中国采取单边行动，没有完全贯彻2008年两国达成的东海资源共同开发之协议。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E7%99%BB%E8%BE%89%E8%AE%BF%E6%97%A5%E7%89%B5%E5%8A%A8%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB/a-18606270" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李登辉访日牵动中日关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>虽有中国的严重关切，台湾前总统李登辉还是顺利访日，并发表一些令台湾政府难堪的言论，但他此行的主要目的为何？和安倍见了面？ (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京批评日本防卫白皮书 海军南海军演</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京方面对日本日前发布的防卫白皮书提出强烈批评。同时据中国媒体报道，中国海军周三开始在南中国海举行训练演习。 (22.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%96%B9%E5%AF%B9%E4%B8%AD%E6%96%B9%E9%AB%98%E5%BA%A6%E5%BF%A7%E8%99%91-%E4%B8%AD%E6%96%B9%E6%8C%87%E6%97%A5%E6%96%B9%E6%81%B6%E6%84%8F%E6%B8%B2%E6%9F%93/a-18596900" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日方对中方“高度忧虑” 中方指日方“恶意渲染”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在最新发布的日本2015年《防卫白皮书》中，中国被视为地区性威胁。安倍晋三内阁正试图立法扩大自卫队的权限，并增加公众对此的认同度。对此，中方指责日本“恶意渲染”。 (21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-日本指责称，中国方面自2013年起恢复了东海的油气开发工作。在之前的2012年，日本将东海争议岛礁尖阁诸岛(中国称钓鱼岛)收归国有，激怒了中国。而在此之前，中国根据与日本达成的共同开发协议，已经暂缓油气开发工程。</p>
-<p>
-据日本防卫省一名官员透露，在中间线中方一侧，中国已经建起了一座钻井平台。</p>
-<p>
-而中国外交部则回应称，中国东海油气开发活动是在无争议的中国管辖海域进行，完全是中国主权权利和管辖权范围内的事情。</p>
-<p>
-同一天，中国外交部还对日本允许台湾前总统李登辉访问日本表示"严重关切和强烈不满"。发言人陆慷称，"李登辉是顽固台独分子。日方不顾中方严正交涉，为李登辉赴日从事台独活动放行并提供便利。"他还呼吁日本"慎重妥善处理涉台问题，避免给中日关系制造新的政治障碍。"</p>
 
 </p>
 <p>
