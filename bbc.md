@@ -33,7 +33,7 @@
 </h2>
 <p>叙利亚总统阿萨德承认，政府军在与反叛武装作战中被迫放弃一些地区。不过阿萨德说，叙利亚军队字典中没有“战败”这个词。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_salmond_scotland_referendum" target="bbc-mirror">萨蒙德：苏格兰二次独立公投“难以避免”</a>
 </h2>
