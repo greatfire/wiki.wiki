@@ -21,7 +21,7 @@
 </h2>
 <p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_usa_sex_worker_shoots" target="bbc-mirror">妓女摸枪逃魔爪 击毙要犯破大案</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
 </h2>
