@@ -27,7 +27,7 @@
 </h2>
 <p>郭声琨说，中国政府欢迎境外非政府组织的积极作用，并支持境外非政府组织来华开展友好交流与合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英九说海峡两岸心理距离在拉远</a>
 </h2>
