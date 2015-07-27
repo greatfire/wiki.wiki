@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150710/c10breach/" target="nyt-mirror">美国再曝雇员信息被中国黑客窃取</a>
+</h2>
+<p>周四美国政府透露在去年一次针对政府电脑系统的攻击中，有2150万人的信息外泄，此事和上月曝光的雇员信息被窃事件有关联。华盛顿——周四，奥巴马政府透露，有2150万人的信息在一次针对政府电脑系统的攻击中外泄。这次入侵始于去年，窃取的个人信息包括社保号码，以及一些人的指纹。美国政府人事管理办公室(Office of Personnel Management)表示，对一起网络入侵的取证调查确定，黑客窃取了大量人员的“敏感信息”，包括他们的地址、就医记录和财务记录，以及其他私人细节。受影响的人包括曾经申请背景调查的1970万人，以及另外180万人，比如他们的家人和朋友。此前该机构就知道遭到了入侵，但不...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
 </h2>
 <p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150726/cc26ransom/" target="nyt-mirror">黑客敲诈勒索指定比特币（英文）</a>
-</h2>
-<p>数字化时代，赎金也改变了形式。国际黑客劫走个人或公司电脑敏感信息后，不要成箱的现钞，而是要求受害人以比特币支付赎金。（中文网欢迎读者试译本文。）摘要：数字化时代，赎金也改变了形式。国际黑客攻击从个人到公司甚至警察局的电脑系统，劫略敏感信息，然后索要赎金。他们不要成箱的现钞，而是要求受害人以比特币支付。俄罗斯和乌克兰境内的一伙黑客一个月内就敲诈了价值1650万美元的比特币。In the old days, criminals liked their ransom payments in briefcases full of unmarked bills.These days, there’s a...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

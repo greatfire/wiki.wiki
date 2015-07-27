@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
+</h2>
+<p>433个热气球在法国东部尚布莱比西埃(Chambley-Bussieres)同时升空创下了纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_ngo" target="bbc-mirror">中国公安部长：中国欢迎境外非政府组织</a>
+</h2>
+<p>郭声琨说，中国政府欢迎境外非政府组织的积极作用，并支持境外非政府组织来华开展友好交流与合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英九说海峡两岸心理距离在拉远</a>
 </h2>
 <p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英久说海峡两岸心理距离在拉远</a>
 </h2>
 <p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_ai_weiwei_visa" target="bbc-mirror">艾未未证实已经拿到了德国的签证</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国前首相布莱尔被指为了私人行程索阅外交密件、美国指责中国侵占南海是周一（27日）英国主流报章关注的重点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_film_monsterhunt_no1" target="bbc-mirror">《捉妖记》创中国国产电影票房纪录</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
 </h2>
@@ -81,31 +93,31 @@
 </h2>
 <p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_turkey_is" target="bbc-mirror">“土耳其无意向叙利亚派遣地面部队”</a>
 </h2>
 <p>土耳其代总理表示，该国没有向叙利亚派出地面部队打击伊斯兰国武装组织的计划。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_whitney_houston_daughter_dies" target="bbc-mirror">已故美国歌手惠特尼·休斯顿22岁女儿过世</a>
 </h2>
 <p>已故美国流行歌手惠特尼·休斯顿的独生女芭比·克里斯蒂娜·布朗昏迷半年后去世，得年仅22岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：中国大陆人权法治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其人权状况不稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：中国使馆一名武警伤重不治</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_transcript_taiwan_ma_interview" target="bbc-mirror">BBC中国总编辑凯瑞专访台湾总统马英九全文</a>
 </h2>
 <p>台湾总统马英九近日在台北接受BBC中国总编辑凯瑞（Carrie Gracie）专访，以下为采访全文。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_uk_lord_sewer_drug_claims" target="bbc-mirror">英国上议院副议长涉嫌吸毒嫖娼辞职</a>
-</h2>
-<p>塞维尔勋爵（Lord Sewel）被英国《太阳报》发布的视频披露与妓女一起吸食毒品，已经开始接受警方问讯；他还在被偷拍的视频中谈论了英国勋爵的津贴制度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_blast_chinese" target="bbc-mirror">索马里爆炸：中国使馆一名工作人员丧生</a>
-</h2>
-<p>摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸。BBC在当地记者和美联社均报道，死者中包括中国大使馆一名工作人员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
