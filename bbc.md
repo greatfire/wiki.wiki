@@ -21,7 +21,7 @@
 </h2>
 <p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
 </h2>
