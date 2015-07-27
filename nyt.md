@@ -32,13 +32,13 @@
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
 </h2>
