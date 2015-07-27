@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
+</h2>
+<p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：“中国人员受伤正在救治”</a>
+</h2>
+<p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中方媒体否认一名使馆员工死亡，称其正在救治。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_uk_lord_sewer_drug_claims" target="bbc-mirror">英国上议院副议长涉嫌吸毒嫖娼辞职</a>
+</h2>
+<p>塞维尔勋爵（Lord Sewel）被英国《太阳报》发布的视频披露与妓女一起吸食毒品，已经开始接受警方问讯；他还在被偷拍的视频中谈论了英国勋爵的津贴制度。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_blast_chinese" target="bbc-mirror">索马里爆炸：中国使馆一名工作人员丧生</a>
 </h2>
 <p>摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸。BBC在当地记者和美联社均报道，死者中包括中国大使馆一名工作人员。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_obama_kenya_ethiopia" target="bbc-mirror">奥巴马结束肯尼亚省亲行抵达埃塞俄比亚</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_japan_mitsubishi" target="bbc-mirror">中国劳工索赔案律师否认与三菱达成和解</a>
 </h2>
 <p>代表中国二战劳工向日本索赔的律师对BBC中文网表示，他们并未与日本三菱公司达成任何赔偿协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_corruption_hebei" target="bbc-mirror">中共河北省委通报周本顺案再提政治规矩</a>
-</h2>
-<p>中共河北省委召开会议通报周本顺落马情况，要求干部“特别是要把遵守政治纪律和政治规矩放在首位”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_china_japan_potsdam_anniversary" target="bbc-mirror">中国官媒在《波茨坦公告》70周年批评日本</a>
-</h2>
-<p>二战通牒日本投降的《波茨坦公告》发表70周年纪念日之际，中国官方新华社以及《人民日报》均发文批评日本首相安倍晋三回避公布内容和试图挑战战后国际秩序，共同社则指中国国务委员曾表示希望安倍能“考虑中国人民的感情”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_guangzhou_airport_intrusion" target="bbc-mirror">深圳航空客机发生“非法干扰”事件致二人伤</a>
-</h2>
-<p>中国官方媒体发布消息指，深圳航空ZH9648航班在7月26日凌晨降落广州白云机场过程中有旅客企图破坏机舱设施，被当场制服；央视网称航班曾发布求教信号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
