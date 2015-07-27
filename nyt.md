@@ -32,7 +32,7 @@
 </h2>
 <p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
