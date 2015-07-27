@@ -39,7 +39,7 @@
 </h2>
 <p>塞维尔勋爵（Lord Sewel）被英国《太阳报》发布的视频披露与妓女一起吸食毒品，已经开始接受警方问讯；他还在被偷拍的视频中谈论了英国勋爵的津贴制度。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_blast_chinese" target="bbc-mirror">索马里爆炸：中国使馆一名工作人员丧生</a>
 </h2>
