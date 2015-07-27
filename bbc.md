@@ -39,13 +39,13 @@
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中国证实有一名安保人员死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：“中国人员受伤正在救治”</a>
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中方媒体否认一名使馆员工死亡，称其正在救治。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_uk_lord_sewer_drug_claims" target="bbc-mirror">英国上议院副议长涉嫌吸毒嫖娼辞职</a>
 </h2>
