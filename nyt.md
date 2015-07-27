@@ -62,13 +62,19 @@
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150727/c27fine/" target="nyt-mirror">菲亚特克莱斯勒被罚1.05亿美元创纪录</a>
+</h2>
+<p>该罚单金额创下了美国监管机构针对召回行动不力的汽车制造商罚款的最高纪录，表明美国对汽车安全的调查和惩罚力度升级。底特律——在汽车安全方面，联邦监管机构采取了迄今最严厉的打击行动。由于菲亚特克莱斯勒汽车公司(Fiat Chrysler Automobiles)未能完成涉及1100多万辆汽车的23宗安全召回行动，联邦监管机构本周日开出了创纪录的1.05亿美元罚单。这笔民事罚款，是美国国家公路交通安全管理局(National Highway Traffic Safety Administration)迄今为止向召回行动不力的汽车制造商开出的最大罚单，超过了本田(Honda)去年因安全气囊故障被罚的7...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/asia-pacific/20150727/c27seaslaves/" target="nyt-mirror">揭秘南海渔船海上奴工的悲惨生活</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/sports/20150726/cc26fifa/" target="nyt-mirror">俄罗斯世界杯抽签揭晓，美国分组有利（英文）</a>
 </h2>
 <p>2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。（中文网欢迎读者试译本文。）摘要：2018年世界杯抽签仪式在圣彼得堡举行，美国队分组有利。俄罗斯官员坚称FIFA腐败丑闻毫不影响这届世界杯的举办。The first step toward the 2018 World Cup in Russia appears to be a relatively simple one for the United States men’s national team.The Americans received a favorable group...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/usa/20150702/c02assess/" target="nyt-mirror">希拉里邮件披露其国务卿政治生活</a>
-</h2>
-<p>希拉里在国务院任职第一年的电子邮件公开，让人们看到她的日常工作和生活。那一年，她不断尝试在奥巴马政府中找到自己的位置。                Ian Thomas Jansen-Lonnquist for The New York Times                                                    Doug Mills/The New York Times                    2009年9月，国务卿希拉里·克林顿在联合国看奥巴马总统发表演讲。本周，克林顿担任国务卿第一年的大约3000页电子邮件被公布。           ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
