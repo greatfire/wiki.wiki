@@ -27,7 +27,7 @@
 </h2>
 <p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国在非洲影响力众所周知。在高速发展的埃塞俄比亚，让记者更加惊奇的是，双边关系如此亲近，中国模式渗透各个层面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/07/150727_cr_tolerant_season" target="bbc-mirror">点评中国：扼杀宽容的夏季</a>
 </h2>
