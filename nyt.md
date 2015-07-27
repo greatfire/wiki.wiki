@@ -38,7 +38,7 @@
 </h2>
 <p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27nairobi/" target="nyt-mirror">肯尼亚人欣然聆听奥巴马的演讲</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。（中文网欢迎读者试译本文。）摘要：用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。At the insistence of federal regulators, Fiat Chrysler is recalling about 843,000 pickup trucks because slamming the door too hard could set off the airbag mea...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
 </h2>
