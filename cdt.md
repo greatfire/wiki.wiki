@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://di93ylmnqzw4d.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3kgvctyluk389.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,73 @@
                 <td></td>
                 
         
-        <td><a href="https://di93ylmnqzw4d.cloudfront.net">https://di93ylmnqzw4d.cloudfront.net</a><br/><a href="https://ds0o1ncr69cqn.cloudfront.net">https://ds0o1ncr69cqn.cloudfront.net</a><br/><a href="https://d3kgvctyluk389.cloudfront.net">https://d3kgvctyluk389.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3kgvctyluk389.cloudfront.net">https://d3kgvctyluk389.cloudfront.net</a><br/><a href="https://ds0o1ncr69cqn.cloudfront.net">https://ds0o1ncr69cqn.cloudfront.net</a><br/><a href="https://di93ylmnqzw4d.cloudfront.net">https://di93ylmnqzw4d.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8839%EF%BC%89%EF%BC%9A-%E8%8D%A3%E8%8E%B7%E5%8C%97%E4%BA%AC%E4%B9%8B%E6%98%A5%E8%87%AA%E7%94%B1%E5%85%88%E9%94%8B%E5%A5%96/" target="cdt-mirror">成田机场日记（39）： 荣获北京之春自由先锋奖</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/01/11130.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/01/11130.jpg" alt="冯正虎" width="377" height="226"></a></p>
+<p>五年前，中国发生一个荒唐的故事，一个震惊世界的事件。中国公民冯正虎被上海当局八次拒绝回国，于2009年11月4日起露宿于日本东京成田国际机场92天。每天睡在长椅子上，没有洗澡，最初几天没有食品，只能以自来水维持生命，后来依靠入境日本的中国大陆、香港、台湾民众及海外华人、外国友人的食 品空运援助。他成了一个不能回到自己国家的中国公民，一个上演了好莱坞电影《幸福终点站》真人版的悲剧人物。</p>
+<p>2010年2月12日，冯正虎在中国驻日大使馆的帮助下回到自己的祖国。中国政府依法让冯正虎回国，已在政治大局上纠正上海违法官员的错误，赢得民心与挽回国家的尊严。冯正虎的成田机场日记记载了这一段历史，现在连载公开，与读者分享。</p>
+<p>——————</p>
+<blockquote><p><strong>成田机场日记（39）： 荣获北京之春自由先锋奖 / 12月11日</strong></p>
+<p>今天12月11日，是我在日本国门外露宿的第38天。</p>
+<p>8:00，澳大利亚广播电台记者就来电话预约采访，他说是否半小时后对我进行电话采访，我同意了。此时，我正要吃早餐了，一碗快餐面。8:41，他再次来电话，对方的王小姐做现场口译，我进行了16分钟的答记者问。</p>
+<p>写了一篇祝贺《北京之春》第200期出版的短文，并感谢我被评选为2009年度北京之春自由先锋奖获得者。我说：“这是我的幸运，深表感谢。我在推进中国出版自由、争取回国自由、捍卫人身自由等方面已做出许多努力，但是许许多多先锋者比我奉献出的努力与牺牲更大、更艰难，只不过我幸运地生活在这个互联网时代，我做的一切都能让民众知道，也得到民众的最大支持，而我本身就是民众的一分子，与大家一起在创造一个自由中国的时代。”</p>
+<p>谢谢sfufoet推友，你关于键盘按键坏的临时替代办法的邮件我已阅读，让我放心了。启动osk命令，启用虚拟键盘临时替代的方法，我正在使用。你的提醒很好，带一个USB键盘，这样的小键盘比携带笔记本电脑方便，体积小、价格便宜。我一急，自己却没有想到这点。</p>
+<p>12:30，今天当班的首席审查官又来向我提交第9份官方文件，内容与昨天一样，日期是新的，并与他合影一张。我也将《冯正虎向中国政府转呈12月11日的日本官方文件（总第9份）》一文送网络媒体发表，并附上日本官方文件的照相件。</p>
+<p>下午14:17，西班牙加泰罗尼亚（音）广播电台电话采访，对方的工作人员做现场口译，采访了15分钟。</p>
+<p>晚上，德国电视一台、英国金融时报的记者来电话。现在我与这些记者的谈话就像老朋友谈话一样轻松，因为彼此都熟悉了。中国官僚的昏庸，又使这起事件增加一些滑稽可笑的新故事，令人捧腹大笑。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/11134.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/11134.jpg" alt="冯正虎" width="417" height="541"></a></p></blockquote>
+<p> </p>
+<p>——————</p>
+<blockquote><p>相关阅读：</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%881%EF%BC%89%EF%BC%9A%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%86%AF%E6%AD%A3%E8%99%8E%E5%9B%9E%E5%9B%BD/">成田机场日记（1）：禁止中国公民冯正虎回国</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%882%EF%BC%89%EF%BC%9A%E5%BC%BA%E8%A1%8C%E6%8A%BC%E9%80%81%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%86%AF%E6%AD%A3%E8%99%8E%E5%8E%BB%E6%97%A5/">成田机场日记（2）：强行押送中国公民冯正虎去日本</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%883%EF%BC%89%EF%BC%9A%E5%9C%A8%E4%B8%9C%E4%BA%AC%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E8%A2%AB%E8%BF%AB%E7%BB%9D%E9%A3%9F/">成田机场日记（3）：在东京成田机场被迫绝食</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%884%EF%BC%89%EF%BC%9A%E5%9D%9A%E5%AE%88%E5%81%9A%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E5%B0%8A%E4%B8%A5/">成田机场日记（4）：坚守做中国人的尊严</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%885%EF%BC%89%EF%BC%9A%E7%A0%B4%E9%87%9C%E6%B2%89%E8%88%9F%EF%BC%8C%E8%AA%93%E6%AD%BB%E5%9B%9E%E5%9B%BD/">成田机场日记（5）：破釜沉舟，誓死回国</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%886%EF%BC%89%EF%BC%9A-%E4%B8%8E%E7%8E%8B%E5%AE%B6%E7%91%9E%E5%9C%A8%E6%97%A5%E6%9C%AC%E5%85%A5%E5%A2%83%E5%8F%A3%E7%9B%B8%E9%81%87/">成田机场日记（6）： 与王家瑞在日本入境口相遇</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%887%EF%BC%89%EF%BC%9A%E5%90%91%E5%86%AF%E6%AD%A3%E8%99%8E%E6%8F%B4%E5%8A%A9%E4%B8%80%E5%8C%85%E9%A5%BC%E5%B9%B2/">成田机场日记（7）：向冯正虎援助一包饼干</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/11/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%888%EF%BC%89%EF%BC%9A-%E6%97%A5%E6%9C%AC%E4%BA%BA%E7%9A%84%E5%8F%8B%E7%88%B1/">成田机场日记（8）： 日本人的友爱</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/12/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%889%EF%BC%89%EF%BC%9A%E7%BD%91%E7%BB%9C%E4%B8%93%E5%AE%B6%E6%AF%9B%E5%90%91%E6%99%96%E7%9A%84%E6%8F%B4%E5%8A%A9/">成田机场日记（9）：网络专家毛向晖的援助</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/12/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8810%EF%BC%89%EF%BC%9A%E4%B8%8D%E7%A7%BB%E5%8A%A8/">成田机场日记（10）：不移动</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2014/12/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8811%EF%BC%89%EF%BC%9A%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E9%99%88%E5%B7%A7%E6%96%87%E9%80%81%E9%A3%9F%E5%93%81/">成田机场日记（11）：香港大学学生陈巧文送食品</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/01/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8812%EF%BC%89%EF%BC%9A%E6%AC%A2%E8%BF%8E%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AE%BF%E9%97%AE%E4%B8%AD%E6%97%A5/">成田机场日记（12）：欢迎美国总统奥巴马访问中日</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/01/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8813%EF%BC%89%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E4%B8%8D%E8%83%BD%E5%9B%9E%E5%9B%BD%EF%BC%8C%E8%B0%81%E8%83%BD%E7%9B%B8%E4%BF%A1/">成田机场日记（13）：中国公民不能回国，谁能相信？</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/01/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8814%EF%BC%89%EF%BC%9A%E8%89%BE%E6%9C%AA%E6%9C%AA%E5%8A%A9%E6%89%8B%E9%AB%98%E8%8A%9C%E4%B8%8E%E8%8B%B1%E5%9B%BD%E9%87%91%E8%9E%8D%E6%97%B6/">成田机场日记（14）: 艾未未助手高芜与英金融时报记者的现场采访</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8815%EF%BC%89%EF%BC%9A%E4%B8%8D%E8%AE%A9%E5%86%AF%E6%AD%A3%E8%99%8E%E5%9B%9E%E5%9B%BD%E6%98%AF%E6%88%91%E4%BB%AC%E7%9A%84%E5%9B%BD%E8%80%BB/">成田机场日记（15）：不让冯正虎回国是我们的国耻！</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8816%EF%BC%89%EF%BC%9A%E8%B0%A2%E7%BB%9D%E4%BA%86%E8%81%94%E5%90%88%E5%9B%BD%E9%9A%BE%E6%B0%91%E7%94%B3%E8%AF%B7/">成田机场日记（16）：谢绝了联合国难民申请</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8817%EF%BC%89%EF%BC%9A-%E8%B5%A2%E5%BE%97%E6%97%A5%E6%9C%AC%E5%AE%98%E5%91%98%E7%9A%84%E4%BF%A1%E4%BB%BB%E4%B8%8E%E5%B0%8A%E9%87%8D/">成田机场日记（17）： 赢得日本官员的信任与尊重</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8818%EF%BC%89%EF%BC%9A-%E8%89%BE%E6%9C%AA%E6%9C%AA%E7%AD%89%E5%8F%8B%E4%BA%BA%E7%9A%84%E7%9C%9F%E6%83%85%E4%B8%8E%E6%B8%A9%E6%9A%96/">成田机场日记（18）： 艾未未等友人的真情与温暖</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8819%EF%BC%89%EF%BC%9A%E6%9D%A5%E8%87%AA%E5%9B%BD%E5%86%85%E4%B8%80%E4%BD%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%9A%84%E7%9F%AD%E4%BF%A1/">成田机场日记（19）：来自国内一位大学生的短信</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8820%EF%BC%89%EF%BC%9A-%E5%85%AD%E5%9B%9B%E5%AD%A6%E7%94%9F%E9%A2%86%E8%A2%96%E7%8E%8B%E4%B8%B9%E7%9A%84%E7%94%B5%E8%AF%9D%E9%97%AE/">成田机场日记（20）： 六四学生领袖王丹的电话问候</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8821%EF%BC%89%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E6%B4%BB%E5%8A%A8%E5%AE%B6%E5%86%AF%E6%AD%A3%E8%99%8E/">成田机场日记（21）：中国人权活动家冯正虎</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8822%EF%BC%89%EF%BC%9A-%E5%85%A8%E7%90%83%E7%9F%A5%E6%99%93%E7%9A%84%E6%96%B0%E9%97%BB%E4%BA%BA%E7%89%A9/">成田机场日记（22）： 全球知晓的新闻人物</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/02/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8823%EF%BC%89%EF%BC%9A%E5%91%8A%E7%A4%BA%E6%9D%BF%E7%9A%84%E4%BA%89%E8%AE%AE/">成田机场日记（23）：告示板的争议</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8824%EF%BC%89%EF%BC%9A-%E4%B8%AD%E5%9B%BD%E6%B0%91%E9%98%B5%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%8E%B0%E5%9C%BA%E6%85%B0%E9%97%AE/">成田机场日记（24）： 中国民阵领导人现场慰问</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8825%EF%BC%89%EF%BC%9A-%E5%90%84%E5%9B%BD%E6%B0%91%E4%BC%97%E5%85%B3%E7%88%B1%E7%9A%84%E5%B0%8F%E5%AD%A9/">成田机场日记（25）： 各国民众关爱的“小孩”</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8826%EF%BC%89%EF%BC%9A-%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA%E7%AD%94%E8%AE%B0%E8%80%85%E9%97%AE/">成田机场日记（26）： 中国外交部发言人答记者问</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8827%EF%BC%89%EF%BC%9A-%E7%BB%88%E4%BA%8E%E7%9C%8B%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E6%8E%A8%E7%89%B9/">成田机场日记（27）： 终于看到自己的推特</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8828%EF%BC%89%EF%BC%9A-%E7%BE%8E%E5%9B%BD%E8%8A%9D%E5%8A%A0%E5%93%A5%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F/">成田机场日记（28）： 美国芝加哥的中国留学生</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8829%EF%BC%89%EF%BC%9A%E7%BE%8E%E5%9B%BDcnn%E9%87%87%E8%AE%BF%E5%86%AF%E6%AD%A3%E8%99%8E/">成田机场日记（29）：美国CNN采访冯正虎</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8830%EF%BC%89%EF%BC%9A%E5%A4%A9%E4%B8%8B%E6%B2%A1%E6%9C%89%E7%99%BD%E5%90%83%E7%9A%84%E5%8D%88%E9%A4%90/">成田机场日记（30）：天下没有白吃的午餐</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/03/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8831%EF%BC%89%EF%BC%9A%E9%A6%99%E6%B8%AF%E6%94%AF%E8%81%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E5%8F%B8%E5%BE%92%E5%8D%8E%E9%A2%86%E9%98%9F%E8%B5%B4/">成田机场日记（31）：香港支联会主席司徒华领队赴现场慰问</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/04/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8832%EF%BC%89%EF%BC%9A%E5%AE%B6%E4%B9%A1%E4%BA%BA%E8%A7%81%E9%9D%A2%E6%A0%BC%E5%A4%96%E4%BA%B2/">成田机场日记（32）：家乡人见面格外亲</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/04/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8833%EF%BC%89%EF%BC%9A-%E5%90%91%E8%83%A1%E9%94%A6%E6%B6%9B%E8%BD%AC%E5%91%88%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E7%9A%84/">成田机场日记（33）： 向胡锦涛转呈日本政府的“劝告书”</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/04/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8834%EF%BC%89%EF%BC%9A-%E4%B8%8A%E6%B5%B7%E7%A9%BA%E5%A7%90%E7%9A%84%E4%BF%9D%E6%B8%A9%E6%9D%AF/">成田机场日记（34）： 上海空姐的保温杯</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/04/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8835%EF%BC%89%EF%BC%9A%E8%AF%89%E9%98%BB%E6%AD%A2%E5%86%AF%E6%AD%A3%E8%99%8E%E5%9B%9E%E5%9B%BD%E7%9A%84%E4%B8%AD%E7%BE%8E%E4%B8%A4%E5%AE%B6/">成田机场日记（35）：诉阻止冯正虎回国的中美两家航空公司</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/06/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8836%EF%BC%89%EF%BC%9Anhk%E5%B0%8F%E6%9E%97%E5%90%9B%E7%9A%84%E9%87%87%E8%AE%BF/">成田机场日记（36）：NHK小林君的采访</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/06/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8837%EF%BC%89%EF%BC%9A-%E3%80%8A%E9%9B%B6%E5%85%AB%E5%AE%AA%E7%AB%A0%E3%80%8B%E5%8F%91%E8%A1%A8%E4%B8%80%E5%91%A8%E5%B9%B4/">成田机场日记（37）： <零八宪章>发表一周年</a>》</p>
+<p>《<a href="http://chinadigitaltimes.net/chinese/2015/06/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8838%EF%BC%89%EF%BC%9A-%E4%BA%BA%E6%9D%83%E6%97%A5%E6%88%91%E4%BC%91%E6%81%AF/">成田机场日记（38）： 人权日我休息</a>》</p></blockquote>
+<hr><p><small>© Tony Nima for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/07/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA%E6%97%A5%E8%AE%B0%EF%BC%8839%EF%BC%89%EF%BC%9A-%E8%8D%A3%E8%8E%B7%E5%8C%97%E4%BA%AC%E4%B9%8B%E6%98%A5%E8%87%AA%E7%94%B1%E5%85%88%E9%94%8B%E5%A5%96/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91%E6%9D%83%E5%88%A9/?category=18271" rel="tag">公民权利</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%AF%E6%AD%A3%E8%99%8E/?category=18271" rel="tag">冯正虎</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%97%E4%BA%AC%E4%B9%8B%E6%98%A5/?category=18271" rel="tag">北京之春</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">异议人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%88%90%E7%94%B0%E6%9C%BA%E5%9C%BA/?category=18271" rel="tag">成田机场</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%97%A5%E6%9C%AC/?category=18271" rel="tag">日本</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%99%AE%E4%B8%96%E4%BB%B7%E5%80%BC/?category=18271" rel="tag">普世价值</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E8%BF%90/?category=18271" rel="tag">民运</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%B7%E5%A4%96%E5%8D%8E%E4%BA%BA/?category=18271" rel="tag">海外华人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83/?category=18271" rel="tag">维权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E5%85%88%E9%94%8B%E5%A5%96/?category=18271" rel="tag">自由先锋奖</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E7%8E%8B%E6%9E%AA%E6%9E%AA-%E4%B8%80%E6%9C%AC%E6%AD%A3%E7%BB%8F%E5%9C%B0%E4%B8%8D%E6%AD%A3%E7%BB%8F/" target="cdt-mirror">王枪枪 | 一本正经地不正经</a>
 </h2>
 <p><p>今天下午，我一直沉浸在悲痛中无法自拔，听了三遍《血染的风采》情绪才有所缓和，“如果是这样，你不要悲哀，共和国的旗帜上有我们血染的风采”，谨以此曲献给真正的爱国者：中国散户。谁是爱国者？肯定不是侯聚森这样的小流氓，虽然有各级共青团组织和《环球时报》加持，但烂泥毕竟扶不上墙，加持这个东西有用的话，负责治安工作的就是朝阳区仁波切而不是朝阳区群众了。浏览了一下侯聚森青年的微博，今年刚考上一所三流大专，前段时间刚在山东青年政治学院参加完“全省共青团网络宣传引导工作专题培训班”，没想到这么快就有了用武之地。“爱国青年侯聚森”被打事件发生后，各级共青团的官微第一时间出面表态支持“爱国青年”，一本正经地写下了诸如“侯聚森，你不孤单，我们都在你的身旁”等感人言论，后来侯聚森的一些网络言论被扒了出来，我在这就不一一引用了，看完我都脸红了，各种器官和姿势，这么说吧，侯青年去日本当AV编剧，一定能大放异彩，不知道这时会不会有人站在他身旁，他会不会感到孤单。</p>
@@ -812,38 +876,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BB%A4%E8%AE%A1
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%87%AA%E5%B9%B2%E4%BA%94%E4%BB%AC%E7%9A%84%E6%84%A4%E6%80%92/" target="cdt-mirror">【图说天朝】自干五们的愤怒</a>
-</h2>
-<p><p>2015年7月22日，山东文登青年侯聚森自称因爱国被打，引来各地共青团及一些官媒的力挺。文登警方于7月24日公布查证结果，将事件定性为约架，所有涉事者均被处以行政拘留。包括侯聚森在内的三位未成年人由于不满18周岁且是初犯，行政拘留不予执行。</p>
-<blockquote><p><strong>相关阅读</strong>：中国数字时代<a href="http://chinadigitaltimes.net/chinese/tag/%E6%96%87%E7%99%BB%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4/">文登爱国青年事件</a>专题</p></blockquote>
-<p><strong><a href="http://www.weibo.com/p/1001603868190252922023">文登警方在线｜公安机关依法对“7.22”涉案人员作出处理</a></strong></p>
-<blockquote><p>7月24日，威海市公安局文登分局对“7.22”治安案件事实进行了查证：2013年以来，侯某某与梁某某、陈某某等人经常在网上发表不同言论，进而形成纷争、谩骂，并经常在网上互称要和对方见面“理论”。案发前，梁某某、陈某某、张某某、张某某等4人来到文登，梁某某同时准备了甩棍等作案工具。案发当日上午，陈某某数次通过QQ约侯某某见面“理论”，侯某某均作出见面“理论”的回应；13时40分许，侯某某同孙某（男，20岁，系侯某某同学）等人员从文登师范学校校内走到校门口，侯某某先与陈某某互殴，后梁某某、张某某、张某某、孙某等参与斗殴，致侯某某、张某某轻微伤。</p>
-<p>根据查明的事实，依据《中华人民共和国治安管理处罚法》第二十六条第（一）项，威海市公安局文登分局对涉案双方人员作出行政处罚决定：对陈某某、梁某某分别处以行政拘留十五日，对侯某某、张某某、张某某处以行政拘留十日，对孙某处以行政拘留七日。其中，梁某某、侯某某、张某某因年龄已满16周岁不满18周岁、初次违反治安管理，依据《中华人民共和国治安管理处罚法》第二十一条第（二）项，行政拘留不执行。</p></blockquote>
-<p><strong>爱国青年们显然对文登警方对处理结果非常不满。微博截图举例：</strong></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/565ecf03jw1eue5149brpj20u007bwfk.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/565ecf03jw1eue5149brpj20u007bwfk.jpg" alt="565ecf03jw1eue5149brpj20u007bwfk" width="600" height=""></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.58.39-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.58.39-AM.png" alt="Screen Shot 2015-07-25 at 12.58.39 AM" width="500" height="609"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/0066M2Rhjw1eue3q0tyxaj30ih0qo41g.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/0066M2Rhjw1eue3q0tyxaj30ih0qo41g.jpg" alt="0066M2Rhjw1eue3q0tyxaj30ih0qo41g" width="440" height="635"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.55.19-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.55.19-AM.png" alt="Screen Shot 2015-07-25 at 12.55.19 AM" width="600" height="112"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.53.00-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.53.00-AM.png" alt="Screen Shot 2015-07-25 at 12.53.00 AM" width="600" height="110"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.58.18-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.58.18-AM.png" alt="Screen Shot 2015-07-25 at 12.58.18 AM" width="600" height="156"></a> <a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.52.10-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.52.10-AM.png" alt="Screen Shot 2015-07-25 at 12.52.10 AM" width="600" height="112"></a> <a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.51.40-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.51.40-AM.png" alt="Screen Shot 2015-07-25 at 12.51.40 AM" width="600" height="134"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.56.17-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.56.17-AM.png" alt="Screen Shot 2015-07-25 at 12.56.17 AM" width="600" height="239"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.59.00-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.59.00-AM.png" alt="Screen Shot 2015-07-25 at 12.59.00 AM" width="600" height="157"></a> <a href="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.56.59-AM.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/Screen-Shot-2015-07-25-at-12.56.59-AM.png" alt="Screen Shot 2015-07-25 at 12.56.59 AM" width="600" height="217"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1ndo8uj20hs0vk42n.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1ndo8uj20hs0vk42n.jpg" alt="65cc9274jw1euev1ndo8uj20hs0vk42n" width="450" height="799"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1muqd5j20hs0vk0vo.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1muqd5j20hs0vk0vo.jpg" alt="65cc9274jw1euev1muqd5j20hs0vk0vo" width="450" height="799"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1nvo8oj20hs0vkwio.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/65cc9274jw1euev1nvo8oj20hs0vkwio.jpg" alt="65cc9274jw1euev1nvo8oj20hs0vkwio" width="450" height="799"></a></p>
-<p><strong>再来回顾一下文登爱国青年事件发生后各地共青团及部分官媒的反应：</strong></p>
-<blockquote><p><strong><a href="http://www.weibo.com/3776512722/CsIBKvGQs">@特别调查员</a></strong>：昨天你闹得欢，今天我拉清单。共青团中央沦陷，约八成省级共青团沦陷，大量基层团委沦陷，前仆后继，豪壮激越，俨然新时期的红卫兵。江西、安徽、甘肃、青海、云南、贵州、吉林和河南等省鸡血指数位居前列，青海最猛，贵州最萌。在警方通报调查结论后，无一回应，未现反思。我谴责共青团。</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4lsvpjj20bs0vx1bd.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4lsvpjj20bs0vx1bd.jpg" alt="e11902d2jw1euet4lsvpjj20bs0vx1bd" width="424" height="1149"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4mi8aaj20ku0bwaby.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4mi8aaj20ku0bwaby.jpg" alt="e11902d2jw1euet4mi8aaj20ku0bwaby" width="550" height="314"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4nj65uj20ku0d2jtc.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4nj65uj20ku0d2jtc.jpg" alt="e11902d2jw1euet4nj65uj20ku0d2jtc" width="550" height="345"></a><br><a href="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4kxijhj20kt0w4n2d.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/e11902d2jw1euet4kxijhj20kt0w4n2d.jpg" alt="e11902d2jw1euet4kxijhj20kt0w4n2d" width="450" height="695"></a></p></blockquote>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza5x4gfj20oz18g0zo.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza5x4gfj20oz18g0zo.jpg" alt="76716e15jw1eubza5x4gfj20oz18g0zo" width="500" height="1"></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza7lqgfj20oz18gn3m.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza7lqgfj20oz18gn3m.jpg" alt="76716e15jw1eubza7lqgfj20oz18gn3m" width="500" height=""></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza459iyj20oz18g7ar.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/76716e15jw1eubza459iyj20oz18g7ar.jpg" alt="76716e15jw1eubza459iyj20oz18g7ar" width="500" height=""></a></p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/07/6375b7e4jw1eueziypzj9j20ez0qon0k.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/07/6375b7e4jw1eueziypzj9j20ez0qon0k.jpg" alt="6375b7e4jw1eueziypzj9j20ez0qon0k" width="500" height=""></a></p>
-<hr><p><small>© Sandra F. for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%87%AA%E5%B9%B2%E4%BA%94%E4%BB%AC%E7%9A%84%E6%84%A4%E6%80%92/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2/?category=18271" rel="tag">共青团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">奉旨爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%87%E7%99%BB%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4/?category=18271" rel="tag">文登爱国青年</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A5%9E%E5%A5%87%E7%9A%84%E5%9B%BD%E5%BA%A6/?category=18271" rel="tag">神奇的国度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E5%AE%A3%E5%91%98/?category=18271" rel="tag">网宣员</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E6%96%87%E6%98%8E%E5%BF%97%E6%84%BF%E8%80%85/?category=18271" rel="tag">网络文明志愿者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E5%B9%B2%E4%BA%94/?category=18271" rel="tag">自干五</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -855,7 +887,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://ds0o1ncr69cqn.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://di93ylmnqzw4d.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -865,5 +897,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92
                 <td></td>
                 
         
-        <td><a href="https://ds0o1ncr69cqn.cloudfront.net">https://ds0o1ncr69cqn.cloudfront.net</a><br/><a href="https://di93ylmnqzw4d.cloudfront.net">https://di93ylmnqzw4d.cloudfront.net</a><br/><a href="https://d3kgvctyluk389.cloudfront.net">https://d3kgvctyluk389.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://di93ylmnqzw4d.cloudfront.net">https://di93ylmnqzw4d.cloudfront.net</a><br/><a href="https://d3kgvctyluk389.cloudfront.net">https://d3kgvctyluk389.cloudfront.net</a><br/><a href="https://ds0o1ncr69cqn.cloudfront.net">https://ds0o1ncr69cqn.cloudfront.net</a><br/></td>    </tr>
 </table>
