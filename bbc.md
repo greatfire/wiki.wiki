@@ -51,7 +51,7 @@
 </h2>
 <p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_uk_eu_referendum" target="bbc-mirror">英媒：英国或明年6月举行脱欧公投</a>
 </h2>
