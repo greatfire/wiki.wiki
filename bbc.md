@@ -21,7 +21,7 @@
 </h2>
 <p>奇幻喜剧《捉妖记》成为票房最高的中国国产电影。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国在非洲影响力众所周知。在高速发展的埃塞俄比亚，让记者更加惊奇的是，双边关系如此亲近，中国模式渗透各个层面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/07/150727_cr_tolerant_season" target="bbc-mirror">点评中国：扼杀宽容的夏季</a>
 </h2>
