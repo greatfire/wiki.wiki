@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G5Ki?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国在市场和计划间摇摆</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中共高层即将在北戴河召开会议，为第13个五年计划设定基调。德国《世界报》（Die Welt）驻华记者前往当地，感受到不同寻常的紧张气氛。</p>
+<p>
+"外国人必须将护照交给官员扫描。从北京抵达这个度假地的两小时高铁旅程也如同过刀山一般艰险。旅客在火车站就要被四次查验证件，打车去海边宾馆的时候还要第五次出示。</p>
+<p>
+管控无所不在。7月初武装海岸警卫船就在海湾下锚，组成一个半圆状包围圈，以防范来自海上的侵袭。当地人表示，在腹地山丘上还加强了防空力量。而此时'首长们'还根本没到。传统上，他们都在8月初才来这里进行年度闭门游泳会议。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%94%9F%E5%8D%B1%E6%9C%BA%E4%B9%9F%E5%B0%86%E7%A5%B8%E5%8F%8A%E4%B8%96%E7%95%8C/a-18606331" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国发生危机也将祸及世界</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的德语媒体关注了中国的宏观经济形势以及朝鲜半岛的危局。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E6%97%A5%E7%9B%8A%E8%87%AA%E5%A4%A7/a-18586073" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京政府日益自大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国经济部长加布里尔访问中国期间，北京新近制定的《国家安全法》也成为德语媒体报道的重要话题。许多人认为，这部法律体现出中国领导人强烈的控制欲。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%AC%E5%AE%89%E9%83%A8%E5%BC%BA%E5%8A%9B%E4%BB%8B%E5%85%A5%E8%82%A1%E5%B8%82-%E6%9E%AA%E6%9D%86%E5%AD%90%E9%87%8C%E9%9D%A2%E5%87%BA%E8%AF%81%E5%88%B8/a-18575502" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">公安部强力介入股市 枪杆子里面出证券？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对股市几周来急速下跌，“国家队”出场“救市”收效甚微的现状，中国政府开动“国家机器”，对股市内的投资行为强行管制。经济学者认为，政府的这种做法没有法律依据。网络舆论也对公安部管金融的做法纷纷提出质疑。 (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E5%88%B6%E9%80%A0%E6%B3%A1%E6%B2%AB%E8%82%A1%E5%B8%82%E5%B4%A9%E7%9B%98%E5%92%8E%E7%94%B1%E8%87%AA%E5%8F%96/a-18566686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京政府制造泡沫　股市崩盘咎由自取</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近一年来，中国股市的跌宕起伏犹如过山车，而最近半个多月来的发展则更像是“自由落体”。德语媒体认为，北京挽救股市的努力迄今为止成效不彰，而追根溯源，中国政府才是股市泡沫的始作俑者。 (07.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E5%91%8A%E6%80%A5-%E5%88%B8%E5%95%86%E5%87%BA%E6%89%8B%E6%95%91%E5%B8%82-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E7%BC%93ipo/a-18561225" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市告急 券商出手“救市” 证监会暂缓IPO</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市持续下跌几近崩盘，央行和证监会连续出手“维稳”成效不彰。周六，21家券商和23家公募基金分别发表“救市计划”。证监会也宣布暂缓IPO发行。尽管如此，已经遭受重挫的市场信心是否就此恢复，仍有待观察。 (04.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>文章作者指出，今年的北戴河将成为习近平的舞台，而第13个五年计划也将是习近平治下的第一份五年计划。习近平提出，在2021年之前让中国成为在世界拥有话语权、军事强大的地区大国，民众达到中等富裕水平。到2049年，中国将在所有领域都崛起成为一个发达的全球强国。<br>
+"这些听起来非常雄心勃勃。但是中国内部的忧虑却与日俱增，担心在这位专注意识形态的总书记领导下，社会主义计划经济者和国企捍卫者可能再次获得更多影响力。</p>
+<p>
+……最关键的问题是：中共希望更多计划还是更多市场？1954年以来，中国首次在宣扬五年计划时将重点放在国外。国企和各部委希望削减庞大的工业产能过剩，并更希望将这些经济力转移到丝路一带的发展中国家去。"<br>
+《世界报》记者表示，中国国内也不乏支持推进改革的声音。中国国家行政管理学院教授汪玉凯就指出，类似文革、大跃进等严重错误都是在国家在意识形态上"左倾"的后果。<br>
+"人民共和国现在带着紧张的心情等待着这场权力和市场政治的海滨大戏上演。如果媒体开始报道，一小群官员如同每年那样接见为国家作出贡献的一些民众代表。那么最晚到这个时候，全中国都会知道，北京领导层也去游泳了-带着新一份五年计划。"<br><b>股市"维稳"是对是错？</b></p>
+<p>
+瑞士《新苏黎世报》（Neue Zürcher Zeitung）周一（7月27日）发表文章，引述知名咨询公司环球通视（IHS Global Insight）中国问题专家、经济学家布莱恩·杰克逊（Brian Jackson）的观点，探讨中国领导人对于稳定的重视及其改革意愿。<br>
+"正如其他许多经济学家一样，杰克逊也提出了这样的问题：中国政府对于股票市场的干预是否意味着脱离了计划中的经济改革。北京掌权者在2013年年底的三中全会上曾满口应承，今后市场将扮演更为重要的角色。但是，为了稳定股票市场而拿出紧张仓猝、有些甚至是毫无章法的应对措施之时，这些（改革）计划很快就被抛诸脑后。最为关键的一项措施是，大约一半股票停牌。杰克逊表示，这就是干脆冻结了市场。显然中国掌权者对于市场力量的信任是极其有限的。"<br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18610088/18570174" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18570174_404,00.jpg" alt="Symbolbild Börse Schanghai" title="上海股市这段时间来成为热门新闻话题"></a>
+<p>上海股市这段时间来成为热门新闻话题</p>
+</div>
+<p>尽管如此，杰克逊并不否认中国政府确实具有实施经济改革的意愿，并以中国对外资开放部分市场领域，以及此前被国企主导的银行领域逐步向民间资本开放为例。此外，杰克逊认为，股市动荡对于中国整体经济不会产生影响。<br>
+"因为作为企业融资和资产投资手段，股票在中国扮演的角色与美国和一些欧洲国家相比非常微弱。大约每两个美国人中就有一个人持有股票，而中国的比例是6%。杰克逊认为，在经历了跌宕起伏之后，股市会逐步发展成为企业筹集资本的所在。在这一点上，中国商业银行仍然扮演主导性角色，而影子银行则日益失去重要性。"</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声观点]</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G5HM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沪指周一暴跌8个百分点</a>
 </h2>
 <p>
@@ -169,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G56a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022冬奥会 阿拉木图奋力追赶北京</a>
 </h2>
@@ -286,7 +370,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G55X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其暂不向叙利亚派遣地面部队</a>
 </h2>
@@ -954,44 +1038,6 @@ rechts
 <p>
 奥巴马于当地时间周五晚间抵达肯尼亚首都内罗毕，展开为期4日的国事访问。当地安全力量加强了首都警戒，部分城市的主要道路在奥巴马到访期间被暂时关闭。奥巴马预定于周日晚间飞抵埃塞俄比亚首都亚迪斯亚贝巴，周一将与该国总理德萨莱尼（Hailemariam Desalegn）会晤。周二启程返美前，奥巴马计划与公民社会代表会面，并造访位于亚迪斯亚贝巴的非洲联盟总部。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4bW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：无后顾之忧的中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国改变了外交策略。该国不再孤立古巴和伊朗等国，而是表现出合作意向。美国政府去年便开始尝试对古巴政策做出180度大转变。核协议则是下一个合理的步骤。美国下一个接触的合适对象可能将是朝鲜。过去数十年间，美国对伊朗和古巴一直是相互敌对，如今则一笑泯恩仇。</p>
-<p>
-首先是对古巴：自从美国总统奥巴马和古巴的总统卡斯特罗（Raul Castro）4月10日在巴拿马峰会上握手致意后，两国便恢复了外交关系。时隔33年后，白宫将古巴从恐怖主义名单上剔除。从本周开始，古巴和美国再次互设大使馆。依照这个变革的速度，古巴人有望盼来美国取消对该国的贸易、金融和旅游限制，并使双边关系得以正常化。</p>
-<p>
-<b>美国欲巩固地区影响力</b></p>
-<p>
-奥巴马不仅想借此大刀阔斧改变美国的外交政策。他同时也希望巩固对这些地区的影响力。因为强大的经济竞争对手中国早已与古巴接触，并且成为委内瑞拉的最重要贸易伙伴。从中国国家主席习近平去年夏天的国事访问就能看出端倪。习近平访问古巴时，为其提供了新贷款以及扩建基础设施和可再生能源的合同。举例而言，中国注入的资金将帮助建立圣地亚哥德古巴的新码头。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18607286/16249991" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16249991_404,00.jpg" alt="Frank Sieren Kolumnist Handelsblatt Bestseller Autor China " title="德国之声专栏作者泽林"></a>
-<p>德国之声专栏作者泽林</p>
-</div>
-<p>美国要和古巴建立相同的信赖关系还需要相当长的时间。与伊朗还得耗费更长的光阴。双边的不信任可谓是根深蒂固。德国人要与其建立互信会比美国人更容易，但却没有中国那么简单，尽管德国企业在经济制裁前已经与之建立良好的贸易关系。德国曾经是伊朗最重要的贸易伙伴。但在六年前，中国取代了德国的地位。不过如今情况必须有所转变。因此，德国财长加布里尔上周末成为达成核协议后首名造访德黑兰的西方政治家，随行的还有大批经济界代表。</p>
-<p>
-<b>许多德企仍迁延观望</b></p>
-<p>
-加布里尔理所当然受到高规格的接待，与该国总统、石油部长和央行行长会晤。德国工商大会（DIHK)预计，德国对伊朗贸易的出口量将达到数百亿之高。但想取代中国人却没有那么简单。对德国人而言，细节才能决定成败。尽管各大机构代表如德国工业联合会(BDI)主席格里洛(Ulrich Grillo)、德国机械设备制造联合会主席菲斯特格（Reinhold Festge）和德国工商大会主席施魏泽（Eric Schweitzer)几乎都随部长出访，德国企业领导人仍显得小心翼翼。只有林德集团（Linde AG）派出了总裁前往德黑兰。戴姆勒和大众只由首席说客作为代表。因为德国企业代表目前能承诺的内容有限。</p>
-<p>
-核协议目前还需要美国国会批准，但国会里已出现反对声浪。德国企业不想与美国人作对。对其而言，美国市场太过重要。若伊朗不遵守协议该如何是好？届时德国伊朗的合作又得终止，股票行情将会下跌。除此之外，伊朗依旧是没有新闻和言论自由的国家。该国甚至对罪犯处以乱石砸死的石刑。在这些议题上，德国企业和经理人们必须顾及公众舆论。还有，人们该如何应对以色列的担忧？而以色列对美国拥有一定的影响力。</p>
-<p>
-<b>中国企业得以欢庆</b></p>
-<p>
-另一方面，中国的经理人和企业家都不需要顾忌上述问题。相反的：北京令其无后顾之忧。加布里尔却无法做到这一点。北京政府认为，经济合作远比制裁更好。伊朗当然乐见这样的观点。早在今年4月，在与伊朗达成协议之前，一组伊朗代表团已经在该国的石油部长赞加（Bijan Zanganeh）的率领下前往北京，该国要尽快与最重要的石油买家重新接头。而对西方国家而言，这是一条漫长的道路，他们无法快速由防守转为进攻。中国人则能无拘束地更快速采取行动。</p>
-<p>
-<i>德国之声专栏作家弗朗克</i><i>·</i><i>泽林</i><i>20</i><i>年来生活在北京。</i></p>
 
 </p>
 <p>
