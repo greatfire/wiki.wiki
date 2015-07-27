@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G51r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国称支持境外NGO发展</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）公安部昨日（7月26日）在网站上发表的声明中引述公安部部长郭声琨表示："中国政府高度赞赏境外非政府组织的积极作用，欢迎和支持境外非政府组织来华开展友好交流与合作。" 上周六（7月25日），郭声琨与中国外交部、民政部以及多个境外非政府组织在上海召开境外非政府组织座谈会时作出了这番表述。</p>
+<p>
+不过他在会上也表示，希望外国的NGO组织"关注和关心中国的发展，深入了解中国国情，自觉遵守中国法律"。</p>
+<p>
+路透社指出，中国政府常以中国的特定"国情"来反驳来自西方国家的批评。在一些问题上，中国已使用这种说法来作出解释，比如网络安全检查制度。</p>
+<p>
+郭声琨表示，目前中国立法机关正在制定《境外非政府组织管理法》，这将会为境外非政府组织在华开展合法活动提供更加有力的法律保障。</p>
+<p>
+这项新法规已引起外界的广泛关注。有观察人士认为，管理法将严格限制国外NGO、商业团体和大学在华的活动。</p>
+<p>
+路透社指出，这个法案对境外NGO 的定义十分宽泛，可以适用于一名计划去中国大学演讲的美国教授、外国贸易组织或在中国表演的海外舞蹈团。</p>
+<p>
+今年5月《境外非政府组织管理法》草案公开征求意见时曾受到批评，草案规定，境外NGO将受到"商业联合体"、公安和其他部门的监管。草案还提到，中国公安部和省公安厅将管理境外非政府组织在华的注册。此外，国外资金必须来自"合法"渠道，非政府组织不得在中国筹款。</p>
+<p>
+西方政府和外国NGO正在向中国施压修改《境外非政府组织管理法》草案。</p>
+<p>
+路透社还指出，正值习近平政府镇压异议之际，中国当局推出此项法律。中国政府拘捕监禁活动人士，并指责包括境外NGO在内的"境外势力"参与去年香港的民主抗议。</p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G51q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">索马里爆炸现场狼藉  中美发表强烈谴责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）索马里极端组织"青年党（ al Shabaab）"当地时间7月26日袭击位于索马里首都摩加迪沙的"半岛酒店（Jazeera Palace）"。路透社报道，袭击者驾驶着一辆装有炸药的卡车冲向酒店。截至目前导致13人死亡，其中包括1名中国大使馆的武警，40余人受伤。</p>
+<p>
+根据现场视频和图片显示，酒店的一侧被完全炸毁，地上一片狼藉。</p>
+<p>
+此次事件发生时，美国总统奥巴马正在索马里邻国肯尼亚和埃塞俄比亚进行访问。法新社报道称，这两个国家是支持非洲联盟打击基地附属组织的主要国家。</p>
+<p>
+事件发生后，白宫发表声明谴责了此次袭击，称极端组织的行径十分"可憎"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18608918/18608591" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18608591_401,00.jpg" alt="Al-Shabaab Kämpfer in Mogadishu" title="极端组织“青年党”武装分子在摩加迪沙"></a>
+<p>极端组织“青年党”武装分子在摩加迪沙</p>
+</div> <p>
+<strong>“青年党”声称对事件负责</strong></p>
+<p>
+在圣战组织网站引述的一份声明中，"青年党"宣称，是他们袭击了半岛酒店，对此负责。该酒店是索马里政府官员和外交使团经常入住的酒店，也是中国、卡塔尔和阿拉伯联合酋长国领事馆的所在地。</p>
+<p>
+中国当局周一（7月27日）证实，使馆有1人遇难三人轻伤。外交部发言人陆慷在发表的一份声明中表示，"中方对此次恐怖袭击深感震惊并予以强烈谴责....对中方人员遇难深表悲痛。"</p>
+<p>
+"青年党"声称，袭击的目的是为报复非盟驻索马里特派团和索马里政府军本周对该组织的打击行动。</p>
+<p>
+1991年索马里陷入内战后，中国驻索马里使馆撤离该国。2014年10月12日，中国驻索马里大使馆正式复馆，在半岛酒店办公。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G4vg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“人均GDP将达1万美元” 网民各种不相信</a>
 </h2>
 <p>
@@ -1052,110 +1112,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长为德中法治国家对话辩护</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国司法部长马斯（Heiko Maas）谴责中国对约200名人权活动分子进行逮捕、短期扣留或警方约谈。他对德国《明镜》杂志表示："此等做法违反法治国家原则。"他呼吁中方应尽快释放被捕者。与此同时，马斯还为参与德中法治国家对话作出辩护。"若我们中断对话，对在中国受打压的律师和被捕的记者们并无助益。"</p>
-
-<p>
-马斯对《明镜》表示，只有通过对话，才能谈及当地发生的问题，或将涉及个人命运的事件提出详谈。例如他在两周前访华时得知，《时代周报》驻京记者张淼终于获释。马斯认为，"通过接触促成转变"的老策略也适用于对华政策上。"尽管发生了近期的挫折事件，我还是相信，保持沉默是更糟糕的做法。"</p>
-
-<p>
-马斯称，在法治国家对话的框架中，上千名中国法官从德国同业处获益匪浅。最近一次在北京的对话上，家庭暴力问题的处理方法被提出讨论。</p>
-<p>
-德中法治国家对话已经进入第15个年头。2000年，在德国的倡议下，德中开始进行法治国家对话。按照官方说法，德中法治对话着重平等精神、倡导尊重及相互理解，并强化两国人民友谊。在这一对话框架内，德国和中国每年定期举行部长级对话，以及官员和学术界人士之间的专业研讨会。</p>
-
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G4M7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国发生危机也将祸及世界</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)最新一期的德国《时代周报》以"下一场爆炸"为题，指出全球各界都在担心中国爆发经济危机。文章写道：</p>
-<p>
-"金融界的许多人都认为，当前全球经济的最大风险不是希腊，而是中国。……最近的股市暴跌只是众多问题中最新的一个。房地产泡沫、影子银行、不断攀升的债务、不断减速的经济。如果只是单个问题，都应该能找到解决方案。但是这些问题合在一起，就展现出了一个踉跄巨人的形象。而国家在面对股市下跌时的急切举措更是强化了这样的形象。许多观察人士都想知道，一旦上述问题失控，将会发生什么？毕竟，很长一段时间以来，世界都依赖于中国。"</p>
-<p>
-"中国的许多问题都是2008年埋下的。当时，全球的银行接二连三地崩溃，经济危机爆发。为了抵御危机的影响，北京大举投资、大兴土木。全国范围内都在修建新机场、新高楼，甚至整片整片的城区。这样的房地产扩张规模，前所未有。在这个过程中，许多'鬼城'也随之而生。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E4%B8%BA%E7%A8%B3%E5%AE%9A%E6%8B%85%E5%BF%A7/a-18591879" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：为“稳定”担忧？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府加强了对民众的监控和管制。德国之声记者Philipp Bilsky认为，这表明中共意识到将在经济领域迎来艰难时刻。 (17.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B9%B3%E5%A3%A4%E6%8B%92%E7%BB%9D%E6%95%88%E6%B3%95%E5%BE%B7%E9%BB%91%E5%85%B0/a-18597108" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">平壤拒绝效法德黑兰</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜当局称，没有兴趣走伊朗式核谈判道路；并称，朝鲜是核国家，与德黑兰无可比性。
-(21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E7%A7%B0%E9%87%91%E6%AD%A3%E6%81%A9%E5%B7%B2%E5%A4%84%E5%86%B370%E5%90%8D%E5%AE%98%E5%91%98/a-18572722" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国称金正恩已处决70名官员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国向朝鲜领导人金正恩发出指责，称自金正恩2011年掌权以来，朝鲜已经处决了70名官员。朝鲜出言反驳，表示该指控"纯属无稽之谈"。 (09.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"而建设的资金，只有一部分是来自正规的银行。与此同时，特殊目的实体、基金、信托基金之类的'影子银行'应运而生，他们大量吸收私人储户的资金。据估计，'影子银行'的规模如今已经占到了中国经济总量的一半。"</p>
-<p>
-作者接着指出，围绕着这些'影子银行'、金融衍生产品的投机行为，已经大大推高了中国企业的负债率。据标准普尔的测算，中国企业负债额已经达到了经济总量的160%，而在美国以及欧元区，这个数字则分别为65%以及83%。标准普尔指出，由于中国的经济负债主要集中在企业领域，因此对全球经济也构成了巨大危险。</p>
-<p>
-文章最后写道："中国经济还没有进入衰退，官方数字显示其经济增长率依然还有7%。这个数字尽管很大，但是却是几十年来的最低值。中国经济增长率哪怕只是下挫一两个百分点，就足以波及德国。"</p>
-<p>
-<b>《法兰克福汇报》</b>则将目光投向了朝鲜。文章以"肆无忌惮的自由"为题，分析了为什么金正恩可以维系其丧心病狂的统治。</p>
-<p>
-作者写道："朝鲜尽管是一个经济落后的小国，但是它却处于一个剑拔弩张的地区，各个邻国之间都抱有极大的不信任。要是该地区的大国能够形成一致，金正恩准保在短时间内完蛋，然后朝鲜半岛就能够在国际社会的帮助下完成统一，半岛北部也会得以有序发展。当然，在初始阶段会出现一些混乱局面，朝鲜会有大量难民涌出，并在此后引发经济困难的局面。不过，总体而言，一切都有可能变好。毕竟，包括中国在内的所有大国都对朝鲜感到厌恶，而其国内的人权状况实际上也是天理难容。但是，仅仅是厌恶还不能促成行动。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18606331/18418931" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18418931_404,00.jpg" alt="Nordkorea Kim Jong Un "></a>
-
-</div> <p>
-"中国政府在内政上强化压制，并且在处处感受到敌意。维稳已经成为了中国政治最重要的目标之一。因此，北京也绝不会希望看到边境地区出现不稳定局面，毕竟在中朝边境两侧都生活有朝鲜族人。而且，朝鲜的存在也保证美国军队不会驻扎在中国边境附近。而一旦半岛统一，情况就难说了。"</p>
-<p>
-"如果朝鲜内部出现不稳定局面、甚至突然崩溃，中国可能会感到必须介入。届时，韩国、美国、日本则将会视之为侵略。这将导致一场大规模战争的风险骤然升高。……但是，不论是中国，还是其他大国，都不想引发大规模战争，所以，就算不情不愿，各方也都只好接受金正恩政权继续存在的事实。金正恩也因此拥有肆无忌惮的自由。而他也确实肆无忌惮地像一个傻瓜，总是喜欢玩火。同时也没有人愿意或者能够拿走他的火柴。整个亚太地区的未来也由此笼罩在不安之中。"</p>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
