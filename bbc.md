@@ -17,9 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_shaolin_abbot_shiyongxin_report_slander" target="bbc-mirror">嵩山少林寺：对方丈释永信举报是“诽谤”</a>
+</h2>
+<p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
+</h2>
+<p>中国在非洲影响力众所周知。在高速发展的埃塞俄比亚，让记者更加惊奇的是，双边关系如此亲近，中国模式渗透各个层面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/07/150727_cr_tolerant_season" target="bbc-mirror">点评中国：扼杀宽容的夏季</a>
+</h2>
+<p>2015年这个炎热的夏季，中国发生的各种事件依旧令人眼花缭乱。但稍加观察，却不难发现有一个共同的特征，一个让人即使是在炎夏也要心生寒意的指向，那就是：扼杀“宽容”！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_wuer_kaixi_global_times" target="bbc-mirror">环时质疑参选立委动机　吾尔开希：我被欺凌</a>
 </h2>
 <p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_turkey_is" target="bbc-mirror">“土耳其无意向叙利亚派遣地面部队”</a>
+</h2>
+<p>土耳其代总理表示，该国没有向叙利亚派出地面部队打击伊斯兰国武装组织的计划。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_france_petition_saudi_king" target="bbc-mirror">法国为沙特国王度假关闭海滩引发抗议请愿</a>
 </h2>
 <p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_philippines_china_buoys" target="bbc-mirror">菲律宾渔民将黄岩岛中国标志浮标拖走</a>
-</h2>
-<p>中国与菲律宾在南海岛屿黄岩岛有主权争议，路透社报道，菲律宾有渔民将有中国标志的浮标由黄岩岛附近海域拖回马尼拉岸边。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_china_scotland_whisky" target="bbc-mirror">苏格兰首席部长访华推广特产威士忌</a>
-</h2>
-<p>苏格兰首席部长尼古拉·斯特金访问中国，宣布一项价值300万英镑的基金，在中国市场推广苏格兰威士忌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_taiwan_lee_east_china_sea" target="bbc-mirror">台湾朝野反驳李登辉钓鱼台属日言论</a>
-</h2>
-<p>台湾前总统李登辉日前在日本受访时再次表示，尖阁诸岛（钓鱼台列屿）是日本的，不是台湾的。钓鱼台主权争议因而再度被挑起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_paris_car_shooting" target="bbc-mirror">环法车赛：有人驾车撞路障 巴黎警方开枪</a>
-</h2>
-<p>2015环法自行车赛将进入最后阶段，巴黎当局表示，有人高速驾驶一辆汽车，企图冲向环法自行车赛的一个路障，警方被迫向汽车开枪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
