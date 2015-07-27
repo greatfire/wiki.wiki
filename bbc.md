@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗主管部门传达国家安全委员会指令的秘密文件在网上曝光。文件要求媒体报道核协议正能量，避免造成政府最高层“存在分歧”的印象。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_somalia_mogadishu_blast" target="bbc-mirror">索马里首都中国使馆所在酒店外发生爆炸</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>为了方便沙特国王在法国海岸封闭式度假，法国当局宣布关闭一处海滩，招致10万多人联名请愿反对。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_philippines_china_buoys" target="bbc-mirror">菲律宾渔民将黄岩岛中国标志浮标拖走</a>
 </h2>
