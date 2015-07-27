@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://cn.5ask.com/"
+                <!-- <td><a href="https://s.bt.gg/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
     <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     </ul>
