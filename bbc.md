@@ -21,7 +21,7 @@
 </h2>
 <p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_usa_sex_worker_shoots" target="bbc-mirror">妓女摸枪逃魔爪 击毙要犯破大案</a>
 </h2>
