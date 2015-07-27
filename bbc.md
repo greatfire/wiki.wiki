@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_usa_sex_worker_shoots" target="bbc-mirror">妓女摸枪逃魔爪 击毙要犯破大案</a>
+</h2>
+<p>美国警方表示，一名从事性工作的女性出于自卫开枪，或许干掉的正是在美国各地作案多起的一名连环杀人犯。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_gurdaspur_attack" target="bbc-mirror">印度警察局遭受攻击 十人在交火中丧生</a>
 </h2>
 <p>印度安保部队同攻击者交火，三名武装作案人员全部被击毙，另有七人，包括一名旁遮普邦警长，在交火中丧生。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>正在非洲访问的美国总统奥巴马在提及打击伊斯兰武装组织青年党时，称赞埃塞俄比亚是“出色的合作伙伴”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
 </h2>
 <p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：中国大陆人权法治不稳定</a>
-</h2>
-<p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其人权状况不稳定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
