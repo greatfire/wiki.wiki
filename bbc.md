@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_obama_ethiopia_press" target="bbc-mirror">奥巴马赞赏埃塞俄比亚打击极端组织贡献</a>
+</h2>
+<p>正在非洲访问的美国总统奥巴马在提及打击伊斯兰武装组织青年党时，称赞埃塞俄比亚是“出色的合作伙伴”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
 </h2>
 <p>433个热气球在法国东部尚布莱比西埃(Chambley-Bussieres)同时升空创下了纪录。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：“中国人员受伤正在救治”</a>
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中方媒体否认一名使馆员工死亡，称其正在救治。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_transcript_taiwan_ma_interview" target="bbc-mirror">BBC中国总编辑凯瑞专访台湾总统马英九全文</a>
-</h2>
-<p>台湾总统马英九近日在台北接受BBC中国总编辑凯瑞（Carrie Gracie）专访，以下为采访全文。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
