@@ -253,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G56a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022冬奥会 阿拉木图奋力追赶北京</a>
 </h2>
@@ -370,7 +370,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G55X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其暂不向叙利亚派遣地面部队</a>
 </h2>
