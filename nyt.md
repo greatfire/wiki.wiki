@@ -50,7 +50,7 @@
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
