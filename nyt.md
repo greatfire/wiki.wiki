@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150727/cc27netflix/" target="nyt-mirror">Netflix不放弃DVD（英文）</a>
+</h2>
+<p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
 </h2>
 <p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
 </h2>
@@ -62,7 +68,7 @@
 </h2>
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150724/cc24poll/" target="nyt-mirror">美国民众对种族关系态度悲观（英文）</a>
 </h2>
 <p>时报和CBS新闻频道发起的调查显示，10名美国人中有近6名不看好种族关系。七年前在奥巴马上台后不久，三分之二的美国人对种族关系持积极态度，反差强烈。（纽约时报中文网邀你试译这篇文章。）                Travis Dove for The New York Times                今年6月，南卡罗来纳州一座教堂的九名黑人教徒遭枪杀。事件在全国范围内激起愤怒和悲伤。                                    Travis Dove for The New York Times                    南卡罗来纳州的立法机...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/china/20150702/c02sino-canto/" target="nyt-mirror">粤语歌坛首现工运唱片</a>
-</h2>
-<p>独立音乐人深入码头工人、点心师傅、保安等普通劳工之中，了解他们的故事和生活。歌曲多关乎蓝领阶级的收入、生存状况和权益斗争。创作者希望通过歌曲引发大众关注。香港——在九龙这个工人阶级汇集的地方，一幢不起眼的楼房里，有一间劳工组织的狭窄办公室。没有人会料想到音乐制作人会在这样一个地方，制作最新的粤语流行音乐。这种音乐流派以抒情歌谣、欢快的流行曲，以及上镜的明星著称。但是《野火》(WildFires)并不是一张典型的专辑，而是一张有关香港蓝领工人的歌曲集。扎着马尾辫的音乐制作人周博贤(Adrian Chow)曾经是一名律师。他在周一走进了香港职工会联盟(Hong Kong Confederation...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
