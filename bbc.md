@@ -51,7 +51,7 @@
 </h2>
 <p>郭声琨说，中国政府欢迎境外非政府组织的积极作用，并支持境外非政府组织来华开展友好交流与合作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英九说海峡两岸心理距离在拉远</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国周一（27日）A股闭市时暴跌了近8.5%，创下8年多以来单日跌幅的最高纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_shaolin_abbot_shiyongxin_report_slander" target="bbc-mirror">嵩山少林寺：对方丈释永信举报是“诽谤”</a>
 </h2>

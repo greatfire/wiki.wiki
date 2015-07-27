@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150728/c28chinastocks/" target="nyt-mirror">中国股市再次暴跌，沪指创八年最大单日跌幅</a>
+</h2>
+<p>政府的一系列托市措施，令股市在过去近三周内企稳回升。有报道称监管机构正考虑逐步停止救市。但周一沪深两市大幅跳水，新华社发布推特称“股灾再袭”。经过几周的相对平静之后，动荡在周一重返中国股市，让人对政府的救市措施产生新的疑问。主要的上海股市指数周一大跌8.5％，是八年来最大的单日跌幅，而深圳股市指数则下跌了7％。中国官方媒体新华社周一在其经过认证的Twitter帐号上发帖大呼“崩溃再现！”，并指出，在抛售中，所有在内地上市的公司，大约有三分之二的股票暴跌超过每天10％的下限。周一的暴跌结束了股市三周前开始的温和反弹。反弹是政府为了阻止股市跌落而直接和间接干预造成的。自6月份以来，股市已在几周内失...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150727/cc27netflix/" target="nyt-mirror">Netflix不放弃DVD（英文）</a>
 </h2>
 <p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
 </h2>
 <p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。（中文网欢迎读者试译本文。）摘要：用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。At the insistence of federal regulators, Fiat Chrysler is recalling about 843,000 pickup trucks because slamming the door too hard could set off the airbag mea...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150726/cc26turkey/" target="nyt-mirror">土耳其空袭伊拉克库尔德武装（英文）</a>
-</h2>
-<p>这是土耳其四年来首次攻击伊拉克境内武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年曾实现脆弱的和平。（中文网欢迎读者试译本文。）摘要：土耳其四年来首次攻击伊拉克北部武装组织库尔德工人党。土库战争已持续30年，4万人丧生。双方于2013年息兵罢战，但零星冲突仍时有发生。ISTANBUL — Turkish fighter jets, which on Friday attacked Islamic State targets in Syria, have launched a wave of airstrikes in northern Iraq, targeting c...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
