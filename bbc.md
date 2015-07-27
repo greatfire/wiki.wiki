@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_film_monsterhunt_no1" target="bbc-mirror">《捉妖记》创中国国产电影票房纪录</a>
+</h2>
+<p>奇幻喜剧《捉妖记》成为票房最高的中国国产电影。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
+</h2>
+<p>中国周一（27日）A股闭市时暴跌了近8.5%，创下8年多以来单日跌幅的最高纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_shaolin_abbot_shiyongxin_report_slander" target="bbc-mirror">嵩山少林寺：对方丈释永信举报是“诽谤”</a>
 </h2>
 <p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150726_salmond_scotland_referendum" target="bbc-mirror">萨蒙德：苏格兰二次独立公投“难以避免”</a>
 </h2>
 <p>前苏格兰首席部长萨蒙德26日表示，苏格兰就独立问题举行第二次公投“现在只是一个时间问题”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_obama_kenya_ethiopia" target="bbc-mirror">奥巴马结束肯尼亚省亲行抵达埃塞俄比亚</a>
-</h2>
-<p>奥巴马在内罗毕说，肯尼亚处于“十字路口”：充满危险、但也有巨大希望。他也是首位访问埃塞俄比亚的在任美国总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150726_pearson_economist" target="bbc-mirror">培生集团将出售所持《经济学人》全部股份</a>
-</h2>
-<p>刚刚出售了英国百年老报《金融时报》的培生集团证实，有计划出售其掌握的政经杂志《经济学人》50%股权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
