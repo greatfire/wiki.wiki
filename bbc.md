@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：中国使馆一名武警伤重不治</a>
+</h2>
+<p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中国证实有一名安保人员死亡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_somali_blast" target="bbc-mirror">索马里爆炸：“中国人员受伤正在救治”</a>
 </h2>
 <p>索马里摩加迪沙中国使馆所在酒店外发生强烈汽车炸弹爆炸，中方媒体否认一名使馆员工死亡，称其正在救治。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150726_tokyo_plane_crash" target="bbc-mirror">小型飞机坠落东京民宅致至少三人死亡</a>
 </h2>
 <p>一架小型飞机在日本东京都调布市居民住宅区坠毁，多间房屋起火，至少三人死亡；警方已经对事件展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150726_china_japan_mitsubishi" target="bbc-mirror">中国劳工索赔案律师否认与三菱达成和解</a>
-</h2>
-<p>代表中国二战劳工向日本索赔的律师对BBC中文网表示，他们并未与日本三菱公司达成任何赔偿协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
