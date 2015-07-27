@@ -38,7 +38,7 @@
 </h2>
 <p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27nairobi/" target="nyt-mirror">肯尼亚人欣然聆听奥巴马的演讲</a>
 </h2>
