@@ -33,7 +33,7 @@
 </h2>
 <p>美国国务院最新《贩运人口报告》，评香港为“第二级”名单，香港政府称不同意报告部分内容。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_mers_south_korea" target="bbc-mirror">韩国总理宣布MERS疫情“基本结束”</a>
 </h2>
