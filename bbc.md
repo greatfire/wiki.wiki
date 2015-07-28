@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
+</h2>
+<p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_virgin_crash_investigation" target="bbc-mirror">维珍太空船空难调查指出设计缺陷</a>
+</h2>
+<p>调查空难的美国国家运输安全局得出结论，飞船设计者没能防止可能人为失误所产生影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_eurotunnel_compensation" target="bbc-mirror">欧洲隧道：逾二千偷渡者冲击隧道</a>
+</h2>
+<p>欧洲隧道公司表示，有超过2000名偷渡者不断冲击隧道，需要向英法两国政府索赔。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_israel_us_spy" target="bbc-mirror">美国释放关押30年的以色列间谍</a>
 </h2>
 <p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
@@ -118,24 +136,6 @@
 <p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_uk_stock_market" target="bbc-mirror">观点：中国救市观察--英国经验的中国应用</a>
-</h2>
-<p>中国股市近期过山车般的发展，而这次中国政府救市，是组合拳出击，但其中最关键的，是央行承诺无限量提供流动性。这是从英国学来的最重要一招。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
-</h2>
-<p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
-</h2>
-<p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
