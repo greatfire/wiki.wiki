@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150728/c28bits-google/" target="nyt-mirror">谷歌不再绑定Google Plus账号</a>
+</h2>
+<p>Google Plus上线以来活跃用户寥寥，获得了“鬼城”之称。谷歌决定把多项功能将从Google Plus上分离，用户无需注册Google Plus也能使用。很多Google Plus用户的账户都不会得到多少访问。现在，谷歌自己似乎也在表示，它将减少对这个社交网络的关注。周一，谷歌宣布，之前被整合到社交网络Google Plus中的一些功能，将被迁移到其他谷歌服务中。照片功能已经转移到了新推出的Google Photos中。位置共享功能则会迁移到谷歌聊天应用Hangouts中。用户在YouTube上发表评论也不再需要Google Plus账户了。这种做法长期以来备受争议，之前的政策让用户觉得...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150728/cc28afghanistan/" target="nyt-mirror">阿富汗婚礼上的惨案（英文）</a>
 </h2>
 <p>阿富汗北部巴格兰省一个村庄的婚礼遭遇枪手袭击，至少20人死亡。据当地议员称，血案是地方武装首领寻仇所致。（中文网欢迎读者试译本文。）摘要：阿富汗北部巴格兰省一个村庄周日的婚礼上发生枪手袭击事件，至少20人死亡。婚礼当时有近500名宾客参加。据当地议员称，血案是地方武装首领寻仇所致。KABUL, Afghanistan — At least 20 people were killed at a large wedding party in northern Afghanistan when a group of gunmen opened fire on the gathering, the a...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/cc27turkey/" target="nyt-mirror">土耳其民族关系再度紧张（英文）</a>
 </h2>
 <p>土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐起来。（中文网欢迎读者试译本文。）摘要：土耳其周五针对伊拉克境内库尔德武装发动空袭。面临战火重燃的危机，土耳其人与国内少数民族库尔德人之间的矛盾再度尖锐。2013年，土耳其曾与分离派库尔德工人党实现停火。ISTANBUL — As Turkish fighter jets pounded Kurdish militia targets in northern Iraq late Friday, the implications of the attack weighed heavil...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：“试水”资金谁买单？</a>
-</h2>
-<p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
