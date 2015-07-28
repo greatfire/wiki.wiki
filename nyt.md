@@ -50,7 +50,7 @@
 </h2>
 <p>周一，一名身穿印度军装的枪手在一辆平民巴士上开枪，而后占领了印度旁遮普的一个警察局，造成至少五人死亡。警方还在铁路边发现五枚炸弹。该枪手在当日与警方枪战中被击毙。（中文网欢迎读者试译本文。）摘要：周一，一名身穿印度军装的枪手在一辆平民巴士上开枪，而后占领了印度旁遮普的一个警察局，致至少5人死亡。警方还在铁路边发现5枚炸弹。该枪手在当日与警方枪战中被击毙。NEW DELHI — Gunmen dressed in Indian Army uniforms opened fire on a civilian bus and then took over a police station in th...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150728/cc28terror/" target="nyt-mirror">美国反恐策略调整（英文）</a>
 </h2>
