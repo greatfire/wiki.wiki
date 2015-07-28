@@ -33,7 +33,7 @@
 </h2>
 <p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_sewel_drug_investigation" target="bbc-mirror">英上院副议长休厄尔涉嫌吸毒遭犯罪调查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>印度安保部队同攻击者交火，三名武装作案人员全部被击毙，另有七人，包括一名旁遮普邦警长，在交火中丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_obama_ethiopia_press" target="bbc-mirror">奥巴马赞赏埃塞俄比亚打击极端组织贡献</a>
 </h2>
