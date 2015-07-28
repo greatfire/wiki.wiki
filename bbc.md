@@ -75,7 +75,7 @@
 </h2>
 <p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>索马里一名情报官员告诉BBC，摩加迪沙酒店炸弹袭击的元凶可能是一名索马里裔德国人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
 </h2>
