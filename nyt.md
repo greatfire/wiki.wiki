@@ -32,7 +32,7 @@
 </h2>
 <p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150728/c28olympics/" target="nyt-mirror">纳税人不买单，波士顿放弃申办奥运会</a>
 </h2>
