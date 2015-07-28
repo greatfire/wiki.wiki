@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6Vr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多方请愿国际奥委会 “不要选择北京”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在其它申办国因为财务或者政治原因纷纷退出
+<a href="http://dw.com/zh/2022%E5%86%AC%E5%A5%A5%E4%BC%9A-%E9%98%BF%E6%8B%89%E6%9C%A8%E5%9B%BE%E5%A5%8B%E5%8A%9B%E8%BF%BD%E8%B5%B6%E5%8C%97%E4%BA%AC/a-18609212">2022年冬奥会的竞申</a>后，国际奥委会将于本周五（7月31日）在北京与阿拉木图（哈萨克斯坦的最大城市）之间做出选择，而中国和哈萨克斯坦都因其人权状况和限制言论自由而屡遭指责。</p>
+<p>
+近日，藏人维权团体和多名人权领域的活动人士向奥委会发送了信件和一份有关侵犯人权的报告，试图避免将举办权授予北京。</p>
+<p>
+<b>"恰恰是相反的情况发生了"</b></p>
+<p>
+"我们在2001年看到，国际奥委会方面持乐观态度，认为主办奥运会可能帮助改善中国的人权状况。结果，恰恰是相反的情况发生了"，"自由西藏"（Free Tibet）组织的柯里（Alistair Currie）说。</p>
+<p>
+他表示，再次将主办权交给中国等于在（对北京）说，"你完完全全是国际社会的一员，你可以享受一切相关的荣誉和声望，而这将助长其压制西藏等地区人权的作法"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18614623/18590404" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18590404_404,00.jpg" alt="zum Thema - Unterdrückung der Rechtsanwälte in China" title="香港维权人士声援被捕、被约谈的大陆维权律师"></a>
+<p>香港维权人士声援被捕、被约谈的大陆维权律师</p>
+</div> <p>
+西藏流亡僧人久美嘉措（Golog Jigme）表示，他签署了该信，出于"失望和沮丧"呼吁不要将另一场奥运会的主办权颁给中国。</p>
+<p>
+"自2008年，压制增加了，藏人知识分子被强行带走，西藏的状况越来越紧急"，现年46岁的久美嘉措在电话中对美联社说。他表示，藏人出行越来越困难，寺院和学校都有军人把守。</p>
+<p>
+一份呼吁国际奥委会"不要选择北京"的网络请愿书也表示，中国正面对"自2008年以来前所未有的人权危机"。</p>
+<p>
+<b>北京：反对将奥运会政治化</b></p>
+<p>
+中国外交部在周二（7月28日）的一份声明中说，中国申奥是为了宣传奥运精神，鼓舞中国人进行冬季运动。"当中国人民由衷希望举办一场成功美满的冬季奥运会时，一些别有用心的人将奥运会政治化，这不符合奥运精神、不可能得逞。"</p>
+<p>
+近来，中国当局加大了对公民社会的打压，
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E5%A4%B1%E8%B8%AA%E9%80%AE%E6%8D%95%E8%AF%B7%E5%96%9D%E8%8C%B6/a-18579671">超过200名维权律师等公民社会活跃人士被指滋事</a>，遭到逮捕或约谈，其中数十名目前仍在刑拘中。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行海空军演  南中国海上演“实兵对抗”</a>
 </h2>
 <p>
@@ -178,7 +217,7 @@ rechts
 过去多年间，土耳其几乎将所有的库尔德政党排挤出局。埃尔多安最近也指责人民民主党与库尔德工人党有牵连。他表示，他反对实行党禁，但是要求议会取消"与恐怖组织有关联"的政客的豁免权。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5i4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典沿海发现一艘俄罗斯潜艇</a>
 </h2>
@@ -218,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5hN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干人到德国申请难民身份的真实原因</a>
 </h2>
@@ -856,93 +895,6 @@ rechts
 <p>为了减少来自西巴尔干国家的移民压力，德国巴符州州长克雷驰曼建议为这些国家打造一个"量身定做的移民方案"。他说："我们可以为我们的人才短缺的行业，例如护理人员，建立起一个移民走廊。"他强调，西巴尔干地区属于欧洲，必须稳定。</p>
 <p>
 克雷驰曼表示将和他的绿、红州政府一起，加强对寻求庇护申请被拒者和经济难民施加压力，敦促他们自愿返回家乡。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G56a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022冬奥会 阿拉木图奋力追赶北京</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)国际奥委会的会议尚未召开，但是来自中国以及哈萨克斯坦的高级别代表团已经提前抵达了吉隆坡。按照计划，国际奥委会将在周五（7月31日）的会议上就2022年冬奥会举办地进行秘密投票。</p>
-<p>
-目前，分析人士普遍认为北京胜出几率较大。中国方面已经派出了以姚明为代表的重量级代表团，并且还将强调其举办2008年夏季奥运会的成功经验。代表团团长、北京市长王安顺此前表示，北京携手张家口完全符合国际奥委会对候选城市的所有要求，我们对申办取得成功充满信心。</p>
-<p>
-北京资金充裕也将是一个重大的优势。对于国际奥委会而言，北京被认为是一个稳妥的选择。在计划启用的12个比赛场馆中，只有3个需要新建。如果中国胜出，北京也将成为史上首座既举办过夏季奥运会、也举办过冬奥会的城市。中国国家主席习近平此前已经表示，举办冬奥会将能够在中国年轻一代中点燃对冬季运动项目的激情。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18609212/18502548" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18502548_404,00.jpg" alt="Bildergalerie Winterolympiade Peking Almaty" title="北京市郊的南山滑雪场(不过冬奥会赛事并不在此举办)"></a>
-<p>北京市郊的南山滑雪场(不过冬奥会赛事并不在此举办)</p>
-</div> <p>
-<b>北京不差钱，但是缺雪</b></p>
-<p>
-然而，北京申奥也并非没有软肋。计划举行雪上竞技项目的张家口市崇礼县，距离北京市区将近200公里；而计划举办高山滑雪等项目的延庆县，届时也很可能需要人工造雪措施来确保比赛顺利进行。此外，华北地区的空气污染问题也令人担忧。北京方面则表示，届时将修建高铁线路连接北京与张家口，并且在比赛期间将采取机动车限行、工厂减产等措施来改善空气质量。</p>
-<p>
-阿拉木图便瞄准了北京的"缺雪"弱点，打出了"确保真实(Keeping it real)"的口号。油气资源丰富的哈萨克斯坦也是不差钱的主，该国已经承诺将以完善的设施、充足的积雪来举办一场"真实的奥运"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18609212/18502723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18502723_404,00.jpg" alt="Bildergalerie Winterolympiade Almaty Eisstadion Medeo" title="阿拉木图市郊的麦迪奥冬季项目体育场，曾在2011年举办冬季亚运会部分赛事。"></a>
-<p>阿拉木图市郊的麦迪奥冬季项目体育场，曾在2011年举办冬季亚运会部分赛事。</p>
-</div> <p>
-一名不愿具名的奥委会委员表示，北京尽管是热门，但依然有被击败的可能。而国际奥委会主席巴赫(Thomas Bach)上周也表示，两个候选城市都很出色，届时的抉择将很艰难。</p>
-<p>
-<b>两国的人权纪录都很差</b></p>
-<p>
-2022年冬奥会起初有6座城市申办。但是，挪威奥斯陆、瑞典斯德哥尔摩、波兰克拉科夫以及乌克兰利沃夫先后退出了角逐。当地公众担心，举办冬奥会可能会导致巨额财政支出。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AD%A4%E7%94%B3%E5%A5%A5%E4%B8%8D%E5%90%8C%E5%BD%BC%E7%94%B3%E5%A5%A5-%E7%83%AD%E6%83%85%E5%8E%BB%E5%93%AA%E5%84%BF%E4%BA%86/a-18563429" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">此申奥不同彼申奥-热情去哪儿了?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>(06.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B3%E5%86%AC%E5%A5%A5%E8%BF%9B%E5%85%A5%E5%80%92%E8%AE%A1%E6%97%B6-%E5%8C%97%E4%BA%AC%E7%A7%B0%E9%9B%AA%E4%B8%8D%E6%98%AF%E9%97%AE%E9%A2%98/a-18536785" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">申冬奥进入倒计时 北京称雪不是问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>(23.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%BA2022%E5%B9%B4%E5%86%AC%E5%A5%A5%E4%BC%9A%E6%8B%89%E7%A5%A8-%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA%E5%9B%A2%E4%BD%93%E9%97%A8%E5%A4%96%E6%8A%97%E8%AE%AE/a-18507875" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京为2022年冬奥会拉票 流亡藏人团体门外抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>(10.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%83%A7%E7%83%A4%E9%9B%BE%E8%AE%A9%E4%BD%8D%E5%A5%A5%E8%BF%90%E8%93%9D/a-18436849" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">烧烤雾让位奥运蓝</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>(07.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-就在2014年的索契冬奥会上，东道主俄罗斯花费巨资，投入了500亿美元。不过，如今的国际奥委会通过了一系列改革措施，旨在降低奥运会举办成本，致力于可持续发展。</p>
-<p>
-北京和阿拉木图都许诺，举办冬奥会的预算不超过40亿美元。但是，后者的经济过于依赖石油天然气产业，奥委会担心一旦国际油气价格下滑，将对冬奥会产生不利影响。</p>
-<p>
-除了财政问题，外界还有许多其他担忧。由于只有两个候选城市，因此奥委会在选择过程中无法更多地考虑举办国的人权状况。非政府组织"人权观察"上周表示，中国和哈萨克斯坦的人权状况都很糟糕，不论是谁举办2022年冬奥会，近年来作出加强保护人权承诺的国际奥委会都将面临严峻考验。</p>
 
 </p>
 <p>
