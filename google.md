@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.wcuckoo.com/search/"
+                <!-- <td><a href="http://g.banbu.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
     </ul>
