@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
