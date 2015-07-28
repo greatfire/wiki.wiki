@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/sites"
+                <!-- <td><a href="http://www.gool.wang/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+<li><a href="http://guog.org/">http://guog.org/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>

@@ -21,7 +21,7 @@
 </h2>
 <p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在英国议会上院副议长休厄尔勋爵遭媒体曝光和妓女一同吸毒之后，英国警方已经对有关指称展开犯罪调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_pompeii_dog_mosaic" target="bbc-mirror">庞贝古城看门狗瓷砖画修复后向公众展出</a>
 </h2>
