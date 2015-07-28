@@ -32,7 +32,7 @@
 </h2>
 <p>周一，瑞士的体育仲裁法庭宣称，国际田联不能因女运动员体内雄性激素过多，而阻止其参加女性的体育赛事。（中文网欢迎读者试译本文。）                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                    周一，一个国际法庭宣判称，像...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
 </h2>
