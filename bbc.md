@@ -21,7 +21,7 @@
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150728_fooc_mexico_drug_boss_escape" target="bbc-mirror">记者来鸿：毒枭越狱 谁成笑柄？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
