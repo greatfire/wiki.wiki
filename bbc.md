@@ -33,7 +33,7 @@
 </h2>
 <p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150728_beijing_fake_iphone_case" target="bbc-mirror">假冒工厂造4万台iPhone被北京警方查封</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>韩国确诊首例中东呼吸道综合征（MERS）69天后，总理黄教安宣布该国疫情已基本结束。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_putin_blatter_comment" target="bbc-mirror">普京：FIFA主席布拉特应该得诺贝尔奖</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_usa_sex_worker_shoots" target="bbc-mirror">妓女摸枪逃魔爪 击毙要犯破大案</a>
 </h2>
