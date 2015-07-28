@@ -21,13 +21,13 @@
 </h2>
 <p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_oldest_panda" target="bbc-mirror">视频：香港为熊猫寿星佳佳庆祝生日</a>
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/07/150728_hkreview_school_uni_reputation_first" target="bbc-mirror">香港观察：校誉何价？</a>
 </h2>
