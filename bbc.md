@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_putin_blatter_comment" target="bbc-mirror">普京：FIFA主席布拉特应该得诺贝尔奖</a>
+</h2>
+<p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_sewel_drug_investigation" target="bbc-mirror">英上院副议长休厄尔涉嫌吸毒遭犯罪调查</a>
+</h2>
+<p>在英国议会上院副议长休厄尔勋爵遭媒体曝光和妓女一同吸毒之后，英国警方已经对有关指称展开犯罪调查。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_pompeii_dog_mosaic" target="bbc-mirror">庞贝古城看门狗瓷砖画修复后向公众展出</a>
 </h2>
 <p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_turkey_is" target="bbc-mirror">“土耳其无意向叙利亚派遣地面部队”</a>
 </h2>
 <p>土耳其代总理表示，该国没有向叙利亚派出地面部队打击伊斯兰国武装组织的计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_whitney_houston_daughter_dies" target="bbc-mirror">已故美国歌手惠特尼·休斯顿22岁女儿过世</a>
-</h2>
-<p>已故美国流行歌手惠特尼·休斯顿的独生女芭比·克里斯蒂娜·布朗昏迷半年后去世，得年仅22岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_taiwan_ma_interview" target="bbc-mirror">BBC专访马英九：抓捕律师反映中国大陆政治不稳定</a>
-</h2>
-<p>台湾总统马英九接受BBC专访时说，最近中国大陆对维权律师的抓捕反映其政治发展不稳定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
