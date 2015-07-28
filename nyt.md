@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/sports/20150728/cc28athlete/" target="nyt-mirror">雄性激素过高的女运动员获准正常参赛（英文）</a>
+</h2>
+<p>周一，瑞士的体育仲裁法庭宣称，国际田联不能因女运动员体内雄性激素过多，而阻止其参加女性的体育赛事。（中文网欢迎读者试译本文。）                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                    周一，一个国际法庭宣判称，像...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
 </h2>
 <p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
@@ -62,7 +68,7 @@
 </h2>
 <p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150728/c28chinastocks/" target="nyt-mirror">中国股市再次暴跌，沪指创八年最大单日跌幅</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
 </h2>
 <p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150727/c27fine/" target="nyt-mirror">菲亚特克莱斯勒被罚1.05亿美元创纪录</a>
-</h2>
-<p>该罚单金额创下了美国监管机构针对召回行动不力的汽车制造商罚款的最高纪录，表明美国对汽车安全的调查和惩罚力度升级。底特律——在汽车安全方面，联邦监管机构采取了迄今最严厉的打击行动。由于菲亚特克莱斯勒汽车公司(Fiat Chrysler Automobiles)未能完成涉及1100多万辆汽车的23宗安全召回行动，联邦监管机构本周日开出了创纪录的1.05亿美元罚单。这笔民事罚款，是美国国家公路交通安全管理局(National Highway Traffic Safety Administration)迄今为止向召回行动不力的汽车制造商开出的最大罚单，超过了本田(Honda)去年因安全气囊故障被罚的7...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
