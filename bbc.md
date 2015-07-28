@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_tw_mg149_ko_court" target="bbc-mirror">台北市长柯文哲因MG149案出庭应讯</a>
+</h2>
+<p>台北市长柯文哲因被国民党立委罗淑蕾指控贪污的MG149案而出庭应讯，此一指控是在柯文哲去年竞选时被提出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150728_fooc_mexico_drug_boss_escape" target="bbc-mirror">记者来鸿：毒枭越狱 谁成笑柄？</a>
 </h2>
 <p>“矮子”神奇越狱，一枚臭鸡蛋径直砸在誓言反腐、先打“老虎”的总统脸上。墨西哥政府公信力大打折扣。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_mers_south_korea" target="bbc-mirror">韩国总理宣布MERS疫情“基本结束”</a>
 </h2>
 <p>韩国确诊首例中东呼吸道综合征（MERS）69天后，总理黄教安宣布该国疫情已基本结束。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_putin_blatter_comment" target="bbc-mirror">普京：FIFA主席布拉特应该得诺贝尔奖</a>
-</h2>
-<p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
