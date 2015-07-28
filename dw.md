@@ -54,7 +54,7 @@
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E5%A4%B1%E8%B8%AA%E9%80%AE%E6%8D%95%E8%AF%B7%E5%96%9D%E8%8C%B6/a-18579671">超过200名维权律师等公民社会活跃人士被指滋事</a>，遭到逮捕或约谈，其中数十名目前仍在刑拘中。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行海空军演  南中国海上演“实兵对抗”</a>
 </h2>
@@ -212,7 +212,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5jC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京申冬奥最后冲刺  官员腐败亦被关注</a>
 </h2>
@@ -255,7 +255,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5il?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统中止与库尔德工人党的和平进程</a>
 </h2>
