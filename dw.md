@@ -127,7 +127,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5eo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京高层经济计划人士对经济发展“有信心”</a>
 </h2>
