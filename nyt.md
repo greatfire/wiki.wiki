@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/opinion/20150728/c28millet/" target="nyt-mirror">救救非洲象</a>
+</h2>
+<p>学界近年来已对非洲象包括两个独立物种达成共识。这可能促使中美这两个最大经济体，同时也是最大的象牙消费国改变象牙贸易政策。两百多万年前，猛犸象和亚洲象在进化的路途上分道扬镳——根据DNA的研究，差不多在同一时期，它们在非洲体型笨重的亲戚也是如此。非洲象长期被认为是一个单一物种，但现在，大量重要的遗传学研究证明，它们实际上是两个物种。只要仔细看看“森林”象和“草原”象，你就知道它们属于不同物种。但是在2010年前，大家都还没有遗传证据来加以证明。森林象的体形小得多，重量只有草原象的一半，在非洲中部和西部的热带雨林里生活；它们的耳朵更圆，象牙更直。而草原象的耳朵更像三角形，象牙更粗更弯，它们分布在这...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150728/cc28terror/" target="nyt-mirror">美国反恐策略调整（英文）</a>
 </h2>
 <p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150726/c26kenya/" target="nyt-mirror">中美在肯尼亚面临商业竞争</a>
-</h2>
-<p>奥巴马访问肯尼亚，希望通过商业合作改善两国关系。这也意味着美国与中国成为竞争对手。中非贸易额已达美国与非洲的三倍，奥巴马希望扭转落后局面。                Tyler Hicks/The New York Times                周五，内罗毕的一位商贩在沿街兜售美国国旗。肯尼亚民众期待着奥巴马总统的到来。                肯尼亚沃伊——白天，为了在内罗毕与港口大城市蒙巴萨之间修一条铁路，他们在红土地上进行挖掘作业。结束一天的工作后，这里的中国工人，回到了四周有铁丝网和武装守卫的金属房里。每天早上鱼贯而出，晚上疲惫归来时，他们都会看到鼓舞士气的横幅。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
