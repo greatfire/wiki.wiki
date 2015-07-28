@@ -17,13 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行海空军演  南中国海上演“实兵对抗”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国国防部网站周二（7月28日）公布的一篇来自"中国军网"的报道称，中国海军当天在南中国海海域进行一场<a href="http://news.mod.gov.cn/headlines/2015-07/28/content_4611562.htm">"实兵对抗演练"</a>。</p>
+<p>
+报道称，"一百多艘舰艇、数十架飞机和部分信息作战兵力，以及第二炮兵数个导弹发射营、广州军区部分电子对抗兵力组成的红蓝双方在复杂电磁环境下展开'背靠背'自主对抗，先后进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发。"</p>
+<p>
+有关演习具体海域位置，报道中并未透露，仅称演习地点是"南海某海域"。</p>
+<p>
+<b>南中国海：兵家必争之地</b></p>
+<p>
+南中国海是国际海上要道，每年途径这里的海运贸易额高达5万亿美元。此外，南中国海被认为蕴藏丰富海底资源。中国几乎对整个南中国海提出主权要求，而越南、菲律宾、文莱、马来西亚和台湾也均声称对部分海域享有主权。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18570509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国对几乎整个南中国海海域提出主权要求"></a>
+<p>中国对几乎整个南中国海海域提出主权要求</p>
+</div>
+<p>本月初，位于海牙的国际常设仲裁法院开始就
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510">菲律宾提起的诉讼</a>进行听证。马尼拉要求依据联合国海洋法公约运作的常设仲裁法院判定中国对几乎整个南中国海提出的领土主张无效。而北京政府则认为，海牙国际法庭无权对菲律宾提出的诉讼进行裁决，并以此为由拒绝参与庭审过程。</p>
+<p>
+美国政府呼吁争议各方通过多极化解决问题，并强调其太平洋舰队将保护对于美国至关重要的海上航道，以确保通向东南亚及生产石油的中东地区的海上运输畅通。</p>
+<p>
+中国始终拒绝美国干涉南中国海主权争端，并在近年来在该海域采取更为咄咄逼人的态势，包括扩建部分岛礁并修建基础设施。这些举动引发地区局势更趋紧张。</p>
+<p>
+<b>军演重点：信息化海上战争</b></p>
+<p>
+"中国军网"在周二的报道中表示，本次军演着重于海空军武器系统的信息技术整合，"演练以海军新型作战力量为主体，以打赢信息化海上局部战争为目标……重点对体系构建、信息融合、联合打击、综合防御等课题展开专攻精练"，同时检验新型武器装备的实际作战效能。</p>
+<p>
+报道还表示，中国军方通过本次军演"在潜舰合同立体反潜条件下战雷实射、新型护卫舰抗击来袭导弹、航空兵拦截高速低空目标、水面舰艇拦截超音速反舰导弹、成建制远程投送岸导兵力等方面探索了新战法，取得了新突破"。</p>
+<p>
+军演中参战双方"综合运用各种信息技术手段，构建立体战场侦察监视预警体系，对海空目标进行实时探测、识别和印证"。</p>
+<p>
+演习中"进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18491654" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_401,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国表示太平洋舰队将确保南中国海航道安全"></a>
+<p>美国表示太平洋舰队将确保南中国海航道安全</p>
+</div>
+<p>周六（7月25日），中国海军新闻发言人曾公开表示在南中国海的军事演习是年度训练计划内的例行性安排，"符合相关国际法和国际准则，希望外界不要过度解读"。与此同时，该名发言人还抨击南中国海一些周边国家"非法侵占我南沙岛礁，非法在岛礁上大兴土木，修建机场等固定设施，甚至部署重炮、导弹等进攻性武器。"</p>
+<p>
+上周三（7月22日），中国海军也曾在南中国海帕拉塞尔群岛附近（Paracel Islands，中国称西沙群岛，越南称黄沙群岛）开始另一场
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849">为期十天的军事演练</a>。越南政府对此提出抗议，认为中国严重侵犯越南主权。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G69x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约紧急磋商 讨论打击IS问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在土耳其进一步加强了其在空袭IS中发挥的作用后，安卡拉要求与其北约伙伴们在布鲁塞尔进行紧急磋商。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613265/18613240" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18613240_404,00.jpg" alt="NATO berät über Lage der Türkei" title="北约秘书长斯托尔滕贝格"></a>
+<p>北约秘书长斯托尔滕贝格</p>
+</div> <p>
+"我们与盟友土耳其紧密团结在一起"，北约秘书长斯托尔滕贝格（Jens Stoltenberg）周二（7月28日）对各北约盟国大使们说。他称，这次会议是针对"土耳其家门口和北约边境的不稳定问题"。</p>
+<p>
+<b>安卡拉改变语调</b></p>
+<p>
+在会议的筹备阶段，北约和安卡拉都没有表示，北约可能向土耳其打击IS的新战略提供任何空中或者地面帮助。然而在埃尔多安赶赴中国前，他在一场新闻发布会上改变了语调。</p>
+<p>
+这位土耳其总统说，土耳其"遭遇攻击"，他这里指的是上周发生在位于叙土边境的土耳其苏鲁克小镇上造成32人丧生的自杀式炸弹袭击。这场袭击很可能是由IS发动的。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613265/18611702" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18611702_404,00.jpg" alt="Recep Tayyip Erdogan Präsident Türkei Porträt neutral " title="埃尔多安称，土耳其遭遇了攻击"></a>
+<p>埃尔多安称，土耳其"遭遇了攻击"</p>
+</div> <p>
+<b>北约的"义务"</b></p>
+<p>
+根据北约规则，如果任何一成员国遭遇攻击，其他成员国将提供支持与帮助。尽管埃尔多安并没有援引《北大西洋公约》中要求盟国考虑军事行动的第五条，但是这位土耳其总统明确说，"如果一个北约成员国遭遇袭击，北约将尽一切可能给予该国支持"。他表示，遭遇袭击的土耳其正在并将一直伸张其防卫权，"我们的意思是，这对北约来说也意味着一种义务，我们要求北约对此有所准备"。</p>
+<p>
+这次北约会议的召开是依据《北大西洋公约》中的第四条，该条款允许当某成员国感到安全受到威胁时提出紧急磋商要求。2012年在与大马士革发生空中冲突后，安卡拉曾两次引用该条款，要求与北约联盟就叙利亚冲突进行磋商。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G5mA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再跌 股民喊“痛”</a>
 </h2>
 <p>
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5jC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京申冬奥最后冲刺  官员腐败亦被关注</a>
 </h2>
@@ -66,7 +161,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5il?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其总统中止与库尔德工人党的和平进程</a>
 </h2>
@@ -849,98 +944,6 @@ rechts
 <p>
 除了财政问题，外界还有许多其他担忧。由于只有两个候选城市，因此奥委会在选择过程中无法更多地考虑举办国的人权状况。非政府组织"人权观察"上周表示，中国和哈萨克斯坦的人权状况都很糟糕，不论是谁举办2022年冬奥会，近年来作出加强保护人权承诺的国际奥委会都将面临严峻考验。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G55V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国农民怒气未消</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日夜里，在斯特拉斯堡以南的皮埃尔·弗林姆兰（Pierre Pfimlin）桥上，身穿黄色安全背心的数百名法国农民在警察的警惕目光下，一度拦阻多辆货运卡车。鉴于卡车所载货物并非农产品，数分钟后，它们得以继续其行程。不过，据工会方面称，在整个地区，有十几辆来自德国的农产品货运卡车已被迫折返。</p>
-<p>
-抗议行动由当地农会联合组织，计划至少持续至周一下午。下莱茵省（Département Bas Rhin）农会主席桑德尔（Franck Sander）对法新社表示，他们只拦阻来自德国的农产品卡车。轮换参加堵路行动的农民超过一千。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18609145/18608996" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18608996_404,00.jpg" alt="Frankreich Viehzüchter Proteste Straßenblockade Grenze Deutschland" title="法国农畜业人员阻堵法德边境交通要道（2015.7.25）"></a>
-<p>法国农畜业人员阻堵法德边境交通要道（2015.7.25）</p>
-</div>
-<p>在与西班牙接壤地区的A645号高速公路，数以百计的农民拦阻了数十辆载重车，威胁要卸下运往法国市场的肉类或水果。据当地农会负责人表示，农民们将大约10台拖拉机开上高速公路，堵住卡车，形成长达4公里的塞车流。</p>
-<p>
-封路是延续数天的法国农民不满农产品价格暴跌而发动的大规模抗议行动的一部分。抗议行动发生以来，示威者已在多地封堵交通要道、城市和前往布列塔尼（Bretagne）圣米歇尔山（Mont Saint Michel）等旅游胜地的通道。尽管政府上周三已宣布将实施总额6亿欧元的减税和薪资保障紧急计划，农民抗议活动依然继续。</p>
-<p>
-据法国政府估计，约有十分之一法国农庄濒临破产，共欠债10亿欧元。奶、牛肉和猪肉价格下跌的原因在于法国人饮食方式发生变化、来自中国的需求减少，以及俄罗斯对欧盟农产品的制裁。</p>
-<p>
-下莱茵省农会主席桑德尔批评说，政府迄今未能提供解决扭曲竞争的办法。他尤其对劳动成本领域的差别表示不满。他指出，由于利用来自东欧的劳动力，德国的农业生产成本部分地要明显低于法国。他要求政府必须提供“具体解决办法”。</p>
-<p>
-农民们将在周一下午与当局的斯特拉斯堡谈判后决定，是否继续抗议行动。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G55X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其暂不向叙利亚派遣地面部队</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其在犹豫多时之后，终于同伊斯兰国恐怖组织开战。此举受到国际社会的肯定。但土耳其上周五以来展开的军事打击也包括空袭库尔德工人党（PKK）的阵地。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%A7%B0%E4%B8%8D%E5%86%8D%E9%81%B5%E5%AE%88%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE/a-18608505" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党称不再遵守停火协议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两名土耳其士兵在该国东南部库尔德族人占多数的地区遭到炸弹攻击身亡。库尔德武装成员此前表示，土耳其对其发动的空袭行动或意味着2013年的停火协议告终。 (26.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B7%A6%E6%89%93%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%B3%E6%94%BB%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A/a-18606811" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其左打“伊斯兰国”右攻“库尔德工人党”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其空军周六再次向叙利亚境内的“伊斯兰国”据点发动攻击。此外，伊拉克北部的库尔德工人党基地也遭到空袭。德国对安卡拉政府出手打击“伊斯兰国”表示欢迎。 (25.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%A2%83%E5%86%85is%E7%9B%AE%E6%A0%87-%E5%90%91%E7%BE%8E%E5%9B%BD%E5%BC%80%E6%94%BE%E5%86%9B%E4%BA%8B%E5%9F%BA%E5%9C%B0/a-18605164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其空袭叙境内IS目标 向美国开放军事基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其政府称，对叙利亚境内的“伊斯兰国” (IS)目标发动了空袭。此外，安卡拉允许美国使用其重要军事基地向伊斯兰极端分子发动攻击。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8E%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%91%E7%94%9F%E4%BA%A4%E7%81%AB/a-18604724" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其与“伊斯兰国”发生交火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其军队在该国边境城市基利斯同“伊斯兰国”武装分子发生交火。由于边境局势紧张，土耳其考虑加强叙土边境的安保措施。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周日，土耳其军方发动了新一轮对伊拉克北部库尔德阵地的轰炸。据活动人士的消息，周一夜间土耳其军队在空袭伊斯兰国的军事基地之后，动用坦克向库尔德人位于叙利亚境内的村落进行了扫射。当日，安卡拉要求北约召开打击伊斯兰国与库尔德工人党的紧急安全会议。北约决定该会议于周二（2015.7.28）举行。</p>
-<p>
-上周，经过数月的谈判，土耳其终于同意美国以及联军使用位于该国南部因斯里克（Incirlik）空军基地。此举被看作是打击伊斯兰国进程中土耳其方面作出的重大转变。此前，伊斯兰国恐怖嫌疑人发动自杀性袭击，造成土耳其一个城市32人死亡。该事件发生后，土耳其境内警方展开大搜捕，已有上百人被抓，周一上午又有15人被捕。</p>
-<p>
-除允许美国使用空军基地外，土耳其官方没有透露此番同美国谈判中的其他重要内容。 不过，土耳其总理达武特奥卢（Ahmet Davutoglu）对媒体说，安卡拉方面竭尽全力以迫使"设立禁飞区"的提议得到认可。 他表示，空中保护同圣战极端分子交战的"自由叙利亚军队"以及其他温和力量非常重要。"我们不希望派遣地面部队。但如果我们不派遣地面部队，那么，与我们在地面进行合作的力量理应得到保护。"</p>
-<p>
-达武特奥卢总理对土耳其媒体周一作出上述表示。他还说，土耳其空袭叙利亚境内"伊斯兰国"的行动，将改变该地区的平衡格局。</p>
-<p>
-对于土耳其的"双向打击"行为，美国作出支持安卡拉的表态。奥巴马总统的安全副官洛德斯（Ben Rhodes）说，安卡拉拥有向"恐怖目标"发动攻击的权利。他也对土耳其更为坚定地打击伊斯兰国表示欢迎。</p>
-<p>
-德国的态度略有不同。鉴于土耳其同库尔德人之间的冲突面临升级的危险，德国总理默克尔呼吁安卡拉保持克制。同达武特奥卢总理通话时，默克尔表示不要葬送同库尔德人自2012年以来开启的和平进程。德国国防部长冯德莱恩也对媒体说，希望安卡拉不要偏离同库尔德工人党尝试和解的轨道。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
