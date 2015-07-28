@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wokandao.com/"
+                <!-- <td><a href="http://g.kvm.la/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+<li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
     <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     </ul>
