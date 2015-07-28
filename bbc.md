@@ -57,13 +57,13 @@
 </h2>
 <p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英久说海峡两岸心理距离在拉远</a>
 </h2>
 <p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_ai_weiwei_visa" target="bbc-mirror">艾未未证实已经拿到了德国的签证</a>
 </h2>
