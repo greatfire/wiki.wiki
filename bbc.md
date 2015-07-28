@@ -39,7 +39,7 @@
 </h2>
 <p>这阵子，香港有两位副校长成了各大传媒的焦点：一位是基真小学的副校长石玲，另一位是未被任命的香港大港副校长陈文敏。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
 </h2>
