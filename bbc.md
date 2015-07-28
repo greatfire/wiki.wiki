@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
+</h2>
+<p>台湾新北市八仙乐园造成近500人烧烫伤的粉尘爆炸事故，发生至今一个月。目前已有9人罹难，329人住院，其中加护病房有195人，病危147人。政府与医护人员持续投入救助。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_gaddafi_sentenced" target="bbc-mirror">利比亚法庭判处前领导人卡扎菲次子死刑</a>
 </h2>
 <p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英久说海峡两岸心理距离在拉远</a>
 </h2>
 <p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_ai_weiwei_visa" target="bbc-mirror">艾未未证实已经拿到了德国的签证</a>
-</h2>
-<p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
