@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
+</h2>
+<p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
 </h2>
 <p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_obama_ethiopia_press" target="bbc-mirror">奥巴马赞赏埃塞俄比亚打击极端组织贡献</a>
 </h2>
 <p>正在非洲访问的美国总统奥巴马在提及打击伊斯兰武装组织青年党时，称赞埃塞俄比亚是“出色的合作伙伴”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
-</h2>
-<p>433个热气球在法国东部尚布莱比西埃(Chambley-Bussieres)同时升空创下了纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
