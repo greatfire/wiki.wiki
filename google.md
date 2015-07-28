@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googke.me/"
+                <!-- <td><a href="http://www.go2121.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
