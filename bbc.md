@@ -21,7 +21,7 @@
 </h2>
 <p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_virgin_crash_investigation" target="bbc-mirror">维珍太空船空难调查指出设计缺陷</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/07/150728_hkreview_school_uni_reputation_first" target="bbc-mirror">香港观察：校誉何价？</a>
 </h2>
