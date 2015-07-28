@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：看看候选人是怎么花钱的</a>
+</h2>
+<p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150728/c28chinastocks/" target="nyt-mirror">中国股市再次暴跌，沪指创八年最大单日跌幅</a>
 </h2>
 <p>政府的一系列托市措施，令股市在过去近三周内企稳回升。有报道称监管机构正考虑逐步停止救市。但周一沪深两市大幅跳水，新华社发布推特称“股灾再袭”。经过几周的相对平静之后，动荡在周一重返中国股市，让人对政府的救市措施产生新的疑问。主要的上海股市指数周一大跌8.5％，是八年来最大的单日跌幅，而深圳股市指数则下跌了7％。中国官方媒体新华社周一在其经过认证的Twitter帐号上发帖大呼“崩溃再现！”，并指出，在抛售中，所有在内地上市的公司，大约有三分之二的股票暴跌超过每天10％的下限。周一的暴跌结束了股市三周前开始的温和反弹。反弹是政府为了阻止股市跌落而直接和间接干预造成的。自6月份以来，股市已在几周内失...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/science/20150726/cc26cats/" target="nyt-mirror">当心你的猫咪成为野外杀手（英文）</a>
 </h2>
 <p>家猫捕食鸟类等野生动物、威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。（中文网欢迎读者试译本文。）摘要：家猫捕食鸟类等野生动物，从而威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。Jennifer L. McDonald is an ecologist by profession and a cat person by avocation. Some years ago, Tiggy, her ginger-and-white shorthair...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150726/cc26recall/" target="nyt-mirror">菲亚特克莱斯勒召回问题气囊皮卡（英文）</a>
-</h2>
-<p>用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。（中文网欢迎读者试译本文。）摘要：用力关车门即可能触发安全侧气帘，美国菲亚特克莱斯勒汽车公司因此决定召回84.3万辆皮卡。该故障至少已致两人受伤，但伤势不重。At the insistence of federal regulators, Fiat Chrysler is recalling about 843,000 pickup trucks because slamming the door too hard could set off the airbag mea...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
