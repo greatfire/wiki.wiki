@@ -75,7 +75,7 @@
 </h2>
 <p>美国警方表示，一名从事性工作的女性出于自卫开枪，或许干掉的正是在美国各地作案多起的一名连环杀人犯。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_gurdaspur_attack" target="bbc-mirror">印度警察局遭受攻击 十人在交火中丧生</a>
 </h2>
