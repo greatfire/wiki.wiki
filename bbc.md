@@ -87,7 +87,7 @@
 </h2>
 <p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/07/150728_hkreview_school_uni_reputation_first" target="bbc-mirror">香港观察：校誉何价？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_somali_blast_bomber" target="bbc-mirror">索马里爆炸：情报指德国籍索马里人是主谋</a>
 </h2>

@@ -272,7 +272,7 @@ rechts
 过去多年间，土耳其几乎将所有的库尔德政党排挤出局。埃尔多安最近也指责人民民主党与库尔德工人党有牵连。他表示，他反对实行党禁，但是要求议会取消"与恐怖组织有关联"的政客的豁免权。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5i4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞典沿海发现一艘俄罗斯潜艇</a>
 </h2>
@@ -312,7 +312,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5hN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干人到德国申请难民身份的真实原因</a>
 </h2>
