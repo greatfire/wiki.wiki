@@ -33,7 +33,7 @@
 </h2>
 <p>印度安保部队同攻击者交火，三名武装作案人员全部被击毙，另有七人，包括一名旁遮普邦警长，在交火中丧生。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_obama_ethiopia_press" target="bbc-mirror">奥巴马赞赏埃塞俄比亚打击极端组织贡献</a>
 </h2>
