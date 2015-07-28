@@ -56,7 +56,7 @@
 </h2>
 <p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/health/20150728/c28cancer/" target="nyt-mirror">当癌症患者遭遇进食障碍症</a>
 </h2>
