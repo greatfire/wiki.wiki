@@ -21,7 +21,7 @@
 </h2>
 <p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_somali_blast_bomber" target="bbc-mirror">索马里爆炸：情报指德国籍索马里人是主谋</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务院最新《贩运人口报告》，评香港为“第二级”名单，香港政府称不同意报告部分内容。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_mers_south_korea" target="bbc-mirror">韩国总理宣布MERS疫情“基本结束”</a>
 </h2>
