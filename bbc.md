@@ -51,7 +51,7 @@
 </h2>
 <p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_uk_stock_market" target="bbc-mirror">观点：中国救市观察--英国经验的中国应用</a>
 </h2>

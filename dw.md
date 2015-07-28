@@ -17,6 +17,14 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G5mA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市再跌 股民喊“痛”</a>
+</h2>
+<p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G5jC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京申冬奥最后冲刺  官员腐败亦被关注</a>
 </h2>
 <p>
@@ -159,7 +167,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5hO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访国际奥委会主席：“人权争议肯定会有”</a>
 </h2>
@@ -335,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5aY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其国内局势不稳 北约紧急开会商讨</a>
 </h2>
@@ -933,34 +941,6 @@ rechts
 对于土耳其的"双向打击"行为，美国作出支持安卡拉的表态。奥巴马总统的安全副官洛德斯（Ben Rhodes）说，安卡拉拥有向"恐怖目标"发动攻击的权利。他也对土耳其更为坚定地打击伊斯兰国表示欢迎。</p>
 <p>
 德国的态度略有不同。鉴于土耳其同库尔德人之间的冲突面临升级的危险，德国总理默克尔呼吁安卡拉保持克制。同达武特奥卢总理通话时，默克尔表示不要葬送同库尔德人自2012年以来开启的和平进程。德国国防部长冯德莱恩也对媒体说，希望安卡拉不要偏离同库尔德工人党尝试和解的轨道。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G556?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惠特尼·休斯顿女儿去世  明星表达悼念</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）克里斯蒂娜·布朗去世的消息传出后，好莱坞明星纷纷表达悼念。74岁的美国歌后狄昂·华薇克（Dionne Warwick）在得知克里斯蒂娜·布朗去世的消息后表示，克里斯蒂娜是一个"好姑娘"。《美国周刊》报道称，惠特尼·休斯顿的表哥在美国一档脱口秀节目中表示，人们一定会怀念克里斯蒂娜·布朗的。他补充说，"她是我们的宝贝。"</p>
-<p>
-<b>与母亲死亡方式相似</b></p>
-<p>
-克里斯蒂娜·布朗是惠特尼·休斯顿唯一的女儿。周日（7月26日），她在美国佐治亚州杜鲁斯市的医院内去世。半年前，她在家中的浴缸内被发现时已经无法救治，处于昏迷状态。克里斯蒂娜·布朗和三年前母亲惠特尼·休斯顿的死亡方式相似。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18609120/15796767" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15796767_401,00.jpg" alt="Whitney Houston Tochter Bobbi Konzert Tod" title="克里斯蒂娜与母亲惠特尼·休斯顿"></a>
-<p>克里斯蒂娜与母亲惠特尼·休斯顿</p>
-</div> <p>
-61岁的美国脱口秀主持人奥普拉·温弗瑞(Oprah Winfrey)和英国流行偶像乔治男孩（Boy George）在社交网站Twitter上写道："安息吧，克里斯蒂娜。"美国44岁的饶舌歌手梅西·埃丽奥特（Missy Elliott）在Twitter上向克里斯蒂娜做最后的道别："我感到十分悲痛。愿你和母亲在天国安息。"</p>
-<p>
-克里斯蒂娜·布朗是惠特尼·休斯顿和美国男歌手鲍比·布朗（Bobby Brown）的独生女。鲍比·布朗在发表的一份声明中写道，"女儿平静的投入了上帝的怀抱。"</p>
-<p>
-据知情人透露，母亲的死对克里斯蒂娜·布朗打击很大。在母亲惠特尼·休斯顿去世后，克里斯蒂娜的恋情始终遭到父亲的反对。直到克里斯蒂娜在重症监护期间，父亲仍然反对这段恋情。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
