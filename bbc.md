@@ -45,7 +45,7 @@
 </h2>
 <p>433个热气球在法国东部尚布莱比西埃(Chambley-Bussieres)同时升空创下了纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_ngo" target="bbc-mirror">中国公安部长：中国欢迎境外非政府组织</a>
 </h2>

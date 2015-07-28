@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150728/cc28terror/" target="nyt-mirror">美国反恐策略调整（英文）</a>
+</h2>
+<p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150728/cc28trade/" target="nyt-mirror">跨太平洋贸易谈判进入最后一轮（英文）</a>
 </h2>
 <p>12国进入最后一轮谈判。各方诉求仍有差距，协议面临重重阻碍。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。（中文网欢迎读者试译本文。）摘要：跨太平洋贸易谈判进入最后一轮，各方诉求仍有差距，协议面临重重阻碍：澳大利亚反对美国关于药品准入的规则，越南存在劳工权益问题，加拿大不愿放开农产品市场。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。WASHINGTON — The top trade negotiators of the United States and 11 other Pacific nations are gathering this week...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：看看候选人是怎么花钱的</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降。（中文网欢迎读者试译本文。）摘要：经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降；相应地，肥胖率也停止了升高的趋势。After decades of worsening diets and sharp increases in obesity, Americans’ eating habits have begun changing for the better.Calories co...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
-</h2>
-<p>一段集合了众多采访的视频吐露了中国医生的心声。他们说他们承受巨大压力，还经常受到人身威胁。视频呼吁理性和尊重。“作为医生来讲，看到孩子高高兴兴地出院，有一种满足感，成就感，”上海长征医院儿科主任医师徐通在一段新发布的视频中说。该视频汇集了对中国医生的采访。这段视频既关注了日复一日的压力，也反映了其中的喜悦，是对中国医疗工作者所面临的工作时间长、工资低，以及来自患者及其家属的暴力威胁做出的回应。总部位于上海的媒体澎湃新闻报道，与视频一起发布的，还有一份呼吁尊重医生的尊医宣言，并且已有逾13万人签署了宣言。宣言的内容是：“尊重医生，尊重生命。理性沟通，抵制暴力。互相依赖，彼此体谅。捍卫生命，共同战...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
