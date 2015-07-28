@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugebiao.com/"
+                <!-- <td><a href="http://www.hxgoogle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
