@@ -27,7 +27,7 @@
 </h2>
 <p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾新北市八仙乐园造成近500人烧烫伤的粉尘爆炸事故，发生至今一个月。目前已有9人罹难，329人住院，其中加护病房有195人，病危147人。政府与医护人员持续投入救助。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_gaddafi_sentenced" target="bbc-mirror">利比亚法庭判处前领导人卡扎菲次子死刑</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150728_beijing_fake_iphone_case" target="bbc-mirror">假冒工厂造4万台iPhone被北京警方查封</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>韩国确诊首例中东呼吸道综合征（MERS）69天后，总理黄教安宣布该国疫情已基本结束。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_putin_blatter_comment" target="bbc-mirror">普京：FIFA主席布拉特应该得诺贝尔奖</a>
 </h2>
