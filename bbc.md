@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_israel_us_spy" target="bbc-mirror">美国释放关押30年的以色列间谍</a>
+</h2>
+<p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hk_universuty" target="bbc-mirror">港大押后任命副校长 学生冲入会场抗议</a>
+</h2>
+<p>据在现场的BBC中文网记者表示，学生在当地时间晚9点半左右冲入校务委员会举行会议的会议室，并高喊“议会失效、同学自救“等口号。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之婚姻是种交换?篇</a>
 </h2>
 <p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>这阵子，香港有两位副校长成了各大传媒的焦点：一位是基真小学的副校长石玲，另一位是未被任命的香港大港副校长陈文敏。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
 <p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_somali_blast_bomber" target="bbc-mirror">索马里爆炸：情报指德国籍索马里人是主谋</a>
-</h2>
-<p>索马里一名情报官员告诉BBC，摩加迪沙酒店炸弹袭击的元凶可能是一名索马里裔德国人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
-</h2>
-<p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
