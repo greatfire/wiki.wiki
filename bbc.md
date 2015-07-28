@@ -39,7 +39,7 @@
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_tw_mg149_ko_court" target="bbc-mirror">台北市长柯文哲因MG149案出庭应讯</a>
 </h2>
