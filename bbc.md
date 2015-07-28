@@ -27,7 +27,7 @@
 </h2>
 <p>调查空难的美国国家运输安全局得出结论，飞船设计者没能防止可能人为失误所产生影响。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_eurotunnel_compensation" target="bbc-mirror">欧洲隧道：逾二千偷渡者冲击隧道</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国纽约州宣布投资40亿美元，用于重修老旧但是繁忙的拉瓜地亚机场，未来营运量将可以增加一倍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hongkong_media_google_hangout" target="bbc-mirror">观点：香港传媒来去何从？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾新北市八仙乐园造成近500人烧烫伤的粉尘爆炸事故，发生至今一个月。目前已有9人罹难，329人住院，其中加护病房有195人，病危147人。政府与医护人员持续投入救助。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_gaddafi_sentenced" target="bbc-mirror">利比亚法庭判处前领导人卡扎菲次子死刑</a>
 </h2>
