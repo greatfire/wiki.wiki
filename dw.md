@@ -262,7 +262,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5hO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访国际奥委会主席：“人权争议肯定会有”</a>
 </h2>
@@ -438,7 +438,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5aY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其国内局势不稳 北约紧急开会商讨</a>
 </h2>
