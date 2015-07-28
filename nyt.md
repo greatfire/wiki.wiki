@@ -32,7 +32,7 @@
 </h2>
 <p>周一，瑞士的体育仲裁法庭宣称，国际田联不能因女运动员体内雄性激素过多，而阻止其参加女性的体育赛事。（中文网欢迎读者试译本文。）                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                    周一，一个国际法庭宣判称，像...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>12国进入最后一轮谈判。各方诉求仍有差距，协议面临重重阻碍。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。（中文网欢迎读者试译本文。）摘要：跨太平洋贸易谈判进入最后一轮，各方诉求仍有差距，协议面临重重阻碍：澳大利亚反对美国关于药品准入的规则，越南存在劳工权益问题，加拿大不愿放开农产品市场。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。WASHINGTON — The top trade negotiators of the United States and 11 other Pacific nations are gathering this week...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：看看候选人是怎么花钱的</a>
 </h2>
