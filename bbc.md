@@ -63,7 +63,7 @@
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
 </h2>
