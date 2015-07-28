@@ -148,7 +148,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849">为期十天的军事演练</a>。越南政府对此提出抗议，认为中国严重侵犯越南主权。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海上演“实兵对抗”</a>
 </h2>
@@ -203,7 +203,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849">为期十天的军事演练</a>。越南政府对此提出抗议，认为中国严重侵犯越南主权。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G69x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约紧急磋商 讨论打击IS问题</a>
 </h2>
