@@ -33,7 +33,7 @@
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_tw_mg149_ko_court" target="bbc-mirror">台北市长柯文哲因MG149案出庭应讯</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_somali_blast_bomber" target="bbc-mirror">索马里爆炸：情报指德国籍索马里人是主谋</a>
 </h2>
