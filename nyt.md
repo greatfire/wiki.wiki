@@ -140,13 +140,13 @@
 </h2>
 <p>周四美国政府透露在去年一次针对政府电脑系统的攻击中，有2150万人的信息外泄，此事和上月曝光的雇员信息被窃事件有关联。华盛顿——周四，奥巴马政府透露，有2150万人的信息在一次针对政府电脑系统的攻击中外泄。这次入侵始于去年，窃取的个人信息包括社保号码，以及一些人的指纹。美国政府人事管理办公室(Office of Personnel Management)表示，对一起网络入侵的取证调查确定，黑客窃取了大量人员的“敏感信息”，包括他们的地址、就医记录和财务记录，以及其他私人细节。受影响的人包括曾经申请背景调查的1970万人，以及另外180万人，比如他们的家人和朋友。此前该机构就知道遭到了入侵，但不...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27somalia/" target="nyt-mirror">索马里中国使馆所在酒店炸弹袭击12死（英文）</a>
 </h2>
 <p>自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。（中文网欢迎读者试译本文。）摘要：自杀式袭击者周日在索马里首都摩加迪沙半岛酒店外引爆汽车炸弹，至少12人死亡。包括中国在内的多国使馆设在酒店内。伊斯兰武装组织“青年党”声称对事件负责。MOGADISHU, Somalia — A vehicle packed with explosives detonated outside a landmark Mogadishu hotel long favored by diplomats and top government officials...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
