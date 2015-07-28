@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_us_slavery_report_hongkong" target="bbc-mirror">美国国务院：港政府打击贩卖人口没达标</a>
+</h2>
+<p>美国国务院最新《贩运人口报告》，评香港为“第二级”名单，香港政府称不同意报告部分内容。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_mers_south_korea" target="bbc-mirror">韩国总理宣布MERS疫情“基本结束”</a>
+</h2>
+<p>韩国确诊首例中东呼吸道综合征（MERS）69天后，总理黄教安宣布该国疫情已基本结束。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_putin_blatter_comment" target="bbc-mirror">普京：FIFA主席布拉特应该得诺贝尔奖</a>
 </h2>
 <p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>在英国议会上院副议长休厄尔勋爵遭媒体曝光和妓女一同吸毒之后，英国警方已经对有关指称展开犯罪调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_pompeii_dog_mosaic" target="bbc-mirror">庞贝古城看门狗瓷砖画修复后向公众展出</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/07/150727_cr_tolerant_season" target="bbc-mirror">点评中国：扼杀宽容的夏季</a>
 </h2>
 <p>2015年这个炎热的夏季，中国发生的各种事件依旧令人眼花缭乱。但稍加观察，却不难发现有一个共同的特征，一个让人即使是在炎夏也要心生寒意的指向，那就是：扼杀“宽容”！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_wuer_kaixi_global_times" target="bbc-mirror">环时质疑参选立委动机　吾尔开希：我被欺凌</a>
-</h2>
-<p>中共《环球时报》批评流亡民运人士吾尔开希参选台湾立委，吾尔开希对BBC中文网说，《环时》此举是在“霸凌”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_turkey_is" target="bbc-mirror">“土耳其无意向叙利亚派遣地面部队”</a>
-</h2>
-<p>土耳其代总理表示，该国没有向叙利亚派出地面部队打击伊斯兰国武装组织的计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

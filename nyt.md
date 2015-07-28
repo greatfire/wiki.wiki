@@ -32,7 +32,7 @@
 </h2>
 <p>周一，瑞士的体育仲裁法庭宣称，国际田联不能因女运动员体内雄性激素过多，而阻止其参加女性的体育赛事。（中文网欢迎读者试译本文。）                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                    周一，一个国际法庭宣判称，像...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>政府的一系列托市措施，令股市在过去近三周内企稳回升。有报道称监管机构正考虑逐步停止救市。但周一沪深两市大幅跳水，新华社发布推特称“股灾再袭”。经过几周的相对平静之后，动荡在周一重返中国股市，让人对政府的救市措施产生新的疑问。主要的上海股市指数周一大跌8.5％，是八年来最大的单日跌幅，而深圳股市指数则下跌了7％。中国官方媒体新华社周一在其经过认证的Twitter帐号上发帖大呼“崩溃再现！”，并指出，在抛售中，所有在内地上市的公司，大约有三分之二的股票暴跌超过每天10％的下限。周一的暴跌结束了股市三周前开始的温和反弹。反弹是政府为了阻止股市跌落而直接和间接干预造成的。自6月份以来，股市已在几周内失...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150728/cc28afghanistan/" target="nyt-mirror">阿富汗婚礼上的惨案（英文）</a>
+</h2>
+<p>阿富汗北部巴格兰省一个村庄的婚礼遭遇枪手袭击，至少20人死亡。据当地议员称，血案是地方武装首领寻仇所致。（中文网欢迎读者试译本文。）摘要：阿富汗北部巴格兰省一个村庄周日的婚礼上发生枪手袭击事件，至少20人死亡。婚礼当时有近500名宾客参加。据当地议员称，血案是地方武装首领寻仇所致。KABUL, Afghanistan — At least 20 people were killed at a large wedding party in northern Afghanistan when a group of gunmen opened fire on the gathering, the a...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150727/cc27netflix/" target="nyt-mirror">Netflix不放弃DVD（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：“试水”资金谁买单？</a>
 </h2>
 <p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27intel/" target="nyt-mirror">美国担心驻华间谍因黑客事件暴露身份</a>
-</h2>
-<p>美官员担心，中国黑客从美国联邦政府盗走的大批信息也许可以用来识别美国潜伏在中国的间谍。受信息失窃影响，很多特工今后可能也无法再次派驻海外。华盛顿——美国官员担心，中国政府可从被盗的数百万联邦政府工作人员和承包商记录中组合资料，从而确定出历年来被秘密派往中国的情报人员的身份。现任和前任情报官员说，情报人员身份暴露的潜在风险可能会让一大批美国间谍从此不能再被派驻海外。这对美国情报部门会是一个严重挫折，情报部门已经对人事管理办公室(Office of Personnel Management)记录最近被盗一事非常担心，认为那是中国间谍工作的一个重大意外收获。政府在上个月公开了几百万联邦工作人员和承包...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
