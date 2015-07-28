@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
+</h2>
+<p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_somali_blast_bomber" target="bbc-mirror">索马里爆炸：情报指德国籍索马里人是主谋</a>
+</h2>
+<p>索马里一名情报官员告诉BBC，摩加迪沙酒店炸弹袭击的元凶可能是一名索马里裔德国人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
 </h2>
 <p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
 </h2>
 <p>中国周一（27日）A股闭市时暴跌了近8.5%，创下8年多以来单日跌幅的最高纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_shaolin_abbot_shiyongxin_report_slander" target="bbc-mirror">嵩山少林寺：对方丈释永信举报是“诽谤”</a>
-</h2>
-<p>中国嵩山少林寺官方网站周日（26日）晚就网上出现的对少林寺方丈释永信的举报发表“报案材料”，并要求“有关部门尽快对造谣者依法进行查处”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
-</h2>
-<p>面对有人摔倒，到底扶不扶呢？我们需要法律来“说话”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
