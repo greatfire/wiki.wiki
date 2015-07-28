@@ -56,7 +56,7 @@
 </h2>
 <p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150728/cc28trade/" target="nyt-mirror">跨太平洋贸易谈判进入最后一轮（英文）</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150728/c28sino-advocates/" target="nyt-mirror">中国人权人士请求国际奥委会拒绝北京</a>
+</h2>
+<p>包括西藏流亡僧人久美嘉措在内的中国人权人士提出请求，希望国际奥委会考虑中国镇压异见者等严重的人权问题，拒绝北京承办冬奥。                Sim Chi Yin for The New York Times                去年冬天，河北密苑云顶乐园滑雪场的建设工程。如果北京赢得2022年冬奥会主办权，这里将举办部分体育赛事。                几天之后，国际奥委会(International Olympic Committee)就将决定是由哈萨克斯坦的阿拉木图还是北京举办2022年冬奥会。此时此刻，人权倡导人士正积极开展行动，以中国对维权律师、政治活动...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150728/c28chinastocks/" target="nyt-mirror">中国股市再次暴跌，沪指创八年最大单日跌幅</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150727/c27perlez/" target="nyt-mirror">揭露朝鲜政坛秘辛的两本新书</a>
 </h2>
 <p>与外界几乎信息隔绝的朝鲜一直保有神秘色彩。由西方人所著的书籍《朝鲜机密》与《朝鲜揭秘》向世人展示了朝鲜人的日常生活，以及朝鲜在经济和政治上鲜为人知的变化。他相当于朝鲜的坦慕尼协会(Tammany Hall)首脑，掌管着利益分配，与金家的统治者保持密切联系，甚至娶了建国者的女儿。他通过向中国销售廉价的煤和可能更加值钱的稀土资源，获得了大量财富。他领导着朝鲜人民保安部(Ministry of People’s Security)。他是朝鲜最有权势的人之一，但是当30多岁的朝鲜年轻领导人发威时，这些非比寻常的关系也没能让他幸免于难。因为一些平壤核心领导层之外的人无从知晓的原因，张成泽(Jang So...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/usa/20150727/cc27scouts/" target="nyt-mirror">美国童子军将允许同性恋担任教官（英文）</a>
-</h2>
-<p>自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除。（中文网欢迎读者试译本文。）                James Estrin/The New York Times                童子军参加上个月在曼哈顿的同性恋大游行。                摘要：自2013年起，童子军已经允许同性恋青少年加入。现在，成年同性恋者不能在童子军中担任领队、教官等职务的禁令也将废除；但宗教团体组织的童子军团队仍可依照本门教义挑选童子军领袖。The Boy Scouts of America is expected o...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
