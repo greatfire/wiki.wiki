@@ -38,7 +38,7 @@
 </h2>
 <p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150728/c28olympics/" target="nyt-mirror">纳税人不买单，波士顿放弃申办奥运会</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27nairobi/" target="nyt-mirror">肯尼亚人欣然聆听奥巴马的演讲</a>
 </h2>
