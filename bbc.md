@@ -99,7 +99,7 @@
 </h2>
 <p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
 </h2>
