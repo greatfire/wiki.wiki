@@ -33,7 +33,7 @@
 </h2>
 <p>中国股市近期过山车般的发展，而这次中国政府救市，是组合拳出击，但其中最关键的，是央行承诺无限量提供流动性。这是从英国学来的最重要一招。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>北京警方破获一宗假冒工厂制造翻新iPhone案件，涉案工厂生产价值1.2亿元人民币的翻新iPhone，共九人被捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_us_slavery_report_hongkong" target="bbc-mirror">美国国务院：港政府打击贩卖人口没达标</a>
 </h2>
