@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.zyz.me/"
+                <!-- <td><a href="http://www.gool.wang/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
     </ul>
