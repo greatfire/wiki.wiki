@@ -111,7 +111,7 @@
 </h2>
 <p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
 </h2>
