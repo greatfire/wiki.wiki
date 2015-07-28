@@ -21,7 +21,7 @@
 </h2>
 <p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_sewel_drug_investigation" target="bbc-mirror">英上院副议长休厄尔涉嫌吸毒遭犯罪调查</a>
 </h2>
