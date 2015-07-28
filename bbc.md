@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
+</h2>
+<p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150728_beijing_fake_iphone_case" target="bbc-mirror">假冒工厂造4万台iPhone被北京警方查封</a>
+</h2>
+<p>北京警方破获一宗假冒工厂制造翻新iPhone案件，涉案工厂生产价值1.2亿元人民币的翻新iPhone，共九人被捕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_us_slavery_report_hongkong" target="bbc-mirror">美国国务院：港政府打击贩卖人口没达标</a>
 </h2>
 <p>美国国务院最新《贩运人口报告》，评香港为“第二级”名单，香港政府称不同意报告部分内容。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150727_coc_helping_elders" target="bbc-mirror">大家谈中国：“扶不扶”，法律来“说话”</a>
 </h2>
 <p>面对有人摔倒，到底扶不扶呢？我们需要法律来“说话”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150727_fooc_ethiopia_development_dilemma" target="bbc-mirror">记者来鸿：非洲出了个“新中国”？</a>
-</h2>
-<p>中国在非洲影响力众所周知。在高速发展的埃塞俄比亚，让记者更加惊奇的是，双边关系如此亲近，中国模式渗透各个层面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/07/150727_cr_tolerant_season" target="bbc-mirror">点评中国：扼杀宽容的夏季</a>
-</h2>
-<p>2015年这个炎热的夏季，中国发生的各种事件依旧令人眼花缭乱。但稍加观察，却不难发现有一个共同的特征，一个让人即使是在炎夏也要心生寒意的指向，那就是：扼杀“宽容”！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
