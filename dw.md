@@ -127,7 +127,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5eo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京高层经济计划人士对经济发展“有信心”</a>
 </h2>
@@ -160,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5ex?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">利比亚法庭判卡扎菲儿子死刑</a>
 </h2>
@@ -171,7 +171,7 @@ rechts
 赛义夫·卡扎菲现年43岁，是穆阿迈尔·卡扎菲的次子。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G5aq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市暴跌拖累亚股</a>
 </h2>

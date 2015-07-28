@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_uk_stock_market" target="bbc-mirror">观点：中国救市观察--英国经验的中国应用</a>
+</h2>
+<p>中国股市近期过山车般的发展，而这次中国政府救市，是组合拳出击，但其中最关键的，是央行承诺无限量提供流动性。这是从英国学来的最重要一招。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
 </h2>
 <p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>在英国议会上院副议长休厄尔勋爵遭媒体曝光和妓女一同吸毒之后，英国警方已经对有关指称展开犯罪调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_pompeii_dog_mosaic" target="bbc-mirror">庞贝古城看门狗瓷砖画修复后向公众展出</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_ai_weiwei_visa" target="bbc-mirror">艾未未证实已经拿到了德国的签证</a>
 </h2>
 <p>中国异见艺术家艾未未星期一（27日）对法新社表示，他已经拿到了去德国的签证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
-</h2>
-<p>英国前首相布莱尔被指为了私人行程索阅外交密件、美国指责中国侵占南海是周一（27日）英国主流报章关注的重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
