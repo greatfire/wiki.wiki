@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.sslpxy.com/"
+                <!-- <td><a href="http://suche.web.de/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+<li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
     </ul>
