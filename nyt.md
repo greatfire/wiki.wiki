@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150728/cc28trade/" target="nyt-mirror">跨太平洋贸易谈判进入最后一轮（英文）</a>
+</h2>
+<p>12国进入最后一轮谈判。各方诉求仍有差距，协议面临重重阻碍。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。（中文网欢迎读者试译本文。）摘要：跨太平洋贸易谈判进入最后一轮，各方诉求仍有差距，协议面临重重阻碍：澳大利亚反对美国关于药品准入的规则，越南存在劳工权益问题，加拿大不愿放开农产品市场。但两大谈判国美国和日本积极寻求合作，希望巩固经贸往来，与中国抗衡。WASHINGTON — The top trade negotiators of the United States and 11 other Pacific nations are gathering this week...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150727/c27spending/" target="nyt-mirror">美国大选金钱战：看看候选人是怎么花钱的</a>
 </h2>
 <p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150728/c28chinastocks/" target="nyt-mirror">中国股市再次暴跌，沪指创八年最大单日跌幅</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150726/c26sino-doctors/" target="nyt-mirror">承受压力与威胁，中国医生鸣不平</a>
 </h2>
 <p>一段集合了众多采访的视频吐露了中国医生的心声。他们说他们承受巨大压力，还经常受到人身威胁。视频呼吁理性和尊重。“作为医生来讲，看到孩子高高兴兴地出院，有一种满足感，成就感，”上海长征医院儿科主任医师徐通在一段新发布的视频中说。该视频汇集了对中国医生的采访。这段视频既关注了日复一日的压力，也反映了其中的喜悦，是对中国医疗工作者所面临的工作时间长、工资低，以及来自患者及其家属的暴力威胁做出的回应。总部位于上海的媒体澎湃新闻报道，与视频一起发布的，还有一份呼吁尊重医生的尊医宣言，并且已有逾13万人签署了宣言。宣言的内容是：“尊重医生，尊重生命。理性沟通，抵制暴力。互相依赖，彼此体谅。捍卫生命，共同战...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/science/20150726/cc26cats/" target="nyt-mirror">当心你的猫咪成为野外杀手（英文）</a>
-</h2>
-<p>家猫捕食鸟类等野生动物、威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。（中文网欢迎读者试译本文。）摘要：家猫捕食鸟类等野生动物，从而威胁生态系统的担忧近年来有所加强，但一项对英国养猫家庭的调查显示，主人即使明知猫咪外出捕杀猎物，也不愿限制宠物的活动范围。Jennifer L. McDonald is an ecologist by profession and a cat person by avocation. Some years ago, Tiggy, her ginger-and-white shorthair...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
