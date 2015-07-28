@@ -68,7 +68,7 @@
 </h2>
 <p>尽管许多候选人早已开始了几个月的尝试性竞选工作，但大部分资金都未被登记为竞选资金。这引发了针对核算和监管方面的质疑。                Joshua Lott for The New York Times                威斯康星州长斯科特·沃克在艾奥瓦州参加家庭领导峰会。                                    Jim Wilson/The New York Times                    前佛罗里达州州长杰布·布什在旧金山出席活动。                                        Jos...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150728/c28sino-advocates/" target="nyt-mirror">中国人权人士请求国际奥委会拒绝北京</a>
 </h2>
