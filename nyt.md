@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150728/cc28india/" target="nyt-mirror">印度枪手袭击巴士与警局，致5人死亡（英文）</a>
+</h2>
+<p>周一，一名身穿印度军装的枪手在一辆平民巴士上开枪，而后占领了印度旁遮普的一个警察局，造成至少五人死亡。警方还在铁路边发现五枚炸弹。该枪手在当日与警方枪战中被击毙。（中文网欢迎读者试译本文。）摘要：周一，一名身穿印度军装的枪手在一辆平民巴士上开枪，而后占领了印度旁遮普的一个警察局，致至少5人死亡。警方还在铁路边发现5枚炸弹。该枪手在当日与警方枪战中被击毙。NEW DELHI — Gunmen dressed in Indian Army uniforms opened fire on a civilian bus and then took over a police station in th...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150728/cc28terror/" target="nyt-mirror">美国反恐策略调整（英文）</a>
 </h2>
 <p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/asia-pacific/20150727/c27nepal/" target="nyt-mirror">杀害男童献祭，尼泊尔11人被逮捕</a>
 </h2>
 <p>尼泊尔一个村庄的10岁男孩吉凡被人割喉而死，疑凶是男孩的邻居夏马尔。被捕后的夏马尔供述，他为了给生病的儿子驱邪，于是诱骗了吉凡，用他献祭。加德满都——在临近印度边境的村庄库迪亚的一条河边，警方找到了那名男孩的遗体。他的喉咙被割开了。这个男孩是10岁的吉凡·科哈(Jivan Kohar)，他是在周二失踪的。当天，一个邻居组织了一场村民聚会，并在聚会上称自己的儿子生病了，被恶鬼附了体，需要用活人献祭。吉凡的爷爷拉姆·巴兰·科哈(Ram Baran Kohar)参加了当时的聚会。他说，“没人把他的话当真。”吉凡的遗体是周五被发现的。周日当天，库迪亚村所在的纳瓦尔帕拉西县的警方表示，已有11人因这名男...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/health/20150727/cc27up-food/" target="nyt-mirror">美国人终于学会了节制饮食（英文）</a>
-</h2>
-<p>经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降。（中文网欢迎读者试译本文。）摘要：经历了几十年不健康的饮食和急剧增高的肥胖率之后，美国人的饮食习惯终于开始改观。数据显示，卡路里的摄入出现了40多年来首次持续下降；相应地，肥胖率也停止了升高的趋势。After decades of worsening diets and sharp increases in obesity, Americans’ eating habits have begun changing for the better.Calories co...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
