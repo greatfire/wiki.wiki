@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.geekgle.com/"
+                <!-- <td><a href="https://g.zyz.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     </ul>
