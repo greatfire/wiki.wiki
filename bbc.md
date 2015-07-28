@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
+</h2>
+<p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150728_fooc_mexico_drug_boss_escape" target="bbc-mirror">记者来鸿：毒枭越狱 谁成笑柄？</a>
 </h2>
 <p>“矮子”神奇越狱，一枚臭鸡蛋径直砸在誓言反腐、先打“老虎”的总统脸上。墨西哥政府公信力大打折扣。</p>
@@ -34,6 +40,12 @@
 <p>美国纽约州宣布投资40亿美元，用于重修老旧但是繁忙的拉瓜地亚机场，未来营运量将可以增加一倍。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hongkong_media_google_hangout" target="bbc-mirror">观点：香港传媒来去何从？</a>
+</h2>
+<p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>陷入腐败丑闻风波的国际足联（FIFA）接受的调查当中包括了将2018年世界杯主办权授予俄罗斯的事宜，不过俄罗斯总统表示，对于布拉特本人涉及腐败的说法他“一个字都不信”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150727_sewel_drug_investigation" target="bbc-mirror">英上院副议长休厄尔涉嫌吸毒遭犯罪调查</a>
-</h2>
-<p>在英国议会上院副议长休厄尔勋爵遭媒体曝光和妓女一同吸毒之后，英国警方已经对有关指称展开犯罪调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_pompeii_dog_mosaic" target="bbc-mirror">庞贝古城看门狗瓷砖画修复后向公众展出</a>
-</h2>
-<p>历史学家并不了解谁是“悲剧诗人寓所”的主人，也许房子的主人已经像庞贝古城的其他遇难者一样，死于那场大约2000年前的灾难。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
