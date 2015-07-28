@@ -33,7 +33,7 @@
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>索马里一名情报官员告诉BBC，摩加迪沙酒店炸弹袭击的元凶可能是一名索马里裔德国人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
 </h2>
