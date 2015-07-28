@@ -45,7 +45,7 @@
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
