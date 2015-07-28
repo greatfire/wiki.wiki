@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_obama_au_speech" target="bbc-mirror">奥巴马：非洲国家领袖必须“到期卸任”</a>
+</h2>
+<p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_oldest_panda" target="bbc-mirror">视频：香港为熊猫寿星佳佳庆祝生日</a>
+</h2>
+<p>视频：香港为熊猫寿星佳佳庆祝生日</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_uk_stock_market" target="bbc-mirror">观点：中国救市观察--英国经验的中国应用</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>北京警方破获一宗假冒工厂制造翻新iPhone案件，涉案工厂生产价值1.2亿元人民币的翻新iPhone，共九人被捕。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_us_slavery_report_hongkong" target="bbc-mirror">美国国务院：港政府打击贩卖人口没达标</a>
-</h2>
-<p>美国国务院最新《贩运人口报告》，评香港为“第二级”名单，香港政府称不同意报告部分内容。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_mers_south_korea" target="bbc-mirror">韩国总理宣布MERS疫情“基本结束”</a>
-</h2>
-<p>韩国确诊首例中东呼吸道综合征（MERS）69天后，总理黄教安宣布该国疫情已基本结束。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
