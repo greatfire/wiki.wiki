@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_gaddafi_sentenced" target="bbc-mirror">利比亚法庭判处前领导人卡扎菲次子死刑</a>
+</h2>
+<p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
+</h2>
+<p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
 <p>中国河南登封县警方向BBC中文网证实，已受理嵩山少林寺就住持释永信遭指控报案，但未透露是否立案。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150727_press_uk" target="bbc-mirror">英媒：布莱尔为商业访华索阅外交密件</a>
 </h2>
 <p>英国前首相布莱尔被指为了私人行程索阅外交密件、美国指责中国侵占南海是周一（27日）英国主流报章关注的重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_film_monsterhunt_no1" target="bbc-mirror">《捉妖记》创中国国产电影票房纪录</a>
-</h2>
-<p>奇幻喜剧《捉妖记》成为票房最高的中国国产电影。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_stock" target="bbc-mirror">中国沪深股市暴跌8%达8年单日最大跌幅</a>
-</h2>
-<p>中国周一（27日）A股闭市时暴跌了近8.5%，创下8年多以来单日跌幅的最高纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
