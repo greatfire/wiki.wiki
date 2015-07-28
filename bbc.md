@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之婚姻是种交换?篇</a>
+</h2>
+<p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_obama_au_speech" target="bbc-mirror">奥巴马：非洲国家领袖必须“到期卸任”</a>
 </h2>
 <p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>索马里一名情报官员告诉BBC，摩加迪沙酒店炸弹袭击的元凶可能是一名索马里裔德国人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_political_rules" target="bbc-mirror">树立“反面典型”　中共扩大政治规矩学习</a>
 </h2>
 <p>中共中央组织部要求各级干部以周永康、薄熙来等为“反面典型”学习政治规矩，评论认为中共已将党内思想改造思路提升到了“整风”层面。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150728_beijing_fake_iphone_case" target="bbc-mirror">假冒工厂造4万台iPhone被北京警方查封</a>
-</h2>
-<p>北京警方破获一宗假冒工厂制造翻新iPhone案件，涉案工厂生产价值1.2亿元人民币的翻新iPhone，共九人被捕。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
