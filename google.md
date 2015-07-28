@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.openibm.com/"
+                <!-- <td><a href="https://www.ko50.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://www.geekgle.com/schhp">http://www.geekgle.com/schhp</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
     </ul>

@@ -32,13 +32,13 @@
 </h2>
 <p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150728/c28olympics/" target="nyt-mirror">纳税人不买单，波士顿放弃申办奥运会</a>
 </h2>
 <p>因为财政开支问题，波士顿申办2024年奥运会的意向未获多数市民支持，市长沃尔什最终放弃。是否还有别的美国大城市愿意承担风险申办奥运？波士顿——纳税人最终是否会为奥运会买单？大家对此深怀疑虑。这个疑问不仅注定了波士顿2024年夏季奥运会的申办工作半途而废，而且提出了一个问题：是否会有别的美国大城市，愿意承担这种风险？周一，美国奥委会(United States Olympic Committee)表示将撤回波士顿的申办提名，因为来自当地居民的阻力太大，短期内难以克服，奥委会不得不在9月中旬正式提名另一个申办城市。美国奥委会首席执行官斯科特·布莱克门(Scott Blackmun)举起了白旗。“对...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150728/cc28india/" target="nyt-mirror">印度枪手袭击巴士与警局，致5人死亡（英文）</a>
 </h2>
