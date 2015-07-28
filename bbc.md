@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150728_press_review" target="bbc-mirror">英媒：是什么导致中国股市再次大跌？</a>
+</h2>
+<p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150728_ny_laguardia_airport" target="bbc-mirror">纽约将投资40亿美元重修拉瓜地亚机场</a>
+</h2>
+<p>美国纽约州宣布投资40亿美元，用于重修老旧但是繁忙的拉瓜地亚机场，未来营运量将可以增加一倍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
 </h2>
 <p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>被指与妓女一起吸毒的英国上议院副议长休厄尔周二（28日）宣布，辞去在上议院的职务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_corruption_shaolin_abbot" target="bbc-mirror">释永信遭指控　河南警方受理少林寺报案</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_usa_sex_worker_shoots" target="bbc-mirror">妓女摸枪逃魔爪 击毙要犯破大案</a>
 </h2>
 <p>美国警方表示，一名从事性工作的女性出于自卫开枪，或许干掉的正是在美国各地作案多起的一名连环杀人犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_gurdaspur_attack" target="bbc-mirror">印度警察局遭受攻击 十人在交火中丧生</a>
-</h2>
-<p>印度安保部队同攻击者交火，三名武装作案人员全部被击毙，另有七人，包括一名旁遮普邦警长，在交火中丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150727_obama_ethiopia_press" target="bbc-mirror">奥巴马赞赏埃塞俄比亚打击极端组织贡献</a>
-</h2>
-<p>正在非洲访问的美国总统奥巴马在提及打击伊斯兰武装组织青年党时，称赞埃塞俄比亚是“出色的合作伙伴”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
