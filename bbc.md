@@ -39,13 +39,13 @@
 </h2>
 <p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hk_universuty" target="bbc-mirror">港大押后任命副校长 学生冲入会场抗议</a>
 </h2>
 <p>据在现场的BBC中文网记者表示，学生在当地时间晚9点半左右冲入校务委员会举行会议的会议室，并高喊“议会失效、同学自救“等口号。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之婚姻是种交换?篇</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>这阵子，香港有两位副校长成了各大传媒的焦点：一位是基真小学的副校长石玲，另一位是未被任命的香港大港副校长陈文敏。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
 </h2>
