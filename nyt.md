@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
+</h2>
+<p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/sports/20150728/c28olympics/" target="nyt-mirror">纳税人不买单，波士顿放弃申办奥运会</a>
 </h2>
 <p>因为财政开支问题，波士顿申办2024年奥运会的意向未获多数市民支持，市长沃尔什最终放弃。是否还有别的美国大城市愿意承担风险申办奥运？波士顿——纳税人最终是否会为奥运会买单？大家对此深怀疑虑。这个疑问不仅注定了波士顿2024年夏季奥运会的申办工作半途而废，而且提出了一个问题：是否会有别的美国大城市，愿意承担这种风险？周一，美国奥委会(United States Olympic Committee)表示将撤回波士顿的申办提名，因为来自当地居民的阻力太大，短期内难以克服，奥委会不得不在9月中旬正式提名另一个申办城市。美国奥委会首席执行官斯科特·布莱克门(Scott Blackmun)举起了白旗。“对...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150728/cc28india/" target="nyt-mirror">印度枪手袭击巴士与警局，致5人死亡（英文）</a>
 </h2>
@@ -44,7 +50,7 @@
 </h2>
 <p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150728/cc28trade/" target="nyt-mirror">跨太平洋贸易谈判进入最后一轮（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/business/20150727/c27fine/" target="nyt-mirror">菲亚特克莱斯勒被罚1.05亿美元创纪录</a>
 </h2>
 <p>该罚单金额创下了美国监管机构针对召回行动不力的汽车制造商罚款的最高纪录，表明美国对汽车安全的调查和惩罚力度升级。底特律——在汽车安全方面，联邦监管机构采取了迄今最严厉的打击行动。由于菲亚特克莱斯勒汽车公司(Fiat Chrysler Automobiles)未能完成涉及1100多万辆汽车的23宗安全召回行动，联邦监管机构本周日开出了创纪录的1.05亿美元罚单。这笔民事罚款，是美国国家公路交通安全管理局(National Highway Traffic Safety Administration)迄今为止向召回行动不力的汽车制造商开出的最大罚单，超过了本田(Honda)去年因安全气囊故障被罚的7...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/asia-pacific/20150727/c27seaslaves/" target="nyt-mirror">揭秘南海渔船海上奴工的悲惨生活</a>
-</h2>
-<p>很多人被蛇头骗到境外，沦为捕鱼船上的劳工。为了偿还蛇头的债务，他们成年累月地拼命工作，被船长任意打骂、拘禁、买卖，他们捕捞的鱼虾被制成宠物食品卖到美国。                Adam Dean for The New York Times                今年8月，一些柬埔寨移民在泰国湾里一艘插着泰国国旗的渔船上收渔网。泰国渔业的劳工短缺主要靠使用移民来弥补，这些移民大多来自柬埔寨和缅甸。                                    Adam Dean for The New York Times                    这艘泰国...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
