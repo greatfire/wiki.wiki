@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.zyz.me/"
+                <!-- <td><a href="http://www.wokandao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     </ul>
