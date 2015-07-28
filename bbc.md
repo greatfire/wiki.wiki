@@ -63,13 +63,13 @@
 </h2>
 <p>“矮子”神奇越狱，一枚臭鸡蛋径直砸在誓言反腐、先打“老虎”的总统脸上。墨西哥政府公信力大打折扣。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150728_press_review" target="bbc-mirror">英媒：是什么导致中国股市再次大跌？</a>
 </h2>
 <p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150728_ny_laguardia_airport" target="bbc-mirror">纽约将投资40亿美元重修拉瓜地亚机场</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国股市近期过山车般的发展，而这次中国政府救市，是组合拳出击，但其中最关键的，是央行承诺无限量提供流动性。这是从英国学来的最重要一招。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_uk_lord_sewer_resigns" target="bbc-mirror">英国上议院副议长休厄尔辞任上议院</a>
 </h2>
