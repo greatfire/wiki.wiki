@@ -21,7 +21,7 @@
 </h2>
 <p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150728_ny_laguardia_airport" target="bbc-mirror">纽约将投资40亿美元重修拉瓜地亚机场</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
 </h2>
