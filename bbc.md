@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
+</h2>
+<p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
+</h2>
+<p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/07/150728_hkreview_school_uni_reputation_first" target="bbc-mirror">香港观察：校誉何价？</a>
+</h2>
+<p>这阵子，香港有两位副校长成了各大传媒的焦点：一位是基真小学的副校长石玲，另一位是未被任命的香港大港副校长陈文敏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
 </h2>
 <p>台湾新北市八仙乐园造成近500人烧烫伤的粉尘爆炸事故，发生至今一个月。目前已有9人罹难，329人住院，其中加护病房有195人，病危147人。政府与医护人员持续投入救助。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_433_balloons" target="bbc-mirror">视频：433个热气球同时升空创纪录</a>
 </h2>
 <p>433个热气球在法国东部尚布莱比西埃(Chambley-Bussieres)同时升空创下了纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150727_china_ngo" target="bbc-mirror">中国公安部长：中国欢迎境外非政府组织</a>
-</h2>
-<p>郭声琨说，中国政府欢迎境外非政府组织的积极作用，并支持境外非政府组织来华开展友好交流与合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英九说海峡两岸心理距离在拉远</a>
-</h2>
-<p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150727_vd_ma_yingjeou_carrie_gracy" target="bbc-mirror">视频：马英久说海峡两岸心理距离在拉远</a>
-</h2>
-<p>台湾总统马英九在接受BBC中国总编辑凯瑞（Carrie Gracie）专访时说，中国大陆最近发生的事令两岸心理距离拉远。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
