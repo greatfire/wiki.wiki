@@ -117,7 +117,7 @@
 </h2>
 <p>土耳其总统埃尔多安开始访问中国，这次国事访问是在两国因维吾尔族问题而关系转差的背景下进行。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
 </h2>
