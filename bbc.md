@@ -57,13 +57,13 @@
 </h2>
 <p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
 </h2>
 <p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
 </h2>
