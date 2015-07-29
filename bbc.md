@@ -57,7 +57,7 @@
 </h2>
 <p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hk_universuty" target="bbc-mirror">港大押后任命副校长 学生冲入会场抗议</a>
 </h2>
