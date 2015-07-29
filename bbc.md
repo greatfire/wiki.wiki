@@ -75,7 +75,7 @@
 </h2>
 <p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
 </h2>
