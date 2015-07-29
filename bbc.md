@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_shanghai_murderer_death_sentence" target="bbc-mirror">上海宝山枪杀案凶手一审被判死刑</a>
+</h2>
+<p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
+</h2>
+<p>六名内地人周一因飞机延误，与香港地勤产生肢体冲突，令七名地勤受伤。周三早上香港荃湾裁判法院提堂，六名内地人被控普通袭击，其中五名被告认罪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150729_ai_arms_race_warning" target="bbc-mirror">杀人机器人？科学家担忧人工智能军备竞赛</a>
+</h2>
+<p>超过1000名科技专家、科学家、研究员共同撰写一封信，警告自动化武器可能带来的危险。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
 </h2>
 <p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hongkong_media_google_hangout" target="bbc-mirror">观点：香港传媒来去何从？</a>
 </h2>
 <p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_malaysian_government_naiib" target="bbc-mirror">马来西亚内阁改组 副总理被撤换</a>
-</h2>
-<p>马来西亚总理纳吉布周二（28日）宣布内阁进行改组，撤换副总理人选，原副总理慕尤丁因传与纳吉布不合遭除名，由内政部长阿末扎希出任副总理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150728_coc_escalator_tragedy" target="bbc-mirror">大家谈中国：电梯“吃人”事件实属人祸</a>
-</h2>
-<p>最近，商场的手扶电梯卷人悲剧引起了全社会的关注。其实，保证电梯安全，责任比技术更重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
-</h2>
-<p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
