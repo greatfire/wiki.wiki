@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6xG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：拐卖人口与洗脑教育</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国网民正热烈地讨论着一起拐卖妇女旧案，对官方洗脑宣传提出强烈的质疑。</p>
+<p>
+1994年初夏，18岁的郜艳敏出门打工被人拐骗，然后被反复拐卖、强奸、虐待，最后由来自河北省曲阳县灵山镇下岸村的一个老大爷以2700元的价格买下，带回家给儿子当老婆。她多次自杀和逃跑，均未成功。</p>
+<p>
+一个妇女被拐卖的过程中，必然伴随着一系列的罪恶。人贩子通常都会采用欺骗、绑架、关押、虐待、强奸、买卖等各种犯罪手段。这一点没有疑问。但是很多人都忽略了，这才仅仅是开始，更漫长的犯罪由买主来实施。他们把女人当牲口一样买来之后，在长达数年甚至数十年的时间里，随意强奸、打骂、关押、胁迫、跟踪、强制劳动，直到她们放弃反抗，逆来顺受。大多被拐卖妇女都曾反复抗争、逃跑，又都被买主拦截，重复着前述犯罪行为。这个过程通常会持续到她们怀孕生子为止。有些买主采用的手段较为软性，但本质上并无不同。</p>
+<p>
+由于文化和社会的原因，买主的罪恶往往被舆论淡化和忽略，甚至受害者自己也努力说服自己忘却，只记恨人贩子。在文化上，她们从小被灌输了贞操观和家庭观，被一个陌生人以丈夫的名义反复强奸（包括胁迫下的"自愿"性交）之后，她们往往认为自己已大为贬值。在作为买卖人口的强奸犯的妻子和逃跑之后重新开始生活之间选择，她们并没有确定的答案。在被用作生育工具怀孕生子之后，她们更是认为别无选择了。她们的亲人也这样认为。在郜艳敏多年后有机会回家看望父母，并希望留下来时，父母却劝她回去，要求她"为公婆考虑"，不能让她们"人财两空"，否则"做人没有良心"。其中重要的原因也是担心女儿"再也不好嫁人了"。</p>
+<p>
+<b>社会管理有利于买卖妇女</b></p>
+<p>
+更多的问题出在社会治理上。买卖人口及相关罪恶，在中国法律中都是犯罪行为。警方时或也布置专门的打击行动，但是并不彻底，更多的时候视而不见。中国警方随时都有充足的警力骚扰异议人士、抓捕人权律师，但是每当妇女儿童被拐卖，亲属从警方得到回答几乎都是：警力不足，仅予立案。大约六七年前，我在中国做编辑时编发的报道中，有一个孩子失踪之后，警方除了立案不愿做任何更多事情。数年以后，家属才看到监控录像，原来是被一个熟人拐走了。如果及时追查，完全可以避免后来的倾家荡产全国寻子的悲惨经历。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18616322/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="本文作者长平"></a>
+<p>本文作者长平</p>
+</div>
+<p>从南到北，从东到西，整个中国的乡村拐卖人口的事实大量存在。郜艳敏所在的那个四百余人的村庄，被买为人妻的妇女就有三十多个。解救被拐妇女，要比抓捕人权律师容易多了。但是，根据我曾经的采访调查，当地警方不仅不会解救，而且还会帮助买主拦截设法逃离的受害人。</p>
+<p>
+社会制度也不支持单亲女人带孩子生活。不仅没有相应的生育支持，而且在乡村她们也往往没有自己的土地和房屋。这就是为什么她们在怀上拘押者和强奸犯（买主）的孩子之后，大多会认同这个"丈夫"，接受并回报对方的"感情"，共同建设这个"家庭"。</p>
+<p>
+<b>媒体宣传压制抗争</b></p>
+<p>
+郜艳敏的故事中，让网民愤怒的还不是人贩子的猖獗交易、买主的反复绑架和警方的玩忽职守，而是官方媒体的宣传报道。</p>
+<p>
+在郜艳敏漫长的痛苦而艰难的抗争中，没有媒体关注她，没有人来帮助她。她的村子里被买来的三十多个妇女中，有一半左右的人逃离成功。这是一个非常了不起的成就，每一个人背后都有无数的悲欢故事，但是没有媒体对这些"越狱"英雄感兴趣。一直到郜艳敏决定放弃反抗，安下心来，并找到一份代课教师的工作来填补生命的空虚，媒体一下子兴奋起来，对她大加赞赏，称之为"最美乡村教师"。2006年，她被评选为"2006年感动河北十大年度人物"。2009年，她的故事被改编成电影《嫁给大山的女人》公映。</p>
+<p>
+在绝望中放弃逃离的努力，郜艳敏选择做一名教师，也是对命运的一种退而求其次的抗争，同时也对乡村教育做出了很大的贡献。但是，媒体的报道，尤其是被网民传阅的《燕赵都市报》两年前的报道《[最美乡村教师候选]郜艳敏：被拐女成为山村女教师》一文，以及那部电影的主题，赞扬她放弃逃离，是因为怀有对"公婆"、"丈夫"及乡村孩子们的"大爱"。似乎同村那十几位成功逃离魔窟的被拐卖妇女，都是心中无爱、自私自利的人。</p>
+<p>
+郜艳敏获选"感动河北"人物，这个地方电视台的节目显然模仿自中央电视台"感动中国"人物评选。"感动中国"以及央视的诸多报道，都是这样的宣传模式：将坏事变为好事，用高调赞扬个人道德来掩盖和压制对社会不公的追问。忍受不公并为不公平的环境付出更多，成为感动中国的"大爱"；而个人命运的抗争，尤其是对社会制度的追问，则被贬损为"大爱"的反面。至于要追究统治者的责任，那就是"寻衅滋事"或者"颠覆国家政权"的犯罪行为了。</p>
+<p>
+<b>网民厌恶洗脑教育</b></p>
+<p>
+但是网民对这起旧案的追究中，表达了对这种洗脑教育的看穿和厌恶。很多网民都表示，无论官方媒体如何美化，他们都从郜艳敏的故事中看到这个国家贩卖人口之猖獗、执法水平之低劣、性别歧视之严重、乡村教育之缺乏及贫富差距之悬殊，遍地都是罪恶和谎言。</p>
+<p>
+这场讨论规模之大，公安部打拐办主任陈士渠也不得不出面表态。他通过微博表示，人贩子必须严惩，买主也必须追究刑事责任，已部署当地警方调查。人们仍将质疑：既然有专职的打拐机构，为什么没有责任追究？难道又要将21年不管不问的坏事变成"警方积极为民除害"的好事？</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
 <p>
@@ -29,7 +79,7 @@
 "普拉蒂尼当然是一位合适的候选人"，德国足协主席尼斯巴赫（Wolfgang Niersbach）表示。尼斯巴赫本人则被视为欧足联下任主席的有力竞争者。迄今为止，唯一对普拉蒂尼构成实质威胁的竞争者是前国际足联副主席、韩国人郑梦准，他也已经递交了参选申请。此外，利比里亚足协主席比利迪（Musa Bility）是来自非洲的候选人，前巴西足球巨星济科也有意参与竞争。有意参选者必须在10月26日之前递交申请，并附上至少五家足协的联署，方可在明年2月成为候选人。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6iA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土总统访华欲推动双边贸易</a>
 </h2>
@@ -678,118 +728,6 @@ rechts
 <p>
 但是，德国不会为出于经济原因
 <a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%8E%B0%E6%9C%89%E8%BF%9163%E4%B8%87%E9%9A%BE%E6%B0%91/a-18251578">前来德国的难民</a>提供庇护，这几乎是无可争议的话题。然而大多数想离开其家乡前来德国寻求庇护者却不知道这一点。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G5hO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访国际奥委会主席：“人权争议肯定会有”</a>
-</h2>
-<p>
-<p>
-<b>德新社：国际奥委会本周五(7月31日)将在吉隆坡召开会议，决定2022年冬奥会的举办城市。在两个候选城市--阿拉木图与北京之间，奥委会是否有一个好的选择？</b></p>
-<p>
-巴赫(Thomas Bach)：奥委会委员将作出一个艰难的决定。两个候选城市都是在"2020奥运议程"发布之前提交申请的，但是却依然接受了该议程中的大部分基本理念。就这两个候选城市而言，他们有着两套不同的方案。</p>
-<p>
-<b>德新社：对您而言，两个城市的方案，最大的不同在哪呢？</b></p>
-<p>
-巴赫：北京将利用2008年夏季奥运会留下的基础设施，在既有的场馆里举行冰上项目，同时，北京还将借冬奥之契机，让3亿多人有机会接触冬季运动项目。而阿拉木图则将通过冬奥会为一个传统冬季运动地区重新注入活力。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18611494/18502723" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18502723_404,00.jpg" alt="Bildergalerie Winterolympiade Almaty Eisstadion Medeo" title="阿拉木图计划通过冬奥会为一个传统冬季运动地区重新注入活力。"></a>
-<p>阿拉木图计划通过冬奥会为一个传统冬季运动地区重新注入活力。</p>
-</div> <p>
-<b>德新社：哈萨克斯坦以及北京都是威权政府统治的国家，其侵犯人权的行为也常受批评。您是否担心国际奥委会会像2008年北京奥运时那样饱受批评？</b></p>
-<p>
-巴赫：这方面的争论肯定会有，但是奥委会的立场也是明确的。我们十分认真地对待我们的责任。就此而言，"2020奥运议程"已经生效。在评估候选城市时，我们也考虑了一些非政府组织发布的报告。此外，在环保等方面，我们还委托进行了第三方独立调查。奥林匹克宪章以及奥运会承办协议必须在比赛期间得到完全的落实，这对所有的奥运参与者、对所有的奥运直接相关活动都有效。这些话题，我们已经和中国以及哈萨克斯坦的政府代表说过。两国代表也都保证予以遵守。而在奥运比赛时间之外，国际奥委会也必须遵守一个主权国家的法规。毕竟，我们不是全球政府。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18611494/18173380" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18173380_404,00.jpg" alt="Olympische Winterspiele 2022" title="北京申办冬奥，人权组织担忧"></a>
-<p>北京申办冬奥，人权组织担忧</p>
-</div> <p>
-<b>德新社：2024年夏季奥运会，申办国里又出现了德国等民主国家。您是否对此感到松了一口气？</b></p>
-<p>
-巴赫：说什么民主国家不积极举办奥运会，这简直是瞎扯。我们来看看这些年的举办地吧：1988年韩国汉城，1992年西班牙巴塞罗那，1996年美国亚特兰大，2000年澳大利亚悉尼，2004年则是在民主制度的故乡希腊雅典，2008年中国北京，2012年英国伦敦。2016年巴西里约热内卢，2020年日本东京。2024年我们现在有五个申办国。这些事实可以说明那就是瞎扯。</p>
-<p>
-<b>德新社："2020奥运议程"已经取得成果了么？面对有关奥运会好大喜功、缺乏透明度等批评，这部改革方案是否为奥委会赢回了信任？</b></p>
-<p>
-巴赫：这部改革方案不是为了奥委会而制订的，而是为了体育竞技以及运动员。重要的是，奥运会应该在适度合理的经济框架内为运动员而举办。我们现在看到了"2020奥运议程"的直接效果：就在这部改革方案出台后7个月，东京奥运的承办方已经节省了17亿美元的预算开支。而伴随着降低场馆建设费用的决定，预算开支还将再节省数亿美元。所以，"2020奥运议程"的成果是触手可及的。</p>
-<p>
-<b>德新社：您在两年前出任国际奥委会主席，任期总共八年。您在这1/4个任期中，实现了哪些目标？下一阶段的目标又是什么？这份工作是您理想的职位么？</b></p>
-<p>
-巴赫：对于我头两年的任期而言，"2020奥运议程"是重要的一步。这是一部广泛而深远的改革方案，有些已经得到落实，还有些内容正在得到落实。改革不仅仅限于申办流程。如今，我们已经落实了所有的有关改善政府治理、提高透明度的建议。这些都是让我满意的地方。我的工作给我带来快乐，否则我当初也不会谋求这个职位。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18611494/18611426" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18611426_404,00.jpg" alt="Deutschland IOC Thomas Bach" title="巴赫与布拉特"></a>
-<p>巴赫与布拉特</p>
-</div> <p>
-<b>德新社：国际足联主席布拉特(</b><b>Joseph Blatter</b><b>)不久前由于牵涉到国际足联腐败丑闻，宣布将辞去主席职位。不过，国际足联换帅要到明年2月26日的全会上才会进行。您认为，国际足联的改革以及人事变动是否进行得太慢？</b></p>
-<p>
-巴赫：这将非常取决于国际足联现在的处理进程。我们不应把目光仅仅局限于人事问题。对于国际足联而言，此事还涉及到必须进行的结构性调整。因此，国际足联执委是否采取有效措施、在多大程度上愿意推动真正的改革，就将非常关键。</p>
-<p>
-<b>德新社：布拉特在宣布辞职后还将留在主席职位上，这难道不令人寻味吗？</b></p>
-<p>
-巴赫：我再强调一遍：国际足联的问题不仅仅是人事问题、不仅仅是某一个职位人选的问题。以为选出新主席，国际足联就万事大吉的人，未免太天真。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/2022%E5%86%AC%E5%A5%A5%E4%BC%9A-%E9%98%BF%E6%8B%89%E6%9C%A8%E5%9B%BE%E5%A5%8B%E5%8A%9B%E8%BF%BD%E8%B5%B6%E5%8C%97%E4%BA%AC/a-18609212" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2022冬奥会 阿拉木图奋力追赶北京</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周五，国际奥委会将就2022年冬奥会举办城市进行最终投票。候选城市北京与阿拉木图已经开始了最后的拉票工作。 (27.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AD%A4%E7%94%B3%E5%A5%A5%E4%B8%8D%E5%90%8C%E5%BD%BC%E7%94%B3%E5%A5%A5-%E7%83%AD%E6%83%85%E5%8E%BB%E5%93%AA%E5%84%BF%E4%BA%86/a-18563429" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">此申奥不同彼申奥-热情去哪儿了?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>冷冷清清的新闻会、全球社交媒体中受冷落，民众明显缺乏热情：在申办2022年冬奥会主办权的问题上，北京虽然跑在前列，看起来却并非劲头十足。 (06.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B8%BA2022%E5%B9%B4%E5%86%AC%E5%A5%A5%E4%BC%9A%E6%8B%89%E7%A5%A8-%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA%E5%9B%A2%E4%BD%93%E9%97%A8%E5%A4%96%E6%8A%97%E8%AE%AE/a-18507875" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京为2022年冬奥会拉票 流亡藏人团体门外抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国代表团在瑞士洛桑就北京作为2022年冬奥会候选城市进行最后一轮陈述活动期间，流亡藏人团体的支持者在场地外举行抗议活动。 (10.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B1%89%E5%A0%A1%E7%A1%AE%E5%AE%9A%E4%BB%A3%E8%A1%A8%E5%BE%B7%E5%9B%BD%E7%94%B3%E5%8A%9E2024%E5%A5%A5%E8%BF%90%E4%BC%9A/a-18331980" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉堡确定代表德国申办2024奥运会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国做出最终决定：德国奥委会周六在法兰克福投票通过，推选汉堡申办2024年奥运会。 (21.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>德新社：国际足联受到了如此多的腐败指责。如果国际足联取消卡塔尔2022年世界杯主办权，您是否认为这是一个正确的举动？</b></p>
-<p>
-巴赫：不是。针对这个问题有专门的调查，还没有发现证据。</p>
-<p>
-<b>德新社：德国内政部长德梅齐埃(</b><b>Thomas de Maizière</b><b>)此前强烈批评说，相对德国联邦层面为竞技体育的拨款，德国的奖牌数量等成就实在是太少了。您认为这一批评是否有道理？</b></p>
-<p>
-巴赫：首先我支持这一有关竞技体育成绩的基本表态，这真的很重要。最需要出成绩的，正是运动员。竞技体育就是为了出成绩的。所以，内政部长的表态很积极。就我所了解，德梅齐埃的目标很远大。这也是国际奥委会在全球推进各类发展项目，国际竞争变得激烈后，德国作出的反应。</p>
-<p>
-现年61岁的巴赫曾是德国击剑运动员，1976年在蒙特利尔奥运会上获得花剑团体冠军，1983年获法学博士学位。2006年~2013年间，巴赫曾任德国奥委会主席；2013年，他出任国际奥委会主席。</p>
 
 </p>
 <p>
