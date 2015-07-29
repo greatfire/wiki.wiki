@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_appointment" target="bbc-mirror">港大学生闯入会议室抗议引争议</a>
+</h2>
+<p>香港大学委任副校长一事，校务委员会维持原本决定，几十名香港大学的学生闯进会议室抗议，混乱中其中一名委员跌倒在地，引起争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
 <p>澳大利亚表示，联合国安理会支持成立国际刑事法庭，调查去年发生的马航ＭＨ17坠机案。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_oldest_panda" target="bbc-mirror">视频：香港为熊猫寿星佳佳庆祝生日</a>
 </h2>
 <p>视频：香港为熊猫寿星佳佳庆祝生日</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
-</h2>
-<p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
