@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其总统埃尔多安说，土耳其不再可能同那些威胁国家安全的人继续和平进程。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>调查空难的美国国家运输安全局得出结论，飞船设计者没能防止可能人为失误所产生影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_eurotunnel_compensation" target="bbc-mirror">欧洲隧道：逾二千偷渡者冲击隧道</a>
 </h2>
