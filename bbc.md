@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
+</h2>
+<p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taizhou_airport_close" target="bbc-mirror">深航客机纵火：台州机场暂时关闭</a>
 </h2>
 <p>在一名乘客在一架客机上纵火未遂数日后，中国民航管理部门决定暂时关闭客机起飞的浙江省台州机场，公布的消息该机场“继续运行存在重大安全风险”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_japan_china_east_sea" target="bbc-mirror">东海油气田：安倍晋三指责中国不守承诺</a>
 </h2>
 <p>在日本参议院的特别委员会上，日本首相安倍晋三说，中国没有遵守双方共同开发的承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/07/150728_hkreview_school_uni_reputation_first" target="bbc-mirror">香港观察：校誉何价？</a>
-</h2>
-<p>这阵子，香港有两位副校长成了各大传媒的焦点：一位是基真小学的副校长石玲，另一位是未被任命的香港大港副校长陈文敏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
