@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://banbu.cc/"
+                <!-- <td><a href="http://dian168.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://www.muzhiso.com/scholar/">http://www.muzhiso.com/scholar/</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
     </ul>
