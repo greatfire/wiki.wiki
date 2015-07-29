@@ -144,7 +144,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
@@ -206,7 +206,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6tH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班领导人奥马尔传已于2年前死亡</a>
 </h2>
