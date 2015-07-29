@@ -32,7 +32,7 @@
 </h2>
 <p>土耳其对库尔德人武装力量展开空袭，宣称库尔德分裂势力是国家安全威胁。美国担心这会妨碍打击ISIS的国际同盟。（中文网欢迎读者试译本文。）摘要：周二，土耳其总统宣称无法继续与库尔德武装分子两年来的停火协议。在打击ISIS的同时，土耳其还将打击库尔德武装。美国及其欧洲盟友担心土耳其两线作战会影响针对ISIS的统一战线。BAGHDAD — In the days after reaching an agreement with the United States to combat mayhem in Syria and Iraq, Turkey said it had vaulted itself...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150729/c29kimchi/" target="nyt-mirror">中国贸易规则冲击韩国泡菜文化</a>
 </h2>
