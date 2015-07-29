@@ -32,7 +32,7 @@
 </h2>
 <p>结束出访非洲之行的前夕，奥巴马公开批评非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化，非洲需要新鲜血液。（中文网欢迎读者试译本文。）摘要：结束出访非洲之行的前夕，奥巴马在公开演讲中批评了非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化；非洲需要新鲜血液。他还用自己举例，说，“我如果再竞选一次，我想我还能赢......但法律就是法律。”ADDIS ABABA, Ethiopia — President Obama confronted the power structures of Africa on Tuesday and called for long-...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150729/cc29birthtourism/" target="nyt-mirror">一位中国准妈妈的洛杉矶遣返经历</a>
 </h2>

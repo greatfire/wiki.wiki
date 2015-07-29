@@ -21,7 +21,7 @@
 </h2>
 <p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_virgin_crash_investigation" target="bbc-mirror">维珍太空船空难调查指出设计缺陷</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_tw_mg149_ko_court" target="bbc-mirror">台北市长柯文哲因MG149案出庭应讯</a>
 </h2>
