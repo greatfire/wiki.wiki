@@ -87,7 +87,7 @@
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
 </h2>
