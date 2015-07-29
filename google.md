@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.impress.pw/page?q="
+                <!-- <td><a href="http://discus.cf/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
     </ul>

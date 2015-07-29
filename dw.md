@@ -258,7 +258,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6qZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港大学副校长任命再起波澜 多方要求捍卫学术自主</a>
 </h2>
@@ -285,7 +285,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6pA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国首次举办犹太奥林匹克运动会</a>
 </h2>
@@ -726,7 +726,7 @@ rechts
 过去多年间，土耳其几乎将所有的库尔德政党排挤出局。埃尔多安最近也指责人民民主党与库尔德工人党有牵连。他表示，他反对实行党禁，但是要求议会取消"与恐怖组织有关联"的政客的豁免权。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
