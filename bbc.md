@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
+</h2>
+<p>国际特赦报告称，2014年哈马斯抓获以色列士兵戈尔丁后，有“足够证据”证明以色列在加沙采取的行动犯下战争罪行。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_indonesia_uighur_conviction" target="bbc-mirror">印尼法庭判涉恐维吾尔族男子监禁6年</a>
+</h2>
+<p>印度尼西亚雅加达北部的地区法院周三以同印尼的武装分子勾结为名判处一名来自中国的维吾尔族男子6年监禁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150729_press_uk_chinese_tourists" target="bbc-mirror">英媒：中国旅游消费给英国带来巨大利益</a>
 </h2>
 <p>英国《每日电讯报》报道说，随着中国人手头余钱的增加和旅游购物人数的上升，英国的商店将从远东旅游者的身上赚到更多的钱。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_china_turkey_erdogan" target="bbc-mirror">维族争端下土耳其总统埃尔多安开始访问中国</a>
 </h2>
 <p>土耳其总统埃尔多安开始访问中国，这次国事访问是在两国因维吾尔族问题而关系转差的背景下进行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
-</h2>
-<p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taizhou_airport_close" target="bbc-mirror">深航客机纵火：台州机场暂时关闭</a>
-</h2>
-<p>在一名乘客在一架客机上纵火未遂数日后，中国民航管理部门决定暂时关闭客机起飞的浙江省台州机场，公布的消息该机场“继续运行存在重大安全风险”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
