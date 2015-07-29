@@ -39,7 +39,7 @@
 </h2>
 <p>有人说中国没有大师，但却常有各色大师成为舆论关注焦点，中国似乎是产生大师的沃土。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
 </h2>
