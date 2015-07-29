@@ -32,7 +32,7 @@
 </h2>
 <p>土耳其对库尔德人武装力量展开空袭，宣称库尔德分裂势力是国家安全威胁。美国担心这会妨碍打击ISIS的国际同盟。（中文网欢迎读者试译本文。）摘要：周二，土耳其总统宣称无法继续与库尔德武装分子两年来的停火协议。在打击ISIS的同时，土耳其还将打击库尔德武装。美国及其欧洲盟友担心土耳其两线作战会影响针对ISIS的统一战线。BAGHDAD — In the days after reaching an agreement with the United States to combat mayhem in Syria and Iraq, Turkey said it had vaulted itself...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150729/cc29smithsonian/" target="nyt-mirror">北美早期殖民者的秘密信仰？（英文）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>结束出访非洲之行的前夕，奥巴马公开批评非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化，非洲需要新鲜血液。（中文网欢迎读者试译本文。）摘要：结束出访非洲之行的前夕，奥巴马在公开演讲中批评了非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化；非洲需要新鲜血液。他还用自己举例，说，“我如果再竞选一次，我想我还能赢......但法律就是法律。”ADDIS ABABA, Ethiopia — President Obama confronted the power structures of Africa on Tuesday and called for long-...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150729/cc29birthtourism/" target="nyt-mirror">一位中国准妈妈的洛杉矶遣返经历</a>
 </h2>
