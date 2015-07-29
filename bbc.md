@@ -45,7 +45,7 @@
 </h2>
 <p>英国《每日电讯报》报道说，随着中国人手头余钱的增加和旅游购物人数的上升，英国的商店将从远东旅游者的身上赚到更多的钱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_focus_on_china_shaolin" target="bbc-mirror">透视中国: 市场江湖，大师辈出</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">蔡英文称钓鱼台主权属台湾</a>
 </h2>
 <p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_appointment" target="bbc-mirror">港大学生闯入会议室抗议引争议</a>
 </h2>
