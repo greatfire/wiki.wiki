@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cellmean.com/"
+                <!-- <td><a href="https://so.xspace.in/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
     </ul>
