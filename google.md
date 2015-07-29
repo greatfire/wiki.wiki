@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.kvm.la/"
+                <!-- <td><a href="http://jwss.wallpai.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://jwss.wallpai.com/scholar/">http://jwss.wallpai.com/scholar/</a></li>
+<li><a href="https://so.xspace.in/scholar/">https://so.xspace.in/scholar/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
     <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>

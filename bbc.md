@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_focus_on_china_shaolin" target="bbc-mirror">透视中国: 市场江湖，大师辈出</a>
+</h2>
+<p>有人说中国没有大师，但却常有各色大师成为舆论关注焦点，中国似乎是产生大师的沃土。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
 </h2>
 <p>曾经受到台湾总统马英九、现任国民党主席朱立伦重用的许志坚因为涉嫌收受贿赂，被司法单位约谈。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_turkey_kurds" target="bbc-mirror">埃尔多安：库尔德和平进程无法继续</a>
 </h2>
 <p>土耳其总统埃尔多安说，土耳其不再可能同那些威胁国家安全的人继续和平进程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
-</h2>
-<p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
