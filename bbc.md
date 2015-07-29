@@ -93,7 +93,7 @@
 </h2>
 <p>独特地缘影响着土耳其的战略判断，摇摆不定的形象一方面让人很难看清这个国家的身份，另一方面却有望成为土耳其的优势。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_shanghai_murderer_death_sentence" target="bbc-mirror">上海宝山枪杀案凶手一审被判死刑</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>六名内地人周一因飞机延误，与香港地勤产生肢体冲突，令七名地勤受伤。周三早上香港荃湾裁判法院提堂，六名内地人被控普通袭击，其中五名被告认罪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150729_ai_arms_race_warning" target="bbc-mirror">杀人机器人？科学家担忧人工智能军备竞赛</a>
 </h2>
 <p>超过1000名科技专家、科学家、研究员共同撰写一封信，警告自动化武器可能带来的危险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_china_turkey_erdogan" target="bbc-mirror">维族争端下土耳其总统埃尔多安开始访问中国</a>
 </h2>
