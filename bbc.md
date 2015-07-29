@@ -57,7 +57,7 @@
 </h2>
 <p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_oldest_panda" target="bbc-mirror">视频：香港为熊猫寿星佳佳庆祝生日</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>“矮子”神奇越狱，一枚臭鸡蛋径直砸在誓言反腐、先打“老虎”的总统脸上。墨西哥政府公信力大打折扣。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150728_press_review" target="bbc-mirror">英媒：是什么导致中国股市再次大跌？</a>
 </h2>
 <p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150728_ny_laguardia_airport" target="bbc-mirror">纽约将投资40亿美元重修拉瓜地亚机场</a>
 </h2>
