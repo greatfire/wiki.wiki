@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM 六界最强的 Coser 都在玩的游戏，我在列王的纷争coser中，Cos值爆表，高深莫测，击败六界！来吧，你是战胜不了我的，嘎嘎嘎！ http://t.cn/RLKHx88 @列王的纷争ClashOfKings 还有奖励哦<br><img src="http://ww1.sinaimg.cn/large/68ea6920jw1eujxjzbbfsj208c0a0glv.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3870018867842741" target="freeweibo-mirror">//@磐石旗厦门: //@赵晓:心痛！警醒！更多祷告！撒旦虽…</a>
 </h2>
