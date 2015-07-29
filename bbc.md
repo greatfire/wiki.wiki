@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150729_press_uk_chinese_tourists" target="bbc-mirror">英媒：中国旅游消费给英国带来巨大利益</a>
+</h2>
+<p>英国《每日电讯报》报道说，随着中国人手头余钱的增加和旅游购物人数的上升，英国的商店将从远东旅游者的身上赚到更多的钱。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_focus_on_china_shaolin" target="bbc-mirror">透视中国: 市场江湖，大师辈出</a>
 </h2>
 <p>有人说中国没有大师，但却常有各色大师成为舆论关注焦点，中国似乎是产生大师的沃土。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>六名内地人周一因飞机延误，与香港地勤产生肢体冲突，令七名地勤受伤。周三早上香港荃湾裁判法院提堂，六名内地人被控普通袭击，其中五名被告认罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150729_ai_arms_race_warning" target="bbc-mirror">杀人机器人？科学家担忧人工智能军备竞赛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taizhou_airport_close" target="bbc-mirror">深航客机纵火：台州机场暂时关闭</a>
 </h2>
 <p>在一名乘客在一架客机上纵火未遂数日后，中国民航管理部门决定暂时关闭客机起飞的浙江省台州机场，公布的消息该机场“继续运行存在重大安全风险”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_turkey_kurds" target="bbc-mirror">埃尔多安：库尔德和平进程无法继续</a>
-</h2>
-<p>土耳其总统埃尔多安说，土耳其不再可能同那些威胁国家安全的人继续和平进程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
