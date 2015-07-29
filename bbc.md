@@ -21,7 +21,7 @@
 </h2>
 <p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taizhou_airport_close" target="bbc-mirror">深航客机纵火：台州机场暂时关闭</a>
 </h2>
