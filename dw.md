@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6pA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国首次举办犹太奥林匹克运动会</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 然而，等待他们的是残酷的现实。曾有两名豆蔻年华的奥地利女孩萨莫拉和萨比娜，在2014年冒险通过土耳其前往叙利亚、参加"圣战"。据媒体报道，在"伊斯兰国"生活了一阵后，萨莫拉无法再忍受血流成河的残酷生活，想要回家，然而她逃跑未果。至今，两人仍然下落不明。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6cj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运：标志首亮相  赛场引争议</a>
 </h2>

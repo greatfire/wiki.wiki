@@ -27,7 +27,7 @@
 </h2>
 <p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_appointment" target="bbc-mirror">港大学生闯入会议室抗议引争议</a>
 </h2>
