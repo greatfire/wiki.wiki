@@ -63,7 +63,7 @@
 菲律宾军方寻求在目前的15年计划中得到约合114亿美元军费，以求在2020年能够"对西菲律宾海实现全面有效防卫态势"。"西菲律宾海"是菲律宾对于"南中国海"的称呼。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国和土耳其将共同合作打击恐怖主义</a>
 </h2>
@@ -258,7 +258,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6qZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港大学副校长任命再起波澜 多方要求捍卫学术自主</a>
 </h2>
@@ -285,7 +285,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6pA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国首次举办犹太奥林匹克运动会</a>
 </h2>
