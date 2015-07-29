@@ -54,7 +54,7 @@
 </h2>
 <p>这种愚昧野蛮却又自以为高人一等的女邪教徒，就是傻逼加疯子。<br><br>RE: 今天游沙甸，同行的女伴穿了长裙，在广场玩的伊斯兰教徒的女孩就向她吐口水，现场的解说员就世界上就两种人，信真主的和不信真主的，一副种族撕裂的模样。这样的地方就是内乱之源，共产党怎么会让这种地方存在。<br><img src="http://ww1.sinaimg.cn/large/89840b53jw1euiuqwl7btj20qo0ezmzh.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3869706459282312" target="freeweibo-mirror">今天游沙甸，同行的女伴穿了长裙，在广场玩的伊斯兰教徒的女孩就…</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>SPAM 不睡了，High起来！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3869680169405601" target="freeweibo-mirror">谁最害怕文革？走资派、贪官、黑社会，卖淫嫖娼者，贩毒者、汉奸…</a>
 </h2>
