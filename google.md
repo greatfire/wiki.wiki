@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.geekgle.com/"
+                <!-- <td><a href="http://www.muzhiso.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
+<li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+    <li><a href="http://www.geekgle.com/schhp">http://www.geekgle.com/schhp</a></li>
     </ul>
