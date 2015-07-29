@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
+</h2>
+<p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
 </h2>
 <p>BBC国际媒体观察部从多国媒体的报道分析为何中国会成为阿富汗和平谈判的积极参与方。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>土耳其总统埃尔多安抵达中国访问，该国两个主要英文报章，分别以维吾尔族人问题和采购中国防空导弹为报道重点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_shanghai_murderer_death_sentence" target="bbc-mirror">上海宝山枪杀案凶手一审被判死刑</a>
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
-</h2>
-<p>六名内地人周一因飞机延误，与香港地勤产生肢体冲突，令七名地勤受伤。周三早上香港荃湾裁判法院提堂，六名内地人被控普通袭击，其中五名被告认罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
