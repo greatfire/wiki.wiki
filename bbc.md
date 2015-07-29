@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>国际特赦报告称，2014年哈马斯抓获以色列士兵戈尔丁后，有“足够证据”证明以色列在加沙采取的行动犯下战争罪行。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_indonesia_uighur_conviction" target="bbc-mirror">印尼法庭判涉恐维吾尔族男子监禁6年</a>
 </h2>
