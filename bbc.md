@@ -51,7 +51,7 @@
 </h2>
 <p>欧洲隧道公司表示，有超过2000名偷渡者不断冲击隧道，需要向英法两国政府索赔。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_israel_us_spy" target="bbc-mirror">美国释放关押30年的以色列间谍</a>
 </h2>
