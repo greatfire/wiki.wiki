@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="http://www.google13.com/webhp?hl=zh-CN"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
     </ul>
