@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国和土耳其将共同合作打击恐怖主义</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）到达北京的当天，土耳其总统埃尔多安在北京天安门广场向人民英雄纪念碑敬献了花圈。</p>
+<p>
+根据新华社的报道，在与中国周政府总理李克强举行会晤时埃尔多安表示，土方发展对华关系愿望强烈、目标明确，愿意进一步提升双边贸易投资合作水平。也欢迎中方扩大对土耳其基础设施建设、能源、信息通信、金融、航空、工程承包等领域投资与合作。</p>
+<p>
+李克强指出，中方高度重视发展中土务实合作。双方要用好两国副总理级政府间合作委员会机制，协调政治、经贸、人文等领域合作；中方愿将"一带一路"战略同土方"中间走廊"计划相衔接，加强铁路等基础设施建设、新能源、轻工、通信等产业合作，推动双边贸易均衡增长；拓展航空、航天、金融等新兴领域合作。希望土方为中方企业赴土投资提供便利和支持。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18616364/18615627" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18615627_404,00.jpg" alt="China Erdogan und Li Keqiang in Peking"></a>
+
+</div>
+<p>之后，他与习近平举行了会面。埃尔多安对习近平表示，目前，两国正在朝着建设性的方向前进，"这给双方的战略合作关系带来更多的动力和内涵。"</p>
+<p>
+习近平表示："我们一贯主张中国和土耳其在重大问题上应该彼此支持，双方也应该深化战略合作关系。"</p>
+<p>
+根据路透社，习近平与埃尔多安会晤结束后，中国外交部副部长张明向记者表示，中国愿意和土耳其加强执法安全合作。</p>
+<p>
+张明说，埃尔多安向习近平表示，土耳其认为"东突厥伊斯兰运动"（ETIM）是恐怖组织。土耳其不会允许任何人在土耳其领土做出伤害中国国家利益和安全的事情。</p>
+<p>
+埃尔多安表示，中国是国际社会的重要成员。土方愿加强同中方在重大国际和地区问题上的协调与合作。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6xG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：拐卖人口与洗脑教育</a>
 </h2>
 <p>
@@ -65,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
@@ -274,7 +305,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6km?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国13岁男孩欲前往叙利亚参加“圣战”</a>
 </h2>
@@ -684,50 +715,6 @@ rechts
 现在，又出现了新的猜测：该潜艇说不定是第一次世界大战遗物？</p>
 <p>
 整个事情蹊跷依旧。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G5hN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴尔干人到德国申请难民身份的真实原因</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）他们的期待将是什么结果？难道他们不知道，他们中大多数人要
-<a href="http://dw.com/zh/%E8%A2%AB%E5%BE%B7%E5%9B%BD%E9%81%A3%E8%BF%94%E7%9A%84%E9%9A%BE%E6%B0%91/a-17117350">重新被遣送回乡</a>吗？为什么还有很多人仍然一次又一次甚至反复地尝试？</p>
-<p>
-为此记者采访了来自巴尔干三个国家-科索沃、马其顿和阿尔巴尼亚的难民。尽管这些国家的情况是如此的不同，但是对于人们为什么要背井离乡的问题，他们的回答颇为相似。一位受访者对记者说："我想带全家人离开这里，因为德国的生活比这里好。在这里我们面临经济困境。像我这样的普通人找不到工作，一无所有。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18611493/18599489" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18599489_404,00.jpg" alt="Flüchtlinge Kosovo Balkan Deutschland Hamburg " title="为寻求更好生活大量巴尔干人背井离乡"></a>
-<p>为寻求更好生活大量巴尔干人背井离乡</p>
-</div> <p>
-<b>寻求更好的生活</b></p>
-<p>
-讲这番话的男人来自科索沃。他不愿透露其姓名，他的一位同乡也是如此。对于为什么要离开家乡的问题，他回答说："我们当然
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%A6%82%E6%BD%AE-%E5%BE%B7%E5%9B%BD%E6%84%BF%E6%9C%89%E6%9D%A1%E4%BB%B6%E6%8E%A5%E7%BA%B3/a-18572776">愿意来德国</a>，当然想寻求更好的生活、更好的工作，但不能再返回科索沃。科索沃的情况一直不好，从来就没好过！现在比以前更糟糕。人们找不到工作。即使有工作，也是要为5欧元干一整天。为了5欧元、10欧元每天要工作12小时、14小时甚至20小时。但是10欧元又能买到什么呢？ "</p>
-<p>
-经济危机尤其令巴尔干国家遭到重创。这里很多人生活极度贫困，觉得自己和家人没有未来。特别是这些国家的年轻人不相信政府打击腐败的承诺。2位来自阿尔巴尼亚的青年人说："我和其他人一样来到德国。抱有希望很重要，我就抱着希望。"</p>
-<p>
-他的一位同胞说："失业迫使所有人远走他乡，没有其他的原因。"</p>
-<p>
-<b>拒收经济难民</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18611493/18293506" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18293506_404,00.jpg" alt="Deutschland Asylbewerber aus dem Kosovo in Heidelberg" title="因德国拒收经济难民大多数偷渡者被遣返"></a>
-<p>因德国拒收经济难民大多数偷渡者被遣返</p>
-</div>
-<p>肯定还有其它原因，而且欧盟理事会已经再次谈及这些原因。在这些巴尔干国家，罗姆人尤其受到歧视。有报道称他们因被边缘化，常常受到暴力袭击以及几乎没有机会找到工作，特别是在阿尔巴尼亚和马其顿，离开家乡的大多数难民是罗姆人。例如这位罗姆族妇女就对记者表示："我们在德国寻求庇护不是给马其顿丢脸。丢脸的不是我们，而是马其顿政府本身。在家乡我们 10个人住一个房间，所以我们要离开。我们的孩子应该过上比这里的苦日子更好的生活。"</p>
-<p>
-但是，德国不会为出于经济原因
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%8E%B0%E6%9C%89%E8%BF%9163%E4%B8%87%E9%9A%BE%E6%B0%91/a-18251578">前来德国的难民</a>提供庇护，这几乎是无可争议的话题。然而大多数想离开其家乡前来德国寻求庇护者却不知道这一点。</p>
 
 </p>
 <p>
