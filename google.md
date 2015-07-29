@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://free123.cc/"
+                <!-- <td><a href="http://www.go2121.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
