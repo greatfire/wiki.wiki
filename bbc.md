@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
+</h2>
+<p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
@@ -29,9 +35,21 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">蔡英文称钓鱼台主权属台湾</a>
+</h2>
+<p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_appointment" target="bbc-mirror">港大学生闯入会议室抗议引争议</a>
 </h2>
 <p>香港大学委任副校长一事，校务委员会维持原本决定，几十名香港大学的学生闯进会议室抗议，混乱中其中一名委员跌倒在地，引起争议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150729_fooc_obama_bubble" target="bbc-mirror">记者来鸿：与奥巴马“泡泡”里共度一天</a>
+</h2>
+<p>总统出行，风声鹤唳草木皆兵。纽约随行奥巴马一天，我约略懂了他的苦衷：看得见人群、听不见人声，难怪盼着恢复自由。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hk_universuty" target="bbc-mirror">港大押后任命副校长 学生冲入会场抗议</a>
 </h2>
 <p>据在现场的BBC中文网记者表示，学生在当地时间晚9点半左右冲入校务委员会举行会议的会议室，并高喊“议会失效、同学自救“等口号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之婚姻是种交换?篇</a>
-</h2>
-<p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之“婚姻是种交换?篇”</a>
-</h2>
-<p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_obama_au_speech" target="bbc-mirror">奥巴马：非洲国家领袖必须“到期卸任”</a>
-</h2>
-<p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
