@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6m6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市坐过山车 沪指收盘涨幅逾3%</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周三，中国两市高开后小幅上冲，但随后震荡下行。沪指在收盘时涨幅3.44%，上涨126.17点，成交5574.91亿元。深成指报12823.07点，上涨506.29点，涨幅4.11%，成交5230.82亿元。</p>
+<p>
+不久前，中国股市刚刚遭遇重挫。本周一，沪指收盘时下跌345.35点，跌幅8.48%，创下近8年来最大单日跌幅。周二截止收盘，沪指报3663.00点，跌幅1.68%。上证指数上周五收盘时则下跌1.29%。</p>
+<p>
+周二股市收盘后，中国证券监管委员会新闻发言人张晓军通过微博表示，对于周一股市异常下跌，证监会已组织稽查执法力量，重点针对27日集中抛售股票等有关线索进场核查。证监会并未透露更多详情。</p>
+<p>
+新加坡IG Asia公司策略分析师Bernard Aw对彭博新闻社表示，中国政府誓言对周一股市大跌进行调查将能暂时将伤害减至最低。"此外，国家资金将继续向蓝筹股提供支持。"</p>
+<p>
+自六月中旬沪指暴跌后，证监会禁止上市公司控股股东和持股5%以上股东减持，警方更对违法短线交易行为展开打击。</p>
+
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6km?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国13岁男孩欲前往叙利亚参加“圣战”</a>
 </h2>
 <p>
@@ -792,77 +810,6 @@ rechts
 "因为作为企业融资和资产投资手段，股票在中国扮演的角色与美国和一些欧洲国家相比非常微弱。大约每两个美国人中就有一个人持有股票，而中国的比例是6%。杰克逊认为，在经历了跌宕起伏之后，股市会逐步发展成为企业筹集资本的所在。在这一点上，中国商业银行仍然扮演主导性角色，而影子银行则日益失去重要性。"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G5HM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沪指周一暴跌8个百分点</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)周一(7月27日)，上证综指以3725.56点收盘，下跌8.5%。其中大部分抛售行为都发生在收盘前一小时。</p>
-<p>
-中国股市的低迷也波及到了其他地区。英国、德国、法国的股市也出现了下跌行情。而在美国，期货行情也预示华尔街将经历黯淡的一天。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E5%9D%87gdp%E5%B0%86%E8%BE%BE1%E4%B8%87%E7%BE%8E%E5%85%83-%E7%BD%91%E6%B0%91%E5%90%84%E7%A7%8D%E4%B8%8D%E7%9B%B8%E4%BF%A1/a-18608536" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “人均GDP将达1万美元” 网民各种不相信</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国财政部副部长近日表示，到2020年，中国人均GDP将达到一万美元，中国将全面进入小康社会。在目前经济增长放缓、股市震荡下行的情况下，不少网民对此预测深表质疑。 (26.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BA%E4%BA%86%E6%95%91%E5%B8%82%E4%B8%AD%E5%9B%BD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18584903" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为了救市，中国付出高昂的代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在股市急跌中，中国政府出手救市，暂时遏制住股指跳水，但也为此付出高昂的代价。现在，中国需要更长时间来修复受损的改革信誉，以及因为国家重拳干预而受冲击的投资情绪。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-上海股市的此轮暴跌，也是八年以来的最大单日跌幅。2007年2月27日，上证指数曾经出现过单日8.8%的跌幅。分析人士指出，此轮暴跌的主要原因是卷商限制使用贷款来进行所谓的保证金交易。</p>
-<p>
-今年6月以来，中国当局已经采取了不少强硬措施，试图稳定市场。几星期来的股市下跌行情，已经导致大盘下挫30%，大约3.2万亿市值蒸发。而市场分析人士也怀疑当局的救市行为是否可以长期持续。</p>
-<p>
-中投证券的投资顾问徐晓宇认为，证券公司连续清查保证金交易是造成周一市场大量抛售的主要原因。他还指出，最近的宏观经济数据显示，经济复苏还需要一定的时间。</p>
-<p>
-在今年6月股市开始下跌之前，中国股市经历了一年多的牛市，达到了多年来的高点。与此同时，中国的经济却在减速。而在6月的第一轮暴跌行情之后，中国政府出台了强硬的措施，一度稳定住了市场情绪。当局安排国有资本救市，还出台规定禁止大股东抛售股票。许多企业也自发地在沪深两地交易市场停牌。咨询公司"环球通视"一名分析师认为，北京当局可能会再次感受到压力，采取救市措施为股市托底。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18609880/17516376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17516376_404,00.jpg" alt="Symbolbild China Industrie Produktion" title="今年6月中国工业利润比去年同期下滑0.3%"></a>
-<p>今年6月中国工业利润比去年同期下滑0.3%</p>
-</div> <p>
-中国股市周一的抛售、下跌行情，也波及到了整个东亚地区。受上周中国制造业不利数据的影响，市场上纷纷抛售铜等大宗商品，这导致亚洲股市本周纷纷开盘走低。周一，香港恒生指数下滑3.1%，日本日经225指数下跌1%，韩国股市则小幅下挫0.4%。不过，澳大利亚股市却以上涨0.4%收盘。</p>
-<p>
-就在上周，中国国家统计局发布数据称，今年6月中国工业利润比去年同期下滑0.3%，这也是该指标连续第二个月衰退。这也意味着中国经济距离复苏还需要一定的时间。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
