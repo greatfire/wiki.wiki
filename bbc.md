@@ -69,7 +69,7 @@
 </h2>
 <p>澳大利亚表示，联合国安理会支持成立国际刑事法庭，调查去年发生的马航ＭＨ17坠机案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_ana_turkey_china_mint" target="bbc-mirror">分析：“一带一路”上的“薄荷国家”土耳其</a>
 </h2>
