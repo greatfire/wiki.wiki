@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6tH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班领导人奥马尔传已于2年前死亡</a>
 </h2>
@@ -210,7 +210,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6km?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国13岁男孩欲前往叙利亚参加“圣战”</a>
 </h2>
