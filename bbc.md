@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>印度尼西亚雅加达北部的地区法院周三以同印尼的武装分子勾结为名判处一名来自中国的维吾尔族男子6年监禁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150729_press_uk_chinese_tourists" target="bbc-mirror">英媒：中国旅游消费给英国带来巨大利益</a>
 </h2>
