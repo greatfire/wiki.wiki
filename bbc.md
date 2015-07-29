@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>超过1000名科技专家、科学家、研究员共同撰写一封信，警告自动化武器可能带来的危险。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_china_turkey_erdogan" target="bbc-mirror">维族争端下土耳其总统埃尔多安开始访问中国</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taizhou_airport_close" target="bbc-mirror">深航客机纵火：台州机场暂时关闭</a>
 </h2>
