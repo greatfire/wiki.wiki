@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150729/cc29turkey/" target="nyt-mirror">土耳其打ISIS也打库尔德（英文）</a>
+</h2>
+<p>土耳其对库尔德人武装力量展开空袭，宣称库尔德分裂势力是国家安全威胁。美国担心这会妨碍打击ISIS的国际同盟。（中文网欢迎读者试译本文。）摘要：周二，土耳其总统宣称无法继续与库尔德武装分子两年来的停火协议。在打击ISIS的同时，土耳其还将打击库尔德武装。美国及其欧洲盟友担心土耳其两线作战会影响针对ISIS的统一战线。BAGHDAD — In the days after reaching an agreement with the United States to combat mayhem in Syria and Iraq, Turkey said it had vaulted itself...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150729/cc29smithsonian/" target="nyt-mirror">北美早期殖民者的秘密信仰？（英文）</a>
 </h2>
 <p>美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。（中文网欢迎读者试译本文。）                Shannon Jensen for The New York Times                2011年，在詹姆斯堡一所教堂遗迹的发掘工作。                摘要：美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。他们中有英国教会牧师，也有航海家，是北美欧洲殖民地的先驱。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。WASHINGT...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。（中文网欢迎读者试译本文。）                Laura McDermott for The New York Times                鲁伊·阿基拉·弗朗西斯科·马特苏奥是大批同性恋和跨性别天主徒中的一员，他们希望教皇9月访美是能面见教皇。                摘要：教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。很多人因为性取向原因而被自己的...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150729/cc29prexy/" target="nyt-mirror">奥巴马：没人能做一辈子总统（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150728/c28sino-chenzhonglin/" target="nyt-mirror">中国为什么设立“寻衅滋事罪”</a>
 </h2>
 <p>重庆大学法学教授陈忠林从大陆法系特点的角度分析了中国司法体系中“口袋罪”存在的原因，也指出，法律中“情绪化”条文的存在，让寻衅滋事罪名容易被滥用。自习近平2012年上台以来，中国共产党和国家新闻媒体一直反复强调“法治”这一概念，并坚持开展打击官员腐败运动，以此彰显党对在中国倡导法治的决心。但最近一些公民社会活动人士和律师被以“寻衅滋事”为名逮捕，这为强调法治的努力蒙上了一层阴影。之前这个罪名仅仅针对扰乱公共秩序，多涉及对人身财产的侵害。但2013年，最高法院和最高检察院公布司法解释，将此罪名的适用范围扩大到网络，可以此起诉在网络上发布并广泛传播假消息或谣言的人。“寻衅滋事”在中国法律界已被称为...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/technology/20150728/c28bits-google/" target="nyt-mirror">谷歌不再绑定Google Plus账号</a>
-</h2>
-<p>Google Plus上线以来活跃用户寥寥，获得了“鬼城”之称。谷歌决定把多项功能将从Google Plus上分离，用户无需注册Google Plus也能使用。很多Google Plus用户的账户都不会得到多少访问。现在，谷歌自己似乎也在表示，它将减少对这个社交网络的关注。周一，谷歌宣布，之前被整合到社交网络Google Plus中的一些功能，将被迁移到其他谷歌服务中。照片功能已经转移到了新推出的Google Photos中。位置共享功能则会迁移到谷歌聊天应用Hangouts中。用户在YouTube上发表评论也不再需要Google Plus账户了。这种做法长期以来备受争议，之前的政策让用户觉得...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
