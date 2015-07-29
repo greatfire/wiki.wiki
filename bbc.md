@@ -117,7 +117,7 @@
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_hongkong_airport_scuffle" target="bbc-mirror">五名中国大陆游客袭击香港机场地勤被判罪</a>
 </h2>
