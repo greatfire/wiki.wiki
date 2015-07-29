@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>有人说中国没有大师，但却常有各色大师成为舆论关注焦点，中国似乎是产生大师的沃土。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
 </h2>
