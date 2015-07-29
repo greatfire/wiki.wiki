@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
+</h2>
+<p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
 </h2>
 <p>土耳其总统埃尔多安抵达中国访问，该国两个主要英文报章，分别以维吾尔族人问题和采购中国防空导弹为报道重点。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>香港大学委任副校长一事，校务委员会维持原本决定，几十名香港大学的学生闯进会议室抗议，混乱中其中一名委员跌倒在地，引起争议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150729_fooc_obama_bubble" target="bbc-mirror">记者来鸿：与奥巴马“泡泡”里共度一天</a>
 </h2>
 <p>总统出行，风声鹤唳草木皆兵。纽约随行奥巴马一天，我约略懂了他的苦衷：看得见人群、听不见人声，难怪盼着恢复自由。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_eurotunnel_compensation" target="bbc-mirror">欧洲隧道：逾二千偷渡者冲击隧道</a>
 </h2>
 <p>欧洲隧道公司表示，有超过2000名偷渡者不断冲击隧道，需要向英法两国政府索赔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_israel_us_spy" target="bbc-mirror">美国释放关押30年的以色列间谍</a>
-</h2>
-<p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
