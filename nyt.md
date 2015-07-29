@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150729/c29chinamemo/" target="nyt-mirror">新疆问题在土耳其激起反华情绪</a>
+</h2>
+<p>虽然双边贸易在增长，但中国处理维吾尔族问题的做法却干扰了中国与土耳其的关系。土耳其示威者焚烧中国国旗，抗议中国禁止维族人封斋等被视为限制宗教自由的政策。北京——对很多中国人来说，本月来自土耳其的一些影像相当凶狠骇人。网上的视频以及在伊斯坦布尔拍摄的照片显示，土耳其和维吾尔族示威者在中国领事馆外焚烧了中国国旗；愤怒的人群狂躁地冲向韩国游客，似乎误以为他们是中国人；以维吾尔人为主的暴民砸烂了泰国领事馆的窗户，因为泰国违背当事人的意愿，将100多名维吾尔人遣返中国。中国人可能在疑惑，土耳其是否仍然是原来的那个土耳其——那个吸引了越来越多中国游客，同意从中国公司购买导弹防御系统，付钱让中国国有企业在该...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150729/cc29catholics/" target="nyt-mirror">天主教难容同性恋信徒？（英文）</a>
 </h2>
 <p>教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。（中文网欢迎读者试译本文。）                Laura McDermott for The New York Times                鲁伊·阿基拉·弗朗西斯科·马特苏奥是大批同性恋和跨性别天主徒中的一员，他们希望教皇9月访美是能面见教皇。                摘要：教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。很多人因为性取向原因而被自己的...</p>
@@ -141,12 +147,6 @@
 <p>阿富汗北部巴格兰省一个村庄的婚礼遭遇枪手袭击，至少20人死亡。据当地议员称，血案是地方武装首领寻仇所致。（中文网欢迎读者试译本文。）摘要：阿富汗北部巴格兰省一个村庄周日的婚礼上发生枪手袭击事件，至少20人死亡。婚礼当时有近500名宾客参加。据当地议员称，血案是地方武装首领寻仇所致。KABUL, Afghanistan — At least 20 people were killed at a large wedding party in northern Afghanistan when a group of gunmen opened fire on the gathering, the a...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150727/cc27netflix/" target="nyt-mirror">Netflix不放弃DVD（英文）</a>
-</h2>
-<p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
