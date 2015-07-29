@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6km?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国13岁男孩欲前往叙利亚参加“圣战”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据《南德意志报》本周三报道，上周五（7月24日）这名13岁的男孩在土耳其与叙利亚的边境地带被拦截了下来、带回了德国。据称，他是和一名女性亲戚一同上的路，这名亲戚想要嫁给"伊斯兰国"（IS）武装分子。</p>
+<p>
+报道称，凭借假护照，男孩顺利通过了多道边境安检。最终还是网络博客等暴露了他的行踪。</p>
+<p>
+据《法兰克福汇报》报道，这名男孩是在慕尼黑开始向极端势力靠拢的。一些照片上可以看到，男孩参与了"真宗教"协会的《古兰经》免费发放活动，该协会隶属于"谎言"（Lies）组织。</p>
+<p>
+<b>虚假的浪漫吸引少男少女</b></p>
+<p>
+自恐怖组织"伊斯兰国"的势力发展壮大以来，不断有西方的少男、少女做出极端的决定，走向"伊斯兰国"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18615548/17578970" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17578970_401,00.jpg" alt="Suchbilder Interpol Schülerinnen aus Österreich" title="奥地利女孩萨莫拉和萨比娜"></a>
+<p>奥地利女孩萨莫拉和萨比娜</p>
+</div> <p>
+在去年一名德国16岁少女秘密前往叙利亚一事爆出后，伦敦国王学院研究恐怖主义的专家布朗(Katherine Brown)对德国之声表示，"伊斯兰国"一方面可以提供一种政治上的乌托邦，其统治被虚假浪漫化，吸引了一些少男少女。另外，很多年轻人也出于冒险精神而远走他乡、投身"伊斯兰国"。</p>
+<p>
+然而，等待他们的是残酷的现实。曾有两名豆蔻年华的奥地利女孩萨莫拉和萨比娜，在2014年冒险通过土耳其前往叙利亚、参加"圣战"。据媒体报道，在"伊斯兰国"生活了一阵后，萨莫拉无法再忍受血流成河的残酷生活，想要回家，然而她逃跑未果。至今，两人仍然下落不明。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6cj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运：标志首亮相  赛场引争议</a>
 </h2>
 <p>
@@ -772,79 +801,6 @@ rechts
 <p>
 <p>
 (德国之声中文网)周一(7月27日)，上证综指以3725.56点收盘，下跌8.5%。其中大部分抛售行为都发生在收盘前一小时。</p>
-<p>
-中国股市的低迷也波及到了其他地区。英国、德国、法国的股市也出现了下跌行情。而在美国，期货行情也预示华尔街将经历黯淡的一天。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E5%9D%87gdp%E5%B0%86%E8%BE%BE1%E4%B8%87%E7%BE%8E%E5%85%83-%E7%BD%91%E6%B0%91%E5%90%84%E7%A7%8D%E4%B8%8D%E7%9B%B8%E4%BF%A1/a-18608536" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> “人均GDP将达1万美元” 网民各种不相信</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国财政部副部长近日表示，到2020年，中国人均GDP将达到一万美元，中国将全面进入小康社会。在目前经济增长放缓、股市震荡下行的情况下，不少网民对此预测深表质疑。 (26.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9A%B4%E8%B7%8C%E7%A5%B8%E9%A6%96%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%E5%AE%98%E6%96%B9%E6%B0%91%E9%97%B4%E8%8E%AB%E8%A1%B7%E4%B8%80%E6%98%AF/a-18589236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">暴跌祸首到底是谁？官方民间莫衷一是</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市近一个月来一泻千里，政府大力干预的同时，官方舆论公开指责股市地震的“罪魁祸首”。有关“恶意做空”股市的言论逐渐发酵，网民大呼这是在““贼喊捉贼”。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BA%E4%BA%86%E6%95%91%E5%B8%82%E4%B8%AD%E5%9B%BD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E7%9A%84%E4%BB%A3%E4%BB%B7/a-18584903" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为了救市，中国付出高昂的代价</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在股市急跌中，中国政府出手救市，暂时遏制住股指跳水，但也为此付出高昂的代价。现在，中国需要更长时间来修复受损的改革信誉，以及因为国家重拳干预而受冲击的投资情绪。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-上海股市的此轮暴跌，也是八年以来的最大单日跌幅。2007年2月27日，上证指数曾经出现过单日8.8%的跌幅。分析人士指出，此轮暴跌的主要原因是卷商限制使用贷款来进行所谓的保证金交易。</p>
-<p>
-今年6月以来，中国当局已经采取了不少强硬措施，试图稳定市场。几星期来的股市下跌行情，已经导致大盘下挫30%，大约3.2万亿市值蒸发。而市场分析人士也怀疑当局的救市行为是否可以长期持续。</p>
-<p>
-中投证券的投资顾问徐晓宇认为，证券公司连续清查保证金交易是造成周一市场大量抛售的主要原因。他还指出，最近的宏观经济数据显示，经济复苏还需要一定的时间。</p>
-<p>
-在今年6月股市开始下跌之前，中国股市经历了一年多的牛市，达到了多年来的高点。与此同时，中国的经济却在减速。而在6月的第一轮暴跌行情之后，中国政府出台了强硬的措施，一度稳定住了市场情绪。当局安排国有资本救市，还出台规定禁止大股东抛售股票。许多企业也自发地在沪深两地交易市场停牌。咨询公司"环球通视"一名分析师认为，北京当局可能会再次感受到压力，采取救市措施为股市托底。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18609880/17516376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17516376_404,00.jpg" alt="Symbolbild China Industrie Produktion" title="今年6月中国工业利润比去年同期下滑0.3%"></a>
-<p>今年6月中国工业利润比去年同期下滑0.3%</p>
-</div> <p>
-中国股市周一的抛售、下跌行情，也波及到了整个东亚地区。受上周中国制造业不利数据的影响，市场上纷纷抛售铜等大宗商品，这导致亚洲股市本周纷纷开盘走低。周一，香港恒生指数下滑3.1%，日本日经225指数下跌1%，韩国股市则小幅下挫0.4%。不过，澳大利亚股市却以上涨0.4%收盘。</p>
-<p>
-就在上周，中国国家统计局发布数据称，今年6月中国工业利润比去年同期下滑0.3%，这也是该指标连续第二个月衰退。这也意味着中国经济距离复苏还需要一定的时间。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G5HM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会称“国家队”不会退场</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)周一(7月27日)，上证综指以3725.56点收盘，下跌8.5%。其中大部分抛售行为都发生在收盘前一小时。对此，中国证监会于当天收盘后晚间表示，证监会将继续把稳定市场、稳定人心、防范系统性风险作为工作目标。中国证券金融公司没有退出，并将择机增持，继续发挥好稳定市场的职能。</p>
-<p>
-证监会新闻发言人张晓军周一在回答记者关于中国股市是否存在大户集中抛售股票，恶意做空的问题时表示，证监会不排除有这种可能。“正组织力量对有关线索进行核查，一经查实，将严厉惩处。”</p>
 <p>
 中国股市的低迷也波及到了其他地区。英国、德国、法国的股市也出现了下跌行情。而在美国，期货行情也预示华尔街将经历黯淡的一天。</p>
 
