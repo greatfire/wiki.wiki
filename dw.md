@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G6pA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国首次举办犹太奥林匹克运动会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）首场比赛开始前的成绩已颇为喜人。2015欧洲马加比运动会（European Maccabi Games），又称犹太奥林匹克运动会周二（7月28日）晚在柏林举行开幕式。全世界36个国家的代表团摇旗入场。最先入场的是来自以色列的运动员，最后是德国运动员组成的"黑红金"的海洋。</p>
+<p>
+奥林匹克体育场再次迎来了犹太运动员。该体育场是德国在1936年纳粹时期举办柏林奥运的场地。接下来的九天比赛里，运动员们将以竞技的形式庆祝这番"新常态"。柏林举行的马加比运动会是欧洲犹太奥林匹克运动会诞生以来规模最大的一场，有2300名运动员参加。</p>
+<p>
+德国总统出席了当晚的开幕式。他发表讲话说："马加比回家了。"他强调这场运动会对德国和世界犹太人的历史意义，"我认为，主办方选择在这里举办运动会意义重大。这个国家和这个城市现在能看到犹太运动会，让我感动不已。"</p>
+<p>
+世界犹太人大会主席劳德（Ronald Lauder）在之前奥林匹克体育场的一场纪念活动上已经将此次体育盛典称作"邪不胜正"的结果。他说："对那些认为这里不适合举办犹太运动会的人，我想说，正是这里，这个体育场里再合适不过了。"</p>
+<p>
+<b>犹太人和运动爱好者的节日</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18615820/18615191" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18615191_404,00.jpg" alt="Zuschauer bei der Eröffnung der Maccabi-Spiele in Berlin" title="从慕尼黑专程前来看比赛的Weissberg夫妇"></a>
+<p>从慕尼黑专程前来看比赛的Weissberg夫妇</p>
+</div>
+<p>开幕式现场的观众也能感受到这场运动会的历史意义。记者遇到一对从慕尼黑专程来看比赛的夫妇。妻子Leslie Weissberg认为，发生犹太人大屠杀后，他们能在这里作出这翻表态，很重要。她的丈夫点头说："能在这里举行这场比赛真是太棒了，我也很高兴能在现场见证这一切。"</p>
+<p>
+有专门为犹太运动员举办的运动会，让16岁的Monika也很欣喜。她和祖父一起来观看了开幕式。在这位20年前从乌克兰流亡出来的老人看来，这是二战以来德国举办的最重要的活动。</p>
+<p>
+对"德国马加比"主席迈耶（Alon Meyer）而言，柏林举办马加比运动会开启了新的纪元。拥有365名运动员的德国代表团是这次运动会中最大的代表团，在所有竞技项目里都能看到德国运动员的身影。"我看到，年轻一代有一种对德国犹太人的新认知。从原来的固闭自封转变成现代全新的德国犹太生活，" 激动的迈耶声音有些颤抖。为使马加比得以在柏林举办，他和协会的志愿者完成了大量翻译工作。迈耶的父母和祖父母在纳粹时期逃往巴勒斯坦，现在他要向全世界展示，这个曾经的凶手之国发生了怎样的改变。他对观众和运动员说："这个国家现在特别重视融合和宽容。"</p>
+<p>
+<b>马加比的德国渊源</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18615820/18615085" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18615085_404,00.jpg" alt="Berlin - Makkabi Spiele 2015 Eröffnung" title="以色列运动员最先入场"></a>
+<p>以色列运动员最先入场</p>
+</div>
+<p>高克提出的"马加比回家"的说法受到许多犹太体育运动活动人士的赞同。112年前，马加比运动的前身在柏林成立。它植根于19世纪末的犹太复国主义运动。其创始人诺尔道（Max Nordau）想通过"健壮的犹太人"向世界说明，认为犹太人头脑发达、四肢无力的观点是错误的。</p>
+<p>
+另外，犹太复国主义者也考虑到，身强体壮的年轻人可以为建立新以色列国派上用场。</p>
+<p>
+欧洲马加比运动会于1929年在捷克首都布拉格首次举办。1979年以来，每四年举办一次。上一次约有2000名运动员在罗马参加比赛。两年后，世界马加比运动会将再次在以色列举办。届时，会有约9000名运动员到场。</p>
+<p>
+8月5日前，运动员将在19个比赛项目中角逐166枚奖牌。观众可免费观看比赛，但是要经过严格的安检才可入场。最多有600名警察在比赛现场保障犹太运动员的安全。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G6m6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市坐过山车 沪指收盘涨幅逾3%</a>
 </h2>
 <p>
@@ -726,90 +776,6 @@ rechts
 德国之声：您对仲裁法庭的判决结果对菲律宾有利抱有多大的信心？</p>
 <p>
 卡皮奥：如果法庭允许中国九段线的说法成立，那就意味着联合国海洋法公约在至关重要的南中国海不适用。全球一半的海运贸易需要经过这里，如果海洋法公约对其不适用，就会令人严重怀疑海洋法公约能否解决我们这个星球上其他海域与此相似的争端。这将是海洋法公约覆灭的开始。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G5Ki?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国在市场和计划间摇摆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中共高层即将在北戴河召开会议，为第13个五年计划设定基调。德国《世界报》（Die Welt）驻华记者前往当地，感受到不同寻常的紧张气氛。</p>
-<p>
-"外国人必须将护照交给官员扫描。从北京抵达这个度假地的两小时高铁旅程也如同过刀山一般艰险。旅客在火车站就要被四次查验证件，打车去海边宾馆的时候还要第五次出示。</p>
-<p>
-管控无所不在。7月初武装海岸警卫船就在海湾下锚，组成一个半圆状包围圈，以防范来自海上的侵袭。当地人表示，在腹地山丘上还加强了防空力量。而此时'首长们'还根本没到。传统上，他们都在8月初才来这里进行年度闭门游泳会议。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%94%9F%E5%8D%B1%E6%9C%BA%E4%B9%9F%E5%B0%86%E7%A5%B8%E5%8F%8A%E4%B8%96%E7%95%8C/a-18606331" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国发生危机也将祸及世界</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五的德语媒体关注了中国的宏观经济形势以及朝鲜半岛的危局。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E6%97%A5%E7%9B%8A%E8%87%AA%E5%A4%A7/a-18586073" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京政府日益自大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国经济部长加布里尔访问中国期间，北京新近制定的《国家安全法》也成为德语媒体报道的重要话题。许多人认为，这部法律体现出中国领导人强烈的控制欲。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%AC%E5%AE%89%E9%83%A8%E5%BC%BA%E5%8A%9B%E4%BB%8B%E5%85%A5%E8%82%A1%E5%B8%82-%E6%9E%AA%E6%9D%86%E5%AD%90%E9%87%8C%E9%9D%A2%E5%87%BA%E8%AF%81%E5%88%B8/a-18575502" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">公安部强力介入股市 枪杆子里面出证券？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对股市几周来急速下跌，“国家队”出场“救市”收效甚微的现状，中国政府开动“国家机器”，对股市内的投资行为强行管制。经济学者认为，政府的这种做法没有法律依据。网络舆论也对公安部管金融的做法纷纷提出质疑。 (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E5%88%B6%E9%80%A0%E6%B3%A1%E6%B2%AB%E8%82%A1%E5%B8%82%E5%B4%A9%E7%9B%98%E5%92%8E%E7%94%B1%E8%87%AA%E5%8F%96/a-18566686" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：北京政府制造泡沫　股市崩盘咎由自取</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>近一年来，中国股市的跌宕起伏犹如过山车，而最近半个多月来的发展则更像是“自由落体”。德语媒体认为，北京挽救股市的努力迄今为止成效不彰，而追根溯源，中国政府才是股市泡沫的始作俑者。 (07.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E5%91%8A%E6%80%A5-%E5%88%B8%E5%95%86%E5%87%BA%E6%89%8B%E6%95%91%E5%B8%82-%E8%AF%81%E7%9B%91%E4%BC%9A%E6%9A%82%E7%BC%93ipo/a-18561225" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市告急 券商出手“救市” 证监会暂缓IPO</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市持续下跌几近崩盘，央行和证监会连续出手“维稳”成效不彰。周六，21家券商和23家公募基金分别发表“救市计划”。证监会也宣布暂缓IPO发行。尽管如此，已经遭受重挫的市场信心是否就此恢复，仍有待观察。 (04.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>文章作者指出，今年的北戴河将成为习近平的舞台，而第13个五年计划也将是习近平治下的第一份五年计划。习近平提出，在2021年之前让中国成为在世界拥有话语权、军事强大的地区大国，民众达到中等富裕水平。到2049年，中国将在所有领域都崛起成为一个发达的全球强国。<br>
-"这些听起来非常雄心勃勃。但是中国内部的忧虑却与日俱增，担心在这位专注意识形态的总书记领导下，社会主义计划经济者和国企捍卫者可能再次获得更多影响力。</p>
-<p>
-……最关键的问题是：中共希望更多计划还是更多市场？1954年以来，中国首次在宣扬五年计划时将重点放在国外。国企和各部委希望削减庞大的工业产能过剩，并更希望将这些经济力转移到丝路一带的发展中国家去。"<br>
-《世界报》记者表示，中国国内也不乏支持推进改革的声音。中国国家行政管理学院教授汪玉凯就指出，类似文革、大跃进等严重错误都是在国家在意识形态上"左倾"的后果。<br>
-"人民共和国现在带着紧张的心情等待着这场权力和市场政治的海滨大戏上演。如果媒体开始报道，一小群官员如同每年那样接见为国家作出贡献的一些民众代表。那么最晚到这个时候，全中国都会知道，北京领导层也去游泳了-带着新一份五年计划。"<br><b>股市"维稳"是对是错？</b></p>
-<p>
-瑞士《新苏黎世报》（Neue Zürcher Zeitung）周一（7月27日）发表文章，引述知名咨询公司环球通视（IHS Global Insight）中国问题专家、经济学家布莱恩·杰克逊（Brian Jackson）的观点，探讨中国领导人对于稳定的重视及其改革意愿。<br>
-"正如其他许多经济学家一样，杰克逊也提出了这样的问题：中国政府对于股票市场的干预是否意味着脱离了计划中的经济改革。北京掌权者在2013年年底的三中全会上曾满口应承，今后市场将扮演更为重要的角色。但是，为了稳定股票市场而拿出紧张仓猝、有些甚至是毫无章法的应对措施之时，这些（改革）计划很快就被抛诸脑后。最为关键的一项措施是，大约一半股票停牌。杰克逊表示，这就是干脆冻结了市场。显然中国掌权者对于市场力量的信任是极其有限的。"<br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18610088/18570174" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18570174_404,00.jpg" alt="Symbolbild Börse Schanghai" title="上海股市这段时间来成为热门新闻话题"></a>
-<p>上海股市这段时间来成为热门新闻话题</p>
-</div>
-<p>尽管如此，杰克逊并不否认中国政府确实具有实施经济改革的意愿，并以中国对外资开放部分市场领域，以及此前被国企主导的银行领域逐步向民间资本开放为例。此外，杰克逊认为，股市动荡对于中国整体经济不会产生影响。<br>
-"因为作为企业融资和资产投资手段，股票在中国扮演的角色与美国和一些欧洲国家相比非常微弱。大约每两个美国人中就有一个人持有股票，而中国的比例是6%。杰克逊认为，在经历了跌宕起伏之后，股市会逐步发展成为企业筹集资本的所在。在这一点上，中国商业银行仍然扮演主导性角色，而影子银行则日益失去重要性。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
