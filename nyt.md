@@ -32,7 +32,7 @@
 </h2>
 <p>美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。（中文网欢迎读者试译本文。）                Shannon Jensen for The New York Times                2011年，在詹姆斯堡一所教堂遗迹的发掘工作。                摘要：美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。他们中有英国教会牧师，也有航海家，是北美欧洲殖民地的先驱。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。WASHINGT...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150729/c29chinamemo/" target="nyt-mirror">新疆问题在土耳其激起反华情绪</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>结束出访非洲之行的前夕，奥巴马公开批评非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化，非洲需要新鲜血液。（中文网欢迎读者试译本文。）摘要：结束出访非洲之行的前夕，奥巴马在公开演讲中批评了非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化；非洲需要新鲜血液。他还用自己举例，说，“我如果再竞选一次，我想我还能赢......但法律就是法律。”ADDIS ABABA, Ethiopia — President Obama confronted the power structures of Africa on Tuesday and called for long-...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150729/cc29birthtourism/" target="nyt-mirror">一位中国准妈妈的洛杉矶遣返经历</a>
 </h2>
