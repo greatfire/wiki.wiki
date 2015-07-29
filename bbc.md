@@ -81,7 +81,7 @@
 </h2>
 <p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
