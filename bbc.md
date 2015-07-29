@@ -27,7 +27,7 @@
 </h2>
 <p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>有人说中国没有大师，但却常有各色大师成为舆论关注焦点，中国似乎是产生大师的沃土。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>香港大学委任副校长一事，校务委员会维持原本决定，几十名香港大学的学生闯进会议室抗议，混乱中其中一名委员跌倒在地，引起争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150729_fooc_obama_bubble" target="bbc-mirror">记者来鸿：与奥巴马“泡泡”里共度一天</a>
 </h2>
 <p>总统出行，风声鹤唳草木皆兵。纽约随行奥巴马一天，我约略懂了他的苦衷：看得见人群、听不见人声，难怪盼着恢复自由。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
