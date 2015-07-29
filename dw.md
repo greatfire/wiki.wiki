@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6xG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：拐卖人口与洗脑教育</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
@@ -158,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6tH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班领导人奥马尔传已于2年前死亡</a>
 </h2>
@@ -287,7 +287,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6m6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市坐过山车 沪指收盘涨幅逾3%</a>
 </h2>
