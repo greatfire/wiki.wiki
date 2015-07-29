@@ -93,7 +93,7 @@
 </h2>
 <p>美国纽约州宣布投资40亿美元，用于重修老旧但是繁忙的拉瓜地亚机场，未来营运量将可以增加一倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hongkong_media_google_hangout" target="bbc-mirror">观点：香港传媒来去何从？</a>
 </h2>
