@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_turkey_kurds" target="bbc-mirror">埃尔多安：库尔德和平进程无法继续</a>
+</h2>
+<p>土耳其总统埃尔多安说，土耳其不再可能同那些威胁国家安全的人继续和平进程。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
 </h2>
 <p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_taiwan_waterpark_accident" target="bbc-mirror">台湾八仙乐园尘爆一个月后仍有147人病危　</a>
 </h2>
 <p>台湾新北市八仙乐园造成近500人烧烫伤的粉尘爆炸事故，发生至今一个月。目前已有9人罹难，329人住院，其中加护病房有195人，病危147人。政府与医护人员持续投入救助。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_gaddafi_sentenced" target="bbc-mirror">利比亚法庭判处前领导人卡扎菲次子死刑</a>
-</h2>
-<p>利比亚法庭以2011年该国革命期间犯下战争罪行的罪名，判处前领导人卡扎菲次子与另外8人死刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
