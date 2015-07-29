@@ -21,13 +21,13 @@
 </h2>
 <p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
 </h2>
 <p>国际特赦报告称，2014年哈马斯抓获以色列士兵戈尔丁后，有“足够证据”证明以色列在加沙采取的行动犯下战争罪行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_indonesia_uighur_conviction" target="bbc-mirror">印尼法庭判涉恐维吾尔族男子监禁6年</a>
 </h2>
