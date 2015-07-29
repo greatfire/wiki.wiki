@@ -81,7 +81,7 @@
 </h2>
 <p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
 </h2>
