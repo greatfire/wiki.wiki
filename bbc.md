@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
+</h2>
+<p>曾经受到台湾总统马英九、现任国民党主席朱立伦重用的许志坚因为涉嫌收受贿赂，被司法单位约谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_cn_leaders_position" target="bbc-mirror">中共推出领导干部下岗新规定引发网友热议</a>
+</h2>
+<p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
 </h2>
 <p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>独特地缘影响着土耳其的战略判断，摇摆不定的形象一方面让人很难看清这个国家的身份，另一方面却有望成为土耳其的优势。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_shanghai_murderer_death_sentence" target="bbc-mirror">上海宝山枪杀案凶手一审被判死刑</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>六名内地人周一因飞机延误，与香港地勤产生肢体冲突，令七名地勤受伤。周三早上香港荃湾裁判法院提堂，六名内地人被控普通袭击，其中五名被告认罪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/07/150729_ai_arms_race_warning" target="bbc-mirror">杀人机器人？科学家担忧人工智能军备竞赛</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
 </h2>
 <p>中国济南首次直播电视问政节目，被BBC Monitoring记者认为督促执政透明化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_virgin_crash_investigation" target="bbc-mirror">维珍太空船空难调查指出设计缺陷</a>
-</h2>
-<p>调查空难的美国国家运输安全局得出结论，飞船设计者没能防止可能人为失误所产生影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150728_eurotunnel_compensation" target="bbc-mirror">欧洲隧道：逾二千偷渡者冲击隧道</a>
-</h2>
-<p>欧洲隧道公司表示，有超过2000名偷渡者不断冲击隧道，需要向英法两国政府索赔。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
