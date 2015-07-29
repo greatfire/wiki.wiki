@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6qZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港大副校长任命再起波澜 多方要求捍卫学术自由</a>
 </h2>
@@ -239,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6cj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运：标志首亮相  赛场引争议</a>
 </h2>
