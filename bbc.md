@@ -33,7 +33,7 @@
 </h2>
 <p>印度尼西亚雅加达北部的地区法院周三以同印尼的武装分子勾结为名判处一名来自中国的维吾尔族男子6年监禁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150729_press_uk_chinese_tourists" target="bbc-mirror">英媒：中国旅游消费给英国带来巨大利益</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
 </h2>
