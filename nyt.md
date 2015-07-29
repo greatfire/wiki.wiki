@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="http://d2604drpscmt9p.cloudfront.net/business/20150729/c29kimchi/" target="nyt-mirror">中国贸易规则冲击韩国泡菜文化</a>
+</h2>
+<p>韩国泡菜对华出口额近年来一落千丈，廉价的中国泡菜却大量销往韩国市场，威胁当地生产者。随着一份新的双边贸易协定的签署，韩国人盼望中国市场再度对泡菜开放。                Jean chung for The New York Times                在2014年“泡菜制作与分享节”期间，2300名来自韩国养乐多公司的志愿者在首尔市政厅制作泡菜，使用了12万棵卷心菜。                                    Jean chung for The New York Times                    朴素子店里的韩国泡菜。她...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150729/cc29smithsonian/" target="nyt-mirror">北美早期殖民者的秘密信仰？（英文）</a>
 </h2>
 <p>美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。（中文网欢迎读者试译本文。）                Shannon Jensen for The New York Times                2011年，在詹姆斯堡一所教堂遗迹的发掘工作。                摘要：美国学者在詹姆斯堡遗址发掘并鉴定了四具早期殖民地时代欧洲移民领袖的骸骨。他们中有英国教会牧师，也有航海家，是北美欧洲殖民地的先驱。随葬物品中还发现了天主教器物，似乎这些早期殖民者曾秘密信仰天主教。WASHINGT...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/opinion/20150728/c28millet/" target="nyt-mirror">救救非洲象</a>
 </h2>
 <p>学界近年来已对非洲象包括两个独立物种达成共识。这可能促使中美这两个最大经济体，同时也是最大的象牙消费国改变象牙贸易政策。两百多万年前，猛犸象和亚洲象在进化的路途上分道扬镳——根据DNA的研究，差不多在同一时期，它们在非洲体型笨重的亲戚也是如此。非洲象长期被认为是一个单一物种，但现在，大量重要的遗传学研究证明，它们实际上是两个物种。只要仔细看看“森林”象和“草原”象，你就知道它们属于不同物种。但是在2010年前，大家都还没有遗传证据来加以证明。森林象的体形小得多，重量只有草原象的一半，在非洲中部和西部的热带雨林里生活；它们的耳朵更圆，象牙更直。而草原象的耳朵更像三角形，象牙更粗更弯，它们分布在这...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150728/cc28terror/" target="nyt-mirror">美国反恐策略调整（英文）</a>
-</h2>
-<p>伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。（中文网欢迎读者试译本文。）摘要：伊斯兰国不断煽动美国人搞恐怖袭击，FBI的反恐策略也相应调整，从放长线钓大鱼到兵贵神速，只要发现与ISIS有关的嫌疑人，立即逮捕。WASHINGTON — In the immediate aftermath of Sept. 11, 2001, Justice Department officials, concerned that another attack was imminent, swiftly arrested man...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
