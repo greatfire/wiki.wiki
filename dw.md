@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6xG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：拐卖人口与洗脑教育</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
