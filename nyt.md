@@ -32,7 +32,7 @@
 </h2>
 <p>土耳其对库尔德人武装力量展开空袭，宣称库尔德分裂势力是国家安全威胁。美国担心这会妨碍打击ISIS的国际同盟。（中文网欢迎读者试译本文。）摘要：周二，土耳其总统宣称无法继续与库尔德武装分子两年来的停火协议。在打击ISIS的同时，土耳其还将打击库尔德武装。美国及其欧洲盟友担心土耳其两线作战会影响针对ISIS的统一战线。BAGHDAD — In the days after reaching an agreement with the United States to combat mayhem in Syria and Iraq, Turkey said it had vaulted itself...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150729/cc29smithsonian/" target="nyt-mirror">北美早期殖民者的秘密信仰？（英文）</a>
 </h2>
@@ -56,13 +56,13 @@
 </h2>
 <p>结束出访非洲之行的前夕，奥巴马公开批评非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化，非洲需要新鲜血液。（中文网欢迎读者试译本文。）摘要：结束出访非洲之行的前夕，奥巴马在公开演讲中批评了非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化；非洲需要新鲜血液。他还用自己举例，说，“我如果再竞选一次，我想我还能赢......但法律就是法律。”ADDIS ABABA, Ethiopia — President Obama confronted the power structures of Africa on Tuesday and called for long-...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/china/20150729/cc29birthtourism/" target="nyt-mirror">一位中国准妈妈的洛杉矶遣返经历</a>
 </h2>
 <p>当怀孕31周的上海白领马翼在订好了洛杉矶的医院和公寓，满怀希望在美国生下二胎的时候，她没有想到等来的却是因涉嫌签证欺诈被遣返和五年不得入境美国的遭遇。北京——6月5日下午，当洛杉矶国际机场那位中年海关官员在马翼的护照上盖上入境章的时候，她深深地舒了一口气。租好的车已在机场停车场，租期三个月的公寓正等待她入住。家在上海的她想要生个美国宝宝，这时已怀孕31周，三天后她将在美国进行第一次产检。但就在提取了行李之后，马翼一家四口遭遇了一次抽查。一位中年华裔官员叫住了他们，询问他们此行的目的。“我告诉他我是来生宝宝的，”36岁的马翼后来说。她跟官员解释说她3月份以“旅游”为由拿到签证时，还没决定去美国生...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150729/c29chinastocks/" target="nyt-mirror">中国股市持续震荡，政府重申不放弃救市</a>
 </h2>
