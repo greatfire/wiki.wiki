@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其总统埃尔多安抵达中国访问，该国两个主要英文报章，分别以维吾尔族人问题和采购中国防空导弹为报道重点。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>土耳其总统埃尔多安开始访问中国，这次国事访问是在两国因维吾尔族问题而关系转差的背景下进行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
 </h2>
