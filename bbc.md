@@ -33,7 +33,7 @@
 </h2>
 <p>香港大学委任副校长一事，校务委员会维持原本决定，几十名香港大学的学生闯进会议室抗议，混乱中其中一名委员跌倒在地，引起争议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
