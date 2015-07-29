@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其总统埃尔多安说，土耳其不再可能同那些威胁国家安全的人继续和平进程。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_debate_news" target="bbc-mirror">中国电视直播问政节目引发英媒关注</a>
 </h2>
