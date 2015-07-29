@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wow.com/"
+                <!-- <td><a href="http://www.kuaiso.hk/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://guog.org/">http://guog.org/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
     </ul>
