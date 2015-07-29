@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3e575lz8o6fco.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dj9md441h7qvb.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,38 @@
                 <td></td>
                 
         
-        <td><a href="https://d3e575lz8o6fco.cloudfront.net">https://d3e575lz8o6fco.cloudfront.net</a><br/><a href="https://d3i6e2bv2phnf3.cloudfront.net">https://d3i6e2bv2phnf3.cloudfront.net</a><br/><a href="https://dj9md441h7qvb.cloudfront.net">https://dj9md441h7qvb.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dj9md441h7qvb.cloudfront.net">https://dj9md441h7qvb.cloudfront.net</a><br/><a href="https://d3e575lz8o6fco.cloudfront.net">https://d3e575lz8o6fco.cloudfront.net</a><br/><a href="https://d3i6e2bv2phnf3.cloudfront.net">https://d3i6e2bv2phnf3.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E5%8A%A8%E5%90%91%EF%BD%9C%E5%8D%97%E6%A1%A5%EF%BC%9A%E6%8A%8A%E8%82%A1%E5%B8%82%E5%8A%9E%E6%88%90%E4%B8%80%E6%9C%AC%E6%AD%A3%E7%BB%8F%E7%9A%84%E5%9B%BD%E5%AE%B6%E5%A4%A7%E8%B5%8C%E5%9C%BA/" target="cdt-mirror">动向｜南桥：把股市办成一本正经的国家大赌场</a>
+</h2>
+<p><div><img src="http://chinadigitaltimes.net/chinese/files/2015/07/8E39F80F-47F8-4984-A27C-711762929416_w640_r1_s.jpg" alt="在武汉的证券交易市场，股民们看着电脑屏幕上的股市行情。" width="549" height="309"><p>在武汉的证券交易市场，股民们看着电脑屏幕上的股市行情。</p></div>
+<p>股市在上海的终结和恢复</p>
+<p>股市是欧洲人的发明。早在十三世纪，威尼斯的银行家就开始买卖政府债券，随后比萨、热内亚、佛罗伦萨等城邦的银行家也开始买卖政府债券，开今日股市之先河。他们之所以能这样做，因为中世纪的这些意大利城邦是独立的共和体制的城市国家，政府权力掌握在一群有影响的市民手里。现在西方国家的”公民”一词，就是指当年这种城市国家的自由的”市民”。</p>
+<p>从其发源可以看出，西方股市是自由市民之间的交易。具有今日股票形态的第一支股票，据说是１６０２年荷兰东印度公司股票。１７７３年，英国伦敦股票交易所在乔纳森咖啡馆成立。１７９０年，美国成立了费城证券交易所，１７９２年，２４个证券交易人在纽约签订了一项协议，后来演变为世界上最大的纽约证券交易所。</p>
+<p>股市的最主要功能是为生产筹措资金，上市公司能籍出售股票迅速筹集资金投入生产或建设项目，所以股市成为经济活动的一个活力指标，也是整个社会状态的指标。</p>
+<p>这些都是老生常谈，妇孺皆知，如今中国菜市场上一边卖菜一边炒股的大妈都能说得比这些原理更深更具体。但是我们常常忘了，股市在中国本是”山寨”，有过一波三折的遭遇。1949年解放军进入上海后，陈毅担任上海市长，他后来为人称道多年的一个功绩，就是用霹雳手段取缔了当时的上海证券交易所，从此中国无股市。股市和股票，在我们这一代人所受的教育中，是资本主义的邪恶产物，是专门逼迫人”跳黄浦”的妖魔。文革后，改革开放慢慢地改变了人们的固有观念，走出国门的人看到西方人发明的股市并没有造成大量的投河跳楼上吊，股市并不可怕。文革后新的共产党领袖们接受了股市这个idea，仍然以上海开头，在中国恢复了股市。</p>
+<p>股市投资与赌场下注</p>
+<p>股市是为筹集资金而诞生的，但是股票一经在股市上诞生，就以独立的商品形式而存在，似乎有了自己的生命力。表面上看，在股市上买卖的人只有两种，一种是赚了钱的，另一种是亏了钱的。大家都不谈股市上的股票和实体经济之间的联系，可是从股票的本质来看，股市上的买卖者分成两种，一种人是把股票看成实体经济的抽象物，是实体经济的证明文件，即”证券”的原意，他们是理性的，始终没有忘记，实体经济状态好，股价就会合理上涨，他们自然倾向于成为长期投资者，等着实体经济的成绩在他们手中的股票价格上反映出来；另一种人把股票视为机会的象征，那是冥冥之中的宿命说轮到他今天要发财了，只要买卖的动作时机恰到好处。这种人必定倾向于短期交易，于是有了中国人非常形象的说法，”炒”。</p>
+<p>对于炒股的人来说，时机决定胜负，股市和赌场是没有区别的。原本为筹资而设立的股市”异化”了，异化的原因是这第二种参与者不再是以投资者的心理来买股票，而是以赌徒的心理来下注。</p>
+<p>在美国的中国人多少接触过美国为数不多的一些赌场，有了比较就知道，中国人好赌。在美国，只要有赌场的地方，就少不了中国人的身影。美国人把赌场都设在莫名其妙的地方，不是沙漠里的拉斯维加斯，就是密西西比河上的赌船，或者是偏远的印第安保留地，不管是什么地方，都会有大巴把一车一车的中国同胞拉来一试手气。</p>
+<p>赌场的主人都是人类贪婪心理学的专家，他们营造发财的气氛，在他们设计的赌法规则中，庄家的赢面只比赌客高一个百分点，但是他们知道这就够了，大多数人都会输光了才离开赌场。在我所接触的人中，我问过每一个到赌场试过的人，还没有遇到一个最终赢了钱的。</p>
+<p>中国人相信，帝王将相宁有种乎，别人轮到了的事情，我也一定能轮得到。所以，赌场刻意渲染的赢钱榜样，对中国人特别有效。这种心理，也表现在中国股市的炒股者身上。明明知道”股市有风险”，冲进去的劲头仍然如飞蛾扑火，中国股市就表现出怎么看怎么像赌场的景象。中国人本来就是干什么都一窝蜂，炒股也是这样。</p>
+<p>中国政府需要”牛市”</p>
+<p>国人还有一个特点，一方面有极深的不安全感，中国人储蓄率之高，是美国人怎么也想不通的，收入再低也要存一点钱，因为万一有点病灾，只能靠自己；另一方面，虽然不信任政府的公信力和道德心，却相信政府想要做什么总是能做到的。这是弱者的特点，倾向于相信强者的力量。</p>
+<p>欧美国家的股市，是自由经济的产物，本质上是民间投资者自由交易的市场，和政府权力是没有关系的。政府只是维持法律秩序的裁判员，裁判员不能暗地里插手偏袒任何一方。在经济过热或者萧条的时候，欧美政府除了间接的金融政策和财政政策以外，用其他手段来影响股市都是一种忌讳。</p>
+<p>但是中国不一样。现在的中国，执政党自己内心里明白，执政合法性危机太重了，它能不能继续攥住这个国家不放手，很大程度上需要国家处于较好的经济状态，来告诉老百姓，”面包会有的，牛奶会有的，一切都会有的”。有那么几年，城镇化和房地产是执政党向老百姓证明它伟光正的证据。如今城镇化的连带问题一个个地浮现，房地产开始从顶峰滑落，执政党需要一块方寸之地来站稳脚跟。股市作为一种资金平台，又作为经济和社会状态的第一指标，越是在经济有种种问题的时候，中国政府越需要牛市。</p>
+<p>最近的牛市就是这样在政府的动员下产生的，官媒毫不忌讳，称之为”改革牛”、”政策牛”。尽管一众经济学家都警告，这轮牛市十分诡异，和实体经济的状况完全不般配，这轮牛市是泡沫。但是又有更强的声音，以人民日报为首，告诉民众真正的牛市刚刚开头，发财的机会是机不可失时不再来。不知有多少人把多年的积蓄拿了出来，再配以融资杠杆，等于向政府鼓励的银行借钱炒股，一厢情愿地希望政府会把牛市维持下去。脱贫致富、一夕暴富，就在此一搏。六月末发生股市暴跌，政府恰在此时宣布降息降准，政府托市的信息十分明确。媒体谈及股市，使用的词句好似战争语言，政府就是战争中牛市的一方。它在告诉股民，如果你相信政府强大，你就该相信牛市还在后面。</p>
+<p>这不是正常的股市，这是政府一本正经办的国家大赌场。</p>
+<p>来源：《动向》杂志2015年7月号</p>
+<hr><p><small>© 你懂的 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/07/%E5%8A%A8%E5%90%91%EF%BD%9C%E5%8D%97%E6%A1%A5%EF%BC%9A%E6%8A%8A%E8%82%A1%E5%B8%82%E5%8A%9E%E6%88%90%E4%B8%80%E6%9C%AC%E6%AD%A3%E7%BB%8F%E7%9A%84%E5%9B%BD%E5%AE%B6%E5%A4%A7%E8%B5%8C%E5%9C%BA/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82/?category=18271" rel="tag">中国股市</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82/?category=18271" rel="tag">股市</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C/?category=18271" rel="tag">股市暴跌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82%E6%B3%A1%E6%B2%AB/?category=18271" rel="tag">股市泡沫</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%B1%A1%E8%A1%80%E9%87%8C%E9%83%BD%E8%83%BD%E6%A6%A8%E5%87%BA%E6%84%9F%E5%8A%A8%E6%9D%A5/" target="cdt-mirror">【网络民议】污血里都能榨出感动来</a>
 </h2>
 <p><p>7月28日，燕赵都市报一篇旧报道<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91-%E9%83%9C%E8%89%B3%E6%95%8F%EF%BC%9A%E8%A2%AB%E6%8B%90%E5%A5%B3%E6%88%90%E4%B8%BA%E5%B1%B1%E6%9D%91%E5%A5%B3%E6%95%99%E5%B8%88/" target="_blank">《【最美乡村教师候选】郜艳敏：被拐女成为山村女教师》</a>被挖出，引起网友热议。这篇报道对当事人郜艳敏被拐卖到河北省保定市曲阳县大山深处的经历（曾多次自杀、逃跑）轻描淡写地带过，却对其不得不留于当地学校担任代课教师的无奈大加歌颂，弘扬“大爱”。当年燕赵都市报及其他媒体的相关报道令郜艳敏当选2006年度感动河北人物，同时成为当年网友们评选的“中国最美的六个女人”。然而，在此报道再度映入公众视野时，不少网友对报道以及官方宣传口径的“价值扭曲”大为愤怒，认为这样的黑色荒诞事件背后都能被榨出感动来，实在是时代之耻。</p>
@@ -718,27 +747,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/a%E8%82%A1/?catego
 <a href="https://chinadigitaltimes.net/chinese/2015/07/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E6%94%AF%E6%8C%81%E5%A2%83%E5%A4%96ngo%E5%8F%91%E5%B1%95/">Permalink</a> |
 <br>
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ngo/?category=18271" rel="tag">NGO</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%83%85/?category=18271" rel="tag">中国国情</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C/?category=18271" rel="tag">中国政府</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%AE%89%E9%83%A8/?category=18271" rel="tag">公安部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%B6%E5%BA%A6/?category=18271" rel="tag">制度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%A4%96ngo/?category=18271" rel="tag">国外ngo</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A2%83%E5%A4%96%E5%8A%BF%E5%8A%9B/?category=18271" rel="tag">境外势力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A5%BF%E6%96%B9/?category=18271" rel="tag">西方</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B7%AF%E9%80%8F%E7%A4%BE/?category=18271" rel="tag">路透社</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%94%BF%E5%BA%9C%E7%BB%84%E7%BB%87/?category=18271" rel="tag">非政府组织</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5-%E5%A4%A7%E9%99%86%E6%B0%91%E8%BF%90%E5%88%86%E5%AD%90%E5%8F%B0%E6%B9%BE%E9%80%89%E7%AB%8B/" target="cdt-mirror">【异闻观止】环球时报 | 大陆民运分子台湾选“立委”好滑稽</a>
-</h2>
-<p><p>1989年政治风波后出逃的通缉犯吾尔开希近日在台湾宣布竞选“立法委员”。他称台湾为“国家”，称台“立法院”为“国会”，并宣称他个人的背景和特质可以让他为台湾做些事情，“捍卫和深化台湾的民主”。吾尔开希1996年在台湾定居，据美国之音报道，他表示“爱这个比在大陆生活时间更长的国家”。</p>
-<p>吾尔开希表示他将以“第三势力”的身份参选，希望制衡国民党这个“畸形怪兽党”和“走向民粹”的民进党。他的用词对国民党更狠些。有报道说，他与民进党的一位对手达成协议，两人中得票较少的一人将支持另一人，以争取击败现任的国民党籍委员。</p>
-<p>出走的八九民运人士这二十几年上演了集体性的人生悲剧。他们大多当时没搞懂中国在发生什么，也误判了之后的中国走向，在长时间的政治对抗中输得精光。他们在中国社会的记忆中早已边缘化了，也在西方的对华格局中边缘化了。</p>
-<p>当年一二号的通缉犯王丹和吾尔开希如今都定居台湾，他们在当地社会没什么影响，基本是在敏感的“纪念日”前后上媒体骂骂大陆，或给“搞民主”的台湾学生传授些经验。吾尔开希搞过到中央驻港机构“闯关自首”、要求回大陆探亲的闹剧，也被认为是“活得太寂寞了”，要造势刷刷自己的人气。</p>
-<p>这些人无论怎么骂国家，大多依然靠“中国政治流亡者”这个标签混饭吃。中国的崛起使得他们在边缘处也能多少捞到点关注，想方设法维持、放大它，成了这些人的生存之道。</p>
-<p>吾尔开希离开大陆时21岁，大一学生。如今47岁了，还想靠唠叨当年那点事忽悠选民，杀进台湾政坛。</p>
-<p>他大概觉得自己无论是“带着光荣”，还是“犯了错误”，好歹是从中央来的，兴许能把当地人唬住。如果他能成功当选台湾“立法委员”，倒是蛮滑稽的。</p>
-<p>不过分析人士大多不看好他的选情。因为在台湾选“立委”，通常要在服务社区百姓上下功夫，做很多包括跑腿的具体事。吾尔开希只靠一张大嘴，空喊民主，又无政党支持，这样的一个“台湾女婿”过去从无当选“立委”的例子。</p>
-<p>西方媒体纷纷报道这件事，和台湾媒体一样，大多是出于猎奇。民运分子哪有什么经验，他们从未成功过，口袋里揣满了教训。但他们如果使劲跳起来想进入镜头，那么舆论往往也不反对瞥他们一眼。</p>
-<p>台湾说到底是中国的一部分，二十几年前中国的名牌大学学生想在台湾那里混出点模样，按说这个想法不过分。只是吾尔开希、王丹兜的圈子太大了。他们仿佛沙子被风刮到了台湾一样，他们更像在那里挣扎，而不是施展才干。</p>
-<p>二十几年前那么年轻的人走错了路，按说还是有修正人生机会的。但少数跑到境外的“民运学生”拒绝反思，一错再错，他们就不能抱怨祖国和这个时代了。请在今天生活的地方随遇而安吧。</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/07/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5-%E5%A4%A7%E9%99%86%E6%B0%91%E8%BF%90%E5%88%86%E5%AD%90%E5%8F%B0%E6%B9%BE%E9%80%89%E7%AB%8B/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB/?category=18271" rel="tag">中国政治</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%B6%E5%BA%A6/?category=18271" rel="tag">制度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%90%BE%E5%B0%94%E5%BC%80%E5%B8%8C/?category=18271" rel="tag">吾尔开希</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E9%A3%8E%E6%B3%A2/?category=18271" rel="tag">政治风波</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E7%B2%B9/?category=18271" rel="tag">民粹</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E8%BF%90%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">民运人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5/?category=18271" rel="tag">环球时报</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
