@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.57soso.com/"
+                <!-- <td><a href="http://google.cytbj.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
     <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://www.geekgle.com/schhp">http://www.geekgle.com/schhp</a></li>
+    <li><a href="http://jwss.wallpai.com/scholar/">http://jwss.wallpai.com/scholar/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
     </ul>
