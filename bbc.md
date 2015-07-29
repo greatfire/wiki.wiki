@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
