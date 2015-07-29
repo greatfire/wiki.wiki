@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://discus.cf/"
+                <!-- <td><a href="http://soxiakan.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+<li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>
