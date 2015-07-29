@@ -51,7 +51,7 @@
 </h2>
 <p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_obama_au_speech" target="bbc-mirror">奥巴马：非洲国家领袖必须“到期卸任”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台北市长柯文哲因被国民党立委罗淑蕾指控贪污的MG149案而出庭应讯，此一指控是在柯文哲去年竞选时被提出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150728_fooc_mexico_drug_boss_escape" target="bbc-mirror">记者来鸿：毒枭越狱 谁成笑柄？</a>
 </h2>
