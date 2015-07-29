@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/usa/20150729/cc29catholics/" target="nyt-mirror">天主教难容同性恋信徒？（英文）</a>
+</h2>
+<p>教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。（中文网欢迎读者试译本文。）                Laura McDermott for The New York Times                鲁伊·阿基拉·弗朗西斯科·马特苏奥是大批同性恋和跨性别天主徒中的一员，他们希望教皇9月访美是能面见教皇。                摘要：教皇方济各即将访美，美国保守派希望他支持他们反对堕胎的议程；同时，很多同性恋或跨性别天主教徒也要求面见教皇，希望教皇替他们说句话。很多人因为性取向原因而被自己的...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150729/cc29prexy/" target="nyt-mirror">奥巴马：没人能做一辈子总统（英文）</a>
 </h2>
 <p>结束出访非洲之行的前夕，奥巴马公开批评非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化，非洲需要新鲜血液。（中文网欢迎读者试译本文。）摘要：结束出访非洲之行的前夕，奥巴马在公开演讲中批评了非洲国家的强人政治，说那些长期占据公权力以自肥的领导人导致政权僵化；非洲需要新鲜血液。他还用自己举例，说，“我如果再竞选一次，我想我还能赢......但法律就是法律。”ADDIS ABABA, Ethiopia — President Obama confronted the power structures of Africa on Tuesday and called for long-...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/business/20150727/cc27netflix/" target="nyt-mirror">Netflix不放弃DVD（英文）</a>
 </h2>
 <p>这家著名流媒体公司的在线视频业务迅速扩张，但还在烧钱。公司鲜为人知的DVD租赁业务严重缩水，却依然在赢利。（中文网欢迎读者试译本文。）                Dmitry Kostyukov for The New York Times                Netflix位于加州弗里蒙特的一个工厂。                                    Dmitry Kostyukov for The New York Times                    Netflix并没有给其DVD发行产业定下产品寿命期限。                  ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150727/cc27britain/" target="nyt-mirror">英国议员陷毒品妓女丑闻（英文）</a>
-</h2>
-<p>据英国《太阳报》发布的视频截图显示，英国上议院前副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。（中文网欢迎读者试译本文。）摘要：据英国《太阳报》发布的视频截图显示，英国上议院副议长约翰·瑟威尔被发现携带可卡因与两名妓女出现在伦敦的一处公寓内。目前他正面临警方调查。LONDON — “Scandals make good headlines,” wrote John Sewel, a member of the House of Lords, in a recent blog post about efforts to clean up the ima...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
