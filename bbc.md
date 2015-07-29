@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
+</h2>
+<p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
+</h2>
+<p>澳大利亚表示，联合国安理会支持成立国际刑事法庭，调查去年发生的马航ＭＨ17坠机案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_ana_turkey_china_mint" target="bbc-mirror">分析：“一带一路”上的“薄荷国家”土耳其</a>
+</h2>
+<p>独特地缘影响着土耳其的战略判断，摇摆不定的形象一方面让人很难看清这个国家的身份，另一方面却有望成为土耳其的优势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_shanghai_murderer_death_sentence" target="bbc-mirror">上海宝山枪杀案凶手一审被判死刑</a>
 </h2>
 <p>中国媒体报道，两年前上海宝山一名化工厂员工6小时内连杀6人的凶案在7月29日公开宣判，上海法院一审判处凶手范杰明死刑。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_china_shareholders" target="bbc-mirror">中国股灾：股民应承担什么责任？</a>
 </h2>
 <p>“政府的人为干预把股市变成了赌场。中国民众的非理性把股民变成了赌徒”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_tw_mg149_ko_court" target="bbc-mirror">台北市长柯文哲因MG149案出庭应讯</a>
-</h2>
-<p>台北市长柯文哲因被国民党立委罗淑蕾指控贪污的MG149案而出庭应讯，此一指控是在柯文哲去年竞选时被提出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150728_fooc_mexico_drug_boss_escape" target="bbc-mirror">记者来鸿：毒枭越狱 谁成笑柄？</a>
-</h2>
-<p>“矮子”神奇越狱，一枚臭鸡蛋径直砸在誓言反腐、先打“老虎”的总统脸上。墨西哥政府公信力大打折扣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150728_press_review" target="bbc-mirror">英媒：是什么导致中国股市再次大跌？</a>
-</h2>
-<p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
