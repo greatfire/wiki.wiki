@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_china_turkey_erdogan" target="bbc-mirror">维族争端下土耳其总统埃尔多安开始访问中国</a>
+</h2>
+<p>土耳其总统埃尔多安开始访问中国，这次国事访问是在两国因维吾尔族问题而关系转差的背景下进行。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_zimbabwe_lion_hunting" target="bbc-mirror">美国牙医帕尔默“遗憾”杀死津巴布韦名狮子</a>
 </h2>
 <p>美国牙医沃尔特‧帕尔默在津巴布韦打猎，杀死一只十分受欢迎的狮子。群情汹涌，甚至连他的诊所脸书专页及网站也要关闭。</p>
@@ -89,6 +95,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150728_vid_brides_and_prejudice_trailer1" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 预告片之“婚姻是种交换?篇”</a>
+</h2>
+<p>台湾2300万的人口中，外籍移民的人数，已经突破60万人；作为全球化社会中的一份子，你有多了解他们？</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_obama_au_speech" target="bbc-mirror">奥巴马：非洲国家领袖必须“到期卸任”</a>
 </h2>
 <p>在非洲联盟发表讲话时，美国总统奥巴马说，如果非洲国家领袖任期届满却不卸任，国家就不会进步。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150728_press_review" target="bbc-mirror">英媒：是什么导致中国股市再次大跌？</a>
 </h2>
 <p>《卫报》的文章评论说，即使按中国的标准，昨天股市的大跌也可以称作是非常“壮观的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150728_ny_laguardia_airport" target="bbc-mirror">纽约将投资40亿美元重修拉瓜地亚机场</a>
-</h2>
-<p>美国纽约州宣布投资40亿美元，用于重修老旧但是繁忙的拉瓜地亚机场，未来营运量将可以增加一倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hongkong_media_google_hangout" target="bbc-mirror">观点：香港传媒来去何从？</a>
-</h2>
-<p>最近，香港老牌报纸《新报》宣布停刊，《成报》财困暂停印刷，而壹传媒也裁减人手。香港传媒生态正面临急速改变。BBC中文网邀请了三位嘉宾，跟我们谈谈香港媒体的现状与前路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
