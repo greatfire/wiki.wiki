@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
+</h2>
+<p>土耳其总统埃尔多安抵达中国访问，该国两个主要英文报章，分别以维吾尔族人问题和采购中国防空导弹为报道重点。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
 </h2>
 <p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150728_israel_us_spy" target="bbc-mirror">美国释放关押30年的以色列间谍</a>
 </h2>
 <p>美国司法当局终于假释了关押长达30年一名为以色列作间谍的美国公民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150728_hk_universuty" target="bbc-mirror">港大押后任命副校长 学生冲入会场抗议</a>
-</h2>
-<p>据在现场的BBC中文网记者表示，学生在当地时间晚9点半左右冲入校务委员会举行会议的会议室，并高喊“议会失效、同学自救“等口号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
