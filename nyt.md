@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150730/cc30population/" target="nyt-mirror">印度人口将超中国（英文）</a>
+</h2>
+<p>周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。（中文网欢迎读者试译本文。）                Daniel Berehulak for The New York Times                印度瓦拉纳西的居民。                摘要：周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。Demographers have known for some time that the n...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150729/c29ap-ml-libya/" target="nyt-mirror">利比亚法庭宣判卡扎菲之子死刑</a>
 </h2>
 <p>周二，穆阿迈尔·卡扎菲之子赛义夫·伊斯拉姆因在2011年起义中犯有谋杀罪和煽动种族灭绝罪，被利比亚一个法庭宣判死刑。利比亚的黎波里——利比亚的一个法庭周二裁决穆阿迈尔·卡扎菲(Moammar Gadhafi)之子在2011年起义中犯有谋杀罪和煽动种族灭绝罪，宣判他死刑，由行刑队执行枪决。赛义夫·伊斯拉姆(Seif al-Islam)被一个民兵组织控制，但他们拒绝将其交出。对伊斯拉姆做出宣判的的黎波里法庭同时判决其他八人死刑，其中包括了受政府拘禁的利比亚前情报机构负责人阿卜杜拉·塞努西(Abdullah al-Senoussi)。38名卡扎菲时代人物只有29人出庭，对他们的集体判决是否会得到执行...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/health/20150729/cc29up-eatless/" target="nyt-mirror">美国人是怎么做到健康饮食的（英文）</a>
-</h2>
-<p>本世纪初，美国人的热量摄入首次下降。肥胖率也停止上升。饮食行为的变化源于观念的改变，人们不再把肥胖看作个人问题，而是日益视之为一场公共健康危机。（中文网欢迎读者试译本文。）摘要：本世纪初，美国人的卡路里摄入量出现令人意外的下降，是几十年来的第一次。同时，肥胖率也停止上升。饮食行为的变化源于美国人观念发生改变，人们不再把肥胖看作个人问题，而是日益视之为一场公共健康危机。Fifteen years ago, in July 2000, a Newsweek cover depicted an overweight boy clutching a giant, melting ice cream c...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
