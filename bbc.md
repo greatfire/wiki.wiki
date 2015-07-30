@@ -27,19 +27,19 @@
 </h2>
 <p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：英国政府拒发6个月商务签证</a>
 </h2>
 <p>中国知名维权人士兼艺术家艾未未在其社交媒体Instagram和推特帐户上透露，因为英国政府只给予他20天的商务签证，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：可能无法出席英国艺术展开幕式</a>
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原副环保部长张力军</a>
 </h2>
