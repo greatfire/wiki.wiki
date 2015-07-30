@@ -32,19 +32,19 @@
 </h2>
 <p>优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。（中文网欢迎读者试译本文。）摘要：周三，优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。该事件的起因是由于出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。MEXICO CITY — A raucous crowd attacked Uber drivers and their vehicles with clubs and stones outside the Mexico City airport, the company...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150730/cc30population/" target="nyt-mirror">印度人口将超中国（英文）</a>
 </h2>
 <p>周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。（中文网欢迎读者试译本文。）                Daniel Berehulak for The New York Times                印度瓦拉纳西的居民。                摘要：周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。Demographers have known for some time that the n...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>
