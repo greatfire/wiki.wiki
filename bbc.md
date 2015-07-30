@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委前副主席郭伯雄</a>
+</h2>
+<p>中央军委前副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委副主席郭伯雄</a>
 </h2>
 <p>中央军委副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
@@ -130,12 +136,6 @@
 <p>2012年底中国共产党十八大召开以来，中国西南三省云南、贵州、四川省会城市书记市长已发生5次调换，且多处官员“空降”就任。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_shaolin_temple_corruption" target="bbc-mirror">中国宗教局核查少林寺方丈释永信传闻</a>
-</h2>
-<p>中国国家宗教局首次就少林寺方丈释永信的传闻表态，要求河南省宗教部门“协调核查”。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
