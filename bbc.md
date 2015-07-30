@@ -57,7 +57,7 @@
 </h2>
 <p>英国《每日电讯报》报道说，随着中国人手头余钱的增加和旅游购物人数的上升，英国的商店将从远东旅游者的身上赚到更多的钱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_focus_on_china_shaolin" target="bbc-mirror">透视中国: 市场江湖，大师辈出</a>
 </h2>
