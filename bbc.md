@@ -39,7 +39,7 @@
 </h2>
 <p>土耳其总统埃尔多安将出席在北京举行的“中国—土耳其经贸论坛”。他此前与习近平等讨论了中土反恐合作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_mh370_debirs_discovery" target="bbc-mirror">MH370：马航称对留尼汪岛残骸做猜测“为时过早”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
 </h2>
