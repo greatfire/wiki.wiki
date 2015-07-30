@@ -50,7 +50,7 @@
 </h2>
 <p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/cc30greekdebt/" target="nyt-mirror">希腊要退欧还是要救援？（英文）</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>美国调查人员得出结论，印度洋上发现的飞机残骸为波音777的部件，很可能就是去年失踪的马来西亚航空370航班客机的残骸。没有其他波音777客机失踪。美国调查人员得出结论，印度洋上发现的飞机残骸经鉴定为波音777的部件，很可能就是去年失踪的马来西亚航空370航班客机的残骸。已知没有其他波音777客机失踪。残骸约9英尺长，3英尺宽，是周三在印度洋上法属留尼汪岛上发现的。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/china/20150730/c30sino-hk/" target="nyt-mirror">香港民主党吸引走中间路线支持者</a>
 </h2>
