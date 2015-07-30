@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
+</h2>
+<p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_letter_james_lim" target="bbc-mirror">台湾来鸿：直选总统二十年后的大选</a>
+</h2>
+<p>台湾的总统及立法委员改选即将在不到半年后的明年一月进行，从台湾1996年直选总统以来刚好满二十年，这标志出当年出生者今年刚好获得投票权。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委前副主席郭伯雄</a>
 </h2>
 <p>中央军委前副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_activist_obit" target="bbc-mirror">台湾反课纲抗议学生林冠华“自杀身亡”</a>
-</h2>
-<p>抗议台湾教育部调整高中历史课纲的学生林冠华被发现死亡，警方相信他是自杀。他上周与其他学生冲进教育部后曾被警方起诉。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ana_china_local_officials_reshuffle" target="bbc-mirror">观察：十八大后西南三省省会频繁换将</a>
-</h2>
-<p>2012年底中国共产党十八大召开以来，中国西南三省云南、贵州、四川省会城市书记市长已发生5次调换，且多处官员“空降”就任。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
