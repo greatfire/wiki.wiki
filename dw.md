@@ -54,7 +54,7 @@
 <a href="http://dw.com/zh/%E6%96%B0%E7%96%86%E8%AD%A6%E6%96%B9%E4%B8%80%E5%B9%B4%E6%89%93%E6%8E%89181%E4%B8%AA%E6%9A%B4%E6%81%90%E5%9B%A2%E4%BC%99/a-18474380">破获181个"暴恐团伙"</a>。去年5月，乌鲁木齐一家市场发生炸弹袭击事件，造成三十多人死亡。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7dq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“邓小平的那笔交易”</a>
 </h2>
@@ -108,7 +108,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Ua?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班产生新领导人 阿富汗和谈前途未卜</a>
 </h2>
@@ -372,7 +372,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7NV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美吁欧盟在南海问题上力挺华盛顿</a>
 </h2>
