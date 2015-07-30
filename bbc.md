@@ -21,7 +21,7 @@
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
 </h2>
