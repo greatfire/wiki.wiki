@@ -51,7 +51,7 @@
 </h2>
 <p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_activist_obit" target="bbc-mirror">台湾反课纲抗议学生林冠华“自杀身亡”</a>
 </h2>
 <p>抗议台湾教育部调整高中历史课纲的学生林冠华被发现死亡，警方相信他是自杀。他上周与其他学生冲进教育部后曾被警方起诉。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ana_china_local_officials_reshuffle" target="bbc-mirror">观察：十八大后西南三省省会频繁换将</a>
+</h2>
+<p>2012年底中国共产党十八大召开以来，中国西南三省云南、贵州、四川省会城市书记市长已发生5次调换，且多处官员“空降”就任。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey" target="bbc-mirror">土耳其总统埃尔多安继续中国经贸之旅</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
 </h2>
 <p>BBC国际媒体观察部从多国媒体的报道分析为何中国会成为阿富汗和平谈判的积极参与方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_malaysia" target="bbc-mirror">马来西亚组织号召发动要求总理下台集会</a>
-</h2>
-<p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
