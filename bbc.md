@@ -27,7 +27,7 @@
 </h2>
 <p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_maradona_accuses_exwife" target="bbc-mirror">马拉多纳指前妻从其帐户偷盗900万美元</a>
 </h2>
 <p>阿根廷著名球星马拉多纳指责他的前妻克劳迪娅•维拉法尼从他的银行帐户中盗取近900万美元。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
 </h2>
