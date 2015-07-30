@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
+</h2>
+<p>美国总统奥巴马签署行政命令要求美国在2025年以前建造世界上速度最快的电脑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_imf_greece" target="bbc-mirror">希腊债务危机： IMF暂时不会参加救助</a>
 </h2>
 <p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
 </h2>
 <p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
-</h2>
-<p>据称澳大利亚人是世界头号赌徒。赌瘾社会代价沉重，政府非但不铲除，还批准兴建更大的赌场，除了内因，也有中国钱包的诱惑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
