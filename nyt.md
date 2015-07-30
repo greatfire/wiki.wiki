@@ -134,7 +134,7 @@
 </h2>
 <p>韩国泡菜对华出口额近年来一落千丈，廉价的中国泡菜却大量销往韩国市场，威胁当地生产者。随着一份新的双边贸易协定的签署，韩国人盼望中国市场再度对泡菜开放。                Jean chung for The New York Times                在2014年“泡菜制作与分享节”期间，2300名来自韩国养乐多公司的志愿者在首尔市政厅制作泡菜，使用了12万棵卷心菜。                                    Jean chung for The New York Times                    朴素子店里的韩国泡菜。她...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150729/cc29smithsonian/" target="nyt-mirror">北美早期殖民者的秘密信仰？（英文）</a>
 </h2>
