@@ -32,7 +32,7 @@
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>新一轮救援希腊方案的谈判在即。希腊总理齐普拉斯向国民保证，一定会实现债务减记，并说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。（中文网欢迎读者试译本文。）摘要：欧洲债权人代表即将赴雅典开启新一轮救援希腊方案的谈判。希腊总理齐普拉斯向国民保证，一定会实现债务减记。针对本党反对派推出欧元区的呼声，齐普拉斯说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。ATHENS — As representatives of Greece’s international creditors started arriving on Wednesday in the Greek...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/c30prexy/" target="nyt-mirror">奥巴马和中国争夺非洲</a>
 </h2>
