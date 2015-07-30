@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_mh370_debirs_discovery" target="bbc-mirror">MH370：马航称对留尼汪岛残骸做猜测“为时过早”</a>
+</h2>
+<p>马来西亚航空表示正配合调查被冲上法属留尼汪岛的飞机残部是否属于失踪客机MH370，但称目前做出猜测“为时过早”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_mh370_debris" target="bbc-mirror">马航370：马派人去印度洋岛屿核实残骸</a>
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150729_fooc_obama_bubble" target="bbc-mirror">记者来鸿：与奥巴马“泡泡”里共度一天</a>
 </h2>
 <p>总统出行，风声鹤唳草木皆兵。纽约随行奥巴马一天，我约略懂了他的苦衷：看得见人群、听不见人声，难怪盼着恢复自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
-</h2>
-<p>澳大利亚表示，联合国安理会支持成立国际刑事法庭，调查去年发生的马航ＭＨ17坠机案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

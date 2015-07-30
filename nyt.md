@@ -28,23 +28,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30ap-uber/" target="nyt-mirror">墨西哥城优步司机遭袭（英文）</a>
+</h2>
+<p>优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。（中文网欢迎读者试译本文。）摘要：周三，优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。该事件的起因是由于出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。MEXICO CITY — A raucous crowd attacked Uber drivers and their vehicles with clubs and stones outside the Mexico City airport, the company...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150730/cc30population/" target="nyt-mirror">印度人口将超中国（英文）</a>
 </h2>
 <p>周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。（中文网欢迎读者试译本文。）                Daniel Berehulak for The New York Times                印度瓦拉纳西的居民。                摘要：周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。Demographers have known for some time that the n...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>
 <p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/cc30greekdebt/" target="nyt-mirror">希腊要退欧还是要救援？（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/technology/20150729/c29twitter/" target="nyt-mirror">Twitter发布二季度财报：用户增长乏力</a>
 </h2>
 <p>Twitter的营收增长61%达5.02亿美元，但用户数量仅增加了200万。由于被指业绩不佳，前任CEO已于上月辞职。旧金山——刚刚结束一位首席执行官的时代、处在临时领导层掌管下的Twitter，在周二拿出了超出投资者期待的财报，营收实现61%的增长，亏损较去年有所减少。但公司管理层仍然提出了警告，这个社交网络对大多数潜在用户来说还是太难用，扭亏为盈尚需不少时日。Twitter临时首席执行官杰克·多尔西( Jack Dorsey)在一次讨论财报的电话会议中说，“使用Twitter应该像往窗外看一样简单。”财报发布后公司股价一度有所上涨，但这种令人忧心的前景致其在盘后交易中跌幅超过5%。Twit...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150729/c29ap-ml-libya/" target="nyt-mirror">利比亚法庭宣判卡扎菲之子死刑</a>
-</h2>
-<p>周二，穆阿迈尔·卡扎菲之子赛义夫·伊斯拉姆因在2011年起义中犯有谋杀罪和煽动种族灭绝罪，被利比亚一个法庭宣判死刑。利比亚的黎波里——利比亚的一个法庭周二裁决穆阿迈尔·卡扎菲(Moammar Gadhafi)之子在2011年起义中犯有谋杀罪和煽动种族灭绝罪，宣判他死刑，由行刑队执行枪决。赛义夫·伊斯拉姆(Seif al-Islam)被一个民兵组织控制，但他们拒绝将其交出。对伊斯拉姆做出宣判的的黎波里法庭同时判决其他八人死刑，其中包括了受政府拘禁的利比亚前情报机构负责人阿卜杜拉·塞努西(Abdullah al-Senoussi)。38名卡扎菲时代人物只有29人出庭，对他们的集体判决是否会得到执行...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
