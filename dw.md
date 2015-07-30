@@ -77,7 +77,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国拒发给艾未未6个月商务签证</a>
 </h2>
@@ -128,7 +128,7 @@ rechts
 安理会15个成员国中有11个国家赞成设立一个国际法庭，根据联合国宪章第七章的条例对MH17事件进行调查，对责任者予以惩罚。由于作为五个安理会常任理事国的俄罗斯行使了否决权，尽管多数成员赞成但决议仍未获得通过。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G79c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指南中国海？菲军方要求军费翻两番</a>
 </h2>
