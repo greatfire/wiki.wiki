@@ -63,7 +63,7 @@
 </h2>
 <p>据称澳大利亚人是世界头号赌徒。赌瘾社会代价沉重，政府非但不铲除，还批准兴建更大的赌场，除了内因，也有中国钱包的诱惑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_euro_tunnel_migrants" target="bbc-mirror">视频：冒着生命风险偷渡欧洲隧道的移民</a>
 </h2>
@@ -83,23 +83,29 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_shaolin_temple_corruption" target="bbc-mirror">中国宗教局核查少林寺方丈释永信传闻</a>
+</h2>
+<p>中国国家宗教局首次就少林寺方丈释永信的传闻表态，要求河南省宗教部门“协调核查”。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
 <p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：英国政府拒发6个月商务签证</a>
 </h2>
 <p>中国知名维权人士兼艺术家艾未未在其社交媒体Instagram和推特帐户上透露，因为英国政府只给予他20天的商务签证，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：可能无法出席英国艺术展开幕式</a>
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原副环保部长张力军</a>
 </h2>
@@ -125,17 +131,11 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_mh370_debris" target="bbc-mirror">马航370：马派人去印度洋岛屿核实残骸</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_mh370_debirs_discovery" target="bbc-mirror">留尼汪岛飞机残骸被送往法国做进一步调查</a>
 </h2>
-<p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
+<p>马来西亚总理纳吉布说，被冲上法属留尼汪岛的飞机残骸很可能是波音777客机的，正被送往法国做进一步调查。</p>
 <p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
-</h2>
-<p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
