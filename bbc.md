@@ -45,7 +45,7 @@
 </h2>
 <p>目前几乎已经能够确认这个残片属于一架波音777客机，而MH370是唯一一架在海上失踪的波音777客机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_corruption" target="bbc-mirror">国民党主席朱立伦称为前副手贪腐痛心</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_activist_obit" target="bbc-mirror">台湾反课纲抗议学生林冠华“自杀身亡”</a>
 </h2>
