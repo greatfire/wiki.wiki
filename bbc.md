@@ -87,7 +87,7 @@
 </h2>
 <p>据与塔利班领导层关系密切的来源说，曼苏尔曾是奥马尔的副手，现在将取代奥马尔。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150730_cameron_calais" target="bbc-mirror">加莱非法移民闯关 卡梅伦被批措辞不当</a>
 </h2>
