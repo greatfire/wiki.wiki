@@ -21,7 +21,7 @@
 </h2>
 <p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
 </h2>
@@ -34,6 +34,12 @@
 <p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_activist_obit" target="bbc-mirror">台湾反课纲抗议学生林冠华“自杀身亡”</a>
+</h2>
+<p>抗议台湾教育部调整高中历史课纲的学生林冠华被发现死亡，警方相信他是自杀。他上周与其他学生冲进教育部后曾被警方起诉。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey" target="bbc-mirror">土耳其总统埃尔多安继续中国经贸之旅</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_corruption" target="bbc-mirror">“马英九爱将”许志坚涉嫌贪污被调查</a>
 </h2>
 <p>曾经受到台湾总统马英九、现任国民党主席朱立伦重用的许志坚因为涉嫌收受贿赂，被司法单位约谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_cn_leaders_position" target="bbc-mirror">中共推出领导干部下岗新规定引发网友热议</a>
-</h2>
-<p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
