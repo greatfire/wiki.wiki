@@ -56,7 +56,7 @@
 </h2>
 <p>新一轮救援希腊方案的谈判在即。希腊总理齐普拉斯向国民保证，一定会实现债务减记，并说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。（中文网欢迎读者试译本文。）摘要：欧洲债权人代表即将赴雅典开启新一轮救援希腊方案的谈判。希腊总理齐普拉斯向国民保证，一定会实现债务减记。针对本党反对派推出欧元区的呼声，齐普拉斯说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。ATHENS — As representatives of Greece’s international creditors started arriving on Wednesday in the Greek...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/c30prexy/" target="nyt-mirror">奥巴马和中国争夺非洲</a>
 </h2>
