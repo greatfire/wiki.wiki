@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚交通部长周三表示，马来西亚已经派遣人员去核实被冲上印度洋岛屿的飞机残部是否属于马航370的残骸。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
 </h2>
@@ -74,6 +74,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_cn_leaders_position" target="bbc-mirror">中共推出领导干部下岗新规定引发网友热议</a>
 </h2>
 <p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150729_vid_hongkong_china_defence" target="bbc-mirror">视频：中国建军节前夕港人话驻港部队</a>
+</h2>
+<p>中国解放军即将迎来建军88周年，解放军在香港驻有部队，当地人怎样看香港驻军？</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_australia_mh17_tribunal" target="bbc-mirror">MH17坠机：澳大利亚支持成立国际法庭</a>
 </h2>
 <p>澳大利亚表示，联合国安理会支持成立国际刑事法庭，调查去年发生的马航ＭＨ17坠机案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_ana_turkey_china_mint" target="bbc-mirror">分析：“一带一路”上的“薄荷国家”土耳其</a>
-</h2>
-<p>独特地缘影响着土耳其的战略判断，摇摆不定的形象一方面让人很难看清这个国家的身份，另一方面却有望成为土耳其的优势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
