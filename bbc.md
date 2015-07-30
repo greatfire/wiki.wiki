@@ -75,7 +75,7 @@
 </h2>
 <p>抗议台湾教育部调整高中历史课纲的学生林冠华被发现死亡，警方相信他是自杀。他上周与其他学生冲进教育部后曾被警方起诉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ana_china_local_officials_reshuffle" target="bbc-mirror">观察：十八大后西南三省省会频繁换将</a>
 </h2>
