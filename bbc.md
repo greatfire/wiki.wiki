@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_imf_greece" target="bbc-mirror">希腊债务危机： IMF暂时不会参加救助</a>
+</h2>
+<p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
 </h2>
 <p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
 </h2>
 <p>据称澳大利亚人是世界头号赌徒。赌瘾社会代价沉重，政府非但不铲除，还批准兴建更大的赌场，除了内因，也有中国钱包的诱惑。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_euro_tunnel_migrants" target="bbc-mirror">视频：冒着生命风险偷渡欧洲隧道的移民</a>
-</h2>
-<p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
