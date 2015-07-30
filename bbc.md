@@ -33,7 +33,7 @@
 </h2>
 <p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>国际特赦报告称，2014年哈马斯抓获以色列士兵戈尔丁后，有“足够证据”证明以色列在加沙采取的行动犯下战争罪行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_indonesia_uighur_conviction" target="bbc-mirror">印尼法庭判涉恐维吾尔族男子监禁6年</a>
 </h2>
