@@ -21,7 +21,7 @@
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC国际媒体观察部从多国媒体的报道分析为何中国会成为阿富汗和平谈判的积极参与方。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_malaysia" target="bbc-mirror">马来西亚组织号召发动要求总理下台集会</a>
 </h2>

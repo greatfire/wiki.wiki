@@ -74,7 +74,7 @@
 菲律宾军方寻求在目前的15年计划中得到约合114亿美元军费，以求在2020年能够"对西菲律宾海实现全面有效防卫态势"。"西菲律宾海"是菲律宾对于"南中国海"的称呼。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国和土耳其将共同合作打击恐怖主义</a>
 </h2>
@@ -480,7 +480,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6Vr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多方请愿国际奥委会 “不要选择北京”</a>
 </h2>
