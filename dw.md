@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7NR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022年冬奥会即将花落谁家？</a>
 </h2>
@@ -124,7 +124,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国拒发给艾未未6个月商务签证</a>
 </h2>
