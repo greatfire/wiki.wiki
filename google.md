@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.mnsoso.com/"
+                <!-- <td><a href="http://carbyne.net.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
     <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
     </ul>
