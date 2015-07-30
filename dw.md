@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未抵达慕尼黑 英国签证引争议</a>
 </h2>
@@ -123,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7dk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌鲁木齐机场进行“反恐演习”</a>
 </h2>
@@ -589,7 +589,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国拒发给艾未未6个月商务签证</a>
 </h2>
