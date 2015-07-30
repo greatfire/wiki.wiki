@@ -69,13 +69,13 @@
 </h2>
 <p>曾经受到台湾总统马英九、现任国民党主席朱立伦重用的许志坚因为涉嫌收受贿赂，被司法单位约谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_cn_leaders_position" target="bbc-mirror">中共推出领导干部下岗新规定引发网友热议</a>
 </h2>
 <p>中共中央办公厅最近印发了有关领导干部能上能下的新规定并要求各地区各部门遵照执行。不少中国网友对此纷纷发表评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
 </h2>
