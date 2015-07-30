@@ -63,7 +63,7 @@
 </h2>
 <p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150730_press_uk" target="bbc-mirror">英媒：法国调查人员至尼汪检查飞机残骸</a>
 </h2>
