@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/cc30greekdebt/" target="nyt-mirror">希腊要退欧还是要救援？（英文）</a>
+</h2>
+<p>新一轮救援希腊方案的谈判在即。希腊总理齐普拉斯向国民保证，一定会实现债务减记，并说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。（中文网欢迎读者试译本文。）摘要：欧洲债权人代表即将赴雅典开启新一轮救援希腊方案的谈判。希腊总理齐普拉斯向国民保证，一定会实现债务减记。针对本党反对派推出欧元区的呼声，齐普拉斯说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。ATHENS — As representatives of Greece’s international creditors started arriving on Wednesday in the Greek...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/c30prexy/" target="nyt-mirror">奥巴马和中国争夺非洲</a>
 </h2>
 <p>奥巴马在非洲之行中每到一地都会说，美国是一个比中国更好的贸易伙伴，不会只是攫取资源，而是促进当地的民主和发展。中国媒体对奥巴马的出访予以嘲讽。                Doug Mills/The New York Times                奥巴马周二在亚的斯亚贝巴视察了法法食品厂。在访非途中，他实质上指出，华盛顿对非洲未来的愿景，比中国给出的愿景更好，更能帮助非洲。                埃塞俄比亚亚的斯亚贝巴——虽然没有明说，但奥巴马总统在为期四天的非洲之行中表达了这样的意思：面对中国在这片大陆极力示好的举动，美国为非洲提供了另一个选择。作为非洲的贸易伙伴，中...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150730/cc30plane/" target="nyt-mirror">印度洋发现飞机残骸可能来自失踪马航客机</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/sports/20150728/cc28athlete/" target="nyt-mirror">雄性激素过高的女运动员获准正常参赛（英文）</a>
 </h2>
 <p>周一，瑞士的体育仲裁法庭宣称，国际田联不能因女运动员体内雄性激素过多，而阻止其参加女性的体育赛事。（中文网欢迎读者试译本文。）                Graham Crouch for The New York Times                有人建议杜提·常德服用抑制荷尔蒙的药物，或通过手术来抑制睾丸素。但她没有听从这些建议。她说：“我只想保持自我，然后继续战斗。”                                    Graham Crouch for The New York Times                    周一，一个国际法庭宣判称，像...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/science/20150728/cc28lizard/" target="nyt-mirror">2000万年前的琥珀蜥蜴（英文）</a>
-</h2>
-<p>科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。（中文网欢迎读者试译本文。）摘要：科学家在加勒比海域的小岛上收集到许多被琥珀包裹的古代安乐蜥化石。这些化石保存得精美完好，成了难得的研究材料。通过对比化石和岛上现存的安乐蜥，科学家发现这种蜥蜴历经千万年没怎么变样。About 15 million to 20 million years ago, anoles were trapped in tree resin on what is now the island of Hispaniola, home to ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
