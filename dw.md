@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未抵达慕尼黑 英国签证引争议</a>
 </h2>
@@ -270,7 +270,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Vd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又有大批偷渡者冒死冲击欧洲隧道</a>
 </h2>
@@ -527,7 +527,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7NR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2022年冬奥会即将花落谁家？</a>
 </h2>
