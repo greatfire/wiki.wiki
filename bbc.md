@@ -69,7 +69,7 @@
 </h2>
 <p>抗议台湾教育部调整高中历史课纲的学生林冠华被发现死亡，警方相信他是自杀。他上周与其他学生冲进教育部后曾被警方起诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
