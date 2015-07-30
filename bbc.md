@@ -21,7 +21,7 @@
 </h2>
 <p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
