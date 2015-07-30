@@ -27,7 +27,7 @@
 </h2>
 <p>以色列官方说，这一法律是在2012年监狱中巴勒斯坦囚犯长时间绝食抗议未经起诉的拘押后提出的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_guoboxiong_party_confirmed" target="bbc-mirror">原中共中央军委副主席郭伯雄被开除党籍</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150730_press_uk" target="bbc-mirror">英媒：法国调查人员至尼汪检查飞机残骸</a>
 </h2>
