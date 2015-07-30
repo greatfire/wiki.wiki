@@ -33,7 +33,7 @@
 </h2>
 <p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_letter_james_lim" target="bbc-mirror">台湾来鸿：直选总统二十年后的大选</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方媒体报道，中共中央政治局会议决定对原中共中央军委副主席郭伯雄进行开除党籍处分，并“对其涉嫌严重受贿犯罪问题及线索移送最高人民检察院授权军事监察机关依法处理。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_breaking_china_guoboxiong" target="bbc-mirror">最新消息：郭伯雄被中共党中央开除党籍</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国首相卡梅伦评论加莱港试图闯关进入英国的非法移民时，用了个常用来修饰昆虫的词，遭致批评。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey_relations" target="bbc-mirror">中国和土耳其：利益交织、关系微妙</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>前国际足联副主席韩国人郑梦准周四告诉路透社，他将参与竞选国际足联主席的职位，取代现任足联主席布拉特。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
 </h2>
