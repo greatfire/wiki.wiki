@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
+</h2>
+<p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150730_press_uk" target="bbc-mirror">英媒：法国调查人员至尼汪检查飞机残骸</a>
 </h2>
 <p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
 </h2>
 <p>目前几乎已经能够确认这个残片属于一架波音777客机，而MH370是唯一一架在海上失踪的波音777客机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_corruption" target="bbc-mirror">国民党主席朱立伦称为前副手贪腐痛心</a>
+</h2>
+<p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_malaysia" target="bbc-mirror">马来西亚组织号召发动要求总理下台集会</a>
 </h2>
 <p>马来西亚组织“干净与公平选举联盟”号召群众下月底参加集会，要求总理纳吉布下台。不过，警方则警告将对付”试图危害国家安全“的民众。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_israel_amnesty" target="bbc-mirror">国际特赦：以色列在加沙犯下战争罪行</a>
-</h2>
-<p>国际特赦报告称，2014年哈马斯抓获以色列士兵戈尔丁后，有“足够证据”证明以色列在加沙采取的行动犯下战争罪行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_indonesia_uighur_conviction" target="bbc-mirror">印尼法庭判涉恐维吾尔族男子监禁6年</a>
-</h2>
-<p>印度尼西亚雅加达北部的地区法院周三以同印尼的武装分子勾结为名判处一名来自中国的维吾尔族男子6年监禁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
