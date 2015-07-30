@@ -32,19 +32,19 @@
 </h2>
 <p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/cc30greekdebt/" target="nyt-mirror">希腊要退欧还是要救援？（英文）</a>
 </h2>
 <p>新一轮救援希腊方案的谈判在即。希腊总理齐普拉斯向国民保证，一定会实现债务减记，并说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。（中文网欢迎读者试译本文。）摘要：欧洲债权人代表即将赴雅典开启新一轮救援希腊方案的谈判。希腊总理齐普拉斯向国民保证，一定会实现债务减记。针对本党反对派推出欧元区的呼声，齐普拉斯说，本月初的公投不代表民众支持退欧，他们只是反对不合理的救援方案。ATHENS — As representatives of Greece’s international creditors started arriving on Wednesday in the Greek...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/c30prexy/" target="nyt-mirror">奥巴马和中国争夺非洲</a>
 </h2>
 <p>奥巴马在非洲之行中每到一地都会说，美国是一个比中国更好的贸易伙伴，不会只是攫取资源，而是促进当地的民主和发展。中国媒体对奥巴马的出访予以嘲讽。                Doug Mills/The New York Times                奥巴马周二在亚的斯亚贝巴视察了法法食品厂。在访非途中，他实质上指出，华盛顿对非洲未来的愿景，比中国给出的愿景更好，更能帮助非洲。                埃塞俄比亚亚的斯亚贝巴——虽然没有明说，但奥巴马总统在为期四天的非洲之行中表达了这样的意思：面对中国在这片大陆极力示好的举动，美国为非洲提供了另一个选择。作为非洲的贸易伙伴，中...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150730/cc30plane/" target="nyt-mirror">印度洋发现飞机残骸可能来自失踪马航客机</a>
 </h2>
