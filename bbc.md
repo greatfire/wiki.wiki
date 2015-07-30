@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委副主席郭伯雄</a>
+</h2>
+<p>中央军委副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_israel_force_feeding_law" target="bbc-mirror">以色列通过法律允许对绝食囚犯强制喂食</a>
+</h2>
+<p>以色列官方说，这一法律是在2012年监狱中巴勒斯坦囚犯长时间绝食抗议未经起诉的拘押后提出的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_guoboxiong_party_confirmed" target="bbc-mirror">原中共中央军委副主席郭伯雄被开除党籍</a>
 </h2>
 <p>中国官方媒体报道，中共中央政治局会议决定对原中共中央军委副主席郭伯雄进行开除党籍处分，并“对其涉嫌严重受贿犯罪问题及线索移送最高人民检察院授权军事监察机关依法处理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_breaking_china_guoboxiong" target="bbc-mirror">最新消息：郭伯雄被中共党中央开除党籍</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦评论加莱港试图闯关进入英国的非法移民时，用了个常用来修饰昆虫的词，遭致批评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey_relations" target="bbc-mirror">中国和土耳其：利益交织、关系微妙</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>前国际足联副主席韩国人郑梦准周四告诉路透社，他将参与竞选国际足联主席的职位，取代现任足联主席布拉特。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国国家宗教局首次就少林寺方丈释永信的传闻表态，要求河南省宗教部门“协调核查”。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
-</h2>
-<p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：英国政府拒发6个月商务签证</a>
-</h2>
-<p>中国知名维权人士兼艺术家艾未未在其社交媒体Instagram和推特帐户上透露，因为英国政府只给予他20天的商务签证，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
