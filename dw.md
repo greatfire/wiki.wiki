@@ -17,6 +17,132 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G7Qj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“外国的民族问题不应成为内政筹码”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周三起，土耳其总理埃尔多安开始对中国进行正式访问。在周三两国元首会晤中，埃尔多安对习近平表示，坚定支持中国的主权以及领土完整，并且表态反对"东突"等组织的恐怖主义行为，并有意与中方在该问题上加强合作。</p>
+<p>
+就在不久前，两国关系受到了维吾尔民族问题的不小影响。土耳其媒体大量报道中国新疆的维吾尔人斋月期间宗教行为受到限制，引发土耳其境内不少民众的抗议示威，其中一些人甚至将矛头指向在土旅游的中国游客。而在今年6月，土耳其接受了100多名维吾尔难民，并向他们签发护照；今年7月初，原先打算取道东南亚前往土耳其的100多名维吾尔难民被泰国当局遣返中国，更是引发两国在外交层面上发生争执。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18618149/18572395" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18572395_404,00.jpg" alt="Türkei Demonstranten stürmen Konsulat von Thailand" title="今年7月泰国遣返维吾尔难民后，泰国驻伊斯坦布尔领馆也遭到了示威者的攻击。"></a>
+<p>今年7月泰国遣返维吾尔难民后，泰国驻伊斯坦布尔领馆也遭到了示威者的攻击。</p>
+</div> <p>
+土耳其外交部发言人比尔吉奇（Tanju Bilgic）就曾表示，安卡拉会继续欢迎其"维族兄弟"。他说，"土耳其会对到来的以及想要到来的维吾尔人继续敞开大门"。而中国外交部发言人华春莹则回应说，这些人士是非法离境，北京反对"任何协助或支持非法移民的行径"。中国外交部还向公民发布了土耳其旅游安全警告。</p>
+<p>
+北京大学历史系副教授、土耳其问题专家昝涛在接受德国之声采访时表示，埃尔多安此次访华，确实遇到了比较敏感的时间点。"由于维吾尔问题的存在，中土两国的关系一直面临着一些挑战。有些是由于认识不同，有些则是由于偏见的存在。而在土耳其内部，中国的维吾尔问题有时甚至可以成为政党之间争斗的焦点议题。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B0%86%E5%85%B1%E5%90%8C%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18616364" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和土耳其将共同合作打击恐怖主义</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E6%80%BB%E7%BB%9F%E8%AE%BF%E5%8D%8E%E6%AC%B2%E6%8E%A8%E5%8A%A8%E5%8F%8C%E8%BE%B9%E8%B4%B8%E6%98%93/a-18615386" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土总统访华欲推动双边贸易</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%8D%A1%E6%8B%89%E4%B8%AD%E6%AD%A2%E4%B8%8E%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%9A%84%E5%92%8C%E8%B0%88/a-18611579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安卡拉中止与库尔德工人党的和谈</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%A7%B0%E4%B8%8D%E5%86%8D%E9%81%B5%E5%AE%88%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE/a-18608505" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党称不再遵守停火协议</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B7%A6%E6%89%93%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%B3%E6%94%BB%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A/a-18606811" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其左打“伊斯兰国”右攻“库尔德工人党”</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%BB%B4%E4%BC%9A%E7%A7%B0%E5%A4%AE%E8%A7%86%E6%8A%8A%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E5%BF%8F%E6%82%94%E5%BD%93%E4%BD%9C%E5%AE%A3%E4%BC%A0%E5%B7%A5%E5%85%B7/a-18595642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世维会称央视把维吾尔人“忏悔”当作宣传工具</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%B0%E5%9B%BD%E5%B0%86%E6%B4%BE%E5%91%98%E6%8E%A2%E8%A7%86%E9%81%AD%E9%81%A3%E8%BF%94%E7%BB%B4%E5%90%BE%E5%B0%94%E9%9A%BE%E6%B0%91/a-18575333" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰国将派员探视遭遣返维吾尔难民</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%91%E7%99%BE%E5%90%8D%E7%BB%B4%E6%97%8F%E4%BA%BA%E8%A2%AB%E6%B3%B0%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%81%A3%E8%BF%94%E4%B8%AD%E5%9B%BD/a-18571901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">近百名维族人被泰国政府遣返中国</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%AC%A2%E8%BF%8E%E7%BB%B4%E6%97%8F%E5%85%84%E5%BC%9F-%E5%BC%95%E5%8C%97%E4%BA%AC%E4%B8%8D%E6%BB%A1/a-18559487" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其欢迎“维族兄弟” 引北京不满</h2>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+土耳其目前的执政党"正义与发展党"多年来一直对维吾尔人持高调支持立场。该党植根于穆斯林民众，走民族主义路线。在今年6月的议会大选中，该党虽然丧失了绝对多数地位，但依然获得了40.7%的选票，保持土耳其第一大政党的地位。</p>
+<p>
+昝涛认为，在这一背景下，结合土耳其一个多世纪以来的泛突厥思潮，维吾尔问题在土耳其国内政治中占据了越来越重要的地位。"但是，土耳其政府如果一直对维吾尔非法移民睁一只眼、闭一只眼，显然会伤害中国政府所认定的核心利益。" 昝涛解释说，中国与土耳其当局在这个问题上有着不同的认识。土耳其对维吾尔难民持有同情的态度，而中国方面则强调要"区别对待"，尤其要区别出"犯罪分子、极端主义者、国际圣战主义者"。昝涛担忧地指出，一旦维吾尔问题成为了土耳其政党寻求民族主义道德制高点、寻求选票的工具，就将成为中土两国之间很难处理的一个棘手问题，最后甚至会变得很难谈判。</p>
+<p>
+<b>维吾尔人愿意去土耳其</b> <b>是历史惯性</b></p>
+<p>
+和中国相似，土耳其在国内也同样面临着少数民族存在分离倾向的难题。就在上周，土耳其政府与库尔德族裔间的矛盾突然激化，本周访华前，埃尔多安更是宣布中止与库尔德工人党的和平进程。昝涛指出，中土两国因此都能够更好地关注彼此的核心利益；同时，也应该避免去挑逗、甚至消费对方国家的民族问题。他认为，中国绝对不能出于牵制土耳其的目的而刻意地将库尔德问题与维吾尔问题相提并论，"将本身已经是弱势群体的少数民族作为政治筹码去扰乱、牵制对方，一方面这不道德，另一方面这其实也不符合中国以及土耳其的核心利益。"</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4463353_4,00.jpg" alt="Uiguren und Türken demonstrieren in der Türkei" title="2009年伊斯坦布尔中国总领馆门前的示威，参加者既有土耳其民众，也有维吾尔移民"><p>2009年伊斯坦布尔中国总领馆门前的示威，参加者既有土耳其民众，也有维吾尔移民</p>
+</div> <p>
+不过，昝涛同时也指出，一些维吾尔人愿意移民土耳其，确实也有历史以及文化上的原因。"土耳其的现代化努力已经持续了一个世纪，在中亚突厥语各民族中成为了模范和榜样。这里当然也包括了维吾尔族。"他强调，在过去百年的历史中，维吾尔人向土耳其移民的现象一直存在，如今这一惯性一直存在。他认为，维吾尔人向往、移民土耳其，其实是人类社会发展至今，一种健康的交流状态；这不应该成为对国家利益的威胁。"当然，每个人移民的动机都有所不同，有些人是由于经济原因，有些人是由于文化或者宗教，也有人是由于受到极端思想的蛊惑。"</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G7Rn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：“西游记”火爆东方</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）演员阵容庞大的暑期中国国产影片《西游记之大圣归来》整个拍摄制作过程历经8年，不过精工出细活，该影片票房接连走高，仅用了两周时间，就破7亿元人民币票房大关，让好莱坞大片黯然失色。这部影片不仅是中国最卖座的3D动画电影，也超过截至目前的全球动画片票房纪录保持者、好莱坞动画影片《功夫熊猫2》。《西游记之大圣归来》目前的票房收入已经超出《功夫熊猫2》近50万美元。</p>
+<p>
+随着《西游记之大圣归来》的票房新纪录，中国电影产业至少在动画制作方面愈加进入全球领头行列。而不久前，动画影片市场还是美国制作的《大英雄天图》《冰河世纪》系列以及日本制作的《哆啦A梦》（旧译"机器猫"）的天下。《西游记之大圣归来》首映两周后，还会在全中国近10%的影院继续放映。一般来说，中国电影观众早就忘了两周前上映过什么，不少影院甚至每天的节目都在变。</p>
+<p>
+<b>别出心裁的融资方式</b></p>
+<p>
+动画片，特别是有各种3D效果的动画的制作成本一般是非常高的。而《西游记之大圣归来》的制作成本在耗时8年间一共1亿元（约合1600万美元），并非高成本制作。这其中有不到100万元是通过散户投资的方式。影片制作方通过互联网打广告招资，谁如果投资数目比较大，片尾字幕中就会出现投资人的孩子的名字，作为"友情鸣谢"的对象。不少知名的文艺界人士多年来也不时为《大圣归来》作宣传，比如通过"微信"这一拥有数亿用户的社交平台。</p>
+<p>
+与《大圣归来》相比，《功夫熊猫2》的制作成本达9亿元，可为什么低成本制作的《大圣归来》却成了截至目前最卖座的一部动画片呢？一个原因要数中国人多，中国有7.5亿人生活在城市中，有进影院看电影的条件，也就是一个巨大的潜在的电影观众群。不过人多还不是唯一的优势，因为中国其他影片也不是每次票房都超过西方的影片。还有一个原因就是"孙悟空"这一角色让中国观众更能有亲切感，更好理解。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18618215/16249991" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16249991_404,00.jpg" alt="Frank Sieren Kolumnist Handelsblatt Bestseller Autor China " title="专栏作者泽林"></a>
+<p>专栏作者泽林</p>
+</div> <p>
+<b>中国电影市场的巨大潜力</b></p>
+<p>
+数以百万计的中国观众看了不止一遍《大圣归来》，有人甚至看了5遍，而且迫不及待期待续集。这也能看出，中国人有点冲动消费。中国"原产"的英雄人物，出自地道的中国古典名著，改编制作成如此成功的一部影片。《大圣归来》让电影界看到，中国市场有多大的潜力。导演和编剧们还可以从中国悠久的历史里找到无数的创作灵感。《大圣归来》的票房成绩也肯定会让投资者对中国电影市场更有信心。</p>
+<p>
+尽管越来越多的制作精良的好莱坞动作片中加入更多中国元素，或是邀请中国演员加盟，甚至剧情就发生在中国。但是这些影片都无法和一部地道的根据中国原创故事拍成的影片对中国观众的触动程度相比。《大圣归来》的原创故事虽然叫《西游记》，但是中国电影人现在应该再清楚不过：想获得票房成功，还是要从中国的传统和故事素材入手，打"东方"这张牌。</p>
+<p>
+<i>德国之声专栏作家弗朗克</i><i>·</i><i>泽林（</i><i>Frank Sieren</i><i>）</i><i>20</i><i>年来生活在北京。</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G7NV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美吁欧盟在南海问题上力挺华盛顿</a>
 </h2>
 <p>
@@ -666,116 +792,6 @@ rechts
 <p>
 近来，中国当局加大了对公民社会的打压，
 <a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%A2%AB%E5%A4%B1%E8%B8%AA%E9%80%AE%E6%8D%95%E8%AF%B7%E5%96%9D%E8%8C%B6/a-18579671">超过200名维权律师等公民社会活跃人士被指滋事</a>，遭到逮捕或约谈，其中数十名目前仍在刑拘中。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行海空军演  南中国海上演“实兵对抗”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国国防部网站周二（7月28日）公布的一篇来自"中国军网"的报道称，中国海军当天在南中国海海域进行一场<a href="http://news.mod.gov.cn/headlines/2015-07/28/content_4611562.htm">"实兵对抗演练"</a>。</p>
-<p>
-报道称，"一百多艘舰艇、数十架飞机和部分信息作战兵力，以及第二炮兵数个导弹发射营、广州军区部分电子对抗兵力组成的红蓝双方在复杂电磁环境下展开'背靠背'自主对抗，先后进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发。"</p>
-<p>
-有关演习具体海域位置，报道中并未透露，仅称演习地点是"南海某海域"。</p>
-<p>
-<b>南中国海：兵家必争之地</b></p>
-<p>
-南中国海是国际海上要道，每年途径这里的海运贸易额高达5万亿美元。此外，南中国海被认为蕴藏丰富海底资源。中国几乎对整个南中国海提出主权要求，而越南、菲律宾、文莱、马来西亚和台湾也均声称对部分海域享有主权。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18570509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国对几乎整个南中国海海域提出主权要求"></a>
-<p>中国对几乎整个南中国海海域提出主权要求</p>
-</div>
-<p>本月初，位于海牙的国际常设仲裁法院开始就
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510">菲律宾提起的诉讼</a>进行听证。马尼拉要求依据联合国海洋法公约运作的常设仲裁法院判定中国对几乎整个南中国海提出的领土主张无效。而北京政府则认为，海牙国际法庭无权对菲律宾提出的诉讼进行裁决，并以此为由拒绝参与庭审过程。</p>
-<p>
-美国政府呼吁争议各方通过多极化解决问题，并强调其太平洋舰队将保护对于美国至关重要的海上航道，以确保通向东南亚及生产石油的中东地区的海上运输畅通。</p>
-<p>
-中国始终拒绝美国干涉南中国海主权争端，并在近年来在该海域采取更为咄咄逼人的态势，包括扩建部分岛礁并修建基础设施。这些举动引发地区局势更趋紧张。</p>
-<p>
-<b>军演重点：信息化海上战争</b></p>
-<p>
-"中国军网"在周二的报道中表示，本次军演着重于海空军武器系统的信息技术整合，"演练以海军新型作战力量为主体，以打赢信息化海上局部战争为目标……重点对体系构建、信息融合、联合打击、综合防御等课题展开专攻精练"，同时检验新型武器装备的实际作战效能。</p>
-<p>
-报道还表示，中国军方通过本次军演"在潜舰合同立体反潜条件下战雷实射、新型护卫舰抗击来袭导弹、航空兵拦截高速低空目标、水面舰艇拦截超音速反舰导弹、成建制远程投送岸导兵力等方面探索了新战法，取得了新突破"。</p>
-<p>
-军演中参战双方"综合运用各种信息技术手段，构建立体战场侦察监视预警体系，对海空目标进行实时探测、识别和印证"。</p>
-<p>
-演习中"进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18491654" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_401,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国表示太平洋舰队将确保南中国海航道安全"></a>
-<p>美国表示太平洋舰队将确保南中国海航道安全</p>
-</div>
-<p>周六（7月25日），中国海军新闻发言人曾公开表示在南中国海的军事演习是年度训练计划内的例行性安排，"符合相关国际法和国际准则，希望外界不要过度解读"。与此同时，该名发言人还抨击南中国海一些周边国家"非法侵占我南沙岛礁，非法在岛礁上大兴土木，修建机场等固定设施，甚至部署重炮、导弹等进攻性武器。"</p>
-<p>
-上周三（7月22日），中国海军也曾在南中国海帕拉塞尔群岛附近（Paracel Islands，中国称西沙群岛，越南称黄沙群岛）开始另一场
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849">为期十天的军事演练</a>。越南政府对此提出抗议，认为中国严重侵犯越南主权。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G6AA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南中国海上演“实兵对抗”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国国防部网站周二（7月28日）公布的一篇来自"中国军网"的报道称，中国海军当天在南中国海海域进行一场<a href="http://news.mod.gov.cn/headlines/2015-07/28/content_4611562.htm">"实兵对抗演练"</a>。</p>
-<p>
-报道称，"一百多艘舰艇、数十架飞机和部分信息作战兵力，以及第二炮兵数个导弹发射营、广州军区部分电子对抗兵力组成的红蓝双方在复杂电磁环境下展开'背靠背'自主对抗，先后进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发。"</p>
-<p>
-有关演习具体海域位置，报道中并未透露，仅称演习地点是"南海某海域"。</p>
-<p>
-<b>南中国海：兵家必争之地</b></p>
-<p>
-南中国海是国际海上要道，每年途径这里的海运贸易额高达5万亿美元。此外，南中国海被认为蕴藏丰富海底资源。中国几乎对整个南中国海提出主权要求，而越南、菲律宾、文莱、马来西亚和台湾也均声称对部分海域享有主权。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18570509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国对几乎整个南中国海海域提出主权要求"></a>
-<p>中国对几乎整个南中国海海域提出主权要求</p>
-</div>
-<p>本月初，位于海牙的国际常设仲裁法院开始就
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510">菲律宾提起的诉讼</a>进行听证。马尼拉要求依据联合国海洋法公约运作的常设仲裁法院判定中国对几乎整个南中国海提出的领土主张无效。而北京政府则认为，海牙国际法庭无权对菲律宾提出的诉讼进行裁决，并以此为由拒绝参与庭审过程。</p>
-<p>
-美国政府呼吁争议各方通过多极化解决问题，并强调其太平洋舰队将保护对于美国至关重要的海上航道，以确保通向东南亚及生产石油的中东地区的海上运输畅通。</p>
-<p>
-中国始终拒绝美国干涉南中国海主权争端，并在近年来在该海域采取更为咄咄逼人的态势，包括扩建部分岛礁并修建基础设施。这些举动引发地区局势更趋紧张。</p>
-<p>
-<b>军演重点：信息化海上战争</b></p>
-<p>
-"中国军网"在周二的报道中表示，本次军演着重于海空军武器系统的信息技术整合，"演练以海军新型作战力量为主体，以打赢信息化海上局部战争为目标……重点对体系构建、信息融合、联合打击、综合防御等课题展开专攻精练"，同时检验新型武器装备的实际作战效能。</p>
-<p>
-报道还表示，中国军方通过本次军演"在潜舰合同立体反潜条件下战雷实射、新型护卫舰抗击来袭导弹、航空兵拦截高速低空目标、水面舰艇拦截超音速反舰导弹、成建制远程投送岸导兵力等方面探索了新战法，取得了新突破"。</p>
-<p>
-军演中参战双方"综合运用各种信息技术手段，构建立体战场侦察监视预警体系，对海空目标进行实时探测、识别和印证"。</p>
-<p>
-演习中"进行了多波次实弹攻防，实射各型导弹、鱼雷战雷数十枚，发射各类炮弹、干扰弹等数千发"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18613278/18491654" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_401,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国表示太平洋舰队将确保南中国海航道安全"></a>
-<p>美国表示太平洋舰队将确保南中国海航道安全</p>
-</div>
-<p>周六（7月25日），中国海军新闻发言人曾公开表示在南中国海的军事演习是年度训练计划内的例行性安排，"符合相关国际法和国际准则，希望外界不要过度解读"。与此同时，该名发言人还抨击南中国海一些周边国家"非法侵占我南沙岛礁，非法在岛礁上大兴土木，修建机场等固定设施，甚至部署重炮、导弹等进攻性武器。"</p>
-<p>
-上周三（7月22日），中国海军也曾在南中国海帕拉塞尔群岛附近（Paracel Islands，中国称西沙群岛，越南称黄沙群岛）开始另一场
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%B9%E8%AF%84%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%99%BD%E7%9A%AE%E4%B9%A6-%E6%B5%B7%E5%86%9B%E5%8D%97%E6%B5%B7%E5%86%9B%E6%BC%94/a-18598849">为期十天的军事演练</a>。越南政府对此提出抗议，认为中国严重侵犯越南主权。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
