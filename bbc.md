@@ -33,7 +33,7 @@
 </h2>
 <p>BBC国际媒体观察部从多国媒体的报道分析为何中国会成为阿富汗和平谈判的积极参与方。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_malaysia" target="bbc-mirror">马来西亚组织号召发动要求总理下台集会</a>
 </h2>
