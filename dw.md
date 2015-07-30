@@ -69,7 +69,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Ua?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班产生新领导人 阿富汗和谈前途未卜</a>
 </h2>
@@ -171,7 +171,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Ua?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥马尔之死影响阿富汗和谈</a>
 </h2>
@@ -482,7 +482,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7D0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯拒绝安理会设MH17国际法庭提案</a>
 </h2>
