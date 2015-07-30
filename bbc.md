@@ -45,7 +45,7 @@
 </h2>
 <p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>马来西亚航空表示正配合调查被冲上法属留尼汪岛的飞机残部是否属于失踪客机MH370，但称目前做出猜测“为时过早”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_mh370_debris" target="bbc-mirror">马航370：马派人去印度洋岛屿核实残骸</a>
 </h2>
