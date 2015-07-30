@@ -21,13 +21,13 @@
 </h2>
 <p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_maradona_accuses_exwife" target="bbc-mirror">马拉多纳指前妻从其帐户偷盗900万美元</a>
 </h2>
 <p>阿根廷著名球星马拉多纳指责他的前妻克劳迪娅•维拉法尼从他的银行帐户中盗取近900万美元。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>据称澳大利亚人是世界头号赌徒。赌瘾社会代价沉重，政府非但不铲除，还批准兴建更大的赌场，除了内因，也有中国钱包的诱惑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_euro_tunnel_migrants" target="bbc-mirror">视频：冒着生命风险偷渡欧洲隧道的移民</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：英国政府拒发6个月商务签证</a>
 </h2>
 <p>中国知名维权人士兼艺术家艾未未在其社交媒体Instagram和推特帐户上透露，因为英国政府只给予他20天的商务签证，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：可能无法出席英国艺术展开幕式</a>
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原副环保部长张力军</a>
 </h2>
