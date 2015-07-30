@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
+</h2>
+<p>据与塔利班领导层关系密切的来源说，曼苏尔曾是奥马尔的副手，现在将取代奥马尔。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey_relations" target="bbc-mirror">中国和土耳其：利益交织、关系微妙</a>
+</h2>
+<p>介乎欧亚之间的土耳其承诺与中国推进战略合作关系，时值总统所在政党丢失议会多数、新内阁有待组建，反政府武装暴力袭击和维族人偷渡问题引发中土关系紧张之际。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_fifa_presidence" target="bbc-mirror">前国际足联副主席郑梦准称将角逐足联主席</a>
 </h2>
 <p>前国际足联副主席韩国人郑梦准周四告诉路透社，他将参与竞选国际足联主席的职位，取代现任足联主席布拉特。</p>
@@ -124,18 +136,6 @@
 <p>土耳其总统埃尔多安将出席在北京举行的“中国—土耳其经贸论坛”。他此前与习近平等讨论了中土反恐合作。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_mh370_debirs_discovery" target="bbc-mirror">MH370：马航称对留尼汪岛残骸做猜测“为时过早”</a>
-</h2>
-<p>马来西亚航空表示正配合调查被冲上法属留尼汪岛的飞机残部是否属于失踪客机MH370，但称目前做出猜测“为时过早”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_mh370_debirs_discovery" target="bbc-mirror">留尼汪岛飞机残骸被送往法国做进一步调查</a>
-</h2>
-<p>马来西亚总理纳吉布说，被冲上法属留尼汪岛的飞机残骸很可能是波音777客机的，正被送往法国做进一步调查。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
