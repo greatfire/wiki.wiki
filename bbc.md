@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_breaking_china_guoboxiong" target="bbc-mirror">最新消息：郭伯雄被中共党中央开除党籍</a>
+</h2>
+<p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
 </h2>
 <p>据与塔利班领导层关系密切的来源说，曼苏尔曾是奥马尔的副手，现在将取代奥马尔。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150730_cameron_calais" target="bbc-mirror">加莱非法移民闯关 卡梅伦被批措辞不当</a>
+</h2>
+<p>英国首相卡梅伦评论加莱港试图闯关进入英国的非法移民时，用了个常用来修饰昆虫的词，遭致批评。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
-</h2>
-<p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey" target="bbc-mirror">土耳其总统埃尔多安继续中国经贸之旅</a>
-</h2>
-<p>土耳其总统埃尔多安将出席在北京举行的“中国—土耳其经贸论坛”。他此前与习近平等讨论了中土反恐合作。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
