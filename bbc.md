@@ -21,7 +21,13 @@
 </h2>
 <p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
+</h2>
+<p>美国牙医帕尔默在津巴布韦猎杀狮子的事件在他的家乡引起公愤，许多人在明尼苏达州他的诊所外举行了抗议示威。</p>
+<p>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原副环保部长张力军</a>
-</h2>
-<p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
