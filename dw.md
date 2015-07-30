@@ -26,7 +26,7 @@
 安理会15个成员国中有11个国家赞成设立一个国际法庭，根据联合国宪章第七章的条例对MH17事件进行调查，对责任者予以惩罚。由于作为五个安理会常任理事国的俄罗斯行使了否决权，尽管多数成员赞成但决议仍未获得通过。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G79c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">剑指南中国海？菲军方要求军费翻两番</a>
 </h2>
@@ -74,7 +74,7 @@
 菲律宾军方寻求在目前的15年计划中得到约合114亿美元军费，以求在2020年能够"对西菲律宾海实现全面有效防卫态势"。"西菲律宾海"是菲律宾对于"南中国海"的称呼。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6xw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国和土耳其将共同合作打击恐怖主义</a>
 </h2>
