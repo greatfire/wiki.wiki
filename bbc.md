@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
+</h2>
+<p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：可能无法出席英国艺术展开幕式</a>
 </h2>
 <p>中国维权人士兼艺术家艾未未称因签证问题，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150729_channel_tunnel_crisis" target="bbc-mirror">欧洲隧道危机：有偷渡者在冲击隧道中丧生</a>
 </h2>
 <p>周二（28日）夜间，超过1500名非法移民再度冲击欧洲隧道，一名偷渡男子丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_taiwan_east_china_sea" target="bbc-mirror">民进党称钓鱼台主权属台湾</a>
-</h2>
-<p>在台湾前总统李登辉说尖阁诸岛的主权属于日本引起执政国民党不满后，在野民进党主席及下届总统参选人蔡英文说钓鱼台主权属于台湾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
