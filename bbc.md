@@ -63,13 +63,13 @@
 </h2>
 <p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_maradona_accuses_exwife" target="bbc-mirror">马拉多纳指前妻从其帐户偷盗900万美元</a>
 </h2>
 <p>阿根廷著名球星马拉多纳指责他的前妻克劳迪娅•维拉法尼从他的银行帐户中盗取近900万美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>2012年底中国共产党十八大召开以来，中国西南三省云南、贵州、四川省会城市书记市长已发生5次调换，且多处官员“空降”就任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_shaolin_temple_corruption" target="bbc-mirror">中国宗教局核查少林寺方丈释永信传闻</a>
 </h2>
 <p>中国国家宗教局首次就少林寺方丈释永信的传闻表态，要求河南省宗教部门“协调核查”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
