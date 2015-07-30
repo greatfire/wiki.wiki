@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.droider.cn/"
+                <!-- <td><a href="http://m.wcuckoo.com/search/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
     </ul>
