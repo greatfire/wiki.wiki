@@ -57,7 +57,7 @@
 </h2>
 <p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>据称澳大利亚人是世界头号赌徒。赌瘾社会代价沉重，政府非但不铲除，还批准兴建更大的赌场，除了内因，也有中国钱包的诱惑。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_euro_tunnel_migrants" target="bbc-mirror">视频：冒着生命风险偷渡欧洲隧道的移民</a>
 </h2>
