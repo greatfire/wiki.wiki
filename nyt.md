@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
+</h2>
+<p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>
 <p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>奥巴马在非洲之行中每到一地都会说，美国是一个比中国更好的贸易伙伴，不会只是攫取资源，而是促进当地的民主和发展。中国媒体对奥巴马的出访予以嘲讽。                Doug Mills/The New York Times                奥巴马周二在亚的斯亚贝巴视察了法法食品厂。在访非途中，他实质上指出，华盛顿对非洲未来的愿景，比中国给出的愿景更好，更能帮助非洲。                埃塞俄比亚亚的斯亚贝巴——虽然没有明说，但奥巴马总统在为期四天的非洲之行中表达了这样的意思：面对中国在这片大陆极力示好的举动，美国为非洲提供了另一个选择。作为非洲的贸易伙伴，中...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150730/cc30plane/" target="nyt-mirror">印度洋发现飞机残骸可能来自失踪马航客机</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/health/20150729/cc29up-eatless/" target="nyt-mirror">美国人是怎么做到健康饮食的（英文）</a>
 </h2>
 <p>本世纪初，美国人的热量摄入首次下降。肥胖率也停止上升。饮食行为的变化源于观念的改变，人们不再把肥胖看作个人问题，而是日益视之为一场公共健康危机。（中文网欢迎读者试译本文。）摘要：本世纪初，美国人的卡路里摄入量出现令人意外的下降，是几十年来的第一次。同时，肥胖率也停止上升。饮食行为的变化源于美国人观念发生改变，人们不再把肥胖看作个人问题，而是日益视之为一场公共健康危机。Fifteen years ago, in July 2000, a Newsweek cover depicted an overweight boy clutching a giant, melting ice cream c...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/china/20150729/c29china/" target="nyt-mirror">湖北“电梯吃人”事件引爆网络舆情</a>
-</h2>
-<p>荆州商场扶梯致人死亡的事件在微博等平台上迅速传播，引发了国人的愤怒。在官方允许的范围内，网络扔发挥着舆论广场的作用。香港——那是一个潮热的夏日，在中国中部城市荆州，31岁的母亲向柳娟去商场消遣。她的亲戚说，向柳娟一向不喜欢华美的衣服和高档化妆品。上周日，就像大多数日子一样，向柳娟的注意力集中在其他地方：她2岁的儿子身上。他穿着T恤衫和蓝色短裤，围着商场里的一块游乐区跑动。在向柳娟和儿子离开游乐区，走上自动扶梯之后，爆发了一阵尖叫声。自动扶梯顶部的一块钢板是松脱的，那里形成了一个陷阱，向柳娟试图避开它，但还是掉落下去。在机械装置吞噬她的时候，向柳娟做的最后一件事就是把儿子推到了安全处。向柳娟之死...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
