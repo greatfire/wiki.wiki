@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_euro_tunnel_migrants" target="bbc-mirror">视频：冒着生命风险偷渡欧洲隧道的移民</a>
+</h2>
+<p>视频：冒着生命风险偷渡欧洲隧道的移民</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_myanmar_china_pardon" target="bbc-mirror">缅甸总统特赦155名中国非法伐木者</a>
 </h2>
 <p>缅甸总统吴登盛签署囚犯特赦令，当中包括不久前被缅甸判刑的155名中国籍伐木人员。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_ai_weiwei_britain" target="bbc-mirror">艾未未：英国政府拒发6个月商务签证</a>
+</h2>
+<p>中国知名维权人士兼艺术家艾未未在其社交媒体Instagram和推特帐户上透露，因为英国政府只给予他20天的商务签证，可能无法出席今年9月英国皇家美术学院为他举行个人作品展的开幕式。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>马来西亚航空表示正配合调查被冲上法属留尼汪岛的飞机残部是否属于失踪客机MH370，但称目前做出猜测“为时过早”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_mh370_debris" target="bbc-mirror">马航370：马派人去印度洋岛屿核实残骸</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_omar_dead" target="bbc-mirror">塔利班领导人奥马尔“已经死亡”</a>
 </h2>
 <p>阿富汗官员称，阿富汗塔利班领导人奥马尔已经死亡。但是，塔利班武装组织没有就此声称做出评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150729_turkey_media_china" target="bbc-mirror">土耳其媒体关注埃尔多安访问中国</a>
-</h2>
-<p>土耳其总统埃尔多安抵达中国访问，该国两个主要英文报章，分别以维吾尔族人问题和采购中国防空导弹为报道重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_cecil_lion_court" target="bbc-mirror">协助猎杀非洲狮的两名津巴布韦男子受审</a>
-</h2>
-<p>两名津巴布韦男子因涉嫌协助猎杀津巴布韦最著名的一头雄狮而将出庭受审。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
