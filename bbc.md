@@ -33,7 +33,7 @@
 </h2>
 <p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
 </h2>
