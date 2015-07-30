@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚航空表示正配合调查被冲上法属留尼汪岛的飞机残部是否属于失踪客机MH370，但称目前做出猜测“为时过早”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_mh370_debris" target="bbc-mirror">马航370：马派人去印度洋岛屿核实残骸</a>
 </h2>
