@@ -99,13 +99,13 @@
 </h2>
 <p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_maradona_accuses_exwife" target="bbc-mirror">马拉多纳指前妻从其帐户偷盗900万美元</a>
 </h2>
 <p>阿根廷著名球星马拉多纳指责他的前妻克劳迪娅•维拉法尼从他的银行帐户中盗取近900万美元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
 </h2>
