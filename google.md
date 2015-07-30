@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://buhaoso.com/"
+                <!-- <td><a href="https://laoshandaoshi.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
     <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://77jiasu.com/?from=techzero">http://77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
     </ul>
