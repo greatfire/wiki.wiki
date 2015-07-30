@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://cn.5ask.com/"
+                <!-- <td><a href="https://s.bt.gg/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+<li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://laoshandaoshi.so/">https://laoshandaoshi.so/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
     </ul>
