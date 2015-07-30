@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_china_tianjin_uni_zhang_bail" target="bbc-mirror">天大教授张浩获保释 在美被控经济间谍</a>
+</h2>
+<p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，已经交保获释。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
 </h2>
 <p>美国总统奥巴马签署行政命令要求美国在2025年以前建造世界上速度最快的电脑。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_corruption" target="bbc-mirror">国民党主席朱立伦称为前副手贪腐痛心</a>
 </h2>
 <p>台湾执政国民党主席朱立伦称对其新北市前副手许志坚涉贪“痛心难过”，并将清查其经手的都更案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/07/150730_coc_china_stock_market_bull" target="bbc-mirror">大家谈中国：请勿忽悠中国超级牛市</a>
-</h2>
-<p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
