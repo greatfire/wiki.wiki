@@ -75,7 +75,7 @@
 </h2>
 <p>美国牙医帕尔默在津巴布韦猎杀狮子的事件在他的家乡引起公愤，许多人在明尼苏达州他的诊所外举行了抗议示威。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>介乎欧亚之间的土耳其承诺与中国推进战略合作关系，时值总统所在政党丢失议会多数、新内阁有待组建，反政府武装暴力袭击和维族人偷渡问题引发中土关系紧张之际。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_fifa_presidence" target="bbc-mirror">前国际足联副主席郑梦准称将角逐足联主席</a>
 </h2>
