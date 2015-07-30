@@ -51,7 +51,7 @@
 </h2>
 <p>印度尼西亚雅加达北部的地区法院周三以同印尼的武装分子勾结为名判处一名来自中国的维吾尔族男子6年监禁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150729_press_uk_chinese_tourists" target="bbc-mirror">英媒：中国旅游消费给英国带来巨大利益</a>
 </h2>
