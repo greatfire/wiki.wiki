@@ -674,7 +674,7 @@
       
       </p>
 <p>
-	<small> ============== 11天前</small>
+	<small> ============== 12天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150717/15132.html" target="rmjd-mirror">乌鲁木齐警备区政委穆海利被情人举报 </a>
 </h2>
