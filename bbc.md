@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_fifa_presidence" target="bbc-mirror">前国际足联副主席郑梦准称将角逐足联主席</a>
+</h2>
+<p>前国际足联副主席韩国人郑梦准周四告诉路透社，他将参与竞选国际足联主席的职位，取代现任足联主席布拉特。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
 </h2>
 <p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>近来，中国股市堪称世所罕见的有中国特色的“猴市”。 中国大陆经济研究员吴裕彬先生在BBC中文网发表了鸿文“股灾拯救了中国超级牛市”，的确夺人眼球。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150730_fooc_australia_gambler" target="bbc-mirror">记者来鸿：澳洲人嗜赌的代价和中国元素</a>
 </h2>
@@ -99,13 +105,13 @@
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_corruption_environment" target="bbc-mirror">中国反腐败：纪委调查原环境部长张力军</a>
 </h2>
 <p>中共中纪委宣布对中国环境部原副部长张力军开展组织调查，中国媒体称他是环保领域“首虎”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey" target="bbc-mirror">土耳其总统埃尔多安继续中国经贸之旅</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150729_russia_mh17_un" target="bbc-mirror">俄国否决安理会就MH17设国际法庭</a>
 </h2>
 <p>联合国安理会15个成员中的11个投票赞成这一决议草案，包括中国在内的三个国家投了弃权票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/07/150729_ana_china_afghanistan" target="bbc-mirror">观察：中国为何对阿富汗和平谈判感兴趣？</a>
-</h2>
-<p>BBC国际媒体观察部从多国媒体的报道分析为何中国会成为阿富汗和平谈判的积极参与方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
