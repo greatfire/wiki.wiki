@@ -63,7 +63,7 @@
 </h2>
 <p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
 </h2>
