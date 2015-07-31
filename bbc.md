@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
+</h2>
+<p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_chen_miner_guizhou" target="bbc-mirror">“之江新军”陈敏尔升任贵州省委书记</a>
+</h2>
+<p>陈敏尔任职浙江省委宣传部部长期间，浙江日报头版推出特色栏目——《之江新语》。评论称习近平当选总书记之后一系列新观点、新论述、新理念，许多都能在《之江新语》中能够找到雏形。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_guoboxiong_party_confirmed" target="bbc-mirror">原中共中央军委副主席郭伯雄被开除党籍</a>
 </h2>
 <p>中国官方媒体报道，中共中央政治局会议决定对原中共中央军委副主席郭伯雄进行开除党籍处分，并“对其涉嫌严重受贿犯罪问题及线索移送最高人民检察院授权军事监察机关依法处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_breaking_china_guoboxiong" target="bbc-mirror">最新消息：郭伯雄被中共党中央开除党籍</a>
-</h2>
-<p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
-</h2>
-<p>美国牙医帕尔默在津巴布韦猎杀狮子的事件在他的家乡引起公愤，许多人在明尼苏达州他的诊所外举行了抗议示威。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
