@@ -21,7 +21,7 @@
 </h2>
 <p>英国内政大臣特里莎·梅亲令签证官更改此前对中国艺术家艾未未的签证发放决定，授予其六个月的多次往返签证。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_zimbabwe_lion" target="bbc-mirror">津巴布韦官员：杀狮凶手应该被引渡受审</a>
 </h2>
