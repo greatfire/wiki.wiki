@@ -57,7 +57,7 @@
 </h2>
 <p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_letter_james_lim" target="bbc-mirror">台湾来鸿：直选总统二十年后的大选</a>
 </h2>
