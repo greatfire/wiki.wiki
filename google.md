@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.cytbj.com/"
+                <!-- <td><a href="https://www.guge163.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+<li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="http://dian168.cc/">http://dian168.cc/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
     </ul>
