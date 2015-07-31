@@ -45,7 +45,7 @@
 </h2>
 <p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_japan_tepco_charge" target="bbc-mirror">福岛核灾：“东电的前高层应该被起诉”</a>
 </h2>
