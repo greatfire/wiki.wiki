@@ -75,7 +75,7 @@
 </h2>
 <p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>
 <p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">2022冬奥会主办权：表决投票结束</a>
 </h2>
