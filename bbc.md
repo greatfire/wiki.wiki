@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
+</h2>
+<p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
 </h2>
 <p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委前副主席郭伯雄</a>
 </h2>
 <p>中央军委前副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委副主席郭伯雄</a>
-</h2>
-<p>中央军委副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
