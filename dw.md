@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G80Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：释永信背后的宗教体制</a>
 </h2>
@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节即将开篷 大口喝酒更多创新</a>
 </h2>
