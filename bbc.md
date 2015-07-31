@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
+</h2>
+<p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_japan_tepco_charge" target="bbc-mirror">福岛核灾：“东电的前高层应该被起诉”</a>
+</h2>
+<p>日本东京第五检察审查会决定，以“业务过失导致死伤”的罪名起诉日本东京电力的3名前高层人员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
 </h2>
 <p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
 </h2>
 <p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_letter_james_lim" target="bbc-mirror">台湾来鸿：直选总统二十年后的大选</a>
-</h2>
-<p>台湾的总统及立法委员改选即将在不到半年后的明年一月进行，从台湾1996年直选总统以来刚好满二十年，这标志出当年出生者今年刚好获得投票权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委前副主席郭伯雄</a>
-</h2>
-<p>中央军委前副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
