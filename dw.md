@@ -333,7 +333,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7tK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">可冬、可夏的北京赢了！</a>
 </h2>
@@ -508,7 +508,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7oo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">若现飞机故障证据 MH370家属拟提诉求偿</a>
 </h2>
@@ -546,7 +546,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京和阿拉木图为2022冬奥做最后"拉票"</a>
 </h2>
