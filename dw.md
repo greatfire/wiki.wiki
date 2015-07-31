@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未抵达慕尼黑 英国签证引争议</a>
 </h2>
@@ -270,7 +270,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Vd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又有大批偷渡者冒死冲击欧洲隧道</a>
 </h2>
