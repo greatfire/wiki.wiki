@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
+</h2>
+<p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监视日本政府和企业”</a>
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_curriculum_protest_overnight" target="bbc-mirror">台湾反课纲学生自杀：上百群众教育部前抗议</a>
 </h2>
 <p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜深扒军虎 中国媒体透露郭伯雄案更多细节</a>
-</h2>
-<p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
