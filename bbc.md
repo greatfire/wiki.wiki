@@ -45,7 +45,7 @@
 </h2>
 <p>陈敏尔任职浙江省委宣传部部长期间，浙江日报头版推出特色栏目——《之江新语》。评论称习近平当选总书记之后一系列新观点、新论述、新理念，许多都能在《之江新语》中能够找到雏形。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
