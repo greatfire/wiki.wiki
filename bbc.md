@@ -45,7 +45,7 @@
 </h2>
 <p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_taiwan_letter_james_lim" target="bbc-mirror">台湾来鸿：直选总统二十年后的大选</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国官方媒体报道，中共中央政治局会议决定对原中共中央军委副主席郭伯雄进行开除党籍处分，并“对其涉嫌严重受贿犯罪问题及线索移送最高人民检察院授权军事监察机关依法处理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_breaking_china_guoboxiong" target="bbc-mirror">最新消息：郭伯雄被中共党中央开除党籍</a>
 </h2>
