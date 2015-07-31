@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，已经交保获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
 </h2>
