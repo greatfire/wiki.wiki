@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G88I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未终获英国半年签证</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国内政部发言人周五（7月31日）在伦敦表示，英国内政大臣特雷莎·梅（Theresa May）亲自作出向艾未未发出半年多次往返签证的决定，另外还寄出了一封道歉信。此前，英国入境当局只同意给予艾未未有效期为三周的短期签证。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18620850/18617422" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18617422_401,00.jpg" alt="Instagram Ai Weiwei (Screenshot)" title="艾未未此前在网上发布的英国短期签证"></a>
+<p>艾未未此前在网上发布的英国短期签证</p>
+</div> <p>
+艾未未周四在网上公布了英国大使馆的一封信函，英方表示由于艾未未没有如实申报自己的刑事案底，并以此为由拒绝发出半年签证。但艾未未在中国从未被刑事定罪。</p>
+<p>
+这位艺术家希望前往伦敦，参加计划于9月在皇家艺术学院举行的个人展开幕式。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G875?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾反课纲 新版太阳花运动？</a>
 </h2>
 <p>
@@ -318,7 +338,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MH370的谜题或即将解开</a>
 </h2>
@@ -356,7 +376,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查人员逐渐相信残片属于MH370</a>
 </h2>
@@ -395,7 +415,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查人员逐渐确信残片属于MH370</a>
 </h2>
@@ -434,7 +454,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四年重获自由身 艾未未首站抵达慕尼黑</a>
 </h2>
@@ -771,98 +791,6 @@ rechts
 <p>
 在美国及其盟国的部队
 <a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E7%BB%93%E6%9D%9F%E9%98%BF%E5%AF%8C%E6%B1%97%E6%88%98%E6%96%97%E4%BD%BF%E5%91%BD/a-18154972">大规模撤离阿富汗</a>后，塔利班势力重新开始扩张。据赫尔曼德省政府称，经过两天激战后，塔利班武装控制了这一盛产鸦片省份的北部地区Nauzad。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G7Qj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“外国的民族问题不应成为内政筹码”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周三起，土耳其总理埃尔多安开始对中国进行正式访问。在周三两国元首会晤中，埃尔多安对习近平表示，坚定支持中国的主权以及领土完整，并且表态反对"东突"等组织的恐怖主义行为，并有意与中方在该问题上加强合作。</p>
-<p>
-就在不久前，两国关系受到了维吾尔民族问题的不小影响。土耳其媒体大量报道中国新疆的维吾尔人斋月期间宗教行为受到限制，引发土耳其境内不少民众的抗议示威，其中一些人甚至将矛头指向在土旅游的中国游客。而在今年6月，土耳其接受了100多名维吾尔难民，并向他们签发护照；今年7月初，原先打算取道东南亚前往土耳其的100多名维吾尔难民被泰国当局遣返中国，更是引发两国在外交层面上发生争执。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18618149/18572395" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18572395_404,00.jpg" alt="Türkei Demonstranten stürmen Konsulat von Thailand" title="今年7月泰国遣返维吾尔难民后，泰国驻伊斯坦布尔领馆也遭到了示威者的攻击。"></a>
-<p>今年7月泰国遣返维吾尔难民后，泰国驻伊斯坦布尔领馆也遭到了示威者的攻击。</p>
-</div> <p>
-土耳其外交部发言人比尔吉奇（Tanju Bilgic）就曾表示，安卡拉会继续欢迎其"维族兄弟"。他说，"土耳其会对到来的以及想要到来的维吾尔人继续敞开大门"。而中国外交部发言人华春莹则回应说，这些人士是非法离境，北京反对"任何协助或支持非法移民的行径"。中国外交部还向公民发布了土耳其旅游安全警告。</p>
-<p>
-北京大学历史系副教授、土耳其问题专家昝涛在接受德国之声采访时表示，埃尔多安此次访华，确实遇到了比较敏感的时间点。"由于维吾尔问题的存在，中土两国的关系一直面临着一些挑战。有些是由于认识不同，有些则是由于偏见的存在。而在土耳其内部，中国的维吾尔问题有时甚至可以成为政党之间争斗的焦点议题。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%92%8C%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B0%86%E5%85%B1%E5%90%8C%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E6%81%90%E6%80%96%E4%B8%BB%E4%B9%89/a-18616364" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国和土耳其将共同合作打击恐怖主义</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E6%80%BB%E7%BB%9F%E8%AE%BF%E5%8D%8E%E6%AC%B2%E6%8E%A8%E5%8A%A8%E5%8F%8C%E8%BE%B9%E8%B4%B8%E6%98%93/a-18615386" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土总统访华欲推动双边贸易</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%8D%A1%E6%8B%89%E4%B8%AD%E6%AD%A2%E4%B8%8E%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%9A%84%E5%92%8C%E8%B0%88/a-18611579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安卡拉中止与库尔德工人党的和谈</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A%E7%A7%B0%E4%B8%8D%E5%86%8D%E9%81%B5%E5%AE%88%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE/a-18608505" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库尔德工人党称不再遵守停火协议</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%B7%A6%E6%89%93%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%8F%B3%E6%94%BB%E5%BA%93%E5%B0%94%E5%BE%B7%E5%B7%A5%E4%BA%BA%E5%85%9A/a-18606811" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其左打“伊斯兰国”右攻“库尔德工人党”</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%BB%B4%E4%BC%9A%E7%A7%B0%E5%A4%AE%E8%A7%86%E6%8A%8A%E7%BB%B4%E5%90%BE%E5%B0%94%E4%BA%BA%E5%BF%8F%E6%82%94%E5%BD%93%E4%BD%9C%E5%AE%A3%E4%BC%A0%E5%B7%A5%E5%85%B7/a-18595642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世维会称央视把维吾尔人“忏悔”当作宣传工具</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%B0%E5%9B%BD%E5%B0%86%E6%B4%BE%E5%91%98%E6%8E%A2%E8%A7%86%E9%81%AD%E9%81%A3%E8%BF%94%E7%BB%B4%E5%90%BE%E5%B0%94%E9%9A%BE%E6%B0%91/a-18575333" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泰国将派员探视遭遣返维吾尔难民</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%91%E7%99%BE%E5%90%8D%E7%BB%B4%E6%97%8F%E4%BA%BA%E8%A2%AB%E6%B3%B0%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%81%A3%E8%BF%94%E4%B8%AD%E5%9B%BD/a-18571901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">近百名维族人被泰国政府遣返中国</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%AC%A2%E8%BF%8E%E7%BB%B4%E6%97%8F%E5%85%84%E5%BC%9F-%E5%BC%95%E5%8C%97%E4%BA%AC%E4%B8%8D%E6%BB%A1/a-18559487" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其欢迎“维族兄弟” 引北京不满</h2>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-土耳其目前的执政党"正义与发展党"多年来一直对维吾尔人持高调支持立场。该党植根于穆斯林民众，走民族主义路线。在今年6月的议会大选中，该党虽然丧失了绝对多数地位，但依然获得了40.7%的选票，保持土耳其第一大政党的地位。</p>
-<p>
-昝涛认为，在这一背景下，结合土耳其一个多世纪以来的泛突厥思潮，维吾尔问题在土耳其国内政治中占据了越来越重要的地位。"但是，土耳其政府如果一直对维吾尔非法移民睁一只眼、闭一只眼，显然会伤害中国政府所认定的核心利益。" 昝涛解释说，中国与土耳其当局在这个问题上有着不同的认识。土耳其对维吾尔难民持有同情的态度，而中国方面则强调要"区别对待"，尤其要区别出"犯罪分子、极端主义者、国际圣战主义者"。昝涛担忧地指出，一旦维吾尔问题成为了土耳其政党寻求民族主义道德制高点、寻求选票的工具，就将成为中土两国之间很难处理的一个棘手问题，最后甚至会变得很难谈判。</p>
-<p>
-<b>维吾尔人愿意去土耳其</b> <b>是历史惯性</b></p>
-<p>
-和中国相似，土耳其在国内也同样面临着少数民族存在分离倾向的难题。就在上周，土耳其政府与库尔德族裔间的矛盾突然激化，本周访华前，埃尔多安更是宣布中止与库尔德工人党的和平进程。昝涛指出，中土两国因此都能够更好地关注彼此的核心利益；同时，也应该避免去挑逗、甚至消费对方国家的民族问题。他认为，中国绝对不能出于牵制土耳其的目的而刻意地将库尔德问题与维吾尔问题相提并论，"将本身已经是弱势群体的少数民族作为政治筹码去扰乱、牵制对方，一方面这不道德，另一方面这其实也不符合中国以及土耳其的核心利益。"</p>
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,4463353_4,00.jpg" alt="Uiguren und Türken demonstrieren in der Türkei" title="2009年伊斯坦布尔中国总领馆门前的示威，参加者既有土耳其民众，也有维吾尔移民"><p>2009年伊斯坦布尔中国总领馆门前的示威，参加者既有土耳其民众，也有维吾尔移民</p>
-</div> <p>
-不过，昝涛同时也指出，一些维吾尔人愿意移民土耳其，确实也有历史以及文化上的原因。"土耳其的现代化努力已经持续了一个世纪，在中亚突厥语各民族中成为了模范和榜样。这里当然也包括了维吾尔族。"他强调，在过去百年的历史中，维吾尔人向土耳其移民的现象一直存在，如今这一惯性一直存在。他认为，维吾尔人向往、移民土耳其，其实是人类社会发展至今，一种健康的交流状态；这不应该成为对国家利益的威胁。"当然，每个人移民的动机都有所不同，有些人是由于经济原因，有些人是由于文化或者宗教，也有人是由于受到极端思想的蛊惑。"</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
