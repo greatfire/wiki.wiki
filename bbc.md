@@ -21,7 +21,7 @@
 </h2>
 <p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_hollande_france_russia_warship" target="bbc-mirror">法总统否认同俄就取消航母合同达成赔偿</a>
 </h2>
