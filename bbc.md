@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
+</h2>
+<p>江苏省委原常委、南京市委原书记杨卫泽因严重违纪违法被开除党籍和公职。同时被双开的还有云南省委原副书记仇和。内蒙古自治区政协原副主席赵黎平也被开除党籍并移送司法</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_vj_mh370_australia" target="bbc-mirror">澳大利亚官员：留尼汪岛残骸很可能来自MH370</a>
 </h2>
 <p>澳大利亚交通部门高级官员对BBC说，法属留尼汪岛发现的飞机残件“很有可能”来自失踪的马航客机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
 </h2>
 <p>据与塔利班领导层关系密切的来源说，曼苏尔曾是奥马尔的副手，现在将取代奥马尔。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150730_cameron_calais" target="bbc-mirror">加莱非法移民闯关 卡梅伦被批措辞不当</a>
-</h2>
-<p>英国首相卡梅伦评论加莱港试图闯关进入英国的非法移民时，用了个常用来修饰昆虫的词，遭致批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
