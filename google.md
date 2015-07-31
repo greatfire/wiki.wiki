@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.57soso.com/"
+                <!-- <td><a href="http://www.go2121.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
     <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
