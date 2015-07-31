@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合同做赔偿</a>
+</h2>
+<p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>日本东京第五检察审查会决定，以“业务过失导致死伤”的罪名起诉日本东京电力的3名前高层人员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>江苏省委原常委、南京市委原书记杨卫泽因严重违纪违法被开除党籍和公职。同时被双开的还有云南省委原副书记仇和。内蒙古自治区政协原副主席赵黎平也被开除党籍并移送司法</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_vj_mh370_australia" target="bbc-mirror">澳大利亚官员：留尼汪岛残骸很可能来自MH370</a>
-</h2>
-<p>澳大利亚交通部门高级官员对BBC说，法属留尼汪岛发现的飞机残件“很有可能”来自失踪的马航客机。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
