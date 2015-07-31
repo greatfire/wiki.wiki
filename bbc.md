@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_zimbabwe_lion" target="bbc-mirror">津巴布韦官员：杀狮凶手应该被引渡受审</a>
+</h2>
+<p>津巴布韦环境部长穆持恩古里说，猎杀该国知名雄狮的美国牙医应该被引渡到哈拉雷受审。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150731_cameron_measures" target="bbc-mirror">卡梅伦承诺调动更多资源解决难民偷渡</a>
+</h2>
+<p>卡梅伦说，英国将向欧洲隧道派发警犬和隔离屏障，帮助解决难民翻越铁丝网的问题</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_analysis_army_corruption" target="bbc-mirror">分析：中国在“建军节”之际强化军中反腐</a>
 </h2>
 <p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>天文历法罕见的“蓝色月亮”将在周五（31日）出现在夜空中，但是这个月亮可不是蓝色的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>陈敏尔任职浙江省委宣传部部长期间，浙江日报头版推出特色栏目——《之江新语》。评论称习近平当选总书记之后一系列新观点、新论述、新理念，许多都能在《之江新语》中能够找到雏形。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">国际奥委会表决2022年冬奥会主办权</a>
 </h2>
 <p>国际奥委会在吉隆坡听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">国际奥委会议决2022年冬奥会主办权</a>
-</h2>
-<p>国际奥委会在吉隆坡开始听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_un_population_projection" target="bbc-mirror">印度2020年超中国将成人口最多国家</a>
-</h2>
-<p>联合国一项关于全球人口趋势的研究预测印度将在2020年前超过中国成为世界人口最多的国家。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
