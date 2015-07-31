@@ -81,7 +81,7 @@
 </h2>
 <p>以色列官方说，这一法律是在2012年监狱中巴勒斯坦囚犯长时间绝食抗议未经起诉的拘押后提出的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_guoboxiong_party_confirmed" target="bbc-mirror">原中共中央军委副主席郭伯雄被开除党籍</a>
 </h2>

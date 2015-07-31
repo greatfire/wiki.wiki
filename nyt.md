@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31ocean/" target="nyt-mirror">发现残骸仍不能解开MH370之谜（英文）</a>
+</h2>
+<p>专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。（中文网欢迎读者试译本文。）摘要：专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。周四，法国官员称，该物体已被运送至分析检验。Though the piece of airplane debris found on a remote Indian Ocean beach may yield the first tangible proof that a Malaysian jetliner t...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31guoboxiong/" target="nyt-mirror">原中央军委副主席郭伯雄接受调查</a>
 </h2>
 <p>这位73岁的退休上将涉嫌严重贪腐，正接受刑事调查，他的排名比另一位因腐败指控而下台并已经身故的副主席徐才厚更靠前。其子郭正钢也因腐败接受调查。香港——周四，中国共产党将解放军的一名原将领开除党籍，并就腐败罪行对其开展调查。这是在习近平反腐运动中倒台的级别最高的军官。自去年以来，一直有传言说退休上将郭伯雄已经倒台，今年早些时候，中国媒体报道其子的腐败指控时，对此也有所暗示。此前有说法称，习近平对调查高官腐败已经失去了兴趣，但中共发布公告指控郭伯雄有力地驳斥了这种说法。用一句他经常被引用的话形容，这种反腐行动叫作“打老虎”。“持‘打虎放缓’论者可休矣”，中共主要党报《人民日报》就郭伯雄案在网上发表...</p>
@@ -141,12 +147,6 @@
 <p>“印度姚明”萨特南·辛格·巴哈马拉自从6月成为历史上首位被NBA选中的印度籍球员后，便成了家乡乃至印度全国人民的英雄。（中文网欢迎读者试译本文。）                Kuni Takahashi for The New York Times                萨特南·辛格·巴哈马拉的兄弟姐妹和父母。                                    Kuni Takahashi for The New York Times                    萨特南·辛格·巴哈马拉所在的Ballo Ke村，是一个有约800人的小村庄。也许现在村民们...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150729/cc29turkey/" target="nyt-mirror">土耳其打ISIS也打库尔德（英文）</a>
-</h2>
-<p>土耳其对库尔德人武装力量展开空袭，宣称库尔德分裂势力是国家安全威胁。美国担心这会妨碍打击ISIS的国际同盟。（中文网欢迎读者试译本文。）摘要：周二，土耳其总统宣称无法继续与库尔德武装分子两年来的停火协议。在打击ISIS的同时，土耳其还将打击库尔德武装。美国及其欧洲盟友担心土耳其两线作战会影响针对ISIS的统一战线。BAGHDAD — In the days after reaching an agreement with the United States to combat mayhem in Syria and Iraq, Turkey said it had vaulted itself...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
