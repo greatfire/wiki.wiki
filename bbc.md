@@ -93,7 +93,7 @@
 </h2>
 <p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>澳大利亚交通部门高级官员对BBC说，法属留尼汪岛发现的飞机残件“很有可能”来自失踪的马航客机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_curriculum_protest_overnight" target="bbc-mirror">台湾反课纲学生自杀：上百群众教育部前抗议</a>
 </h2>
