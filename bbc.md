@@ -81,13 +81,13 @@
 </h2>
 <p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_textbook_pritest" target="bbc-mirror">台湾课纲抗争朝野协商无结果下持续升温</a>
 </h2>
 <p>台湾在反课纲抗争升温下，眼下在休会中的立法院朝野政党就是否召开临时会处理进行协商但未达共识，学生与民众的抗争活动也仍在持续。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
 </h2>
