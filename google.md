@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://laoshandaoshi.so/"
+                <!-- <td><a href="http://www.opengg.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
