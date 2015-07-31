@@ -245,7 +245,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E7%BB%93%E6%9D%9F%E9%98%BF%E5%AF%8C%E6%B1%97%E6%88%98%E6%96%97%E4%BD%BF%E5%91%BD/a-18154972">大规模撤离阿富汗</a>后，塔利班势力重新开始扩张。据赫尔曼德省政府称，经过两天激战后，塔利班武装控制了这一盛产鸦片省份的北部地区Nauzad。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Z0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄将在日本海举行联合军演</a>
 </h2>
