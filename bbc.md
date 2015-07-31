@@ -21,7 +21,7 @@
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
 </h2>
