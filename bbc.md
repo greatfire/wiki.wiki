@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_vj_mh370_australia" target="bbc-mirror">澳大利亚官员：留尼汪岛残骸很可能来自MH370</a>
+</h2>
+<p>澳大利亚交通部门高级官员对BBC说，法属留尼汪岛发现的飞机残件“很有可能”来自失踪的马航客机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_curriculum_protest_overnight" target="bbc-mirror">台湾反课纲学生自杀：上百群众教育部前抗议</a>
 </h2>
 <p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_fifa_presidence" target="bbc-mirror">前国际足联副主席郑梦准称将角逐足联主席</a>
 </h2>
 <p>前国际足联副主席韩国人郑梦准周四告诉路透社，他将参与竞选国际足联主席的职位，取代现任足联主席布拉特。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
-</h2>
-<p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
