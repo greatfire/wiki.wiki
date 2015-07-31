@@ -21,13 +21,13 @@
 </h2>
 <p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">国际奥委会议决2022年冬奥会主办权</a>
 </h2>
 <p>国际奥委会在吉隆坡开始听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_un_population_projection" target="bbc-mirror">印度2020年超中国将成人口最多国家</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，已经交保获释。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
 </h2>
