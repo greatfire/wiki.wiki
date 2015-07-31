@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
+</h2>
+<p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委副主席郭伯雄</a>
 </h2>
 <p>中央军委副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_israel_force_feeding_law" target="bbc-mirror">以色列通过法律允许对绝食囚犯强制喂食</a>
-</h2>
-<p>以色列官方说，这一法律是在2012年监狱中巴勒斯坦囚犯长时间绝食抗议未经起诉的拘押后提出的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
