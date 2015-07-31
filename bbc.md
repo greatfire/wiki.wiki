@@ -21,7 +21,7 @@
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，已经交保获释。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>美国牙医帕尔默在津巴布韦猎杀狮子的事件在他的家乡引起公愤，许多人在明尼苏达州他的诊所外举行了抗议示威。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_omar_successor_mansour" target="bbc-mirror">塔利班据称已经委任新领袖</a>
 </h2>
 <p>据与塔利班领导层关系密切的来源说，曼苏尔曾是奥马尔的副手，现在将取代奥马尔。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150730_cameron_calais" target="bbc-mirror">加莱非法移民闯关 卡梅伦被批措辞不当</a>
 </h2>
