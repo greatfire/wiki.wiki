@@ -21,7 +21,7 @@
 </h2>
 <p>在英国调查俄罗斯前间谍利特维年科死因的调查中又出现对俄罗斯总统普京的指称，说普京下令杀死利特维年科。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>卡梅伦说，英国将向欧洲隧道派发警犬和隔离屏障，帮助解决难民翻越铁丝网的问题</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_analysis_army_corruption" target="bbc-mirror">分析：中国在“建军节”之际强化军中反腐</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_japan_tepco_charge" target="bbc-mirror">福岛核灾：“东电的前高层应该被起诉”</a>
 </h2>
