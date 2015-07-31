@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://suche.web.de/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     </ul>
