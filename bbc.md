@@ -27,7 +27,7 @@
 </h2>
 <p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜深扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
 </h2>
