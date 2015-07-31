@@ -123,7 +123,7 @@
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
