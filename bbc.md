@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英改变决定 使艾未未获6个月商务签证</a>
+</h2>
+<p>英国内政大臣特里莎·梅亲令签证官更改此前对中国艺术家艾未未的签证发放决定，授予其六个月的多次往返签证。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_zimbabwe_lion" target="bbc-mirror">津巴布韦官员：杀狮凶手应该被引渡受审</a>
 </h2>
 <p>津巴布韦环境部长穆持恩古里说，猎杀该国知名雄狮的美国牙医应该被引渡到哈拉雷受审。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150731_cameron_measures" target="bbc-mirror">卡梅伦承诺调动更多资源解决难民偷渡</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>天文历法罕见的“蓝色月亮”将在周五（31日）出现在夜空中，但是这个月亮可不是蓝色的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>陈敏尔任职浙江省委宣传部部长期间，浙江日报头版推出特色栏目——《之江新语》。评论称习近平当选总书记之后一系列新观点、新论述、新理念，许多都能在《之江新语》中能够找到雏形。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>
 <p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">2022冬奥会主办权：表决投票结束</a>
-</h2>
-<p>国际奥委会在吉隆坡听取申办城市陈述，表决由北京还是阿拉木图承办2022年冬季奥运会，现在投票已经结束。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
