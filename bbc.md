@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">2022冬奥会主办权：表决投票结束</a>
+</h2>
+<p>国际奥委会在吉隆坡听取申办城市陈述，表决由北京还是阿拉木图承办2022年冬季奥运会，现在投票已经结束。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">国际奥委会表决2022年冬奥会主办权</a>
 </h2>
 <p>国际奥委会在吉隆坡听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_israel_force_feeding_law" target="bbc-mirror">以色列通过法律允许对绝食囚犯强制喂食</a>
 </h2>
 <p>以色列官方说，这一法律是在2012年监狱中巴勒斯坦囚犯长时间绝食抗议未经起诉的拘押后提出的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_guoboxiong_party_confirmed" target="bbc-mirror">原中共中央军委副主席郭伯雄被开除党籍</a>
-</h2>
-<p>中国官方媒体报道，中共中央政治局会议决定对原中共中央军委副主席郭伯雄进行开除党籍处分，并“对其涉嫌严重受贿犯罪问题及线索移送最高人民检察院授权军事监察机关依法处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
