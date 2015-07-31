@@ -21,7 +21,7 @@
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本东京第五检察审查会决定，以“业务过失导致死伤”的罪名起诉日本东京电力的3名前高层人员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
 </h2>
