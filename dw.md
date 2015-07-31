@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京和阿拉木图为2022冬奥做最后"拉票"</a>
 </h2>
