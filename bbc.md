@@ -117,7 +117,7 @@
 </h2>
 <p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜深扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>

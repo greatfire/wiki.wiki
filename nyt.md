@@ -38,7 +38,7 @@
 </h2>
 <p>专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。（中文网欢迎读者试译本文。）摘要：专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。周四，法国官员称，该物体已被运送至分析检验。Though the piece of airplane debris found on a remote Indian Ocean beach may yield the first tangible proof that a Malaysian jetliner t...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31guoboxiong/" target="nyt-mirror">原中央军委副主席郭伯雄接受调查</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
 </h2>

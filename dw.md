@@ -70,7 +70,7 @@
 在过去的一段时间里，国际原油价格再次大幅下跌。有分析人士表示，伊朗的回归将加大石油供给量，继续给油价带来下行压力。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G88H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：艾未未的“签证疑云”</a>
 </h2>
@@ -108,7 +108,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G88I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未终获英国半年签证</a>
 </h2>
@@ -128,7 +128,7 @@
 这位艺术家希望前往伦敦，参加计划于9月在皇家艺术学院举行的个人展开幕式。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G875?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾反课纲 新版太阳花运动？</a>
 </h2>
@@ -284,7 +284,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7tI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本也被美监控？阿桑奇劝东京别抱幻想</a>
 </h2>
