@@ -45,7 +45,7 @@
 </h2>
 <p>台湾的总统及立法委员改选即将在不到半年后的明年一月进行，从台湾1996年直选总统以来刚好满二十年，这标志出当年出生者今年刚好获得投票权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委前副主席郭伯雄</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国首相卡梅伦评论加莱港试图闯关进入英国的非法移民时，用了个常用来修饰昆虫的词，遭致批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_turkey_relations" target="bbc-mirror">中国和土耳其：利益交织、关系微妙</a>
 </h2>
