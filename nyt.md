@@ -38,7 +38,7 @@
 </h2>
 <p>专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。（中文网欢迎读者试译本文。）摘要：专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。周四，法国官员称，该物体已被运送至分析检验。Though the piece of airplane debris found on a remote Indian Ocean beach may yield the first tangible proof that a Malaysian jetliner t...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31guoboxiong/" target="nyt-mirror">原中央军委副主席郭伯雄接受调查</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>香港排名第五的自由党以温和的中间路线聚拢了一群年轻香港人，他们既反对自由选举特首的民粹道路，也不像建制派对北京全盘接受。                    Alan Wong/The New York Times                    兰桂坊一间名为Levels club的夜店。自由党在这里举办了一场聚会，吸引年轻的香港人。                    随便找一个晚上去兰桂坊，都会看到那里的夜店昏暗、嘈杂，汗淋淋的。但最近的一个晚上，29岁的程序员蒂姆·陆(Tim Luk)走进Levels夜店时，却发现情况有所不同。里面有大约一百名顾客坐在低矮的桌子旁，他付了14...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31sino-aiweiwei/" target="nyt-mirror">英国拒向艾未未发放六个月商务签证</a>
 </h2>
