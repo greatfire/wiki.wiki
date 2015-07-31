@@ -21,7 +21,7 @@
 </h2>
 <p>国际奥委会在吉隆坡开始听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_un_population_projection" target="bbc-mirror">印度2020年超中国将成人口最多国家</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马签署行政命令要求美国在2025年以前建造世界上速度最快的电脑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_imf_greece" target="bbc-mirror">希腊债务危机： IMF暂时不会参加救助</a>
 </h2>
