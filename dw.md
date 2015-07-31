@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查人员逐渐相信残片属于MH370</a>
 </h2>
@@ -92,7 +92,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7ED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四年重获自由身 艾未未首站抵达慕尼黑</a>
 </h2>
