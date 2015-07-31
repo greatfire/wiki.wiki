@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_chen_miner_guizhou" target="bbc-mirror">“之江新军”陈敏尔升任贵州省委书记</a>
 </h2>
