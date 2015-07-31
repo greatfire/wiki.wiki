@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_chen_miner_guizhou" target="bbc-mirror">“之江新军”陈敏尔升任贵州省委书记</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜深扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>

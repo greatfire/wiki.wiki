@@ -32,13 +32,13 @@
 </h2>
 <p>塔利班头目毛拉·奥马尔近日被宣布已于两年前死亡，从而揭示了塔利班的内部危机，不仅涉及继任者，还包括是否有人能在和谈时期挺身而出，防止彻底分裂。（纽约时报中文网邀你试译这篇文章。）                Lynsey Addario for The New York Times                2013年，阿富汗民众在一家咖啡馆观看新闻，新闻称塔利班和阿富汗政府间可能进行和平谈判。                摘要：塔利班头目毛拉·穆罕默德·奥马尔近日被宣布于两年前死亡，塔利班内部分化问题因此浮出水面。事态不仅关乎奥马尔的继任人选，还涉及到在阿富汗政府与塔利班展开了首次谈...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31ocean/" target="nyt-mirror">发现残骸仍不能解开MH370之谜（英文）</a>
 </h2>
 <p>专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。（中文网欢迎读者试译本文。）摘要：专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。周四，法国官员称，该物体已被运送至分析检验。Though the piece of airplane debris found on a remote Indian Ocean beach may yield the first tangible proof that a Malaysian jetliner t...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31guoboxiong/" target="nyt-mirror">原中央军委副主席郭伯雄接受调查</a>
 </h2>
