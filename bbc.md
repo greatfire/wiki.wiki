@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监视日本政府和企业”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_chen_miner_guizhou" target="bbc-mirror">“之江新军”陈敏尔升任贵州省委书记</a>
 </h2>
