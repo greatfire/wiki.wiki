@@ -51,13 +51,13 @@
 </h2>
 <p>中央军委前副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_profile_guoboxiong" target="bbc-mirror">新闻人物：被开除党籍的军委副主席郭伯雄</a>
 </h2>
 <p>中央军委副主席，上将郭伯雄是习近平反腐中落马的的最高级军官。中共党中央决定开除郭伯雄的党籍。郭伯雄出生在陕西，16岁当工人，19岁参军，从军半个多世纪并无实战经验。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_israel_force_feeding_law" target="bbc-mirror">以色列通过法律允许对绝食囚犯强制喂食</a>
 </h2>
