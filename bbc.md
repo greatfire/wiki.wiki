@@ -117,7 +117,7 @@
 </h2>
 <p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
 </h2>
