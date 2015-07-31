@@ -21,7 +21,7 @@
 </h2>
 <p>在英国调查俄罗斯前间谍利特维年科死因的调查中又出现对俄罗斯总统普京的指称，说普京下令杀死利特维年科。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
