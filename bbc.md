@@ -57,13 +57,13 @@
 </h2>
 <p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_textbook_pritest" target="bbc-mirror">台湾课纲抗争朝野协商无结果下持续升温</a>
 </h2>
 <p>台湾在反课纲抗争升温下，眼下在休会中的立法院朝野政党就是否召开临时会处理进行协商但未达共识，学生与民众的抗争活动也仍在持续。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>江苏省委原常委、南京市委原书记杨卫泽因严重违纪违法被开除党籍和公职。同时被双开的还有云南省委原副书记仇和。内蒙古自治区政协原副主席赵黎平也被开除党籍并移送司法</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_vj_mh370_australia" target="bbc-mirror">澳大利亚官员：留尼汪岛残骸很可能来自MH370</a>
 </h2>
