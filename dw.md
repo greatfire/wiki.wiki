@@ -333,7 +333,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7tK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">可冬、可夏的北京赢了！</a>
 </h2>
@@ -367,7 +367,7 @@ rechts
 一位名为“张家口人”的网民就此表示，祝愿北京取得冬奥会主办权，希望冬奥会结束后北京和张家口能继续保持“奥运蓝”，“别像2008北京奥运后那样，雾霾又回来了。”</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节即将开篷 大口喝酒更多创新</a>
 </h2>
@@ -398,7 +398,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名德国记者被指泄露国家秘密</a>
 </h2>
