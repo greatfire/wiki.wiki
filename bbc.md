@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_curriculum_protest_overnight" target="bbc-mirror">台湾反课纲学生自杀：上百群众教育部前抗议</a>
+</h2>
+<p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_corruption_military" target="bbc-mirror">连夜深扒军虎 中国媒体透露郭伯雄案更多细节</a>
 </h2>
 <p>中共中央政治局宣布开除郭伯雄党籍并移送法办后，官方与市场媒体争相披露郭伯雄案的更多细节。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_hkfung_refused_apologize" target="bbc-mirror">港大学生会长拒绝就冲击校委会会议道歉</a>
 </h2>
 <p>香港大学学生会会长冯敬恩周四表示，不会为学生周二冲入校委会会议室引起混乱致歉，但对行动未能取得成功感到遗憾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150730_press_uk" target="bbc-mirror">英媒：法国调查人员至尼汪检查飞机残骸</a>
-</h2>
-<p>留尼汪岛发现飞机残骸的消息是周四多家英国媒体所关注的焦点，报章同时也报道了温州十字架等与中国相关的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
