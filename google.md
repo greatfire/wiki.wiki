@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/sites"
+                <!-- <td><a href="https://gu.sweet360.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://www.google13.com/webhp?hl=zh-CN">http://www.google13.com/webhp?hl=zh-CN</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://iustudio.science/">https://iustudio.science/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
     </ul>
