@@ -81,7 +81,7 @@
 </h2>
 <p>联合国一项关于全球人口趋势的研究预测印度将在2020年前超过中国成为世界人口最多的国家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_china_tianjin_uni_zhang_bail" target="bbc-mirror">天大教授张浩获保释 在美被控经济间谍</a>
 </h2>
