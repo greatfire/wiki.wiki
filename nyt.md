@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31sanctions/" target="nyt-mirror">美国明确乌克兰制裁新目标（英文）</a>
+</h2>
+<p>美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。（中文网欢迎读者试译本文）摘要：美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。WASHINGTON — The Obama administration on Thursday identified 26 additional people and institutions that will be subject to economic sanctions ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150731/cc31lion/" target="nyt-mirror">美国政府及联合国介入牙医猎狮调查（英文）</a>
 </h2>
 <p>隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。联合国当天也表示将采取行动。（纽约时报中文网邀你试译这篇文章。）摘要：隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。负责人称，尽管当局多次努力，尚未联系到牙医帕尔默本人。联合国当天也表示将采取行动。The U.S. Fish and Wildlife Service said on Thursday that it was investigating the circumstances surrounding the killing of Cecil, a lion...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2604drpscmt9p.cloudfront.net/world/20150730/c30insider-rats/" target="nyt-mirror">记者亲探南海非法渔船</a>
 </h2>
 <p>去年，记者伊恩·乌尔维纳和摄影师亚当·迪恩用五周的时间，探访了使用非法移民劳工的南海渔船。他们与劳工们同吃同住，亲身体验了他们在渔船上恶劣的生存环境。去年，我和摄影师亚当·迪恩(Adam Dean)用了五周时间，前往南海的渔船和泰国、马来西亚、印度尼西亚的港口城镇报道渔业的强制劳工问题。我们的目标是离岸越远越好，到那些远海作业的渔船上去。随着近海的鱼越来越少，远海捕捞在世界各地更常见了。这些船基本上没进过外人，因此相比其他船只，据说工作条件更是极其恶劣。要上这些船并非易事。我们在码头接触的渔民大都回绝了。仅有的几个愿意考虑的，也不允许我们在码头上船。他们说这一行的名声已经很差，谁也不想被人看到...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://d2604drpscmt9p.cloudfront.net/opinion/20150730/c30iht-edrfd/" target="nyt-mirror">中国还算是发展中国家吗？</a>
-</h2>
-<p>中国经济总量赶超美国，其海外志向也在膨胀。但同时，中国人均收入还排在100位之后。中国究竟应该继续作为发展中国家享有贸易优惠，还是该被视为发达国家？从某个角度来说，中国的经济规模已大于美国。正如《纽约时报》在“中国因素”(China Factor)系列报道中明确指出的，中国在全球的野心和权势相当大。但是，以人均收入而言，中国却排在100位之后，可能有多达2亿的中国人生活在国际规定的贫困线之下，而且中国股市的疯狂暴跌也表明，它的增长可能相当脆弱。因此，中国应当被归类为“发展中国家”，从而使它获取贸易和财政优惠，同时又能躲避更严格的碳排放标准吗？对中国苛求太多，会让较贫困的中国民众蒙受损失。要求中...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
