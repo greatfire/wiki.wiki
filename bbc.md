@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
+</h2>
+<p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_hollande_france_russia_warship" target="bbc-mirror">法总统否认同俄就取消航母合同达成赔偿</a>
+</h2>
+<p>法国总统奥朗德反驳了关于因无法履行俄国定购航母合同，法国同意给俄罗斯赔偿的说法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_ebola_vaccine" target="bbc-mirror">埃博拉病毒疫苗或改变疫情局势</a>
 </h2>
 <p>初步试验结果显示，一种埃博拉病毒新疫苗能够提供100%保护，并改变应付疫情的方式。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
 </h2>
 <p>国际奥林匹克委员会主席巴赫宣布，2022年冬季奥运会主办城市是北京。北京成为迄今唯一同时承办夏季与冬季奥运会的城市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/07/150731_fooc_brazil_walk_of_faith" target="bbc-mirror">记者来鸿：艰难奇妙的巴西朝圣之路</a>
-</h2>
-<p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
-</h2>
-<p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
