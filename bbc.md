@@ -21,13 +21,13 @@
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
 <p>朝鲜官方公布被拘捕的韩裔加拿大牧师林贤洙承认犯下“颠覆政权”，以图在朝鲜“建立宗教国家”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_chen_miner_guizhou" target="bbc-mirror">“之江新军”陈敏尔升任贵州省委书记</a>
 </h2>
