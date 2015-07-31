@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics" target="bbc-mirror">国际奥委会议决2022年冬奥会主办权</a>
+</h2>
+<p>国际奥委会在吉隆坡开始听取申办城市陈述，稍后将表决由北京还是阿拉木图承办2022年冬季奥运会。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_un_population_projection" target="bbc-mirror">印度2020年超中国将成人口最多国家</a>
 </h2>
 <p>联合国一项关于全球人口趋势的研究预测印度将在2020年前超过中国成为世界人口最多的国家。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_maradona_accuses_exwife" target="bbc-mirror">马拉多纳指前妻从其帐户偷盗900万美元</a>
 </h2>
 <p>阿根廷著名球星马拉多纳指责他的前妻克劳迪娅•维拉法尼从他的银行帐户中盗取近900万美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_mh370_debris" target="bbc-mirror">视频：西印度洋发现疑似MH370残骸</a>
-</h2>
-<p>目前几乎已经能够确认这个残片属于一架波音777客机，而MH370是唯一一架在海上失踪的波音777客机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
