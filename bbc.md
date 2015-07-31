@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_textbook_pritest" target="bbc-mirror">台湾课纲抗争朝野协商无结果下持续升温</a>
+</h2>
+<p>台湾在反课纲抗争升温下，眼下在休会中的立法院朝野政党就是否召开临时会处理进行协商但未达共识，学生与民众的抗争活动也仍在持续。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
+</h2>
+<p>星期五（31日）英国各主要报纸都报道和评论了中国知名异见艺术家艾未未申请英国6个月商务签证被拒的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_blue_moon" target="bbc-mirror">全球周五晚将有“蓝色月亮”高挂在夜空</a>
+</h2>
+<p>天文历法罕见的“蓝色月亮”将在周五（31日）出现在夜空中，但是这个月亮可不是蓝色的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
 </h2>
 <p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
 </h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_china_tianjin_uni_zhang_bail" target="bbc-mirror">天大教授张浩获保释 在美被控经济间谍</a>
 </h2>
 <p>天津大学教授张浩因涉嫌从事商业间谍活动遭美国司法部起诉后，已经交保获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_super_computer_usa" target="bbc-mirror">奥巴马签行政命令要建世界最快的电脑</a>
-</h2>
-<p>美国总统奥巴马签署行政命令要求美国在2025年以前建造世界上速度最快的电脑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150730_imf_greece" target="bbc-mirror">希腊债务危机： IMF暂时不会参加救助</a>
-</h2>
-<p>IMF官员说，欧盟和希腊政府都必须作出艰难决定：欧盟必须给希腊提供债务减免，而希腊必须执行经济改革。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150730_china_military_guo_xu" target="bbc-mirror">观察：郭伯雄与徐才厚的相同之处</a>
-</h2>
-<p>郭伯雄与徐才厚都是在1999年江泽民出任中央军委主席时成为中央军委委员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
