@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_litvinenko_accusation_putin" target="bbc-mirror">俄罗斯叛逃间谍死亡调查普京再次被指控</a>
+</h2>
+<p>在英国调查俄罗斯前间谍利特维年科死因的调查中又出现对俄罗斯总统普京的指称，说普京下令杀死利特维年科。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>日本东京第五检察审查会决定，以“业务过失导致死伤”的罪名起诉日本东京电力的3名前高层人员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_vj_mh370_australia" target="bbc-mirror">澳大利亚官员：留尼汪岛残骸很可能来自MH370</a>
 </h2>
 <p>澳大利亚交通部门高级官员对BBC说，法属留尼汪岛发现的飞机残件“很有可能”来自失踪的马航客机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_curriculum_protest_overnight" target="bbc-mirror">台湾反课纲学生自杀：上百群众教育部前抗议</a>
-</h2>
-<p>台湾反课纲学生林冠华自杀身亡后，声援群众再次聚集在教育部抗议，并翻墙进入教育部静坐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
