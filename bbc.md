@@ -21,7 +21,7 @@
 </h2>
 <p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_winter_olympics_city" target="bbc-mirror">北京赢得2022年冬奥会主办权</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>五百公里的长途，遭遇倾盆大雨、雷电交加，崇山峻岭、迷途难返，满脚血泡、还有大毒蜘蛛！给我留下最深印象的却是……</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_north_korea_canada_pastor" target="bbc-mirror">韩裔加拿大牧师“承认欲颠覆朝鲜政权”</a>
 </h2>
