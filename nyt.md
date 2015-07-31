@@ -32,7 +32,7 @@
 </h2>
 <p>专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。（中文网欢迎读者试译本文。）摘要：专家称，尽管在印度洋发现了来自一驾波音777客机的类似飞机襟翼物体，但该发现对找到失事的马航MH370残骸也许并没有太大帮助。周四，法国官员称，该物体已被运送至分析检验。Though the piece of airplane debris found on a remote Indian Ocean beach may yield the first tangible proof that a Malaysian jetliner t...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://d2604drpscmt9p.cloudfront.net/china/20150731/c31guoboxiong/" target="nyt-mirror">原中央军委副主席郭伯雄接受调查</a>
 </h2>
