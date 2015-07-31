@@ -56,7 +56,7 @@
 不过，即便艾未未在德国通过他那些备受关注的行动、文献展上的艺术作品和大型展览都已经快成为一名本地艺术家，我仍然希望他不要在这里呆得太久，而是应该和他的孩子以及孩子的母亲早日返回中国。在那里等待着他的是一大批员工、一个庞大的工作室和迫在眉睫的社会问题。而相关讨论反正都已经具有全球性了。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8DZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：艾未未在德国：一个创造两极分化的艺术家—不错</a>
 </h2>
@@ -97,7 +97,7 @@
 不过，即便艾未未在德国通过他那些备受关注的行动、文献展上的艺术作品和大型展览都已经快成为一名本地艺术家，我仍然希望他不要在这里呆得太久，而是应该和他的孩子以及孩子的母亲早日返回中国。在那里等待着他的是一大批员工、一个庞大的工作室和迫在眉睫的社会问题。而相关讨论反正都已经具有全球性了。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8D7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京冬奥：申办结束 争议没完</a>
 </h2>
@@ -247,7 +247,7 @@
 这位艺术家希望前往伦敦，参加计划于9月在皇家艺术学院举行的个人展开幕式。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G875?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾反课纲 新版太阳花运动？</a>
 </h2>
@@ -367,7 +367,7 @@ rechts
 一位名为“张家口人”的网民就此表示，祝愿北京取得冬奥会主办权，希望冬奥会结束后北京和张家口能继续保持“奥运蓝”，“别像2008北京奥运后那样，雾霾又回来了。”</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节即将开篷 大口喝酒更多创新</a>
 </h2>
@@ -398,7 +398,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名德国记者被指泄露国家秘密</a>
 </h2>
@@ -508,7 +508,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7oo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">若现飞机故障证据 MH370家属拟提诉求偿</a>
 </h2>
@@ -546,7 +546,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京和阿拉木图为2022冬奥做最后"拉票"</a>
 </h2>
