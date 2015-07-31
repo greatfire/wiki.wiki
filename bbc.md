@@ -81,7 +81,7 @@
 </h2>
 <p>中国官方媒体报道称，中共党中央决定将中央军委副主席郭伯雄开除党籍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/07/150730_vid_lion_protests2" target="bbc-mirror">视频：美国牙医猎杀狮子在家乡引起公愤</a>
 </h2>
