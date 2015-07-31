@@ -216,7 +216,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7Ua?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班产生新领导人 阿富汗和谈前途未卜</a>
 </h2>
@@ -769,7 +769,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6w0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普拉蒂尼宣布参选国际足联主席</a>
 </h2>
