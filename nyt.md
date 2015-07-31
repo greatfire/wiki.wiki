@@ -134,7 +134,7 @@
 </h2>
 <p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150730/cc30greekdebt/" target="nyt-mirror">希腊要退欧还是要救援？（英文）</a>
 </h2>
