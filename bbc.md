@@ -21,7 +21,7 @@
 </h2>
 <p>在英国调查俄罗斯前间谍利特维年科死因的调查中又出现对俄罗斯总统普京的指称，说普京下令杀死利特维年科。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>津巴布韦环境部长穆持恩古里说，猎杀该国知名雄狮的美国牙医应该被引渡到哈拉雷受审。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150731_cameron_measures" target="bbc-mirror">卡梅伦承诺调动更多资源解决难民偷渡</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>天文历法罕见的“蓝色月亮”将在周五（31日）出现在夜空中，但是这个月亮可不是蓝色的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>陈敏尔任职浙江省委宣传部部长期间，浙江日报头版推出特色栏目——《之江新语》。评论称习近平当选总书记之后一系列新观点、新论述、新理念，许多都能在《之江新语》中能够找到雏形。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_china_official_corruption" target="bbc-mirror">中共半天内开除三名副省级官员</a>
 </h2>
