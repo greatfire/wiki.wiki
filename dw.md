@@ -165,7 +165,7 @@
 这位艺术家希望前往伦敦，参加计划于9月在皇家艺术学院举行的个人展开幕式。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G875?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾反课纲 新版太阳花运动？</a>
 </h2>
@@ -285,7 +285,7 @@ rechts
 一位名为“张家口人”的网民就此表示，祝愿北京取得冬奥会主办权，希望冬奥会结束后北京和张家口能继续保持“奥运蓝”，“别像2008北京奥运后那样，雾霾又回来了。”</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节即将开篷 大口喝酒更多创新</a>
 </h2>
@@ -316,7 +316,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名德国记者被指泄露国家秘密</a>
 </h2>
@@ -426,7 +426,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7oo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">若现飞机故障证据 MH370家属拟提诉求偿</a>
 </h2>
@@ -464,7 +464,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7mS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京和阿拉木图为2022冬奥做最后"拉票"</a>
 </h2>
