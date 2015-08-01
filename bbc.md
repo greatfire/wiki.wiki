@@ -21,7 +21,7 @@
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
 </h2>
