@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片运抵法国 MH370谜团或将有解</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴黎奥利机场网站证实，当地时间上午6时17分，法国航空班机已经将法属留尼汪岛上发现的飞机碎片运抵巴黎。警方随后护送飞机碎片前往靠近西南部图卢兹市的国防部实验室。专家预定于下周三展开分析。 </p>
+<p>
+若分析结果证实碎片确实属于失踪逾16个月的马航MH370客机，将标志着马航客机的搜寻工作出现第一次突破。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18622143" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18622143_401,00.jpg" alt="Malaysia Airlines MH370 Wrackteil wird transportiert" title="机翼碎片抵达法国国防部实验室"></a>
+<p>机翼碎片抵达法国国防部实验室</p>
+</div> <p>
+马来西亚交通部副部长阿都阿兹（Abdul Aziz Kaprawi）对法新社表示："我相信我们正朝揭开MH370谜团迈进了一步。这可能成为证明MH370坠落于印度洋的重要证据。"</p>
+<p>
+搭载239人的马航MH370客机去年3月8日由吉隆坡飞往北京途中与塔台失去联系，至今音信沓然。该航班所使用的机型为波音777。法国官员表示，机翼碎片的分析工作将于周三展开，专家还将对一个在相近地点发现的旅行箱进行检验。</p>
+<p>
+波音公司周五发表声明称，应民航单位的要求，该公司将派遣一支技术团队前往法国对飞机碎片进行研究。"与全球航空业相同，我们的目标不只是找到飞机，而是确定究竟发生了什么，而且为何发生。"</p>
+<p>
+然而，部分人士警告，一片飞机的小碎片不太可能完全解开这个航空史上其中一个最大的谜团。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620677" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620677_401,00.jpg" alt="La Réunion Fund Wrackteile Malaysia Airlines Flug MH370" title="发现飞机碎片的留尼汪岛海滩"></a>
+<p>发现飞机碎片的留尼汪岛海滩</p>
+</div>
+<p><b>由零件编号判定为波音777飞机</b></p>
+<p>
+路透社指出，过去20年间，波音777型客机只发生过4起严重意外，马航MH370被认为是唯一在南半球坠毁的波音777型飞机。近期发生意外的波音777包括去年在乌克兰东部被击落的马航MH17客机，以及2013年在旧金山国际机场着陆时坠毁造成3人死亡的韩亚航空班机。</p>
+<p>
+现场拍摄的照片显示，被发现的机翼碎片上可以看到其编号为"657BB"。马来西亚交通部副部长阿都阿兹表示："从零件编号可以确定这是属于波音777型飞机。这个消息是来自马来西亚航空。"</p>
+<p>
+一组清洁人员周三在法属留尼汪岛的海滩上发现了机翼碎片和一个行李箱。数十名好奇的当地民众随后涌向海滩，寻找其它可能的飞机碎片。该清洁团队的其它成员周五还发现了一罐印尼产的清洁剂和两个中国品牌矿泉水瓶，目前已经交给警方。失踪的马航MH370客机上共有152名中国乘客和7名印尼乘客。澳大利亚官员则表示，被发现的行李箱应与马航客机无关，此类物品"可能只是垃圾"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%A5%E7%8E%B0%E9%A3%9E%E6%9C%BA%E6%95%85%E9%9A%9C%E8%AF%81%E6%8D%AE-mh370%E5%AE%B6%E5%B1%9E%E6%8B%9F%E6%8F%90%E8%AF%89%E6%B1%82%E5%81%BF/a-18619642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">若现飞机故障证据 MH370家属拟提诉求偿</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/mh370%E7%9A%84%E8%B0%9C%E9%A2%98%E6%88%96%E5%8D%B3%E5%B0%86%E8%A7%A3%E5%BC%80/a-18619497" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">MH370的谜题或即将解开</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在一块机翼碎片在印度洋法属留尼汪岛上被发现后，调查人员越来越有信心认为，这块碎片属于去年失踪的马航MH370客机。 (31.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%87%A0%E4%B9%8E%E7%A1%AE%E5%AE%9A%E6%AE%8B%E9%AA%B8%E4%B8%BA%E6%B3%A2%E9%9F%B3777%E9%A3%9E%E6%9C%BA/a-18617315" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马来西亚“几乎确定”残骸为波音777飞机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>航空调查人员周四赶往印度洋上的法属留尼汪岛，确认岛上发现的机体残骸是否属于失踪超过16个月的马航MH370客机。马来西亚表示，“几乎确定”残片属于波音777型飞机。 (30.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+迄今为止，搜寻人员尚未发现有关马航MH370下落的实质证据。乘客家属一方面希望能得到解答，另一方面也期望亲人仍然在世，此次发现的机翼碎片再次让家属经历痛苦的心情起伏。妻子和两名孩子皆搭乘该班机的Ghyslain Wattrelos表示，能找到失踪飞机的任何一点信息都稍微能让他感到如释重负。"我已经等待答案14个月，突然间，或许我们终于能有个解答。我希望能尽快知道答案，因为等待让人难以忍受。"</p>
+<p>
+由澳大利亚领导的搜索团队耗费16个月在印度洋南端寻找失踪客机。外界猜测飞机失踪的可能原因为机械或结构问题、遭劫机或飞行员故意为之。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620671" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620671_401,00.jpg" alt="Wrackteile Malaysia Airlines Flug MH370" title="留尼汪岛海滩上发现的印尼产清洁剂瓶"></a>
+<p>留尼汪岛海滩上发现的印尼产清洁剂瓶</p>
+</div>
+<p>科学家表示，对于碎片被冲上印度洋的小岛上，有许多可能的解释。</p>
+<p>
+澳大利亚副总理特拉斯（Warren Truss）此前称，虽然这截碎片"可能成为非常重要的证据"，但反向推断洋流以寻找残骸漂流路线"几乎不可能"。</p>
+<p>
+负责在距离留尼汪岛约4000公里处进行MH370搜寻工作的澳大利亚搜寻单位表示，他们有信心地认为，机体残骸的主要集中范围就在目前的搜寻海域中。澳方搜救负责人多兰（Martin Dolan）指出，此次发现并不意味着其它碎片也会被冲上留尼汪岛。"经过了16、17个月，任何漂流的碎片都可能被冲散在印度洋中。" </p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8T5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班新领袖首次发声</a>
 </h2>
 <p>
@@ -207,7 +298,7 @@ rechts
 目前尚不可知，针对法律草案的批评声音是否会给最终立法带来影响。中国政府筹划立法的过程，外界历来无从知晓。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Od?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京的胜利 奥林匹克的失败</a>
 </h2>
@@ -855,45 +946,6 @@ rechts
 不过，啤酒节开幕前就爆出一小则丑闻。慕尼黑皇家啤酒屋的老板瑞奇·斯坦伯格（Ricky Steinberg）宣布，啤酒节期间，他的餐厅将不再为大学生联谊提供举办地。他介绍说，所谓大学生联谊会的几名成员曾在他的饭店里制造骚乱，高唱遭禁的《德意志之歌》。斯坦伯格告诉德国之声记者，"这种演唱纳粹时期歌曲的人污辱了我和我的店员，这样的人在我的店里不受欢迎。"</p>
 <p>
 斯坦伯格在慕尼黑啤酒节也经营一个啤酒帐篷。他觉得在啤酒节现场不会有这样的事情发生。他说，"到目前为止，啤酒节期间还没发生过类似'骚乱'。不过我们也有保安，谁要是想闹事，谁就会被'请出'啤酒节。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G7wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两名德国记者被指泄露国家秘密</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦总检察长朗格（Harald Range）公布，专门发表调查报道的博客"网络政策"（Netzpolitik.org）的两名记者被指控，在有关宪法保护的报道中泄露国家机密，并被联邦宪法保护局局长马森（Hans-georg Maaßen）告发。</p>
-<p>
-"网络政策"在今年2月和4月报道了宪法保护局有关互联网通信的情报评估计划。报道还公开了德国情报机构的内部文件。</p>
-<p>
-除了被告博客的创办人贝克达尔（Markus Beckedahl）和记者马斯特（André Meister）外，联邦检察院还对数名向两人提供消息的人士进行调查。若遭到起诉和判决，两名记者可能面临至少一年的有期徒刑。</p>
-
-<p>
-在检方发动调查行动前，德国政府、反对党和媒体曾就报道美国国家安全局（NSA）监听活动发生争执长达数月。德国总理府多次威胁对媒体提告，理由是媒体公开秘密文件。</p>
-<p>
-在贝克达尔看来，联邦政府是想通过提起诉讼，掩盖德国与NSA丑闻之间的牵连。他在接受ARD电视台采访时表示，至少事情很清楚，德国政府"深陷在NSA这堆事情的泥沼中"。</p>
-<p>
-<b>"人类史上最大规模监控丑闻"</b></p>
-
-<p>
-"我们现在怀疑，他们通过此类控罪，严厉对付那些想要为揭发人类史上最大规模监控丑闻作出贡献者。"贝克达尔如是说。这名知名博主强调："我们决不会退缩。"他表示，"网络政策"将会继续其工作，并欢迎各界提供"其它文件，证明我国情报机构如何在未与社会讨论的情况下，与其它情报机构合作，将互联网改造成全球的全面监控机器"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18620111/18176846" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18176846_404,00.jpg" alt="Bundesvorsitzender des Deutschen Journalistenverbandes DJV Michael Konken" title="德国记者联合会主席康肯谴责检察院的调查行动"></a>
-<p>德国记者联合会主席康肯谴责检察院的调查行动</p>
-</div>
-<p>除此之外，德国联邦情报局（BND）据信多年来不断协助美国国家安全局监听欧洲企业和政治家。据媒体此前报道，BND利用在巴伐利亚州巴德艾比林（Bad Aibling）的监听站，按照数千个诸如电话号码或电脑IP位址的搜索特征，为美国国家安全局刺探情报。德国反对党绿党和左翼党曾要求调阅搜索特征列表，但遭到德国政府拒绝。</p>
-<p>
-"网络政策"是德国知名博客，2014年曾获得德国格莱默网络奖（Grimme Online Award），其博主致力于互联网公民权益。该博客还即时报道联邦议会情报机构调查委员会的工作进度。</p>
-<p>
-德国记者联合会（DJV）对联邦检察院的调查行动作出强烈谴责。该协会主席康肯（Michael Konken）表示，这是"试图让两名持批评观点的同侪噤声、不被允许的做法"。他要求检察院立即终止调查。</p>
-
 
 </p>
 <p>
