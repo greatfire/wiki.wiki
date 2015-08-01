@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_jl" target="bbc-mirror">台湾反课纲运动周末持续升温</a>
+</h2>
+<p>在台湾争议课纲八月一日实施的首日，传出将全台串联及公民团体的声援晚会，此一抗争持续升温。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
+</h2>
+<p>在台湾因为“课纲微调”引起的抗议似乎越演越烈之际，对首都在哪里，执政党内却出现了不一样的说法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
 </h2>
 <p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监视日本政府和企业”</a>
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
-</h2>
-<p>英国内政大臣特里莎·梅亲令签证官更改此前对中国艺术家艾未未的签证发放决定，授予其六个月的多次往返签证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英改变决定 使艾未未获6个月商务签证</a>
-</h2>
-<p>英国内政大臣特里莎·梅亲令签证官更改此前对中国艺术家艾未未的签证发放决定，授予其六个月的多次往返签证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
