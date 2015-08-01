@@ -27,7 +27,7 @@
 </h2>
 <p>在台湾因为“课纲微调”引起的抗议似乎越演越烈之际，对首都在哪里，执政党内却出现了不一样的说法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>一架私人飞机在英国汉普郡一个汽车拍卖场坠毁，机上四名遇难者身份尚未获官方公布，但有报道指沙特王子在沙特驻英大使馆官方社交媒体帐户上向前“基地”组织首领本·拉登的家族致哀。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_zuckerbert_to_become_father" target="bbc-mirror">Facebook创始人扎克伯格将为人父</a>
 </h2>
