@@ -110,7 +110,7 @@
 </h2>
 <p>隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。联合国当天也表示将采取行动。（纽约时报中文网邀你试译这篇文章。）摘要：隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。负责人称，尽管当局多次努力，尚未联系到牙医帕尔默本人。联合国当天也表示将采取行动。The U.S. Fish and Wildlife Service said on Thursday that it was investigating the circumstances surrounding the killing of Cecil, a lion...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30ap-uber/" target="nyt-mirror">墨西哥城优步司机遭袭（英文）</a>
 </h2>
