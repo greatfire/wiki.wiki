@@ -57,13 +57,13 @@
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
 </h2>
 <p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_hollande_france_russia_warship" target="bbc-mirror">法总统否认同俄就取消航母合同达成赔偿</a>
 </h2>
