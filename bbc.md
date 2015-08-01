@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_zuckerbert_to_become_father" target="bbc-mirror">Facebook创始人扎克伯格将为人父</a>
+</h2>
+<p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
+</h2>
+<p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的留尼汪岛运走，预计8月1日早上抵达巴黎，之后将转交给法国国防部研究室进行鉴证。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_syria_al_nusra_front" target="bbc-mirror">获美支持的叙利亚反叛武装被基地组织捉获</a>
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
@@ -63,13 +75,13 @@
 </h2>
 <p>维基解密网站说，美国暗中监听日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监视日本政府和企业”</a>
 </h2>
 <p>维基解密网站说，美国暗中监视日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英国决定给予艾未未6个月商务签证</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
 </h2>
 <p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_japan_tepco_charge" target="bbc-mirror">福岛核灾：“东电的前高层应该被起诉”</a>
-</h2>
-<p>日本东京第五检察审查会决定，以“业务过失导致死伤”的罪名起诉日本东京电力的3名前高层人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/07/150731_sharp_tv_hisense" target="bbc-mirror">夏普退出北美电视市场转由中国企业接手</a>
-</h2>
-<p>日本家电业巨头夏普集团将位于墨西哥的电视生产工厂和商标权以2370万美元的价格售予中国海思集团。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
