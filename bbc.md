@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_japan_tourism_spending" target="bbc-mirror">日本观光厅：中台港游客消费额名列前茅</a>
 </h2>
