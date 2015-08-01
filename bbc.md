@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_japan_tourism_spending" target="bbc-mirror">日本观光厅：中台港游客消费额名列前茅</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的法国小岛运送至巴黎，稍后将转头图卢兹的法国国防部实验室作进一步鉴证。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
 </h2>
 <p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的留尼汪岛运走，预计8月1日早上抵达巴黎，之后将转交给法国国防部研究室进行鉴证。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_syria_al_nusra_front" target="bbc-mirror">获美支持的叙利亚反叛武装被基地组织捉获</a>
 </h2>
