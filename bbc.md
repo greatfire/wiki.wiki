@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾争议课纲八月一日实施的首日，传出将全台串联及公民团体的声援晚会，此一抗争持续升温。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在连续发生数千人试图从法国卡莱经欧洲隧道而进入英国，并造成死亡后，英法两国政府正面对越来越大的压力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150801_plane_crash_hampshire" target="bbc-mirror">疑似本·拉登家族私人飞机在英国坠毁</a>
 </h2>
