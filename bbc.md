@@ -51,7 +51,7 @@
 </h2>
 <p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
 </h2>
