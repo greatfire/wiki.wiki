@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_iraq_heatwave_protests" target="bbc-mirror">伊拉克遭热浪袭击引发巴格达民众抗议</a>
+</h2>
+<p>巴格达气温突破50摄氏度，政府宣布放假四天，同时呼吁节约用电。示威者指责政府腐败，在基础设施建设方面缺少投资。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_turkey_kurds_pkk" target="bbc-mirror">伊拉克库尔德人敦促PKK撤离伊北平民区</a>
 </h2>
 <p>伊拉克库尔德斯坦敦促土耳其分离力量库尔德工人党（PKK）撤离伊拉克北部平民区，以避免土耳其对他们的轰炸伤及当地平民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_ebola_vaccine" target="bbc-mirror">埃博拉病毒疫苗或改变疫情局势</a>
 </h2>
 <p>初步试验结果显示，一种埃博拉病毒新疫苗能够提供100%保护，并改变应付疫情的方式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_litvinenko_accusation_putin" target="bbc-mirror">俄罗斯叛逃间谍死亡调查普京再次被指控</a>
-</h2>
-<p>在英国调查俄罗斯前间谍利特维年科死因的调查中又出现对俄罗斯总统普京的指称，说普京下令杀死利特维年科。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
