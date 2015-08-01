@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾争议课纲八月一日实施的首日，传出将全台串联及公民团体的声援晚会，此一抗争持续升温。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
 </h2>
