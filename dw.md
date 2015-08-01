@@ -64,7 +64,7 @@ rechts
 目前尚不可知，针对法律草案的批评声音是否会给最终立法带来影响。中国政府筹划立法的过程，外界历来无从知晓。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Od?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京的胜利 奥林匹克的失败</a>
 </h2>
@@ -97,7 +97,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Nt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国学生为难民设立网上大学</a>
 </h2>
