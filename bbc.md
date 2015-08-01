@@ -51,13 +51,13 @@
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监听日本政府和企业”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>卡梅伦说，英国将向欧洲隧道派发警犬和隔离屏障，帮助解决难民翻越铁丝网的问题</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_analysis_army_corruption" target="bbc-mirror">分析：中国在“建军节”之际强化军中反腐</a>
 </h2>
