@@ -21,13 +21,13 @@
 </h2>
 <p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
 <p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
 </h2>
