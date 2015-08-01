@@ -48,7 +48,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Nt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国学生为难民设立网上大学</a>
 </h2>
@@ -251,7 +251,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8DZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：艾未未—— 一个创造两极分化的艺术家—不错</a>
 </h2>
