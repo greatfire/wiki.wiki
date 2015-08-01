@@ -33,7 +33,7 @@
 </h2>
 <p>法国总统奥朗德反驳了关于因无法履行俄国定购航母合同，法国同意给俄罗斯赔偿的说法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_ebola_vaccine" target="bbc-mirror">埃博拉病毒疫苗或改变疫情局势</a>
 </h2>
