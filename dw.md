@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度孟加拉飞地居民自选国籍</a>
 </h2>
@@ -94,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8DZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：艾未未—— 一个创造两极分化的艺术家—不错</a>
 </h2>
