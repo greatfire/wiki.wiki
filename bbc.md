@@ -21,7 +21,7 @@
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>星期五（31日）英国各主要报纸都报道和评论了中国知名异见艺术家艾未未申请英国6个月商务签证被拒的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_blue_moon" target="bbc-mirror">全球周五晚将有“蓝色月亮”高挂在夜空</a>
 </h2>
