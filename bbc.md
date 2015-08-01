@@ -21,7 +21,7 @@
 </h2>
 <p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>法国总统奥朗德反驳了关于因无法履行俄国定购航母合同，法国同意给俄罗斯赔偿的说法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_ebola_vaccine" target="bbc-mirror">埃博拉病毒疫苗或改变疫情局势</a>
 </h2>
