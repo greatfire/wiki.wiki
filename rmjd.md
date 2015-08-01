@@ -112,7 +112,7 @@
       
       </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150728/15140.html" target="rmjd-mirror">胡德平：父亲不解反左起来的毛泽东为何搞文革 </a>
 </h2>
@@ -1343,7 +1343,7 @@
       
       </p>
 <p>
-	<small> ============== 31天前</small>
+	<small> ============== 32天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//minzhongzhiyin/20150630/15115.html" target="rmjd-mirror">实名举报承德市隆化县官员诈骗</a>
 </h2>
