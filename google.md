@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.iyism.com/"
+                <!-- <td><a href="http://www.qiasou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://banbu.cc/">http://banbu.cc/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+<li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     </ul>
