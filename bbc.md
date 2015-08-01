@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_japan_tourism_spending" target="bbc-mirror">日本观光厅：中台港游客消费额名列前茅</a>
+</h2>
+<p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
 <p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150731_cameron_measures" target="bbc-mirror">卡梅伦承诺调动更多资源解决难民偷渡</a>
 </h2>
 <p>卡梅伦说，英国将向欧洲隧道派发警犬和隔离屏障，帮助解决难民翻越铁丝网的问题</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_analysis_army_corruption" target="bbc-mirror">分析：中国在“建军节”之际强化军中反腐</a>
-</h2>
-<p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
