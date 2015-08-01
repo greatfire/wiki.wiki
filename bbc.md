@@ -21,7 +21,7 @@
 </h2>
 <p>中纪委网站宣布，吉林副省长谷春立涉嫌严重违纪违法，正接受组织调查，成为吉林省首位落马副省级高官。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_jl" target="bbc-mirror">台湾反课纲运动周末持续升温</a>
 </h2>
