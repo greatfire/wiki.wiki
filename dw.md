@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8Rw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">小镇瓦肯——泥泞中的金属盛宴</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自汉堡的米歇尔吃惊地望着脚下：他的运动鞋已经在烂泥中不成样子。刚刚他才把车停下来，如今却已经烂泥满身。他默默地对自己说，明天一定要先搞双雨靴。</p>
+<p>
+瓦肯音乐节的粉丝们并不娇气，然而还是到处都能听到"哎哟，怎么这样"，嚷嚷着从来没有过这种经历。很多人早早在周二（7月28日）就来到了这里，在阴雨连绵中支起了帐篷，并踏着一路泥泞来到音乐节场地。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18622068/18620667" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620667_401,00.jpg" alt="Bildergalerie Wacken 2015"></a>
+
+</div> <p>
+<b>泥泞不拘 风雨无阻</b></p>
+<p>
+瓦肯金属音乐节的主办方对于这样的天气也很头痛。他们不得不暂时要求粉丝们，不要把车开进音乐节场地--毕竟场地本身已经名副其实地陷入泥潭了。</p>
+<p>
+第一批乐队的表演周三（7月29日）就开始了，其中包括英国后朋克摇滚乐队"New Model Army"以及80年代推出著名单曲"The Final Countdown"的挪威国宝级乐队"Europe"。在周四正式的音乐节开幕式上，尽管风雨交加、泥泞不堪，还是有上万名粉丝庆祝"Extremo"、"Rob Zombie"、"Savatage"这些另类摇滚乐队的到场。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18622068/18621129" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18621129_401,00.jpg" alt="Bildergalerie Wacken 2015 Schlammgang"></a>
+
+</div> <p>
+<b>新生代乐队和老牌重金属</b></p>
+<p>
+新生代乐队和老牌重金属轮番上场。鞭笞金属（Thrash-Metal）、速度金属（Speed-Metal）、黑暗金属（Dark-Metal）等等等等--对于非金属乐迷而言，有时很难区分这些乐队的音乐风格。</p>
+<p>
+一些乐队融入中世纪乐器元素，一些拿出旋律感较强的作品，而更多乐队则展示了"金属本色"：超快节奏、震耳欲聋的音乐。凭借超强音量的唱腔，这些歌手们在金属圈被称为"Shouter"（咆哮者），比如瓦肯音乐节上的常客、巴西乐队"Sepultura"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18622068/18621120" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18621120_401,00.jpg" alt="Bildergalerie Wacken 2015 Vesperia posen" title="加拿大乐队Vesperia"></a>
+<p>加拿大乐队"Vesperia"</p>
+</div> <p>
+全世界28支新生代乐队在这次金属音乐节上亮相，其中也包括来自日本、乌拉圭等一些非传统金属音乐国的乐队。最后选出前五大最佳乐队分别是来自丹麦的"Savage Machine"、来自英国的"Metaprism"、来自黎巴嫩的"Blaakyum"、来自以色列的"Walkways"，以及坐上金属宝座的加拿大乐队"Vesperia "。</p>
+<p>
+新生代乐队之间的竞争非常有助于其进步，他们在配合着光响的巨大舞台上表演。对于瓦肯音乐节的负责人詹森（Thomas Jensen）来说，这特别重要。因为这样，所有参加音乐节的乐队都会有机会在大量观众面前表演，接触到更多音乐爱好者。他表示，因此所有能够登上瓦肯舞台的都已经是胜利者了。乐队们自己也这么看，很多乐手之间已经建立了友谊，而音乐节的宿营地也上演了一幕又一幕的狂欢。</p>
+
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8QJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO管理法 边界过宽遭质疑</a>
 </h2>
 <p>
@@ -801,46 +853,6 @@ rechts
 自二战结束以来，日本一直是美国的亲密盟友。美国总统奥巴马在最近一次访日时形容日本是"美国在世界上最亲密的一位伙伴"。</p>
 <p>
 目前为止，日本政府方面还没有对维基解密公布的内容做出回应。此前，维基解密也曾公布有关美国监听德国、法国、巴西的类似报告。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G7oo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">残片来自波音777 MH370家属拟提诉求偿</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马来西亚航空MH370客机去年三月从吉隆坡飞往北京途中消失无踪，至今音信沓然。机上载有239名乘客和机组人员。就在飞机失踪逾16个月后，印度洋法属留尼汪岛的海滩上出现一截2米长的飞机碎片。经专家辨识，确认碎片为机翼残片。这段碎片的出现或将使马航MH370的搜寻工作出现曙光。</p>
-<p>
-据法新社援引马来西亚官员称，发现的飞机残片确认属于波音777型飞机。据路透社报道，过去20年间，波音777型客机只发生过4起严重意外，马航MH370被认为是唯一在南半球坠毁的波音777型飞机。如此一来，残片属于MH370的可能性极大。</p>
-<p>
-<strong>家属或将提起诉讼</strong></p>
-<p>
-失踪的MH370客机乘客多数为中国公民。代表中国乘客家属的律师张起淮对路透社表示，超过30名中国乘客家属已经同意，若证实碎片确实属于MH370，将向法院提起诉讼。</p>
-<p>
-澳大利亚布莱克本律师事务所（Maurice Blackburn Lawyers）的特别顾问惠勒（Joseph Wheeler）也表示，自周三发现碎片以来，他便与马来西亚更多乘客家属展开谈话。惠勒指出，若出现飞机故障的证据，很可能在全球引发诉讼浪潮，尤其是在马来西亚和中国。</p>
-<p>
-律师张起淮表示，家属们已经就该在中国、马来西亚或美国提起诉讼进行讨论。</p>
-<p>
-今年一月，马来西亚航空宣布飞机失踪属于事故范畴，使乘客家属在搜寻工作持续进行期间便能获得赔偿。当时搜寻工作主要集中于澳大利亚西部海域长达1600公里的范围内。</p>
-<p>
-丈夫搭上失踪班机的李珍（音）表示："无论我们所爱之人是否能回来，我一定会起诉马航……他们让我们经历这么多的苦痛，必须为此负责。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18619642/18619351" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18619351_401,00.jpg" alt="Wrackteil Malaysia Airlines Flug MH370" title="经专家辨识，确认碎片为机翼残片"></a>
-<p>经专家辨识，确认碎片为机翼残片</p>
-</div> <p>
-根据针对国际运输订立的《蒙特利尔公约》，家属可在飞机失踪2年内，即2016年3月前提起诉讼。</p>
-<p>
-被发现的飞机碎片除了附着着贝类外状况尚可。惠勒说，这激起能寻获更多有用残片的希望，调查人员可通过检验此类零件的损毁方式，判断是否因机械故障所致。</p>
-<p>
-惠勒还表示，若专家发现证据证明意外是因波音公司失误所引发，家属或将在美国起诉飞机制造商，求偿数百万美元。</p>
-<p>
-波音公司拒绝就碎片照片作出评论。而代表50名乘客家属的纽约律师事务所Kreindler & Kreindler LLP合伙人路斯（Daniel Rose）则认为此次的发现不太可能引发诉讼潮。他指出，家属们正通过该事务所与安联保险公司达成理赔协议，但该公司可能在两年期限结束前提起诉讼。</p>
 
 </p>
 <p>
