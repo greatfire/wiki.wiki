@@ -65,7 +65,7 @@
 德国记者联合会（DJV）对联邦检察院的调查行动作出强烈谴责。该协会主席康肯（Michael Konken）表示，这是"试图让两名持批评观点的同侪噤声、不被允许的做法"。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Ux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里开始中东之行 会埃及 谈伊朗</a>
 </h2>
@@ -100,7 +100,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片运抵法国 MH370谜团或将有解</a>
 </h2>
@@ -383,7 +383,7 @@ rechts
 目前尚不可知，针对法律草案的批评声音是否会给最终立法带来影响。中国政府筹划立法的过程，外界历来无从知晓。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Od?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京的胜利 奥林匹克的失败</a>
 </h2>
