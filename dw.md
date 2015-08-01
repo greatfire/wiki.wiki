@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8GW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"反课纲"行动全台串联</a>
 </h2>
@@ -226,7 +226,7 @@ rechts
 不过，即便艾未未在德国通过他那些备受关注的行动、文献展上的艺术作品和大型展览都已经快成为一名本地艺术家，我仍然希望他不要在这里呆得太久，而是应该和他的孩子以及孩子的母亲早日返回中国。在那里等待着他的是一大批员工、一个庞大的工作室和迫在眉睫的社会问题。而相关讨论反正都已经具有全球性了。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8DZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：艾未未在德国：一个创造两极分化的艺术家—不错</a>
 </h2>
@@ -267,7 +267,7 @@ rechts
 不过，即便艾未未在德国通过他那些备受关注的行动、文献展上的艺术作品和大型展览都已经快成为一名本地艺术家，我仍然希望他不要在这里呆得太久，而是应该和他的孩子以及孩子的母亲早日返回中国。在那里等待着他的是一大批员工、一个庞大的工作室和迫在眉睫的社会问题。而相关讨论反正都已经具有全球性了。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8D7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京冬奥：申办结束 争议没完</a>
 </h2>
