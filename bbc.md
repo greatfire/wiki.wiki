@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
+</h2>
+<p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150801_plane_crash_hampshire" target="bbc-mirror">疑似本·拉登家族私人飞机在英国坠毁</a>
+</h2>
+<p>一架私人飞机在英国汉普郡一个汽车拍卖场坠毁，机上四名遇难者身份尚未获官方公布，但有报道指沙特王子在沙特驻英大使馆官方社交媒体帐户上向前“基地”组织首领本·拉登的家族致哀。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_zuckerbert_to_become_father" target="bbc-mirror">Facebook创始人扎克伯格将为人父</a>
 </h2>
 <p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
 </h2>
 <p>星期五（31日）英国各主要报纸都报道和评论了中国知名异见艺术家艾未未申请英国6个月商务签证被拒的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_blue_moon" target="bbc-mirror">全球周五晚将有“蓝色月亮”高挂在夜空</a>
-</h2>
-<p>天文历法罕见的“蓝色月亮”将在周五（31日）出现在夜空中，但是这个月亮可不是蓝色的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_beijing_winter_olympics_significance" target="bbc-mirror">观察：北京主办2022冬奥会的意义</a>
-</h2>
-<p>周五（31日）在吉隆坡举行的国奥会投票中，北京击败对手阿萨克斯坦的阿拉木图，夺得2022年冬奥会主办权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
