@@ -39,7 +39,7 @@
 </h2>
 <p>一架私人飞机在英国汉普郡一个汽车拍卖场坠毁，机上四名遇难者身份尚未获官方公布，但有报道指沙特王子在沙特驻英大使馆官方社交媒体帐户上向前“基地”组织首领本·拉登的家族致哀。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_zuckerbert_to_become_father" target="bbc-mirror">Facebook创始人扎克伯格将为人父</a>
 </h2>
