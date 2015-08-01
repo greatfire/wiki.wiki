@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片被运抵法国 MH370谜团或将有解</a>
 </h2>
@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8GW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"反课纲"行动全台串联</a>
 </h2>
