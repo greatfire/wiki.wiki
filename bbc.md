@@ -69,7 +69,7 @@
 </h2>
 <p>在连续发生数千人试图从法国卡莱经欧洲隧道而进入英国，并造成死亡后，英法两国政府正面对越来越大的压力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
