@@ -21,7 +21,7 @@
 </h2>
 <p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_hollande_france_russia_warship" target="bbc-mirror">法总统否认同俄就取消航母合同达成赔偿</a>
 </h2>
