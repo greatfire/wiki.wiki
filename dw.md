@@ -106,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8GW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"反课纲"行动全台串联</a>
 </h2>
@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度孟加拉飞地居民自选国籍</a>
 </h2>
