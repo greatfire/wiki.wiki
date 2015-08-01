@@ -106,7 +106,7 @@ jj/hf (dpa, afp, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Rw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">小镇瓦肯——泥泞中的金属盛宴</a>
 </h2>
@@ -158,7 +158,7 @@ jj/hf (dpa, afp, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8QJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO管理法 边界过宽遭质疑</a>
 </h2>

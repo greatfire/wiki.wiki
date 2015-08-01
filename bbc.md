@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_taliban_mansour_unity" target="bbc-mirror">阿富汗塔利班新领袖曼苏尔呼吁保持团结</a>
+</h2>
+<p>这一长度为30分钟的录音在周六（8月1日）由塔利班发言人穆贾希德向媒体公布。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_bitcoin_arrest" target="bbc-mirror">前世界最大比特币交易商负责人在日被逮</a>
+</h2>
+<p>日本警方逮捕了已经宣告破产的MtGox执行长，MtGox在倒闭之前，曾经是世界上最大的比特币交易商。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_china_corruption_jilin" target="bbc-mirror">吉林“首虎”落马  副省长谷春立被查</a>
 </h2>
 <p>中纪委网站宣布，吉林副省长谷春立涉嫌严重违纪违法，正接受组织调查，成为吉林省首位落马副省级高官。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合同做赔偿</a>
 </h2>
 <p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_france_russia_warship_compensation" target="bbc-mirror">法国同意就无法履行俄国定购航母合国做赔偿</a>
-</h2>
-<p>俄罗斯官员说，法国已同意因取消交付俄国定购的两艘西北风级直升机航母做出赔偿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_wikileaks_japan_us" target="bbc-mirror">维基解密：美国“监听日本政府和企业”</a>
-</h2>
-<p>维基解密网站说，美国暗中监听日本内阁大臣、银行以及包括三菱集团在内的企业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
