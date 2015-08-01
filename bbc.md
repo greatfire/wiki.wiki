@@ -33,7 +33,7 @@
 </h2>
 <p>在连续发生数千人试图从法国卡莱经欧洲隧道而进入英国，并造成死亡后，英法两国政府正面对越来越大的压力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150801_plane_crash_hampshire" target="bbc-mirror">疑似本·拉登家族私人飞机在英国坠毁</a>
 </h2>
