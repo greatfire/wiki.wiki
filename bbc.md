@@ -99,7 +99,7 @@
 </h2>
 <p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_textbook_pritest" target="bbc-mirror">台湾课纲抗争朝野协商无结果下持续升温</a>
 </h2>
