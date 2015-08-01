@@ -45,7 +45,7 @@
 </h2>
 <p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150801_intl_outlook_calais_migrant_crisis" target="bbc-mirror">国际纵横：法国卡莱港的移民危机</a>
 </h2>
