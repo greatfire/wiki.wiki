@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.search.aol.com/"
+                <!-- <td><a href="https://guge.droider.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+<li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
     </ul>
