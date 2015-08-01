@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://discus.cf/"
+                <!-- <td><a href="https://g.zyz.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
+<li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
     <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://discus.cf/">http://discus.cf/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
     </ul>
