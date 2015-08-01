@@ -27,7 +27,7 @@
 </h2>
 <p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的留尼汪岛运走，预计8月1日早上抵达巴黎，之后将转交给法国国防部研究室进行鉴证。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_syria_al_nusra_front" target="bbc-mirror">获美支持的叙利亚反叛武装被基地组织捉获</a>
 </h2>
