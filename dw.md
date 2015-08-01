@@ -17,6 +17,97 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8T5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班新领袖首次发声</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是一次历史性的权力更迭：塔利班前领导人
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%A5%A5%E9%A9%AC%E5%B0%94%E4%BC%A0%E5%B7%B2%E4%BA%8E2%E5%B9%B4%E5%89%8D%E6%AD%BB%E4%BA%A1/a-18616075">奥马尔</a>因病去世两年之后，其继任者
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%83%BD%E5%90%A6%E6%8E%A8%E8%BF%9B%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B9%B3%E8%BF%9B%E7%A8%8B/a-18619761">曼苏尔</a>正式掌权。还没等塔利班完全确认这一消息，外界就开始对阿富汗和平进程重新报以期望。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%83%BD%E5%90%A6%E6%8E%A8%E8%BF%9B%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B9%B3%E8%BF%9B%E7%A8%8B/a-18619761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班新领导人能否推进阿富汗和平进程？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>塔利班周五正式宣布原二号人物曼苏尔为新领导人，这意味着该极端组织在阿富汗进行了14年武装暴动后，迎来了一个历史性权力转移。这将给阿富汗和平进程带来哪些影响？ (31.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E4%BA%A7%E7%94%9F%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA-%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E8%B0%88%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-18618388" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班产生新领导人 阿富汗和谈前途未卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗塔利班领导人奥马尔已死的消息得到该组织的证实。与此同时，奥马尔的继任者已经确定：前塔利班二号人物曼苏尔。 (30.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%A5%A5%E9%A9%AC%E5%B0%94%E4%BC%A0%E5%B7%B2%E4%BA%8E2%E5%B9%B4%E5%89%8D%E6%AD%BB%E4%BA%A1/a-18616075" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班领导人奥马尔传已于2年前死亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗政府官员表示，该国正在核实有关核实塔利班领导人穆拉·奥马尔死讯的真实性。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E4%B8%8E%E9%98%BF%E5%AF%8C%E6%B1%97%E6%94%BF%E5%BA%9C%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E5%AF%86%E8%B0%88/a-18476504" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班与阿富汗政府在中国举行密谈？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据美国媒体报道，塔利班与阿富汗政府代表上周在中国乌鲁木齐进行了秘密谈判。目前，塔利班、阿富汗都对此消息予以否认，而中国外交部则称不知情。 (26.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E4%B8%AD%E5%9B%BD%E4%B8%8D%E4%BC%9A%E6%8B%85%E8%B4%9F%E8%B0%83%E8%A7%A3%E8%80%85%E7%9A%84%E8%A7%92%E8%89%B2/a-18219835" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班：中国不会担负调解者的角色</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿富汗媒体曾报道称，塔利班组织不久前向中国派遣代表团，寻求让中国在阿富汗和平进程中起到调解作用。但塔利班却否认了这一说法。 (27.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>因为曼苏尔被视为塔利班内的鸽派：据说，他力主与阿富汗政府达成妥协，因此他的上台应该会让谈判更加容易。但是现在曼苏尔发出了鹰派的讯息："我们团结一致将最终战胜敌人"，他在上任后对塔利班运动发出的第一份音频讲话中如此表示。</p>
+<p>
+这份30分钟的讲话录音是对其最重要的对手-美国的极大挑衅。华盛顿政府此前呼吁塔利班，接受阿富汗政府提出的和解条件。此番讲话意味着曼苏尔的思想出现极端转变？讲话中的另一句话可能给出了答案： "我们内部分裂只会自乱阵脚，让敌人高兴"，这位塔利班新领导人激烈反驳道。</p>
+<p>
+这一强硬语调并不仅仅指向外界，同时也是说给自己人听的：曼苏尔在塔利班领导层里有反对他上台的强劲对手。这一阵营指责邻国巴基斯坦对塔利班施加过多影响。曼苏尔本人曾长期生活在巴基斯坦，被许多人视为"巴基斯坦的人"。</p>
+<p>
+<b>哈卡尼组织领袖也已去世？</b></p>
+<p>
+拥有核武器的巴基斯坦扮演着阿富汗政府和塔利班间斡旋人的角色。而因为各方的人事变动，和平谈判进入新阶段：据巴基斯坦媒体报道称，除了病逝的奥马尔之外，哈卡尼网络的创始人贾拉鲁丁·哈卡尼（Jalaluddin Haqqani）也已身亡。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18622139/18620499" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620499_401,00.jpg" alt="Symbolbild Taliban" title="内部权力斗争：阿富汗塔利班武装分子（资料图片）"></a>
+<p>内部权力斗争：阿富汗塔利班武装分子（资料图片）</p>
+</div>
+<p>媒体引述接近哈卡尼的匿名来源称，患病多年的哈卡尼去年就已经离世。美国政府为哈卡尼开出的悬赏奖金与奥马尔相同，均为1000万美元。哈卡尼十个儿子中的一个--席拉居丁·哈卡尼（Sirajuddin Haqqani）周四当选塔利班第二号领导人。</p>
+<p>
+<b>高层陷入纷争</b></p>
+<p>
+许多塔利班高层人物都视和平进程为眼中钉。因此作为新任领导人，曼苏尔必须先稳住后院。毕竟在选择奥马尔继任者的会议上，高层之间的权力斗争就已经非常公开化：路透社报道称，许多与会者离开会场以示抗议，其中包括奥马尔的儿子和兄弟。</p>
+<p>
+曼苏尔是否能掌控内部局势，塔利班是否能应对其他圣战组织，尤其是来自"伊斯兰国"的竞争？这些问题应该会成为曼苏尔的当务之急。</p>
+<p>
+只有当他找到令其支持者信服的答案时，曼苏尔才能让塔利班内多数意见支持与阿富汗政府的和平谈判，如果他果真愿意这么做的话。因此，现在对阿富汗和平前景报以很大期望还为时过早。不过西方国家现在也没有理由感到悲观失望。因为塔利班是否会因为其内部争斗而日益边缘化，也尚未可知。</p>
+<p>
+jj/hf (dpa, afp, rtr)</p>
+
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8Rw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">小镇瓦肯——泥泞中的金属盛宴</a>
 </h2>
 <p>
@@ -182,7 +273,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片被运抵法国 MH370谜团或将有解</a>
 </h2>
@@ -822,37 +913,6 @@ rechts
 <p>
 德国记者联合会（DJV）对联邦检察院的调查行动作出强烈谴责。该协会主席康肯（Michael Konken）表示，这是"试图让两名持批评观点的同侪噤声、不被允许的做法"。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G7tI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本也被美监控？阿桑奇劝东京别抱幻想</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这份文件包含4份声称为美国国家安全局（NSA）标注为“高度机密”的报告，这些报告透露了日本在国际贸易和气候变化方面的内部磋商内容。</p>
-<p>
-其中一份报告的注释显示，澳大利亚、加拿大、英国和新西兰也获得了这份报告。</p>
-<p>
-此外，维基解密还公布了一份NSA的电话监听名单，上面有35个日本监听对象，其中包括日本内阁与日本银行的工作人员、日本财政贸易部门电话，以及三菱和三井的化石燃料部门。</p>
-<p>
-
-<a href="https://wikileaks.org/nsa-japan/" rel="nofollow" target="external" class="icon external">维基解密网站称</a>，NSA最晚从安倍的第一任期--也就是2006年9月至2007年9月，就开始对日本大型企业和政府官员等进行监听。这些报告体现出了美国对日本政府的监控广度和深度。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18619920/18559621" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18559621_404,00.jpg" alt="Wikileaks-Gründer Julian Assange "></a>
-
-</div> <p>
-维基解密的负责人阿桑奇说："从这些文件中我们可以看到，日本政府私下里有所担心，究竟应该告诉美国方面多少内容，来避免破坏气候变化提案以及外交关系。现在我们知道，美国方面对一切都了如指掌，并将日本政府的深思熟虑发给了澳大利亚、加拿大、新西兰和英国。日本从中应学到的一课是：不要期待一个全球监控大国会有所顾忌或警卫。唯一的规则是：没有规则。"</p>
-<p>
-自二战结束以来，日本一直是美国的亲密盟友。美国总统奥巴马在最近一次访日时形容日本是"美国在世界上最亲密的一位伙伴"。</p>
-<p>
-目前为止，日本政府方面还没有对维基解密公布的内容做出回应。此前，维基解密也曾公布有关美国监听德国、法国、巴西的类似报告。</p>
 
 </p>
 <p>
