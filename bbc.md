@@ -105,7 +105,7 @@
 </h2>
 <p>台湾在反课纲抗争升温下，眼下在休会中的立法院朝野政党就是否召开临时会处理进行协商但未达共识，学生与民众的抗争活动也仍在持续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
 </h2>
