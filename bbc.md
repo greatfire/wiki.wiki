@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
+</h2>
+<p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
 </h2>
 <p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
@@ -33,7 +39,13 @@
 </h2>
 <p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运抵巴黎</a>
+</h2>
+<p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的法国小岛运送至巴黎，稍后将转头图卢兹的法国国防部实验室作进一步鉴证。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>法国总统奥朗德反驳了关于因无法履行俄国定购航母合同，法国同意给俄罗斯赔偿的说法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_ebola_vaccine" target="bbc-mirror">埃博拉病毒疫苗或改变疫情局势</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_analysis_army_corruption" target="bbc-mirror">分析：中国在“建军节”之际强化军中反腐</a>
 </h2>
 <p>在香港的政治评论员林和立对BBC中文网说，彻底在军队清除贪污的是非常困难的，这牵涉到一系列政治改革的问题，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_taiwan_textbook_pritest" target="bbc-mirror">台湾课纲抗争朝野协商无结果下持续升温</a>
-</h2>
-<p>台湾在反课纲抗争升温下，眼下在休会中的立法院朝野政党就是否召开临时会处理进行协商但未达共识，学生与民众的抗争活动也仍在持续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/07/150731_press_review" target="bbc-mirror">英媒：中国异见艺术家艾未未的签证风波</a>
-</h2>
-<p>星期五（31日）英国各主要报纸都报道和评论了中国知名异见艺术家艾未未申请英国6个月商务签证被拒的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
