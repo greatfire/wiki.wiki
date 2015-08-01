@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+<li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
     <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
     </ul>

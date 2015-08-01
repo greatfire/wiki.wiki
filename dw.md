@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8QJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO管理法 边界过宽遭质疑</a>
 </h2>
@@ -306,7 +306,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7w2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度孟加拉飞地居民自选国籍</a>
 </h2>
