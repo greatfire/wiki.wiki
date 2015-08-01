@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片运抵法国 MH370谜团或将有解</a>
 </h2>
@@ -366,7 +366,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Nt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大学生为难民设立网上大学</a>
 </h2>
