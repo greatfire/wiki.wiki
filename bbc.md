@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
+</h2>
+<p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_japan_tourism_spending" target="bbc-mirror">日本观光厅：中台港游客消费额名列前茅</a>
 </h2>
 <p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150801_intl_outlook_calais_migrant_crisis" target="bbc-mirror">国际纵横：法国卡莱港的移民危机</a>
+</h2>
+<p>在连续发生数千人试图从法国卡莱经欧洲隧道而进入英国，并造成死亡后，英法两国政府正面对越来越大的压力。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
 <p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/07/150731_aiweiwei_uk_visa" target="bbc-mirror">英改变决定 使艾未未获6个月商务签证</a>
 </h2>
 <p>英国内政大臣特里莎·梅亲令签证官更改此前对中国艺术家艾未未的签证发放决定，授予其六个月的多次往返签证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_zimbabwe_lion" target="bbc-mirror">津巴布韦官员：杀狮凶手应该被引渡受审</a>
-</h2>
-<p>津巴布韦环境部长穆持恩古里说，猎杀该国知名雄狮的美国牙医应该被引渡到哈拉雷受审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/07/150731_cameron_measures" target="bbc-mirror">卡梅伦承诺调动更多资源解决难民偷渡</a>
-</h2>
-<p>卡梅伦说，英国将向欧洲隧道派发警犬和隔离屏障，帮助解决难民翻越铁丝网的问题</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
