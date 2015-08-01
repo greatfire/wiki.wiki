@@ -33,7 +33,7 @@
 </h2>
 <p>日本警方逮捕了已经宣告破产的MtGox执行长，MtGox在倒闭之前，曾经是世界上最大的比特币交易商。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_china_corruption_jilin" target="bbc-mirror">吉林“首虎”落马  副省长谷春立被查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150801_intl_outlook_calais_migrant_crisis" target="bbc-mirror">国际纵横：法国卡莱港的移民危机</a>
 </h2>
