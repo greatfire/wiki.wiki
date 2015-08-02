@@ -113,7 +113,7 @@
 奥克斯说，最近一段时间艾未未曾多次明确表示，与故土的关联对他而言尤为重要。"他是最中国的中国人。我们深信，比起评论中国的内务外交来说，作为艺术家艾未未能够在世界上更有作为。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法属留尼汪岛疑似发现更多飞机碎片</a>
 </h2>
