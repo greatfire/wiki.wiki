@@ -33,7 +33,7 @@
 </h2>
 <p>英女王在摄影师瑞森-托玛斯（Hugo Rittson-Thomas）的镜头下之下呈现女王正面、背面、侧面的全身像。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_beidaihe_conference" target="bbc-mirror">特稿：将成“政治填空题”的北戴河会议</a>
 </h2>
