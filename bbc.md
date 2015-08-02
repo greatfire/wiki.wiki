@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_obama_climate" target="bbc-mirror">奥巴马将宣布“最宏大、最重要”减排措施</a>
+</h2>
+<p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
+</h2>
+<p>哈珀8月2日宣布，将于10月19日举行议会选举。记者说，长达11周的竞选可能将聚焦于加拿大经济萎靡和安全等问题。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_britain_france_migrants" target="bbc-mirror">英法：加莱偷渡问题需要欧洲共同解决</a>
 </h2>
 <p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_china_corruption_jilin" target="bbc-mirror">吉林“首虎”落马  副省长谷春立被查</a>
 </h2>
 <p>中纪委网站宣布，吉林副省长谷春立涉嫌严重违纪违法，正接受组织调查，成为吉林省首位落马副省级高官。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_jl" target="bbc-mirror">台湾反课纲运动周末持续升温</a>
-</h2>
-<p>在台湾争议课纲八月一日实施的首日，传出将全台串联及公民团体的声援晚会，此一抗争持续升温。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
-</h2>
-<p>在台湾因为“课纲微调”引起的抗议似乎越演越烈之际，对首都在哪里，执政党内却出现了不一样的说法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
