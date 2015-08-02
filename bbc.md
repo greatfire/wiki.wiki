@@ -27,7 +27,7 @@
 </h2>
 <p>巴格达气温突破50摄氏度，政府宣布放假四天，同时呼吁节约用电。示威者指责政府腐败，在基础设施建设方面缺少投资。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_turkey_kurds_pkk" target="bbc-mirror">伊拉克库尔德人敦促PKK撤离伊北平民区</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在台湾因为“课纲微调”引起的抗议似乎越演越烈之际，对首都在哪里，执政党内却出现了不一样的说法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
 </h2>
