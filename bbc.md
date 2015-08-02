@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_mh370_malaysia_reunion" target="bbc-mirror">MH370：马来西亚呼吁扩展搜索疑似残片</a>
+</h2>
+<p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_obama_climate" target="bbc-mirror">奥巴马将宣布“最宏大、最重要”减排措施</a>
 </h2>
 <p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_bitcoin_arrest" target="bbc-mirror">前世界最大比特币交易商负责人在日被逮</a>
 </h2>
 <p>日本警方逮捕了已经宣告破产的MtGox执行长，MtGox在倒闭之前，曾经是世界上最大的比特币交易商。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_china_corruption_jilin" target="bbc-mirror">吉林“首虎”落马  副省长谷春立被查</a>
-</h2>
-<p>中纪委网站宣布，吉林副省长谷春立涉嫌严重违纪违法，正接受组织调查，成为吉林省首位落马副省级高官。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
