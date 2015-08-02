@@ -334,7 +334,7 @@ jj/hf (dpa, afp, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8QJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新NGO管理法 边界过宽遭质疑</a>
 </h2>
