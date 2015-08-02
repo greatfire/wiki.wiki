@@ -30,7 +30,7 @@
 7月底，土耳其空军在打击恐怖组织"伊斯兰国"的同时，也空袭了库尔德工人党在伊拉克北部的防空洞、地面掩体、储存设施以及其他"物流据点"。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6Sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦青年交响乐团中国巡演折服观众</a>
 </h2>
