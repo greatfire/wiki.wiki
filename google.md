@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://suche.web.de/"
+                <!-- <td><a href="http://www.guge.link/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://scholar.glgoo.org/">http://scholar.glgoo.org/</a></li>
-    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
     </ul>
