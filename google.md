@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://search.52393.com/"
+                <!-- <td><a href="http://m.search.aol.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     </ul>
