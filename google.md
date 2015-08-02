@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="https://g.lightss.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://guog.org/">http://guog.org/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="http://xue.qiasou.com/">http://xue.qiasou.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://guog.org/">http://guog.org/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
