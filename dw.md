@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8eV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济仍在底部挣扎</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，由于中国进出口需求量都在减少、投资减弱以及工业产能过剩，今年中国经济GDP增长可能只能达到7%，这将成为25年来中国经济增速最低的一年。</p>
+<p>
+昨天（8月1日）中国国家统计局公布了7月制造业PMI，数据由上个月50.2回落至50，不及预期。有分析认为，"中国7月份制造业需求萎缩，生产放缓，库存被动增加，价格加剧收缩。整体而言，经济仍在底部挣扎"。</p>
+<p>
+综合指数制造业PMI由5个主要扩散指数加权而成。通常PMI指数在50以上，反映经济总体扩张；低于50，则标志着经济衰退。</p>
+<p>
+中国经济增长已经连续数年放缓。北京政府试图通过推出刺激经济政策、降息等措施重新推高经济增长。但事实上却刺激了大量资金流入股市，而不是实体经济。</p>
+<p>
+另外地方政府举债高举不下。很多地方政府陷入财政收入减少和房地产价格下跌的漩涡之中。</p>
+<p>
+盛松成表示，"地方政府融资平台的风险尤其要引起重视。不少融资平台的投资以公益性项目为主，偿债资金主要来自土地收益。当前土地市场不景气，地方政府收益有限，因此需要关注平台的资金链问题"。</p>
+<p>
+有分析认为，从中共政治局年中会议风向来看，"中央战略中心仍在经济建设，下半年稳增长政策不会退出，只不过重点有所调整：从货币到财政，从全局宽松到定向宽松，从加水到加面"。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8e6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际田联大批运动员"异常"血检报告遭泄露</a>
 </h2>
 <p>
@@ -35,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8bc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：发展观、爱国观与历史观</a>
 </h2>
@@ -92,7 +113,7 @@
 奥克斯说，最近一段时间艾未未曾多次明确表示，与故土的关联对他而言尤为重要。"他是最中国的中国人。我们深信，比起评论中国的内务外交来说，作为艺术家艾未未能够在世界上更有作为。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法属留尼汪岛疑似发现更多飞机碎片</a>
 </h2>
@@ -794,97 +815,6 @@ rechts
 资金的来源也还是问题。克雷斯勒说，长期而言，每个被承认的大学名额都能获得补贴。但翔翼大学尚未获得承认。所以该校正通过群众募资的方式，至少让行政人员无需无偿工作。目前他们已经筹集了一部分资金。</p>
 <p>
 尼达尔·阿巴斯已经迫不及待地想开始上课。大学文凭对他而言也是一种求职保障。"我的家人省吃俭用让我来到德国。我还有三个妹妹。我想尽快给家里寄钱。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片被运抵法国 MH370谜团或将有解</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴黎奥利机场网站证实，当地时间上午6时17分，法国航空班机已经将法属留尼汪岛上发现的飞机碎片运抵巴黎。警方将护送飞机碎片前往靠近西南部图卢兹市的国防部实验室。专家预定于下周三展开分析。 </p>
-<p>
-若分析结果证实碎片确实属于失踪逾16个月的马航MH370客机，将标志着马航客机的搜寻工作出现第一次突破。</p>
-<p>
-马来西亚交通部副部长阿都阿兹（Abdul Aziz Kaprawi）对法新社表示："我相信我们正朝揭开MH370谜团迈进了一步。这可能成为证明MH370坠落于印度洋的重要证据。"</p>
-<p>
-搭载239人的马航MH370客机去年3月8日由吉隆坡飞往北京途中与塔台失去联系，至今音信沓然。该航班所使用的机型为波音777。法国官员表示，机翼碎片的分析工作将于周三展开，专家还将对一个在相近地点发现的旅行箱进行检验。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620677" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620677_401,00.jpg" alt="La Réunion Fund Wrackteile Malaysia Airlines Flug MH370" title="发现飞机碎片的留尼汪岛海滩"></a>
-<p>发现飞机碎片的留尼汪岛海滩</p>
-</div> 
-<p>
-波音公司周五发表声明称，应民航单位的要求，该公司将派遣一支技术团队前往法国对飞机碎片进行研究。"与全球航空业相同，我们的目标不只是找到飞机，而是确定究竟发生了什么，而且为何发生。"</p>
-<p>
-然而，部分人士警告，一片飞机的小碎片不太可能完全解开这个航空史上其中一个最大的谜团。</p>
-<p>
-<b>由零件编号判定为波音777飞机</b></p>
-
-<p>
-路透社指出，过去20年间，波音777型客机只发生过4起严重意外，马航MH370被认为是唯一在南半球坠毁的波音777型飞机。近期发生意外的波音777包括去年在乌克兰东部被击落的马航MH17客机，以及2013年在旧金山国际机场着陆时坠毁造成3人死亡的韩亚航空班机。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620671" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18620671_404,00.jpg" alt="Wrackteile Malaysia Airlines Flug MH370" title="留尼汪岛海滩上发现的印尼产清洁剂瓶"></a>
-<p>留尼汪岛海滩上发现的印尼产清洁剂瓶</p>
-</div> 
-<p>
-现场拍摄的照片显示，被发现的机翼碎片上可以看到其编号为"657BB"。马来西亚交通部副部长阿都阿兹表示："从零件编号可以确定这是属于波音777型飞机。这个消息是来自马来西亚航空。"</p>
-<p>
-一组清洁人员周三在法属留尼汪岛的海滩上发现了机翼碎片和一个行李箱。数十名好奇的当地民众随后涌向海滩，寻找其它可能的飞机碎片。该清洁团队的其它成员周五还发现了一罐印尼产的清洁剂和两个中国品牌矿泉水瓶，目前已经交给警方。失踪的马航MH370客机上共有152名中国乘客和7名印尼乘客。澳大利亚官员则表示，被发现的行李箱应与马航客机无关，此类物品"可能只是垃圾"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%A5%E7%8E%B0%E9%A3%9E%E6%9C%BA%E6%95%85%E9%9A%9C%E8%AF%81%E6%8D%AE-mh370%E5%AE%B6%E5%B1%9E%E6%8B%9F%E6%8F%90%E8%AF%89%E6%B1%82%E5%81%BF/a-18619642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">若现飞机故障证据 MH370家属拟提诉求偿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马方证实，在法属留尼汪岛上发现的飞机残片来自波音777型飞机，这让残片属于MH370的可能性大大增加。乘客家属已经开始讨论，若出现飞机故障的证据将对马航或波音公司提起诉讼。 (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/mh370%E7%9A%84%E8%B0%9C%E9%A2%98%E6%88%96%E5%8D%B3%E5%B0%86%E8%A7%A3%E5%BC%80/a-18619497" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">MH370的谜题或即将解开</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在一块机翼碎片在印度洋法属留尼汪岛上被发现后，调查人员越来越有信心认为，这块碎片属于去年失踪的马航MH370客机。 (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%87%A0%E4%B9%8E%E7%A1%AE%E5%AE%9A%E6%AE%8B%E9%AA%B8%E4%B8%BA%E6%B3%A2%E9%9F%B3777%E9%A3%9E%E6%9C%BA/a-18617315" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马来西亚“几乎确定”残骸为波音777飞机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>航空调查人员周四赶往印度洋上的法属留尼汪岛，确认岛上发现的机体残骸是否属于失踪超过16个月的马航MH370客机。马来西亚表示，“几乎确定”残片属于波音777型飞机。 (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-迄今为止，搜寻人员尚未发现有关马航MH370下落的实质证据。乘客家属一方面希望能得到解答，另一方面也期望亲人仍然在世，此次发现的机翼碎片再次让家属经历痛苦的心情起伏。妻子和两名孩子皆搭乘该班机的Ghyslain Wattrelos表示，能找到失踪飞机的任何一点信息都稍微能让他感到如释重负。"我已经等待答案14个月，突然间，或许我们终于能有个解答。我希望能尽快知道答案，因为等待让人难以忍受。"</p>
-<p>
-由澳大利亚领导的搜索团队耗费16个月在印度洋南端寻找失踪客机。外界猜测飞机失踪的可能原因为机械或结构问题、遭劫机或飞行员故意为之。</p>
-<p>
-科学家表示，对于碎片被冲上印度洋的小岛上，有许多可能的解释。</p>
-<p>
-澳大利亚副总理特拉斯（Warren Truss）此前称，虽然这截碎片"可能成为非常重要的证据"，但反向推断洋流以寻找残骸漂流路线"几乎不可能"。</p>
-<p>
-负责在距离留尼汪岛约4000公里处进行MH370搜寻工作的澳大利亚搜寻单位表示，他们有信心地认为，机体残骸的主要集中范围就在目前的搜寻海域中。澳方搜救负责人多兰（Martin Dolan）指出，此次发现并不意味着其它碎片也会被冲上留尼汪岛。"经过了16、17个月，任何漂流的碎片都可能被冲散在印度洋中。" </p>
-
 
 </p>
 <p>
