@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150802_queen_quadruple_portrait" target="bbc-mirror">四面摄像法呈现英国女王每一面</a>
+</h2>
+<p>英女王在摄影师瑞森-托玛斯（Hugo Rittson-Thomas）的镜头下之下呈现女王正面、背面、侧面的全身像。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_beidaihe_conference" target="bbc-mirror">特稿：将成“政治填空题”的北戴河会议</a>
 </h2>
 <p>每年到了8月，中国共产党都会召开一年一度的“北戴河会议”，与会者包括中国的现任以及退休领导人。而2015年的北戴河会议可能将具有重要节点意义，使该会议进入“政治填空题”时代。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_iaaf_doping_file_leak" target="bbc-mirror">国际田联禁药档案泄露“大规模作弊”</a>
+</h2>
+<p>一份相信是由告密者泄露的违禁药物档案显示，近年多项国际顶尖田径赛事中不少夺得奖牌的运动员药检结果都存在疑问，国际田联（IAAF）并没有正面反驳这些文件披露的情况，这可能将引起人们对本月田径世锦赛禁药问题的关注。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运抵巴黎</a>
 </h2>
 <p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的法国小岛运送至巴黎，稍后将转头图卢兹的法国国防部实验室作进一步鉴证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运离留尼汪</a>
-</h2>
-<p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的留尼汪岛运走，预计8月1日早上抵达巴黎，之后将转交给法国国防部研究室进行鉴证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_syria_al_nusra_front" target="bbc-mirror">获美支持的叙利亚反叛武装被基地组织捉获</a>
-</h2>
-<p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
