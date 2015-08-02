@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://carbyne.net.cn/"
+                <!-- <td><a href="https://www.ko50.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://guog.org/">http://guog.org/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
     </ul>
