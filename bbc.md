@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>香港团体周日举行“释放律师明信片签署行动”，呼吁香港及国际社会关注中国政府近期大规模逮捕维权律师及公民事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_reunion_second_plane_part" target="bbc-mirror">搜寻MH370：留尼汪岛现“第二块飞机残件”</a>
 </h2>
