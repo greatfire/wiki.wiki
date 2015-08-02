@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.openibm.com/"
+                <!-- <td><a href="https://www.sslpxy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
     </ul>
