@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150802/cc02prostitution/" target="nyt-mirror">国际特赦组织考虑推动性交易非罪化（英文）</a>
+</h2>
+<p>国际特赦组织将在下周投票决定是否支持对性交易的双方免除刑责。支持性交易非罪化的一种观点认为性欲事关基本人权。（中文网欢迎读者试译本文。）                    Jean Chung for The New York Times                    韩国首都首尔，等待顾客的性工作者。人权组织国际特赦组织考虑推进性交易合法化，与此同时，一些国家正在加大对买春者的惩罚力度。                    摘要：国际特赦组织将在下周投票决定是否支持对性交易的双方免除刑责。支持性交易非罪化的一种观点认为性欲事关基本人权。包括一些性工作者在内的反对者则担心与性交易...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-chiang/" target="nyt-mirror">宋美龄长岛故居吸引中国买主</a>
 </h2>
 <p>这座以1180万美元出售的长岛豪宅堪比宫殿，宋美龄曾在此居住20年。从上周开始，感兴趣的买主大多来自中国大陆、香港或台湾。不论以什么标准来衡量，这栋位于长岛的价值1180万美元（约合7330万元人民币）的住宅都是一座宫殿，它拥有九间卧室、九个卫生间、一座高尔夫球场，一个足以容纳健身房、电影院和桑拿浴室的下层空间。但前来参观这栋纽约州拉廷敦费克斯小道住宅的潜在买主中，很多人并不十分关心康乐设施。他们更关心这栋房产与中国历史的关联，这里曾属于蒋介石的夫人宋美龄。据贾森·弗里德曼(Jason Friedman)透露，近日，包括中国大陆、台湾及香港居民在内的数十名与中国有关联的买主，表示有兴趣购买这栋...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150731/cc31lion/" target="nyt-mirror">美国政府及联合国介入牙医猎狮调查（英文）</a>
 </h2>
 <p>隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。联合国当天也表示将采取行动。（纽约时报中文网邀你试译这篇文章。）摘要：隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。负责人称，尽管当局多次努力，尚未联系到牙医帕尔默本人。联合国当天也表示将采取行动。The U.S. Fish and Wildlife Service said on Thursday that it was investigating the circumstances surrounding the killing of Cecil, a lion...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30ap-uber/" target="nyt-mirror">墨西哥城优步司机遭袭（英文）</a>
-</h2>
-<p>优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。（中文网欢迎读者试译本文。）摘要：周三，优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。该事件的起因是由于出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。MEXICO CITY — A raucous crowd attacked Uber drivers and their vehicles with clubs and stones outside the Mexico City airport, the company...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
