@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d2qpqq35l60wq5.cloudfront.net/world/20150802/cc02sanctions/" target="nyt-mirror">欧洲期待伊朗开放市场（英文）</a>
+</h2>
+<p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
 <p>2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。（中文网欢迎读者试译本文。）摘要：2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。Fewer than four hundred families are responsible for almost half the money raised in the 2016 presidential campaign, a concentration of political donors ...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-protesters/" target="nyt-mirror">台湾教科书强调与大陆联系引发学生抗议</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
 </h2>
 <p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30lion/" target="nyt-mirror">猎杀狮子的美国人被网络围攻（英文）</a>
-</h2>
-<p>美国牙医帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发网络暴力。网友对其进行人肉搜索，攻击他的网站，在其社交媒体主页上留下了表达愤怒的评论。（中文网欢迎读者试译本文。）摘要：美国牙医瓦尔特·J‧帕尔默因猎杀了津巴布韦的明星狮子塞西尔而引发了网络暴力。网友对其进行了人肉搜索，攻击了他的网站，在其社交媒体主页上留下了大量表达愤怒的评论。BLOOMINGTON, Minn. — Two signs posted on the door of a nondescript dental office here asked passers-by to mourn the death of Cecil, a ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
