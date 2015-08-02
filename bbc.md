@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_reunion_second_plane_part" target="bbc-mirror">搜寻MH370：留尼汪岛现“第二块飞机残件”</a>
+</h2>
+<p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_kennedy_wong_icac" target="bbc-mirror">全国政协委员黄英豪涉行贿被香港廉署起诉</a>
+</h2>
+<p>香港一名投资公司董事黄英豪等三人因涉嫌行贿被廉政公署（ICAC）正式起诉，其中一人曾在香港证监会工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150802_queen_quadruple_portrait" target="bbc-mirror">四面摄像法呈现英国女王每一面</a>
 </h2>
 <p>英女王在摄影师瑞森-托玛斯（Hugo Rittson-Thomas）的镜头下之下呈现女王正面、背面、侧面的全身像。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>一份相信是由告密者泄露的违禁药物档案显示，近年多项国际顶尖田径赛事中不少夺得奖牌的运动员药检结果都存在疑问，国际田联（IAAF）并没有正面反驳这些文件披露的情况，这可能将引起人们对本月田径世锦赛禁药问题的关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150801_plane_crash_hampshire" target="bbc-mirror">疑似本·拉登家族私人飞机在英国坠毁</a>
 </h2>
 <p>一架私人飞机在英国汉普郡一个汽车拍卖场坠毁，机上四名遇难者身份尚未获官方公布，但有报道指沙特王子在沙特驻英大使馆官方社交媒体帐户上向前“基地”组织首领本·拉登的家族致哀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_zuckerbert_to_become_father" target="bbc-mirror">Facebook创始人扎克伯格将为人父</a>
-</h2>
-<p>社交网站Facebook的创始人兼首席执行官马克·扎克伯格和他的华裔妻子将要迎来爱情结晶，他当然选择了在Facebook上公布这一消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_mh370_leave_reunion" target="bbc-mirror">搜寻MH370：疑似残骸被运抵巴黎</a>
-</h2>
-<p>被专家认为可能是失联的马航MH370客机残骸的飞机残件，已经从被发现的法国小岛运送至巴黎，稍后将转头图卢兹的法国国防部实验室作进一步鉴证。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

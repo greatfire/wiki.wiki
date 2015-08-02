@@ -44,7 +44,13 @@
 </h2>
 <p>数百学生在台湾教育部外集会示威，抗议政府调整历史课教纲，过分强调中国大陆与台湾的联系，而轻视台湾本土历史。示威者要教育部长下台。在针对高中历史课本修改提案的持续抗议中，数百名学生聚集在台湾教育部外，并一度进入立法机关。周四，抗议者指责教育部不当地推行课纲调整，片面强调中国与台湾的联系，拒绝听从学生们希望历史课本关注台湾本土历史的要求。周四，抗议活动领袖之一——20岁的林冠华身亡，令抗议活动产生动摇。警方称林冠华系烧炭自杀。一学生抗议组织周四发表书面声明称，林冠华与其他抗议者于7月23日闯入教育部办公室，他可能因此面临刑事起诉。他们写道，“学生们的努力，换来教育部的提告，如今竟然有学生不幸自杀身...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://d2wmfm9kfyoadv.cloudfront.net/china/20150802/c02chinaglass/" target="nyt-mirror">打工妹出身的中国女富豪</a>
+</h2>
+<p>来自贫困乡村的周群飞从工厂小工做起，创建起自己的商业帝国蓝思科技。她的公司为苹果、三星等公司供应手机玻璃屏，她自己也成为世界上最富有的白手起家的女性。                Gilles Sabrie for The New York Times                周群飞带媒体人士参观她的蓝思科技公司。该公司的业务规模达到数十亿美元，成为中国向高端制造业推进的排头兵。                                    Gilles Sabrie for The New York Times                    周群飞在一家工厂当工人时的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150802/cc02prostitution/" target="nyt-mirror">国际特赦组织考虑推动性交易非罪化（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31sanctions/" target="nyt-mirror">美国明确乌克兰制裁新目标（英文）</a>
 </h2>
 <p>美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。（中文网欢迎读者试译本文）摘要：美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。WASHINGTON — The Obama administration on Thursday identified 26 additional people and institutions that will be subject to economic sanctions ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150731/cc31lion/" target="nyt-mirror">美国政府及联合国介入牙医猎狮调查（英文）</a>
-</h2>
-<p>隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。联合国当天也表示将采取行动。（纽约时报中文网邀你试译这篇文章。）摘要：隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。负责人称，尽管当局多次努力，尚未联系到牙医帕尔默本人。联合国当天也表示将采取行动。The U.S. Fish and Wildlife Service said on Thursday that it was investigating the circumstances surrounding the killing of Cecil, a lion...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
