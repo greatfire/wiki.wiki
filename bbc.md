@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
+</h2>
+<p>美国得克萨斯州东部的一名男子向一只犰狳开枪，犰狳坚硬的外壳挡回子弹，导致这名男子头部负伤。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_serbia_lottery" target="bbc-mirror">塞尔维亚彩票抽奖惊人失误促使警方调查</a>
 </h2>
 <p>电视画面早于摇奖机准确预测摇奖号码，这引发了舞弊的猜测，也促使塞尔维亚国家彩票负责人辞职。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
 </h2>
 <p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_hollande_france_russia_warship" target="bbc-mirror">法总统否认同俄就取消航母合同达成赔偿</a>
-</h2>
-<p>法国总统奥朗德反驳了关于因无法履行俄国定购航母合同，法国同意给俄罗斯赔偿的说法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -883,7 +883,7 @@ rechts
 这位艺术家希望前往伦敦，参加计划于9月在皇家艺术学院举行的个人展开幕式。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G875?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾反课纲 新版太阳花运动？</a>
 </h2>
