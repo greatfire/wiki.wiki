@@ -45,7 +45,7 @@
 </h2>
 <p>菲律宾官员表示 ，东盟与中国正在讨论设置“热线”电话，以应对南海领土争端引发的紧张局势。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_australia_speaker_resignation" target="bbc-mirror">澳大利亚众议长因“包机门”丑闻辞职</a>
 </h2>
