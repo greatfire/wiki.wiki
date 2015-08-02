@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-chiang/" target="nyt-mirror">宋美龄长岛故居吸引中国买主</a>
+</h2>
+<p>这座以1180万美元出售的长岛豪宅堪比宫殿，宋美龄曾在此居住20年。从上周开始，感兴趣的买主大多来自中国大陆、香港或台湾。不论以什么标准来衡量，这栋位于长岛的价值1180万美元（约合7330万元人民币）的住宅都是一座宫殿，它拥有九间卧室、九个卫生间、一座高尔夫球场，一个足以容纳健身房、电影院和桑拿浴室的下层空间。但前来参观这栋纽约州拉廷敦费克斯小道住宅的潜在买主中，很多人并不十分关心康乐设施。他们更关心这栋房产与中国历史的关联，这里曾属于蒋介石的夫人宋美龄。据贾森·弗里德曼(Jason Friedman)透露，近日，包括中国大陆、台湾及香港居民在内的数十名与中国有关联的买主，表示有兴趣购买这栋...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150802/cc02britain/" target="nyt-mirror">英吉利海峡移民危机（英文）</a>
 </h2>
 <p>大批非法移民涌向英吉利海峡隧道，试图进入英国，已经造成海峡隧道严重拥堵，预计给英国经济造成每天3.9亿美元的损失。自6月以来，已有九名移民试图越境时死亡。（中文网欢迎读者试译本文。）摘要：大批非法移民涌向英吉利海峡隧道，试图进入英国，已经造成海峡隧道严重拥堵，预计给英国经济造成每天3.9亿美元的损失。自6月以来，已有九名移民试图越境时死亡。面对移民危机，英国谴责法国，法国谴责英国，两国都谴责欧盟应对移民问题不力。LONDON — More than 4,500 vehicles are stuck along one of Britain’s main highways, caught in ...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30ap-uber/" target="nyt-mirror">墨西哥城优步司机遭袭（英文）</a>
 </h2>
 <p>优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。（中文网欢迎读者试译本文。）摘要：周三，优步公司称一群人在墨西哥城机场外用棍棒和石头袭击了优步司机和他们的车辆。该事件的起因是由于出租车司机要求在市内“完全停止”通过手机应用来搭载乘客的服务。MEXICO CITY — A raucous crowd attacked Uber drivers and their vehicles with clubs and stones outside the Mexico City airport, the company...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150730/cc30population/" target="nyt-mirror">印度人口将超中国（英文）</a>
-</h2>
-<p>周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。（中文网欢迎读者试译本文。）                Daniel Berehulak for The New York Times                印度瓦拉纳西的居民。                摘要：周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。Demographers have known for some time that the n...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
