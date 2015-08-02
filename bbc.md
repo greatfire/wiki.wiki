@@ -27,7 +27,7 @@
 </h2>
 <p>电视画面早于摇奖机准确预测摇奖号码，这引发了舞弊的猜测，也促使塞尔维亚国家彩票负责人辞职。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_iraq_heatwave_protests" target="bbc-mirror">伊拉克遭热浪袭击引发巴格达民众抗议</a>
 </h2>
