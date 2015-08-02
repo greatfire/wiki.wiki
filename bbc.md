@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_asean_china_hotline" target="bbc-mirror">南海争端：东盟和中国考虑架设“热线”电话</a>
+</h2>
+<p>菲律宾官员表示 ，东盟与中国正在讨论设置“热线”电话，以应对南海领土争端引发的紧张局势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_australia_speaker_resignation" target="bbc-mirror">澳大利亚众议长因“包机门”丑闻辞职</a>
 </h2>
 <p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
 </h2>
 <p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_japan_tourism_spending" target="bbc-mirror">日本观光厅：中台港游客消费额名列前茅</a>
-</h2>
-<p>日本观光厅最新的数字说，今年4至6月，中国游客在日消费大约3581亿日元，和去年同期相比增加一倍多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
