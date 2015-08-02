@@ -57,7 +57,7 @@
 </h2>
 <p>美国得克萨斯州东部的一名男子向一只犰狳开枪，犰狳坚硬的外壳挡回子弹，导致这名男子头部负伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_serbia_lottery" target="bbc-mirror">塞尔维亚彩票抽奖惊人失误促使警方调查</a>
 </h2>
