@@ -57,7 +57,7 @@
 </h2>
 <p>中国国务院办公厅周日颁发的有关文件提出，今年年底前，大病保险覆盖所有城乡居民基本医保参保人群，支付比例应达到50%以上。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_hk_postcards_support_lawyers" target="bbc-mirror">港团体明信片签署行动声援中国维权律师</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_kennedy_wong_icac" target="bbc-mirror">全国政协委员黄英豪涉行贿被香港廉署起诉</a>
 </h2>
