@@ -122,7 +122,7 @@
 </h2>
 <p>周四，警方称一名极端正统犹太教男子在今年的同性恋骄傲大游行中持刀袭击，六人受伤。他此前因类似袭击而被判入狱十年，一个月前刚出狱。（中文网欢迎读者试译本文。）摘要：周四，警方称一名极端正统犹太教男子在今年的同性恋骄傲大游行中持刀砍伤了六名游行者。他于2005年的同性恋大游行中持刀袭击游行者，并被判入狱十年，一个月前刚刑满出狱。JERUSALEM — An ultra-Orthodox Jewish man who had recently been released from prison after serving 10 years for stabbing participants in t...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31sanctions/" target="nyt-mirror">美国明确乌克兰制裁新目标（英文）</a>
 </h2>
