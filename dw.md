@@ -33,7 +33,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">留尼汪岛上发现的机翼残骸被证实来自波音777</a>
 </h2>
@@ -48,7 +48,7 @@
 另有英国媒体报道称，新被发现的碎片疑似为飞机舱门。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Ym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德工人党在土耳其东部制造自杀式袭击</a>
 </h2>
@@ -161,7 +161,7 @@ rechts
 另一名44岁的难民说，"我们一生下来就注定要受迫害。我们的父母经历了一切。但我想，为什么我的孩子也要经历这一切呢？于是我们开始了逃亡。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6Sh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国联邦青年交响乐团中国巡演折服观众 (wochenende)</a>
 </h2>
@@ -204,7 +204,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G6wy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍幕僚称“日本不应屈从外方压力”</a>
 </h2>
@@ -254,7 +254,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G7wN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林千人游行 支持新闻自由</a>
 </h2>
