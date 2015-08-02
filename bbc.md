@@ -21,7 +21,7 @@
 </h2>
 <p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_asean_china_hotline" target="bbc-mirror">南海争端：东盟和中国考虑架设“热线”电话</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>被举报的嵩山少林寺方丈释永信周日（8月2日）未能如期前往泰国参加活动，媒体关注其下落。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_china_health_care" target="bbc-mirror">中国将为城乡居民提供大病医疗保险</a>
 </h2>
