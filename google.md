@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://www.muzhiso.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
     <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     </ul>

@@ -32,7 +32,7 @@
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。联合国当天也表示将采取行动。（纽约时报中文网邀你试译这篇文章。）摘要：隶属于美国联邦政府的美国鱼类和野生动物管理局周四称，正在调查引发争议的美国牙医猎狮事件。负责人称，尽管当局多次努力，尚未联系到牙医帕尔默本人。联合国当天也表示将采取行动。The U.S. Fish and Wildlife Service said on Thursday that it was investigating the circumstances surrounding the killing of Cecil, a lion...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150730/cc30ap-uber/" target="nyt-mirror">墨西哥城优步司机遭袭（英文）</a>
 </h2>
