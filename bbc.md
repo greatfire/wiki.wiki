@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_china_health_care" target="bbc-mirror">中国将为城乡居民提供大病医疗保险</a>
+</h2>
+<p>中国国务院办公厅周日颁发的有关文件提出，今年年底前，大病保险覆盖所有城乡居民基本医保参保人群，支付比例应达到50%以上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_hk_postcards_support_lawyers" target="bbc-mirror">港团体明信片签署行动声援中国维权律师</a>
 </h2>
 <p>香港团体周日举行“释放律师明信片签署行动”，呼吁香港及国际社会关注中国政府近期大规模逮捕维权律师及公民事件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
 </h2>
 <p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
-</h2>
-<p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
