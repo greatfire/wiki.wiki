@@ -32,7 +32,7 @@
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
