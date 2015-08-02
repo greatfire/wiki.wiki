@@ -122,7 +122,7 @@
 </h2>
 <p>美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。（中文网欢迎读者试译本文）摘要：美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。WASHINGTON — The Obama administration on Thursday identified 26 additional people and institutions that will be subject to economic sanctions ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://d2wmfm9kfyoadv.cloudfront.net/usa/20150731/cc31lion/" target="nyt-mirror">美国政府及联合国介入牙医猎狮调查（英文）</a>
 </h2>
