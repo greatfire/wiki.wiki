@@ -32,7 +32,7 @@
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>艾未未仅获得为期20天的短期签证，英方指其在申请时未如实申报犯罪纪录资料。上周，中国当局发还了艾未未被扣四年的护照。                Adam Dean for The New York Times                2013年12月30日，艾未未在他工作室门外的自行车车筐里放满鲜花，抗议当局限制他出境。                中国艺术家艾未未周四表示，与英国的签证纠纷可能会妨碍他前往伦敦，出席九月份皇家艺术学院举办的他的装置艺术展的开幕式，在过去的四年中，艾未未曾被禁止去国外旅行。2011年，艾未未从北京机场前往香港时受阻，之后被拘留了81天，他的护照被没收...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150731/c31plane/" target="nyt-mirror">疑似MH370残骸确认需时</a>
 </h2>
