@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_kennedy_wong_icac" target="bbc-mirror">全国政协委员黄英豪涉行贿被香港廉署起诉</a>
 </h2>
