@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_hk_postcards_support_lawyers" target="bbc-mirror">港团体明信片签署行动声援中国维权律师</a>
+</h2>
+<p>香港团体周日举行“释放律师明信片签署行动”，呼吁香港及国际社会关注中国政府近期大规模逮捕维权律师及公民事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_reunion_second_plane_part" target="bbc-mirror">搜寻MH370：留尼汪岛现“第二块飞机残件”</a>
 </h2>
 <p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>香港一名投资公司董事黄英豪等三人因涉嫌行贿被廉政公署（ICAC）正式起诉，其中一人曾在香港证监会工作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150802_queen_quadruple_portrait" target="bbc-mirror">四面摄像法呈现英国女王每一面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_pla_china_comment" target="bbc-mirror">八一建军节之际 中国网民问军队谁属</a>
 </h2>
 <p>周六（1日）是中国人民解放军八一建军节，党报《人民日报》发文，罕见强调解放军是“人民军队”，而一些网民也在微博上讨论军队谁属的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150801_plane_crash_hampshire" target="bbc-mirror">疑似本·拉登家族私人飞机在英国坠毁</a>
-</h2>
-<p>一架私人飞机在英国汉普郡一个汽车拍卖场坠毁，机上四名遇难者身份尚未获官方公布，但有报道指沙特王子在沙特驻英大使馆官方社交媒体帐户上向前“基地”组织首领本·拉登的家族致哀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
