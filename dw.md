@@ -416,7 +416,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Nt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大学生为难民设立网上大学</a>
 </h2>
