@@ -44,7 +44,13 @@
 </h2>
 <p>数百学生在台湾教育部外集会示威，抗议政府调整历史课教纲，过分强调中国大陆与台湾的联系，而轻视台湾本土历史。示威者要教育部长下台。在针对高中历史课本修改提案的持续抗议中，数百名学生聚集在台湾教育部外，并一度进入立法机关。周四，抗议者指责教育部不当地推行课纲调整，片面强调中国与台湾的联系，拒绝听从学生们希望历史课本关注台湾本土历史的要求。周四，抗议活动领袖之一——20岁的林冠华身亡，令抗议活动产生动摇。警方称林冠华系烧炭自杀。一学生抗议组织周四发表书面声明称，林冠华与其他抗议者于7月23日闯入教育部办公室，他可能因此面临刑事起诉。他们写道，“学生们的努力，换来教育部的提告，如今竟然有学生不幸自杀身...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150802/cc02britain/" target="nyt-mirror">英吉利海峡移民危机（英文）</a>
+</h2>
+<p>大批非法移民涌向英吉利海峡隧道，试图进入英国，已经造成海峡隧道严重拥堵，预计给英国经济造成每天3.9亿美元的损失。自6月以来，已有九名移民试图越境时死亡。（中文网欢迎读者试译本文。）摘要：大批非法移民涌向英吉利海峡隧道，试图进入英国，已经造成海峡隧道严重拥堵，预计给英国经济造成每天3.9亿美元的损失。自6月以来，已有九名移民试图越境时死亡。面对移民危机，英国谴责法国，法国谴责英国，两国都谴责欧盟应对移民问题不力。LONDON — More than 4,500 vehicles are stuck along one of Britain’s main highways, caught in ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://d2qpqq35l60wq5.cloudfront.net/world/20150731/cc31taliban/" target="nyt-mirror">塔利班头目之死揭示组织内部危机（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="http://d14ef9yfs077is.cloudfront.net/world/20150730/cc30population/" target="nyt-mirror">印度人口将超中国（英文）</a>
 </h2>
 <p>周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。（中文网欢迎读者试译本文。）                Daniel Berehulak for The New York Times                印度瓦拉纳西的居民。                摘要：周三，联合国发布最新报告称，印度人口到2022年将很可能超过中国，而并非两年前预测的2028年。报告还称，两国在七年内人口都将达到14亿。Demographers have known for some time that the n...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d14ef9yfs077is.cloudfront.net/usa/20150730/cc30cincinnati/" target="nyt-mirror">白人警察枪杀黑人被控谋杀（英文）</a>
-</h2>
-<p>辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，执法录像证明他说谎。（中文网欢迎读者试译本文。）摘要：辛辛纳提大学校警谭辛在交通执法中拦截杜伯斯，最终将其击毙。谭辛曾说他被受害人的汽车拖行，但执法录像证明他说谎。A University of Cincinnati police officer was indicted Wednesday on a murder charge in what a prosecutor called “a senseless, asinine shooting” during a minor traffic stop. I...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
