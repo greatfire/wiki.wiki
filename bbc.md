@@ -45,7 +45,7 @@
 </h2>
 <p>这一长度为30分钟的录音在周六（8月1日）由塔利班发言人穆贾希德向媒体公布。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_bitcoin_arrest" target="bbc-mirror">前世界最大比特币交易商负责人在日被逮</a>
 </h2>
