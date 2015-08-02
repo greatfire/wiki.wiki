@@ -21,7 +21,7 @@
 </h2>
 <p>电视画面早于摇奖机准确预测摇奖号码，这引发了舞弊的猜测，也促使塞尔维亚国家彩票负责人辞职。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_iraq_heatwave_protests" target="bbc-mirror">伊拉克遭热浪袭击引发巴格达民众抗议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在台湾争议课纲八月一日实施的首日，传出将全台串联及公民团体的声援晚会，此一抗争持续升温。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
 </h2>
