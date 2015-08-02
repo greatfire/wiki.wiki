@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克库尔德斯坦敦促土耳其分离力量库尔德工人党（PKK）撤离伊拉克北部平民区，以避免土耳其对他们的轰炸伤及当地平民。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_taliban_mansour_unity" target="bbc-mirror">阿富汗塔利班新领袖曼苏尔呼吁保持团结</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中纪委网站宣布，吉林副省长谷春立涉嫌严重违纪违法，正接受组织调查，成为吉林省首位落马副省级高官。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_jl" target="bbc-mirror">台湾反课纲运动周末持续升温</a>
 </h2>
