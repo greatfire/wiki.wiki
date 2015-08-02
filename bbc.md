@@ -45,7 +45,7 @@
 </h2>
 <p>日本警方逮捕了已经宣告破产的MtGox执行长，MtGox在倒闭之前，曾经是世界上最大的比特币交易商。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_china_corruption_jilin" target="bbc-mirror">吉林“首虎”落马  副省长谷春立被查</a>
 </h2>
