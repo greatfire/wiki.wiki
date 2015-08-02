@@ -33,7 +33,7 @@
 </h2>
 <p>香港团体周日举行“释放律师明信片签署行动”，呼吁香港及国际社会关注中国政府近期大规模逮捕维权律师及公民事件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_reunion_second_plane_part" target="bbc-mirror">搜寻MH370：留尼汪岛现“第二块飞机残件”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>每年到了8月，中国共产党都会召开一年一度的“北戴河会议”，与会者包括中国的现任以及退休领导人。而2015年的北戴河会议可能将具有重要节点意义，使该会议进入“政治填空题”时代。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_iaaf_doping_file_leak" target="bbc-mirror">国际田联禁药档案泄露“大规模作弊”</a>
 </h2>
