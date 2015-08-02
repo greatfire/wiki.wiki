@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150803/c03cyber/" target="nyt-mirror">美国决定对中国黑客行动实施报复</a>
+</h2>
+<p>美国认定中国黑客大批量窃取了联邦政府雇员的个人信息，决定实施报复。但如何报复，政府内部还有争论。奥巴马要求部下拿出“有创造性”的方案。奥巴马政府已决定就人事管理办公室(Office of Personnel Management)的2000多万名美国人个人信息被盗一事，对中国进行报复，但政府仍难以确定采取何种举措才不会导致网络冲突升级。奥巴马政府对这次黑客袭击的结论是，其规模和目标都非常大，应对传统间谍案的习惯做法不适用于此案，因此政府做出了需要进行报复的决定。但在一系列机密会议上，官员们难以确定在一系列选择中使用哪个方法，选择包括一些在很大程度上是象征性的回应，比如提出外交抗议或驱逐已知的在...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/world/20150802/cc02sanctions/" target="nyt-mirror">欧洲期待伊朗开放市场（英文）</a>
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
@@ -139,12 +145,6 @@
 	<a href="http://d2x19uplt8kuw6.cloudfront.net/world/20150731/cc31israel/" target="nyt-mirror">以色列男子再袭同性恋游行（英文）</a>
 </h2>
 <p>周四，警方称一名极端正统犹太教男子在今年的同性恋骄傲大游行中持刀袭击，六人受伤。他此前因类似袭击而被判入狱十年，一个月前刚出狱。（中文网欢迎读者试译本文。）摘要：周四，警方称一名极端正统犹太教男子在今年的同性恋骄傲大游行中持刀砍伤了六名游行者。他于2005年的同性恋大游行中持刀袭击游行者，并被判入狱十年，一个月前刚刑满出狱。JERUSALEM — An ultra-Orthodox Jewish man who had recently been released from prison after serving 10 years for stabbing participants in t...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://d2wmfm9kfyoadv.cloudfront.net/world/20150731/cc31sanctions/" target="nyt-mirror">美国明确乌克兰制裁新目标（英文）</a>
-</h2>
-<p>美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。（中文网欢迎读者试译本文）摘要：美国因俄罗斯支持乌克兰叛乱而向其继续施压。周四，奥巴马政府确认了另外26个将受到经济制裁的机构和个人，其中包括和俄罗斯总统普京关系密切的富豪。WASHINGTON — The Obama administration on Thursday identified 26 additional people and institutions that will be subject to economic sanctions ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
