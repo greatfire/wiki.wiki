@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克库尔德斯坦敦促土耳其分离力量库尔德工人党（PKK）撤离伊拉克北部平民区，以避免土耳其对他们的轰炸伤及当地平民。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_taliban_mansour_unity" target="bbc-mirror">阿富汗塔利班新领袖曼苏尔呼吁保持团结</a>
 </h2>
