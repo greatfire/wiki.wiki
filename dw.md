@@ -131,7 +131,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8ZH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">留尼汪岛上发现的机翼残骸被证实来自波音777</a>
 </h2>
@@ -146,7 +146,7 @@
 另有英国媒体报道称，新被发现的碎片疑似为飞机舱门。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8Ym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德工人党在土耳其东部制造自杀式袭击</a>
 </h2>
