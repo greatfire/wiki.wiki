@@ -32,13 +32,13 @@
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
 <p>2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。（中文网欢迎读者试译本文。）摘要：2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。Fewer than four hundred families are responsible for almost half the money raised in the 2016 presidential campaign, a concentration of political donors ...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-protesters/" target="nyt-mirror">台湾教科书强调与大陆联系引发学生抗议</a>
 </h2>
