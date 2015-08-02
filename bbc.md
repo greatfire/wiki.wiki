@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
+</h2>
+<p>被举报的嵩山少林寺方丈释永信周日（8月2日）未能如期前往泰国参加活动，媒体关注其下落。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_china_health_care" target="bbc-mirror">中国将为城乡居民提供大病医疗保险</a>
 </h2>
 <p>中国国务院办公厅周日颁发的有关文件提出，今年年底前，大病保险覆盖所有城乡居民基本医保参保人群，支付比例应达到50%以上。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150801_intl_outlook_calais_migrant_crisis" target="bbc-mirror">国际纵横：法国卡莱港的移民危机</a>
 </h2>
 <p>在连续发生数千人试图从法国卡莱经欧洲隧道而进入英国，并造成死亡后，英法两国政府正面对越来越大的压力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_hongkong_johannes_chan_response" target="bbc-mirror">陈文敏回应香港大学任命副校长风波</a>
-</h2>
-<p>香港大学法律学院前院长陈文敏指香港大学任命副校长风波，是对“大学坚持学术自由与院校自主的挑战”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
