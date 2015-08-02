@@ -21,7 +21,7 @@
 </h2>
 <p>每年到了8月，中国共产党都会召开一年一度的“北戴河会议”，与会者包括中国的现任以及退休领导人。而2015年的北戴河会议可能将具有重要节点意义，使该会议进入“政治填空题”时代。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>电视画面早于摇奖机准确预测摇奖号码，这引发了舞弊的猜测，也促使塞尔维亚国家彩票负责人辞职。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_iraq_heatwave_protests" target="bbc-mirror">伊拉克遭热浪袭击引发巴格达民众抗议</a>
 </h2>
