@@ -38,7 +38,7 @@
 </h2>
 <p>2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。（中文网欢迎读者试译本文。）摘要：2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。Fewer than four hundred families are responsible for almost half the money raised in the 2016 presidential campaign, a concentration of political donors ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-protesters/" target="nyt-mirror">台湾教科书强调与大陆联系引发学生抗议</a>
 </h2>
