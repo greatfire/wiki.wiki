@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>每年到了8月，中国共产党都会召开一年一度的“北戴河会议”，与会者包括中国的现任以及退休领导人。而2015年的北戴河会议可能将具有重要节点意义，使该会议进入“政治填空题”时代。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_iaaf_doping_file_leak" target="bbc-mirror">国际田联禁药档案泄露“大规模作弊”</a>
 </h2>
