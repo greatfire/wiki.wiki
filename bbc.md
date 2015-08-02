@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_britain_france_migrants" target="bbc-mirror">英法：加莱偷渡问题需要欧洲共同解决</a>
+</h2>
+<p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_asean_china_hotline" target="bbc-mirror">南海争端：东盟和中国考虑架设“热线”电话</a>
 </h2>
 <p>菲律宾官员表示 ，东盟与中国正在讨论设置“热线”电话，以应对南海领土争端引发的紧张局势。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150801_taiwan_protest_kmt" target="bbc-mirror">“中华民国首都在哪里？”蓝营出现内讧</a>
 </h2>
 <p>在台湾因为“课纲微调”引起的抗议似乎越演越烈之际，对首都在哪里，执政党内却出现了不一样的说法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_myanmar_flooding" target="bbc-mirror">缅甸大水受灾人数众多宣布进入紧急状态</a>
-</h2>
-<p>缅甸政府宣布由于该国西部地区受到豪暴雨造成的水灾，四个地区进入紧急状态，联合国也准备提供援助。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
