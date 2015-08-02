@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8bc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：发展观、爱国观与历史观</a>
 </h2>
