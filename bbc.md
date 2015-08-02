@@ -39,7 +39,7 @@
 </h2>
 <p>香港一名投资公司董事黄英豪等三人因涉嫌行贿被廉政公署（ICAC）正式起诉，其中一人曾在香港证监会工作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150802_queen_quadruple_portrait" target="bbc-mirror">四面摄像法呈现英国女王每一面</a>
 </h2>
