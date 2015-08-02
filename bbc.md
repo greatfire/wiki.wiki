@@ -21,7 +21,7 @@
 </h2>
 <p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_kennedy_wong_icac" target="bbc-mirror">全国政协委员黄英豪涉行贿被香港廉署起诉</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国得克萨斯州东部的一名男子向一只犰狳开枪，犰狳坚硬的外壳挡回子弹，导致这名男子头部负伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_serbia_lottery" target="bbc-mirror">塞尔维亚彩票抽奖惊人失误促使警方调查</a>
 </h2>
