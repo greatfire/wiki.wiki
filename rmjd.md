@@ -14,6 +14,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//yongguandangan/20150802/15141.html" target="rmjd-mirror">吉林省副省长谷春立被查 </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="262" src="http://www.rmjdw.com/uploads/allimg/150802/103AaD5-0.jpg" width="350"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">谷春立</span></p>
+<p>
+	<span style="font-size: 18px;">    谷春立，1957年出生，汉族，辽宁锦州人。1975年参加工作，1984年加入中国共产党，在职研究生学历，科技哲学博士，高级经济师。</span></p>
+<p>
+	<span style="font-size:18px;">    现任吉林省副省长。</span></p>
+<p>
+	<span style="font-size:18px;">    1975年，辽中县长滩乡东长村知青；</span></p>
+<p>
+	<span style="font-size:18px;">    1978年，东北工学院沈阳分院机械系机械制造工艺及设备专业学习；</span></p>
+<p>
+	<span style="font-size:18px;">    1982年，沈阳化工设备总厂秘书、车间副主任、技术科长；</span></p>
+<p>
+	<span style="font-size:18px;">    1990年，辽宁省计委长期规划处主任科员、办公室党组秘书、人事处副处长；</span></p>
+<p>
+	<span style="font-size:18px;">    1993年，辽宁创业集团总经理助理兼综合业务部部长；</span></p>
+<p>
+	<span style="font-size:18px;">    1994年，辽宁省国际工程咨询研究中心办公室主任；</span></p>
+<p>
+	<span style="font-size:18px;">    1995年，沈阳市计经委专职委员；</span></p>
+<p>
+	<span style="font-size:18px;">    1995年，沈阳市经贸委专职委员；</span></p>
+<p>
+	<span style="font-size:18px;">    1996年，沈阳市经贸委副主任；</span></p>
+<p>
+	<span style="font-size:18px;">    1998年，沈阳市纺织局局长、党委副书记；（1997—2000在东北大学文法学院科技哲学专业在职研究生学习，获哲学博士学位）</span></p>
+<p>
+	<span style="font-size:18px;">    2001年，沈阳市经贸委主任、党组书记；</span></p>
+<p>
+	<span style="font-size:18px;">    2002年，沈阳市市长助理、铁西区委书记、代区长，沈阳经济技术开发区党工委书记、管委会主任；</span></p>
+<p>
+	<span style="font-size:18px;">    2002年，沈阳市委常委、铁西区委书记、区长，沈阳经济技术开发区管委会主任；</span></p>
+<p>
+	<span style="font-size:18px;">    2005年，沈阳市委常委、铁西区委书记；</span></p>
+<p>
+	<span style="font-size:18px;">    2005年，鞍山市委副书记、副市长、代市长；</span></p>
+<p>
+	<span style="font-size:18px;">    2006年，鞍山市委副书记、市长；</span></p>
+<p>
+	<span style="font-size:18px;">    2010年，鞍山市委书记；</span></p>
+<p>
+	<span style="font-size:18px;">    2013年，吉林省副省长</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150801/15140.html" target="rmjd-mirror">胡德平：胡耀邦30年前准确预判就业难题 </a>
 </h2>
 <p>
@@ -1370,115 +1423,6 @@
  <br>
      我们多次反映刘俐的犯罪线索公检机关都不予受理，迫于无奈，我们只有向你们实名举报 ，希望纪委领导替我们受害人主持公道，把罪犯绳之以法。<br>
  </span><br></p>
-<p>
-	<small> ============== 33天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fayanguancha/20150630/15114.html" target="rmjd-mirror">卖空者在中国股市无法施展拳脚</a>
-</h2>
-<p>
-	  <div>
-	<span style="font-size:18px;">    剧烈波动的中国股市对全球投资者的开放程度正日益扩大－－前提是这些投资者不做空。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    过高的估值让中国股市似乎非常适合卖空。卖空是指投资者卖出借来的股票，之后以低价买回，从中赚取差价。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    即使经过两周的暴跌（周一继续下挫）之后，基准上证综合指数仍处于较上年同期高出近一倍的水平。而创业板仍是今年全球涨幅第一的市场。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    某些股票的估值高得不可思议：创业板上市公司浙江核新同花顺网络信息股份有限公司 (HiThink Flush Information Network Co., 300033.SZ, 简称：同花顺)目前的市盈率高达数百倍。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    某些A股的估值引起了那些在去年沪港通开通后曾不愿投资中国市场的全球对冲基金以及其他一些投资者的关注。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    知名债券投资者格罗斯(Bill Gross)本月通过他所在的公司Janus Capital Group Inc.的Twitter账号发文称，深圳股市提供了极为难得的做空机会。Janus没有回覆置评请求。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    做空中国股市并不像一些投资者以为的那么简单。海外投资者可做空在中国境外上市的针对中国的交易所交易基金(ETF)或衍生品。但这些方便交易的产品使投资者只能局限于整体地做空中国大企业，而无法像很多基金经理希望的那样做空特定的股票或板块。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    高盛集团(Goldman Sachs Group Inc.)首席中国策略师刘劲津(Kinger Lau)说，想要做空A股很难。他说，市场的单边走势很强，所有人都看涨，所有人都用杠杆来增加投资，这放大了股市上涨的幅度和速度。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    做空的支持者表示，做空有助于发现估值过高的股票，挤出市场里的一些泡沫。在美国，做空交易通常由对冲基金主导。中国的监管机构对做空机制持谨慎态度。主导中国股市的是对做空知之甚少的散户，他们喜欢快速买卖股票，而且经常进行融资交易，也就是借钱炒股。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    4月份，中国的证券交易所承诺将改善做空交易的便利程度，很多投资者认为这是政府对股市上涨速度感到不安的信号。交易所当时称，融资业务快速发展，但具有做空功能的融券业务发展缓慢。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    但这种发展缓慢的势头仍在延续，因为监管方显然不愿推进改革，表明他们仍担心融券交易会加剧市场波动。 </span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    为借入股票，融券者需向股票所有者支付一定费用，通常是根据股票价值的年化百分比支付。A股可供融券的股票数量有限，意味着这一百分比可能达到高个位数百分比，而很多美国大型股的融券费率则远低于1%。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    香港对冲基金OTS Capital Management的首席投资长Tony Hsu表示，在中国，A股融券交易严重受限，融券成本过高。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    今年中国政府首次允许外国投资者通过沪港通做空中国大陆市场。但香港证券交易所称，自从3月初放行后，投资者尚未通过沪港通进行任何做空交易。目前的技术规定仍然阻止外国投资者进行A股融券。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    为银行对冲基金客户服务的机构经纪商称，A股融券交易可能需要一年时间才会发展为一个具有一定深度的市场。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    渣打(Standard Chartered PLC)东北亚和大中华区投资者及中介部门地区负责人纳尔逊(Barnaby Nelson)称，对于中国这样波动剧烈的市场而言，在政策层面允许可能加剧市场波动的卖空行为有何价值？</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    此外，基金经理们也面临期货和期权等对冲工具不足的问题，这些工具可以用来对冲针对大陆股市的多头头寸。基本上仍不对海外投资者开放的中国股指期货市场没有纳入沪港通范畴。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    这使得基金经理们转向其他渠道寻找对冲方式，例如在新加坡交易所交易的富时中国A50指数(FTSE China A50)。据该交易所的数据，今年前三个月，该指数期货合约量已经飙升至1,790万张，同比大增165%。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    也有人选择做空专门面向中国的ETF。不过，那些最容易交易的ETF为基金经理们提供的是投资中国大公司股票的机会，这些公司通常是银行或国有企业，但对于许多在深圳股市上市的、涨幅巨大的消费和科技公司，基金经理们还无法通过这些ETF加以涉足。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    高盛的刘劲津说，从理论上来说，如果有做空机制存在，估值达到极端水平的可能性就会降低。</span>
-</div>
-<div>
-	 </div>
-
-      
-      </p>
 <p>
 	<small> ============== 33天前</small>
 </p>
