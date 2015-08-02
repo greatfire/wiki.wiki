@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_beidaihe_conference" target="bbc-mirror">特稿：将成“政治填空题”的北戴河会议</a>
+</h2>
+<p>每年到了8月，中国共产党都会召开一年一度的“北戴河会议”，与会者包括中国的现任以及退休领导人。而2015年的北戴河会议可能将具有重要节点意义，使该会议进入“政治填空题”时代。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
 </h2>
 <p>美国得克萨斯州东部的一名男子向一只犰狳开枪，犰狳坚硬的外壳挡回子弹，导致这名男子头部负伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_syria_al_nusra_front" target="bbc-mirror">获美支持的叙利亚反叛武装被基地组织捉获</a>
 </h2>
 <p>在叙利亚附属基地组织的叙利亚支持阵线（al-Nusra Front）声称已经捉获了几名被美国训练的反叛武装分子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/07/150731_charleston_suspect_plea" target="bbc-mirror">美国查尔斯顿血案嫌犯对联邦指控无罪申辩</a>
-</h2>
-<p>6月在美国南卡罗来纳州一座教堂枪杀9名黑人的嫌犯对30多项联邦指控作无罪申辩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
