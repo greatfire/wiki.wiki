@@ -21,7 +21,7 @@
 </h2>
 <p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
 </h2>
