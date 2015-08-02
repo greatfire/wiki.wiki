@@ -51,7 +51,7 @@
 </h2>
 <p>香港一名投资公司董事黄英豪等三人因涉嫌行贿被廉政公署（ICAC）正式起诉，其中一人曾在香港证监会工作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150802_queen_quadruple_portrait" target="bbc-mirror">四面摄像法呈现英国女王每一面</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>一份相信是由告密者泄露的违禁药物档案显示，近年多项国际顶尖田径赛事中不少夺得奖牌的运动员药检结果都存在疑问，国际田联（IAAF）并没有正面反驳这些文件披露的情况，这可能将引起人们对本月田径世锦赛禁药问题的关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
 </h2>
