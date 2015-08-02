@@ -27,7 +27,7 @@
 </h2>
 <p>菲律宾官员表示 ，东盟与中国正在讨论设置“热线”电话，以应对南海领土争端引发的紧张局势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_australia_speaker_resignation" target="bbc-mirror">澳大利亚众议长因“包机门”丑闻辞职</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英女王在摄影师瑞森-托玛斯（Hugo Rittson-Thomas）的镜头下之下呈现女王正面、背面、侧面的全身像。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_beidaihe_conference" target="bbc-mirror">特稿：将成“政治填空题”的北戴河会议</a>
 </h2>
