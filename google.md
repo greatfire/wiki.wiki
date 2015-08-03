@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge163.com/"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+<li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
     <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     </ul>

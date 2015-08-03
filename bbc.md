@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
+</h2>
+<p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150803_cr_xijinping_military_reform" target="bbc-mirror">点评中国：习近平酝酿军队改革“大动作”</a>
 </h2>
 <p>前军委副主席郭伯雄因贪腐被开除党籍。习近平拿下军队的“超级大老虎”，目的在于震慑全军、巩固权力，为即将到来的军队改革做好政治和舆论准备。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>三十四个具有程序化交易特征的账户成为证监会的最新瞄准对象，干预措施之强硬引发了对中国式金融监管创新的新一轮争议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_reunion_second_plane_part" target="bbc-mirror">搜寻MH370：留尼汪岛现“第二块飞机残件”</a>
 </h2>
 <p>印度洋留尼汪岛的海滩上发现第二块疑似是飞机舱门的残骸，消息指残件上有外文字样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_kennedy_wong_icac" target="bbc-mirror">全国政协委员黄英豪涉行贿被香港廉署起诉</a>
-</h2>
-<p>香港一名投资公司董事黄英豪等三人因涉嫌行贿被廉政公署（ICAC）正式起诉，其中一人曾在香港证监会工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
