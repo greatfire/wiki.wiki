@@ -51,7 +51,7 @@
 </h2>
 <p>失踪马航客机MH370的中国家属到北京有关部门要求说明搜索进展，家属们称结果让人失望。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_ana_china_stock_regulations" target="bbc-mirror">封停“异常账户”中国式监管创新再引争议</a>
 </h2>
