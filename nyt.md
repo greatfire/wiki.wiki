@@ -32,7 +32,7 @@
 </h2>
 <p>自从一块疑似MH370的飞机残骸上周在西印度洋的法属留尼旺岛被发现以来，这个靠近非洲大陆的不为世人熟知的小岛便受到了举世关注。（中文网欢迎读者试译本文。）摘要：自从一块疑似MH370的飞机残骸上周在西印度洋的法属留尼旺岛被发现以来，这个靠近非洲大陆的不为世人熟知的小岛便受到了举世关注。当地居民也在留意着海滩上每一块可能和马航飞机有关的可疑物体。周末，马来西亚交通部宣布这块残骸确实是波音777飞机襟翼的一部分，而这就是MH370飞机的型号。来自马来西亚、法国、中国、美国以及波音公司的专家将于周三启动鉴定程序。Ever since Johnny Begue and his friend stumb...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/culture/20150803/c03sino-films/" target="nyt-mirror">“国产电影保护期”中国本土电影笑傲票房</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
