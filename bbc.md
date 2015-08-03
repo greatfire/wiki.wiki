@@ -45,7 +45,7 @@
 </h2>
 <p>哈珀8月2日宣布，将于10月19日举行议会选举。记者说，长达11周的竞选可能将聚焦于加拿大经济萎靡和安全等问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_britain_france_migrants" target="bbc-mirror">英法：加莱偷渡问题需要欧洲共同解决</a>
 </h2>
