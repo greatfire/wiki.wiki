@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8sM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨达姆、海湾战争与新中东</a>
 </h2>
@@ -209,7 +209,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国调查员展开MH370残骸的核实工作</a>
 </h2>
