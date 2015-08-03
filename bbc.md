@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150803_coc_china_enterprise_policy" target="bbc-mirror">大家谈中国：“当头炮”如何才能一炮打响</a>
+</h2>
+<p>今年两会上，人大代表杭州娃哈哈集团有限公司董事长宗庆后透露，企业对审批制度的松绑感受并不明显。这只是掀开了民企审批难的冰山一角。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_water_strider_robot" target="bbc-mirror">视频：能在水面跳跃的机器水黾</a>
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_australia_speaker_resignation" target="bbc-mirror">澳大利亚众议长因“包机门”丑闻辞职</a>
 </h2>
 <p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
-</h2>
-<p>被举报的嵩山少林寺方丈释永信周日（8月2日）未能如期前往泰国参加活动，媒体关注其下落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
