@@ -21,7 +21,7 @@
 </h2>
 <p>国际特赦说，巴西军警应对过去5年里死于里约热内卢的1500多人承担负责。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_calais_intrusions" target="bbc-mirror">加莱港移民危机：一宿闯关达1700起</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>为纪念广岛受到美国原子弹攻击70周年，一辆在原子弹爆炸中幸存的有轨电车被修复。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_japan_china_mitsubishi" target="bbc-mirror">日本三菱同部分中国受害劳工达成和解</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>今年两会上，人大代表杭州娃哈哈集团有限公司董事长宗庆后透露，企业对审批制度的松绑感受并不明显。这只是掀开了民企审批难的冰山一角。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_water_strider_robot" target="bbc-mirror">视频：能在水面跳跃的机器水黾</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>失踪马航客机MH370的中国家属到北京有关部门要求说明搜索进展，家属们称结果让人失望。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
