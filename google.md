@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="https://g.iyism.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -19,7 +19,7 @@
 <ul>
 <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
     </ul>
