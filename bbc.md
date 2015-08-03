@@ -45,7 +45,7 @@
 </h2>
 <p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_obama_climate" target="bbc-mirror">奥巴马将宣布“最宏大、最重要”减排措施</a>
 </h2>
