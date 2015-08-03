@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_greece_stock" target="bbc-mirror">希腊债务危机：股市重开“恐将暴跌20%”</a>
+</h2>
+<p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
 </h2>
 <p>沙特国王萨勒曼提前两个星期离开法国南部的蔚蓝海岸。此前，法国当局为沙特国王来度假关闭一处海滩引发民愤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_turkey_kurds_pkk" target="bbc-mirror">伊拉克库尔德人敦促PKK撤离伊北平民区</a>
 </h2>
 <p>伊拉克库尔德斯坦敦促土耳其分离力量库尔德工人党（PKK）撤离伊拉克北部平民区，以避免土耳其对他们的轰炸伤及当地平民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_taliban_mansour_unity" target="bbc-mirror">阿富汗塔利班新领袖曼苏尔呼吁保持团结</a>
-</h2>
-<p>这一长度为30分钟的录音在周六（8月1日）由塔利班发言人穆贾希德向媒体公布。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
