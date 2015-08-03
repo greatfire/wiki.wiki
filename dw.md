@@ -57,7 +57,7 @@ rechts
 <a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8F%8D%E8%AF%BE%E7%BA%B2-%E6%96%B0%E7%89%88%E5%A4%AA%E9%98%B3%E8%8A%B1%E8%BF%90%E5%8A%A8/a-18620775">学生抗争</a>。学生从上周五起占领教育部前广场，要求撤回新课纲，并建立审定课纲的公众参与程序。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G963?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市的黑色记忆</a>
 </h2>
