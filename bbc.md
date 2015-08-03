@@ -21,7 +21,7 @@
 </h2>
 <p>失踪马航客机MH370的中国家属到北京有关部门要求说明搜索进展，家属们称结果让人失望。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
 </h2>
