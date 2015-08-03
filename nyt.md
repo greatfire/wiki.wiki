@@ -44,7 +44,7 @@
 </h2>
 <p>美国牙医帕尔默在猎杀非洲明星狮子塞西尔引发网络声讨之际，津巴布韦当局宣布，另有一名美国医生涉嫌在当地非法猎杀狮子。（中文网欢迎读者试译本文。）摘要：美国牙医帕尔默在猎杀非洲明星狮子塞西尔引发网络声讨之际，津巴布韦当局宣布，另有一名美国医生涉嫌在当地非法猎杀狮子。协助他捕猎的农场主已被逮捕，正配合调查。津巴布韦政府已发布禁令，禁止在万盖国家公园周围猎杀狮子、豹及大象。A prominent American gynecologist illegally killed a lion in an authorized hunt this year in Zimbabwe, wildlife auth...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150803/c03sino-raids/" target="nyt-mirror">中国维权律师披露被抓捕过程细节</a>
 </h2>
