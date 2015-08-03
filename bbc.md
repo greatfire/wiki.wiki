@@ -21,7 +21,7 @@
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
