@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.scholarnet.cn/"
+                <!-- <td><a href="http://google.sidney-aldebaran.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
     </ul>
