@@ -21,7 +21,7 @@
 </h2>
 <p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>“匿名者亚洲”组织黑客声称对台湾多个网站策动了攻击，以示声援“反黑箱课纲”抗议活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_greece_stock" target="bbc-mirror">希腊债务危机：股市重开“恐将暴跌20%”</a>
 </h2>
