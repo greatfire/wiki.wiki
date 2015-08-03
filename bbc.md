@@ -27,7 +27,7 @@
 </h2>
 <p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_viewpoint_china_military" target="bbc-mirror">观点：从解放军建军周年看两岸军力消长</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“匿名者亚洲”组织黑客声称对台湾多个网站策动了攻击，以示声援“反黑箱课纲”抗议活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_greece_stock" target="bbc-mirror">希腊债务危机：股市重开“恐将暴跌20%”</a>
 </h2>
