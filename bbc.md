@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_hiroshima_tram" target="bbc-mirror">视频：广岛原子弹爆炸后幸存的有轨电车</a>
+</h2>
+<p>为纪念广岛受到美国原子弹攻击70周年，一辆在原子弹爆炸中幸存的有轨电车被修复。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_japan_china_mitsubishi" target="bbc-mirror">日本三菱同部分中国受害劳工达成和解</a>
 </h2>
 <p>代表“二战中国劳工联合会三菱劳工分会”的北京市方圆律师事务所律师康健在接受BBC中文网采访时说，她所代表的受害者团体并不同意三菱的和解条款。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>台湾尖端科技军事杂志社长毕中和撰文，分析中国大陆与台湾在过去一年之军力变化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
 </h2>
 <p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150803_cr_xijinping_military_reform" target="bbc-mirror">点评中国：习近平酝酿军队改革“大动作”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
-</h2>
-<p>沙特国王萨勒曼提前两个星期离开法国南部的蔚蓝海岸。此前，法国当局为沙特国王来度假关闭一处海滩引发民愤。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
