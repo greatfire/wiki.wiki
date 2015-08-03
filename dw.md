@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">永暑礁飞机跑道工程进入“后期阶段”</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8pQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">休市五周后  希腊股市复盘重挫</a>
 </h2>
