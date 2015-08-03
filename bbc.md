@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_china_pmi" target="bbc-mirror">财新中国制造业PMI连续五月低于临界点</a>
+</h2>
+<p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
+</h2>
+<p>“匿名者亚洲”组织黑客声称对台湾多个网站策动了攻击，以示声援“反黑箱课纲”抗议活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_greece_stock" target="bbc-mirror">希腊债务危机：股市重开“恐将暴跌20%”</a>
 </h2>
 <p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_serbia_lottery" target="bbc-mirror">塞尔维亚彩票抽奖惊人失误促使警方调查</a>
 </h2>
 <p>电视画面早于摇奖机准确预测摇奖号码，这引发了舞弊的猜测，也促使塞尔维亚国家彩票负责人辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_iraq_heatwave_protests" target="bbc-mirror">伊拉克遭热浪袭击引发巴格达民众抗议</a>
-</h2>
-<p>巴格达气温突破50摄氏度，政府宣布放假四天，同时呼吁节约用电。示威者指责政府腐败，在基础设施建设方面缺少投资。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_turkey_kurds_pkk" target="bbc-mirror">伊拉克库尔德人敦促PKK撤离伊北平民区</a>
-</h2>
-<p>伊拉克库尔德斯坦敦促土耳其分离力量库尔德工人党（PKK）撤离伊拉克北部平民区，以避免土耳其对他们的轰炸伤及当地平民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
