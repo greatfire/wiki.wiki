@@ -27,13 +27,13 @@
 </h2>
 <p>活动人士说，叙利亚政府的一架战机在伊德利卜省的埃里哈市的一个市场坠毁，导致至少23人死亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_heath_abuse_allegation" target="bbc-mirror">前首相希思涉虐童旧案 英警方处理方式被查</a>
 </h2>
 <p>英国警方监察机构将就与前首相希思有关的一起虐童指称被撤销展开调查。调查将了解警方当时为何没有针对这一虐童指称展开进一步调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_hiroshima_tram" target="bbc-mirror">视频：广岛原子弹爆炸后幸存的有轨电车</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>三十四个具有程序化交易特征的账户成为证监会的最新瞄准对象，干预措施之强硬引发了对中国式金融监管创新的新一轮争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
 </h2>
