@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_viewpoint_china_military" target="bbc-mirror">观点：从解放军建军周年看两岸军力消长</a>
+</h2>
+<p>台湾尖端科技军事杂志社长毕中和撰文，分析中国大陆与台湾在过去一年之军力变化。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
 </h2>
 <p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>津巴布韦官方称，还有另外一名来自美国的医生于今年4月在津境内非法猎杀一头狮子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_china_pmi" target="bbc-mirror">财新中国制造业PMI连续五月低于临界点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_shaolin_shi_yongxin" target="bbc-mirror">身陷举报风波 释永信未能如期前往泰国</a>
 </h2>
 <p>被举报的嵩山少林寺方丈释永信周日（8月2日）未能如期前往泰国参加活动，媒体关注其下落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_china_health_care" target="bbc-mirror">中国将为城乡居民提供大病医疗保险</a>
-</h2>
-<p>中国国务院办公厅周日颁发的有关文件提出，今年年底前，大病保险覆盖所有城乡居民基本医保参保人群，支付比例应达到50%以上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
