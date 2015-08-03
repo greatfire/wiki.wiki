@@ -39,7 +39,7 @@
 </h2>
 <p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_asean_china_hotline" target="bbc-mirror">南海争端：东盟和中国考虑架设“热线”电话</a>
 </h2>
