@@ -21,7 +21,7 @@
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
 </h2>
