@@ -26,7 +26,7 @@
 六月下旬，希腊因为债务问题而几近面临脱离欧元区。为控制欧元流出，避免导致当地銀行崩溃而令希腊脱欧成为事实，雅典交易所强制暂停交易五周。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8o5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马向燃煤"宣战"或遇重重阻力</a>
 </h2>
@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8oo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保健酒掺“伟哥” 中国19企业被刑侦</a>
 </h2>
@@ -69,7 +69,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8kg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">7月制造业PMI两年新低 专家：勿过多解读</a>
 </h2>
