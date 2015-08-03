@@ -33,7 +33,7 @@
 </h2>
 <p>法国警察联合会表示，非法移民在英法隧道货运码头一宿的闯关行动就多达1700起。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150803_uk_vitamin_d" target="bbc-mirror">英国缺少阳光 专家敦促国民服维生素D</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>《每日电讯报》刊登了中国教师教授英国学生的感受和评价：“无礼、懒惰、缺乏管教、被福利宠坏了”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150803_coc_china_enterprise_policy" target="bbc-mirror">大家谈中国：“当头炮”如何才能一炮打响</a>
 </h2>
