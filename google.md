@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://webwebweb.com/"
+                <!-- <td><a href="http://carbyne.net.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://buhaoso.com/">https://buhaoso.com/</a></li>
-    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
     </ul>
