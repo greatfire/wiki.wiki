@@ -96,7 +96,7 @@
       
       </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150802/15141.html" target="rmjd-mirror">吉林省副省长谷春立被查 </a>
 </h2>
