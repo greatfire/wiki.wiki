@@ -45,7 +45,7 @@
 </h2>
 <p>津巴布韦官方称，还有另外一名来自美国的医生于今年4月在津境内非法猎杀一头狮子。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_china_pmi" target="bbc-mirror">财新中国制造业PMI连续五月低于临界点</a>
 </h2>
