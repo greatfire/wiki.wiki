@@ -21,7 +21,7 @@
 </h2>
 <p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
 </h2>
