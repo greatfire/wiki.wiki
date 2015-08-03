@@ -129,7 +129,7 @@
 </h2>
 <p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
 </h2>
