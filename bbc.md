@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
+</h2>
+<p>沙特国王萨勒曼提前两个星期离开法国南部的蔚蓝海岸。此前，法国当局为沙特国王来度假关闭一处海滩引发民愤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_mh370_malaysia_reunion" target="bbc-mirror">MH370：马来西亚呼吁扩展搜索疑似残片</a>
 </h2>
 <p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_taliban_mansour_unity" target="bbc-mirror">阿富汗塔利班新领袖曼苏尔呼吁保持团结</a>
 </h2>
 <p>这一长度为30分钟的录音在周六（8月1日）由塔利班发言人穆贾希德向媒体公布。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150801_bitcoin_arrest" target="bbc-mirror">前世界最大比特币交易商负责人在日被逮</a>
-</h2>
-<p>日本警方逮捕了已经宣告破产的MtGox执行长，MtGox在倒闭之前，曾经是世界上最大的比特币交易商。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
