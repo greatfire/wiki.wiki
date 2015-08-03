@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.sidney-aldebaran.me/"
+                <!-- <td><a href="http://www.eeeke.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="https://g.zyz.me/">https://g.zyz.me/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>
