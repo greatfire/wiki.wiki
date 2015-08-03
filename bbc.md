@@ -21,7 +21,7 @@
 </h2>
 <p>沙特国王萨勒曼提前两个星期离开法国南部的蔚蓝海岸。此前，法国当局为沙特国王来度假关闭一处海滩引发民愤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_mh370_malaysia_reunion" target="bbc-mirror">MH370：马来西亚呼吁扩展搜索疑似残片</a>
 </h2>
