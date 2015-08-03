@@ -27,7 +27,7 @@
 </h2>
 <p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_obama_climate" target="bbc-mirror">奥巴马将宣布“最宏大、最重要”减排措施</a>
 </h2>
