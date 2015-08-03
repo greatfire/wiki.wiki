@@ -51,13 +51,13 @@
 </h2>
 <p>前军委副主席郭伯雄因贪腐被开除党籍。习近平拿下军队的“超级大老虎”，目的在于震慑全军、巩固权力，为即将到来的军队改革做好政治和舆论准备。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_lee_presidents_east_china_sea" target="bbc-mirror">李登辉“钓鱼台属日说”引发总统笔战</a>
 </h2>
 <p>台湾总统马英九投书媒体，抨击前总统李登辉7月赴日本访问时“钓鱼台属日”言论，直指“钓鱼台当然是中华民国领土，李登辉应道歉”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_china" target="bbc-mirror">MH370：北京家属向中国交通部讨说法无果</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
 </h2>
