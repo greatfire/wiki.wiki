@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_malaysia_meeting" target="bbc-mirror">MH370残片检测前调查人员与马方会谈</a>
+</h2>
+<p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
+</h2>
+<p>《每日电讯报》刊登了中国教师教授英国学生的感受和评价：“无礼、懒惰、缺乏管教、被福利宠坏了”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150803_coc_china_enterprise_policy" target="bbc-mirror">大家谈中国：“当头炮”如何才能一炮打响</a>
 </h2>
 <p>今年两会上，人大代表杭州娃哈哈集团有限公司董事长宗庆后透露，企业对审批制度的松绑感受并不明显。这只是掀开了民企审批难的冰山一角。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_britain_france_migrants" target="bbc-mirror">英法：加莱偷渡问题需要欧洲共同解决</a>
 </h2>
 <p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_asean_china_hotline" target="bbc-mirror">南海争端：东盟和中国考虑架设“热线”电话</a>
-</h2>
-<p>菲律宾官员表示 ，东盟与中国正在讨论设置“热线”电话，以应对南海领土争端引发的紧张局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_australia_speaker_resignation" target="bbc-mirror">澳大利亚众议长因“包机门”丑闻辞职</a>
-</h2>
-<p>澳大利亚众下院女议长毕晓普因“包机门”丑闻尔宣布辞职。 总理阿博特表示，毕晓普辞职是作出的正确决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
