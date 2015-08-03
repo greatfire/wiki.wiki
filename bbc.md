@@ -75,13 +75,13 @@
 </h2>
 <p>根据媒体报道，足球明星，效力西班牙皇家马德里俱乐部的前锋罗纳尔多把一个希腊的小岛送给自己的经纪人门德斯作为结婚礼物。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_malaysia_meeting" target="bbc-mirror">MH370残片检测前调查人员与马方会谈</a>
 </h2>
 <p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_viewpoint_china_military" target="bbc-mirror">观点：从解放军建军周年看两岸军力消长</a>
 </h2>
