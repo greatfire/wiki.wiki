@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
+</h2>
+<p>根据媒体报道，足球明星，效力西班牙皇家马德里俱乐部的前锋罗纳尔多把一个希腊的小岛送给自己的经纪人门德斯作为结婚礼物。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_malaysia_meeting" target="bbc-mirror">MH370残片检测前调查人员与马方会谈</a>
 </h2>
 <p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>三十四个具有程序化交易特征的账户成为证监会的最新瞄准对象，干预措施之强硬引发了对中国式金融监管创新的新一轮争议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
 </h2>
 <p>哈珀8月2日宣布，将于10月19日举行议会选举。记者说，长达11周的竞选可能将聚焦于加拿大经济萎靡和安全等问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_britain_france_migrants" target="bbc-mirror">英法：加莱偷渡问题需要欧洲共同解决</a>
-</h2>
-<p>英国内政大臣特雷莎·梅和法国内政部长伯纳德·卡泽纳夫表示，目前在英法隧道加莱附近的偷渡问题是“全球移民危机”的一部分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

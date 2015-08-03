@@ -54,7 +54,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 </div> 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《迹象》</a>
 </h2>
@@ -85,7 +85,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G918?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收藏家擅自出售文物 德国拟立法设限</a>
 </h2>
