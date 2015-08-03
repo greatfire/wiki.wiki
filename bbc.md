@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_japan_china_mitsubishi" target="bbc-mirror">日本三菱同部分中国受害劳工达成和解</a>
+</h2>
+<p>代表“二战中国劳工联合会三菱劳工分会”的北京市方圆律师事务所律师康健在接受BBC中文网采访时说，她所代表的受害者团体并不同意三菱的和解条款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_pic_distant_beauty" target="bbc-mirror">图辑：旅游摄影大奖作品精选</a>
 </h2>
 <p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_france_saudi_king" target="bbc-mirror">沙特国王缩短假期离开法国蔚蓝海岸</a>
 </h2>
 <p>沙特国王萨勒曼提前两个星期离开法国南部的蔚蓝海岸。此前，法国当局为沙特国王来度假关闭一处海滩引发民愤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_mh370_malaysia_reunion" target="bbc-mirror">MH370：马来西亚呼吁扩展搜索疑似残片</a>
-</h2>
-<p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
