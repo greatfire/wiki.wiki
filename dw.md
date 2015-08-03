@@ -17,6 +17,146 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">永暑礁飞机跑道工程进入“后期阶段”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）第48届东盟外长会议周二将在马来西亚首都吉隆坡开幕。中国外交部副部长刘振民周一对路透社表示，外长会议应避免谈及敏感问题，并强调东盟以外的国家不应干涉。</p>
+
+<p>
+刘振民称，南海问题不应该在东盟会议上被提出讨论。他认为东盟不是适当的论坛，其主要目的是提倡合作，若美国提起此议题，中方将予以反对，希望美方不会如此行事。</p>
+
+<p>
+刘振民上周三（7月29日）与东盟国家在天津举行落实《南海各方行为宣言》第九次高官会时便曾做出相同表态。当时他对中国媒体中新社表示：“我们坚决反对外部势力以各种借口、各种理由介入南海问题、干涉南海事务。我们也坚决反对有关国家把南海问题拿到各种各样的国际场合去炒作。”</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623924/18623948" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18623948_404,00.jpg" alt="Liu Zhenmin China Vize Außenminister" title="中国副外长刘振民认为东盟非讨论南海议题的合适场合"></a>
+<p>中国副外长刘振民认为东盟非讨论南海议题的合适场合</p>
+</div> 
+
+<p>
+南中国海议题并非东盟会议的官方议程，但鉴于各主权申索国在南中国海的紧张局势不断升温，外界普遍认为南中国海问题将被提出讨论。</p>
+
+<p>
+随着中国在南中国海地区的态度越发强势，美国可能在此次会议上再次呼吁北京，停止在争议海域填海造岛。</p>
+
+<p>
+<strong>中国或再修建</strong><strong>飞机跑道</strong></p>
+
+<p>
+华盛顿战略与国际研究中心（CSIS）公布最新研究指出，中国正在永暑礁（Fiery Cross Reef）上修建3000米长的跑道，这条跑道最终可被用于军事行动。</p>
+
+<p>
+据该研究中心的“亚洲海事透明倡议”组织（AMTI）表示，斯普拉特利群岛（中国称南沙群岛）上的跑道建设可追溯到近40年前，四个主权申索国都设有相同设施。但中国被指控意图利用填海造岛计划进一步巩固主权要求。</p>
+
+<p>
+战略与国际研究中心的网站指出，中国在永暑礁上的跑道建设工程已经进入“后期阶段”，这项工程于去年动工。永暑礁距离中国海南岛约1000公里。</p>
+
+<p>
+卫星照片显示，中国在另一个暗礁渚碧礁（Subi Reef）已经填出近400万平方米的土地。该研究中心指出，北京可能已经准备建设另一条长度相同的跑道。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%90%81%E6%AC%A7%E7%9B%9F%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%B8%8A%E5%8A%9B%E6%8C%BA%E5%8D%8E%E7%9B%9B%E9%A1%BF/a-18617949" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美吁欧盟在南海问题上力挺华盛顿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国周三罕见敦促其亲密盟友欧盟，在南中国海纠纷中更坚决地支持华盛顿立场，反对中国填海造地并作为军事化用途。中国国防部则批评美国对东南海地区军事化是“唯恐天下不乱”。 (30.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E6%BC%94%E5%AE%9E%E5%85%B5%E5%AF%B9%E6%8A%97/a-18613278" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海上演“实兵对抗”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国军方最近在南中国海海域动作频频。本周二，中国国防部证实在南中国海“某海域”举行了海空联合军事演习。 (28.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%AB%E6%98%9F%E5%9B%BE%E5%83%8F%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E6%8E%A5%E8%BF%91%E5%AE%8C%E5%B7%A5/a-18557130" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卫星图像：永暑礁飞机跑道接近完工</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国机构发布的卫星图片显示，中国在争议海域岛礁的飞机跑道修建工程已经基本完工。华盛顿多次对中国在南中国海的填海造岛工程进行批评，并将其视为对美国国家安全利益的威胁。 (02.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%89%91%E6%8C%87%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%8F%B2%E5%86%9B%E6%96%B9%E8%A6%81%E6%B1%82%E5%86%9B%E8%B4%B9%E7%BF%BB%E4%B8%A4%E7%95%AA/a-18617088" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">剑指南中国海？菲军方要求军费翻两番</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾与中国就南中国海主权问题争议不断。该国军方周三要求国会通过一份决议，将今后五年的年度国防开支增加两倍，以求加强军备。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的九段线“没有国际法基础”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马尼拉希望国际常设仲裁法院宣布北京在南中国海海域的大部分领土主张无效。德国之声就此案可能产生的影响采访了菲律宾最高法院的高级陪审法官安东尼奥·卡皮奥（Antonio Carpio）。 (27.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%AE%A1%E5%88%92%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97/a-18597685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾计划大幅增加军费预算</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在与中国围绕南海主权争议加剧背景下，马尼拉政府计划提升明年军费预算25%。
+
+(21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>“亚洲海事透明倡议”网站还指出，“永暑礁上若建中国空军基地，将大幅提升其局势判断能力”，中国将能在该地区部署海事巡逻机和战斗机中队。</p>
+
+<p>
+该网站还写道：“中国可能更轻易地能使用空军基地巡逻，或对其它南中国海主权申索国甚至是美国资产做出有限的攻击行动。</p>
+
+<p>
+华盛顿战略与国际研究中心还指出，台湾目前正升级在太平岛（Itu Aba Island ）上1195米的跑道。马来西亚在弹丸礁（Swallow Reef）的1368米跑道长度为地区第二，而最早在南中国海地区建设跑道的越南拥有的跑道长度仅550米。</p>
+
+<p>
+<strong>中国批美推动地区“军事化”</strong></p>
+
+<p>
+中国对南中国海多数地区提出主权要求，这与文莱、马来西亚、菲律宾、越南和台湾声称拥有主权的海域有部分重叠。南中国海是地区内的重要航道，每年经该航道的贸易总额估计达5万亿美元。</p>
+
+<p>
+美国和中国均非东盟成员，但与部分国家一起受邀与会。美国国务秦克里将于周三和周四在吉隆坡出席会议。</p>
+
+<p>
+中国多次呼吁华盛顿不要在不断升级的南中国海纠纷中选边站。自去年开始，中国积极在该地区建设人造岛，此举引来美国的批评以及邻近国家的担忧。</p>
+
+<p>
+上周中国国防部新闻发言人杨宇军曾批评美国，长期以来派舰机在南海海域频繁开展对华抵近侦察，强化军事同盟，并频繁举行联合军演。中国质疑美国的做法是“唯恐天下不乱”。</p>
+
+<p>
+刘振民本周重申中国的担忧称，外部势力正试图在南中国海地区推动“军事化”。</p>
+
+<p>
+一名东盟官员上周五透露，为避免南中国海争端擦枪走火引发军事冲突，中国和东南亚国家同意设置外长热线，应对南中国海的紧急事件。</p>
+
+<p>
+刘振民表示，热线是相当有用的机制，但迄今尚未有关热线的准则。他指出，运作需要规则，所以中国正要求一个联合工作小组制定相关准则。</p>
+
+<p>
+除了10个东盟国家外，此次应邀参与东盟外长会议的还包括中国、日本、韩国、澳大利亚、美国、欧盟、俄罗斯和印度。</p>
+
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一桩复杂的叛国案</a>
 </h2>
 <p>
@@ -61,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国不愿在东盟会议讨论南海争端</a>
 </h2>
@@ -604,56 +744,6 @@ rechts
 辛玉（音译）也对音乐会感到非常满意。她是音乐会组办方吴氏工作室的代理。她期待中的满堂红已实现。她知道，这些年轻音乐家的高水平演奏吸引了所有中国人。</p>
 <p>
 古典音乐市场是一个有前途和不断扩大的领域。促进青年人才的发展是对未来的投资。辛玉算了一笔帐：在中国，仅像李章这样学钢琴的青少年就有5千万人。他们以及许多其他的人都喜欢听音乐会。吴氏工作室与维也纳交响乐团签署的演出合同是众多的优秀项目之一。现在，全国范围内已经建造了数百个优秀的大剧院。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G6wy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍幕僚称“日本不应屈从外方压力”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）1995年，时任首相村山富市发表了具有里程碑意义的"村山谈话"，为日本的侵略和殖民统治给他国人民造成的痛苦与伤害进行道歉。在二战结束70周年之际，
-<a href="http://dw.com/zh/%E6%9D%91%E5%B1%B1%E5%AF%8C%E5%B8%82%E5%91%BC%E5%90%81%E5%AE%89%E5%80%8D%E5%8B%BF%E6%B7%A1%E5%8C%96%E9%81%93%E6%AD%89%E7%AB%8B%E5%9C%BA/a-18505461">村山敦促现任首相安倍晋三不要淡化道歉立场</a>，在历史问题上"开倒车"。</p>
-<p>
-鹰派安倍则表示，他拥护日本政府过去所做出的表态，其中也包括村山富市的"由衷道歉"。但是安倍同时称，他想要做出一些新的、向前看的表态。</p>
-<p>
-<b>鹰派：结束无休止的道歉</b></p>
-<p>
-安倍的政治盟友希望这位日本首相结束在他们看来对战争无休无止的道歉，并认为这种道歉干扰了人们对日本战后和平历史的认识。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18616304/18305246" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18305246_404,00.jpg" alt="Japan Ex-Premierminister Tomiichi Murayama" title="日本前首相、现年91岁的村山富市"></a>
-<p>日本前首相、现年91岁的村山富市</p>
-</div> <p>
-"外国人说，如果要有说服力，这（道歉）一定要遵循一定的脚本，这成为了一种政治工具，……如果安倍满足这些期望，这将永远地成为一种政治工具"，安倍自民党的幕僚萩生田光一说。</p>
-<p>
-经历了惨痛战争创伤的中韩两国多次明确表示，不希望安倍淡化历史道歉，
-<a href="http://dw.com/zh/%E7%99%BE%E4%BD%99%E5%AD%A6%E8%80%85%E9%BD%90%E5%90%81%E6%97%A5%E6%9C%AC%E7%9B%B4%E9%9D%A2%E6%88%98%E4%BA%89%E4%BE%B5%E7%95%A5%E5%8F%B2/a-18448212">而日本国内的批评者同样称，安倍应反思其战争历史观</a>。</p>
-<p>
-"他（安倍）应该认真遵循其前任的脚步，"91岁的村山富市在一场新闻发布会上说，"不过很可能安倍先生有不同的想法。"</p>
-<p>
-<b>天皇可能会改动措辞</b></p>
-<p>
-一些安倍身边的人担心，日本德高望重的明仁天皇（昭和天皇之子）将在战争结束70周年之际发出一份略有不同、被看作是指责安倍的信息，日本自民党的萩生田光一驳回了这种说法。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18616304/18165969" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18165969_404,00.jpg" alt="Japan Kaiser Akihito " title="日本明仁天皇"></a>
-<p>日本明仁天皇</p>
-</div> <p>
-日本的周刊纷纷猜测，现年81岁的明仁天皇可能会在8月15日--也就是他父亲宣布日本战败的那天，在一场纪念仪式上对他传统的措辞进行改动。</p>
-<p>
-明仁天皇一直试图促进日本与亚洲各国的和解。但依据日本宪法，天皇不允许扮演任何政治角色。因此，他对传统措辞的改动将很可能是在细微之处。</p>
-<p>
-"天皇的表态依据的将是他作为一国元首的责任和他的个人经验"，萩生田光一说。"这并不一定要与作为行政主管的首相的表态保持一致。他们的职务不同。"</p>
 
 </p>
 <p>
