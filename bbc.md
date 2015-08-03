@@ -45,13 +45,13 @@
 </h2>
 <p>活动人士说，叙利亚政府的一架战机在伊德利卜省的埃里哈市的一个市场坠毁，导致至少23人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_heath_abuse_allegation" target="bbc-mirror">前首相希思涉虐童旧案 英警方处理方式被查</a>
 </h2>
 <p>英国警方监察机构将就与前首相希思有关的一起虐童指称被撤销展开调查。调查将了解警方当时为何没有针对这一虐童指称展开进一步调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_hiroshima_tram" target="bbc-mirror">视频：广岛原子弹爆炸后幸存的有轨电车</a>
 </h2>
