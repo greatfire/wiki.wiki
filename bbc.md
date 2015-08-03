@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_world_brazil_killings" target="bbc-mirror">国际特赦指责巴西警察“草菅人命”</a>
+</h2>
+<p>国际特赦说，巴西军警应对过去5年里死于里约热内卢的1500多人承担负责。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_calais_intrusions" target="bbc-mirror">加莱港移民危机：一宿闯关达1700起</a>
+</h2>
+<p>法国警察联合会表示，非法移民在英法隧道货运码头一宿的闯关行动就多达1700起。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150803_uk_vitamin_d" target="bbc-mirror">英国缺少阳光 专家敦促国民服维生素D</a>
 </h2>
 <p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>台湾尖端科技军事杂志社长毕中和撰文，分析中国大陆与台湾在过去一年之军力变化。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
 </h2>
 <p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150803_cr_xijinping_military_reform" target="bbc-mirror">点评中国：习近平酝酿军队改革“大动作”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>失踪马航客机MH370的中国家属到北京有关部门要求说明搜索进展，家属们称结果让人失望。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_ana_china_stock_regulations" target="bbc-mirror">封停“异常账户”中国式监管创新再引争议</a>
-</h2>
-<p>三十四个具有程序化交易特征的账户成为证监会的最新瞄准对象，干预措施之强硬引发了对中国式金融监管创新的新一轮争议。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
-</h2>
-<p>津巴布韦官方称，还有另外一名来自美国的医生于今年4月在津境内非法猎杀一头狮子。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
