@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
+</h2>
+<p>活动人士说，叙利亚政府的一架战机在伊德利卜省的埃里哈市的一个市场坠毁，导致至少23人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_heath_abuse_allegation" target="bbc-mirror">前首相希思涉虐童旧案 英警方处理方式被查</a>
+</h2>
+<p>英国警方监察机构将就与前首相希思有关的一起虐童指称被撤销展开调查。调查将了解警方当时为何没有针对这一虐童指称展开进一步调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_hiroshima_tram" target="bbc-mirror">视频：广岛原子弹爆炸后幸存的有轨电车</a>
 </h2>
 <p>为纪念广岛受到美国原子弹攻击70周年，一辆在原子弹爆炸中幸存的有轨电车被修复。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_china_pmi" target="bbc-mirror">财新中国制造业PMI连续五月低于临界点</a>
 </h2>
 <p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
-</h2>
-<p>“匿名者亚洲”组织黑客声称对台湾多个网站策动了攻击，以示声援“反黑箱课纲”抗议活动。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150803_greece_stock" target="bbc-mirror">希腊债务危机：股市重开“恐将暴跌20%”</a>
-</h2>
-<p>希腊与国际债权人达成协议后股市将首次恢复交易，市场人士预测将暴跌20%。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
