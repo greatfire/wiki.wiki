@@ -39,7 +39,7 @@
 </h2>
 <p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
