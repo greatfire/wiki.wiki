@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_china" target="bbc-mirror">MH370：北京家属向中国交通部讨说法无果</a>
+</h2>
+<p>失踪马航客机MH370的中国家属到北京有关部门要求说明搜索进展，家属们称结果让人失望。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_zimbabwe_lions" target="bbc-mirror">津巴布韦：还有美国医生“非法”猎狮</a>
 </h2>
 <p>津巴布韦官方称，还有另外一名来自美国的医生于今年4月在津境内非法猎杀一头狮子。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_iaaf_doping_file_leak" target="bbc-mirror">国际田联禁药档案泄露“大规模作弊”</a>
 </h2>
 <p>一份相信是由告密者泄露的违禁药物档案显示，近年多项国际顶尖田径赛事中不少夺得奖牌的运动员药检结果都存在疑问，国际田联（IAAF）并没有正面反驳这些文件披露的情况，这可能将引起人们对本月田径世锦赛禁药问题的关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150801_armadillo_ricochet" target="bbc-mirror">美国男子枪击犰狳 跳弹导致下巴受伤</a>
-</h2>
-<p>美国得克萨斯州东部的一名男子向一只犰狳开枪，犰狳坚硬的外壳挡回子弹，导致这名男子头部负伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
