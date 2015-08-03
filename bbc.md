@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_water_strider_robot" target="bbc-mirror">视频：能在水面跳跃的机器水黾</a>
+</h2>
+<p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
 <p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>前军委副主席郭伯雄因贪腐被开除党籍。习近平拿下军队的“超级大老虎”，目的在于震慑全军、巩固权力，为即将到来的军队改革做好政治和舆论准备。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_lee_presidents_east_china_sea" target="bbc-mirror">李登辉“钓鱼台属日说”引发总统笔战</a>
 </h2>
 <p>台湾总统马英九投书媒体，抨击前总统李登辉7月赴日本访问时“钓鱼台属日”言论，直指“钓鱼台当然是中华民国领土，李登辉应道歉”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_china" target="bbc-mirror">MH370：北京家属向中国交通部讨说法无果</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>数据显示，第三季度中国制造业运行进一步放缓，新业务总量和新出口订单量重新陷入下降趋势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_curriculum_protest_anonymous" target="bbc-mirror">台湾反课纲抗议：“匿名者黑客攻击多个政府网站”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_china_health_care" target="bbc-mirror">中国将为城乡居民提供大病医疗保险</a>
 </h2>
 <p>中国国务院办公厅周日颁发的有关文件提出，今年年底前，大病保险覆盖所有城乡居民基本医保参保人群，支付比例应达到50%以上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150802_hk_postcards_support_lawyers" target="bbc-mirror">港团体明信片签署行动声援中国维权律师</a>
-</h2>
-<p>香港团体周日举行“释放律师明信片签署行动”，呼吁香港及国际社会关注中国政府近期大规模逮捕维权律师及公民事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
