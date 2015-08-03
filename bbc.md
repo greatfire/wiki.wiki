@@ -75,7 +75,7 @@
 </h2>
 <p>对学生们提出课纲撤回及吴思华道歉下台的要求，吴思华仍未响应寸步不让。在这场两个多小时的对话中数名学生陆续愤怒提前离席，在结束时有学生指责他是＂无耻部长＂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>台湾尖端科技军事杂志社长毕中和撰文，分析中国大陆与台湾在过去一年之军力变化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
 </h2>
 <p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150803_cr_xijinping_military_reform" target="bbc-mirror">点评中国：习近平酝酿军队改革“大动作”</a>
 </h2>
