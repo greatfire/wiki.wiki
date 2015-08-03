@@ -21,7 +21,7 @@
 </h2>
 <p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_student_dialogue" target="bbc-mirror">台湾反课纲学生与教长公开对话破裂</a>
 </h2>
