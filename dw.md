@@ -129,7 +129,7 @@ PMI50点以上显示制造业增长，50点以下显示经济萎缩。</p>
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8eV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济仍在底部挣扎</a>
 </h2>
