@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1G8sM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨达姆、海湾战争与新中东</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对萨达姆·侯赛因来说，它不仅让人气恼，而且简直就是一种挑衅：那小小的科威特埃米尔国竟提高采油量，让所有其它产油国为此受累。因为，科威特增投市场的每一桶石油都意味着油价受压，产油国开采的石油一下子身价大降。因此，必须结束这一状况，科威特必须停止其额外采油行为，而且必须是立即停止、不顾任何代价。不过，那个小小的科威特不愿这么做，仍继续采油。于是，伊拉克总统侯赛因决定给予这个南方小邻国一次教训。1990年8月2日，进攻令发出。转瞬间，那个埃米尔便成了被占领国。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622013" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622013_404,00.jpg" alt="Erster Irakkrieg 1991 " title="美国“威斯康辛号”航母16英寸火炮向伊拉克境内射击（1991年2月）"></a>
+<p>美国“威斯康辛号”航母16英寸火炮向伊拉克境内射击（1991年2月）</p>
+</div>
+<p>这位伊拉克独裁者所始料未及的是，他如此快速占领了科威特的军队也同样快速被迫离开科威特：短短数月内，时任美国总统乔治·布什就成功组成了国际志愿者联盟。联合国一再要求侯赛因，从科威特撤离其军队。然而，他对这一要求置之不理，从而挑起国际联军的“沙漠风暴”行动。1991年1月17日深夜，国际联军首次对巴格达实施空袭。历经5星期、十多万次空袭后，2月24日，地面部队进入伊拉克和科威特。国际部队未遭遇值得一提的抵抗：4天后，侯赛因的军队便俯首称臣。这位独裁者所称的“战役之母”开启12年后，他的统治宣告终结—2003年，美国军队第二次进入伊拉克。</p>
+<p>
+<strong>一次干净的战争？</strong></p>
+<p>
+回头来看，科威特战争似乎是中东史上的一个转折点。同时，即使不算是开启了现代战争方式的新一页，它也可被视为战争表演的新篇章。战争首次被“实时转播”：从数百公里之外的航母起飞的战机、巴格达被映照成墨绿的午夜天空、电脑屏幕上被圈定的、数秒钟后即有炸弹落于其上的那些攻击目标：所有这些，都证实了美国的绝对超级力量，而且也至少在最初阶段使美国最高级别军人—施瓦茨科普夫（Norman Schwarzkopf）将军的说法显得可信：美国是在实施几乎不会伤及百姓的“外科手术式攻击”。然而，很快，人们得到了完全不同的印象。一个此前几乎无人知晓的概念就在这场战争中不胫而走。该概念准确表述了那个据称是干净的高科技战争的肮脏面：“附带伤害（collateral damage）”。随着上一千年将尽时“无人机战争”问世，这一概念的意义更趋完善，最终却又因信誉全失而再度消失。据国际反死刑人权组织“<em>Reprieve</em>”（缓刑）2014年11月发表的一份报告，过去数年，死于美国无人机攻击的敌对武装分子和平民分别是41人和1147人。“多功能炸弹”绝对不像军方所宣称的那么聪明。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622024" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622024_404,00.jpg" alt="Irakkrieg 1991 Saddam Hussein" title="以虔诚示人的萨达姆·侯赛因（1991.3.12）"></a>
+<p>以虔诚示人的萨达姆·侯赛因（1991.3.12）</p>
+</div> <p>
+<strong>宗教极端化</strong></p>
+<p>
+科威特战火发生之时，中东还是另一个样子。意识形态风暴尚未席卷地区，多数阿拉伯人尚拒绝宗教蛊惑。当萨达姆·侯赛因试图将对国际联盟的抵抗导演成“信仰之战”时，对此深有体会。1991年1月，他发出呼吁：“所有阿拉伯人，所有有信仰的战士，加入圣战！”，“无论在哪里，都要打击邪恶、背叛和腐败的势力、打击其利益”。他的呼吁毫无作用。没有什么人愿意跟从这位自命的信仰战士。他通过向以色列发射“飞毛腿”导弹给战争抹上一道宗教色彩的企图也未能打动阿拉伯人。</p>
+<p>
+不过，后来数年实施的针对伊拉克的制裁却实现了萨达姆·侯赛因当年未能得逞的目标。制裁首先伤及了民众，使他们落入贫困、绝望，愿意在宗教信仰领域被极端化。生计无着、政坛腐败、起始于对伊朗战争（1980—1988）、经由科威特战争而加剧的环境破坏，都使得极端伊斯兰在伊拉克虽缓慢却稳稳地在社会上占据一席之地。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622020" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622020_404,00.jpg" alt="Irakkrieg Armut Kinder" title="战火加重儿童贫困"></a>
+<p>战火加重儿童贫困</p>
+</div> <p>
+政治上不公平、在国际间受到谴责的2003年的入侵更助长了这一极端伊斯兰化进程，并使伊拉克最终陷入乱局。</p>
+<p>
+其它地方也出现了严重的“附带损害”：沙特阿拉伯。沙特王国允许美国战机使用其部分机场，由那里出发对伊拉克发动攻击。“沙漠风暴行动”结束后，部分美军依旧驻扎在那里。1993年组成的恐怖组织“基地”武装分子对此恼羞成怒，宣布沙特王室为非法。抵抗运动迅速扩展，并也指向西方。刚在军事上削弱了世俗独裁者萨达姆·侯赛因的国际社会，不得不面对新对手：有宗教动机的恐怖分子。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1G8pQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">休市五周后  希腊股市复盘重挫</a>
 </h2>
 <p>
@@ -142,7 +190,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8kg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">受中国拖累     亚洲股市呈弱势</a>
 </h2>
@@ -603,97 +651,6 @@ rechts
 <p>
 克里此次中东之行不会前往以色列，而是直接从多哈前往东南亚。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8Gk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">机翼碎片运抵法国 MH370谜团或将有解</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴黎奥利机场网站证实，当地时间上午6时17分，法国航空班机已经将法属留尼汪岛上发现的飞机碎片运抵巴黎。警方随后护送飞机碎片前往靠近西南部图卢兹市的国防部实验室。专家预定于下周三展开分析。 </p>
-<p>
-若分析结果证实碎片确实属于失踪逾16个月的马航MH370客机，将标志着马航客机的搜寻工作出现第一次突破。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18622143" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18622143_401,00.jpg" alt="Malaysia Airlines MH370 Wrackteil wird transportiert" title="机翼碎片抵达法国国防部实验室"></a>
-<p>机翼碎片抵达法国国防部实验室</p>
-</div> <p>
-马来西亚交通部副部长阿都阿兹（Abdul Aziz Kaprawi）对法新社表示："我相信我们正朝揭开MH370谜团迈进了一步。这可能成为证明MH370坠落于印度洋的重要证据。"</p>
-<p>
-搭载239人的马航MH370客机去年3月8日由吉隆坡飞往北京途中与塔台失去联系，至今音信沓然。该航班所使用的机型为波音777。法国官员表示，机翼碎片的分析工作将于周三展开，专家还将对一个在相近地点发现的旅行箱进行检验。</p>
-<p>
-波音公司周五发表声明称，应民航单位的要求，该公司将派遣一支技术团队前往法国对飞机碎片进行研究。"与全球航空业相同，我们的目标不只是找到飞机，而是确定究竟发生了什么，而且为何发生。"</p>
-<p>
-然而，部分人士警告，一片飞机的小碎片不太可能完全解开这个航空史上其中一个最大的谜团。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620677" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620677_401,00.jpg" alt="La Réunion Fund Wrackteile Malaysia Airlines Flug MH370" title="发现飞机碎片的留尼汪岛海滩"></a>
-<p>发现飞机碎片的留尼汪岛海滩</p>
-</div>
-<p><b>由零件编号判定为波音777飞机</b></p>
-<p>
-路透社指出，过去20年间，波音777型客机只发生过4起严重意外，马航MH370被认为是唯一在南半球坠毁的波音777型飞机。近期发生意外的波音777包括去年在乌克兰东部被击落的马航MH17客机，以及2013年在旧金山国际机场着陆时坠毁造成3人死亡的韩亚航空班机。</p>
-<p>
-现场拍摄的照片显示，被发现的机翼碎片上可以看到其编号为"657BB"。马来西亚交通部副部长阿都阿兹表示："从零件编号可以确定这是属于波音777型飞机。这个消息是来自马来西亚航空。"</p>
-<p>
-一组清洁人员周三在法属留尼汪岛的海滩上发现了机翼碎片和一个行李箱。数十名好奇的当地民众随后涌向海滩，寻找其它可能的飞机碎片。该清洁团队的其它成员周五还发现了一罐印尼产的清洁剂和两个中国品牌矿泉水瓶，目前已经交给警方。失踪的马航MH370客机上共有152名中国乘客和7名印尼乘客。澳大利亚官员则表示，被发现的行李箱应与马航客机无关，此类物品"可能只是垃圾"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%A5%E7%8E%B0%E9%A3%9E%E6%9C%BA%E6%95%85%E9%9A%9C%E8%AF%81%E6%8D%AE-mh370%E5%AE%B6%E5%B1%9E%E6%8B%9F%E6%8F%90%E8%AF%89%E6%B1%82%E5%81%BF/a-18619642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">若现飞机故障证据 MH370家属拟提诉求偿</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/mh370%E7%9A%84%E8%B0%9C%E9%A2%98%E6%88%96%E5%8D%B3%E5%B0%86%E8%A7%A3%E5%BC%80/a-18619497" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">MH370的谜题或即将解开</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在一块机翼碎片在印度洋法属留尼汪岛上被发现后，调查人员越来越有信心认为，这块碎片属于去年失踪的马航MH370客机。 (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%87%A0%E4%B9%8E%E7%A1%AE%E5%AE%9A%E6%AE%8B%E9%AA%B8%E4%B8%BA%E6%B3%A2%E9%9F%B3777%E9%A3%9E%E6%9C%BA/a-18617315" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">马来西亚“几乎确定”残骸为波音777飞机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>航空调查人员周四赶往印度洋上的法属留尼汪岛，确认岛上发现的机体残骸是否属于失踪超过16个月的马航MH370客机。马来西亚表示，“几乎确定”残片属于波音777型飞机。 (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-迄今为止，搜寻人员尚未发现有关马航MH370下落的实质证据。乘客家属一方面希望能得到解答，另一方面也期望亲人仍然在世，此次发现的机翼碎片再次让家属经历痛苦的心情起伏。妻子和两名孩子皆搭乘该班机的Ghyslain Wattrelos表示，能找到失踪飞机的任何一点信息都稍微能让他感到如释重负。"我已经等待答案14个月，突然间，或许我们终于能有个解答。我希望能尽快知道答案，因为等待让人难以忍受。"</p>
-<p>
-由澳大利亚领导的搜索团队耗费16个月在印度洋南端寻找失踪客机。外界猜测飞机失踪的可能原因为机械或结构问题、遭劫机或飞行员故意为之。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18621374/18620671" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620671_401,00.jpg" alt="Wrackteile Malaysia Airlines Flug MH370" title="留尼汪岛海滩上发现的印尼产清洁剂瓶"></a>
-<p>留尼汪岛海滩上发现的印尼产清洁剂瓶</p>
-</div>
-<p>科学家表示，对于碎片被冲上印度洋的小岛上，有许多可能的解释。</p>
-<p>
-澳大利亚副总理特拉斯（Warren Truss）此前称，虽然这截碎片"可能成为非常重要的证据"，但反向推断洋流以寻找残骸漂流路线"几乎不可能"。</p>
-<p>
-负责在距离留尼汪岛约4000公里处进行MH370搜寻工作的澳大利亚搜寻单位表示，他们有信心地认为，机体残骸的主要集中范围就在目前的搜寻海域中。澳方搜救负责人多兰（Martin Dolan）指出，此次发现并不意味着其它碎片也会被冲上留尼汪岛。"经过了16、17个月，任何漂流的碎片都可能被冲散在印度洋中。" </p>
 </p>
 <p>
 	<small> ============== 2天前</small>
