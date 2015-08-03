@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_pic_distant_beauty" target="bbc-mirror">图辑：旅游摄影大奖作品精选</a>
+</h2>
+<p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_student_dialogue" target="bbc-mirror">台湾反课纲学生与教长公开对话破裂</a>
+</h2>
+<p>对学生们提出课纲撤回及吴思华道歉下台的要求，吴思华仍未响应寸步不让。在这场两个多小时的对话中数名学生陆续愤怒提前离席，在结束时有学生指责他是＂无耻部长＂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
 </h2>
 <p>根据媒体报道，足球明星，效力西班牙皇家马德里俱乐部的前锋罗纳尔多把一个希腊的小岛送给自己的经纪人门德斯作为结婚礼物。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_mh370_malaysia_reunion" target="bbc-mirror">MH370：马来西亚呼吁扩展搜索疑似残片</a>
 </h2>
 <p>马来西亚请留尼汪岛附近地区提高警惕，注意有无更多疑似残片，同时证实周日发现的残片是家用梯子、与MH370客机无关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_obama_climate" target="bbc-mirror">奥巴马将宣布“最宏大、最重要”减排措施</a>
-</h2>
-<p>白宫将在8月3日宣布治理气候变化的新举措,要求美国在2030年前将温室气体排放量降低32%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150802_canada_harper_election" target="bbc-mirror">加拿大总理宣布10月19日举行大选</a>
-</h2>
-<p>哈珀8月2日宣布，将于10月19日举行议会选举。记者说，长达11周的竞选可能将聚焦于加拿大经济萎靡和安全等问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

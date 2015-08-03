@@ -45,7 +45,7 @@
 “机会招窃贼”，是一句德国谚语。事实一再表明，机会不仅招窃贼，也招杀手、强奸犯和施暴者。他们之成为作案人，是因为，一种为犯罪目的提供借口的“宗教”为其罪行撑腰。因此，伊斯兰国不仅是一种军事上的挑战，而且也是一种意识形态上的挑战。也因此，逊尼派神学家们应该站出来。他们的使命是，揭开伊斯兰国的“无真主”本质。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《躲藏》</a>
 </h2>
@@ -84,7 +84,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 </div> 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：躲藏</a>
 </h2>
@@ -123,7 +123,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 </div> 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《迹象》</a>
 </h2>
