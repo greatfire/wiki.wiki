@@ -63,13 +63,13 @@
 </h2>
 <p>代表“二战中国劳工联合会三菱劳工分会”的北京市方圆律师事务所律师康健在接受BBC中文网采访时说，她所代表的受害者团体并不同意三菱的和解条款。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_pic_distant_beauty" target="bbc-mirror">图辑：旅游摄影大奖作品精选</a>
 </h2>
 <p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_student_dialogue" target="bbc-mirror">台湾反课纲学生与教长公开对话破裂</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>今年两会上，人大代表杭州娃哈哈集团有限公司董事长宗庆后透露，企业对审批制度的松绑感受并不明显。这只是掀开了民企审批难的冰山一角。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_water_strider_robot" target="bbc-mirror">视频：能在水面跳跃的机器水黾</a>
 </h2>
