@@ -111,7 +111,7 @@
 </h2>
 <p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_viewpoint_china_military" target="bbc-mirror">观点：从解放军建军周年看两岸军力消长</a>
 </h2>
