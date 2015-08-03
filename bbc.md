@@ -87,7 +87,7 @@
 </h2>
 <p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
 </h2>
