@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_students_charge_conspiracy" target="bbc-mirror">冒名参加美大学考试作弊第三名中国留学生认罪</a>
+</h2>
+<p>十五名中国留学生在美国因涉嫌冒用他人身分参加包括语言检定、入学测验等考试遭到起诉，已有三名被告认罪，将可能面临罚款、坐牢、遣返的判决。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_yunnan_shenpeiping_corruption" target="bbc-mirror">云南省副省长沈培平受审 被指受贿1600余万</a>
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_water_strider_robot" target="bbc-mirror">视频：能在水面跳跃的机器水黾</a>
 </h2>
 <p>研究人员开发出了一种微型机器水黾，该设计受水黾(water strider)启发，机器水黾能够在水上跳跃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
-</h2>
-<p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
