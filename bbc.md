@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_imf_china_currency" target="bbc-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
+</h2>
+<p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_uk_resort_investment" target="bbc-mirror">中国企业投资2.5亿英镑开发英国度假村</a>
 </h2>
 <p>一家中国企业近日宣布在英国投资2.5亿英镑，在全英各地知名景点开发多个度假村。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_malaysia_najib_funds_reax" target="bbc-mirror">马来西亚总理账户内资金为“捐款” 引起网民质疑</a>
 </h2>
 <p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_students_charge_conspiracy" target="bbc-mirror">冒名参加美大学考试作弊第三名中国留学生认罪</a>
-</h2>
-<p>十五名中国留学生在美国因涉嫌冒用他人身分参加包括语言检定、入学测验等考试遭到起诉，已有三名被告认罪，将可能面临罚款、坐牢、遣返的判决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
