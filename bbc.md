@@ -99,7 +99,7 @@
 </h2>
 <p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
