@@ -27,7 +27,7 @@
 </h2>
 <p>一些热心的听众注意到，北京冬奥会的歌曲与迪斯尼音乐片《冰雪奇缘》的主题曲“随它吧”非常相似。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
 </h2>
