@@ -155,7 +155,7 @@
 <p>
 南中国海主权争议问题并不在官方的议程之上，不过普遍预计，这个问题很可能会在东盟会议上得到讨论。</p></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G95F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台“反课纲”谈判破裂   黑客攻政府网站</a>
 </h2>
