@@ -27,7 +27,7 @@
 </h2>
 <p>英国媒体继续关注中国教师在英“支教”引发争议，一名英国学校校长说英国的学习优于中国，但也有支持中国式学校教学方式的评论，说事实胜于雄辩。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_asean_china_us_scs" target="bbc-mirror">东盟外长会议：南海问题中国遭遇围攻</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>近距离一对一接触全世界最重要、最有权的人之一，该是怎样一种感觉？奥巴马去非洲前接受专访，记者深入白宫……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_malaysia_najib_funds_reax" target="bbc-mirror">马来西亚总理账户内资金为“捐款” 引起网民质疑</a>
 </h2>
