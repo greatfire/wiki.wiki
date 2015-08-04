@@ -39,7 +39,7 @@
 </h2>
 <p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>对学生们提出课纲撤回及吴思华道歉下台的要求，吴思华仍未响应寸步不让。在这场两个多小时的对话中数名学生陆续愤怒提前离席，在结束时有学生指责他是＂无耻部长＂。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
 </h2>

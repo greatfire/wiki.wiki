@@ -83,7 +83,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G944?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：别不再把土豆当干粮</a>
 </h2>
@@ -190,7 +190,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 </div> 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：躲藏</a>
 </h2>
@@ -229,7 +229,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 </div> 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《迹象》</a>
 </h2>
