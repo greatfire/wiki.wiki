@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
+</h2>
+<p>在津巴布韦“狮王”塞西尔被美国一名牙医非法猎杀并引发公愤之后，美国达美航空公司宣布禁止将野生动物的纪念品作为货物运输。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
 </h2>
 <p>法官认为，原告并没有充分证据证明中石油在其公司监管或内审财报上造假。也没有明显证据证明被告个人知道或故意忽略中石油内部发生的腐败情况。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_immigration_landlords" target="bbc-mirror">英国拟立法 房东租房给非法移民受重罚</a>
 </h2>
 <p>英国提出新法案，如果房东向非法移民提供租房，将会受到法律惩罚，违法房东甚至面临最多5年监禁或罚款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150803_cr_xijinping_military_reform" target="bbc-mirror">点评中国：习近平酝酿军队改革“大动作”</a>
-</h2>
-<p>前军委副主席郭伯雄因贪腐被开除党籍。习近平拿下军队的“超级大老虎”，目的在于震慑全军、巩固权力，为即将到来的军队改革做好政治和舆论准备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
