@@ -21,13 +21,13 @@
 </h2>
 <p>美国总统奥巴马出台了他所称的有史以来抗击气候变化的最重要的一步 --- 清洁能源计划。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_world_brazil_killings" target="bbc-mirror">国际特赦指责巴西警察“草菅人命”</a>
 </h2>
 <p>国际特赦说，巴西军警应对过去5年里死于里约热内卢的1500多人承担负责。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_calais_intrusions" target="bbc-mirror">加莱港移民危机：一宿闯关达1700起</a>
 </h2>
