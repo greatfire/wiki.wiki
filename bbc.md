@@ -27,7 +27,7 @@
 </h2>
 <p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_students_charge_conspiracy" target="bbc-mirror">冒名参加美大学考试作弊第三名中国留学生认罪</a>
 </h2>
