@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googleforchina.com/"
+                <!-- <td><a href="http://so.ifukua.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
     <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     </ul>
