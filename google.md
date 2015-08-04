@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://so.ifukua.com/"
+                <!-- <td><a href="http://sosolu.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
