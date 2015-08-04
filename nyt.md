@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150804/cc04cranes/" target="nyt-mirror">荷兰城市发生起重机翻覆事故（英文）</a>
+</h2>
+<p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
 </h2>
 <p>中国正向美国施压，要求遣返令完成，奥巴马政府至今未予同意。鉴于他可能掌握中国高层机密，如果令完成申请政治庇护，将是美国情报机构的巨大收获。                Max Whittaker for The New York Times                令完成在加州内华达山脉山脚下的房产，价值250万美元。                加州卢米斯——中国正在要求奥巴马政府遣返一名逃往美国的有政治背景的中国富商。熟悉这一案件的几位美国官员表示，如果他寻求政治庇护，将可能成为中国人民共和国历史上最具破坏力的叛逃者。商人令完成出逃事件，加剧了本就紧张的中美关系。习近平主席将于今...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/opinion/20150804/c04iht-edxiao/" target="nyt-mirror">打压维权律师对中国有害无利</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d14ef9yfs077is.cloudfront.net/usa/20150802/cc02donors/" target="nyt-mirror">美国大选：富豪的游戏（英文）</a>
 </h2>
 <p>2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。（中文网欢迎读者试译本文。）摘要：2016年美国总统大选已筹集到超3.8亿美元竞选资金，其中近一半来自区区300多个超级富豪之家；政治捐赠中的财富集中程度史无前例。Fewer than four hundred families are responsible for almost half the money raised in the 2016 presidential campaign, a concentration of political donors ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d2604drpscmt9p.cloudfront.net/china/20150802/c02sino-protesters/" target="nyt-mirror">台湾教科书强调与大陆联系引发学生抗议</a>
-</h2>
-<p>数百学生在台湾教育部外集会示威，抗议政府调整历史课教纲，过分强调中国大陆与台湾的联系，而轻视台湾本土历史。示威者要教育部长下台。在针对高中历史课本修改提案的持续抗议中，数百名学生聚集在台湾教育部外，并一度进入立法机关。周四，抗议者指责教育部不当地推行课纲调整，片面强调中国与台湾的联系，拒绝听从学生们希望历史课本关注台湾本土历史的要求。周四，抗议活动领袖之一——20岁的林冠华身亡，令抗议活动产生动摇。警方称林冠华系烧炭自杀。一学生抗议组织周四发表书面声明称，林冠华与其他抗议者于7月23日闯入教育部办公室，他可能因此面临刑事起诉。他们写道，“学生们的努力，换来教育部的提告，如今竟然有学生不幸自杀身...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
