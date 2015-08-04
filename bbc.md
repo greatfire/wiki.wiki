@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
+</h2>
+<p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
 </h2>
 <p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150803_uk_vitamin_d" target="bbc-mirror">英国缺少阳光 专家敦促国民服维生素D</a>
 </h2>
 <p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
-</h2>
-<p>活动人士说，叙利亚政府的一架战机在伊德利卜省的埃里哈市的一个市场坠毁，导致至少23人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
