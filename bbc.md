@@ -33,7 +33,7 @@
 </h2>
 <p>中国对单身女性冷冻自身卵子的禁令早已有之，但在41岁著名演员、导演徐静蕾上个月公开说，自己2013年曾在美国冷冻卵子后，该话题受到广泛关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
 </h2>
