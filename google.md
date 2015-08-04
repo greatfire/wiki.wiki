@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+<li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
     </ul>

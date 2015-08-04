@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
+</h2>
+<p>一些热心的听众注意到，北京冬奥会的歌曲与迪斯尼音乐片《冰雪奇缘》的主题曲“随它吧”非常相似。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
 </h2>
 <p>澳大利亚特技摩托车手罗比·麦迪逊在接受BBC采访时说，驾驶摩托车冲浪有极大的乐趣，完成了看上去不可完成的动作，实现了超出预期的成果。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
 </h2>
 <p>法官认为，原告并没有充分证据证明中石油在其公司监管或内审财报上造假。也没有明显证据证明被告个人知道或故意忽略中石油内部发生的腐败情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_us_obama_clean_power_plan" target="bbc-mirror">奥巴马出台清洁能源计划</a>
-</h2>
-<p>美国总统奥巴马出台了他所称的有史以来抗击气候变化的最重要的一步 --- 清洁能源计划。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
