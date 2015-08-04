@@ -99,7 +99,7 @@
 </h2>
 <p>法官认为，原告并没有充分证据证明中石油在其公司监管或内审财报上造假。也没有明显证据证明被告个人知道或故意忽略中石油内部发生的腐败情况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_us_obama_clean_power_plan" target="bbc-mirror">奥巴马出台清洁能源计划</a>
 </h2>
