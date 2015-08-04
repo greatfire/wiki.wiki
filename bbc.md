@@ -51,7 +51,7 @@
 </h2>
 <p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_heath_investigation" target="bbc-mirror">前首相希斯被指性侵男童 英国警方开展调查</a>
 </h2>
