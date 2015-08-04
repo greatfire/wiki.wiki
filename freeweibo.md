@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3872257812721889" target="freeweibo-mirror">4000点</a>
+</h2>
+<p>4000点</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3872253177576232" target="freeweibo-mirror">现在没这样的局长了吧？//@浙江周勇: 非常贴切客观</a>
 </h2>
 <p>现在没这样的局长了吧？//@浙江周勇: 非常贴切客观</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3872154728671906" target="freeweibo-mirror">中国计划引渡，美国能完成吗？今天的东京新闻晚报二版</a>
 </h2>
 <p>中国计划引渡，美国能完成吗？今天的东京新闻晚报二版<br><img src="http://ww4.sinaimg.cn/large/6b6fa84bjw1euqnxs7k85j20dc0hs41v.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3872153479011501" target="freeweibo-mirror">SPAM //@元猫大大: //@押沙龙:主要还是担心当事人…</a>
-</h2>
-<p>SPAM //@元猫大大: //@押沙龙:主要还是担心当事人精神不正常吧。//@邵明波: 这个——有点搞不懂了：警察担心英国人被洗脑吗?<br><br>RE: BBC的记者因为在书店买了几本习的著作被警察拆包盘问……她在Twitter上吐槽：“难道是因为这些书没有人会购买，所以当我去买就显得很可疑么？”<br><img src="http://ww2.sinaimg.cn/large/5d098bccgw1euqk9xjkyqj20gg0j676y.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
