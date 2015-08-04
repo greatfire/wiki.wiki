@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
+</h2>
+<p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
+</h2>
+<p>澳大利亚宣布未来20年斥资890亿澳元打造新海军，即为民意，也为增强美日澳联盟实力。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>在津巴布韦“狮王”塞西尔被美国一名牙医非法猎杀并引发公愤之后，美国达美航空公司宣布禁止将野生动物的纪念品作为货物运输。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
 </h2>
 <p>根据媒体报道，足球明星，效力西班牙皇家马德里俱乐部的前锋罗纳尔多把一个希腊的小岛送给自己的经纪人门德斯作为结婚礼物。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_mh370_malaysia_meeting" target="bbc-mirror">MH370残片检测前调查人员与马方会谈</a>
-</h2>
-<p>疑似马航残件接受检测之前，马来西亚官员与法国调查人员在巴黎举行会议。法国图卢兹市调查人员将寻求确认，这些残片是否是来自MH370。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
-</h2>
-<p>《每日电讯报》刊登了中国教师教授英国学生的感受和评价：“无礼、懒惰、缺乏管教、被福利宠坏了”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
