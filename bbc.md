@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
+</h2>
+<p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
 </h2>
 <p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_heath_abuse_allegation" target="bbc-mirror">前首相希思涉虐童旧案 英警方处理方式被查</a>
 </h2>
 <p>英国警方监察机构将就与前首相希思有关的一起虐童指称被撤销展开调查。调查将了解警方当时为何没有针对这一虐童指称展开进一步调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_vd_hiroshima_tram" target="bbc-mirror">视频：广岛原子弹爆炸后幸存的有轨电车</a>
-</h2>
-<p>为纪念广岛受到美国原子弹攻击70周年，一辆在原子弹爆炸中幸存的有轨电车被修复。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
