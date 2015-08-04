@@ -93,7 +93,7 @@
 </h2>
 <p>英国媒体继续关注中国教师在英“支教”引发争议，一名英国学校校长说英国的学习优于中国，但也有支持中国式学校教学方式的评论，说事实胜于雄辩。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_asean_china_us_scs" target="bbc-mirror">东盟外长会议：南海问题中国遭遇围攻</a>
 </h2>
