@@ -99,7 +99,7 @@
       
       </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150803/15142.html" target="rmjd-mirror">港媒爆令计划27情人5私生子 </a>
 </h2>
@@ -236,7 +236,7 @@
       
       </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150801/15140.html" target="rmjd-mirror">胡德平：胡耀邦30年前准确预判就业难题 </a>
 </h2>

@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_uk_resort_investment" target="bbc-mirror">中国企业投资2.5亿英镑开发英国度假村</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hkreview_internet" target="bbc-mirror">香港观察：互联网大潮 当心被淘汰</a>
 </h2>
