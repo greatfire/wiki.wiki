@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+<li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
     <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
     <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
     </ul>
