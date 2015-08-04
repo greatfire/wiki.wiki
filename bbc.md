@@ -39,7 +39,7 @@
 </h2>
 <p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
 </h2>
