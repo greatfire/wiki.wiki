@@ -335,7 +335,7 @@
       
       </p>
 <p>
-	<small> ============== 6天前</small>
+	<small> ============== 7天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150728/15139.html" target="rmjd-mirror">楼忠福的红与黑 </a>
 </h2>

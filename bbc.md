@@ -45,7 +45,7 @@
 </h2>
 <p>国际特赦说，巴西军警应对过去5年里死于里约热内卢的1500多人承担负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_calais_intrusions" target="bbc-mirror">加莱港移民危机：一宿闯关达1700起</a>
 </h2>

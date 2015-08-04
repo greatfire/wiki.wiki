@@ -32,13 +32,13 @@
 </h2>
 <p>在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚驳回了一项要求封查网络色情的申请。（中文网欢迎读者试译本文。）摘要：在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚拒绝了一项来自反色情活动家要求封查网络色情的申请，印度政府的此次行动依据的就是该活动家提供的一份名单。批评者担忧对色情网站的封锁仅仅是印度政府加强互联网监管、干涉言论自由的开端。NEW DELHI — Without warning or explanation, the Indian government thi...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150804/cc04cranes/" target="nyt-mirror">荷兰城市发生起重机翻覆事故（英文）</a>
 </h2>
 <p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
 </h2>
