@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_asean_china_us_scs" target="bbc-mirror">东盟外长会议：南海问题中国遭遇围攻</a>
+</h2>
+<p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
 <p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_students_charge_conspiracy" target="bbc-mirror">冒名参加美大学考试作弊第三名中国留学生认罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_japan_china_mitsubishi" target="bbc-mirror">日本三菱同部分中国受害劳工达成和解</a>
 </h2>
 <p>代表“二战中国劳工联合会三菱劳工分会”的北京市方圆律师事务所律师康健在接受BBC中文网采访时说，她所代表的受害者团体并不同意三菱的和解条款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_pic_distant_beauty" target="bbc-mirror">图辑：旅游摄影大奖作品精选</a>
-</h2>
-<p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
