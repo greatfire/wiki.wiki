@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_malaysia_najib_funds_reax" target="bbc-mirror">马来西亚总理账户内资金为“捐款” 引起网民质疑</a>
+</h2>
+<p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_yunnan_shenpeiping_corruption" target="bbc-mirror">云南省副省长沈培平受审 被指受贿1600余万</a>
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在津巴布韦“狮王”塞西尔被美国一名牙医非法猎杀并引发公愤之后，美国达美航空公司宣布禁止将野生动物的纪念品作为货物运输。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150803_fooc_2022_bijing_winter_olympics" target="bbc-mirror">记者来鸿：北京的奥运精神是这样的？</a>
 </h2>
 <p>三辆神秘的黑色轿车紧随其后，盯着我们的一举一动……去张家口的滑雪度假村报道受到如此礼遇，冬奥会也是敏感话题？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_viewpoint_china_military" target="bbc-mirror">观点：从解放军建军周年看两岸军力消长</a>
-</h2>
-<p>台湾尖端科技军事杂志社长毕中和撰文，分析中国大陆与台湾在过去一年之军力变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
