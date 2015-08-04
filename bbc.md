@@ -117,7 +117,7 @@
 </h2>
 <p>澳大利亚宣布未来20年斥资890亿澳元打造新海军，即为民意，也为增强美日澳联盟实力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
 </h2>
