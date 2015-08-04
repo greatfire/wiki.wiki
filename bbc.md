@@ -21,7 +21,7 @@
 </h2>
 <p>中国对单身女性冷冻自身卵子的禁令早已有之，但在41岁著名演员、导演徐静蕾上个月公开说，自己2013年曾在美国冷冻卵子后，该话题受到广泛关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
 </h2>
