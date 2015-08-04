@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
+</h2>
+<p>英国媒体继续关注中国教师在英“支教”引发争议，一名英国学校校长说英国的学习优于中国，但也有支持中国式学校教学方式的评论，说事实胜于雄辩。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
 <p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在津巴布韦“狮王”塞西尔被美国一名牙医非法猎杀并引发公愤之后，美国达美航空公司宣布禁止将野生动物的纪念品作为货物运输。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150803_pic_distant_beauty" target="bbc-mirror">图辑：旅游摄影大奖作品精选</a>
 </h2>
 <p>正在伦敦展出的旅游摄影优秀图片，用镜头带人们去看世界上最遥远的人和事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_student_dialogue" target="bbc-mirror">台湾反课纲学生与教长公开对话破裂</a>
-</h2>
-<p>对学生们提出课纲撤回及吴思华道歉下台的要求，吴思华仍未响应寸步不让。在这场两个多小时的对话中数名学生陆续愤怒提前离席，在结束时有学生指责他是＂无耻部长＂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
