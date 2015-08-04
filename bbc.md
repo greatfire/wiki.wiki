@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hkreview_internet" target="bbc-mirror">香港观察：互联网大潮 当心被淘汰</a>
+</h2>
+<p>互联网年代，也造就了手机、计算机、软件、配件等行业，生产商赚个盘满砵满。可是，激流之下，可以是暗涌。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_taiwan_student_dialogue" target="bbc-mirror">台湾反课纲学生与教长公开对话破裂</a>
 </h2>
 <p>对学生们提出课纲撤回及吴思华道歉下台的要求，吴思华仍未响应寸步不让。在这场两个多小时的对话中数名学生陆续愤怒提前离席，在结束时有学生指责他是＂无耻部长＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_ronaldo_mendes_wedding_gift" target="bbc-mirror">罗纳尔多送小岛给经纪人作结婚礼物</a>
-</h2>
-<p>根据媒体报道，足球明星，效力西班牙皇家马德里俱乐部的前锋罗纳尔多把一个希腊的小岛送给自己的经纪人门德斯作为结婚礼物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
