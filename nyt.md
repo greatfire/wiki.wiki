@@ -44,7 +44,7 @@
 </h2>
 <p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>小冰是微软开发的聊天机器人。通过深度学习人类语言，小冰获得了某种“人格”和“智能”，能与真人交流，还会用表情符。它已成为无数青年男女消沉寂寞时的倾诉对象。                Gilles Sabrie for The New York Times                26岁的张然（音）在北京与小冰聊天。中国有数百万年轻人使用该智能手机程序。                                    Gilles Sabrie for The New York Times                    微软在中国推出的聊天机器人小冰在中国的网络中挖掘人类...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
