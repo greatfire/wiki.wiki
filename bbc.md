@@ -45,13 +45,13 @@
 </h2>
 <p>澳大利亚特技摩托车手罗比·麦迪逊在接受BBC采访时说，驾驶摩托车冲浪有极大的乐趣，完成了看上去不可完成的动作，实现了超出预期的成果。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hongkong_taiwan_sandwich" target="bbc-mirror">港府怀疑台湾知名三明治生产时受到污染</a>
 </h2>
 <p>香港政府说，由于怀疑受到污染，导致食用者中毒，因此禁止台湾知名的食品商--洪瑞珍生产的三明治进口，</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_arctic_russia_un" target="bbc-mirror">俄向联合国递交申请 要求扩大北极边界</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>互联网年代，也造就了手机、计算机、软件、配件等行业，生产商赚个盘满砵满。可是，激流之下，可以是暗涌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
 </h2>
