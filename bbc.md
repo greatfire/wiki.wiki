@@ -57,7 +57,7 @@
 </h2>
 <p>为纪念广岛受到美国原子弹攻击70周年，一辆在原子弹爆炸中幸存的有轨电车被修复。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150803_japan_china_mitsubishi" target="bbc-mirror">日本三菱同部分中国受害劳工达成和解</a>
 </h2>
