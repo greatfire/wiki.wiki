@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_chinese_women_frozen_eggs" target="bbc-mirror">中国禁止女性冷冻卵子引发网络热议</a>
+</h2>
+<p>中国对单身女性冷冻自身卵子的禁令早已有之，但在41岁著名演员、导演徐静蕾上个月公开说，自己2013年曾在美国冷冻卵子后，该话题受到广泛关注。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
 </h2>
 <p>一些热心的听众注意到，北京冬奥会的歌曲与迪斯尼音乐片《冰雪奇缘》的主题曲“随它吧”非常相似。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
 </h2>
 <p>在津巴布韦“狮王”塞西尔被美国一名牙医非法猎杀并引发公愤之后，美国达美航空公司宣布禁止将野生动物的纪念品作为货物运输。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150804_petrochina_lawsuit_america" target="bbc-mirror">因股票下跌起诉中石油  美国投资者败诉</a>
-</h2>
-<p>法官认为，原告并没有充分证据证明中石油在其公司监管或内审财报上造假。也没有明显证据证明被告个人知道或故意忽略中石油内部发生的腐败情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
