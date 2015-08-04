@@ -45,7 +45,7 @@
 </h2>
 <p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_heath_investigation" target="bbc-mirror">前首相希斯被指性侵男童 英国警方开展调查</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
 </h2>
