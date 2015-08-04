@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
+</h2>
+<p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
 </h2>
 <p>近距离一对一接触全世界最重要、最有权的人之一，该是怎样一种感觉？奥巴马去非洲前接受专访，记者深入白宫……</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>指控称， 2000年-2012年，沈培平利用担任中共腾冲县委书记、思茅市长等职务便利，为云南多家企业提供帮助，并非法收受这些公司给予的财务共计折合人民币1615余万。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_delta_bans_big-game_trophies" target="bbc-mirror">美国达美航空宣布禁运野生动物纪念品</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150803_press_review" target="bbc-mirror">英媒：中国教师赴英“支教”引发文化震荡</a>
 </h2>
 <p>《每日电讯报》刊登了中国教师教授英国学生的感受和评价：“无礼、懒惰、缺乏管教、被福利宠坏了”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150803_coc_china_enterprise_policy" target="bbc-mirror">大家谈中国：“当头炮”如何才能一炮打响</a>
-</h2>
-<p>今年两会上，人大代表杭州娃哈哈集团有限公司董事长宗庆后透露，企业对审批制度的松绑感受并不明显。这只是掀开了民企审批难的冰山一角。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
