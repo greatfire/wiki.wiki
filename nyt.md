@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150804/cc04heath/" target="nyt-mirror">英国前首相希斯被指性侵儿童（英文）</a>
+</h2>
+<p>据一名退休警员揭发，上世纪90年代一宗儿童性侵案的疑犯，指认希斯亦涉及侵犯儿童，并威胁向公众揭发，警方最终没有起诉这名疑犯。（中文网欢迎读者试译本文。）摘要：英国警方独立监察机构周一宣布，他们正在对已故英国前首相爱德华·希斯可能涉及娈童案进行调查。据一名退休警员揭发，上世纪90年代一宗性侵儿童案的疑犯，指认希斯亦涉及侵犯儿童，并威胁向公众揭发，警方最终没有起诉这名疑犯。英国警方5月表示，目前已收到至少261起针对公众人物涉及侵犯儿童的指控，其中包括76名政治家，以及多名神职人员及娱乐界人士。LONDON — Britain’s independent police watchdog agenc...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150804/cc0404india/" target="nyt-mirror">印度政府屏蔽数百家色情网站（英文）</a>
 </h2>
 <p>在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚驳回了一项要求封查网络色情的申请。（中文网欢迎读者试译本文。）摘要：在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚拒绝了一项来自反色情活动家要求封查网络色情的申请，印度政府的此次行动依据的就是该活动家提供的一份名单。批评者担忧对色情网站的封锁仅仅是印度政府加强互联网监管、干涉言论自由的开端。NEW DELHI — Without warning or explanation, the Indian government thi...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150804/cc04cranes/" target="nyt-mirror">荷兰城市发生起重机翻覆事故（英文）</a>
 </h2>
 <p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>伊朗首都德黑兰的大街小巷里正涌现出越来越多的“山寨”美国快餐，“马当劳”(Mash Donald’s)就是其中最典型的一例。（中文网欢迎读者试译本文。）                Newsha Tavakolian for The New York Times                在德黑兰的“马当劳”，除了食物本身之外，几乎一切都是麦当劳的翻版。                摘要：伊朗首都德黑兰的大街小巷里正涌现出越来越多的“山寨”美国快餐，“马当劳”(Mash Donald’s)就是其中最典型的一例。随着伊核协议达成，对伊朗的经济制裁将逐步放开，但麦当劳等美国大型快餐连锁企业...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d2qpqq35l60wq5.cloudfront.net/world/20150802/cc02sanctions/" target="nyt-mirror">欧洲期待伊朗开放市场（英文）</a>
-</h2>
-<p>伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛一座等待开发的宝藏。（中文网欢迎读者试译本文。）摘要：伊朗核协议墨迹未干，欧洲各国政府和公司已经跃跃欲试，迫切地希望与伊朗重建贸易关系。在欧洲人的眼中，伊朗仿佛是一座等待开发的宝藏。PARIS — Before the ink was even dry on the Iran nuclear deal, European leaders and executives were heading to the airport to restart trade with an Iranian m...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
