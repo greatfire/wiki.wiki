@@ -123,7 +123,7 @@
 </h2>
 <p>近距离一对一接触全世界最重要、最有权的人之一，该是怎样一种感觉？奥巴马去非洲前接受专访，记者深入白宫……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_malaysia_najib_funds_reax" target="bbc-mirror">马来西亚总理账户内资金为“捐款” 引起网民质疑</a>
 </h2>
