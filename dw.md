@@ -57,7 +57,7 @@ rechts
 <a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8F%8D%E8%AF%BE%E7%BA%B2-%E6%96%B0%E7%89%88%E5%A4%AA%E9%98%B3%E8%8A%B1%E8%BF%90%E5%8A%A8/a-18620775">学生抗争</a>。学生从上周五起占领教育部前广场，要求撤回新课纲，并建立审定课纲的公众参与程序。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G963?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市的黑色记忆</a>
 </h2>
@@ -151,7 +151,7 @@ rechts
 “机会招窃贼”，是一句德国谚语。事实一再表明，机会不仅招窃贼，也招杀手、强奸犯和施暴者。他们之成为作案人，是因为，一种为犯罪目的提供借口的“宗教”为其罪行撑腰。因此，伊斯兰国不仅是一种军事上的挑战，而且也是一种意识形态上的挑战。也因此，逊尼派神学家们应该站出来。他们的使命是，揭开伊斯兰国的“无真主”本质。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《躲藏》</a>
 </h2>
@@ -742,7 +742,7 @@ PMI50点以上显示制造业增长，50点以下显示经济萎缩。</p>
 有分析认为，从中共政治局年中会议风向来看，"中央战略中心仍在经济建设，下半年稳增长政策不会退出，只不过重点有所调整：从货币到财政，从全局宽松到定向宽松，从加水到加面"。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8e6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际田联大批运动员"异常"血检报告遭泄露</a>
 </h2>
