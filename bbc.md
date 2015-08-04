@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_arctic_russia_un" target="bbc-mirror">俄向联合国递交申请 要求扩大北极边界</a>
+</h2>
+<p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
 </h2>
 <p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_syrian_plane_crash" target="bbc-mirror">叙利亚战机在市场坠毁导致几十人伤亡</a>
 </h2>
 <p>活动人士说，叙利亚政府的一架战机在伊德利卜省的埃里哈市的一个市场坠毁，导致至少23人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_heath_abuse_allegation" target="bbc-mirror">前首相希思涉虐童旧案 英警方处理方式被查</a>
-</h2>
-<p>英国警方监察机构将就与前首相希思有关的一起虐童指称被撤销展开调查。调查将了解警方当时为何没有针对这一虐童指称展开进一步调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
