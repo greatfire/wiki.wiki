@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
+</h2>
+<p>澳大利亚特技摩托车手罗比·麦迪逊在接受BBC采访时说，驾驶摩托车冲浪有极大的乐趣，完成了看上去不可完成的动作，实现了超出预期的成果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hongkong_taiwan_sandwich" target="bbc-mirror">港府怀疑台湾知名三明治生产时受到污染</a>
+</h2>
+<p>香港政府说，由于怀疑受到污染，导致食用者中毒，因此禁止台湾知名的食品商--洪瑞珍生产的三明治进口，</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_arctic_russia_un" target="bbc-mirror">俄向联合国递交申请 要求扩大北极边界</a>
 </h2>
 <p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
 </h2>
 <p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_heath_investigation" target="bbc-mirror">前首相希斯被指性侵男童 英国警方开展调查</a>
+</h2>
+<p>英国伦敦大都会警察厅向BBC证实，已经正式针对已故前保守党首相爱德华·希斯性虐男童指称立案展开调查。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -51,7 +69,7 @@
 </h2>
 <p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
@@ -87,7 +105,7 @@
 </h2>
 <p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_students_charge_conspiracy" target="bbc-mirror">冒名参加美大学考试作弊第三名中国留学生认罪</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_us_obama_clean_power_plan" target="bbc-mirror">奥巴马出台清洁能源计划</a>
 </h2>
 <p>美国总统奥巴马出台了他所称的有史以来抗击气候变化的最重要的一步 --- 清洁能源计划。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150803_world_brazil_killings" target="bbc-mirror">国际特赦指责巴西警察“草菅人命”</a>
-</h2>
-<p>国际特赦说，巴西军警应对过去5年里死于里约热内卢的1500多人承担负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150803_uk_calais_intrusions" target="bbc-mirror">加莱港移民危机：一宿闯关达1700起</a>
-</h2>
-<p>法国警察联合会表示，非法移民在英法隧道货运码头一宿的闯关行动就多达1700起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150803_uk_vitamin_d" target="bbc-mirror">英国缺少阳光 专家敦促国民服维生素D</a>
-</h2>
-<p>英国科学咨询委员会的营养指南草案建议，从1岁开始，英国人每天服用10微克维生素D片剂，以确保摄入足够营养。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
