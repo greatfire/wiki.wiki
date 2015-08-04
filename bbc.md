@@ -81,7 +81,7 @@
 </h2>
 <p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hkreview_internet" target="bbc-mirror">香港观察：互联网大潮 当心被淘汰</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>澳大利亚宣布未来20年斥资890亿澳元打造新海军，即为民意，也为增强美日澳联盟实力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>十五名中国留学生在美国因涉嫌冒用他人身分参加包括语言检定、入学测验等考试遭到起诉，已有三名被告认罪，将可能面临罚款、坐牢、遣返的判决。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_yunnan_shenpeiping_corruption" target="bbc-mirror">云南省副省长沈培平受审 被指受贿1600余万</a>
 </h2>
