@@ -44,7 +44,7 @@
 </h2>
 <p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
 </h2>
