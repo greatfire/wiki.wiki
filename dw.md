@@ -462,7 +462,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G8vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国不愿在东盟会议讨论南海争端</a>
 </h2>
