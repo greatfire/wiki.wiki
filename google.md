@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge138.com/"
+                <!-- <td><a href="http://google.cytbj.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
     <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
     </ul>
