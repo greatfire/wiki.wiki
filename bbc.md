@@ -63,7 +63,7 @@
 </h2>
 <p>被整肃高官令计划的弟弟令完成逃到美国申请美国政治庇护令中共紧张，因为令完成携带了大量机密出逃。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_tortoises" target="bbc-mirror">广州查获数百只马达加斯加辐纹陆龟</a>
 </h2>
