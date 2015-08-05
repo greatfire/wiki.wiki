@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d2fattgbt7xrj3.cloudfront.net/china/20150806/c06shaolin/" target="nyt-mirror">财、色、权力：少林CEO面前的魔障</a>
+</h2>
+<p>检举人揭发少林寺方丈释永信玩弄女人、挪用公款、生活奢靡，玷染了清静禅林。把少林寺打造成商业帝国的释永信从不回应指控。少林寺的生意似乎因流言蜚语而越发红火。                Adam Dean for The New York Times                数千名学生在一家私立学校学习武术。在登封少林寺附近那条主路的边上，有成排的这种私立学校。招生广告上说，训练这些学生的是来自少林寺的大师。                                    Adam Dean for The New York Times                    在少林...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d1rq59g1fkd7a.cloudfront.net/business/20150805/c05db-wang/" target="nyt-mirror">华裔金融家看好中国公司赴澳洲上市</a>
 </h2>
 <p>尽管只有两家公司在他位于悉尼的证交所上市，但王人庆仍然对亚太证券交易所的未来充满信心。他认为中国股市在低迷中仍有商机，希望吸引中国公司赴澳洲上市。                David Maurice Smith for The New York Times                AIMS宝泽金融集团董事长王人庆认为，相对于中国股市的波动，亚太证券交易所可能会让普通投资者感到振奋。                位于悉尼的亚太证券交易所(Asia Pacific Stock Exchange)只有两家上市公司，并且需要依靠其在澳大利亚最大的竞争对手来进行交易的清算和结算。但这并未削...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150804/cc04cranes/" target="nyt-mirror">荷兰城市发生起重机翻覆事故（英文）</a>
 </h2>
 <p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d2x19uplt8kuw6.cloudfront.net/china/20150804/c04defector/" target="nyt-mirror">令计划之弟潜逃美国，或寻求政治庇护</a>
-</h2>
-<p>中国正向美国施压，要求遣返令完成，奥巴马政府至今未予同意。鉴于他可能掌握中国高层机密，如果令完成申请政治庇护，将是美国情报机构的巨大收获。                Max Whittaker for The New York Times                令完成在加州内华达山脉山脚下的房产，价值250万美元。                加州卢米斯——中国正在要求奥巴马政府遣返一名逃往美国的有政治背景的中国富商。熟悉这一案件的几位美国官员表示，如果他寻求政治庇护，将可能成为中国人民共和国历史上最具破坏力的叛逃者。商人令完成出逃事件，加剧了本就紧张的中美关系。习近平主席将于今...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
