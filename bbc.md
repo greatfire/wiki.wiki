@@ -45,7 +45,7 @@
 </h2>
 <p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150805_uk_magna_carta" target="bbc-mirror">再读《大宪章》：对中国法制的意义</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
 </h2>

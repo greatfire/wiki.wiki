@@ -90,7 +90,7 @@
 </h2>
 <p>//@秋日往事: 你这是要把包子放火上煎啊<br><br>RE: 【提议编纂《近平字典》！】《康熙字典》漫无标准，缺失个性，且疏漏和错误太多，更重要的是，“康熙”有国贼周永康和薄熙来合体之嫌，早已不适合作为工具书。习主席单单2015年，就带火了至少10个新热词，譬如:厕所革命、政治规矩等。刘信达提议相关部门着手编纂《近平字典》，让真正的权威流行起来！<br><img src="http://ww2.sinaimg.cn/large/005x6Hz9jw1euqsneewfgj30ci0gowfw.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3872430231222561" target="freeweibo-mirror">【浙江金华两“清贫牧师”被查：敛财数百万】包国华及其妻邢文香…</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>SPAM 自然保护区在国家最高意志和举国欢庆的需要面前，其实什么也不是。林业局乃至环保部又能有什么力量阻挡这股潮流？<br><br>RE: #随记# 为了一场盛事，北京，或者中国会失去什么 （文凡虫Ecobserver）<br><img src="http://ww4.sinaimg.cn/large/6142e05cgw1euqnlwc94yj20c8cefnpe.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3872389525995846" target="freeweibo-mirror">//@富敏荣律师: //@王祖哲:就是啊，搞什么意识形态？毛…</a>
 </h2>
