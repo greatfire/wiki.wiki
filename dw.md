@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GABj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德总检察长被下课  "叛国案"再掀高潮</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）昨日（8月4日），德国司法部长马斯（Heiko Maas）突然宣布了联邦总检察长朗格（Harald Range）将被安排退休的消息。但是各政党对"叛国案"的关注并未就此停止，有政客发出应采取下一步措施的呼声。绿党要求，应立即对两名记者涉嫌犯有"叛国罪"调查的始末作出澄清。</p>
+<p>
+绿党议会党团主席格林-埃卡特（Katrin Göring-Eckardt）要求联邦议会法律事务委员会召开特别会议，接受《帕绍新报》（Passauer Neuen Presse）采访时她表示："我希望联盟党（基民盟CDU和基社盟CSU）和社民党（SPD）不要选择逃避。"</p>
+<p>
+司法部长马斯本周二晚间宣布了让朗格退休的安排。马斯表示，他已经失去了对朗格的信任。就在同一天的早上，朗格发出谴责，认为马斯对网站"网络政治" （Netzpolitik.org）的两名记者涉嫌犯"叛国罪"的调查施加政治影响。他还指出，自己受到指示，要立即停止外部专家对此事的鉴定，并且撤回这项委托。他遵守了这些指令。</p>
+<p>
+根据朗格的说法，有一名外部专家认定，4月15日发表的文件的内容确实涉及了国家机密。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18628751/18620418" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18620418_404,00.jpg" alt="Deutschland Generalbundesanwalt Harald Range" title="朗格昨日早上称自己收到指令后叫停了外部专家的鉴定。"></a>
+<p>朗格昨日早上称自己收到指令后叫停了外部专家的鉴定。</p>
+</div>
+<p>苦涩的胜利</p>
+<p>
+德国司法部长解职朗格的决定引发了舆论热议。《纽伦堡新闻》（Nürnberger Nachrichten ）指出："司法部长马斯在这个事件上绊了一跤。最终的结果可能是捍卫新闻自由的一个胜利。但是成功的味道相当苦涩，因为宪法确保的司法独立遭到了侵犯。"</p>
+<p>
+《明镜在线》发表的一篇评论指出："很可能朗格已经预感到，自己会在这场丑陋游戏中扮演着'背黑锅'的角色。周二一早他决定破釜沉舟，留下悲壮的背影而不是恭敬谦卑的姿态，在面对马斯严厉指控的时刻，他用一个戏剧性的方式向司法部长回击。朗格说，调查受到了'不可容忍的政治干涉'，这好像是他邀请对方颁发下台令一样。……话已说出，马斯也没有什么其他的选择，讲影响，搞原则。朗格必须离开，接替者很快就会找到，不过那些令人不快的回忆却不会就此消失。"</p>
+<p>
+德国司法部也招致了众多政党的批评。基社盟司法专家乌尔（Hans-Peter Uhl）接受媒体采访时表示，他觉得司法部突然宣布这个决定十分蹊跷："我觉得这个处理方式过重，所以我认为这是个错误的决定。"</p>
+<p>
+自民党议会党团副主席库比基（Wolfgang Kubicki）也发出了批评的声音："在调查的过程中总检察长被解职，这在联邦德国历史上是首次。……如果司法部长认为这一步能够移开别人的目光，掩盖自己的失责，这完全是个错误的想法。"</p>
+<p>
+德国基民盟副主席施托波尔（Thomas Strobl）却赞同司法部长的决定："这一场总检察长和司法部之间的争论不能在这样进行下去了。现在应该是这场关于'安全政策的荒谬闹剧'应该结束了。"</p>
+<p>
+基民盟议会党团副主席博斯巴赫（Wolfgang Bosbach）表示可以理解马斯的这一举动。不过司法部长叫停一项正在进行的鉴定工作确实有欠妥当。</p>
+<p>
+在野党绿党认为在这起"叛国案"中，朗格是替人"背黑锅"。绿党网络政策发言人冯·诺茨（Konstantin von Notz）认为，司法部、宪法保护委员会主席马森（ Hans-Georg Maaßen）以及联邦司法部长马斯（Heiko Maas ）都负有责任。这些人必须要作出公开的澄清。</p>
+<p>
+今年四月，"网络政治" 曾公布一些文件，称德国联邦宪法保护局计划加强监控互联网。该博客的两名创办人迈斯特（Andre Meister）和贝克达尔（Markus Beckedahl）因此受到联邦宪法保护局的叛国罪指控。朗格启动了对这两人的调查，并且委托外部专家对文件作出鉴定。朗格因此受到批评，
+<a href="http://dw.com/zh/%E5%8F%9B%E5%9B%BD%E6%A1%88%E4%BA%8B%E4%BB%B6%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5/a-18625974">反对者认为调查破坏了新闻自由</a>。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GAAA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国前第一夫人访朝  望增进对话</a>
 </h2>
 <p>
@@ -754,37 +796,6 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 <img width="700" height="394" border="0" src="http://dw.com/image/0,,18430219_401,00.jpg" alt="China 8 Ausstellung Zeng Fanzhi" title="油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出"></a>
 <p>油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出</p>
 </div> 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8zg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《迹象》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）白墙犹如展开的白纸，用瓷烧制的墨迹凌空而下，流淌在墙面。这就是刘建华的大型作品《迹象》。</p>
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18624160/18609642" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18609642_404,00.jpg" alt="Liu Jianhua im NRW China 8 Ausstellung Düsseldorf" title="刘建华与作品《白纸》"></a>
-<p>刘建华与作品《白纸》</p>
-</div>
-<p>说到这个创作，这位艺术家表示，放大后的墨滴印迹犹如人的心灵思考痕迹，当人们踏入这个安静的空间中，人在现实中太多的心理冲撞会在此凝固。他说，作品希望以此来让观者思考在现实中矛盾的对立，以及现实与幻想之间的困惑。 根据台湾"自由时报"报道，《迹象》运用了中国自唐代确立的传统美学概念屋漏痕的表达形式，呈现书法美学。这件作品获得了新加坡美术馆年度奖项。</p>
-<p>
-除了"迹象"之外，"中国8"艺术展还展出了刘建华的《方》、《白纸》和《无题2012》。2004年起，刘建华任中国上海大学美术学院雕塑系教授。其作品在世界各地重要美术馆及机构展出，包括加拿大温哥华美术馆、挪威卑尔根科德美术馆、新加坡美术馆等等。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18624160/18624014" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18624014_401,00.jpg" alt="China Werke von Liu Jianhua" title="《彩塑系列-嬉戏》"></a>
-<p>《彩塑系列-嬉戏》</p>
-</div>
-<p>他的代表作之一是《彩塑系列-嬉戏》。根据"人民网"的报道，这个系列充满东方风情，以景德镇瓷所做的这些作品是将传统陶瓷引入当代艺术的范例。</p>
-<p>
-这位艺术家曾和时尚品牌Dior进行过多次的合作，为该品牌设计过手袋。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
