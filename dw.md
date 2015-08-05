@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GA6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚：飞机残骸来历本周将有定论</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）由多国航空技术专家和科学家组成的鉴定小组，周三（8月5日）起在位于图卢兹的法国国防采办局（DGA）对上周在法属印度洋岛屿留尼汪发现的疑似飞机机翼碎片进行检验，以期待能确认或排除碎片来自马航失联客机MH370的可能，从而向解开这一航空史上最大的谜团之一走进一步。</p>
+<p>
+马航客机MH370去年3月8日从吉隆坡计划飞往北京，途中失踪，机上239人下落不明，长达数月的持续追踪搜寻工作没能带来任何确切线索。机上乘客半数以上来自中国。中国、马来西亚、澳大利亚等十几个国家共同参与事件调查。</p>
+<p>
+<b>疑团或即将解开</b></p>
+<p>
+上周在罗尼汪岛上发现的疑似飞机机翼碎片，让各界对解开MH370失踪之谜重新获得希望。澳大利亚航空安全局的一位专家向德新社证实，罗尼汪岛上发现的机翼碎片来自波音777型号飞机，而目前有记录的在该地区失踪的该型号的客机，只有马航MH370。法新社5日援引法国方面参与飞机碎片检验的一位专家报道说，当天下午，国际专家鉴定小组将在图卢兹打开机翼碎片，对组件内部的型号以及标识等信息进行检验。</p>
+<p>
+澳大利亚副总理周三表示，本周之内就能确认飞机残骸的来历。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%95%99%E5%B0%BC%E6%B1%AA%E5%B2%9B%E4%B8%8A%E7%9A%84%E6%9C%BA%E7%BF%BC%E6%AE%8B%E9%AA%B8%E8%A2%AB%E8%AF%81%E5%AE%9E%E6%9D%A5%E8%87%AA%E6%B3%A2%E9%9F%B3777/a-18622523" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">留尼汪岛上的机翼残骸被证实来自波音777</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三在印度洋法属留尼汪岛上发现的飞机残骸被确认来自一架波音777。而目前全球仅有一架波音777失联，即马航MH370。 (02.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%B1%9E%E5%B2%9B%E5%B1%BF%E6%83%8A%E7%8E%B0%E7%96%91%E4%BC%BC%E9%A9%AC%E8%88%AA370%E6%9C%BA%E4%BD%93%E7%A2%8E%E7%89%87/a-18617109" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法属岛屿惊现疑似马航370机体碎片</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>马来西亚航空公司的波音777飞机失踪已经超过16个月之久。如今，在印度洋上的法属留尼汪岛发现的残骸引发了新一轮猜测。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2014%E5%B9%B4%E5%9D%90%E9%A3%9E%E6%9C%BA%E7%A9%B6%E7%AB%9F%E5%A4%9A%E5%8D%B1%E9%99%A9/a-18336971" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2014年，坐飞机究竟多危险？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>你能想象吗？2014年其实是民用航空史上最为安全的一年。不过，失事场面总是会引起人们更多关注。本周二 “德国之翼”班机坠落是多年以来欧洲最为严重的一次空难。 (24.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+法国民航安全调查分析局（BEA）前任局长特罗阿德克（Jean-Paul Troadec）指出，图卢兹的检验工作要弄清两件事：飞机碎片是否来自MH370；如果是，能否通过对碎片的检验推断出飞机坠毁前最后一刻发生了什么。</p>
+<p>
+特罗阿德克和法国国防采办局前任负责人巴斯卡利（Pierre Bascary）都指出，每架民航客机的喷漆方式、机身上的标识字样和信息，比如"不要踩踏此处"的安全提示等，都各不相同。机身组件上也有航空公司的标号或其他代码，可以确定飞机的来历。特罗阿德克还补充说，鉴定小组的专家们还会通过找到的飞机碎片检验机身是否发生起火或爆炸。</p>
+<p>
+鉴定小组也包括海洋生物学方面的科学家。悉尼澳洲博物馆的海洋生物专家阿扬（Shane Ahyong）博士指出，由于找到的飞机残骸是被冲到岸上，所以通过检测碎片上的微生物质，可以确定碎片来自暖水海域还是冷水海域，从而进一步确定飞机最后可能坠毁的领域。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18628442/18222284" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18222284_401,00.jpg" alt="Protest von Angehörigen der Passagiere Flug MH370 in Peking 29.01.2015" title="MH370中国乘客亲属年初在北京抗议"></a>
+<p>MH370中国乘客亲属年初在北京抗议</p>
+</div> <p>
+<b>任何一丝线索都对家属意义重大</b></p>
+<p>
+8月4日，留尼汪岛居民发现了更多疑似飞机机体碎片，包括形似飞机舷窗框架残片。这些残片也将陆续被送到图卢兹检验。</p>
+<p>
+不过特罗阿德克也提醒人们不要期望过高，他指出对碎片来历的鉴定并不意味着能最终解答飞机失踪源于何故这一关键问题。</p>
+<p>
+为马航MH370乘客家属进行心理辅导的心理学家戴米亚尼（Carole Damiani）则表示，任何一点明确的信息，都可以帮助失踪人员的亲友面对和接受悲剧发生的事实。</p>
+<p>
+本周，约10名马航失联客机中国乘客亲属在马航公司驻京办公室前表示抗议。41岁的江（音）女士表示，马航公司没有给乘客家属提供足够的支持。江女士的母亲是MH370机上乘客之一。中国乘客家属提出的要求之一，是马航公司允许家属观看失联客机起飞当日在吉隆坡机场的监控摄像视频。家属期待通过视频能找到接近真相的线索。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GA5K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国力主将南海争议置于东盟地区论坛外长会议中心</a>
 </h2>
 <p>
@@ -765,54 +841,6 @@ rechts
 刘振民表示，热线是相当有用的机制，但迄今尚未有关热线的准则。他指出，运作需要规则，所以中国正要求一个联合工作小组制定相关准则。</p>
 <p>
 除了10个东盟国家外，此次应邀参与东盟外长会议的还包括中国、日本、韩国、澳大利亚、美国、欧盟、俄罗斯和印度。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8sM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">萨达姆、海湾战争与新中东</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对萨达姆·侯赛因来说，它不仅让人气恼，而且简直就是一种挑衅：那小小的科威特埃米尔国竟提高采油量，让所有其它产油国为此受累。因为，科威特增投市场的每一桶石油都意味着油价受压，产油国开采的石油一下子身价大降。因此，必须结束这一状况，科威特必须停止其额外采油行为，而且必须是立即停止、不顾任何代价。不过，那个小小的科威特不愿这么做，仍继续采油。于是，伊拉克总统侯赛因决定给予这个南方小邻国一次教训。1990年8月2日，进攻令发出。转瞬间，那个埃米尔便成了被占领国。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622013" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622013_404,00.jpg" alt="Erster Irakkrieg 1991 " title="美国“威斯康辛号”航母16英寸火炮向伊拉克境内射击（1991年2月）"></a>
-<p>美国“威斯康辛号”航母16英寸火炮向伊拉克境内射击（1991年2月）</p>
-</div>
-<p>这位伊拉克独裁者所始料未及的是，他如此快速占领了科威特的军队也同样快速被迫离开科威特：短短数月内，时任美国总统乔治·布什就成功组成了国际志愿者联盟。联合国一再要求侯赛因，从科威特撤离其军队。然而，他对这一要求置之不理，从而挑起国际联军的“沙漠风暴”行动。1991年1月17日深夜，国际联军首次对巴格达实施空袭。历经5星期、十多万次空袭后，2月24日，地面部队进入伊拉克和科威特。国际部队未遭遇值得一提的抵抗：4天后，侯赛因的军队便俯首称臣。这位独裁者所称的“战役之母”开启12年后，他的统治宣告终结—2003年，美国军队第二次进入伊拉克。</p>
-<p>
-<strong>一次干净的战争？</strong></p>
-<p>
-回头来看，科威特战争似乎是中东史上的一个转折点。同时，即使不算是开启了现代战争方式的新一页，它也可被视为战争表演的新篇章。战争首次被“实时转播”：从数百公里之外的航母起飞的战机、巴格达被映照成墨绿的午夜天空、电脑屏幕上被圈定的、数秒钟后即有炸弹落于其上的那些攻击目标：所有这些，都证实了美国的绝对超级力量，而且也至少在最初阶段使美国最高级别军人—施瓦茨科普夫（Norman Schwarzkopf）将军的说法显得可信：美国是在实施几乎不会伤及百姓的“外科手术式攻击”。然而，很快，人们得到了完全不同的印象。一个此前几乎无人知晓的概念就在这场战争中不胫而走。该概念准确表述了那个据称是干净的高科技战争的肮脏面：“附带伤害（collateral damage）”。随着上一千年将尽时“无人机战争”问世，这一概念的意义更趋完善，最终却又因信誉全失而再度消失。据国际反死刑人权组织“<em>Reprieve</em>”（缓刑）2014年11月发表的一份报告，过去数年，死于美国无人机攻击的敌对武装分子和平民分别是41人和1147人。“多功能炸弹”绝对不像军方所宣称的那么聪明。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622024" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622024_404,00.jpg" alt="Irakkrieg 1991 Saddam Hussein" title="以虔诚示人的萨达姆·侯赛因（1991.3.12）"></a>
-<p>以虔诚示人的萨达姆·侯赛因（1991.3.12）</p>
-</div> <p>
-<strong>宗教极端化</strong></p>
-<p>
-科威特战火发生之时，中东还是另一个样子。意识形态风暴尚未席卷地区，多数阿拉伯人尚拒绝宗教蛊惑。当萨达姆·侯赛因试图将对国际联盟的抵抗导演成“信仰之战”时，对此深有体会。1991年1月，他发出呼吁：“所有阿拉伯人，所有有信仰的战士，加入圣战！”，“无论在哪里，都要打击邪恶、背叛和腐败的势力、打击其利益”。他的呼吁毫无作用。没有什么人愿意跟从这位自命的信仰战士。他通过向以色列发射“飞毛腿”导弹给战争抹上一道宗教色彩的企图也未能打动阿拉伯人。</p>
-<p>
-不过，后来数年实施的针对伊拉克的制裁却实现了萨达姆·侯赛因当年未能得逞的目标。制裁首先伤及了民众，使他们落入贫困、绝望，愿意在宗教信仰领域被极端化。生计无着、政坛腐败、起始于对伊朗战争（1980—1988）、经由科威特战争而加剧的环境破坏，都使得极端伊斯兰在伊拉克虽缓慢却稳稳地在社会上占据一席之地。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623706/18622020" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622020_404,00.jpg" alt="Irakkrieg Armut Kinder" title="战火加重儿童贫困"></a>
-<p>战火加重儿童贫困</p>
-</div> <p>
-政治上不公平、在国际间受到谴责的2003年的入侵更助长了这一极端伊斯兰化进程，并使伊拉克最终陷入乱局。</p>
-<p>
-其它地方也出现了严重的“附带损害”：沙特阿拉伯。沙特王国允许美国战机使用其部分机场，由那里出发对伊拉克发动攻击。“沙漠风暴行动”结束后，部分美军依旧驻扎在那里。1993年组成的恐怖组织“基地”武装分子对此恼羞成怒，宣布沙特王室为非法。抵抗运动迅速扩展，并也指向西方。刚在军事上削弱了世俗独裁者萨达姆·侯赛因的国际社会，不得不面对新对手：有宗教动机的恐怖分子。</p>
 
 </p>
 <p>
