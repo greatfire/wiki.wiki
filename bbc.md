@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_hiroshima_anniversary" target="bbc-mirror">视频：广岛原子弹爆炸70年幸存者见证</a>
+</h2>
+<p>视频：广岛原子弹爆炸70年幸存者见证</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
 <p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150805_press_lingwancheng" target="bbc-mirror">英媒：携机密逃美的令完成让中国紧张</a>
+</h2>
+<p>被整肃高官令计划的弟弟令完成逃到美国申请美国政治庇护令中共紧张，因为令完成携带了大量机密出逃。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150805_uk_magna_carta" target="bbc-mirror">再读《大宪章》：对中国法制的意义</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_chinese_women_frozen_eggs" target="bbc-mirror">中国禁止女性冷冻卵子引发网络热议</a>
 </h2>
 <p>中国对单身女性冷冻自身卵子的禁令早已有之，但在41岁著名演员、导演徐静蕾上个月公开说，自己2013年曾在美国冷冻卵子后，该话题受到广泛关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
-</h2>
-<p>一些热心的听众注意到，北京冬奥会的歌曲与迪斯尼音乐片《冰雪奇缘》的主题曲“随它吧”非常相似。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
-</h2>
-<p>澳大利亚特技摩托车手罗比·麦迪逊在接受BBC采访时说，驾驶摩托车冲浪有极大的乐趣，完成了看上去不可完成的动作，实现了超出预期的成果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
