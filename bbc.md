@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_kerry_south_china_sea" target="bbc-mirror">美国国务卿克里促请各国和平解决南海争议</a>
+</h2>
+<p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
 </h2>
 <p>美国权威财经杂志《福布斯》（Forbes）周二（8月4日）公布全球最高收入男演员榜单，功夫影星成龙排名第二。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_china_play_cancelled" target="bbc-mirror">中国剧团“未取得许可”取消在台演出</a>
 </h2>
 <p>台湾的台北艺术节主办单位发出通告，中国南京大学艺术硕士剧团因为“未顺利取得来台演出许可”取消原定的演出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hkreview_internet" target="bbc-mirror">香港观察：互联网大潮 当心被淘汰</a>
-</h2>
-<p>互联网年代，也造就了手机、计算机、软件、配件等行业，生产商赚个盘满砵满。可是，激流之下，可以是暗涌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
