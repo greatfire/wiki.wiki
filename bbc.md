@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_italy_china_money_laundering" target="bbc-mirror">意大利检察官控中银洗钱案明年3月开审</a>
+</h2>
+<p>意大利检察官周三表示，控告中国银行米兰分行，以及297人涉及45亿欧元的洗黑钱案件将于明年3月开审。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150805_london_tube_strike" target="bbc-mirror">伦敦地铁工人开始举行24小时大罢工</a>
 </h2>
 <p>英国首都伦敦地铁工人星期三（8月5日）傍晚开始举行一项为期24小时的大罢工，预计整个地铁系统将在当地时间晚上9点30分全面关闭。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>视频：广岛原子弹爆炸70年幸存者见证</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
 </h2>
 <p>美国权威财经杂志《福布斯》（Forbes）周二（8月4日）公布全球最高收入男演员榜单，功夫影星成龙排名第二。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
-</h2>
-<p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
