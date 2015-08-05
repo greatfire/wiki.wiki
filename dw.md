@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GA9X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国对令完成事件三缄其口</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国《纽约时报》周一报道，令计划最小胞弟令完成已经潜逃美国，并且在加州内华达山脉脚下的卢米斯（Loomis）拥有一处豪宅。胡锦涛掌权时期曾任中共中央办公厅主任的令计划不久前被开除党籍和公职，并移送司法机关处理。报道引述美国官员表示，若令完成寻求政治庇护，可能掌握许多重要政治信息的令完成或将成为中国史上"最具破坏力的叛逃者"。</p>
+<p>
+《纽约时报》指出，中国政府近几个月不断向奥巴马政府施压，要求遣返令完成。但几位不具名的美国官员均不愿透露令完成是否已经申请政治庇护。该报指出，中国外交部没有对令完成案件的采访请求作出回应。美国白宫、国务院和国土安全部发言人也拒绝置评。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18628615/18146268" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18146268_404,00.jpg" alt="Ling Jihua" title="胡锦涛亲信令计划不久前被开除党籍和公职"></a>
+<p>胡锦涛亲信令计划不久前被开除党籍和公职</p>
+</div> <p>
+在《纽约时报》发表有关令完成的报道后，曾有记者在美国白宫周一的记者会上要求发言人证实中国是否提出遣返令完成，但白宫发言人恩内斯特（Josh Earnest）称不清楚此事。在被问及令完成是否曾与美国政府接触时，恩内斯特表示他并未掌握有关此事的信息。</p>
+<p>
+美国媒体报道称，恩内斯特周二再次表示不能对相关案件的具体细节作出评论。恩内斯特只表示，美国官员一直要求中方提供"重要、清晰和令人信服"的证据，以便让美国执法部门进行调查、移送和起诉在逃者。任何有关美国阻碍其他国家反腐运动的指控"都站不住脚"。恩内斯特还指出，尽管美中之间存在摩擦，例如中国对知识产权保护不足以及在中方南中国海的争议活动， 美国仍希望与中国维持具建设性的合作关系。</p>
+<p>
+<b>"称令完成掌握情报纯属臆测"</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%A4%E5%AE%8C%E6%88%90%E6%9C%80%E5%85%B7%E7%A0%B4%E5%9D%8F%E5%8A%9B%E7%9A%84%E5%8F%9B%E9%80%83%E8%80%85/a-18625586" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">令完成：“最具破坏力的叛逃者”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>胡锦涛掌权时期的“大内总管”令计划不久前被开除党籍和公职并立案侦查。如今，令氏家族最小的弟弟令完成在美国的藏身之地被媒体曝光。美媒报道称，令完成可能成为中华人民共和国历史上“最具破坏力的叛逃者。” (04.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%85%9A%E7%9A%84%E7%BA%A2%E7%BA%BF%E5%8D%B3%E6%98%AF%E4%B8%8D%E8%83%BD%E6%8B%89%E5%B8%AE%E7%BB%93%E6%B4%BE/a-18597914" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："党的红线即是不能拉帮结派"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年7月20日原中共中央办公厅主任令计划被“双开”并移送司法机关。新华社发表的处分决定罗列了很多抽象罪名，如严重违反“政治规矩”等。历史学家、时评家章立凡对一些罪名作出以下解释。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%80%9F%E5%8F%8D%E8%85%90%E4%B9%8B%E5%90%8D%E7%9A%84%E6%9D%83%E5%8A%9B%E6%96%97%E4%BA%89/a-18597642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">借反腐之名的权力斗争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>曾长期担任前中共领导人胡锦涛的秘书、被称为其“大内总管”的令计划因为受贿等违纪行为而被双开，分析人士认为，这是习近平巩固权力的一项政治举措。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%A4%E8%AE%A1%E5%88%92%E8%A2%AB%E5%8F%8C%E5%BC%80-%E7%A7%BB%E9%80%81%E5%8F%B8%E6%B3%95%E6%9C%BA%E5%85%B3%E5%A4%84%E7%90%86/a-18596284" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">令计划被双开 移送司法机关处理</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国官方媒体新华社本周一（7月20日）报道，中共中央做出了开除令计划党籍和公职的决定，对其涉嫌犯罪问题及线索移送司法机关依法处理。 (20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>《纽约时报》指出，令完成的财富和家族地位使他可以自由游走于中国精英阶层的各个圈子里，他可能掌握着有关习近平现在和从前的亲信官员的令人不安的信息。</p>
+<p>
+但中国前驻美资深外交官员何伟文周二对中国官方媒体《环球时报》表示，美国媒体认为令完成"掌握大量情报"纯属主观臆测，并非事实。何伟文称，令完成不过是令计划的弟弟，并非本人。他指出，美国总统奥巴马与中国最高层就此事如何沟通，现在"无人知晓"。猜测奥巴马总统会拿令完成与中国进行政治议题的"交换"并无实际意义。</p>
+<p>
+英文版《环球时报》引述北京大学廉政建设研究中心副主任庄德水表示，由于中美之间不存在引渡条约，而且令完成并未面临审讯，中国难以要求美国协助引渡；但若成功，两国将能以更合作的态度面对此类议题，并且对其他在美的中国叛逃者发出警告。</p>
+<p>
+何伟文在接受《环球时报》采访时则指出，中美间虽无正式引渡条约，但有共同打击犯罪和腐败的协定，该协定可以保证处理一些个案。"从程序上看，令完成的不明财产经过核实、涉嫌贪污与腐败后，中方会向美方提出，根据共同协定把令完成带回中国处理。"</p>
+
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GA92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德产越裔“洗剪吹”走红越南</a>
 </h2>
 <p>
@@ -57,7 +131,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国抹杀奥运抗议史</a>
 </h2>
@@ -696,146 +770,6 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 格吕特斯表示："此类案例显示出计划出台的文物保护法规有多么重要。"根据德国相关法规草案，价值高于50万欧元、年代超过70年的文物必须获得批准才能出口。</p>
 <p>
 艺术品经销商对于政府计划出台的政策表示强烈反对。文化部的专家草案尚未经过其它部门的审核。这份草案将于月底成交给内阁。文物保护发案必须经过议会审议通过方能生效。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8vs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">永暑礁飞机跑道工程进入“后期阶段”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）第48届东盟外长会议周二将在马来西亚首都吉隆坡开幕。中国外交部副部长刘振民周一对路透社表示，外长会议应避免谈及敏感问题，并强调东盟以外的国家不应干涉。</p>
-
-<p>
-刘振民称，南海问题不应该在东盟会议上被提出讨论。他认为东盟不是适当的论坛，其主要目的是提倡合作，若美国提起此议题，中方将予以反对，希望美方不会如此行事。</p>
-
-<p>
-刘振民上周三（7月29日）与东盟国家在天津举行落实《南海各方行为宣言》第九次高官会时便曾做出相同表态。当时他对中国媒体中新社表示：“我们坚决反对外部势力以各种借口、各种理由介入南海问题、干涉南海事务。我们也坚决反对有关国家把南海问题拿到各种各样的国际场合去炒作。”</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623924/18623948" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18623948_404,00.jpg" alt="Liu Zhenmin China Vize Außenminister" title="中国副外长刘振民认为东盟非讨论南海议题的合适场合"></a>
-<p>中国副外长刘振民认为东盟非讨论南海议题的合适场合</p>
-</div> 
-
-<p>
-南中国海议题并非东盟会议的官方议程，但鉴于各主权申索国在南中国海的紧张局势不断升温，外界普遍认为南中国海问题将被提出讨论。</p>
-
-<p>
-随着中国在南中国海地区的态度越发强势，美国可能在此次会议上再次呼吁北京，停止在争议海域填海造岛。</p>
-
-<p>
-<strong>中国或再修建</strong><strong>飞机跑道</strong></p>
-
-<p>
-华盛顿战略与国际研究中心（CSIS）公布最新研究指出，中国正在永暑礁（Fiery Cross Reef）上修建3000米长的跑道，这条跑道最终可被用于军事行动。</p>
-
-<p>
-据该研究中心的“亚洲海事透明倡议”组织（AMTI）表示，斯普拉特利群岛（中国称南沙群岛）上的跑道建设可追溯到近40年前，四个主权申索国都设有相同设施。但中国被指控意图利用填海造岛计划进一步巩固主权要求。</p>
-
-<p>
-战略与国际研究中心的网站指出，中国在永暑礁上的跑道建设工程已经进入“后期阶段”，这项工程于去年动工。永暑礁距离中国海南岛约1000公里。</p>
-
-<p>
-卫星照片显示，中国在另一个暗礁渚碧礁（Subi Reef）已经填出近400万平方米的土地。该研究中心指出，北京可能已经准备建设另一条长度相同的跑道。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%90%81%E6%AC%A7%E7%9B%9F%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%B8%8A%E5%8A%9B%E6%8C%BA%E5%8D%8E%E7%9B%9B%E9%A1%BF/a-18617949" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美吁欧盟在南海问题上力挺华盛顿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国周三罕见敦促其亲密盟友欧盟，在南中国海纠纷中更坚决地支持华盛顿立场，反对中国填海造地并作为军事化用途。中国国防部则批评美国对东南海地区军事化是“唯恐天下不乱”。 (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E6%BC%94%E5%AE%9E%E5%85%B5%E5%AF%B9%E6%8A%97/a-18613278" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海上演“实兵对抗”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国军方最近在南中国海海域动作频频。本周二，中国国防部证实在南中国海“某海域”举行了海空联合军事演习。 (28.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%AB%E6%98%9F%E5%9B%BE%E5%83%8F%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E6%8E%A5%E8%BF%91%E5%AE%8C%E5%B7%A5/a-18557130" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卫星图像：永暑礁飞机跑道接近完工</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国机构发布的卫星图片显示，中国在争议海域岛礁的飞机跑道修建工程已经基本完工。华盛顿多次对中国在南中国海的填海造岛工程进行批评，并将其视为对美国国家安全利益的威胁。 (02.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%89%91%E6%8C%87%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%8F%B2%E5%86%9B%E6%96%B9%E8%A6%81%E6%B1%82%E5%86%9B%E8%B4%B9%E7%BF%BB%E4%B8%A4%E7%95%AA/a-18617088" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">剑指南中国海？菲军方要求军费翻两番</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾与中国就南中国海主权问题争议不断。该国军方周三要求国会通过一份决议，将今后五年的年度国防开支增加两倍，以求加强军备。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B9%9D%E6%AE%B5%E7%BA%BF%E6%B2%A1%E6%9C%89%E5%9B%BD%E9%99%85%E6%B3%95%E5%9F%BA%E7%A1%80/a-18610510" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国的九段线“没有国际法基础”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>马尼拉希望国际常设仲裁法院宣布北京在南中国海海域的大部分领土主张无效。德国之声就此案可能产生的影响采访了菲律宾最高法院的高级陪审法官安东尼奥·卡皮奥（Antonio Carpio）。 (27.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%AE%A1%E5%88%92%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%86%9B%E8%B4%B9%E9%A2%84%E7%AE%97/a-18597685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾计划大幅增加军费预算</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在与中国围绕南海主权争议加剧背景下，马尼拉政府计划提升明年军费预算25%。
-
-(21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>“亚洲海事透明倡议”网站还指出，“永暑礁上若建中国空军基地，将大幅提升其局势判断能力”，中国将能在该地区部署海事巡逻机和战斗机中队。</p>
-
-<p>
-该网站还写道：“中国可能更轻易地能使用空军基地巡逻，或对其它南中国海主权申索国甚至是美国资产做出有限的攻击行动。</p>
-
-<p>
-华盛顿战略与国际研究中心还指出，台湾目前正升级在太平岛（Itu Aba Island ）上1195米的跑道。马来西亚在弹丸礁（Swallow Reef）的1368米跑道长度为地区第二，而最早在南中国海地区建设跑道的越南拥有的跑道长度仅550米。</p>
-
-<p>
-<strong>中国批美推动地区“军事化”</strong></p>
-
-<p>
-中国对南中国海多数地区提出主权要求，这与文莱、马来西亚、菲律宾、越南和台湾声称拥有主权的海域有部分重叠。南中国海是地区内的重要航道，每年经该航道的贸易总额估计达5万亿美元。</p>
-
-<p>
-美国和中国均非东盟成员，但与部分国家一起受邀与会。美国国务秦克里将于周三和周四在吉隆坡出席会议。</p>
-
-<p>
-中国多次呼吁华盛顿不要在不断升级的南中国海纠纷中选边站。自去年开始，中国积极在该地区建设人造岛，此举引来美国的批评以及邻近国家的担忧。</p>
-
-<p>
-上周中国国防部新闻发言人杨宇军曾批评美国，长期以来派舰机在南海海域频繁开展对华抵近侦察，强化军事同盟，并频繁举行联合军演。中国质疑美国的做法是“唯恐天下不乱”。</p>
-
-<p>
-刘振民本周重申中国的担忧称，外部势力正试图在南中国海地区推动“军事化”。</p>
-
-<p>
-一名东盟官员上周五透露，为避免南中国海争端擦枪走火引发军事冲突，中国和东南亚国家同意设置外长热线，应对南中国海的紧急事件。</p>
-
-<p>
-刘振民表示，热线是相当有用的机制，但迄今尚未有关热线的准则。他指出，运作需要规则，所以中国正要求一个联合工作小组制定相关准则。</p>
-
-<p>
-除了10个东盟国家外，此次应邀参与东盟外长会议的还包括中国、日本、韩国、澳大利亚、美国、欧盟、俄罗斯和印度。</p>
-
 
 </p>
 <p>
