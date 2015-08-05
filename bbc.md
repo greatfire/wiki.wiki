@@ -21,7 +21,7 @@
 </h2>
 <p>视频：广岛原子弹爆炸70年幸存者见证</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
 </h2>
