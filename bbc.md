@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
+</h2>
+<p>美国权威财经杂志《福布斯》（Forbes）周二（8月4日）公布全球最高收入男演员榜单，功夫影星成龙排名第二。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
 </h2>
 <p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hkreview_internet" target="bbc-mirror">香港观察：互联网大潮 当心被淘汰</a>
 </h2>
 <p>互联网年代，也造就了手机、计算机、软件、配件等行业，生产商赚个盘满砵满。可是，激流之下，可以是暗涌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
-</h2>
-<p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
