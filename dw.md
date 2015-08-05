@@ -96,7 +96,7 @@
 尽管遭受了多年的打压，艾未未在接受《南德意志报》采访时仍表现出对中国政府的理解。他说："代表国家的工作人员和我没有什么不一样。他们也是人。他们现在对我的认识正面得多。我只是想要一个正常的生活。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GABj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德总检察长被下课  政治介入司法？</a>
 </h2>
