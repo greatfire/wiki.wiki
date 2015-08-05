@@ -57,7 +57,7 @@
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚：飞机残骸来历本周将有定论</a>
 </h2>
@@ -133,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA5K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国力主将南海争议置于东盟地区论坛外长会议中心</a>
 </h2>
