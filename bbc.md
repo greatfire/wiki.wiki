@@ -21,7 +21,7 @@
 </h2>
 <p>中国情趣化节日很多，多个“八三男人节”，多朵“生活浪花”；官方可以为情趣化节日鼓掌，而不能对泛滥的情趣化节日放假，这是个法治底线，也是个执政底线。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
 </h2>
