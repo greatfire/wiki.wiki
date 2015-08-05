@@ -39,7 +39,7 @@
 </h2>
 <p>接到求救信号后，一些艘船只和直升飞机很快赶到现场救援。救援人员引述幸存者的话说，这艘渔船上载有400到600人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_chinese_school_1" target="bbc-mirror">中式教学纪录片一：汉语英语课</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_hiroshima_anniversary" target="bbc-mirror">视频：广岛原子弹爆炸70年幸存者见证</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>德国的司法部长将德国总检察长解职，这位检察官指责政府干涉一项关于叛国罪的调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
 </h2>
