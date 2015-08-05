@@ -27,7 +27,7 @@
 </h2>
 <p>一家中国企业近日宣布在英国投资2.5亿英镑，在全英各地知名景点开发多个度假村。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_baosteel" target="bbc-mirror">宝钢集团副经理违反廉洁自律规定遭撤职</a>
 </h2>
