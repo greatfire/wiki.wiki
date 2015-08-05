@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GABj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德总检察长被下课  政治介入司法？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）昨日（8月4日），德国司法部长马斯（Heiko Maas）突然宣布了联邦总检察长朗格（Harald Range）将被安排退休的消息。但是各政党对"叛国案"的关注并未就此停止，有政客发出应采取下一步措施的呼声。绿党要求，应立即对两名记者涉嫌犯有"叛国罪"调查的始末作出澄清。</p>
+<p>
+绿党议会党团主席格林-埃卡特（Katrin Göring-Eckardt）要求联邦议会法律事务委员会召开特别会议，接受《帕绍新报》（Passauer Neuen Presse）采访时她表示："我希望联盟党（基民盟CDU和基社盟CSU）和社民党（SPD）不要选择逃避。"</p>
+<p>
+司法部长马斯本周二晚间宣布了让朗格退休的安排。马斯表示，他已经失去了对朗格的信任。就在同一天的早上，朗格发出谴责，认为马斯对网站"网络政治" （Netzpolitik.org）的两名记者涉嫌犯"叛国罪"的调查施加政治影响。他还指出，自己受到指示，要立即停止外部专家对此事的鉴定，并且撤回这项委托。他遵守了这些指令。</p>
+<p>
+根据朗格的说法，有一名外部专家认定，4月15日发表的文件的内容确实涉及了国家机密。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18628751/18620418" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18620418_404,00.jpg" alt="Deutschland Generalbundesanwalt Harald Range" title="朗格昨日早上称自己收到指令后叫停了外部专家的鉴定。"></a>
+<p>朗格昨日早上称自己收到指令后叫停了外部专家的鉴定。</p>
+</div>
+<p>苦涩的胜利</p>
+<p>
+德国司法部长解职朗格的决定引发了舆论热议。《纽伦堡新闻》（Nürnberger Nachrichten ）指出："司法部长马斯在这个事件上绊了一跤。最终的结果可能是捍卫新闻自由的一个胜利。但是成功的味道相当苦涩，因为宪法确保的司法独立遭到了侵犯。"</p>
+<p>
+《明镜在线》发表的一篇评论指出："很可能朗格已经预感到，自己会在这场丑陋游戏中扮演着'背黑锅'的角色。周二一早他决定破釜沉舟，留下悲壮的背影而不是恭敬谦卑的姿态，在面对马斯严厉指控的时刻，他用一个戏剧性的方式向司法部长回击。朗格说，调查受到了'不可容忍的政治干涉'，这好像是他邀请对方颁发下台令一样。……话已说出，马斯也没有什么其他的选择，讲影响，搞原则。朗格必须离开，接替者很快就会找到，不过那些令人不快的回忆却不会就此消失。"</p>
+<p>
+德国司法部也招致了众多政党的批评。基社盟司法专家乌尔（Hans-Peter Uhl）接受媒体采访时表示，他觉得司法部突然宣布这个决定十分蹊跷："我觉得这个处理方式过重，所以我认为这是个错误的决定。"</p>
+<p>
+自民党议会党团副主席库比基（Wolfgang Kubicki）也发出了批评的声音："在调查的过程中总检察长被解职，这在联邦德国历史上是首次。……如果司法部长认为这一步能够移开别人的目光，掩盖自己的失责，这完全是个错误的想法。"</p>
+<p>
+德国基民盟副主席施托波尔（Thomas Strobl）却赞同司法部长的决定："这一场总检察长和司法部之间的争论不能在这样进行下去了。现在应该是这场关于'安全政策的荒谬闹剧'应该结束了。"</p>
+<p>
+基民盟议会党团副主席博斯巴赫（Wolfgang Bosbach）表示可以理解马斯的这一举动。不过司法部长叫停一项正在进行的鉴定工作确实有欠妥当。</p>
+<p>
+在野党绿党认为在这起"叛国案"中，朗格是替人"背黑锅"。绿党网络政策发言人冯·诺茨（Konstantin von Notz）认为，司法部、宪法保护委员会主席马森（ Hans-Georg Maaßen）以及联邦司法部长马斯（Heiko Maas ）都负有责任。这些人必须要作出公开的澄清。</p>
+<p>
+今年四月，"网络政治" 曾公布一些文件，称德国联邦宪法保护局计划加强监控互联网。该博客的两名创办人迈斯特（Andre Meister）和贝克达尔（Markus Beckedahl）因此受到联邦宪法保护局的叛国罪指控。朗格启动了对这两人的调查，并且委托外部专家对文件作出鉴定。朗格因此受到批评，
+<a href="http://dw.com/zh/%E5%8F%9B%E5%9B%BD%E6%A1%88%E4%BA%8B%E4%BB%B6%E7%BB%A7%E7%BB%AD%E5%8F%91%E9%85%B5/a-18625974">反对者认为调查破坏了新闻自由</a>。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GABj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德总检察长被下课  "叛国案"再掀高潮</a>
 </h2>
 <p>
@@ -57,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GAAA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国前第一夫人访朝  望增进对话</a>
 </h2>
@@ -723,45 +765,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《躲藏》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾梵志的超大规模油画《兔子》端正地挂在MKM库珀斯米勒当代艺术博物馆一个大厅的正中。《金融时报》一篇相关报道对这幅2012年创作的作品评价道，在四米见方的画布上，这只硕大的兔子凝视前方，它的周围暗色交缠错节，不论从哪个角度看，人们都仿佛受到了这只兔子的注视。</p>
-<p>
-根据曾梵志工作室网站，生于1964年的曾梵志毕业于湖北美术学院油画系，曾在新加坡美术馆、保加利亚国立美术馆、等知名艺术机构举办过个人展览。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18598600" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18598600_401,00.jpg" alt="Frankreich, The Last Supper von Zeng Fanzhi in Paris" title="《最后的晚餐》"></a>
-<p>《最后的晚餐》</p>
-</div> <p>
-曾梵志被认为是较具代表性和国际影响的中国当代艺术家之一。根据多家中国媒体报道，在香港苏富比2013年秋拍中，他2001年的作品《最后的晚餐》以近1.81亿港元成交，引起轰动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18598601" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18598601_404,00.jpg" alt="Italien, Zeng Fanzhi" title="曾梵志（资料照片）"></a>
-<p>曾梵志（资料照片）</p>
-</div> <p>
-《最后的晚餐》取材自意大利文艺复兴时期大师达芬奇（Leonardo da Vinci）的同名作品。《南德意志报》去年年初曾经在一篇文章中提到这幅天价作品。文章表示："中国目前最成功的艺术家是曾梵志。他的画作《最后的晚餐》在苏富比拍卖出近1700万欧元的价格。这是亚洲画家迄今以来最昂贵的作品。曾梵志代表的画风称之为'玩世现实主义'。"</p>
-<p>
-MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有观点认为，这幅画与文艺复兴时期德国画家丢勒（Albrecht Dürer）创作的《野兔》"撞脸"，有抄袭之嫌。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18430219" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18430219_401,00.jpg" alt="China 8 Ausstellung Zeng Fanzhi" title="油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出"></a>
-<p>油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出</p>
-</div> 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：躲藏</a>
 </h2>
 <p>
 <p>
