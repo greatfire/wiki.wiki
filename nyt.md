@@ -32,7 +32,7 @@
 </h2>
 <p>作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。（中文网欢迎读者试译本文。）摘要：作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。The guide who led a Minnesota dentist on the hunt that killed Cecil the lion defended his actions Tuesday, a day before he was scheduled ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150805/c05ap-imf-china/" target="nyt-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在打击“恶意”做空稳定股市的行动中，中国监管部门对30多个账户采取了限制交易措施，其中包括美国大型对冲基金Citadel经纪部门持有的一个账户。香港——在试图稳定动荡的股市的过程中，中国证券市场监管机构已经对30多个账户采取了限制交易措施，其中包括美国大型对冲基金城堡投资(Citadel)经纪部门持有的一个账户。“我们在此确认国信期货有限责任公司－司度(上海)贸易有限公司账户被深圳证券交易所限制交易。目前，本公司各办公室的其它运营正常。我们将一如既往遵守中国的相关法律法规，” 城堡投资本周一在一封电邮中写道。限制交易是在股市持续波动之际出现的。上证指数本周一再跌1.1%。一周前，该指数曾下跌8...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/lens/20150805/c05lens-great-men/" target="nyt-mirror">权力的美学：看领袖们喜欢怎样的肖像</a>
 </h2>
