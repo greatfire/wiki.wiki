@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150805_london_tube_strike" target="bbc-mirror">伦敦地铁工人开始举行24小时大罢工</a>
+</h2>
+<p>英国首都伦敦地铁工人星期三（8月5日）傍晚开始举行一项为期24小时的大罢工，预计整个地铁系统将在当地时间晚上9点30分全面关闭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mh370_plane" target="bbc-mirror">大马总理：专家确定残片来自马航MH370</a>
 </h2>
 <p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
 </h2>
 <p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
-</h2>
-<p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
