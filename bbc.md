@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
+</h2>
+<p>近日泄露的档案文件指田径项目存在大规模禁药问题，世界田径运动管理机构作出回应，指对于国际田联未能有效监督的指控是“令人失望的新闻报道”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_imf_china_currency" target="bbc-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
 <p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
 </h2>
 <p>澳大利亚宣布未来20年斥资890亿澳元打造新海军，即为民意，也为增强美日澳联盟实力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
-</h2>
-<p>近距离一对一接触全世界最重要、最有权的人之一，该是怎样一种感觉？奥巴马去非洲前接受专访，记者深入白宫……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
