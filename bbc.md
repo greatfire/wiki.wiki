@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_chinese_school_1" target="bbc-mirror">中式教学纪录片一：汉语英语课</a>
+</h2>
+<p>BBC最新纪录片看看英格兰汉普郡一家中学的50名学生接受中式教学上课一个月的情况。BBC中文网选播纪录片精彩片段。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
 </h2>
 <p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150805_press_lingwancheng" target="bbc-mirror">英媒：携机密逃美的令完成让中国紧张</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
 </h2>
 <p>近日泄露的档案文件指田径项目存在大规模禁药问题，世界田径运动管理机构作出回应，指对于国际田联未能有效监督的指控是“令人失望的新闻报道”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_imf_china_currency" target="bbc-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
-</h2>
-<p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
