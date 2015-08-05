@@ -222,7 +222,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德产越裔“洗剪吹”走红越南</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G9zp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台立法院不开临时会 学生很失望</a>
 </h2>
