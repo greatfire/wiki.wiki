@@ -21,7 +21,7 @@
 </h2>
 <p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_hiroshima_anniversary" target="bbc-mirror">视频：广岛原子弹爆炸70年幸存者见证</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>德国的司法部长将德国总检察长解职，这位检察官指责政府干涉一项关于叛国罪的调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“大宪章”中所引入的分权概念也影响了世界各地的司法体系、人权文件和民主政体，甚至包括 1776年美国的独立宣言。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_kerry_south_china_sea" target="bbc-mirror">美国国务卿克里促请各国和平解决南海争议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国警方在浙江逮捕至少七名反对从一座新建的教堂上移除十字架的基督徒；中国官方媒体在较早前报道指该教堂牧师涉嫌侵吞信徒钱财。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
 </h2>
