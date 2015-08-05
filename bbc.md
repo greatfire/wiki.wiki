@@ -27,7 +27,7 @@
 </h2>
 <p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150805_press_lingwancheng" target="bbc-mirror">英媒：携机密逃美的令完成让中国紧张</a>
 </h2>
