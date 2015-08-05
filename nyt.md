@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://dzagcqvc10o0l.cloudfront.net/world/20150805/c05isis/" target="nyt-mirror">ISIS与基地谁更恐怖？美国很为难</a>
+</h2>
+<p>善用社交媒体的伊斯兰国和在也门、叙利亚制造恐怖袭击的基地组织都让美国的决策者头疼。谁是头号敌人的问题事关安全战略。华盛顿——究竟哪个恐怖组织对美国国土的威胁最大，伊斯兰国(Islamic State)还是基地组织(Al Qaeda)及其附属机构？针对这一问题，奥巴马政府最高层的情报官员、反恐官员和执法官员意见不一。这种分歧反映出，人们越来越担心，伊斯兰国带来了更加紧迫的危险，原因是它主导了一场史无前例的社交媒体运动，会巧妙地使用网上留言来激发追随者在美国各地进行恐怖袭击。但是，不少情报和反恐官员也发出警告，基地组织正利用也门和叙利亚的乱局谋划远远更胜从前的“大规模伤亡”恐怖袭击，包括击落可以容...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d2fattgbt7xrj3.cloudfront.net/china/20150806/c06shaolin/" target="nyt-mirror">财、色、权力：少林CEO面前的魔障</a>
 </h2>
 <p>检举人揭发少林寺方丈释永信玩弄女人、挪用公款、生活奢靡，玷染了清静禅林。把少林寺打造成商业帝国的释永信从不回应指控。少林寺的生意似乎因流言蜚语而越发红火。                Adam Dean for The New York Times                数千名学生在一家私立学校学习武术。在登封少林寺附近那条主路的边上，有成排的这种私立学校。招生广告上说，训练这些学生的是来自少林寺的大师。                                    Adam Dean for The New York Times                    在少林...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d2qpqq35l60wq5.cloudfront.net/asia-pacific/20150804/cc0404india/" target="nyt-mirror">印度政府屏蔽数百家色情网站（英文）</a>
 </h2>
 <p>在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚驳回了一项要求封查网络色情的申请。（中文网欢迎读者试译本文。）摘要：在没有任何警告或解释的情况下，印度政府于上周末要求网络运营商封锁了857家色情网站。而不久前印度最高法院刚刚拒绝了一项来自反色情活动家要求封查网络色情的申请，印度政府的此次行动依据的就是该活动家提供的一份名单。批评者担忧对色情网站的封锁仅仅是印度政府加强互联网监管、干涉言论自由的开端。NEW DELHI — Without warning or explanation, the Indian government thi...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d2604drpscmt9p.cloudfront.net/world/20150804/cc04cranes/" target="nyt-mirror">荷兰城市发生起重机翻覆事故（英文）</a>
-</h2>
-<p>两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。（中文网欢迎读者试译本文。）摘要：荷兰中部一座城市发生一起意外事故，两部正在进行桥梁工程的起重机意外翻倒，压塌了附近的多间民宅和商店。最初，救援人员估计伤者约有20余人，但截止目前确定受伤入院的仅有1名男性。搜救行动仍在进行。AMSTERDAM — Rescuers were searching for survivors after pulling one man from the wreckage of apartments and shops flat...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
