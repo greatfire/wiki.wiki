@@ -33,7 +33,7 @@
 </h2>
 <p>BBC最新纪录片看看英格兰汉普郡一家中学的50名学生接受中式教学上课一个月的情况。BBC中文网选播纪录片精彩片段。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国警方在广州白云机场查获“个别地勤员工”内外勾结，走私珍稀动物，共收缴298只马达加斯加辐纹陆龟。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_chevening_scholarships_hk" target="bbc-mirror">英政府“志奋领奖学金”开放申请</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>人生苦短、何不偷情？加拿大首府一向被看作古板正统。最近爆出，五分之一的渥太华人在偷情网站注册！看专家如何解读。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150805_coc_chinese_man_day" target="bbc-mirror">大家谈中国：八成网友支持“男人节”说明不了什么</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国警方在浙江逮捕至少七名反对从一座新建的教堂上移除十字架的基督徒；中国官方媒体在较早前报道指该教堂牧师涉嫌侵吞信徒钱财。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
 </h2>
