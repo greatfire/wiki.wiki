@@ -21,7 +21,7 @@
 </h2>
 <p>意大利检察官周三表示，控告中国银行米兰分行，以及297人涉及45亿欧元的洗黑钱案件将于明年3月开审。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150805_london_tube_strike" target="bbc-mirror">伦敦地铁工人开始举行24小时大罢工</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
 </h2>
