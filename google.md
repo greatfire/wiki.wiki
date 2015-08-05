@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.itechzero.com/"
+                <!-- <td><a href="https://www.higuge.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
