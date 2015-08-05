@@ -180,7 +180,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GAAA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国前第一夫人访朝  望增进对话</a>
 </h2>
@@ -210,7 +210,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA9X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国对令完成事件三缄其口</a>
 </h2>
