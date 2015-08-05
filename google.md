@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.opengg.cn/"
+                <!-- <td><a href="http://g.phvb.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     </ul>
