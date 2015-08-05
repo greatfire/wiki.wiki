@@ -51,7 +51,7 @@
 </h2>
 <p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
 </h2>
