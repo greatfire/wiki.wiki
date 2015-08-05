@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_vietnam_china_music" target="bbc-mirror">越南晚会错误播放中国乐曲相关人被处理</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
 </h2>
