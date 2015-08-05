@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>视频：广岛原子弹爆炸70年幸存者见证</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
 </h2>
