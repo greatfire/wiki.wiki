@@ -129,7 +129,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA9X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国对令完成事件三缄其口</a>
 </h2>
