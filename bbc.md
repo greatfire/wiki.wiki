@@ -27,7 +27,7 @@
 </h2>
 <p>中国警方在浙江逮捕至少七名反对从一座新建的教堂上移除十字架的基督徒；中国官方媒体在较早前报道指该教堂牧师涉嫌侵吞信徒钱财。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_jackie_chen_second_richest_actor" target="bbc-mirror">福布斯：成龙为全球收入第二高男演员</a>
 </h2>
