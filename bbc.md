@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150805_coc_chinese_man_day" target="bbc-mirror">大家谈中国：八成网友支持“男人节”说明不了什么</a>
+</h2>
+<p>中国情趣化节日很多，多个“八三男人节”，多朵“生活浪花”；官方可以为情趣化节日鼓掌，而不能对泛滥的情趣化节日放假，这是个法治底线，也是个执政底线。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
 </h2>
 <p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
 </h2>
 <p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
-</h2>
-<p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
