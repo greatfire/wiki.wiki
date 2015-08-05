@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德产越裔“洗剪吹”走红越南</a>
 </h2>
@@ -131,7 +131,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国抹杀奥运抗议史</a>
 </h2>
