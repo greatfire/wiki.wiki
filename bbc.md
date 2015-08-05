@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
+</h2>
+<p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_imf_china_currency" target="bbc-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
 <p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>宝山钢铁集团有限公司副经理赵昆涉嫌违纪因违反廉洁自律规定，遭到撤职和撤销党内职务处分。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_chinese_women_frozen_eggs" target="bbc-mirror">中国禁止女性冷冻卵子引发网络热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150804_fooc_us_president" target="bbc-mirror">记者来鸿：白宫内看奥巴马秀坦诚和幽默</a>
 </h2>
 <p>近距离一对一接触全世界最重要、最有权的人之一，该是怎样一种感觉？奥巴马去非洲前接受专访，记者深入白宫……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_malaysia_najib_funds_reax" target="bbc-mirror">马来西亚总理账户内资金为“捐款” 引起网民质疑</a>
-</h2>
-<p>马来西亚反贪污调查委员会提交的报告称，总理纳吉布银行账户内的七亿美元并非来自国家基金，而是“政治捐款”。一马基金对结论表示欢迎，但报告也引起不少质疑声音。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
