@@ -453,7 +453,7 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G918?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收藏家擅自出售文物 德国拟立法设限</a>
 </h2>
