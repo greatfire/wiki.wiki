@@ -33,7 +33,7 @@
 </h2>
 <p>一家中国企业近日宣布在英国投资2.5亿英镑，在全英各地知名景点开发多个度假村。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_baosteel" target="bbc-mirror">宝钢集团副经理违反廉洁自律规定遭撤职</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国对单身女性冷冻自身卵子的禁令早已有之，但在41岁著名演员、导演徐静蕾上个月公开说，自己2013年曾在美国冷冻卵子后，该话题受到广泛关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_olympic_song" target="bbc-mirror">中国冬奥歌曲被指抄袭《冰雪奇缘》主题曲</a>
 </h2>
