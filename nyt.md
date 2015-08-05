@@ -32,13 +32,13 @@
 </h2>
 <p>作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。（中文网欢迎读者试译本文。）摘要：作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。The guide who led a Minnesota dentist on the hunt that killed Cecil the lion defended his actions Tuesday, a day before he was scheduled ...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150805/c05ap-imf-china/" target="nyt-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
 <p>IMF的一份职员报告建议将人民币纳入特别提款权货币篮子的时间推迟到2016年10月。中国本希望明年1月加入，人民币国际化的进程或受阻。国际货币基金组织（International Monetary Fund，简称IMF）职员建议中国至少等到2016年10月再加入世界最顶级货币的专属俱乐部。中国希望IMF将中国货币“元”（即人民币）与美元、欧元、英镑及日元一起纳入该组织运营时所使用的一篮子货币。中国希望人民币能在明年1月1日被纳入其中。IMF董事会将在本月晚些时候考虑职员提出的将纳入日期推迟到明年10月1日的建议。以世界第二大经济体自居的中国认为，中国货币应该被纳入其中。但人民币不像其他四种货币...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://dw59eaz4bftr4.cloudfront.net/business/20150805/c05db-citadel/" target="nyt-mirror">美国城堡基金A股账户被限制交易</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>把不同时期国家领导人的肖像层层叠加，你会看到一种有趣的相似性，仿佛掌握权力者总是喜欢以某种有规律的姿势和表情示人，那是权力的表情，一种权力的美学。十九世纪的苏格兰作家托马斯·卡莱尔(Thomas Carlyle)等著名的聪明人士曾大力宣扬伟人理论，其主要思想是，历史原本是一团没有形状的牛肉馅，直到出现了一位伟大人物，将其塑造成一个坚实的汉堡包。至少用某种语言来说是这样。当然，卡莱尔有过与他同时代的评论者，但是，面对亚历杭德罗·阿尔玛拉兹(Alejandro Almaraz)艺术摄影项目《权力的肖像》(Portraits of Power)中的图片，卡莱尔也许会重新考虑自己的理论。阿尔玛拉兹是布...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150804/cc04heath/" target="nyt-mirror">英国前首相希斯被指性侵儿童（英文）</a>
 </h2>

@@ -27,7 +27,7 @@
 </h2>
 <p>近日泄露的档案文件指田径项目存在大规模禁药问题，世界田径运动管理机构作出回应，指对于国际田联未能有效监督的指控是“令人失望的新闻报道”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_imf_china_currency" target="bbc-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
