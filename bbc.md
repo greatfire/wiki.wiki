@@ -27,7 +27,7 @@
 </h2>
 <p>国际货币基金组织(IMF)的一份报告称，IMF应当推迟将人民币纳入特别提款权（SDR）货币。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_uk_resort_investment" target="bbc-mirror">中国企业投资2.5亿英镑开发英国度假村</a>
 </h2>
