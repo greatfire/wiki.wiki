@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
+</h2>
+<p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
 </h2>
 <p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_japan_us_wikileaks" target="bbc-mirror">安倍称将就窃听一事强烈要求美方确认</a>
 </h2>
 <p>日本首相安倍晋三就美国国家安全局对日本政府部门实施窃听一事称：“如果属实，作为盟国感到极为遗憾。将继续强烈要求确认事实关系。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_australia_navy_constroversy" target="bbc-mirror">澳大利亚宣布890亿澳元海军造舰计划</a>
-</h2>
-<p>澳大利亚宣布未来20年斥资890亿澳元打造新海军，即为民意，也为增强美日澳联盟实力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

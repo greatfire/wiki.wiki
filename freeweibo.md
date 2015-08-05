@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM 自然保护区在国家最高意志和举国欢庆的需要面前，其实什么也不是。林业局乃至环保部又能有什么力量阻挡这股潮流？<br><br>RE: #随记# 为了一场盛事，北京，或者中国会失去什么 （文凡虫Ecobserver）<br><img src="http://ww4.sinaimg.cn/large/6142e05cgw1euqnlwc94yj20c8cefnpe.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3872389525995846" target="freeweibo-mirror">//@富敏荣律师: //@王祖哲:就是啊，搞什么意识形态？毛…</a>
 </h2>
