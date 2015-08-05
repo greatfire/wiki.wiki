@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
 </h2>
