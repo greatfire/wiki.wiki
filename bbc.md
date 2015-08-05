@@ -27,7 +27,7 @@
 </h2>
 <p>一家中国企业近日宣布在英国投资2.5亿英镑，在全英各地知名景点开发多个度假村。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_baosteel" target="bbc-mirror">宝钢集团副经理违反廉洁自律规定遭撤职</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
 </h2>
