@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d1yljxj4ri67q3.cloudfront.net/usa/20150805/cc05stewart/" target="nyt-mirror">《每日秀》的9个难忘瞬间（英文）</a>
+</h2>
+<p>《每日秀》的制作人、编剧和嘉宾们一起回顾了16年里最重要的9个时刻，包括斯图尔特的处子秀、2000年总统大选特别节目、2010年首次采访奥巴马等。（中文网欢迎读者试译本文。）摘要：乔恩·斯图尔特今年退出了他主持了16年之久的《每日秀》节目，在他担任主持人期间，这档脱口秀成为了美国最有影响力的电视节目之一。斯图尔特与各路嘉宾讨论热点事件、政治、媒体等，内容无所不包。《每日秀》的制作人、编剧和嘉宾们一起回顾了这16年里最重要的9个时刻，包括斯图尔特的处子秀、2000年总统大选特别节目、2010年首次采访奥巴马等。“The Daily Show” began in 1996 as a snarky ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/sports/20150805/cc05swimming/" target="nyt-mirror">美18岁天才泳将两破世界纪录（英文）</a>
+</h2>
+<p>周二在俄罗斯喀山举行的世界游泳锦标赛上，18岁的美国游泳选手凯蒂·雷德基在女子1500米自由泳比赛中夺冠，并且打破了自己在周一的预赛中刷新的世界纪录。（中文网欢迎读者试译本文。）摘要：周二在俄罗斯喀山举行的世界游泳锦标赛上，18岁的美国游泳选手凯蒂·雷德基在女子1500米自由泳比赛中夺冠，并且打破了自己在周一的预赛中刷新的世界纪录。KAZAN, Russia — Before Katie Ledecky embarked on a mission many onlookers at the swimming world championships Tuesday considered pure...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150805/cc05conquest/" target="nyt-mirror">英国著名苏共史学家逝世（英文）</a>
 </h2>
 <p>康奎斯特在上世纪50年中期开始对苏联历史进行研究，是西方史学界研究1930年代斯大林执政下的“大清洗”运动和乌克兰大饥荒历史的权威专家之一。（中文网欢迎读者试译本文。）摘要：英国著名历史学家、苏联专家罗伯特·康奎斯特于周一因肺炎去世，享年98岁。康奎斯特在上世纪50年中期开始对苏联历史进行研究，是西方史学界研究1930年代斯大林执政下的“大清洗”运动和乌克兰大饥荒历史的权威专家之一，著有《大恐怖》一书。Robert Conquest, a historian whose landmark studies of the Stalinist purges and the Ukrainian fam...</p>
@@ -135,18 +147,6 @@
 <p>马来西亚反腐机构称汇入总理纳吉布个人账户中的近7亿美元来自捐款，而并非政府名下的发展基金。上月纳吉布被曝从国家主权基金中挪用巨额资金。（中文网欢迎读者试译本文。）摘要：马来西亚反腐机构周一发表声明，称汇入总理纳吉布个人账户中的近7亿美元来自捐款，而并非政府名下的发展基金。上月纳吉布被曝从国家主权基金中挪用巨额资金，他本人对此予以否认，称对他的指控是恶意谣言的一部分，旨在逼迫他下台。Malaysia’s anticorruption body said Monday that nearly $700 million deposited into accounts controlled by Pr...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d2wmfm9kfyoadv.cloudfront.net/usa/20150804/c04climate/" target="nyt-mirror">奥巴马宣布严厉减排计划，共和党极力反对</a>
-</h2>
-<p>新规要求到2030年，全美发电厂的碳排放量与2005年相比削减32%。如果得到国会批准，可能导致大量煤电厂关闭，并将从根本上改变美国的发电行业。华盛顿——本周一，奥巴马公布了一个大刀阔斧的计划，严格限制美国发电厂排放温室气体。他表示，要阻止全球气候变化带来的最危险影响，我们所剩的时日已经不多。“对于我们的未来和子孙后代，其他任何变化带来的威胁都不及气候变化大，”奥巴马在白宫东厅发表演讲时说，“在气候变化问题上，‘为时已晚’这种事不是不可能的。”他宣布的这个阻止全球变暖的计划，是他上任以来最雄心勃勃的一个。奥巴马希望自己开启的解决全球变暖问题的行动，会对以后各界政府产生重要影响。他称这些新的规则...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d2604drpscmt9p.cloudfront.net/asia-pacific/20150804/cc04mansoon/" target="nyt-mirror">印度山体滑坡至少73人遇难（英文）</a>
-</h2>
-<p>受到季风影响，印度东部地区自上周五开始持续强降雨，引发洪水和大规模山体滑坡，目前已有至少73人遇难。（中文网欢迎读者试译本文。）摘要：受到季风影响，印度东部地区自上周五开始持续强降雨，引发洪水和大规模山体滑坡，目前已有至少73人遇难。6至9月是印度的雨季，季风和强降雨经常导致地质灾害。NEW DELHI — At least 73 people have died in India since Friday amid flooding and a landslide linked to heavy rains in two states in the country’s east, disas...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
