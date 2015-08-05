@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.sidney-aldebaran.me/"
+                <!-- <td><a href="https://www.guge138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+<li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
     <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
     </ul>
