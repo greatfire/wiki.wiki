@@ -45,7 +45,7 @@
 </h2>
 <p>一些热心的听众注意到，北京冬奥会的歌曲与迪斯尼音乐片《冰雪奇缘》的主题曲“随它吧”非常相似。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国伦敦大都会警察厅向BBC证实，已经正式针对已故前保守党首相爱德华·希斯性虐男童指称立案展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
 </h2>
