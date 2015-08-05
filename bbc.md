@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mh370_plane" target="bbc-mirror">大马总理：专家确定残片来自马航MH370</a>
+</h2>
+<p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
 </h2>
 <p>接到求救信号后，一些艘船只和直升飞机很快赶到现场救援。救援人员引述幸存者的话说，这艘渔船上载有400到600人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
 </h2>
 <p>美国白宫星期二（8月4日）拒绝就中国前政协副主席兼统战部部长令计划的弟弟令完成，据报潜逃至美国的报道进行评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_iaaf_doping_allegation" target="bbc-mirror">国际田联：禁药指控“耸人听闻令人不解”</a>
-</h2>
-<p>近日泄露的档案文件指田径项目存在大规模禁药问题，世界田径运动管理机构作出回应，指对于国际田联未能有效监督的指控是“令人失望的新闻报道”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
