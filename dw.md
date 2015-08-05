@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GAAA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国前第一夫人访朝  望增进对话</a>
 </h2>
@@ -245,7 +245,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国抹杀奥运抗议史</a>
 </h2>
@@ -287,7 +287,7 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚：飞机残骸来历本周将有定论</a>
 </h2>
