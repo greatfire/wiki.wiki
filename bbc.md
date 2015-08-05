@@ -69,7 +69,7 @@
 </h2>
 <p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_heath_investigation" target="bbc-mirror">前首相希斯被指性侵男童 英国警方开展调查</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
 </h2>
