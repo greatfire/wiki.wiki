@@ -45,7 +45,7 @@
 </h2>
 <p>宝山钢铁集团有限公司副经理赵昆涉嫌违纪因违反廉洁自律规定，遭到撤职和撤销党内职务处分。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_chinese_women_frozen_eggs" target="bbc-mirror">中国禁止女性冷冻卵子引发网络热议</a>
 </h2>
