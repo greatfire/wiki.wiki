@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
+</h2>
+<p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_vietnam_china_music" target="bbc-mirror">越南晚会错误播放中国乐曲相关人被处理</a>
 </h2>
 <p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>视频：广岛原子弹爆炸70年幸存者见证</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_uk_resort_investment" target="bbc-mirror">中国企业投资2.5亿英镑开发英国度假村</a>
 </h2>
 <p>一家中国企业近日宣布在英国投资2.5亿英镑，在全英各地知名景点开发多个度假村。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_china_baosteel" target="bbc-mirror">宝钢集团副经理违反廉洁自律规定遭撤职</a>
-</h2>
-<p>宝山钢铁集团有限公司副经理赵昆涉嫌违纪因违反廉洁自律规定，遭到撤职和撤销党内职务处分。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
