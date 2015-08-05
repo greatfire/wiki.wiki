@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_chevening_scholarships_hk" target="bbc-mirror">英政府“志奋领奖学金”开放申请</a>
+</h2>
+<p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
+</h2>
+<p>人生苦短、何不偷情？加拿大首府一向被看作古板正统。最近爆出，五分之一的渥太华人在偷情网站注册！看专家如何解读。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150805_coc_chinese_man_day" target="bbc-mirror">大家谈中国：八成网友支持“男人节”说明不了什么</a>
 </h2>
 <p>中国情趣化节日很多，多个“八三男人节”，多朵“生活浪花”；官方可以为情趣化节日鼓掌，而不能对泛滥的情趣化节日放假，这是个法治底线，也是个执政底线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_germany_prosecutor_sacked" target="bbc-mirror">德国调查“叛国”引争议总检察长被撤职</a>
+</h2>
+<p>德国的司法部长将德国总检察长解职，这位检察官指责政府干涉一项关于叛国罪的调查。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_arctic_russia_un" target="bbc-mirror">俄向联合国递交申请 要求扩大北极边界</a>
 </h2>
 <p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_reunion_volcano" target="bbc-mirror">视频：法属留尼汪岛富尔奈斯火山喷发</a>
-</h2>
-<p>位于西印度洋的法属留尼汪岛上的富尔奈斯火山星期五（7月31日）喷发，但是国际间目前普遍把注意力集中在了这个岛上发现疑似马航MH370残骸的事件上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_heath_investigation" target="bbc-mirror">前首相希斯被指性侵男童 英国警方开展调查</a>
-</h2>
-<p>英国伦敦大都会警察厅向BBC证实，已经正式针对已故前保守党首相爱德华·希斯性虐男童指称立案展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150804_uk_chinese_school" target="bbc-mirror">BBC纪录片：中式教学适合英国学生吗？</a>
-</h2>
-<p>BBC纪录片讲的是让5名中国老师在英国的一所中学实施4周中国式教学试验的故事。用中式教学方法教育英国学生可行吗？参加试验的师生怎么想呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
