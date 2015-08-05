@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
+</h2>
+<p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150805_uk_magna_carta" target="bbc-mirror">再读《大宪章》：对中国法制的意义</a>
+</h2>
+<p>“大宪章”中所引入的分权概念也影响了世界各地的司法体系、人权文件和民主政体，甚至包括 1776年美国的独立宣言。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_kerry_south_china_sea" target="bbc-mirror">美国国务卿克里促请各国和平解决南海争议</a>
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>美国权威财经杂志《福布斯》（Forbes）周二（8月4日）公布全球最高收入男演员榜单，功夫影星成龙排名第二。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_taiwan_student_protest" target="bbc-mirror">台湾立法院不开临时会 课纲抗争仍持续</a>
 </h2>
 <p>台湾立法院在经过二度朝野政党协商后仍决定不召开临时会，反课纲学生表示对蓝绿政党失望，至周二晚间抗争仍在持续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150804_press_china_british_school" target="bbc-mirror">英媒：中英两国教学优劣 事实胜于雄辩</a>
-</h2>
-<p>英国媒体继续关注中国教师在英“支教”引发争议，一名英国学校校长说英国的学习优于中国，但也有支持中国式学校教学方式的评论，说事实胜于雄辩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_asean_china_us_scs" target="bbc-mirror">东盟外长会议：南海问题中国遭遇围攻</a>
-</h2>
-<p>东盟外长会议开幕，东道主马来西亚不点名批中国；美国和菲律宾要求中国停止“填海”，澳大利亚也表示“关注”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
