@@ -75,7 +75,7 @@
 </h2>
 <p>8月20日至9月3日，北京市将再次实行机动车单双号限行，目的是为田径世锦赛和阅兵式两场大型活动营造“好空气”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_china_businessman_ling_us_reax" target="bbc-mirror">白宫拒绝评论令完成潜逃美国的报道</a>
 </h2>
