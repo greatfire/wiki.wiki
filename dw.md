@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GA92?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德产越裔“洗剪吹”走红越南</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国网络爆红的越南男子流行音乐组合HKT"天团"虽被冠以"非偶像""洗剪吹"等讽刺头衔，却正是借着网络关注程度的爆表而人气飙升，事业蒸蒸日上。</p>
+<p>
+来自德国汉诺威的越裔小伙中孝（Trong Hieu) 也是凭借越南媒体的极度关注，以"外来客"的身份，迅速走红越南。上周日，中孝赢得了"越南偶像"歌艺选秀节目的冠军。（越南版本的American Idol）</p>
+<p>
+越南媒体此前就将这位23岁的来自德国的小伙称为"乐坛新发现"、"德国火辣男孩"。中孝认为，媒体对他的关注，是他最终赢得选秀节目冠军的重要原因。当然，他也非常自信地认为，自己将西方R&B曲风和霹雳舞元素融入舞台表演，给越南乐坛带来一缕清风。在获奖之后接受媒体采访时，中孝说："先征服越南，然后走向世界。"</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/rnhPmGxUDK0" frameborder="0" allowfullscreen></iframe></div> <p>
+中孝的父母是来自越南的难民，起初在法兰克福附近的小城落脚，中孝也在法兰克福地区出生长大。如今他在汉诺威生活，本职就是音乐人。去年，中孝还曾报名参加选拔赛，争取代表德国参加欧洲流行歌曲大赛（ESC)，但没有胜出。</p>
+<p>
+在接受北德意志电台采访时，中孝说，他先打算在越南待一段时间，录制歌曲和开演唱会。他还说，在短时间内学习用越南语演唱歌曲对他来说是很大的挑战。他同时说，他赢得"越南偶像"节目冠军的决赛歌曲的副歌歌词很适合他："现在到了展现我是谁的时候了！"</p>
+<p>
+据维基百科援引德国联邦统计局和《南德意志报》报道的数字，上世纪70年代到80年代末，前后有10万越南人到前民德和前西德务工、留学。其中部分人之后返回越南，也有人选择长居德国。截至2009年，德国生活的越南人或有越南移民背景的人数在12万5000左右。德国政界、体坛、文艺界也不乏越裔名人。比如：</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18628584/17275705" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17275705_404,00.jpg" alt="Merkel bei PK zur Energiewende" title="菲利普·勒斯勒尔（左二）自民党人，曾任德国经济部长和副总理。勒斯勒尔亲生父母是越南人，幼儿时被德国夫妇收养。"></a>
+<p>菲利普·勒斯勒尔（左二）自民党人，曾任德国经济部长和副总理。勒斯勒尔亲生父母是越南人，幼儿时被德国夫妇收养。</p>
+</div> 
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,3474940_4,00.jpg" alt="20.07.2008 DW-TV Typisch Deutsch Minh-Khai Panh Thi 2" title="演员、主持人明启（Minh-Khai Phan-Thi）的父母来自越南，她本人生长在德国"><p>演员、主持人明启（Minh-Khai Phan-Thi）的父母来自越南，她本人生长在德国</p>
+</div> 
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18628584/16150033" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16150033_404,00.jpg" alt="London 2012 - Turnen" title="马塞尔·阮是德越混血，体操运动员。"></a>
+<p>马塞尔·阮是德越混血，体操运动员。</p>
+</div> 
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GA7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国抹杀奥运抗议史</a>
 </h2>
 <p>
@@ -794,52 +836,6 @@ MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有�
 <p>
 除了10个东盟国家外，此次应邀参与东盟外长会议的还包括中国、日本、韩国、澳大利亚、美国、欧盟、俄罗斯和印度。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G8vQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一桩复杂的叛国案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）该事件最终关系的不仅仅是国家安全，而是权力问题。德新社已经在猜测："谁将是替罪羊？ "联邦总检察长朗格（Harald Range）的可能性最大，其次是宪法保护委员会主席马森（ Hans-Georg Maaßen）以及政治上负有责任的联邦司法部长马斯（Heiko Maas ）。</p>
-<p>
-<b>调查被认为是错误的</b></p>
-<p>
-据《南德意志报》报道，联邦总检察长朗格在网络政治博客记者因涉嫌叛国被调查之前就已经受到警告。联邦司法部称，已经向国家最高检察机关发出信号，调查进程是错误的。据《南德意志报》报道，司法部在5月27日就得知，联邦检察院已经在5月13日启动调查程序。同时多个政府部门提前获悉调查进程的细节，并非像迄今所说的那样事先没有得到通知。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623896/18620421" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18620421_404,00.jpg" alt="Deutschland Generalbundesanwalt Harald Range" title="联邦检察院总检察长朗格"></a>
-<p>联邦检察院总检察长朗格</p>
-</div>
-<p>据称，联邦各部最高官员在调查之前，对该事件的许多细节已经清楚，特别是早就知道朗格对记者进行调查的决定。</p>
-<p>
-联邦检察院已经采取了某种辩护的态度。据《南德意志报》报道，联邦检察院并未证实联邦司法部就此发出过警告，称司法部只是泛泛地指出这一调查的难度。此外，联邦检察院表示，由于联邦宪法保护局在一份鉴定报告中宣布"网络政治"网站公布的2份文件属于国家机密，因此才启动调查程序。</p>
-<p>
-<strong>“调查并非针对记者”</strong></p>
-<p>
-此后，事情变得复杂起来：联邦检察院委托一位外部专家对国家机密和出卖国家问题再做一份鉴定。但是这位专家正在度假。</p>
-<p>
-对于联邦司法部长来说，这显然耗时太长。根据《南德意志报》、北德和西德意志电台的报道，该部的调查结果是"网络政治"网站并没有
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%B3%84%E5%AF%86%E8%AE%B0%E8%80%85%E7%8A%B6%E5%91%8A%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C/a-2363807">泄漏国家机密</a>。相关报告将在本周四提交给朗格。在此之后是否将停止对记者的调查，现在还是未知数。<br><br>
-对政府当局来说，所关心的并非主要涉及"网络政治"的两名记者贝肯达尔（Markus Beckedahl）和迈斯特尔（ Andre Meiste）的报道工作。当局行动的重点是查处谁泄密。联邦宪法保护局局长马森也为其行动辩护，称矛头是针对其机构秘密文件的"泄漏点"。周日他指示一名发言人强调，进行调查并非针对记者，而是针对身份不明者。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18623896/18513673" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18513673_404,00.jpg" alt="Deutschland Justizminister Heiko Maas in Berlin" title="联邦司法部长马斯"></a>
-<p>联邦司法部长马斯</p>
-</div>
-<p><br><br>
-联邦宪法保护局首先想查明这些信息是通过哪些渠道到达网站记者的手中。马森的发言人表示，如果联邦宪法保护局的机密文件外泄，提出控告"理所当然"。他说，侦查机关之后是否会确认最初的怀疑、他们会控告内部泄密者还是也控告记者，这“纯粹是刑事侦查机关的事情。” 也就是说，联邦宪法保护局照章办事，将泄密事件通报检察院，联邦检察院由此对记者涉嫌叛国展开调查。显然他们在找"替罪羊"。</p>
-<p>
-从所提到的最初法律评判结果来看，宪法保护局将联邦检察院置于错误的轨道。无论如何，现在总检察长朗格处于风口浪尖。朗格被指责在美国国情局监听问题上过于优柔寡断。据说朗格决定明年初退休。</p>
 
 </p>
 <p>
