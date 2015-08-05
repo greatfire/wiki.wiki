@@ -21,7 +21,7 @@
 </h2>
 <p>美国权威财经杂志《福布斯》（Forbes）周二（8月4日）公布全球最高收入男演员榜单，功夫影星成龙排名第二。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_beijing_pollution_vehicle_restriction_" target="bbc-mirror">谋求“阅兵蓝”　北京进一步锁定雾霾来源</a>
 </h2>
