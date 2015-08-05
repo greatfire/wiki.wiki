@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_tortoises" target="bbc-mirror">广州查获数百只马达加斯加辐纹陆龟</a>
+</h2>
+<p>中国警方在广州白云机场查获“个别地勤员工”内外勾结，走私珍稀动物，共收缴298只马达加斯加辐纹陆龟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_chevening_scholarships_hk" target="bbc-mirror">英政府“志奋领奖学金”开放申请</a>
 </h2>
 <p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hongkong_taiwan_sandwich" target="bbc-mirror">港府怀疑台湾知名三明治生产时受到污染</a>
 </h2>
 <p>香港政府说，由于怀疑受到污染，导致食用者中毒，因此禁止台湾知名的食品商--洪瑞珍生产的三明治进口，</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150804_arctic_russia_un" target="bbc-mirror">俄向联合国递交申请 要求扩大北极边界</a>
-</h2>
-<p>俄罗斯向联合国递交扩大北极地带大陆架边界的新申请，理由是罗蒙诺索夫海岭等其他具有大陆性质构造“属于俄大陆架的自然延伸”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
