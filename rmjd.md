@@ -1178,7 +1178,7 @@
       
       </p>
 <p>
-	<small> ============== 23天前</small>
+	<small> ============== 24天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150711/15129.html" target="rmjd-mirror">兰州军区联勤部原政委邓瑞华被调查</a>
 </h2>
