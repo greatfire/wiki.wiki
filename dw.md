@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GAjW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未抵达柏林</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，柏林艺术学院下周将邀请艾未未商谈邀请其担任客座教授一事。2011年，该学校曾向艾未未发出过邀请。由于此间4年内，艾未未没有私人护照而无法出境。</p>
+<p>
+德新社的报道中称，艾未未是中国当代最著名的艺术家之一。上周，他在重新获得护照后率先来到德国，首站为南部城市慕尼黑。</p>
+<p>
+艾未未在新近接受《南德意志报》采访时说，官方"几乎没有"对他重新出境做出限制。他在采访中说："中国当局向我许诺，我可以回国，这对我十分重要。他们说，我是一个自由人。"</p>
+<p>
+2009年艾未未曾经在慕尼黑接受过头部手术治疗。他的6岁大的儿子以及孩子的母亲一年来在柏林生活。</p>
+<p>
+艾未未在慕尼黑停留的几天在Instagram上张贴了不少日常生活照。</p>
+<p>
+尽管遭受了多年的打压，艾未未在接受《南德意志报》采访时仍表现出对中国政府的理解。他说："代表国家的工作人员和我没有什么不一样。他们也是人。他们现在对我的认识正面得多。我只是想要一个正常的生活。"</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GABj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德总检察长被下课  政治介入司法？</a>
 </h2>
 <p>
@@ -129,7 +148,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA9X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国对令完成事件三缄其口</a>
 </h2>
@@ -760,45 +779,6 @@ rechts
 伊斯兰国是一个国际组织。其成员来自各不相同的国度：既来自高度发达工业国，也来自较不发达国家和极不发达国家和地区。在政治上，他们也来自极不相同的体制：既来自民主制，也来自独裁制或威权制。换言之：对作案人的生活轨迹完全无法做一刀切，更难以用通常套路去解释。尤其是认为缺少社会或文化承认是让人沦为圣战者的那种论点已不再能让人折服。相反，人们更应这样认为：很多男青年是因为有了机会才成为刑事重犯的。</p>
 <p>
 “机会招窃贼”，是一句德国谚语。事实一再表明，机会不仅招窃贼，也招杀手、强奸犯和施暴者。他们之成为作案人，是因为，一种为犯罪目的提供借口的“宗教”为其罪行撑腰。因此，伊斯兰国不仅是一种军事上的挑战，而且也是一种意识形态上的挑战。也因此，逊尼派神学家们应该站出来。他们的使命是，揭开伊斯兰国的“无真主”本质。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1G2Ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《躲藏》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）曾梵志的超大规模油画《兔子》端正地挂在MKM库珀斯米勒当代艺术博物馆一个大厅的正中。《金融时报》一篇相关报道对这幅2012年创作的作品评价道，在四米见方的画布上，这只硕大的兔子凝视前方，它的周围暗色交缠错节，不论从哪个角度看，人们都仿佛受到了这只兔子的注视。</p>
-<p>
-根据曾梵志工作室网站，生于1964年的曾梵志毕业于湖北美术学院油画系，曾在新加坡美术馆、保加利亚国立美术馆、等知名艺术机构举办过个人展览。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18598600" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18598600_401,00.jpg" alt="Frankreich, The Last Supper von Zeng Fanzhi in Paris" title="《最后的晚餐》"></a>
-<p>《最后的晚餐》</p>
-</div> <p>
-曾梵志被认为是较具代表性和国际影响的中国当代艺术家之一。根据多家中国媒体报道，在香港苏富比2013年秋拍中，他2001年的作品《最后的晚餐》以近1.81亿港元成交，引起轰动。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18598601" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18598601_404,00.jpg" alt="Italien, Zeng Fanzhi" title="曾梵志（资料照片）"></a>
-<p>曾梵志（资料照片）</p>
-</div> <p>
-《最后的晚餐》取材自意大利文艺复兴时期大师达芬奇（Leonardo da Vinci）的同名作品。《南德意志报》去年年初曾经在一篇文章中提到这幅天价作品。文章表示："中国目前最成功的艺术家是曾梵志。他的画作《最后的晚餐》在苏富比拍卖出近1700万欧元的价格。这是亚洲画家迄今以来最昂贵的作品。曾梵志代表的画风称之为'玩世现实主义'。"</p>
-<p>
-MKM库珀斯米勒当代艺术博物馆展出的《兔子》受到争议，有观点认为，这幅画与文艺复兴时期德国画家丢勒（Albrecht Dürer）创作的《野兔》"撞脸"，有抄袭之嫌。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18598621/18430219" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18430219_401,00.jpg" alt="China 8 Ausstellung Zeng Fanzhi" title="油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出"></a>
-<p>油画《兔子》在杜伊斯堡的库珀斯米尔勒当代艺术博物馆展出</p>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
