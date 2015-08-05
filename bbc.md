@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
+</h2>
+<p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_tortoises" target="bbc-mirror">广州查获数百只马达加斯加辐纹陆龟</a>
 </h2>
 <p>中国警方在广州白云机场查获“个别地勤员工”内外勾结，走私珍稀动物，共收缴298只马达加斯加辐纹陆龟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150804_vid_motorbike_surfing" target="bbc-mirror">视频：特技摩托车手表演摩托车冲浪</a>
 </h2>
 <p>澳大利亚特技摩托车手罗比·麦迪逊在接受BBC采访时说，驾驶摩托车冲浪有极大的乐趣，完成了看上去不可完成的动作，实现了超出预期的成果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150804_hongkong_taiwan_sandwich" target="bbc-mirror">港府怀疑台湾知名三明治生产时受到污染</a>
-</h2>
-<p>香港政府说，由于怀疑受到污染，导致食用者中毒，因此禁止台湾知名的食品商--洪瑞珍生产的三明治进口，</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
