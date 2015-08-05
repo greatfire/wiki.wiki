@@ -37,7 +37,7 @@
 马航MH370客机是在2014年3月8日由吉隆坡飞往北京途中与塔台失去联系，机上载有239名乘客和机组人员，其中153人来自中国。马来西亚政府在1月29日正式宣布，马航MH370航班失事，推定机上239名机组人员及乘客已遇难。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GAn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法属留尼汪岛飞机残骸确属马航MH370</a>
 </h2>
@@ -180,7 +180,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GAAA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国前第一夫人访朝  望增进对话</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA7U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国抹杀奥运抗议史</a>
 </h2>
@@ -368,7 +368,7 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚：飞机残骸来历本周将有定论</a>
 </h2>
