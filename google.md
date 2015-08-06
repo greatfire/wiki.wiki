@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge163.com/"
+                <!-- <td><a href="http://dian168.cc/google.html"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+<li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
     </ul>
