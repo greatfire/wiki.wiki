@@ -21,7 +21,7 @@
 </h2>
 <p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_wwii_hiroshima" target="bbc-mirror">日本万人悼念二战广岛原爆70周年</a>
 </h2>
