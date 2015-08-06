@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_spanish_football_china_deal" target="bbc-mirror">西甲足球联赛与中国网媒签五年转播协议</a>
+</h2>
+<p>与中国网络电视媒体公司PPTV签订为期五年的全媒体转播版权合同之后，西班牙甲级足球联赛将通过网络电视全面触及中国大陆、澳门与台湾地区，预计每赛季收益可达10亿欧元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_france_russia_mistral" target="bbc-mirror">法俄就法未交付直升机航母达成赔偿协议</a>
 </h2>
 <p>由于西方国家就俄罗斯兼并克里米亚对俄采取制裁措施，法国决定停止向俄交付两艘西北风级直升机航母，在两国间引发了外交和商业争执。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
 </h2>
 <p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150805_uk_magna_carta" target="bbc-mirror">再读《大宪章》：对中国法制的意义</a>
-</h2>
-<p>“大宪章”中所引入的分权概念也影响了世界各地的司法体系、人权文件和民主政体，甚至包括 1776年美国的独立宣言。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
