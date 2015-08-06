@@ -21,7 +21,7 @@
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
 </h2>
