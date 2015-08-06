@@ -45,7 +45,7 @@
 </h2>
 <p>东南亚国家联盟（ASEAN）外长会议星期四（8月6日）发表联合声明，不点名地批评了中国在南海的填海造岛行动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_us_boy_shooting" target="bbc-mirror">美国11岁男孩枪杀3岁男孩被控罪</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
 </h2>
