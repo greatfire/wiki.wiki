@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
+</h2>
+<p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
+</h2>
+<p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残件确实来自马航MH370。但一些中国乘客家属对此信息表示“愤怒”和“不信任”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_presidential_candidate_james-soong" target="bbc-mirror">亲民党主席宋楚瑜宣布参选台湾总统</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_italy_china_money_laundering" target="bbc-mirror">意大利检察官控中银洗钱案明年3月开审</a>
 </h2>
 <p>意大利检察官周三表示，控告中国银行米兰分行，以及297人涉及45亿欧元的洗黑钱案件将于明年3月开审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150805_london_tube_strike" target="bbc-mirror">伦敦地铁工人开始举行24小时大罢工</a>
-</h2>
-<p>英国首都伦敦地铁工人星期三（8月5日）傍晚开始举行一项为期24小时的大罢工，预计整个地铁系统将在当地时间晚上9点30分全面关闭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mh370_plane" target="bbc-mirror">大马总理：专家确定残片来自马航MH370</a>
-</h2>
-<p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
