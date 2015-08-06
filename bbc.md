@@ -111,7 +111,7 @@
 </h2>
 <p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
 </h2>
