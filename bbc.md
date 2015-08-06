@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
+</h2>
+<p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医</a>
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_hk_wwii_exibition" target="bbc-mirror">抗日史料特展　情报员与受降代表之子忆往　</a>
+</h2>
+<p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>新疆宣布加快护照签发改革，“统一”所有居民的申请政策。此前有组织反映维族人等被拖延申请。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
 </h2>
 <p>接到求救信号后，一些艘船只和直升飞机很快赶到现场救援。救援人员引述幸存者的话说，这艘渔船上载有400到600人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_chinese_school_1" target="bbc-mirror">中式教学纪录片一：汉语英语课</a>
-</h2>
-<p>BBC最新纪录片看看英格兰汉普郡一家中学的50名学生接受中式教学上课一个月的情况。BBC中文网选播纪录片精彩片段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
-</h2>
-<p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
