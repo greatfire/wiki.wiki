@@ -128,7 +128,7 @@
 </h2>
 <p>周二在俄罗斯喀山举行的世界游泳锦标赛上，18岁的美国游泳选手凯蒂·雷德基在女子1500米自由泳比赛中夺冠，并且打破了自己在周一的预赛中刷新的世界纪录。（中文网欢迎读者试译本文。）摘要：周二在俄罗斯喀山举行的世界游泳锦标赛上，18岁的美国游泳选手凯蒂·雷德基在女子1500米自由泳比赛中夺冠，并且打破了自己在周一的预赛中刷新的世界纪录。KAZAN, Russia — Before Katie Ledecky embarked on a mission many onlookers at the swimming world championships Tuesday considered pure...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150805/cc05conquest/" target="nyt-mirror">英国著名苏共史学家逝世（英文）</a>
 </h2>

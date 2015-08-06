@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_presidential_candidate_james-soong" target="bbc-mirror">亲民党主席宋楚瑜宣布参选台湾总统</a>
+</h2>
+<p>台湾在野小党亲民党主席宋楚瑜宣布参选下届总统，此一宣布一段时间以来已通过该党人士及政治评论员事先预告。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_gal_hiroshima_70th_anniversary" target="bbc-mirror">图辑：广岛原爆70周年</a>
+</h2>
+<p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_propoganda_official_reshuffle" target="bbc-mirror">中共调整上海市与广东省文宣系统高官</a>
 </h2>
 <p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150805_coc_chinese_man_day" target="bbc-mirror">大家谈中国：八成网友支持“男人节”说明不了什么</a>
 </h2>
 <p>中国情趣化节日很多，多个“八三男人节”，多朵“生活浪花”；官方可以为情趣化节日鼓掌，而不能对泛滥的情趣化节日放假，这是个法治底线，也是个执政底线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_germany_prosecutor_sacked" target="bbc-mirror">德国调查“叛国”引争议总检察长被撤职</a>
-</h2>
-<p>德国的司法部长将德国总检察长解职，这位检察官指责政府干涉一项关于叛国罪的调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150805_focusonchina_chinese_consumers" target="bbc-mirror">透视中国：反腐紧缩 国际品牌需要担心吗？</a>
-</h2>
-<p>随着中国人走出国门的机会越来越多，他们在海外的消费能力也逐年提高。在英国众多的消费者中，中国留学生是一个十分巨大的市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
