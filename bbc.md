@@ -21,7 +21,7 @@
 </h2>
 <p>台湾反课纲群众包围教育部行动进入第七天。气象局周四（6日）中午发布中度台风苏迪勒海上警报，反课纲领导学生表示将在周四晚间九点宣布是否撤离。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_xinjiang_passport" target="bbc-mirror">新疆“统一”中国护照签发政策</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_wwii_hiroshima" target="bbc-mirror">日本万人悼念二战广岛原爆70周年</a>
 </h2>
