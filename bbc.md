@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_vietnam_china_music" target="bbc-mirror">越南晚会错误播放中国乐曲相关人被处理</a>
 </h2>
