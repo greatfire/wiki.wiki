@@ -105,7 +105,7 @@
 </h2>
 <p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
