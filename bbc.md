@@ -51,7 +51,7 @@
 </h2>
 <p>BBC最新纪录片看看英格兰汉普郡一家中学的50名学生接受中式教学上课一个月的情况。BBC中文网选播纪录片精彩片段。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_hiroshima_anniversary" target="bbc-mirror">视频：广岛原子弹爆炸70年幸存者见证</a>
 </h2>
