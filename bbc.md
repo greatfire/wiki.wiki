@@ -75,7 +75,7 @@
 </h2>
 <p>新疆宣布加快护照签发改革，“统一”所有居民的申请政策。此前有组织反映维族人等被拖延申请。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
