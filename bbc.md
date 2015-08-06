@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_xinjiang_passport" target="bbc-mirror">新疆“统一”中国护照签发政策</a>
+</h2>
+<p>新疆宣布加快护照签发改革，“统一”所有居民的申请政策。此前有组织反映维族人等被拖延申请。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残件确实来自马航MH370。但一些中国乘客家属对此信息表示“愤怒”和“不信任”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>与中国网络电视媒体公司PPTV签订为期五年的全媒体转播版权合同之后，西班牙甲级足球联赛将通过网络电视全面触及中国大陆、澳门与台湾地区，预计每赛季收益可达10亿欧元。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_france_russia_mistral" target="bbc-mirror">法俄就法未交付直升机航母达成赔偿协议</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>意大利检察官周三表示，控告中国银行米兰分行，以及297人涉及45亿欧元的洗黑钱案件将于明年3月开审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150805_london_tube_strike" target="bbc-mirror">伦敦地铁工人开始举行24小时大罢工</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_tortoises" target="bbc-mirror">广州查获数百只马达加斯加辐纹陆龟</a>
 </h2>
 <p>中国警方在广州白云机场查获“个别地勤员工”内外勾结，走私珍稀动物，共收缴298只马达加斯加辐纹陆龟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_chevening_scholarships_hk" target="bbc-mirror">英政府“志奋领奖学金”开放申请</a>
-</h2>
-<p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
