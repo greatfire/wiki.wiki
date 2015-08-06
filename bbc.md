@@ -21,13 +21,13 @@
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
 </h2>
 <p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本广岛举行仪式悼念二战美军投掷原子弹70周年。当年的空袭共造成14万人死亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_spanish_football_china_deal" target="bbc-mirror">西甲足球联赛与中国网媒签五年转播协议</a>
 </h2>
