@@ -57,7 +57,7 @@
 </h2>
 <p>她陪同丈夫探险非洲，穿越沙漠，忍受极度挑战，最后客死异乡。凄惨一生默默无闻，死后仍被丈夫光芒掩盖。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
 </h2>
