@@ -39,7 +39,7 @@
 </h2>
 <p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_propoganda_official_reshuffle" target="bbc-mirror">中共调整上海市与广东省文宣系统高官</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>日本广岛举行仪式悼念二战美军投掷原子弹70周年。当年的空袭共造成14万人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_spanish_football_china_deal" target="bbc-mirror">西甲足球联赛与中国网媒签五年转播协议</a>
 </h2>
