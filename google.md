@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/sites"
+                <!-- <td><a href="https://so.xspace.in/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
     </ul>
