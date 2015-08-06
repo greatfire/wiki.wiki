@@ -69,7 +69,7 @@
 </h2>
 <p>由于西方国家就俄罗斯兼并克里米亚对俄采取制裁措施，法国决定停止向俄交付两艘西北风级直升机航母，在两国间引发了外交和商业争执。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_italy_china_money_laundering" target="bbc-mirror">意大利检察官控中银洗钱案明年3月开审</a>
 </h2>
