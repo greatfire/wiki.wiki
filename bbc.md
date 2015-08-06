@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_war_report" target="bbc-mirror">《安倍谈话》发表前夕智囊机构出笼研究报告</a>
+</h2>
+<p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
+</h2>
+<p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_twletter_course_outline" target="bbc-mirror">台湾来鸿：课纲再掀台湾意识型态对决</a>
 </h2>
 <p>反课纲运动引爆台湾内部的冲突，比太阳花学运有过之而无不及，除了决策程序的争议外，更核心的是中国史观与台湾史观之争，让台湾再掀意识型态的对决。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_wwii_hiroshima" target="bbc-mirror">日本万人悼念二战广岛原爆70周年</a>
-</h2>
-<p>日本广岛举行仪式悼念二战美军投掷原子弹70周年。当年的空袭共造成14万人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_spanish_football_china_deal" target="bbc-mirror">西甲足球联赛与中国网媒签五年转播协议</a>
-</h2>
-<p>与中国网络电视媒体公司PPTV签订为期五年的全媒体转播版权合同之后，西班牙甲级足球联赛将通过网络电视全面触及中国大陆、澳门与台湾地区，预计每赛季收益可达10亿欧元。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
