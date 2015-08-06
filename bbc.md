@@ -21,7 +21,7 @@
 </h2>
 <p>由于西方国家就俄罗斯兼并克里米亚对俄采取制裁措施，法国决定停止向俄交付两艘西北风级直升机航母，在两国间引发了外交和商业争执。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_italy_china_money_laundering" target="bbc-mirror">意大利检察官控中银洗钱案明年3月开审</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国首都伦敦地铁工人星期三（8月5日）傍晚开始举行一项为期24小时的大罢工，预计整个地铁系统将在当地时间晚上9点30分全面关闭。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mh370_plane" target="bbc-mirror">大马总理：专家确定残片来自马航MH370</a>
 </h2>
