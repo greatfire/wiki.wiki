@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_wwii_hiroshima" target="bbc-mirror">日本万人悼念二战广岛原爆70周年</a>
+</h2>
+<p>日本广岛举行仪式悼念二战美军投掷原子弹70周年。当年的空袭共造成14万人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_france_russia_mistral" target="bbc-mirror">法俄就法未交付直升机航母达成赔偿协议</a>
 </h2>
 <p>由于西方国家就俄罗斯兼并克里米亚对俄采取制裁措施，法国决定停止向俄交付两艘西北风级直升机航母，在两国间引发了外交和商业争执。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_kerry_south_china_sea" target="bbc-mirror">美国国务卿克里促请各国和平解决南海争议</a>
 </h2>
 <p>美国国务卿克里周三促请中国停止在南海填海，与周边国家以外交途径解决领土争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_zhejiang_christians_detained" target="bbc-mirror">中国拘捕七名反对拆除十字架的基督徒</a>
-</h2>
-<p>中国警方在浙江逮捕至少七名反对从一座新建的教堂上移除十字架的基督徒；中国官方媒体在较早前报道指该教堂牧师涉嫌侵吞信徒钱财。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
