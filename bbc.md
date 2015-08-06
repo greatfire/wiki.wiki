@@ -105,7 +105,7 @@
 </h2>
 <p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
