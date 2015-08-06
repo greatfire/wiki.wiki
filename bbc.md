@@ -21,7 +21,7 @@
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>她陪同丈夫探险非洲，穿越沙漠，忍受极度挑战，最后客死异乡。凄惨一生默默无闻，死后仍被丈夫光芒掩盖。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
 </h2>
