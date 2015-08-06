@@ -21,7 +21,7 @@
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
 </h2>
