@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_us_boy_shooting" target="bbc-mirror">美国11岁男孩枪杀3岁男孩被控罪</a>
+</h2>
+<p>据美国媒体报道，底特律一名11岁男孩因开枪打死一名3岁男孩将面临过失杀人指控。他在周三下午在一家少年法庭出庭，接受初步聆讯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_war_report" target="bbc-mirror">《安倍谈话》发表前夕智囊机构出笼研究报告</a>
 </h2>
 <p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医</a>
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_hk_wwii_exibition" target="bbc-mirror">抗日史料特展　情报员与受降代表之子忆往　</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>新疆宣布加快护照签发改革，“统一”所有居民的申请政策。此前有组织反映维族人等被拖延申请。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
-</h2>
-<p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残件确实来自马航MH370。但一些中国乘客家属对此信息表示“愤怒”和“不信任”。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
