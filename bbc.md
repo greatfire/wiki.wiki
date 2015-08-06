@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
+</h2>
+<p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
 </h2>
 <p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾亲民党主席宋楚瑜宣布参选台湾总统后，原属中国国民党的台湾立委李鸿钧随即宣告放弃参选国党立委，全力支持宋进行选战；台湾政治专家接受BBC中文网访问时说，目前形势对台湾民主政制是好事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_curriculum_protest_day7" target="bbc-mirror">台风来袭前夕台湾“反课纲”运动仍僵持难决</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mh370_plane" target="bbc-mirror">大马总理：专家确定残片来自马航MH370</a>
 </h2>
 <p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
-</h2>
-<p>接到求救信号后，一些艘船只和直升飞机很快赶到现场救援。救援人员引述幸存者的话说，这艘渔船上载有400到600人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
