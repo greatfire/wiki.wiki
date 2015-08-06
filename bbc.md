@@ -21,7 +21,7 @@
 </h2>
 <p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>新疆宣布加快护照签发改革，“统一”所有居民的申请政策。此前有组织反映维族人等被拖延申请。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
