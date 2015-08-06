@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_curriculum_protest_day7" target="bbc-mirror">台风来袭前夕台湾“反课纲”运动仍僵持难决</a>
+</h2>
+<p>台湾反课纲群众包围教育部行动进入第七天。气象局周四（6日）中午发布中度台风苏迪勒海上警报，反课纲领导学生表示将在周四晚间九点宣布是否撤离。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残件确实来自马航MH370。但一些中国乘客家属对此信息表示“愤怒”和“不信任”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_presidential_candidate_james-soong" target="bbc-mirror">亲民党主席宋楚瑜宣布参选台湾总统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_chevening_scholarships_hk" target="bbc-mirror">英政府“志奋领奖学金”开放申请</a>
 </h2>
 <p>由英国外交及联邦事务部（FCO）及其和合作单位同出资，资助具有领袖潜能的专业人士前往英国知名大学攻读一年期硕士的志奋领奖学金（Chevening Scholarships）申请现已开放，期限11月3日。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
-</h2>
-<p>人生苦短、何不偷情？加拿大首府一向被看作古板正统。最近爆出，五分之一的渥太华人在偷情网站注册！看专家如何解读。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
