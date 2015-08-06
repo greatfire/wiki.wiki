@@ -21,7 +21,7 @@
 </h2>
 <p>台湾反课纲群众包围教育部行动进入第七天。气象局周四（6日）中午发布中度台风苏迪勒海上警报，反课纲领导学生表示将在周四晚间九点宣布是否撤离。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
 </h2>
