@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/"
+                <!-- <td><a href="http://www.googke.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
