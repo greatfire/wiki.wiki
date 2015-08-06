@@ -27,7 +27,7 @@
 </h2>
 <p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及举行苏伊士运河开通典礼仪式</a>
+</h2>
+<p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
 </h2>
 <p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医</a>
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_hk_wwii_exibition" target="bbc-mirror">抗日史料特展　情报员与受降代表之子忆往　</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_presidential_candidate_james-soong" target="bbc-mirror">亲民党主席宋楚瑜宣布参选台湾总统</a>
 </h2>
 <p>台湾在野小党亲民党主席宋楚瑜宣布参选下届总统，此一宣布一段时间以来已通过该党人士及政治评论员事先预告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_gal_hiroshima_70th_anniversary" target="bbc-mirror">图辑：广岛原爆70周年</a>
-</h2>
-<p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
