@@ -33,7 +33,7 @@
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_propoganda_official_reshuffle" target="bbc-mirror">中共调整上海市与广东省文宣系统高官</a>
 </h2>
