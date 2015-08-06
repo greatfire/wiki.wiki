@@ -111,7 +111,7 @@
 </h2>
 <p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾亲民党主席宋楚瑜宣布参选台湾总统后，原属中国国民党的台湾立委李鸿钧随即宣告放弃参选国党立委，全力支持宋进行选战；台湾政治专家接受BBC中文网访问时说，目前形势对台湾民主政制是好事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_curriculum_protest_day7" target="bbc-mirror">台风来袭前夕台湾“反课纲”运动仍僵持难决</a>
 </h2>
