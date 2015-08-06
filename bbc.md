@@ -51,7 +51,7 @@
 </h2>
 <p>BBC最新纪录片看看英格兰汉普郡一家中学的50名学生接受中式教学上课一个月的情况。BBC中文网选播纪录片精彩片段。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
 </h2>
