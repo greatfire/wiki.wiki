@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>反课纲运动引爆台湾内部的冲突，比太阳花学运有过之而无不及，除了决策程序的争议外，更核心的是中国史观与台湾史观之争，让台湾再掀意识型态的对决。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_illegal_vietnam_workers_china" target="bbc-mirror">中国珠三角生产基地雇用大量越南非法劳工</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
