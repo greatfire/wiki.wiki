@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_mh370_chinese_relatives_reax" target="bbc-mirror">MH370中国乘客家属：“愤怒”与 “不信任”</a>
+</h2>
+<p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残件确实来自马航MH370。但一些中国乘客家属对此信息表示“愤怒”和“不信任”。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_presidential_candidate_james-soong" target="bbc-mirror">亲民党主席宋楚瑜宣布参选台湾总统</a>
 </h2>
 <p>台湾在野小党亲民党主席宋楚瑜宣布参选下届总统，此一宣布一段时间以来已通过该党人士及政治评论员事先预告。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_gal_hiroshima_70th_anniversary" target="bbc-mirror">图辑：广岛原爆70周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150805_fooc_canada_ottawa_ashley_madison" target="bbc-mirror">记者来鸿：渥太华真的是偷情温床？</a>
 </h2>
 <p>人生苦短、何不偷情？加拿大首府一向被看作古板正统。最近爆出，五分之一的渥太华人在偷情网站注册！看专家如何解读。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150805_coc_chinese_man_day" target="bbc-mirror">大家谈中国：八成网友支持“男人节”说明不了什么</a>
-</h2>
-<p>中国情趣化节日很多，多个“八三男人节”，多朵“生活浪花”；官方可以为情趣化节日鼓掌，而不能对泛滥的情趣化节日放假，这是个法治底线，也是个执政底线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
