@@ -45,7 +45,7 @@
 </h2>
 <p>日本广岛举行仪式悼念二战美军投掷原子弹70周年。当年的空袭共造成14万人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_spanish_football_china_deal" target="bbc-mirror">西甲足球联赛与中国网媒签五年转播协议</a>
 </h2>
