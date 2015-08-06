@@ -123,7 +123,7 @@
 </h2>
 <p>台湾在野小党亲民党主席宋楚瑜宣布参选下届总统，此一宣布一段时间以来已通过该党人士及政治评论员事先预告。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_gal_hiroshima_70th_anniversary" target="bbc-mirror">图辑：广岛原爆70周年</a>
 </h2>
