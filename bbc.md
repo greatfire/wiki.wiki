@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
+</h2>
+<p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾在野小党亲民党主席宋楚瑜宣布参选下届总统，此一宣布一段时间以来已通过该党人士及政治评论员事先预告。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_gal_hiroshima_70th_anniversary" target="bbc-mirror">图辑：广岛原爆70周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_france_mh370_plane" target="bbc-mirror">专家开始鑑定疑似马航MH370残片</a>
 </h2>
 <p>马来西亚及其他国家的专家在法国图卢兹的实验室，开始就疑似失踪马航客机残骸，展开鑑定工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_vietnam_china_music" target="bbc-mirror">越南晚会错误播放中国乐曲相关人被处理</a>
-</h2>
-<p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
