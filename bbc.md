@@ -57,7 +57,7 @@
 </h2>
 <p>马来西亚总理说，专家在法国图卢兹的实验室检测后确定，找到的残片来自失踪马航MH370客机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_mediterranean_boat_capsize" target="bbc-mirror">非洲难民船地中海沉没 至少数十人丧生</a>
 </h2>
