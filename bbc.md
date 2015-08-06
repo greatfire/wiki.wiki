@@ -33,7 +33,7 @@
 </h2>
 <p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_twletter_course_outline" target="bbc-mirror">台湾来鸿：课纲再掀台湾意识型态对决</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>她陪同丈夫探险非洲，穿越沙漠，忍受极度挑战，最后客死异乡。凄惨一生默默无闻，死后仍被丈夫光芒掩盖。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
 </h2>
