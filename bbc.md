@@ -21,7 +21,13 @@
 </h2>
 <p>反课纲运动引爆台湾内部的冲突，比太阳花学运有过之而无不及，除了决策程序的争议外，更核心的是中国史观与台湾史观之争，让台湾再掀意识型态的对决。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_illegal_vietnam_workers_china" target="bbc-mirror">中国珠三角生产基地雇用大量越南非法劳工</a>
+</h2>
+<p>在中国和越南边境地区的走私活动中，许多非法劳工被从越南带到中国境内去经济发达的广东省工厂做工。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医</a>
 </h2>
 <p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_hk_wwii_exibition" target="bbc-mirror">抗日史料特展　情报员与受降代表之子忆往　</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>与中国网络电视媒体公司PPTV签订为期五年的全媒体转播版权合同之后，西班牙甲级足球联赛将通过网络电视全面触及中国大陆、澳门与台湾地区，预计每赛季收益可达10亿欧元。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_france_russia_mistral" target="bbc-mirror">法俄就法未交付直升机航母达成赔偿协议</a>
-</h2>
-<p>由于西方国家就俄罗斯兼并克里米亚对俄采取制裁措施，法国决定停止向俄交付两艘西北风级直升机航母，在两国间引发了外交和商业争执。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
