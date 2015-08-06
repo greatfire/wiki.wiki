@@ -33,7 +33,7 @@
 </h2>
 <p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_propoganda_official_reshuffle" target="bbc-mirror">中共调整上海市与广东省文宣系统高官</a>
 </h2>
