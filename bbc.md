@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
+</h2>
+<p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
+</h2>
+<p>台湾亲民党主席宋楚瑜宣布参选台湾总统后，原属中国国民党的台湾立委李鸿钧随即宣告放弃参选国党立委，全力支持宋进行选战；台湾政治专家接受BBC中文网访问时说，目前形势对台湾民主政制是好事。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_curriculum_protest_day7" target="bbc-mirror">台风来袭前夕台湾“反课纲”运动仍僵持难决</a>
 </h2>
 <p>台湾反课纲群众包围教育部行动进入第七天。气象局周四（6日）中午发布中度台风苏迪勒海上警报，反课纲领导学生表示将在周四晚间九点宣布是否撤离。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>与中国网络电视媒体公司PPTV签订为期五年的全媒体转播版权合同之后，西班牙甲级足球联赛将通过网络电视全面触及中国大陆、澳门与台湾地区，预计每赛季收益可达10亿欧元。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_france_russia_mistral" target="bbc-mirror">法俄就法未交付直升机航母达成赔偿协议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
 </h2>
 <p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150805_press_lingwancheng" target="bbc-mirror">英媒：携机密逃美的令完成让中国紧张</a>
-</h2>
-<p>被整肃高官令计划的弟弟令完成逃到美国申请美国政治庇护令中共紧张，因为令完成携带了大量机密出逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_china_tortoises" target="bbc-mirror">广州查获数百只马达加斯加辐纹陆龟</a>
-</h2>
-<p>中国警方在广州白云机场查获“个别地勤员工”内外勾结，走私珍稀动物，共收缴298只马达加斯加辐纹陆龟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
