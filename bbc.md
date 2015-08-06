@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医</a>
+</h2>
+<p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
+</h2>
+<p>她陪同丈夫探险非洲，穿越沙漠，忍受极度挑战，最后客死异乡。凄惨一生默默无闻，死后仍被丈夫光芒掩盖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_lee_hung-chun_taiwan" target="bbc-mirror">专家：李鸿钧挺宋楚瑜是“第一个骨牌”</a>
 </h2>
 <p>台湾亲民党主席宋楚瑜宣布参选台湾总统后，原属中国国民党的台湾立委李鸿钧随即宣告放弃参选国党立委，全力支持宋进行选战；台湾政治专家接受BBC中文网访问时说，目前形势对台湾民主政制是好事。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150805_vietnam_china_music" target="bbc-mirror">越南晚会错误播放中国乐曲相关人被处理</a>
 </h2>
 <p>7月27日在越南河内举行的“荣军烈士节”晚会上错误播放中国歌曲“歌唱祖国”的有关人员被官方严肃处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_hiroshima_anniversary" target="bbc-mirror">视频：广岛原子弹爆炸70年幸存者见证</a>
-</h2>
-<p>视频：广岛原子弹爆炸70年幸存者见证</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150805_asean_china_three_initiatives" target="bbc-mirror">中国就南海问题提“三点倡议”</a>
-</h2>
-<p>中国外长王毅8月5日就争议不断的南海问题提出“三点倡议”，呼吁各方加快“南海行为准则”的磋商，并探讨“海上风险管控预防性措施”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
