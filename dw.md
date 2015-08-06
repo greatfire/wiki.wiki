@@ -529,7 +529,7 @@ rechts
 <a href="http://dw.com/zh/%E4%B8%80%E6%A1%A9%E5%A4%8D%E6%9D%82%E7%9A%84%E5%8F%9B%E5%9B%BD%E6%A1%88/a-18623896">颇为复杂</a>，不仅涉及国家安全，也牵涉到权力问题。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1G9YL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环保"领头羊"难做  奥巴马气候计划遭围攻</a>
 </h2>
