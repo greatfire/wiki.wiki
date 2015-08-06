@@ -27,7 +27,7 @@
 </h2>
 <p>路透引述消息人士透露，日本打算向菲律宾提供飞机用于南中国海巡逻，此举将加深日本与菲律宾的国防联系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_asean_china_south_sea" target="bbc-mirror">东盟国家外长声明批评南海填海造岛行动</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>周三（5日）台湾驻港举办“向抗日英雄致敬─纪念抗战胜利暨台湾光复七十周年史料特展”。 邀请多亲身参与抗战的老兵出席，展览陈列当时的军服、照片、剪报及文件等。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150806_fooc_searching_mary_livingstone" target="bbc-mirror">记者来鸿：寻找玛丽—成功男人背后的妻子</a>
 </h2>
