@@ -45,7 +45,7 @@
 </h2>
 <p>接到求救信号后，一些艘船只和直升飞机很快赶到现场救援。救援人员引述幸存者的话说，这艘渔船上载有400到600人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150805_vid_chinese_school_1" target="bbc-mirror">中式教学纪录片一：汉语英语课</a>
 </h2>
