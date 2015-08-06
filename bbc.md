@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_violin_stradivarius" target="bbc-mirror">古典小提琴被偷35年后重现天日</a>
+</h2>
+<p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
 <p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>台湾反课纲群众包围教育部行动进入第七天。气象局周四（6日）中午发布中度台风苏迪勒海上警报，反课纲领导学生表示将在周四晚间九点宣布是否撤离。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_xinjiang_passport" target="bbc-mirror">新疆“统一”中国护照签发政策</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>广岛原爆70周年，造成极大破坏。不过，投掷原子弹结束亚洲战争，日本八天后向盟军投降。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_china_propoganda_official_reshuffle" target="bbc-mirror">中共调整上海市与广东省文宣系统高官</a>
-</h2>
-<p>原西藏区委常委、宣传部长董云虎调任上海市委常委、宣传部长。与此同时原新华社副社长慎海雄调任广东省委常委、宣传部长。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
