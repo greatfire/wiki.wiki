@@ -98,7 +98,7 @@
 </h2>
 <p>这是一款绝对好看的手表，尽管电子表身和高档腕带搭配起来稍显臃肿。使用起来也并不复杂，但问题是，你真的愿意花数百上千美元，只为省去低头看手机的不便吗？                Jim Wilson/The New York Times                Apple Watch提供了多种价位的款式，包括这款高端金表。                                    Jim Wilson/The New York Times                    Apple Watch提供了多种价位的款式，包括这款高端金表。                  ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d2fattgbt7xrj3.cloudfront.net/business/20150805/c05trade/" target="nyt-mirror">各国利益交错，TPP谈判陷僵局</a>
 </h2>
