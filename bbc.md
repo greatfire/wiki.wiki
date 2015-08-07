@@ -51,7 +51,7 @@
 </h2>
 <p>香港时装品牌堡狮龙后人罗君儿绑架一案，警方再寻获1500万元赎金。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taylor_swift_1989" target="bbc-mirror">美歌星服饰品牌是否去“1989”字样引关注</a>
 </h2>
