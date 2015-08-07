@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mali_rebel_siege" target="bbc-mirror">马里：激进武装挟持外国人质</a>
+</h2>
+<p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
 </h2>
 <p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
@@ -130,12 +136,6 @@
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
-</h2>
-<p>香港政府宣布委任前亚视高层梁家荣任广播处长，各界对决定表示欢迎，指他有深厚新闻工作经验，比上任广播处长胜任领导香港电台。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
