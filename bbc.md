@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
