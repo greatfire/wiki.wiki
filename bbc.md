@@ -45,7 +45,7 @@
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
 </h2>
