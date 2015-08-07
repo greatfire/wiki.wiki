@@ -21,7 +21,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
 </h2>
