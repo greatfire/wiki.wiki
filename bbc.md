@@ -21,7 +21,7 @@
 </h2>
 <p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_japan_typhoon" target="bbc-mirror">台风“苏迪勒”袭击台湾与日本南方群岛</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
 </h2>
