@@ -45,7 +45,7 @@
 </h2>
 <p>东南亚国家联盟（ASEAN）外长会议星期四（8月6日）发表联合声明，不点名地批评了中国在南海的填海造岛行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_us_boy_shooting" target="bbc-mirror">美国11岁男孩枪杀3岁男孩被控罪</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
