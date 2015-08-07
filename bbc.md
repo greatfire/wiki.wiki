@@ -21,7 +21,7 @@
 </h2>
 <p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
 </h2>
