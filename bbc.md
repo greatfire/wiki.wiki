@@ -57,7 +57,7 @@
 </h2>
 <p>据美国媒体报道，底特律一名11岁男孩因开枪打死一名3岁男孩将面临过失杀人指控。他在周三下午在一家少年法庭出庭，接受初步聆讯。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_war_report" target="bbc-mirror">《安倍谈话》发表前夕智囊机构出笼研究报告</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_twletter_course_outline" target="bbc-mirror">台湾来鸿：课纲再掀台湾意识型态对决</a>
 </h2>
