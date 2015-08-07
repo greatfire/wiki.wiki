@@ -62,7 +62,7 @@
 </h2>
 <p>尽管只有两家公司在他位于悉尼的证交所上市，但王人庆仍然对亚太证券交易所的未来充满信心。他认为中国股市在低迷中仍有商机，希望吸引中国公司赴澳洲上市。                David Maurice Smith for The New York Times                AIMS宝泽金融集团董事长王人庆认为，相对于中国股市的波动，亚太证券交易所可能会让普通投资者感到振奋。                位于悉尼的亚太证券交易所(Asia Pacific Stock Exchange)只有两家上市公司，并且需要依靠其在澳大利亚最大的竞争对手来进行交易的清算和结算。但这并未削...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d1yljxj4ri67q3.cloudfront.net/world/20150805/cc05kerry/" target="nyt-mirror">克里呼吁中国停止南海造岛行动</a>
 </h2>

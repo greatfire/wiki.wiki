@@ -21,7 +21,7 @@
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>商业巨头唐纳德·特朗普（Donald Trump）在共和党总统候选人的首场辩论中成为主角。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
 </h2>
