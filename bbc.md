@@ -21,7 +21,7 @@
 </h2>
 <p>香港政府宣布委任前亚视高层梁家荣任广播处长，各界对决定表示欢迎，指他有深厚新闻工作经验，比上任广播处长胜任领导香港电台。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_japan_report_skorea_history_reax" target="bbc-mirror">“安倍谈话”发表前“报告书”内容在韩国引争议</a>
 </h2>
