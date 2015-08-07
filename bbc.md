@@ -21,7 +21,7 @@
 </h2>
 <p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
 </h2>
