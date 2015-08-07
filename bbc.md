@@ -21,7 +21,7 @@
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
 </h2>
