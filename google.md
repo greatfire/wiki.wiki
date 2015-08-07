@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google-cn.net/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
