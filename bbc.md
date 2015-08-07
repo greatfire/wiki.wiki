@@ -69,13 +69,13 @@
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
 <p>路透引述消息人士透露，日本打算向菲律宾提供飞机用于南中国海巡逻，此举将加深日本与菲律宾的国防联系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_asean_china_south_sea" target="bbc-mirror">东盟国家外长声明批评南海填海造岛行动</a>
 </h2>
