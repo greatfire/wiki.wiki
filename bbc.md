@@ -111,7 +111,7 @@
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
