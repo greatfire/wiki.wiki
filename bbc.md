@@ -99,7 +99,7 @@
 </h2>
 <p>儿子酒驾坐牢，是法律公正的体现，是教育这位儿子的最好办法。母亲想替儿坐牢，表面上是疼爱儿子，实际上是害儿子，发展下去，那将越宠越坏。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150807_fooc_albania_buildings_toys" target="bbc-mirror">记者来鸿：地拉那一大怪—家家户户挂毛猴</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>其招股说明书披露，“7•23”事故并未对公司造成任何直接或间接经济损失。公司并没有承担列控系统设备替换及事故造成的死亡或受伤赔偿的费用。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
 </h2>
