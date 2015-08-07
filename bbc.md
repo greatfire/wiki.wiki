@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共中央政治局常委、中纪委书记尉健行逝世</a>
+</h2>
+<p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_li_liang_stock_mkt_regulator_corruption" target="bbc-mirror">中国证监会官员因贪腐被双开并将被起诉</a>
 </h2>
 <p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>商业巨头唐纳德·特朗普（Donald Trump）在共和党总统候选人的首场辩论中成为主角。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150806_uk_channel_tunnel_refugee" target="bbc-mirror">闯入英法隧道　一偷渡客几乎抵达英国</a>
 </h2>
 <p>经营英法隧道的欧洲隧道公司表示，一名苏丹籍偷渡客闯入隧道，几乎成功抵达英国。在距离隧道英国一边出口数公里被发现，随即被拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_usa_vietnam_kerry" target="bbc-mirror">克里抵越参加美越建交20周年纪念活动</a>
-</h2>
-<p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
