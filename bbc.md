@@ -27,7 +27,7 @@
 </h2>
 <p>在周四（6日）近半夜时分被警方“破门传唤”的北京律师余文生在周五晚间11时获释。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_un_syria_chemical_weapon" target="bbc-mirror">联合国通过调查叙利亚化武攻击决议</a>
 </h2>
