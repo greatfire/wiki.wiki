@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="http://muzhi.wallpai.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
