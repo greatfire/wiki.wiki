@@ -33,7 +33,7 @@
 </h2>
 <p>一个网上的节目鼓励人们勤洗手，说这可以减少被感染和传播疾病的风险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_mobile_id_verification" target="bbc-mirror">中国要求核实手机卡用户身份</a>
 </h2>
