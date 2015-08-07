@@ -21,7 +21,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
 </h2>
