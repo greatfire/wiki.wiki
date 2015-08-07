@@ -69,7 +69,7 @@
 </h2>
 <p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_twletter_course_outline" target="bbc-mirror">台湾来鸿：课纲再掀台湾意识型态对决</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在中国和越南边境地区的走私活动中，许多非法劳工被从越南带到中国境内去经济发达的广东省工厂做工。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及举行苏伊士运河开通典礼仪式</a>
 </h2>
