@@ -63,7 +63,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_violin_stradivarius" target="bbc-mirror">古典小提琴被偷35年后重现天日</a>
 </h2>
