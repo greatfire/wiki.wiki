@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
+</h2>
+<p>《经济学人》杂志发表文章分析今年中共北戴河会议说，正待出炉的第十三个五年计划为共产主义历史上的里程碑。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_asean_china_south_sea" target="bbc-mirror">东盟国家外长声明批评南海填海造岛行动</a>
 </h2>
 <p>东南亚国家联盟（ASEAN）外长会议星期四（8月6日）发表联合声明，不点名地批评了中国在南海的填海造岛行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_us_boy_shooting" target="bbc-mirror">美国11岁男孩枪杀3岁男孩被控罪</a>
-</h2>
-<p>据美国媒体报道，底特律一名11岁男孩因开枪打死一名3岁男孩将面临过失杀人指控。他在周三下午在一家少年法庭出庭，接受初步聆讯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
