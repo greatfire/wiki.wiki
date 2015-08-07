@@ -21,7 +21,7 @@
 </h2>
 <p>《经济学人》杂志发表文章分析今年中共北戴河会议说，正待出炉的第十三个五年计划为共产主义历史上的里程碑。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
 </h2>
