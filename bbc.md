@@ -57,7 +57,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_violin_stradivarius" target="bbc-mirror">古典小提琴被偷35年后重现天日</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>反课纲运动引爆台湾内部的冲突，比太阳花学运有过之而无不及，除了决策程序的争议外，更核心的是中国史观与台湾史观之争，让台湾再掀意识型态的对决。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_illegal_vietnam_workers_china" target="bbc-mirror">中国珠三角生产基地雇用大量越南非法劳工</a>
 </h2>
@@ -87,19 +87,19 @@
 </h2>
 <p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及总统主持典礼为新苏伊士运河揭幕</a>
 </h2>
 <p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
 </h2>
 <p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
 </h2>
