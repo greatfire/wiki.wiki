@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
+                <!-- <td><a href="http://scholar.xilesou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
