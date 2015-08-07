@@ -368,7 +368,7 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚：飞机残骸来历本周将有定论</a>
 </h2>
