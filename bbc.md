@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
+</h2>
+<p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
 <p>《经济学人》杂志发表文章分析今年中共北戴河会议说，正待出炉的第十三个五年计划为共产主义历史上的里程碑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
 <p>路透引述消息人士透露，日本打算向菲律宾提供飞机用于南中国海巡逻，此举将加深日本与菲律宾的国防联系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_asean_china_south_sea" target="bbc-mirror">东盟国家外长声明批评南海填海造岛行动</a>
-</h2>
-<p>东南亚国家联盟（ASEAN）外长会议星期四（8月6日）发表联合声明，不点名地批评了中国在南海的填海造岛行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
