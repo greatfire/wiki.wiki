@@ -129,7 +129,7 @@
 </h2>
 <p>据朝鲜国家媒体报道，朝鲜将从8月15日使用新的时区，以纪念二战结束70周年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150807_coc_mother_overindulged_son" target="bbc-mirror">大家谈中国：&quot;母欲替酒驾儿服刑”是爱还是害？</a>
 </h2>
