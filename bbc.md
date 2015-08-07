@@ -45,7 +45,7 @@
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
