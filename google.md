@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://hk.g.net.co/"
+                <!-- <td><a href="http://soxiakan.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+<li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
