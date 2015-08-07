@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
+</h2>
+<p>中国外长王毅在东盟地区论坛上回应称，菲律宾和日本“攻击”中国南海政策的相关言论是“不实之辞”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_donald_trump_republican_detates" target="bbc-mirror">美国共和党总统候选人“围攻”特朗普</a>
+</h2>
+<p>商业巨头唐纳德·特朗普（Donald Trump）在共和党总统候选人的首场辩论中成为主角。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
 </h2>
 <p>台风苏迪罗（Soudelor）在8月7日早上已经逼近台湾，预计将在8日下午登陆福建，中国内地和台湾的气象部门均提醒相关地区进入警戒范围。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>50名英国中学生、五位中国教师、中式教学一个月…BBC纪录片《我们的孩子足够坚强吗？中式学校》（Are Our Kids Tough Enough? Chinese School）比较英中教学方法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_mh370_france_search" target="bbc-mirror">法国将在留尼汪岛加强寻找MH370残片</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>路透引述消息人士透露，日本打算向菲律宾提供飞机用于南中国海巡逻，此举将加深日本与菲律宾的国防联系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_asean_china_south_sea" target="bbc-mirror">东盟国家外长声明批评南海填海造岛行动</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
 </h2>
 <p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150806_press_uk" target="bbc-mirror">英媒：马航370、网路安全以及少林寺</a>
-</h2>
-<p>周四英国主流报章关注了确认马航370客机残片、中国成立“网安警务室”、少林寺方丈丑闻等与中国有关的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
-</h2>
-<p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
