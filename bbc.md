@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_bossini_ransom" target="bbc-mirror">香港绑架案：警方再检获1500万元赎金</a>
+</h2>
+<p>香港时装品牌堡狮龙后人罗君儿绑架一案，警方再寻获1500万元赎金。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及举行苏伊士运河开通典礼仪式</a>
-</h2>
-<p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及总统主持典礼为新苏伊士运河揭幕</a>
 </h2>
 <p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
 <p>
