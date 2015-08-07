@@ -39,7 +39,7 @@
 </h2>
 <p>印度塔塔集团数字显示，今年二季中国和印度的车市疲软，表现差强人意。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mali_rebel_siege" target="bbc-mirror">马里：激进武装挟持外国人质</a>
 </h2>
