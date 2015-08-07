@@ -21,7 +21,7 @@
 </h2>
 <p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_bossini_ransom" target="bbc-mirror">香港绑架案：警方再检获1500万元赎金</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台风苏迪罗（Soudelor）在8月7日早上已经逼近台湾，预计将在8日下午登陆福建，中国内地和台湾的气象部门均提醒相关地区进入警戒范围。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_vid_chinese_school_2" target="bbc-mirror">中式教学纪录片二：教学方法分别</a>
 </h2>
