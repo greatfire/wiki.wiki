@@ -33,13 +33,13 @@
 </h2>
 <p>法国政府说，根据法国总统和总理的要求，同时为了调查的需要，政府决定增加海空搜寻力量，进一步寻找可能在留尼汪岛周围出现的飞机残片。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150806_uk_channel_tunnel_refugee" target="bbc-mirror">闯入英法隧道　一偷渡客几乎抵达英国</a>
 </h2>
 <p>经营英法隧道的欧洲隧道公司表示，一名苏丹籍偷渡客闯入隧道，几乎成功抵达英国。在距离隧道英国一边出口数公里被发现，随即被拘捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_usa_vietnam_kerry" target="bbc-mirror">克里抵越参加美越建交20周年纪念活动</a>
 </h2>
