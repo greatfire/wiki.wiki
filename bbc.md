@@ -39,7 +39,7 @@
 </h2>
 <p>中国外长王毅在东盟地区论坛上回应称，菲律宾和日本“攻击”中国南海政策的相关言论是“不实之辞”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_donald_trump_republican_detates" target="bbc-mirror">美国共和党总统候选人“围攻”特朗普</a>
 </h2>
