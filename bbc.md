@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_japan_report_skorea_history_reax" target="bbc-mirror">“安倍谈话”发表前“报告书”内容在韩国引争议</a>
+</h2>
+<p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
 </h2>
 <p>中国外长王毅在东盟地区论坛上回应称，菲律宾和日本“攻击”中国南海政策的相关言论是“不实之辞”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>商业巨头唐纳德·特朗普（Donald Trump）在共和党总统候选人的首场辩论中成为主角。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
 </h2>
 <p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_rescue_hope_fades" target="bbc-mirror">地中海沉船难民搜救幸存者希望渺茫</a>
-</h2>
-<p>地中海的搜救小组说，他们对在利比亚海岸翻沉的一艘载有大约600名移民的船只能找到幸存者已不抱希望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
