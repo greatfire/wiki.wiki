@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taylor_swift_1989" target="bbc-mirror">美歌星服饰品牌是否去“1989”字样引关注</a>
+</h2>
+<p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_illegal_vietnam_workers_china" target="bbc-mirror">中国珠三角生产基地雇用大量越南非法劳工</a>
 </h2>
 <p>在中国和越南边境地区的走私活动中，许多非法劳工被从越南带到中国境内去经济发达的广东省工厂做工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及举行苏伊士运河开通典礼仪式</a>
-</h2>
-<p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
