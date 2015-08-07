@@ -105,7 +105,7 @@
 </h2>
 <p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_bossini_ransom" target="bbc-mirror">香港绑架案：警方再检获1500万元赎金</a>
 </h2>
