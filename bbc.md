@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
+</h2>
+<p>台风苏迪罗（Soudelor）在8月7日早上已经逼近台湾，预计将在8日下午登陆福建，中国内地和台湾的气象部门均提醒相关地区进入警戒范围。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_vid_chinese_school_2" target="bbc-mirror">中式教学纪录片二：教学方法分别</a>
 </h2>
 <p>50名英国中学生、五位中国教师、中式教学一个月…BBC纪录片《我们的孩子足够坚强吗？中式学校》（Are Our Kids Tough Enough? Chinese School）比较英中教学方法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_mh370_relatives" target="bbc-mirror">“我们的亲人还在”</a>
 </h2>
 <p>马来西亚总理纳吉布在当地时间周四（8月6日）凌晨宣布在法属留尼汪岛上发现的残骸确实来自马航MH370。但对一些中国乘客家属来说，这一新的发现并不可靠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_gaoyu_medical" target="bbc-mirror">律师：高瑜有心脏病，要求保外就医。</a>
-</h2>
-<p>被监禁的中国记者和活动人士高瑜的律师说，高瑜被诊断有心脏病，要求保外就医。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
