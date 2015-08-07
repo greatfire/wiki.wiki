@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
+</h2>
+<p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
 </h2>
 <p>香港政府宣布委任前亚视高层梁家荣任广播处长，各界对决定表示欢迎，指他有深厚新闻工作经验，比上任广播处长胜任领导香港电台。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及总统主持典礼为新苏伊士运河揭幕</a>
 </h2>
 <p>埃及总统塞西主持盛大典礼，为新苏伊士运河揭幕，多国政要出席了仪式。新苏伊士运河计划耗资80亿美元扩大水道，旨在促进埃及经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
-</h2>
-<p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
