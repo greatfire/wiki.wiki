@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_mobile_id_verification" target="bbc-mirror">中国要求核实手机卡用户身份</a>
+</h2>
+<p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
+</h2>
+<p>泰国两家法庭以侮辱国王为由（欺君罪）分别判处一名男子和一名女子30和28年监禁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共中央政治局常委、中纪委书记尉健行逝世</a>
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_bossini_ransom" target="bbc-mirror">香港绑架案：警方再检获1500万元赎金</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_typhoon_soudelor" target="bbc-mirror">台风苏迪罗逼近台湾 大陆沿岸省市戒备</a>
 </h2>
 <p>台风苏迪罗（Soudelor）在8月7日早上已经逼近台湾，预计将在8日下午登陆福建，中国内地和台湾的气象部门均提醒相关地区进入警戒范围。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_vid_chinese_school_2" target="bbc-mirror">中式教学纪录片二：教学方法分别</a>
-</h2>
-<p>50名英国中学生、五位中国教师、中式教学一个月…BBC纪录片《我们的孩子足够坚强吗？中式学校》（Are Our Kids Tough Enough? Chinese School）比较英中教学方法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_mh370_france_search" target="bbc-mirror">法国将在留尼汪岛加强寻找MH370残片</a>
-</h2>
-<p>法国政府说，根据法国总统和总理的要求，同时为了调查的需要，政府决定增加海空搜寻力量，进一步寻找可能在留尼汪岛周围出现的飞机残片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
