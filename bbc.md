@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_un_syria_chemical_weapon" target="bbc-mirror">联合国通过调查叙利亚化武攻击决议</a>
+</h2>
+<p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
+</h2>
+<p>印度塔塔集团数字显示，今年二季中国和印度的车市疲软，表现差强人意。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mali_rebel_siege" target="bbc-mirror">马里：激进武装挟持外国人质</a>
 </h2>
 <p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
+</h2>
+<p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -81,7 +99,7 @@
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
@@ -99,7 +117,7 @@
 </h2>
 <p>据朝鲜国家媒体报道，朝鲜将从8月15日使用新的时区，以纪念二战结束70周年。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150807_coc_mother_overindulged_son" target="bbc-mirror">大家谈中国：&quot;母欲替酒驾儿服刑”是爱还是害？</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>香港时装品牌堡狮龙后人罗君儿绑架一案，警方再寻获1500万元赎金。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taylor_swift_1989" target="bbc-mirror">美歌星服饰品牌是否去“1989”字样引关注</a>
-</h2>
-<p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
-</h2>
-<p>其招股说明书披露，“7•23”事故并未对公司造成任何直接或间接经济损失。公司并没有承担列控系统设备替换及事故造成的死亡或受伤赔偿的费用。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
-</h2>
-<p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
