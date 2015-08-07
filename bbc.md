@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_li_liang_stock_mkt_regulator_corruption" target="bbc-mirror">中国证监会官员因贪腐被双开并将被起诉</a>
+</h2>
+<p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_usa_vietnam_kerry" target="bbc-mirror">克里抵越参加美越建交20周年纪念活动</a>
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
-</h2>
-<p>路透引述消息人士透露，日本打算向菲律宾提供飞机用于南中国海巡逻，此举将加深日本与菲律宾的国防联系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
