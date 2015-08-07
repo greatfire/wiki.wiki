@@ -134,7 +134,7 @@
 </h2>
 <p>康奎斯特在上世纪50年中期开始对苏联历史进行研究，是西方史学界研究1930年代斯大林执政下的“大清洗”运动和乌克兰大饥荒历史的权威专家之一。（中文网欢迎读者试译本文。）摘要：英国著名历史学家、苏联专家罗伯特·康奎斯特于周一因肺炎去世，享年98岁。康奎斯特在上世纪50年中期开始对苏联历史进行研究，是西方史学界研究1930年代斯大林执政下的“大清洗”运动和乌克兰大饥荒历史的权威专家之一，著有《大恐怖》一书。Robert Conquest, a historian whose landmark studies of the Stalinist purges and the Ukrainian fam...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d2x19uplt8kuw6.cloudfront.net/world/20150804/cc04heath/" target="nyt-mirror">英国前首相希斯被指性侵儿童（英文）</a>
 </h2>
