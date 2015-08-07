@@ -21,13 +21,13 @@
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
 </h2>
 <p>据朝鲜国家媒体报道，朝鲜将从8月15日使用新的时区，以纪念二战结束70周年。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150807_coc_mother_overindulged_son" target="bbc-mirror">大家谈中国：&quot;母欲替酒驾儿服刑”是爱还是害？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_us_south-china-sea_reax" target="bbc-mirror">王毅指责菲日抨击中国的南海政策</a>
 </h2>
