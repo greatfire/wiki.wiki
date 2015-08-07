@@ -27,7 +27,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>《经济学人》杂志发表文章分析今年中共北戴河会议说，正待出炉的第十三个五年计划为共产主义历史上的里程碑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
 </h2>
