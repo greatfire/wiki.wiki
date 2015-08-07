@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150807_handwashing_reduce_infections" target="bbc-mirror">健康知识：勤洗手“可以帮助减少感染”</a>
+</h2>
+<p>一个网上的节目鼓励人们勤洗手，说这可以减少被感染和传播疾病的风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_mobile_id_verification" target="bbc-mirror">中国要求核实手机卡用户身份</a>
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国外长王毅在东盟地区论坛上回应称，菲律宾和日本“攻击”中国南海政策的相关言论是“不实之辞”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_donald_trump_republican_detates" target="bbc-mirror">美国共和党总统候选人“围攻”特朗普</a>
-</h2>
-<p>商业巨头唐纳德·特朗普（Donald Trump）在共和党总统候选人的首场辩论中成为主角。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
