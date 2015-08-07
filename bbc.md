@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共纪委书记尉健行逝世</a>
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_li_liang_stock_mkt_regulator_corruption" target="bbc-mirror">中国证监会官员因贪腐被双开并将被起诉</a>
 </h2>
