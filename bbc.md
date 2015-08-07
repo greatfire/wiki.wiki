@@ -63,7 +63,7 @@
 </h2>
 <p>一个网上的节目鼓励人们勤洗手，说这可以减少被感染和传播疾病的风险。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_mobile_id_verification" target="bbc-mirror">中国要求核实手机卡用户身份</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
