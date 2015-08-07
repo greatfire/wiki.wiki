@@ -69,7 +69,7 @@
 </h2>
 <p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
