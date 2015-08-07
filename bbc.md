@@ -21,7 +21,7 @@
 </h2>
 <p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港时装品牌堡狮龙后人罗君儿绑架一案，警方再寻获1500万元赎金。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taylor_swift_1989" target="bbc-mirror">美歌星服饰品牌是否去“1989”字样引关注</a>
 </h2>
