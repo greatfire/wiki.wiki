@@ -57,7 +57,7 @@
 </h2>
 <p>50名英国中学生、五位中国教师、中式教学一个月…BBC纪录片《我们的孩子足够坚强吗？中式学校》（Are Our Kids Tough Enough? Chinese School）比较英中教学方法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_mh370_france_search" target="bbc-mirror">法国将在留尼汪岛加强寻找MH370残片</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>尽管美越之间已经恢复外交关系，双方的贸易、教育以及文化交流也迅速发展，但是美国仍对越南的人权状况感到关切。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_philippines_plane" target="bbc-mirror">日本或向菲律宾提供飞机进行南海巡逻</a>
 </h2>
