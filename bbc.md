@@ -27,7 +27,7 @@
 </h2>
 <p>中度台风苏迪勒（苏迪罗）侵袭台湾和日本南方八重山列岛，还将袭击中国福建南部。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150807_handwashing_reduce_infections" target="bbc-mirror">健康知识：勤洗手“可以帮助减少感染”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>法国在留尼汪岛及其周边地区展开海陆空搜寻行动，以期找到更多失联的马航MH370残片。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>路透社援引消息人士称，了解美国歌手泰勒·斯威夫特（Taylor Swift）个人服饰品牌《1989》生产情况的人士曾讨论是否去除“1989”的字样。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
 </h2>
