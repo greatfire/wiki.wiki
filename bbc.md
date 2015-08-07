@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
+</h2>
+<p>香港政府宣布委任前亚视高层梁家荣任广播处长，各界对决定表示欢迎，指他有深厚新闻工作经验，比上任广播处长胜任领导香港电台。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_japan_report_skorea_history_reax" target="bbc-mirror">“安倍谈话”发表前“报告书”内容在韩国引争议</a>
 </h2>
 <p>日本首相安倍晋三下周发表对二战70周年表态的“安倍谈话”前夕，一个智囊机构向安倍提交的报告，指责韩国面对日韩历史问题与外交关系摇摆不定，在韩国引发争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_suez_canal" target="bbc-mirror">埃及将举行苏伊士运河开通典礼仪式</a>
 </h2>
 <p>埃及政府把这项工程看作是国家的自豪，一些外国领导人将出席埃及的苏伊士运河开通典礼仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_saudi_bomb_attack" target="bbc-mirror">沙特清真寺遭自杀炸弹攻击 13人丧生</a>
-</h2>
-<p>沙特阿拉伯一座清真寺发生自杀炸弹攻击，沙特内政部说，13人丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
