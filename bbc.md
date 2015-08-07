@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150807_fooc_albania_buildings_toys" target="bbc-mirror">记者来鸿：地拉那一大怪—家家户户挂毛猴</a>
+</h2>
+<p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_bossini_ransom" target="bbc-mirror">香港绑架案：警方再检获1500万元赎金</a>
 </h2>
 <p>香港时装品牌堡狮龙后人罗君儿绑架一案，警方再寻获1500万元赎金。</p>
@@ -29,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_crsc_hongkong_exchange_market" target="bbc-mirror">“7•23”动车事故四周年  中国通号在港上市</a>
+</h2>
+<p>其招股说明书披露，“7•23”事故并未对公司造成任何直接或间接经济损失。公司并没有承担列控系统设备替换及事故造成的死亡或受伤赔偿的费用。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_french_hostage_yemen" target="bbc-mirror">也门被挟法国女人质普赖姆已被释放</a>
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>香港政府宣布委任前亚视高层梁家荣任广播处长，各界对决定表示欢迎，指他有深厚新闻工作经验，比上任广播处长胜任领导香港电台。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_japan_report_skorea_history_reax" target="bbc-mirror">“安倍谈话”发表前“报告书”内容在韩国引争议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
 <p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_twletter_course_outline" target="bbc-mirror">台湾来鸿：课纲再掀台湾意识型态对决</a>
-</h2>
-<p>反课纲运动引爆台湾内部的冲突，比太阳花学运有过之而无不及，除了决策程序的争议外，更核心的是中国史观与台湾史观之争，让台湾再掀意识型态的对决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_illegal_vietnam_workers_china" target="bbc-mirror">中国珠三角生产基地雇用大量越南非法劳工</a>
-</h2>
-<p>在中国和越南边境地区的走私活动中，许多非法劳工被从越南带到中国境内去经济发达的广东省工厂做工。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
