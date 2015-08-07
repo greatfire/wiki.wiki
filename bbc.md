@@ -21,7 +21,7 @@
 </h2>
 <p>警察说，以写作俗世观点著称的一位孟加拉博客作家在首都达卡被一个手持大砍刀的团伙砍死。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150807_press_beidaihe_meetings" target="bbc-mirror">英媒：今年北戴河会议经济或成重点</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
 </h2>
