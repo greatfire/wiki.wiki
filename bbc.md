@@ -21,7 +21,7 @@
 </h2>
 <p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_bangladesh_blogger_death" target="bbc-mirror">孟加拉又一博客作家在首都被人砍死</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>《经济学人》杂志发表文章分析今年中共北戴河会议说，正待出炉的第十三个五年计划为共产主义历史上的里程碑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
 </h2>
