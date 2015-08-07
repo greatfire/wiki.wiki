@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
+</h2>
+<p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
 </h2>
 <p>在周四（6日）近半夜时分被警方“破门传唤”的北京律师余文生在周五晚间11时获释。</p>
@@ -130,12 +136,6 @@
 <p>儿子酒驾坐牢，是法律公正的体现，是教育这位儿子的最好办法。母亲想替儿坐牢，表面上是疼爱儿子，实际上是害儿子，发展下去，那将越宠越坏。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150807_fooc_albania_buildings_toys" target="bbc-mirror">记者来鸿：地拉那一大怪—家家户户挂毛猴</a>
-</h2>
-<p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
