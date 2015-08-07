@@ -39,7 +39,7 @@
 </h2>
 <p>台风苏迪罗（Soudelor）在8月7日早上已经逼近台湾，预计将在8日下午登陆福建，中国内地和台湾的气象部门均提醒相关地区进入警戒范围。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150806_vid_chinese_school_2" target="bbc-mirror">中式教学纪录片二：教学方法分别</a>
 </h2>
