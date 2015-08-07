@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
+</h2>
+<p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
+</h2>
+<p>据朝鲜国家媒体报道，朝鲜将从8月15日使用新的时区，以纪念二战结束70周年。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150807_coc_mother_overindulged_son" target="bbc-mirror">大家谈中国：&quot;母欲替酒驾儿服刑”是爱还是害？</a>
+</h2>
+<p>儿子酒驾坐牢，是法律公正的体现，是教育这位儿子的最好办法。母亲想替儿坐牢，表面上是疼爱儿子，实际上是害儿子，发展下去，那将越宠越坏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150807_fooc_albania_buildings_toys" target="bbc-mirror">记者来鸿：地拉那一大怪—家家户户挂毛猴</a>
 </h2>
 <p>阿尔巴尼亚，许多住家、商家屋檐下都挂着毛绒玩具。原来，这可是看家护院、驱邪避灾的镇宅之宝。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>法国总统办公室指，今年2月在也门被挟持的女人质伊莎贝尔·普赖姆（Isabelle Prime）已经被释放，她在公开视频中曾表示想自杀。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_hongkong_broadcasting_director" target="bbc-mirror">前亚视高层出任港广播处长：各方反应较正面</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_us_boy_shooting" target="bbc-mirror">美国11岁男孩枪杀3岁男孩被控罪</a>
 </h2>
 <p>据美国媒体报道，底特律一名11岁男孩因开枪打死一名3岁男孩将面临过失杀人指控。他在周三下午在一家少年法庭出庭，接受初步聆讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_japan_war_report" target="bbc-mirror">《安倍谈话》发表前夕智囊机构出笼研究报告</a>
-</h2>
-<p>日本首相安倍晋三下周发表对二战七十周年表态的《安倍谈话》前夕，一个智囊机构向安倍提交了研究报告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_violin_stradivarius" target="bbc-mirror">古典小提琴被偷35年后重现天日</a>
-</h2>
-<p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
-</h2>
-<p>在台北示威反“黑箱课纲”的学生宣布结束在教育部前的抗议行动，改为“返校监督选书”“回乡继续反课纲”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
