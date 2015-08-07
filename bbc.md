@@ -27,13 +27,13 @@
 </h2>
 <p>法国政府说，根据法国总统和总理的要求，同时为了调查的需要，政府决定增加海空搜寻力量，进一步寻找可能在留尼汪岛周围出现的飞机残片。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150806_uk_channel_tunnel_refugee" target="bbc-mirror">闯入英法隧道　一偷渡客几乎抵达英国</a>
 </h2>
 <p>经营英法隧道的欧洲隧道公司表示，一名苏丹籍偷渡客闯入隧道，几乎成功抵达英国。在距离隧道英国一边出口数公里被发现，随即被拘捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150806_usa_vietnam_kerry" target="bbc-mirror">克里抵越参加美越建交20周年纪念活动</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>原本属于著名小提琴家罗曼·托滕伯格的这把小提琴，1980年在一场演奏会后被人偷走，从此销声匿迹,直到最近。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150806_taiwan_student_protest_end" target="bbc-mirror">台湾反课纲学生结束示威“回乡继续”</a>
 </h2>
