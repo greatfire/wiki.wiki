@@ -99,7 +99,7 @@
 </h2>
 <p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_panama_canal_limit_ship-size" target="bbc-mirror">巴拿马运河因干旱将限制通航船只大小</a>
 </h2>
