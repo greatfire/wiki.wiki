@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ppx.pw/"
+                <!-- <td><a href="https://www.nssjs.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+<li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
     </ul>
