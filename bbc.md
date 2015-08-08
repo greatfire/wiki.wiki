@@ -87,19 +87,19 @@
 </h2>
 <p>泰国两家法庭以侮辱国王为由（欺君罪）分别判处一名男子和一名女子30和28年监禁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共中央政治局常委、中纪委书记尉健行逝世</a>
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共纪委书记尉健行逝世</a>
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_li_liang_stock_mkt_regulator_corruption" target="bbc-mirror">中国证监会官员因贪腐被双开并将被起诉</a>
 </h2>
