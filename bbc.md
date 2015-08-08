@@ -57,13 +57,13 @@
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正节节顺利过关</a>
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_china_foreign_trade_july" target="bbc-mirror">中国七月进出口同比下跌超出预期</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>号称是台湾今年以来遭遇的最强台风在当地时间8月8日凌晨登陆花莲县，当地媒体报道已至少造成四人死亡，一人失踪；中国大陆则有多个航班取消。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
 </h2>
