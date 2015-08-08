@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
+</h2>
+<p>新加坡1965年8月9日脱马独立。适逢50年大庆，街头巷尾张挂国旗，准备庆祝活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_taiwan_typhoon" target="bbc-mirror">台风“苏迪罗”造成约450万美元损失</a>
 </h2>
 <p>台湾行政院周六（8日）表示，台风“苏迪罗”已造成约1.43亿新台币经济损失。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_un_syria_chemical_weapon" target="bbc-mirror">联合国通过调查叙利亚化武攻击决议</a>
 </h2>
 <p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
-</h2>
-<p>印度塔塔集团数字显示，今年二季中国和印度的车市疲软，表现差强人意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
