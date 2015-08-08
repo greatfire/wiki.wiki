@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
+</h2>
+<p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
 <p>英国宣布增拨1800万英镑，研发12个医药创新项目，包括牛津大学的万能流感疫苗。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
 </h2>
 <p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
-</h2>
-<p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
