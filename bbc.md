@@ -21,7 +21,7 @@
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_sisi_egypt_beijing_victory" target="bbc-mirror">埃及总统接见习近平特使受邀参加北京阅兵</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>嫌疑犹太定居者纵火案中死亡的巴勒斯坦人增至二人；以色列总理谴责纵火案是恐怖主义。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
 </h2>
