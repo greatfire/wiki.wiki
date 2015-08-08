@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_taiwan_typhoon" target="bbc-mirror">台风“苏迪罗”造成约450万美元损失</a>
+</h2>
+<p>台湾行政院周六（8日）表示，台风“苏迪罗”已造成约1.43亿新台币经济损失。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_analysis_russia_arms_ukraine" target="bbc-mirror">分析：乌克兰禁运严重掣肘俄国军工</a>
 </h2>
 <p>BBC俄语组记者分析认为，乌克兰企业停止向俄罗斯提供零配件掣肘俄国军工工业。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
 </h2>
 <p>印度塔塔集团数字显示，今年二季中国和印度的车市疲软，表现差强人意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mali_rebel_siege" target="bbc-mirror">马里：激进武装挟持外国人质</a>
-</h2>
-<p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
