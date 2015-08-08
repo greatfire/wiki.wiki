@@ -21,7 +21,7 @@
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
 </h2>
