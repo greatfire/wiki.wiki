@@ -32,7 +32,7 @@
 </h2>
 <p>作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。（中文网欢迎读者试译本文。）摘要：作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。The guide who led a Minnesota dentist on the hunt that killed Cecil the lion defended his actions Tuesday, a day before he was scheduled ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150805/c05ap-imf-china/" target="nyt-mirror">IMF拟推迟将人民币纳入特别提款权货币</a>
 </h2>
