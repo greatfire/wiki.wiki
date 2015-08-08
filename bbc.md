@@ -75,7 +75,7 @@
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
 </h2>
