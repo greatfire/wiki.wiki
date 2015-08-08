@@ -69,7 +69,7 @@
 </h2>
 <p>号称是台湾今年以来遭遇的最强台风在当地时间8月8日凌晨登陆花莲县，当地媒体报道已至少造成四人死亡，一人失踪；中国大陆则有多个航班取消。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
 </h2>
