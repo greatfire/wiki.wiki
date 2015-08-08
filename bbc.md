@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_analysis_russia_arms_ukraine" target="bbc-mirror">分析：乌克兰禁运严重掣肘俄国军工</a>
+</h2>
+<p>BBC俄语组记者分析认为，乌克兰企业停止向俄罗斯提供零配件掣肘俄国军工工业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mali_rebel_siege" target="bbc-mirror">马里：激进武装挟持外国人质</a>
 </h2>
 <p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
-</h2>
-<p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
