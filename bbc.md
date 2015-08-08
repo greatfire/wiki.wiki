@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
+</h2>
+<p>英国宣布增拨1800万英镑，研发12个医药创新项目，包括牛津大学的万能流感疫苗。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_iv_rhydian_vaughan" target="bbc-mirror">专访凤小岳：华语片海外观众会越来越多</a>
 </h2>
 <p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
 </h2>
 <p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_japan_typhoon" target="bbc-mirror">台风“苏迪勒”袭击台湾与日本南方群岛</a>
-</h2>
-<p>中度台风苏迪勒（苏迪罗）侵袭台湾和日本南方八重山列岛，还将袭击中国福建南部。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
