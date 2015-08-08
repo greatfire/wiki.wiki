@@ -57,7 +57,7 @@
 </h2>
 <p>嫌疑犹太定居者纵火案中死亡的巴勒斯坦人增至二人；以色列总理谴责纵火案是恐怖主义。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>巴拿马运河当局表示，由于运河流域的加通湖和阿拉胡埃拉湖水位下降，将对通过巴拿马运河的船只大小进行限制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
 </h2>
