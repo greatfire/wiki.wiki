@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_typhoon_fujian_taiwan" target="bbc-mirror">强台风登陆中国东南沿海 大批人员疏散</a>
+</h2>
+<p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_sisi_egypt_beijing_victory" target="bbc-mirror">埃及总统接见习近平特使受邀参加北京阅兵</a>
+</h2>
+<p>埃及国家通讯社中东社报道说，埃及总统塞西接见了中国国家主席的特使，受到去北京参加抗战庆典的邀请。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
 </h2>
 <p>新加坡1965年8月9日脱马独立。适逢50年大庆，街头巷尾张挂国旗，准备庆祝活动。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
-</h2>
-<p>在周四（6日）近半夜时分被警方“破门传唤”的北京律师余文生在周五晚间11时获释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_un_syria_chemical_weapon" target="bbc-mirror">联合国通过调查叙利亚化武攻击决议</a>
-</h2>
-<p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
