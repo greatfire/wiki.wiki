@@ -27,13 +27,13 @@
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正节节顺利过关</a>
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_china_foreign_trade_july" target="bbc-mirror">中国七月进出口同比下跌超出预期</a>
 </h2>
