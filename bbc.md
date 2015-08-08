@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
+</h2>
+<p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
 </h2>
 <p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_mobile_id_verification" target="bbc-mirror">中国要求核实手机卡用户身份</a>
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
-</h2>
-<p>法国在留尼汪岛及其周边地区展开海陆空搜寻行动，以期找到更多失联的马航MH370残片。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
