@@ -81,7 +81,7 @@
 </h2>
 <p>法国在留尼汪岛及其周边地区展开海陆空搜寻行动，以期找到更多失联的马航MH370残片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
 </h2>
