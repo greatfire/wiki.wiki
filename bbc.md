@@ -75,7 +75,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
 </h2>
