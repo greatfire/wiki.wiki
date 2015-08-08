@@ -21,7 +21,7 @@
 </h2>
 <p>台湾行政院周六（8日）表示，台风“苏迪罗”已造成约1.43亿新台币经济损失。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_analysis_russia_arms_ukraine" target="bbc-mirror">分析：乌克兰禁运严重掣肘俄国军工</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国海关总署公布的数字显示，今年7月中国的出口总值与去年同期相比下降8.3%，外界预测北京将需要采取更多措施刺激下半年的经济。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_amos-lee_video" target="bbc-mirror">批李光耀少年：李光耀比本拉登更糟</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_panama_canal_limit_ship-size" target="bbc-mirror">巴拿马运河因干旱将限制通航船只大小</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国科罗拉多州一家影院三年前在午夜放映《蝙蝠侠》时发生枪击案并造成12人死亡。陪审团未能就是否判处被告霍姆斯死刑达成一致意见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_soudelor_lands_in_taiwan" target="bbc-mirror">台风“苏迪罗”登陆台湾已致最少四人死</a>
 </h2>
