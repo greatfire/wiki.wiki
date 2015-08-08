@@ -21,13 +21,13 @@
 </h2>
 <p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_panama_canal_limit_ship-size" target="bbc-mirror">巴拿马运河因干旱将限制通航船只大小</a>
 </h2>
 <p>巴拿马运河当局表示，由于运河流域的加通湖和阿拉胡埃拉湖水位下降，将对通过巴拿马运河的船只大小进行限制。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
 </h2>
