@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g4w.me/"
+                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+<li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     </ul>
