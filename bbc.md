@@ -81,7 +81,7 @@
 </h2>
 <p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_japan_typhoon" target="bbc-mirror">台风“苏迪勒”袭击台湾与日本南方群岛</a>
 </h2>
