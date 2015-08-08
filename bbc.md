@@ -21,7 +21,7 @@
 </h2>
 <p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
 </h2>
