@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
+</h2>
+<p>美国科罗拉多州一家影院三年前在午夜放映《蝙蝠侠》时发生枪击案并造成12人死亡。陪审团未能就是否判处被告霍姆斯死刑达成一致意见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_soudelor_lands_in_taiwan" target="bbc-mirror">台风“苏迪罗”登陆台湾已致最少四人死</a>
+</h2>
+<p>号称是台湾今年以来遭遇的最强台风在当地时间8月8日凌晨登陆花莲县，当地媒体报道已至少造成四人死亡，一人失踪；中国大陆则有多个航班取消。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
 </h2>
 <p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>中度台风苏迪勒（苏迪罗）侵袭台湾和日本南方八重山列岛，还将袭击中国福建南部。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150807_handwashing_reduce_infections" target="bbc-mirror">健康知识：勤洗手“可以帮助减少感染”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_foxconn_suicide" target="bbc-mirror">富士康郑州工厂一名员工在厂区跳楼身亡</a>
 </h2>
 <p>苹果公司的主要代工商鸿海集团周五证实了其在河南省郑州工厂一名员工在厂区跳楼身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_nkorea_new_time_zone" target="bbc-mirror">朝鲜设新时区与“帝国主义”划清界限</a>
-</h2>
-<p>据朝鲜国家媒体报道，朝鲜将从8月15日使用新的时区，以纪念二战结束70周年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150807_coc_mother_overindulged_son" target="bbc-mirror">大家谈中国：&quot;母欲替酒驾儿服刑”是爱还是害？</a>
-</h2>
-<p>儿子酒驾坐牢，是法律公正的体现，是教育这位儿子的最好办法。母亲想替儿坐牢，表面上是疼爱儿子，实际上是害儿子，发展下去，那将越宠越坏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
