@@ -21,7 +21,7 @@
 </h2>
 <p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_world_israel_palestine_arson" target="bbc-mirror">犹太定居者纵火事件死者增至二人</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>巴拿马运河当局表示，由于运河流域的加通湖和阿拉胡埃拉湖水位下降，将对通过巴拿马运河的船只大小进行限制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
 </h2>
