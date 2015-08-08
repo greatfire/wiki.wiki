@@ -21,7 +21,7 @@
 </h2>
 <p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国海关总署公布的数字显示，今年7月中国的出口总值与去年同期相比下降8.3%，外界预测北京将需要采取更多措施刺激下半年的经济。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_amos-lee_video" target="bbc-mirror">批李光耀少年：李光耀比本拉登更糟</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_panama_canal_limit_ship-size" target="bbc-mirror">巴拿马运河因干旱将限制通航船只大小</a>
 </h2>
