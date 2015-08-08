@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="https://duliziyou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
+<li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
     </ul>
