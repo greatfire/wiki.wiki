@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_iv_rhydian_vaughan" target="bbc-mirror">专访凤小岳：华语片海外观众会越来越多</a>
+</h2>
+<p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_world_israel_palestine_arson" target="bbc-mirror">犹太定居者纵火事件死者增至二人</a>
 </h2>
 <p>嫌疑犹太定居者纵火案中死亡的巴勒斯坦人增至二人；以色列总理谴责纵火案是恐怖主义。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_japan_typhoon" target="bbc-mirror">台风“苏迪勒”袭击台湾与日本南方群岛</a>
 </h2>
 <p>中度台风苏迪勒（苏迪罗）侵袭台湾和日本南方八重山列岛，还将袭击中国福建南部。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150807_handwashing_reduce_infections" target="bbc-mirror">健康知识：勤洗手“可以帮助减少感染”</a>
-</h2>
-<p>一个网上的节目鼓励人们勤洗手，说这可以减少被感染和传播疾病的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
