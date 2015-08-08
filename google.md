@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.helpme.so/"
+                <!-- <td><a href="http://www.wow.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
     <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
     </ul>

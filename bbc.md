@@ -21,7 +21,7 @@
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>早前曾批评李光耀的余澎杉又再出击，在新加坡欢庆立国50年之际，制作网络视频指李光耀比恐怖分子头目奥萨马·本拉登“更糟”，更称自己是“最伟大的爱国者”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_former_soviet_officer_taliban" target="bbc-mirror">美国成功起诉前苏联军官策划塔利班袭击</a>
 </h2>
