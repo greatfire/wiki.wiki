@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
+</h2>
+<p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_china_foreign_trade_july" target="bbc-mirror">中国七月进出口同比下跌超出预期</a>
+</h2>
+<p>中国海关总署公布的数字显示，今年7月中国的出口总值与去年同期相比下降8.3%，外界预测北京将需要采取更多措施刺激下半年的经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_amos-lee_video" target="bbc-mirror">批李光耀少年：李光耀比本拉登更糟</a>
 </h2>
 <p>早前曾批评李光耀的余澎杉又再出击，在新加坡欢庆立国50年之际，制作网络视频指李光耀比恐怖分子头目奥萨马·本拉登“更糟”，更称自己是“最伟大的爱国者”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共中央政治局常委、中纪委书记尉健行逝世</a>
 </h2>
 <p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共纪委书记尉健行逝世</a>
-</h2>
-<p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_li_liang_stock_mkt_regulator_corruption" target="bbc-mirror">中国证监会官员因贪腐被双开并将被起诉</a>
-</h2>
-<p>中共反腐监察机关周五透露，中国当局发现证监会一名高官受贿将对他提起诉讼。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
