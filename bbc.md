@@ -33,7 +33,7 @@
 </h2>
 <p>新加坡1965年8月9日脱马独立。适逢50年大庆，街头巷尾张挂国旗，准备庆祝活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_taiwan_typhoon" target="bbc-mirror">台风“苏迪罗”造成约450万美元损失</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
