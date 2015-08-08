@@ -87,7 +87,7 @@
 </h2>
 <p>中度台风苏迪勒（苏迪罗）侵袭台湾和日本南方八重山列岛，还将袭击中国福建南部。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150807_handwashing_reduce_infections" target="bbc-mirror">健康知识：勤洗手“可以帮助减少感染”</a>
 </h2>
