@@ -63,7 +63,7 @@
 </h2>
 <p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_world_israel_palestine_arson" target="bbc-mirror">犹太定居者纵火事件死者增至二人</a>
 </h2>
