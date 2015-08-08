@@ -63,7 +63,7 @@
 </h2>
 <p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
 </h2>
