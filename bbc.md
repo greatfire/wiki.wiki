@@ -51,7 +51,7 @@
 </h2>
 <p>嫌疑犹太定居者纵火案中死亡的巴勒斯坦人增至二人；以色列总理谴责纵火案是恐怖主义。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
 </h2>
