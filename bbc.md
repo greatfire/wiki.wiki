@@ -33,7 +33,7 @@
 </h2>
 <p>联合国通过决议，主旨在调查叙利亚境内发生的化学武器攻击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150807_business_tata_jaguar_china" target="bbc-mirror">中印车市疲软 捷豹路虎滞销</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国指出，希腊比邻土耳其的离岛在难民潮冲击下陷入“全面混乱”；北非和中东难民继续涌向欧盟。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_taiwan_japan_typhoon" target="bbc-mirror">台风“苏迪勒”袭击台湾与日本南方群岛</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国当局要求电信服务商从9月1日开始在出售手机卡的时候核实登记用户的身份。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
 </h2>
