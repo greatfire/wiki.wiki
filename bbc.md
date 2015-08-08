@@ -33,7 +33,7 @@
 </h2>
 <p>英国宣布增拨1800万英镑，研发12个医药创新项目，包括牛津大学的万能流感疫苗。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_iv_rhydian_vaughan" target="bbc-mirror">专访凤小岳：华语片海外观众会越来越多</a>
 </h2>
