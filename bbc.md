@@ -21,7 +21,7 @@
 </h2>
 <p>早前曾批评李光耀的余澎杉又再出击，在新加坡欢庆立国50年之际，制作网络视频指李光耀比恐怖分子头目奥萨马·本拉登“更糟”，更称自己是“最伟大的爱国者”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_former_soviet_officer_taliban" target="bbc-mirror">美国成功起诉前苏联军官策划塔利班袭击</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
 </h2>
 <p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
 </h2>
