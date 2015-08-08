@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
+</h2>
+<p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
+</h2>
+<p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正节节顺利过关</a>
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
@@ -63,7 +75,7 @@
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_mh370_french_search" target="bbc-mirror">马航370：法国在留尼汪岛周边展开搜寻</a>
 </h2>
 <p>法国在留尼汪岛及其周边地区展开海陆空搜寻行动，以期找到更多失联的马航MH370残片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_thai_sentence" target="bbc-mirror">泰国以侮辱泰王为由分别判处两人重刑</a>
-</h2>
-<p>泰国两家法庭以侮辱国王为由（欺君罪）分别判处一名男子和一名女子30和28年监禁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_weijianxing_death" target="bbc-mirror">前中共中央政治局常委、中纪委书记尉健行逝世</a>
-</h2>
-<p>前中纪委书记尉健行周五（8月7日）在北京病逝，享年85岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
