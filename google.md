@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://search.52393.com/"
+                <!-- <td><a href="https://g.wen.lu/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
     </ul>
