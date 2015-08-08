@@ -87,7 +87,7 @@
 </h2>
 <p>早前曾批评李光耀的余澎杉又再出击，在新加坡欢庆立国50年之际，制作网络视频指李光耀比恐怖分子头目奥萨马·本拉登“更糟”，更称自己是“最伟大的爱国者”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_former_soviet_officer_taliban" target="bbc-mirror">美国成功起诉前苏联军官策划塔利班袭击</a>
 </h2>
