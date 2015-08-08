@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://sosolu.com/"
+                <!-- <td><a href="http://soxiakan.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
     </ul>
