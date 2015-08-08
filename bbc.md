@@ -21,7 +21,7 @@
 </h2>
 <p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>巴拿马运河当局表示，由于运河流域的加通湖和阿拉胡埃拉湖水位下降，将对通过巴拿马运河的船只大小进行限制。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150807_china_lawyer_released" target="bbc-mirror">北京维权律师被“破门传唤”后获释</a>
 </h2>
