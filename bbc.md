@@ -63,7 +63,7 @@
 </h2>
 <p>美国科罗拉多州一家影院三年前在午夜放映《蝙蝠侠》时发生枪击案并造成12人死亡。陪审团未能就是否判处被告霍姆斯死刑达成一致意见。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_soudelor_lands_in_taiwan" target="bbc-mirror">台风“苏迪罗”登陆台湾已致最少四人死</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在周四（6日）近半夜时分被警方“破门传唤”的北京律师余文生在周五晚间11时获释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_un_syria_chemical_weapon" target="bbc-mirror">联合国通过调查叙利亚化武攻击决议</a>
 </h2>
