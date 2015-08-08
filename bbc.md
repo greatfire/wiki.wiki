@@ -69,13 +69,13 @@
 </h2>
 <p>西非国家马里的军方表示，已包围中部城镇塞瓦雷当地被激进武装占领的旅馆。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_us_jobs_july_2015" target="bbc-mirror">美国七月就业数字强劲 九月提息？</a>
 </h2>
 <p>美国七月就业数字继续保持强劲增势；有分析人士认为美联储九月提息的可能性很大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_migranst_greece" target="bbc-mirror">难民潮：希腊离岛陷入“全面混乱”</a>
 </h2>
