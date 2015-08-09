@@ -56,7 +56,7 @@
 </h2>
 <p>检举人揭发少林寺方丈释永信玩弄女人、挪用公款、生活奢靡，玷染了清静禅林。把少林寺打造成商业帝国的释永信从不回应指控。少林寺的生意似乎因流言蜚语而越发红火。                Adam Dean for The New York Times                数千名学生在一家私立学校学习武术。在登封少林寺附近那条主路的边上，有成排的这种私立学校。招生广告上说，训练这些学生的是来自少林寺的大师。                                    Adam Dean for The New York Times                    在少林...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d1rq59g1fkd7a.cloudfront.net/business/20150805/c05db-wang/" target="nyt-mirror">华裔金融家看好中国公司赴澳洲上市</a>
 </h2>
