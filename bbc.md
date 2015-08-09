@@ -39,7 +39,7 @@
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_sisi_egypt_beijing_victory" target="bbc-mirror">埃及总统接见习近平特使受邀参加北京阅兵</a>
 </h2>
