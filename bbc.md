@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
+</h2>
+<p>《星期日泰晤士报》持续披露国际田联禁药疑云，最新报道称，12年的伦敦马拉松比赛中有七届冠军的血液测试结果有可疑。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_australia_vegemite_sale_limit" target="bbc-mirror">酒精滥用？澳大利亚拟限制“维吉麦”销售</a>
 </h2>
 <p>澳大利亚政府提议在某些地区限制“国民早餐桌必备抹酱”──维吉麦（Vegemite）酵母酱─的销售，因为它可以被用来制酒。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正顺利过关</a>
-</h2>
-<p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正节节顺利过关</a>
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
 <p>
