@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_ferguson_protest_anniversary" target="bbc-mirror">弗格森警察枪杀黑人周年前夕发生抗议</a>
+</h2>
+<p>在美国密苏里弗格森黑人青年死于警察枪下一周年前夕，数百人在当地游行纪念被打死的黑人青年。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_typhoon_fujian_taiwan" target="bbc-mirror">强台风登陆中国东南沿海 大批人员疏散</a>
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_soudelor_lands_in_taiwan" target="bbc-mirror">台风“苏迪罗”登陆台湾已致最少四人死</a>
 </h2>
 <p>号称是台湾今年以来遭遇的最强台风在当地时间8月8日凌晨登陆花莲县，当地媒体报道已至少造成四人死亡，一人失踪；中国大陆则有多个航班取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150807_world_kabul_bombings" target="bbc-mirror">喀布尔连遭炸弹袭击军民伤亡惨重</a>
-</h2>
-<p>阿富汗首都喀布尔一日内遭遇一连串爆炸袭击，至少30人死亡数百人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
