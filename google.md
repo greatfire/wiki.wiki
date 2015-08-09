@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://search.52393.com/"
+                <!-- <td><a href="https://hk.g.net.co/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+<li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
     <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
     </ul>
