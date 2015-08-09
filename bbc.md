@@ -27,7 +27,7 @@
 </h2>
 <p>新加坡举行独立50周年国庆，场面盛大庄严。长达3小时的庆典仪式强调国家成就，展示了防卫力量，呼吁国民团结。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_mh370_search_resume" target="bbc-mirror">留尼汪岛恢复搜寻马航370残片行动</a>
 </h2>
