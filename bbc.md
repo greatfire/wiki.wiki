@@ -57,7 +57,7 @@
 </h2>
 <p>8月8日晚间登陆福建的台风“苏迪罗”（Soudelor）在中国东南沿海多处地区造成混乱，数百万住户停电；至9日凌晨减弱为强热带风暴。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_ferguson_protest_anniversary" target="bbc-mirror">弗格森警察枪杀黑人周年前夕发生抗议</a>
 </h2>
