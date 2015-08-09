@@ -33,7 +33,7 @@
 </h2>
 <p>埃及国家通讯社中东社报道说，埃及总统塞西接见了中国国家主席的特使，受到去北京参加抗战庆典的邀请。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
 </h2>
