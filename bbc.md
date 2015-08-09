@@ -33,7 +33,7 @@
 </h2>
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
 </h2>
