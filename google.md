@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google-cn.net/"
+                <!-- <td><a href="http://free123.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+<li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
     </ul>
