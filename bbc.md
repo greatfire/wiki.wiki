@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_50_anniversary" target="bbc-mirror">新加坡50周年庆典 回顾过去强调国家成就</a>
+</h2>
+<p>新加坡举行独立50周年国庆，场面盛大庄严。长达3小时的庆典仪式强调国家成就，展示了防卫力量，呼吁国民团结。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_mh370_search_resume" target="bbc-mirror">留尼汪岛恢复搜寻马航370残片行动</a>
+</h2>
+<p>法属留尼汪岛空中搜寻马航MH370残片行动周五因天气恶劣被迫暂停后，周日恢复。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_swiss_banks_asiapac" target="bbc-mirror">争夺亚太新富豪客户 瑞士银行竞争升温</a>
 </h2>
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_iv_rhydian_vaughan" target="bbc-mirror">专访凤小岳：华语片海外观众会越来越多</a>
 </h2>
 <p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_world_israel_palestine_arson" target="bbc-mirror">犹太定居者纵火事件死者增至二人</a>
-</h2>
-<p>嫌疑犹太定居者纵火案中死亡的巴勒斯坦人增至二人；以色列总理谴责纵火案是恐怖主义。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
-</h2>
-<p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
