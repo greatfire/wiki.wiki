@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_iraq_reform" target="bbc-mirror">伊拉克公布改革计划打击贪腐和派系之争</a>
+</h2>
+<p>伊拉克总理巴拉迪宣布了重大改革计划，旨在打击政府官员贪腐、削减开支，以及减少政府内派系斗争。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_50_anniversary" target="bbc-mirror">新加坡50周年庆典 回顾过去强调国家成就</a>
 </h2>
 <p>新加坡举行独立50周年国庆，场面盛大庄严。长达3小时的庆典仪式强调国家成就，展示了防卫力量，呼吁国民团结。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_north_korea_defectors" target="bbc-mirror">特写：两名朝鲜“脱北者”的自白</a>
 </h2>
 <p>两名逃离朝鲜的“脱北者”来到香港，向记者们忆述饥荒、朝鲜生活及逃离朝鲜的经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
-</h2>
-<p>英国宣布增拨1800万英镑，研发12个医药创新项目，包括牛津大学的万能流感疫苗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
