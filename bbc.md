@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_bomb" target="bbc-mirror">日本纪念二战长崎原爆70周年</a>
+</h2>
+<p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
+</h2>
+<p>8月8日晚间登陆福建的台风“苏迪罗”（Soudelor）在中国东南沿海多处地区造成混乱，数百万住户停电；至9日凌晨减弱为强热带风暴。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_ferguson_protest_anniversary" target="bbc-mirror">弗格森警察枪杀黑人周年前夕发生抗议</a>
 </h2>
 <p>在美国密苏里弗格森黑人青年死于警察枪下一周年前夕，数百人在当地游行纪念被打死的黑人青年。</p>
@@ -56,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_north_korea_defectors" target="bbc-mirror">特写：两名朝鲜“脱北者”的自白</a>
+</h2>
+<p>两名逃离朝鲜的“脱北者”来到香港，向记者们忆述饥荒、朝鲜生活及逃离朝鲜的经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_former_soviet_officer_taliban" target="bbc-mirror">美国成功起诉前苏联军官策划塔利班袭击</a>
 </h2>
 <p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_panama_canal_limit_ship-size" target="bbc-mirror">巴拿马运河因干旱将限制通航船只大小</a>
-</h2>
-<p>巴拿马运河当局表示，由于运河流域的加通湖和阿拉胡埃拉湖水位下降，将对通过巴拿马运河的船只大小进行限制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_us_cinema_killings_james-holmes" target="bbc-mirror">美国影院枪杀案被告霍姆斯被判终身监禁</a>
-</h2>
-<p>美国科罗拉多州一家影院三年前在午夜放映《蝙蝠侠》时发生枪击案并造成12人死亡。陪审团未能就是否判处被告霍姆斯死刑达成一致意见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_soudelor_lands_in_taiwan" target="bbc-mirror">台风“苏迪罗”登陆台湾已致最少四人死</a>
-</h2>
-<p>号称是台湾今年以来遭遇的最强台风在当地时间8月8日凌晨登陆花莲县，当地媒体报道已至少造成四人死亡，一人失踪；中国大陆则有多个航班取消。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
