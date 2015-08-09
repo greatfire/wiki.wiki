@@ -45,7 +45,7 @@
 </h2>
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_pic_japan_nagasaki_bombing" target="bbc-mirror">图辑：长崎市原子弹爆炸</a>
 </h2>
