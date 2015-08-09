@@ -51,7 +51,7 @@
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
