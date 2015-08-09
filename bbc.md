@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_australia_vegemite_sale_limit" target="bbc-mirror">酒精滥用？澳大利亚拟限制“维吉麦”销售</a>
+</h2>
+<p>澳大利亚政府提议在某些地区限制“国民早餐桌必备抹酱”──维吉麦（Vegemite）酵母酱─的销售，因为它可以被用来制酒。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_anniversary_morning" target="bbc-mirror">新加坡50周年庆播李光耀生前录制独立宣言</a>
+</h2>
+<p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
+</h2>
+<p>日本首相安倍晋三补谈“无核三原则”对比长崎市长反安保法言论，长崎原爆纪念仪式再次反映出日本和平政治的温度。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_bomb" target="bbc-mirror">日本纪念二战长崎原爆70周年</a>
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_japan_abe_speech_report" target="bbc-mirror">日本下周发表的《安倍谈话》正节节顺利过关</a>
 </h2>
 <p>日本首相安倍晋三预定下周五发表对二战结束70周年立场的《安倍谈话》进入最终调整阶段。随着《安倍谈话》被各大日媒连日披露，轮廓也日渐清晰，引起日本内外关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_china_foreign_trade_july" target="bbc-mirror">中国七月进出口同比下跌超出预期</a>
-</h2>
-<p>中国海关总署公布的数字显示，今年7月中国的出口总值与去年同期相比下降8.3%，外界预测北京将需要采取更多措施刺激下半年的经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_amos-lee_video" target="bbc-mirror">批李光耀少年：李光耀比本拉登更糟</a>
-</h2>
-<p>早前曾批评李光耀的余澎杉又再出击，在新加坡欢庆立国50年之际，制作网络视频指李光耀比恐怖分子头目奥萨马·本拉登“更糟”，更称自己是“最伟大的爱国者”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_former_soviet_officer_taliban" target="bbc-mirror">美国成功起诉前苏联军官策划塔利班袭击</a>
-</h2>
-<p>一名前苏联军官在美国法庭被控在6年前指挥策动塔利班组织袭击阿富汗美军，成为第一个在民事法庭被定罪的阿富汗战争囚犯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
