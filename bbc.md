@@ -51,7 +51,7 @@
 </h2>
 <p>1945年8月9日，美国轰炸机对日本工业城市长崎投掷第二颗原子弹。6天之后，日本宣布投降。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
