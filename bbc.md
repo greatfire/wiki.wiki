@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_swiss_banks_asiapac" target="bbc-mirror">争夺亚太新富豪客户 瑞士银行竞争升温</a>
+</h2>
+<p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
 <p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_mali_siege_end" target="bbc-mirror">马里旅店被挟持外国人质获救</a>
 </h2>
 <p>西非马里的军方表示，已成功营救被伊斯兰激进武装劫持的外国人质。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150808_china_viewpoint_communist_elders" target="bbc-mirror">观点：老人已去 “老人”仍在</a>
-</h2>
-<p>对于中共来说，2015年无疑是一个离别而伤感的年份。不久前，原中共政治局常委、中纪委书记尉健行逝世。若无意外，中共现任七常委将第七次相聚于八宝山，再次送别过世的元老。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
