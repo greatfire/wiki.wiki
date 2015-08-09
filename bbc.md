@@ -21,13 +21,13 @@
 </h2>
 <p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
 </h2>
 <p>《星期日泰晤士报》持续披露国际田联禁药疑云，最新报道称，12年的伦敦马拉松比赛中有七届冠军的血液测试结果有可疑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_australia_vegemite_sale_limit" target="bbc-mirror">酒精滥用？澳大利亚拟限制“维吉麦”销售</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三补谈“无核三原则”对比长崎市长反安保法言论，长崎原爆纪念仪式再次反映出日本和平政治的温度。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_bomb" target="bbc-mirror">日本纪念二战长崎原爆70周年</a>
 </h2>
