@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_china_africa_corruption" target="bbc-mirror">王毅回应非洲腐败问题：不由外国人评判</a>
+</h2>
+<p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
+</h2>
+<p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成严重破坏，官方公布的死亡人数增加至14人。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_texas_death" target="bbc-mirror">美国德州惊现8尸命案 警方开展调查</a>
 </h2>
 <p>美国德克萨斯州一处居民住宅内发现5名儿童和3名成年人的尸体。警方称死因仍待调查。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_taiwan_typhoon" target="bbc-mirror">台风“苏迪罗”造成约450万美元损失</a>
 </h2>
 <p>台湾行政院周六（8日）表示，台风“苏迪罗”已造成约1.43亿新台币经济损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_analysis_russia_arms_ukraine" target="bbc-mirror">分析：乌克兰禁运严重掣肘俄国军工</a>
-</h2>
-<p>BBC俄语组记者分析认为，乌克兰企业停止向俄罗斯提供零配件掣肘俄国军工工业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
-</h2>
-<p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
