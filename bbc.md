@@ -21,7 +21,7 @@
 </h2>
 <p>在美国密苏里弗格森黑人青年死于警察枪下一周年前夕，数百人在当地游行纪念被打死的黑人青年。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_typhoon_fujian_taiwan" target="bbc-mirror">强台风登陆中国东南沿海 大批人员疏散</a>
 </h2>
