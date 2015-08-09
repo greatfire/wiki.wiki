@@ -45,7 +45,7 @@
 </h2>
 <p>BBC俄语组记者分析认为，乌克兰企业停止向俄罗斯提供零配件掣肘俄国军工工业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
 </h2>
