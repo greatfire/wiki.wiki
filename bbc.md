@@ -27,7 +27,7 @@
 </h2>
 <p>法属留尼汪岛空中搜寻马航MH370残片行动周五因天气恶劣被迫暂停后，周日恢复。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_swiss_banks_asiapac" target="bbc-mirror">争夺亚太新富豪客户 瑞士银行竞争升温</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
 </h2>
