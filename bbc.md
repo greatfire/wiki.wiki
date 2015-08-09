@@ -21,7 +21,7 @@
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>埃及国家通讯社中东社报道说，埃及总统塞西接见了中国国家主席的特使，受到去北京参加抗战庆典的邀请。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
 </h2>
