@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡举行独立50周年国庆，场面盛大庄严。长达3小时的庆典仪式强调国家成就，展示了防卫力量，呼吁国民团结。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_mh370_search_resume" target="bbc-mirror">留尼汪岛恢复搜寻马航370残片行动</a>
 </h2>
@@ -34,6 +34,12 @@
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_pic_japan_nagasaki_bombing" target="bbc-mirror">图辑：长崎市原子弹爆炸</a>
+</h2>
+<p>1945年8月9日，美国轰炸机对日本工业城市长崎投掷第二颗原子弹。6天之后，日本宣布投降。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_medical_investment" target="bbc-mirror">英国投资医药创新 研发万能疫苗</a>
 </h2>
 <p>英国宣布增拨1800万英镑，研发12个医药创新项目，包括牛津大学的万能流感疫苗。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_iv_rhydian_vaughan" target="bbc-mirror">专访凤小岳：华语片海外观众会越来越多</a>
-</h2>
-<p>在伦敦拍片的台英混血演员凤小岳接受BBC中文网专访，谈重返伦敦感受、以及对中国电影市场及华语片在海外的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
