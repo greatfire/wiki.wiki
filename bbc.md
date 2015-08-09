@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1945年8月9日，美国轰炸机对日本工业城市长崎投掷第二颗原子弹。6天之后，日本宣布投降。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
