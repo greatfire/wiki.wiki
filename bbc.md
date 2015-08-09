@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_texas_death" target="bbc-mirror">美国德州惊现8尸命案 警方开展调查</a>
+</h2>
+<p>美国德克萨斯州一处居民住宅内发现5名儿童和3名成年人的尸体。警方称死因仍待调查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_iraq_reform" target="bbc-mirror">伊拉克公布改革计划打击贪腐和派系之争</a>
 </h2>
 <p>伊拉克总理巴拉迪宣布了重大改革计划，旨在打击政府官员贪腐、削减开支，以及减少政府内派系斗争。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_pic_japan_nagasaki_bombing" target="bbc-mirror">图辑：长崎市原子弹爆炸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150808_uk_education_epq" target="bbc-mirror">英国“创纪录”考生为报大学选延展科目</a>
 </h2>
 <p>今年有破纪录的英国考生选修论文形式的延展科目，以期在申请大学时获得优势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_north_korea_defectors" target="bbc-mirror">特写：两名朝鲜“脱北者”的自白</a>
-</h2>
-<p>两名逃离朝鲜的“脱北者”来到香港，向记者们忆述饥荒、朝鲜生活及逃离朝鲜的经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
