@@ -63,7 +63,7 @@
 </h2>
 <p>《星期日泰晤士报》持续披露国际田联禁药疑云，最新报道称，12年的伦敦马拉松比赛中有七届冠军的血液测试结果有可疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_australia_vegemite_sale_limit" target="bbc-mirror">酒精滥用？澳大利亚拟限制“维吉麦”销售</a>
 </h2>
