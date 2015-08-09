@@ -21,7 +21,7 @@
 </h2>
 <p>伊拉克总理巴拉迪宣布了重大改革计划，旨在打击政府官员贪腐、削减开支，以及减少政府内派系斗争。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_50_anniversary" target="bbc-mirror">新加坡50周年庆典 回顾过去强调国家成就</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
 </h2>
