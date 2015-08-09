@@ -27,7 +27,7 @@
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成严重破坏，官方公布的死亡人数增加至14人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_texas_death" target="bbc-mirror">美国德州惊现8尸命案 警方开展调查</a>
 </h2>
