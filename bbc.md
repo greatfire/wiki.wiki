@@ -21,7 +21,7 @@
 </h2>
 <p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>澳大利亚政府提议在某些地区限制“国民早餐桌必备抹酱”──维吉麦（Vegemite）酵母酱─的销售，因为它可以被用来制酒。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_anniversary_morning" target="bbc-mirror">新加坡50周年庆播李光耀生前录制独立宣言</a>
 </h2>
