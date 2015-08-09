@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.itechzero.com/"
+                <!-- <td><a href="http://gfsoso.hao136.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
     </ul>
