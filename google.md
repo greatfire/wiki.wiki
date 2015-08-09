@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.52guge.com/"
+                <!-- <td><a href="https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
+    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
     </ul>
