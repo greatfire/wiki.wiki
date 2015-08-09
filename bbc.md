@@ -33,7 +33,7 @@
 </h2>
 <p>日本首相安倍晋三补谈“无核三原则”对比长崎市长反安保法言论，长崎原爆纪念仪式再次反映出日本和平政治的温度。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_bomb" target="bbc-mirror">日本纪念二战长崎原爆70周年</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_sisi_egypt_beijing_victory" target="bbc-mirror">埃及总统接见习近平特使受邀参加北京阅兵</a>
 </h2>
