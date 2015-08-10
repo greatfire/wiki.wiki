@@ -52,7 +52,7 @@
 上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
 </h2>
@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
 </h2>
@@ -556,7 +556,7 @@ rechts
 在上周的一份报告中，安倍的顾问提及1931年后日本对中国的"侵略"，但有两人反对这一说法，理由是国际法中对此缺乏明确定义，以及其它国家也有类似情况，不应把日本单列出来。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCQr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之翼遇难者家属欲在美提起诉讼</a>
 </h2>
@@ -695,7 +695,7 @@ rechts
 埃伯拉希姆说伊斯兰国的成员都有妄想症，他们时刻担心队伍中存在奸细。就连他自己也被人怀疑过是间谍。为了吓唬他，其他人把他关进一间血淋淋的牢笼，之后又往牢笼里扔进来一具被砍了头的尸体。2014年8月底，埃伯拉希姆成功地逃出伊斯兰国。他在接受媒体采访时说："我宁可呆在德国的监狱，也不愿意享受叙利亚的自由。"他还说："伊斯兰国和伊斯兰教没有丝毫关系。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GA8C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“来看看你们有多懒” 备受偏见困扰的希腊旅游业</a>
 </h2>
@@ -729,7 +729,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GALq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰经济难民成难题</a>
 </h2>
@@ -801,7 +801,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
