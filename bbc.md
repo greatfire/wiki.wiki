@@ -21,7 +21,7 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
