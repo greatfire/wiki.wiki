@@ -123,7 +123,7 @@
 </h2>
 <p>由于来自巴基斯坦刽子手世家，马希赫最近经常被记者追问对自己的职业有何感受？他回答问题时显得很冷静。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
 </h2>
