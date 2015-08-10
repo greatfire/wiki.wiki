@@ -39,7 +39,7 @@
 </h2>
 <p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_press_review" target="bbc-mirror">英媒：中国拒绝出资搜索MH370遭批</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>中国的基础教育，存在的问题实在太多了，而仅以我个人有限的经历与时间内所观察到的现象不过是区区的冰山一角而已，然而即使这区区的冰山一角，却也是无力改变。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_gujunshan_sentence" target="bbc-mirror">中国军内大老虎谷俊山判死缓剥夺中将军衔</a>
 </h2>
 <p>中国官方新华社报道，中国军事法院依法对解放军总后勤部原副部长谷俊山贪污、受贿、挪用公款、行贿、滥用职权案进行了一审宣判，决定执行死刑，缓期二年执行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_gujunshan_sentence" target="bbc-mirror">中国军内“老虎”谷俊山判死缓剥夺中将军衔</a>
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_xiaomi_india" target="bbc-mirror">小米将发布首款在印度生产的手机</a>
 </h2>
