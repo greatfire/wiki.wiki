@@ -33,7 +33,7 @@
 </h2>
 <p>马来西亚表示，将派出调查小组前往马尔代夫检查在当地出现的物件是否与马航370客机有关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_france_family_forgets_girl" target="bbc-mirror">父母只顾开车赶路 3岁女儿遗忘高速路边</a>
 </h2>
