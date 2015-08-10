@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_japan_abe_speech" target="bbc-mirror">NHK：战后70年安倍谈话草案含道歉内容</a>
+</h2>
+<p>官方日本放送协会（NHK）首次披露，首相安倍晋三的战后70年谈话将包括道歉、反省等字眼。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_koreas_dmz_mines" target="bbc-mirror">韩国指控朝鲜埋地雷　两士兵炸至重伤</a>
 </h2>
 <p>韩国国防部指控朝鲜在非军事区（DMZ）埋下地雷，导致两名韩军士兵重伤截肢。韩方誓言报复。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_sisi_egypt_beijing_victory" target="bbc-mirror">埃及总统接见习近平特使受邀参加北京阅兵</a>
-</h2>
-<p>埃及国家通讯社中东社报道说，埃及总统塞西接见了中国国家主席的特使，受到去北京参加抗战庆典的邀请。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
