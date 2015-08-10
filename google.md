@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ppx.pw/"
+                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
     <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     </ul>
