@@ -27,7 +27,7 @@
 </h2>
 <p>在周日（9号）结束的第16届喀山世界游泳锦标赛上中国游泳运动员孙杨因“心脏不适”退出1500米自由泳决赛。对于孙杨的退赛，中国网友表“理解”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_elderly_politics" target="bbc-mirror">中共党报批退位领导仍干政引发网友热议</a>
 </h2>
