@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其城市伊斯坦布尔的一所警察局星期一（8月10日）受到汽车炸弹攻击，在随后发生的冲突中有一名警察死亡。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_mh370_maldive" target="bbc-mirror">马航370事件：大马小组前往马尔代夫</a>
 </h2>
