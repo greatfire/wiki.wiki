@@ -52,7 +52,7 @@
 上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
 </h2>
@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
 </h2>
@@ -186,7 +186,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：经济冷却期的“风险与机遇”</a>
 </h2>
@@ -234,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GClw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孙扬退赛到底是因为心脏不适还是肢体冲突？</a>
 </h2>
@@ -388,7 +388,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本重入核时代</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 在能源政策上，联邦德国走了一条与日本截然相反的道路。位于巴伐利亚州的格拉芬莱因费尔德（Grafenrheinfeld）核电站新近刚被关闭。这样，德国目前剩下8座核电站还在运行。至迟到2022年底，它们也必须关闭。而据弗劳恩霍夫（Fraunhofer）太阳能系统研究所提供的最新统计数字，上个月，德国国内光伏发电装置生产的电量首次达到核电总量：5.18百万兆瓦时。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCdu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗格森集会纪念黑人布朗被枪杀一周年</a>
 </h2>
