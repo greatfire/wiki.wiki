@@ -21,7 +21,7 @@
 </h2>
 <p>韩国国防部说，为了报复朝鲜在非军事区埋设地雷，导致两名韩国军人在上周受伤，因此恢复在边境的喊话。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_swimming_sun_yang" target="bbc-mirror">喀山游泳世锦赛中国孙杨退赛引关注</a>
 </h2>
