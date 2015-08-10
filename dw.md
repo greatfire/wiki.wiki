@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GCYn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日媒：安倍终战70年讲话将提“道歉”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此前有媒体报道称，安倍最初的草稿中并未包含"道歉"一词，或将激怒对日本殖民历史有痛苦回忆的中国和韩国。</p>
+<p>
+安倍在8月15日纪念日的讲话措辞，需要平衡各方要求。也包括满足紧密盟友美国的愿望，即缓和东亚地区紧张气氛。安倍的讲话将在纪念日前一日由内阁批准。</p>
+<p>
+与此同时，安倍也希望与中国的关系继续解冻。他期待与中国国家主席习近平举行会晤，安倍一名助手称会期或将在9月。</p>
+<p>
+但安倍所在保守阵营的核心支持者则认为，日本战后和平70载，道歉成为"羞辱的循环"，因此要求予以终结。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E6%9C%89%E5%A4%9A%E5%A4%A7%E8%AF%9A%E6%84%8F%E5%8F%8D%E7%9C%81%E4%BA%8C%E6%88%98/a-18632642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本首相有多大诚意“反省”二战？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着二战结束70周年纪念日渐渐来临，日本首相安倍晋三在这一天发表讲话中的具体措辞成为各方关注的焦点。包括日本政界在内的多方人士担心，安倍会淡化其前任的道歉。 (06.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%B9%95%E5%83%9A%E7%A7%B0%E6%97%A5%E6%9C%AC%E4%B8%8D%E5%BA%94%E5%B1%88%E4%BB%8E%E5%A4%96%E6%96%B9%E5%8E%8B%E5%8A%9B/a-18616304" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍幕僚称“日本不应屈从外方压力” </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在外界敦促日本首相安倍晋三诚恳道歉、反省战争史之际，安倍的一名幕僚近日表示，日本不应让其他国家将日本的战争过往作为外交资本。 (02.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E8%B0%81%E6%95%A2%E4%B8%8D%E6%9D%A5%E8%B0%81%E4%B8%8D%E6%95%A2%E6%9D%A5/a-18618167" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京大阅兵——谁敢不来？谁不敢来？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国防部近日称，“多国”将参加9月在北京举行的纪念抗战胜利70周年阅兵式。不过在谈到具体是哪些国家时，北京三缄其口。那么究竟谁来？谁不来？谁不敢来？谁不能不来？ (30.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>安倍已表示，将保持往届日本政府对二战的声明，也包括前首相村山富市1995年标志性讲话中的"由衷歉意"。但安倍过往的表态，以及他"向前看"的声明，令人担忧他是否希求淡化道歉。</p>
+<p>
+日本NHK电视台报道，安倍此次的声明将特别提到村山富市讲话中的关键词，如"道歉"、"深刻反省"、"侵略"和"殖民统治"。报道未详细描述安倍的措辞。</p>
+<p>
+日本上智大学政治学教授中野晃一向路透社表示："一方面，安倍看来在考虑提及这样的关键词，以期避免国内外的批评。另一方面，与村山富市的讲话相比，安倍有可能、甚至很可能会修改使用这些词汇的前后文。或许这能让修正主义者和批评者都满意，或许双方都很不满。"</p>
+<p>
+此外，安倍将如何提及日本战时的军事侵略，尚不清楚。过去，他对侵略一词曾提出疑问。</p>
+<p>
+在上周的一份报告中，安倍的顾问提及1931年后日本对中国的"侵略"，但有两人反对这一说法，理由是国际法中对此缺乏明确定义，以及其它国家也有类似情况，不应把日本单列出来。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GCQr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之翼遇难者家属欲在美提起诉讼</a>
 </h2>
 <p>
@@ -672,25 +738,6 @@ Fathom尝试将中国这样规模庞大国家的复杂性简化，只着重于�
 <p>
 周二，国际移民组织（IOM）在日内瓦表示，自今年年初以来已经有超过2000人，在试图越过地中海偷渡进入欧洲国家的途中死亡。总的来看，自今年1月开始，有约18.8万移民和难民通过地中海前往欧洲。大部分难民选择希腊和意大利登陆。</p>
 
-</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GAjW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未抵达柏林</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，柏林艺术学院下周将邀请艾未未商谈邀请其担任客座教授一事。2011年，该学校曾向艾未未发出过邀请。由于此间4年内，艾未未没有私人护照而无法出境。</p>
-<p>
-德新社的报道中称，艾未未是中国当代最著名的艺术家之一。上周，他在重新获得护照后率先来到德国，首站为南部城市慕尼黑。</p>
-<p>
-艾未未在新近接受《南德意志报》采访时说，官方"几乎没有"对他重新出境做出限制。他在采访中说："中国当局向我许诺，我可以回国，这对我十分重要。他们说，我是一个自由人。"</p>
-<p>
-2009年艾未未曾经在慕尼黑接受过头部手术治疗。他的6岁大的儿子以及孩子的母亲一年来在柏林生活。</p>
-<p>
-艾未未在慕尼黑停留的几天在Instagram上张贴了不少日常生活照。</p>
-<p>
-尽管遭受了多年的打压，艾未未在接受《南德意志报》采访时仍表现出对中国政府的理解。他说："代表国家的工作人员和我没有什么不一样。他们也是人。他们现在对我的认识正面得多。我只是想要一个正常的生活。"</p>
 </p>
 <p>
 	<small> ============== 5天前</small>
