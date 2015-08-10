@@ -21,7 +21,13 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
+</h2>
+<p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国报章有关中国的报道重点各不相同，其中包括中国拒绝出资搜索MH370遭批；毛式的计划经济也许并不比市场经济差太多。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>由于来自巴基斯坦刽子手世家，马希赫最近经常被记者追问对自己的职业有何感受？他回答问题时显得很冷静。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150809_britain_eu_migrants" target="bbc-mirror">英国外相：非法移民威胁欧盟生活水准</a>
 </h2>
 <p>英国外交大臣哈蒙德表示，如果欧洲必须接受数百万计非洲移民，将无法保持现有生活水平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_china_africa_corruption" target="bbc-mirror">王毅回应非洲腐败问题：不由外国人评判</a>
-</h2>
-<p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
