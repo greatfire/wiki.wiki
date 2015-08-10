@@ -21,7 +21,7 @@
 </h2>
 <p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_swimming_sun_yang" target="bbc-mirror">喀山游泳世锦赛中国孙杨退赛引关注</a>
 </h2>
