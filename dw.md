@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GCWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">悼念演变为暴力 弗格森小镇进入紧急状态</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周一（8月10日）下午，弗格森小镇进入紧急状态。据路透社援引圣路易斯市行政长官斯滕格尔（Steve Stenger）在一份声明中说：“一个在过去数年不知疲倦地致力于重建和加强凝聚力的社区，不能容忍近来的暴力行径。”<br><br><strong>一周年悼念活动</strong><br><br>
+在18岁的布朗被警察开枪打死一年后，民众聚集在了美国弗格森小镇的事发地点，悼念这名黑人少年。随后，默哀民众举行游行，集体前往当地一间教堂，作为悼念布朗的一项活动。<br><br>
+此外，参与游行的民众还向天空放飞两只白鸽。许多人穿着印有布朗头像的白色T恤，也有人手持印有“停止杀害黑人儿童”口号的标语牌。据组织者透露，纪念活动不只针对布朗，还针对布朗事件后仍有其他黑人被警察暴力致死的类似案件。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18637740/18637707" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18637707_404,00.jpg" alt="USA Ferguson Schüsse nach Gedenken an Michael Brown " title="悼念活动后，弗格森发生示威者与警方冲突事件"></a>
+<p>悼念活动后，弗格森发生示威者与警方冲突事件</p>
+</div>
+<p><br><br><strong>活动后的暴力事件</strong></p>
+<p>
+悼念活动后，弗格森发生示威者与警方冲突事件，有抗议者抢劫商店。警方在社交网站Twitter上称，现场曾发生开枪事件，两人在枪击中受伤。此前，还有抗议团体封锁街道，打砸商店橱窗。<br><br>
+在枪击事件后，检方在周一起诉一名18岁的黑人少年骚扰警方。<br><br>
+实际上，早在周六弗格森就发生抗议警察对黑人使用暴力的示威活动，数百人参加。布朗的父亲和亲属也加入到抗议的队伍中。示威者高呼口号：“手举起来，不要开枪”。抗议的队伍游行至布朗生前就读的高中门口。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18637740/18637647" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18637647_401,00.jpg" alt="Gedenken an Michael Brown in Ferguson" title="悼念活动现场"></a>
+<p>悼念活动现场</p>
+</div>
+<p><br><br>
+去年8月9日，18岁的黑人少年迈克·布朗（Michael Brown）因为白人警察威尔逊（Darren Wilson）开枪而死亡–开枪时布朗没有携带武器。此事件在生活着大量非洲裔移民的弗格森地区引发了暴力骚乱和种族紧张关系。<br><br>
+上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国现任总检察长阿尔特法特（Gerhard Altvater ）停止了对博客"网络政治"的两名记者
+<a href="http://dw.com/zh/%E4%B8%80%E6%A1%A9%E5%A4%8D%E6%9D%82%E7%9A%84%E5%8F%9B%E5%9B%BD%E6%A1%88/a-18623896">涉嫌叛国罪</a>的调查。联邦总检察院发表的一份通知说，总检察长和联邦司法部均认为，该博客网站所公布的内容不构成刑法意义上的国家机密。</p>
+<p>
+<b>继续对违反职业秘密立案调查</b></p>
+<p>
+但是对于这两名记者的"线人"涉嫌违反
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%AE%B0%E8%80%85%E5%B0%B1%E6%98%AF%E8%81%8C%E4%B8%9A%E7%9F%A5%E5%AF%86%E4%BA%BA/a-18632160">职业秘密</a>的调查将不受影响地继续进行，目前"线人"的真实身份依然是个谜。该案将提交主管检察机构负责审理。博客"网络政治"的主编贝克达尔（Markus Beckedahl）与其工作人员迈斯特（André Meister）以及线人之所以受到检察院的立案调查，是因为该博客网站公布了联邦宪法保护局的内部文件，并被联邦宪法保护局局长马森（ Hans-Georg Maaßen）起诉。事件引发舆论大哗后，前联邦总检察长朗格（Harald Range ）丢掉官衔。</p>
+<p>
+<b>"网络政治"麻烦未了</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638788/18628657" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18628657_404,00.jpg" alt="Internetaktivisten des Blogs Netzpolitik.org" title="对博客“网络政治”主编贝克达尔等人的“叛国罪”调查告停。"></a>
+<p>对博客“网络政治”主编贝克达尔等人的“叛国罪”调查告停。</p>
+</div>
+<p>贝克达尔要求进一步澄清事实。他说："我们要求实现透明度，对我们是否在调查期间成为监控措施的受害者给予明确的答复。"他强调，在这方面还存在很多不明之处。"我们还想知道的是，谁是联邦政府中的幕后指挥。"</p>
+<p>
+联邦司法部一位发言人驳斥了贝克达尔对调查期间"网络政治"博客有可能受到监控的猜测。这位发言人表示，如果两位博客创办人有这方面的疑虑，可以察看档案资料。</p>
+<p>
+<b>联邦政府拒绝表态</b></p>
+<p>
+此外，联邦司法部发言人拒绝就该事件做出进一步表态。他强调，司法部不会对联邦检察长对该案以及其他案例的决定发表评论。联邦政府发言人塞伯特（Steffen Seibert）也拒绝对联邦检察长的决定发表任何意见。</p>
+
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
 </h2>
 <p>
@@ -730,123 +802,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GBaL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">好莱坞也重男轻女？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国南加州大学安南伯格传播及新闻学院（Annenberg School for Communication and Journalism）于日前发表了研究报告，显视电影界“男女有别”。<br><br>
-学者研究了2007至2014年间700部卖座好莱坞电影中有对白的角色，发现女性角色比例在多年间只徘徊在30%左右。比例最高峰的时期为2008及09年，共有32%，但2014年只有 28.1%，跌至7年来新低。在这些电影中，每2.3个男角才会有1个女角出现。而男女角色分布平均的电影只占11%，即99部电影。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18634121/17653696" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17653696_404,00.jpg" title="有女性担当主角的电影为数不多。图为詹妮弗·劳伦斯（Jennifer Lawrence）主演的《饥饿游戏》截图。"></a>
-<p>有女性担当主角的电影为数不多。图为詹妮弗·劳伦斯（Jennifer Lawrence）主演的《饥饿游戏》截图。</p>
-</div>
-<p>在2014年100部最受欢迎的电影当中，只有21部有女主角，与2007年时的20部没有太大差距。<br><br>
-此外，年龄一向是女人天敌这一点，似乎亦反映在电影中。研究发现介乎40至64岁的女性最少出现于镜头。在超过9000个该年龄层的角色之中，只有约22%角色为女性。<br>
-除此以外，动画以及动作片也是以男性居多。<br><br><strong>男性视角充斥电影</strong></p>
-<p>
-除了角色分布不平等，研究亦发现电影中女角以“性对象”出现的比例比男性要高。在所有女性角色中，以性感装扮出现的接近28%；相反，男性只有8%。除此，有裸露镜头的男角只有9.1%，女角比例却高出接近3倍，达26.4%。<br><br><strong>幕后亦然</strong><br><br></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18634121/18516272" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18516272_404,00.jpg" title="2014年首107部最卖座电影中只有两个女导演，安吉丽娜·朱莉（Angelina Jolie）为其一。"></a>
-<p>2014年首107部最卖座电影中只有两个女导演，安吉丽娜·朱莉（Angelina Jolie）为其一。</p>
-</div>
-<p>电影界的幕后为“男人的世界”。2014年107部最卖座电影当中，只有2个女导演，制作剧本的有33个。女制片人则为数较多，共有175人，但只占整体不足两成。到底是女性对投身电影行业兴趣较少，还是电影界对女性接纳度较低？</p>
-<p>
-<strong>“情况不符现实”</strong></p>
-<p>
-研究同时统计了不同种族在这些卖座电影中出现的次数，发现白人角色占比例超过70%。黑人及亚裔人士的比例只有分别12%及5.3%。<br><br>
-报告作者兼计划创始人史黛斯·史密斯（Stacy L. Smith）评论时指，这些数字跟美国人口分布完全不符。她说：“电影界，无论是幕前或是幕后，在反映现实方面均没有取得任何进展。”</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GC8l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：雾霾还是页岩气之两难问题</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》以"四川的诅咒与福音"为题，关注了中国方兴未艾的页岩气开采以及其附带的环境问题。文章指出，四川的页岩气储量十分丰富。</p>
-<p>
-"中国的页岩气储量大约有30万亿立方米，位居全球第一，超出美国的1.5倍。而其中，将近一半的页岩气位于四川的地底下。"</p>
-<p>
-"这对环境的影响，则在小城宜宾可以略见端倪。在宜宾周边，一座座气井拔地而起。这些巨大的、轰轰作响的机械将水、沙以及化学药剂以数百个大气压的压强打入地下。在地下1000米深处，这些液体被压入岩石间的缝隙。岩石的细微结构被压裂，藏身与此的天然气则顺势涌向地面。"</p>
-<p>
-"开采页岩气会对环境造成影响。来自美国的报道已经指出了这一点。每一口气井大约需要4公顷的土地，用于建造储存淡水、化学药剂以及废水的贮罐；此外还要修建公路以及输气管道。为了让岩石里的天然气涌向地面，一共要使用大约600种化学药剂。美国生物学家基维亚特(Erik Kiviat)就曾指出，水力压裂法开采页岩气，会造成生存空间减少、化学污染、水质变差等后果。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18636255/17989267" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17989267_404,00.jpg" alt="Smog in Peking"></a>
-
-</div> <p>
-作者接着指出，中国之所以接受这样的代价，也是因为中国目前的能源供给2/3来自于煤炭。"在老旧的电厂、工厂、取暖锅炉里，到处都在燃煤，污染着大气。根据估算，每年大约有40万~120万中国人因为颗粒物污染而过早死亡。绿色和平中国分部的李雁就指出，雾霾已经成为了中国东部城市的严重问题，形成了巨大的民意压力；因此政府急需(在能源领域)取得突破。"</p>
-<p>
-"通过建设输气管道，四川的页岩天然气将可以一直输送到上海。天然气被认为是相对清洁的能源，产生的排放相对更少。因此，页岩气也承载了气候保护的希望。中国政府承诺，最迟到2030年，中国的碳排放将达到峰值、不再增长。如果没有天然气，这一计划几乎无法实施。"</p>
-<p>
-"习近平也将中国能源政策的'革命'提升到了最高领导的层面。他在发言中提到要'绿化'经济，呼吁国民节能，要求国有企业提高能效。但是，单单靠这些手段还不足以解决中国的能源饥渴，中国还必须要获得新的能源，而且最好是国内的新能源。而以美国为榜样，页岩气将能够在这一进程中扮演核心角色--通过本土开采页岩气，美国大大降低了对中东油气的依赖。"</p>
-<p>
-作者在文章末尾写道："煤炭还是天然气？雾霾还是开采页岩气？水资源用于获得能源还是用于饮用？……最终，政府都必须要予以权衡，并且尝试找到一条出路。而就过往来看，中国在遇到这种抉择时，大都选择了经济增长以及获取新的能源。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18636255/16240040" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16240040_401,00.jpg" alt="Elektroauto Denza Daimler BYD"></a>
-
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E6%AC%B2%E5%A4%A7%E5%8A%9B%E6%99%AE%E5%8F%8A%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6/a-18432565" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府欲大力普及电动汽车</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦政府雄心勃勃的目标是，截至2020年将100万辆电动车投放德国市场。乐观派认为，这个目标是可实现的。悲观者则认为这只是一个幻想。因为电动汽车始终难以调动顾客的购买欲望。
-(09.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E6%B4%B2%E5%9C%A8%E7%94%B5%E5%8A%A8%E8%BD%A6%E9%A2%86%E5%9F%9F%E7%9A%84%E5%88%9B%E6%96%B0/a-17804320" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚洲在电动车领域的创新</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世上最好的车来自德国，而最创新的汽车电池如今来自亚洲。德国之声专栏作者泽林认为，人们不应低估这一趋势。 (24.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%88%96%E5%B0%86%E8%BF%8E%E6%9D%A5%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E6%97%B6%E4%BB%A3/a-17499248" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国或将迎来电动汽车时代</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国，各大汽车制造商都纷纷推出电动车型。德国之声专栏作者泽林认为，中国将成为全球电动汽车的最大市场。 (15.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>德国《经济周刊》</strong>则委托麦肯锡咨询就全球电动汽车的生产及销售进行了一次调查。结果显示，中国的电动汽车产量位居全球第二，超过排名第三的德国。《经济周刊》撰文指出，这说明，中国的工业政策正在发挥作用。</p>
-<p>
-"中国厂商产量上升，也要归功于国务院。此前，国务院发布了'中国制造2025'战略，确立了工业发展的重点领域，其中，生产电动以及混合动力汽车就占据着关键位置。中国政府希望到2025年，再有约300万辆新的电动车上路。加上目前已经在街上行驶的电动汽车，届时全国汽车的8%将由电力驱动。而德国政府此前的梦想则是到2020年，全国电动汽车达到100万辆，这仅占全国汽车总数的2%。同时，北京还制订了目标：到2020年，中国厂商应制造出能够挤入全球前10的高端电动车辆；而到2025年，应有两家中国厂商能够成为全球销量前十的电动汽车厂商。"</p>
-<p>
-文章指出，中国的这一计划相当现实。"中国是一个巨大的销售市场，即便只是个位数的增长率，也意味着数以百万计的汽车销量。根据市场调研公司君迪(J.D.Power)的调查，中国汽车的质量正在上升，其吸引力正越来越大，与外国品牌的差距正在缩小。而且，中国电动汽车的增长也快于外国品牌。这进一步提升了中国厂商通过电动汽车登陆外国市场的几率。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
