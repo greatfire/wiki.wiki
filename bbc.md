@@ -27,7 +27,7 @@
 </h2>
 <p>韩国国防部指控朝鲜在非军事区（DMZ）埋下地雷，导致两名韩军士兵重伤截肢。韩方誓言报复。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150809_britain_eu_migrants" target="bbc-mirror">英国外相：非法移民威胁欧盟生活水准</a>
 </h2>
