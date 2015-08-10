@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_china_us_cybersecurity" target="bbc-mirror">中国回应黑客入侵美国高官电子邮箱指称</a>
+</h2>
+<p>中国驻美国大使馆发言人否认有关报道，表示中国坚决反对任何形式的网络黑客攻击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_aids" target="bbc-mirror">应对艾滋病疫情 中国加强学校防控</a>
 </h2>
 <p>近年来中国青年学生艾滋病疫情上升明显，传播途径以男性性传播为主。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>英国报章有关中国的报道重点各不相同，其中包括中国拒绝出资搜索MH370遭批；毛式的计划经济也许并不比市场经济差太多。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
 </h2>
 <p>中国法官是按什么程序任命的？共产党员身份是否担任法官的必要条件？法院有某个政党控制是否正当？接下来我就简略地讨论一下这些问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_hong_kong_no_intervetion" target="bbc-mirror">梁振英称要“适度有为” 各方做出回应</a>
-</h2>
-<p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
