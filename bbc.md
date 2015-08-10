@@ -21,7 +21,7 @@
 </h2>
 <p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
 </h2>
