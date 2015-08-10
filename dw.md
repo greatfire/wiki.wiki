@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCiD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军中“大老虎”谷俊山被判死缓</a>
 </h2>
@@ -244,7 +244,7 @@ rechts
 较早前，两名韩国士兵在南北边界触发地雷致残，首尔政府指责地雷是朝鲜方面埋设，并誓言报复。因此两国的紧张关系可能进一步升级。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCYn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日媒：安倍终战70年讲话将提“道歉”</a>
 </h2>
