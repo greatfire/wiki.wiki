@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
+</h2>
+<p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
 </h2>
 <p>中国的基础教育，存在的问题实在太多了，而仅以我个人有限的经历与时间内所观察到的现象不过是区区的冰山一角而已，然而即使这区区的冰山一角，却也是无力改变。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_mh370_search_resume" target="bbc-mirror">留尼汪岛恢复搜寻马航370残片行动</a>
 </h2>
 <p>法属留尼汪岛空中搜寻马航MH370残片行动周五因天气恶劣被迫暂停后，周日恢复。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_swiss_banks_asiapac" target="bbc-mirror">争夺亚太新富豪客户 瑞士银行竞争升温</a>
-</h2>
-<p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
