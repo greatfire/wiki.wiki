@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_koreas_dmz_mines" target="bbc-mirror">韩国指控朝鲜埋地雷　两士兵炸至重伤</a>
+</h2>
+<p>韩国国防部指控朝鲜在非军事区（DMZ）埋下地雷，导致两名韩军士兵重伤截肢。韩方誓言报复。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150809_britain_eu_migrants" target="bbc-mirror">英国外相：非法移民威胁欧盟生活水准</a>
 </h2>
 <p>英国外交大臣哈蒙德表示，如果欧洲必须接受数百万计非洲移民，将无法保持现有生活水平。</p>
@@ -130,12 +136,6 @@
 <p>埃及国家通讯社中东社报道说，埃及总统塞西接见了中国国家主席的特使，受到去北京参加抗战庆典的邀请。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
-</h2>
-<p>新加坡1965年8月9日脱马独立。适逢50年大庆，街头巷尾张挂国旗，准备庆祝活动。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
