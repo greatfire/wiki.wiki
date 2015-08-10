@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_typhoon_soudelor_taiwan" target="bbc-mirror">台风苏迪罗重创台湾后救灾与基建善后持续</a>
+</h2>
+<p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_swimming_sun_yang" target="bbc-mirror">喀山游泳世锦赛中国孙杨退赛引关注</a>
+</h2>
+<p>在周日（9号）结束的第16届喀山世界游泳锦标赛上中国游泳运动员孙杨因“心脏不适”退出1500米自由泳决赛。对于孙杨的退赛，中国网友表“理解”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_elderly_politics" target="bbc-mirror">中共党报批退位领导仍干政引发网友热议</a>
+</h2>
+<p>中共《人民日报》评论中国“老人政治”问题，批评有领导干部退位后不愿撒手，让新领导左右为难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_japan_abe_speech" target="bbc-mirror">NHK：战后70年安倍谈话草案含道歉内容</a>
 </h2>
 <p>官方日本放送协会（NHK）首次披露，首相安倍晋三的战后70年谈话将包括道歉、反省等字眼。</p>
@@ -118,24 +136,6 @@
 <p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_soudelor_china" target="bbc-mirror">台风“苏迪罗”侵袭中国东南沿海</a>
-</h2>
-<p>8月8日晚间登陆福建的台风“苏迪罗”（Soudelor）在中国东南沿海多处地区造成混乱，数百万住户停电；至9日凌晨减弱为强热带风暴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_ferguson_protest_anniversary" target="bbc-mirror">弗格森警察枪杀黑人周年前夕发生抗议</a>
-</h2>
-<p>在美国密苏里弗格森黑人青年死于警察枪下一周年前夕，数百人在当地游行纪念被打死的黑人青年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_typhoon_fujian_taiwan" target="bbc-mirror">强台风登陆中国东南沿海 大批人员疏散</a>
-</h2>
-<p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成混乱，福建省在台风登陆前已经发出最高级的台风警报。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
