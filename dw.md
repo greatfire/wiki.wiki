@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国周一（8月10日）对美国批评其限制南中国海的航行和飞行自由作出回应。上周美国国务卿克里曾批评中国限制地区内的通航自由。中国外交部在发给路透社的一份声明中写道，飞行和航行自由并不意味着允许外国军舰和军机侵犯其它国家的主权和安全。中国外交部还称，南海是贸易和天然资源的重要通道，中方也非常重视通航自由。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%8D%E9%A9%B3%E8%8F%B2%E6%97%A5%E6%8C%87%E8%B4%A3%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-18633530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外长反驳菲日指责中国南海政策</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在周四举行的东盟地区论坛上，中国外长王毅反驳了日本和菲律宾对中国南海政策的质疑。他还强调，中国将继续维护南海的航行自由。 (07.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%85%B3%E5%88%87%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%81%9C%E6%AD%A2%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%9C%B0/a-18632263" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟关切南海问题 中国称已停止填海造地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东盟外长会议于周四落幕。东盟各国在联合声明中对南海上填海造地活动表达“严重关切”。中国外长王毅周三则表示，北京已停止填海造地工程。 (06.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E5%B7%A5%E7%A8%8B%E8%BF%9B%E5%85%A5%E5%90%8E%E6%9C%9F%E9%98%B6%E6%AE%B5/a-18623924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">永暑礁飞机跑道工程进入“后期阶段”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国机构公布卫星图片指出，中国或准备在南海争议海域建第二条飞机跑道。鉴于中国在南海作风日益强势，美国可能在东盟会议上将南海议题提出讨论。但中国副外长周一表示，东盟不是讨论此议题的合适场所。 (03.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%90%81%E6%AC%A7%E7%9B%9F%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%B8%8A%E5%8A%9B%E6%8C%BA%E5%8D%8E%E7%9B%9B%E9%A1%BF/a-18617949" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美吁欧盟在南海问题上力挺华盛顿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国周三罕见敦促其亲密盟友欧盟，在南中国海纠纷中更坚决地支持华盛顿立场，反对中国填海造地并作为军事化用途。中国国防部则批评美国对东南海地区军事化是“唯恐天下不乱”。 (30.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>克里上周在东盟峰会的一次会晤上表示，中国在南海填海造地并建设"军用目的"的设施，可能提升区域内的紧张局势。他批评中国近月来对该地区作出限制，强调美方是不会接受任何对航行和飞行自由的限制。</p>
+<p>
+数名菲律宾军官表示，中国不断警告菲律宾军机不得靠近斯普拉特利群岛（中国称南沙群岛）海域内的人造岛。</p>
+<p>
+另据CNN报道，中国海军曾向五月飞跃该空域的美国P-8A"海神"反潜巡逻机发出八次驱逐警告。</p>
+<p>
+今年六月中旬，中国外交部发言人陆慷表示，"中国在南沙群岛部分驻守岛礁上的建设将于近期完成陆域吹填工程。……陆域吹填完成后，下阶段我们将开展满足相关功能的设施建设。"</p>
+<p>
+他还指出："中国南沙岛礁建设除满足必要的军事防卫201需求外，更多的是为各类民事需求服务，以更好地履行中国在海上搜救、防灾减灾、海洋科研、气象观察、生态环境保护、航行安全、渔业生产服务等方面承担的国际责任和义务。"</p>
+<p>
+菲律宾国会议员阿塞迪略（Francisco Acedillo）周一称，据他取得的消息，中国海岸巡逻船一个月前在第二托马斯礁（中方称仁爱礁）一艘生锈的菲律宾运输船附近下锚。</p>
+<p>
+阿塞迪略指出："我认为中国没有离开该海域的打算，他们正在等待我方船舰沉没，或防止我们向其增援。"</p>
+<p>
+阿塞迪略表示，中国船舰出现在第二托马斯礁是对菲律宾的严重威胁。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GCqe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马尔代夫疑现MH370碎片 大马将派专家调查</a>
 </h2>
 <p>
@@ -776,38 +843,6 @@ rechts
 "中国厂商产量上升，也要归功于国务院。此前，国务院发布了'中国制造2025'战略，确立了工业发展的重点领域，其中，生产电动以及混合动力汽车就占据着关键位置。中国政府希望到2025年，再有约300万辆新的电动车上路。加上目前已经在街上行驶的电动汽车，届时全国汽车的8%将由电力驱动。而德国政府此前的梦想则是到2020年，全国电动汽车达到100万辆，这仅占全国汽车总数的2%。同时，北京还制订了目标：到2020年，中国厂商应制造出能够挤入全球前10的高端电动车辆；而到2025年，应有两家中国厂商能够成为全球销量前十的电动汽车厂商。"</p>
 <p>
 文章指出，中国的这一计划相当现实。"中国是一个巨大的销售市场，即便只是个位数的增长率，也意味着数以百万计的汽车销量。根据市场调研公司君迪(J.D.Power)的调查，中国汽车的质量正在上升，其吸引力正越来越大，与外国品牌的差距正在缩小。而且，中国电动汽车的增长也快于外国品牌。这进一步提升了中国厂商通过电动汽车登陆外国市场的几率。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GC18?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国愿与中国加强学生交流项目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国各州文教部长联席会议主席兼萨克森州文教部长库尔特<b>（</b>Brunhild Kurth）表示，"举办语言学习班、开展语言竞赛、为德国师范专业大学生提供奖学金项目或者在职业培训领域开展合作，这些都是同中方合作项目的一部分。"库尔特说，德国文教部长联席会议秘书处教育交流中心(PAD)现在就已经开展了一系列的合作项目。</p>
-<p>
-德国文教部长联席会议秘书处教育中心去年与德国的默卡托基金会（Mercator）一起，建立了一个学生伙伴基金，负责为2017年3月之前的德中合作项目筹集资金。</p>
-<p>
-除此之外，该教育中心每年都组织中国年轻德语教师前来德国进行为期3周的实习，同时也介绍德国年轻人到中国的学校参加旨在扩大文化交流的"kulturweit"志愿者服务项目。</p>
-<p>
-2015年，大约1700名
-<a href="http://dw.com/zh/%E4%B8%AD%E5%BE%B7%E5%AD%A6%E7%94%9F%E8%81%94%E6%89%8B%E6%89%93%E9%80%A0%E7%90%86%E6%83%B3%E5%9F%8E%E5%B8%82/a-15589716">中德学生</a>和200名教师将参与100个交流项目。来自中国的年轻德语教师作为外语助教在德国的学校里教中文。新学期一开始，共有27名年轻的中国教师在德国北威州、下萨克森州、图林根州或者莱法州等学校教中文。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18635782/16367482" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16367482_401,00.jpg" alt="Deutschland Berlin Brandenburger Tor 18 Jahre UN-Kinderrechtskonvention" title="德国愿加强德中学生交流"></a>
-<p>德国愿加强德中学生交流</p>
-</div> 
-<p>
-<b>促进双边教育和文化合作</b></p>
-<p>
-德国各州文教部长联席会议主席兼萨克森州文教部长库尔特将从8月10日至8月14日访问中国。开展教育合作，推动学生交换项目和语言教学是其此次为期4天访华之行的重点。</p>
-<p>
-库尔特下周一开始的访华之行的主要目的是加强双方在教育政策方面的交流。在对这个世界人口大国进行访问期间，德国各州教育联席会议将与中国教育部和外交部签署一份有关在
-<a href="http://dw.com/zh/%E5%8E%BB%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%8D%A0%E5%BE%B7%E5%9B%BD%E9%AB%98%E6%A0%A1%E5%A4%96%E5%9B%BD%E6%96%B0%E7%94%9F%E6%AF%94%E4%BE%8B%E8%BF%91%E4%B8%89%E6%88%90/a-18599911">学生交换</a>领域加强合作的联合声明，构成库尔特为期4天访华日程的高潮。她在访问前夕表示："访问和双方达成的协议将推动德中在教育和文化交流领域的合作。"</p>
 
 </p>
 <p>

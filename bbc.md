@@ -39,7 +39,7 @@
 </h2>
 <p>一个在法国南部度假的家庭把3岁的女儿遗忘在高速公路附近的野餐休息区，然后继续开车赶路前往目的地。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>韩国国防部说，为了报复朝鲜在非军事区埋设地雷，导致两名韩国军人在上周受伤，因此恢复在边境的喊话。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
