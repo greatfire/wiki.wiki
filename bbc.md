@@ -117,7 +117,7 @@
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
 </h2>
