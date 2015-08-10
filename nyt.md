@@ -38,7 +38,7 @@
 </h2>
 <p>美军称，六架F-16已于周日抵达土耳其南部空军基地，将参与打击伊斯兰国。上月，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火。（中文网欢迎读者试译本文。）摘要：据美军称，六架美国F-16战机已于周日抵达土耳其南部的空军基地，将参与美国率领的同盟对抗伊斯兰国的作战。上月叙利亚发生自杀式袭击，32人死亡，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火，随后土耳其同意美军使用其空军基地。ANKARA, Turkey — Six U.S. F-16 fighter jets arrived at an air base in southern Turkey on Sunday to joi...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150810/c10northkorea/" target="nyt-mirror">朝鲜创造属于自己的时区</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>以色列当局周日继续打击犹太狂热分子组织。他们试图颠覆以色列政权，建立犹太王国。组织的两名高层人员被勒令行政拘留六个月。（中文网欢迎读者试译本文。）摘要：周日，以色列当局继续打击年轻的犹太狂热分子。这些狂热分子据称与一个名叫“反叛”的组织有关，寻求煽动骚乱，颠覆以色列的国家政权，建立犹太王国。组织的两名高层人员被勒令行政拘留六个月。JERUSALEM — The Israeli authorities on Sunday continued their crackdown against the young Jewish zealots believed to be associated wit...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150810/c10bruni/" target="nyt-mirror">别光盯着常春藤，美国还有荣誉学院</a>
 </h2>
