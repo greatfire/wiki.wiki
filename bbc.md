@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
+</h2>
+<p>中国的基础教育，存在的问题实在太多了，而仅以我个人有限的经历与时间内所观察到的现象不过是区区的冰山一角而已，然而即使这区区的冰山一角，却也是无力改变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_gujunshan_sentence" target="bbc-mirror">中国军内大老虎谷俊山判死缓剥夺中将军衔</a>
+</h2>
+<p>中国官方新华社报道，中国军事法院依法对解放军总后勤部原副部长谷俊山贪污、受贿、挪用公款、行贿、滥用职权案进行了一审宣判，决定执行死刑，缓期二年执行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_xiaomi_india" target="bbc-mirror">小米将发布首款在印度生产的手机</a>
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_swiss_banks_asiapac" target="bbc-mirror">争夺亚太新富豪客户 瑞士银行竞争升温</a>
 </h2>
 <p>瑞士老牌银行面对亚太地区富豪人数和资产总额的高速增长，竞争力度明显加大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_pic_japan_nagasaki_bombing" target="bbc-mirror">图辑：长崎市原子弹爆炸</a>
-</h2>
-<p>1945年8月9日，美国轰炸机对日本工业城市长崎投掷第二颗原子弹。6天之后，日本宣布投降。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
-</h2>
-<p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

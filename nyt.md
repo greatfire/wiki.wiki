@@ -80,7 +80,7 @@
 </h2>
 <p>恐怖主义在突尼斯日渐猖獗，不断制造血案。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。（中文网欢迎读者试译本文。）摘要：恐怖主义在突尼斯日渐猖獗。3月，与伊斯兰国和基地组织有关的持枪者在首都打死22人；6月，又有38名游客在苏塞附近的海滨遇袭丧生。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。MONASTIR, Tunisia — A dozen police officers, one with an assault rifle across his knees, guard the presidential mausole...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150810/cc10gujunshan/" target="nyt-mirror">谷俊山一审被判死刑，缓期二年执行</a>
 </h2>
