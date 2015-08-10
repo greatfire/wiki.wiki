@@ -27,7 +27,7 @@
 </h2>
 <p>英格兰布拉德福德的一名在迪克森金斯学院就读的14岁男生，因对代课老师持刀行凶、并在行凶后在脸书上吹嘘这次种族袭击，被判处11年徒刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>一个在法国南部度假的家庭把3岁的女儿遗忘在高速公路附近的野餐休息区，然后继续开车赶路前往目的地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>韩国国防部说，为了报复朝鲜在非军事区埋设地雷，导致两名韩国军人在上周受伤，因此恢复在边境的喊话。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
