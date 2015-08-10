@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
+</h2>
+<p>中国文化部在周一将歌词里涉及淫秽和暴力内容的歌曲列入黑名单，并要求中国各网站负责人将这些歌曲删除。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_istanbul_attacks" target="bbc-mirror">视频：土耳其伊斯坦布尔发生炸弹攻击</a>
 </h2>
 <p>土耳其城市伊斯坦布尔的一所警察局星期一（8月10日）受到汽车炸弹攻击，在随后发生的冲突中有一名警察死亡。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_typhoon_soudelor_taiwan" target="bbc-mirror">台风苏迪罗重创台湾后救灾与基建善后持续</a>
 </h2>
 <p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_swimming_sun_yang" target="bbc-mirror">喀山游泳世锦赛中国孙杨退赛引关注</a>
-</h2>
-<p>在周日（9号）结束的第16届喀山世界游泳锦标赛上中国游泳运动员孙杨因“心脏不适”退出1500米自由泳决赛。对于孙杨的退赛，中国网友表“理解”。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
