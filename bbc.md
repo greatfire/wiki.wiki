@@ -39,7 +39,7 @@
 </h2>
 <p>官方日本放送协会（NHK）首次披露，首相安倍晋三的战后70年谈话将包括道歉、反省等字眼。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_koreas_dmz_mines" target="bbc-mirror">韩国指控朝鲜埋地雷　两士兵炸至重伤</a>
 </h2>
