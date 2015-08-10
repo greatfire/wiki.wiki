@@ -99,7 +99,7 @@
 </h2>
 <p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在周日（9号）结束的第16届喀山世界游泳锦标赛上中国游泳运动员孙杨因“心脏不适”退出1500米自由泳决赛。对于孙杨的退赛，中国网友表“理解”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_elderly_politics" target="bbc-mirror">中共党报批退位领导仍干政引发网友热议</a>
 </h2>
