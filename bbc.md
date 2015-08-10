@@ -45,7 +45,7 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国报章有关中国的报道重点各不相同，其中包括中国拒绝出资搜索MH370遭批；毛式的计划经济也许并不比市场经济差太多。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>由于来自巴基斯坦刽子手世家，马希赫最近经常被记者追问对自己的职业有何感受？他回答问题时显得很冷静。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
 </h2>
