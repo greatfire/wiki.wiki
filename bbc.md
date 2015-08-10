@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150809_britain_eu_migrants" target="bbc-mirror">英国外相：非法移民威胁欧盟生活水准</a>
+</h2>
+<p>英国外交大臣哈蒙德表示，如果欧洲必须接受数百万计非洲移民，将无法保持现有生活水平。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_china_africa_corruption" target="bbc-mirror">王毅回应非洲腐败问题：不由外国人评判</a>
 </h2>
 <p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150808_singapore_national_day" target="bbc-mirror">观察：没有李光耀的新加坡国庆和选举</a>
 </h2>
 <p>新加坡1965年8月9日脱马独立。适逢50年大庆，街头巷尾张挂国旗，准备庆祝活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150808_taiwan_typhoon" target="bbc-mirror">台风“苏迪罗”造成约450万美元损失</a>
-</h2>
-<p>台湾行政院周六（8日）表示，台风“苏迪罗”已造成约1.43亿新台币经济损失。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
