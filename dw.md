@@ -17,6 +17,135 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GCiD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军中“大老虎”谷俊山被判死缓</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国官方新华网报道，2015年8月10日，军事法院一审认定谷俊山犯贪污罪、受贿罪、挪用公款罪、行贿罪、滥用职权罪，数罪并罚，决定执行死刑，缓期二年执行，剥夺政治权利终身，并处没收个人全部财产，赃款赃物予以追缴，剥夺中将军衔。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B4%AA%E5%AE%98%E6%95%9B%E8%B4%A2%E6%A6%9C%E4%BB%A4%E8%83%A1%E6%B6%A6%E7%99%BE%E5%AF%8C%E6%A6%9C%E5%A4%B1%E8%89%B2/a-18358039" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">贪官敛财榜令胡润百富榜失色</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国媒体日前披露的一份内部授课材料显示，谷俊山、刘铁男等高级别贪官涉案金额之高，落网前生活之奢靡令人震惊。网友讽刺道，原来中国真正的富豪榜在中纪委手里。 (02.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8C%A5%E6%A3%92%E6%89%93%E8%80%81%E8%99%8E-%E5%86%9B%E4%B8%AD%E5%A4%A7%E4%BD%AC%E8%90%BD%E9%A9%AC/a-17746923" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">挥棒打"老虎" 军中大佬落马</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前中央军委副主席因严重违纪被共产党开除党籍。他已被指控涉嫌犯有受贿罪，中国官媒新华社周一报道称，这是中国军界近十年来爆出的最大丑闻。路透社之前报道，因为被卷入谷俊山贪污案中，徐已被软禁数月。 (30.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%86%9B%E4%B8%AD%E8%B4%AA%E8%85%90%E5%A4%A7%E9%B3%84%E8%B0%B7%E4%BF%8A%E5%B1%B1%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-17534657" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军中“贪腐大鳄”谷俊山被提起公诉</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国官媒新华网消息：解放军总后勤部原副部长谷俊山涉嫌贪污、受贿、挪用公款、滥用职权犯罪案，军事检察院于2014年3月31日向军事法院提起公诉。 (01.04.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E4%B8%AD%E5%85%B1%E5%86%9B%E9%98%9F%E9%AB%98%E5%AE%98%E5%BE%90%E6%89%8D%E5%8E%9A%E6%82%A3%E7%99%8C%E5%85%8D%E9%81%AD%E8%B0%83%E6%9F%A5/a-17501120" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港媒：中共军队高官徐才厚患癌免遭调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港《南华早报》报道，中共中央军委前副主席徐才厚因患晚期癌症，免于当局的贪腐调查。另据军中高层人士表示，军中贪腐大鳄谷俊山案将很快公布。 (17.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>据新浪网报道，军事法院负责人就案件审理相关问题回答了记者提问。该负责人表示，鉴于谷俊山归案后揭发他人犯罪行为，经查证属实，具有重大立功表现，且赃款赃物已全部追缴，具有法定、酌定从宽处罚情节，依法对其所犯贪污罪、受贿罪分别判处死刑，缓期二年执行；所犯挪用公款罪判处有期徒刑十年；所犯行贿罪判处有期徒刑十四年，并处没收个人财产50万元；所犯滥用职权罪判处有期徒刑六年，决定执行死刑，缓期二年执行，剥夺政治权利终身，并处没收个人全部财产，赃款赃物予以追缴，剥夺中将军衔。</p>
+<p>
+新华网转载评论文章，称"这再次告诉世人，党中央、中央军委和习主席从严治党、从严治军的决心意志绝不动摇"。"谷俊山作为总后勤部原副部长，官至中将，位高权重，自认为是座'山'，背后还有更大的'山'，没人扳得倒他。""历经反腐洗礼的人民军队，正以崭新的姿态在强军兴军征程上阔步前行。"</p>
+<p>
+
+<a href="http://dw.com/zh/%E5%86%9B%E4%B8%AD%E8%B4%AA%E8%85%90%E5%A4%A7%E9%B3%84%E8%B0%B7%E4%BF%8A%E5%B1%B1%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-17534657">现年59岁的谷俊山，中将军衔，2009年12月任解放军总后勤部副部长。</a>2012年2月谷俊山被免职。2014年4月1日，军事法院对军事检察院指控谷俊山涉嫌贪污、受贿、挪用公款、滥用职权案立案。</p>
+<p>
+2014年1月，中国内陆媒体财新网发出深度报道，称在2012年1月，纪委和检察人员已对谷俊山位于河南濮阳的"将军府"进行查抄。查抄物品包括纯金毛泽东像、大金船等贵重物品。报道还称，谷俊山在任职期间涉嫌在军方土地出让中收受巨额回扣。上海一块军产地卖了20多亿元的高价，其中大约有6%落进谷俊山囊中。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638453/17754404" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17754404_404,00.jpg" alt="General Xu Caihou Archiv 2008" title="原中央军委副主席徐才厚"></a>
+<p>原中央军委副主席徐才厚</p>
+</div>
+<p>环球网8月10日刊文称，据媒体报道，谷俊山被正式宣布调查前，尽管自知大势已去，但仍欲作最后一搏，多次送给原中央军委副主席徐才厚贿金，共计达4000多万元。</p>
+<p>
+2014年3月15日，中共中央对徐才厚涉嫌违纪问题进行组织调查。2014年6月30日，徐才厚被开除党籍。2014年10月27日，军事检察院对其涉嫌受贿犯罪案件侦查终结，移送审查起诉。2015年3月15日，徐才厚因膀胱癌终末期，多器官功能衰竭，医治无效在医院死亡。军事检察院对徐才厚作出不起诉决定，其涉嫌受贿犯罪所得依法处理。</p>
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1G9Ys?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">让你刮目相看的德国天才画家</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）勒夫特劳特（Leon Löwentraut）才17岁，他的画作已被艺术品收藏者争相追捧。这名在杜赛尔多夫附近上学的高中生被德国媒体称作"天才少年"。他将自己的画风称作"印象抽象" （Expressiv-abstrakt）。他解释说："看画的人应该首先被我的颜色亮到眼，然后再看一眼的时候才能辨认出我画的是什么。"</p>
+<p>
+在母亲的影响下，四岁开始画画的勒夫特劳特对绘画的热情与日俱增。身为医院护士的母亲本身酷爱绘画，很快就发现了儿子的天赋。2013年，为庆祝勒夫特劳特接受坚信礼，他的叔叔慕尼黑的一家画廊里为他举办了首个画展。勒夫特劳特对德国媒体坦言："这是我最大的梦想。"</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101347/c-18626342/18638450" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18638450_404,00.jpg" alt="Hamburg Leon Löwentraut Maler The Young & Hungry"></a>
+
+</div> <p>
+浏览勒夫特劳特的作品，不禁让人想起德国表现主义画家弗兰茨·马克(Franz Marc)或者西班牙画家毕加索的作品。而毕加索正是这名少年画家的偶像。他说："我不喜欢聊自己的感觉。但是我可以在画板上抒发自己的情感。"</p>
+<p>
+他的首个国际画展上个月在伦敦举行。本月起，他的作品也会在汉堡举行的The Young & Hungry展览上展出。"我的画能在伦敦展出对我来说是无与伦比的，" 勒夫特劳特激动地说："伦敦对我而言不是随便一个城市，而是我以后想居住的城市。"当被问及为何对伦敦情有独钟时，勒夫特劳特犹豫了一下，目光却很坚定："因为我13岁开始就有了这个梦想，这听上去可能有点诡异，但是我当时就梦想自己很快能在伦敦举办个人画展。听起来荒谬，但却是事实，"他强调说。从那个时候起，他就一直努力实现自己的梦想。</p>
+<p>
+收藏家们愿意出几千欧元的高价获得他的作品。据勒夫特劳特介绍，他目前每天收到超过两千封求画的邮件，因此忙得不可开交。</p>
+<p>
+但勒夫特劳特觉得最重要的是，"能实现自己的梦想真是太过瘾了"：绘画、通过画作接触到他人、以画家为生。</p>
+<p>
+这名17岁少年的下一个目标是在迈阿密和阿拉伯国家举行画展。勒夫特劳特的言语有时给人少年老成之感："我们要把每一天都当作最后一天来度过，对生活充满感激。"</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GCiT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本重入核时代</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）福岛核灾难发生4年后，日本首次重启核电站。九州电力公司周一（8月10日）通告，位于该国西南道的川内核电站一号机组将于当地时间8月11日并网发电。</p>
+</div>
+<p>
+<strong>抵抗无用</strong></p>
+<p>
+作为对2011年3月11日大海啸引发的福岛核电灾难的反应，数年来，日本48座商用核电站全部暂停运营。不过，具有右翼保守色彩的现任政府多次表示，无意完全放弃核电。这样，东京政府未理睬来自本国民众的抵抗。民意测验结果一再显示，多数日本国民反对重返核电时代。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638469/17485760" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17485760_404,00.jpg" alt="Fukushima 3 Jahre" title="福岛核电站6个核反应堆中，4个在2011年的“311”事件中受损"></a>
+<p>福岛核电站6个核反应堆中，4个在2011年的“311”事件中受损</p>
+</div>
+<p>不顾许多国民和组织的疑虑，日本政府计划至2017年解除对所有核辐射地区居民的疏散行政令。几年来，当局在福岛地区采取了史无前例的清理行动，消除核污染。国际环保组织“绿色和平”认为，日方的这一试图是“失败的”。</p>
+<p>
+<strong>德国能源转型</strong></p>
+<p>
+在能源政策上，联邦德国走了一条与日本截然相反的道路。位于巴伐利亚州的格拉芬莱因费尔德（Grafenrheinfeld）核电站新近刚被关闭。这样，德国目前剩下8座核电站还在运行。至迟到2022年底，它们也必须关闭。而据弗劳恩霍夫（Fraunhofer）太阳能系统研究所提供的最新统计数字，上个月，德国国内光伏发电装置生产的电量首次达到核电总量：5.18百万兆瓦时。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GCdu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗格森集会纪念黑人布朗被枪杀一周年</a>
 </h2>
 <p>
@@ -67,7 +196,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCZP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜新时区 挨韩国批评</a>
 </h2>
@@ -711,82 +840,6 @@ rechts
 </p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GBYx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增速7%？经济学家很怀疑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国经济尽管遭遇各种问题，经济增长仍稳定维持在7%。每个季度结束时，中国共产党政府皆迅速公开统计数据，效率之快远胜于其它国家，而且数据几乎从不再做修正。人们真的可以毫无保留地相信这些数据吗？越来越多专家质疑官方所公布的经济增速。他们着手寻找更好的方式，以更贴近现实地掌握经济局势。专家们推测，中国的经济增速实际上比官方宣称的少。</p>
-<p>
-伦敦经济咨询机构Fathom Consulting的布雷顿（Erik Britton）表示："我们相信这些数据只是幻想。"他推测中国今年的经济增速仅有2.8%，明年甚至会下降至1.0%。这与官方估计和多数经济学者和国际货币基经组织的预测大相径庭。</p>
-<p>
-Fathom尝试将中国这样规模庞大国家的复杂性简化，只着重于三个要素上：能源消耗、铁路货运量和银行借贷额。根据该公司推算，中国的经济增速自2013年底以来，一直与官方所公布的数据相差十万八千里。</p>
-<p>
-成立了资产管理公司的英国央行前高层人员瓦德瓦尼（Sushil Wadhwani）认为，中国的经济增速介于1.5%和5%左右，但无法计算出具体数字；无论如何，官方的数据并不可信。</p>
-<p>
-其他经济界专家也注意到，中国进口连续下跌并不能只以原物料价格下滑作为解释，而且也与强劲的经济增长不吻合。此外还有其他征兆：例如消费不再强势增长，工业增长值自数月以来出现萎缩，过去几周中国股市持续低迷。</p>
-<p>
-<b>不明的计算方式</b></p>
-<p>
-中国国家统计局暂时不愿做出回应。但统计局此前宣称其公布的数据可信。许多批评者对中国的统计方式摸不着头绪。统计人员不愿公开究竟数据是如何被计算。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5254206_4,00.jpg" alt="Porträt Prof. Dr. Christian Dreger vom DIW Berlin " title="德国经济研究所国际经济研究主任德雷格"><p>德国经济研究所国际经济研究主任德雷格</p>
-</div> <p>
-德国经济研究所（DIW）国际经济研究主任德雷格（Christian Dreger）指出，过去中国公布的数据经常不一致。将地方的数据加总所算出的全国总和，竟与将各省数据总和后得出的全国数字不同。</p>
-<p>
-中国公布经济数据的速度同样启人疑窦。有关当局经常是在一个季度结束后的两周公布相关数据。但人口及面积都比大陆更小的香港却需要六周才能公布类似数据。德国统计人员则要花费半个月到一个月的时间计算出初步结果。</p>
-<p>
-在中国公布GDP数据后，美国还需要两周才能发布初步估算结果，而初步核实和最终核实数则要更迟才会公布，而且大幅修正数据并非罕见情况。以美国2015财年前三个月为例，其GDP初值为小幅增长，但修正值下修为萎缩。这种情况在中国几乎不曾发生。</p>
-<p>
-尽管经历了原物料价格以及房地产和金融市场波动，中国今年前二季度的经济增长仍然如政府预期达7%。外界对于中国经济强度的质疑，也反映在最新的股市暴跌上。</p>
-<p>
-<strong>央行的最新报告</strong></p>
-<p>
-据路透社报道，中国央行在本周五（8月7日）的最新报告中写道，中国经济景气对“稳增长政策和政治主导投资的依赖仍比较大”。货币政策要根据景气情况而做出调整，避免过紧或过宽。</p>
-<p>
-报道称，北京政府一直尝试进行经济结构改革，减少经济对出口的依赖，促进内需的增长。目前百分之七的经济增长率是25年来的最低水平，而房地产市场的遇冷和中国股市的动荡更让不少人为经济担忧。</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GAn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚总理称留尼汪岛飞机残骸属于MH370</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周三在印度洋法属留尼汪岛上发现的飞机残骸经国际专家组证实，确实属于一年前失踪的马航MH370航班客机。马来西亚总理纳吉布当地时间周四（8月6日）在吉隆坡宣布了这一消息。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18631063/18619351" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18619351_401,00.jpg" alt="Wrackteil Malaysia Airlines Flug MH370"></a>
-
-</div> <p>
-但法国副检察官米克维亚克（Serge Mackowiak）措辞则更为谨慎。他表示，被找到的副翼残骸“有很大可能”来自马航MH370客机。他表示，目前还很难说什么时候可以公布更多的细节详情。</p>
-<p>
-上周，岛上发现的一块副翼残骸被送到法国西南部图卢兹市的国防部实验室。上周日，马来西亚交通部已经通报称，这块残骸已被确认来自一架波音777。 </p>
-<p>
-马航MH370客机是在2014年3月8日由吉隆坡飞往北京途中与塔台失去联系，机上载有239名乘客和机组人员，其中153人来自中国。马来西亚政府在1月29日正式宣布，马航MH370航班失事，推定机上239名机组人员及乘客已遇难。</p>
-</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GAn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法属留尼汪岛飞机残骸确属马航MH370</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周三在印度洋法属留尼汪岛上发现的飞机残骸经国际专家组证实，确实属于一年前失踪的马航MH370航班客机。马来西亚总理纳吉布当地时间周四（8月6日）在吉隆坡宣布了这一消息。</p>
-<p>
-上周，岛上发现的一块副翼残骸被送到法国西南部图卢兹市的国防部实验室。上周日，马来西亚交通部已经通报称，这块残骸已被确认来自一架波音777。 </p>
-<p>
-马航MH370客机是在2014年3月8日由吉隆坡飞往北京途中与塔台失去联系，机上载有239名乘客和机组人员，其中153人来自中国。马来西亚政府在1月29日正式宣布，马航MH370航班失事，推定机上239名机组人员及乘客已遇难。</p>
-</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>

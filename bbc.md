@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_gujunshan_sentence" target="bbc-mirror">中国军内“老虎”谷俊山判死缓剥夺中将军衔</a>
+</h2>
+<p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_xiaomi_india" target="bbc-mirror">小米将发布首款在印度生产的手机</a>
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_50_anniversary" target="bbc-mirror">新加坡50周年庆典 回顾过去强调国家成就</a>
 </h2>
 <p>新加坡举行独立50周年国庆，场面盛大庄严。长达3小时的庆典仪式强调国家成就，展示了防卫力量，呼吁国民团结。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_mh370_search_resume" target="bbc-mirror">留尼汪岛恢复搜寻马航370残片行动</a>
-</h2>
-<p>法属留尼汪岛空中搜寻马航MH370残片行动周五因天气恶劣被迫暂停后，周日恢复。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
