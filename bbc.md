@@ -63,7 +63,7 @@
 </h2>
 <p>中国社交媒体近日流传一则“台湾导游劝大陆游客抵制康师傅”的视频，超过300万人点阅，康师傅发声明驳斥此“恶意中伤”言论并提告。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
 </h2>
