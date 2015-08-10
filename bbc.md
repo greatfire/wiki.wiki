@@ -123,7 +123,7 @@
 </h2>
 <p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
