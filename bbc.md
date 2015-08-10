@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
+</h2>
+<p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
 <p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国法官是按什么程序任命的？共产党员身份是否担任法官的必要条件？法院有某个政党控制是否正当？接下来我就简略地讨论一下这些问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_hong_kong_no_intervetion" target="bbc-mirror">梁振英称要“适度有为” 各方做出回应</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_china_africa_corruption" target="bbc-mirror">王毅回应非洲腐败问题：不由外国人评判</a>
 </h2>
 <p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
-</h2>
-<p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成严重破坏，官方公布的死亡人数增加至14人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
