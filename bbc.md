@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马7月访问非洲时呼吁领导人打击腐败，中国外长王毅王毅周日在利比里亚访问时说：非洲人民不希望外国人来当他们的判官。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
 </h2>
