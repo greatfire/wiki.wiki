@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
+</h2>
+<p>美国密苏里州弗格森镇警方表示，纪念一年前黑人青年布朗被杀的集会上有人开枪，一人重伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_typhoon_soudelor_taiwan" target="bbc-mirror">台风苏迪罗重创台湾后救灾与基建善后持续</a>
 </h2>
 <p>台风苏迪罗掠过台湾登陆中国大陆后，岛内自来水与电力供应等抢修工作仍在继续。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
 </h2>
 <p>日本首相安倍晋三补谈“无核三原则”对比长崎市长反安保法言论，长崎原爆纪念仪式再次反映出日本和平政治的温度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_bomb" target="bbc-mirror">日本纪念二战长崎原爆70周年</a>
-</h2>
-<p>日本九州长崎市纪念美国投放原子弹70周年，群众在原子弹投放瞬间默哀，首相安倍晋三致词。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
