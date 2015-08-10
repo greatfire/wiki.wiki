@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
+</h2>
+<p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_press_review" target="bbc-mirror">英媒：中国拒绝出资搜索MH370遭批</a>
+</h2>
+<p>英国报章有关中国的报道重点各不相同，其中包括中国拒绝出资搜索MH370遭批；毛式的计划经济也许并不比市场经济差太多。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
 <p>韩国国防部说，为了报复朝鲜在非军事区埋设地雷，导致两名韩国军人在上周受伤，因此恢复在边境的喊话。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>在周日（9号）结束的第16届喀山世界游泳锦标赛上中国游泳运动员孙杨因“心脏不适”退出1500米自由泳决赛。对于孙杨的退赛，中国网友表“理解”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_elderly_politics" target="bbc-mirror">中共党报批退位领导仍干政引发网友热议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150809_typhoon_update" target="bbc-mirror">强台风吹袭中国东南沿海 造成严重破坏</a>
 </h2>
 <p>强台风“苏迪罗”（Soudelor）在中国东南沿海造成严重破坏，官方公布的死亡人数增加至14人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_texas_death" target="bbc-mirror">美国德州惊现8尸命案 警方开展调查</a>
-</h2>
-<p>美国德克萨斯州一处居民住宅内发现5名儿童和3名成年人的尸体。警方称死因仍待调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_iraq_reform" target="bbc-mirror">伊拉克公布改革计划打击贪腐和派系之争</a>
-</h2>
-<p>伊拉克总理巴拉迪宣布了重大改革计划，旨在打击政府官员贪腐、削减开支，以及减少政府内派系斗争。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150810/c10finlandtech/" target="nyt-mirror">后诺基亚时代，芬兰科技人才自己当老板</a>
+</h2>
+<p>诺基亚的大幅裁员让数千芬兰科技人才失去了工作。但利用芬兰政府提供的优惠政策和自身掌握的核心技术，他们纷纷开办了自己的公司。目前，芬兰该领域的失业率低于其他领域。                Ugri Touko Tapani Hujanen for The New York Times                诺基亚前员工科莫·卡里拉与人共同建立了Quuppa，该公司提供室内精准定位技术。                                    Touko Hujanen for The New York Times                    芬兰公司Joll...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150810/cc10security/" target="nyt-mirror">突尼斯民主面临考验（英文）</a>
 </h2>
 <p>恐怖主义在突尼斯日渐猖獗，不断制造血案。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。（中文网欢迎读者试译本文。）摘要：恐怖主义在突尼斯日渐猖獗。3月，与伊斯兰国和基地组织有关的持枪者在首都打死22人；6月，又有38名游客在苏塞附近的海滨遇袭丧生。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。MONASTIR, Tunisia — A dozen police officers, one with an assault rifle across his knees, guard the presidential mausole...</p>
@@ -110,7 +116,7 @@
 </h2>
 <p>靠大举借债刺激增长的模式导致中国地方政府陷入财政泥潭。中央政府开始调整政策，一方面帮助地方政府降低借贷成本，另一方面鼓励私人投资地方建设。                Albert Bonsfills for The New York Times                在潍坊一座未完工的医院门前，农民正在收晒干的麦子。                                    Albert Bonsfills for The New York Times                    潍坊高端住宅项目金和世家成为烂尾楼。                      ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150809/c09sino-gao-yu/" target="nyt-mirror">律师称记者高瑜获准接受较好医疗护理</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>强台风“苏迪勒”已造成台湾至少六人死亡，60多人受伤，逾200万户断电。“苏迪勒”目前已向福建移动，强度减弱。香港——周六，强台风袭击台湾。伴随着席卷全岛的强风，大雨倾盆，树木倒地，数百万人家中停电。台湾内政部称，至少有六人死亡。这个统计数据包括周四和周五风暴逼近时的遇难者人数。内政部表示，有五人失踪，60多人受伤，很多是被飞来的杂物击中。几天前席卷西太平洋时，名为“苏迪勒”（Soudelor，又译“苏迪罗”——译注）的这场台风，就被列为2015年的最强台风。但到周六凌晨登陆台湾东部时，风暴强度已有所减弱。在横扫该岛并向大陆移动时，其强度继续减弱。台湾中央气象局称，台风登陆时，其中心附近的风速...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d8oyf4xn8qvso.cloudfront.net/world/20150805/cc05lion/" target="nyt-mirror">捕猎非洲狮向导否认过错（英文）</a>
-</h2>
-<p>作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。（中文网欢迎读者试译本文。）摘要：作为专业的捕猎向导，西奥·布龙克霍斯特因带领美国牙医捕杀非洲明星狮塞西尔而于周三在津巴布韦受审。在受审前一天，他向媒体表示不认为自己做错了任何事。The guide who led a Minnesota dentist on the hunt that killed Cecil the lion defended his actions Tuesday, a day before he was scheduled ...</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>
