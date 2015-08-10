@@ -38,7 +38,7 @@
 </h2>
 <p>美军称，六架F-16已于周日抵达土耳其南部空军基地，将参与打击伊斯兰国。上月，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火。（中文网欢迎读者试译本文。）摘要：据美军称，六架美国F-16战机已于周日抵达土耳其南部的空军基地，将参与美国率领的同盟对抗伊斯兰国的作战。上月叙利亚发生自杀式袭击，32人死亡，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火，随后土耳其同意美军使用其空军基地。ANKARA, Turkey — Six U.S. F-16 fighter jets arrived at an air base in southern Turkey on Sunday to joi...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150810/c10northkorea/" target="nyt-mirror">朝鲜创造属于自己的时区</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>成百上千示威者走上街头，纪念死于白人警察枪下的迈克尔·布朗。一年前，布朗的死引发了蔓延全美的抗议活动。集会领袖呼吁人们积极参政实现制度变革。（中文网欢迎读者试译本文。）                Whitney Curtis for The New York Times                                                    Whitney Curtis for The New York Times                    100多名抗议者周六向弗格森警察局进发。                    摘要：成百上千示威者走上街头...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150810/cc10security/" target="nyt-mirror">突尼斯民主面临考验（英文）</a>
 </h2>
