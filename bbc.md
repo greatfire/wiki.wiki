@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
+</h2>
+<p>由于来自巴基斯坦刽子手世家，马希赫最近经常被记者追问对自己的职业有何感受？他回答问题时显得很冷静。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
 </h2>
 <p>中国法官是按什么程序任命的？共产党员身份是否担任法官的必要条件？法院有某个政党控制是否正当？接下来我就简略地讨论一下这些问题。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_hong_kong_no_intervetion" target="bbc-mirror">梁振英称要“适度有为” 各方做出回应</a>
+</h2>
+<p>香港特首梁振英透露，特区政府将参照新加坡等经济体的经验，把施政理念从过去的“积极不干预”变成“适度有位”。多位香港人士回应。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
 </h2>
 <p>《星期日泰晤士报》持续披露国际田联禁药疑云，最新报道称，12年的伦敦马拉松比赛中有七届冠军的血液测试结果有可疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_australia_vegemite_sale_limit" target="bbc-mirror">酒精滥用？澳大利亚拟限制“维吉麦”销售</a>
-</h2>
-<p>澳大利亚政府提议在某些地区限制“国民早餐桌必备抹酱”──维吉麦（Vegemite）酵母酱─的销售，因为它可以被用来制酒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_anniversary_morning" target="bbc-mirror">新加坡50周年庆播李光耀生前录制独立宣言</a>
-</h2>
-<p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
