@@ -33,7 +33,7 @@
 </h2>
 <p>中国法官是按什么程序任命的？共产党员身份是否担任法官的必要条件？法院有某个政党控制是否正当？接下来我就简略地讨论一下这些问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_hong_kong_no_intervetion" target="bbc-mirror">梁振英称要“适度有为” 各方做出回应</a>
 </h2>
