@@ -81,7 +81,7 @@
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
 </h2>
