@@ -105,7 +105,7 @@
 </h2>
 <p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
 </h2>
