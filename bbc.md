@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
+</h2>
+<p>中国社交媒体近日流传一则“台湾导游劝大陆游客抵制康师傅”的视频，超过300万人点阅，康师傅发声明驳斥此“恶意中伤”言论并提告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
@@ -130,12 +136,6 @@
 <p>韩国国防部指控朝鲜在非军事区（DMZ）埋下地雷，导致两名韩军士兵重伤截肢。韩方誓言报复。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150809_britain_eu_migrants" target="bbc-mirror">英国外相：非法移民威胁欧盟生活水准</a>
-</h2>
-<p>英国外交大臣哈蒙德表示，如果欧洲必须接受数百万计非洲移民，将无法保持现有生活水平。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

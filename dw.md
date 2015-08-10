@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GClw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孙扬退赛到底是因为心脏不适还是肢体冲突？</a>
 </h2>
@@ -385,7 +385,7 @@ rechts
 在上周的一份报告中，安倍的顾问提及1931年后日本对中国的"侵略"，但有两人反对这一说法，理由是国际法中对此缺乏明确定义，以及其它国家也有类似情况，不应把日本单列出来。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCQr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国之翼遇难者家属欲在美提起诉讼</a>
 </h2>

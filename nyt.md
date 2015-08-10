@@ -50,7 +50,7 @@
 </h2>
 <p>以色列当局周日继续打击犹太狂热分子组织。他们试图颠覆以色列政权，建立犹太王国。组织的两名高层人员被勒令行政拘留六个月。（中文网欢迎读者试译本文。）摘要：周日，以色列当局继续打击年轻的犹太狂热分子。这些狂热分子据称与一个名叫“反叛”的组织有关，寻求煽动骚乱，颠覆以色列的国家政权，建立犹太王国。组织的两名高层人员被勒令行政拘留六个月。JERUSALEM — The Israeli authorities on Sunday continued their crackdown against the young Jewish zealots believed to be associated wit...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150810/cc10teachers/" target="nyt-mirror">教师又成美国稀缺人才（英文）</a>
 </h2>
