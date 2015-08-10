@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150810_xiaomi_india" target="bbc-mirror">小米将发布首款在印度生产的手机</a>
+</h2>
+<p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
 </h2>
 <p>由于来自巴基斯坦刽子手世家，马希赫最近经常被记者追问对自己的职业有何感受？他回答问题时显得很冷静。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_skorea_china_us_japan" target="bbc-mirror">韩国否认美国劝朴槿惠不参加北京阅兵式</a>
 </h2>
 <p>韩国外交部官员表示，日本媒体有关美国要求韩国总统朴槿惠不要出席中国政府纪念抗日战争胜利70周年阅兵相关活动的报道不实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_london_marathon_doping_claim" target="bbc-mirror">英媒曝伦敦马拉松多届冠军“血检有可疑”</a>
-</h2>
-<p>《星期日泰晤士报》持续披露国际田联禁药疑云，最新报道称，12年的伦敦马拉松比赛中有七届冠军的血液测试结果有可疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
