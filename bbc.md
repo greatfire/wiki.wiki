@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_france_family_forgets_girl" target="bbc-mirror">父母只顾开车赶路 3岁女儿遗忘高速路边</a>
+</h2>
+<p>一个在法国南部度假的家庭把3岁的女儿遗忘在高速公路附近的野餐休息区，然后继续开车赶路前往目的地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国智能手机生产商小米周一(8月10日)将发布首款在印度生产的手机。印度已经成为小米在中国以外的最大市场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150810_fooc_pakistani_hangman" target="bbc-mirror">记者来鸿：揭秘巴基斯坦刽子手世家</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共《人民日报》评论中国“老人政治”问题，批评有领导干部退位后不愿撒手，让新领导左右为难。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_japan_abe_speech" target="bbc-mirror">NHK：战后70年安倍谈话草案含道歉内容</a>
-</h2>
-<p>官方日本放送协会（NHK）首次披露，首相安倍晋三的战后70年谈话将包括道歉、反省等字眼。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
