@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_cr_chinese_court_justice" target="bbc-mirror">点评中国：中国法院“正义”排在第几位？</a>
+</h2>
+<p>中国法官是按什么程序任命的？共产党员身份是否担任法官的必要条件？法院有某个政党控制是否正当？接下来我就简略地讨论一下这些问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_us_ferguson_shots" target="bbc-mirror">布朗枪击案周年　美国弗格森再传枪声</a>
 </h2>
 <p>美国密苏里州弗格森镇警方表示，纪念一年前黑人青年布朗被杀的集会上有人开枪，一人重伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_anniversary_morning" target="bbc-mirror">新加坡50周年庆播李光耀生前录制独立宣言</a>
 </h2>
 <p>新加坡庆祝独立50周年，首次播出建国总理李光耀数年前在生时重灌的《独立宣言》录音。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_wwii_japan_nagasaki_abe" target="bbc-mirror">原爆70周年　长崎再显日本政治温度计</a>
-</h2>
-<p>日本首相安倍晋三补谈“无核三原则”对比长崎市长反安保法言论，长崎原爆纪念仪式再次反映出日本和平政治的温度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
