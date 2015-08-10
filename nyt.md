@@ -62,7 +62,7 @@
 </h2>
 <p>阿富汗北部省份昆都士周六晚间发生炸弹袭击，29人死亡，19人受伤。阿富汗近期暴力事件频发，被视为塔利班暴力活动升级的表现。（中文网欢迎读者试译本文。）摘要：阿富汗北部省份昆都士周六晚间发生炸弹袭击，29人死亡，19人受伤。阿富汗近期暴力事件频发，被视为塔利班暴力活动升级的表现。KUNDUZ, Afghanistan — At least 29 people were killed and 19 others wounded in a suicide bombing targeting a militia in the northern province of Kunduz, Afghan of...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150107/c07leifeng/" target="nyt-mirror">中国作家承认引入西点学雷锋谣言</a>
 </h2>

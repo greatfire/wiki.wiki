@@ -39,7 +39,7 @@
 </h2>
 <p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国密苏里州弗格森镇警方表示，纪念一年前黑人青年布朗被杀的集会上有人开枪，一人重伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_typhoon_soudelor_taiwan" target="bbc-mirror">台风苏迪罗重创台湾后救灾与基建善后持续</a>
 </h2>
