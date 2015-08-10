@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_mh370_maldive" target="bbc-mirror">马航370事件：大马小组前往马尔代夫</a>
+</h2>
+<p>马来西亚表示，将派出调查小组前往马尔代夫检查在当地出现的物件是否与马航370客机有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
@@ -130,12 +136,6 @@
 <p>官方日本放送协会（NHK）首次披露，首相安倍晋三的战后70年谈话将包括道歉、反省等字眼。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_koreas_dmz_mines" target="bbc-mirror">韩国指控朝鲜埋地雷　两士兵炸至重伤</a>
-</h2>
-<p>韩国国防部指控朝鲜在非军事区（DMZ）埋下地雷，导致两名韩军士兵重伤截肢。韩方誓言报复。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
