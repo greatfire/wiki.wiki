@@ -33,13 +33,13 @@
 </h2>
 <p>美国德克萨斯州一处居民住宅内发现5名儿童和3名成年人的尸体。警方称死因仍待调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_iraq_reform" target="bbc-mirror">伊拉克公布改革计划打击贪腐和派系之争</a>
 </h2>
 <p>伊拉克总理巴拉迪宣布了重大改革计划，旨在打击政府官员贪腐、削减开支，以及减少政府内派系斗争。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150809_singapore_50_anniversary" target="bbc-mirror">新加坡50周年庆典 回顾过去强调国家成就</a>
 </h2>
