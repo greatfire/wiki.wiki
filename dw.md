@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDQv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意外成为恐怖分子？两名IS回归者法庭作证</a>
 </h2>
@@ -233,7 +233,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD9d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊、欧盟谈判可能获突破性进展</a>
 </h2>
