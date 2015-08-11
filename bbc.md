@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">实地报道：揭开中国器官买卖黑市</a>
+</h2>
+<p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_hk_huangqiusheng" target="bbc-mirror">香港艺人黄秋生否认与中国官方禁歌有关</a>
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
@@ -52,6 +58,12 @@
 <p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_taiwan_typhoon_witness" target="bbc-mirror">专访：台湾乌来灾民受困56小时纪实</a>
+</h2>
+<p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150811_hkreview_hk-style_red_guards" target="bbc-mirror">香港观察：还给港大清净的校园</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
 </h2>
 <p>中国文化部在周一将歌词里涉及淫秽和暴力内容的歌曲列入黑名单，并要求中国各网站负责人将这些歌曲删除。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_istanbul_attacks" target="bbc-mirror">视频：土耳其伊斯坦布尔发生炸弹攻击</a>
-</h2>
-<p>土耳其城市伊斯坦布尔的一所警察局星期一（8月10日）受到汽车炸弹攻击，在随后发生的冲突中有一名警察死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_mh370_maldive" target="bbc-mirror">马航370事件：大马小组前往马尔代夫</a>
-</h2>
-<p>马来西亚表示，将派出调查小组前往马尔代夫检查在当地出现的物件是否与马航370客机有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
