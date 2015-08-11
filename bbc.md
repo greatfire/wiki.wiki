@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
+</h2>
+<p>伦敦地铁员工将在8月25日和27日两天傍晚6：30开始两场为期24小时罢工。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_australia_comfortwomen_statute" target="bbc-mirror">澳洲小城市议会投票否决树立慰安妇雕像</a>
+</h2>
+<p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
 </h2>
 <p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>英国媒体关注中国人民币周二大幅贬值近2%/以及其背后原因和影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150811_fooc_australia_flocked_nzealand" target="bbc-mirror">记者来鸿：为何澳洲人“东漂”新西兰？</a>
 </h2>
 <p>最近，大量的澳大利亚人开始“东漂”，跨过塔斯曼海，登陆新西兰寻找就业机会。这是24年来首次出现的现象。移民潮是否出现转向？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>谷歌星期二（8月11日）出人意料地宣布重组，成立一家新的名为Alphabet的母公司。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_japan_restarts_nuclear_power_plant" target="bbc-mirror">福岛事故后日本重启川内核电站</a>
-</h2>
-<p>日本九州电力公司星期二（8月11日）重启了川内核电站一号机组核反应堆。川内核电站是是福岛核事故后首座恢复发电的核电站。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_space_veggie" target="bbc-mirror">国际空间站生菜丰收 太空人首次尝鲜</a>
-</h2>
-<p>国际空间站的宇航员吃上了在地球轨道上养殖的生菜，“这对宇航员是一口小菜，但对人类却是一片大叶”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
