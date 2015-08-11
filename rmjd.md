@@ -96,7 +96,7 @@
       
       </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150807/15145.html" target="rmjd-mirror">周本顺之子或涉江苏赵晋案 </a>
 </h2>
@@ -496,7 +496,7 @@
       
       </p>
 <p>
-	<small> ============== 9天前</small>
+	<small> ============== 10天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150728/15140.html" target="rmjd-mirror">胡德平：父亲不解反左起来的毛泽东为何搞文革 </a>
 </h2>
