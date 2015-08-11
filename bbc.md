@@ -39,7 +39,7 @@
 </h2>
 <p>中国驻美国大使馆发言人否认有关报道，表示中国坚决反对任何形式的网络黑客攻击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_eu_german_government_gained" target="bbc-mirror">研究机构：德国政府从希腊危机中获益</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英格兰布拉德福德的一名在迪克森金斯学院就读的14岁男生，因对代课老师持刀行凶、并在行凶后在脸书上吹嘘这次种族袭击，被判处11年徒刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
 </h2>
