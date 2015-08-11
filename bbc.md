@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
+</h2>
+<p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
 </h2>
 <p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>希腊需要在8月20日之前达成一项协议，因为这是希腊需要向欧洲中央银行偿还一笔30亿欧元债务的最后期限。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150811_coc_xiamen_temporary_permits" target="bbc-mirror">大家谈中国：亲历暂住证制度的荒谬</a>
 </h2>
 <p>暂住证表明，持证者仅有暂时居留权，而无暂住证者则连暂时居留权都没有。暂住证还是一种身份的标志—表明外来者比本地户籍者低一等。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150811_press_review" target="bbc-mirror">英媒：贬值人民币刺激出口激化全球货币战争</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150811_fooc_australia_flocked_nzealand" target="bbc-mirror">记者来鸿：为何澳洲人“东漂”新西兰？</a>
-</h2>
-<p>最近，大量的澳大利亚人开始“东漂”，跨过塔斯曼海，登陆新西兰寻找就业机会。这是24年来首次出现的现象。移民潮是否出现转向？</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
