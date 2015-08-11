@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>

@@ -56,7 +56,7 @@
 </h2>
 <p>可口可乐公司正在支持一项新研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法误导公众。（中文网欢迎读者试译本文。）摘要：可口可乐公司正在支持一系列新的科学研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法会误导公众，可口可乐是在转移人们对含糖饮料健康隐患的注意力。Coca-Cola, the world’s largest producer of sugary beverages, is backing a new “science-based” solution to the obesity crisis: To maint...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150811/cc11ferguson/" target="nyt-mirror">弗格森进入紧急状态（英文）</a>
 </h2>
