@@ -51,13 +51,13 @@
 </h2>
 <p>中国文化部在周一将歌词里涉及淫秽和暴力内容的歌曲列入黑名单，并要求中国各网站负责人将这些歌曲删除。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_istanbul_attacks" target="bbc-mirror">视频：土耳其伊斯坦布尔发生炸弹攻击</a>
 </h2>
 <p>土耳其城市伊斯坦布尔的一所警察局星期一（8月10日）受到汽车炸弹攻击，在随后发生的冲突中有一名警察死亡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_mh370_maldive" target="bbc-mirror">马航370事件：大马小组前往马尔代夫</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_press_review" target="bbc-mirror">英媒：中国拒绝出资搜索MH370遭批</a>
 </h2>
