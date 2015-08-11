@@ -27,13 +27,13 @@
 </h2>
 <p>日本九州电力公司星期二（8月11日）重启了川内核电站一号机组核反应堆。川内核电站是是福岛核事故后首座恢复发电的核电站。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_space_veggie" target="bbc-mirror">国际空间站生菜丰收 太空人首次尝鲜</a>
 </h2>
 <p>国际空间站的宇航员吃上了在地球轨道上养殖的生菜，“这对宇航员是一口小菜，但对人类却是一片大叶”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_china_us_cybersecurity" target="bbc-mirror">中国回应黑客入侵美国高官电子邮箱指称</a>
 </h2>
