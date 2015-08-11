@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
+</h2>
+<p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
+</h2>
+<p>中国器官短缺的现象也使黑市的器官买卖非常猖獗。BBC记者马腾采访了一名出售自己肾脏的男子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_greece_deal" target="bbc-mirror">希腊和债权人“原则上”达成新救助协议</a>
+</h2>
+<p>希腊需要在8月20日之前达成一项协议，因为这是希腊需要向欧洲中央银行偿还一笔30亿欧元债务的最后期限。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150811_press_review" target="bbc-mirror">英媒：贬值人民币刺激出口激化全球货币战争</a>
 </h2>
 <p>英国媒体关注中国人民币周二大幅贬值近2%/以及其背后原因和影响。</p>
@@ -63,7 +81,7 @@
 </h2>
 <p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150811_hkreview_hk-style_red_guards" target="bbc-mirror">香港观察：还给港大清净的校园</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_eu_german_government_gained" target="bbc-mirror">研究机构：德国政府从希腊危机中获益</a>
 </h2>
 <p>德国经济研究机构IWH的研究显示，由于投资者们为了资金安全而购买德国债券，希腊债务危机反倒帮助德国政府节省了大约一千亿欧元的借款成本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_aids" target="bbc-mirror">应对艾滋病疫情 中国加强学校防控</a>
-</h2>
-<p>近年来中国青年学生艾滋病疫情上升明显，传播途径以男性性传播为主。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_uk_bradford_stabbing" target="bbc-mirror">英国14岁男生掏刀刺老师判刑11 年</a>
-</h2>
-<p>英格兰布拉德福德的一名在迪克森金斯学院就读的14岁男生，因对代课老师持刀行凶、并在行凶后在脸书上吹嘘这次种族袭击，被判处11年徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
-</h2>
-<p>中国文化部在周一将歌词里涉及淫秽和暴力内容的歌曲列入黑名单，并要求中国各网站负责人将这些歌曲删除。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
