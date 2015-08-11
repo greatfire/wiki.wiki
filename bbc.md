@@ -75,7 +75,7 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
 </h2>
