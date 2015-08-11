@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
+</h2>
+<p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_iaaf_doping_sanction" target="bbc-mirror">国际田联重新药检 28名田径选手被禁赛</a>
 </h2>
 <p>国际田联宣布将对28名田径运动员采取禁赛纪律处分。这些运动员绝大部分已经退休，只有个别仍然活跃在田径场上。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国媒体关注中国人民币周二大幅贬值近2%/以及其背后原因和影响。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150811_fooc_australia_flocked_nzealand" target="bbc-mirror">记者来鸿：为何澳洲人“东漂”新西兰？</a>
 </h2>
 <p>最近，大量的澳大利亚人开始“东漂”，跨过塔斯曼海，登陆新西兰寻找就业机会。这是24年来首次出现的现象。移民潮是否出现转向？</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
-</h2>
-<p>报告称，最近一年发生在内地港企的有记录的劳工集体维权数字同比大幅增加七成。超过五成半的劳工维权纠纷起因是欠供社保。搬场不赔或少陪遣散费及拖欠工资的案例占四成四和四成。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
