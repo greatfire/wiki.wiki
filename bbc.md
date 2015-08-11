@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_iaaf_doping_sanction" target="bbc-mirror">国际田联重新药检 28名田径选手被禁赛</a>
+</h2>
+<p>国际田联宣布将对28名田径运动员采取禁赛纪律处分。这些运动员绝大部分已经退休，只有个别仍然活跃在田径场上。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_stone_paper" target="bbc-mirror">视频：台湾公司用石头造纸</a>
 </h2>
 <p>台湾的一家技术公司投资了5000万美元，研制用石头造纸技术。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_taiwan_typhoon_witness" target="bbc-mirror">专访：台湾乌来灾民受困56小时纪实</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
 </h2>
 <p>报告称，最近一年发生在内地港企的有记录的劳工集体维权数字同比大幅增加七成。超过五成半的劳工维权纠纷起因是欠供社保。搬场不赔或少陪遣散费及拖欠工资的案例占四成四和四成。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_exclusive_interview_on_chinese_school_producer" target="bbc-mirror">专访：BBC回应《中式学校》“造假”质疑</a>
-</h2>
-<p>有中国媒体和网友质疑BBC的纪录片《我们的孩子足够坚强吗？中式学校》“造假”；也有批评此片“妖魔化”中国教育的声音。此片的第二集播出在即，又会有怎样的故事发生？ BBC中文网为此专访了BBC电视时事部的创意总监巴格诺尔（Sam Bagnall）。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
