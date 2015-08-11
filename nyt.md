@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150811/c11obs-butterflies/" target="nyt-mirror">气候变化或致六种蝴蝶在英国局部灭绝</a>
+</h2>
+<p>一项来自英国的生态学研究显示，到2050年，英国干旱的英格兰东南部，将有六种蝴蝶因气候变化在局部地区灭绝。该生态研究此前在百余个观测点对28种蝴蝶进行了追踪。一份新的研究报告显示，到2050年，英国有六种蝴蝶将因气候变化而在局部地区灭绝。 “最让我惊讶的是，即使在最乐观的情况下，干旱带来的影响也极其恶劣，” 这篇发表在《自然气候变化》(Nature Climate Change)杂志上的研究报告的第一作者汤姆·奥利弗(Tom Oliver)说，他同时也是英国国家生态水文中心(the Center for Ecology and Hydrology)的一名生态学家。研究依靠的是英国蝴蝶监测计划(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/health/20150811/cc11coke/" target="nyt-mirror">可口可乐给肥胖开出的“药方”（英文）</a>
 </h2>
 <p>可口可乐公司正在支持一项新研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法误导公众。（中文网欢迎读者试译本文。）摘要：可口可乐公司正在支持一系列新的科学研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法会误导公众，可口可乐是在转移人们对含糖饮料健康隐患的注意力。Coca-Cola, the world’s largest producer of sugary beverages, is backing a new “science-based” solution to the obesity crisis: To maint...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150810/c10bruni/" target="nyt-mirror">别光盯着常春藤，美国还有荣誉学院</a>
 </h2>
 <p>美国公立大学的荣誉学院和荣誉课程学费更加亲民，还有广泛的社会经济多样性，与昂贵的常春藤校相比，同样可以培养出优秀的学生。                    Earl Wilson/The New York Times                    弗兰克·布鲁尼                    名校入学的争夺越来越激烈，每年媒体都会找到那寥寥几位得到全部八所常青藤盟校录取通知的学生，并大加追捧。来自田纳西州孟菲斯地区罗纳德·纳尔逊(Ronald Nelson)，就是今年被媒体热情恭维的人之一。但他的故事却小有不同。他拒绝了哈佛、耶鲁、普林斯顿等学校的邀请，选择待在南方的阿拉巴...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150810/cc10teachers/" target="nyt-mirror">教师又成美国稀缺人才（英文）</a>
-</h2>
-<p>几年前教师大批下岗的情况已经随着经济复苏而逆转。现在，美国各地都面临着教师短缺，特别是数学、科学和特殊教育方面。双语教师也变得抢手。（中文网欢迎读者试译本文。）                Jim Wilson/The New York Times                阿什利·佩宾和女儿佩尼洛普在加州佩塔卢马的学校教室里。佩宾决定不做见习教师，但很多师范院校学生会选择那么做。                摘要：几年前教师大批下岗的情况已经随着经济复苏而逆转。现在，美国各地都面临着教师短缺，特别是数学、科学和特殊教育方面。双语教师也变得抢手。ROHNERT PARK, Calif....</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
