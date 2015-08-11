@@ -51,7 +51,7 @@
 </h2>
 <p>周二（11日），中国人民币中间汇率暴跌，跌幅达1.86%，创下历史单日最大跌幅，因此市场上传言纷纷。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
 </h2>
