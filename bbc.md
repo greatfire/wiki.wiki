@@ -111,7 +111,7 @@
 </h2>
 <p>有中国媒体和网友质疑BBC的纪录片《我们的孩子足够坚强吗？中式学校》“造假”；也有批评此片“妖魔化”中国教育的声音。此片的第二集播出在即，又会有怎样的故事发生？ BBC中文网为此专访了BBC电视时事部的创意总监巴格诺尔（Sam Bagnall）。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_google_unveils_restructuring_alphabet" target="bbc-mirror">谷歌宣布重组成立新的Alphabet母公司</a>
 </h2>
