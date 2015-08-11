@@ -44,7 +44,7 @@
 </h2>
 <p>印度官方称，周一早上印度东部一庙宇外发生踩踏事故，致10人死亡。事故发生时，在场有数万民众庆祝宗教节日。（中文网欢迎读者试译本文。）摘要：据印度官方人员称，印度东部恰尔肯德邦一座庙宇外周一发生踩踏事故，致10人死亡。事故发生时，在场有数万名民众正在庆祝一个祭祀湿婆神的节日。另有约20名朝圣者受伤。NEW DELHI — A stampede outside a temple early on Monday morning during a Hindu religious festival in eastern India left 10 pilgrims dead, government of...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150811/c11china/" target="nyt-mirror">中国基督教徒抗议政府强拆十字架</a>
 </h2>
