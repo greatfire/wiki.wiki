@@ -21,13 +21,13 @@
 </h2>
 <p>伦敦地铁员工将在8月25日和27日两天傍晚6：30开始两场为期24小时罢工。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_australia_comfortwomen_statute" target="bbc-mirror">澳洲小城市议会投票否决树立慰安妇雕像</a>
 </h2>
 <p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾执政的国民党现任立委张嘉郡，在已被征召提名参选明年立委情况下宣布弃选，是这波国民党＂跳船潮＂的又一人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
 </h2>

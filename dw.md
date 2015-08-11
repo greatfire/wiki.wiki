@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：从极权政治看“人走茶凉”</a>
 </h2>
@@ -296,7 +296,7 @@ rechts
 马丁·雷纳特：我们为每位教授提供校内工作室，也有学生可以创作的地方。有些教授就在学校工作室内工作，有些人在其他地方有自己的工作室。艾未未自己的工作室在柏林Pfefferberg区。我想他会用自己的工作室，因为他对设计改造这个工作室花了很大心思。他想在哪工作我都没意见，对我来说，关键是带好学生。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌重组更名Alphabet 中国迅速屏蔽新域名</a>
 </h2>
