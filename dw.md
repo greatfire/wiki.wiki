@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDQ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“英俊少年”步入花甲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）来自德国的"英俊少年"其实是荷兰人。1955年8月12日，海因·西蒙斯出生在靠近德国边境的小城科克拉德（Kerkrade）。一次偶然的机会，小海因在当地的一场选秀活动中脱颖而出，走上演艺的道路。</p>
+<p>
+1967年圣诞节前，12岁的海因在德国电视二台（ZDF）的综艺节目"金箭中标"中出场，以银铃般清脆的童声演绎一曲《妈妈》，一时间征服了全德国的观众，尤其是无数成年女性成为他的粉丝。</p>
+<p>
+此后，西蒙斯以"海因切"（Heintje，在荷兰语和北德方言中意为小海因）为艺名迅速走红。包括《妈妈》在内的多首单曲连续占据排行榜首位，海因在世界各地举办演唱会。两年后，他的唱片销量已突破4000万。就连滚石乐队的性感主唱米克·杰格（Mick Jagger）也望尘莫及。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18641169/18633927" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18633927_401,00.jpg" alt="Hendrik Simons Hein Simons Heintje Schlagersänger " title="海因切在欧洲曾拥有众多粉丝"></a>
+<p>海因切在欧洲曾拥有众多粉丝</p>
+</div> 
+<p>
+<b>"我的运气比较好"</b></p>
+<p>
+西蒙斯在回首昔日的辉煌时，显得相当淡然。他日前接受德新社采访时说："我只是运气比较好。"或许这是荷兰人特有的一份淡定。他说："很幸运我有很多热心支持者和一位能干的经纪人。"几十年来西蒙斯一直居住在比利时，他的三个孩子离得都不远。</p>
+<p>
+西蒙斯15岁时就已是百万富翁。17岁变声后，金童般的嗓音一去不复返，西蒙斯告别了自己的童星形象和"海因切"的艺名，此后登台一直使用自己的原名。</p>
+<p>
+"这是一段美好的时光，"西蒙斯对记者说，那时他的生活是被四处旅行、开演唱会和热情的歌迷占据的。是否因此丧失了童年的快乐呢？针对这一问题，他的回答十分果断："没有。那是很棒的经历。"西蒙斯说，他从来没有考虑过干别的行当，但他也承认， "一旦进了这一行，就很难走回头路了。"</p>
+<p>
+欧洲再也没有出现过第二个海因切。西蒙斯认为，如今新出道的无名艺人面对的挑战比他那时激烈得多。"电视里有那么多的选秀节目，今天的孩子们根本没有时间来发展自己的才艺。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18641169/18633929" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18633929_401,00.jpg" alt="Hendrik Simons Hein Simons Heintje Schlagersänger " title="不羡慕今天的年轻人”"></a>
+<p>"不羡慕今天的年轻人”</p>
+</div> 
+<p>
+<b>经典少年</b></p>
+<p>
+如果说在欧洲，西蒙斯首先是通俗乐坛的耀眼童星。那么在中国，他则是通过译名《英俊少年》的电影成为家喻户晓的人物的。这部于1970年在西德上映的影片80年代初才被引进中国，在那个对外国影片和情感故事如饥似渴的年代，上映后立即引起轰动。海因切凭着 "小小少年"和"夏日里最后一支玫瑰"两首片中歌曲成为让中国人为之心动的阳光少年。</p>
+<p>
+西蒙斯曾两次在中国登台献艺。在2015年北京电视台春节联欢晚会上，他和同样是上世纪八十年代中国电视观众偶像的美国连续剧《大西洋底来的人》男主演作为经典"男神"出场，并用中文唱起了"小小少年"。</p>
+<p>
+进入60岁的西蒙斯并没有退休。去年冬天他推出了自己的最新荷兰语歌曲专辑《相信你的心》，并参加荷兰著名的脱口秀节目"世界照样转不停"。他的节目里唱了老歌，谈笑风生，再次让观众倾倒。新专辑占据荷兰流行歌曲排行榜长达10天。</p>
+<p>
+西蒙斯表示，在接受心脏手术休息半年之后，要重新登台。他说会演唱新歌，如果观众希望的话，也会再唱让无数女性热泪盈眶的《妈妈》。"这首歌已成为我的一部份，我为此感到骄傲。"</p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDUa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：孙杨退赛与苹果的中国综合症</a>
 </h2>
 <p>
@@ -99,7 +149,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
 </h2>
@@ -431,7 +481,7 @@ rechts
 马丁·雷纳特：我们为每位教授提供校内工作室，也有学生可以创作的地方。有些教授就在学校工作室内工作，有些人在其他地方有自己的工作室。艾未未自己的工作室在柏林Pfefferberg区。我想他会用自己的工作室，因为他对设计改造这个工作室花了很大心思。他想在哪工作我都没意见，对我来说，关键是带好学生。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌重组更名Alphabet 中国迅速屏蔽新域名</a>
 </h2>
@@ -837,77 +887,6 @@ rechts
 <p>
 路透社报道则称，巴西队教练德·席尔瓦(Alberto Pinto de Silva)投诉指责孙杨在热身时与巴西女选手奥利维拉(Larissa Oliveira)发生肢体冲突。巴西媒体报道称，孙杨在热身池里踩到了奥利维拉的头，让后者非常恼火；而在冲突中，孙杨还试图肘击对方。德·席尔瓦还对媒体表示，孙杨此前也和其他国家的运动员在热身时发生过冲突。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCiD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军中“大老虎”谷俊山被判死缓</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国官方新华网报道，2015年8月10日，军事法院一审认定谷俊山犯贪污罪、受贿罪、挪用公款罪、行贿罪、滥用职权罪，数罪并罚，决定执行死刑，缓期二年执行，剥夺政治权利终身，并处没收个人全部财产，赃款赃物予以追缴，剥夺中将军衔。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B4%AA%E5%AE%98%E6%95%9B%E8%B4%A2%E6%A6%9C%E4%BB%A4%E8%83%A1%E6%B6%A6%E7%99%BE%E5%AF%8C%E6%A6%9C%E5%A4%B1%E8%89%B2/a-18358039" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">贪官敛财榜令胡润百富榜失色</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体日前披露的一份内部授课材料显示，谷俊山、刘铁男等高级别贪官涉案金额之高，落网前生活之奢靡令人震惊。网友讽刺道，原来中国真正的富豪榜在中纪委手里。 (02.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8C%A5%E6%A3%92%E6%89%93%E8%80%81%E8%99%8E-%E5%86%9B%E4%B8%AD%E5%A4%A7%E4%BD%AC%E8%90%BD%E9%A9%AC/a-17746923" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">挥棒打"老虎" 军中大佬落马</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前中央军委副主席因严重违纪被共产党开除党籍。他已被指控涉嫌犯有受贿罪，中国官媒新华社周一报道称，这是中国军界近十年来爆出的最大丑闻。路透社之前报道，因为被卷入谷俊山贪污案中，徐已被软禁数月。 (30.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%86%9B%E4%B8%AD%E8%B4%AA%E8%85%90%E5%A4%A7%E9%B3%84%E8%B0%B7%E4%BF%8A%E5%B1%B1%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-17534657" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">军中“贪腐大鳄”谷俊山被提起公诉</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国官媒新华网消息：解放军总后勤部原副部长谷俊山涉嫌贪污、受贿、挪用公款、滥用职权犯罪案，军事检察院于2014年3月31日向军事法院提起公诉。 (01.04.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E4%B8%AD%E5%85%B1%E5%86%9B%E9%98%9F%E9%AB%98%E5%AE%98%E5%BE%90%E6%89%8D%E5%8E%9A%E6%82%A3%E7%99%8C%E5%85%8D%E9%81%AD%E8%B0%83%E6%9F%A5/a-17501120" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港媒：中共军队高官徐才厚患癌免遭调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港《南华早报》报道，中共中央军委前副主席徐才厚因患晚期癌症，免于当局的贪腐调查。另据军中高层人士表示，军中贪腐大鳄谷俊山案将很快公布。 (17.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>据新浪网报道，军事法院负责人就案件审理相关问题回答了记者提问。该负责人表示，鉴于谷俊山归案后揭发他人犯罪行为，经查证属实，具有重大立功表现，且赃款赃物已全部追缴，具有法定、酌定从宽处罚情节，依法对其所犯贪污罪、受贿罪分别判处死刑，缓期二年执行；所犯挪用公款罪判处有期徒刑十年；所犯行贿罪判处有期徒刑十四年，并处没收个人财产50万元；所犯滥用职权罪判处有期徒刑六年，决定执行死刑，缓期二年执行，剥夺政治权利终身，并处没收个人全部财产，赃款赃物予以追缴，剥夺中将军衔。</p>
-<p>
-新华网转载评论文章，称"这再次告诉世人，党中央、中央军委和习主席从严治党、从严治军的决心意志绝不动摇"。"谷俊山作为总后勤部原副部长，官至中将，位高权重，自认为是座'山'，背后还有更大的'山'，没人扳得倒他。""历经反腐洗礼的人民军队，正以崭新的姿态在强军兴军征程上阔步前行。"</p>
-<p>
-
-<a href="http://dw.com/zh/%E5%86%9B%E4%B8%AD%E8%B4%AA%E8%85%90%E5%A4%A7%E9%B3%84%E8%B0%B7%E4%BF%8A%E5%B1%B1%E8%A2%AB%E6%8F%90%E8%B5%B7%E5%85%AC%E8%AF%89/a-17534657">现年59岁的谷俊山，中将军衔，2009年12月任解放军总后勤部副部长。</a>2012年2月谷俊山被免职。2014年4月1日，军事法院对军事检察院指控谷俊山涉嫌贪污、受贿、挪用公款、滥用职权案立案。</p>
-<p>
-2014年1月，中国内陆媒体财新网发出深度报道，称在2012年1月，纪委和检察人员已对谷俊山位于河南濮阳的"将军府"进行查抄。查抄物品包括纯金毛泽东像、大金船等贵重物品。报道还称，谷俊山在任职期间涉嫌在军方土地出让中收受巨额回扣。上海一块军产地卖了20多亿元的高价，其中大约有6%落进谷俊山囊中。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638453/17754404" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17754404_404,00.jpg" alt="General Xu Caihou Archiv 2008" title="原中央军委副主席徐才厚"></a>
-<p>原中央军委副主席徐才厚</p>
-</div>
-<p>环球网8月10日刊文称，据媒体报道，谷俊山被正式宣布调查前，尽管自知大势已去，但仍欲作最后一搏，多次送给原中央军委副主席徐才厚贿金，共计达4000多万元。</p>
-<p>
-2014年3月15日，中共中央对徐才厚涉嫌违纪问题进行组织调查。2014年6月30日，徐才厚被开除党籍。2014年10月27日，军事检察院对其涉嫌受贿犯罪案件侦查终结，移送审查起诉。2015年3月15日，徐才厚因膀胱癌终末期，多器官功能衰竭，医治无效在医院死亡。军事检察院对徐才厚作出不起诉决定，其涉嫌受贿犯罪所得依法处理。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
