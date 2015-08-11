@@ -33,7 +33,7 @@
 </h2>
 <p>德国经济研究机构IWH的研究显示，由于投资者们为了资金安全而购买德国债券，希腊债务危机反倒帮助德国政府节省了大约一千亿欧元的借款成本。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_aids" target="bbc-mirror">应对艾滋病疫情 中国加强学校防控</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国报章有关中国的报道重点各不相同，其中包括中国拒绝出资搜索MH370遭批；毛式的计划经济也许并不比市场经济差太多。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
