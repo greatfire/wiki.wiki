@@ -39,7 +39,7 @@
 </h2>
 <p>中国驻美国大使馆发言人否认有关报道，表示中国坚决反对任何形式的网络黑客攻击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_eu_german_government_gained" target="bbc-mirror">研究机构：德国政府从希腊危机中获益</a>
 </h2>
