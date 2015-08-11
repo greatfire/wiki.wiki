@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
+</h2>
+<p>周二（11日），中国人民币中间汇率暴跌，跌幅达1.86%，创下历史单日最大跌幅，因此市场上传言纷纷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
 </h2>
 <p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
-</h2>
-<p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
