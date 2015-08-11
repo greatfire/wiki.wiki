@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_stone_paper" target="bbc-mirror">视频：台湾公司用石头造纸</a>
+</h2>
+<p>台湾的一家技术公司投资了5000万美元，研制用石头造纸技术。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
 </h2>
 <p>伦敦地铁员工将在8月25日和27日两天傍晚6：30开始两场为期24小时罢工。</p>
@@ -130,12 +136,6 @@
 <p>有中国媒体和网友质疑BBC的纪录片《我们的孩子足够坚强吗？中式学校》“造假”；也有批评此片“妖魔化”中国教育的声音。此片的第二集播出在即，又会有怎样的故事发生？ BBC中文网为此专访了BBC电视时事部的创意总监巴格诺尔（Sam Bagnall）。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_google_unveils_restructuring_alphabet" target="bbc-mirror">谷歌宣布重组成立新的Alphabet母公司</a>
-</h2>
-<p>谷歌星期二（8月11日）出人意料地宣布重组，成立一家新的名为Alphabet的母公司。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
