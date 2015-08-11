@@ -33,13 +33,13 @@
 </h2>
 <p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150811_fooc_australia_flocked_nzealand" target="bbc-mirror">记者来鸿：为何澳洲人“东漂”新西兰？</a>
 </h2>
 <p>最近，大量的澳大利亚人开始“东漂”，跨过塔斯曼海，登陆新西兰寻找就业机会。这是24年来首次出现的现象。移民潮是否出现转向？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
 </h2>
