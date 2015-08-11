@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：Tiki-Taka取代德国战术</a>
 </h2>
@@ -99,7 +99,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
 </h2>
@@ -431,7 +431,7 @@ rechts
 马丁·雷纳特：我们为每位教授提供校内工作室，也有学生可以创作的地方。有些教授就在学校工作室内工作，有些人在其他地方有自己的工作室。艾未未自己的工作室在柏林Pfefferberg区。我想他会用自己的工作室，因为他对设计改造这个工作室花了很大心思。他想在哪工作我都没意见，对我来说，关键是带好学生。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌重组更名Alphabet 中国迅速屏蔽新域名</a>
 </h2>
