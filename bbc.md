@@ -21,7 +21,13 @@
 </h2>
 <p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_tw_kmd_chaos" target="bbc-mirror">特稿：国民党的＂跳船潮＂</a>
+</h2>
+<p>台湾执政的国民党现任立委张嘉郡，在已被征召提名参选明年立委情况下宣布弃选，是这波国民党＂跳船潮＂的又一人。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>谷歌星期二（8月11日）出人意料地宣布重组，成立一家新的名为Alphabet的母公司。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_japan_restarts_nuclear_power_plant" target="bbc-mirror">福岛事故后日本重启川内核电站</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_china_us_cybersecurity" target="bbc-mirror">中国回应黑客入侵美国高官电子邮箱指称</a>
 </h2>
 <p>中国驻美国大使馆发言人否认有关报道，表示中国坚决反对任何形式的网络黑客攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_eu_german_government_gained" target="bbc-mirror">研究机构：德国政府从希腊危机中获益</a>
-</h2>
-<p>德国经济研究机构IWH的研究显示，由于投资者们为了资金安全而购买德国债券，希腊债务危机反倒帮助德国政府节省了大约一千亿欧元的借款成本。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
