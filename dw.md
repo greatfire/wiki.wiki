@@ -150,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD9d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟证实就希腊援助方案取得原则性共识</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国否认奥巴马阻朴槿惠出席中国阅兵</a>
 </h2>
