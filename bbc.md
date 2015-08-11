@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
+</h2>
+<p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
 </h2>
 <p>报告称，最近一年发生在内地港企的有记录的劳工集体维权数字同比大幅增加七成。超过五成半的劳工维权纠纷起因是欠供社保。搬场不赔或少陪遣散费及拖欠工资的案例占四成四和四成。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>有中国媒体和网友质疑BBC的纪录片《我们的孩子足够坚强吗？中式学校》“造假”；也有批评此片“妖魔化”中国教育的声音。此片的第二集播出在即，又会有怎样的故事发生？ BBC中文网为此专访了BBC电视时事部的创意总监巴格诺尔（Sam Bagnall）。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_google_unveils_restructuring_alphabet" target="bbc-mirror">谷歌宣布重组成立新的Alphabet母公司</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_korea_landmine" target="bbc-mirror">地雷事件：韩国为报复朝鲜恢复心战喊话</a>
 </h2>
 <p>韩国国防部说，为了报复朝鲜在非军事区埋设地雷，导致两名韩国军人在上周受伤，因此恢复在边境的喊话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
-</h2>
-<p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
