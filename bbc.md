@@ -93,7 +93,7 @@
 </h2>
 <p>新加坡在星期日（8月9日）举行了独立50周年庆祝活动，这也是历史上规模最大的国庆庆典活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_press_review" target="bbc-mirror">英媒：中国拒绝出资搜索MH370遭批</a>
 </h2>
