@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">悼念演变为暴力 弗格森小镇进入紧急状态</a>
 </h2>
