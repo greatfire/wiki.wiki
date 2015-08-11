@@ -39,7 +39,7 @@
 </h2>
 <p>近年来中国青年学生艾滋病疫情上升明显，传播途径以男性性传播为主。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_uk_bradford_stabbing" target="bbc-mirror">英国14岁男生掏刀刺老师判刑11 年</a>
 </h2>
