@@ -21,7 +21,7 @@
 </h2>
 <p>国际空间站的宇航员吃上了在地球轨道上养殖的生菜，“这对宇航员是一口小菜，但对人类却是一片大叶”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_china_us_cybersecurity" target="bbc-mirror">中国回应黑客入侵美国高官电子邮箱指称</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
