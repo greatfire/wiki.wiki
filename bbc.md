@@ -57,7 +57,7 @@
 </h2>
 <p>英格兰布拉德福德的一名在迪克森金斯学院就读的14岁男生，因对代课老师持刀行凶、并在行凶后在脸书上吹嘘这次种族袭击，被判处11年徒刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_songs_blacklisted" target="bbc-mirror">百余首“淫秽暴力”歌曲在中国上黑名单</a>
 </h2>
