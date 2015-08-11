@@ -21,7 +21,7 @@
 </h2>
 <p>伦敦地铁员工将在8月25日和27日两天傍晚6：30开始两场为期24小时罢工。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_australia_comfortwomen_statute" target="bbc-mirror">澳洲小城市议会投票否决树立慰安妇雕像</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150811_hkreview_hk-style_red_guards" target="bbc-mirror">香港观察：还给港大清净的校园</a>
 </h2>

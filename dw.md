@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 文化部在其网站上解释称，此举是为了加强网络文化市场监管，净化网络音乐市场。文化部还表示，此次集中排查了120首含有宣扬淫秽、暴力、教唆犯罪或者危害社会公德内容的网络音乐，并列入"黑名单"，"这将进一步增强网络文化市场监管的针对性，同时也给互联网文化单位内容自审提供了准确的'靶子'，便于企业将违规产品定向清除"。</p>
+<p>
+在这120首"黑名单"歌曲中，大部分都是小众歌手的"口水歌"、"饶舌歌"，但是也有张震岳、黄立行、许嵩等知名歌手的作品。"黑名单"出炉后，台湾歌手张震岳所属的音乐公司"本色音乐"在接受台湾东森新闻台采访时表示，涉事的大都是张震岳"早期、10年前的作品，现在本来就不唱了。"该公司对这些作品从网络下架也表示"没有意见"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%81%BF%E5%85%8D%E4%B8%AD%E5%9B%BD%E4%B8%8D%E9%AB%98%E5%85%B4-%E9%9C%89%E9%9C%89%E6%9C%8D%E9%A5%B0%E5%81%9A%E8%87%AA%E6%88%91%E5%AE%A1%E6%9F%A5/a-18633685" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">避免中国"不高兴" "霉霉"服饰做自我审查？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多家媒体之前报道，被中国歌迷称为"霉霉"的歌星泰勒·斯威夫特带有"T.S.1989"Logo的服饰品牌或触及中国当局的敏感神经。就在这批服饰即将上市的前夕，一些宣传视频中，"T.S.1989"字样已消失不见。 (07.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B9%BF%E7%94%B5%E5%B1%80%E7%9C%9F%E4%BA%BA%E7%A7%80%E4%B8%8D%E5%BE%97%E7%82%AB%E5%AF%8C%E8%A6%81%E5%9D%9A%E6%8C%81%E4%B8%AD%E5%9B%BD%E6%A2%A6/a-18603289" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">广电局：真人秀不得“炫富”“要坚持中国梦”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一度尘嚣甚上的“限真令”传闻本周坐实。中国广电总局要求真人秀节目摒弃“拼明星”和“炫富”、“体现社会主义核心价值”和“坚持中国梦主题”。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>文化部遭网民调侃</b></p>
+<p>
+在文化部黑名单发布后不久，网易云音乐等不少网站已经将相关曲目删除。不过，在社交媒体上，许多网民对此并不买账。有人认为，文化部仅凭歌名、不顾具体内容，就将许嵩的《摇头玩》等曲目拉黑。而也有些用户则用轻松戏谑的口吻来调侃文化部的"黑名单"。新浪微博用户"非常大洋"说："一些歌曲上了文化部的黑名单，可能这些歌又要火了。"一名匿名知乎用户则表示："党害了我，以前在我最懵懂纯洁的时候出了一份禁淫秽色情小说的名单。"还有人说："列出这120首可不容易，有老有新，港台内地，地上地下，摇滚饶舌，网络金曲。看来组织里有专人'批判性的听'啊。"</p>
+<p>
+知乎用户"裴鑫"则指出："艺术作品的审美和欣赏从来只有高和低之分，没有对与错的区别，对歌曲的禁止本身就是一种强权的体现。而这种强权恰恰是某些被禁止的歌曲所讽刺和批判的。"</p>
+<p>
+#youtubebig:fOHpIDVVYxo#</p>
+<p>
+<b>"他们这么做挺'他们'的。"</b></p>
+<p>
+歌手李志的作品《他们》也位列此次黑名单之中，其中的歌词"他们指向左，他们指向右，他们买了壮阳药；我们不能说，我们不能做，我们的生活多美好"这两天也在社交媒体上被频繁引用。李志在新浪微博上则相对平静地表示，对他本人而言，这"并不丢人更不光荣"。李志还表示，观众不能因为一首歌被禁就抬高其音乐性，并强调对于电影、小说等其他艺术形式同样如此。不过，他在微博中还是揶揄了一下文化部："他们这么做挺'他们'的。"</p>
+<p>
+而另一名知乎用户则引用中国"革命"电影《平原游击队》中的一句台词："封锁越来越紧了，说明鬼子的末日就要来了。"</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GD9d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟证实就希腊援助方案取得原则性共识</a>
 </h2>
 <p>
@@ -61,7 +112,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：从极权政治看“人走茶凉”</a>
 </h2>
@@ -831,58 +882,6 @@ rechts
 <strong>德国能源转型</strong></p>
 <p>
 在能源政策上，联邦德国走了一条与日本截然相反的道路。位于巴伐利亚州的格拉芬莱因费尔德（Grafenrheinfeld）核电站新近刚被关闭。这样，德国目前剩下8座核电站还在运行。至迟到2022年底，它们也必须关闭。而据弗劳恩霍夫（Fraunhofer）太阳能系统研究所提供的最新统计数字，上个月，德国国内光伏发电装置生产的电量首次达到核电总量：5.18百万兆瓦时。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCdu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗格森集会纪念黑人布朗被枪杀一周年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这一天，西装革履的年轻非裔美国人雷纳（René）来到坎菲尔德悼念迈克尔·布朗。一年前的这一天，这位
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E6%82%BC%E5%BF%B5%E9%BB%91%E4%BA%BA%E5%B0%91%E5%B9%B4%E5%B8%83%E6%9C%97%E8%A2%AB%E8%AD%A6%E6%9D%80%E4%B8%80%E5%91%A8%E5%B9%B4/a-18637740">黑人少年</a>就是在这里被警察枪杀。</p>
-<p>
-如今，人们在这里的人行道上安置了一个小小的纪念碑。在这个阴雨连绵的周日上午，人们从这里出发举行无声示威。迈克尔·布朗的父亲及其家人走在队伍的最前面。虽然儿子已经死亡一年，但是老布朗一直未能摆脱丧子之痛。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638186/18637596" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18637596_404,00.jpg" alt="USA Ferguson Jahrestag Tod Michael Brown Cal Brown" title="布朗父母仍然处于悲痛之中"></a>
-<p>布朗父母仍然处于悲痛之中</p>
-</div>
-<p>抗议游行是这个周末举行的众多纪念活动之一，此外还包括祈祷、音乐会和讨论会。与此同时，人们始终担心再次发生暴力冲突。一年前，警方与闹事者进行了持续一周的巷战。十几栋房屋被烧毁。</p>
-<p>
-<b>对警方不信任</b></p>
-<p>
-直到今天，还可以看到一些临时用木架支撑的被损坏建筑。冲突不仅留下外部痕迹，而且也铭刻在人们的思想意识之中。弗格森市的21000居民中，黑人占三分之二。一些人表示，城市裂痕比动乱之前更深。</p>
-<p>
-基姆就是持这种看法的人之一。他毫不掩饰他的愤怒和失望。虽然弗格森首次由一位黑人出任警察局局长，但是他认为警察仍然是引发人们愤怒的导火索。他说，警察还会一直对黑人使用暴力，杀害黑人。</p>
-<p>
-扎赫和他的伙伴们也赞同他的看法："警察一直在使用暴力"。他说，在弗格森和美国其他城市，黑人在继续被
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%86%8D%E5%8F%91%E7%99%BD%E4%BA%BA%E8%AD%A6%E5%AF%9F%E5%B0%84%E6%9D%80%E9%BB%91%E4%BA%BA%E4%BA%8B%E4%BB%B6/a-18636873">警察开枪射杀</a>。他谴责警察的行为是"白人种族主义"。不过雷纳认为现在警察有了积极的发展迹象。他说："警察的工作现在受到密切关注，不仅是通过这里的居民，而且也通过警察本身。"现在警察非常清楚他们受到监督，因此比较小心谨慎。</p>
-<p>
-一位女警察也证实了这一点。她说："我现在的做法有所改变……我觉得我比以前更有耐心。更注意给对方讲话的机会。我也不像从前那样轻易开罚单。"她的话也是在暗指美国司法部的一份毁灭性报告，该报告认定弗格森的司法系统和警方乱收罚款为市政敛财。</p>
-<p>
-M·琼斯也强调警察正在发生变化。M·琼斯从4月份开始成为
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%B0%8F%E9%95%87%E5%BC%97%E6%A0%BC%E6%A3%AE%E5%8F%88%E8%B5%B7%E9%AA%9A%E4%B9%B1/a-18309152">弗格森市</a>议会中首位黑人女议员。她说："警察有了积极的变化"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638186/18101046" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18101046_404,00.jpg" alt="Protest & Ausschreitungen in Ferguson 29.11.2014" title="弗格森警察的行为引起黑人愤怒"></a>
-<p>弗格森警察的行为引起黑人愤怒</p>
-</div> <p>
-她还说："我们就好像处在一个显微镜下，每个人都用显微镜仔细观察着我们。我们有很好的机会，而且也在利用这一机会。"</p>
-<p>
-<b>为消除隔阂而努力</b></p>
-<p>
-然而，很多人仍然对警察持保留态度。许多批评人士一再指出，尽管不断强调在进行改革，但是弗格森市的50名警察中，只有5位黑人。一位31岁的白人居民试图在不信任鸿沟和相互指责之间建立起相互谅解的桥梁。他说："我对迈克尔·布朗和警察同样表示尊重。"对亚洲人、非洲人和其他种族的人也不应区别对待。</p>
-<p>
-为了表示对弗格森黑人社区的声援，白人青年德斯汀从相邻的城镇圣路易斯来到这里。他讲述了很多居民相互帮助，相互支持的事例。例如为了援助弗格森的商贩，他自己经常来这里购物。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
