@@ -117,7 +117,7 @@
 </h2>
 <p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150811_hkreview_hk-style_red_guards" target="bbc-mirror">香港观察：还给港大清净的校园</a>
 </h2>
