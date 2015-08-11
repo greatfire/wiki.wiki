@@ -425,7 +425,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDQv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意外成为恐怖分子？两名IS回归者法庭作证</a>
 </h2>
@@ -696,7 +696,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌“改头换面” Alphabet横空出世</a>
 </h2>
