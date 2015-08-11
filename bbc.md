@@ -69,7 +69,7 @@
 </h2>
 <p>一个在法国南部度假的家庭把3岁的女儿遗忘在高速公路附近的野餐休息区，然后继续开车赶路前往目的地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
