@@ -33,7 +33,7 @@
 </h2>
 <p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_tw_kmd_chaos" target="bbc-mirror">特稿：国民党的＂跳船潮＂</a>
 </h2>
