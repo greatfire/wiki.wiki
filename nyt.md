@@ -32,7 +32,7 @@
 </h2>
 <p>西班牙被预言为紧缩政策的成功案例。但专家称，大部分新增工作岗位为兼职，薪水较低，长时间无薪工作普遍，经济复苏前景并不乐观（中文网欢迎读者试译本文。）                Samuel Aranda for The New York Times                50岁的安海尔和妻子在西班牙萨拉戈萨的家中。他失去了室内设计师的工作，也一直没有找到新工作。二人只好依赖食物救济站，但是担心被取消资格。                                    Samuel Aranda for The New York Times                  ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150811/cc11yuan/" target="nyt-mirror">中国央行引导人民币大幅贬值</a>
 </h2>
