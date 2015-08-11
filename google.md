@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://i.forbook.net/"
+                <!-- <td><a href="https://so.xspace.in/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     </ul>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
+</h2>
+<p>美国当局表示，美国的股市交易员与乌克兰黑客联手，窃取机密的企业新闻发布资料，5年来非法获利多达1亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_taiwan_typhoon_witness" target="bbc-mirror">专访：台湾乌来灾民受困56小时纪实</a>
 </h2>
 <p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150811_hkreview_hk-style_red_guards" target="bbc-mirror">香港观察：还给港大清净的校园</a>
-</h2>
-<p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
