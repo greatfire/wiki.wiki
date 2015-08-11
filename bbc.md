@@ -51,7 +51,7 @@
 </h2>
 <p>台湾的一家技术公司投资了5000万美元，研制用石头造纸技术。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
