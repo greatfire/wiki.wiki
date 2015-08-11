@@ -51,7 +51,7 @@ BUK导弹系统1979年被引入前苏联军队。直至今日，前苏联国家�
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDQ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“英俊少年”步入花甲</a>
 </h2>
@@ -591,7 +591,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌“改头换面” Alphabet横空出世</a>
 </h2>
