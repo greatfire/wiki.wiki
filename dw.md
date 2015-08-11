@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：Tiki-Taka取代德国战术</a>
 </h2>
@@ -99,7 +99,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
 </h2>
@@ -464,7 +464,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD9d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊、欧盟谈判可能获突破性进展</a>
 </h2>

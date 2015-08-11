@@ -69,7 +69,7 @@
 </h2>
 <p>英国媒体关注中国人民币周二大幅贬值近2%/以及其背后原因和影响。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>最近，香港大学因一名副校长的任命难产，校委会会议遭到一群不满的港大学生的冲击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150811_fooc_australia_flocked_nzealand" target="bbc-mirror">记者来鸿：为何澳洲人“东漂”新西兰？</a>
 </h2>
 <p>最近，大量的澳大利亚人开始“东漂”，跨过塔斯曼海，登陆新西兰寻找就业机会。这是24年来首次出现的现象。移民潮是否出现转向？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
 </h2>
