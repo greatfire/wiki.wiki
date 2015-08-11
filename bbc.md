@@ -33,7 +33,7 @@
 </h2>
 <p>德国经济研究机构IWH的研究显示，由于投资者们为了资金安全而购买德国债券，希腊债务危机反倒帮助德国政府节省了大约一千亿欧元的借款成本。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_aids" target="bbc-mirror">应对艾滋病疫情 中国加强学校防控</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
 </h2>

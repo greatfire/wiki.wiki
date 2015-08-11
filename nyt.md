@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/health/20150811/cc11coke/" target="nyt-mirror">可口可乐给肥胖开出的“药方”（英文）</a>
+</h2>
+<p>可口可乐公司正在支持一项新研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法误导公众。（中文网欢迎读者试译本文。）摘要：可口可乐公司正在支持一系列新的科学研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法会误导公众，可口可乐是在转移人们对含糖饮料健康隐患的注意力。Coca-Cola, the world’s largest producer of sugary beverages, is backing a new “science-based” solution to the obesity crisis: To maint...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150811/cc11ferguson/" target="nyt-mirror">弗格森进入紧急状态（英文）</a>
 </h2>
 <p>弗格森再次爆发涉枪暴力冲突。18岁的泰隆·哈里斯被警察开枪打成重伤。官方称本案无关民权示威活动，并已对哈里斯提起数项指控，包括向警官开枪。（中文网欢迎读者试译本文。）                Whitney Curtis for The New York Times                100多名抗议者周六向弗格森警察局进发。                摘要：就在黑人青年迈克尔·布朗被警方枪杀一周年之际，弗格森再次爆发涉枪暴力冲突。18岁的泰隆·哈里斯被警察开枪打成重伤。官方称本案无关民权示威活动，并已对哈里斯提起数项指控，包括向警官开枪。官方随后宣布弗格森进入紧急状态。F...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150810/c10eyes/" target="nyt-mirror">为什么掠食性动物总是“眼露凶光”？</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>福岛核泄漏之后，日本政府耗资100亿美元清理核污染，希望在2017年3月之前让多数居民重返家园。但大部分人不想回去，已有上万人参与集体诉讼，要求更多赔偿。                Ko Sasaki for The New York Times                长谷川建二曾是一名奶农。他在用测量仪测量一个社区的辐射水平。核事故发生前，他就住在这里。                                    Ko Sasaki for The New York Times                    长谷川建二用的测量仪。他反对政府让民众回到被污染的村子...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150807/c07sino-beidaihe/" target="nyt-mirror">今年的北戴河会议谈什么？</a>
-</h2>
-<p>今年北戴河会议是否召开仍有悬念；如果开，“老同志”是否露面也值得关注。此外，经济问题和军队高层人事变动将是重要议题。                Sim Chi Yin for The New York Times                随着中国领导者夏末纷纷前往海滩度假胜地北戴河，召开据称为非正式的会议，警方增加了警力。                在北京以东160英里的海滨度假胜地北戴河，中共领导人将举办一年一度的秘密会议，该会议只有一件事是确定的：没有什么东西可以确定，包括什么时候开、谁参加、主题是什么——就连开不开都不确定。然而，对于在渤海湾举办的这个传统夏季聚会，很多普通...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
