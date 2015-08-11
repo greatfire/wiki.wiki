@@ -81,7 +81,7 @@
 </h2>
 <p>中国社交媒体近日流传一则“台湾导游劝大陆游客抵制康师傅”的视频，超过300万人点阅，康师傅发声明驳斥此“恶意中伤”言论并提告。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
 </h2>

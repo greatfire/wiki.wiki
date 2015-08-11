@@ -52,7 +52,7 @@
 上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
 </h2>
@@ -87,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
 </h2>
@@ -186,7 +186,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：经济冷却期的“风险与机遇”</a>
 </h2>
@@ -234,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GClw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孙扬退赛到底是因为心脏不适还是肢体冲突？</a>
 </h2>
@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GClw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孙杨退赛到底是因为心脏不适还是肢体冲突？</a>
 </h2>
@@ -288,7 +288,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCiD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军中“大老虎”谷俊山被判死缓</a>
 </h2>
