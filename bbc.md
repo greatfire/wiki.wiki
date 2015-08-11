@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_amnesty_prostitution_row" target="bbc-mirror">国际特赦支持卖淫无罪化立场遭炮轰</a>
+</h2>
+<p>国际特赦组织改变一贯政策——宣布支持性交易无罪化，立即招来左翼媒体和国际女权组织的强烈批判。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
@@ -99,19 +105,19 @@
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">实地报道：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_hk_huangqiusheng" target="bbc-mirror">香港艺人黄秋生否认与中国官方禁歌有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
 </h2>
 <p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_taiwan_typhoon_witness" target="bbc-mirror">专访：台湾乌来灾民受困56小时纪实</a>
-</h2>
-<p>台湾新北市温泉风景区“乌来”时遭苏迪罗台风重创。最多时有三千多人受困。BBC中文网专访道路抢通后第一批脱困灾民，纪录受困56小时历程。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
