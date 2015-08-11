@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GD96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌重组更名Alphabet 中国迅速屏蔽新域名</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）谷歌创始人之一拉里·佩奇（Larry Page）周二稍早前在公司博客上宣布了<a href="https://investor.google.com/releases/2015/0810.html">改组的消息。</a>迄今的企业谷歌将在精简后成为新企业Alphabet的子公司。但Alphabet公司的域名<a href="http://www.abc.xyz/">www.abc.xyz</a>上线不满24小时便在中国遭到屏蔽。总部设于加州的谷歌2010年因内容审查问题退出中国市场，该公司与中国政府的关系始终紧绷。北京去年全面封锁谷歌的Gmail电子邮箱服务。</p>
+<p>
+尽管如此，有关谷歌重组的消息仍被《人民日报》等中国官方媒体广为报道。报道中甚至直接提及Alphabet公司的新域名，并形容其网站地址“打破常规”。</p>
+<p>
+截至目前为止,abc.xyz网页内容只有一封佩奇的公开信和一个通往谷歌现有投资关系网页的链接。</p>
+<p>
+佩奇在信中介绍，新企业将由谷歌研发领域X Lab、投资部门谷歌风险投资、医疗学术领域以及搜索引擎谷歌组成。佩奇表示，自己将担任Alphabet的首席执行官（CEO）。谷歌的另一位创始人谢尔盖·布林（Sergey Brin）将担任总裁（President）。所有谷歌股份将自动转为Alphabet股份。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18640120/15880849" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15880849_401,00.jpg" alt="Google Gründer Larry Page und Sergey Brin" title="谷歌创始人佩奇（图左）和布林"></a>
+<p>谷歌创始人佩奇（图左）和布林</p>
+</div> 
+<p>
+佩奇阐述改组的理由说："我们的企业现在运作良好，但我们想，还可以做得更干净、更负责任。"在Alphabet的架构下，谷歌"彼此并不相关"的业务领域可以更好地独立运作。"强有力的业务负责人加上独立运作，将使Alphabet繁荣发展。"目前，谷歌多种不同的项目并行，从无人驾驶的汽车，到无人机送货服务，还有供糖尿病患者使用的智能隐形眼镜。</p>
+<p>
+佩奇写道，之所以选择Alphabet这个名字，是因为其含义是"组成语言的字母的集合"，这是"人类最重要的发明之一"，此外也是谷歌搜索引擎关键词生成的核心。</p>
+<p>
+在这篇以"G代表谷歌"（G is for Google）开头的博文中，佩奇还写道，把Alphabet拆分为alpha-bet，英文的意思是追求阿尔法（阿尔法是基准以上的投资回报），"这是我们所追求的"！</p>
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GD9d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊、欧盟谈判可能获突破性进展</a>
 </h2>
 <p>
@@ -86,7 +119,7 @@
 在这篇以"G代表谷歌"（G is for Google）开头的博文中，佩奇还写道，把Alphabet拆分为alpha-bet，英文的意思是追求阿尔法（阿尔法是基准以上的投资回报），"这是我们所追求的"！</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD4b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币"一次性"贬值近2%</a>
 </h2>
@@ -741,23 +774,6 @@ rechts
 <b>弗格森事件一周年</b></p>
 <p>
 弗格森事件发生后，该城以及美国多地持续发生非洲裔群体反暴力执法、反种族歧视的抗议活动。部分抗议活动演变成暴力事件。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCGi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长崎举行原爆70周年和平纪念活动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本长崎市和平公园周日(8月9日)举行原子弹爆炸70年纪念活动。1945年上午11:02，美军投下的原子弹在长崎市上空爆炸，当时长崎人口为24万人，约74000人因原爆死亡，数万人受伤。。</p>
-<p>
-当地时间上午11:02，和平公园响起了铃声，出席者开始一分钟默哀。出席纪念仪式的除了当年的生还者以及日本首相安倍晋三外，美国驻日大使卡罗琳·肯尼迪（Caroline Kennedy）和美国主管军控及国际安全事务的次卿戈特莫勒（Rose Gottemoeller）。70多个国家的外交人员也参与了纪念活动。</p>
-<p>
-在美军向广岛投放原子弹的三天后，长崎市也遭到攻击。1945年8月6日，一架B29轰炸机在广岛投掷原子弹，造成约14万人死亡。日本帝国于同年8月15日宣布无条件投降，第二次世界大战由此告终。</p>
-<p>
-在周四悼念广岛原爆70周年的仪式上，安倍晋三表示，日本今年将向联合国大会提交新决议草案，呼吁废除核武器。安倍称："作为唯一遭受过原子弹攻击的国家，我们有责任创造一个没有核武器的世界。我们有责任跨越时代和国界，传达核武器的非人道性。"</p>
-
 
 </p>
 <p>
