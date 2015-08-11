@@ -535,7 +535,7 @@ rechts
 在这篇以"G代表谷歌"（G is for Google）开头的博文中，佩奇还写道，把Alphabet拆分为alpha-bet，英文的意思是追求阿尔法（阿尔法是基准以上的投资回报），"这是我们所追求的"！</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GD4b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币"一次性"贬值近2%</a>
 </h2>
