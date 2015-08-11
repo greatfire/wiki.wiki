@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://s.bt.gg/"
+                <!-- <td><a href="http://sou.cloudapp.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+<li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
     </ul>
