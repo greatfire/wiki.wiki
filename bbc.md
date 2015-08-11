@@ -93,7 +93,7 @@
 </h2>
 <p>英国媒体关注中国人民币周二大幅贬值近2%/以及其背后原因和影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
