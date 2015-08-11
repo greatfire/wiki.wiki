@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150811/cc11spain/" target="nyt-mirror">就业市场疲软，西班牙经济复苏并不乐观（英文）</a>
+</h2>
+<p>西班牙被预言为紧缩政策的成功案例。但专家称，大部分新增工作岗位为兼职，薪水较低，长时间无薪工作普遍，经济复苏前景并不乐观（中文网欢迎读者试译本文。）                Samuel Aranda for The New York Times                50岁的安海尔和妻子在西班牙萨拉戈萨的家中。他失去了室内设计师的工作，也一直没有找到新工作。二人只好依赖食物救济站，但是担心被取消资格。                                    Samuel Aranda for The New York Times                  ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150811/cc11yuan/" target="nyt-mirror">中国央行引导人民币大幅贬值</a>
 </h2>
 <p>中国人民银行周二一次性使人民币贬值1.9%，似乎说明中国领导人面对经济持续放缓感到担忧，欲借此提振出口。人行说此举为了“完善”人民币对美元汇率。中国人民银行周二下调人民币兑美元汇率中间价，使人民币与周一相比出现接近2%的贬值。如此大幅度的单次贬值，令人吃惊，或将导致中国与其贸易伙伴的关系紧张。引导人民币贬值的行为似乎也透露出中国领导人对经济持续放缓的担忧，希望通过货币贬值提振出口。中国制造业继续维持相对于东南亚各国的贸易优势已经变得十分困难。数据显示，7月份中国出口意外下滑，与去年相比下降8%。周二，人行把人民币汇率固定在6.2298比1，相对周一的比价下降了1.9%。人行在官方声明中说此举是...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150811/cc11india/" target="nyt-mirror">印度发生踩踏事故，10人死亡（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150810/c10finlandtech/" target="nyt-mirror">后诺基亚时代，芬兰科技人才自己当老板</a>
 </h2>
 <p>诺基亚的大幅裁员让数千芬兰科技人才失去了工作。但利用芬兰政府提供的优惠政策和自身掌握的核心技术，他们纷纷开办了自己的公司。目前，芬兰该领域的失业率低于其他领域。                Ugri Touko Tapani Hujanen for The New York Times                诺基亚前员工科莫·卡里拉与人共同建立了Quuppa，该公司提供室内精准定位技术。                                    Touko Hujanen for The New York Times                    芬兰公司Joll...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150810/cc10security/" target="nyt-mirror">突尼斯民主面临考验（英文）</a>
-</h2>
-<p>恐怖主义在突尼斯日渐猖獗，不断制造血案。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。（中文网欢迎读者试译本文。）摘要：恐怖主义在突尼斯日渐猖獗。3月，与伊斯兰国和基地组织有关的持枪者在首都打死22人；6月，又有38名游客在苏塞附近的海滨遇袭丧生。突尼斯人如临大敌，不知能否在抵挡恐怖主义的同时守住阿拉伯之春之后得来不易的民主。MONASTIR, Tunisia — A dozen police officers, one with an assault rifle across his knees, guard the presidential mausole...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
