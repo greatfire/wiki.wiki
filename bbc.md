@@ -99,7 +99,7 @@
 </h2>
 <p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_taiwan_typhoon_witness" target="bbc-mirror">专访：台湾乌来灾民受困56小时纪实</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>报告称，最近一年发生在内地港企的有记录的劳工集体维权数字同比大幅增加七成。超过五成半的劳工维权纠纷起因是欠供社保。搬场不赔或少陪遣散费及拖欠工资的案例占四成四和四成。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_exclusive_interview_on_chinese_school_producer" target="bbc-mirror">专访：BBC回应《中式学校》“造假”质疑</a>
 </h2>
