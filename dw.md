@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDSa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：从极权政治看“人走茶凉”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《人民日报》发表署名顾伯冲的文章，认为应该"辩证看待'人走茶凉'"。文章批评一些老干部在位时安插亲信，退休后不愿撒手，"这种现象不仅让新领导左右为难，不便放开手脚大胆工作，而且导致一些单位庸俗风气盛行，甚或拉帮结派、山头林立"。文章说，工作上的"人走茶凉"是常情，情感上的"人走茶凉"是规律。说得如此"绝情"，在老干部看来，大概本身就是"人走茶就凉"的极致版本吧。</p>
+<p>
+作为中共第一喉舌的《人民日报》，其文章通常被认为代表了最高领导人的旨意。因此舆论认为此文映射江泽民不肯"撒手"，力图干政，习近平不愿容忍。到今天很多人明白了，习近平把要打倒的人比喻成"大老虎"，不是因为他们贪得多，而是取自"一山难容二虎"--遑论多虎--的意思。"大老虎"不是天上掉下来的，他们的背后自然是"栽培"他们多年的"老干部"。</p>
+<p>
+<b>习近平曾认为"尊老"是权力交接的前提</b></p>
+<p>
+排挤老干部并不像外界想象的那样容易。2014年11月，《人民日报》还发表文章，称颂习近平重视老干部。报道写得人情味十足，引用彭丽媛的歌来肯定老干部："胡子里长满故事，憨笑中埋着乡音，树高千尺也忘不了根。"还说习近平本人就是"老干部"习仲勋和齐心的儿子，"也是有口皆碑的孝子"。文章认为"于情于理、于公于私，都应重视老同志"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18641328/16539787" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16539787_401,00.jpg" alt="Chinesischer Präsident Jiang Zemin in Beijing" title="江泽民"></a>
+<p>江泽民</p>
+</div> <p>
+那篇报道还挖掘出习近平在《人民日报》发表的第一篇文章，那是在1984年12月7日的第四版上，题目就是"中青年干部要'尊老'"。顾伯冲文章引用了古人诗句"人事有代谢，往来成古今"，当年的习近平也引用古人诗句"新枝高于旧树枝，全凭老干为扶持"。习近平文章认为，实现新老交替不是个人或对立集团之间的权力转移，不是什么权势之争，而是为着同一个目标、同一个事业。因此，新老干部的交接班必须是既合作又交替。"尊老"是合作的前提，合作是交替的基础。他提出要"学习老干部的坚强党性"，"继承老干部的优秀品德"，"大力发扬老干部的优良传统"，"热情照顾好老干部的晚年生活"。</p>
+<p>
+那一年，习近平31岁，刚当上河北省正定县委书记。据报道，当年的"小习"在决策重大事前，总要把老干部代表请来征求意见。</p>
+<p>
+<b>邓小平是老人干政的典型</b></p>
+<p>
+跟进讨论的中国媒体，把邓小平作为楷模，称他倡导废除了领导干部终身制，并身体力行地建立了领导干部退休制度。邓小平的确推行过"领导干部年轻化"，并说过"我最后的作用是带头建立退休制度"。但事实上，邓小平是"垂帘听政"的一个典型。他当权时排挤老干部，是为了强化个人权力。他成功地逼退了和他同龄的一大批党政军领导人，并让他们主动辞职，自己一人独占舞台。</p>
+<p>
+在他本人并没有相应职位的情况下，邓小平"钦点"了至少三位总书记，并废黜了其中两位。1989年"六四"民主运动发生后，邓小平将名义上的中国最高领导人赵紫阳软禁，亲自拍板屠杀市民和学生的方案。1992年，声称已经"全退"的邓小平南巡并讲话，改变了中国经济政策。对于这些史实，中共官方媒体从不否认，而且还高度赞扬。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18641328/16295647" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16295647_401,00.jpg" alt="Bildergalerie China Geschichte Deng Xiaoping" title="邓小平"></a>
+<p>邓小平</p>
+</div> <p>
+<b>中共权力结构决定了老干部"恩重如山"</b></p>
+<p>
+为什么邓小平一边要求领导干部退休，一边公然干政？为什么习近平出尔反尔，前后矛盾？与其说是他们为人不诚实，不如从中共权力结构决定来分析。中共拒绝民主选举，那么权位从何处来？习近平早年的文章说得很清楚，权力交接实则是新老干部的"合作"。当老干部还没有退位的时候，他们就是未来领导人的上级，因此这种合作是不对等的，中共自己也称作"提拔"。也正如《人民日报》去年的文章称颂习近平懂得"感恩"，这种权力关系决定了，老干部都有恩于年轻干部。因此，与顾伯冲的结论相反，在这种情况下，"人走茶凉 "、"恩将仇报"并不是人之常情，权力勾结、盘根错节才是"常态"。</p>
+<p>
+中国媒体还赞扬一些退休领导人"专心退休"，不谈政治，越是自己熟悉的领域越不发表意见。这显然是一种不正常的状态。任何公民都应该有发表意见的自由和权利，经验丰富的长者更应该"发挥余热"。但是，在极权统治之下，老干部们不可能有正常的公民权利和普通的晚年生活，他们要么或像刘少奇、"四人帮"那样被打被抓，或像赵紫阳那样被软禁，或像华国锋那样被冷藏，要么就或像毛泽东那样公然"领导干部终身制"，或像邓小平那样假退休而真掌权。拒绝民主宪政的习近平，也只能在"树高千尺不忘根"与"人走茶凉"之间选择。而且，未来退位之后，他也将面临今日老干部同样的困境。</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国否认奥巴马阻朴槿惠出席中国阅兵</a>
 </h2>
 <p>
@@ -808,72 +858,6 @@ rechts
 韩国方面，朴槿惠经常表示统一为首要任务，但有批评者指她的政治目标缺乏具体行动，而且自2014年2月起，朝韩两国便再没有任何政要的会谈。</p>
 <p>
 较早前，两名韩国士兵在南北边界触发地雷致残，首尔政府指责地雷是朝鲜方面埋设，并誓言报复。因此两国的紧张关系可能进一步升级。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCYn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日媒：安倍终战70年讲话将提“道歉”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）此前有媒体报道称，安倍最初的草稿中并未包含"道歉"一词，或将激怒对日本殖民历史有痛苦回忆的中国和韩国。</p>
-<p>
-安倍在8月15日纪念日的讲话措辞，需要平衡各方要求。也包括满足紧密盟友美国的愿望，即缓和东亚地区紧张气氛。安倍的讲话将在纪念日前一日由内阁批准。</p>
-<p>
-与此同时，安倍也希望与中国的关系继续解冻。他期待与中国国家主席习近平举行会晤，安倍一名助手称会期或将在9月。</p>
-<p>
-但安倍所在保守阵营的核心支持者则认为，日本战后和平70载，道歉成为"羞辱的循环"，因此要求予以终结。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E6%9C%89%E5%A4%9A%E5%A4%A7%E8%AF%9A%E6%84%8F%E5%8F%8D%E7%9C%81%E4%BA%8C%E6%88%98/a-18632642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本首相有多大诚意“反省”二战？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着二战结束70周年纪念日渐渐来临，日本首相安倍晋三在这一天发表讲话中的具体措辞成为各方关注的焦点。包括日本政界在内的多方人士担心，安倍会淡化其前任的道歉。 (06.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%B9%95%E5%83%9A%E7%A7%B0%E6%97%A5%E6%9C%AC%E4%B8%8D%E5%BA%94%E5%B1%88%E4%BB%8E%E5%A4%96%E6%96%B9%E5%8E%8B%E5%8A%9B/a-18616304" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍幕僚称“日本不应屈从外方压力” </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在外界敦促日本首相安倍晋三诚恳道歉、反省战争史之际，安倍的一名幕僚近日表示，日本不应让其他国家将日本的战争过往作为外交资本。 (02.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E8%B0%81%E6%95%A2%E4%B8%8D%E6%9D%A5%E8%B0%81%E4%B8%8D%E6%95%A2%E6%9D%A5/a-18618167" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京大阅兵——谁敢不来？谁不敢来？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国防部近日称，“多国”将参加9月在北京举行的纪念抗战胜利70周年阅兵式。不过在谈到具体是哪些国家时，北京三缄其口。那么究竟谁来？谁不来？谁不敢来？谁不能不来？ (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>安倍已表示，将保持往届日本政府对二战的声明，也包括前首相村山富市1995年标志性讲话中的"由衷歉意"。但安倍过往的表态，以及他"向前看"的声明，令人担忧他是否希求淡化道歉。</p>
-<p>
-日本NHK电视台报道，安倍此次的声明将特别提到村山富市讲话中的关键词，如"道歉"、"深刻反省"、"侵略"和"殖民统治"。报道未详细描述安倍的措辞。</p>
-<p>
-日本上智大学政治学教授中野晃一向路透社表示："一方面，安倍看来在考虑提及这样的关键词，以期避免国内外的批评。另一方面，与村山富市的讲话相比，安倍有可能、甚至很可能会修改使用这些词汇的前后文。或许这能让修正主义者和批评者都满意，或许双方都很不满。"</p>
-<p>
-此外，安倍将如何提及日本战时的军事侵略，尚不清楚。过去，他对侵略一词曾提出疑问。</p>
-<p>
-在上周的一份报告中，安倍的顾问提及1931年后日本对中国的"侵略"，但有两人反对这一说法，理由是国际法中对此缺乏明确定义，以及其它国家也有类似情况，不应把日本单列出来。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
