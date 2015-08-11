@@ -39,7 +39,13 @@
 </h2>
 <p>希腊需要在8月20日之前达成一项协议，因为这是希腊需要向欧洲中央银行偿还一笔30亿欧元债务的最后期限。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150811_coc_xiamen_temporary_permits" target="bbc-mirror">大家谈中国：亲历暂住证制度的荒谬</a>
+</h2>
+<p>暂住证表明，持证者仅有暂时居留权，而无暂住证者则连暂时居留权都没有。暂住证还是一种身份的标志—表明外来者比本地户籍者低一等。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150811_press_review" target="bbc-mirror">英媒：贬值人民币刺激出口激化全球货币战争</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>日本九州电力公司星期二（8月11日）重启了川内核电站一号机组核反应堆。川内核电站是是福岛核事故后首座恢复发电的核电站。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150810_space_veggie" target="bbc-mirror">国际空间站生菜丰收 太空人首次尝鲜</a>
 </h2>
 <p>国际空间站的宇航员吃上了在地球轨道上养殖的生菜，“这对宇航员是一口小菜，但对人类却是一片大叶”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150810_china_us_cybersecurity" target="bbc-mirror">中国回应黑客入侵美国高官电子邮箱指称</a>
-</h2>
-<p>中国驻美国大使馆发言人否认有关报道，表示中国坚决反对任何形式的网络黑客攻击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
