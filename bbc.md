@@ -63,7 +63,7 @@
 </h2>
 <p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾执政的国民党现任立委张嘉郡，在已被征召提名参选明年立委情况下宣布弃选，是这波国民党＂跳船潮＂的又一人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
 </h2>
@@ -105,19 +105,19 @@
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">实地报道：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_hk_huangqiusheng" target="bbc-mirror">香港艺人黄秋生否认与中国官方禁歌有关</a>
 </h2>
