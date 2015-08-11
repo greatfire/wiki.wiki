@@ -21,7 +21,7 @@
 </h2>
 <p>谷歌星期二（8月11日）出人意料地宣布重组，成立一家新的名为Alphabet的母公司。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_japan_restarts_nuclear_power_plant" target="bbc-mirror">福岛事故后日本重启川内核电站</a>
 </h2>
