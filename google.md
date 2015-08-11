@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://suche.web.de/"
+                <!-- <td><a href="http://www.qiasou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+<li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
     <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     </ul>
