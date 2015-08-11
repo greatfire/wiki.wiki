@@ -51,7 +51,7 @@
 </h2>
 <p>中国文化部在周一将歌词里涉及淫秽和暴力内容的歌曲列入黑名单，并要求中国各网站负责人将这些歌曲删除。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_istanbul_attacks" target="bbc-mirror">视频：土耳其伊斯坦布尔发生炸弹攻击</a>
 </h2>
