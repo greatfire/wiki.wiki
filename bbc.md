@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_labor_right_hong_kong" target="bbc-mirror">香港工会报告指“内地港企劳工纠纷大幅上升”</a>
+</h2>
+<p>报告称，最近一年发生在内地港企的有记录的劳工集体维权数字同比大幅增加七成。超过五成半的劳工维权纠纷起因是欠供社保。搬场不赔或少陪遣散费及拖欠工资的案例占四成四和四成。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_exclusive_interview_on_chinese_school_producer" target="bbc-mirror">专访：BBC回应《中式学校》“造假”质疑</a>
+</h2>
+<p>有中国媒体和网友质疑BBC的纪录片《我们的孩子足够坚强吗？中式学校》“造假”；也有批评此片“妖魔化”中国教育的声音。此片的第二集播出在即，又会有怎样的故事发生？ BBC中文网为此专访了BBC电视时事部的创意总监巴格诺尔（Sam Bagnall）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_google_unveils_restructuring_alphabet" target="bbc-mirror">谷歌宣布重组成立新的Alphabet母公司</a>
 </h2>
 <p>谷歌星期二（8月11日）出人意料地宣布重组，成立一家新的名为Alphabet的母公司。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_taiwan_kmt_mp_chang" target="bbc-mirror">国民党立委称“避免父亲为难”退选掀波</a>
 </h2>
 <p>国民党云林县立法委员、也是该党2016同一选区提名立委候选人张嘉郡宣布退出2016年举行的选举。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150810_coc_education" target="bbc-mirror">大家谈中国：我们的基础教育值得自豪吗</a>
-</h2>
-<p>中国的基础教育，存在的问题实在太多了，而仅以我个人有限的经历与时间内所观察到的现象不过是区区的冰山一角而已，然而即使这区区的冰山一角，却也是无力改变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_china_gujunshan_sentence" target="bbc-mirror">中国军内大老虎谷俊山判死缓剥夺中将军衔</a>
-</h2>
-<p>中国官方新华社报道，中国军事法院依法对解放军总后勤部原副部长谷俊山贪污、受贿、挪用公款、行贿、滥用职权案进行了一审宣判，决定执行死刑，缓期二年执行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
