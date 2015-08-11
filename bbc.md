@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
+</h2>
+<p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_hk_huangqiusheng" target="bbc-mirror">香港艺人黄秋生否认与中国官方禁歌有关</a>
+</h2>
+<p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
 <p>周二（11日），中国人民币中间汇率暴跌，跌幅达1.86%，创下历史单日最大跌幅，因此市场上传言纷纷。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_fashion_tam" target="bbc-mirror">视频：涉足时装业的香港企业家谭慧怡</a>
 </h2>
 <p>香港科技企业家谭慧怡靠设计时装软件起家，同合作伙伴共同创建Techpacker公司，帮助设计师和生产商之间的沟通和协调。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_masterkong_taiwan_boycott" target="bbc-mirror">康师傅起诉爆料视频首发者 事件继续发酵</a>
-</h2>
-<p>中国社交媒体近日流传一则“台湾导游劝大陆游客抵制康师傅”的视频，超过300万人点阅，康师傅发声明驳斥此“恶意中伤”言论并提告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150810_gu_junshan_profile" target="bbc-mirror">新闻人物：中国军内“老虎”谷俊山</a>
-</h2>
-<p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
