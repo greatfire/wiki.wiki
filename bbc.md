@@ -21,13 +21,13 @@
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
 </h2>
 <p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_iaaf_doping_sanction" target="bbc-mirror">国际田联重新药检 28名田径选手被禁赛</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国器官短缺的现象也使黑市的器官买卖非常猖獗。BBC记者马腾采访了一名出售自己肾脏的男子。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_greece_deal" target="bbc-mirror">希腊和债权人“原则上”达成新救助协议</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>周二（11日），中国人民币中间汇率暴跌，跌幅达1.86%，创下历史单日最大跌幅，因此市场上传言纷纷。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
 </h2>
