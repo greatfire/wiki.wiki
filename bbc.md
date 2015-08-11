@@ -87,7 +87,7 @@
 </h2>
 <p>中国军事法院负责人表示，鑑于谷俊山揭发他人犯罪行为，具有重大立功表现，且赃款赃物全部追缴，具有从宽处罚情节，因此判处死缓。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150810_vid_singapore_anniversary2" target="bbc-mirror">视频：新加坡举行独立50周年庆祝活动</a>
 </h2>
