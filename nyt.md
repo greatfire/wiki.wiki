@@ -56,7 +56,13 @@
 </h2>
 <p>可口可乐公司正在支持一项新研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法误导公众。（中文网欢迎读者试译本文。）摘要：可口可乐公司正在支持一系列新的科学研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法会误导公众，可口可乐是在转移人们对含糖饮料健康隐患的注意力。Coca-Cola, the world’s largest producer of sugary beverages, is backing a new “science-based” solution to the obesity crisis: To maint...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/sports/20150811/c11olympics/" target="nyt-mirror">现有场馆省预算，洛杉矶成2024奥运会热门</a>
+</h2>
+<p>曾在1932年和1984年举办夏季奥运会的洛杉矶拥有大量体育场馆，尽管升级需要费用，民众大多抱以支持，机构也愿意出资。继波士顿放弃申奥，洛杉矶成为热门之选。                Monica Almeida/The New York Times                洛杉矶纪念体育场是为1932年奥运会举办的，又在1984年重新用作主办赛场。                洛杉矶——洛杉矶纪念体育场(Los Angeles Memorial Coliseum)没有遮阳罩，南加州的阳光将这里的9万个塑料座椅晒得褪了色，其中一些几乎完全变白。扶手锈迹斑斑，一些台阶虽然已经用水泥修...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150811/cc11ferguson/" target="nyt-mirror">弗格森进入紧急状态（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150810/cc10teachers/" target="nyt-mirror">教师又成美国稀缺人才（英文）</a>
 </h2>
 <p>几年前教师大批下岗的情况已经随着经济复苏而逆转。现在，美国各地都面临着教师短缺，特别是数学、科学和特殊教育方面。双语教师也变得抢手。（中文网欢迎读者试译本文。）                Jim Wilson/The New York Times                阿什利·佩宾和女儿佩尼洛普在加州佩塔卢马的学校教室里。佩宾决定不做见习教师，但很多师范院校学生会选择那么做。                摘要：几年前教师大批下岗的情况已经随着经济复苏而逆转。现在，美国各地都面临着教师短缺，特别是数学、科学和特殊教育方面。双语教师也变得抢手。ROHNERT PARK, Calif....</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150810/cc10afghanistan/" target="nyt-mirror">阿富汗自杀式炸弹袭击29人丧生（英文）</a>
-</h2>
-<p>阿富汗北部省份昆都士周六晚间发生炸弹袭击，29人死亡，19人受伤。阿富汗近期暴力事件频发，被视为塔利班暴力活动升级的表现。（中文网欢迎读者试译本文。）摘要：阿富汗北部省份昆都士周六晚间发生炸弹袭击，29人死亡，19人受伤。阿富汗近期暴力事件频发，被视为塔利班暴力活动升级的表现。KUNDUZ, Afghanistan — At least 29 people were killed and 19 others wounded in a suicide bombing targeting a militia in the northern province of Kunduz, Afghan of...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
