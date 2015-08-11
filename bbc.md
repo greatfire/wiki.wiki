@@ -63,13 +63,13 @@
 </h2>
 <p>希腊需要在8月20日之前达成一项协议，因为这是希腊需要向欧洲中央银行偿还一笔30亿欧元债务的最后期限。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150811_coc_xiamen_temporary_permits" target="bbc-mirror">大家谈中国：亲历暂住证制度的荒谬</a>
 </h2>
 <p>暂住证表明，持证者仅有暂时居留权，而无暂住证者则连暂时居留权都没有。暂住证还是一种身份的标志—表明外来者比本地户籍者低一等。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150811_press_review" target="bbc-mirror">英媒：贬值人民币刺激出口激化全球货币战争</a>
 </h2>
