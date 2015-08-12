@@ -41,7 +41,7 @@
 天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
 </p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸，伤者数百</a>
 </h2>
@@ -152,7 +152,7 @@
 到访中国前，哈蒙德先后访问了韩国和日本。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEOO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">GDP、克强指数，究竟谁靠谱？</a>
 </h2>
