@@ -21,7 +21,7 @@
 </h2>
 <p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_uk_hammond" target="bbc-mirror">英国外相哈蒙德访问中国参与战略对话</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国当局表示，美国的股市交易员与乌克兰黑客联手，窃取机密的企业新闻发布资料，5年来非法获利多达1亿美元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_amnesty_prostitution_row" target="bbc-mirror">国际特赦支持卖淫无罪化立场遭炮轰</a>
 </h2>
