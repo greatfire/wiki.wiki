@@ -32,7 +32,7 @@
 </h2>
 <p>经过几日的激烈辩论和游说，国际特赦组织代表周二投票通过了支持性交易非罪化的政策。下一步，他们将说服各国政府撤销相关法律。（中文网欢迎读者试译本文。）                Marta Ramoneda for The New York Times                2012年，西班牙巴塞罗那的一家妓院。国际特赦组织周二进行了投票，通过了为性交易非罪化的政策。                摘要：周二，经过几天的激烈辩论和游说，国际特赦组织代表投票通过了一项支持性交易非罪化的政策。接下来，他们将说服各国政府撤销相关法律。该政策中的性交易包括招妓、为性行为付费和开妓院。PARI...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-footage/" target="nyt-mirror">肢解活体鲸鲨视频震惊中国网民</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>西班牙被预言为紧缩政策的成功案例。但专家称，大部分新增工作岗位为兼职，薪水较低，长时间无薪工作普遍，经济复苏前景并不乐观（中文网欢迎读者试译本文。）                Samuel Aranda for The New York Times                50岁的安海尔和妻子在西班牙萨拉戈萨的家中。他失去了室内设计师的工作，也一直没有找到新工作。二人只好依赖食物救济站，但是担心被取消资格。                                    Samuel Aranda for The New York Times                  ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150811/cc11yuan/" target="nyt-mirror">中国央行引导人民币大幅贬值</a>
 </h2>
