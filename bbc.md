@@ -69,7 +69,7 @@
 </h2>
 <p>失踪的马航MH370机上人员亲人组成的一个组织发表声明，拒绝接受马来西亚政府对法属留尼汪岛发现的疑似飞机残片做出的结论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
