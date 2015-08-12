@@ -32,7 +32,7 @@
 </h2>
 <p>经过几日的激烈辩论和游说，国际特赦组织代表周二投票通过了支持性交易非罪化的政策。下一步，他们将说服各国政府撤销相关法律。（中文网欢迎读者试译本文。）                Marta Ramoneda for The New York Times                2012年，西班牙巴塞罗那的一家妓院。国际特赦组织周二进行了投票，通过了为性交易非罪化的政策。                摘要：周二，经过几天的激烈辩论和游说，国际特赦组织代表投票通过了一项支持性交易非罪化的政策。接下来，他们将说服各国政府撤销相关法律。该政策中的性交易包括招妓、为性行为付费和开妓院。PARI...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-footage/" target="nyt-mirror">肢解活体鲸鲨视频震惊中国网民</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/c12yuan/" target="nyt-mirror">人民币贬值或因经济大幅放缓引担忧</a>
 </h2>
@@ -81,6 +81,12 @@
 <p>自2000年普京首次担任总统以来，俄罗斯民众平均工资上涨了大约两倍，贫困大幅减少。莫斯科看上去越来越像优雅的欧洲都会，但这里的政治生活却在迈向相反的方向。                Valeri Nistratov for The New York Times                夏日里，民众在高尔基公园跳舞。                                    Valeri Nistratov for The New York Times                    音乐人在高尔基公园里表演。                             ...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150812/c12gray/" target="nyt-mirror">如何为环境估价，问问你的大脑</a>
+</h2>
+<p>环境并非商品，难以直接估价。政策制定者运用“条件估值”，考察个体愿意为保护环境付多少钱，这就需要我们了解人们如何思考环境问题。美国政府近日宣布与石油巨头BP就2010年4月“深水地平线”油井爆炸事件达成187亿美元的和解，这起事件导致数百万桶石油泻入墨西哥湾。和解金的一部分将用于赔偿该地区的经济损失，但大多数将用于受波及诸州的环境修复。那么，对BP的处罚是过轻还是过重？很难说。众所周知，用金钱去度量环境破坏是很棘手的事。一个完好的生态系统或濒危物种，不是在市场中交易的东西。我们通过愿意或不愿意以一定数量的金钱去购买商品或服务，表达我们的价值判断，但我们不会在一个消费者的语境下，透露对环境的估价...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12plane/" target="nyt-mirror">疑似击落马航MH17的导弹碎片现身</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150811/c11obs-butterflies/" target="nyt-mirror">气候变化或致六种蝴蝶在英国局部灭绝</a>
 </h2>
 <p>一项来自英国的生态学研究显示，到2050年，英国干旱的英格兰东南部，将有六种蝴蝶因气候变化在局部地区灭绝。该生态研究此前在百余个观测点对28种蝴蝶进行了追踪。一份新的研究报告显示，到2050年，英国有六种蝴蝶将因气候变化而在局部地区灭绝。 “最让我惊讶的是，即使在最乐观的情况下，干旱带来的影响也极其恶劣，” 这篇发表在《自然气候变化》(Nature Climate Change)杂志上的研究报告的第一作者汤姆·奥利弗(Tom Oliver)说，他同时也是英国国家生态水文中心(the Center for Ecology and Hydrology)的一名生态学家。研究依靠的是英国蝴蝶监测计划(...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/health/20150811/cc11coke/" target="nyt-mirror">可口可乐给肥胖开出的“药方”（英文）</a>
-</h2>
-<p>可口可乐公司正在支持一项新研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法误导公众。（中文网欢迎读者试译本文。）摘要：可口可乐公司正在支持一系列新的科学研究，试图向公众证明，解决肥胖问题的关键不在于饮食，而在于多运动。批评者认为这种说法会误导公众，可口可乐是在转移人们对含糖饮料健康隐患的注意力。Coca-Cola, the world’s largest producer of sugary beverages, is backing a new “science-based” solution to the obesity crisis: To maint...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
