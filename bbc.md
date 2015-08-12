@@ -39,7 +39,7 @@
 </h2>
 <p>美国国务卿约翰·克里在一次国内电视访问中表示，中国和俄罗斯盗取他的电子邮件“并非不可能”，并称奥巴马将在下月接待习近平访美期间谈及黑客攻击问题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
 </h2>
