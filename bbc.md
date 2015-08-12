@@ -57,7 +57,7 @@
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
 </h2>
