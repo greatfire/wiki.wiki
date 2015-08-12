@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GEjv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值  奢侈品牌"中枪"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国游客是全世界范围的旅游冠军。他们在国外有着强大的购买能力，尤其是奢侈品，比如香水或是名牌服饰，因为价格的优势，尤其受到中国买家的欢迎。不过随着人民币出现贬值，中国游客对如Gucci，Burberry等等一些欧洲奢侈品牌的热情开始出现减退。整个奢侈品产业也因此受到打击。</p>
+<p>
+路透社指出，中国一年出境游客超过1亿人次，中国人在国外的奢侈品购买能力超过任何一个国家。不过，如果人民币持续贬值，这种情况可能会发生改变。一名来自广州的48岁家庭主妇表示："我本来计划这个月和朋友去韩国，10月份自己去泰国玩儿。但是我怕人民币会继续贬值，现在打算放弃去韩国购物，只去泰国参观景点。"另外一位接受采访的女士黄如芬（音）表示，直到人民币升值之前，她不会再买名牌了。</p>
+
+<div class="col2">
+<div class="group">
+<div class="imgTeaserM video" data-media-id="17098261">
+
+<input type="hidden" name="player_id" id="player_id_Video17098261" value="17098261"><input type="hidden" name="player_type" id="player_type_Video17098261" value="video"><input type="hidden" name="stream_file" id="stream_file_Video17098261" value="1"><input type="hidden" name="is_old" id="is_old_Video17098261" value="false"><input type="hidden" name="file_name" id="file_name_Video17098261" value="vdt_zh/2013/bchi130917_003_titiseee_01v_sd"><input type="hidden" name="file_start" id="file_start_Video17098261" value="0"><input type="hidden" name="file_stop" id="file_stop_Video17098261" value="188"><input type="hidden" name="file_duration" id="file_duration_Video17098261" value="188"><input type="hidden" name="display_date" id="display_date_Video17098261" value=""><input type="hidden" name="media_title" id="media_title_Video17098261" value="中国游客来了"><input type="hidden" name="linked_title" id="linked_title_Video17098261" value=""><input type="hidden" name="preview_image" id="preview_image_Video17098261" value="/image/0,,15755624_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video17098261" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>中国游客来了</h2>
+</div>
+</div>
+</div>
+</div> <p>
+在出现了一系列疲软的经济数据后，中国央行分两步下调了人民币的汇率。据悉，人民币贬值会增加中国出口货物在国际市场上的竞争力，促进中国国内经济。周三，人民币下跌到四年来最低点。国际金融市场上因此出现不稳定情绪。尤其是德国汽车制造商宝马、戴姆勒和大众的股票受到重创。</p>
+<p>
+汇率变化也让本来风声鹤唳的奢侈品股票犹如遭到"雷劈"，一些中国人喜爱的品牌，比如Swatch, Burberry，Salvatore Ferragamo等股票出现暴跌。</p>
+<p>
+分析人士估计，中国人购买了全球45%的奢侈品。在欧洲，约33%的名牌被来自中国的买家"拿下"。根据世界旅游协会的数据，2014年中国境外旅游消费比2013年增长了28%，达到1650亿美元。1995年，这个数字仅为37亿美元。</p>
+<p>
+提供增值税退税服务的"环球蓝联"（Global Blue）公司表示，40%中国游客境外购买的物品会在中国被转手非法转卖。人民币贬值也在某种程度上限制了名牌产品的二次买卖。</p>
+<p>
+奢侈品分析师沃肯（Christopher Walken）表示，品牌厂家很难找到合适的定价。</p>
+<p>
+在一些人忧心忡忡地同时，也有人轻松面对。一名20岁的北京大学生表示："现在可以多在澳大利亚买东西，一双UGG的鞋子在中国卖1000元，澳大利亚只卖200元。"，他刚完成一次为期12天的澳大利亚购物行。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDiv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“通过规则、而不是武力解决主权争端”</a>
 </h2>
 <p>
@@ -803,61 +859,6 @@ rechts
 对此，一名韩国外交部官员向韩联社表示，这在外交上是不可能发生的事情。青瓦台发言人闵庚旭也重申报道内容不属实。韩联社报道还称，美国白宫已向其证实，美方并未要求朴槿惠拒绝出席中国政府抗战胜利阅兵式。</p>
 <p>
 对于哪些国家将出席9月初的阅兵仪式，中国始终讳莫如深。目前已确定的是俄罗斯将派员参加和观摩阅兵。另据中国外交部副部长程国平日前透露，中国国家主席习近平已经邀请日本首相安倍晋三参与9月3日举行的阅兵仪式。日本共同社报道则指出，日方对参加该活动本身持否定态度，正在探索活动前后访华的可能性。日媒此前报道称，安倍表示愿意访问中国，但考虑到参加阅兵式可能引起日本国内政治力量的反对，倾向于避开阅兵，在70周年纪念活动之前或者之后赴华访问。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDQv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意外成为恐怖分子？两名IS回归者法庭作证</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）“我期待着，一切都会好起来。欢笑、踢球、烧烤、女人、汽车。不想，却被关了起来。”—26岁的德籍突尼斯人易卜拉欣（Ebrahim H. B.）在策勒（Celle）高等州法院庭审作证时如是说。他称，在抵达叙利亚境内的伊斯兰国（IS）集结营地、大门在他身后砰然一声关上的那一刻，他立刻明白，自己可有大麻烦了。不过，此时已然太晚。</p>
-</div>
-<p>
-易卜拉欣是从德国沃尔夫斯堡（Wolfsburg）出发、经由土耳其进入叙利亚的。在那里，他参加了伊斯兰国，并必须马上在以下两者间做出决择：上战场，还是从事自杀式袭击？</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18641225/18637909" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18637909_404,00.jpg" alt="Deutschland Prozess gegen zwei IS-Kämpfer aus Wolfsburg" title="一名司法官员守候在策勒高等州法院后门入口车道旁（2015.8.10）"></a>
-<p>一名司法官员守候在策勒高等州法院后门入口车道旁（2015.8.10）</p>
-</div> <p>
-易卜拉欣这样陈述道：“直到现在，我都不敢相信，自己此刻是坐在这个被告席上。我很高兴，能在这里，和您们交谈。”他表示自己感觉轻松。</p>
-<p>
-身着整洁的衬衣和毛衣，这位年轻人此刻就坐在庭审厅内，前面隔着一块高高的玻璃板。关在德国监狱的高墙后面，让他有安全之感。</p>
-<p>
-他边上，坐着他的朋友和另一名被告阿尤布（Ayoub B）。现年27岁的阿尤布和他一样都受到指控，加入境外恐怖主义组织。易卜拉欣则还被控，报名充当自杀式袭击者。他本人也承认了，但辩解称，报名参与自杀式袭击不过是为逃跑找的幌子。</p>
-<p>
-<strong>“</strong><strong>我宗教意识从来都不怎么强烈</strong><strong>”</strong></p>
-<p>
-易卜拉欣这样解释对很多人来说无法理解的行为：自己是在错误的时间处身于错误的地点。他说，从在一个清真寺首次与相关人士会面到他出境，只不过2、3个星期。他当时只想离开。</p>
-<p>
-他出走的原因是婚礼未成。他说，他的宗教意识从来都不怎么强烈，直到今天他都不知道该怎么祈祷，也从来没有同萨拉菲派和恐怖分子们有任何干系。</p>
-<p>
-在庭上，易卜拉欣详细叙述了婚礼的准备情况。就在万事俱备之时，家族内部发生纠纷，一名族叔感觉被蒙在鼓里，便因此设法让婚礼泡了汤。易卜拉欣表示：“每个人都知道，我想结婚。”婚礼不成，对他构成最大打击。</p>
-<p>
-他说，在清真寺，他从朋友们那里得到了家人此时无法提供的那种支持。易卜拉欣叙述道，他们对待他就像兄弟一样，在他倒大霉的时候，张开双臂接纳了他。这些当时频繁在清真寺碰头的男子后来被称为“沃尔夫斯堡小组”。这是一个由来自这个北德城市的约20名穆斯林组成的集团，该集团成员在2013年和2014年先后前往叙利亚，在那里加入伊斯兰国。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18641225/18624202" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18624202_404,00.jpg" alt="Celle Auftakt Prozess gegen zwei IS-Kämpfer aus Wolfsburg Koran " title="阿拉伯文和德文版古兰经"></a>
-<p>阿拉伯文和德文版古兰经</p>
-</div>
-<p><strong>亚辛的演讲</strong></p>
-<p>
-这些男子都为伊斯兰国宣教士亚辛（Yassin O.）所吸引。只要亚辛到清真寺作“演说”，他们都会前去听讲。易卜拉欣叙述说，亚辛给人的印象是，他“对所有问题都有答案”，“所有人都尊敬他”。</p>
-<p>
-后来，沃尔夫斯堡集团成员一个接一个出境；易卜拉欣也决定，跟着朋友们出走。他说，亚辛对他们这么描绘未来在叙利亚的生活：他们每个人都可以有四个老婆，并得到一张证明，可以不花钱加油和采购。他说，他承认，自己当时眼花缭乱，盲目无知。</p>
-<p>
-易卜拉欣现在说，他对朝向伊斯兰国所走的每一步都感到后悔。重返德国后，他已经不下一百次接受心理咨询。他说，他始终处于惊愕状态。接到联邦法院来函时，他心生恐惧，担心会把他送到关塔那摩或美国去。他说，他打电话问律师，自己是不是要被处决了？</p>
-<p>
-易卜拉欣和另一名被告阿尤布若被认定有罪，有可能获刑10年。除参与恐怖主义组织外，阿尤布还被控为一次严重危害国家暴力行动从事准备活动。根据起诉书，他参与了战斗培训，并曾使用武器。上周，阿尤布对此予以否认。他称，他只是研习了古兰经，希望提供“人道帮助”。</p>
 
 </p>
 <p>
