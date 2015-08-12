@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_hillary-clinton_email_server_fbi" target="bbc-mirror">希拉里同意把电邮伺服器交给联邦调查局</a>
+</h2>
+<p>美国前国务卿希拉里·克林顿（Hillary Clinton）同意将她担任国务卿期间使用的私人电子邮件伺服器交给联邦调查局（FBI）。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
 </h2>
 <p>美国当局表示，美国的股市交易员与乌克兰黑客联手，窃取机密的企业新闻发布资料，5年来非法获利多达1亿美元。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_ana_china_rmb_rate" target="bbc-mirror">专家解析：人民币汇率创纪录下跌的背后</a>
 </h2>
 <p>周二（11日），中国人民币中间汇率暴跌，跌幅达1.86%，创下历史单日最大跌幅，因此市场上传言纷纷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_ferguson_emergency" target="bbc-mirror">布朗死亡一周年 美国弗格森进入紧急状态</a>
-</h2>
-<p>星期日（8月9日），另一名黑人青年同警察开枪对射，身负重伤，使这座城市陷入进一步的紧张气氛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

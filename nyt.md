@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-footage/" target="nyt-mirror">肢解活体鲸鲨视频震惊中国网民</a>
+</h2>
+<p>一头鲸鲨被中国渔业工人活生生地分段切割，视频曝光后，引发国人的震惊与谴责。广东地方政府已经介入调查。有报告称中国存在非法鲸鲨贸易。一条鲸鲨在中国南方一座渔业码头被活宰的视频令观众感到震惊和反胃。工人把鲸鲨切割分段的时候，它的嘴一张一合，身体不住地扭动，大量血水从体内涌出。中国中央电视台本周二报道，广东阳江渔政部门正在调查此案。“鲸鲨是国家二级保护动物，”报道说。“宰杀国家重点保护动物属于犯罪行为。”鲸鲨是世界上最大的鱼类，身长可达10米左右，体重可达9吨。它在国际上也是保护动物，被《濒危野生动植物国际贸易公约》(Convention on International Trade in Enda...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150812/cc12australia/" target="nyt-mirror">澳大利亚新减排目标被批力度不够（英文）</a>
 </h2>
 <p>澳大利亚总理周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。气候和气象专家批评减排力度不够。（中文网欢迎读者试译本文。）摘要：澳大利亚总理托尼·阿博特周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。该计划发布后，招致气候和气象专家的批评，他们称减排力度不够，大堡礁可能受到气候变化的破坏。SYDNEY, Australia — Prime Minister Tony Abbott on Tuesday announced a greenhouse gas reduction goal for Australia that h...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-rebuff/" target="nyt-mirror">中国官媒造舆论，敦促“老同志”交权</a>
 </h2>
@@ -44,7 +50,7 @@
 </h2>
 <p>共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至于伊斯兰国乘势崛起。（中文网欢迎读者试译本文。）摘要：共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至伊斯兰国乘势崛起。但在预先发布的讲话摘要中，布什只字未提他哥哥的伊拉克政策。LOS ANGELES — Jeb Bush is planning to issue a full-throttle attack Tuesday night on the Obama administration’s ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/cc12db-insider/" target="nyt-mirror">华尔街交易师与黑客勾结（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150811/c11korea/" target="nyt-mirror">朝韩边境现地雷埋伏，两名韩国士兵致残</a>
 </h2>
 <p>据韩国称，上周，两名韩国士兵在朝韩非军事区韩国一侧的哨岗附近遇到地雷，受伤致残。韩国军方指责朝鲜挑衅，但暂未得到回应。韩国首尔——韩国国防部周一表示，朝鲜士兵偷偷越过有重兵把守的两国边境，在韩国军方一处岗哨附近埋放地雷。两名踩到地雷的韩国士兵因此致残。受伤的两名韩国士兵均为下士。上周二，他们就是在自己的岗哨外踩爆的地雷。该哨所位于2.5英里（约合4公里）宽的非军事区(Demilitarized Zone)的韩国一侧。非军事区是一个缓冲地带，将朝韩两国的军队分隔开来。第一次是两枚地雷爆炸，导致其中一人失去了双腿。国防部称，另一名士兵在第二次爆炸中失去了一条腿。当时，他正试图帮助受伤的同伴转移到安...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150811/cc11ukraine/" target="nyt-mirror">乌克兰边境小镇成隐秘购物天堂（英文）</a>
-</h2>
-<p>自2005年起，大批斯洛伐克购物者涌入乌克兰边境小镇，这里的商品相对低廉，种类齐全。交易往来带动了乌克兰的经济。（中文网欢迎读者试译本文。）                Mauricio Lima for The New York Times                来自斯洛伐克的购物者购物后返回自己的国家。2005年，两国政府颁布了仅行人通过的边境入境许可。                                    Mauricio Lima for The New York Times                    小镇上的婚礼服装。这里的许多商品相对于斯洛伐克...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
