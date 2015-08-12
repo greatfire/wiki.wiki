@@ -21,7 +21,7 @@
 </h2>
 <p>12日晚11时30分左右，天津滨海新区开发区发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_uk_hammond" target="bbc-mirror">英国外相哈蒙德访问中国参与战略对话</a>
 </h2>
