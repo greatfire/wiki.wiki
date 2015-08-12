@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GEOO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">GDP、克强指数，究竟谁靠谱？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"克强指数"是英国《经济学人》在2010年底发明的一个新词。当时，该杂志引述"维基解密"网站揭露内容称，李克强早在2007年担任辽宁省委书记时，就曾对美国官方代表表示，他不相信官方统计的"人造数据"，而更看重铁路货运量、耗电量、银行贷款发放量这三个指标。《经济学人》按照25%、40%、35%的比重，将这三个指标合成"克强指数"，此后也获得了花旗银行等国际机构的认可。</p>
+<p>
+德国基尔大学世界经济研究所的学者甘恩(Dr. Klaus-Jürgen Gern)对德国之声表示，对于宏观经济的变化趋势，"克强指数"确实是一个不错的指标；"不过，相比GDP数据，这一指数反映的面还是窄了一些，主要体现的还是重工业；而中国的经济可不仅仅只有工业。"</p>
+<p>
+甘恩指出，理论上而言，GDP数据应该比"克强指数"更为靠谱。但这也仅限于"理论上"而已。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E5%BC%BA%E6%8C%87%E6%95%B0%E8%B5%B0%E4%BD%8E%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%9D%A2%E4%B8%B4%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B/a-18380120" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“克强指数”走低？中国经济面临下行压力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>铁路货运总量、耗电总量以及贷款发放量是中国总理李克强尤为看重的经济参考数据，被《经济学人》合称为“克强指数”。根据最新数据，中国全国铁路货运总量今年第一季度同比大幅下滑。本周三，中国国家统计局还将公布一季度GDP数据。 (14.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/7%E6%9C%88%E6%95%B0%E6%8D%AE%E8%B5%B0%E4%BD%8E-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7%E6%88%96%E9%9A%BE%E4%BF%9D/a-18642537" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">7月数据走低 中国经济增长7%或难保</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>7月，中国工业产出、投资和零售额均走低。北京面临更大压力，采取措施提振经济。 (12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F7%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%BE%88%E6%80%80%E7%96%91/a-18634035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速7%？经济学家很怀疑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的经济增长是否如北京政府宣称那般达到7%？西方经济学家质疑，中国实际GDP增速远低于官方数据。而央行在最新报告中表示，中国经济仍然面临下行压力。 (07.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>"中国的官方GDP数字纯凭想像"</b></p>
+<p>
+英国咨询公司"华顿咨询"(Fathom Consulting)的主管布雷顿(Erik Britton)在接受德国之声采访时指出，之所以认为中国官方GDP数据不靠谱，主要有3个原因：国家统计局在季度结束仅两周后就能立刻发布该季度的经济数字，在此之后也不发布任何修正；而且，这一数字总是和中国当局此前的官方预测值非常接近；此外，中国官方也从不将GDP数字和其他宏观经济指标进行叠加比较。布雷顿由此认为，中国官方的GDP数字，只是反映了中国官方想要看到的数字，"这是想象，而不是现实。"</p>
+<p>
+与"效率惊人、仅需两周、一击命中、绝不修正"的中国国家统计局相比，德国联邦统计局需要半个月到一个月的时间才能得出季度经济的初步数据；美国则需要四周，香港需要6周。以美国为例，在这一初步数据发布后，统计部门还会陆续发布核实数据与最终核实数据，而且大幅修正数据并非罕见情况。就在今年第一季度，美国GDP初值为小幅增长，但修正值后来被下调为萎缩。</p>
+<p>
+<b>用电量、铁路货运不给力，拉低"克强指数"</b></p>
+<p>
+德国经济学家甘恩也表示，根据他的观察，"克强指数"中的三个参考指标比GDP数字要更为可靠。"所以从这个意义上而言，'克强指数'能够更好地体现中国的宏观经济趋势。"</p>
+<p>
+在甘恩主持的一项有关中国经济形势的调研中，他发现，如果按照"克强指数"测算，中国上半年的经济增长率为5%左右。而英国经济学家布雷顿则更是进一步推测，2015全年的增长率将仅有2.8%，2016年更会下跌至1%，远远低于官方预期的7%。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18644912/18522529" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18522529_404,00.jpg" alt="China Kohlekraftwerk in Huaian" title="耗电量在“克强指数”中占比40%"></a>
+<p>耗电量在“克强指数”中占比40%</p>
+</div> <p>
+根据中国交通部今年7月中旬发布的数据，今年上半年，全国铁路货运量与去年同期相比下滑了10.2%。中国铁路总公司近期也曾向媒体透露，"目前货运压力巨大，铁总内部正全力挖潜，以期扭转货运量下滑的态势。"</p>
+<p>
+中国电力联合会则在今年7月下旬发布数据，指出今年上半年，全社会用电量比去年同期增长1.3%，是1980年以来的最低增速。</p>
+<p>
+不过，根据中国央行7月底发布的数字，今年上半年的金融机构各项贷款则同比增长了13.4%。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GELB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻菲大使：反对外国“军事入侵”南海</a>
 </h2>
 <p>
@@ -762,77 +841,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDKS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“艾未未会和学生们做具体项目”</a>
-</h2>
-<p>
-<p>
-<b><i>德国之声：雷纳塔教授，首先非常感谢您接受我的采访，而且是谈一个还没有开始进行的项目：您和艾未未本人已经谈过他的客座教授职位的事了么？他什么时候到学校来任教？</i></b></p>
-<p>
-马丁·雷纳特（Martin Rennert）：我们约好了这周见面谈这件事。</p>
-<p>
-<b><i>德国之声：您本人和艾未未通了电话么？</i></b></p>
-<p>
-马丁·雷纳特：没有。我们在过去几年里多次通过话，不过这一次是我的办公室和他的团队联系和确定的时间。艾未未目前当然希望能有一些私人空间，而且他各种事情要处理，非常忙。</p>
-<p>
-<b><i>德国之声：一些媒体报道写道，您和艾未未相识已久而且是好朋友，是这样么？</i></b></p>
-<p>
-马丁·雷纳特：说我们是好朋友有点夸大其实，我们确实认识时间不短了，有5年吧。而且在对于艾未未来说过去艰难的几年里，我们一直保持联系。有一点媒体报道的是对的，我们在艾未未2011年初"被失踪"之前就已经考虑，请他到我们柏林艺术大学来。当时我们还没有和他具体谈，也没有确定是给他一个客座教授位置还是其他什么头衔。但是我们当时已经决定，请他到柏林来。后来情形突然发生了很多变化，不过我们因为之前已经下定决心，所以反应也很快。当然，提供这个客座教授位置的经费是因为有柏林爱因斯坦基金会（Einstein Stiftung）的支持才有保障。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18640824/18638817" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18638817_404,00.jpg" alt="Prof. Martin Rennert Berlin Präsident Universität der Künste UdK Deutschland " title="柏林艺术大学校长马丁·雷纳特教授"></a>
-<p>柏林艺术大学校长马丁·雷纳特教授</p>
-</div> <p>
-<b><i>德国之声：也就是说您在2011年艾未未被捕之前就决定请他到柏林艺术大学来，是什么原因促使您做的这个决定？</i></b></p>
-<p>
-马丁·雷纳特：有好几个原因。首先，我们很早就开始和中国进行交流合作，从1998年起至今，我们定期和中国进行合作对话，从2006年起，我们和杭州的中国美术学院合作成立了中德艺术研究生院，共同培养美术学硕士。而且众所周知，从1998年至今，17年过去了，在这期间，中国发生了巨大的发展变化。我们现在打交道的中国，不仅是一个自信的经济大国，也是一个自信的文化大国，中国社会的整体氛围活力也不同以往。最初我们只能通过德意志学术交流中心（DAAD)和中国接触，而且有进行发展援助工作的味道。现在和中国方面的合作完全是另外的方式。也就是说，我们要好好想想，我们不仅能给中国的艺术家同行们带来什么？同时，我们能向他们学习什么？我们在过去几年里，一直在进行这方面的交流和对话。</p>
-<p>
-其次，艺术界也早进入了全球化时代。艺术作品，无论是美术还是其他领域，早已超越了国界。而艾未未正是这么一位国际化的的、同时又以自己的文化底蕴为灵感的艺术家。我不愿意用"多媒体"这个词来形容他，因为我觉得"多媒体"这个说法怪怪的。但是艾未未的作品绝不仅限于一个艺术创作形式和领域，因为他参与城市规划，他也是电影人，他同时有视觉艺术作品，还有装置、行为、传媒艺术。他是一位跨领域的艺术家。而这正是柏林艺术大学师生感兴趣的。我们大学提供的就是跨学科、跨文化、同时伴随理论知识的艺术教学。</p>
-<p>
-<b><i>德国之声：那我想问，您请艾未未到柏林来这一决定，有没有影响贵校和中国的合作关系？有没有影响和杭州中国美术学院的良好关系？</i></b></p>
-<p>
-马丁·雷纳特：我觉得没有。我担心过，会不会因此造成任何影响。我想，对方可能会关注我们的行动。艾未未几天前自己在接受采访时说过，在涉及到"艾未未和中国的文化艺术这件事上，他也搞不清楚是在哪个层面进行着怎样的协商"。我的感觉是，柏林艺术大学没有因为聘请艾未未而在中国受到不好的影响。如果我没记错，我们和杭州的多次对话中，艾未未根本就不是议题。当然，我们并没有隐瞒要请艾未未来的事实，而且是通过柏林爱因斯坦基金会的资金支持。我们也不可能隐瞒这件事，因为全世界媒体都报道了。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18640824/18638697" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18638697_401,00.jpg" alt="China Hangzhou Academy of Art Malkurs " title="杭州中国美术学院美术班"></a>
-<p>杭州中国美术学院美术班</p>
-</div> <p>
-<b><i>德国之声：您刚才也说了，艾未未的作品跨许多艺术领域。您最理想的是和他在哪个领域合作？艾未未在柏林艺术大学会被分到某个系么？他会和学生们展开具体的项目么？</i></b></p>
-<p>
-马丁·雷纳特：他肯定会和学生们展开具体的项目的。这也是他的以及我的首要意愿。我们的目的不是为了让学校更出名。我们提供给艾未未的、他也已经接受的3年的短期客座教授位置，是不可能等同我们目前的日常教课安排的。这也不是我们的初衷。我们想要的是，让艾未未今后带的艺术班级的学生们，可以在未来一两年时间里有接触这样一位艺术家的机会，也是给他们一个获得额外深造资格的机会。</p>
-<p>
-艺术专业的教学是有特殊性的。如果是一个建筑设计系的学生，不可能三年跟着艾未未搞创作，而不掌握自己必须的专业技能。但是如果是视觉艺术专业的学生，就可以在艾未未的工作室学习三年，之后出师。视觉传达设计专业的教学又有所不同。总之，我觉得，给学生提供各种学科专业的学习机会才是开启成功之门的钥匙。</p>
-<p>
-<b><i>德国之声：在贵校的网页上写着一句话，是柏林艺术大学的教学宗旨，也是您强调的多样性而非统一性的重要性，因为"艺术就是通过多样外加碰撞让人得到感知。"现在您把艾未未请来了，一个这么受媒体关注的人物，您不担心这会带来太多"碰撞"？</i></b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18640824/18638695" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18638695_404,00.jpg" alt="Martin Rennert links Universität der Künste Berlin Deutschland Olafur Eliasson Jürgen Zöller " title="丹麦艺术家埃利亚松（中）"></a>
-<p>丹麦艺术家埃利亚松（中）</p>
-</div> <p>
-马丁·雷纳特：一点都不担忧，我很淡定。而且我们不会允许媒体关注进入校园内。我同时觉得，媒体的关注会一点点减弱的。我完全能理解艾未未之前在是否离开中国这一问题上的犹豫，当时他可能要做出不回国的类似承诺才能出来。或者说，我希望他有进出中国的双向自由。媒体对他的关注会慢慢降温。他到我们学校后，我希望能和他合作愉快，好比当年我们请丹麦装置艺术家奥拉维尔·埃利亚松（Olafur Eliasson），媒体也是相当关注，纷纷争相采访他，不过他还是完成了极好的长期项目。所以说，除了媒体炒作的喧嚣之外，艺术带来的其他"碰撞"，我们非常欢迎。</p>
-<p>
-<b><i>德国之声：您觉得艾未未真的会在柏林担任3年之久客座教授？</i></b></p>
-<p>
-马丁·雷纳特：艾未未肯定不会在未来三年内每天在我们学校早上8点上班，下午5点下班。不过我坚信，他在柏林会扎根。他在这里有工作室，有朋友和家人，他儿子在柏林上学。这些都证明，他可能打算留在这里。当然我不能做出什么准确的预测。我觉得，柏林是适合艾未未这样的艺术家创作和生活的为数不多的地点之一。我这么说并不是处于"对家乡的热爱"，而是因为柏林的文化交流氛围是其他地方不具备的。</p>
-<p>
-<b><i>德国之声：您说的工作室，是学校提供给他的，还是他个人的？</i></b></p>
-<p>
-马丁·雷纳特：我们为每位教授提供校内工作室，也有学生可以创作的地方。有些教授就在学校工作室内工作，有些人在其他地方有自己的工作室。艾未未自己的工作室在柏林Pfefferberg区。我想他会用自己的工作室，因为他对设计改造这个工作室花了很大心思。他想在哪工作我都没意见，对我来说，关键是带好学生。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDKS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“艾未未会和学生们作具体项目”</a>
 </h2>
 <p>
 <p>
