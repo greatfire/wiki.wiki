@@ -51,7 +51,7 @@
 </h2>
 <p>台湾的一家技术公司投资了5000万美元，研制用石头造纸技术。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
 </h2>
