@@ -56,7 +56,7 @@
 有消息称，韩方的大功率喇叭可将声音送至12公里以远的地方。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
 </h2>
