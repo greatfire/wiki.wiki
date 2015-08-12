@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
+</h2>
+<p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
+</h2>
+<p>台湾股市与汇市周三收盘双双下跌，台币贬值至五年来低点，股市则下跌至十八个月低点，分析员说这是受到这波人民币重贬波及。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150812_press_review" target="bbc-mirror">英媒：人民币贬值加大了同美国对抗的风险</a>
 </h2>
 <p>英国各报今天都报道和分析了中国货币经历20年来幅度最大的贬值。《金融时报》头版报道说，中国货币贬值令市场感到意外，也加大了同美国产生对抗的风险。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_stone_paper" target="bbc-mirror">视频：台湾公司用石头造纸</a>
 </h2>
 <p>台湾的一家技术公司投资了5000万美元，研制用石头造纸技术。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150811_london_tube_strikes" target="bbc-mirror">伦敦地铁劳资纠纷继续　本月再罢工两天</a>
-</h2>
-<p>伦敦地铁员工将在8月25日和27日两天傍晚6：30开始两场为期24小时罢工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_australia_comfortwomen_statute" target="bbc-mirror">澳洲小城市议会投票否决树立慰安妇雕像</a>
-</h2>
-<p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
