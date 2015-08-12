@@ -27,7 +27,7 @@
 </h2>
 <p>国际特赦组织改变一贯政策——宣布支持性交易无罪化，立即招来左翼媒体和国际女权组织的强烈批判。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾执政的国民党现任立委张嘉郡，在已被征召提名参选明年立委情况下宣布弃选，是这波国民党＂跳船潮＂的又一人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
 </h2>
