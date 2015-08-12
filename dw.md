@@ -48,7 +48,7 @@
 根据“大赦国际”理事会的决议，卖淫是一种人权，因而“人有卖淫权”。该决议将“性工作”定义为当事人“自愿参与到商业性贸易中的活动”，是受商业性产业驱动的一种个人态度，关乎性别平等原则、性别无歧视原则，从性质上说，与任何其他工作没有区别。而当事人自愿出卖肉体，这是一种自由选择，它可能是出于一种“生存的需要”。因而，要区分“自愿卖淫”和“以性奴役为目的的人口贩卖”，将性产业合法化，从而加以规范化管理。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEHP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">知情人士：中国央行将继续推动人民币贬值</a>
 </h2>
@@ -102,7 +102,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDrG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里私人电邮服务器 将交美国司法部</a>
 </h2>
@@ -126,7 +126,7 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势趋紧  韩美增加军演</a>
 </h2>
@@ -167,7 +167,7 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 有消息称，韩方的大功率喇叭可将声音送至12公里以远的地方。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
 </h2>
