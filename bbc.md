@@ -21,7 +21,7 @@
 </h2>
 <p>12日晚11时30分左右，天津滨海新区开发区发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_drone" target="bbc-mirror">台湾军方“可装载武器”大型无人机露面</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>BBC拍摄反映中国教师在英国教学，表现中英教学差异的纪录片《中国学校》再次掀起了中英教育话题讨论，但课堂教学仅仅是中英教育差异的一个方面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_uber_hongkong_raid" target="bbc-mirror">Uber香港办公室被突袭 或涉不合法经营</a>
 </h2>
