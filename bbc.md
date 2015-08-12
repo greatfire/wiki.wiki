@@ -27,7 +27,7 @@
 </h2>
 <p>香港警方人员伪装成乘客使用优步（Uber）专车服务继而将司机拘捕，并带走该网上专车服务公司的电脑等设备；香港投资推广署指“并非所有用手机订车服务都符合香港法律”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
 </h2>
