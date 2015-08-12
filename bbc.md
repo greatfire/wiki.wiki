@@ -21,7 +21,7 @@
 </h2>
 <p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
