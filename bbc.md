@@ -45,7 +45,7 @@
 </h2>
 <p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_hammond_speech" target="bbc-mirror">英外相哈蒙德北大演讲呼吁南海航行自由</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>用机器人造机器人，而且越造越好。这听上去像是科幻电影里的情节，但这正是剑桥和苏黎世研究人员所做的一个项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_voice370_statement" target="bbc-mirror">MH370亲人组织拒绝发现飞机残骸结论</a>
 </h2>
