@@ -75,7 +75,7 @@
 </h2>
 <p>台湾股市与汇市周三收盘双双下跌，台币贬值至五年来低点，股市则下跌至十八个月低点，分析员说这是受到这波人民币重贬波及。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150812_press_review" target="bbc-mirror">英媒：人民币贬值加大了同美国对抗的风险</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_rmb_exchange_rate" target="bbc-mirror">观察：汇改能否“重振”中国经济</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>国际社会制裁逐步解除，伊朗的旅游业迎来发展契机。艾米·古特曼走马观花，触摸伊朗，探寻神秘面纱下的波斯古国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
 </h2>
