@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150812/cc12first-draft-jeb-bush-says-hillary-clinton-stood-by-as-iraq-des/" target="nyt-mirror">杰布·布什拿伊拉克问题攻击希拉里（英文）</a>
+</h2>
+<p>共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至于伊斯兰国乘势崛起。（中文网欢迎读者试译本文。）摘要：共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至伊斯兰国乘势崛起。但在预先发布的讲话摘要中，布什只字未提他哥哥的伊拉克政策。LOS ANGELES — Jeb Bush is planning to issue a full-throttle attack Tuesday night on the Obama administration’s ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/cc12db-insider/" target="nyt-mirror">华尔街交易师与黑客勾结（英文）</a>
 </h2>
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/c12yuan/" target="nyt-mirror">人民币贬值或因经济大幅放缓引担忧</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150810/c10nagasaki/" target="nyt-mirror">对日本投下的原子弹，是正义还是罪恶？</a>
 </h2>
 <p>周日是长崎原子弹爆炸70周年。时报读者纷纷从个人、历史和道德的角度争论美国对日使用原子弹的功罪。杜鲁门的决定是对还是错？当时还有其他选择吗？美国非得使用原子弹不可吗？70年前，美国在广岛和长崎投下原子弹，加速了太平洋地区战争的结束，也推出了核武器时代。70年后，《纽约时报》询问读者，他们如何看待哈里·S·杜鲁门(Harry S. Truman)总统的决定。当年，杜鲁门对投放原子弹决定的辩白是，那是避免对日本本土发动全面进攻的唯一途径。可以说，发动全面进攻将会给美国和日本带来更多生命损失，比在广岛和长崎的原子弹爆炸中死亡的约20万人还要多。长崎原子弹爆炸的周年纪念将于周日在该市的和平公园举行，首...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150810/cc10jets/" target="nyt-mirror">美军战机飞抵土耳其，参与打击ISIS（英文）</a>
-</h2>
-<p>美军称，六架F-16已于周日抵达土耳其南部空军基地，将参与打击伊斯兰国。上月，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火。（中文网欢迎读者试译本文。）摘要：据美军称，六架美国F-16战机已于周日抵达土耳其南部的空军基地，将参与美国率领的同盟对抗伊斯兰国的作战。上月叙利亚发生自杀式袭击，32人死亡，土耳其军队与叙利亚一侧的ISIS部队发生首次正面交火，随后土耳其同意美军使用其空军基地。ANKARA, Turkey — Six U.S. F-16 fighter jets arrived at an air base in southern Turkey on Sunday to joi...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
