@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%8B%85%E5%BF%83%E9%BB%91%E5%AE%A2%E8%A2%AD%E5%87%BB%E5%AF%BC%E8%87%B4%E7%89%B9%E5%B7%A5%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-18607729" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国担心黑客袭击导致特工身份曝光</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着进一步信息浮出水面，有美国情报机构官员担心中国已经掌握了大量美国特工的个人资料。部分官员表示，这意味着许多间谍身份即将曝光。对于美国情报机构来说，是巨大打击。 (25.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%BA%BA%E4%BA%8B%E5%B1%80%E6%9B%B4%E5%A4%9A%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E8%A2%AB%E7%9B%97-%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%89%80%E4%B8%BA/a-18574864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美人事局更多敏感信息被盗 中国黑客所为？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国联邦人事管理局遭黑客袭击的情况比此前公布的更为严重，超过2100万人的敏感信息被盗。人事局负责人阿奎莱拉是否会因此丢了乌纱帽？谁又是袭击背后的始作俑者？ (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E4%B8%8E%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E8%90%BD%E5%B9%95-%E5%88%86%E6%AD%A7%E4%BE%9D%E6%97%A7%E5%AD%98%E5%9C%A8/a-18539851" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略与经济对话落幕 分歧依旧存在</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第七轮中美战略与经济对话在华盛顿落下帷幕。尽管双方在很多重大战略问题上存在分歧，但两国仍表示通过年度双边对话的形式弥合经济政策方面的一些差异。 (25.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%80%A7%E8%B0%8E%E8%A8%80%E4%B8%8E%E6%9C%BA%E5%AF%86%E8%B5%84%E6%96%99/a-18518368" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">性、谎言与机密资料</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>白宫人事管理办公室数据库遭黑客袭击的消息一经曝光，很多官员感到如坐针毡。因为这里面包含着大量涉及官员隐私的资料，包括情色丑闻、吸毒纪录等。美方怀疑中国与这一黑客袭击有关。 (15.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网) 克里周二晚间接受了美国哥伦比亚广播电视台晚间新闻的采访。主播问他，中俄两国是否在偷看其电邮通信。克里回答说："这并非不可能。我们知道在过去一段时间里，他们侵犯了不少美国利益。"他还强调，"我写邮件时当然是有这个意识的。"</p>
+<p>
+克里在节目中还指出，目前，网络安全问题已经成为了美中两国对话时的重要议题。今年9月习近平访问美国时，这一问题也将在奥巴马的议事日程上。克里说："很不幸的是，世界上有很多国家--包括中俄在内--都在通过网络手段侵犯美国利益、攻击美国政府。 "克里透露，美中两国已经同意成立一个工作组，以便深入探讨这一令人担忧的问题。</p>
+<p>
+在今年6月被揭露的美国政府人事档案遭黑客窃取的事件中，中国是主要嫌疑对象。在美中两国今年6月底举行的战略经济对话中，黑客以及网络安全问题也被双方重点讨论。</p>
+<p>
+而中国方面则多次表示，对中国的黑客袭击指责是毫无根据的，并强调中国反对一切形式的黑客行为。</p>
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDj3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行再度下调人民币汇率</a>
 </h2>
 <p>
@@ -843,41 +899,6 @@ rechts
 <p><br><br>
 去年8月9日，18岁的黑人少年迈克·布朗（Michael Brown）因为白人警察威尔逊（Darren Wilson）开枪而死亡–开枪时布朗没有携带武器。此事件在生活着大量非洲裔移民的弗格森地区引发了暴力骚乱和种族紧张关系。<br><br>
 上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国现任总检察长阿尔特法特（Gerhard Altvater ）停止了对博客"网络政治"的两名记者
-<a href="http://dw.com/zh/%E4%B8%80%E6%A1%A9%E5%A4%8D%E6%9D%82%E7%9A%84%E5%8F%9B%E5%9B%BD%E6%A1%88/a-18623896">涉嫌叛国罪</a>的调查。联邦总检察院发表的一份通知说，总检察长和联邦司法部均认为，该博客网站所公布的内容不构成刑法意义上的国家机密。</p>
-<p>
-<b>继续对违反职业秘密立案调查</b></p>
-<p>
-但是对于这两名记者的"线人"涉嫌违反
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%AE%B0%E8%80%85%E5%B0%B1%E6%98%AF%E8%81%8C%E4%B8%9A%E7%9F%A5%E5%AF%86%E4%BA%BA/a-18632160">职业秘密</a>的调查将不受影响地继续进行，目前"线人"的真实身份依然是个谜。该案将提交主管检察机构负责审理。博客"网络政治"的主编贝克达尔（Markus Beckedahl）与其工作人员迈斯特（André Meister）以及线人之所以受到检察院的立案调查，是因为该博客网站公布了联邦宪法保护局的内部文件，并被联邦宪法保护局局长马森（ Hans-Georg Maaßen）起诉。事件引发舆论大哗后，前联邦总检察长朗格（Harald Range ）丢掉官衔。</p>
-<p>
-<b>"网络政治"麻烦未了</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18638788/18628657" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18628657_404,00.jpg" alt="Internetaktivisten des Blogs Netzpolitik.org" title="对博客“网络政治”主编贝克达尔等人的“叛国罪”调查告停。"></a>
-<p>对博客“网络政治”主编贝克达尔等人的“叛国罪”调查告停。</p>
-</div>
-<p>贝克达尔要求进一步澄清事实。他说："我们要求实现透明度，对我们是否在调查期间成为监控措施的受害者给予明确的答复。"他强调，在这方面还存在很多不明之处。"我们还想知道的是，谁是联邦政府中的幕后指挥。"</p>
-<p>
-联邦司法部一位发言人驳斥了贝克达尔对调查期间"网络政治"博客有可能受到监控的猜测。这位发言人表示，如果两位博客创办人有这方面的疑虑，可以察看档案资料。</p>
-<p>
-<b>联邦政府拒绝表态</b></p>
-<p>
-此外，联邦司法部发言人拒绝就该事件做出进一步表态。他强调，司法部不会对联邦检察长对该案以及其他案例的决定发表评论。联邦政府发言人塞伯特（Steffen Seibert）也拒绝对联邦检察长的决定发表任何意见。</p>
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>
