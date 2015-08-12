@@ -63,7 +63,7 @@
 </h2>
 <p>英国外交大臣哈蒙德星期三（8月12日）在中国北京大学发表讲演，形容英国对于南中国海局势的稳定“利益攸关”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾股市与汇市周三收盘双双下跌，台币贬值至五年来低点，股市则下跌至十八个月低点，分析员说这是受到这波人民币重贬波及。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150812_press_review" target="bbc-mirror">英媒：人民币贬值加大了同美国对抗的风险</a>
 </h2>
