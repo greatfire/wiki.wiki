@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM [心][心]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3875037138328171" target="freeweibo-mirror">SPAM 发表了一篇转载博文《[转载]是谁翻了“大国政”的烧…</a>
 </h2>
