@@ -21,11 +21,17 @@
 </h2>
 <p>英国外相哈蒙德抵达中国访问两天，期间将与中国国务委员杨洁篪讨论安全、卫生与气候变化。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_hillary-clinton_email_server_fbi" target="bbc-mirror">希拉里同意把电邮伺服器交给联邦调查局</a>
 </h2>
 <p>美国前国务卿希拉里·克林顿（Hillary Clinton）同意将她担任国务卿期间使用的私人电子邮件伺服器交给联邦调查局（FBI）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_john_kerry_on_email_hacking" target="bbc-mirror">克里：中国和俄罗斯“很可能”在看我的电邮</a>
+</h2>
+<p>美国国务卿约翰·克里在一次国内电视访问中表示，中国和俄罗斯盗取他的电子邮件“并非不可能”，并称奥巴马将在下月接待习近平访美期间谈及黑客攻击问题。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">实地报道：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_hk_huangqiusheng" target="bbc-mirror">香港艺人黄秋生否认与中国官方禁歌有关</a>
-</h2>
-<p>香港艺人黄秋生表示，中国文化部周一（8月10日）公布的其中一首禁歌，他既非作者也非歌手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
