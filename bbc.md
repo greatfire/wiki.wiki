@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_uber_hongkong_raid" target="bbc-mirror">Uber香港办公室被突袭 或涉不合法经营</a>
+</h2>
+<p>香港警方人员伪装成乘客使用优步（Uber）专车服务继而将司机拘捕，并带走该网上专车服务公司的电脑等设备；香港投资推广署指“并非所有用手机订车服务都符合香港法律”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
 </h2>
 <p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官捐献黑市</a>
-</h2>
-<p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
