@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势趋紧  韩美增加军演</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据韩国国防部今天（8月12日）所作的一项通报，韩美军队下周将举行4次联合军演，其中包括坦克、反坦克炮、攻击直升机和战斗轰炸机。演习地点将在距韩朝边界线约30公里的韩方一侧。</p>
+<p>
+首次演习定于下周三晚些时候启动，最后一次将在月底举行。</p>
+<p>
+韩国国防部一名发言人表示，演习将显示对包括使用地雷在内的任何挑衅和侵略性行为作出回应的能力。</p>
+<p>
+韩国总统朴槿惠日前在青瓦台总统府的一次正式表态中强调，韩国将“严厉惩罚”朝鲜方面的任何挑衅。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18642585/18638182" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18638182_404,00.jpg" alt="Südkorea Explosion in der entmilitarisierten Zone (DMZ)" title="在非军事区巡逻的韩国士兵（205.8.9）"></a>
+<p>在非军事区巡逻的韩国士兵（205.8.9）</p>
+</div>
+<p>这4次演习不属于下周一启动的为期两周的韩美年度大规模军演“乙支自由卫士”。</p>
+<p>
+拥有核武器的朝鲜一再谴责韩美年度军演，认为此举是为侵略作准备，加剧半岛军事紧张局势。</p>
+<p>
+在上周发生了两名在边境线韩方一侧巡逻的士兵被地雷炸伤事件后，韩国宣布，将让朝鲜为这一战争行为付出“惨重代价”。</p>
+<p>
+韩国军方称，调查显示，是朝鲜士兵越过边界线并沿着一条双方熟知的巡逻线埋设了地雷。</p>
+<p>
+平壤当局尚未对韩方的指控作出反应。</p>
+<p>
+作为对地雷事件的反应，韩国加强了对边境线的安全措施，并在中断了十多年后，在边境线上重新展开对朝鲜的大功率喇叭宣传战。</p>
+<p>
+韩国曾长期使用大功率喇叭向朝鲜境内传送表达韩国立场的信息。2004年，在南北双方关系解冻期间，根据一项双边协议，韩方暂停了这一做法。</p>
+<p>
+据韩国联合通讯社报道，韩国国防部长官韩民求（Han Min-Koo）今天在议会新闻会上表示，在11个适合设置的地点中，高音喇叭已在4个地方投入工作。他说，“我们将把喇叭的功率调到最大限度”。</p>
+<p>
+有消息称，韩方的大功率喇叭可将声音送至12公里以远的地方。</p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
 </h2>
 <p>
@@ -71,7 +112,7 @@
 而中国方面则多次表示，对中国的黑客袭击指责是毫无根据的，并强调中国反对一切形式的黑客行为。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDj3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行再度下调人民币汇率</a>
 </h2>
@@ -865,43 +906,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCWi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">悼念演变为暴力 弗格森小镇进入紧急状态</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周一（8月10日）下午，弗格森小镇进入紧急状态。据路透社援引圣路易斯市行政长官斯滕格尔（Steve Stenger）在一份声明中说：“一个在过去数年不知疲倦地致力于重建和加强凝聚力的社区，不能容忍近来的暴力行径。”<br><br><strong>一周年悼念活动</strong><br><br>
-在18岁的布朗被警察开枪打死一年后，民众聚集在了美国弗格森小镇的事发地点，悼念这名黑人少年。随后，默哀民众举行游行，集体前往当地一间教堂，作为悼念布朗的一项活动。<br><br>
-此外，参与游行的民众还向天空放飞两只白鸽。许多人穿着印有布朗头像的白色T恤，也有人手持印有“停止杀害黑人儿童”口号的标语牌。据组织者透露，纪念活动不只针对布朗，还针对布朗事件后仍有其他黑人被警察暴力致死的类似案件。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18637740/18637707" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18637707_404,00.jpg" alt="USA Ferguson Schüsse nach Gedenken an Michael Brown " title="悼念活动后，弗格森发生示威者与警方冲突事件"></a>
-<p>悼念活动后，弗格森发生示威者与警方冲突事件</p>
-</div>
-<p><br><br><strong>活动后的暴力事件</strong></p>
-<p>
-悼念活动后，弗格森发生示威者与警方冲突事件，有抗议者抢劫商店。警方在社交网站Twitter上称，现场曾发生开枪事件，两人在枪击中受伤。此前，还有抗议团体封锁街道，打砸商店橱窗。<br><br>
-在枪击事件后，检方在周一起诉一名18岁的黑人少年骚扰警方。<br><br>
-实际上，早在周六弗格森就发生抗议警察对黑人使用暴力的示威活动，数百人参加。布朗的父亲和亲属也加入到抗议的队伍中。示威者高呼口号：“手举起来，不要开枪”。抗议的队伍游行至布朗生前就读的高中门口。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18637740/18637647" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18637647_401,00.jpg" alt="Gedenken an Michael Brown in Ferguson" title="悼念活动现场"></a>
-<p>悼念活动现场</p>
-</div>
-<p><br><br>
-去年8月9日，18岁的黑人少年迈克·布朗（Michael Brown）因为白人警察威尔逊（Darren Wilson）开枪而死亡–开枪时布朗没有携带武器。此事件在生活着大量非洲裔移民的弗格森地区引发了暴力骚乱和种族紧张关系。<br><br>
-上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
