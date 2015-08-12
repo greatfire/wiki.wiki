@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge138.com/"
+                <!-- <td><a href="http://search.52393.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://luoli.science/">https://luoli.science/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+<li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
