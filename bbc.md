@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸13死逾200伤</a>
+</h2>
+<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。事故已致13人死亡，11人危重，248人入院观察治疗。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_drone" target="bbc-mirror">台湾军方“可装载武器”大型无人机露面</a>
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
 </h2>
 <p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_uk_hammond" target="bbc-mirror">英国外相哈蒙德访问中国参与战略对话</a>
-</h2>
-<p>英国外相哈蒙德抵达中国访问两天，期间将与中国国务委员杨洁篪讨论安全、卫生与气候变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
