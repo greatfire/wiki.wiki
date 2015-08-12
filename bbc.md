@@ -45,7 +45,7 @@
 </h2>
 <p>国际田联宣布将对28名田径运动员采取禁赛纪律处分。这些运动员绝大部分已经退休，只有个别仍然活跃在田径场上。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_stone_paper" target="bbc-mirror">视频：台湾公司用石头造纸</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_tw_kmd_chaos" target="bbc-mirror">特稿：国民党的＂跳船潮＂</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国器官短缺的现象也使黑市的器官买卖非常猖獗。BBC记者马腾采访了一名出售自己肾脏的男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_greece_deal" target="bbc-mirror">希腊和债权人“原则上”达成新救助协议</a>
 </h2>
