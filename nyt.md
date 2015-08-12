@@ -44,7 +44,7 @@
 </h2>
 <p>澳大利亚总理周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。气候和气象专家批评减排力度不够。（中文网欢迎读者试译本文。）摘要：澳大利亚总理托尼·阿博特周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。该计划发布后，招致气候和气象专家的批评，他们称减排力度不够，大堡礁可能受到气候变化的破坏。SYDNEY, Australia — Prime Minister Tony Abbott on Tuesday announced a greenhouse gas reduction goal for Australia that h...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-rebuff/" target="nyt-mirror">中国官媒造舆论，敦促“老同志”交权</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12shark/" target="nyt-mirror">昔日冲浪天堂留尼旺岛陷入鲨鱼危机</a>
+</h2>
+<p>冲浪天堂留尼旺岛一直被鲨鱼问题所困扰。自2011年起，已有18人受到攻击。7人遇难。政府因此禁止了所有冲浪和游泳活动。有人称鲨鱼频频出没说明海洋生态已失衡。留尼旺岛圣勒——“看着完美的海浪却不能冲浪，”尼古拉斯·丹特克(Nicolas Dantec)边摇头边说。“这太难了。”丹特克实现了自己儿时的梦想，搬到了留尼旺岛。这个位于印度洋的法国岛屿，过去一直以冲浪天堂闻名于世。他购买了一栋位于半山腰可以俯瞰西岸圣勒海滩的房屋。“小时候我有一张这个地方的海报，”39岁、来自法国大陆的丹特克一边看着波浪翻涌、形成浪峰然后在远处消失一边说。“我梦想能够来到这里，在这里冲浪。”他来这里已经将近四年了。如今，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12japan/" target="nyt-mirror">日本重启核反应堆，结束零核期</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150811/cc11yuan/" target="nyt-mirror">中国央行引导人民币大幅贬值</a>
 </h2>
 <p>中国人民银行周二一次性使人民币贬值1.9%，似乎说明中国领导人面对经济持续放缓感到担忧，欲借此提振出口。人行说此举为了“完善”人民币对美元汇率。中国人民银行周二下调人民币兑美元汇率中间价，使人民币与周一相比出现接近2%的贬值。如此大幅度的单次贬值，令人吃惊，或将导致中国与其贸易伙伴的关系紧张。引导人民币贬值的行为似乎也透露出中国领导人对经济持续放缓的担忧，希望通过货币贬值提振出口。中国制造业继续维持相对于东南亚各国的贸易优势已经变得十分困难。数据显示，7月份中国出口意外下滑，与去年相比下降8%。周二，人行把人民币汇率固定在6.2298比1，相对周一的比价下降了1.9%。人行在官方声明中说此举是...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150811/cc11india/" target="nyt-mirror">印度发生踩踏事故，10人死亡（英文）</a>
-</h2>
-<p>印度官方称，周一早上印度东部一庙宇外发生踩踏事故，致10人死亡。事故发生时，在场有数万民众庆祝宗教节日。（中文网欢迎读者试译本文。）摘要：据印度官方人员称，印度东部恰尔肯德邦一座庙宇外周一发生踩踏事故，致10人死亡。事故发生时，在场有数万名民众正在庆祝一个祭祀湿婆神的节日。另有约20名朝圣者受伤。NEW DELHI — A stampede outside a temple early on Monday morning during a Hindu religious festival in eastern India left 10 pilgrims dead, government of...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -51,7 +51,7 @@
 </h2>
 <p>“货币战争”硝烟再启？中国开启QE？汇改是为了挽救实体经济还是水到渠成？在习近平即将于9月访美的关键节点之前推出这一金融政策，中国在秀肌肉还是向西方示好？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际社会制裁逐步解除，伊朗的旅游业迎来发展契机。艾米·古特曼走马观花，触摸伊朗，探寻神秘面纱下的波斯古国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
 </h2>
