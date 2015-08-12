@@ -93,7 +93,7 @@
 </h2>
 <p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
 </h2>
