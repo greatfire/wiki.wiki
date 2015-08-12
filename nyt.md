@@ -44,7 +44,7 @@
 </h2>
 <p>澳大利亚总理周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。气候和气象专家批评减排力度不够。（中文网欢迎读者试译本文。）摘要：澳大利亚总理托尼·阿博特周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。该计划发布后，招致气候和气象专家的批评，他们称减排力度不够，大堡礁可能受到气候变化的破坏。SYDNEY, Australia — Prime Minister Tony Abbott on Tuesday announced a greenhouse gas reduction goal for Australia that h...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-rebuff/" target="nyt-mirror">中国官媒造舆论，敦促“老同志”交权</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12shark/" target="nyt-mirror">昔日冲浪天堂留尼旺岛陷入鲨鱼危机</a>
 </h2>
