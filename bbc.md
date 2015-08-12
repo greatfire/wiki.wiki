@@ -51,7 +51,7 @@
 </h2>
 <p>BBC拍摄反映中国教师在英国教学，表现中英教学差异的纪录片《中国学校》再次掀起了中英教育话题讨论，但课堂教学仅仅是中英教育差异的一个方面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_uber_hongkong_raid" target="bbc-mirror">Uber香港办公室被突袭 或涉不合法经营</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_uk_hammond" target="bbc-mirror">英国外相哈蒙德访问中国参与战略对话</a>
 </h2>
