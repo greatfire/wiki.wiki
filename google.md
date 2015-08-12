@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.xiexingwen.com/"
+                <!-- <td><a href="http://www.googlestable.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
     </ul>
