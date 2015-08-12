@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GDj3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行再度下调人民币汇率</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国央行周三公布的美元对人民币中间价为一美元兑6.3306人民币。较昨日的中间价6.2298再贬1000余点，贬值幅度1.6%。这是中国央行连续第二天让人民币贬值。周二在央行调整汇率中间价后，人民币贬值1.82%。人民币中间价再次调低后，离岸人民币兑美元迅速下挫1.75%，创下3年来的新低。</p>
+<p>
+周三，中国央行在一份声明中称，"目前人民币继续贬值没有根据"。前一天央行也表示，此次举措是"一次性"贬值。人民币的下跌已引起市场部分投资者的不安。中国股市周三先是下挫，之后回稳到接近前一天的水平。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18642349/17425642" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17425642_404,00.jpg" alt="Symbolbild Export China" title="7月份中国出口低于预期"></a>
+<p>7月份中国出口低于预期</p>
+</div> 
+<p>
+分析家认为，人民币贬值有助于中国提高出口。今年7月，中国出口同比减少8.3%，远低于市场的预期。另一重分析是，中国此举也是为了加速人民币成为国际货币基金组织的"全球储备货币"。</p>
+<p>
+国际货币基金组织对中国央行新的汇率中间价政策做出积极反应。该组织周三指出，今后市场将在人民币汇率的形成中发挥更大的作用，这是迈向更大灵活性的一个"值得欢迎的步骤"。国际货币基金组织预计，中国将在两到三年内实现自由浮动的汇率机制。</p>
+
+</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GDiv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈蒙德抵华作双边战略磋商</a>
 </h2>
 <p>
@@ -42,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDeK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“海外对冲基金在中国股市秘密投机”</a>
 </h2>
@@ -857,73 +881,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GCzz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中就南海航行自由针锋相对</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国周一（8月10日）对美国批评其限制南中国海的航行和飞行自由作出回应。上周美国国务卿克里曾批评中国限制地区内的通航自由。中国外交部在发给路透社的一份声明中写道，飞行和航行自由并不意味着允许外国军舰和军机侵犯其它国家的主权和安全。中国外交部还称，南海是贸易和天然资源的重要通道，中方也非常重视通航自由。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%96%E9%95%BF%E5%8F%8D%E9%A9%B3%E8%8F%B2%E6%97%A5%E6%8C%87%E8%B4%A3%E4%B8%AD%E5%9B%BD%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-18633530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国外长反驳菲日指责中国南海政策</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在周四举行的东盟地区论坛上，中国外长王毅反驳了日本和菲律宾对中国南海政策的质疑。他还强调，中国将继续维护南海的航行自由。 (07.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%85%B3%E5%88%87%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%81%9C%E6%AD%A2%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%9C%B0/a-18632263" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟关切南海问题 中国称已停止填海造地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东盟外长会议于周四落幕。东盟各国在联合声明中对南海上填海造地活动表达“严重关切”。中国外长王毅周三则表示，北京已停止填海造地工程。 (06.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E5%B7%A5%E7%A8%8B%E8%BF%9B%E5%85%A5%E5%90%8E%E6%9C%9F%E9%98%B6%E6%AE%B5/a-18623924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">永暑礁飞机跑道工程进入“后期阶段”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国机构公布卫星图片指出，中国或准备在南海争议海域建第二条飞机跑道。鉴于中国在南海作风日益强势，美国可能在东盟会议上将南海议题提出讨论。但中国副外长周一表示，东盟不是讨论此议题的合适场所。 (03.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%90%81%E6%AC%A7%E7%9B%9F%E5%9C%A8%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%B8%8A%E5%8A%9B%E6%8C%BA%E5%8D%8E%E7%9B%9B%E9%A1%BF/a-18617949" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美吁欧盟在南海问题上力挺华盛顿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国周三罕见敦促其亲密盟友欧盟，在南中国海纠纷中更坚决地支持华盛顿立场，反对中国填海造地并作为军事化用途。中国国防部则批评美国对东南海地区军事化是“唯恐天下不乱”。 (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>克里上周在东盟峰会的一次会晤上表示，中国在南海填海造地并建设"军用目的"的设施，可能提升区域内的紧张局势。他批评中国近月来对该地区作出限制，强调美方是不会接受任何对航行和飞行自由的限制。</p>
-<p>
-数名菲律宾军官表示，中国不断警告菲律宾军机不得靠近斯普拉特利群岛（中国称南沙群岛）海域内的人造岛。</p>
-<p>
-另据CNN报道，中国海军曾向五月飞跃该空域的美国P-8A"海神"反潜巡逻机发出八次驱逐警告。</p>
-<p>
-今年六月中旬，中国外交部发言人陆慷表示，"中国在南沙群岛部分驻守岛礁上的建设将于近期完成陆域吹填工程。……陆域吹填完成后，下阶段我们将开展满足相关功能的设施建设。"</p>
-<p>
-他还指出："中国南沙岛礁建设除满足必要的军事防卫201需求外，更多的是为各类民事需求服务，以更好地履行中国在海上搜救、防灾减灾、海洋科研、气象观察、生态环境保护、航行安全、渔业生产服务等方面承担的国际责任和义务。"</p>
-<p>
-菲律宾国会议员阿塞迪略（Francisco Acedillo）周一称，据他取得的消息，中国海岸巡逻船一个月前在第二托马斯礁（中方称仁爱礁）一艘生锈的菲律宾运输船附近下锚。</p>
-<p>
-阿塞迪略指出："我认为中国没有离开该海域的打算，他们正在等待我方船舰沉没，或防止我们向其增援。"</p>
-<p>
-阿塞迪略表示，中国船舰出现在第二托马斯礁是对菲律宾的严重威胁。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
