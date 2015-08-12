@@ -32,7 +32,7 @@
 </h2>
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/c12yuan/" target="nyt-mirror">人民币贬值或因经济大幅放缓引担忧</a>
 </h2>
