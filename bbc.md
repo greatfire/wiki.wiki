@@ -21,7 +21,7 @@
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
 </h2>
