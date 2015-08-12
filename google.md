@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.52guge.com/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
     <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
     <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
     </ul>
