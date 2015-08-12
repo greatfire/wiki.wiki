@@ -54,7 +54,7 @@
 </h2>
 <p>RT//@爱新觉罗载勋: “向人民开枪，对人民有血债” ————这话我甚至不敢连续说三遍，我心虚、腿软............</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3875084122720242" target="freeweibo-mirror">【快报】8月12日下午，中央网信办主任、国家互联网信息办公室…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>SPAM 发表了一篇转载博文《[转载]是谁翻了“大国政”的烧饼，是国家人社部！》http://t.cn/RLu1rVu<br><img src="http://ww1.sinaimg.cn/large/5408ee85jw1euzuz98otug206d09swgp.gif"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3875006418860398" target="freeweibo-mirror">SPAM 真正的缘，不只是给对方留下美好的第一印象，而是对方…</a>
 </h2>
