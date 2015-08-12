@@ -33,7 +33,7 @@
 </h2>
 <p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>香港警方人员伪装成乘客使用优步（Uber）专车服务继而将司机拘捕，并带走该网上专车服务公司的电脑等设备；香港投资推广署指“并非所有用手机订车服务都符合香港法律”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
 </h2>
