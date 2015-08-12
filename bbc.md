@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_drone" target="bbc-mirror">台湾军方“可装载武器”大型无人机露面</a>
+</h2>
+<p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
 <p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_hillary-clinton_email_server_fbi" target="bbc-mirror">希拉里同意把电邮伺服器交给联邦调查局</a>
 </h2>
 <p>美国前国务卿希拉里·克林顿（Hillary Clinton）同意将她担任国务卿期间使用的私人电子邮件伺服器交给联邦调查局（FBI）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_john_kerry_on_email_hacking" target="bbc-mirror">克里：中国和俄罗斯“很可能”在看我的电邮</a>
-</h2>
-<p>美国国务卿约翰·克里在一次国内电视访问中表示，中国和俄罗斯盗取他的电子邮件“并非不可能”，并称奥巴马将在下月接待习近平访美期间谈及黑客攻击问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
