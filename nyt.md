@@ -56,7 +56,7 @@
 </h2>
 <p>共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至于伊斯兰国乘势崛起。（中文网欢迎读者试译本文。）摘要：共和党总统竞选人杰布·布什指责奥巴马政府处理伊拉克问题不力，矛头直指希拉里·克林顿，说她作为国务卿，坐视伊拉克局势恶化，以至伊斯兰国乘势崛起。但在预先发布的讲话摘要中，布什只字未提他哥哥的伊拉克政策。LOS ANGELES — Jeb Bush is planning to issue a full-throttle attack Tuesday night on the Obama administration’s ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150812/cc12db-insider/" target="nyt-mirror">华尔街交易师与黑客勾结（英文）</a>
 </h2>

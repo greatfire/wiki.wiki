@@ -56,7 +56,7 @@
 有消息称，韩方的大功率喇叭可将声音送至12公里以远的地方。</p>
 </p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
 </h2>
@@ -112,7 +112,7 @@
 而中国方面则多次表示，对中国的黑客袭击指责是毫无根据的，并强调中国反对一切形式的黑客行为。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDj3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行再度下调人民币汇率</a>
 </h2>
