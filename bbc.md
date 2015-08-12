@@ -63,7 +63,7 @@
 </h2>
 <p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
 </h2>
