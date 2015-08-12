@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_rmb_exchange_rate" target="bbc-mirror">观察：汇改能否“重振”中国经济</a>
+</h2>
+<p>“货币战争”硝烟再启？中国开启QE？汇改是为了挽救实体经济还是水到渠成？在习近平即将于9月访美的关键节点之前推出这一金融政策，中国在秀肌肉还是向西方示好？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_australia_comfortwomen_statute" target="bbc-mirror">澳洲小城市议会投票否决树立慰安妇雕像</a>
 </h2>
 <p>澳洲最大城市--悉尼附近的小城--思特莱斯市议会否决了华裔和韩裔居民提出在当地设立慰安妇纪念雕像。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_mh17_missile_fragments" target="bbc-mirror">MH17：空难现场“发现俄制导弹碎片”</a>
-</h2>
-<p>目前在荷兰的这一联合调查组说，碎片可能来自俄制9K37地对空导弹系统，可能将帮助确定本次空难的肇事者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
