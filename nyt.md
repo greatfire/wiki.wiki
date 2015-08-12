@@ -44,7 +44,7 @@
 </h2>
 <p>澳大利亚总理周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。气候和气象专家批评减排力度不够。（中文网欢迎读者试译本文。）摘要：澳大利亚总理托尼·阿博特周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。该计划发布后，招致气候和气象专家的批评，他们称减排力度不够，大堡礁可能受到气候变化的破坏。SYDNEY, Australia — Prime Minister Tony Abbott on Tuesday announced a greenhouse gas reduction goal for Australia that h...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-rebuff/" target="nyt-mirror">中国官媒造舆论，敦促“老同志”交权</a>
 </h2>
