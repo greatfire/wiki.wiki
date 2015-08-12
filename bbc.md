@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
+</h2>
+<p>用机器人造机器人，而且越造越好。这听上去像是科幻电影里的情节，但这正是剑桥和苏黎世研究人员所做的一个项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_voice370_statement" target="bbc-mirror">MH370亲人组织拒绝发现飞机残骸结论</a>
 </h2>
 <p>失踪的马航MH370机上人员亲人组成的一个组织发表声明，拒绝接受马来西亚政府对法属留尼汪岛发现的疑似飞机残片做出的结论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
 </h2>
 <p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_iaaf_doping_sanction" target="bbc-mirror">国际田联重新药检 28名田径选手被禁赛</a>
-</h2>
-<p>国际田联宣布将对28名田径运动员采取禁赛纪律处分。这些运动员绝大部分已经退休，只有个别仍然活跃在田径场上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
