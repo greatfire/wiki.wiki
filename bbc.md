@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
+</h2>
+<p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_uk_hammond" target="bbc-mirror">英国外相哈蒙德访问中国参与战略对话</a>
 </h2>
 <p>英国外相哈蒙德抵达中国访问两天，期间将与中国国务委员杨洁篪讨论安全、卫生与气候变化。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国国务卿约翰·克里在一次国内电视访问中表示，中国和俄罗斯盗取他的电子邮件“并非不可能”，并称奥巴马将在下月接待习近平访美期间谈及黑客攻击问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">特写：揭开中国器官买卖黑市</a>
-</h2>
-<p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_china_black_market_organ" target="bbc-mirror">实地报道：揭开中国器官买卖黑市</a>
 </h2>
 <p>中国30万人需要器官移植，这个巨大需求引发了兴旺的器官黑市。</p>
 <p>
