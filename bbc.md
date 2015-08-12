@@ -51,7 +51,7 @@
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
 </h2>
