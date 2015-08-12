@@ -17,6 +17,22 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国新闻网报道，本周三（8月12日）天津滨海新区一处集装箱码头发生剧烈爆炸，爆炸火光冲天。根据央视新闻，发生爆炸的是集装箱内的易燃物品。</p>
+<p>
+人民日报报道称，河北河间、肃宁、晋州等地均有震感。目前伤亡情况不明。</p>
+<p>
+腾讯新闻发布的一段视频可以看到爆炸现场腾起蘑菇云。另外一段标题为"天津滨海新区街头一片狼藉 伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
+<p>
+有网友称，天津泰达医院已人满为患。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GEjv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值  奢侈品牌"中枪"</a>
 </h2>
 <p>
@@ -800,65 +816,6 @@ rechts
 中国媒体还赞扬一些退休领导人"专心退休"，不谈政治，越是自己熟悉的领域越不发表意见。这显然是一种不正常的状态。任何公民都应该有发表意见的自由和权利，经验丰富的长者更应该"发挥余热"。但是，在极权统治之下，老干部们不可能有正常的公民权利和普通的晚年生活，他们要么或像刘少奇、"四人帮"那样被打被抓，或像赵紫阳那样被软禁，或像华国锋那样被冷藏，要么就或像毛泽东那样公然"领导干部终身制"，或像邓小平那样假退休而真掌权。拒绝民主宪政的习近平，也只能在"树高千尺不忘根"与"人走茶凉"之间选择。而且，未来退位之后，他也将面临今日老干部同样的困境。</p>
 <p>
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国否认奥巴马阻朴槿惠出席中国阅兵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩联社周一（8月10日）引述韩国青瓦台发言人闵庚旭表示，总统朴槿惠正慎重考虑是否出席中国政府纪年抗战胜利70周年相关活动。该名发言人同时驳斥了日本共同社之前有关奥巴马劝朴槿惠不要出席中国纪念抗日战争胜利70周年阅兵相关活动的报道。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%BA%E5%A4%A7%E9%98%85%E5%85%B5%E6%8B%BC%E4%BA%86-%E5%8C%97%E4%BA%AC%E5%BC%80%E5%90%AFapec%E8%93%9D%E6%A8%A1%E5%BC%8F/a-18624260" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">为大阅兵拼了! 北京开启"APEC蓝"模式</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>抗战胜利70周年大阅兵临近，北京及周边部分地区将开启"APEC蓝"模式。为确保更好的天气状况，北京将从8月20起连续15天实施交通管制。 (03.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E8%B0%81%E6%95%A2%E4%B8%8D%E6%9D%A5%E8%B0%81%E4%B8%8D%E6%95%A2%E6%9D%A5/a-18618167" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京大阅兵——谁敢不来？谁不敢来？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国防部近日称，“多国”将参加9月在北京举行的纪念抗战胜利70周年阅兵式。不过在谈到具体是哪些国家时，北京三缄其口。那么究竟谁来？谁不来？谁不敢来？谁不能不来？ (30.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%AA%E5%BF%B5%E6%8A%97%E6%88%98%E8%83%9C%E5%88%A970%E5%91%A8%E5%B9%B4-%E5%AE%89%E5%80%8D%E4%B9%9F%E4%BC%9A%E6%9D%A5/a-18578404" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">纪念抗战胜利70周年 安倍也会来？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平邀请日本首相安倍晋三，9月参加北京纪念抗日战争胜利70周年活动。日媒报道称，安倍目前正在考虑何时赴京，进行首脑会晤。 (11.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%89%E5%BC%80%E7%BA%AA%E5%BF%B5%E6%8A%97%E6%88%98%E7%BB%93%E6%9D%9F70%E5%91%A8%E5%B9%B4%E5%B8%B7%E5%B9%95/a-18565979" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国拉开纪念抗战结束70周年帷幕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>1937年7月7日，卢沟桥事变爆发。这一事件被看作是中国抗日战争全面爆发的标志。今年是卢沟桥事变78周年纪念，也是中国抗日战争结束70周年纪念。中国官方举行了一系列纪念活动。 (07.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>日本共同社8月8日曾独家报道称，奥巴马政府已向韩国方面表示担忧称，若朴槿惠出席中国的抗日战争胜利纪念活动，将传递出"中国给美国同盟打下'钉子'的错误讯息"，言下之意是要求朴槿惠不要出席。</p>
-<p>
-共同社报道还指出，奥巴马政府认为该纪念活动是旨在打压美国在国际社会和亚洲地区影响力的战略之一。此外，美方还担忧中国通过纪念活动，强调在历史问题上与韩国联合反对日本的姿态，认为这会对以日美韩合作为核心的奥巴马政府的"重视亚洲战略"造成影响。</p>
-<p>
-对此，一名韩国外交部官员向韩联社表示，这在外交上是不可能发生的事情。青瓦台发言人闵庚旭也重申报道内容不属实。韩联社报道还称，美国白宫已向其证实，美方并未要求朴槿惠拒绝出席中国政府抗战胜利阅兵式。</p>
-<p>
-对于哪些国家将出席9月初的阅兵仪式，中国始终讳莫如深。目前已确定的是俄罗斯将派员参加和观摩阅兵。另据中国外交部副部长程国平日前透露，中国国家主席习近平已经邀请日本首相安倍晋三参与9月3日举行的阅兵仪式。日本共同社报道则指出，日方对参加该活动本身持否定态度，正在探索活动前后访华的可能性。日媒此前报道称，安倍表示愿意访问中国，但考虑到参加阅兵式可能引起日本国内政治力量的反对，倾向于避开阅兵，在70周年纪念活动之前或者之后赴华访问。</p>
 
 </p>
 <p>
