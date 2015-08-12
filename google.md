@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://hk.g.net.co/"
+                <!-- <td><a href="http://www.google-cn.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
     <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>

@@ -39,7 +39,7 @@
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国外交大臣哈蒙德星期三（8月12日）在中国北京大学发表讲演，形容英国对于南中国海局势的稳定“利益攸关”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_rmb_exchange_rate" target="bbc-mirror">观察：汇改能否“重振”中国经济</a>
 </h2>
