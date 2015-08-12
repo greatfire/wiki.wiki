@@ -41,7 +41,7 @@
 天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸，伤者数百</a>
 </h2>
@@ -251,7 +251,7 @@
 赵鉴华再次重复了北京早前宣布人工岛工程
 <a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%85%B3%E5%88%87%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%81%9C%E6%AD%A2%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%9C%B0/a-18632263">已完成填海部分</a>的消息。</p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEHa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际力主实现性交易无罪化</a>
 </h2>
