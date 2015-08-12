@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://sosolu.com/"
+                <!-- <td><a href="http://i.forbook.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     </ul>
