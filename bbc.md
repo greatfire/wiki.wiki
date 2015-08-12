@@ -27,7 +27,7 @@
 </h2>
 <p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国前国务卿希拉里·克林顿（Hillary Clinton）同意将她担任国务卿期间使用的私人电子邮件伺服器交给联邦调查局（FBI）。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_john_kerry_on_email_hacking" target="bbc-mirror">克里：中国和俄罗斯“很可能”在看我的电邮</a>
 </h2>
