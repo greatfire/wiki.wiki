@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸14死逾400伤</a>
+</h2>
+<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成14人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头剧烈爆炸已致7人死亡</a>
 </h2>
 <p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。天津港口医院工作人员称，截至目前，已送进300至400名伤员，均在急救室内进行紧急处理。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_uber_hongkong_raid" target="bbc-mirror">Uber香港办公室被突袭 或涉不合法经营</a>
 </h2>
 <p>香港警方人员伪装成乘客使用优步（Uber）专车服务继而将司机拘捕，并带走该网上专车服务公司的电脑等设备；香港投资推广署指“并非所有用手机订车服务都符合香港法律”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_chinese_official_corruption_huo-ke" target="bbc-mirror">霍克被“双开” 曾任令计划下属12年</a>
-</h2>
-<p>中纪委网站周三（12日）披露，国家旅游局原副局长、党组成员霍克已被开除党籍和行政职务，并被移送司法机关处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
