@@ -152,7 +152,7 @@
 到访中国前，哈蒙德先后访问了韩国和日本。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEOO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">GDP、克强指数，究竟谁靠谱？</a>
 </h2>
