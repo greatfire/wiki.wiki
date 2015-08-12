@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.eeeke.com/"
+                <!-- <td><a href="http://www.imgoogle.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
+<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
     </ul>

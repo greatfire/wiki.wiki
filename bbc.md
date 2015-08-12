@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
+</h2>
+<p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
 </h2>
 <p>用机器人造机器人，而且越造越好。这听上去像是科幻电影里的情节，但这正是剑桥和苏黎世研究人员所做的一个项目。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>“货币战争”硝烟再启？中国开启QE？汇改是为了挽救实体经济还是水到渠成？在习近平即将于9月访美的关键节点之前推出这一金融政策，中国在秀肌肉还是向西方示好？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>国际社会制裁逐步解除，伊朗的旅游业迎来发展契机。艾米·古特曼走马观花，触摸伊朗，探寻神秘面纱下的波斯古国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
-</h2>
-<p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
