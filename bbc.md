@@ -21,7 +21,7 @@
 </h2>
 <p>失踪的马航MH370机上人员亲人组成的一个组织发表声明，拒绝接受马来西亚政府对法属留尼汪岛发现的疑似飞机残片做出的结论。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国各报今天都报道和分析了中国货币经历20年来幅度最大的贬值。《金融时报》头版报道说，中国货币贬值令市场感到意外，也加大了同美国产生对抗的风险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150812_vid_brides_and_prejudice_ep2" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之二：之于她</a>
 </h2>
