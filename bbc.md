@@ -33,19 +33,19 @@
 </h2>
 <p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150811_china_yuan_global_reactions" target="bbc-mirror">聚焦：人民币汇率地震引发全球反响</a>
 </h2>
 <p>人民币汇率周二创日跌幅纪录引发全球媒体强烈反响：新一轮货币战争是否已打响？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_iaaf_doping_sanction" target="bbc-mirror">国际田联重新药检 28名田径选手被禁赛</a>
 </h2>
 <p>国际田联宣布将对28名田径运动员采取禁赛纪律处分。这些运动员绝大部分已经退休，只有个别仍然活跃在田径场上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_stone_paper" target="bbc-mirror">视频：台湾公司用石头造纸</a>
 </h2>
