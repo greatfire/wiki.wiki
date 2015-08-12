@@ -32,7 +32,7 @@
 </h2>
 <p>经过几日的激烈辩论和游说，国际特赦组织代表周二投票通过了支持性交易非罪化的政策。下一步，他们将说服各国政府撤销相关法律。（中文网欢迎读者试译本文。）                Marta Ramoneda for The New York Times                2012年，西班牙巴塞罗那的一家妓院。国际特赦组织周二进行了投票，通过了为性交易非罪化的政策。                摘要：周二，经过几天的激烈辩论和游说，国际特赦组织代表投票通过了一项支持性交易非罪化的政策。接下来，他们将说服各国政府撤销相关法律。该政策中的性交易包括招妓、为性行为付费和开妓院。PARI...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-footage/" target="nyt-mirror">肢解活体鲸鲨视频震惊中国网民</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>澳大利亚总理周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。气候和气象专家批评减排力度不够。（中文网欢迎读者试译本文。）摘要：澳大利亚总理托尼·阿博特周二宣布，计划在2030年以前使澳大利亚温室气体排放量相比2005年至少减少26%。该计划发布后，招致气候和气象专家的批评，他们称减排力度不够，大堡礁可能受到气候变化的破坏。SYDNEY, Australia — Prime Minister Tony Abbott on Tuesday announced a greenhouse gas reduction goal for Australia that h...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150812/c12sino-rebuff/" target="nyt-mirror">中国官媒造舆论，敦促“老同志”交权</a>
 </h2>
