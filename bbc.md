@@ -21,7 +21,7 @@
 </h2>
 <p>英国外相哈蒙德抵达中国访问两天，期间将与中国国务委员杨洁篪讨论安全、卫生与气候变化。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_hillary-clinton_email_server_fbi" target="bbc-mirror">希拉里同意把电邮伺服器交给联邦调查局</a>
 </h2>
