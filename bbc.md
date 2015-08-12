@@ -51,7 +51,7 @@
 </h2>
 <p>国际特赦组织改变一贯政策——宣布支持性交易无罪化，立即招来左翼媒体和国际女权组织的强烈批判。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
 </h2>
