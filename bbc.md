@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区深夜发生剧烈爆炸</a>
+</h2>
+<p>12日晚11时30分左右，天津滨海新区开发区发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
 <p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_john_kerry_on_email_hacking" target="bbc-mirror">克里：中国和俄罗斯“很可能”在看我的电邮</a>
 </h2>
 <p>美国国务卿约翰·克里在一次国内电视访问中表示，中国和俄罗斯盗取他的电子邮件“并非不可能”，并称奥巴马将在下月接待习近平访美期间谈及黑客攻击问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
-</h2>
-<p>美国当局表示，美国的股市交易员与乌克兰黑客联手，窃取机密的企业新闻发布资料，5年来非法获利多达1亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
