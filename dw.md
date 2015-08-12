@@ -459,7 +459,7 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 而中国方面则多次表示，对中国的黑客袭击指责是毫无根据的，并强调中国反对一切形式的黑客行为。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDj3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行再度下调人民币汇率</a>
 </h2>
