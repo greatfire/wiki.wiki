@@ -845,7 +845,7 @@ rechts
 上周末，布朗的父亲在被问及，儿子的死是否使美国国内的种族之间的关系有所该善。他回答说：我认为，没有。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GCnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国总检察长停止对记者的“泄密”调查</a>
 </h2>
@@ -880,7 +880,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
