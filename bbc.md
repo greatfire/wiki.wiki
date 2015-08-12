@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸17死逾400伤</a>
+</h2>
+<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成17人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头剧烈爆炸已致7人死亡</a>
 </h2>
 <p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。天津港口医院工作人员称，截至目前，已送进300至400名伤员，均在急救室内进行紧急处理。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>失踪的马航MH370机上人员亲人组成的一个组织发表声明，拒绝接受马来西亚政府对法属留尼汪岛发现的疑似飞机残片做出的结论。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
 </h2>
 <p>BBC拍摄反映中国教师在英国教学，表现中英教学差异的纪录片《中国学校》再次掀起了中英教育话题讨论，但课堂教学仅仅是中英教育差异的一个方面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_uber_hongkong_raid" target="bbc-mirror">Uber香港办公室被突袭 或涉不合法经营</a>
-</h2>
-<p>香港警方人员伪装成乘客使用优步（Uber）专车服务继而将司机拘捕，并带走该网上专车服务公司的电脑等设备；香港投资推广署指“并非所有用手机订车服务都符合香港法律”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
