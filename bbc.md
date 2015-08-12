@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
+</h2>
+<p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_hammond_speech" target="bbc-mirror">英外相哈蒙德北大演讲呼吁南海航行自由</a>
+</h2>
+<p>英国外交大臣哈蒙德星期三（8月12日）在中国北京大学发表讲演，形容英国对于南中国海局势的稳定“利益攸关”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
 </h2>
 <p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>英国各报今天都报道和分析了中国货币经历20年来幅度最大的贬值。《金融时报》头版报道说，中国货币贬值令市场感到意外，也加大了同美国产生对抗的风险。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150812_vid_brides_and_prejudice_ep2" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之二：之于她</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_hacking_trade" target="bbc-mirror">美破获黑客内部交易 非法获利1亿美元</a>
 </h2>
 <p>美国当局表示，美国的股市交易员与乌克兰黑客联手，窃取机密的企业新闻发布资料，5年来非法获利多达1亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_amnesty_prostitution_row" target="bbc-mirror">国际特赦支持卖淫无罪化立场遭炮轰</a>
-</h2>
-<p>国际特赦组织改变一贯政策——宣布支持性交易无罪化，立即招来左翼媒体和国际女权组织的强烈批判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150811_us_china_rights" target="bbc-mirror">美参议员要求奥习会关注中国打压人权</a>
-</h2>
-<p>美国两党参议员敦促总统奥巴马下月在与中国领导人习近平会晤时，强调对人权问题的关注，特别是北京最近对法治“非同寻常的打压”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
