@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150812_vid_brides_and_prejudice_ep2" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之二：之于她</a>
+</h2>
+<p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
 </h2>
 <p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国前国务卿希拉里·克林顿（Hillary Clinton）同意将她担任国务卿期间使用的私人电子邮件伺服器交给联邦调查局（FBI）。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_john_kerry_on_email_hacking" target="bbc-mirror">克里：中国和俄罗斯“很可能”在看我的电邮</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150811_tw_kmd_chaos" target="bbc-mirror">特稿：国民党的＂跳船潮＂</a>
 </h2>
 <p>台湾执政的国民党现任立委张嘉郡，在已被征召提名参选明年立委情况下宣布弃选，是这波国民党＂跳船潮＂的又一人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150811_vid_china_organ" target="bbc-mirror">视频：中国黑市的器官买卖</a>
-</h2>
-<p>中国器官短缺的现象也使黑市的器官买卖非常猖獗。BBC记者马腾采访了一名出售自己肾脏的男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

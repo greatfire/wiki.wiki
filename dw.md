@@ -39,7 +39,7 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势趋紧  韩美增加军演</a>
 </h2>
