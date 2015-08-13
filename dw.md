@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GF6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：来自国外的批评？不值一提！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）最迟现在，国际公众社会也看到中国面临着何等大的经济难题。本周，中国央行让中国货币
+<a href="http://dw.com/zh/%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%B0%86%E7%BB%A7%E7%BB%AD%E6%8E%A8%E5%8A%A8%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%AC%E5%80%BC/a-18644479">人民币多次贬值</a>，这种形式是迄今从未有过的步骤。中国的银行家美其名曰为"自由化"行动，说中国货币应更好地适应市场规律，就像国际货币基金组织多次要求的那样。然而，货币贬值也表明，中国政府对国家的经济发展是多么的担忧。</p>
+<p>
+让
+<a href="http://dw.com/zh/%E5%A4%AE%E8%A1%8C%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8D%E4%BC%9A%E6%8C%81%E7%BB%AD%E8%B4%AC%E5%80%BC/a-18647086">货币贬值</a>有助于促进中国的出口。因为中国最近的经济数据很糟糕。出口始终是中国经济最主要支柱之一，但是出口业目前却萎靡不振。此外，国内消费似乎并没 有达到预期目标。而且还有一系列其他的问题：工业产能过剩，或是地方一级的改革难以实施。虽然根据中国官方公布的消息，国内生产总值（GDP）按照政府的 预期，在今年上半年增长达到百分之七，但是这些数字究竟有多可靠，对此人们有越来越多的疑问。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18647662/18376324" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376324_404,00.jpg" alt="Bilsky Philipp Kommentarbild App" title="评论作者Philipp Bilsky "></a>
+<p>评论作者Philipp Bilsky </p>
+</div> <p>
+<b>对中国统计数据的质疑</b><br><br>
+具有讽刺意义的是，正是中国总理李克强本人几年前表示，他不相信中国的官方统计数据。相反，他更注重看其他三个因素：耗电量、铁路货运量和贷款发放量。但是，恰恰这些数字与官方增长数据不匹配：至少能源消耗最近增长明显缓慢，低于官方预期的统计数据。</p>
+<p>
+结果是：中国经济面临着就连中国政府本身可能也早已预料到的更为严重的问题。基尔世界经济研究所的一项最新调查得出的结果是，中国经济或许已经硬着陆。在中国政府看来，促进经济是当务之急。</p>
+<p>
+<b>对</b><b>"</b><b>大混乱</b><b>"</b><b>的担忧</b> <br><br>
+因为近年来，是经济增长使中国政府的地位合法化：中国共产党被作为经济蓬勃发展的保障。经济问题，社会混乱，最后导致"大混乱"，这一系列事件是每一个中国政治家的最大噩梦。货币贬值会使中国面临例如来自美国的强烈批评，但是与这些问题相比，从北京的角度来看这些批评绝对是小巫见大巫。</p>
+
+</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GF9H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港《明报》前总编遇袭案两被告被判有罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年2月26日，《明报》前总编辑刘进图于光天化日下在香港东区
+<a href="http://dw.com/zh/%E6%98%8E%E6%8A%A5%E5%89%8D%E6%80%BB%E7%BC%96%E9%81%87%E8%A2%AD%E6%A1%88%E5%A4%9A%E5%90%8D%E5%AB%8C%E7%8A%AF%E8%90%BD%E7%BD%91/a-17489576">遇袭</a>，身中六刀形成重伤，凶徒随后坐摩托车逃去。事发后，两名被告在内地被拘，之后被移交香港警方。</p>
+<p>
+本周四（13日），由7人组成的陪审团于香港高等法院一致裁定两名被告叶剑华及黄志华（均为39岁）蓄意伤人及偷窃罪罪成，法官将于8月21日宣判。</p>
+<p>
+被告叶剑华被指于事发当天负责驾驶摩托车，接载刀手黄志华。两人除被控伤人，亦被控于2月12日及13日，即事发前十多日，偷取一辆电单车。此外，叶剑华亦被控于同月较早前偷取一辆电单车的牌照。</p>
+<p>
+检察官表示，两人各收取了10万港币（约11600欧元）报酬行凶，但并没有明确提及消息来源。</p>
+<p>
+现年50岁的刘进图以证人身份出庭，他忆述案发当日，当他准备到附近餐厅吃早餐时，突然感到背部被硬物袭击，双腿发麻。他抬头时见到一名戴头盔的人跳上电单车，由另一个戴头盔的人接载离开。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18647819/17467824" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17467824_404,00.jpg" alt="Hong Kong Demonstration für Pressefreiheit"></a>
+
+</div>
+<p>留医五个月后，刘进图现已出院，但仍需做物理治疗。</p>
+<p>
+刘进图在判决后会见传媒，他相信法庭判决公正，并盼望警方会继续调查幕后主谋，直到案件水落石出，令新闻工作者及市民可以安心。他相信事件与新闻工作有关，并非私生活所引致。</p>
+<p>
+去年，香港传媒界接二连三发生打击
+<a href="http://dw.com/zh/%E6%94%BF%E6%94%B9%E6%8A%97%E8%AE%AE%E6%9C%AA%E5%B9%B3-%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E4%BA%89%E8%AE%AE%E5%8F%88%E8%B5%B7/a-18001610">新闻自由</a>的事件。就在刘进图遇袭前，其于
+<a href="http://dw.com/zh/%E6%98%8E%E6%8A%A5%E6%8D%A2%E6%80%BB%E7%BC%96%E4%BA%8B%E4%BB%B6%E5%86%8D%E5%8D%87%E6%B8%A9/a-17374501">《明报》总编辑</a>的位置被钟天祥取代，有传是因为有高层不满他大幅报道香港电视未获发牌照的新闻所致。事件激起了《明报》员工抗议，要求保护编辑采访的独立自主。《晨报》两名高层亦于去年3月受袭受伤。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GF0a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值 美议员“抓狂”</a>
 </h2>
 <p>
@@ -87,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党权斗 主席易人</a>
 </h2>
@@ -124,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
 </h2>
@@ -148,7 +211,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民登记：漫长的等待</a>
 </h2>
@@ -727,103 +790,6 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 <p>
 本年较早前，克林顿已经根据要求向国务院提交了约55000页透过私人电邮地址收发的邮件。国务院正审核该批电邮，并开始向公众公开电邮。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDmr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势趋紧  韩美增加军演</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据韩国国防部今天（8月12日）所作的一项通报，韩美军队下周将举行4次联合军演，其中包括坦克、反坦克炮、攻击直升机和战斗轰炸机。演习地点将在距韩朝边界线约30公里的韩方一侧。</p>
-<p>
-首次演习定于下周三晚些时候启动，最后一次将在月底举行。</p>
-<p>
-韩国国防部一名发言人表示，演习将显示对包括使用地雷在内的任何挑衅和侵略性行为作出回应的能力。</p>
-<p>
-韩国总统朴槿惠日前在青瓦台总统府的一次正式表态中强调，韩国将“严厉惩罚”朝鲜方面的任何挑衅。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18642585/18638182" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18638182_404,00.jpg" alt="Südkorea Explosion in der entmilitarisierten Zone (DMZ)" title="在非军事区巡逻的韩国士兵（205.8.9）"></a>
-<p>在非军事区巡逻的韩国士兵（205.8.9）</p>
-</div>
-<p>这4次演习不属于下周一启动的为期两周的韩美年度大规模军演“乙支自由卫士”。</p>
-<p>
-拥有核武器的朝鲜一再谴责韩美年度军演，认为此举是为侵略作准备，加剧半岛军事紧张局势。</p>
-<p>
-在上周发生了两名在边境线韩方一侧巡逻的士兵被地雷炸伤事件后，韩国宣布，将让朝鲜为这一战争行为付出“惨重代价”。</p>
-<p>
-韩国军方称，调查显示，是朝鲜士兵越过边界线并沿着一条双方熟知的巡逻线埋设了地雷。</p>
-<p>
-平壤当局尚未对韩方的指控作出反应。</p>
-<p>
-作为对地雷事件的反应，韩国加强了对边境线的安全措施，并在中断了十多年后，在边境线上重新展开对朝鲜的大功率喇叭宣传战。</p>
-<p>
-韩国曾长期使用大功率喇叭向朝鲜境内传送表达韩国立场的信息。2004年，在南北双方关系解冻期间，根据一项双边协议，韩方暂停了这一做法。</p>
-<p>
-据韩国联合通讯社报道，韩国国防部长官韩民求（Han Min-Koo）今天在议会新闻会上表示，在11个适合设置的地点中，高音喇叭已在4个地方投入工作。他说，“我们将把喇叭的功率调到最大限度”。</p>
-<p>
-有消息称，韩方的大功率喇叭可将声音送至12公里以远的地方。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里：中俄可能偷看我电邮</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%8B%85%E5%BF%83%E9%BB%91%E5%AE%A2%E8%A2%AD%E5%87%BB%E5%AF%BC%E8%87%B4%E7%89%B9%E5%B7%A5%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-18607729" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国担心黑客袭击导致特工身份曝光</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着进一步信息浮出水面，有美国情报机构官员担心中国已经掌握了大量美国特工的个人资料。部分官员表示，这意味着许多间谍身份即将曝光。对于美国情报机构来说，是巨大打击。 (25.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%BA%BA%E4%BA%8B%E5%B1%80%E6%9B%B4%E5%A4%9A%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E8%A2%AB%E7%9B%97-%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%89%80%E4%B8%BA/a-18574864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美人事局更多敏感信息被盗 中国黑客所为？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国联邦人事管理局遭黑客袭击的情况比此前公布的更为严重，超过2100万人的敏感信息被盗。人事局负责人阿奎莱拉是否会因此丢了乌纱帽？谁又是袭击背后的始作俑者？ (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E4%B8%8E%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E8%90%BD%E5%B9%95-%E5%88%86%E6%AD%A7%E4%BE%9D%E6%97%A7%E5%AD%98%E5%9C%A8/a-18539851" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略与经济对话落幕 分歧依旧存在</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第七轮中美战略与经济对话在华盛顿落下帷幕。尽管双方在很多重大战略问题上存在分歧，但两国仍表示通过年度双边对话的形式弥合经济政策方面的一些差异。 (25.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%80%A7%E8%B0%8E%E8%A8%80%E4%B8%8E%E6%9C%BA%E5%AF%86%E8%B5%84%E6%96%99/a-18518368" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">性、谎言与机密资料</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>白宫人事管理办公室数据库遭黑客袭击的消息一经曝光，很多官员感到如坐针毡。因为这里面包含着大量涉及官员隐私的资料，包括情色丑闻、吸毒纪录等。美方怀疑中国与这一黑客袭击有关。 (15.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网) 克里周二晚间接受了美国哥伦比亚广播电视台晚间新闻的采访。主播问他，中俄两国是否在偷看其电邮通信。克里回答说："这并非不可能。我们知道在过去一段时间里，他们侵犯了不少美国利益。"他还强调，"我写邮件时当然是有这个意识的。"</p>
-<p>
-克里在节目中还指出，目前，网络安全问题已经成为了美中两国对话时的重要议题。今年9月习近平访问美国时，这一问题也将在奥巴马的议事日程上。克里说："很不幸的是，世界上有很多国家--包括中俄在内--都在通过网络手段侵犯美国利益、攻击美国政府。 "克里透露，美中两国已经同意成立一个工作组，以便深入探讨这一令人担忧的问题。</p>
-<p>
-在今年6月被揭露的美国政府人事档案遭黑客窃取的事件中，中国是主要嫌疑对象。在美中两国今年6月底举行的战略经济对话中，黑客以及网络安全问题也被双方重点讨论。</p>
-<p>
-而中国方面则多次表示，对中国的黑客袭击指责是毫无根据的，并强调中国反对一切形式的黑客行为。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
