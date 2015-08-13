@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.randomk.org/"
+                <!-- <td><a href="https://guge.io/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
     </ul>

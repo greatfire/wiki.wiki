@@ -27,7 +27,7 @@
 </h2>
 <p>BBC记者在天津滨海新区爆炸现场附近采访了一对母子，他们说爆炸冲击波把玻璃震碎都震飞了。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150813_fooc_brazilians_in_japan" target="bbc-mirror">记者来鸿： 樱花梦桑巴情</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
