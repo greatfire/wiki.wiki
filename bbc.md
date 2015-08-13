@@ -63,7 +63,7 @@
 </h2>
 <p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
 </h2>
