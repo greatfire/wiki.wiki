@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"我为什么要是以前的艾未未？"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继引发强烈观点之争的
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%88%91%E5%B0%B1%E5%83%8F%E4%B8%80%E6%A3%B5%E6%A0%91%E6%88%91%E5%9C%A8%E6%88%90%E9%95%BF/a-18628801">《南德意志报》采访后</a>，来到德国不久的中国著名艺术家艾未未又接受了多家媒体采访。周四，他与《时代周报》的访谈德文版见诸报端。</p>
+<p>
+访谈中记者问："那么您在头脑里有没有想过这个问题，我说了什么话，会导致有危险，所以我会注意我在说些什么？"</p>
+<p>
+艾未未回答："任何一个有智力的人都会想到这些问题。但这些问题不是阻挡我说不说什么话的理由。就像人家说，这是一个高压线，你触碰就会死。那你还碰吗？ 有人说，我不怕，我就去碰。这很遗憾。如果你说，我就是要自焚。我当然赞美你的勇气，这在精神上有宗教的神圣感。但我不会自焚，我也不会去踩高压线。因为我生命的价值远远大于仅仅'反抗'或者'对抗'。我觉得我们必须诚实。如果人不诚实面对这些问题，我都不愿意和他们对话。因为我觉得他们很可疑。"</p>
+<p>
+记者问："您是否认为我们中国人应该付出，因为身为中国人，所以被抓很常态？"</p>
+<p>
+艾未未答道："我不是说应该付出。而是说，这种事情我们还没到一个完全不可理解的程度。 因为我被抓时警察就说：'你说的话、做的事在文革的时候会被枪毙。'我认为也是这样。现在是比以前进步了。如果不承认这个，则是有问题的。远的不说，俄罗斯的反对派被暗杀的有多少。中国相对要好得多。再看看北朝鲜。"</p>
+<p>
+记者提醒正在同朝鲜进行比较。</p>
+<p>
+艾未未说："那是啊。我们旁边就是俄罗斯和北朝鲜，都是紧离我们。有人关心过它的问题吗？被抓一天两天，哭哭啼啼的，没必要。我觉得这个事情是常态。这个常态是一个政权要维护自己的统治地位。它不得不这样做。而且我觉得，所有这些所谓的从事着推动社会发展的人如果对这件事情的认识很幼稚， 认为你就是不能抓， 那会很失望的。因为就是会被抓。"</p>
+<p>
+艾未未认为，不能因为抓了律师就得出社会退步的结论："你说抓几个律师就是后退，我觉得不是这样。判断指标有很多种。抓多少是一种指标。但我同时说了，今天抓人和2011年抓我们时不一样。比如我们那时秘密失踪。现在也许小的地方有，但是在北京基本上不是秘密失踪的。"</p>
+<p>
+采访的最后，记者说，到有人认为这不是以前的艾未未了。</p>
+<p>
+艾未未："我为什么要是以前的艾未未？他们想法太奇怪。他们不是想寻求变化吗？难道我没有个人自由吗？他们很奇怪。他们既不了解以前的艾未未，也不了 解今天的我。拿某一个人的问题让我回答，我不会 。如果你们用这种方式采访，我就不接受你们采访了。你们可以回去了，我喝点茶，因为你们没有更重要的去谈论。"</p>
+<p>
+
+<a href="http://www.zeit.de/politik/ausland/2015-08/ai-weiwei-interview-chinese" rel="nofollow" target="external" class="icon external">（阅读全文请点击这里）</a></p>
+<p>
+《时代周报》采访的德文版发表当日（2015月08月13日），艾未未在instagram上上传了两位采访记者的照片并用英文注明，翻译的德文版采访同中文版不同，指出"显然有意发表错误内容，违背新闻原则"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648429/18648196" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18648196_401,00.jpg" alt="Screenshot Instagram/Ai Weiwei Angela Koeckritz and Zhang Miao"></a>
+
+</div> <p>
+采访记者之一科克里茨（Angela Köckritz）接受德新社采访时驳回了艾未未的指责，表示"德、英、中3个版本没有任何区别"。她说，为方便对照，3个版本都在互联网上发表，包括艾未未校对过的中文版本。（
+<a href="http://www.zeit.de/2015/33/ai-weiwei-kuenstler-china-deutschland-interview" rel="nofollow" target="external" class="icon external">德</a>、
+<a href="http://www.zeit.de/politik/ausland/2015-08/ai-weiwei-artist-china-germany" rel="nofollow" target="external" class="icon external">英</a>、
+<a href="http://www.zeit.de/politik/ausland/2015-08/ai-weiwei-interview-chinese" rel="nofollow" target="external" class="icon external">中</a>3个版本的链接）</p>
+<p>
+周四，德新社以"新的艾未未"为题围绕《时代周报》的采访所引发的争议发表文章。该文一开头就指出艾未未其人发生了巨大转变。不过文章并不觉得这一转变过于奇特，因为艾未未在前几次公开发表言论时并不讳言地说过，希望过上"正常的生活"，并"避免主动寻找直接的冲突"，而这些冲突曾让他在中国被剥夺了行动的自由权和话语权。</p>
+<p>
+然而，批评人士例如女权主义者赵思乐对德新社表示，"不论异议人士是否正确理解了艾未未，一个事实是成立的，即一个意见领袖正在消失。"</p>
+<p>
+《南德意志报》援引流亡美国的中国作家余杰称："他若果真如此投降，那是耻辱。"</p>
+<p>
+知名作家、中国问题专家史谛曼（Tilman Spengler）告诫指出，切忌用西方的标准来衡量艾未未的言辞，"应该由那些在专制制度下工作和生活的人来进行道德评价。那里若有人感到受到（艾未未）的愚弄，我也完全能够理解。"</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFHo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国廉价钢铁让他国钢铁商很头痛</a>
 </h2>
 <p>
@@ -196,7 +251,7 @@ rechts
 <a href="http://dw.com/zh/%E6%98%8E%E6%8A%A5%E6%8D%A2%E6%80%BB%E7%BC%96%E4%BA%8B%E4%BB%B6%E5%86%8D%E5%8D%87%E6%B8%A9/a-17374501">《明报》总编辑</a>的位置被钟天祥取代，有传是因为有高层不满他大幅报道香港电视未获发牌照的新闻所致。事件激起了《明报》员工抗议，要求保护编辑采访的独立自主。《晨报》两名高层亦于去年3月受袭受伤。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF0a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值 美议员“抓狂”</a>
 </h2>
@@ -735,85 +790,6 @@ rechts
 不过，中方曾对英国首相卡梅伦2012年会晤流亡藏人宗教领袖达赖喇嘛以及对伦敦政府质疑中国的香港政策作出强烈反应。</p>
 <p>
 到访中国前，哈蒙德先后访问了韩国和日本。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEOO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">GDP、克强指数，究竟谁靠谱？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"克强指数"是英国《经济学人》在2010年底发明的一个新词。当时，该杂志引述"维基解密"网站揭露内容称，李克强早在2007年担任辽宁省委书记时，就曾对美国官方代表表示，他不相信官方统计的"人造数据"，而更看重铁路货运量、耗电量、银行贷款发放量这三个指标。《经济学人》按照25%、40%、35%的比重，将这三个指标合成"克强指数"，此后也获得了花旗银行等国际机构的认可。</p>
-<p>
-德国基尔大学世界经济研究所的学者甘恩(Dr. Klaus-Jürgen Gern)对德国之声表示，对于宏观经济的变化趋势，"克强指数"确实是一个不错的指标；"不过，相比GDP数据，这一指数反映的面还是窄了一些，主要体现的还是重工业；而中国的经济可不仅仅只有工业。"</p>
-<p>
-甘恩指出，理论上而言，GDP数据应该比"克强指数"更为靠谱。但这也仅限于"理论上"而已。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E5%BC%BA%E6%8C%87%E6%95%B0%E8%B5%B0%E4%BD%8E%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%9D%A2%E4%B8%B4%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B/a-18380120" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“克强指数”走低？中国经济面临下行压力</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铁路货运总量、耗电总量以及贷款发放量是中国总理李克强尤为看重的经济参考数据，被《经济学人》合称为“克强指数”。根据最新数据，中国全国铁路货运总量今年第一季度同比大幅下滑。本周三，中国国家统计局还将公布一季度GDP数据。 (14.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/7%E6%9C%88%E6%95%B0%E6%8D%AE%E8%B5%B0%E4%BD%8E-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7%E6%88%96%E9%9A%BE%E4%BF%9D/a-18642537" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">7月数据走低 中国经济增长7%或难保</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>7月，中国工业产出、投资和零售额均走低。北京面临更大压力，采取措施提振经济。 (12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%80%9F7%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%BE%88%E6%80%80%E7%96%91/a-18634035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增速7%？经济学家很怀疑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的经济增长是否如北京政府宣称那般达到7%？西方经济学家质疑，中国实际GDP增速远低于官方数据。而央行在最新报告中表示，中国经济仍然面临下行压力。 (07.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF7/a-18584782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">第二季度中国经济增长7%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家统计局今天公布第二季度经济增长7%，与前一季度涨幅相等。但是稳定的经济增长数据未能阻止股市的继续下滑。 (15.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>"中国的官方GDP数字纯凭想像"</b></p>
-<p>
-英国咨询公司"华顿咨询"(Fathom Consulting)的主管布雷顿(Erik Britton)在接受德国之声采访时指出，之所以认为中国官方GDP数据不靠谱，主要有3个原因：国家统计局在季度结束仅两周后就能立刻发布该季度的经济数字，在此之后也不发布任何修正；而且，这一数字总是和中国当局此前的官方预测值非常接近；此外，中国官方也从不将GDP数字和其他宏观经济指标进行叠加比较。布雷顿由此认为，中国官方的GDP数字，只是反映了中国官方想要看到的数字，"这是想象，而不是现实。"</p>
-<p>
-与"效率惊人、仅需两周、一击命中、绝不修正"的中国国家统计局相比，德国联邦统计局需要半个月到一个月的时间才能得出季度经济的初步数据；美国则需要四周，香港需要6周。以美国为例，在这一初步数据发布后，统计部门还会陆续发布核实数据与最终核实数据，而且大幅修正数据并非罕见情况。就在今年第一季度，美国GDP初值为小幅增长，但修正值后来被下调为萎缩。</p>
-<p>
-<b>用电量、铁路货运不给力，拉低"克强指数"</b></p>
-<p>
-德国经济学家甘恩也表示，根据他的观察，"克强指数"中的三个参考指标比GDP数字要更为可靠。"所以从这个意义上而言，'克强指数'能够更好地体现中国的宏观经济趋势。"</p>
-<p>
-在甘恩主持的一项有关中国经济形势的调研中，他发现，如果按照"克强指数"测算，中国上半年的经济增长率为5%左右。而英国经济学家布雷顿则更是进一步推测，2015全年的增长率将仅有2.8%，2016年更会下跌至1%，远远低于官方预期的7%。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18644912/18522529" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18522529_404,00.jpg" alt="China Kohlekraftwerk in Huaian" title="耗电量在“克强指数”中占比40%"></a>
-<p>耗电量在“克强指数”中占比40%</p>
-</div> <p>
-根据中国交通部今年7月中旬发布的数据，今年上半年，全国铁路货运量与去年同期相比下滑了10.2%。中国铁路总公司近期也曾向媒体透露，"目前货运压力巨大，铁总内部正全力挖潜，以期扭转货运量下滑的态势。"</p>
-<p>
-中国电力联合会则在今年7月下旬发布数据，指出今年上半年，全社会用电量比去年同期增长1.3%，是1980年以来的最低增速。</p>
-<p>
-不过，根据中国央行7月底发布的数字，今年上半年的金融机构各项贷款则同比增长了13.4%。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
