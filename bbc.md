@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_burma_shwe_mann" target="bbc-mirror">缅甸联邦巩固与发展党撤销瑞曼主席职务</a>
+</h2>
+<p>BBC记者说，瑞曼是缅甸军人统治时期最重要的领导人之一，一直被认为是可能接替吴登盛出任新总统的最佳人选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150813_press_review" target="bbc-mirror">英媒： 天津大爆炸成为各报报道焦点</a>
+</h2>
+<p>周四（13日），英国各大报章的网络版均把在首页显著位置报道中国北方重镇天津周三（12日）晚发生的大爆炸。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>天津滨海新区开发区瑞海危险品仓库周三（12日）晚11时30分左右，发生剧烈爆炸，爆炸火光冲天，方圆数公里有强烈震感。 官方媒体报道说，已经有17人死亡。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150813_ww2_taiwan_sino_japan_family_story" target="bbc-mirror">特写：我的“抗日外公”与日治下的爷爷</a>
-</h2>
-<p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸死伤严重　当局紧急应对</a>
-</h2>
-<p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
