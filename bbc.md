@@ -87,7 +87,7 @@
 </h2>
 <p>在中国天津滨海新区危险品仓库星期三（8月12日）夜晚发生爆炸之后，BBC记者沙磊前往爆炸现场附近查看了事故造成的破坏。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150813_coc_tianjin_taxi_driver" target="bbc-mirror">大家谈中国：起步价100元的出租车司机良心何在？</a>
 </h2>
