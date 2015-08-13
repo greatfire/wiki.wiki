@@ -44,7 +44,7 @@
 </h2>
 <p>纽约州教育官员周三表示，超过20万三到八年级的学生今年未参加标准化考试，该数据是去年的四倍，占今年有资格参加学生的20%。（中文网欢迎读者试译本文。）                Michael Appleton for The New York Times                在东村的公立学校，纽约市长比尔·白思豪宣布，纽约市的学生在今年考试中的成绩有所提升，并称者展示了他的政策正在奏效。                                    Emma Tannenbaum for The New York Times                    20万...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13isis/" target="nyt-mirror">ISIS埃及分支称已斩首克罗地亚人质（英文）</a>
 </h2>
