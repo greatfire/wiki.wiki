@@ -152,7 +152,7 @@
 到访中国前，哈蒙德先后访问了韩国和日本。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEOO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">GDP、克强指数，究竟谁靠谱？</a>
 </h2>
@@ -714,7 +714,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
 </h2>
