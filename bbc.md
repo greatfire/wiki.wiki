@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
+</h2>
+<p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_carter_usa_president_cancer" target="bbc-mirror">美前总统卡特肝脏手术时发现癌细胞</a>
+</h2>
+<p>美国前总统吉米·卡特在早前接受肝脏手术时发现癌细胞，而且已扩散。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被袭扰</a>
+</h2>
+<p>天津滨海新区爆炸事故伤亡严重，美国有线电视新闻网（CNN）记者在医院门前直播连线报道时遭到相信是死伤者亲属的袭扰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150813_hk_shanghai_stock_connect" target="bbc-mirror">港交所公布上半年“沪港通”数据</a>
 </h2>
 <p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
 </h2>
 <p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150812_robots" target="bbc-mirror">科研新发展：机器人学会进化和改善功能</a>
-</h2>
-<p>用机器人造机器人，而且越造越好。这听上去像是科幻电影里的情节，但这正是剑桥和苏黎世研究人员所做的一个项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_voice370_statement" target="bbc-mirror">MH370亲人组织拒绝发现飞机残骸结论</a>
-</h2>
-<p>失踪的马航MH370机上人员亲人组成的一个组织发表声明，拒绝接受马来西亚政府对法属留尼汪岛发现的疑似飞机残片做出的结论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
-</h2>
-<p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
