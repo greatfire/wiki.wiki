@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GExZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2000年以来世界各地爆炸事故举要</a>
 </h2>

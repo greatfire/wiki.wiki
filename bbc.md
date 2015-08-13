@@ -21,7 +21,7 @@
 </h2>
 <p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
 </h2>
