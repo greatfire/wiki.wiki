@@ -69,13 +69,13 @@
 </h2>
 <p>天津滨海新区爆炸事故伤亡严重。BBC记者到达爆炸现场和泰达医院时，两处地点均被戒严。有关人员告诉BBC驻北京记者，基于安全理由，记者不能进入现场拍摄。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被袭扰</a>
 </h2>
 <p>天津滨海新区爆炸事故伤亡严重，美国有线电视新闻网（CNN）记者在医院门前直播连线报道时遭到相信是死伤者亲属的袭扰。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150813_hk_shanghai_stock_connect" target="bbc-mirror">港交所公布上半年“沪港通”数据</a>
 </h2>
