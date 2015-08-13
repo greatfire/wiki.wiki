@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFD2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津塘沽大爆炸 “感受到死亡的气息”</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党权斗 主席易人</a>
 </h2>
@@ -342,7 +342,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
 </h2>
@@ -366,7 +366,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民登记：漫长的等待</a>
 </h2>
