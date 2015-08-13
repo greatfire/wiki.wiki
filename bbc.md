@@ -33,7 +33,7 @@
 </h2>
 <p>中国天津爆炸案一直是日本各大传媒的头条或重点新闻，天津滨海新区里有许多日本企业，据官方电视台NHK报道，天津约有800家日企。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_burma_shwe_mann" target="bbc-mirror">缅甸联邦巩固与发展党撤销瑞曼主席职务</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在中国天津滨海新区危险品仓库星期三（8月12日）夜晚发生爆炸之后，BBC记者沙磊前往爆炸现场附近查看了事故造成的破坏。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150813_coc_tianjin_taxi_driver" target="bbc-mirror">大家谈中国：起步价100元的出租车司机良心何在？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>天津卫视当天早上7点的早间新闻栏目没有这起特大事故的报道，在随后长达4个小时的时间里，这家当地唯一的卫星电视台播出了一部动画片和一部名为《糟糠之妻俱乐部》的韩国电视剧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
 </h2>
