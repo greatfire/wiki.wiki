@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：各政府部门紧急应对</a>
+</h2>
+<p>天津滨海新区危险品仓库爆炸至8月13日上午已致至少17人死，数百人受伤；天津港附近的交通已受管制，卫生、环境部门也在紧急作出反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸14死逾400伤</a>
 </h2>
 <p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成14人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
 </h2>
 <p>国际社会制裁逐步解除，伊朗的旅游业迎来发展契机。艾米·古特曼走马观花，触摸伊朗，探寻神秘面纱下的波斯古国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/08/150812_china_watch" target="bbc-mirror">透视中国: 中国教师在英“支教”说明什么</a>
-</h2>
-<p>BBC拍摄反映中国教师在英国教学，表现中英教学差异的纪录片《中国学校》再次掀起了中英教育话题讨论，但课堂教学仅仅是中英教育差异的一个方面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
