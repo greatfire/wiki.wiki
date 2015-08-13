@@ -50,7 +50,7 @@
 </h2>
 <p>消息于周三公布，该组织在Twitter上发布了杀害人质尸体的照片。消息若属实，将是其在对抗当地政府的两年中首次囚禁并斩首外国人。（中文网欢迎读者试译本文。）摘要：伊斯兰国(ISIS)在埃及的武装分支“西奈省”(Sinai Province)周三称，已斩首上月在开罗郊区绑架的克罗地亚籍工人。该组织在Twitter上发布了人质尸体的照片。消息若属实，将是“西奈省”在反抗埃及政府的两年斗争中首次囚禁并杀害外国人。CAIRO — A deadly insurgency in Egypt that has been directed largely at soldiers and police offi...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150813/c13china/" target="nyt-mirror">天津港大爆炸，伤亡人数攀升</a>
 </h2>
