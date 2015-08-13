@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
+</h2>
+<p>在中国天津滨海新区危险品仓库星期三（8月12日）夜晚发生爆炸之后，BBC记者沙磊前往爆炸现场附近查看了事故造成的破坏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
 </h2>
 <p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区码头大爆炸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸17死逾400伤</a>
 </h2>
 <p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成17人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头剧烈爆炸已致7人死亡</a>
-</h2>
-<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。天津港口医院工作人员称，截至目前，已送进300至400名伤员，均在急救室内进行紧急处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
