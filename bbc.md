@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150813_ww2_taiwan_sino_japan_family_story" target="bbc-mirror">特写：我的“抗日外公”与日治下的爷爷</a>
+</h2>
+<p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：各政府部门紧急应对</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸至8月13日上午已致至少17人死，数百人受伤；天津港附近的交通已受管制，卫生、环境部门也在紧急作出反应。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
 </h2>
 <p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150812_fooc_ayatollahs_tour" target="bbc-mirror">记者来鸿：探访神秘波斯帝国</a>
-</h2>
-<p>国际社会制裁逐步解除，伊朗的旅游业迎来发展契机。艾米·古特曼走马观花，触摸伊朗，探寻神秘面纱下的波斯古国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
