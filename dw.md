@@ -339,7 +339,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF0a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币走低 美议员“抓狂”</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GExZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2000年以来世界各地爆炸事故举要</a>
 </h2>
