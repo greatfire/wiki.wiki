@@ -117,13 +117,13 @@
 </h2>
 <p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_carter_usa_president_cancer" target="bbc-mirror">美前总统卡特肝脏手术时发现癌细胞</a>
 </h2>
 <p>美国前总统吉米·卡特在早前接受肝脏手术时发现癌细胞，而且已扩散。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被中断</a>
 </h2>
