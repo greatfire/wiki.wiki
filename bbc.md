@@ -75,7 +75,7 @@
 </h2>
 <p>用机器人造机器人，而且越造越好。这听上去像是科幻电影里的情节，但这正是剑桥和苏黎世研究人员所做的一个项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_voice370_statement" target="bbc-mirror">MH370亲人组织拒绝发现飞机残骸结论</a>
 </h2>
