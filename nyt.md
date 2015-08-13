@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/education/20150813/cc13students/" target="nyt-mirror">两成纽约州学生放弃今年标准化考试（英文）</a>
+</h2>
+<p>纽约州教育官员周三表示，超过20万三到八年级的学生今年未参加标准化考试，该数据是去年的四倍，占今年有资格参加学生的20%。（中文网欢迎读者试译本文。）                Michael Appleton for The New York Times                在东村的公立学校，纽约市长比尔·白思豪宣布，纽约市的学生在今年考试中的成绩有所提升，并称者展示了他的政策正在奏效。                                    Emma Tannenbaum for The New York Times                    20万...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13isis/" target="nyt-mirror">ISIS埃及分支称已斩首克罗地亚人质（英文）</a>
 </h2>
 <p>消息于周三公布，该组织在Twitter上发布了杀害人质尸体的照片。消息若属实，将是其在对抗当地政府的两年中首次囚禁并斩首外国人。（中文网欢迎读者试译本文。）摘要：伊斯兰国(ISIS)在埃及的武装分支“西奈省”(Sinai Province)周三称，已斩首上月在开罗郊区绑架的克罗地亚籍工人。该组织在Twitter上发布了人质尸体的照片。消息若属实，将是“西奈省”在反抗埃及政府的两年斗争中首次囚禁并杀害外国人。CAIRO — A deadly insurgency in Egypt that has been directed largely at soldiers and police offi...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150813/c13china/" target="nyt-mirror">天津港大爆炸，伤亡人数攀升</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12plane/" target="nyt-mirror">疑似击落马航MH17的导弹碎片现身</a>
 </h2>
 <p>周二，荷兰检察官称在乌克兰东部马航MH17航班被击落地区发现碎片，或属于俄国制造的Buk地对空导弹。俄国对此表示抗议。莫斯科——荷兰检察官本周二透露，他们已经在乌克兰东部马航MH17航班被击落的地区发现了一些碎片，可能属于俄罗斯制造的地对空导弹。对MH17坠落的调查在有条不紊地缓慢进行之中，从本周二的声明来看，事件原因更加接近于“它被一枚地对空导弹击中”的说法。该飞机去年夏天爆炸之后，这个说法几乎立刻就进入了公众视野。不过这份声明并没有指责在该地区开战的乌克兰士兵和俄罗斯支持的反政府武装分子，也没有把事情归咎于俄罗斯。这份声明的意义在于，荷兰调查人员首次把物证和一种特定类型的导弹系统联系起来，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150812/c12alphabet/" target="nyt-mirror">谷歌新名尴尬，牵出一众重名公司</a>
-</h2>
-<p>“字母表”与宝马子公司，以及美国基金、能源等多家公司重名。宝马称不愿出售商标和域名，也未收到报价。谷歌新网站已经上线。人们只能猜想，在拉里·佩奇(Larry Page)和谢尔盖·布林(Sergey Brin)选择把新成立的控股公司叫“字母表”(Alphabet)之前，两人在谷歌(Google)上进行过搜索。如果这么做了，他们就会发现，alphabet.com这个域名和Alphabet这个商标已是名花有主，属于德国汽车制造商宝马(BMW)。而且如果给宝马位于慕尼黑的总部打过电话，他们又会发现另一件事：宝马不想出售相关域名和商标。Alphabet是谷歌创始人佩奇和布林给新成立的母公司起的名字。该实...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

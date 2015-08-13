@@ -57,7 +57,7 @@
 </h2>
 <p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_hammond_speech" target="bbc-mirror">英外相哈蒙德北大演讲呼吁南海航行自由</a>
 </h2>
