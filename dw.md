@@ -307,7 +307,7 @@ rechts
 <a href="http://dw.com/zh/%E6%98%8E%E6%8A%A5%E6%8D%A2%E6%80%BB%E7%BC%96%E4%BA%8B%E4%BB%B6%E5%86%8D%E5%8D%87%E6%B8%A9/a-17374501">《明报》总编辑</a>的位置被钟天祥取代，有传是因为有高层不满他大幅报道香港电视未获发牌照的新闻所致。事件激起了《明报》员工抗议，要求保护编辑采访的独立自主。《晨报》两名高层亦于去年3月受袭受伤。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF0a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值 美议员“抓狂”</a>
 </h2>

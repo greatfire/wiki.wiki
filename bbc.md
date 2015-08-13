@@ -21,7 +21,7 @@
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>周四（13日），英国各大报章的网络版均把在首页显著位置报道中国北方重镇天津周三（12日）晚发生的大爆炸。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
 </h2>
