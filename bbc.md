@@ -39,7 +39,7 @@
 </h2>
 <p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：各政府部门紧急应对</a>
 </h2>
