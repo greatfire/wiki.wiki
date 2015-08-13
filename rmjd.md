@@ -945,7 +945,7 @@
       
       </p>
 <p>
-	<small> ============== 23天前</small>
+	<small> ============== 24天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
 </h2>
