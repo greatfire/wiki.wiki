@@ -21,7 +21,7 @@
 </h2>
 <p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
 </h2>
