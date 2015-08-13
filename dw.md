@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津集装箱码头爆炸事件，死伤惨重</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京时间8月12日深夜天津滨海新区一处集装箱码头发生的剧烈爆炸事件导致的死亡人数可能远多于最初估计。新华社报道说，已确定至少有44人丧生。《北京新闻》网上版周四报道，仅泰达医院就接受了42具尸体。此前有关方面提供的死亡数字是17人。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646326" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646326_404,00.jpg" alt="China Tianjin Explosion Gefahrgutlager"></a>
+
+</div> 
+<p>
+天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
+<p>
+有目击者称，爆炸的玻璃渣从天而降。已有数百人受伤，其中很多人被高温灼伤。</p>
+
+<p>
+《人民日报》报道称，河北河间、肃宁、晋州等地均有震感。目前具体的伤亡数字还欠明朗。</p>
+<div class="col2 right"><iframe width="460" height="259" src="http://www.youtube.com/embed/33u1RNjAxxM" frameborder="0" allowfullscreen></iframe></div> 
+
+<p>
+上传网络的多段视频可以看到爆炸现场腾起蘑菇云。腾讯新闻发布的一段标题为"天津滨海新区街头一片狼藉、伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
+
+<p>
+有网友称，天津泰达医院已人满为患。据《新京报》的报道，天津港口医院截至目前已送进300至400名伤员，他们均在急救室进行紧急处理。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646486" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646486_404,00.jpg" alt="China Explosion in Hafenstadt Tianjin "></a>
+
+</div> 
+<p>
+报道称，爆炸发生后，当局出动了100多辆消防车投入救火，目前火势已得到控制，但尚未完全熄灭。发生爆炸的原因仍不清楚。警方称，已逮捕了相关企业的负责人。中国主席习近平在向天津人民发表的讲话中承诺，彻底调查事故原因，严厉惩罚责任人。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646301" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646301_404,00.jpg" alt="China Explosion in Tianjin "></a>
+
+</div> 
+<p>
+根据“中新网”报道，国家地震台网清晰记录到了12日晚间天津发生的爆炸事故，从记录结果看，共有两次爆炸，间隔约30 秒。第二次爆炸更大，相当于21吨TNT。</p>
+<p>
+天津是中国4个直辖市之一，人口超过1000万。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸 伤者数百</a>
 </h2>
 <p>
@@ -711,57 +765,6 @@ rechts
 <p>如果说，该研究道出了些什么，那就是我们生活在一个全球化的世界中，民族特性在全球化文化中消融得越来越多。如果德国人的形象不再和正步以及硬邦邦的命令口吻联系在一起，而是和一定的国际化联系在一起，那这肯定是积极的。但是，如果每种特性都因流行文化的一体性而消失，那么就非常令人遗憾了。在宜家家具丛林中，盖尔森基兴的巴洛克家具也应有一席之地，即便它看起来很丑。</p>
 <p>
 总体而言道路是正确的：我们去年赢得足球世界杯冠军不仅靠的是德国美德，而且也是靠西班牙式Tiki-Taka。而现在的挑战是，把新的德国观念也传输给强烈反对潜在外来影响的那些人。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDVV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文化部公布音乐“黑名单”遭网民调侃</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 文化部在其网站上解释称，此举是为了加强网络文化市场监管，净化网络音乐市场。文化部还表示，此次集中排查了120首含有宣扬淫秽、暴力、教唆犯罪或者危害社会公德内容的网络音乐，并列入"黑名单"，"这将进一步增强网络文化市场监管的针对性，同时也给互联网文化单位内容自审提供了准确的'靶子'，便于企业将违规产品定向清除"。</p>
-<p>
-在这120首"黑名单"歌曲中，大部分都是小众歌手的"口水歌"、"饶舌歌"，但是也有张震岳、黄立行、许嵩等知名歌手的作品。"黑名单"出炉后，台湾歌手张震岳所属的音乐公司"本色音乐"在接受台湾东森新闻台采访时表示，涉事的大都是张震岳"早期、10年前的作品，现在本来就不唱了。"该公司对这些作品从网络下架也表示"没有意见"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%81%BF%E5%85%8D%E4%B8%AD%E5%9B%BD%E4%B8%8D%E9%AB%98%E5%85%B4-%E9%9C%89%E9%9C%89%E6%9C%8D%E9%A5%B0%E5%81%9A%E8%87%AA%E6%88%91%E5%AE%A1%E6%9F%A5/a-18633685" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">避免中国"不高兴" "霉霉"服饰做自我审查？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多家媒体之前报道，被中国歌迷称为"霉霉"的歌星泰勒·斯威夫特带有"T.S.1989"Logo的服饰品牌或触及中国当局的敏感神经。就在这批服饰即将上市的前夕，一些宣传视频中，"T.S.1989"字样已消失不见。 (07.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B9%BF%E7%94%B5%E5%B1%80%E7%9C%9F%E4%BA%BA%E7%A7%80%E4%B8%8D%E5%BE%97%E7%82%AB%E5%AF%8C%E8%A6%81%E5%9D%9A%E6%8C%81%E4%B8%AD%E5%9B%BD%E6%A2%A6/a-18603289" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">广电局：真人秀不得“炫富”“要坚持中国梦”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一度尘嚣甚上的“限真令”传闻本周坐实。中国广电总局要求真人秀节目摒弃“拼明星”和“炫富”、“体现社会主义核心价值”和“坚持中国梦主题”。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>文化部遭网民调侃</b></p>
-<p>
-在文化部黑名单发布后不久，网易云音乐等不少网站已经将相关曲目删除。不过，在社交媒体上，许多网民对此并不买账。有人认为，文化部仅凭歌名、不顾具体内容，就将许嵩的《摇头玩》等曲目拉黑。而也有些用户则用轻松戏谑的口吻来调侃文化部的"黑名单"。新浪微博用户"非常大洋"说："一些歌曲上了文化部的黑名单，可能这些歌又要火了。"一名匿名知乎用户则表示："党害了我，以前在我最懵懂纯洁的时候出了一份禁淫秽色情小说的名单。"还有人说："列出这120首可不容易，有老有新，港台内地，地上地下，摇滚饶舌，网络金曲。看来组织里有专人'批判性的听'啊。"</p>
-<p>
-知乎用户"裴鑫"则指出："艺术作品的审美和欣赏从来只有高和低之分，没有对与错的区别，对歌曲的禁止本身就是一种强权的体现。而这种强权恰恰是某些被禁止的歌曲所讽刺和批判的。"</p>
-<p>
-#youtubebig:fOHpIDVVYxo#</p>
-<p>
-<b>"他们这么做挺'他们'的。"</b></p>
-<p>
-歌手李志的作品《他们》也位列此次黑名单之中，其中的歌词"他们指向左，他们指向右，他们买了壮阳药；我们不能说，我们不能做，我们的生活多美好"这两天也在社交媒体上被频繁引用。李志在新浪微博上则相对平静地表示，对他本人而言，这"并不丢人更不光荣"。李志还表示，观众不能因为一首歌被禁就抬高其音乐性，并强调对于电影、小说等其他艺术形式同样如此。不过，他在微博中还是揶揄了一下文化部："他们这么做挺'他们'的。"</p>
-<p>
-而另一名知乎用户则引用中国"革命"电影《平原游击队》中的一句台词："封锁越来越紧了，说明鬼子的末日就要来了。"</p>
 
 </p>
 <p>
