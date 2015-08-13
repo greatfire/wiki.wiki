@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到50人</a>
+</h2>
+<p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：44人死亡500多人住院</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：死亡人数已升至44人</a>
-</h2>
-<p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：死亡人数已升至44人数百人受伤</a>
 </h2>
 <p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
 <p>
