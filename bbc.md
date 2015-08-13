@@ -27,7 +27,7 @@
 </h2>
 <p>BBC记者说，瑞曼是缅甸军人统治时期最重要的领导人之一，一直被认为是可能接替吴登盛出任新总统的最佳人选。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150813_press_review" target="bbc-mirror">英媒： 天津大爆炸成为各报报道焦点</a>
 </h2>
