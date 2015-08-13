@@ -105,7 +105,7 @@
 </h2>
 <p>天津卫视当天早上7点的早间新闻栏目没有这起特大事故的报道，在随后长达4个小时的时间里，这家当地唯一的卫星电视台播出了一部动画片和一部名为《糟糠之妻俱乐部》的韩国电视剧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
 </h2>
