@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸死伤严重　当局紧急应对</a>
+</h2>
+<p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：各政府部门紧急应对</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸至8月13日上午已致至少17人死，数百人受伤；天津港附近的交通已受管制，卫生、环境部门也在紧急作出反应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150812_press_review" target="bbc-mirror">英媒：人民币贬值加大了同美国对抗的风险</a>
 </h2>
 <p>英国各报今天都报道和分析了中国货币经历20年来幅度最大的贬值。《金融时报》头版报道说，中国货币贬值令市场感到意外，也加大了同美国产生对抗的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150812_vid_brides_and_prejudice_ep2" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之二：之于她</a>
-</h2>
-<p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
