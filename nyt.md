@@ -38,7 +38,7 @@
 </h2>
 <p>德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。（中文网欢迎读者试译本文。）摘要：德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。欧元区财长预定于本周五在布鲁塞尔举行会议，讨论是否批准协议。协议获得各国议会通过的截止日期是8月20日。BERLIN — Germany softened its resistance to a third bailout package for Greece on Wed...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/education/20150813/cc13students/" target="nyt-mirror">两成纽约州学生放弃今年标准化考试（英文）</a>
 </h2>
