@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）缅甸安全力量占领了该国执政的联邦巩固与发展党的总部。周三晚间该党就即将举行的选举召开会议。联邦巩固与发展党领导人、议会主席瑞曼之子图乃曼（Toe Naing Mann）周四援引仰光的消息来源对法新社报道称，军人和警察闯进了执政党总部，据称军警不允许任何人进出。</p>
+<p>
+图乃曼说，他父亲在首都年内比都的住所也被武装人员控制。采取这一行动的原因尚不清楚。图乃曼说："武装力量以这种方式限制一个政党，是十分罕见的。"另有消息人士称，瑞曼已经被解除职务，在党内权力斗争中败北。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646530/18646488" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646488_404,00.jpg" alt="Myanmar Sprecher des Unterhauses Shwe Man und Präsident Thein Sein" title="资料图片：瑞曼（左）与登盛"></a>
+<p>资料图片：瑞曼（左）与登盛</p>
+</div> 
+<p>
+过去几个月，有关缅甸国家总统登盛与执政党领导人瑞曼之间矛盾激化的消息时有传闻。两人均是缅甸前军政府成员。</p>
+<p>
+缅甸计划于11月8日举行的议会选举。选前国内政治能气氛紧张。执政的联邦巩固与发展党受到诺贝尔和平奖得主昂山素季领导的反对党全国民主联盟的挑战。瑞曼曾表示，愿意与昂山素季密切合作。</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GEjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民登记：漫长的等待</a>
 </h2>
 <p>
@@ -275,7 +299,7 @@ rechts
 天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸，伤者数百</a>
 </h2>
@@ -291,7 +315,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸</a>
 </h2>
@@ -307,7 +331,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEjv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值  奢侈品牌"中枪"</a>
 </h2>
@@ -775,42 +799,6 @@ FBI现正调查希拉里·克林顿电邮的安全。调查目前发现，她并
 中国政府下令禁止卖空，来打击一些投资人士。然而一名帮助美国基金进入中国的内部人士表示，面对对冲基金，北京束手无策。"只要建立了相应的渠道，人们就可以任意支配手中的钱。仅在上海，注册的交易账户就超过1.2亿个，没人能管控这么多的帐户。 "中国当局目前关闭了40个帐户，却没有发现任何非法行为。</p>
 <p>
 对于对冲基金，北京政府是否会严阵以待进行打击，目前还不明朗。很多内部人士担心，新的投资条例将会限制对冲基金的活动空间。这样一来，他们的运作场地就少了一个。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GDd6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">MH17调查小组发现疑似俄制导弹碎片</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）负责调查马航MH17空难的荷兰当局周二（8月11日）宣布，在飞机被击落的地点找到疑似俄制BUK导弹碎片。</p>
-<p>
-据检察官和荷兰安全委员会（OVV）所发表的声明称，荷兰及国际调查人员正对"多个可能来自BUK地对空导弹系统的碎片"进行鉴识。虽然有关当局此前曾表示，马航MH17很肯能是遭到导弹击落，但此次是调查人员首次承认可能掌握具体证据。</p>
-<p>
-然而，声明也提醒，由于碎片与飞机失事间的"因果关系"尚不明朗，此时下定论还为时过早。</p>
-<p>
-由荷兰、乌克兰、马来西亚、澳大利亚、英国、俄罗斯和美国组成的联合调查小组将在海牙召开会议，就荷兰安全委员会起草的报告进行磋商。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18641980/18617162" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18617162_401,00.jpg" alt="New York UN Sicherheitsrat Russland Veto MH17" title="俄罗斯拒绝安理会设MH17国际法庭提案"></a>
-<p>俄罗斯拒绝安理会设MH17国际法庭提案</p>
-</div> 
-<p>
-<b>乌、俄皆拥有BUK导弹系统</b></p>
-<p>
-2014年7月7日，从阿姆斯特丹飞往吉隆坡的MH17客机在乌克兰东部上空遭到大量高速物体击穿，机上298人全数罹难，其中多数乘客是荷兰人。</p>
-<p>
-乌克兰政府以及许多西方国家认为是乌克兰东部分离分子将飞机击落，并指责莫斯科向分离分子提供BUK导弹。乌克兰分离分子和莫斯科则指控乌克兰军队才是罪魁祸首。</p>
-<p>
-今年七月底，俄罗斯在联合国安理会行使否决权没，阻止安理会就马航MH17设立国际刑事法庭。</p>
-<p>
-BUK导弹系统1979年被引入前苏联军队。直至今日，前苏联国家还继续使用不同种类的BUK导弹系统。被怀疑击落马航班机的BUK-M1地对空导弹系统能摧毁22公里纵向距离内的目标。英国智库国际战略研究所指出，乌克兰军队在2014年拥有超过60个BUK-M1地对空导弹系统。俄罗斯则拥有逾350个同款导弹系统。但乌克兰政府声称并不拥有BUK导弹。俄罗斯制造商自行调查后称，证据表明是乌克兰安全力量将飞机击落。</p>
-
 
 </p>
 <p>
