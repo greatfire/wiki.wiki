@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150813/c13carter/" target="nyt-mirror">美国前总统卡特被诊患肝癌，癌细胞扩散</a>
+</h2>
+<p>现年90岁的吉米·卡特周三发表声明，称肝部检查显示他的癌细胞已扩散。他于1981年离开白宫，一直活跃于美国的公共生活。                Hilary Swift/The New York Times                前总统吉米·卡特                亚特兰大——美国前总统吉米·卡特(Jimmy Carter)周三称自己被诊断出患有癌症。“最近接受肝脏手术时，医生发现我身体的其他部位发生癌变，”现年90岁的卡特在一份声明中说。“如有必要我将重新安排日程，以便能在艾默里医疗集团(Emory Healthcare)接受医生的治疗。得知相关事实后，我将发布一份...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13germany/" target="nyt-mirror">德国对希腊新一轮救助计划点头（英文）</a>
 </h2>
 <p>德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。（中文网欢迎读者试译本文。）摘要：德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。欧元区财长预定于本周五在布鲁塞尔举行会议，讨论是否批准协议。协议获得各国议会通过的截止日期是8月20日。BERLIN — Germany softened its resistance to a third bailout package for Greece on Wed...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/education/20150813/cc13students/" target="nyt-mirror">两成纽约州学生放弃今年标准化考试（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12moscow/" target="nyt-mirror">莫斯科，政治高压下的优雅之城</a>
 </h2>
 <p>自2000年普京首次担任总统以来，俄罗斯民众平均工资上涨了大约两倍，贫困大幅减少。莫斯科看上去越来越像优雅的欧洲都会，但这里的政治生活却在迈向相反的方向。                Valeri Nistratov for The New York Times                夏日里，民众在高尔基公园跳舞。                                    Valeri Nistratov for The New York Times                    音乐人在高尔基公园里表演。                             ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150812/c12gray/" target="nyt-mirror">如何为环境估价，问问你的大脑</a>
-</h2>
-<p>环境并非商品，难以直接估价。政策制定者运用“条件估值”，考察个体愿意为保护环境付多少钱，这就需要我们了解人们如何思考环境问题。美国政府近日宣布与石油巨头BP就2010年4月“深水地平线”油井爆炸事件达成187亿美元的和解，这起事件导致数百万桶石油泻入墨西哥湾。和解金的一部分将用于赔偿该地区的经济损失，但大多数将用于受波及诸州的环境修复。那么，对BP的处罚是过轻还是过重？很难说。众所周知，用金钱去度量环境破坏是很棘手的事。一个完好的生态系统或濒危物种，不是在市场中交易的东西。我们通过愿意或不愿意以一定数量的金钱去购买商品或服务，表达我们的价值判断，但我们不会在一个消费者的语境下，透露对环境的估价...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

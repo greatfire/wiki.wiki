@@ -57,7 +57,7 @@
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
