@@ -27,7 +27,7 @@
 </h2>
 <p>中国天津爆炸案一直是日本各大传媒的头条或重点新闻，天津滨海新区里有许多日本企业，据官方电视台NHK报道，天津约有800家日企。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_burma_shwe_mann" target="bbc-mirror">缅甸联邦巩固与发展党撤销瑞曼主席职务</a>
 </h2>
@@ -51,19 +51,19 @@
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到50人</a>
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：44人死亡500多人住院</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>天津滨海新区发生大爆炸，各界人士积极参与救灾。而有位出租车司机趁火打劫，向去医院的人收取100元的起步价...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC记者在天津滨海新区爆炸现场附近采访了一对母子，他们说爆炸冲击波把玻璃震碎都震飞了。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150813_fooc_brazilians_in_japan" target="bbc-mirror">记者来鸿： 樱花梦桑巴情</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
