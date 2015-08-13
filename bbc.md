@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
+</h2>
+<p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
 <p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>天津滨海新区爆炸事故伤亡严重。BBC记者到达爆炸现场和泰达医院时，两处地点均被戒严。有关人员告诉BBC驻北京记者，基于安全理由，记者不能进入现场拍摄。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被袭扰</a>
 </h2>
 <p>天津滨海新区爆炸事故伤亡严重，美国有线电视新闻网（CNN）记者在医院门前直播连线报道时遭到相信是死伤者亲属的袭扰。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150813_hk_shanghai_stock_connect" target="bbc-mirror">港交所公布上半年“沪港通”数据</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_drone" target="bbc-mirror">台湾军方“可装载武器”大型无人机露面</a>
 </h2>
 <p>台湾研发军事装备的中山科学研究院公布了大型无人机、滩头防御火箭以及舰上防空飞弹等新型装备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
-</h2>
-<p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
