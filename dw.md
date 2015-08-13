@@ -70,7 +70,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFHo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国廉价钢铁让他国钢铁商很头痛</a>
 </h2>
@@ -166,7 +166,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF7o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大陆异见人士龚与剑在台湾寻求政治庇护</a>
 </h2>
@@ -188,7 +188,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：来自国外的批评？不值一提！</a>
 </h2>
@@ -217,7 +217,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF9H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港《明报》前总编遇袭案两被告被判有罪</a>
 </h2>
