@@ -39,7 +39,7 @@
 </h2>
 <p>逊尼派圣战组织“伊斯兰国”（IS）发表声明说，他们发动这次攻击的目标是针对什叶派武装分子。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_jp_enterprise_in_tianjin" target="bbc-mirror">多家在天津的日本企业受爆炸影响</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>天津滨海新区发生大爆炸，各界人士积极参与救灾。而有位出租车司机趁火打劫，向去医院的人收取100元的起步价...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
 </h2>
