@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
+</h2>
+<p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_witness" target="bbc-mirror">天津爆炸目击：冲击波把玻璃震碎都震飞了</a>
 </h2>
 <p>BBC记者在天津滨海新区爆炸现场附近采访了一对母子，他们说爆炸冲击波把玻璃震碎都震飞了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头剧烈爆炸已致7人死亡</a>
 </h2>
 <p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。天津港口医院工作人员称，截至目前，已送进300至400名伤员，均在急救室内进行紧急处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区深夜发生剧烈爆炸</a>
-</h2>
-<p>12日晚11时30分左右，天津滨海新区开发区发生剧烈爆炸，爆炸火光冲天，引发的烟尘高达数十米。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
