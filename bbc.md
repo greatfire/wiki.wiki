@@ -27,7 +27,7 @@
 </h2>
 <p>逊尼派圣战组织“伊斯兰国”（IS）发表声明说，他们发动这次攻击的目标是针对什叶派武装分子。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_jp_enterprise_in_tianjin" target="bbc-mirror">多家在天津的日本企业受爆炸影响</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
