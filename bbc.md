@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
+</h2>
+<p>天津卫视当天早上7点的早间新闻栏目没有这起特大事故的报道，在随后长达4个小时的时间里，这家当地唯一的卫星电视台播出了一部动画片和一部名为《糟糠之妻俱乐部》的韩国电视剧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
 <p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区码头大爆炸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_uk_scupture" target="bbc-mirror">英国艺术家指责中国抄袭“豆子”雕塑</a>
 </h2>
 <p>英国艺术家阿尼什·卡普尔（Anish Kapoor）指责中国建成的一座雕塑抄袭他为芝加哥设计的雕塑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_hammond_speech" target="bbc-mirror">英外相哈蒙德北大演讲呼吁南海航行自由</a>
-</h2>
-<p>英国外交大臣哈蒙德星期三（8月12日）在中国北京大学发表讲演，形容英国对于南中国海局势的稳定“利益攸关”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
