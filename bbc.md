@@ -27,13 +27,13 @@
 </h2>
 <p>天津滨海新区开发区瑞海危险品仓库周三（12日）晚11时30分左右，发生剧烈爆炸，爆炸火光冲天，方圆数公里有强烈震感。 官方媒体报道说，已经有17人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区仓库大爆炸</a>
 </h2>
 <p>天津滨海新区开发区瑞海危险品仓库周三（12日）晚11时30分左右，发生剧烈爆炸，爆炸火光冲天，方圆数公里有强烈震感。 官方媒体报道说，已经有17人死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150813_ww2_taiwan_sino_japan_family_story" target="bbc-mirror">特写：我的“抗日外公”与日治下的爷爷</a>
 </h2>
@@ -45,13 +45,19 @@
 </h2>
 <p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：死亡人数已升至44人数百人受伤</a>
+</h2>
+<p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：各政府部门紧急应对</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸至8月13日上午已致至少17人死，数百人受伤；天津港附近的交通已受管制，卫生、环境部门也在紧急作出反应。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸14死逾400伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
 </h2>
 <p>台湾股市与汇市周三收盘双双下跌，台币贬值至五年来低点，股市则下跌至十八个月低点，分析员说这是受到这波人民币重贬波及。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150812_press_review" target="bbc-mirror">英媒：人民币贬值加大了同美国对抗的风险</a>
-</h2>
-<p>英国各报今天都报道和分析了中国货币经历20年来幅度最大的贬值。《金融时报》头版报道说，中国货币贬值令市场感到意外，也加大了同美国产生对抗的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
