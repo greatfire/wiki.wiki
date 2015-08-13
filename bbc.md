@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150813_russia_food_ban" target="bbc-mirror">俄国扩大禁止农产品进口对抗西方制裁</a>
+</h2>
+<p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
 </h2>
 <p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_carter_usa_president_cancer" target="bbc-mirror">美前总统卡特肝脏手术时发现癌细胞</a>
 </h2>
 <p>美国前总统吉米·卡特在早前接受肝脏手术时发现癌细胞，而且已扩散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被中断</a>
-</h2>
-<p>天津滨海新区爆炸事故伤亡严重。BBC记者到达爆炸现场和泰达医院时，两处地点均被戒严。有关人员告诉BBC驻北京记者，基于安全理由，记者不能进入现场拍摄。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
