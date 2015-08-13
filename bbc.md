@@ -27,7 +27,7 @@
 </h2>
 <p>逊尼派圣战组织“伊斯兰国”（IS）发表声明说，他们发动这次攻击的目标是针对什叶派武装分子。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_jp_enterprise_in_tianjin" target="bbc-mirror">多家在天津的日本企业受爆炸影响</a>
 </h2>
