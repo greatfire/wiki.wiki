@@ -51,7 +51,7 @@
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：官媒称死亡人数上升到50人</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_witness" target="bbc-mirror">天津爆炸目击：冲击波把玻璃震碎都震飞了</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_carter_usa_president_cancer" target="bbc-mirror">美前总统卡特肝脏手术时发现癌细胞</a>
 </h2>
