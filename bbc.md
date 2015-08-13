@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：死亡人数已升至44人</a>
+</h2>
+<p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸：死亡人数已升至44人数百人受伤</a>
 </h2>
 <p>官方新华社报道，天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_nkoera_execution" target="bbc-mirror">韩媒称朝鲜内阁副总理崔英健被枪决</a>
 </h2>
 <p>这也是自2011年金正恩上台后处决的又一名朝鲜高官。据悉，朝鲜以崔英健没有取得工作成果为由枪决了他。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_taiwan_china_rmb" target="bbc-mirror">人民币重贬下台湾股汇市双双下跌</a>
-</h2>
-<p>台湾股市与汇市周三收盘双双下跌，台币贬值至五年来低点，股市则下跌至十八个月低点，分析员说这是受到这波人民币重贬波及。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
