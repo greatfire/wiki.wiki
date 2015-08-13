@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：44人死亡500多人住院</a>
+</h2>
+<p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
 </h2>
 <p>在中国天津滨海新区危险品仓库星期三（8月12日）夜晚发生爆炸之后，BBC记者沙磊前往爆炸现场附近查看了事故造成的破坏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150813_coc_tianjin_taxi_driver" target="bbc-mirror">大家谈中国：起步价100元的出租车司机良心何在？</a>
+</h2>
+<p>天津滨海新区发生大爆炸，各界人士积极参与救灾。而有位出租车司机趁火打劫，向去医院的人收取100元的起步价...</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>天津滨海新区危险品仓库爆炸至8月13日上午已致至少17人死，数百人受伤；天津港附近的交通已受管制，卫生、环境部门也在紧急作出反应。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸14死逾400伤</a>
-</h2>
-<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成14人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_china_tianjin_blast" target="bbc-mirror">天津滨海新区码头大爆炸17死逾400伤</a>
-</h2>
-<p>天津滨海新区开发区集装箱码头周三发生剧烈爆炸，爆炸火光冲天。事故造成17人死亡，400余人受伤。相关企业责任人已被拘捕。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
