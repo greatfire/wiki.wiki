@@ -32,13 +32,13 @@
 </h2>
 <p>纽约州教育官员周三表示，超过20万三到八年级的学生今年未参加标准化考试，该数据是去年的四倍，占今年有资格参加学生的20%。（中文网欢迎读者试译本文。）                Michael Appleton for The New York Times                在东村的公立学校，纽约市长比尔·白思豪宣布，纽约市的学生在今年考试中的成绩有所提升，并称者展示了他的政策正在奏效。                                    Emma Tannenbaum for The New York Times                    20万...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13isis/" target="nyt-mirror">ISIS埃及分支称已斩首克罗地亚人质（英文）</a>
 </h2>
 <p>消息于周三公布，该组织在Twitter上发布了杀害人质尸体的照片。消息若属实，将是其在对抗当地政府的两年中首次囚禁并斩首外国人。（中文网欢迎读者试译本文。）摘要：伊斯兰国(ISIS)在埃及的武装分支“西奈省”(Sinai Province)周三称，已斩首上月在开罗郊区绑架的克罗地亚籍工人。该组织在Twitter上发布了人质尸体的照片。消息若属实，将是“西奈省”在反抗埃及政府的两年斗争中首次囚禁并杀害外国人。CAIRO — A deadly insurgency in Egypt that has been directed largely at soldiers and police offi...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150813/c13china/" target="nyt-mirror">天津港大爆炸，伤亡人数攀升</a>
 </h2>
