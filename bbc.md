@@ -39,7 +39,7 @@
 </h2>
 <p>在中国天津滨海新区危险品仓库星期三（8月12日）夜晚发生爆炸之后，BBC记者沙磊前往爆炸现场附近查看了事故造成的破坏。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150813_coc_tianjin_taxi_driver" target="bbc-mirror">大家谈中国：起步价100元的出租车司机良心何在？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>天津卫视当天早上7点的早间新闻栏目没有这起特大事故的报道，在随后长达4个小时的时间里，这家当地唯一的卫星电视台播出了一部动画片和一部名为《糟糠之妻俱乐部》的韩国电视剧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_reaction" target="bbc-mirror">天津仓库爆炸死伤严重　当局紧急应对</a>
 </h2>
