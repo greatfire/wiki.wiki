@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被中断</a>
+</h2>
+<p>天津滨海新区爆炸事故伤亡严重。BBC记者到达爆炸现场和泰达医院时，两处地点均被戒严。有关人员告诉BBC驻北京记者，基于安全理由，记者不能进入现场拍摄。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_explosion_cnn" target="bbc-mirror">天津仓库爆炸：美国记者医院门前报道被袭扰</a>
 </h2>
 <p>天津滨海新区爆炸事故伤亡严重，美国有线电视新闻网（CNN）记者在医院门前直播连线报道时遭到相信是死伤者亲属的袭扰。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150812_china_hammond_speech" target="bbc-mirror">英外相哈蒙德北大演讲呼吁南海航行自由</a>
 </h2>
 <p>英国外交大臣哈蒙德星期三（8月12日）在中国北京大学发表讲演，形容英国对于南中国海局势的稳定“利益攸关”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_italy_german_war_mother_daughter_reunion" target="bbc-mirror">意大利老妪在分离70年后与亲生女儿重逢</a>
-</h2>
-<p>经过70多年的骨肉分离，一位91岁的意大利妇女同她在二战中与德国士兵生的女儿团聚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
