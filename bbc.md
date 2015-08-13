@@ -27,7 +27,7 @@
 </h2>
 <p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
 </h2>
