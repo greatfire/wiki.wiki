@@ -45,7 +45,7 @@
 </h2>
 <p>中国天津爆炸案一直是日本各大传媒的头条或重点新闻，天津滨海新区里有许多日本企业，据官方电视台NHK报道，天津约有800家日企。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_burma_shwe_mann" target="bbc-mirror">缅甸联邦巩固与发展党撤销瑞曼主席职务</a>
 </h2>
