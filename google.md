@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.search.aol.com/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>
