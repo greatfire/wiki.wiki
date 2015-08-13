@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_ruihai_logistics_safety_violation" target="bbc-mirror">滨海爆炸仓库业主两年前安检中被查出违规</a>
+</h2>
+<p>天津海事局说，拥有天津滨海新区发生爆炸仓库的瑞海国际物流有限公司在两年前的一次安全检查中曾经违反了包装标准的规定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_iraq_car_attack" target="bbc-mirror">巴格达汽车炸弹攻击至少造成59人死亡</a>
 </h2>
 <p>逊尼派圣战组织“伊斯兰国”（IS）发表声明说，他们发动这次攻击的目标是针对什叶派武装分子。</p>
@@ -130,12 +136,6 @@
 <p>天津滨海新区爆炸事故伤亡严重，美国有线电视新闻网（CNN）记者在医院门前直播连线报道时遭到相信是死伤者亲属的袭扰。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150813_hk_shanghai_stock_connect" target="bbc-mirror">港交所公布上半年“沪港通”数据</a>
-</h2>
-<p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
