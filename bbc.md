@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区仓库大爆炸</a>
+</h2>
+<p>天津滨海新区开发区瑞海危险品仓库周三（12日）晚11时30分左右，发生剧烈爆炸，爆炸火光冲天，方圆数公里有强烈震感。 官方媒体报道说，已经有17人死亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150813_ww2_taiwan_sino_japan_family_story" target="bbc-mirror">特写：我的“抗日外公”与日治下的爷爷</a>
 </h2>
 <p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150812_vid_brides_and_prejudice_ep2" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之二：之于她</a>
 </h2>
 <p>新住民离乡背井，往往是为了更美好的生活；但现实的环境真俱如所愿吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
-</h2>
-<p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
