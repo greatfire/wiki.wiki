@@ -32,13 +32,13 @@
 </h2>
 <p>现年90岁的吉米·卡特周三发表声明，称肝部检查显示他的癌细胞已扩散。他于1981年离开白宫，一直活跃于美国的公共生活。                Hilary Swift/The New York Times                前总统吉米·卡特                亚特兰大——美国前总统吉米·卡特(Jimmy Carter)周三称自己被诊断出患有癌症。“最近接受肝脏手术时，医生发现我身体的其他部位发生癌变，”现年90岁的卡特在一份声明中说。“如有必要我将重新安排日程，以便能在艾默里医疗集团(Emory Healthcare)接受医生的治疗。得知相关事实后，我将发布一份...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13germany/" target="nyt-mirror">德国对希腊新一轮救助计划点头（英文）</a>
 </h2>
 <p>德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。（中文网欢迎读者试译本文。）摘要：德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。欧元区财长预定于本周五在布鲁塞尔举行会议，讨论是否批准协议。协议获得各国议会通过的截止日期是8月20日。BERLIN — Germany softened its resistance to a third bailout package for Greece on Wed...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/education/20150813/cc13students/" target="nyt-mirror">两成纽约州学生放弃今年标准化考试（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>消息于周三公布，该组织在Twitter上发布了杀害人质尸体的照片。消息若属实，将是其在对抗当地政府的两年中首次囚禁并斩首外国人。（中文网欢迎读者试译本文。）摘要：伊斯兰国(ISIS)在埃及的武装分支“西奈省”(Sinai Province)周三称，已斩首上月在开罗郊区绑架的克罗地亚籍工人。该组织在Twitter上发布了人质尸体的照片。消息若属实，将是“西奈省”在反抗埃及政府的两年斗争中首次囚禁并杀害外国人。CAIRO — A deadly insurgency in Egypt that has been directed largely at soldiers and police offi...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150813/c13china/" target="nyt-mirror">天津港大爆炸，伤亡人数攀升</a>
 </h2>
