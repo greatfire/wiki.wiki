@@ -39,7 +39,7 @@
 </h2>
 <p>逊尼派圣战组织“伊斯兰国”（IS）发表声明说，他们发动这次攻击的目标是针对什叶派武装分子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_jp_enterprise_in_tianjin" target="bbc-mirror">多家在天津的日本企业受爆炸影响</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到50人</a>
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：44人死亡500多人住院</a>
 </h2>
 <p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_vid_tianjin_blast_sudworth" target="bbc-mirror">视频：走进天津仓库爆炸的中心地带</a>
 </h2>
