@@ -55,7 +55,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党权斗 主席易人</a>
 </h2>
@@ -92,7 +92,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
 </h2>
@@ -116,7 +116,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民登记：漫长的等待</a>
 </h2>
