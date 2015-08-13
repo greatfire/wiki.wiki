@@ -111,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF7o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大陆异见人士龚与剑在台湾寻求政治庇护</a>
 </h2>
@@ -133,7 +133,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF6k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：来自国外的批评？不值一提！</a>
 </h2>
@@ -162,7 +162,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GF9H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港《明报》前总编遇袭案两被告被判有罪</a>
 </h2>
@@ -342,7 +342,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
 </h2>
@@ -366,7 +366,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民登记：漫长的等待</a>
 </h2>
