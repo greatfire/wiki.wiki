@@ -21,7 +21,7 @@
 </h2>
 <p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区码头大爆炸</a>
 </h2>
