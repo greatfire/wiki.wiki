@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150813_hk_shanghai_stock_connect" target="bbc-mirror">港交所公布上半年“沪港通”数据</a>
+</h2>
+<p>中国首个互联互通产品上半年交易数据披露，短时间内不会有开通深港通的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150813_gal_tianjin_explosion" target="bbc-mirror">图辑：天津滨海新区码头大爆炸</a>
+</h2>
+<p>天津滨海新区开发区瑞海危险品仓库周三（12日）晚11时30分左右，发生剧烈爆炸，爆炸火光冲天，方圆数公里有强烈震感。 官方媒体报道说，已经有17人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150813_ww2_taiwan_sino_japan_family_story" target="bbc-mirror">特写：我的“抗日外公”与日治下的爷爷</a>
 </h2>
 <p>78年前的8月13日，中日双方第一场大型战争“上海松沪会战”爆发。我外公的堂哥“八百壮士谢团长”镇守四行仓库，我爷爷的大哥在台湾的日军兵工厂制造军械。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150812_india_nestle_maggi_noodles" target="bbc-mirror">印度政府就速食面起诉雀巢公司赔偿</a>
 </h2>
 <p>印度对雀巢公司的投诉说，它生产的美极速食面产品的广告误导消费者，给消费者带来损害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_rmb_exchange_rate" target="bbc-mirror">观察：汇改能否“重振”中国经济</a>
-</h2>
-<p>“货币战争”硝烟再启？中国开启QE？汇改是为了挽救实体经济还是水到渠成？在习近平即将于9月访美的关键节点之前推出这一金融政策，中国在秀肌肉还是向西方示好？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150812_shaanxi_landslide" target="bbc-mirror">中国陕西商洛发生山体滑坡 40人失踪</a>
-</h2>
-<p>山体滑坡发生在当地时间0点30分，陕西五洲矿业股份有限公司山阳分公司的15间宿舍被埋，同时被埋的还有这一地区的3所住房。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
