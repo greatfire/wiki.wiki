@@ -21,7 +21,7 @@
 </h2>
 <p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_ruihai_logistics_safety_violation" target="bbc-mirror">滨海爆炸仓库业主两年前安检中被查出违规</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：官媒称死亡人数上升到50人</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_witness" target="bbc-mirror">天津爆炸目击：冲击波把玻璃震碎都震飞了</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
 </h2>
