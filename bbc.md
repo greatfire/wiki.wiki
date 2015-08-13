@@ -45,7 +45,7 @@
 </h2>
 <p>周四（13日），英国各大报章的网络版均把在首页显著位置报道中国北方重镇天津周三（12日）晚发生的大爆炸。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
 </h2>
