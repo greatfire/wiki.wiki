@@ -267,7 +267,7 @@ rechts
 天津是中国4直辖市之一，人口约1500万。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津集装箱码头爆炸事件，死伤惨重</a>
 </h2>
@@ -321,7 +321,7 @@ rechts
 天津是中国4个直辖市之一，人口超过1000万。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津滨海危险品仓库爆炸事件，伤亡惨重</a>
 </h2>
@@ -382,7 +382,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸 伤者数百</a>
 </h2>

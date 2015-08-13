@@ -32,7 +32,7 @@
 </h2>
 <p>现年90岁的吉米·卡特周三发表声明，称肝部检查显示他的癌细胞已扩散。他于1981年离开白宫，一直活跃于美国的公共生活。                Hilary Swift/The New York Times                前总统吉米·卡特                亚特兰大——美国前总统吉米·卡特(Jimmy Carter)周三称自己被诊断出患有癌症。“最近接受肝脏手术时，医生发现我身体的其他部位发生癌变，”现年90岁的卡特在一份声明中说。“如有必要我将重新安排日程，以便能在艾默里医疗集团(Emory Healthcare)接受医生的治疗。得知相关事实后，我将发布一份...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13germany/" target="nyt-mirror">德国对希腊新一轮救助计划点头（英文）</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>多名金融家被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元。（中文网欢迎读者试译本文。）摘要：多名华尔街交易师被指控与乌克兰黑客合作，盗窃公司尚未发布的信息，借此在股市交易中获得先机。他们的合谋内部交易持续了五年，获利超1亿美元，直至周二他们被逮捕。Federal authorities announced on Tuesday that they had broken up a five-year scheme in which rogue Wall Street traders gave overseas hackers...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150812/c12shark/" target="nyt-mirror">昔日冲浪天堂留尼旺岛陷入鲨鱼危机</a>
 </h2>
