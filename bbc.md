@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
+</h2>
+<p>激进的基地组织在推特上发布了一个该组织声称是其前领导人本拉登之子哈姆扎·本拉登的录音。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_brazil_shooting" target="bbc-mirror">巴西圣保罗市郊一夜发生多起枪击案</a>
 </h2>
 <p>巴西最大的城市--圣保罗市郊夜里发生了多起枪击案，至少造成了19人死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍晋三：对战争“深切反省和衷心道歉”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本对此表示“深切反省和衷心道歉”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍：日本未来一代不应就过去“继续道歉”</a>
-</h2>
-<p>日本首相安倍晋三周五（14日）就日本二战投降70周年发表讲话，并表示对战争“深切反省和衷心慰问”。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
