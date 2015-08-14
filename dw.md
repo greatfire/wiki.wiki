@@ -55,7 +55,7 @@
 美国白宫周五发表声明，对日本首相安倍晋三结束70周年之际发表的讲话表示欢迎。白宫国家安全委员会（National Security Council）发言人普赖斯（Ned Price）表示：“安倍晋三首相对二战期间日本造成的损失表示“深切悔恨”（deep remorse）， 并表示将坚守日本历届政府在历史问题上的立场，对此，美国表示欢迎。”</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFkP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：荣耀已不够 实惠才是真</a>
 </h2>
@@ -203,7 +203,7 @@ rechts
 政府总理李克强虽许诺实施“公开、透明的信息政策”，但《新京报》有关严重毒品的报道却已在网上被删。在社交媒体上，含有“天津”、“爆炸”等名词的网文也不见了踪影。这最终只会强化民众的不信任。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFda?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“不确定”一词频现爆炸事故新闻通报会</a>
 </h2>
