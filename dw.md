@@ -88,7 +88,7 @@ rechts
 “我们谨再次坚决表明绝不再犯同样错误的决心。”</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFU0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官望中国改善人权 确保习奥会面成功</a>
 </h2>
@@ -120,7 +120,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：深刻反省、由衷歉意</a>
 </h2>
