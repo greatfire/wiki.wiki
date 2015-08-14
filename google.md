@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.iyism.com/"
+                <!-- <td><a href="http://www.ppx.pw/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
     </ul>
