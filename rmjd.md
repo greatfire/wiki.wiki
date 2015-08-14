@@ -976,7 +976,7 @@
       
       </p>
 <p>
-	<small> ============== 20天前</small>
+	<small> ============== 21天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150722/15137.html" target="rmjd-mirror">河南三门峡市市委书记杨树平被查  </a>
 </h2>
