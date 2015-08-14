@@ -21,13 +21,13 @@
 </h2>
 <p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
 </h2>
 <p>周五中国空军出动战机通过巴士海峡越过“第一岛链”1000公里进行演习后当天返回。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>安倍用超越日本内阁对二战发表《村山谈话》和《小泉谈话》的篇幅，来详尽表明他对日本侵略、殖民统治周边国家的历史表示深刻反省、由衷道歉之意。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_samsung_new_phones" target="bbc-mirror">三星推出两款新一代安卓智能手机</a>
 </h2>
