@@ -112,6 +112,69 @@ rechts
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1GFNS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会批准新救助一揽子计划</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）经彻夜辩论，希腊议会今天以151票的多数通过了与财政紧缩相挂钩的国际供款方新救助计划。希腊议会共有300席。</p>
+<p>
+此前，成千上万希腊公民在首都雅典示威，反对实施新财政紧缩措施。<strong>挺</strong>共产主义的劳工团结工会（PAME）和公营人员工会（ADEDY）号召在议会大楼前举行示威。此前，希腊议会财政委员会同意了新的一揽子救助计划及与之相捆绑的政府提出的进一步财政紧缩措施。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648698/18648601" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18648601_404,00.jpg" alt="Griechenland Beratung Hilfspaket Parlament Sprecher Zoe Konstantopoulou " title="议长康斯坦托普洛（2015.8.14）"></a>
+<p>议长康斯坦托普洛（2015.8.14）</p>
+</div> 
+</div>
+
+<p>
+<strong>议长发出不同声音</strong></p>
+<p>
+根据时间表，议会财政委员会本应于本周三（8月12日）举行相关磋商。以反对紧缩措施著称的议会议长康斯坦托普洛（Zoe Konstantopoulou）却拂逆政府总理齐普拉斯，有意推迟了财政委员会的辩论。</p>
+<p>
+康斯坦托普洛和齐普拉斯均属于执政的Syriza（激进左翼联盟）。</p>
+<p>
+中欧时间周五上午7时，雅典议会在束国际供款方与希腊政府新近的达成向希腊提供的第三个一揽子救助计划的辩论后，投票表决。此前，来自激进左翼联盟的众多议员已表明，将对新救助方案说“不”。有人估计，齐普拉斯总理所领导的政府阵营中可能会有多达40名议员投反对票。</p>
+<p>
+不过，鉴于最重要的各大在野党均已发出赞同紧缩计划的信号，因此，相关法案被认为肯定能通过今天的议会表决。如果执政联盟中投赞成票的议员少于120人，则将标志着该国宪法所规定的少数派政府已失去最低信任度，从而必须安排提前大选。国务部长弗拉姆波拉利斯（Alekos Flambouraris）就此表示，政府方面“将被迫设法尽快解决这一问题”。他没有提出任何日期，仅强调，只有政府总理齐普拉斯才能决定下一步骤。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648698/18648604" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18648604_404,00.jpg" alt="Griechenland Beratung Hilfspaket Parlament Finanzminister Euclid Tsakalotos Abstimmung" title="财长查卡洛托斯在表决中（2015.8.14）"></a>
+<p>财长查卡洛托斯在表决中（2015.8.14）</p>
+</div> 
+<p>
+<strong>德国财长提出新要求</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648698/18648723" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18648723_404,00.jpg" alt="Griechenland Ministerpräsident Alexis Tsipras im Parlament die Zeit läuft aus" title="齐普拉斯表决前发言（2015.8.14）"></a>
+<p>齐普拉斯表决前发言（2015.8.14）</p>
+</div>
+<p>继希腊议会后，欧元集团也必须于周五就救助计划做出决定。主要由于德国方面提出的追加要求，在布鲁塞尔的谈判预期将是长时间的和困难的。基民盟籍的朔伊布勒领导的德国财政部日前坚持要求进一步改善雅典和国际供款方本周一达成的协议。</p>
+<p>
+希腊总理齐普拉斯在今天的议会表决前发言，对德方的要求提出批评。</p>
+<p>
+根据各成员国的授权，欧盟委员会继续就向希腊提供进一步援助拟定备用方案。据欧委会一名发言人提供的信息，相关文件已经完成，并已转发给各成员国。该备用方案旨在保障对希腊的过渡性融资。一旦欧元区成员国财长在今天的会议上不能就第三个一揽子救助救助计划达成协议，对希腊的过渡性融资便成为必要。</p>
+<p>
+只有一点是清楚的：时间急迫。下周四，希腊须向欧洲央行偿还总额约34亿欧元的贷款和利息。如果届时不能偿还，欧洲央行就必须停止对该国的供款，从而可能导致该国经济整体破产。</p>
+<p>
+<strong>国际货币基金组织敦促减免债务</strong></p>
+<p>
+国际货币基金组织近日再度要求欧盟为财政艰困的希腊减免债务。该机构一名代表昨天表示，只有在出台了减少希腊债务负担的措施出台后，国际货币基金组织才会就向雅典提供新的财政帮助作出决定。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："我为什么要是以前的艾未未？"</a>
 </h2>
 <p>
@@ -830,22 +893,6 @@ rechts
 根据中新网报道，国家地震台网清晰记录到了12日晚间天津发生的爆炸事故，从记录结果看，共有两次爆炸，间隔约30 秒。第二次爆炸更大，相当于21吨TNT。</p>
 <p>
 天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸，伤者数百</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国新闻网报道，本周三（8月12日）天津滨海新区一处集装箱码头发生剧烈爆炸，爆炸火光冲天。根据央视新闻，发生爆炸的是集装箱内的易燃物品。有目击者称，爆炸的玻璃渣从天而降。已有数百人受伤，其中很多人被高温灼伤。</p>
-<p>
-人民日报报道称，河北河间、肃宁、晋州等地均有震感。目前具体的伤亡数字还欠明朗。</p>
-<p>
-腾讯新闻发布的一段视频可以看到爆炸现场腾起蘑菇云。另外一段标题为"天津滨海新区街头一片狼藉、伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
-<p>
-有网友称，天津泰达医院已人满为患。据《新京报》的报道，天津港口医院截至目前已送进300至400名伤员，他们均在急救室进行紧急处理。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
