@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：深刻反省、由衷歉意</a>
+</h2>
+<p>
+<p>
+<br>
+（德国之声中文网）据美联社报道，在周五（8月14日）发表的战后70周年谈话中，安倍晋三对二战中的逝者表示“深切悲痛”。他说，日本导致二战中无辜人民“不可估量的损失和痛苦”。他表示，日本必须直面历史，但不应要求未来的世代必须要道歉。<br><br>
+据法新社报道，安倍表示：“我们不应让我们的孩子、孙辈以及更远的世代——他们与那场战争没有关系——承受必须要道歉的命运。”<br><br>
+据共同社报道，安倍谈话就过去的战争写入了“道歉”表述。他就过去的战争称，“我国一贯表示深刻的反省和由衷的歉意”，并指出“历代内阁的立场在今后也不会动摇”。<br><br>
+在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国重新开设驻古巴大使馆</a>
 </h2>
 <p>
@@ -879,60 +892,6 @@ rechts
 据“中新网”报道，中国国家地震台网清晰测到了12日晚间爆炸引起的震动，从记录结果看，共有两次爆炸，间隔约30 秒。第二次爆炸更大，相当于21吨TNT。</p>
 <p>
 天津是中国4直辖市之一，人口约1500万。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津集装箱码头爆炸事件，死伤惨重</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北京时间8月12日深夜天津滨海新区一处集装箱码头发生的剧烈爆炸事件导致的死亡人数可能远多于最初估计。新华社报道说，已确定至少有44人丧生。《北京新闻》网上版周四报道，仅泰达医院就接受了42具尸体。此前有关方面提供的死亡数字是17人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646326" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646326_404,00.jpg" alt="China Tianjin Explosion Gefahrgutlager"></a>
-
-</div> 
-<p>
-天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
-<p>
-有目击者称，爆炸的玻璃渣从天而降。已有数百人受伤，其中很多人被高温灼伤。</p>
-
-<p>
-《人民日报》报道称，河北河间、肃宁、晋州等地均有震感。目前具体的伤亡数字还欠明朗。</p>
-<div class="col2 right"><iframe width="460" height="259" src="http://www.youtube.com/embed/33u1RNjAxxM" frameborder="0" allowfullscreen></iframe></div> 
-
-<p>
-上传网络的多段视频可以看到爆炸现场腾起蘑菇云。腾讯新闻发布的一段标题为"天津滨海新区街头一片狼藉、伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
-
-<p>
-有网友称，天津泰达医院已人满为患。据《新京报》的报道，天津港口医院截至目前已送进300至400名伤员，他们均在急救室进行紧急处理。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646486" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646486_404,00.jpg" alt="China Explosion in Hafenstadt Tianjin "></a>
-
-</div> 
-<p>
-报道称，爆炸发生后，当局出动了100多辆消防车投入救火，目前火势已得到控制，但尚未完全熄灭。发生爆炸的原因仍不清楚。警方称，已逮捕了相关企业的负责人。中国主席习近平在向天津人民发表的讲话中承诺，彻底调查事故原因，严厉惩罚责任人。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646301" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646301_404,00.jpg" alt="China Explosion in Tianjin "></a>
-
-</div> 
-<p>
-根据“中新网”报道，国家地震台网清晰记录到了12日晚间天津发生的爆炸事故，从记录结果看，共有两次爆炸，间隔约30 秒。第二次爆炸更大，相当于21吨TNT。</p>
-<p>
-天津是中国4个直辖市之一，人口超过1000万。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
