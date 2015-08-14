@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
     </ul>

@@ -71,7 +71,7 @@
 <em>[摘编自其他媒体的内容，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"我为什么要是以前的艾未未？"</a>
 </h2>
@@ -126,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFHo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国廉价钢铁让他国钢铁商很头痛</a>
 </h2>
