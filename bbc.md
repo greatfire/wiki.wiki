@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
+</h2>
+<p>周五中国空军出动战机通过巴士海峡越过“第一岛链”1000公里进行演习后当天返回。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
 </h2>
 <p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150814_press_review" target="bbc-mirror">英媒：中国下调汇率非引发“货币战争”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150814_fooc_swiss_border_town" target="bbc-mirror">记者来鸿：货币海啸中的瑞士小镇</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_wwii_japan_kmt_japanese" target="bbc-mirror">战后秘密协助重建国军的前日本军人们</a>
 </h2>
 <p>前日本陆军中校、第四师团动员参谋大桥策郎参加日本援助台湾蒋介石政权重建国军、准备反攻大陆的秘密军事顾问“白团”，与台湾之间鲜为人知的故事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品存量仍未明确</a>
-</h2>
-<p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
