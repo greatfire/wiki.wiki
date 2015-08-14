@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本对此表示“深切反省和衷心道歉”。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion_impact" target="bbc-mirror">天津爆炸：造成的损失有多大</a>
 </h2>
