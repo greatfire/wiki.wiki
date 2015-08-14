@@ -123,7 +123,7 @@
 </h2>
 <p>瑞郎升值使瑞士受到双重打击，瑞士消费者跨境消费，出口市场受到严重挤压。瑞士和德国边界两侧的小镇经历了冰火两重天的变化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示日本对战争“发自内心的悔恨”</a>
 </h2>
