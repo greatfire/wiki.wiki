@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://ggss.cc/"
+                <!-- <td><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
     </ul>
