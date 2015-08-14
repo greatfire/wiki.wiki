@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFU0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官望中国改善人权 确保习奥会面成功</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国务院负责民主、人权和劳工事务的代理助理国务卿汤姆·马林诺夫斯基（Tom Malinowski）正出席为期两天的美中人权对话。他周四（13日）在会上表示，美国政府对中国的人权发展状况越发担忧。</p>
+<p>
+他指出，若中国希望下月"习奥会"成为气氛和内容都积极的一场会晤，那么中国必须在人权问题上取得显著的进步。周二，
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E7%A7%B0%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E7%8A%B6%E5%86%B5%E5%A0%AA%E6%AF%94%E6%9C%9D%E9%B2%9C/a-18605694">美国部分参议员</a>亦曾敦促奥巴马在会面时就人权问题向中国施压。</p>
+<p>
+马林诺夫斯基提到，中国官员在此次人权对话中提到了美国近期发生的警察暴力事件，当中包括本月初密苏里州弗格森（Ferguson）一名手无寸铁的黑人青年遭警察枪杀一事。不过，对话的大部分内容仍然围绕中国，如近期中国
+<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%A2%AB%E6%8C%87%E7%85%BD%E5%8A%A8%E9%A2%A0%E8%A6%86%E5%9B%BD%E5%AE%B6%E6%94%BF%E6%9D%83/a-18634573">多名律师遭打压</a>、浙江政府大拆
+<a href="http://dw.com/zh/%E6%B5%99%E6%B1%9F%E7%BB%A7%E7%BB%AD%E6%8B%86%E5%8D%81%E5%AD%97%E6%9E%B6-%E6%95%99%E5%BE%92%E6%AD%BB%E5%AE%88%E5%B1%8B%E9%A1%B6/a-18632737">教堂十字架</a>，限制宗教自由以及北京正在筹划的
+<a href="http://dw.com/zh/%E6%96%B0ngo%E7%AE%A1%E7%90%86%E6%B3%95-%E8%BE%B9%E7%95%8C%E8%BF%87%E5%AE%BD%E9%81%AD%E8%B4%A8%E7%96%91/a-18621967">《境外非政府组织管理法》</a>。外界担心新法例将严重限制非政府组织在中国的活动。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18649104/18061324" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18061324_404,00.jpg" title="汤姆·马林诺夫斯基（中）"></a>
+<p>汤姆·马林诺夫斯基（中）</p>
+</div>
+<p>马林诺夫斯基表示，对话内容非常详细、充实，并认为这将可以为下月的首脑峰会在人权议题上的讨论而铺路。会谈预料将提及两国的紧密经济关系以及中国在南海地区的领土纷争问题。</p>
+<p>
+他又表示，中国愿意讨论人权问题这点非常积极，并显露出它关心自己的国际形象。</p>
+<p>
+中国国家主席习近平将于9月访美一周，除了与奥巴马在华盛顿举行会谈，他亦会出席联合国大会。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：深刻反省、由衷歉意</a>
 </h2>
 <p>
@@ -28,7 +60,7 @@
 在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国重新开设驻古巴大使馆</a>
 </h2>
@@ -197,7 +229,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会今日表决新救助一揽子计划</a>
 </h2>
@@ -836,62 +868,6 @@ rechts
 <p>
 柏林有接受5%来德难民的任务。去年，只有四分之一的难民申请者获得了居留许可。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津集装箱码头爆炸事件，伤亡惨重</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北京时间8月12日深夜天津滨海新区一处集装箱码头发生的剧烈爆炸事件导致的死亡人数可能远多于最初估计。新华社报道说，已确定至少有44人丧生。《北京新闻》网上版周四报道，仅泰达医院就接受了42具尸体。此前有关方面提供的死亡数字是17人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646326" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646326_404,00.jpg" alt="China Tianjin Explosion Gefahrgutlager"></a>
-
-</div> 
-<p>
-天津市公安局官方微博8月13日凌晨发布消息称，8月12日22时52分许，天津滨海新区天津港7号卡子门瑞海国际物流公司危险品仓库集装箱堆场，装有危险品的集装箱起火爆炸，造成轻轨东海路站建筑及周边居民楼受损。</p>
-<p>
-有目击者称，爆炸的玻璃渣从天而降。已有数百人受伤，其中很多人被高温灼伤。</p>
-
-<p>
-《人民日报》报道称，河北河间、肃宁、晋州等地均有震感。目前具体的伤亡数字还欠明朗。</p>
-<div class="col2 right"><iframe width="460" height="259" src="http://www.youtube.com/embed/33u1RNjAxxM" frameborder="0" allowfullscreen></iframe></div> 
-
-<p>
-上传网络的多段视频可以看到爆炸现场腾起的烟云。腾讯新闻发布的一段标题为"天津滨海新区街头一片狼藉、伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
-
-<p>
-有网友称，天津泰达医院已人满为患。据《新京报》的报道，天津港口医院截至目前已送进300至400名伤员，他们均在急救室进行紧急处理。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646486" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646486_404,00.jpg" alt="China Explosion in Hafenstadt Tianjin "></a>
-
-</div> 
-<p>
-<strong>事故原因尚不清楚</strong></p>
-<p>
-报道称，爆炸发生后，当局出动了100多辆消防车投入救火，目前火势已得到控制，但尚未完全熄灭。发生爆炸的原因仍不清楚。警方称，已逮捕了相关企业的负责人。中国主席习近平在向天津人民发表的讲话中承诺，彻底调查事故原因，严厉惩罚责任人。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646295/18646301" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646301_404,00.jpg" alt="China Explosion in Tianjin "></a>
-
-</div> 
-<p>
-据“中新网”报道，中国国家地震台网清晰测到了12日晚间爆炸引起的震动，从记录结果看，共有两次爆炸，间隔约30 秒。第二次爆炸更大，相当于21吨TNT。</p>
-<p>
-天津是中国4直辖市之一，人口约1500万。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
