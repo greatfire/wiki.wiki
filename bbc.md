@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
+</h2>
+<p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_parliament" target="bbc-mirror">希腊议会批准850亿欧元援助计划</a>
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品情况仍未明确</a>
 </h2>
 <p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_pollution_report" target="bbc-mirror">报告：中国空气污染每天导致4000人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_wwii_hongkong_military_yen" target="bbc-mirror">终战70年：香港索赔日本军票了无期</a>
-</h2>
-<p>二战侵华日军投降已过70年，一群香港老人仍在争取日本向他们赎回当年被强迫兑换的军票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
