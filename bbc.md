@@ -111,7 +111,7 @@
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
 </h2>
