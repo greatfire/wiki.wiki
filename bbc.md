@@ -57,7 +57,7 @@
 </h2>
 <p>前英国央行货币政策委员会成员桑坦斯撰写的一篇文章指出，把中国调低汇率形容为重新挑起“货币战争”是误导的说法。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
 </h2>
