@@ -21,7 +21,7 @@
 </h2>
 <p>前日本陆军中校、第四师团动员参谋大桥策郎参加日本援助台湾蒋介石政权重建国军、准备反攻大陆的秘密军事顾问“白团”，与台湾之间鲜为人知的故事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品存量仍未明确</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国科学家周四发表的一项研究报告显示，中国的空气污染平均每天会导致4000人死亡，占中国总死亡人数的17%。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150813_russia_food_ban" target="bbc-mirror">俄国扩大禁止农产品进口对抗西方制裁</a>
 </h2>
