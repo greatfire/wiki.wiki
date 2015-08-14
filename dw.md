@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：“深刻反省、由衷歉意”立场不动摇</a>
+</h2>
+<p>
+<p>
+<br>
+（德国之声中文网）在周五（8月14日）发表的
+<a href="http://japan.kantei.go.jp/97_abe/statement/201508/0814statement.html" rel="nofollow" target="external" class="icon external">战后70周年谈话</a>中，安倍晋三对二战中的逝者表示“深切悲痛”。他在谈话中说，对过去战争中的国内外遇难者“深深低下头表示痛心，同时献上永远哀悼之诚意”。</p>
+<p>
+安倍表示，不能忘记战场的背后名誉和尊严受到严重损害的女性。他说，日本导致二战中无辜人民“不可估量的损失和痛苦”。<br><br>
+他在谈话中还提及“侵略”一词，称“任何武力威吓和行使，都不能作为解决国际纷争的手段再度使用”，并表示“会和殖民统治永远诀别”。他说，坚持不战誓言是谈话的最重要信息。</p>
+<p>
+安倍就过去的战争称，“日本多次表示深刻的反省和由衷的歉意，历届内阁的这一立场在今后也不会动摇”。</p>
+<p>
+<br>
+安倍表示，如今，日本战后的一代代人已经超过总人口的80%。他说：“我们不应让我们的孩子、孙辈以及更远的世代——他们与那场战争没有关系——承受必须要道歉的命运。然而，即便如此，我们日本人，不分世代，必须直面过去的历史。”<br><br>
+在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">二战话题：日本前政要都说了些什么？</a>
 </h2>
 <p>
@@ -120,7 +140,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍：深刻反省、由衷歉意</a>
 </h2>
@@ -853,30 +873,6 @@ rechts
 
 <p>
 根据缅甸宪法，议会中25%的席位是预留给不须参选的军方代表的。修改宪法则需要有议会中75%议员的支持，这等于让军方对重大改革拥有否决权。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEoU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸执政党总部被安全力量占领</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）缅甸安全力量占领了该国执政的联邦巩固与发展党的总部。周三晚间该党就即将举行的选举召开会议。联邦巩固与发展党领导人、议会主席瑞曼之子图乃曼（Toe Naing Mann）周四援引仰光的消息来源对法新社报道称，军人和警察闯进了执政党总部，据称军警不允许任何人进出。</p>
-<p>
-图乃曼说，他父亲在首都年内比都的住所也被武装人员控制。采取这一行动的原因尚不清楚。图乃曼说："武装力量以这种方式限制一个政党，是十分罕见的。"另有消息人士称，瑞曼已经被解除职务，在党内权力斗争中败北。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18646530/18646488" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646488_404,00.jpg" alt="Myanmar Sprecher des Unterhauses Shwe Man und Präsident Thein Sein" title="资料图片：瑞曼（左）与登盛"></a>
-<p>资料图片：瑞曼（左）与登盛</p>
-</div> 
-<p>
-过去几个月，有关缅甸国家总统登盛与执政党领导人瑞曼之间矛盾激化的消息时有传闻。两人均是缅甸前军政府成员。</p>
-<p>
-缅甸计划于11月8日举行的议会选举。选前国内政治能气氛紧张。执政的联邦巩固与发展党受到诺贝尔和平奖得主昂山素季领导的反对党全国民主联盟的挑战。瑞曼曾表示，愿意与昂山素季密切合作。</p>
 
 </p>
 <p>
