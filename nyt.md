@@ -32,7 +32,7 @@
 </h2>
 <p>香港法庭周四宣布，两名涉嫌在去年2月袭击《明报》前主编刘进图的嫌疑人“故意伤害罪”罪名成立。警方称袭击是否与其新闻报道有关尚不确定。（中文网欢迎读者试译本文。）摘要：香港法庭周四宣布，两名涉嫌在去年2月袭击香港记者刘进图的嫌疑人“故意伤害罪”罪名成立。判决将在8月21日做出。嫌疑人曾向法庭承认，每人收到10万港币以实施袭击，但没有说是谁雇凶伤人。警方称袭击是否与刘进图的新闻报道有关尚不确定。HONG KONG — A Hong Kong court on Thursday convicted two men in a cleaver attack on a journalist last ye...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150814/c14sino-woman/" target="nyt-mirror">北京三里屯一女子遇刀袭身亡</a>
 </h2>
