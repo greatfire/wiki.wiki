@@ -21,7 +21,7 @@
 </h2>
 <p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>虽然目前还没有见到中国官方的正式声明，但中国官方媒体新华社发表简讯说，“安倍谈话”回避直接道歉。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_biz_quiz" target="bbc-mirror">测验: 你会是一位成功的企业家吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_parliament" target="bbc-mirror">希腊议会批准850亿欧元援助计划</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>大爆炸已过去两天，虽然目前还没有正式统计的全面损失数据，但从各方反应来看，遭受损失的群体已逐渐清楚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_china_rights_dialogue" target="bbc-mirror">美高官：中国应改善人权确保习访美成功</a>
 </h2>
 <p>美国国务院负责人权事务的高级官员表示，中国应当改善人权状况，确保美国总统奥巴马和中国国家主席习近平下月的首脑峰会取得成功。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
