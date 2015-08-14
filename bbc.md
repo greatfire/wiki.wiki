@@ -21,7 +21,7 @@
 </h2>
 <p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150814_coc_tianjin_blast_lesson" target="bbc-mirror">大家谈中国：吸取天津教训当服“五味药方”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国肯辛顿宫表示，针对乔治王子的骚扰愈发严重且“狗仔队”摄影师采取愈加危险的策略。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_speech_rex" target="bbc-mirror">东亚邻国关注日本首相安倍70周年谈话</a>
 </h2>
