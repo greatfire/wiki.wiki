@@ -101,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到55人</a>
+</h2>
+<p>中国国务院工作组在天津仓库爆炸现场通报说，星期五在现场搜出五名遇难者遗体和１名生还者，遇难人数升至55人。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到50人</a>
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
 </h2>
 <p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_witness" target="bbc-mirror">天津爆炸目击：冲击波把玻璃震碎都震飞了</a>
-</h2>
-<p>BBC记者在天津滨海新区爆炸现场附近采访了一对母子，他们说爆炸冲击波把玻璃震碎都震飞了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
