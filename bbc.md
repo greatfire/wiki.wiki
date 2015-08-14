@@ -27,7 +27,7 @@
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
 </h2>
