@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务院负责人权事务的高级官员表示，中国应当改善人权状况，确保美国总统奥巴马和中国国家主席习近平下月的首脑峰会取得成功。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_wwii_japan_kmt_japanese" target="bbc-mirror">战后秘密协助重建国军的前日本军人们</a>
 </h2>
