@@ -27,7 +27,7 @@
 </h2>
 <p>英国肯辛顿宫表示，针对乔治王子的骚扰愈发严重且“狗仔队”摄影师采取愈加危险的策略。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_speech_rex" target="bbc-mirror">东亚邻国关注日本首相安倍70周年谈话</a>
 </h2>
