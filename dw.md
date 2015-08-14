@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFqT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧元区财长聚头 磋商希腊救助计划</a>
 </h2>
@@ -182,7 +182,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFkS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：时间流逝，罪责永存！</a>
 </h2>
@@ -214,7 +214,7 @@ rechts
 即便是这种危机，其实也肯定是可以通过相互信任来化解的。但是，实现信任，首先需要实现和解。而日本却在这里白白浪费了宝贵的时间。现在，日本必须要将嘴上说的落到实处。和解能够抚平所有的伤口，但是伤疤却会留存。因为，时间会流逝，但是罪责却不会消失。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFdx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国式灾难报道的受害者</a>
 </h2>
@@ -380,7 +380,7 @@ rechts
 在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">二战话题：日本前政要都说了些什么？</a>
 </h2>
@@ -581,7 +581,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发布降雨预告 危险品遇水或产生剧毒</a>
 </h2>
@@ -625,7 +625,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸原因仍难确定 天津"全城救援"</a>
 </h2>

@@ -21,13 +21,13 @@
 </h2>
 <p>巴西最大的城市--圣保罗市郊夜里发生了多起枪击案，至少造成了19人死亡。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中日朝韩反应不同</a>
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion" target="bbc-mirror">天津爆炸事件：中国全国检查危险化学品</a>
 </h2>
