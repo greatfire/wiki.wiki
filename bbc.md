@@ -21,7 +21,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>天津爆炸事件震惊全国，也震惊全世界。依法严惩责任官员、企业负责人是必要的，立法升级危险品消防安全规范、执行和法律成本更为必要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150814_prince_george_paparazzi" target="bbc-mirror">英国王室呼吁狗仔队停止“骚扰”乔治王子</a>
 </h2>
