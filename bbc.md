@@ -27,7 +27,7 @@
 </h2>
 <p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_ruihai_logistics_safety_violation" target="bbc-mirror">滨海爆炸仓库业主两年前安检中被查出违规</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：官媒称死亡人数上升到50人</a>
 </h2>
