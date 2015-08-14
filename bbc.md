@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_samsung_new_phones" target="bbc-mirror">三星推出两款新一代安卓智能手机</a>
+</h2>
+<p>韩国电子巨头三星周五（8月14日）推出两款新智能手机：Galaxy S6 Edge +和Galaxy Note 5。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
 </h2>
 <p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
 </h2>
 <p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150814_fooc_swiss_border_town" target="bbc-mirror">记者来鸿：货币海啸中的瑞士小镇</a>
+</h2>
+<p>瑞郎升值使瑞士受到双重打击，瑞士消费者跨境消费，出口市场受到严重挤压。瑞士和德国边界两侧的小镇经历了冰火两重天的变化。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_jp_enterprise_in_tianjin" target="bbc-mirror">多家在天津的日本企业受爆炸影响</a>
 </h2>
 <p>中国天津爆炸案一直是日本各大传媒的头条或重点新闻，天津滨海新区里有许多日本企业，据官方电视台NHK报道，天津约有800家日企。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_burma_shwe_mann" target="bbc-mirror">缅甸联邦巩固与发展党撤销瑞曼主席职务</a>
-</h2>
-<p>BBC记者说，瑞曼是缅甸军人统治时期最重要的领导人之一，一直被认为是可能接替吴登盛出任新总统的最佳人选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150813_press_review" target="bbc-mirror">英媒： 天津大爆炸成为各报报道焦点</a>
-</h2>
-<p>周四（13日），英国各大报章的网络版均把在首页显著位置报道中国北方重镇天津周三（12日）晚发生的大爆炸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
