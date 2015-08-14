@@ -35,7 +35,7 @@
 在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">二战话题：日本前政要都说了些什么？</a>
 </h2>
@@ -236,7 +236,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发布降雨预告 危险品遇水或产生剧毒</a>
 </h2>
@@ -280,7 +280,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸原因仍难确定 天津"全城救援"</a>
 </h2>
