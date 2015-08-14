@@ -21,7 +21,7 @@
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150814_press_review" target="bbc-mirror">英媒：中国下调汇率非引发“货币战争”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国国务院负责人权事务的高级官员表示，中国应当改善人权状况，确保美国总统奥巴马和中国国家主席习近平下月的首脑峰会取得成功。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_wwii_japan_kmt_japanese" target="bbc-mirror">战后秘密协助重建国军的前日本军人们</a>
 </h2>

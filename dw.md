@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我害怕有毒物质”—天津爆炸事故之后</a>
 </h2>
@@ -85,7 +85,7 @@ rechts
 政府总理李克强虽许诺实施“公开、透明的信息政策”，但《新京报》有关严重毒品的报道却已在网上被删。在社交媒体上，含有“天津”、“爆炸”等名词的网文也不见了踪影。这最终只会强化民众的不信任。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFda?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“不确定”一词频现爆炸事故新闻通报会</a>
 </h2>
@@ -181,7 +181,7 @@ rechts
 在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">二战话题：日本前政要都说了些什么？</a>
 </h2>
@@ -382,7 +382,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发布降雨预告 危险品遇水或产生剧毒</a>
 </h2>
@@ -426,7 +426,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸原因仍难确定 天津"全城救援"</a>
 </h2>
