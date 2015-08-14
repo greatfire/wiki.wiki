@@ -33,7 +33,7 @@
 </h2>
 <p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_ruihai_logistics_safety_violation" target="bbc-mirror">滨海爆炸仓库业主两年前安检中被查出违规</a>
 </h2>
