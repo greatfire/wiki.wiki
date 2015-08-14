@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_china_rights_dialogue" target="bbc-mirror">美高官：中国应改善人权确保习访美成功</a>
+</h2>
+<p>美国国务院负责人权事务的高级官员表示，中国应当改善人权状况，确保美国总统奥巴马和中国国家主席习近平下月的首脑峰会取得成功。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_wwii_japan_kmt_japanese" target="bbc-mirror">战后秘密协助重建国军的前日本军人们</a>
 </h2>
 <p>前日本陆军中校、第四师团动员参谋大桥策郎参加日本援助台湾蒋介石政权重建国军、准备反攻大陆的秘密军事顾问“白团”，与台湾之间鲜为人知的故事。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150813_coc_tianjin_taxi_driver" target="bbc-mirror">大家谈中国：起步价100元的出租车司机良心何在？</a>
 </h2>
 <p>天津滨海新区发生大爆炸，各界人士积极参与救灾。而有位出租车司机趁火打劫，向去医院的人收取100元的起步价...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150813_twletter_song-chuyu_joining_election" target="bbc-mirror">台湾来鸿：宋楚瑜老骥伏枥再战总统大位</a>
-</h2>
-<p>宋楚瑜志在带领亲民党成为国会第三大党，却也让国民党陷入裂解危机，破坏民进党完全执政。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
