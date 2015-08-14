@@ -21,7 +21,7 @@
 </h2>
 <p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_parliament" target="bbc-mirror">希腊议会批准850亿欧元援助计划</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>大爆炸已过去两天，虽然目前还没有正式统计的全面损失数据，但从各方反应来看，遭受损失的群体已逐渐清楚。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_china_rights_dialogue" target="bbc-mirror">美高官：中国应改善人权确保习访美成功</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>前日本陆军中校、第四师团动员参谋大桥策郎参加日本援助台湾蒋介石政权重建国军、准备反攻大陆的秘密军事顾问“白团”，与台湾之间鲜为人知的故事。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品存量仍未明确</a>
 </h2>
