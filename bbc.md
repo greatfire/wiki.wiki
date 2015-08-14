@@ -75,7 +75,7 @@
 </h2>
 <p>瑞郎升值使瑞士受到双重打击，瑞士消费者跨境消费，出口市场受到严重挤压。瑞士和德国边界两侧的小镇经历了冰火两重天的变化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示日本对战争“发自内心的悔恨”</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品情况仍未明确</a>
 </h2>
 <p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_pollution_report" target="bbc-mirror">报告：中国空气污染每天导致4000人死亡</a>
 </h2>
