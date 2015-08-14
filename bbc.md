@@ -21,7 +21,7 @@
 </h2>
 <p>美国科学家周四发表的一项研究报告显示，中国的空气污染平均每天会导致4000人死亡，占中国总死亡人数的17%。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150813_russia_food_ban" target="bbc-mirror">俄国扩大禁止农产品进口对抗西方制裁</a>
 </h2>
