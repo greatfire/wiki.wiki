@@ -21,7 +21,7 @@
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150814_press_review" target="bbc-mirror">英媒：中国下调汇率非引发“货币战争”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150814_fooc_swiss_border_town" target="bbc-mirror">记者来鸿：货币海啸中的瑞士小镇</a>
 </h2>
