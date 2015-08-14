@@ -21,7 +21,7 @@
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>天津海事局说，拥有天津滨海新区发生爆炸仓库的瑞海国际物流有限公司在两年前的一次安全检查中曾经违反了包装标准的规定。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_iraq_car_attack" target="bbc-mirror">巴格达汽车炸弹攻击至少造成59人死亡</a>
 </h2>
