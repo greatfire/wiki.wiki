@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150814_prince_george_paparazzi" target="bbc-mirror">英国王室呼吁狗仔队停止“骚扰”乔治王子</a>
+</h2>
+<p>英国肯辛顿宫表示，针对乔治王子的骚扰愈发严重且“狗仔队”摄影师采取愈加危险的策略。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_biz_quiz" target="bbc-mirror">测验: 你会是一位成功的企业家吗？</a>
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
 </h2>
@@ -69,25 +75,25 @@
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍晋三：对战争“深切反省和衷心道歉”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本对此表示“深切反省和衷心道歉”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍：日本未来一代不应就过去“继续道歉”</a>
 </h2>
 <p>日本首相安倍晋三周五（14日）就日本二战投降70周年发表讲话，并表示对战争“深切反省和衷心慰问”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion_impact" target="bbc-mirror">天津爆炸：造成的损失有多大</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150813_russia_food_ban" target="bbc-mirror">俄国扩大禁止农产品进口对抗西方制裁</a>
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
-</h2>
-<p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
