@@ -75,7 +75,7 @@
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
 </h2>
@@ -93,25 +93,25 @@
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍晋三：对战争“深切反省和衷心道歉”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本对此表示“深切反省和衷心道歉”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍：日本未来一代不应就过去“继续道歉”</a>
 </h2>
 <p>日本首相安倍晋三周五（14日）就日本二战投降70周年发表讲话，并表示对战争“深切反省和衷心慰问”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion_impact" target="bbc-mirror">天津爆炸：造成的损失有多大</a>
 </h2>
