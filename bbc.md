@@ -57,7 +57,7 @@
 </h2>
 <p>安倍用超越日本内阁对二战发表《村山谈话》和《小泉谈话》的篇幅，来详尽表明他对日本侵略、殖民统治周边国家的历史表示深刻反省、由衷道歉之意。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_samsung_new_phones" target="bbc-mirror">三星推出两款新一代安卓智能手机</a>
 </h2>
