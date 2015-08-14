@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中朝韩美反应不同</a>
+</h2>
+<p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中日朝韩反应不同</a>
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>前英国央行货币政策委员会成员桑坦斯撰写的一篇文章指出，把中国调低汇率形容为重新挑起“货币战争”是误导的说法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍：日本未来一代不应就过去“继续道歉”</a>
 </h2>
 <p>日本首相安倍晋三周五（14日）就日本二战投降70周年发表讲话，并表示对战争“深切反省和衷心慰问”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
-</h2>
-<p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
