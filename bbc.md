@@ -87,7 +87,7 @@
 </h2>
 <p>韩国电子巨头三星周五（8月14日）推出两款新智能手机：Galaxy S6 Edge +和Galaxy Note 5。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
 </h2>
