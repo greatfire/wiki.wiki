@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.banbu.cc/"
+                <!-- <td><a href="http://gfsoso.hao136.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
     <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
     </ul>
