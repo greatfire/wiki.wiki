@@ -21,7 +21,13 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
+</h2>
+<p>欧元区财长们同意在未来3年中提供希腊860亿欧元，但是希腊必须提高征税并且进一步减少支出。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>韩国电子巨头三星周五（8月14日）推出两款新智能手机：Galaxy S6 Edge +和Galaxy Note 5。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150814_fooc_swiss_border_town" target="bbc-mirror">记者来鸿：货币海啸中的瑞士小镇</a>
 </h2>
 <p>瑞郎升值使瑞士受到双重打击，瑞士消费者跨境消费，出口市场受到严重挤压。瑞士和德国边界两侧的小镇经历了冰火两重天的变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示日本对战争“发自内心的悔恨”</a>
-</h2>
-<p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
