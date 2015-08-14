@@ -17,6 +17,101 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸原因仍难确定 天津"全城救援"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）天津港国际物流中心危险品仓库发生的爆炸事件至少造成50人死亡，超过700人受伤，失踪人数未知。据德新社消息称，事故发生后，天津港集团公司通报，目前仍有数十名员工失联。截至周五（8月14日），救援人员共救出32名失联者。当天上午，又一名幸存者被找到。超过70名危重伤员在医院接受治疗。</p>
+<p>
+<b>负责人与管理人员提供的信息不统一</b></p>
+<p>
+天津当局目前仍未确定，8月12日晚间11点左右发生的爆炸事件中，究竟是什么物质引发的爆炸。天津安监局副局长高怀友在8月14日上午举行的新闻发布会上表示，"根据目前掌握的数据，我们不知道瑞海物流仓库危险化学品的种类"，"我们也无法确定仓库内有多少化学品。"</p>
+<p>
+原因是，事发仓库为中转仓库，危险化学品的种类和数量不确定，办公室损毁严重。高怀友还透露，目前企业负责人和管理人员信息不太统一。</p>
+<p>
+党报《人民日报》报道说，事发仓库所属瑞海物流公司成立于2012年，除经营储存危险化学品的集装箱，还有中转运输业务。因业务需要，该公司随后将物流堆场改造成为一个危险化学品的集装箱堆场。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648694/18646564" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18646564_401,00.jpg" alt="China Explosion in Hafenstadt Tianjin " title="爆炸现场满目疮痍"></a>
+<p>爆炸现场满目疮痍</p>
+</div> <p>
+<b>217名生化专家赶赴现场</b></p>
+<p>
+另据新华社报道，周四开始，中国当局已派遣军方217名生化专家赶赴事故现场进行探测。</p>
+<p>
+爆炸的热浪和碎片导致滨海新区爆炸现场及周边损毁严重。随着爆炸的发生，化工厂、危险品仓库与居民区的安全距离问题也获得关注。据多家国内媒体描绘的"爆炸冲击地图"显示，爆炸的危险品仓库距居民区距离小于安全距离规定的1公里。</p>
+<p>
+死者中至少有17名消防员遇难，截至目前仍有21名救援人员失踪。3500人无家可归，被安置在附近的10所学校中。</p>
+<p>
+<b>"火势已控制但仍有浓烟"</b></p>
+<p>
+据一位目击者向德国之声介绍，到周五下午14点左右，距离爆炸点5公里处仍能问道燃烧的异味。爆炸点方向虽然没有看到明火，但仍能看到浓烟。</p>
+<p>
+这位在天津港工作的刘女士介绍说，"由于当地的医疗机构有限，因此市民们现在正自发组成救援组织，自愿者为无家可归者和伤员义务提供运输和送药送水的服务。"</p>
+<p>
+中国国务院副总理刘延东在抵达天津，向受伤人员及家属保证，将提供全面的医疗救助。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GFNS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会今日表决新救助一揽子计划</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）<strong>挺</strong>共产主义的劳工团结工会（PAME）和公营人员工会（ADEDY）号召在议会大楼前举行示威。此前，希腊议会财政委员会同意了新的一揽子救助计划及与之相捆绑的政府提出的进一步财政紧缩措施。</p>
+</div>
+
+<p>
+<strong>议长发出不同声音</strong></p>
+<p>
+根据时间表，议会财政委员会本应于本周三（8月12日）举行相关磋商。以反对紧缩措施著称的议会议长康斯坦托普洛（Zoe Konstantopoulou）却拂逆政府总理齐普拉斯，有意推迟了财政委员会的辩论。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648698/18648601" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18648601_404,00.jpg" alt="Griechenland Beratung Hilfspaket Parlament Sprecher Zoe Konstantopoulou " title="议长康斯坦托普洛（）"></a>
+<p>议长康斯坦托普洛（）</p>
+</div> 
+<p>
+康斯坦托普洛和齐普拉斯均属于执政的Syriza（激进左翼联盟）。</p>
+<p>
+周五上午，雅典议会将结束国际供款方与希腊政府新近的达成向希腊提供的第三个一揽子救助计划的辩论，并投票表决。来自激进左翼联盟的众多议员已表明，将对新救助方案说“不”。据信，齐普拉斯总理所领导的政府阵营中可能会有多达40名议员投反对票。</p>
+<p>
+不过，鉴于最重要的各大在野党均已发出赞同紧缩计划的信号，因此，相关法案被认为肯定能通过今天的议会表决。表决预定于中欧时间7时举行，1小时后出结果。</p>
+<p>
+而如果执政联盟中投赞成票的议员少于120人，则将标志着该国宪法所规定的少数派政府已失去最低信任度，从而必须安排提前大选。国务部长弗拉姆波拉利斯（Alekos Flambouraris）就此表示，政府方面“将被迫设法尽快解决这一问题”。他没有提出任何日期，仅强调，只有政府总理齐普拉斯才能决定下一步骤。</p>
+<p>
+<strong>德国财长提出新要求</strong></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18648698/18648604" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18648604_404,00.jpg" alt="Griechenland Beratung Hilfspaket Parlament Finanzminister Euclid Tsakalotos Abstimmung"></a>
+
+</div>
+<p>继希腊议会后，欧元集团也必须于周五就救助计划做出决定。主要由于德国方面提出的追加要求，在布鲁塞尔的谈判预期将是长时间的和困难的。基民盟籍的朔伊布勒领导的德国财政部日前坚持要求进一步改善雅典和国际供款方本周一达成的协议。</p>
+<p>
+根据各成员国的授权，欧盟委员会继续就向希腊提供进一步援助拟定备用方案。据欧委会一名发言人提供的信息，相关文件已经完成，并已转发给各成员国。该备用方案旨在保障对希腊的过渡性融资。一旦欧元区成员国财长在今天的会议上不能就第三个一揽子救助救助计划达成协议，对希腊的过渡性融资便成为必要。</p>
+<p>
+只有一点是清楚的：时间急迫。下周四，希腊须向欧洲央行偿还总额约34亿欧元的贷款和利息。如果届时不能偿还，欧洲央行就必须停止对该国的供款，从而可能导致该国经济整体破产。</p>
+<p>
+<strong>国际货币基金组织敦促减免债务</strong></p>
+<p>
+国际货币基金组织近日再度要求欧盟为财政艰困的希腊减免债务。该机构一名代表昨天表示，只有在出台了减少希腊债务负担的措施出台后，国际货币基金组织才会就向雅典提供新的财政帮助作出决定。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："我为什么要是以前的艾未未？"</a>
 </h2>
 <p>
@@ -750,78 +845,6 @@ rechts
 腾讯新闻发布的一段视频可以看到爆炸现场腾起蘑菇云。另外一段标题为"天津滨海新区街头一片狼藉、伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
 <p>
 有网友称，天津泰达医院已人满为患。据《新京报》的报道，天津港口医院截至目前已送进300至400名伤员，他们均在急救室进行紧急处理。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEkh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津发生大爆炸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国新闻网报道，本周三（8月12日）天津滨海新区一处集装箱码头发生剧烈爆炸，爆炸火光冲天。根据央视新闻，发生爆炸的是集装箱内的易燃物品。</p>
-<p>
-人民日报报道称，河北河间、肃宁、晋州等地均有震感。目前伤亡情况不明。</p>
-<p>
-腾讯新闻发布的一段视频可以看到爆炸现场腾起蘑菇云。另外一段标题为"天津滨海新区街头一片狼藉 伤者躺地等待救援"的短视频可以看到多名伤者躺在地上的画面。</p>
-<p>
-有网友称，天津泰达医院已人满为患。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GEjv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值  奢侈品牌"中枪"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国游客是全世界范围的旅游冠军。他们在国外有着强大的购买能力，尤其是奢侈品，比如香水或是名牌服饰，因为价格的优势，尤其受到中国买家的欢迎。不过随着人民币出现贬值，中国游客对如Gucci，Burberry等等一些欧洲奢侈品牌的热情开始出现减退。整个奢侈品产业也因此受到打击。</p>
-<p>
-路透社指出，中国一年出境游客超过1亿人次，中国人在国外的奢侈品购买能力超过任何一个国家。不过，如果人民币持续贬值，这种情况可能会发生改变。一名来自广州的48岁家庭主妇表示："我本来计划这个月和朋友去韩国，10月份自己去泰国玩儿。但是我怕人民币会继续贬值，现在打算放弃去韩国购物，只去泰国参观景点。"另外一位接受采访的女士黄如芬（音）表示，直到人民币升值之前，她不会再买名牌了。</p>
-
-<div class="col2">
-<div class="group">
-<div class="imgTeaserM video" data-media-id="17098261">
-
-<input type="hidden" name="player_id" id="player_id_Video17098261" value="17098261"><input type="hidden" name="player_type" id="player_type_Video17098261" value="video"><input type="hidden" name="stream_file" id="stream_file_Video17098261" value="1"><input type="hidden" name="is_old" id="is_old_Video17098261" value="false"><input type="hidden" name="file_name" id="file_name_Video17098261" value="vdt_zh/2013/bchi130917_003_titiseee_01v_sd"><input type="hidden" name="file_start" id="file_start_Video17098261" value="0"><input type="hidden" name="file_stop" id="file_stop_Video17098261" value="188"><input type="hidden" name="file_duration" id="file_duration_Video17098261" value="188"><input type="hidden" name="display_date" id="display_date_Video17098261" value=""><input type="hidden" name="media_title" id="media_title_Video17098261" value="中国游客来了"><input type="hidden" name="linked_title" id="linked_title_Video17098261" value=""><input type="hidden" name="preview_image" id="preview_image_Video17098261" value="/image/0,,15755624_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video17098261" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>中国游客来了</h2>
-</div>
-</div>
-</div>
-</div> <p>
-在出现了一系列疲软的经济数据后，中国央行分两步下调了人民币的汇率。据悉，人民币贬值会增加中国出口货物在国际市场上的竞争力，促进中国国内经济。周三，人民币下跌到四年来最低点。国际金融市场上因此出现不稳定情绪。尤其是德国汽车制造商宝马、戴姆勒和大众的股票受到重创。</p>
-<p>
-汇率变化也让本来风声鹤唳的奢侈品股票犹如遭到"雷劈"，一些中国人喜爱的品牌，比如Swatch, Burberry，Salvatore Ferragamo等股票出现暴跌。</p>
-<p>
-分析人士估计，中国人购买了全球45%的奢侈品。在欧洲，约33%的名牌被来自中国的买家"拿下"。根据世界旅游协会的数据，2014年中国境外旅游消费比2013年增长了28%，达到1650亿美元。1995年，这个数字仅为37亿美元。</p>
-<p>
-提供增值税退税服务的"环球蓝联"（Global Blue）公司表示，40%中国游客境外购买的物品会在中国被转手非法转卖。人民币贬值也在某种程度上限制了名牌产品的二次买卖。</p>
-<p>
-奢侈品分析师沃肯（Christopher Walken）表示，品牌厂家很难找到合适的定价。</p>
-<p>
-在一些人忧心忡忡地同时，也有人轻松面对。一名20岁的北京大学生表示："现在可以多在澳大利亚买东西，一双UGG的鞋子在中国卖1000元，澳大利亚只卖200元。"，他刚完成一次为期12天的澳大利亚购物行。</p>
 
 </p>
 <p>
