@@ -35,7 +35,7 @@
 在日本前首相村山富市的著名讲话中，曾表达对日本造成“巨大损失”的“深刻反省”与“由衷歉意”。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">二战话题：日本前政要都说了些什么？</a>
 </h2>
@@ -108,7 +108,7 @@ rechts
 “我们谨再次坚决表明绝不再犯同样错误的决心。”</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFU0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官望中国改善人权 确保习奥会面成功</a>
 </h2>
