@@ -21,7 +21,7 @@
 </h2>
 <p>激进的基地组织在推特上发布了一个该组织声称是其前领导人本拉登之子哈姆扎·本拉登的录音。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_brazil_shooting" target="bbc-mirror">巴西圣保罗市郊一夜发生多起枪击案</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中日朝韩反应不同</a>
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion" target="bbc-mirror">天津爆炸事件：中国全国检查危险化学品</a>
 </h2>
