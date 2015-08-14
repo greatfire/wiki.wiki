@@ -57,7 +57,7 @@
 </h2>
 <p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>虽然目前还没有见到中国官方的正式声明，但中国官方媒体新华社发表简讯说，“安倍谈话”回避直接道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_biz_quiz" target="bbc-mirror">测验: 你会是一位成功的企业家吗？</a>
 </h2>
