@@ -21,25 +21,31 @@
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
+</h2>
+<p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示日本对战争“发自内心的悔恨”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍晋三：对战争“深切反省和衷心道歉”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本对此表示“深切反省和衷心道歉”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion_impact" target="bbc-mirror">天津爆炸：造成的损失有多大</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_wwii_hongkong_military_yen" target="bbc-mirror">终战70年：香港索赔日本军票了无期</a>
 </h2>
 <p>二战侵华日军投降已过70年，一群香港老人仍在争取日本向他们赎回当年被强迫兑换的军票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：官媒称死亡人数上升到50人</a>
-</h2>
-<p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
