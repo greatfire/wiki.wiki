@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
+</h2>
+<p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150814_coc_tianjin_blast_lesson" target="bbc-mirror">大家谈中国：吸取天津教训当服“五味药方”</a>
 </h2>
 <p>天津爆炸事件震惊全国，也震惊全世界。依法严惩责任官员、企业负责人是必要的，立法升级危险品消防安全规范、执行和法律成本更为必要。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>前英国央行货币政策委员会成员桑坦斯撰写的一篇文章指出，把中国调低汇率形容为重新挑起“货币战争”是误导的说法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品存量仍未明确</a>
-</h2>
-<p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品情况仍未明确</a>
 </h2>
 <p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
 <p>
