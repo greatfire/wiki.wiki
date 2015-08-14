@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_pollution_report" target="bbc-mirror">报告：中国空气污染每天导致4000人死亡</a>
+</h2>
+<p>美国科学家周四发表的一项研究报告显示，中国的空气污染平均每天会导致4000人死亡，占中国总死亡人数的17%。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150813_russia_food_ban" target="bbc-mirror">俄国扩大禁止农产品进口对抗西方制裁</a>
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾陆委会副主委吴美红说，已经注意到有台湾记者在采访天津爆炸事件时，被警察要求下跪的消息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_ruihai_logistics_safety_violation" target="bbc-mirror">滨海爆炸仓库业主两年前安检中被查出违规</a>
 </h2>
@@ -62,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
 </h2>
 <p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_wwii_hongkong_military_yen" target="bbc-mirror">终战70年：香港索赔日本军票了无期</a>
+</h2>
+<p>二战侵华日军投降已过70年，一群香港老人仍在争取日本向他们赎回当年被强迫兑换的军票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
 </h2>
 <p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_renminbi" target="bbc-mirror">人民币汇率连续第三天下跌</a>
-</h2>
-<p>人民币的指导汇率连续第三天下跌。周四（8月13日）中国人民银行把人民币兑换美元汇率调低1%，比这星期的调整跌幅较小。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_carter_usa_president_cancer" target="bbc-mirror">美前总统卡特肝脏手术时发现癌细胞</a>
-</h2>
-<p>美国前总统吉米·卡特在早前接受肝脏手术时发现癌细胞，而且已扩散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

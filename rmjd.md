@@ -551,7 +551,7 @@
       
       </p>
 <p>
-	<small> ============== 12天前</small>
+	<small> ============== 13天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150728/15140.html" target="rmjd-mirror">胡德平：父亲不解反左起来的毛泽东为何搞文革 </a>
 </h2>
