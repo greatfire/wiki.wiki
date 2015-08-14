@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍：日本未来一代不应就过去“继续道歉”</a>
+</h2>
+<p>日本首相安倍晋三周五（14日）就日本二战投降70周年发表讲话，并表示对战争“深切反省和衷心慰问”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
 </h2>
 <p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150813_press_review" target="bbc-mirror">英媒： 天津大爆炸成为各报报道焦点</a>
 </h2>
 <p>周四（13日），英国各大报章的网络版均把在首页显著位置报道中国北方重镇天津周三（12日）晚发生的大爆炸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_hong_kong_cleaver_attack_guilty" target="bbc-mirror">《明报》前主编遇袭案两被告被判有罪</a>
-</h2>
-<p>被控刀砍袭击《明报》前主编刘进图的两名男子被判定有罪。刘进图在2014年2月在街上遇袭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
