@@ -44,7 +44,7 @@
 </h2>
 <p>安倍晋三的外祖父岸信介曾任日本战后首相，强化日美军事同盟。安倍晋三力图增加日本军事影响力，似乎走了相似路线。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                总统奥巴马和首相安倍晋三在四月时会面。                摘要：安倍晋三的外祖父岸信介曾任日本战后的首相，努力强化日美军事同盟。目前，安倍晋三力图增加日本的军事影响力，震慑中国，并试图在日美同盟中保持一定的独立性。他们同样遭到国内的强烈反对。In a famous photograph from his childhood, P...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150814/c14yuan/" target="nyt-mirror">人民币汇率连跌三日，央行干预</a>
 </h2>
