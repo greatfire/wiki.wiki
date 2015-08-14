@@ -33,7 +33,7 @@
 </h2>
 <p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示日本对战争“发自内心的悔恨”</a>
 </h2>
