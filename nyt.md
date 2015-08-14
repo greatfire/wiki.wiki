@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150814/cc14isisslave/" target="nyt-mirror">ISIS借古兰经之名关押性奴（英文）</a>
+</h2>
+<p>ISIS借用古兰经之名，在伊拉克和叙利亚所占领地区，绑架异教徒女性收为性奴，并借此招募士兵，有的性奴只有十几岁。（中文网欢迎读者试译本文。）                Mauricio Lima for The New York Times                                                    Mauricio Lima for The New York Times                    一名25岁的女子手拿奴役她的利比亚人颁发的“证书”。                                        Maur...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150814/cc14kos/" target="nyt-mirror">希腊政府试图驱散大批上岛难民（英文）</a>
 </h2>
 <p>大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府采取控制行动。难民称，警方故意将他们困在体育场里。（中文网欢迎读者试译本文。）摘要：大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府试图采取控制行动。一些移民称，他们被警方故意困在体育场里。妇女儿童缺乏水和食物。科斯市长否认此说法，称当地在尽力为难民提供一切帮助。KOS, Greece — The Greek government moved on Thursday to speed up the evacuation of Syrians and other migrants ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150813/c13krugman-china-bites/" target="nyt-mirror">人民币贬值不该浅尝辄止</a>
 </h2>
 <p>中国领导人让人民币贬值可以理解，可惜他们不愿让汇率真正浮动，而是走了一小步，收益微不足道，却导致未来继续看跌的不利预期。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     你是不是开始感觉到，在经济政策上，说一不二的习主席根本不知道自己在干什么？中国做出的人民币贬值决策，背后是有经济理据的。正如戴维·贝克沃斯(David Beckworth)所说，这不只是要获得竞争优势。不管官方数据怎么样，中国的经济走势显然是不妙的，需要进行货币刺激措施。但是货...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150813/c13chinaecon/" target="nyt-mirror">人民币贬值显示中国经济下行压力增加</a>
-</h2>
-<p>人民币两天里贬值3.5%，史上罕见，让中国的经济状况再次成为世人关注的焦点。虽说官方数字显示7%的涨幅，但国内消费的疲软和出口的下滑不容乐观。香港——在最近乏力的经济形势下，无论经济如何下行，中国的货币从未示弱。就在邻国或贸易伙伴争相让自己的货币贬值，以应对中国经济衰退带来的影响时，中国的货币仍保持稳定或走强。当前，人民币出现数十年来最大幅度的贬值。外界担心，本就日渐走软的中国经济情况甚至更糟，且政府也感到恐慌。根据官方数据，中国经济正在以7%的速度增长，完全符合政府的目标。这是一个稳定的增长速度。中国领导人表示，这种增幅能支撑就业实现不错的增长，并增加消费者的收入。但透过表面现象，便会看到一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
