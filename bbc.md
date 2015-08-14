@@ -21,7 +21,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>前英国央行货币政策委员会成员桑坦斯撰写的一篇文章指出，把中国调低汇率形容为重新挑起“货币战争”是误导的说法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
 </h2>
