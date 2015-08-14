@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_abe_speech" target="bbc-mirror">安倍表示对战争“发自内心的悔恨”</a>
+</h2>
+<p>日本首相安倍晋三就日本二战投降70周年发表讲话。对历史问题，安倍说日本表示“发自内心的悔恨”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion_impact" target="bbc-mirror">天津爆炸：造成的损失有多大</a>
 </h2>
 <p>大爆炸已过去两天，虽然目前还没有正式统计的全面损失数据，但从各方反应来看，遭受损失的群体已逐渐清楚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：死亡人数上升到50人</a>
 </h2>
 <p>天津滨海新区爆炸死亡人数已经上升到50人。《天津日报》在其网站报道，701人因受伤需住院治疗，其中71人伤势严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_news_conference" target="bbc-mirror">天津爆炸：44人死亡500多人住院</a>
-</h2>
-<p>天津滨海新区危险品仓库爆炸死亡人数已经升至44人，其中包括12名消防人员，数百人受伤。天津市当局召开了新闻发布会，有关部门介绍了爆炸事故和救援的具体情况和进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
