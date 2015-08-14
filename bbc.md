@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品情况仍未明确</a>
+</h2>
+<p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_pollution_report" target="bbc-mirror">报告：中国空气污染每天导致4000人死亡</a>
 </h2>
 <p>美国科学家周四发表的一项研究报告显示，中国的空气污染平均每天会导致4000人死亡，占中国总死亡人数的17%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion_witness" target="bbc-mirror">天津爆炸目击：冲击波把玻璃震碎都震飞了</a>
 </h2>
 <p>BBC记者在天津滨海新区爆炸现场附近采访了一对母子，他们说爆炸冲击波把玻璃震碎都震飞了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150813_fooc_brazilians_in_japan" target="bbc-mirror">记者来鸿： 樱花梦桑巴情</a>
-</h2>
-<p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
