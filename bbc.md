@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_wwii_japan_kmt_japanese" target="bbc-mirror">战后秘密协助重建国军的前日本军人们</a>
+</h2>
+<p>前日本陆军中校、第四师团动员参谋大桥策郎参加日本援助台湾蒋介石政权重建国军、准备反攻大陆的秘密军事顾问“白团”，与台湾之间鲜为人知的故事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosions_presser" target="bbc-mirror">天津仓库爆炸：现场危险品存量仍未明确</a>
+</h2>
+<p>天津当局在8月14日上午举行新闻发布会，承认消防人员“伤亡严重”，并表示至目前为止仍然未能确定爆炸现场危险品种类和清单的详细信息。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_china_pollution_report" target="bbc-mirror">报告：中国空气污染每天导致4000人死亡</a>
 </h2>
 <p>美国科学家周四发表的一项研究报告显示，中国的空气污染平均每天会导致4000人死亡，占中国总死亡人数的17%。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>为了报复西方因为乌克兰危机而实施的制裁，俄国政府扩大了农产品进口的禁令。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150813_tianjin_taiwan_media" target="bbc-mirror">台陆委会：对天津表达慰问但望尊重采访自由</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150813_fooc_brazilians_in_japan" target="bbc-mirror">记者来鸿： 樱花梦桑巴情</a>
 </h2>
 <p>日本与巴西有着迥然不同的文化体系，但历经百年的人口迁移，日裔巴西人的存在使两个文化充分地融合在一起，促进两国之间交流与互动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_tianjin_explosion" target="bbc-mirror">天津仓库爆炸后  天津媒体报道引发争议</a>
-</h2>
-<p>天津卫视当天早上7点的早间新闻栏目没有这起特大事故的报道，在随后长达4个小时的时间里，这家当地唯一的卫星电视台播出了一部动画片和一部名为《糟糠之妻俱乐部》的韩国电视剧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150813_vd_tianjin_explosion" target="bbc-mirror">BBC记者在天津爆炸现场外围拍到的镜头</a>
-</h2>
-<p>天津滨海爆炸‬：BBC驻北京采访队到达天津后在爆炸现场外围拍到的镜头。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
