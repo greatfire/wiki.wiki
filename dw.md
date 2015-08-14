@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFkS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：时间流逝，罪责永存！</a>
 </h2>
@@ -93,7 +93,7 @@ rechts
 即便是这种危机，其实也肯定是可以通过相互信任来化解的。但是，实现信任，首先需要实现和解。而日本却在这里白白浪费了宝贵的时间。现在，日本必须要将嘴上说的落到实处。和解能够抚平所有的伤口，但是伤疤却会留存。因为，时间会流逝，但是罪责却不会消失。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFdx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：中国式灾难报道的受害者</a>
 </h2>
@@ -332,7 +332,7 @@ rechts
 “我们谨再次坚决表明绝不再犯同样错误的决心。”</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFU0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官望中国改善人权 确保习奥会面成功</a>
 </h2>
