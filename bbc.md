@@ -69,7 +69,7 @@
 </h2>
 <p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150814_coc_tianjin_blast_lesson" target="bbc-mirror">大家谈中国：吸取天津教训当服“五味药方”</a>
 </h2>
