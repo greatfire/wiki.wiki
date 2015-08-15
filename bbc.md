@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
+</h2>
+<p>今天（15日）是韩国脱离日本统治的“光复节”70周年，朴槿惠总统发表谈话，谴责朝鲜片面造成韩半岛局势紧张，却也呼吁朝方携手合作；她对昨天的安倍谈话表达差强人意的评价，但也敦促日方能正视历史并共创新未来。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_explosion_chemicals" target="bbc-mirror">天津爆炸：初步认定现场危化品种类</a>
+</h2>
+<p>周六（8月15日），天津市安监局副局长高怀友在有关爆炸事故的第四次新闻发布会上表示，初步认定了在爆炸现场存放的化学品种类。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
 <p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_biz_quiz" target="bbc-mirror">测验: 你会是一位成功的企业家吗？</a>
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150814_press_review" target="bbc-mirror">英媒：中国下调汇率非引发“货币战争”</a>
-</h2>
-<p>前英国央行货币政策委员会成员桑坦斯撰写的一篇文章指出，把中国调低汇率形容为重新挑起“货币战争”是误导的说法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
-</h2>
-<p>安倍用超越日本内阁对二战发表《村山谈话》和《小泉谈话》的篇幅，来详尽表明他对日本侵略、殖民统治周边国家的历史表示深刻反省、由衷道歉之意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
