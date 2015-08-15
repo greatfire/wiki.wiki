@@ -274,7 +274,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFvp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸事故失联家属怒闯新闻发布会寻亲</a>
 </h2>
@@ -429,7 +429,7 @@
 拉贝：马英九总统邀请我们来，我们昨天去了总统府，马总统颁给我褒扬令，感谢我祖父在南京大屠杀期间的人道主义行为。今天是一个特别的日子，今天是日本天皇发表无条件投降的日子。为了纪念这个日子，台湾举办了一系列的纪念活动，并邀请对这段历史作出贡献的国际友人来共同缅怀这个日子。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸现场再起火 核心区发现氰化钠</a>
 </h2>
