@@ -93,7 +93,7 @@
 </h2>
 <p>中国外交部官员星期五（8月14日）表示，中方对中国国家主席习近平9月访美时与美国总统奥巴马讨论人权问题持开放态度，但中美两个大国不应让人权问题“支配”中美关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_s-korea_wwii_70th_anniversary" target="bbc-mirror">日韩两国纪念二战结束70周年</a>
 </h2>
