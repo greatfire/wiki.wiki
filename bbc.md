@@ -27,7 +27,7 @@
 </h2>
 <p>意大利内政部长阿尔法诺（Angelino Alfano）说，除非国际社会采取措施解决利比亚问题，否则这不会是最后一次发生悲剧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">英国专家：普通口罩“无法阻挡氰化钠”</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_china_angry" target="bbc-mirror">日本政要参拜靖国神社 中国强烈不满</a>
 </h2>
