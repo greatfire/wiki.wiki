@@ -45,13 +45,13 @@
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>今天（15日）是韩国脱离日本统治的“光复节”70周年，朴槿惠总统发表谈话，谴责朝鲜片面造成韩半岛局势紧张，却也呼吁朝方携手合作；她对昨天的安倍谈话表达差强人意的评价，但也敦促日方能正视历史并共创新未来。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_explosion_chemicals" target="bbc-mirror">天津爆炸：初步认定现场危化品种类</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国军方属下的八一电影制片厂拍摄的二战大片《开罗宣言》日前发表了该片的最新海报，前中共领导人毛泽东也以主要人物出现，立即引起了中国不少网友的批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
