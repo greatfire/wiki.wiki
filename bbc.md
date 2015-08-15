@@ -39,7 +39,7 @@
 </h2>
 <p>中国对日本部分内阁成员参拜靖国神社表示“坚决反对和强烈不满”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
