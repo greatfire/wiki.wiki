@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
+</h2>
+<p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
 <p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
 </h2>
 <p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150814_coc_tianjin_blast_lesson" target="bbc-mirror">大家谈中国：吸取天津教训当服“五味药方”</a>
-</h2>
-<p>天津爆炸事件震惊全国，也震惊全世界。依法严惩责任官员、企业负责人是必要的，立法升级危险品消防安全规范、执行和法律成本更为必要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
