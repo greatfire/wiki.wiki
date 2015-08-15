@@ -69,7 +69,7 @@
 </h2>
 <p>巴西最大的城市--圣保罗市郊夜里发生了多起枪击案，至少造成了19人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中朝韩美反应不同</a>
 </h2>
