@@ -21,13 +21,13 @@
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：当局下令周边群众撤离消息“不实”</a>
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>70年前的8月15日，日本在占领韩国长达35年之后向盟军无条件投降，韩国总统朴谨惠将在周六发表演讲，日本首相和天皇也将在日本参加默哀仪式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_diet_fat_carbon_study" target="bbc-mirror">低脂肪食物比减少碳水化合物更有助于减肥</a>
 </h2>
