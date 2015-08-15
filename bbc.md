@@ -45,7 +45,7 @@
 </h2>
 <p>中国军方属下的八一电影制片厂拍摄的二战大片《开罗宣言》日前发表了该片的最新海报，前中共领导人毛泽东也以主要人物出现，立即引起了中国不少网友的批评。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
