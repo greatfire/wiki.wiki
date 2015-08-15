@@ -162,7 +162,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再次发生难民船悲剧</a>
 </h2>
@@ -219,7 +219,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称"爆炸区两公里内全部撤离"消息不实</a>
 </h2>
@@ -259,7 +259,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称"爆炸区两公里内撤离"消息不实</a>
 </h2>
@@ -299,7 +299,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFx2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本政客战败日参拜靖国神社受抨击</a>
 </h2>
