@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
+</h2>
+<p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
 </h2>
 <p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_s-korea_wwii_70th_anniversary" target="bbc-mirror">日韩两国纪念二战结束70周年</a>
 </h2>
 <p>70年前的8月15日，日本在占领韩国长达35年之后向盟军无条件投降，韩国总统朴谨惠将在周六发表演讲，日本首相和天皇也将在日本参加默哀仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_diet_fat_carbon_study" target="bbc-mirror">低脂肪食物比减少碳水化合物更有助于减肥</a>
-</h2>
-<p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
