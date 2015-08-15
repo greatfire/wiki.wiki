@@ -21,7 +21,7 @@
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国对日本部分内阁成员参拜靖国神社表示“坚决反对和强烈不满”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
