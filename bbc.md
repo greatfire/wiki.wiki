@@ -51,7 +51,7 @@
 </h2>
 <p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">天津爆炸已经致104人死亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
 </h2>
