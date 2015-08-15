@@ -33,13 +33,13 @@
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
 </h2>
