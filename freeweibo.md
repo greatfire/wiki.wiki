@@ -132,7 +132,7 @@
 </h2>
 <p>八一五，与历史<br><img src="http://ww2.sinaimg.cn/large/537f4ef3jw1ev37sle3kgj20rs16vh1q.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3876079087402338" target="freeweibo-mirror">【看到天津新港爆炸，想起一篇旧文，今翻出供分享】分享自拙政江…</a>
 </h2>
