@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.higuge.com/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>

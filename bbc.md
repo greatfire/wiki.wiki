@@ -63,7 +63,7 @@
 </h2>
 <p>英国在8月15日为二次大战对日战争胜利70周年举行纪念活动，英女王伊丽莎白二世将会为游行活动领头，参加过二战的英军老兵和曾在战争中被囚的平民也将参加。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_us_china_human_rights" target="bbc-mirror">中国官员：不应让人权问题“支配”中美关系</a>
 </h2>
