@@ -21,7 +21,13 @@
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：当局下令周边群众撤离消息“不实”</a>
+</h2>
+<p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中日朝韩反应不同</a>
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion" target="bbc-mirror">天津爆炸事件：中国全国检查危险化学品</a>
-</h2>
-<p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
