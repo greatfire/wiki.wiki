@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
+</h2>
+<p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
 </h2>
 <p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>周六（8月15日），天津市安监局副局长高怀友在有关爆炸事故的第四次新闻发布会上表示，初步认定了在爆炸现场存放的化学品种类。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150814_prince_george_paparazzi" target="bbc-mirror">英国王室呼吁狗仔队停止“骚扰”乔治王子</a>
 </h2>
 <p>英国肯辛顿宫表示，针对乔治王子的骚扰愈发严重且“狗仔队”摄影师采取愈加危险的策略。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_speech_rex" target="bbc-mirror">东亚邻国关注日本首相安倍70周年谈话</a>
-</h2>
-<p>虽然目前还没有见到中国官方的正式声明，但中国官方媒体新华社发表简讯说，“安倍谈话”回避直接道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
