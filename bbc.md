@@ -93,7 +93,7 @@
 </h2>
 <p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150814_press_review" target="bbc-mirror">英媒：中国下调汇率非引发“货币战争”</a>
 </h2>
