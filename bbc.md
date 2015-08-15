@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>70年前的8月15日，日本在占领韩国长达35年之后向盟军无条件投降，韩国总统朴谨惠将在周六发表演讲，日本首相和天皇也将在日本参加默哀仪式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_diet_fat_carbon_study" target="bbc-mirror">低脂肪食物比减少碳水化合物更有助于减肥</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>欧元区财长们同意在未来3年中提供希腊860亿欧元，但是希腊必须提高征税并且进一步减少支出。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
 </h2>
