@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
+</h2>
+<p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中朝韩美反应不同</a>
-</h2>
-<p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中日朝韩反应不同</a>
 </h2>
 <p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
 <p>
