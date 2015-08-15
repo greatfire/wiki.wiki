@@ -21,7 +21,7 @@
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国军方属下的八一电影制片厂拍摄的二战大片《开罗宣言》日前发表了该片的最新海报，前中共领导人毛泽东也以主要人物出现，立即引起了中国不少网友的批评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
