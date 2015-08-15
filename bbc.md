@@ -21,7 +21,13 @@
 </h2>
 <p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令所有人撤离至三公里外</a>
+</h2>
+<p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
+<p>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_queen_vj-day_wwii" target="bbc-mirror">英女王将出席二战对日胜利70周年纪念</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_jp_abe_speech" target="bbc-mirror">《安倍谈话》反省与道歉篇幅史无前例</a>
 </h2>
 <p>安倍用超越日本内阁对二战发表《村山谈话》和《小泉谈话》的篇幅，来详尽表明他对日本侵略、殖民统治周边国家的历史表示深刻反省、由衷道歉之意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_samsung_new_phones" target="bbc-mirror">三星推出两款新一代安卓智能手机</a>
-</h2>
-<p>韩国电子巨头三星周五（8月14日）推出两款新智能手机：Galaxy S6 Edge +和Galaxy Note 5。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
