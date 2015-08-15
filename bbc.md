@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">英国专家：普通口罩“无法阻挡氰化钠”</a>
+</h2>
+<p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_us_china_human_rights" target="bbc-mirror">中国官员：不应让人权问题“支配”中美关系</a>
 </h2>
 <p>中国外交部官员星期五（8月14日）表示，中方对中国国家主席习近平9月访美时与美国总统奥巴马讨论人权问题持开放态度，但中美两个大国不应让人权问题“支配”中美关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_s-korea_wwii_70th_anniversary" target="bbc-mirror">日韩两国纪念二战结束70周年</a>
-</h2>
-<p>70年前的8月15日，日本在占领韩国长达35年之后向盟军无条件投降，韩国总统朴谨惠将在周六发表演讲，日本首相和天皇也将在日本参加默哀仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
