@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
+</h2>
+<p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_china_angry" target="bbc-mirror">日本政要参拜靖国神社 中国强烈不满</a>
+</h2>
+<p>中国对日本部分内阁成员参拜靖国神社表示“坚决反对和强烈不满”。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_tianjin_explosion" target="bbc-mirror">天津爆炸事件：中国全国检查危险化学品</a>
 </h2>
 <p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
-</h2>
-<p>周五中国空军出动战机通过巴士海峡越过“第一岛链”1000公里进行演习后当天返回。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
-</h2>
-<p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
