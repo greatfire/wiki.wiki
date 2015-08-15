@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
+</h2>
+<p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
 </h2>
 <p>今天（15日）是韩国脱离日本统治的“光复节”70周年，朴槿惠总统发表谈话，谴责朝鲜片面造成韩半岛局势紧张，却也呼吁朝方携手合作；她对昨天的安倍谈话表达差强人意的评价，但也敦促日方能正视历史并共创新未来。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国在8月15日为二次大战对日战争胜利70周年举行纪念活动，英女王伊丽莎白二世将会为游行活动领头，参加过二战的英军老兵和曾在战争中被囚的平民也将参加。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_us_china_human_rights" target="bbc-mirror">中国官员：不应让人权问题“支配”中美关系</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_speech_rex" target="bbc-mirror">东亚邻国关注日本首相安倍70周年谈话</a>
 </h2>
 <p>虽然目前还没有见到中国官方的正式声明，但中国官方媒体新华社发表简讯说，“安倍谈话”回避直接道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_biz_quiz" target="bbc-mirror">测验: 你会是一位成功的企业家吗？</a>
-</h2>
-<p>你是否具备成功创业素质，并使其成为一家庞大而且盈利的公司？欢迎您参加我们这个两分钟的网上测验，来评估一下你创业的成功机会有多大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
