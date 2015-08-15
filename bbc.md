@@ -21,7 +21,7 @@
 </h2>
 <p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
 </h2>
