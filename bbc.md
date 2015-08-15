@@ -27,7 +27,7 @@
 </h2>
 <p>欧元区财长们同意在未来3年中提供希腊860亿欧元，但是希腊必须提高征税并且进一步减少支出。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
 </h2>
