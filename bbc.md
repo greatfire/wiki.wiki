@@ -21,7 +21,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>关闭54年之后，美国大使馆重开仪式在古巴首都哈瓦那举行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150814_coc_tianjin_blast_lesson" target="bbc-mirror">大家谈中国：吸取天津教训当服“五味药方”</a>
 </h2>
