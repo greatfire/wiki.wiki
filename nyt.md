@@ -110,7 +110,7 @@
 </h2>
 <p>大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府采取控制行动。难民称，警方故意将他们困在体育场里。（中文网欢迎读者试译本文。）摘要：大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府试图采取控制行动。一些移民称，他们被警方故意困在体育场里。妇女儿童缺乏水和食物。科斯市长否认此说法，称当地在尽力为难民提供一切帮助。KOS, Greece — The Greek government moved on Thursday to speed up the evacuation of Syrians and other migrants ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150813/c13carter/" target="nyt-mirror">美国前总统卡特被诊患肝癌，癌细胞扩散</a>
 </h2>
