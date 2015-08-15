@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
+</h2>
+<p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_queen_vj-day_wwii" target="bbc-mirror">英女王将出席二战对日胜利70周年纪念</a>
 </h2>
 <p>英国在8月15日为二次大战对日战争胜利70周年举行纪念活动，英女王伊丽莎白二世将会为游行活动领头，参加过二战的英军老兵和曾在战争中被囚的平民也将参加。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国外交部官员星期五（8月14日）表示，中方对中国国家主席习近平9月访美时与美国总统奥巴马讨论人权问题持开放态度，但中美两个大国不应让人权问题“支配”中美关系。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_s-korea_wwii_70th_anniversary" target="bbc-mirror">日韩两国纪念二战结束70周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150814_samsung_new_phones" target="bbc-mirror">三星推出两款新一代安卓智能手机</a>
 </h2>
 <p>韩国电子巨头三星周五（8月14日）推出两款新智能手机：Galaxy S6 Edge +和Galaxy Note 5。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
-</h2>
-<p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
