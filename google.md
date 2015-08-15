@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.openibm.com/"
+                <!-- <td><a href="http://so.ifukua.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     </ul>
