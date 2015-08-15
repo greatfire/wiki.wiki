@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_us_china_human_rights" target="bbc-mirror">中国官员：不应让人权问题“支配”中美关系</a>
+</h2>
+<p>中国外交部官员星期五（8月14日）表示，中方对中国国家主席习近平9月访美时与美国总统奥巴马讨论人权问题持开放态度，但中美两个大国不应让人权问题“支配”中美关系。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_s-korea_wwii_70th_anniversary" target="bbc-mirror">日韩两国纪念二战结束70周年</a>
+</h2>
+<p>70年前的8月15日，日本在占领韩国长达35年之后向盟军无条件投降，韩国总统朴谨惠将在周六发表演讲，日本首相和天皇也将在日本参加默哀仪式。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_diet_fat_carbon_study" target="bbc-mirror">低脂肪食物比减少碳水化合物更有助于减肥</a>
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_parliament" target="bbc-mirror">希腊议会批准850亿欧元援助计划</a>
 </h2>
 <p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_blast_witness" target="bbc-mirror">天津大爆炸亲历者接受BBC采访</a>
-</h2>
-<p>天津一名受爆炸影响的工人在接受BBC北京记者的采访时说，他工作的地点就在爆炸范围内。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150814_fooc_swiss_border_town" target="bbc-mirror">记者来鸿：货币海啸中的瑞士小镇</a>
-</h2>
-<p>瑞郎升值使瑞士受到双重打击，瑞士消费者跨境消费，出口市场受到严重挤压。瑞士和德国边界两侧的小镇经历了冰火两重天的变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
