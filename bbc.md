@@ -21,7 +21,7 @@
 </h2>
 <p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_queen_vj-day_wwii" target="bbc-mirror">英女王将出席二战对日胜利70周年纪念</a>
 </h2>
