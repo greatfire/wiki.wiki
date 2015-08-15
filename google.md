@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
     </ul>
