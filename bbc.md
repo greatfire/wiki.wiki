@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_queen_vj-day_wwii" target="bbc-mirror">英女王将出席二战对日胜利70周年纪念</a>
+</h2>
+<p>英国在8月15日为二次大战对日战争胜利70周年举行纪念活动，英女王伊丽莎白二世将会为游行活动领头，参加过二战的英军老兵和曾在战争中被囚的平民也将参加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_us_china_human_rights" target="bbc-mirror">中国官员：不应让人权问题“支配”中美关系</a>
 </h2>
 <p>中国外交部官员星期五（8月14日）表示，中方对中国国家主席习近平9月访美时与美国总统奥巴马讨论人权问题持开放态度，但中美两个大国不应让人权问题“支配”中美关系。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150814_vid_brides_and_prejudice_ep3" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之三：莲花落</a>
 </h2>
 <p>莲花既会盛放，亦有阖落时分。微纪录片“越来*愈台” 之三：莲花落，将引领您转进这群新住民人生的灰暗角落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_parliament" target="bbc-mirror">希腊议会批准850亿欧元援助计划</a>
-</h2>
-<p>经过激烈的彻夜辩论，希腊议会周五（8月14日）批准5年来的第三个巨额援助款议案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
