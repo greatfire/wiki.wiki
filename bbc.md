@@ -75,7 +75,7 @@
 </h2>
 <p>周五中国空军出动战机通过巴士海峡越过“第一岛链”1000公里进行演习后当天返回。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_us_cuba_embassy" target="bbc-mirror">古巴首都举行美国大使馆重开仪式</a>
 </h2>
