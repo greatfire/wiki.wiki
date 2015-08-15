@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
 </h2>
