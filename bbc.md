@@ -33,7 +33,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
