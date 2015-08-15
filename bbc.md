@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">天津爆炸已经致104人死亡</a>
+</h2>
+<p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>周六（8月15日），天津市安监局副局长高怀友在有关爆炸事故的第四次新闻发布会上表示，初步认定了在爆炸现场存放的化学品种类。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_movie_cairo_declaration" target="bbc-mirror">电影《开罗宣言》海报突出毛泽东引争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_diet_fat_carbon_study" target="bbc-mirror">低脂肪食物比减少碳水化合物更有助于减肥</a>
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
-</h2>
-<p>欧元区财长们同意在未来3年中提供希腊860亿欧元，但是希腊必须提高征税并且进一步减少支出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
