@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>激进的基地组织在推特上发布了一个该组织声称是其前领导人本拉登之子哈姆扎·本拉登的录音。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_brazil_shooting" target="bbc-mirror">巴西圣保罗市郊一夜发生多起枪击案</a>
 </h2>
