@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_imf_greece_debt" target="bbc-mirror">国际货币基金组织总裁呼吁减免希腊债务</a>
+</h2>
+<p>国际货币基金组织总裁拉加德对新的希腊金融救助协议表示欢迎，但同时警告希腊的债务不可持续。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_italy_migrants_boat" target="bbc-mirror">地中海难民船进水 底舱40名难民死亡</a>
 </h2>
 <p>意大利内政部长阿尔法诺（Angelino Alfano）说，除非国际社会采取措施解决利比亚问题，否则这不会是最后一次发生悲剧。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令所有人撤离至三公里外</a>
 </h2>
 <p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_queen_vj-day_wwii" target="bbc-mirror">英女王将出席二战对日胜利70周年纪念</a>
-</h2>
-<p>英国在8月15日为二次大战对日战争胜利70周年举行纪念活动，英女王伊丽莎白二世将会为游行活动领头，参加过二战的英军老兵和曾在战争中被囚的平民也将参加。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
