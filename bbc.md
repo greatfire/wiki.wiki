@@ -75,7 +75,7 @@
 </h2>
 <p>天津爆炸事件震惊全国，也震惊全世界。依法严惩责任官员、企业负责人是必要的，立法升级危险品消防安全规范、执行和法律成本更为必要。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150814_prince_george_paparazzi" target="bbc-mirror">英国王室呼吁狗仔队停止“骚扰”乔治王子</a>
 </h2>
