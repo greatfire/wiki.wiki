@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GFzI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值对德国机械出口少有冲击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对于德国机械制造商来说，人民币贬值也可以产生积极的作用。德国机械制造业联合会外贸政策负责人奥利弗·瓦克（Oliver Wack）表示："货币贬值有利有弊 "。"如果中国能够成功地通过
+<a href="http://dw.com/zh/%E5%A4%AE%E8%A1%8C%E7%A7%B0%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8D%E4%BC%9A%E6%8C%81%E7%BB%AD%E8%B4%AC%E5%80%BC/a-18647086">货币贬值</a>刺激经济增长，德国机械制造工业则尤其可以在自动化、能源效益和环保技术等领域拓展市场。"</p>
+<p>
+中国央行本周显著
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%8D%E5%BA%A6%E4%B8%8B%E8%B0%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%B1%87%E7%8E%87/a-18642349">下调人民币兑美元汇率</a>中间价，使来自欧洲的进口商品价格上涨，中国的出口商品价格下降。瓦克估计，尽管进口产品价格上涨，但是对资本财产以及机械、设备的购买决定产生的影响有限。他说："在过去2年中，人民币升值大约20%。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18651044/17165534" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17165534_401,00.jpg" alt="Maschinenbauer Nordex" title="德国机械工业以其高技术产品著称"></a>
+<p>德国机械工业以其高技术产品著称</p>
+</div> <p>
+瓦克认为，德国机械制造商与中国制造商之间在产品价格上很少存在竞争关系,原因是德国机械工业制造的主要是高技术产品，而中国制造商则以中档产品为主。</p>
+<p>
+德国机械工业联合会的瓦克表示，中德制造商在欧洲市场的竞争也很有限。他说："许多中国厂家的产品90%以上在国内市场销售，对他们来说打入欧洲市场并不容易。"不过中国对印度的产品出口多年前就已经排名第一。</p>
+<p>
+德国机械制造商对中国市场的上下起伏已经习以为常。今年1月至5月，德国对中国的机械出口减少了2.7%。瓦克说："但是我们始终有机会保持2014年的出口水平。2014年出口达到170亿欧元，是有史以来的第二高位。"</p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GFz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再次发生难民船悲剧</a>
 </h2>
 <p>
@@ -34,7 +61,7 @@
 目前约有7000名难民聚集在希腊的科斯岛等待注册身份，部分人的生活条件相当恶劣。许多来自叙利亚、阿富汗、伊拉克以及非洲冲突国家的难民不得不在海滩或帐篷中过夜。本周二，当地警察曾以警棍和灭火器驱散难民。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称"爆炸区两公里内全部撤离"消息不实</a>
 </h2>
@@ -667,42 +694,6 @@ rechts
 <p>
 长平是中国资深媒体人、时事评论作家，现居德国。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GFdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我害怕有毒物质”—天津爆炸事故之后</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）天津滨海港区爆炸事故发生以来，民众中害怕情绪蔓延。百姓们担心受到爆炸地点所储存的化学品的毒害。此次灾难也暴露出中国国内在处理危险品方面的过度轻率。</p>
-<p>
-针对关于涉及高危材料和对可能发生毒气污染的报道，天津安监局副局长高怀友在周五（8月14日）举行的新闻发布会上无法提供任何回应。他称，现在信息仍不完整，因此还需继续调查。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18649714/18649409" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18649409_404,00.jpg" alt="Tianjin China Explosion Hafen "></a>
-
-</div> <p>
-专家们指出，一旦碰到水或遇到雨水，氰化钠就会生成可燃气体。危险的氰化钠多用于金属工业，绝对不允许进入自然环境。除氰化钠外，报道中还出现了其它化学品的名字：硝酸钾、亦称为石煤焦油的氰酸酯和亚硝酸钠。它们都是高危险品。</p>
-<p>
-其仓库发生爆炸的瑞海物流公司拥有运输此类化学品的许可证。它是国家康采恩中化集团之外唯一一个可以运输和储存氰化钠的企业。为此，几年前，天津港4.6万平方米的一块区域被划为专用。</p>
-<p>
-毫无疑问，安全规定未得到遵守。据《中国日报》报道，6名瑞海物流高管已被控制。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18649714/18649404" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18649404_404,00.jpg" alt="Tianjin China Explosion Hafen "></a>
-
-</div>
-<p>环境部门现在对水质和空气质量进行监测，并向天津的1000万居民保证说，空气质量“正常”，周三晚间大爆炸后产生的烟云早已飘向公海。相关机构的官员称，为安全起见，港区的下水管道均已被封。不过，整个管道系统似乎本来就已完全被毁。当局称，事故地点已被封锁，危险已得到控制。有关抢险队正在转移剧毒氰化钠的报道遭到否认。</p>
-<p>
-政府总理李克强虽许诺实施“公开、透明的信息政策”，但《新京报》有关严重毒品的报道却已在网上被删。在社交媒体上，含有“天津”、“爆炸”等名词的网文也不见了踪影。这最终只会强化民众的不信任。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
