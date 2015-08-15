@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
+</h2>
+<p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
 </h2>
 <p>激进的基地组织在推特上发布了一个该组织声称是其前领导人本拉登之子哈姆扎·本拉登的录音。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_brazil_shooting" target="bbc-mirror">巴西圣保罗市郊一夜发生多起枪击案</a>
-</h2>
-<p>巴西最大的城市--圣保罗市郊夜里发生了多起枪击案，至少造成了19人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
