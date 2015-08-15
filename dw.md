@@ -136,7 +136,7 @@
 美国白宫周五发表声明，对日本首相安倍晋三结束70周年之际发表的讲话表示欢迎。白宫国家安全委员会（National Security Council）发言人普赖斯（Ned Price）表示：“安倍晋三首相对二战期间日本造成的损失表示“深切悔恨”（deep remorse）， 并表示将坚守日本历届政府在历史问题上的立场，对此，美国表示欢迎。”</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFkP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：荣耀已不够 实惠才是真</a>
 </h2>
