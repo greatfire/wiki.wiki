@@ -131,7 +131,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称"爆炸区两公里内撤离"消息不实</a>
 </h2>
@@ -171,7 +171,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFx2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本政客战败日参拜靖国神社受抨击</a>
 </h2>
