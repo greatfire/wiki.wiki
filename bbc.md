@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
+</h2>
+<p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
 </h2>
 <p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：当局下令周边群众撤离消息“不实”</a>
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
 <p>欧元区财长们同意在未来3年中提供希腊860亿欧元，但是希腊必须提高征税并且进一步减少支出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_binladen_audio" target="bbc-mirror">“本拉登之子”呼吁攻击美国及其盟友</a>
-</h2>
-<p>激进的基地组织在推特上发布了一个该组织声称是其前领导人本拉登之子哈姆扎·本拉登的录音。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
