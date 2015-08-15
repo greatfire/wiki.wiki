@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再次发生难民船悲剧</a>
 </h2>
@@ -61,7 +61,7 @@
 目前约有7000名难民聚集在希腊的科斯岛等待注册身份，部分人的生活条件相当恶劣。许多来自叙利亚、阿富汗、伊拉克以及非洲冲突国家的难民不得不在海滩或帐篷中过夜。本周二，当地警察曾以警棍和灭火器驱散难民。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称"爆炸区两公里内全部撤离"消息不实</a>
 </h2>
@@ -343,7 +343,7 @@
 拉贝：马英九总统邀请我们来，我们昨天去了总统府，马总统颁给我褒扬令，感谢我祖父在南京大屠杀期间的人道主义行为。今天是一个特别的日子，今天是日本天皇发表无条件投降的日子。为了纪念这个日子，台湾举办了一系列的纪念活动，并邀请对这段历史作出贡献的国际友人来共同缅怀这个日子。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸现场再起火 核心区发现氰化钠</a>
 </h2>
