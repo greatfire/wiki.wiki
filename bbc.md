@@ -63,7 +63,7 @@
 </h2>
 <p>周六（8月15日），天津市安监局副局长高怀友在有关爆炸事故的第四次新闻发布会上表示，初步认定了在爆炸现场存放的化学品种类。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_movie_cairo_declaration" target="bbc-mirror">电影《开罗宣言》海报突出毛泽东引争议</a>
 </h2>
