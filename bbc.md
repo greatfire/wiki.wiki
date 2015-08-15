@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
+</h2>
+<p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
 </h2>
 <p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_china_angry" target="bbc-mirror">日本政要参拜靖国神社 中国强烈不满</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国军方属下的八一电影制片厂拍摄的二战大片《开罗宣言》日前发表了该片的最新海报，前中共领导人毛泽东也以主要人物出现，立即引起了中国不少网友的批评。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_brazil_shooting" target="bbc-mirror">巴西圣保罗市郊一夜发生多起枪击案</a>
 </h2>
 <p>巴西最大的城市--圣保罗市郊夜里发生了多起枪击案，至少造成了19人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_ww2_speech_china_korea_taiwan" target="bbc-mirror">对安倍二战周年讲话 中朝韩美反应不同</a>
-</h2>
-<p>日本首相安倍晋三周五在第二次世界大战结束七十周年讲话后，中国、台湾、朝鲜和美国都从不同角度作出反应</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
