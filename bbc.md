@@ -33,7 +33,7 @@
 </h2>
 <p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国对日本部分内阁成员参拜靖国神社表示“坚决反对和强烈不满”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
