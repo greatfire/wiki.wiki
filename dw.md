@@ -322,7 +322,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFuA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸核心区发现氰化钠 三公里内全部撤离</a>
 </h2>
