@@ -21,7 +21,7 @@
 </h2>
 <p>美国的一项健康研究表明，减少食品中的脂肪摄入比减少碳水化合物更能有效减轻体重。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150814_greece_euro_bail_out" target="bbc-mirror">欧元区财长同意新的援助希腊经济协议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国肯辛顿宫表示，针对乔治王子的骚扰愈发严重且“狗仔队”摄影师采取愈加危险的策略。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_abe_speech_rex" target="bbc-mirror">东亚邻国关注日本首相安倍70周年谈话</a>
 </h2>
