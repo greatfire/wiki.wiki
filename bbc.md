@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织总裁拉加德对新的希腊金融救助协议表示欢迎，但同时警告希腊的债务不可持续。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_italy_migrants_boat" target="bbc-mirror">地中海难民船进水 底舱40名难民死亡</a>
 </h2>
