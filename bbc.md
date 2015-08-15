@@ -57,7 +57,7 @@
 </h2>
 <p>在天津发生了大爆炸之后，中国当局在全国范围展开对危险化学品以及爆炸物品的检查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150814_air_force_china_army" target="bbc-mirror">中国空军穿越第一岛链进入西太平洋演习</a>
 </h2>
