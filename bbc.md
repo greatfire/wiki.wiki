@@ -75,7 +75,7 @@
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_china_angry" target="bbc-mirror">日本政要参拜靖国神社 中国强烈不满</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>今天（15日）是韩国脱离日本统治的“光复节”70周年，朴槿惠总统发表谈话，谴责朝鲜片面造成韩半岛局势紧张，却也呼吁朝方携手合作；她对昨天的安倍谈话表达差强人意的评价，但也敦促日方能正视历史并共创新未来。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_explosion_chemicals" target="bbc-mirror">天津爆炸：初步认定现场危化品种类</a>
 </h2>

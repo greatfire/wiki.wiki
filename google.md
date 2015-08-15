@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ppx.pw/"
+                <!-- <td><a href="http://www.egeso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+<li><a href="https://g4w.me/">https://g4w.me/</a></li>
     <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
