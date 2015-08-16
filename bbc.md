@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼官员：发现失联客机残骸 伤亡不详</a>
+</h2>
+<p>印尼官员说，周日一架在该国东部失联的国内航班客机残骸已经被发现，但飞机上54名乘客和机组人员有无幸存者目前不清楚。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
 </h2>
 <p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>天津爆炸事故发生五天以来，市级党政领导的名字首次出现在公众视线，网民议论纷纷。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_us_clinton_bush_row" target="bbc-mirror">希拉里就伊拉克问题回击杰布·布什</a>
 </h2>
 <p>正在争取成为美国民主党总统候选人的希拉里·克林顿与共和党对手杰布·布什隔空争论，到底是谁导致了伊拉克今日的局势不稳。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_ww2_japan_leaders_scions" target="bbc-mirror">东条英机曾孙：盼日本与二战敌人和解</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
 </h2>
 <p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
-</h2>
-<p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
