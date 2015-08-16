@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://so.xspace.in/"
+                <!-- <td><a href="http://ggss.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+<li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
     </ul>
