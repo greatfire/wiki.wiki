@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.helpme.so/"
+                <!-- <td><a href="http://g.eeload.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
     </ul>
