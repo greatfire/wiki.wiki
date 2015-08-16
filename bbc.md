@@ -51,7 +51,7 @@
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_airport_investigation" target="bbc-mirror">巴西里约机场移民官被指受贿协助华人偷渡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>天津市当局证实在爆炸中仍然失踪的95人里包括了85名消防员，其中许多都是“编外”人员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_officials" target="bbc-mirror">天津爆炸后市领导首次对外公开亮相</a>
 </h2>
