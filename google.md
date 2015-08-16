@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://ggss.cc/"
+                <!-- <td><a href="http://www.wokandao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>

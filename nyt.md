@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150816/c16iht-edchappatte/" target="nyt-mirror">中国忙着扑灭网络大火</a>
+</h2>
+<p>天津存放剧毒化学品的仓库发生大爆炸，死亡人数已过百，数十人失踪。但社交媒体上，关于事故的质问与批评言论却被迅速删除。天津存放剧毒化学品的仓库发生大爆炸，死亡人数已过百，数十人失踪。但社交媒体上，关于事故的质问与批评言论却被迅速删除。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。更多本人作品，请在他的网站或Twitter上欣赏。相关文章:天津危险品仓库爆炸原因未明，政府管理受质疑纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150814/cc14hongkong/" target="nyt-mirror">《明报》前主编遇袭案两嫌疑人获罪（英文）</a>
 </h2>
 <p>香港法庭周四宣布，两名涉嫌在去年2月袭击《明报》前主编刘进图的嫌疑人“故意伤害罪”罪名成立。警方称袭击是否与其新闻报道有关尚不确定。（中文网欢迎读者试译本文。）摘要：香港法庭周四宣布，两名涉嫌在去年2月袭击香港记者刘进图的嫌疑人“故意伤害罪”罪名成立。判决将在8月21日做出。嫌疑人曾向法庭承认，每人收到10万港币以实施袭击，但没有说是谁雇凶伤人。警方称袭击是否与刘进图的新闻报道有关尚不确定。HONG KONG — A Hong Kong court on Thursday convicted two men in a cleaver attack on a journalist last ye...</p>
@@ -141,12 +147,6 @@
 <p>大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府采取控制行动。难民称，警方故意将他们困在体育场里。（中文网欢迎读者试译本文。）摘要：大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府试图采取控制行动。一些移民称，他们被警方故意困在体育场里。妇女儿童缺乏水和食物。科斯市长否认此说法，称当地在尽力为难民提供一切帮助。KOS, Greece — The Greek government moved on Thursday to speed up the evacuation of Syrians and other migrants ...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150813/c13carter/" target="nyt-mirror">美国前总统卡特被诊患肝癌，癌细胞扩散</a>
-</h2>
-<p>现年90岁的吉米·卡特周三发表声明，称肝部检查显示他的癌细胞已扩散。他于1981年离开白宫，一直活跃于美国的公共生活。                Hilary Swift/The New York Times                前总统吉米·卡特                亚特兰大——美国前总统吉米·卡特(Jimmy Carter)周三称自己被诊断出患有癌症。“最近接受肝脏手术时，医生发现我身体的其他部位发生癌变，”现年90岁的卡特在一份声明中说。“如有必要我将重新安排日程，以便能在艾默里医疗集团(Emory Healthcare)接受医生的治疗。得知相关事实后，我将发布一份...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
