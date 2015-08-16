@@ -38,13 +38,13 @@
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
 <p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150816/cc16nsa/" target="nyt-mirror">AT&T与NSA长期合作被曝光（英文）</a>
 </h2>
