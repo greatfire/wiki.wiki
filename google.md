@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.phvb.cn/"
+                <!-- <td><a href="http://www.helpme.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
     </ul>
