@@ -44,7 +44,7 @@
 </h2>
 <p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150816/cc16nsa/" target="nyt-mirror">AT&T与NSA长期合作被曝光（英文）</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>英国剑桥大学公布了一些信件，展示在18世纪时奴隶如何被标价出售。这让公众有机会深入了解当时支持奴隶制的游说团体的财力和影响力。伦敦——英国剑桥大学 (Cambridge University)的研究人员公布了一些信件，展示奴隶在18世纪如何被标价出售，这让我们有机会深入了解当时支持奴隶制的游说团体背后的财富及影响力。周四公布相关文件的圣约翰学院(St. John's College)表示，这些文件帮助阐明废奴主义者——通常被忽略的一方——所需要对抗的强大的既得利益集团。这些文件可以追溯到18世纪70年代至90年代——横跨大西洋的英美奴隶贸易的顶峰时期，涉及牙买加一家由英国商人威廉·菲利普·佩林...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16emperor/" target="nyt-mirror">日本天皇为二战忏悔（英文）</a>
+</h2>
+<p>周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话是对安倍首相修改和平宪法的批评。（中文网欢迎读者试译本文。）摘要：周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话包含了对安倍首相修改和平宪法的批评。TOKYO — Emperor Akihito, whose father announced his exhausted country’s surrender in World War II, expressed “deep remorse” for the conflict ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150816/c16iht-edchappatte/" target="nyt-mirror">中国忙着扑灭网络大火</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150814/cc14isisslave/" target="nyt-mirror">ISIS借古兰经之名关押性奴（英文）</a>
 </h2>
 <p>ISIS借用古兰经之名，在伊拉克和叙利亚所占领地区，绑架异教徒女性收为性奴，并借此招募士兵，有的性奴只有十几岁。（中文网欢迎读者试译本文。）                Mauricio Lima for The New York Times                                                    Mauricio Lima for The New York Times                    一名25岁的女子手拿奴役她的利比亚人颁发的“证书”。                                        Maur...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150814/cc14kos/" target="nyt-mirror">希腊政府试图驱散大批上岛难民（英文）</a>
-</h2>
-<p>大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府采取控制行动。难民称，警方故意将他们困在体育场里。（中文网欢迎读者试译本文。）摘要：大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府试图采取控制行动。一些移民称，他们被警方故意困在体育场里。妇女儿童缺乏水和食物。科斯市长否认此说法，称当地在尽力为难民提供一切帮助。KOS, Greece — The Greek government moved on Thursday to speed up the evacuation of Syrians and other migrants ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
