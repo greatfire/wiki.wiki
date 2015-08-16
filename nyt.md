@@ -50,7 +50,7 @@
 </h2>
 <p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/culture/20150813/c13ap-eu-britain-slavery/" target="nyt-mirror">历史上的黑人奴隶是如何被定价的</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>中国人行周四将人民币兑美元中间价再降1.1%，自周二起，三天累计跌幅已达4.4%。吹风会上，央行称正在放宽对汇率的严格控制，但不会完全放开。香港——中国试图在周四平息由于人民币贬值而引发的全球市场动荡，尽管当局已经连续三天压低人民币的汇率。周四，中国的央行中国人民银行把人民币兑美元的官方汇率调低了1.1%，自周二开始的贬值幅度达到了4.4%。这是超过二十年来的最大跌幅。人民币汇率的下降是因为政府正在放宽对汇率的严格控制，但放宽的程度仍很小。中国经济放缓对人民币产生贬值压力已有一年多的时间，但政府仍一直坚持其长期做法，维持让人民币与美元汇率紧密挂钩，而美元则随着美国经济的反弹在升值。现在，通过让...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150814/c14db-currency/" target="nyt-mirror">人民币贬值，打响新一轮货币战争</a>
 </h2>
