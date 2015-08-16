@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16brief/" target="nyt-mirror">每日全球纵览</a>
+</h2>
+<p>天津大爆炸考验中国官员；斯诺登文件揭露AT&T与NSA长期合作；韩国要求朝鲜停止军事挑衅；狼来了，瑞典牧民该怎么办？天津大爆炸让中国官员手忙脚乱 灾难的可怕后果正在逐一呈现，而天津官员的应对措施却显得严重不足。一个紧急疏散令发布后又很快撤销。爆炸发生三天后，官方仍不能确定现场化学品的具体种类和数量。关于剧毒化学品可能污染水源或随雨水传播的担忧日益严重。死难者家属为得不到亲人的消息而愤怒。与此同时，网络上关于事故的许多报道和批评声音却被迅速删除......斯诺登文件显示AT&T与NSA密切合作 新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，双方合...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16seoul/" target="nyt-mirror">韩国要求朝鲜停止军事挑衅（英文）</a>
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150813/c13carter/" target="nyt-mirror">美国前总统卡特被诊患肝癌，癌细胞扩散</a>
 </h2>
 <p>现年90岁的吉米·卡特周三发表声明，称肝部检查显示他的癌细胞已扩散。他于1981年离开白宫，一直活跃于美国的公共生活。                Hilary Swift/The New York Times                前总统吉米·卡特                亚特兰大——美国前总统吉米·卡特(Jimmy Carter)周三称自己被诊断出患有癌症。“最近接受肝脏手术时，医生发现我身体的其他部位发生癌变，”现年90岁的卡特在一份声明中说。“如有必要我将重新安排日程，以便能在艾默里医疗集团(Emory Healthcare)接受医生的治疗。得知相关事实后，我将发布一份...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13germany/" target="nyt-mirror">德国对希腊新一轮救助计划点头（英文）</a>
-</h2>
-<p>德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。（中文网欢迎读者试译本文。）摘要：德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。欧元区财长预定于本周五在布鲁塞尔举行会议，讨论是否批准协议。协议获得各国议会通过的截止日期是8月20日。BERLIN — Germany softened its resistance to a third bailout package for Greece on Wed...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
