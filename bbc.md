@@ -87,7 +87,7 @@
 </h2>
 <p>二战日本甲级战犯东条英机的曾孙东条英利表示，希望能与前美国总统杜鲁门的后人合作，共同向世界传达和平信息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_morning" target="bbc-mirror">天津爆炸：搜救进入第五天　当局继续除毒</a>
 </h2>
