@@ -57,13 +57,13 @@
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_airport_investigation" target="bbc-mirror">巴西里约机场移民官被指受贿协助华人偷渡</a>
 </h2>
 <p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_gal_vjday_70th_anniversary" target="bbc-mirror">图辑：世界各地纪念二战结束70周年</a>
 </h2>
