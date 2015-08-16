@@ -50,7 +50,7 @@
 </h2>
 <p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/culture/20150813/c13ap-eu-britain-slavery/" target="nyt-mirror">历史上的黑人奴隶是如何被定价的</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府采取控制行动。难民称，警方故意将他们困在体育场里。（中文网欢迎读者试译本文。）摘要：大批叙利亚和其他国家的难民近日从土耳其抵达爱琴海东南部的希腊科斯岛。周四，希腊政府试图采取控制行动。一些移民称，他们被警方故意困在体育场里。妇女儿童缺乏水和食物。科斯市长否认此说法，称当地在尽力为难民提供一切帮助。KOS, Greece — The Greek government moved on Thursday to speed up the evacuation of Syrians and other migrants ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
