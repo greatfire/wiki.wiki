@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gool.wang/"
+                <!-- <td><a href="http://www.egeso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+<li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
     </ul>
