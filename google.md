@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.eeload.com/"
+                <!-- <td><a href="http://m.wcuckoo.com/search/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+<li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>

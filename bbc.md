@@ -75,7 +75,7 @@
 </h2>
 <p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
 </h2>
