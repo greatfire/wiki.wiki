@@ -63,7 +63,7 @@
 </h2>
 <p>8月15日迎来第二次世界大战结束70周年，世界各国举行仪式，纪念1945年日本向盟军无条件投降。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_firemen" target="bbc-mirror">天津爆炸：官方证实仍有85名消防员失联</a>
 </h2>
