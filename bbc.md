@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_firemen" target="bbc-mirror">天津爆炸：官方证实仍有85名消防员失联</a>
+</h2>
+<p>天津市当局证实在爆炸中仍然失踪的95人里包括了85名消防员，其中许多都是“编外”人员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_officials" target="bbc-mirror">天津爆炸后市领导首次对外公开亮相</a>
 </h2>
 <p>天津爆炸事故发生五天以来，市级党政领导的名字首次出现在公众视线，网民议论纷纷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_us_clinton_bush_row" target="bbc-mirror">希拉里就伊拉克问题回击杰布·布什</a>
+</h2>
+<p>正在争取成为美国民主党总统候选人的希拉里·克林顿与共和党对手杰布·布什隔空争论，到底是谁导致了伊拉克今日的局势不稳。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
 </h2>
 <p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_japan_china_angry" target="bbc-mirror">日本政要参拜靖国神社 中国强烈不满</a>
-</h2>
-<p>中国对日本部分内阁成员参拜靖国神社表示“坚决反对和强烈不满”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150815_vid_wwii_hongkong_veteran_peter-choi" target="bbc-mirror">视频：香港保卫战——华人英兵二战回忆</a>
-</h2>
-<p>香港华人英兵蔡彼得曾于二战期间击落一台日本军机，他接受BBC中文网访问，回忆十八天香港保卫战的经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
