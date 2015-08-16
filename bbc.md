@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_officials" target="bbc-mirror">天津爆炸后市领导首次对外公开亮相</a>
+</h2>
+<p>天津爆炸事故发生五天以来，市级党政领导的名字首次出现在公众视线，网民议论纷纷。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_ww2_japan_leaders_scions" target="bbc-mirror">东条英机曾孙：盼日本与二战敌人和解</a>
+</h2>
+<p>二战日本甲级战犯东条英机的曾孙东条英利表示，希望能与前美国总统杜鲁门的后人合作，共同向世界传达和平信息。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_morning" target="bbc-mirror">天津爆炸：搜救进入第五天　当局继续除毒</a>
 </h2>
 <p>中国天津滨海新区爆炸事故进入第五天，死亡人数增至112。官方继续强调现场空气质量无害。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>国际货币基金组织总裁拉加德对新的希腊金融救助协议表示欢迎，但同时警告希腊的债务不可持续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_italy_migrants_boat" target="bbc-mirror">地中海难民船进水 底舱40名难民死亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150815_vid_wwii_hongkong_veteran_peter-choi" target="bbc-mirror">视频：香港保卫战——华人英兵二战回忆</a>
 </h2>
 <p>香港华人英兵蔡彼得曾于二战期间击落一台日本军机，他接受BBC中文网访问，回忆十八天香港保卫战的经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
-</h2>
-<p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
-</h2>
-<p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
