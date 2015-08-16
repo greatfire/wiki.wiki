@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
+</h2>
+<p>天津市当局与中国解放军救灾人员星期天在美华酒店召开新闻发布会之际，一些失踪者家属与受灾居民到酒店外请愿 。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane" target="bbc-mirror">印尼一架载54人客机巴布亚失去联络</a>
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
-</h2>
-<p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：当局下令周边群众撤离消息“不实”</a>
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
