@@ -140,7 +140,7 @@
 </h2>
 <p>ISIS借用古兰经之名，在伊拉克和叙利亚所占领地区，绑架异教徒女性收为性奴，并借此招募士兵，有的性奴只有十几岁。（中文网欢迎读者试译本文。）                Mauricio Lima for The New York Times                                                    Mauricio Lima for The New York Times                    一名25岁的女子手拿奴役她的利比亚人颁发的“证书”。                                        Maur...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150814/cc14kos/" target="nyt-mirror">希腊政府试图驱散大批上岛难民（英文）</a>
 </h2>
