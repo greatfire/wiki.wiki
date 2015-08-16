@@ -105,7 +105,7 @@
 公安消防局局长周天在第五场发布会上介绍，目前事故现场基本已无明火，但各种危化品箱物混杂、仍然发热，部分集装箱密集点位仍在冒烟。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GG1E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">各国将重新评估MH370搜索范围</a>
 </h2>
@@ -181,7 +181,7 @@
 目前约有7000名难民聚集在希腊的科斯岛等待注册身份，部分人的生活条件相当恶劣。许多来自叙利亚、阿富汗、伊拉克以及非洲冲突国家的难民不得不在海滩或帐篷中过夜。本周二，当地警察曾以警棍和灭火器驱散难民。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFxn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津官方称“爆炸区两公里内撤离”消息不实</a>
 </h2>
