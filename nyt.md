@@ -44,7 +44,7 @@
 </h2>
 <p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150816/cc16nsa/" target="nyt-mirror">AT&T与NSA长期合作被曝光（英文）</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>分析人士认为，全球陷入了一场猛烈的长期货币战，而中国的突然之举是其中的一个新阶段，这可能会增加美国和全球经济复苏风险。                Fred R. Conrad/The New York Times                1985年，七个国家内阁级别的金融官员制订了《广场协议》，从而进行干预，减少货币波动。                多年来，中国好像原则坚定地拒绝加入纷争。当想要获得经济优势的其他国家任由自身的货币在国际市场上贬值的时候，中国牢牢守住了本国货币的汇率。不过本周，中国投身到了这场战争中。当局周二出乎意料地决定让人民币贬值。这一星期里，人民币对美元已下...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150814/t14old/" target="nyt-mirror">迈入60岁，好多事你就不担心了</a>
 </h2>
