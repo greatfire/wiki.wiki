@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
+                <!-- <td><a href="http://www.gool.wang/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+<li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
