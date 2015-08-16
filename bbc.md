@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_iaaf_deny_doping_supressed" target="bbc-mirror">国际田联否认“压制禁药调查”报道</a>
+</h2>
+<p>针对《星期日泰晤士报》指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查的报道，国际田联回应称：从来没有。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
 </h2>
 <p>美国金融投资家索罗斯旗下基金把持有的阿里巴巴股票几乎抛尽，同时大幅减持百度股票。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_airport_investigation" target="bbc-mirror">巴西里约机场移民官被指受贿协助华人偷渡</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">英国专家：普通口罩“无法阻挡氰化钠”</a>
-</h2>
-<p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
 <p>
