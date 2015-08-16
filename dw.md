@@ -27,7 +27,7 @@
 <p>
 军方217名生化专家被派遣至事故现场进行探测。早前有多家中国媒体报道，爆炸现场有约700吨氰化钠。</p></p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GELT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12岁登珠峰 - 孩子的梦想还是父母的疯狂？</a>
 </h2>
