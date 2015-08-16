@@ -21,7 +21,7 @@
 </h2>
 <p>中国天津滨海新区爆炸事故进入第五天，死亡人数增至112。官方继续强调现场空气质量无害。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_us_flights_delay" target="bbc-mirror">计算机故障导致纽约华盛顿数百航班延误</a>
 </h2>
