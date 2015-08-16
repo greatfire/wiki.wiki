@@ -27,13 +27,13 @@
 </h2>
 <p>天津爆炸事故发生五天以来，市级党政领导的名字首次出现在公众视线，网民议论纷纷。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_us_clinton_bush_row" target="bbc-mirror">希拉里就伊拉克问题回击杰布·布什</a>
 </h2>
 <p>正在争取成为美国民主党总统候选人的希拉里·克林顿与共和党对手杰布·布什隔空争论，到底是谁导致了伊拉克今日的局势不稳。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_ww2_japan_leaders_scions" target="bbc-mirror">东条英机曾孙：盼日本与二战敌人和解</a>
 </h2>

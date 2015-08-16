@@ -60,13 +60,13 @@
 </h2>
 <p>服装统一是亮点 //@闵玉平:出来干嘛，继续躲着呗！[挖鼻] //@人民在线新媒体郭存根:终于露头了！[衰]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3876462958075130" target="freeweibo-mirror">SPAM [衰] //@报人老罗:黄某某官运到头了。[汗]</a>
 </h2>
 <p>SPAM [衰] //@报人老罗:黄某某官运到头了。[汗]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3876460387012689" target="freeweibo-mirror">SPAM  //@深夜一只猫:政府首脑第一时间到现场是非常必…</a>
 </h2>
