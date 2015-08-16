@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_iaaf_doping_study_suppressed" target="bbc-mirror">报道称国际田联“压制禁药调查”</a>
+</h2>
+<p>《星期日泰晤士报》再度曝料，指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_us_flights_delay" target="bbc-mirror">计算机故障导致纽约华盛顿数百航班延误</a>
 </h2>
 <p>美国航空系统出现的一个计算机故障星期六（8月15日）对进出华盛顿和纽约的航班造成严重影响，延误了数万名旅客的行程。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>意大利内政部长阿尔法诺（Angelino Alfano）说，除非国际社会采取措施解决利比亚问题，否则这不会是最后一次发生悲剧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">英国专家：普通口罩“无法阻挡氰化钠”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_wwii_japan_history_diplomacy_reax" target="bbc-mirror">日本战败70年内外对《安倍谈话》反应不一</a>
 </h2>
 <p>日本政府周六（8月15日）在东京武道馆举行了每年例行的“全国战殁者追悼式”，与往年不同的是，此前一天首相安倍刚发表包含了侵略、殖民统治、反省、道歉辞的《安倍谈话》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_south_korea_wwii_70th_park" target="bbc-mirror">韩国光复70周年 朴槿惠发表谈话“软硬兼施”</a>
-</h2>
-<p>今天（15日）是韩国脱离日本统治的“光复节”70周年，朴槿惠总统发表谈话，谴责朝鲜片面造成韩半岛局势紧张，却也呼吁朝方携手合作；她对昨天的安倍谈话表达差强人意的评价，但也敦促日方能正视历史并共创新未来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
