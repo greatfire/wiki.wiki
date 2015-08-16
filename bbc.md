@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_airport_investigation" target="bbc-mirror">巴西里约机场移民官被指受贿协助华人偷渡</a>
+</h2>
+<p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_firemen" target="bbc-mirror">天津爆炸：官方证实仍有85名消防员失联</a>
 </h2>
 <p>天津市当局证实在爆炸中仍然失踪的95人里包括了85名消防员，其中许多都是“编外”人员。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
 </h2>
 <p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：“当局下令周边群众撤离”为不实消息</a>
-</h2>
-<p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
