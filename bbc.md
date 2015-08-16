@@ -21,7 +21,7 @@
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
 </h2>
