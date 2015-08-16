@@ -45,7 +45,7 @@
 </h2>
 <p>天津市当局与中国解放军救灾人员星期天在美华酒店召开新闻发布会之际，一些失踪者家属与受灾居民到酒店外请愿 。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane" target="bbc-mirror">印尼一架载54人客机巴布亚失去联络</a>
 </h2>
