@@ -38,7 +38,7 @@
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>本周五，日本首相安倍晋三将发表备受期待的谈话，纪念裕仁天皇宣布日本无条件投降70周年。日本的亚洲邻国将密切关注他的措辞。                Stephen Crowley/The New York Times                安倍晋三是首位在美国国会两院联席会议上发表演讲的日本首相。                本周五，日本首相安倍晋三(Shinzo Abe)将发表备受期待的谈话，纪念二战结束时裕仁天皇宣布日本无条件投降70周年。日本的亚洲邻国将密切关注他的措辞，并将其与前任日本首相使用的词句做比较。过去的一些场合，由于安倍晋三没有说自己为日本在战争期间的“殖民统治...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150814/c14tianjin/" target="nyt-mirror">天津危险化学品仓库爆炸原因未明</a>
 </h2>
