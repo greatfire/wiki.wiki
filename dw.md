@@ -105,7 +105,7 @@
 公安消防局局长周天在第五场发布会上介绍，目前事故现场基本已无明火，但各种危化品箱物混杂、仍然发热，部分集装箱密集点位仍在冒烟。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GG1E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">各国将重新评估MH370搜索范围</a>
 </h2>
