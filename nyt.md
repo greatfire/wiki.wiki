@@ -32,7 +32,7 @@
 </h2>
 <p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/culture/20150813/c13ap-eu-britain-slavery/" target="nyt-mirror">历史上的黑人奴隶是如何被定价的</a>
 </h2>
