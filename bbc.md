@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_us_flights_delay" target="bbc-mirror">计算机故障导致纽约华盛顿数百航班延误</a>
+</h2>
+<p>美国航空系统出现的一个计算机故障星期六（8月15日）对进出华盛顿和纽约的航班造成严重影响，延误了数万名旅客的行程。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_iraq_bomb_attacks" target="bbc-mirror">伊拉克连环炸弹攻击至少造成20人死亡</a>
 </h2>
 <p>伊拉克首都巴格达和周边的两个城镇星期六（8月15日）遭受一系列炸弹攻击，至少造成20人死亡，许多人受伤。</p>
@@ -101,6 +107,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150815_vid_wwii_hongkong_veteran_peter-choi" target="bbc-mirror">视频：香港保卫战——华人英兵二战回忆</a>
+</h2>
+<p>香港华人英兵蔡彼得曾于二战期间击落一台日本军机，他接受BBC中文网访问，回忆十八天香港保卫战的经历。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_taiwan_japan_ma_ying-jeou" target="bbc-mirror">马英九称相信日本愿意反省检讨</a>
 </h2>
 <p>台湾总统马英九周六在一个二战结束七十年的活动上说，日本首相安倍晋三的道歉外界看法不一，而＂中华民国政府愿意相信日本愿意反省检讨＂。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_explosion_chemicals" target="bbc-mirror">天津爆炸：初步认定现场危化品种类</a>
 </h2>
 <p>周六（8月15日），天津市安监局副局长高怀友在有关爆炸事故的第四次新闻发布会上表示，初步认定了在爆炸现场存放的化学品种类。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_movie_cairo_declaration" target="bbc-mirror">电影《开罗宣言》海报突出毛泽东引争议</a>
-</h2>
-<p>中国军方属下的八一电影制片厂拍摄的二战大片《开罗宣言》日前发表了该片的最新海报，前中共领导人毛泽东也以主要人物出现，立即引起了中国不少网友的批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_new_explosion" target="bbc-mirror">天津爆炸：当局下令人员撤离至爆炸现场三公里外</a>
-</h2>
-<p>天津当局星期六（8月15日）要求天津爆炸核心区域三公里内所有人员需全部撤离，据报专业人员正在对氰化钠进行专业处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
