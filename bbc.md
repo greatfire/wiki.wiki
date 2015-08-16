@@ -63,7 +63,7 @@
 </h2>
 <p>《星期日泰晤士报》再度曝料，指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_us_flights_delay" target="bbc-mirror">计算机故障导致纽约华盛顿数百航班延误</a>
 </h2>
