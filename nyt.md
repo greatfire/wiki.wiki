@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16seoul/" target="nyt-mirror">韩国要求朝鲜停止军事挑衅（英文）</a>
+</h2>
+<p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
 <p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13germany/" target="nyt-mirror">德国对希腊新一轮救助计划点头（英文）</a>
 </h2>
 <p>德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。（中文网欢迎读者试译本文。）摘要：德国松动了对救援希腊的反对立场，对第三轮救助计划的协议草案表达了谨慎的欢迎。新计划将向希腊注资860亿欧元，作为交换，希腊必须执行严格的开支控制。欧元区财长预定于本周五在布鲁塞尔举行会议，讨论是否批准协议。协议获得各国议会通过的截止日期是8月20日。BERLIN — Germany softened its resistance to a third bailout package for Greece on Wed...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/education/20150813/cc13students/" target="nyt-mirror">两成纽约州学生放弃今年标准化考试（英文）</a>
-</h2>
-<p>纽约州教育官员周三表示，超过20万三到八年级的学生今年未参加标准化考试，该数据是去年的四倍，占今年有资格参加学生的20%。（中文网欢迎读者试译本文。）                Michael Appleton for The New York Times                在东村的公立学校，纽约市长比尔·白思豪宣布，纽约市的学生在今年考试中的成绩有所提升，并称者展示了他的政策正在奏效。                                    Emma Tannenbaum for The New York Times                    20万...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
