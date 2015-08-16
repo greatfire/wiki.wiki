@@ -21,7 +21,7 @@
 </h2>
 <p>天津市当局证实在爆炸中仍然失踪的95人里包括了85名消防员，其中许多都是“编外”人员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_officials" target="bbc-mirror">天津爆炸后市领导首次对外公开亮相</a>
 </h2>
