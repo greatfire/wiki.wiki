@@ -38,7 +38,7 @@
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
