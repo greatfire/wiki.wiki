@@ -21,7 +21,7 @@
 </h2>
 <p>针对《星期日泰晤士报》指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查的报道，国际田联回应称：从来没有。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼官员：发现失联客机残骸 伤亡不详</a>
 </h2>
 <p>印尼官员说，周日一架在该国东部失联的国内航班客机残骸已经被发现，但飞机上54名乘客和机组人员有无幸存者目前不清楚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
 </h2>
