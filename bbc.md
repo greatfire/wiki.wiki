@@ -57,7 +57,7 @@
 </h2>
 <p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
 </h2>
