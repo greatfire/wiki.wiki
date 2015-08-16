@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150816/cc16nsa/" target="nyt-mirror">AT&T与NSA长期合作被曝光（英文）</a>
+</h2>
+<p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/culture/20150813/c13ap-eu-britain-slavery/" target="nyt-mirror">历史上的黑人奴隶是如何被定价的</a>
 </h2>
 <p>英国剑桥大学公布了一些信件，展示在18世纪时奴隶如何被标价出售。这让公众有机会深入了解当时支持奴隶制的游说团体的财力和影响力。伦敦——英国剑桥大学 (Cambridge University)的研究人员公布了一些信件，展示奴隶在18世纪如何被标价出售，这让我们有机会深入了解当时支持奴隶制的游说团体背后的财富及影响力。周四公布相关文件的圣约翰学院(St. John's College)表示，这些文件帮助阐明废奴主义者——通常被忽略的一方——所需要对抗的强大的既得利益集团。这些文件可以追溯到18世纪70年代至90年代——横跨大西洋的英美奴隶贸易的顶峰时期，涉及牙买加一家由英国商人威廉·菲利普·佩林...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150813/cc13isis/" target="nyt-mirror">ISIS埃及分支称已斩首克罗地亚人质（英文）</a>
 </h2>
 <p>消息于周三公布，该组织在Twitter上发布了杀害人质尸体的照片。消息若属实，将是其在对抗当地政府的两年中首次囚禁并斩首外国人。（中文网欢迎读者试译本文。）摘要：伊斯兰国(ISIS)在埃及的武装分支“西奈省”(Sinai Province)周三称，已斩首上月在开罗郊区绑架的克罗地亚籍工人。该组织在Twitter上发布了人质尸体的照片。消息若属实，将是“西奈省”在反抗埃及政府的两年斗争中首次囚禁并杀害外国人。CAIRO — A deadly insurgency in Egypt that has been directed largely at soldiers and police offi...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150813/c13china/" target="nyt-mirror">天津港大爆炸，伤亡人数攀升</a>
-</h2>
-<p>爆炸如同地震，数公里之外有震感。至少17人死亡，包括九名消防员。数百人受伤。36人失去联系。大火仍未完全扑灭。警方说爆炸源自物流公司库房。更新：天津港发生的大爆炸已造成至少九名消防员牺牲，36人失去联系。大火仍未扑灭。天津市政府通过微博报道：“因爆炸现场危化品数量内容存储不明，大火暂缓扑灭。”香港——周三晚间，港口城市天津一座存放危险物品的仓库发生雷鸣般的爆炸，燃起熊熊火焰，导致至少17人丧生，数百人受伤，附近数十座高层建筑玻璃破碎，并造成了其他大面积损害。爆炸威力达到地震级别，数公里之外都有震感。这里本来也是一个发生地震可能性较大的地方。据天津警方说，被困在废墟中的人数不详。官方通讯社新华社...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
