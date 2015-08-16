@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane" target="bbc-mirror">印尼一架载54人客机巴布亚失去联络</a>
+</h2>
+<p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_firemen" target="bbc-mirror">天津爆炸：官方证实仍有85名消防员失联</a>
 </h2>
 <p>天津市当局证实在爆炸中仍然失踪的95人里包括了85名消防员，其中许多都是“编外”人员。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>天津爆炸事故发生五天以来，市级党政领导的名字首次出现在公众视线，网民议论纷纷。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_us_clinton_bush_row" target="bbc-mirror">希拉里就伊拉克问题回击杰布·布什</a>
 </h2>
 <p>正在争取成为美国民主党总统候选人的希拉里·克林顿与共和党对手杰布·布什隔空争论，到底是谁导致了伊拉克今日的局势不稳。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_ww2_japan_leaders_scions" target="bbc-mirror">东条英机曾孙：盼日本与二战敌人和解</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_false_news" target="bbc-mirror">天津爆炸：当局下令周边群众撤离消息“不实”</a>
 </h2>
 <p>中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150815_world_outlook_india_abortion" target="bbc-mirror">国际纵横：印度有关堕胎法的争议</a>
-</h2>
-<p>2014年修订案有望在确保安全堕胎及承认孕妇的权利方面取得一个平衡点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
