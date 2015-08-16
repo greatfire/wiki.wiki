@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
+</h2>
+<p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
 </h2>
 <p>天津市当局与中国解放军救灾人员星期天在美华酒店召开新闻发布会之际，一些失踪者家属与受灾居民到酒店外请愿 。</p>
@@ -34,6 +40,12 @@
 <p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_gal_vjday_70th_anniversary" target="bbc-mirror">图辑：世界各地纪念二战结束70周年</a>
+</h2>
+<p>8月15日迎来第二次世界大战结束70周年，世界各国举行仪式，纪念1945年日本向盟军无条件投降。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_firemen" target="bbc-mirror">天津爆炸：官方证实仍有85名消防员失联</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">天津爆炸已经致104人死亡</a>
 </h2>
 <p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">快讯：天津爆炸已经致104人死亡</a>
-</h2>
-<p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150815_uk_vj_day" target="bbc-mirror">英女王出席二战对日战场胜利七十年纪念活动</a>
-</h2>
-<p>英国女王周六（8月15日）出席纪念第二次世界大战对日战场胜利七十周年纪念活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
