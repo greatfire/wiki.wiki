@@ -21,13 +21,13 @@
 </h2>
 <p>很多巴西选民批评她没有尽力消除腐败，另外应该为巴西25年来最严重的经济衰退负责。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_china_tianjin_blast" target="bbc-mirror">天津大爆炸：总理李克强要求彻查追责</a>
 </h2>
 <p>天津滨海爆炸后，中国总理李克强要求彻查追责，给遇难者家属和历史一个交待，“英雄没有编外”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_iaaf_deny_doping_supressed" target="bbc-mirror">国际田联否认“压制禁药调查”报道</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
 </h2>
