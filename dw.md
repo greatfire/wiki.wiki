@@ -180,7 +180,7 @@
 在日本，提讷曼将迎战10-15名对手。"我的教练说，既然去就要赢，而不只是去一趟而已。"延科尔也很乐观："她在那儿有夺牌的希望。"</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGFy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德专家：人民币贬值不会引起汇率战</a>
 </h2>
