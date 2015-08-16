@@ -32,13 +32,13 @@
 </h2>
 <p>天津大爆炸考验中国官员；斯诺登文件揭露AT&T与NSA长期合作；韩国要求朝鲜停止军事挑衅；狼来了，瑞典牧民该怎么办？天津大爆炸让中国官员手忙脚乱 灾难的可怕后果正在逐一呈现，而天津官员的应对措施却显得严重不足。一个紧急疏散令发布后又很快撤销。爆炸发生三天后，官方仍不能确定现场化学品的具体种类和数量。关于剧毒化学品可能污染水源或随雨水传播的担忧日益严重。死难者家属为得不到亲人的消息而愤怒。与此同时，网络上关于事故的许多报道和批评声音却被迅速删除......斯诺登文件显示AT&T与NSA密切合作 新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，双方合...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16seoul/" target="nyt-mirror">韩国要求朝鲜停止军事挑衅（英文）</a>
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/culture/20150813/c13ap-eu-britain-slavery/" target="nyt-mirror">历史上的黑人奴隶是如何被定价的</a>
 </h2>
