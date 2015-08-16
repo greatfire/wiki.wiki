@@ -71,7 +71,7 @@
 <br><br></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFvp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸案死亡人数上升</a>
 </h2>
@@ -162,7 +162,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">地中海再次发生难民船悲剧</a>
 </h2>
