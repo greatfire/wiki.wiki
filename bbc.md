@@ -51,7 +51,7 @@
 </h2>
 <p>意大利内政部长阿尔法诺（Angelino Alfano）说，除非国际社会采取措施解决利比亚问题，否则这不会是最后一次发生悲剧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">英国专家：普通口罩“无法阻挡氰化钠”</a>
 </h2>
