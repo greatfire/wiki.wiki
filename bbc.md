@@ -45,7 +45,7 @@
 </h2>
 <p>美国航空系统出现的一个计算机故障星期六（8月15日）对进出华盛顿和纽约的航班造成严重影响，延误了数万名旅客的行程。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_iraq_bomb_attacks" target="bbc-mirror">伊拉克连环炸弹攻击至少造成20人死亡</a>
 </h2>
