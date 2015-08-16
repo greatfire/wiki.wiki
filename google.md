@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://nan.so/sites"
+                <!-- <td><a href="http://www.helpme.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
