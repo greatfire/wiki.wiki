@@ -33,7 +33,7 @@
 </h2>
 <p>伊拉克首都巴格达和周边的两个城镇星期六（8月15日）遭受一系列炸弹攻击，至少造成20人死亡，许多人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_imf_greece_debt" target="bbc-mirror">国际货币基金组织总裁呼吁减免希腊债务</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
 </h2>
