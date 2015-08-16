@@ -57,7 +57,7 @@
 </h2>
 <p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_gal_vjday_70th_anniversary" target="bbc-mirror">图辑：世界各地纪念二战结束70周年</a>
 </h2>
