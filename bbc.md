@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
+</h2>
+<p>美国金融投资家索罗斯旗下基金把持有的阿里巴巴股票几乎抛尽，同时大幅减持百度股票。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼一架国内航班客机失联　机上54人</a>
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_gal_vjday_70th_anniversary" target="bbc-mirror">图辑：世界各地纪念二战结束70周年</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
-</h2>
-<p>在天津滨海新区的大爆炸发生后的数天内，消防员成为大家关注的焦点，但同时也带出了一些的疑问和争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
