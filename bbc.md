@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼一架国内航班客机失联　机上54人</a>
+</h2>
+<p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
 </h2>
 <p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_leakage" target="bbc-mirror">天津爆炸：剧毒氰化钠到底泄漏了吗？</a>
 </h2>
 <p>今天，中国媒体将目光聚焦于剧毒物质氰化钠。在社交媒体上，不少网民担忧这一化学品已经泄漏，并可能对当地居民产生伤害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_china_tianjin_death_toll" target="bbc-mirror">天津爆炸已经致104人死亡</a>
-</h2>
-<p>此前，中国媒体报道，天津当局要求爆炸核心区域方圆两公里撤离的消息不属实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
