@@ -21,7 +21,7 @@
 </h2>
 <p>美国航空系统出现的一个计算机故障星期六（8月15日）对进出华盛顿和纽约的航班造成严重影响，延误了数万名旅客的行程。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_iraq_bomb_attacks" target="bbc-mirror">伊拉克连环炸弹攻击至少造成20人死亡</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_chemical_suggestion" target="bbc-mirror">天津爆炸：英国专家称普通口罩无法阻挡氰化钠</a>
 </h2>
 <p>英国专家表示，受天津爆炸影响者应撤至3公里远的安全区。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150815_tianjin_firefighters" target="bbc-mirror">观察：谈谈天津大爆炸中的消防员</a>
 </h2>
