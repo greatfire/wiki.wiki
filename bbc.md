@@ -21,7 +21,7 @@
 </h2>
 <p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
 </h2>
@@ -51,43 +51,43 @@
 </h2>
 <p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有16人丧生，数十人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少12人丧生包括1中国人</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客丧生，他的女儿受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷市中心发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客受伤，他的女儿受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷四面佛庙发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死几十伤包括华人</a>
 </h2>
 <p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_football_association_analysis" target="bbc-mirror">观察：中国足协真能“单飞”吗？</a>
 </h2>
 <p>中国政府决定不再插手足球运动，让中国足球协会脱离体育总局独立运行，希望以此振兴中国足球事业。但是中国足协真的能独立和自由吗？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
 </h2>
