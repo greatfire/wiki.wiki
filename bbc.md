@@ -21,7 +21,7 @@
 </h2>
 <p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_us_flight_delay_cause" target="bbc-mirror">美东空中交通大乱原因：系统升级错误</a>
 </h2>
