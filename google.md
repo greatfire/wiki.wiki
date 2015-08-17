@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googleforchina.com/"
+                <!-- <td><a href="http://www.hxgoogle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     </ul>
