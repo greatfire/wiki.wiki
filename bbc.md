@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
+</h2>
+<p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼官员：发现失联客机残骸 伤亡不详</a>
 </h2>
 <p>印尼官员说，周日一架在该国东部失联的国内航班客机残骸已经被发现，但飞机上54名乘客和机组人员有无幸存者目前不清楚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_investigation" target="bbc-mirror">天津爆炸：中国高检介入调查涉渎职等罪</a>
-</h2>
-<p>中国最高检察院据悉已派员介入天津8·12火灾爆炸事故所涉渎职等职务犯罪行为；国务院总理李克强已赴天津部署救援救治及善后处理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
