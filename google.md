@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
+    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
     </ul>

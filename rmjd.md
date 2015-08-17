@@ -80,7 +80,7 @@
       
       </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150815/15149.html" target="rmjd-mirror">官方回应“爆炸现场有700吨氰化物” </a>
 </h2>
@@ -173,7 +173,7 @@
       
       </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150814/15148.html" target="rmjd-mirror">天津爆炸公司总经理只峰非副市长之子? </a>
 </h2>
