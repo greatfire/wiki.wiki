@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.hxgoogle.com/"
+                <!-- <td><a href="https://www.sslpxy.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+<li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>
