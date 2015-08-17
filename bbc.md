@@ -21,7 +21,7 @@
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
@@ -117,19 +117,19 @@
 </h2>
 <p>美国联邦航空局（FAA）表示，造成周六美国东岸繁忙航线严重延误的原因，是由于高空交通管理系统升级故障。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：死亡人数增至114人</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：官员承认降雨可能导致氰化物逸散</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。官员承认降雨天气可能导致700吨氰化物逸散。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
 </h2>
