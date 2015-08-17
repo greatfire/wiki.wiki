@@ -21,7 +21,7 @@
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台北市长柯文哲首次作为台湾官员前往中国大陆访问，外界关注他会否与陆方高级官员会晤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_us_china_corruption_spying" target="bbc-mirror">中方回应美“猎狐”警告：让人颇感惊异</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>印度尼西亚搜寻与救援小组正前往巴布亚西部偏远地区，搜寻怀疑坠毁的特里加纳航空客机。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”　李克强承诺彻查</a>
 </h2>
