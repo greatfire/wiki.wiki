@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：死亡人数增至114人</a>
+</h2>
+<p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
 </h2>
 <p>日本丰田汽车宣布，受滨海新区爆炸事件影响，一汽丰田在当地的三条生产线须暂停运作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_us_flights_delay" target="bbc-mirror">计算机故障导致纽约华盛顿数百航班延误</a>
 </h2>
 <p>美国航空系统出现的一个计算机故障星期六（8月15日）对进出华盛顿和纽约的航班造成严重影响，延误了数万名旅客的行程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150815_iraq_bomb_attacks" target="bbc-mirror">伊拉克连环炸弹攻击至少造成20人死亡</a>
-</h2>
-<p>伊拉克首都巴格达和周边的两个城镇星期六（8月15日）遭受一系列炸弹攻击，至少造成20人死亡，许多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
