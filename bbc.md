@@ -21,7 +21,7 @@
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”李克强承诺彻查</a>
 </h2>
 <p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_south_korea" target="bbc-mirror">天津爆炸：韩制进口车毁损　“毒物飘韩说”四散</a>
 </h2>
