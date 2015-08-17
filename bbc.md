@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
+</h2>
+<p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
 </h2>
 <p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
 </h2>
 <p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
-</h2>
-<p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
