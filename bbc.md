@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150817_coc_holidays_with_salary" target="bbc-mirror">大家谈中国：“带薪休假”不是“强制休假”</a>
+</h2>
+<p>国家制定“带薪休假制度”目的，主要是以法规保障职工年假福利。职工通过申请有获得带薪休假的权利，并不是说不休假就犯法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_vid_tianjin_protest" target="bbc-mirror">视频：天津大爆炸 民众举行抗议表达诉求</a>
 </h2>
 <p>天津大爆炸后，一些受影响的居民情绪激动，试图借政府召开新闻发布会之际，希望与政府对话，提出“还我家园”、回购和消除安全隐患等诉求。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
@@ -87,19 +93,19 @@
 </h2>
 <p>美国联邦航空局（FAA）表示，造成周六美国东岸繁忙航线严重延误的原因，是由于高空交通管理系统升级故障。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：死亡人数增至114人</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：官员承认降雨可能导致氰化物逸散</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。官员承认降雨天气可能导致700吨氰化物逸散。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
 </h2>
 <p>美国金融投资家索罗斯旗下基金把持有的阿里巴巴股票几乎抛尽，同时大幅减持百度股票。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼一架国内航班客机失联　机上54人</a>
-</h2>
-<p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
