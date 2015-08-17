@@ -44,7 +44,7 @@
 </h2>
 <p>美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。（中文网欢迎读者试译本文。）摘要：美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。邦德在大学期间参与创办了莫尔豪斯文理学院的非暴力协调学生委员会，自此走上民权运动道路。在反对越战、争取平权等各个领域，他都是站在最前线的斗士。邦德担任N.A.A.C.P.主席长达十年，亦曾担任乔治亚州议员、弗吉尼亚大学教授等职。Julian Bond, a charismatic figure of the 1960...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150817/c17tianjin/" target="nyt-mirror">天津爆炸污染物控制进展缓慢</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话是对安倍首相修改和平宪法的批评。（中文网欢迎读者试译本文。）摘要：周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话包含了对安倍首相修改和平宪法的批评。TOKYO — Emperor Akihito, whose father announced his exhausted country’s surrender in World War II, expressed “deep remorse” for the conflict ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/opinion/20150816/c16iht-edchappatte/" target="nyt-mirror">中国忙着扑灭网络大火</a>
 </h2>
