@@ -99,7 +99,7 @@
 </h2>
 <p>菲律宾国防部官员们表示，尽管与中国在南海争端日益紧张，该国仅负担得起“节俭”的军事现代化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150817_coc_holidays_with_salary" target="bbc-mirror">大家谈中国：“带薪休假”不是“强制休假”</a>
 </h2>
