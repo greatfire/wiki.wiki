@@ -32,13 +32,13 @@
 </h2>
 <p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/cc17japangdp/" target="nyt-mirror">日本二季度经济收缩（英文）</a>
 </h2>
 <p>日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。（中文网欢迎读者试译本文。）                Ko Sasaki for The New York Times                丰田高冈工厂的工人。                摘要：受到国内消费疲软和出口下降的影响，日本经济收缩。日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。分析称日本央行可能会出台更多措施刺激经济增长。TOKYO — Burd...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17bond/" target="nyt-mirror">美民权运动领袖邦德逝世（英文）</a>
 </h2>

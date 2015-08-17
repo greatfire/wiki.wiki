@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_us_flight_delay_cause" target="bbc-mirror">美东空中交通大乱原因：系统升级错误</a>
+</h2>
+<p>美国联邦航空局（FAA）表示，造成周六美国东岸繁忙航线严重延误的原因，是由于高空交通管理系统升级故障。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：死亡人数增至114人</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_tianjin_blast_morning" target="bbc-mirror">天津爆炸：搜救进入第五天　当局继续除毒</a>
 </h2>
 <p>中国天津滨海新区爆炸事故进入第五天，死亡人数增至112。官方继续强调现场空气质量无害。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_iaaf_doping_study_suppressed" target="bbc-mirror">报道称国际田联“压制禁药调查”</a>
-</h2>
-<p>《星期日泰晤士报》再度曝料，指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
