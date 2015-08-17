@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://so.ifukua.com/"
+                <!-- <td><a href="http://www.googleforchina.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
