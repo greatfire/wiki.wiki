@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少12人丧生包括1中国人</a>
+</h2>
+<p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客丧生，他的女儿受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷市中心发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客受伤，他的女儿受伤。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_taiwan_ke_china" target="bbc-mirror">台北柯文哲任市长后首登大陆赴上海双城论坛</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_us_flight_delay_cause" target="bbc-mirror">美东空中交通大乱原因：系统升级错误</a>
-</h2>
-<p>美国联邦航空局（FAA）表示，造成周六美国东岸繁忙航线严重延误的原因，是由于高空交通管理系统升级故障。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
