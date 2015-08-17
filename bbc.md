@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150817_press_review" target="bbc-mirror">英媒：官员对天津爆炸反应迟缓引发愤怒</a>
+</h2>
+<p>虽然天津距北京只有大约一个小时的路程，但中国总理李克强在爆炸后4天才抵达天津爆炸现场，反映了北京所面对的政治困境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>菲律宾国防部官员们表示，尽管与中国在南海争端日益紧张，该国仅负担得起“节俭”的军事现代化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150817_coc_holidays_with_salary" target="bbc-mirror">大家谈中国：“带薪休假”不是“强制休假”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>天津大爆炸后，一些受影响的居民情绪激动，试图借政府召开新闻发布会之际，希望与政府对话，提出“还我家园”、回购和消除安全隐患等诉求。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>埃及总统塞西签署一部严厉的新反恐法，以打击日益壮大的伊斯兰极端武装。人权组织说，塞西将利用新法镇压异议人士。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>《纽约时报》报道美国就中方“猎狐”行动执法人员在美“秘密活动”提出警告，中国新华社回应称美方态度让人“颇感惊异”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_indonesia_plane_search" target="bbc-mirror">印尼坠机：搜救人员正前往事发地点</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_south_korea" target="bbc-mirror">天津爆炸：韩制进口车毁损　“毒物飘韩说”四散</a>
-</h2>
-<p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
