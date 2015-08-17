@@ -45,7 +45,7 @@
 </h2>
 <p>虽然天津距北京只有大约一个小时的路程，但中国总理李克强在爆炸后4天才抵达天津爆炸现场，反映了北京所面对的政治困境。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少16死几十伤包括华人</a>
 </h2>
