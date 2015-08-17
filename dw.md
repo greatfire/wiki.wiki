@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 1分钟前</small>
+	<small> ============== 6分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGZw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及总统批准更严厉的反恐法</a>
 </h2>
@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGYk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">第二季度日本经济萎缩</a>
 </h2>
