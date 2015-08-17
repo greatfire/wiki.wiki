@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_boss_series_vietnam" target="bbc-mirror">视频：越南成功年轻企业家张青水</a>
+</h2>
+<p>张青水是越南成功的年轻企业家。2003年她随全家移民美国，但大学毕业后她又回到越南创业。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150817_press_review" target="bbc-mirror">英媒：官员对天津爆炸反应迟缓引发愤怒</a>
 </h2>
 <p>虽然天津距北京只有大约一个小时的路程，但中国总理李克强在爆炸后4天才抵达天津爆炸现场，反映了北京所面对的政治困境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少16死几十伤包括华人</a>
+</h2>
+<p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有16人丧生，数十人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_taiwan_ke_china" target="bbc-mirror">台北柯文哲任市长后首登大陆赴上海双城论坛</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_indonesia_plane_search" target="bbc-mirror">印尼坠机：搜救人员正前往事发地点</a>
 </h2>
 <p>印度尼西亚搜寻与救援小组正前往巴布亚西部偏远地区，搜寻怀疑坠毁的特里加纳航空客机。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”　李克强承诺彻查</a>
-</h2>
-<p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”李克强承诺彻查</a>
-</h2>
-<p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
