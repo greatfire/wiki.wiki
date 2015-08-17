@@ -33,7 +33,7 @@
 韩朝双方虽然于1953年签署停战协议，但由于后续没有签订和平条约，双方理论上目前仍处于战争状态。今年年初，双方原本有望能够在共同纪念二战结束70周年的基础上修复外交关系，却因几个月以来的边境冲突引致关系恶化。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGnw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西爆发弹劾总统大示威</a>
 </h2>
