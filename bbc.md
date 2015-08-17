@@ -129,7 +129,7 @@
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
 </h2>
