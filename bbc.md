@@ -21,7 +21,7 @@
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>很多巴西选民批评她没有尽力消除腐败，另外应该为巴西25年来最严重的经济衰退负责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_china_tianjin_blast" target="bbc-mirror">天津大爆炸：总理李克强要求彻查追责</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>针对《星期日泰晤士报》指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查的报道，国际田联回应称：从来没有。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
 </h2>
