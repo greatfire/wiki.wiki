@@ -21,7 +21,7 @@
 </h2>
 <p>印度尼西亚搜寻与救援小组正前往巴布亚西部偏远地区，搜寻怀疑坠毁的特里加纳航空客机。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”李克强承诺彻查</a>
 </h2>
