@@ -32,7 +32,7 @@
 </h2>
 <p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/cc17japangdp/" target="nyt-mirror">日本二季度经济收缩（英文）</a>
 </h2>
