@@ -129,7 +129,7 @@
 </h2>
 <p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
 </h2>
