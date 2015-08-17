@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
+</h2>
+<p>菲律宾国防部官员们表示，尽管与中国在南海争端日益紧张，该国仅负担得起“节俭”的军事现代化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150817_coc_holidays_with_salary" target="bbc-mirror">大家谈中国：“带薪休假”不是“强制休假”</a>
 </h2>
 <p>国家制定“带薪休假制度”目的，主要是以法规保障职工年假福利。职工通过申请有获得带薪休假的权利，并不是说不休假就犯法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_vid_tianjin_protest" target="bbc-mirror">视频：天津大爆炸 民众举行抗议表达诉求</a>
 </h2>
@@ -50,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
+</h2>
+<p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_china_tianjin_blast" target="bbc-mirror">天津大爆炸：总理李克强要求彻查追责</a>
 </h2>
 <p>天津滨海爆炸后，中国总理李克强要求彻查追责，给遇难者家属和历史一个交待，“英雄没有编外”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_iaaf_deny_doping_supressed" target="bbc-mirror">国际田联否认“压制禁药调查”报道</a>
-</h2>
-<p>针对《星期日泰晤士报》指一项调查显示世界顶尖田径运动员中有多达三分之一的人承认违反禁药条例，但国际田联“压制”了该项调查的报道，国际田联回应称：从来没有。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_soros_alibaba_sell" target="bbc-mirror">索罗斯几乎抛光阿里股票且大幅减持百度</a>
-</h2>
-<p>美国金融投资家索罗斯旗下基金把持有的阿里巴巴股票几乎抛尽，同时大幅减持百度股票。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
