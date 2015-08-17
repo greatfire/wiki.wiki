@@ -27,13 +27,13 @@
 </h2>
 <p>从七月初开始在西班牙各地举办的斗牛节已导致七人死亡，其中周末就有四人丧生。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_boss_series_vietnam" target="bbc-mirror">视频：越南成功年轻企业家张青水</a>
 </h2>
 <p>张青水是越南成功的年轻企业家。2003年她随全家移民美国，但大学毕业后她又回到越南创业。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150817_press_review" target="bbc-mirror">英媒：官员对天津爆炸反应迟缓引发愤怒</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
