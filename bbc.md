@@ -45,7 +45,7 @@
 </h2>
 <p>虽然天津距北京只有大约一个小时的路程，但中国总理李克强在爆炸后4天才抵达天津爆炸现场，反映了北京所面对的政治困境。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少16死几十伤包括华人</a>
 </h2>
@@ -78,6 +78,12 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死几十伤包括华人</a>
+</h2>
+<p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死百余伤包括华人</a>
 </h2>
 <p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_skorea_us_drill" target="bbc-mirror">美韩举行年度联合军演 投入兵力8万</a>
-</h2>
-<p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
