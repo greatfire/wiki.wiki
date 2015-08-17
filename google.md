@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge138.com/"
+                <!-- <td><a href="https://g.wen.lu/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+<li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
     </ul>
