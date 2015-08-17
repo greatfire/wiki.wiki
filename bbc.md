@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
+</h2>
+<p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
 <p>菲律宾国防部官员们表示，尽管与中国在南海争端日益紧张，该国仅负担得起“节俭”的军事现代化。</p>
@@ -68,6 +74,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
 </h2>
 <p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_taiwan_ke_china" target="bbc-mirror">台北柯文哲任市长后首登大陆赴上海双城论坛</a>
+</h2>
+<p>台北市长柯文哲首次作为台湾官员前往中国大陆访问，外界关注他会否与陆方高级官员会晤。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>日本丰田汽车宣布，受滨海新区爆炸事件影响，一汽丰田在当地的三条生产线须暂停运作。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_demonstration" target="bbc-mirror">巴西数万人游行要求弹劾总统罗塞夫</a>
-</h2>
-<p>很多巴西选民批评她没有尽力消除腐败，另外应该为巴西25年来最严重的经济衰退负责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_china_tianjin_blast" target="bbc-mirror">天津大爆炸：总理李克强要求彻查追责</a>
-</h2>
-<p>天津滨海爆炸后，中国总理李克强要求彻查追责，给遇难者家属和历史一个交待，“英雄没有编外”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
