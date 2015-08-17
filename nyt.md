@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17library/" target="nyt-mirror">奥巴马为卸任未雨绸缪（英文）</a>
+</h2>
+<p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/cc17japangdp/" target="nyt-mirror">日本二季度经济收缩（英文）</a>
 </h2>
 <p>日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。（中文网欢迎读者试译本文。）                Ko Sasaki for The New York Times                丰田高冈工厂的工人。                摘要：受到国内消费疲软和出口下降的影响，日本经济收缩。日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。分析称日本央行可能会出台更多措施刺激经济增长。TOKYO — Burd...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17bond/" target="nyt-mirror">美民权运动领袖邦德逝世（英文）</a>
 </h2>
 <p>美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。（中文网欢迎读者试译本文。）摘要：美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。邦德在大学期间参与创办了莫尔豪斯文理学院的非暴力协调学生委员会，自此走上民权运动道路。在反对越战、争取平权等各个领域，他都是站在最前线的斗士。邦德担任N.A.A.C.P.主席长达十年，亦曾担任乔治亚州议员、弗吉尼亚大学教授等职。Julian Bond, a charismatic figure of the 1960...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150817/c17tianjin/" target="nyt-mirror">天津爆炸污染物控制进展缓慢</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150814/cc14abe/" target="nyt-mirror">重振日本，安倍晋三继承外祖父衣钵（英文）</a>
 </h2>
 <p>安倍晋三的外祖父岸信介曾任日本战后首相，强化日美军事同盟。安倍晋三力图增加日本军事影响力，似乎走了相似路线。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                总统奥巴马和首相安倍晋三在四月时会面。                摘要：安倍晋三的外祖父岸信介曾任日本战后的首相，努力强化日美军事同盟。目前，安倍晋三力图增加日本的军事影响力，震慑中国，并试图在日美同盟中保持一定的独立性。他们同样遭到国内的强烈反对。In a famous photograph from his childhood, P...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/business/20150814/c14yuan/" target="nyt-mirror">人民币汇率连跌三日，央行干预</a>
-</h2>
-<p>中国人行周四将人民币兑美元中间价再降1.1%，自周二起，三天累计跌幅已达4.4%。吹风会上，央行称正在放宽对汇率的严格控制，但不会完全放开。香港——中国试图在周四平息由于人民币贬值而引发的全球市场动荡，尽管当局已经连续三天压低人民币的汇率。周四，中国的央行中国人民银行把人民币兑美元的官方汇率调低了1.1%，自周二开始的贬值幅度达到了4.4%。这是超过二十年来的最大跌幅。人民币汇率的下降是因为政府正在放宽对汇率的严格控制，但放宽的程度仍很小。中国经济放缓对人民币产生贬值压力已有一年多的时间，但政府仍一直坚持其长期做法，维持让人民币与美元汇率紧密挂钩，而美元则随着美国经济的反弹在升值。现在，通过让...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
