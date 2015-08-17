@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_vid_tianjin_protest" target="bbc-mirror">视频：天津大爆炸 民众举行抗议表达诉求</a>
+</h2>
+<p>天津大爆炸后，一些受影响的居民情绪激动，试图借政府召开新闻发布会之际，希望与政府对话，提出“还我家园”、回购和消除安全隐患等诉求。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼一架国内航班客机失联　机上54人</a>
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内航班客机在东部的巴布亚地区失去联络。恶劣天气导致搜寻推迟到周一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼官员：发现失联客机残骸 伤亡不详</a>
-</h2>
-<p>印尼官员说，周日一架在该国东部失联的国内航班客机残骸已经被发现，但飞机上54名乘客和机组人员有无幸存者目前不清楚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
