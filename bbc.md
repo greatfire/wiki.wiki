@@ -27,7 +27,7 @@
 </h2>
 <p>日本丰田汽车宣布，受滨海新区爆炸事件影响，一汽丰田在当地的三条生产线须暂停运作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_demonstration" target="bbc-mirror">巴西数万人游行要求弹劾总统罗塞夫</a>
 </h2>
