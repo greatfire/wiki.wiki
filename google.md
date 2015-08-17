@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.57soso.com/"
+                <!-- <td><a href="https://www.guge138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+<li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
     </ul>
