@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.eeeke.com/"
+                <!-- <td><a href="http://www.geekgle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
     </ul>
