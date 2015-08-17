@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
+</h2>
+<p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
 </h2>
 <p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
@@ -57,19 +63,19 @@
 </h2>
 <p>美国联邦航空局（FAA）表示，造成周六美国东岸繁忙航线严重延误的原因，是由于高空交通管理系统升级故障。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：死亡人数增至114人</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。各界继续聚焦700吨氰化钠流向。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_day6" target="bbc-mirror">天津爆炸：官员承认降雨可能导致氰化物逸散</a>
 </h2>
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。官员承认降雨天气可能导致700吨氰化物逸散。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane" target="bbc-mirror">印尼一架载54人客机巴布亚失去联络</a>
 </h2>
 <p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_airport_investigation" target="bbc-mirror">巴西里约机场移民官被指受贿协助华人偷渡</a>
-</h2>
-<p>巴西媒体称，里约热内卢机场部分移民官涉嫌受贿并协助华人偷渡，正被当局调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
