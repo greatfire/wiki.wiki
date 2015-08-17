@@ -193,7 +193,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGb2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华盛顿不满北京派特工在美“猎狐”</a>
 </h2>
@@ -252,7 +252,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGZw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及总统批准更严厉的反恐法</a>
 </h2>
@@ -363,7 +363,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGSu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故多个疑团仍未解开 官媒试图安抚</a>
 </h2>
