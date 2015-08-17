@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_indonesia_plane_search" target="bbc-mirror">印尼坠机：搜救人员正前往事发地点</a>
+</h2>
+<p>印度尼西亚搜寻与救援小组正前往巴布亚西部偏远地区，搜寻怀疑坠毁的特里加纳航空客机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_south_korea" target="bbc-mirror">天津爆炸：韩制进口车毁损　“毒物飘韩说”四散</a>
 </h2>
 <p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_us_clinton_bush_row" target="bbc-mirror">希拉里就伊拉克问题回击杰布·布什</a>
 </h2>
 <p>正在争取成为美国民主党总统候选人的希拉里·克林顿与共和党对手杰布·布什隔空争论，到底是谁导致了伊拉克今日的局势不稳。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_ww2_japan_leaders_scions" target="bbc-mirror">东条英机曾孙：盼日本与二战敌人和解</a>
-</h2>
-<p>二战日本甲级战犯东条英机的曾孙东条英利表示，希望能与前美国总统杜鲁门的后人合作，共同向世界传达和平信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
