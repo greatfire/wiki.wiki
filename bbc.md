@@ -81,7 +81,7 @@
 </h2>
 <p>国家制定“带薪休假制度”目的，主要是以法规保障职工年假福利。职工通过申请有获得带薪休假的权利，并不是说不休假就犯法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_vid_tianjin_protest" target="bbc-mirror">视频：天津大爆炸 民众举行抗议表达诉求</a>
 </h2>
