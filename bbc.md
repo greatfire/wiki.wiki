@@ -27,7 +27,7 @@
 </h2>
 <p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
 </h2>
