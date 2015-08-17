@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGkd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：迷失天津</a>
 </h2>
@@ -170,7 +170,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGak?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国发展援助人员在喀布尔遭绑架</a>
 </h2>
@@ -250,7 +250,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGSu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故质疑仍在 官媒忙安抚</a>
 </h2>
