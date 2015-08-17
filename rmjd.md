@@ -80,7 +80,7 @@
       
       </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150815/15149.html" target="rmjd-mirror">官方回应“爆炸现场有700吨氰化物” </a>
 </h2>
@@ -1175,7 +1175,7 @@
       
       </p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
 </h2>
