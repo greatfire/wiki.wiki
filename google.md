@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.sidney-aldebaran.me/"
+                <!-- <td><a href="http://www.go2121.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+<li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
     <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
     </ul>

@@ -33,7 +33,7 @@
 </h2>
 <p>《纽约时报》报道美国就中方“猎狐”行动执法人员在美“秘密活动”提出警告，中国新华社回应称美方态度让人“颇感惊异”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_indonesia_plane_search" target="bbc-mirror">印尼坠机：搜救人员正前往事发地点</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_us_flight_delay_cause" target="bbc-mirror">美东空中交通大乱原因：系统升级错误</a>
 </h2>
