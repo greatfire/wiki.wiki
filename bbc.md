@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
+</h2>
+<p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
 </h2>
 <p>从七月初开始在西班牙各地举办的斗牛节已导致七人死亡，其中周末就有四人丧生。</p>
@@ -130,12 +136,6 @@
 <p>台北市长柯文哲首次作为台湾官员前往中国大陆访问，外界关注他会否与陆方高级官员会晤。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_us_china_corruption_spying" target="bbc-mirror">中方回应美“猎狐”警告：让人颇感惊异</a>
-</h2>
-<p>《纽约时报》报道美国就中方“猎狐”行动执法人员在美“秘密活动”提出警告，中国新华社回应称美方态度让人“颇感惊异”。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
