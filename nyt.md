@@ -128,7 +128,7 @@
 </h2>
 <p>今年以来，红十字会已经为哈马斯游击队和另外两个加沙地带的武装组织开设了六次国际法培训课，帮助他们学习日内瓦公约。（中文网欢迎读者试译本文。）                Wissam Nassar for The New York Times                本月，在加沙的哈马斯武装分子。                                    Wissam Nassar for The New York Times                    红十字会为卡萨姆武装分子开展研讨会，以帮助他们在加入战争时可以应用人道主义法。                ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16emperor/" target="nyt-mirror">日本天皇为二战忏悔（英文）</a>
 </h2>
