@@ -123,7 +123,7 @@
 </h2>
 <p>埃及总统塞西签署一部严厉的新反恐法，以打击日益壮大的伊斯兰极端武装。人权组织说，塞西将利用新法镇压异议人士。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
