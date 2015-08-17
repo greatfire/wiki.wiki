@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://soxiakan.com/"
+                <!-- <td><a href="http://www.wokandao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+<li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
     </ul>

@@ -117,7 +117,7 @@
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
