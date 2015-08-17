@@ -27,7 +27,7 @@
 </h2>
 <p>天津大爆炸后，一些受影响的居民情绪激动，试图借政府召开新闻发布会之际，希望与政府对话，提出“还我家园”、回购和消除安全隐患等诉求。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>埃及总统塞西签署一部严厉的新反恐法，以打击日益壮大的伊斯兰极端武装。人权组织说，塞西将利用新法镇压异议人士。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>《纽约时报》报道美国就中方“猎狐”行动执法人员在美“秘密活动”提出警告，中国新华社回应称美方态度让人“颇感惊异”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_indonesia_plane_search" target="bbc-mirror">印尼坠机：搜救人员正前往事发地点</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国天津爆炸波及多家韩国汽车企业，韩国本土也对毒物随雨带飘至当地的传言感到担忧。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_us_flight_delay_cause" target="bbc-mirror">美东空中交通大乱原因：系统升级错误</a>
 </h2>
