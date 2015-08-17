@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.io/"
+                <!-- <td><a href="https://www.xiankaba.club/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+<li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
     </ul>
