@@ -99,7 +99,7 @@
 </h2>
 <p>韩国和美国开始举行联合军事演习，为期12天。这是一年一度的韩美防御性指挥所演习，旨在维护半岛安全、增强韩美联合防御能力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150817_cr_tianjin_blast_ending_an-era" target="bbc-mirror">点评中国：天津爆炸——一个时代的终结</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_responsibility" target="bbc-mirror">天津爆炸：瑞海物流无人“认领”李克强承诺彻查</a>
 </h2>
 <p>事故发生五天后，和具体危化品种类一样扑朔迷离的是处于事故漩涡中心的瑞海物流实际控制人，这家事故公司至今无人“认领”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
