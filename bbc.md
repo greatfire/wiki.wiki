@@ -21,7 +21,7 @@
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>天津这场特殊的灾难造成的影响将是深远的。不论它为未来的中国发酵出什么，至少，它已经以一种悲剧、惨烈的形式，象征性地宣告了一个时代的终结。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_us_china_corruption_spying" target="bbc-mirror">中方回应美“猎狐”警告：让人颇感惊异</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>日本丰田汽车宣布，受滨海新区爆炸事件影响，一汽丰田在当地的三条生产线须暂停运作。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_brazil_demonstration" target="bbc-mirror">巴西数万人游行要求弹劾总统罗塞夫</a>
 </h2>
