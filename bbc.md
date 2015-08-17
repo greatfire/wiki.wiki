@@ -21,7 +21,7 @@
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
