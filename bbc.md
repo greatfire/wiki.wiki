@@ -21,7 +21,7 @@
 </h2>
 <p>很多巴西选民批评她没有尽力消除腐败，另外应该为巴西25年来最严重的经济衰退负责。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150816_china_tianjin_blast" target="bbc-mirror">天津大爆炸：总理李克强要求彻查追责</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国金融投资家索罗斯旗下基金把持有的阿里巴巴股票几乎抛尽，同时大幅减持百度股票。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane_searcg" target="bbc-mirror">印尼一架国内航班客机失联　机上54人</a>
 </h2>
