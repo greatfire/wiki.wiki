@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://goge.ml/"
+                <!-- <td><a href="http://www.hxgoogle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+<li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
     </ul>
