@@ -44,7 +44,13 @@
 </h2>
 <p>美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。（中文网欢迎读者试译本文。）摘要：美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。邦德在大学期间参与创办了莫尔豪斯文理学院的非暴力协调学生委员会，自此走上民权运动道路。在反对越战、争取平权等各个领域，他都是站在最前线的斗士。邦德担任N.A.A.C.P.主席长达十年，亦曾担任乔治亚州议员、弗吉尼亚大学教授等职。Julian Bond, a charismatic figure of the 1960...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/c17thailand/" target="nyt-mirror">曼谷大爆炸至少16人死亡</a>
+</h2>
+<p>周一晚间，曼谷一主要路口发生爆炸，至少16人死亡。爆炸发生在四面佛寺前，是曼谷的主要购物区和重要的旅游景点。曼谷——周一晚间，曼谷一主要路口发生爆炸，至少已有16人死亡。爆炸发生在四面佛寺(Erawan Shrine)前。四面佛寺位于曼谷的主要购物区，是一个重要的旅游景点。泰国当局将白布覆盖在被炸散到拉查帕森(Ratchaprasong)路口各处的尸体上。2010年，军方在这里驱散了持续数月的抗议。爆炸碎片和至少五辆摩托车散落在路口各处，数十辆救援应急车已抵达现场。当局说，已经定位一处爆炸设备，正在拆除爆炸物。爆炸产生巨大杀伤力，血迹飞溅到了附近商场五层楼的高处。相关文章:纽约时报中文网 国际...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20140613/c13iraq/" target="nyt-mirror">库尔德军已控制伊拉克北部重镇基尔库克</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
 </h2>
 <p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150816/cc16nsa/" target="nyt-mirror">AT&T与NSA长期合作被曝光（英文）</a>
-</h2>
-<p>斯诺登文件显示，美国国安局长期与通讯公司AT&T合作，监控经过美国国内网络的大批量通讯数据，合作时间长达几十年。（中文网欢迎读者试译本文。）摘要：新近披露的文件显示，美国国安局长期与通讯公司AT&T合作，监控大批量经过美国国内网络的通讯数据，合作时间长达几十年。公司曾向NSA提供数十亿封电子邮件的访问方式，还为NSA实施电子监控提供技术支持。The National Security Agency’s ability to spy on vast quantities of Internet traffic passing through the United States has relie...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
