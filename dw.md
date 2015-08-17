@@ -398,7 +398,7 @@
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GG0V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：网络成主角 官媒受冷落</a>
 </h2>
@@ -410,7 +410,7 @@
 <p>
 作者还表示，微博之外，天津爆炸事故在微信也是一个人们关注的话题："因为普遍认为微信比微博更为自由和安全，用户在这里讨论的尺度更大。……不过信息的真实度是否要高于受到严格控制的媒体还是一个未知。有警告指出，应该信任官方媒体，不要传播私人拍摄的图像信息。"</p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GFzI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币贬值对德国机械出口少有冲击</a>
 </h2>
