@@ -111,7 +111,7 @@
 </h2>
 <p>天津大爆炸后，一些受影响的居民情绪激动，试图借政府召开新闻发布会之际，希望与政府对话，提出“还我家园”、回购和消除安全隐患等诉求。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
 </h2>

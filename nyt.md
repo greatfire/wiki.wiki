@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150818/c18beijing/" target="nyt-mirror">中国谴责美国阻挠其追捕贪官行动</a>
+</h2>
+<p>新华社发表措辞强硬文章，称美国命令中国特工离境是“令人遗憾的举动”。美国指责中国公安部行动人员在美秘密行动，抓捕在逃贪官。中美关系愈加紧张。                Doug Mills/The New York Times                中国主席习近平去年会见美国总统奥巴马。习近平将在下个月对华盛顿进行国事访问。                 北京——据官方媒体，中国周一表示，不理睬奥巴马政府对在美国秘密行动的中国政府特工发出的警告，并指责华盛顿破坏北京的反腐败行动。华盛顿发出的外交警告声称，中国公安人员在美国秘密活动，向涉嫌经济犯罪的中国人施压，让他们回国。这种活动...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17library/" target="nyt-mirror">奥巴马为卸任未雨绸缪（英文）</a>
 </h2>
 <p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16seoul/" target="nyt-mirror">韩国要求朝鲜停止军事挑衅（英文）</a>
 </h2>
 <p>韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。（中文网欢迎读者试译本文。）摘要：韩国周六举行纪念二战结束70周年的庆典，总统朴槿惠在讲话中敦促朝鲜停止军事挑衅和威胁。上周，两名韩国士兵在非军事区触发地雷致残，韩国指责朝鲜埋设地雷。SEOUL, South Korea — President Park Geun-hye of South Korea on Saturday urgedNorth Korea to stop what she called military provocation...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16wolf/" target="nyt-mirror">狼来了！瑞典人怎么办？（英文）</a>
-</h2>
-<p>一度绝迹的野狼，因为欧洲物种保护的法律又在瑞典出现，并且迅速繁衍。瑞典牧民不胜其扰，只好竖起电网，保护羊群。（中文网欢迎读者试译本文。）                David Magnusson for The New York Times                艾克尔摩在自家的农场上。狼群数量增加，他和其他牧民为他们的羊担心。                                    David Magnusson for The New York Times                    牧民麦格努森给自己的农场安装了电网。                 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
