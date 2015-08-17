@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷四面佛庙发生爆炸至少12人丧生</a>
+</h2>
+<p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_philippines_military" target="bbc-mirror">菲国防部：国家负担不起全面军事现代化</a>
 </h2>
 <p>菲律宾国防部官员们表示，尽管与中国在南海争端日益紧张，该国仅负担得起“节俭”的军事现代化。</p>
@@ -130,12 +136,6 @@
 <p>中国天津滨海新区爆炸事件进入第六天，死亡人数增加至114人。官员承认降雨天气可能导致700吨氰化物逸散。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_toyota" target="bbc-mirror">天津爆炸：一汽丰田暂停天津工厂运作</a>
-</h2>
-<p>日本丰田汽车宣布，受滨海新区爆炸事件影响，一汽丰田在当地的三条生产线须暂停运作。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
