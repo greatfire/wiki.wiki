@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
+</h2>
+<p>埃及总统塞西签署一部严厉的新反恐法，以打击日益壮大的伊斯兰极端武装。人权组织说，塞西将利用新法镇压异议人士。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_fa_reform" target="bbc-mirror">中国宣布足球改革  足协脱钩体育总局</a>
 </h2>
 <p>中国官方宣布《中国足球协会调整改革方案》，其中最瞩目的是中国足球协会将脱离体育总局脱钩而独立运行。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150816_vid_tianjin_blast_families" target="bbc-mirror">视频：天津爆炸家属灾民到发布会场外请愿</a>
 </h2>
 <p>天津市当局与中国解放军救灾人员星期天在美华酒店召开新闻发布会之际，一些失踪者家属与受灾居民到酒店外请愿 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150816_indonesia_plane" target="bbc-mirror">印尼一架载54人客机巴布亚失去联络</a>
-</h2>
-<p>印尼国家搜救署官员说，一架载有54名乘客的印尼国内客机在东部的巴布亚地区失去联络。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

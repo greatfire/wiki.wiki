@@ -32,7 +32,7 @@
 </h2>
 <p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/cc17japangdp/" target="nyt-mirror">日本二季度经济收缩（英文）</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>美国国务院官员透露，习近平下月访美时，人权问题将是中美对话的一个重要话题。美方对中国打压人权律师和限制非政府组织活动的做法表达了关切。 华盛顿——美国国务院一位高级官员周四说，“美国对中国人权近况有一种日益增长的警觉感”，并誓言要在中国国家主席习近平与美国总统奥巴马下个月在华盛顿举行的首脑会议上，重点讨论这个问题。在国务院负责民主、人权和劳工事务的助理国务卿汤姆·马利诺夫斯基(Tom Malinowski)提到的问题包括，对中国严格限制民间团体和非政府组织的法律草案的担忧，以及对最近大批律师和活动人士被逮捕的关注。“我们举行如中国政府和美国政府所期待的那种具有非常积极意义的峰会的能力，肯定会受...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/lens/20150817/c17lens-women/" target="nyt-mirror">我的人生我做主，中国“剩女”对标签说不</a>
+</h2>
+<p>即使事业成功、经历丰富，在传统观念的中国人眼里，“剩女”们仍是嫁不出去的老姑娘。但她们不屈服于社会强加的标签，我行我素，有的只与不在乎年龄的外国人约会。陈欣（音）的生活处处显露着她的成功。32岁的她是北京一家非政府组织的研究人员，拿着不错的薪水，一年多次外出旅行，开讲座谈气候问题，有丰富的社交生活。但几次回到家乡衢州探望父母时，他们没兴趣听她最新的冒险活动。他们更愿意讨论她的爱情生活——或缺少爱情生活的问题。北京和上海有成千上万的“剩女”——中国社会及官方媒体广泛使用这个词语指代过了27岁还没结婚的女性，陈欣就是其中之一。虽然很多单身女性最近开始抵抗这个称号，但中国老一代人的传统观念仍然盛行：...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/china/20150817/c17sino-killing/" target="nyt-mirror">狂欢与暴力，聚焦三里屯的前世今生</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150816/cc16redcross/" target="nyt-mirror">红十字会为哈马斯武装分子讲国际法（英文）</a>
 </h2>
 <p>今年以来，红十字会已经为哈马斯游击队和另外两个加沙地带的武装组织开设了六次国际法培训课，帮助他们学习日内瓦公约。（中文网欢迎读者试译本文。）                Wissam Nassar for The New York Times                本月，在加沙的哈马斯武装分子。                                    Wissam Nassar for The New York Times                    红十字会为卡萨姆武装分子开展研讨会，以帮助他们在加入战争时可以应用人道主义法。                ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150816/cc16emperor/" target="nyt-mirror">日本天皇为二战忏悔（英文）</a>
-</h2>
-<p>周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话是对安倍首相修改和平宪法的批评。（中文网欢迎读者试译本文。）摘要：周六，日本明仁天皇在一个二战结束70周年的纪念仪式上为日本在二战中的罪责“深深忏悔”。分析人士认为，天皇讲话包含了对安倍首相修改和平宪法的批评。TOKYO — Emperor Akihito, whose father announced his exhausted country’s surrender in World War II, expressed “deep remorse” for the conflict ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
