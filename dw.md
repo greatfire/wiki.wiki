@@ -39,7 +39,7 @@
 巴西政府对再次爆发的大规模抗议活动无动于衷。罗塞夫迄今断然拒绝辞职。周四（8月20日），德国总理默克尔将率领多名内阁部长参加在巴西举行的首届德巴政府级磋商。<br><br><br><br></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGkl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：《开罗宣言》如何愚民？</a>
 </h2>
@@ -368,7 +368,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGLu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国电信公司被指助情报机构监听联合国</a>
 </h2>
