@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
     <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     </ul>
