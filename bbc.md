@@ -57,7 +57,7 @@
 </h2>
 <p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150818_fooc_syrian_lost_generation" target="bbc-mirror">记者来鸿：叙利亚 我为你哭泣</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
 </h2>
