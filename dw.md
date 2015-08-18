@@ -149,7 +149,7 @@
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGic?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷市中心发生爆炸 多人伤亡</a>
 </h2>
@@ -532,7 +532,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GDMT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">17岁德国少女的相扑世界冠军梦</a>
 </h2>
