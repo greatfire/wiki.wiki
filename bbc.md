@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_japan_drill" target="bbc-mirror">视频：日本年度军演模拟夺岛</a>
+</h2>
+<p>日本举行年度军事演练，在富士山附近模拟重夺被占领岛屿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150818_uk_press_on_china" target="bbc-mirror">英媒：中国不再为世界经济埋单了</a>
+</h2>
+<p>《每日电讯报》引述资深经济学家警告说，北京贬值货币意味着如果再次发生经济危机，全球经济就将没有了稳固支撑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
 <p>根据最新公布的一段视频显示，一名嫌疑人背着双肩背包在拥挤的游客当中进入景点附近，但随后卸下背包离开四面佛景点。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
 </h2>
 <p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
-</h2>
-<p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
-</h2>
-<p>从七月初开始在西班牙各地举办的斗牛节已导致七人死亡，其中周末就有四人丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
