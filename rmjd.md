@@ -14,6 +14,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//jiaodianwangtan/20150818/15151.html" target="rmjd-mirror">中国寻找令完成同居女伴的前夫 </a>
+</h2>
+<p>
+	  <p>
+	<span style="font-size:18px;">    （美国之音）美国《华尔街日报》星期一报导说，中美两国特工都在查找落马高官令计划的弟弟令完成的下落，而中国特工曾多次找过令完成在加州的同居女伴Jane Wang的前夫。</span></p>
+<div id="insidearticleBodyAd">
+	<div class="mtop20">
+		<span style="font-size:18px;"><!-- DJYcn_news_article_below_header_F4_336x250 --></span>
+		<div data-cb-ad-id="inside-content-300" style="display: none;">
+			<div style="border: 0pt currentColor; border-image: none;">
+				<span style="font-size:18px;"><iframe frameborder="0" height="250" id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0" marginheight="0" marginwidth="0" name="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0" scrolling="no" style="border: 0px currentcolor; border-image-source: none; vertical-align: bottom;" width="300"></iframe></span>
+</div>
+		</div>
+		<div data-cb-ad-id="inside-content-300" style="display: none;">
+			<div style="border: 0pt currentColor; border-image: none;">
+				 </div>
+		</div>
+		<div data-cb-ad-id="inside-content-300" style="display: none;">
+			<div style="border: 0pt currentColor; border-image: none;">
+				 </div>
+		</div>
+		<div data-cb-ad-id="inside-content-300" style="display: none;">
+			<div id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__container__" style="border: 0pt currentColor; border-image: none;">
+				 </div>
+			<span style="font-size:18px;"><iframe frameborder="0" height="0" id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__hidden__" marginheight="0" marginwidth="0" name="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__hidden__" scrolling="no" style="border: 0px currentcolor; border-image-source: none; vertical-align: bottom; display: none; visibility: hidden;" width="0"></iframe></span>
+</div>
+		<div data-cb-ad-id="inside-content-300" id="div-gpt-ad-1399580982834-0" style="display: none;">
+			 </div>
+	</div>
+</div>
+<p>
+	<span style="font-size:18px;">    现年53岁的汤米•袁（Tommy Yuan）生于中国，上世纪90年代移居美国，现在是德克萨斯州欧文市一家数学补习中心（MTGK）的负责人。他对《华尔街日报》说，今年6月，两名自称是中国政府代表、并操着大陆口音的男子到补习中心找到他，对他说：“如果要保护前妻，就给我们提供消息。”他们说，他们在找一个叫令完成的人。</span></p>
+<p>
+	<span style="font-size:18px;">    汤米•袁前妻现年52岁，中文名叫张丽君（音译），两人于2011年离婚。在加州卢米斯，张丽君更为邻居们熟知的名字是Jane Wang。</span></p>
+<p>
+	<span style="font-size:18px;">    袁先生对《华尔街日报》说，这两名男子对他说，令完成涉嫌以非法手段牟利，并把大量赃款带到美国，而他的前妻张丽君则涉嫌与令完成假结婚。</span></p>
+<p>
+	<span style="font-size:18px;">    汤米•袁表示，他与这两名神秘来客见过三次面，两次在补习中心，一次在达拉斯的一家中餐馆。他给《华尔街日报》记者看了他在7月9号收到的有关约在中餐馆见面的短信。但是这两名男子从未公开他们的身份，只说他们姓温（音译），并表示他们不能在美国久留。</span></p>
+<p>
+	<span style="font-size:18px;">    袁先生还对《华尔街日报》表示，在两名神秘中国人到来不久前，李树海前来找过他，询问他王诚（令完成化名）和张丽君的下落，说有紧急消息要传达给他们。</span></p>
+<p>
+	<span style="font-size:18px;">    据媒体报导，李树海是令完成的生意伙伴，他在加州拥有两处高尔夫球场。袁先生在几年前通过前妻与李树海相识。</span></p>
+<p>
+	<span style="font-size:18px;">    《华尔街日报》报导说，袁先生对李树海说，他可能在今年4、5月的时候在当地一家沃尔玛看到过张丽君，但他当时没有走上去打招呼。</span></p>
+<p>
+	<span style="font-size:18px;">    《华尔街日报》的报导还说，据邻居们说，美国国土安全部的特工今年6月也到张丽君在德州普莱诺（Plano）的家找过她，他们还去过令完成在加州卢米斯的豪宅。</span></p>
+<p>
+	<span style="font-size:18px;">    袁先生对该报记者说，美国国土安全部的特工没有找过他，之后也没有那两名神秘中国人的音信。他说，他不知道他前妻的下落。</span></p>
+<p>
+	<span style="font-size:18px;">    记者试图就《华尔街日报》的报导联系汤米•袁，但是补习中心的工作人员表示，袁先生暂时没有空。</span></p>
+<p>
+	<span style="font-size:18px;">    中国从去年开始启动“猎狐行动”，缉拿藏身海外的贪官。今年4月，美国同意在这方面进行执法合作。</span></p>
+<p>
+	<span style="font-size:18px;">    中国列出了一个40人的名单，但令完成并不在这份名单上。</span></p>
+<p>
+	<span style="font-size:18px;">    《华尔街日报》援引美国国土安全部一名官员的话说，中方有两名警方人员在美国进行详细调查，但他们是要协助美方官员，而不是独自行动。</span><br><br><span style="font-size: 18px;">    《纽约时报》星期一报导说，美国政府对中国提出警告，要求从事“猎狐行动”的中国特工停止在美国进行的施压行动，并要求这些人员立即返回中国。报导说，这些特工可能是利用旅游或商务签证进入美国。</span></p>
+<p>
+	<span style="font-size:18px;">    美国国务院发言人星期一说，外国执法人员在美国境内活动必须事先通知美国司法部长，否则构成刑事犯罪。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150817/15150.html" target="rmjd-mirror">探访天津爆炸氰化钠源头公司 </a>
 </h2>
 <p>
@@ -1444,81 +1508,6 @@
       </p>
 <p>
 	<small> ============== 31天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//jiaodianwangtan/20150717/15132.html" target="rmjd-mirror">乌鲁木齐警备区政委穆海利被情人举报 </a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="357" src="http://www.rmjdw.com/uploads/allimg/150717/1630095G2-0.jpg" width="268"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">穆海利（资料图）</span></p>
-<p>
-	<span style="font-size:18px;">    近日，新疆乌鲁木齐市委常委、警备区党委书记、政委穆海利被其情人举报。据《财经》记者获得的穆海利情人亲笔签名的举报信称，穆海利使用各种手段欺骗、利诱和玩弄女性，涉嫌实施人身、财产损害等。</span></p>
-<p>
-	<span style="font-size:18px;">    举报者钱月（化名）称，她今年33岁，跟穆海利保持不正当关系前后达6年之久。钱月在举报信中写道，自2008年开始，穆海利通过以带她外出旅游、甜言蜜语哄骗和亲笔写《保证书》等方式，诱骗其情感，对她身心造成巨大伤害。</span></p>
-<p>
-	<span style="font-size:18px;">    据钱月提供的一份其称为穆海利亲笔所写的保证书显示：“本人穆海利向钱月保证：从今天起到2014年6月1日之前，解除原婚姻关系，和钱月结婚。保证一生一世只爱钱月一个人。如做不到，任由钱月处置。”</span></p>
-<p>
-	<span style="font-size:18px;">    保证书右下角落款为：“保证人穆海利”，“证件号是05030606”，时间为“二〇一三年六月十一日”。</span></p>
-<p>
-	<span style="font-size:18px;">    公开资料显示，现年55岁的穆海利是陕西黄龙人，1978年12月参加工作，1982年4月入党，在职研究生学历（2000年7月，首都师范大学思想政治专业毕业）。2006年起，任现职至今，为大校级别。</span></p>
-<p>
-	<span style="font-size:18px;">    举报信中还写道，2014年4月10日12时许，穆海利组织、指挥司机、亲友等5人先在楼道里对钱月进行殴打，并从二楼拖拽其头发至六楼家中。为销毁相关证据，穆海利等人砸坏她家中电脑、手机等物品，并盗走两部手机。</span></p>
-<p>
-	<span style="font-size:18px;">    “5人中有他的妻子、表妹、司机等人。”钱月说，事情发生时，邻居报警，这些人被带至辖区派出所，后经了解，案件被移交至乌鲁木齐警备区保卫科。</span></p>
-<p>
-	<span style="font-size:18px;">    钱月一名邻居在2014年9月13日亲笔所写的“证明”，证实了报警经过和钱月受伤的事实。据日期为2014年4月14日的“法医活体损伤检验鉴定书”显示，钱月的损伤程度构成轻微伤。</span></p>
-<p>
-	<span style="font-size:18px;">    7月15日下午、16日下午，穆海利两部办公电话及三部手机均无人接听或暂时无法接通，就《财经》记者给其三部手机所发采访请求，至发稿时其也未做回复。</span></p>
-<p>
-	<span style="font-size:18px;">    根据《中国共产党纪律处分条例》第一百五十条规定，重婚或者包养情妇（夫）的，给予开除党籍处分。</span></p>
-<p>
-	<span style="font-size:18px;">    钱月是否系穆海利情人，又是否组织和指挥了对钱月的殴打等行为，目前尚无定论，但有关部门已经介入调查。</span></p>
-<p>
-	<span style="font-size:18px;">    新疆军区政治部纪检处处长罗琼毅告诉《财经》记者，他已了解到钱月举报内容，“军区已着手调查，调查结果还没出来。”罗琼毅表示，最终会有一个结果。</span></p>
-<p>
-	<span style="font-size:18px;"><strong>    穆海利简历</strong></span></p>
-<p>
-	<span style="font-size:18px;">    穆海利，男，汉族，1960年11月生（50岁），陕西黄龙人，1978年12月参加工作，1982年4月入党， 在职研究生学历（2000年7月首都师范大学思想政治专业毕业）。现任乌鲁木齐市委常委、乌鲁木齐警备区党委书记、政治委员。</span></p>
-<p>
-	<span style="font-size:18px;">    1978.12 解放军36147部队通信连战士；</span></p>
-<p>
-	<span style="font-size:18px;">    1981.05 乌鲁木齐陆军学校学员；</span></p>
-<p>
-	<span style="font-size:18px;">    1984.04 乌鲁木齐陆军学校军务处参谋；</span></p>
-<p>
-	<span style="font-size:18px;">    1984.09 乌鲁木齐陆军学校警通连副指导员；</span></p>
-<p>
-	<span style="font-size:18px;">    1985.03 乌鲁木齐陆军学校军务处副连职参谋；</span></p>
-<p>
-	<span style="font-size:18px;">    1985.09 新疆军区政治部干部处正连职干事；</span></p>
-<p>
-	<span style="font-size:18px;">    1990.11 新疆军区政治部干部处副营职干事；</span></p>
-<p>
-	<span style="font-size:18px;">    1993.02 新疆军区政治部秘书处副营职秘书；</span></p>
-<p>
-	<span style="font-size:18px;">    1993.11 新疆军区政治部秘书处正营职秘书；</span></p>
-<p>
-	<span style="font-size:18px;">    1995.03 新疆军区政治部干部处计划调配科副科长；</span></p>
-<p>
-	<span style="font-size:18px;">    1995.11 新疆军区政治部干部处计划调配科科长；</span></p>
-<p>
-	<span style="font-size:18px;">    1998.09 新疆军区政治部干部处党支部副书记、副处长（正团职）；</span></p>
-<p>
-	<span style="font-size:18px;">    （其间：1998.092000.07在首都师范大学思想政治专业学习）；</span></p>
-<p>
-	<span style="font-size:18px;">    2002.02 新疆博尔塔拉军分区党委常委、政治部主任；</span></p>
-<p>
-	<span style="font-size:18px;">    2002.10 新疆军区联勤部党委常委、政治部主任；</span></p>
-<p>
-	<span style="font-size:18px;">    2006.08 乌鲁木齐警备区党委书记、政治委员；</span></p>
-<p>
-	<span style="font-size:18px;">    2006.10 任现职。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 32天前</small>
 </p>
 <table>
     <tr>
