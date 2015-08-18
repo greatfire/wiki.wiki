@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.higuge.com/"
+                <!-- <td><a href="https://www.ko50.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://www.helpme.so/">http://www.helpme.so/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+<li><a href="https://g4w.me/">https://g4w.me/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
     </ul>
