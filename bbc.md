@@ -117,7 +117,7 @@
 </h2>
 <p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150818_fooc_syrian_lost_generation" target="bbc-mirror">记者来鸿：叙利亚 我为你哭泣</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
