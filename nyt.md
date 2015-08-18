@@ -38,7 +38,7 @@
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。（中文网欢迎读者试译本文。）摘要：美国上世纪60年代最知名的民权运动领袖之一、有色人种协进会(N.A.A.C.P.)前主席朱利安·邦德上周六去世，享年75岁。邦德在大学期间参与创办了莫尔豪斯文理学院的非暴力协调学生委员会，自此走上民权运动道路。在反对越战、争取平权等各个领域，他都是站在最前线的斗士。邦德担任N.A.A.C.P.主席长达十年，亦曾担任乔治亚州议员、弗吉尼亚大学教授等职。Julian Bond, a charismatic figure of the 1960...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/c17thailand/" target="nyt-mirror">曼谷大爆炸至少16人死亡</a>
 </h2>
