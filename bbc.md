@@ -21,7 +21,7 @@
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
 </h2>
