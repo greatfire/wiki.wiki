@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《笑》</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大笑的雕塑造型，夸张的肢体动作，这就是当代艺术家岳敏君在奥斯特豪斯博物馆展出的作品《笑2》。这位艺术家独特的作品风格深受西方人的喜爱。无论是他的油画还是雕塑，他总在作品中无法抑制地大笑。多年来，他始终致力于一种诙谐的自画像式创作。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656729" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18656729_401,00.jpg" alt="China Gemälde von Yue Minjun"></a>
+
+</div> 
+
+<p>
+据悉，岳敏君读老庄，得出的结论是："放弃一切是人生的境界"。于是他选择了无奈的傻笑嘴脸，并不断地复制自己的形象。大笑的嘴巴占据了二分之一的脸部。眼睛眯成一条缝的男子雕塑以各种造型出现在各种标志性的场所，比如天安门。根据《时代周报》的报道，画"傻笑人"的岳敏君，画"大家庭"的张晓刚，画"大光头"的方力钧，还有画"大批判"的王广义这四名艺术家的作品拍卖价格多年居高不下，也被艺术品拍卖市场合称为"F4"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656721" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18656721_404,00.jpg" alt="Hongkong Künstler Yue Minjun & Schauspielerin Carina Lau" title="岳敏君与刘嘉玲"></a>
+<p>岳敏君与刘嘉玲</p>
+</div> 
+<p>
+《凤凰网》一篇文章评价道，岳敏君最擅长用近似商业广告的简单画法和通俗的色彩，反复描绘摆弄出各种怪异可笑的动作和嬉皮笑脸表情的人物，其中略带自嘲性的幽默是他最大的特色之一。在姚晨、刘烨、陈冲等人主演的电影《爱出色》中，岳敏君的笑脸作品多次出镜。</p>
+<p>
+《苹果日报》指出，2007年，岳敏君的作品《处决》在伦敦苏富比以约4400万人民币的天价卖出。就在这一年，他入选美国《时代周刊》的"2007年度风云人物"。</p>
+<p>
+岳敏君的另外一个作品《弯曲的纬度》伫立在杜塞尔多夫北莱茵威斯特法伦会展中心的大门前。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18603912" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18603912_401,00.jpg" alt="Kunstwerk vom chinesichen Künstler Yue Minjun"></a>
+
+</div> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656724" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18656724_401,00.jpg" alt="Deutschland China Kunstwerk Bending von Yue Minjun " title="《弯曲的纬度》"></a>
+<p>《弯曲的纬度》</p>
+</div> 
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
 </h2>
 <p>
@@ -48,7 +100,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5名中国公民遇难 曼谷爆炸案锁定嫌犯</a>
 </h2>
@@ -699,30 +751,6 @@ rechts
 朝鲜对美国予以强烈谴责，并威胁以核武报复乙支自由卫士军演。朝鲜国防委员会强调，朝鲜已越过常规战争的限制，现在已成为“不可战胜的力量，拥有最先进的进攻及防御装备……意即包含核威慑力”，美国只有放弃对朝鲜的“敌对”政策，才能保护其大陆自身的安全。</p>
 <p>
 韩朝双方虽然于1953年签署停战协议，但由于后续没有签订和平条约，双方理论上目前仍处于战争状态。今年年初，双方原本有望能够在共同纪念二战结束70周年的基础上修复外交关系，却因几个月以来的边境冲突引致关系恶化。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GGnw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西爆发弹劾总统大示威</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据警方公布的消息，周日仅在巴西圣保罗市就有35万人走上街头，抗议国家腐败、物价上涨和经济瘫痪。<br><br>
-巴西警方称全国共有86.6万人参加了抗议示威，但示威组织方甚至说示威者多达190万人。除圣保罗外，巴西其它城市如里约热内卢等上百个城镇都举行了抗议活动。这已是今年以来的第三次弹劾总统的大规模抗议集会。警方称，今年4月就有70万人上街游行，而3月份的抗议者人数达到一百多万人。<br><br>
-大多数身穿黄色和绿色衣衫的示威者要求罗塞夫下台，重新举行选举或者对现年64岁的女总统启动弹劾程序。示威者宣布，他们将一直举行示威游行，直至“这位女总统倒台”。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18654184/18632388" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18632388_401,00.jpg" alt="Dilma Rousseff " title="巴西女总统罗塞夫目前支持率下降到低于8%"></a>
-<p>巴西女总统罗塞夫目前支持率下降到低于8%</p>
-</div>
-<p><br><br>
-目前里约的热烈气氛如同狂欢节。高音喇叭播放着音乐，许多人身穿泳装、手持冲浪板显然直接从沙滩前来参加示威。他们和巴西利亚的示威者一样，坚决要求罗塞夫和她的工党政府下台。一位退休者说：“他们将巴西掠夺、盗窃一空。”<br><br>
-巴西女总统罗塞夫去年10月的选举中以将近51.6%的支持率再次蝉联总统。但其支持率目前已经下降到不到8%。<br><br>
-在去年10月的第二次总统选举中仅以微少票数败给罗塞夫 的反对党领袖内维斯（Aécio Neves）向示威者高呼“巴西已经觉醒”。他说，人民对“如此多的腐败”已经忍无可忍。另一位示威组织者切克尔（Rogerio Chequer）要求巴西转变。他说：“我们已经无法再容忍腐败，再忍受如此严重的贫困和苦难。”<br><br>
-巴西政府对再次爆发的大规模抗议活动无动于衷。罗塞夫迄今断然拒绝辞职。周四（8月20日），德国总理默克尔将率领多名内阁部长参加在巴西举行的首届德巴政府级磋商。<br><br><br><br></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
