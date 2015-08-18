@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150818_hkreview_old_town" target="bbc-mirror">香港观察：保不住的香港</a>
+</h2>
+<p>四棵大树，还有一栋唐楼和电车，这些日常街道风景逐渐被消失。香港，到底出了什么问题？</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
 <p>根据最新公布的一段视频显示，一名嫌疑人背着双肩背包在拥挤的游客当中进入景点附近，但随后卸下背包离开四面佛景点。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_indonesia_plane" target="bbc-mirror">印尼坠机已经找到54具遇难者遗体</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
 </h2>
 <p>从七月初开始在西班牙各地举办的斗牛节已导致七人死亡，其中周末就有四人丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_boss_series_vietnam" target="bbc-mirror">视频：越南成功年轻企业家张青水</a>
-</h2>
-<p>张青水是越南成功的年轻企业家。2003年她随全家移民美国，但大学毕业后她又回到越南创业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
