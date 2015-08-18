@@ -63,13 +63,13 @@
 </h2>
 <p>英国剑桥大学讲师，原天津科技经济开发区主任张炜博士分析天津港8·12爆炸坊间传言中的真与假。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thail_explosion_story" target="bbc-mirror">曼谷爆炸：泰警不排除与遣返维族人有关</a>
 </h2>
 <p>泰国警方对外界揣测，本次爆炸事件可能与该国上个月强制遣返109名维吾尔人返回中国有关作出回应。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150818_hkreview_old_town" target="bbc-mirror">香港观察：保不住的香港</a>
 </h2>
