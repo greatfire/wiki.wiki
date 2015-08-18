@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在米尔海姆艺术博物馆的"异次元的模式--装置和雕塑"展览中，当代艺术家周啸虎的真人CS游戏项目《军演营--哨所影院》尤为引人注目。</p>
+<p>
+该项目的灵感来自于一宗真实的绑架失踪案：2008年10月，中石油9名员工在苏丹一施工现场被武装分子绑架。根据新华社相关报道，被绑者是3名工程师和6名工人。调解人随之与绑匪展开谈判，不过这场斡旋失败，随后政府军和绑匪发生了激烈的交火。</p>
+<p>
+<strong>《军演营--哨所影院》项目部分展示</strong></p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/PEwCdEHILrA" frameborder="0" allowfullscreen></iframe></div> 
+<p>
+装置艺术《军演营--哨所影院》虚拟了一场人质营救计划，这是一个真人CS游戏的对抗迷局。观众进来会发现，自己也成了局内人，被卷入一场正在进行的军事营救行动之中。</p>
+<p>
+根据《艺术论坛》(Artforum) 的相关报道，《军演营--哨所影院》密闭的通道之中，遍布了兵营、废弃的制服、苏丹的地景图、手机等物品。参加这场营救演习的有非洲人和中国人，他们分别扮演武装分子、营救队员、随队记者。迷宫中四散的电话与录像配合，观众拿起通道中的手机，可以接到叛乱分子和记者的电话。叛乱分子直接向观众索取赎金，而枪林弹雨中的记者们，则向观众播报着愈发紧张的事态进展。</p>
+<div class="picBox	
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18656639/18656683" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18656683_404,00.jpg" alt="Kunstausstellung China 8" title="周啸虎"></a>
+<p>周啸虎</p>
+</div> 
+<p>
+"还原政治属性"</p>
+<p>
+根据周啸虎工作室，这个作品让观众感受多重关系平行的"现在进行式"的时态，邂逅疯狂的诗意。接受媒体采访周啸虎表示，他希望用"营救演练"、"实时报道"和CS"迷宫"等虚构方式来提醒和正视现在的处境，还原CS游戏和娱乐消费的政治属性。他说："在全球新自由经济共同体中，我们每天都可以看到别处的战争、他人的灾难，渐渐大家乐意看到这些，成为一种最廉价的娱乐消费，因为大家误认为这个残酷快感的成本总由他人买单。而事实上这里没有局外人，每个事件都与我们的处境休戚相关，一切正在进行中，应该营救的或许是我们自己的价值观。"</p>
+<p>
+毕业于四川美院的周啸虎在影像和装置艺术领域中十分活跃。他被认为是中国当代艺术家中最早尝试将雕塑观念与动画和影像相结合的艺术家之一。他的代表作有陶土动画录像《乌托邦机器》、《集训营》、《疯狂英语营》等等。去年，他获得2014年德意志学术交流中心（DAAD）驻地奖项。</p>
+
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5名中国公民遇难 曼谷爆炸案锁定嫌犯</a>
 </h2>
 <p>
@@ -127,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHLh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“感动中国”的失效</a>
 </h2>
@@ -204,7 +237,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHJp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾万人因涉嫌网络犯罪被抓</a>
 </h2>
@@ -671,30 +704,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGnw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西爆发弹劾总统大示威</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据警方公布的消息，周日仅在巴西圣保罗市就有35万人走上街头，抗议国家腐败、物价上涨和经济瘫痪。<br><br>
-巴西警方称全国共有86.6万人参加了抗议示威，但示威组织方甚至说示威者多达190万人。除圣保罗外，巴西其它城市如里约热内卢等上百个城镇都举行了抗议活动。这已是今年以来的第三次弹劾总统的大规模抗议集会。警方称，今年4月就有70万人上街游行，而3月份的抗议者人数达到一百多万人。<br><br>
-大多数身穿黄色和绿色衣衫的示威者要求罗塞夫下台，重新举行选举或者对现年64岁的女总统启动弹劾程序。示威者宣布，他们将一直举行示威游行，直至“这位女总统倒台”。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18654184/18632388" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18632388_401,00.jpg" alt="Dilma Rousseff " title="巴西女总统罗塞夫目前支持率下降到低于8%"></a>
-<p>巴西女总统罗塞夫目前支持率下降到低于8%</p>
-</div>
-<p><br><br>
-目前里约的热烈气氛如同狂欢节。高音喇叭播放着音乐，许多人身穿泳装、手持冲浪板显然直接从沙滩前来参加示威。他们和巴西利亚的示威者一样，坚决要求罗塞夫和她的工党政府下台。一位退休者说：“他们将巴西掠夺、盗窃一空。”<br><br>
-巴西女总统罗塞夫去年10月的选举中以将近51.6%的支持率再次蝉联总统。但其支持率目前已经下降到不到8%。<br><br>
-在去年10月的第二次总统选举中仅以微少票数败给罗塞夫 的反对党领袖内维斯（Aécio Neves）向示威者高呼“巴西已经觉醒”。他说，人民对“如此多的腐败”已经忍无可忍。另一位示威组织者切克尔（Rogerio Chequer）要求巴西转变。他说：“我们已经无法再容忍腐败，再忍受如此严重的贫困和苦难。”<br><br>
-巴西政府对再次爆发的大规模抗议活动无动于衷。罗塞夫迄今断然拒绝辞职。周四（8月20日），德国总理默克尔将率领多名内阁部长参加在巴西举行的首届德巴政府级磋商。<br><br><br><br></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GGnw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西民众大规模抗议 总统拒辞职</a>
 </h2>
 <p>
 <p>
