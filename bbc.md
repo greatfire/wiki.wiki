@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
+</h2>
+<p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有兩名香港人、兩名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客二死多人伤</a>
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有两名香港人一名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
 </h2>
 <p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_gal_bangkok_explosion_in_pictures" target="bbc-mirror">图辑：泰国首都曼谷市中心发生爆炸</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死百余伤包括华人</a>
 </h2>
 <p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_china_football_association_analysis" target="bbc-mirror">观察：中国足协真能“单飞”吗？</a>
-</h2>
-<p>中国政府决定不再插手足球运动，让中国足球协会脱离体育总局独立运行，希望以此振兴中国足球事业。但是中国足协真的能独立和自由吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

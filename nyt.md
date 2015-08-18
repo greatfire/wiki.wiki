@@ -32,19 +32,19 @@
 </h2>
 <p>《纽约时报》采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。（中文网欢迎读者试译本文。）                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150818/cc18redpandas/" target="nyt-mirror">濒临灭绝的小熊猫（英文）</a>
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
 </h2>
 <p>他发表了一份内部备忘录，称纽约时报报道中的亚马逊不是自己所知的亚马逊，鼓励员工阅读报道，如果发现其中提到的行为，可以向公司或者他本人汇报，强调亚马逊对类似行为“零容忍”。（中文网欢迎读者试译本文。）摘要：在《纽约时报》关于亚马逊公司文化和员工工作环境的文章发表后，亚马逊CEO贝佐斯迅速做出回应。他发表了一份内部备忘录，称报道中的亚马逊不是自己所知的亚马逊，“在如今竞争激烈的科技公司招聘市场，任何公司采取这样的政策都无法生存。”同时他鼓励员工阅读时报的报道，如果发现其中提到的行为，可以向他本人直接汇报，强调亚马逊对类似行为“零容忍”。For 20 years, Amazon has revele...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150818/cc18indonesia/" target="nyt-mirror">印尼发现失事客机残骸（英文）</a>
 </h2>
