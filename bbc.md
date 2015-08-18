@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_ugc" target="bbc-mirror">视频：监控视频拍下泰国曼谷爆炸一刻</a>
+</h2>
+<p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
 </h2>
 <p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>从七月初开始在西班牙各地举办的斗牛节已导致七人死亡，其中周末就有四人丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_boss_series_vietnam" target="bbc-mirror">视频：越南成功年轻企业家张青水</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_tianjin_blast_investigation_direction" target="bbc-mirror">观察：谁在主导天津大爆炸的调查方向</a>
 </h2>
 <p>天津大爆炸5天来，一种争锋相对的社会焦虑在事故核心区内外蔓延。快慢之间，传言四起，质疑丛生，急切求证与主动发声，到底谁在主导天津大爆炸的调查方向？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
-</h2>
-<p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
