@@ -27,7 +27,7 @@
 </h2>
 <p>中共天津滨海新区区委书记宗国英透露，这次爆炸导致门窗受损的周边居民户数达到17000多户，另外还有779家商户受损。这是官方首次公布的市民财产损失的全面数据。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
 </h2>
