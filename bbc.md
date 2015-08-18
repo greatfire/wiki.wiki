@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
+</h2>
+<p>天津储藏有毒化学品的仓库发生爆炸后数天，中国当局宣布，国家安全生产监督管理总局局长杨栋梁涉嫌严重违纪违法，目前正接受组织调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150818_coc_medicare" target="bbc-mirror">大家谈中国：治理医院套取医保需“四味药方”</a>
 </h2>
 <p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中共天津滨海新区区委书记宗国英透露，这次爆炸导致门窗受损的周边居民户数达到17000多户，另外还有779家商户受损。这是官方首次公布的市民财产损失的全面数据。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
-</h2>
-<p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
