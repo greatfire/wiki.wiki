@@ -21,7 +21,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
