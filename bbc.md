@@ -39,7 +39,7 @@
 </h2>
 <p>据富士康发表的一份声明说，富士康在新加坡的子公司Wonderful Stars将购买Snapdeal 4.27%的股份。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
