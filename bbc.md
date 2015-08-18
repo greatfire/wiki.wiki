@@ -81,7 +81,7 @@
 </h2>
 <p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_gal_bangkok_explosion_in_pictures" target="bbc-mirror">图辑：泰国首都曼谷市中心发生爆炸</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
 </h2>
