@@ -41,6 +41,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
+</h2>
+<p>泰国警方发放一段监控视频，当中一名戴背包男子被怀疑是曼谷爆炸案的嫌疑人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_iv_tianjin_rumours_zhang_wei" target="bbc-mirror">专访：原天津官员张炜深度解析爆炸案</a>
+</h2>
+<p>英国剑桥大学讲师，原天津科技经济开发区主任张炜博士分析天津港8·12爆炸坊间传言中的真与假。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thail_explosion_story" target="bbc-mirror">曼谷爆炸：泰警不排除与遣返维族人有关</a>
 </h2>
 <p>泰国警方对外界揣测，本次爆炸事件可能与该国上个月强制遣返109名维吾尔人返回中国有关作出回应。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">曼谷爆炸：泰国防长指袭击“以外国人为目标”</a>
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">泰国总理：曼谷爆炸是泰国“最严重”袭击</a>
-</h2>
-<p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
-</h2>
-<p>泰国曼谷四面佛爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
