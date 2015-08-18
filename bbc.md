@@ -33,7 +33,7 @@
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_chemical_pollution" target="bbc-mirror">化学品污染泄漏困扰天津市民  官方提示风险</a>
 </h2>
