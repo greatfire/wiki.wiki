@@ -63,7 +63,7 @@
 </h2>
 <p>天津储藏有毒化学品的仓库发生爆炸后数天，中国当局宣布，国家安全生产监督管理总局局长杨栋梁涉嫌严重违纪违法，目前正接受组织调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150818_coc_medicare" target="bbc-mirror">大家谈中国：治理医院套取医保需“四味药方”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>大批难民一次又一次地试图偷渡到英国，甚至不惜冒着死亡的危险，而已经在德国定居的穆罕默德知道他是幸运儿之一，并讲述了逃离叙利亚的过程。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
 </h2>
