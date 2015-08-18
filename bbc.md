@@ -87,7 +87,7 @@
 </h2>
 <p>官方确认，事故现场共有危化品40余种，数量约3000吨。从监测情况看，现场水污染比较普遍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_compensation" target="bbc-mirror">天津爆炸受损市民户数超过1.7万</a>
 </h2>
