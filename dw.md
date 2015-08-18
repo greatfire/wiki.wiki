@@ -282,7 +282,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHJX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：希腊—新方案、老问题、零效果</a>
 </h2>
@@ -736,7 +736,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故"头七"  瑞海多名高层被控制</a>
 </h2>
@@ -768,7 +768,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
