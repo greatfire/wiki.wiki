@@ -343,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH2E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国种族主义暴力近五成发生在东部</a>
 </h2>
