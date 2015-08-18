@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_compensation" target="bbc-mirror">天津爆炸受损市民户数超过1.7万</a>
+</h2>
+<p>中共天津滨海新区区委书记宗国英透露，这次爆炸导致门窗受损的周边居民户数达到17000多户，另外还有779家商户受损。这是官方首次公布的市民财产损失的全面数据。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有兩名香港人、兩名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
@@ -35,17 +41,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">泰国总理：曼谷爆炸是泰国“最严重”袭击</a>
+</h2>
+<p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷市中心爆炸</a>
 </h2>
 <p>泰国曼谷市中心四面佛前街道附近爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_ugc" target="bbc-mirror">视频：监控视频拍下泰国曼谷爆炸一刻</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷四面佛庙发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死几十伤包括华人</a>
-</h2>
-<p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少19死百余伤包括华人</a>
-</h2>
-<p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有19人丧生，超过120人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
