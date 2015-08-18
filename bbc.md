@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_russia_hbomb_replica" target="bbc-mirror">俄国下月展出“沙皇炸弹”外壳复制件</a>
+</h2>
+<p>莫斯科马纳吉中心下月举办俄国70年核工业回顾展，1961年试爆的这枚氢弹外壳复制品是“镇馆之宝”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">德国预计2015年难民将达75万</a>
 </h2>
 <p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
-</h2>
-<p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
