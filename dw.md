@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHJp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾万人因涉嫌网络犯罪被抓</a>
 </h2>
