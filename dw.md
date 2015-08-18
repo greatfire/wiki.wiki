@@ -69,7 +69,7 @@ rechts
 国家电视台没有报道的是举行示威的住户们，他们要求政府回购受损房屋。与此同时，很多网友在社交媒体微博上表示，悲剧暴露出“体制之弊”。一名网友写道，事故“让近乎破产的官方信誉，再次受到毁灭性的打击”。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《笑》</a>
 </h2>
@@ -121,7 +121,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
 </h2>
@@ -548,7 +548,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH2U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消息称杨栋梁已被纪委秘密调查半年多</a>
 </h2>
@@ -713,7 +713,7 @@ rechts
 中新网消息称，今天（8月18日）中国国务院"决定成立由公安部牵头，有关部门和天津市政府参加的（天津港）爆炸事故调查组，已全面开展调查"。公安部常务副部长杨焕宁任组长。此前曾有报道称，调查组本来由杨栋梁担任组长。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH0Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼失事客机上54人无一生还</a>
 </h2>
