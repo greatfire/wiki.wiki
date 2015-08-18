@@ -121,7 +121,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
 </h2>
@@ -548,7 +548,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH2U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消息称杨栋梁已被纪委秘密调查半年多</a>
 </h2>
