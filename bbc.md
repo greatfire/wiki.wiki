@@ -27,13 +27,13 @@
 </h2>
 <p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">欧洲难民危机：德国预计难民人数飙升</a>
 </h2>
 <p>德国政府预计今年申请避难人数将达75万人，比先前的预期多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thai_explosion_update" target="bbc-mirror">曼谷爆炸：死亡人数升至22人</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>澳大利亚新南威尔士一座防守最严密的监狱一名囚犯成功越狱。当局已展开调查并通缉在逃囚犯。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_taiwan_kewenzhe_shanghai" target="bbc-mirror">柯文哲上海行引起民进党人士批评</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>据富士康发表的一份声明说，富士康在新加坡的子公司Wonderful Stars将购买Snapdeal 4.27%的股份。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
 </h2>
