@@ -38,7 +38,7 @@
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
 </h2>

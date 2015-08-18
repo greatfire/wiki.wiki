@@ -57,13 +57,13 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷市中心爆炸</a>
 </h2>
 <p>泰国曼谷市中心四面佛前街道附近爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_ugc" target="bbc-mirror">视频：监控视频拍下泰国曼谷爆炸一刻</a>
 </h2>
