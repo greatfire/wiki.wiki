@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_australia_prison_escape" target="bbc-mirror">澳洲顶级防守监狱一名囚犯成功越狱</a>
+</h2>
+<p>澳大利亚新南威尔士一座防守最严密的监狱一名囚犯成功越狱。当局已展开调查并通缉在逃囚犯。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_taiwan_kewenzhe_shanghai" target="bbc-mirror">柯文哲上海行引起民进党人士批评</a>
 </h2>
 <p>因获民进党礼让而当选台北市长的柯文哲眼下正在上海进行的双城论坛，引起了民进党人士议论批评。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>据富士康发表的一份声明说，富士康在新加坡的子公司Wonderful Stars将购买Snapdeal 4.27%的股份。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有兩名香港人、兩名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客二死多人伤</a>
-</h2>
-<p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有两名香港人一名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
