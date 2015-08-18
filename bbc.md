@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
+</h2>
+<p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_chemical_pollution" target="bbc-mirror">化学品污染泄漏困扰天津市民  官方提示风险</a>
 </h2>
 <p>官方确认，事故现场共有危化品40余种，数量约3000吨。从监测情况看，现场水污染比较普遍。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少12人丧生包括1中国人</a>
 </h2>
 <p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客丧生，他的女儿受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷市中心发生爆炸至少12人丧生</a>
-</h2>
-<p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客受伤，他的女儿受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
