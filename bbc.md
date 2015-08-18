@@ -33,7 +33,7 @@
 </h2>
 <p>泰国曼谷爆炸案死亡人数升至22人，其中中国大陆4人，香港2人。泰国警方仍在搜捕疑犯。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_australia_prison_escape" target="bbc-mirror">澳洲顶级防守监狱一名囚犯成功越狱</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
