@@ -21,7 +21,7 @@
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有两名香港人一名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">曼谷爆炸：泰国防长指袭击“以外国人为目标”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
 </h2>
