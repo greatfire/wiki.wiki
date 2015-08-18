@@ -72,7 +72,7 @@
 </h2>
 <p>要保证不垮台，到底还有多少“栋梁”可断？<br><br>RE: 天津港大爆炸，国难当头，总理从朝中钦点一名贪官前去调查。这戏演得太别扭，小强脸都被打黑了。[挖鼻]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3877311801576011" target="freeweibo-mirror">天津港大爆炸，国难当头，总理从朝中钦点一名贪官前去调查。这戏…</a>
 </h2>
@@ -120,13 +120,13 @@
 </h2>
 <p>找李中堂大人啊！</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3877255325450141" target="freeweibo-mirror">[弱]//@老湿和尚12世: 转发微博</a>
 </h2>
 <p>[弱]//@老湿和尚12世: 转发微博</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3877252355588352" target="freeweibo-mirror">《纽约时报》发文揭露前任某高官有27亿美元（170亿人民币）…</a>
 </h2>
