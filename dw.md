@@ -69,7 +69,7 @@ rechts
 国家电视台没有报道的是举行示威的住户们，他们要求政府回购受损房屋。与此同时，很多网友在社交媒体微博上表示，悲剧暴露出“体制之弊”。一名网友写道，事故“让近乎破产的官方信誉，再次受到毁灭性的打击”。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《笑》</a>
 </h2>
@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营》</a>
 </h2>
@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5名中国公民遇难 曼谷爆炸案锁定嫌犯</a>
 </h2>
@@ -251,7 +251,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHM3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸 冲击泰国</a>
 </h2>
@@ -505,7 +505,7 @@ rechts
 国际奥委会通过出售索契冬奥会的转播权获利11.6亿欧元。南京青奥会的电视转播权只售出249万欧元，但该运动会的开销却高达5900万欧元。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
 </h2>
@@ -622,7 +622,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德政府大幅提高来德难民人数预估值</a>
 </h2>
