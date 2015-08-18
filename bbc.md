@@ -75,7 +75,7 @@
 </h2>
 <p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150818_fooc_syrian_lost_generation" target="bbc-mirror">记者来鸿：叙利亚 我为你哭泣</a>
 </h2>
