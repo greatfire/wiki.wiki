@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150818_fooc_syrian_lost_generation" target="bbc-mirror">记者来鸿：叙利亚 我为你哭泣</a>
+</h2>
+<p>大批难民一次又一次地试图偷渡到英国，甚至不惜冒着死亡的危险，而已经在德国定居的穆罕默德知道他是幸运儿之一，并讲述了逃离叙利亚的过程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_chemical_pollution" target="bbc-mirror">化学品污染泄漏困扰天津市民  官方提示风险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少16死几十伤包括华人</a>
 </h2>
 <p>泰国首都曼谷市中心发生爆炸，来自当地的报道说，至少有16人丧生，数十人受伤。死伤人员中包括中国大陆人，台湾人和香港人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
-</h2>
-<p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
