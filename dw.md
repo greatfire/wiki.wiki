@@ -69,7 +69,7 @@ rechts
 国家电视台没有报道的是举行示威的住户们，他们要求政府回购受损房屋。与此同时，很多网友在社交媒体微博上表示，悲剧暴露出“体制之弊”。一名网友写道，事故“让近乎破产的官方信誉，再次受到毁灭性的打击”。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《笑》</a>
 </h2>

@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
+</h2>
+<p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
+</h2>
+<p>目前在曼谷爆炸案中遇难的中国公民人数上升至6人，另外经确认的死者还包括来自马来西亚同一个华裔家庭的4名成员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_russia_hbomb_replica" target="bbc-mirror">俄国下月展出“沙皇炸弹”外壳复制件</a>
 </h2>
 <p>莫斯科马纳吉中心下月举办俄国70年核工业回顾展，1961年试爆的这枚氢弹外壳复制品是“镇馆之宝”。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>泰国曼谷爆炸案死亡人数升至22人，其中中国大陆4人，香港2人。泰国警方仍在搜捕疑犯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_australia_prison_escape" target="bbc-mirror">澳洲顶级防守监狱一名囚犯成功越狱</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_indonesia_plane" target="bbc-mirror">印尼坠机已经找到54具遇难者遗体</a>
 </h2>
 <p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150818_fooc_syrian_lost_generation" target="bbc-mirror">记者来鸿：叙利亚 我为你哭泣</a>
-</h2>
-<p>大批难民一次又一次地试图偷渡到英国，甚至不惜冒着死亡的危险，而已经在德国定居的穆罕默德知道他是幸运儿之一，并讲述了逃离叙利亚的过程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
-</h2>
-<p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
