@@ -79,7 +79,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHM3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸 冲击泰国</a>
 </h2>
