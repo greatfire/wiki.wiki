@@ -105,13 +105,13 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，现场监控摄像头与路经汽车的行车记录仪拍到了事发一刻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
 </h2>
 <p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_gal_bangkok_explosion_in_pictures" target="bbc-mirror">图辑：泰国首都曼谷市中心发生爆炸</a>
 </h2>
