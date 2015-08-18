@@ -39,13 +39,13 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷市中心爆炸</a>
 </h2>
 <p>泰国曼谷市中心四面佛前街道附近爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_ugc" target="bbc-mirror">视频：监控视频拍下泰国曼谷爆炸一刻</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国工党领袖候选人之一的伯纳姆表示，如果他能竞选成功，成为工党新领袖的话，他将给目前支持率颇高的另一位候选人考宾安排职务。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_world_bulls_kill" target="bbc-mirror">七人死于西班牙斗牛节</a>
 </h2>
