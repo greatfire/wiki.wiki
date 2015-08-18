@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.socks163.com/?from=techzero"
+                <!-- <td><a href="https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
     </ul>

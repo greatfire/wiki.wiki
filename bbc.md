@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thail_explosion_story" target="bbc-mirror">曼谷爆炸：泰警不排除与遣返维族人有关</a>
+</h2>
+<p>泰国警方对外界揣测，本次爆炸事件可能与该国上个月强制遣返109名维吾尔人返回中国有关作出回应。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150818_hkreview_old_town" target="bbc-mirror">香港观察：保不住的香港</a>
 </h2>
 <p>四棵大树，还有一栋唐楼和电车，这些日常街道风景逐渐被消失。香港，到底出了什么问题？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_japan_drill" target="bbc-mirror">视频：日本年度军演模拟夺岛</a>
 </h2>
 <p>日本举行年度军事演练，在富士山附近模拟重夺被占领岛屿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150818_uk_press_on_china" target="bbc-mirror">英媒：中国不再为世界经济埋单了</a>
 </h2>
 <p>《每日电讯报》引述资深经济学家警告说，北京贬值货币意味着如果再次发生经济危机，全球经济就将没有了稳固支撑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>泰国首都曼谷市周一（17日）晚间发生爆炸，至少有20人丧生，超过120人受伤。死伤人员中包括中国大陆人、台湾人和香港人。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
-</h2>
-<p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
