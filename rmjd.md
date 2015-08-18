@@ -1355,7 +1355,7 @@
 </div>
 <span id="cke_bm_272E" style="display: none;"> </span><span id="cke_bm_273E" style="display: none;"> </span><span id="cke_bm_274E" style="display: none;"> </span><span id="cke_bm_275E" style="display: none;"> </span><span id="cke_bm_276E" style="display: none;"> </span><br></p>
 <p>
-	<small> ============== 29天前</small>
+	<small> ============== 30天前</small>
 </p>
 <table>
     <tr>
