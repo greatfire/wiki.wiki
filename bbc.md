@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
+</h2>
+<p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>泰国曼谷四面佛爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷市中心爆炸</a>
 </h2>
 <p>泰国曼谷市中心四面佛前街道附近爆炸造成严重伤亡，BBC中文网为您实时更新最新事态发展。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_ugc" target="bbc-mirror">视频：监控视频拍下泰国曼谷爆炸一刻</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷一神殿外面发生爆炸至少12人丧生</a>
 </h2>
 <p>泰国首都曼谷发生爆炸，炸毁一个神殿。 正在现场的本台驻曼谷记者说，至少有12人丧生。一些人四肢被炸断。 他说看上去像是炸弹所致。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_thailand_blast" target="bbc-mirror">曼谷发生爆炸至少12人丧生包括1中国人</a>
-</h2>
-<p>泰国首都曼谷著名旅游景点四面佛庙发生爆炸，造成12人丧生，多人受伤。BBC记者说，有一名中国游客丧生，他的女儿受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
