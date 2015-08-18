@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）选举结果尚未正式公布，失败者已先开口表态。"我们赢得8个选区，执政的统一国民党（UNP）赢得11个，"拉贾帕克萨向法新社表示。斯里兰卡共22个选区。尽管胜利无望，这位前总统仍为本党的表现表示骄傲，称"虽败犹荣"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%AF%E9%87%8C%E5%85%B0%E5%8D%A1%E5%A4%A7%E9%80%89-%E5%89%8D%E6%80%BB%E7%BB%9F%E6%AC%B2%E4%B8%9C%E5%B1%B1%E5%86%8D%E8%B5%B7/a-18652873" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯里兰卡大选 前总统欲东山再起</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南亚岛国斯里兰卡周一选举下届议会。今年1月下台的前总统拉贾帕克萨有意在新政府中出任总理。
+(17.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%AF%E9%87%8C%E5%85%B0%E5%8D%A1%E6%9D%A5%E8%80%85%E4%B8%8D%E6%8B%92-%E5%8C%97%E4%BA%AC%E6%80%80%E6%8F%A3b%E8%AE%A1%E5%88%92/a-18649607" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯里兰卡“来者不拒” 北京怀揣“B计划”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>斯里兰卡下周议会选举后，中国出资的科伦坡“港口城”项目有望恢复。北京青睐的候选人拉贾帕克萨在年初的总统大选中落败，但投资合作看来不会受到影响。 (16.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>今年1月，拉贾帕克萨在总统选举中落败。在本周一的议会选举中，他曾寄望本阵营--联合人民自由联盟（UPFA）获胜，从而可以自己出任总理一职。然而，希望破灭，原因之一或许是拉贾帕克萨并无本阵营的全力支持。</p>
+<p>
+新任总统西里塞纳同属UPFA。议会选举前，他曾表示，如果必要，他将行使否决权，阻止其前任担当总理。如今，UPFA落败，此举也再无必要。</p>
+<p>
+拉贾帕克萨任总统期间，曾于2009年血腥终结与泰米尔反叛武装数十年的战斗。据联合国统计，战争结束时，斯里兰卡约有4万名泰米尔平民被打死。因此，西方政府对拉贾帕克萨持质疑的态度。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GH2U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">消息称杨栋梁已被纪委秘密调查半年多</a>
 </h2>
 <p>
@@ -131,7 +174,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH2E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国种族主义暴力近五成发生在东部</a>
 </h2>
@@ -587,53 +630,6 @@ rechts
 有关数据有可能迫使日本央行下调对今年经济增长的预测。央行预测的经济增长率为1.5%。消费疲软让日本央行处于进退两难的境地，继续推行刺激经济政策的意愿降低。 </p>
 <p>
 自安倍2012年执政以来，日本经济只增长了2个百分点。"所谓的安倍经济学成效尚未消退，但政策措施对工资水平的推动已不足以抵消生活支出的上涨。"巴克莱银行（Barclays Capital）的日本经济分析师Yuichiro Nagai指出。"央行已经没有多少回旋的空间，如果下一季度消费继续下滑，政府有可能推出税收刺激措施。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GGSu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故质疑仍在 官媒忙安抚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）天津爆炸事故进入第六天，根据周一（8月17日）天津举行的第七场新闻通报会的报告称，截至目前死亡人数上升至114人，其中54人身份已确认。由于又有一些身份被确认，因此失联人数下降为70人。现有698人住院治疗。 </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18652880/18651478" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18651478_404,00.jpg" alt="China Pressekonferenz in Tianjin" title="爆炸发生以来，天津每天举行两场新闻发布会"></a>
-<p>爆炸发生以来，天津每天举行两场新闻发布会</p>
-</div> <p>
-在召开的第7场发布会现场，首次有市一级领导参加。分管安全的天津市副市长何树山表示，"爆炸时，剧毒化学品正准备装船，因此危化品的确随着冲击波散落。"</p>
-<p>
-他承诺，"散落在核心区外围的剧毒氰化钠将在周一傍晚前基本清理完毕。"</p>
-<p>
-与此同时，周一当天，中共党报《人民日报》在一篇评论中称，毫无疑问，中央政府将对此次爆炸进行彻查，任何人只要被查出有违法等行为将被追究到底。</p>
-<p>
-评论认为，公众的不信任是毫无必要的，"中共的态度十分坚决，像周永康、令计划这样的大老虎都一查到底，又为什么会对一起安全事故保留和隐瞒呢？"</p>
-<p>
-不过，该报在文章中也承认，"8.12"爆炸已经超过了"我们的经验"，文章说，"无论是救援人员，还是生化专家"都承认，爆炸现场具有高度复杂性，即便5天过去了，险情仍在。"</p>
-<p>
-文章劝慰公众要有耐心和信心。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18652880/18651527" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18651527_401,00.jpg" alt="China Gebete für die Opfer der Katastrophe Tianjin" title="为遇难者哀悼"></a>
-<p>为遇难者哀悼</p>
-</div> <p>
-<b>"受污染程度到底多严重？"</b></p>
-<p>
-在这一问题上，失联者的家属和距离爆炸核心区最近的小区"万科海港城"的居民显得并没有太多耐心和信心。据互联网的照片显示，部分灾民和失联家属分别以试图闯入发布会及发布会外示威的方式向政府讨要说法。</p>
-<p>
-对于广大天津市民来说，他们最大的担忧是"天津的受污染程度到底有多严重？"</p>
-<p>
-天津副市长何树山在周一上午召开的发布会上透露，700吨氰化钠中的大部分仍集中在事故核心区。另一名与会的环境工程师表示，若遇水，氰化钠可能产生新的逸散。据天津气象部门预报，周一下午多云转阴有雷阵雨。</p>
-<p>
-此外，据德新社消息，周一上午，爆炸事故区又发生一次小规模爆炸，现场持续冒出浓烟。目前，已有3000名救援人员在爆炸三公里范围内进行搜索。</p>
 
 </p>
 <p>

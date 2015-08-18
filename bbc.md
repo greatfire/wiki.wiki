@@ -21,7 +21,7 @@
 </h2>
 <p>四棵大树，还有一栋唐楼和电车，这些日常街道风景逐渐被消失。香港，到底出了什么问题？</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_chemical_pollution" target="bbc-mirror">化学品污染泄漏困扰天津市民  官方提示风险</a>
 </h2>
