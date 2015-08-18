@@ -30,7 +30,7 @@
 国际奥委会通过出售索契冬奥会的转播权获利11.6亿欧元。南京青奥会的电视转播权只售出249万欧元，但该运动会的开销却高达5900万欧元。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
 </h2>
