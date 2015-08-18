@@ -32,7 +32,7 @@
 北青报在维信的公号“政知圈”推出的《天津爆炸“头七”，安监总局局长杨栋梁落马》一文中披露，他们“从一位天津纪检系统人士处获知，杨栋梁这个人私心很重，在当天津副市长的时候，就有很多人举报他，不乏天津的一些老领导老同志。典型的带病提拔。对杨的秘密调查已有半年之多，爆炸这个事只是“契机”。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷再次发生爆炸案</a>
 </h2>
@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国军方锁定嫌犯</a>
 </h2>

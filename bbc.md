@@ -21,7 +21,7 @@
 </h2>
 <p>根据最新公布的一段视频显示，一名嫌疑人背着双肩背包在拥挤的游客当中进入景点附近，但随后卸下背包离开四面佛景点。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_indonesia_plane" target="bbc-mirror">印尼坠机已经找到54具遇难者遗体</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>官方确认，事故现场共有危化品40余种，数量约3000吨。从监测情况看，现场水污染比较普遍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_compensation" target="bbc-mirror">天津爆炸受损市民户数超过1.7万</a>
 </h2>
