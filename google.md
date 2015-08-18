@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.opengg.cn/"
+                <!-- <td><a href="http://g.eeload.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+<li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
     </ul>
