@@ -21,7 +21,7 @@
 </h2>
 <p>官方确认，事故现场共有危化品40余种，数量约3000吨。从监测情况看，现场水污染比较普遍。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_compensation" target="bbc-mirror">天津爆炸受损市民户数超过1.7万</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">泰国总理：曼谷爆炸是泰国“最严重”袭击</a>
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>泰国首都曼谷市周一（17日）晚间发生爆炸，至少有20人丧生，超过120人受伤。死伤人员中包括中国大陆人、台湾人和香港人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
 </h2>
