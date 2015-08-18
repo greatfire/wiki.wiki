@@ -254,7 +254,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际奥委会去年开销同比增长近四分之一</a>
 </h2>
@@ -497,7 +497,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国军方锁定嫌犯</a>
 </h2>
