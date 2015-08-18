@@ -57,7 +57,7 @@
 </h2>
 <p>泰国警方发放一段监控视频，当中一名戴背包男子被怀疑是曼谷爆炸案的嫌疑人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_iv_tianjin_rumours_zhang_wei" target="bbc-mirror">专访：原天津官员张炜深度解析爆炸案</a>
 </h2>
