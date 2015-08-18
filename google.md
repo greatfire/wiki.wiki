@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g4w.me/"
+                <!-- <td><a href="http://sou.cloudapp.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
     </ul>
