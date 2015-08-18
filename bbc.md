@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
+</h2>
+<p>根据最新公布的一段视频显示，一名嫌疑人背着双肩背包在拥挤的游客当中进入景点附近，但随后卸下背包离开四面佛景点。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_indonesia_plane" target="bbc-mirror">印尼坠机已经找到54具遇难者遗体</a>
 </h2>
 <p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">泰国总理：曼谷爆炸是泰国“最严重”袭击</a>
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>泰国首都曼谷市周一（17日）晚间发生爆炸，至少有20人丧生，超过120人受伤。死伤人员中包括中国大陆人、台湾人和香港人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150817_boss_series_vietnam" target="bbc-mirror">视频：越南成功年轻企业家张青水</a>
 </h2>
 <p>张青水是越南成功的年轻企业家。2003年她随全家移民美国，但大学毕业后她又回到越南创业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150817_press_review" target="bbc-mirror">英媒：官员对天津爆炸反应迟缓引发愤怒</a>
-</h2>
-<p>虽然天津距北京只有大约一个小时的路程，但中国总理李克强在爆炸后4天才抵达天津爆炸现场，反映了北京所面对的政治困境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
