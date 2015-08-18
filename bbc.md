@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_explosion_mourning" target="bbc-mirror">天津爆炸“头七” 中国举行悼念仪式</a>
+</h2>
+<p>18日（周二）上午九点，天津全城6个地点分别举行了向遇难者集体默哀的悼念活动。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_gal_bangkok_explosion_in_pictures" target="bbc-mirror">图辑：泰国首都曼谷市中心发生爆炸</a>
 </h2>
 <p>泰国首都曼谷市周一（17日）晚间发生爆炸，至少有20人丧生，超过120人受伤。死伤人员中包括中国大陆人、台湾人和香港人。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>张青水是越南成功的年轻企业家。2003年她随全家移民美国，但大学毕业后她又回到越南创业。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150817_press_review" target="bbc-mirror">英媒：官员对天津爆炸反应迟缓引发愤怒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150817_fooc_afghan_making_martyr" target="bbc-mirror">记者来鸿：女子被殴致死拷问阿富汗社会</a>
 </h2>
 <p>阿富汗一名年轻女子被群殴致死的案件震惊了国内外。这名女子突然从被谴责的罪人变成了烈士。这是否标着阿富汗社会对妇女的态度发生转变了呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150817_egypt_sisi_anti_terror_law" target="bbc-mirror">埃及总统签署反恐法 打击涉恐犯罪活动</a>
-</h2>
-<p>埃及总统塞西签署一部严厉的新反恐法，以打击日益壮大的伊斯兰极端武装。人权组织说，塞西将利用新法镇压异议人士。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
