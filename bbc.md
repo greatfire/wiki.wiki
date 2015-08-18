@@ -21,7 +21,7 @@
 </h2>
 <p>四棵大树，还有一栋唐楼和电车，这些日常街道风景逐渐被消失。香港，到底出了什么问题？</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>大批难民一次又一次地试图偷渡到英国，甚至不惜冒着死亡的危险，而已经在德国定居的穆罕默德知道他是幸运儿之一，并讲述了逃离叙利亚的过程。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150818_tianjin_ruihai_logistic" target="bbc-mirror">天津爆炸：谁在操控瑞海物流</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有兩名香港人、兩名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客二死多人伤</a>
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有两名香港人一名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">曼谷爆炸：泰国防长指袭击“以外国人为目标”</a>
 </h2>
