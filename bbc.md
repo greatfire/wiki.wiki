@@ -21,7 +21,7 @@
 </h2>
 <p>泰国曼谷四面佛附近的购物区周一（17日）晚间发生爆炸，已知123人受伤，21人死亡，其中已知有两名香港人一名中国人。台湾人有六人受伤，中国籍伤患十余人。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">曼谷爆炸：泰国防长指袭击“以外国人为目标”</a>
 </h2>
