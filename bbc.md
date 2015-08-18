@@ -21,7 +21,7 @@
 </h2>
 <p>官方确认，事故现场共有危化品40余种，数量约3000吨。从监测情况看，现场水污染比较普遍。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_compensation" target="bbc-mirror">天津爆炸受损市民户数超过1.7万</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>现场目击曼谷爆炸事件的戴先生通过社交网络对BBC中文网表示，事发后的曼谷公交系统“没有特别慌乱”，泰国警方在救护车和警车“迅速”将受伤人员拉走后，随即封锁了现场。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150817_uk_labour_leader_contest_burnham" target="bbc-mirror">英国工党领袖竞选：伯纳姆向考宾示好</a>
 </h2>
