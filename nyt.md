@@ -32,13 +32,13 @@
 </h2>
 <p>《纽约时报》采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。（中文网欢迎读者试译本文。）                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150818/cc18redpandas/" target="nyt-mirror">濒临灭绝的小熊猫（英文）</a>
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
 </h2>
