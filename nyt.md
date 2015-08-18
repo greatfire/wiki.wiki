@@ -50,7 +50,7 @@
 </h2>
 <p>官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。（中文网欢迎读者试译本文。）摘要：16日失联的印尼航班搜救行动有所进展。官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。这架隶属Trigana航空公司的客机载有54人，包括5名机组人员和5名儿童。印尼近年来飞机安全事故频发，去年12月亚航客机失事及今年6月军机坠毁事件共计造成305人遇难。JAKARTA, Indonesia — Indonesian crews planned to resume their search on Tue...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/c17thailand/" target="nyt-mirror">曼谷大爆炸至少20人死亡，包括三名中国人</a>
 </h2>
