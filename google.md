@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.go2121.com/"
+                <!-- <td><a href="http://m.search.aol.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+<li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>
