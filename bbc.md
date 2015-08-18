@@ -93,19 +93,19 @@
 </h2>
 <p>四棵大树，还有一栋唐楼和电车，这些日常街道风景逐渐被消失。香港，到底出了什么问题？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_japan_drill" target="bbc-mirror">视频：日本年度军演模拟夺岛</a>
 </h2>
 <p>日本举行年度军事演练，在富士山附近模拟重夺被占领岛屿。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150818_uk_press_on_china" target="bbc-mirror">英媒：中国不再为世界经济埋单了</a>
 </h2>
 <p>《每日电讯报》引述资深经济学家警告说，北京贬值货币意味着如果再次发生经济危机，全球经济就将没有了稳固支撑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
 </h2>
