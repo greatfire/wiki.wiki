@@ -57,7 +57,7 @@
 </h2>
 <p>天津大爆炸造成的损失和影响已基本清楚，但处于事故责任漩涡中心的瑞海物流实际控制人的身份仍然迷雾重重。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_erawan_shrine" target="bbc-mirror">曼谷爆炸：为何这么多信众参拜四面佛</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bangkok_blast_update" target="bbc-mirror">泰国总理：曼谷爆炸是泰国“最严重”袭击</a>
 </h2>
 <p>泰国国防部部长指，曼谷爆炸策划者“以外国人为目标”，破坏当地旅游业及经济。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_live_bangkok_blast" target="bbc-mirror">滚动报道：曼谷四面佛爆炸</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>泰国首都曼谷市周一（17日）晚间发生爆炸，至少有20人丧生，超过120人受伤。死伤人员中包括中国大陆人、台湾人和香港人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150817_bangkok_blast_witness" target="bbc-mirror">曼谷爆炸：现场目击者接受BBC采访</a>
 </h2>
