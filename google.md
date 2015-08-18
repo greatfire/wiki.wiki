@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.phvb.cn/"
+                <!-- <td><a href="https://www.higuge.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
     <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     </ul>

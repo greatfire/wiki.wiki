@@ -38,7 +38,7 @@
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。（中文网欢迎读者试译本文。）摘要：16日失联的印尼航班搜救行动有所进展。官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。这架隶属Trigana航空公司的客机载有54人，包括5名机组人员和5名儿童。印尼近年来飞机安全事故频发，去年12月亚航客机失事及今年6月军机坠毁事件共计造成305人遇难。JAKARTA, Indonesia — Indonesian crews planned to resume their search on Tue...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/c17thailand/" target="nyt-mirror">曼谷大爆炸至少20人死亡，包括三名中国人</a>
 </h2>
