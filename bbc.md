@@ -27,7 +27,7 @@
 </h2>
 <p>因获民进党礼让而当选台北市长的柯文哲眼下正在上海进行的双城论坛，引起了民进党人士议论批评。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_internet_singers" target="bbc-mirror">视频：中国网络歌手走红</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>四面佛是泰国首都曼谷其中一个最重要的观光景点，尤其深受来自东亚的旅客欢迎。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_tianjin_blast_chemical_pollution" target="bbc-mirror">化学品污染泄漏困扰天津市民  官方提示风险</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中共天津滨海新区区委书记宗国英透露，这次爆炸导致门窗受损的周边居民户数达到17000多户，另外还有779家商户受损。这是官方首次公布的市民财产损失的全面数据。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thailand_blast_tourists" target="bbc-mirror">曼谷爆炸：中港台游客四死多人伤</a>
 </h2>
