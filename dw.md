@@ -30,7 +30,7 @@
 国际奥委会通过出售索契冬奥会的转播权获利11.6亿欧元。南京青奥会的电视转播权只售出249万欧元，但该运动会的开销却高达5900万欧元。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
 </h2>
@@ -315,7 +315,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故"头七"  瑞海多名高层被控制</a>
 </h2>
@@ -347,7 +347,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGqb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜核武威胁 韩美照样军演</a>
 </h2>
