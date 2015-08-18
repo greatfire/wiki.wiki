@@ -72,7 +72,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GH53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德政府大幅提高来德难民人数预估值</a>
 </h2>
@@ -240,7 +240,7 @@ rechts
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGyK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸事故"头七"  瑞海多名高层被控制</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGqb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜核武威胁 韩美照样军演</a>
 </h2>
