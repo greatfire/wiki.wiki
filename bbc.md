@@ -57,7 +57,7 @@
 </h2>
 <p>澳大利亚新南威尔士一座防守最严密的监狱一名囚犯成功越狱。当局已展开调查并通缉在逃囚犯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_taiwan_kewenzhe_shanghai" target="bbc-mirror">柯文哲上海行引起民进党人士批评</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国网络娱乐发展迅速，网络歌手在家唱歌也可以赚钱过瘾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_foxconn_india_deal" target="bbc-mirror">富士康投资2亿美元入股印度电商Snapdeal</a>
 </h2>
