@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugebiao.com/"
+                <!-- <td><a href="https://g.iyism.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+<li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
     <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
     </ul>
