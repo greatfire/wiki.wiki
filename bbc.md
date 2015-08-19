@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_pulluted_water" target="bbc-mirror">天津爆炸：当局开始处置四万吨化工污水</a>
+</h2>
+<p>爆炸现场大坑内的大量污水如何实现无害化处理？爆炸遗留物是否会对附近土壤造成长期严重污染？官方尚没有明确说法。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_the_met_nyc_china" target="bbc-mirror">中国艺术时尚精品展纽约吸引众多参观者</a>
+</h2>
+<p>在纽约举行的中国艺术时尚精品展，成为夏季热门话题——从五月开展至今，已吸引超过67万人次参观，标志着中国对美国的影响力日渐增加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：四面佛重新开放予游客参拜</a>
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
 </h2>
 <p>泰国警方发放一段监控视频，当中一名戴背包男子被怀疑是曼谷爆炸案的嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_iv_tianjin_rumours_zhang_wei" target="bbc-mirror">专访：原天津官员张炜深度解析爆炸案</a>
-</h2>
-<p>英国剑桥大学讲师，原天津科技经济开发区主任张炜博士分析天津港8·12爆炸坊间传言中的真与假。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thail_explosion_story" target="bbc-mirror">曼谷爆炸：泰警不排除与遣返维族人有关</a>
-</h2>
-<p>泰国警方对外界揣测，本次爆炸事件可能与该国上个月强制遣返109名维吾尔人返回中国有关作出回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
