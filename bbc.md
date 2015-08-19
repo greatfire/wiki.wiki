@@ -21,11 +21,17 @@
 </h2>
 <p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_world_ashley_madison_leak" target="bbc-mirror">偷情网站Ashley Madison用户资讯“外泄”</a>
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_iaaf_president" target="bbc-mirror">伦奥功臣塞巴斯蒂安·科当选国际田联主席</a>
+</h2>
+<p>在反兴奋剂风暴下，英国奥委会主席塞巴斯蒂安·科勋爵在北京国际田联大会上当选主席。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_foxconn_india_deal" target="bbc-mirror">富士康投资2亿美元入股印度电商Snapdeal</a>
 </h2>
 <p>据富士康发表的一份声明说，富士康在新加坡的子公司Wonderful Stars将购买Snapdeal 4.27%的股份。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
-</h2>
-<p>天津储藏有毒化学品的仓库发生爆炸后数天，中国当局宣布，国家安全生产监督管理总局局长杨栋梁涉嫌严重违纪违法，目前正接受组织调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
