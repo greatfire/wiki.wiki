@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_most_jp_approve_abe_speech" target="bbc-mirror">民调：日本民众多数赞成“安倍谈话”</a>
+</h2>
+<p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
 <p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
-</h2>
-<p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
