@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊获国际新救助款道路畅通</a>
+</h2>
+<p>
+
+
+
+<div>
+
+
+<div>
+<p>
+（德国之声中文网）德国联邦议院今天（8月19日）在特别会议上以多数票表决通过了关于向希腊提供总额可达860亿欧元的第三个一揽子救助计划法案。</p>
+
+<p>
+投票结果是，454票赞同，113票反对，其中包括63名联盟党议员，18票弃权。</p>
+
+<p>
+至上周末，包括德国在内，尚有6个国家的议会尚未批准新的救助计划。本周一，拉脱维亚、立陶宛议会表决通过；本周二，爱沙尼亚、奥地利和西班牙议会表决通过。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18657775/18657139" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18657139_404,00.jpg" alt="Deutschland Bundestag entscheidet über neue Griechenland-Hilfen" title="朔伊布勒财长发表政府声明"></a>
+<p>朔伊布勒财长发表政府声明</p>
+</div> 
+
+<p>
+随着作为最后一个国家的德国议会表决通过，该救助计划获得欧盟全部28个成员国议会的批准，从而可以进入实施阶段。</p>
+
+<p>
+今天晚些时候，欧盟成员国财长会议将批准给希腊拨出首笔260亿欧元资金。本周四，雅典须归还欧洲央行约34亿欧元欠款。</p>
+
+
+<p>
+<strong>政府声明</strong></p>
+<p>
+此前，联邦财政部长朔伊布勒（两人均为基民盟籍）向议会发表政府声明，阐述联合政府立场，呼吁议员们对相关法案投出赞同票。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18657775/18657232" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18657232_404,00.jpg" alt="Deutschland Bundestag entscheidet über neue Griechenland-Hilfen" title="左翼党议会党团主席基希发言"></a>
+<p>左翼党议会党团主席基希发言</p>
+</div> 
+
+<p>
+在同希腊的谈判中一直持强硬立场的朔伊布勒在声明中强调指出，实施第三个一揽子救助计划“符合希腊的利益，也符合欧洲的利益”。他承认，做出提供新救助的决定并不轻松，因为，赞同或反对新的财政援助都有令人瞩目的经济、政治理由。朔伊布勒同时提醒雅典政府，必须恪守它像其它欧元区国家做出的承诺。朔伊布勒再度排除了减免希腊债务的可能性。</p>
+
+<p>
+联盟党议会党团主席考德尔（Volker Kauder）在发言中将对希腊的新救助与欧盟目前还面对的紧迫的难民潮问题紧密相连。他强调，与希腊债务危机相比，欧洲可能要应对更艰巨的任务。因此，重要的是，在这个时候，欧盟必须团结一致，所以，联邦议员今天决不是在真空状态下做出决定。</p>
+
+<p>
+联合执政的社民党议会党团主席奥珀曼（Thomas Oppermann）在辩论中表示，社民党支持这一新的巨额救助计划，因为，通过这一计划，希腊改造国家、经济和社会才首次成为可能。通过打破垄断和增加竞争，希腊人民可以得到帮助，这正是一种社会公正。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18657775/18657637" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18657637_404,00.jpg" alt="Deutschland Bundestag entscheidet über neue Griechenland-Hilfen" title="默克尔总理投票"></a>
+<p>默克尔总理投票</p>
+</div> 
+
+
+<p>
+<strong>在野党批评</strong></p>
+<p>
+在野党议员在发言中指责联邦政府在希腊政策上失误。左翼党议会党团主席基希（Gregor Gysi）称，与苛刻紧缩要求相捆绑的新的救助计划只会导致希腊民众生活更加不堪，导致该国破产。出于这一立场，虽在原则上支持齐普拉斯的激进左翼联盟为主的希腊现政府，德国左翼党在今天的议会表决中仍全体投了反对票。</p>
+
+<p>
+绿党议会党团多数议员投了赞成票。不过，主席霍夫莱特（Anton Hofleiter）诟病新的一揽子救助计划中充斥一厢情愿的要求，其中就包括目标为500亿欧元的私有化收益。他称，大家都知道，这样的目标根本达不到。他指出，改革措施不必特别严厉，而是要特别有效。他指责默克尔总理的希腊政策损害了欧盟内部的团结，他称，联邦政府在相关谈判中采取了“民粹主义和非欧洲”的态度。</p>
+
+<p>
+凝炼/乐然（综合报道）</p>
+
+</div>
+
+
+
+</div>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄海军首次在日本海联合演习</a>
 </h2>
 <p>
@@ -746,48 +832,6 @@ rechts
 泰国和马来西亚接壤地区的伊斯兰抵抗势力迄今也未实施过像周一在曼谷这样规模的袭击。该抵抗势力的目标不是外国人，而且，其袭击行动一般限制在穆斯林占多数的南部三省。</p>
 <p>
 曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GH53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德政府大幅提高来德难民人数预估值</a>
-</h2>
-<p>
-
-
-<p>
-（德国之声中文网）德国联邦内政部长德迈齐埃（Thomas de Maizière）本周三（8月19日）将公布联邦移民及难民事务管理局（BAMF）的一份来德难民数量新预测报告。《商报》周二援引政府圈内人士报道说，根据该报告，来德难民数量将“戏剧性”增加，达到至少65万，甚至75万。迄今，联邦政府的预估数字是45万。</p>
-
-<p>
-<strong>“</strong><strong>每天需盖一栋高楼</strong><strong>”</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18655245/18640036" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640036_404,00.jpg" alt="Deutschland Asylsuchende in Berlin" title="来德难民数量不断增加"></a>
-<p>来德难民数量不断增加</p>
-</div>
-<p>报道称，根据对各州政府所做的一项询问结果，今夏，难民数量已再度急剧攀升。比如，在汉堡，今年首季，约6700人寻求避难；第二季度，新增难民约7300人。</p>
-<p>
-根据联邦移民及难民局提交的这一报告，上月，在巴登—符腾堡州申请难民的人数为今年5月的两倍。该州负责移民融入事务的部长厄奈伊（Bilkay Öney）对《商报》表示，为能安置难民，得每天盖起一栋高楼。来自巴尔干国家的申请人数量也继续保持高位。各州政府敦促联邦做出更多努力。厄奈伊表示，她希望，联邦政府能承担“首次接纳”事务，至少负责接纳那些没有可能获得长期居留权的人。</p>
-<p>
-联合国难民署高级专员古特雷斯（Antonio Guterres）日前表示，应在难民的分配问题上给德国减负。古特雷斯在德国《世界报》上表示，“我们应该让欧洲更多国家承担这一重负。只由德国和瑞典这两个具备强有力移民机制的国家接纳大多数难民，长此以往难以为继。”</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18655245/18636519" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18636519_404,00.jpg" alt="Flüchtlingskrise in Erstaufnahmestelle Lageso" title="许多德国公民和非政府组织主动为难民提供帮助"></a>
-<p>许多德国公民和非政府组织主动为难民提供帮助</p>
-</div> 
-
-<p>
-<strong>警告制造恐慌</strong></p>
-<p>
-古铁雷斯称，今年以来，约有24万难民抵达欧洲海岸。他指出，“乘坐小船经由地中海逃亡欧洲的大多数人是为躲避冲突和迫害，所有欧洲国家都有道德义务，对他们表示欢迎，并对他们提供保护，这毫无疑问是欧洲国家的法律责任”。这位联合国高级专员强调指出，去年，逃难人数超过了有记录以来的任何时候-6000多万人因冲突和迫害而背井离乡。古特雷斯称，“我们不能够吓阻逃难求生的人们。他们会来的，而且，很可能数量还会增加。”他同时警告说，不能在难民问题上制造恐慌情绪。他说，如果把难民说成是不速之客、求职者或恐怖分子，他会对此“非常不安”。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
