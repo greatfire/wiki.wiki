@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gfsoso.hao136.com/"
+                <!-- <td><a href="https://www.guge163.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+<li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
     </ul>
