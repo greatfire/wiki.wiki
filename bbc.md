@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_thailand_reopening" target="bbc-mirror">视频：曼谷爆炸后四面佛首次对公众开放</a>
+</h2>
+<p>泰国警方公布了案件首要嫌疑人的画像，并悬赏100万泰铢抓拿嫌犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150819_e-cigarette" target="bbc-mirror">英国NHS可能会为吸烟者提供电子香烟</a>
 </h2>
 <p>为了帮助烟民戒烟，英国全民公费医疗(NHS,也称英国全民医疗保健系统)可能会为吸烟者提供电子香烟。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在此微纪录片最终回中，将深入探讨移民行为中所隐含的社会意义，并借以反思我们的价值观。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_mayor_house_owner_protest" target="bbc-mirror">天津爆炸：受损业主继续要求回购住房</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>在纽约举行的中国艺术时尚精品展，成为夏季热门话题——从五月开展至今，已吸引超过67万人次参观，标志着中国对美国的影响力日渐增加。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：泰国警方公布嫌疑人画像</a>
-</h2>
-<p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放。同时警方公布一名嫌疑人的画像。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
