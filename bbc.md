@@ -21,7 +21,7 @@
 </h2>
 <p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放。同时警方公布一名嫌疑人的画像。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：四面佛重新开放予游客参拜</a>
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_health_female_viagara" target="bbc-mirror">美国准许“女性威而刚”上市</a>
 </h2>
