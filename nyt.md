@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150819/cc19epa/" target="nyt-mirror">美环保署公布甲烷减排法规草案（英文）</a>
+</h2>
+<p>要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。（中文网欢迎读者试译本文。）摘要：周二，奥巴马政府提出首份油气行业甲烷减排法规草案。环保署(EPA)提出的这份草案要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。作为奥巴马气候解决方案的一部分，EPA此前已经公布了涉及碳减排的最终法规，要求到2030年时，全美发电厂的碳排放量较2005年时降低32%。WASHINGTON — The Obama administration on Tuesday proposed the first federal regulations r...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150819/cc19russia/" target="nyt-mirror">俄罗斯经济6年来首陷衰退（英文）</a>
 </h2>
 <p>二季度俄罗斯GDP同比收缩4.6%。卢布对美元的汇率已经下跌一半。西方因乌克兰问题对俄罗斯实施制裁，使得俄罗斯难以进入资本市场，俄国内通胀高涨，伤害了消费者的购买力。（中文网欢迎读者试译本文。）                Sergey Ponomarev for The New York Times                俄罗斯拉缅斯科耶火车站附近的咖啡店。近来这家店生意惨淡，销售额下降了约一半。                摘要：俄罗斯经济正在经历严冬。官方公布的数据显示，二季度俄罗斯GDP同比收缩4.6%，2009年以来首次陷入衰退。卢布对美元的汇率已经下跌一半。国际油价持续...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17library/" target="nyt-mirror">奥巴马为卸任未雨绸缪（英文）</a>
 </h2>
 <p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/cc17japangdp/" target="nyt-mirror">日本二季度经济收缩（英文）</a>
-</h2>
-<p>日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。（中文网欢迎读者试译本文。）                Ko Sasaki for The New York Times                丰田高冈工厂的工人。                摘要：受到国内消费疲软和出口下降的影响，日本经济收缩。日本内阁周一公布的数据显示，二季度实际GDP年化季环比初值下降1.6%，结束了连续两个季度的上涨趋势。安倍政府的经济刺激措施遭遇挫折。分析称日本央行可能会出台更多措施刺激经济增长。TOKYO — Burd...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
