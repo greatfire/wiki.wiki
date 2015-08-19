@@ -21,7 +21,7 @@
 </h2>
 <p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
 </h2>
