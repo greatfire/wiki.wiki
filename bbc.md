@@ -63,7 +63,7 @@
 </h2>
 <p>最近，不少美国政界人士都举着串烧猪排亮相在镜头前。实际上，美国人喜欢串着吃的食物达70多种，包括奶酪、巧克力、玉米、蛋糕、等等等等……</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
 </h2>
