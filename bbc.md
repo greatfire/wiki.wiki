@@ -39,7 +39,7 @@
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力接受BBC专访，回忆当时救火和爆炸经历。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：国际田联新主席塞巴斯蒂安·科</a>
 </h2>
