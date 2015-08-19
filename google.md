@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.sidney-aldebaran.me/"
+                <!-- <td><a href="http://so.ifukua.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+<li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
     <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
     </ul>

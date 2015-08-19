@@ -69,7 +69,7 @@
 </h2>
 <p>中国网络娱乐发展迅速，网络歌手在家唱歌也可以赚钱过瘾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_foxconn_india_deal" target="bbc-mirror">富士康投资2亿美元入股印度电商Snapdeal</a>
 </h2>
