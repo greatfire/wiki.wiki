@@ -27,7 +27,7 @@
 </h2>
 <p>爆炸现场大坑内的大量污水如何实现无害化处理？爆炸遗留物是否会对附近土壤造成长期严重污染？官方尚没有明确说法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_the_met_nyc_china" target="bbc-mirror">中国艺术时尚精品展纽约吸引众多参观者</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
 </h2>
