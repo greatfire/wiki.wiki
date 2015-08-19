@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
+</h2>
+<p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力接受BBC专访，回忆当时救火和爆炸经历。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
 </h2>
 <p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>瑞海物流仓库发生爆炸后首次在新闻发布会上现身的天津市长黄兴国承诺，将把滨海新区内的化工企业搬迁到距离新区25公里外的南港化工园区。上百名房屋受损的天津市民继续示威要求政府回购房屋。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
 </h2>
 <p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_most_jp_approve_abe_speech" target="bbc-mirror">民调：日本民众多数赞成“安倍谈话”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150819_fooc_italians_coffee" target="bbc-mirror">记者来鸿：让意大利人教你喝咖啡？</a>
 </h2>
 <p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_donation" target="bbc-mirror">天津爆炸后的捐款万象：“逼捐”和“反逼捐”</a>
-</h2>
-<p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
