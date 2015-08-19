@@ -27,7 +27,7 @@
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_iaaf_president" target="bbc-mirror">伦奥功臣塞巴斯蒂安·科当选国际田联主席</a>
 </h2>
