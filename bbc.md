@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
+</h2>
+<p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150819_fooc_italians_coffee" target="bbc-mirror">记者来鸿：让意大利人教你喝咖啡？</a>
 </h2>
 <p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_australia_prison_escape" target="bbc-mirror">澳洲顶级防守监狱一名囚犯成功越狱</a>
 </h2>
 <p>澳大利亚新南威尔士一座防守最严密的监狱一名囚犯成功越狱。当局已展开调查并通缉在逃囚犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_taiwan_kewenzhe_shanghai" target="bbc-mirror">柯文哲上海行引起民进党人士批评</a>
-</h2>
-<p>因获民进党礼让而当选台北市长的柯文哲眼下正在上海进行的双城论坛，引起了民进党人士议论批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
