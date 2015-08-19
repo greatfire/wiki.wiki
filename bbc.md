@@ -21,7 +21,7 @@
 </h2>
 <p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
 </h2>
