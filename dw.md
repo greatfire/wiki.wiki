@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方悬赏百万追缉爆炸案嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周一爆炸案造成20人死亡的背景下，曼谷南部刑事法庭周三（8月19日）指控一名“未具名外国人”犯下“故意杀人”等罪。此前警方已公布了闭路电视监控录像中出现的主要嫌犯的画像，并悬赏一百万泰铢征集破案线索。</p>
+<p>
+录像中，一名穿黄色T恤衫、短裤并背书包的男子在曼谷景点四面佛放下背包，然后在爆炸前15分钟离开现场。这名男子头发蓬松、发色很深。他被确定为爆炸案的主犯。</p>
+<p>
+另外泰国警方表示，录像中的另外两人也是本案嫌犯，目前正对3人进行全力追捕。</p>
+<p>
+警方发言人普拉育（Prawut Thawornsiri）在周三晚间的新闻发布会上表示，目前暂无法确定该名黄衣男子的国籍，只知道他“看起来像外国人”，但“很可能经过变装并且戴着假鼻子”以隐藏真实身份。</p>
+<p>
+普拉育对记者称，警方将继续调阅该地区的闭路电视画面，寻找有关凶手的线索。他还表示，若红衣和白衣男子与爆炸案无关，并且知道自己正遭到警方追捕，应该主动与警方联系。</p>
+<p>
+<b>网络人肉嫌犯</b></p>
+<p>
+与此同时，泰国民众试图通过网络，人肉爆炸案主犯的身份。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18655639_4,00.jpg" alt="Thailand Anschlag in Bangkok Videoaufnahme des Verdächtigen EINSCHRÄNKUNG" title="监控录像画面"><p>监控录像画面</p>
+</div> 
+<p>
+在社交媒体上，泰国人使用#bombercluephoto（爆炸案主犯线索照片）的标签，来收集、整合爆炸地点附近拍摄下来的照片。一名推特用户写道，“通过标签分享所有爆炸发生前该地点的照片”。</p>
+<p>
+另一条类似要求将全部线索将给警方的推文也得到了大量转发，这条推文有泰文、英文、韩文、日本多种版本。</p>
+<p>
+另一些网民则将关注点放在黄色T恤衫，寻找其购买地。</p>
+<p>
+不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHzk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国拖累全世界”</a>
 </h2>
 <p>
@@ -274,7 +310,7 @@
 日本政策研究大学院院长增山干高认为："由于西方和东南亚国家对安倍的讲话表示欢迎，北京和首尔如果继续在历史问题上对日本持强硬态度，可能会显得不太合适。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津当局否认回购房再惹民众不满</a>
 </h2>
@@ -651,7 +687,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHXV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四面佛重新开放 头号嫌疑犯仍然在逃</a>
 </h2>
@@ -820,39 +856,6 @@ rechts
 rechts
 ">
 <a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18656639/18656683" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18656683_404,00.jpg" alt="Kunstausstellung China 8" title="周啸虎"></a>
-<p>周啸虎</p>
-</div> 
-<p>
-"还原政治属性"</p>
-<p>
-根据周啸虎工作室，这个作品让观众感受多重关系平行的"现在进行式"的时态，邂逅疯狂的诗意。接受媒体采访周啸虎表示，他希望用"营救演练"、"实时报道"和CS"迷宫"等虚构方式来提醒和正视现在的处境，还原CS游戏和娱乐消费的政治属性。他说："在全球新自由经济共同体中，我们每天都可以看到别处的战争、他人的灾难，渐渐大家乐意看到这些，成为一种最廉价的娱乐消费，因为大家误认为这个残酷快感的成本总由他人买单。而事实上这里没有局外人，每个事件都与我们的处境休戚相关，一切正在进行中，应该营救的或许是我们自己的价值观。"</p>
-<p>
-毕业于四川美院的周啸虎在影像和装置艺术领域中十分活跃。他被认为是中国当代艺术家中最早尝试将雕塑观念与动画和影像相结合的艺术家之一。他的代表作有陶土动画录像《乌托邦机器》、《集训营》、《疯狂英语营》等等。去年，他获得2014年德意志学术交流中心（DAAD）驻地奖项。</p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在米尔海姆艺术博物馆的"异次元的模式--装置和雕塑"展览中，当代艺术家周啸虎的真人CS游戏项目《军演营--哨所影院》尤为引人注目。</p>
-<p>
-该项目的灵感来自于一宗真实的绑架失踪案：2008年10月，中石油9名员工在苏丹一施工现场被武装分子绑架。根据新华社相关报道，被绑者是3名工程师和6名工人。调解人随之与绑匪展开谈判，不过这场斡旋失败，随后政府军和绑匪发生了激烈的交火。</p>
-<p>
-<strong>《军演营--哨所影院》项目部分展示</strong></p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/PEwCdEHILrA" frameborder="0" allowfullscreen></iframe></div> 
-<p>
-装置艺术《军演营--哨所影院》虚拟了一场人质营救计划，这是一个真人CS游戏的对抗迷局。观众进来会发现，自己也成了局内人，被卷入一场正在进行的军事营救行动之中。</p>
-<p>
-根据《艺术论坛》(Artforum) 的相关报道，《军演营--哨所影院》密闭的通道之中，遍布了兵营、废弃的制服、苏丹的地景图、手机等物品。参加这场营救演习的有非洲人和中国人，他们分别扮演武装分子、营救队员、随队记者。迷宫中四散的电话与录像配合，观众拿起通道中的手机，可以接到叛乱分子和记者的电话。叛乱分子直接向观众索取赎金，而枪林弹雨中的记者们，则向观众播报着愈发紧张的事态进展。</p>
-<div class="picBox	
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656639/18656683" rel="nofollow" style="cursor: pointer;">
 <img width="220" height="293" border="0" src="http://dw.com/image/0,,18656683_404,00.jpg" alt="Kunstausstellung China 8" title="周啸虎"></a>
 <p>周啸虎</p>
 </div> 

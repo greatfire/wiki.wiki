@@ -99,13 +99,13 @@
 </h2>
 <p>瑞海物流仓库发生爆炸后首次在新闻发布会上现身的天津市长黄兴国承诺，将把滨海新区内的化工企业搬迁到距离新区25公里外的南港化工园区。上百名房屋受损的天津市民继续示威要求政府回购房屋。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
 </h2>
 <p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_most_jp_approve_abe_speech" target="bbc-mirror">民调：日本民众多数赞成“安倍谈话”</a>
 </h2>
