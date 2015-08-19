@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_adidas_china_soccer" target="bbc-mirror">阿迪达斯将资助2万所中国中小学发展足球</a>
+</h2>
+<p>国际体育商品巨头阿迪达斯与中国教育部达成协议，资助中国基层的足球发展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
 </h2>
 <p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
@@ -130,12 +136,6 @@
 <p>爆炸现场大坑内的大量污水如何实现无害化处理？爆炸遗留物是否会对附近土壤造成长期严重污染？官方尚没有明确说法。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_the_met_nyc_china" target="bbc-mirror">中国艺术时尚精品展纽约吸引众多参观者</a>
-</h2>
-<p>在纽约举行的中国艺术时尚精品展，成为夏季热门话题——从五月开展至今，已吸引超过67万人次参观，标志着中国对美国的影响力日渐增加。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
