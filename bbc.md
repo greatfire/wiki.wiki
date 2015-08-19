@@ -21,7 +21,7 @@
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_health_female_viagara" target="bbc-mirror">美国准许“女性威而刚”上市</a>
 </h2>
