@@ -51,7 +51,7 @@
 </h2>
 <p>在此微纪录片最终回中，将深入探讨移民行为中所隐含的社会意义，并借以反思我们的价值观。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_mayor_house_owner_protest" target="bbc-mirror">天津爆炸：受损业主继续要求回购住房</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在纽约举行的中国艺术时尚精品展，成为夏季热门话题——从五月开展至今，已吸引超过67万人次参观，标志着中国对美国的影响力日渐增加。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：泰国警方公布嫌疑人画像</a>
 </h2>
