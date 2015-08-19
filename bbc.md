@@ -21,7 +21,7 @@
 </h2>
 <p>斯洛伐克政府表示，不接受穆斯林难民，只接受叙利亚难民中的基督教信徒，理由是穆斯林将难以融入斯洛伐克社会。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
 </h2>

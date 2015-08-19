@@ -467,7 +467,7 @@ rechts
 黄兴国还表示，事故处置后，要为牺牲消防员追认烈士，将建议在事发地建纪念公园。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿迪达斯助力中国校园足球计划</a>
 </h2>
@@ -633,7 +633,7 @@ rechts
 灾难发生地是现代化的。中国的政治不是。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊获国际新救助款道路畅通</a>
 </h2>
