@@ -129,7 +129,7 @@
 </h2>
 <p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
