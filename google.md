@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://sou.cloudapp.net/"
+                <!-- <td><a href="http://free123.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://free123.cc/">http://free123.cc/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
     </ul>
