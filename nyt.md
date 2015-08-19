@@ -32,13 +32,13 @@
 </h2>
 <p>她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。分析普遍认为昂山素季领导的反对党可能会在近期与吴瑞曼展开进一步合作。（中文网欢迎读者试译本文。）摘要：3个月后缅甸将迎来25年来首次大选，反对党领袖昂山素季正在积极寻求支持力量。周二，她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。昂山素季与吴瑞曼在周一和周二进行了两次会面，虽然双方并未就此透露更多信息，但分析普遍认为他们可能会在近期展开进一步合作。YANGON, Myanmar — Myanmar’s opposition leader, Daw Aung San Suu Kyi, said Tuesday that tur...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150819/cc19epa/" target="nyt-mirror">美环保署公布甲烷减排法规草案（英文）</a>
 </h2>
 <p>要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。（中文网欢迎读者试译本文。）摘要：周二，奥巴马政府提出首份油气行业甲烷减排法规草案。环保署(EPA)提出的这份草案要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。作为奥巴马气候解决方案的一部分，EPA此前已经公布了涉及碳减排的最终法规，要求到2030年时，全美发电厂的碳排放量较2005年时降低32%。WASHINGTON — The Obama administration on Tuesday proposed the first federal regulations r...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150819/cc19russia/" target="nyt-mirror">俄罗斯经济6年来首陷衰退（英文）</a>
 </h2>
