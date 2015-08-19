@@ -45,7 +45,7 @@
 </h2>
 <p>在纽约举行的中国艺术时尚精品展，成为夏季热门话题——从五月开展至今，已吸引超过67万人次参观，标志着中国对美国的影响力日渐增加。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：泰国警方公布嫌疑人画像</a>
 </h2>
