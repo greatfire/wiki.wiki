@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://home.tb.ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+<li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
     </ul>
