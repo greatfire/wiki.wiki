@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150819/cc19myanmar/" target="nyt-mirror">昂山素季或与执政党被免主席结盟（英文）</a>
+</h2>
+<p>她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。分析普遍认为昂山素季领导的反对党可能会在近期与吴瑞曼展开进一步合作。（中文网欢迎读者试译本文。）摘要：3个月后缅甸将迎来25年来首次大选，反对党领袖昂山素季正在积极寻求支持力量。周二，她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。昂山素季与吴瑞曼在周一和周二进行了两次会面，虽然双方并未就此透露更多信息，但分析普遍认为他们可能会在近期展开进一步合作。YANGON, Myanmar — Myanmar’s opposition leader, Daw Aung San Suu Kyi, said Tuesday that tur...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150819/cc19epa/" target="nyt-mirror">美环保署公布甲烷减排法规草案（英文）</a>
 </h2>
 <p>要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。（中文网欢迎读者试译本文。）摘要：周二，奥巴马政府提出首份油气行业甲烷减排法规草案。环保署(EPA)提出的这份草案要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。作为奥巴马气候解决方案的一部分，EPA此前已经公布了涉及碳减排的最终法规，要求到2030年时，全美发电厂的碳排放量较2005年时降低32%。WASHINGTON — The Obama administration on Tuesday proposed the first federal regulations r...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150819/cc19russia/" target="nyt-mirror">俄罗斯经济6年来首陷衰退（英文）</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>内地纪念二战结束的影片《开罗宣言》的海报突出呈现了并未参加1943年开罗会议的毛泽东的形象，却没有蒋介石的身影，引发一轮网络恶搞，把形形色色的人嵌入海报当中。中国新电影《开罗宣言》的宣传海报近来成了网民的笑料。这则宣言由盟国领袖于1943年签订，旨在宣示击退日本并解放其占领地的决心。但这部电影的那些海报，却给他们凑上了一个当时根本不在场的人物。尽管演员的扮相并不十分相似，但这个人物应是中华人民共和国的开国领袖毛泽东无误。开罗会议举行的时候，他正在共产党在中国西部占据的领土，领导共产党军队。尽管毛麾下的军队也为抗日出了一份力，但是历史学家表示，大部分的战斗和牺牲都是蒋介石的国民党军队做出的。在富...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150817/cc17library/" target="nyt-mirror">奥巴马为卸任未雨绸缪（英文）</a>
-</h2>
-<p>除了约筹款1亿美元在他的家乡芝加哥建造总统图书馆外，奥巴马还积极与各方人士会面，公民参与、青少年机遇和促进政府工作或将成为奥巴马卸任后工作的重中之重。（中文网欢迎读者试译本文。）                Doug Mills/The New York Times                6月，奥巴马总统在白宫。他正积极筹划卸任后的“后总统生涯”。                                    Clockwise from top left: Amy Sussman/Getty Images; Damon Winter/The New York Times; ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
