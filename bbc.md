@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_tianjin_protests" target="bbc-mirror">视频：天津爆炸区附近居民举行抗议示威</a>
+</h2>
+<p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
 </h2>
 <p>在此微纪录片最终回中，将深入探讨移民行为中所隐含的社会意义，并借以反思我们的价值观。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">德国预计2015年难民将达75万</a>
 </h2>
 <p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">欧洲难民危机：德国预计难民人数飙升</a>
-</h2>
-<p>德国政府预计今年申请避难人数将达75万人，比先前的预期多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
