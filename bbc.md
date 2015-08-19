@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
+</h2>
+<p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
+</h2>
+<p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：从热爱奔跑到领导国际田联 -- 科男爵</a>
+</h2>
+<p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科男爵当选新一届国际田联主席，他的生平充满传奇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_tianjin_protests" target="bbc-mirror">视频：天津爆炸区附近居民举行抗议示威</a>
 </h2>
 <p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
 </h2>
@@ -93,7 +111,7 @@
 </h2>
 <p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
 </h2>
 <p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
-</h2>
-<p>目前在曼谷爆炸案中遇难的中国公民人数上升至6人，另外经确认的死者还包括来自马来西亚同一个华裔家庭的4名成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_russia_hbomb_replica" target="bbc-mirror">俄国下月展出“沙皇炸弹”外壳复制件</a>
-</h2>
-<p>莫斯科马纳吉中心下月举办俄国70年核工业回顾展，1961年试爆的这枚氢弹外壳复制品是“镇馆之宝”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">德国预计2015年难民将达75万</a>
-</h2>
-<p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
