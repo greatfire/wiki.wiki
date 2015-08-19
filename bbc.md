@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：泰国警方公布嫌疑人画像</a>
+</h2>
+<p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放。同时警方公布一名嫌疑人的画像。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：四面佛重新开放予游客参拜</a>
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_food_on_stick" target="bbc-mirror">串烧——美国人的旧爱和新宠</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_internet_singers" target="bbc-mirror">视频：中国网络歌手走红</a>
 </h2>
 <p>中国网络娱乐发展迅速，网络歌手在家唱歌也可以赚钱过瘾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_foxconn_india_deal" target="bbc-mirror">富士康投资2亿美元入股印度电商Snapdeal</a>
-</h2>
-<p>据富士康发表的一份声明说，富士康在新加坡的子公司Wonderful Stars将购买Snapdeal 4.27%的股份。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
