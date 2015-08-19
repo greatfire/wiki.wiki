@@ -397,7 +397,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHGC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸后天津首次降雨 清理工作进展艰难</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHFP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：南中国海争议是否属于海牙仲裁法院管辖范围？</a>
 </h2>
@@ -505,7 +505,7 @@ rechts
 国际奥委会通过出售索契冬奥会的转播权获利11.6亿欧元。南京青奥会的电视转播权只售出249万欧元，但该运动会的开销却高达5900万欧元。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
 </h2>

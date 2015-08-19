@@ -27,13 +27,13 @@
 </h2>
 <p>目前在曼谷爆炸案中遇难的中国公民人数上升至6人，另外经确认的死者还包括来自马来西亚同一个华裔家庭的4名成员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_russia_hbomb_replica" target="bbc-mirror">俄国下月展出“沙皇炸弹”外壳复制件</a>
 </h2>
 <p>莫斯科马纳吉中心下月举办俄国70年核工业回顾展，1961年试爆的这枚氢弹外壳复制品是“镇馆之宝”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">德国预计2015年难民将达75万</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>英国剑桥大学讲师，原天津科技经济开发区主任张炜博士分析天津港8·12爆炸坊间传言中的真与假。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thail_explosion_story" target="bbc-mirror">曼谷爆炸：泰警不排除与遣返维族人有关</a>
 </h2>
 <p>泰国警方对外界揣测，本次爆炸事件可能与该国上个月强制遣返109名维吾尔人返回中国有关作出回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/08/150818_hkreview_old_town" target="bbc-mirror">香港观察：保不住的香港</a>
 </h2>
