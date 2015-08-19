@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
+</h2>
+<p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">欧洲难民危机：德国预计难民人数飙升</a>
 </h2>
 <p>德国政府预计今年申请避难人数将达75万人，比先前的预期多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thai_explosion_update" target="bbc-mirror">曼谷爆炸：死亡人数升至22人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_japan_drill" target="bbc-mirror">视频：日本年度军演模拟夺岛</a>
 </h2>
 <p>日本举行年度军事演练，在富士山附近模拟重夺被占领岛屿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150818_uk_press_on_china" target="bbc-mirror">英媒：中国不再为世界经济埋单了</a>
-</h2>
-<p>《每日电讯报》引述资深经济学家警告说，北京贬值货币意味着如果再次发生经济危机，全球经济就将没有了稳固支撑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
