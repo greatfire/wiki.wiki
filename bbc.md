@@ -21,7 +21,7 @@
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_pulluted_water" target="bbc-mirror">天津爆炸：当局开始处置四万吨化工污水</a>
 </h2>
