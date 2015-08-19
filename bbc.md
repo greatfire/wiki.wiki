@@ -21,7 +21,7 @@
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_pulluted_water" target="bbc-mirror">天津爆炸：当局开始处置四万吨化工污水</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>目前在曼谷爆炸案中遇难的中国公民人数上升至6人，另外经确认的死者还包括来自马来西亚同一个华裔家庭的4名成员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_russia_hbomb_replica" target="bbc-mirror">俄国下月展出“沙皇炸弹”外壳复制件</a>
 </h2>
 <p>莫斯科马纳吉中心下月举办俄国70年核工业回顾展，1961年试爆的这枚氢弹外壳复制品是“镇馆之宝”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">德国预计2015年难民将达75万</a>
 </h2>
