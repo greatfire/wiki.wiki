@@ -51,13 +51,13 @@
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放。同时警方公布一名嫌疑人的画像。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：四面佛重新开放予游客参拜</a>
 </h2>
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_health_female_viagara" target="bbc-mirror">美国准许“女性威而刚”上市</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
 </h2>
