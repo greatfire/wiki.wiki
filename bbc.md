@@ -21,7 +21,7 @@
 </h2>
 <p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_thailand_bomb_suspect_cctv" target="bbc-mirror">视频：泰国警方发放曼谷爆炸嫌疑人录像</a>
 </h2>
