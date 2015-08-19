@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHzk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国拖累全世界”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《世界报》以"中国底特律"为题，指出以温州为代表的不少中国大城市正面临严重的金融危机，急需进行经济结构转型。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%91%8A%E5%88%AB%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E8%BF%8E%E6%8E%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9/a-18608219" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告别“中国制造” 迎接“中国消费”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国消费占GDP的比重尚不及德国的一半。中国经济增速跌至25年最低，但上半年消费对GDP增速贡献最大。有智库认为，如果政府兑现经济转型的承诺，将创造巨大的消费规模。 (26.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%94%9F%E5%8D%B1%E6%9C%BA%E4%B9%9F%E5%B0%86%E7%A5%B8%E5%8F%8A%E4%B8%96%E7%95%8C/a-18606331" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国发生危机也将祸及世界</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的德语媒体关注了中国的宏观经济形势以及朝鲜半岛的危局。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>文章写道："在温州，私人债务明显高于中国的其他地区。据上海的中欧国际商学院的数据，温州的坏账率高达30%。日本投行野村证券认为，温州乃至整个浙江省都面临着大批企业破产的风险。野村证券在最近的一份报告中指出，温州急需进行经济改革，降低负债率。"</p>
+<p>
+"不论是温州，还是中国的其他城市，要摆脱所谓'中等收入陷阱'、进一步致富，都必须让其经济不再依赖房地产业。温州也必须从生产大批廉价小商品向高品质制造业转型。当地的制鞋、服装行业有机会实现这样的产业升级，而打火机生产厂商的转型则会困难得多，毕竟打火机没有什么高附加值产品的潜力。"</p>
+<p>
+"在温州的'曼哈顿'区，许多楼盘空空荡荡，建造了一半的混凝土框架是房地产过热的见证者。尽管如此，这里的房屋面积单价相对平均收入而言依然偏高。野村证券指出，房地产价格与收入水平的扭曲程度，温州可谓是名列前茅……该机构还认为，温州房地产价格高企、而地方财政也严重依赖卖地收入，这为这座城市带来了巨大风险。"</p>
+<p>
+"彭博新闻社近期还猜测，温州是否会成为第一个在高昂债务面前崩溃的城市。该社问道：'温州会不会成为中国的底特律？'"</p>
+<p>
+作者接着指出："其实在许多中国城市，都面临这同样的基本问题。地方政府大举借债，并且寄希望于北京中央政府不会让他们破产。到目前为止，这个算盘也确实是这样打的，也造成了令人担忧的后果：投资银行瑞穗证券亚洲有限公司估计，中国地方债务已经上涨到了25万亿人民币。野村证券估计，到2020年，中国各地方政府还将再新增12万亿人民币的债务。金融分析人士指出，不少中国城市的财政状况已经陷入了十分危险的局面。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18658760/18642331" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18642331_404,00.jpg" alt="China wertet Yuan erneut ab"></a>
+
+</div> <p>
+<b>《法兰克福汇报》</b>也忧心忡忡地关注中国的宏观经济。该报刊登了一篇题为"世界工厂正在输出问题"的客席评论，指出当前中国出口行业的产能过剩正在拖慢全球的经济增长，中国急需进行经济转型。</p>
+<p>
+"尽管中国金融市场很大程度上依然还与外界关联不大，但中国的内部问题也在给外国伙伴造成麻烦。一方面，中国对外国产品的需求在下滑。过去十年间从中国市场受益颇丰的德国高端产品厂商现在不得不调低销售目标，它们无法找到其它市场来补偿中国市场的需求下滑。另一方面，外国企业原先寄予厚望、也在他们的投资计划中有所体现的中国经济改革计划，现在却停滞不前。那些曾经期待上海自贸区能够促成中国全面开放服务业市场的外国企业，现在也必须调低其期望值。其实，上海自贸区从一开始就没有打算要让价格机制以及汇率机制完全脱离政治干预实现市场化，将来也不会有这样的机制。"</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHud?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柯文哲开启两岸新模式？</a>
 </h2>
 <p>
@@ -418,7 +482,7 @@
 灾难发生地是现代化的。中国的政治不是。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊获国际新救助款道路畅通</a>
 </h2>
@@ -800,70 +864,6 @@ rechts
 毕业于四川美院的周啸虎在影像和装置艺术领域中十分活跃。他被认为是中国当代艺术家中最早尝试将雕塑观念与动画和影像相结合的艺术家之一。他的代表作有陶土动画录像《乌托邦机器》、《集训营》、《疯狂英语营》等等。去年，他获得2014年德意志学术交流中心（DAAD）驻地奖项。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GGyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">5名中国公民遇难 曼谷爆炸案锁定嫌犯</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）泰国首都曼谷在发生了迄今最严重炸弹袭击事件后，当局全力侦缉嫌犯。泰国警方在曼谷爆炸案发生后迅速锁定一名犯罪嫌疑人。</p>
-<p>
-泰国警方发言人普拉育（Prawut Thavornsiri）对美联社说，“这名黄衣男子不仅有作案嫌疑，他就是引燃炸弹的人”。这名警方发言人此前在社交媒体上发布了这名男子的数张照片，照片被认为是拍摄于周一晚爆炸案发生前的四面佛景点。</p>
-
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,18655639_4,00.jpg" alt="Thailand Anschlag in Bangkok Videoaufnahme des Verdächtigen EINSCHRÄNKUNG">
-</div> <p>
-在此前社交媒体上的一段视频中，同样可以看到这名黄衣男子——头发蓬松、发色很深。他先坐在拥挤的四面佛景点长椅上，然后在离开时放下了背包。</p>
-<p>
-<strong>泰国迄今最严重的袭击事件</strong></p>
-</div>
-<p>
-位于曼谷市商业中心的四面佛坛是著名景点，吸引大量游客。四面佛坛附近，大饭店、购物中心和办公大楼林立。昨天，四面佛坛旁发生严重爆炸。</p>
-<p>
-根据泰国官方周二晚（8月18日）发布的数字，有20人在爆炸中丧生，125人受伤。泰国总理巴育称，周一发生的这起炸弹袭击事件是泰国有史以来“最严重的袭击”。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18654829/18654791" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18654791_404,00.jpg" alt="Thailand Untersuchung nach Anschlag in Bangkok"></a>
-
-</div> <p>
-中国驻泰国大使馆确认，昨天晚间在曼谷市中心著名景点四面佛附近发生的爆炸案已造成5名中国公民遇难。</p>
-<p>
-<strong>有传言“要戒严”</strong></p>
-<p>
-泰国国防部长普拉威（Prawit Wongsuwang）对路透社表示，作案人是要摧毁泰国的经济和旅游业，所以，在游客集中地区的心脏地带制造爆炸事件。</p>
-<p>
-与此同时，泰国政府发言人呼吁民众保持镇静，不要传播有可能导致局势混乱的谣言。此前，社交网站上关于当局已实施戒严的消息不径而走。</p>
-<p>
-联邦德国外交部建议在泰游客保持“高度警觉”，避开示威游行队伍和群体集会。</p>
-<p>
-2014年５月，这个东南亚国家发生军事政变，军人掌控了政权。此前，英拉总理已被解职。政治观察家们曾预期，军事政变将导致发生新暴力。数年来，包括首都曼谷在内，泰国国内曾一再发生炸弹袭击事件，但从未有过像本周一那样的规模。</p>
-<p>
-调查人员现在追踪的线索导向东北地区。俗称“红衫军”的政治势力在该地区尤其强大。红衫军支持前总理他信兄妹，反对现当局。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18654829/18654743" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18654743_404,00.jpg" alt="Anschlag in Bangkok"></a>
-
-</div> <p>
-当局曾指控红衫军要对今年以来发生的数次规模较小的爆炸行为负责。该运动领导人则坚决予以驳回。以前，红衫军中的强硬派曾袭击过安全力量或政府机构，但从未将普通人群作为袭击目标。</p>
-<p>
-<strong>泰铢狂跌</strong></p>
-<p>
-泰国和马来西亚接壤地区的伊斯兰抵抗势力迄今也未实施过像周一在曼谷这样规模的袭击。该抵抗势力的目标不是外国人，而且，其袭击行动一般限制在穆斯林占多数的南部三省。</p>
-<p>
-曼谷袭击事件给该国股市带来巨大震荡。周二，泰国国币泰铢降至2009年4月以来的最低；曼谷股市低开2％，旅游企业成为重灾户。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
