@@ -27,19 +27,19 @@
 </h2>
 <p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_thailand_reopening" target="bbc-mirror">视频：曼谷爆炸后四面佛首次对公众开放</a>
 </h2>
 <p>泰国警方公布了案件首要嫌疑人的画像，并悬赏100万泰铢抓拿嫌犯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150819_e-cigarette" target="bbc-mirror">英国NHS可能会为吸烟者提供电子香烟</a>
 </h2>
 <p>为了帮助烟民戒烟，英国全民公费医疗(NHS,也称英国全民医疗保健系统)可能会为吸烟者提供电子香烟。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_adidas_china_soccer" target="bbc-mirror">阿迪达斯将资助2万所中国中小学发展足球</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国人喜欢关注美国、俄罗斯和日本，其实，与美欧俄日相比，我认为英国这支文明更值得我们关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
