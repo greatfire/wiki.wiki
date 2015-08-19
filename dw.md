@@ -51,7 +51,7 @@
 不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHzk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国拖累全世界”</a>
 </h2>
@@ -479,7 +479,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHib?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：天津陷落</a>
 </h2>
@@ -631,7 +631,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHdr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“镜花水月”——璀璨大都会 玩转中国风</a>
 </h2>
@@ -666,7 +666,7 @@ rechts
 在网络上，很多人在观展后发表评论，表示"惊艳"。一位网友说，"设计师们的想象力丰富得不要不要的、作品美得不要不要的"。另一位则评论"美到窒息"。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHbH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">应对人民币贬值 越南下调汇率</a>
 </h2>
