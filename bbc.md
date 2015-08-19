@@ -27,7 +27,7 @@
 </h2>
 <p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：从热爱奔跑到领导国际田联 -- 科男爵</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_donation" target="bbc-mirror">天津爆炸后的捐款万象：“逼捐”和“反逼捐”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>爆炸现场大坑内的大量污水如何实现无害化处理？爆炸遗留物是否会对附近土壤造成长期严重污染？官方尚没有明确说法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_the_met_nyc_china" target="bbc-mirror">中国艺术时尚精品展纽约吸引众多参观者</a>
 </h2>
