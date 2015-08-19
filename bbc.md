@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
+</h2>
+<p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_food_on_stick" target="bbc-mirror">串烧——美国人的旧爱和新宠</a>
+</h2>
+<p>最近，不少美国政界人士都举着串烧猪排亮相在镜头前。实际上，美国人喜欢串着吃的食物达70多种，包括奶酪、巧克力、玉米、蛋糕、等等等等……</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
 </h2>
 <p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_bankok_explosion_victims" target="bbc-mirror">曼谷爆炸：华人死难者身份逐步确认</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150818_uk_press_on_china" target="bbc-mirror">英媒：中国不再为世界经济埋单了</a>
 </h2>
 <p>《每日电讯报》引述资深经济学家警告说，北京贬值货币意味着如果再次发生经济危机，全球经济就将没有了稳固支撑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_bangkok_suspect" target="bbc-mirror">视频：泰国爆炸监控录像显示嫌疑人</a>
-</h2>
-<p>根据最新公布的一段视频显示，一名嫌疑人背着双肩背包在拥挤的游客当中进入景点附近，但随后卸下背包离开四面佛景点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_indonesia_plane" target="bbc-mirror">印尼坠机已经找到54具遇难者遗体</a>
-</h2>
-<p>印度尼西亚救援人员已经找到了周日在巴布亚地区失事的特里加纳航空公司航班上的54具遗体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
