@@ -90,7 +90,7 @@
 </h2>
 <p>真正瓦解这个国家的正是这些王八蛋[怒]</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3877576839430011" target="freeweibo-mirror">8.12天津两声爆炸，炸出了两个金光闪闪滚烫滚烫大字----…</a>
 </h2>
