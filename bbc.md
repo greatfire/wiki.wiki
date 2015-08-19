@@ -69,7 +69,7 @@
 </h2>
 <p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
 </h2>
