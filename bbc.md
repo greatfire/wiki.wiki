@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
+</h2>
+<p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_thailand_reopening" target="bbc-mirror">视频：曼谷爆炸后四面佛首次对公众开放</a>
 </h2>
 <p>泰国警方公布了案件首要嫌疑人的画像，并悬赏100万泰铢抓拿嫌犯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_world_ashley_madison_leak" target="bbc-mirror">偷情网站Ashley Madison用户资讯“外泄”</a>
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_iaaf_president" target="bbc-mirror">伦奥功臣塞巴斯蒂安·科当选国际田联主席</a>
-</h2>
-<p>在反兴奋剂风暴下，英国奥委会主席塞巴斯蒂安·科勋爵在北京国际田联大会上当选主席。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

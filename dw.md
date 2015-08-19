@@ -79,7 +79,7 @@
 "尽管中国金融市场很大程度上依然还与外界关联不大，但中国的内部问题也在给外国伙伴造成麻烦。一方面，中国对外国产品的需求在下滑。过去十年间从中国市场受益颇丰的德国高端产品厂商现在不得不调低销售目标，它们无法找到其它市场来补偿中国市场的需求下滑。另一方面，外国企业原先寄予厚望、也在他们的投资计划中有所体现的中国经济改革计划，现在却停滞不前。那些曾经期待上海自贸区能够促成中国全面开放服务业市场的外国企业，现在也必须调低其期望值。其实，上海自贸区从一开始就没有打算要让价格机制以及汇率机制完全脱离政治干预实现市场化，将来也不会有这样的机制。"</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHud?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柯文哲开启两岸新模式？</a>
 </h2>
@@ -443,7 +443,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHib?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：天津陷落</a>
 </h2>
@@ -595,7 +595,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHdr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“镜花水月”——璀璨大都会 玩转中国风</a>
 </h2>
@@ -630,7 +630,7 @@ rechts
 在网络上，很多人在观展后发表评论，表示"惊艳"。一位网友说，"设计师们的想象力丰富得不要不要的、作品美得不要不要的"。另一位则评论"美到窒息"。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHbH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">应对人民币贬值 越南下调汇率</a>
 </h2>
