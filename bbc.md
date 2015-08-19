@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
+</h2>
+<p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
 </h2>
 <p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150819_fooc_italians_coffee" target="bbc-mirror">记者来鸿：让意大利人教你喝咖啡？</a>
-</h2>
-<p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
