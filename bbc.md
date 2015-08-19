@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_donation" target="bbc-mirror">天津爆炸后的捐款万象：“逼捐”和“反逼捐”</a>
+</h2>
+<p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_world_ashley_madison_leak" target="bbc-mirror">偷情网站Ashley Madison用户资讯“外泄”</a>
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>最近，不少美国政界人士都举着串烧猪排亮相在镜头前。实际上，美国人喜欢串着吃的食物达70多种，包括奶酪、巧克力、玉米、蛋糕、等等等等……</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_china_corruption" target="bbc-mirror">陪总理视察天津后  安监高官杨栋梁被查</a>
 </h2>
 <p>天津储藏有毒化学品的仓库发生爆炸后数天，中国当局宣布，国家安全生产监督管理总局局长杨栋梁涉嫌严重违纪违法，目前正接受组织调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150818_coc_medicare" target="bbc-mirror">大家谈中国：治理医院套取医保需“四味药方”</a>
-</h2>
-<p>各地治理医院偷吃医保多是“头痛医头脚痛医脚”。其实，治理医院套取医保需要“四味药方”。正是四“药”短缺，才给了医院套取医保钱的空子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
