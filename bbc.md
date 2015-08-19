@@ -63,13 +63,13 @@
 </h2>
 <p>这比德国政府此前预计今年申请避难人数多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_germany_refugees" target="bbc-mirror">欧洲难民危机：德国预计难民人数飙升</a>
 </h2>
 <p>德国政府预计今年申请避难人数将达75万人，比先前的预期多30万。难民主要来自叙利亚和巴尔干半岛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_thai_explosion_update" target="bbc-mirror">曼谷爆炸：死亡人数升至22人</a>
 </h2>
