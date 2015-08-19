@@ -17,6 +17,121 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GI4G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国预计今年将接收80万难民</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 据德国内政部的预测，2015年全年总共将有约80万难民进入德国。内政部长德梅齐埃(Thomas de Maizière)周三在柏林表示，联邦政府以及各州代表将在9月底召开专门会议讨论难民问题。目前，德国各州正要求联邦政府尽快就资金问题达成决定。</p>
+<p>
+在德国历史上，还从来没有过一年涌入80万难民的先例。此前，德国联邦移民局估计今年的难民入境数量为45万。原先的最高纪录出现在前南斯拉夫内战期间，1992年一共有44万难民涌入德国。</p>
+<p>
+德梅齐埃透露，仅在今年7月，入境德国申请避难的难民数量就达8.3万。而8月至今，入境难民数量也已经达到5万。其中，通过爱琴海、巴尔干半岛前往德国的难民数量急剧上升。德梅齐埃指出，根据以往经验，下半年的入境难民数量通常会高于上半年。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18659040/18658623" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18658623_404,00.jpg" alt="Thomas de Maiziere Prognose Flüchtlinge Flüchtlingszahlen " title="内政部长德梅齐埃认为，尽管德国现在面临着巨大的挑战，但不至于力不从心。"></a>
+<p>内政部长德梅齐埃认为，尽管德国现在面临着巨大的挑战，但不至于力不从心。</p>
+</div> <p>
+目前，德国移民部门已经加快了避难审批流程，不过现在依旧有25万件避难申请有待审理。内政部长德梅齐埃表示，现在必须增加相应的人手来进一步加快审批。而难民收容机构也急需扩容。德梅齐埃指出，帐篷搭建的临时收容营也应当完善设施，做好过冬准备。同时，他还呼吁欧洲邻国遵守之前签署的协定。德梅齐埃强调，德国无力承担40%的涌入欧洲的难民；他还威胁说，如果欧洲邻国不能担起相应的责任，"欧洲内部的迁徙自由就将面临风险"。</p>
+<p>
+<b>"不应相互推卸责任"</b></p>
+<p>
+目前，进入欧洲的难民中，大约有四成都在德国申请避难。德梅齐埃强调，从长远来看，这些难民都必须能够融入德国社会，并且能够就业实现自力更生；德国也因此必须加大住宅建设的力度。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18659040/18655922" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655922_404,00.jpg" alt="Griechenland Flüchtlinge Lesbos" title="通过爱琴海以及巴尔干半岛前往德国的难民数量显著增加。"></a>
+<p>通过爱琴海以及巴尔干半岛前往德国的难民数量显著增加。</p>
+</div> <p>
+德梅齐埃认为，尽管德国现在面临着巨大的挑战，但不至于力不从心。他呼吁联邦、各州以及各县市紧密合作，切勿互相推卸责任。</p>
+<p>
+目前，德国各州已经呼吁联邦政府调拨更多资金，以应对难民问题。北威州州长克拉夫特(Hannelore Kraft)呼吁联邦政府应当尽快明确其出资方式。柏林的社会部长查亚(Mario Czaja)认为，联邦政府应该自己运行难民临时收容机构。而众多县市则要求各州必须尽快修建更多的收容营。德国城市协会主席罗瑟(Eva Lohse)指出，目前至少需要15万个收容床位--而今年上半年的床位数量仅有约5万。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧元区财长批准向希腊发放首笔援助款</a>
+</h2>
+<p>
+
+
+
+<div>
+
+
+<div>
+<p>
+（德国之声中文网）欧元区财长周三（8月19日）晚间举行电话会议，会上批准了希腊第三轮救助方案的第一笔贷款。德新社报道称，第一笔援助款规模为260亿欧元。根据此前的信息，这笔款项将被分批发放。</p>
+
+<p>
+希腊预计将先获得130亿欧元，以在8月20日前向欧洲央行偿还34亿的借款。另外再获得100亿欧元，用于救助希腊各银行机构。其余的30亿则将被用来帮助雅典实施新的改革措施。</p>
+<p>
+周三稍早之前，德国联邦议院在特别会议上以多数票表决通过了关于向希腊提供总额可达860亿欧元的第三个一揽子救助计划法案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18657775/18657139" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18657139_404,00.jpg" alt="Deutschland Bundestag entscheidet über neue Griechenland-Hilfen" title="朔伊布勒财长发表政府声明"></a>
+<p>朔伊布勒财长发表政府声明</p>
+</div> 
+
+<p>
+投票结果是，453票赞同，113票反对，其中包括63名联盟党议员，18票弃权。</p>
+
+<p>
+至上周末，包括德国在内，尚有6个国家的议会尚未批准新的救助计划。本周一，拉脱维亚、立陶宛议会表决通过；本周二，爱沙尼亚、奥地利和西班牙议会表决通过。</p>
+
+<p>
+随着作为最后一个国家的德国议会表决通过，该救助计划获得欧盟全部28个成员国议会的批准，从而可以进入实施阶段。</p>
+
+<p>
+<strong>政府声明</strong></p>
+<p>
+此前，联邦财政部长朔伊布勒（两人均为基民盟籍）向议会发表政府声明，阐述联合政府立场，呼吁议员们对相关法案投出赞同票。</p>
+
+<p>
+在同希腊的谈判中一直持强硬立场的朔伊布勒在声明中强调指出，实施第三个一揽子救助计划“符合希腊的利益，也符合欧洲的利益”。他承认，做出提供新救助的决定并不轻松，因为，赞同或反对新的财政援助都有令人瞩目的经济、政治理由。朔伊布勒同时提醒雅典政府，必须恪守它像其它欧元区国家做出的承诺。朔伊布勒再度排除了减免希腊债务的可能性。</p>
+
+<p>
+联盟党议会党团主席考德尔（Volker Kauder）在发言中将对希腊的新救助与欧盟目前还面对的紧迫的难民潮问题紧密相连。他强调，与希腊债务危机相比，欧洲可能要应对更艰巨的任务。因此，重要的是，在这个时候，欧盟必须团结一致，所以，联邦议员今天决不是在真空状态下做出决定。</p>
+
+<p>
+联合执政的社民党议会党团主席奥珀曼（Thomas Oppermann）在辩论中表示，社民党支持这一新的巨额救助计划，因为，通过这一计划，希腊改造国家、经济和社会才首次成为可能。通过打破垄断和增加竞争，希腊人民可以得到帮助，这正是一种社会公正。</p>
+
+
+<p>
+<strong>在野党批评</strong></p>
+<p>
+在野党议员在发言中指责联邦政府在希腊政策上失误。左翼党议会党团主席基希（Gregor Gysi）称，与苛刻紧缩要求相捆绑的新的救助计划只会导致希腊民众生活更加不堪，导致该国破产。出于这一立场，虽在原则上支持齐普拉斯的激进左翼联盟为主的希腊现政府，德国左翼党在今天的议会表决中仍持反对态度，其中，45名议员投了反对反对票，7人投了弃权票。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18657775/18657637" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18657637_404,00.jpg" alt="Deutschland Bundestag entscheidet über neue Griechenland-Hilfen" title="默克尔总理投票"></a>
+<p>默克尔总理投票</p>
+</div> 
+
+<p>
+绿党议会党团多数议员投了赞成票。不过，主席霍夫莱特（Anton Hofleiter）诟病新的一揽子救助计划中充斥一厢情愿的要求，其中就包括目标为500亿欧元的私有化收益。他称，大家都知道，这样的目标根本达不到。他指出，改革措施不必特别严厉，而是要特别有效。他指责默克尔总理的希腊政策损害了欧盟内部的团结，他称，联邦政府在相关谈判中采取了“民粹主义和非欧洲”的态度。</p>
+
+
+
+</div>
+
+
+
+</div>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方悬赏百万追缉爆炸案嫌犯</a>
 </h2>
 <p>
@@ -782,91 +897,6 @@ rechts
 中国国家电视台采访了当地居民，一名姓林的女士带着口罩抱怨说，她家离危险品仓储地太近了。“我们担心，房屋建筑结构受损。”</p>
 <p>
 国家电视台没有报道的是举行示威的住户们，他们要求政府回购受损房屋。与此同时，很多网友在社交媒体微博上表示，悲剧暴露出“体制之弊”。一名网友写道，事故“让近乎破产的官方信誉，再次受到毁灭性的打击”。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHSD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"中国8" 艺术展参展作品 ：《笑》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大笑的雕塑造型，夸张的肢体动作，这就是当代艺术家岳敏君在奥斯特豪斯博物馆展出的作品《笑2》。这位艺术家独特的作品风格深受西方人的喜爱。无论是他的油画还是雕塑，他总在作品中无法抑制地大笑。多年来，他始终致力于一种诙谐的自画像式创作。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656729" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18656729_401,00.jpg" alt="China Gemälde von Yue Minjun"></a>
-
-</div> 
-
-<p>
-据悉，岳敏君读老庄，得出的结论是："放弃一切是人生的境界"。于是他选择了无奈的傻笑嘴脸，并不断地复制自己的形象。大笑的嘴巴占据了二分之一的脸部。眼睛眯成一条缝的男子雕塑以各种造型出现在各种标志性的场所，比如天安门。根据《时代周报》的报道，画"傻笑人"的岳敏君，画"大家庭"的张晓刚，画"大光头"的方力钧，还有画"大批判"的王广义这四名艺术家的作品拍卖价格多年居高不下，也被艺术品拍卖市场合称为"F4"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656721" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18656721_404,00.jpg" alt="Hongkong Künstler Yue Minjun & Schauspielerin Carina Lau" title="岳敏君与刘嘉玲"></a>
-<p>岳敏君与刘嘉玲</p>
-</div> 
-<p>
-《凤凰网》一篇文章评价道，岳敏君最擅长用近似商业广告的简单画法和通俗的色彩，反复描绘摆弄出各种怪异可笑的动作和嬉皮笑脸表情的人物，其中略带自嘲性的幽默是他最大的特色之一。在姚晨、刘烨、陈冲等人主演的电影《爱出色》中，岳敏君的笑脸作品多次出镜。</p>
-<p>
-《苹果日报》指出，2007年，岳敏君的作品《处决》在伦敦苏富比以约4400万人民币的天价卖出。就在这一年，他入选美国《时代周刊》的"2007年度风云人物"。</p>
-<p>
-岳敏君的另外一个作品《弯曲的纬度》伫立在杜塞尔多夫北莱茵威斯特法伦会展中心的大门前。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18603912" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18603912_401,00.jpg" alt="Kunstwerk vom chinesichen Künstler Yue Minjun"></a>
-
-</div> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18656681/18656724" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18656724_401,00.jpg" alt="Deutschland China Kunstwerk Bending von Yue Minjun " title="《弯曲的纬度》"></a>
-<p>《弯曲的纬度》</p>
-</div> 
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在米尔海姆艺术博物馆的"异次元的模式--装置和雕塑"展览中，当代艺术家周啸虎的真人CS游戏项目《军演营--哨所影院》尤为引人注目。</p>
-<p>
-该项目的灵感来自于一宗真实的绑架失踪案：2008年10月，中石油9名员工在苏丹一施工现场被武装分子绑架。根据新华社相关报道，被绑者是3名工程师和6名工人。调解人随之与绑匪展开谈判，不过这场斡旋失败，随后政府军和绑匪发生了激烈的交火。</p>
-<p>
-<strong>《军演营--哨所影院》项目部分展示</strong></p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/PEwCdEHILrA" frameborder="0" allowfullscreen></iframe></div> 
-<p>
-装置艺术《军演营--哨所影院》虚拟了一场人质营救计划，这是一个真人CS游戏的对抗迷局。观众进来会发现，自己也成了局内人，被卷入一场正在进行的军事营救行动之中。</p>
-<p>
-根据《艺术论坛》(Artforum) 的相关报道，《军演营--哨所影院》密闭的通道之中，遍布了兵营、废弃的制服、苏丹的地景图、手机等物品。参加这场营救演习的有非洲人和中国人，他们分别扮演武装分子、营救队员、随队记者。迷宫中四散的电话与录像配合，观众拿起通道中的手机，可以接到叛乱分子和记者的电话。叛乱分子直接向观众索取赎金，而枪林弹雨中的记者们，则向观众播报着愈发紧张的事态进展。</p>
-<div class="picBox	
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18656639/18656683" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18656683_404,00.jpg" alt="Kunstausstellung China 8" title="周啸虎"></a>
-<p>周啸虎</p>
-</div> 
-<p>
-"还原政治属性"</p>
-<p>
-根据周啸虎工作室，这个作品让观众感受多重关系平行的"现在进行式"的时态，邂逅疯狂的诗意。接受媒体采访周啸虎表示，他希望用"营救演练"、"实时报道"和CS"迷宫"等虚构方式来提醒和正视现在的处境，还原CS游戏和娱乐消费的政治属性。他说："在全球新自由经济共同体中，我们每天都可以看到别处的战争、他人的灾难，渐渐大家乐意看到这些，成为一种最廉价的娱乐消费，因为大家误认为这个残酷快感的成本总由他人买单。而事实上这里没有局外人，每个事件都与我们的处境休戚相关，一切正在进行中，应该营救的或许是我们自己的价值观。"</p>
-<p>
-毕业于四川美院的周啸虎在影像和装置艺术领域中十分活跃。他被认为是中国当代艺术家中最早尝试将雕塑观念与动画和影像相结合的艺术家之一。他的代表作有陶土动画录像《乌托邦机器》、《集训营》、《疯狂英语营》等等。去年，他获得2014年德意志学术交流中心（DAAD）驻地奖项。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>

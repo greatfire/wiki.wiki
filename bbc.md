@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
+</h2>
+<p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
 </h2>
 <p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>在此微纪录片最终回中，将深入探讨移民行为中所隐含的社会意义，并借以反思我们的价值观。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_mayor_house_owner_protest" target="bbc-mirror">天津爆炸：受损业主继续要求回购住房</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_world_ashley_madison_leak" target="bbc-mirror">偷情网站Ashley Madison用户资讯“外泄”</a>
-</h2>
-<p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
