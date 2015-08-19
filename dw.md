@@ -57,7 +57,7 @@
 黄兴国还表示，事故处置后，要为牺牲消防员追认烈士，将建议在事发地建纪念公园。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿迪达斯助力中国校园足球计划</a>
 </h2>
@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国男子被下逮捕令 警方称还有其他嫌犯</a>
 </h2>
