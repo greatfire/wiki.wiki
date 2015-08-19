@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
+</h2>
+<p>斯洛伐克政府表示，不接受穆斯林难民，只接受叙利亚难民中的基督教信徒，理由是穆斯林将难以融入斯洛伐克社会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
 </h2>
 <p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>国际体育商品巨头阿迪达斯与中国教育部达成协议，资助中国基层的足球发展。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_most_jp_approve_abe_speech" target="bbc-mirror">民调：日本民众多数赞成“安倍谈话”</a>
 </h2>
 <p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
-</h2>
-<p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
