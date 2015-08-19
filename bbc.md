@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：国际田联新主席塞巴斯蒂安·科</a>
+</h2>
+<p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科当选新一届国际田联主席，他的生平充满传奇。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：从热爱奔跑到领导国际田联 -- 科男爵</a>
 </h2>
 <p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科男爵当选新一届国际田联主席，他的生平充满传奇。</p>
@@ -130,12 +136,6 @@
 <p>在反兴奋剂风暴下，英国奥委会主席塞巴斯蒂安·科勋爵在北京国际田联大会上当选主席。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_pulluted_water" target="bbc-mirror">天津爆炸：当局开始处置四万吨化工污水</a>
-</h2>
-<p>爆炸现场大坑内的大量污水如何实现无害化处理？爆炸遗留物是否会对附近土壤造成长期严重污染？官方尚没有明确说法。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
