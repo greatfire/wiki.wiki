@@ -210,7 +210,7 @@
 日本政策研究大学院院长增山干高认为："由于西方和东南亚国家对安倍的讲话表示欢迎，北京和首尔如果继续在历史问题上对日本持强硬态度，可能会显得不太合适。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津当局否认回购房再惹民众不满</a>
 </h2>
@@ -587,7 +587,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHXV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四面佛重新开放 头号嫌疑犯仍然在逃</a>
 </h2>

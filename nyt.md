@@ -50,7 +50,7 @@
 </h2>
 <p>她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。分析普遍认为昂山素季领导的反对党可能会在近期与吴瑞曼展开进一步合作。（中文网欢迎读者试译本文。）摘要：3个月后缅甸将迎来25年来首次大选，反对党领袖昂山素季正在积极寻求支持力量。周二，她公开表示，上周遭解职的前执政党主席吴瑞曼是一位“盟友”。昂山素季与吴瑞曼在周一和周二进行了两次会面，虽然双方并未就此透露更多信息，但分析普遍认为他们可能会在近期展开进一步合作。YANGON, Myanmar — Myanmar’s opposition leader, Daw Aung San Suu Kyi, said Tuesday that tur...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/usa/20150819/cc19epa/" target="nyt-mirror">美环保署公布甲烷减排法规草案（英文）</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。（中文网欢迎读者试译本文。）摘要：16日失联的印尼航班搜救行动有所进展。官方称在巴布亚省偏远山区发现了飞机残骸，但由于该地区地形险恶，搜救队难以到达，目前无法确定是否有幸存者。这架隶属Trigana航空公司的客机载有54人，包括5名机组人员和5名儿童。印尼近年来飞机安全事故频发，去年12月亚航客机失事及今年6月军机坠毁事件共计造成305人遇难。JAKARTA, Indonesia — Indonesian crews planned to resume their search on Tue...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/asia-pacific/20150817/c17thailand/" target="nyt-mirror">曼谷大爆炸至少20人死亡，包括三名中国人</a>
 </h2>
