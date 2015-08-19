@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
+</h2>
+<p>中国人喜欢关注美国、俄罗斯和日本，其实，与美欧俄日相比，我认为英国这支文明更值得我们关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
 </h2>
 <p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科男爵当选新一届国际田联主席，他的生平充满传奇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_germany_bailout_vote" target="bbc-mirror">德国部长敦促议会支持第三轮拯救希腊方案</a>
 </h2>
 <p>德国财政部长沃尔夫冈·朔伊布勒警告德国议院，如果他们反对希腊的第三轮拯救方案将是“不负责任的”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_tianjin_protests" target="bbc-mirror">视频：天津爆炸区附近居民举行抗议示威</a>
 </h2>
 <p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_health_female_viagara" target="bbc-mirror">美国准许“女性威而刚”上市</a>
 </h2>
 <p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
-</h2>
-<p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
