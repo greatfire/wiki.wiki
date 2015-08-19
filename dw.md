@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHqG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日媒调查显示多数人赞成停止道歉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）二战结束70周年前夕，日本首相安倍晋三对战争表示深切悔恨，并重申往届政府的道歉立场。但他在上周五的讲话中同时表示，未来的世代不应承担道歉的宿命。</p>
+<p>
+日本《读卖新闻》刊登的这项调查发现，63%的受访者认同，日本未来不应再说道歉，27%认为应当继续道歉。不过，三分之二的受访者同时表示，支持安倍重申往届政府的道歉立场。</p>
+<p>
+日本的邻国对安倍的讲话提出批评，认为他对该国的侵略历史未予以适当的谢罪。</p>
+<p>
+《读卖新闻》上周末对1761个日本家庭进行的调查发现，选民对安倍的讲话反响不一。48%表示赞许，34%表示反对。</p>
+<p>
+日本的盟国--美国和英国对安倍的讲话表示欢迎。安倍下滑的支持率有所回升，升幅为2%，达到45%。</p>
+<p>
+与此同时，也有批评认为，安倍在讲话中仅间接回应其前任对日本历史的悔罪。</p>
+<p>
+日本明仁天皇周六对二战表示"深刻的悔恨"。这场战争发生在其父昭和天皇在位期间。 </p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
+(14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%8C%E6%88%98%E8%AF%9D%E9%A2%98%E6%97%A5%E6%9C%AC%E5%89%8D%E6%94%BF%E8%A6%81%E9%83%BD%E8%AF%B4%E4%BA%86%E4%BA%9B%E4%BB%80%E4%B9%88/a-18649142" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">二战话题：日本前政要都说了些什么？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三就纪念二战结束70周年发表声明，对日本二战行为表示“深刻”反省和歉意。深受日本20世纪军国主义之害的中、韩两国警告说，如果安倍不能像多名前首相那样深刻忏悔和道歉，势将严重损害日本对外关系。 (14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>自安倍2012年底任首相以来，他对日本战争历史的态度一直引人关注。他推动扩大日本自卫队的行动权限，在国内也受到反对。</p>
+<p>
+东京国际基督教大学助理教授纳吉（Stephen Nagy）认为，安倍的讲话对日本国内民众而言是适当的。"第二代、第三代（日本人）并不感到自己有责任道歉。"纳吉提到日本战后的和平主义，以及对其他国家提供的数十亿美元的援助项目。</p>
+<p>
+安倍在讲话中直接提及中国人民承受的痛苦，间接提及所谓的"慰安妇"。纳吉认为，由于后者，韩国与日本的关系有望显著改善。</p>
+<p>
+日本政策研究大学院院长增山干高认为："由于西方和东南亚国家对安倍的讲话表示欢迎，北京和首尔如果继续在历史问题上对日本持强硬态度，可能会显得不太合适。"</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHp4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津当局否认回购房再惹民众不满</a>
 </h2>
 <p>
@@ -57,7 +120,7 @@
 黄兴国还表示，事故处置后，要为牺牲消防员追认烈士，将建议在事发地建纪念公园。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿迪达斯助力中国校园足球计划</a>
 </h2>
@@ -793,27 +856,6 @@ rechts
 如今，必须采取决定性的措施，帮助希腊走出困境。唯一的办法是：极端的债务减免。这也是国际货币基金组织的立场。一直要处理欧洲边缘这个经济上不起眼的国家的问题，华盛顿总部受够了。国际货币基金组织还有很多一贫如洗的成员国的问题亟待解决。这样的观点在柏林并不受欢迎，但即便是柏林也清楚地知道，别无他法。只不过，不能大张旗鼓地这样宣称。但是，即便将贷款期限延长到60年，也是错误的解决方法：当今世代的人，有多少能经历那一时刻呢？真正需要的是勇气--勇于说出真相，即便丢官也在所不惜。</p>
 <p>
 希腊必须得到机会，建立能有盈余的经济体系、能收到税的税收体系。必须让希腊人看到前景，才不会把财产转移到国外。至于齐普拉斯任总理期间能否实现，很令人质疑。不过这是希腊人的决定。目前看来，可能很快会重新大选。欧洲则应展现最佳的一面，提供一种类似马歇尔计划的援助。这将是对许多反对欧洲一体化的人最好的回应。这些人不但出现在雅典，也出现在许多其它的首都。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHJp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾万人因涉嫌网络犯罪被抓</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国公安部网站消息，自今年7月，公安部展开为期半年的打击整治网络违法犯罪“净网行动”。截至目前，各地公安机关已侦办网络犯罪案件7400余起，抓获犯罪嫌疑人1.5万余人。</p>
-<p>
-该部门还表示，下一步，公安机关将继续加大对网络违法犯罪活动的侦查打击力度，集中侦破一批重大案件，摧毁一批网上违法犯罪团伙，处理一批网络违法犯罪分子。</p>
-<p>
-路透社指出，中国拥有全球最先进的网络审查设备--网络防火长城。</p>
-<p>
-习近平上台后加大了对互联网的审查力度。</p>
-<p>
-根据“中新网”的相关报道，各地公安机关指导互联网服务单位清理网上涉枪涉爆、淫秽色情、网络赌博等违法信息19万余条，集中查处违法网站和栏目6.6万余个。</p>
-<p>
-在天津爆炸事故过后，已经有50家网站暂被关闭。国家互联网信息办公室公布了这个消息。这些网站“或随意编发 ‘天津大爆炸死亡人数至少1000人’等谣言，或任由网站用户上传来自微博、微信的相关谣言，制造恐慌情绪，成为谣言的集散地，造成恶劣社会影响，受到网民的谴责和举报。”</p>
-
 
 </p>
 <p>
