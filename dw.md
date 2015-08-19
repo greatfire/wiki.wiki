@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国男子被下逮捕令 警方称还有其他嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周一爆炸案造成20人死亡的背景下，曼谷南部刑事法庭周三（8月19日）指控一名"未具名外国人"犯下"故意杀人"等罪。此前警方已公布了闭路电视监控录像中出现的主要嫌犯的画像。</p>
+<p>
+录像中，一名穿黄色T恤衫、背书包的男子在曼谷景点四面佛放下背包，然后离开。这名男子头发蓬松、发色很深。他被确定为爆炸案的主犯。</p>
+<p>
+另外泰国警方表示，录像中的另外两人也是本案嫌犯，目前正对3人进行全力追捕。</p>
+<p>
+"穿红色衣服和白色衣服的两人也是嫌犯"，警方发言人普拉育（Prawut Thawornsiri）在电视采访中说。</p>
+<p>
+<b>网络人肉嫌犯</b></p>
+<p>
+与此同时，泰国民众试图通过网络，人肉爆炸案主犯的身份。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18655639_4,00.jpg" alt="Thailand Anschlag in Bangkok Videoaufnahme des Verdächtigen EINSCHRÄNKUNG" title="监控录像画面"><p>监控录像画面</p>
+</div> <p>
+在社交媒体上，泰国人使用#bombercluephoto（爆炸案主犯线索照片）的标签，来收集、整合爆炸地点附近拍摄下来的照片。一名推特用户写道，"请通过标签分享所有爆炸发生前该地点的照片"。</p>
+<p>
+另一条类似要求将全部线索将给警方的推文也得到了大量转发，这条推文有泰文、英文、韩文、日本多种版本。</p>
+<p>
+另一些网民则将关注点放在黄色T恤衫，寻找其购买地。</p>
+<p>
+不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GHmQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国向两家国有银行注资近千亿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国官方媒体周三报道，国家开发银行和中国进出口银行将分别从央行获得480亿美元和450亿美元注资。新华网引述央行有关部门负责人表示，外汇储备注资两家银行，将有助于推动两家银行建立以资本充足率为核心的市场化约束机制，解决发展中缺乏有效约束的问题。与此同时，上述两家银行的资本实力和抗风险能力将能显著增强。</p>
+<p>
+巴克莱资本的分析师王胜祖对法新社表示，中国央行希望通过注资支撑实体经济，特别是出口和建筑业。</p>
+<p>
+中国这一全球第二大经济体正面临危机。2014年中国的GDP增长为7.4%，创下1990年来的最低水平。在2015年前二季度中，中国经济增长再次下滑至约7%。中国政府希望将全年经济增长维持在7%水平，但要达到这一目标并不容易。</p>
+<p>
+中国央行为刺激经济已多次出手干预，自2014年11月以来四次降息，并在今年下调金融机构的存款准备金率。</p>
+
+
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHkc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧洲该如何分配庇护申请人</a>
 </h2>
 <p>
@@ -792,64 +843,6 @@ rechts
 
 <p>
 <em>Stefan Talmon</em><em>是国际法专家，目前在波恩大学任教。</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际奥委会去年开销同比增长近四分之一</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）inside the games网站报道称，德国人巴赫（Thomas Bach）担任国际奥委会主席之前的一年，国际奥委会的年开销为1.38亿欧元。</p>
-<p>
-该网站称，开支花费增加主要由于俄罗斯索契冬奥会、中国南京青奥会以及执行"2020年国际奥委会改革规划"(Agenda 2020)造成的开支。另外奥委会工作人员的加薪以及社会福利开支也造成费用从6720万欧元增涨到8090万欧元。</p>
-<p>
-巴赫上任的第一年得到24.9万欧元的津贴，另外他一年的工资也高达27.3万欧元。</p>
-<p>
-国际奥委会通过出售索契冬奥会的转播权获利11.6亿欧元。南京青奥会的电视转播权只售出249万欧元，但该运动会的开销却高达5900万欧元。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯里兰卡前总统承认选举失败</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）选举结果尚未正式公布，失败者已先开口表态。"我们赢得8个选区，执政的统一国民党（UNP）赢得11个，"拉贾帕克萨向法新社表示。斯里兰卡共22个选区。尽管胜利无望，这位前总统仍为本党的表现表示骄傲，称"虽败犹荣"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%AF%E9%87%8C%E5%85%B0%E5%8D%A1%E5%A4%A7%E9%80%89-%E5%89%8D%E6%80%BB%E7%BB%9F%E6%AC%B2%E4%B8%9C%E5%B1%B1%E5%86%8D%E8%B5%B7/a-18652873" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯里兰卡大选 前总统欲东山再起</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南亚岛国斯里兰卡周一选举下届议会。今年1月下台的前总统拉贾帕克萨有意在新政府中出任总理。
-(17.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%AF%E9%87%8C%E5%85%B0%E5%8D%A1%E6%9D%A5%E8%80%85%E4%B8%8D%E6%8B%92-%E5%8C%97%E4%BA%AC%E6%80%80%E6%8F%A3b%E8%AE%A1%E5%88%92/a-18649607" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">斯里兰卡“来者不拒” 北京怀揣“B计划”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>斯里兰卡下周议会选举后，中国出资的科伦坡“港口城”项目有望恢复。北京青睐的候选人拉贾帕克萨在年初的总统大选中落败，但投资合作看来不会受到影响。 (16.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今年1月，拉贾帕克萨在总统选举中落败。在本周一的议会选举中，他曾寄望本阵营--联合人民自由联盟（UPFA）获胜，从而可以自己出任总理一职。然而，希望破灭，原因之一或许是拉贾帕克萨并无本阵营的全力支持。</p>
-<p>
-新任总统西里塞纳同属UPFA。议会选举前，他曾表示，如果必要，他将行使否决权，阻止其前任担当总理。如今，UPFA落败，此举也再无必要。</p>
-<p>
-拉贾帕克萨任总统期间，曾于2009年血腥终结与泰米尔反叛武装数十年的战斗。据联合国统计，战争结束时，斯里兰卡约有4万名泰米尔平民被打死。因此，西方政府对拉贾帕克萨持质疑的态度。</p>
 
 </p>
 <p>
