@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150819_fooc_italians_coffee" target="bbc-mirror">记者来鸿：让意大利人教你喝咖啡？</a>
+</h2>
+<p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_donation" target="bbc-mirror">天津爆炸后的捐款万象：“逼捐”和“反逼捐”</a>
 </h2>
 <p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者“被IS武装分子杀死”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>最近，不少美国政界人士都举着串烧猪排亮相在镜头前。实际上，美国人喜欢串着吃的食物达70多种，包括奶酪、巧克力、玉米、蛋糕、等等等等……</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150818_taiwan_kewenzhe_shanghai" target="bbc-mirror">柯文哲上海行引起民进党人士批评</a>
 </h2>
 <p>因获民进党礼让而当选台北市长的柯文哲眼下正在上海进行的双城论坛，引起了民进党人士议论批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_internet_singers" target="bbc-mirror">视频：中国网络歌手走红</a>
-</h2>
-<p>中国网络娱乐发展迅速，网络歌手在家唱歌也可以赚钱过瘾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
