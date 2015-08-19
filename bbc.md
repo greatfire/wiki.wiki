@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150819_e-cigarette" target="bbc-mirror">英国NHS可能会为吸烟者提供电子香烟</a>
+</h2>
+<p>为了帮助烟民戒烟，英国全民公费医疗(NHS,也称英国全民医疗保健系统)可能会为吸烟者提供电子香烟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
+</h2>
+<p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
 </h2>
 <p>中国人喜欢关注美国、俄罗斯和日本，其实，与美欧俄日相比，我认为英国这支文明更值得我们关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放。同时警方公布一名嫌疑人的画像。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_thailand_bombing_shrine_reopens" target="bbc-mirror">曼谷爆炸：四面佛重新开放予游客参拜</a>
-</h2>
-<p>泰国曼谷市中心爆炸案发生后两天，四面佛再次对公众开放，警方则继续追缉一名嫌疑人。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_health_female_viagara" target="bbc-mirror">美国准许“女性威而刚”上市</a>
-</h2>
-<p>美国食品药品监督管理局批准“女性威而刚”——提升女性性欲的药物上市。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
