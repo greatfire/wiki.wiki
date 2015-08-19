@@ -51,13 +51,13 @@
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_food_on_stick" target="bbc-mirror">串烧——美国人的旧爱和新宠</a>
 </h2>
