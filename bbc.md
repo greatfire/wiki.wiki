@@ -63,7 +63,7 @@
 </h2>
 <p>国际体育商品巨头阿迪达斯与中国教育部达成协议，资助中国基层的足球发展。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
 </h2>

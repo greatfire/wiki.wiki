@@ -739,7 +739,7 @@
       
       </p>
 <p>
-	<small> ============== 16天前</small>
+	<small> ============== 17天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150802/15141.html" target="rmjd-mirror">吉林省副省长谷春立被查 </a>
 </h2>
