@@ -33,7 +33,7 @@
 </h2>
 <p>在反兴奋剂风暴下，英国奥委会主席塞巴斯蒂安·科勋爵在北京国际田联大会上当选主席。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_pulluted_water" target="bbc-mirror">天津爆炸：当局开始处置四万吨化工污水</a>
 </h2>
