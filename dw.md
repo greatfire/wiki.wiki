@@ -52,7 +52,7 @@ rechts
 目前，德国各州已经呼吁联邦政府调拨更多资金，以应对难民问题。北威州州长克拉夫特(Hannelore Kraft)呼吁联邦政府应当尽快明确其出资方式。柏林的社会部长查亚(Mario Czaja)认为，联邦政府应该自己运行难民临时收容机构。而众多县市则要求各州必须尽快修建更多的收容营。德国城市协会主席罗瑟(Eva Lohse)指出，目前至少需要15万个收容床位--而今年上半年的床位数量仅有约5万。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧元区财长批准向希腊发放首笔援助款</a>
 </h2>
@@ -130,7 +130,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方悬赏百万追缉爆炸案嫌犯</a>
 </h2>
@@ -230,7 +230,7 @@ rechts
 "尽管中国金融市场很大程度上依然还与外界关联不大，但中国的内部问题也在给外国伙伴造成麻烦。一方面，中国对外国产品的需求在下滑。过去十年间从中国市场受益颇丰的德国高端产品厂商现在不得不调低销售目标，它们无法找到其它市场来补偿中国市场的需求下滑。另一方面，外国企业原先寄予厚望、也在他们的投资计划中有所体现的中国经济改革计划，现在却停滞不前。那些曾经期待上海自贸区能够促成中国全面开放服务业市场的外国企业，现在也必须调低其期望值。其实，上海自贸区从一开始就没有打算要让价格机制以及汇率机制完全脱离政治干预实现市场化，将来也不会有这样的机制。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHud?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柯文哲开启两岸新模式？</a>
 </h2>
@@ -489,7 +489,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国男子被下逮捕令 警方称还有其他嫌犯</a>
 </h2>
