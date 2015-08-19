@@ -63,7 +63,7 @@
 </h2>
 <p>泰国曼谷爆炸案死亡人数升至22人，其中中国大陆4人，香港2人。泰国警方仍在搜捕疑犯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_australia_prison_escape" target="bbc-mirror">澳洲顶级防守监狱一名囚犯成功越狱</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>因获民进党礼让而当选台北市长的柯文哲眼下正在上海进行的双城论坛，引起了民进党人士议论批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150818_vid_internet_singers" target="bbc-mirror">视频：中国网络歌手走红</a>
 </h2>
