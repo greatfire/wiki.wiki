@@ -57,13 +57,13 @@
 </h2>
 <p>瑞海物流仓库发生爆炸后首次在新闻发布会上现身的天津市长黄兴国承诺，将把滨海新区内的化工企业搬迁到距离新区25公里外的南港化工园区。上百名房屋受损的天津市民继续示威要求政府回购房屋。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
 </h2>
 <p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”（IS）民兵杀死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_syrian_archaeologist_killed_palmyra" target="bbc-mirror">叙利亚考古学者被“伊斯兰国”民兵杀害</a>
 </h2>
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
