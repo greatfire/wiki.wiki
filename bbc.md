@@ -45,7 +45,7 @@
 </h2>
 <p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：国际田联新主席塞巴斯蒂安·科</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>意大利没有星巴克，因为意大利自认为意大利咖啡最好喝，最正宗。那么意大利人是如何喝咖啡呢?</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_donation" target="bbc-mirror">天津爆炸后的捐款万象：“逼捐”和“反逼捐”</a>
 </h2>
