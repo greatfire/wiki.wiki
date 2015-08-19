@@ -21,17 +21,23 @@
 </h2>
 <p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
 </h2>
 <p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：从热爱奔跑到领导国际田联 -- 科男爵</a>
 </h2>
 <p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科男爵当选新一届国际田联主席，他的生平充满传奇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_germany_bailout_vote" target="bbc-mirror">德国部长敦促议会支持第三轮拯救希腊方案</a>
+</h2>
+<p>德国财政部长沃尔夫冈·朔伊布勒警告德国议院，如果他们反对希腊的第三轮拯救方案将是“不负责任的”。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -53,6 +59,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
+</h2>
+<p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150819_coc_i_should_believe_who" target="bbc-mirror">大家谈中国：我该相信谁?</a>
 </h2>
 <p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>天津 “8·12”爆炸截至周三（19日）导致114人遇难。关于此次爆炸，互联网上除开新闻更新，官方辟谣，网友猜测等行为，还有“逼捐” 和 “反逼捐”，凑捐和“强行捐”等现象发生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_world_ashley_madison_leak" target="bbc-mirror">偷情网站Ashley Madison用户资讯“外泄”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>负责照看叙利亚古城帕尔米拉古文物的一位考古学家据报被“伊斯兰国”民兵杀死。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_food_on_stick" target="bbc-mirror">串烧——美国人的旧爱和新宠</a>
-</h2>
-<p>最近，不少美国政界人士都举着串烧猪排亮相在镜头前。实际上，美国人喜欢串着吃的食物达70多种，包括奶酪、巧克力、玉米、蛋糕、等等等等……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150818_california_drought" target="bbc-mirror">研究：持续干旱将重创加州农业经济</a>
-</h2>
-<p>美国加利福尼亚州连续4年严重干旱，最新研究称今年经济将因此蒙受27亿多美元的损失。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
