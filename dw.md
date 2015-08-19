@@ -121,7 +121,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国8” 艺术展参展作品 ：《军演营——哨所影院》</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHJp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾万人因涉嫌网络犯罪被抓</a>
 </h2>
