@@ -286,7 +286,7 @@
 灾难发生地是现代化的。中国的政治不是。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊获国际新救助款道路畅通</a>
 </h2>
