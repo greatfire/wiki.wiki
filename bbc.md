@@ -21,7 +21,7 @@
 </h2>
 <p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>对天津塘沽爆炸事件新闻的关注，并未使我了解整件事的脉络，相反，疑问更多了，甚至变得更加迷茫...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150819_fooc_italians_coffee" target="bbc-mirror">记者来鸿：让意大利人教你喝咖啡？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>供已婚人士偷情的网站“Ashley Madison”用户资料被黑客公开。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_iaaf_president" target="bbc-mirror">伦奥功臣塞巴斯蒂安·科当选国际田联主席</a>
 </h2>
