@@ -56,7 +56,7 @@
 </h2>
 <p>要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。（中文网欢迎读者试译本文。）摘要：周二，奥巴马政府提出首份油气行业甲烷减排法规草案。环保署(EPA)提出的这份草案要求在未来10年，美国国内油气行业的甲烷排放量较2012年的水平减少40%至45%。作为奥巴马气候解决方案的一部分，EPA此前已经公布了涉及碳减排的最终法规，要求到2030年时，全美发电厂的碳排放量较2005年时降低32%。WASHINGTON — The Obama administration on Tuesday proposed the first federal regulations r...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/world/20150819/cc19russia/" target="nyt-mirror">俄罗斯经济6年来首陷衰退（英文）</a>
 </h2>
