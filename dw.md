@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIjz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：反法西斯还是法西斯的胜利？</a>
 </h2>
@@ -226,7 +226,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GI6t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朴槿惠将赴京参加二战胜利庆典活动</a>
 </h2>
