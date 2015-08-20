@@ -21,7 +21,7 @@
 </h2>
 <p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>‪泰国军政府表示，调查人员不认为曼谷四面佛爆炸事件与国际恐怖团伙有关，也非针对中国游客。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">港证劵公司前高层谋杀情妇罪成判终生监禁</a>
 </h2>
