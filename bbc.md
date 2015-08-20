@@ -27,7 +27,7 @@
 </h2>
 <p>根据一项对50万人进行的研究，超长时间工作会增加可能中风的危险。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_migrants" target="bbc-mirror">英法成立联合指挥中心对付非法移民问题</a>
 </h2>
