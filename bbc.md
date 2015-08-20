@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_mayingjiu_world_war2" target="bbc-mirror">马英九称毛出现开罗宣言电影为＂大笑话＂</a>
+</h2>
+<p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
 </h2>
 <p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
@@ -69,19 +75,19 @@
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判无期徒刑</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判终生监禁</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_skorea_china_wwii_victory" target="bbc-mirror">朴槿惠将访华出席中国抗战胜利纪念活动</a>
 </h2>
@@ -93,19 +99,19 @@
 </h2>
 <p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致数值被错估”</a>
 </h2>
 <p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150820_egypt_cairo_bomb_blasts" target="bbc-mirror">埃及首都开罗保安大楼遭炸弹袭击</a>
 </h2>
 <p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力接受BBC专访，回忆当时救火和爆炸经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
-</h2>
-<p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
