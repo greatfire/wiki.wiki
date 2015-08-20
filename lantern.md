@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <span class="cf-status-desc" data-translate="browser_desc">You</span>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://    <span class="cf-footer-item">CloudFlare Ray ID: <strong>218f52d5d6372018</strong></span>"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://  <span class="cf-status-desc" data-translate="browser_desc">You</span>">https://  <span class="cf-status-desc" data-translate="browser_desc">You</span></a><br/><a href="https://</head>">https://</head></a><br/><a href="https://">https://</a><br/><a href="https://  </div>">https://  </div></a><br/><a href="https://<!--[if gte IE 10]><!--><script type="text/javascript" src="/cdn-cgi/scripts/zepto.min.js"></script><!--<![endif]-->">https://<!--[if gte IE 10]><!--><script type="text/javascript" src="/cdn-cgi/scripts/zepto.min.js"></script><!--<![endif]--></a><br/></td>    </tr>
+        <td><a href="https://    <span class="cf-footer-item">CloudFlare Ray ID: <strong>218f52d5d6372018</strong></span>">https://    <span class="cf-footer-item">CloudFlare Ray ID: <strong>218f52d5d6372018</strong></span></a><br/><a href="https://<!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!--<![endif]-->">https://<!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!--<![endif]--></a><br/><a href="https://                    <h2 data-translate="what_happened">What happened?</h2>">https://                    <h2 data-translate="what_happened">What happened?</h2></a><br/><a href="https://  <span class="cf-status-label" data-translate="cloud_status_label">Working</span>">https://  <span class="cf-status-label" data-translate="cloud_status_label">Working</span></a><br/><a href="https://            <div class="cf-columns two">">https://            <div class="cf-columns two"></a><br/></td>    </tr>
 </table>
