@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GIJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜炮击边界 已回击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）韩国国防部发表声明称，向朝鲜发射炮弹的地点进行了回击。韩朝边境附近村镇是否有人员伤亡，目前尚无具体信息。韩国媒体报道称，韩方一侧的村镇已经进行了人员疏散。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%A0%B8%E6%AD%A6%E5%A8%81%E8%83%81-%E9%9F%A9%E7%BE%8E%E7%85%A7%E6%A0%B7%E5%86%9B%E6%BC%94/a-18654349" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜核武威胁 韩美照样军演</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周一，韩国与美国投入8万兵力启动大规模联合军事演习，模拟应对朝鲜有可能发动的全面进攻。朝鲜对此表示谴责，认为这是“宣战”。 (17.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%89%8D%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E8%AE%BF%E6%9C%9D-%E6%9C%9B%E5%A2%9E%E8%BF%9B%E5%AF%B9%E8%AF%9D/a-18628654" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国前第一夫人访朝 望增进对话</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前韩国总统金大中遗孀李姬镐于周三（5日）启程访问平壤，并将逗留四天。她希望能借访问增进南北双方对话。 (05.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%8B%92%E7%BB%9D%E4%B8%8E%E9%9F%A9%E5%9B%BD%E5%AF%B9%E8%AF%9D/a-18595246" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜拒绝与韩国对话</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜拒绝就二战胜利70周年事宜与韩国展开对话。韩国方面日前对此表示了遗憾。而在周日，朝鲜进行了地方选举，参选率达99.97%。 (20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>此前，韩国11年来首次部署高音喇叭广播宣传后，朝鲜威胁对其进行攻击。平壤也部署了自己的高音喇叭装置。</p>
+<p>
+而在此之前，首尔指责平壤在非军事区韩方一侧埋置地雷，本月初造成两名韩国士兵受伤。</p>
+<p>
+朝鲜军方此前发表声明称，韩国设置高音喇叭是宣战声明，若不立即停止，将尽全力以军事行动实现正义。</p>
+<p>
+韩国总统朴槿惠敦促平壤"醒醒"，不要再抱持幻想，以为可以通过挑衅和威胁维持政权。</p>
+<p>
+平壤国防委员会声称，首尔捏造关于地雷的证据，要求韩国提供录像证据。地雷爆炸导致一名韩国士兵失去双腿，另一名士兵失去一条腿。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GICw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：难民的挑战</a>
 </h2>
 <p>
@@ -144,7 +196,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 太平洋地区的第二次世界大战随着日本的战败投降而宣告结束。1945年9月2日，日本代表在美国的密苏里号战舰上签署了投降协议书。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GI4G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国预计今年将接收80万难民</a>
 </h2>
@@ -882,33 +934,6 @@ rechts
 
 
 </div>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄海军首次在日本海联合演习</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中俄两国海军将于8月20日至28日在彼得大帝湾海域、克列尔卡角沿岸地区和日本海海空域举行代号为"海上联合－2015"第二阶段联合军演。这将是两国首次在日本海举行联合军演。</p>
-<p>
-据中国媒体报道，此次演习以"联合保交和联合登陆行动"为主题，主要课目包括联合防空、联合反潜、联合反舰、联合防御、联合登陆等。中方参演兵力由7艘水面舰艇、6架舰载直升机、5架固定翼飞机和200名陆战队员、21台两栖装备组成。</p>
-<p>
-海军军事学术研究所研究员、海军大校张军社接受《北京青年报》采访时表示，演习课目方面，仍然以海上联合防御为主，目的是共同维护海上通道安全。此外，反潜、登陆等海军传统作战课目也在联演之列，"这都是大国海军所要具备的基本作战能力。"</p>
-<p>
-<b>中俄联合军演走向"机制化"</b></p>
-<p>
-张军社表示，中俄两国之间的"海上联合"系列演习从2012年开始，已经基本走上机制化。这也反映出中俄两国军队战略互信比较高。</p>
-<p>
-自2005年首次联演至今，中俄两国海军共举行了5次海上联合军演，今年以来，这已经是两国第二次联演。今年4月在地中海举行的第一次海上联合军演已引起国际高度关注。</p>
-<p>
-据《华盛顿时报》（The Washington Times）报道，美国海军研究所（USNI）网站援引俄罗斯国防部长绍伊古去年年底的话说，美国是促使俄中频繁军演的一个因素。但近期其他俄罗斯高层官员的言论显示，有一点上莫斯科与华盛顿的呼吁持基本一致立场，即应通过多边协商途径解决南中国海的领土争端。</p>
-<p>
-中方表示此次演习不针对第三方，与地区局势无关。但鉴于这是中国军队首次在日本海参加联合军演，对日本无疑是个敏感话题。日本海沿岸国家除了日本和俄罗斯，还包括韩国和朝鲜。</p>
-<p>
-日本与中国就东海岛屿(尖阁诸岛/钓鱼岛)存在领土争端。上个月，日本发布防卫白皮书，要求中国停止在日中东海中间线中方一侧的油气开发作业，以避免日本一侧的油气资源流向中国一侧。而中国方面则称在中国海域作业完全合法。</p>
-
 
 </p>
 <p>
