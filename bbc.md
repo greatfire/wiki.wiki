@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统府青瓦台周四（8月20日）透露，韩国总统朴槿惠将于9月2日至4日访华，并出席在北京举行的纪念抗日战争胜利的相关活动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致被错估”</a>
 </h2>
