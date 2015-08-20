@@ -309,7 +309,7 @@
 <i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜炮击边界 已回击</a>
 </h2>
@@ -415,7 +415,7 @@
 另一方面，德国有许多人对即将到来的难民心怀恐惧，这也是社会现实。特别在东部地区，以及贫穷和工作资格较低的人群，非常担心自己的住房、工作、社会福利会被拿走一部分。政界要树立可信度，也必须认真对待这些忧虑，并提供一种安全感：德国能做到！如果德国不能，谁能呢？</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIBF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币明年10月前无望“入篮”</a>
 </h2>
