@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">港证劵公司前高层谋杀情妇罪成判终生监禁</a>
+</h2>
+<p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_skorea_china_wwii_victory" target="bbc-mirror">朴槿惠将访华出席中国抗战胜利纪念活动</a>
 </h2>
 <p>韩国总统府青瓦台周四（8月20日）透露，韩国总统朴槿惠将于9月2日至4日访华，并出席在北京举行的纪念抗日战争胜利的相关活动。</p>
@@ -24,6 +30,12 @@
 	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致被错估”</a>
+</h2>
+<p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致数值被错估”</a>
 </h2>
 <p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_germany_bailout_vote" target="bbc-mirror">德国部长敦促议会支持第三轮拯救希腊方案</a>
 </h2>
 <p>德国财政部长沃尔夫冈·朔伊布勒警告德国议院，如果他们反对希腊的第三轮拯救方案将是“不负责任的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_tianjin_protests" target="bbc-mirror">视频：天津爆炸区附近居民举行抗议示威</a>
-</h2>
-<p>天津大爆炸发生一个星期之后，爆炸地点附近的许多居民举行抗议示威，要求政府回购他们的住房。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_brides_and_prejudice_ep4" target="bbc-mirror">微纪录片 &quot;越来*愈台&quot; 之四: 之于她...与我们</a>
-</h2>
-<p>在此微纪录片最终回中，将深入探讨移民行为中所隐含的社会意义，并借以反思我们的价值观。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
