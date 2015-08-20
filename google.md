@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.banbu.cc/"
+                <!-- <td><a href="http://www.google-cn.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
     <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
     </ul>

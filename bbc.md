@@ -21,13 +21,13 @@
 </h2>
 <p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150820_egypt_cairo_bomb_blasts" target="bbc-mirror">埃及首都开罗保安大楼遭炸弹袭击</a>
 </h2>
 <p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
