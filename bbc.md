@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
+</h2>
+<p>‪泰国军政府表示，调查人员不认为曼谷四面佛爆炸事件与国际恐怖团伙有关，也非针对中国游客。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">港证劵公司前高层谋杀情妇罪成判终生监禁</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：从热爱奔跑到领导国际田联 -- 科男爵</a>
 </h2>
 <p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科男爵当选新一届国际田联主席，他的生平充满传奇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_germany_bailout_vote" target="bbc-mirror">德国部长敦促议会支持第三轮拯救希腊方案</a>
-</h2>
-<p>德国财政部长沃尔夫冈·朔伊布勒警告德国议院，如果他们反对希腊的第三轮拯救方案将是“不负责任的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
