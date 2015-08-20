@@ -62,7 +62,7 @@
 </h2>
 <p>45岁的朝鲜裁缝金莲姬（音）从抵达韩国之初就开始后悔，为了回到朝鲜，她伪造护照，甚至声称帮朝鲜做间谍，只求被韩国遣返。她说不想要自由和物质享受，只想回到家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。如今她在一家废品回收厂工作。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。    ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/china/20150820/c20tianjin/" target="nyt-mirror">媒体曝光天津瑞海公司政府关系</a>
 </h2>
