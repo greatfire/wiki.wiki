@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致被错估”</a>
+</h2>
+<p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150820_egypt_cairo_bomb_blasts" target="bbc-mirror">埃及首都开罗保安大楼遭炸弹袭击</a>
 </h2>
 <p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_mayor_house_owner_protest" target="bbc-mirror">天津爆炸：受损业主继续要求回购住房</a>
 </h2>
 <p>瑞海物流仓库发生爆炸后首次在新闻发布会上现身的天津市长黄兴国承诺，将把滨海新区内的化工企业搬迁到距离新区25公里外的南港化工园区。上百名房屋受损的天津市民继续示威要求政府回购房屋。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
-</h2>
-<p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
