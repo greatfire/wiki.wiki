@@ -123,7 +123,7 @@
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
 </h2>
