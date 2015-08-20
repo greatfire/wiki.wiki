@@ -33,7 +33,7 @@
 </h2>
 <p>‪泰国军政府表示，调查人员不认为曼谷四面佛爆炸事件与国际恐怖团伙有关，也非针对中国游客。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">港证劵公司前高层谋杀情妇罪成判终生监禁</a>
 </h2>
