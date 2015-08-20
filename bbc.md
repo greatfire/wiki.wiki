@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
+</h2>
+<p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_deny_shelling" target="bbc-mirror">朝鲜军方否认曾在边境向韩方开火</a>
 </h2>
 <p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_profile_tsipras" target="bbc-mirror">新闻人物：齐普拉斯</a>
+</h2>
+<p>希腊激进左翼联盟领袖齐普拉斯当选总理七个月后宣布内阁全体辞职，请求尽快提前大选。分析认为，他胜选的希望并不小。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150820_vid_tianjin_blast_fire_fighter" target="bbc-mirror">视频：受伤消防员谈天津爆炸现场经历</a>
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力向BBC记者回忆当时的经历。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150820_coc_renminbi" target="bbc-mirror">大家谈中国：人民币的操控性贬值</a>
-</h2>
-<p>此番人民币突然、急速而大幅贬值，应该被视为中国大陆官方策划已久的行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_xijinping_investigation_tianjin_blast" target="bbc-mirror">天津爆炸： 习近平再次强调彻查责任</a>
-</h2>
-<p>天津爆炸发生后，习近平已三次通过不同方式要求彻查事故责任。国务院事故调查组中公安部技术侦查人员已进驻天津海事局进行事故调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
