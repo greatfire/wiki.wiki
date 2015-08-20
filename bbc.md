@@ -57,13 +57,13 @@
 </h2>
 <p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物的标准</a>
 </h2>
 <p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_wanglin_arrested" target="bbc-mirror">律师：王林被捕并不代表一定会被定罪</a>
 </h2>
