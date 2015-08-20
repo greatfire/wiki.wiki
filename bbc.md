@@ -21,7 +21,7 @@
 </h2>
 <p>澳洲执法人员制止七名年轻市民出境，担心他们前往中东参与战斗。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_tianjin_blast_report_conflict" target="bbc-mirror">爆炸污染有多严重　媒体矛盾报道让市民揪心</a>
 </h2>
