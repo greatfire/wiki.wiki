@@ -17,11 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
+</h2>
+<p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150820_vid_tianjin_blast_fire_fighter" target="bbc-mirror">视频：受伤消防员谈天津爆炸现场经历</a>
+</h2>
+<p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力向BBC记者回忆当时的经历。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150820_coc_renminbi" target="bbc-mirror">大家谈中国：人民币的操控性贬值</a>
+</h2>
+<p>此番人民币突然、急速而大幅贬值，应该被视为中国大陆官方策划已久的行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_xijinping_investigation_tianjin_blast" target="bbc-mirror">天津爆炸： 习近平再次强调彻查责任</a>
+</h2>
+<p>天津爆炸发生后，习近平已三次通过不同方式要求彻查事故责任。国务院事故调查组中公安部技术侦查人员已进驻天津海事局进行事故调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150820_fooc_paris_cyclists_jump_red_lights" target="bbc-mirror">记者来鸿：巴黎为何鼓励骑车者“闯”红灯？</a>
+</h2>
+<p>巴黎市政府大刀阔斧推出新的交通规则，允许骑车人“闯红灯”。其背后的逻辑和考量是什么呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
 </h2>
 <p>澳洲执法人员制止七名年轻市民出境，担心他们前往中东参与战斗。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_tianjin_blast_report_conflict" target="bbc-mirror">爆炸污染有多严重　媒体矛盾报道让市民揪心</a>
 </h2>
@@ -81,7 +111,7 @@
 </h2>
 <p>斯洛伐克政府表示，不接受穆斯林难民，只接受叙利亚难民中的基督教信徒，理由是穆斯林将难以融入斯洛伐克社会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
 </h2>
@@ -104,36 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
 </h2>
 <p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_thailand_reopening" target="bbc-mirror">视频：曼谷爆炸后四面佛首次对公众开放</a>
-</h2>
-<p>泰国警方公布了案件首要嫌疑人的画像，并悬赏100万泰铢抓拿嫌犯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150819_e-cigarette" target="bbc-mirror">英国NHS可能会为吸烟者提供电子香烟</a>
-</h2>
-<p>为了帮助烟民戒烟，英国全民公费医疗(NHS,也称英国全民医疗保健系统)可能会为吸烟者提供电子香烟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_adidas_china_soccer" target="bbc-mirror">阿迪达斯将资助2万所中国中小学发展足球</a>
-</h2>
-<p>国际体育商品巨头阿迪达斯与中国教育部达成协议，资助中国基层的足球发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
-</h2>
-<p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
-</h2>
-<p>中国人喜欢关注美国、俄罗斯和日本，其实，与美欧俄日相比，我认为英国这支文明更值得我们关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
