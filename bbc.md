@@ -75,7 +75,7 @@
 </h2>
 <p>英法宣布成立联合指挥中心应对偷渡危机之际，英国内政大臣特雷莎·梅已经抵达法国港口城市加莱。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_mayingjiu_world_war2" target="bbc-mirror">马英九称毛出现开罗宣言电影为＂大笑话＂</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>巴黎市政府大刀阔斧推出新的交通规则，允许骑车人“闯红灯”。其背后的逻辑和考量是什么呢？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
 </h2>
