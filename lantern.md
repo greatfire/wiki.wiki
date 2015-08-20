@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://    <i class="cf-icon-status cf-icon-ok"></i>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://<meta name="robots" content="noindex, nofollow" />"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://    <i class="cf-icon-status cf-icon-ok"></i>">https://    <i class="cf-icon-status cf-icon-ok"></i></a><br/><a href="https://<body>">https://<body></a><br/><a href="https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p>">https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p></a><br/><a href="https://  </div>">https://  </div></a><br/><a href="https://">https://</a><br/></td>    </tr>
+        <td><a href="https://<meta name="robots" content="noindex, nofollow" />">https://<meta name="robots" content="noindex, nofollow" /></a><br/><a href="<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />"><meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /></a><br/><a href="https://  <span class="cf-status-label" data-translate="cloud_status_label">Working</span>">https://  <span class="cf-status-label" data-translate="cloud_status_label">Working</span></a><br/><a href="https://<div id="cf-host-status" class="cf-column cf-status-item cf-host-status cf-error-source">">https://<div id="cf-host-status" class="cf-column cf-status-item cf-host-status cf-error-source"></a><br/><a href="https://        </div><!-- /.error-overview -->">https://        </div><!-- /.error-overview --></a><br/></td>    </tr>
 </table>
