@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150820/cc20syria/" target="nyt-mirror">叙利亚著名考古学家遭ISIS斩首（英文）</a>
+</h2>
+<p>阿萨德年过八旬，数十年来一直负责叙利亚帕尔米拉古城的考古和文物研究工作。他可能是因为拒绝透露古城珍贵文物及艺术品的下落而遭杀害。（中文网欢迎读者试译本文。）摘要：叙利亚著名考古学家哈利德·阿萨德日前遭伊斯兰国(ISIS)斩首并悬尸示众。阿萨德年过八旬，数十年来一直负责叙利亚帕尔米拉古城的考古和文物研究工作，在国际上享有盛誉。今年5月，伊斯兰国占领了帕尔米拉，阿萨德被拘押拷问数月，据悉他可能是因为拒绝透露古城珍贵文物及艺术品的下落而遭杀害。在帕尔米拉被占领之前，叙利亚官方将一批古代雕像转移到别处以防遭毁坏，但ISIS仍在6月炸毁了两座圣殿。For decades, he was the besp...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/technology/20150820/c20airbnb/" target="nyt-mirror">Airbnb将正式进军中国市场</a>
 </h2>
 <p>Airbnb将仿照LinkedIn模式，与本土合作伙伴田溯宁的宽带产业基金和沈南鹏的红杉中国合作，打通政府关系，设立中国区CEO。中国政府或要求掌握客户资料。                Chester Higgins Jr./The New York Times                Airbnb首席执行官布莱恩·切斯基。该公司开始大力扩张中国业务，增加中国旅行者对Airbnb的使用量。                香港——对于美国的大型互联网公司而言，“中国是禁区”是一个长期而普遍的共识。北京对无法控制外国网站感到担心，再加上一些规定要求公司对用户进行审查和监控，很多初创企业因...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18amazon/" target="nyt-mirror">亚马逊的残酷丛林法则（英文）</a>
 </h2>
 <p>《纽约时报》采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。（中文网欢迎读者试译本文。）                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150818/cc18redpandas/" target="nyt-mirror">濒临灭绝的小熊猫（英文）</a>
-</h2>
-<p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
