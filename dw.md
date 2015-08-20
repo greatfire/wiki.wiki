@@ -24,7 +24,7 @@
 德国之声中文网稍候将继续跟进详细内容</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
 </h2>
@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIix?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“金元帅”的飞行梦与私人跑道</a>
 </h2>
