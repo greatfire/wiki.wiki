@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <span class="cf-status-label" data-translate="browser_status_label">Working</span>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p>"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://  <span class="cf-status-label" data-translate="browser_status_label">Working</span>">https://  <span class="cf-status-label" data-translate="browser_status_label">Working</span></a><br/><a href="https://<body>">https://<body></a><br/><a href="https://    <i class="cf-icon-status cf-icon-ok"></i>">https://    <i class="cf-icon-status cf-icon-ok"></i></a><br/><a href="https://                  ">https://                  </a><br/><a href="https://            <h2 class="cf-subheadline" data-translate="error_desc">Connection timed out</h2>">https://            <h2 class="cf-subheadline" data-translate="error_desc">Connection timed out</h2></a><br/></td>    </tr>
+        <td><a href="https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p>">https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p></a><br/><a href="https://    <span class="cf-footer-separator">&bull;</span>">https://    <span class="cf-footer-separator">&bull;</span></a><br/><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]-->">https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]--></a><br/><a href="https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3>">https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3></a><br/></td>    </tr>
 </table>
