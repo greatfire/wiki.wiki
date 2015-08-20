@@ -111,7 +111,7 @@
 </h2>
 <p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150820_vid_tianjin_blast_fire_fighter" target="bbc-mirror">视频：受伤消防员谈天津爆炸现场经历</a>
 </h2>

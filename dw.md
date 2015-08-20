@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJ5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布辞职 九月再参加大选</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)希腊总理齐普拉斯周四晚间发表电视讲话，宣布辞去职务，并且表示下月将提前举行大选。他在讲话中表示，应该让希腊人民来决定政府与出资方的谈判方式是否正确。</p>
+<p>
+齐普拉斯还透露，他将参加9月份的大选。分析人士指出，在9月份的大选中，齐普拉斯有望再次获胜，得以重新组阁。</p>
+<p>
+在上周五(8月14日)希腊议会有关新一轮救助项目前提条件的
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E8%AE%AE%E4%BC%9A%E6%89%B9%E5%87%86%E6%96%B0%E6%95%91%E5%8A%A9%E4%B8%80%E6%8F%BD%E5%AD%90%E8%AE%A1%E5%88%92/a-18648698">投票</a>中，执政党左翼联盟中有43名议员投了反对票，该党在300人的议会中总共有149个席位。依靠反对党的支持票，齐普拉斯内阁才在此次表决中过关。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18662943/18586606" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18586606_404,00.jpg" alt="Griechenland Parlament Alexis Tsipras" title="齐普拉斯有望重新当选"></a>
+<p>齐普拉斯有望重新当选</p>
+</div> <p>
+不过，由于在今后的投票中，内阁不可能总是依靠反对党的支持，因此重新大选势在必行。分析人士估计，通过新一轮议会大选，齐普拉斯能够撇开党内的反对者；而左翼联盟的分裂也有一定的可能性。</p>
+<p>
+尽管在与欧盟、欧元区、国际货币基金组织的谈判中出现了180度的态度转向，齐普拉斯目前在民众中依然拥有相当高的支持率。7月底的民意调查显示，60%的民众支持齐普拉斯。</p>
+<p>
+希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJ9M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“东方政策”设计师埃贡·巴尔辞世</a>
 </h2>
 <p>
@@ -810,45 +837,6 @@ rechts
 与此同时，严建发认为，柯文哲的上海行对民进党和蔡英文并没有影响。严称，柯文哲是无党籍，而且这次的访问上海只是一个独立事件，是在两岸城市交流的层级上。民进党如果明年执政，要处理的是国家定位的大事情，两者不能相提并论。</p>
 
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHt6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国田径协会全力备战北京赛事</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国田径协会以空运方式向亚洲寄送了一个超大型包裹，里头装了两吨的哑铃和杠铃。田径队经理舍纳特（Siegfried Schonert）自豪地表示，德国将自行设置专属的力量训练室。</p>
-<p>
-所有的器材都经过测试，好让铅球名将斯托尔（David Storl）、撑杆跳世界冠军霍尔茨德佩（Raphael Holzdeppe）等一行人能在韩国南部的济州岛上为8月22日至30日在北京举行的田径世锦赛做足准备。舍纳特表示：“我们希望确保运动员能获得最佳的照顾。”</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18658348/17026146" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17026146_404,00.jpg" alt="Leichtathletik-WM Moskau David Storl Kugelstoßen 16. August" title="德国铅球名将斯托尔"></a>
-<p>德国铅球名将斯托尔</p>
-</div> 
-<p>
-两名心理学家、四名医师和九名物理治疗师将随队照顾运动员的身心健康。最让专家担心的是北京高达40度的气温、高湿度以及严重雾霾。为了抵抗炎热，每名运动员都将配备一件"冰块背心"以及头部、手部和腿部专用冰袋。</p>
-<p>
-将随队前往北京的图宾根大学医院内科医生科普（Christine Kopp）表示：“没有理由感到惊惶，只需提高警惕。我们事前当然已经向运动员们提供了一些建议。更重要的是在现场的个别辅导。因为每个人对高温、湿度和空气污染的反应都有所不同。”</p>
-<p>
-此外，德国的田径运动员们被要求不要品尝街边的亚洲小吃，这不仅是为了防止肠胃不适，德国田径协会还担心，某些受污染的食物可能造成药检结果呈阳性反应。“这是一个很大的风险，因为当地食品的来源不明，”舍纳特在回想起迪米特里·奥恰洛夫（Dimitrij Ovtcharov）的经历时语重心长地说道。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18658348/16138812" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16138812_401,00.jpg" alt="Olympia 2012 Tischtennis Halbfinale Olympische Spiele London Dimitrij Ovtcharov" title="2010年，德国乒乓选手奥恰洛夫因在中国食用被污染食物，药检呈阳性"></a>
-<p>2010年，德国乒乓选手奥恰洛夫因在中国食用被污染食物，药检呈阳性</p>
-</div> 
-<p>
-2010年中国乒乓球公开赛时，德国选手奥恰洛夫被查出体内含有违禁成分克伦特罗（俗称瘦肉精）。不过德国此次并不会因此带厨师前往北京，而是在运动员下榻的酒店中依照欧洲标准为运动员烹调食物。</p>
-<p>
-除了饮食被设限外，德国田径协会一行人还将面临网络使用上的限制。在中国约有3000个网站遭到封锁，社交媒体Facebook也无法访问。撑杆跳选手霍尔茨德佩表示：“我在2008年奥运会时就已有所体验，有些网站（在中国）无法使用。不过每个国家的国情不同，中国也有特定的限制。我到北京去也不是为了在Facebook上发表贴文。”</p>
 
 </p>
 <p>
