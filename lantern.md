@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://                <div class="cf-column">"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <div class="cf-icon-error-container">"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://    ">https://    </a><br/><a href="https://</div><!-- /.error-footer -->">https://</div><!-- /.error-footer --></a><br/><a href="https://              <span class="cf-error-type" data-translate="error">Error</span>">https://              <span class="cf-error-type" data-translate="error">Error</span></a><br/><a href="https://">https://</a><br/></td>    </tr>
+        <td><a href="https://  <div class="cf-icon-error-container">">https://  <div class="cf-icon-error-container"></a><br/><a href="      <p><span data-translate="522_owner_desc">Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources.</span> <a href="https://support.cloudflare.com/hc/en-us/articles/200171906-Error-522" data-translate="addtl_troubleshooting">Additional troubleshooting information here.</a></p>">      <p><span data-translate="522_owner_desc">Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources.</span> <a href="https://support.cloudflare.com/hc/en-us/articles/200171906-Error-522" data-translate="addtl_troubleshooting">Additional troubleshooting information here.</a></p></a><br/><a href="https://">https://</a><br/><a href="https://<head>">https://<head></a><br/><a href="<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /></a><br/></td>    </tr>
 </table>

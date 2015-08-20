@@ -45,7 +45,7 @@
 “中共当局不允许讨论其统治下的黑暗面。在中国，只有少数人敢于公开谈及文革或大跃进期间的死亡人数，这一数字甚至可能高于日军侵华造成的死亡人数。要求日本正视历史，但是中共当局自己就没能做到。”</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理将辞职 9月举行大选</a>
 </h2>
@@ -54,7 +54,7 @@
 德国之声中文网稍候将继续跟进详细内容</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
 </h2>
