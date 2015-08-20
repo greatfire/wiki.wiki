@@ -39,7 +39,7 @@
 </h2>
 <p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>联合国人权专家呼吁中国政府和相关企业，在对天津化学品灾难事件的调查处理过程中，确保透明性，并公布涉及爆炸的原因和影响的相关信息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150819_vid_thailand_reopening" target="bbc-mirror">视频：曼谷爆炸后四面佛首次对公众开放</a>
 </h2>
