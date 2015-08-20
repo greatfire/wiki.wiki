@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/08/150820_egypt_cairo_bomb_blasts" target="bbc-mirror">埃及首都开罗保安大楼遭炸弹袭击</a>
+</h2>
+<p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
 <p>斯洛伐克政府表示，不接受穆斯林难民，只接受叙利亚难民中的基督教信徒，理由是穆斯林将难以融入斯洛伐克社会。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力接受BBC专访，回忆当时救火和爆炸经历。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_kindergarten" target="bbc-mirror">天津爆炸：联合国专家批当局缺乏透明度</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>前往上海参加双城论坛的台北市长柯文哲结束访问之行，返回台湾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150819_british_civilization" target="bbc-mirror">投稿：反思英国文明</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_insurance_cost" target="bbc-mirror">天津爆炸：保险赔偿数额可能远超官方预估</a>
 </h2>
 <p>国际信誉评级机构惠誉（Fitch Ratings）警告说，天津爆炸的保险赔偿将会远远超出官方估计的数额。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_most_jp_approve_abe_speech" target="bbc-mirror">民调：日本民众多数赞成“安倍谈话”</a>
-</h2>
-<p>日本《读卖新闻》对首相安倍晋三战后70周年谈话的民调显示，很多受访者对“安倍谈话”有好感。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
