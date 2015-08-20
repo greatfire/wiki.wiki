@@ -14,6 +14,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shehuijilu/20150820/15154.html" target="rmjd-mirror">朝鲜在西部地区向韩国开火 </a>
+</h2>
+<p>
+	  <div sizcache006105623199626958="22.0.271" sizset="false" style="FONT-SIZE: 16px; LINE-HEIGHT: 28px">
+	<p>
+		<span style="font-size:18px;">    韩国军方8月20日报道称，朝鲜在西部地区朝韩国开火，这是朝鲜自2010年延坪岛炮击事件后，对韩国进行的又一次大规模炮击行动。韩军随即反击，韩国政府召开紧急会议进行对应中。</span></p>
+	<p>
+		<span style="font-size:18px;"><span style="LINE-HEIGHT: 1.6">    综合媒体8月20日报道，韩国国防部一名发言人称，韩军用监测装备发现朝军于当天下午3时25分许向韩国京畿道涟川郡发射一枚“疑似火箭炮”的炮弹，韩军因此向朝发射数十枚155mm口径炮弹还击。朝军炮火是朝着喇叭打去的，目前韩国方面正在疏散仁川居民，为了避免炮火造成人员损失。</span><span style="LINE-HEIGHT: 1.6">这是朝鲜自2010年延坪岛炮击事件后，对韩国进行的又一次大规模军事行动。据称，此次开火针对的是韩国的对朝扩音广播喊话设备。但韩国国防部不能立即确认此消息，青瓦台紧急召开国家安全保障会议。</span></span></p>
+	<p style="text-align: center;">
+		<span style="font-size:18px;"><img img="" src="http://www.rmjdw.com/uploads/allimg/150820/21040TN6-0.jpg" style="line-height: 1.6;" width="100%"><span style="line-height: 18px;">朝鲜炮击韩国是金正恩政治手段的体现</span></span></p>
+	<p>
+		<span style="font-size:18px;"><strong>    朝鲜突然提高调门惩罚韩国</strong></span></p>
+	<p>
+		<span style="font-size:18px;">    韩国近日曾指责朝鲜在边界“埋设地雷”，造成韩方士兵受伤。韩方随后时隔11年重启了对朝鲜的扩音喊话，要求朝鲜“停止挑衅”。朝鲜随后也进行了扩音喊话。朝鲜人民军就此警告说，韩国必须立即停止“反朝心理战术”，不得再使用扩音器对朝喊话。如果韩方拒绝这一要求，朝鲜人民军将采取军事行动，炸毁韩方设在军事分界线地区的扩音系统。朝军战线司令部15日公开要求韩方撤除对朝扩音设备，若韩方不接受要求，朝方将进行无差别攻击。</span></p>
+	<p>
+		<span style="font-size:18px;">    朝鲜近日接连释放将报复韩国重启扩音战的端倪。朝鲜最近频繁实施炮击训练，朝军在非军事区军事分界线（MDL）一带的哨所（GP）打开朝向韩方的射击孔，朝军平日一般关闭哨所射击孔，开启射击孔则是准备射击的信号。</span></p>
+	<p>
+		<span style="font-size:18px;">    除了广播战、地雷事件，韩美正在进行的一年一度军演也是是朝鲜向韩国开火的诱因之一。</span></p>
+	<p>
+		<span style="font-size:18px;">    韩美于8月12日至31日在三八线附近启动迄今规模最大的“综合火力剿敌演习”。该演习始于1977年6月，韩美至今共举行了7次。韩美两军47支部队的2000多名官兵将参加此次实弹火力演习，规模为历届之最。韩国防部表示，韩美将通过这次演习显示韩美强大的联合防御能力，让敌方认识到，面对任何挑衅行为，“韩美都可及时果断地予以反击并消灭敌人”。韩美还将于17日举行“乙支自由卫士”联合军演。</span></p>
+	<p>
+		<span style="font-size:18px;">    朝鲜近年来多次要求韩美停止军演，今年1月份曾经提出如果美韩停止军演，愿意暂停核试验，但是美韩对此进行了拒绝，并在近日启动了史上规模最大的实弹军演。</span></p>
+	<p>
+		<span style="font-size:18px;">    随后，朝鲜《劳动新闻》在12日美韩军演开始当天刊登署名文章，谴责这一大规模联合军演使朝鲜半岛局势陷入最凶险的紧张态势。文章称，美韩联合军演是对朝鲜严重的军事挑衅，将不安定的半岛局势卷入战争爆发局面，是不可容忍的犯罪行为。朝鲜对损害国家自主权和尊严的挑衅绝不会袖手旁观，将尽最大努力强化战争遏制力，坚决应对敌对势力军事挑衅。</span></p>
+	<p>
+		<span style="font-size:18px;">    美国CNN就此评述称，朝鲜每年都会对该军演予以谴责并威胁报复，而这次的调门略高。由于美韩正在进行联合军演，在此期间韩朝之间发生的微小冲突也可能会产生极大影响。</span></p>
+	<p>
+		<span style="font-size:18px;"><strong>    问题解决漫长</strong></span></p>
+	<p>
+		<span style="font-size:18px;">    早在2015年年初，朝韩双方曾一度相互递出橄榄枝，传递出愿意通过对话改善双边关系的积极信号。曙光乍现，朝鲜半岛为何又突然再生诸多事端？ 此次韩美例行军演是造成目前半岛局势再趋紧张的直接原因。“这次军演是以朝鲜为假想敌的，而且是一种战争演习，不能简单的看成一种军演。”而在例行军演的背后，半岛和谈进程裹步不前，根源还在于双方虽有统一意向，却始终没有找到有效的路径。 </span></p>
+</div>
+<span style="font-size:18px;"><a class="anextp" jquery1810005168475189695099="31" style="TEXT-ALIGN: center; PADDING-TOP: 20px; DISPLAY: none"><img height="15" src="http://www.rmjdw.com/uploads/allimg/150820/21040QF9-1.gif" width="128"></a></span>
+<div sizcache006105623199626958="22.0.296" sizset="false" style="FONT-SIZE: 16px; LINE-HEIGHT: 28px">
+	<p>
+		<span style="font-size:18px;">    1972年，朝韩曾共同宣布“7·4”联合声明，首次就自主、和平统一、民族大团结的统一祖国三原则达成协议，为半岛和谈带来转机。40多年来，朝韩双方也都拿出了多套解决方案。然而，究竟由谁主导统一进程？这始终是阻碍和谈向前推进的绊脚石。“朝韩双方力量虽不对称，但各自都在某些方面具有一定的优势和威慑力，双方竞争的核心是半岛统一的主导权。”中国社科院亚太与全球战略院研究员董向荣分析指出，目前，韩美缺乏谈判的动力和压力，朝方则由于长期面临国际社会的制裁和孤立，没有找到缓和的途径，这使得半岛和谈依然深陷僵局。 </span></p>
+	<p>
+		<span style="font-size:18px;">    其实，半岛局势要向好发展是离不开外力推动的，而这种外力并非没有。早在2003年，朝、韩、中、美、俄、日六国就启动“六方会谈”，搭建了解决朝核问题这一半岛局势核心问题的国际间对话机制。然而，10多年来，机制虽好，会谈成员却不是个个给力，这也使得对话机制无法发挥应有作用。朝韩问题要得到很好解决，美国是一个很重要的因素。但是目前，美国从全球战略出发，希望看到的是一个撕裂的而不是统一的朝鲜半岛。美国驻军韩国，且年年举行军演，这在朝鲜看来就是一种挑衅，半岛北南之间的军事对峙实际从未结束。朝鲜战争结束60多年来，朝韩双方绝大部分时间仍处于相互丑化、谣言频出的状况，这也不利于双方关系的缓和。 </span></p>
+	<p>
+		<span style="font-size:18px;">    韩美军演继续，朝方强硬的反对也在继续。美、日、韩等国媒体此前就有报道称，朝鲜可能在10月10日朝鲜劳动党建党70周年时发射人造卫星，发起挑衅，因为这很可能是“洲际弹道导弹”。而在5月初，朝鲜宣布已成功进行潜射弹道导弹的试验发射时，《纽约时报》就评论称，如果试验得到证实，美国及其亚洲盟友韩国和日本就会面临新的挑战。如果届时真的发射了，而且发射取得成功，那就意味着朝鲜的远程发射能力有了一个较大的提升，这将给美日带来更大的威胁，也会加剧韩国的安全困境。这还可能引发联合国的进一步制裁，朝鲜也或有更激烈的反应，而这都会给半岛局势火上浇油。 </span></p>
+	<p>
+		<span style="font-size:18px;">    不过，国际社会并没有对朝鲜半岛局势的转缓完全失去信心，尤其是随着美古关系、伊核谈判等历史上的“老大难”问题相继取得突破，人们禁不住猜测，下一个会不会就是朝鲜？《纽约时报》报道称，朴槿惠在15日纪念半岛光复70周年的讲话中也表示，敦促朝鲜学习古巴为改善对美关系而采取的措施。但如今看来，要借朝鲜半岛光复70周年之际，推动半岛和谈进程，已是希望渺茫。 </span></p>
+	<p>
+		<span style="font-size:18px;">    “朝鲜问题比其他问题要复杂得多。”朝韩、朝美之间对许多问题看法差异太大，朝鲜半岛局势要在短期内有所缓和的可能性很小。未来，总体来说将是一个可控的局势，因为双方目前都不希望真的发生战争，和谈之路也没有完全切断，但怎么谈，谈的条件是什么，还将是一个漫长的过程。</span></p>
+</div>
+<br></p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150818/15153.html" target="rmjd-mirror">国家安全生产监督总局局长杨栋梁被查  </a>
 </h2>
 <p>
@@ -1285,75 +1333,6 @@
 
       
       </p>
-<p>
-	<small> ============== 31天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//shidaixianfeng/20150720/15134.html" target="rmjd-mirror">习近平视察第16军：肃清徐才厚案影响 </a>
-</h2>
-<p>
-	  <div class="searchDiv02 js_titleName ss_none">
-	<!--/s_news_content_ad_label_pdgm_120x25-->
-	<div class="navFind" id="js_search" style="position: relative; z-index: 80;">
-		<span id="cke_bm_273S" style="display: none;"> </span><span id="cke_bm_274S" style="display: none;"> </span><span id="cke_bm_275S" style="display: none;"> </span><span id="cke_bm_276S" style="display: none;"> </span>
-</div>
-</div>
-<div class="main" itemscope="" itemtype="http://schema.org/NewsArticle">
-	<div class="left">
-		<div id="artical">
-			<div class="clearfix" id="artical_sth">
-				<div class="share ipad_block" style="z-index: 1000;">
-					<div class="js_weixin" style="left: -36px; width: 232px; height: 0px; bottom: 30px; overflow: hidden; position: absolute; z-index: 103;">
-						<div class="ts_wx" style="height: 112px; z-index: 1000; cursor: auto; background-image: url(http://y0.ifengimg.com/commonpage/0304/arrow.gif); background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">
-							<div style="padding: 6px; width: 100%; height: 100%; position: relative; z-index: 1000;">
-								<img class="js_wx_qrcod" src="http://www.rmjdw.com/uploads/allimg/150720/11211I1N-0.png" style="width: 86px; height: 86px; margin-right: 14px; float: left;"><a class="js_cmtUrl js_commentNumber" href="http://comment.ifeng.com/view.php?docUrl=http%3A%2F%2Fnews.ifeng.com%2Fa%2F20150719%2F44199251_0.shtml&docName=%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%A7%86%E5%AF%9F%E7%AC%AC16%E9%9B%86%E5%9B%A2%E5%86%9B%EF%BC%9A%E8%82%83%E6%B8%85%E5%BE%90%E6%89%8D%E5%8E%9A%E6%A1%88%E5%BD%B1%E5%93%8D(%E5%9B%BE)&skey=732fac" style="line-height: 24px;" target="_blank"><em class="js_cmtNum">216</em><span class="ss_none">评论</span></a>
-</div>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="js_img_share_area" id="artical_real">
-				<div class="js_selection_area" id="main_content">
-					<!--mainContent begin-->
-					<p class="detailPic" style="text-align: center;">
-						<img alt="" height="411" src="http://www.rmjdw.com/uploads/allimg/150720/11211KH6-1.jpg" width="574"></p>
-					<p class="picIntro">
-						<span style="font-size:18px;">八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。这是习近平亲切接见集团军机关处以上领导干部、师旅单位主官和驻长春部队师以上领导干部、建制团单位主官。（记者冯凯旋摄）</span></p>
-					<p class="detailPic" style="text-align: center;">
-						<img alt="" height="409" src="http://y1.ifengimg.com/a/2015_30/a811294749b5334.jpg" style="text-indent: 2em;" width="573"></p>
-					<p class="picIntro">
-						<span style="font-size:18px;">八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。这是习近平听取第16集团军工作汇报后发表重要讲话。（记者冯凯旋摄）</span></p>
-					<p>
-						<span style="font-size:18px;">    八一建军节前夕，中共中央总书记、国家主席、中央军委主席习近平18日下午专门来到第16集团军视察，代表党中央、中央军委，向集团军全体官兵致以诚挚问候，并向全军指战员、武警部队官兵、民兵预备役人员致以节日的热烈的祝贺。他强调，要坚持思想领先、坚持练兵备战、坚持严字当头、坚持以身作则，适应新形势新任务管好部队带好兵，着力培养“四有”新一代革命军人，推动强军目标在基层落地生根。</span></p>
-					<p>
-						<span style="font-size:18px;">    下午3时许，习近平来到第16集团军机关，亲切接见集团军机关处以上领导干部、师旅单位主官和驻长春部队师以上领导干部、建制团单位主官，并同大家合影留念。</span></p>
-					<p>
-						<span style="font-size:18px;">    习近平认真听取了集团军的工作汇报，并发表重要讲话。习近平指出，第16集团军是一支传承着红军血脉的老部队，参加过许多战役战斗，立下了赫赫战功。他充分肯定党的十八大以来集团军部队全面建设取得的新进步，要求集团军全体官兵牢记使命、振奋精神、苦干实干，努力创造新的更大的成绩。</span></p>
-					<p>
-						<span style="font-size:18px;">    习近平强调，要坚持思想领先，在固本培元、凝魂聚气上下功夫。坚持不懈用党的创新理论建连育人，深入抓好军魂教育，引导官兵坚定理想信念、筑牢思想防线、增强政治免疫力，在任何时候任何情况下都牢牢坚持党对军队绝对领导的根本原则和制度，坚决听从党中央、中央军委指挥。广大党员、干部要严守政治纪律和政治规矩，在重大原则问题上绝不能有丝毫含糊。<strong>徐才厚的违纪违法活动对部队建设的损害是全面的、深层次的。要坚决贯彻全军政治工作会议精神，按照军委关于抓整顿的部署，从思想上、政治上、组织上、作风上彻底肃清徐才厚案件的影响，把老红军光荣传统和优良作风恢复好、保持好、发扬好，把部队搞得更加纯洁巩固，把广大官兵紧紧凝聚在党的旗帜下。</strong></span></p>
-					<p>
-						<span style="font-size:18px;">    习近平指出，要坚持练兵备战，在提高本领、砥砺血性上下功夫。针对不同作战任务从难从严抓训练，在实战条件下摔打磨练官兵，砥砺过硬的军事素质，培养一不怕苦、二不怕死的战斗精神。要认真研究训练融合、训练保障、训练器材、训练场地和组训能力等方面存在的问题，拿出有效对策，以时不我待的精神抓紧解决。</span></p>
-					<p>
-						<span style="font-size:18px;">    习近平强调，要坚持严字当头，在从严管理、依法带兵上下功夫。严才能正纲纪，严才能肃军威，严才能出战斗力。要强化法治思维，依据条令条例和规章制度办事，提高依法带兵的能力和水平。要按照军队基层建设纲要抓好经常性、基础性工作的落实，把一线指挥部、一线战斗堡垒、一线带兵人队伍搞坚强。要抓好《关于进一步规范基层工作指导和管理秩序若干规定》的落实，重视解决基层官兵实际困难，维护官兵合法权益，为基层减负，激活基层建设内在动力。</span></p>
-					<p>
-						<span style="font-size:18px;">    习近平指出，要坚持以身作则，在修身养德、正风肃纪上下功夫。各级带兵人特别是领导干部要带头践行“三严三实”要求，带头遵守廉洁自律各项规定，带头反对腐败，树起好形象，立起好样子。作风建设永远在路上。对“四风”问题及其各种变异表现，必须保持高度警惕，继续保持高压态势，寸步不让，一抓到底。要以坚强的意志品质持续努力，推动形成良好风气和良好政治生态，不断凝聚推进部队建设改革的强大正能量。</span></p>
-					<p>
-						<span style="font-size:18px;">    范长龙等参加有关活动。</span></p>
-					<p>
-						<span style="font-size:18px;"><strong>    凤凰多知道</strong></span></p>
-					<p>
-						<span style="font-size:18px;">    中国人民解放军第16集团军，隶属沈阳军区，被誉为“长白猛虎”。其前身为晋冀鲁豫军区第1纵队。属沈阳军区，军部驻地为吉林省省会长春市。</span></p>
-					<p>
-						<span style="font-size:18px;">    第16集团军军长谭民，生于1961年，长期在济南军区服役，曾任军区司令部军训和兵种部部长。公开资料显示，谭民曾任济南军区军区司令部军训和兵种部部长，2008年任第54集团军副军长，2013年1月接替马宜明（升任济南军区参谋长）任第26集团军军长，2009年7月晋升少将军衔。</span></p>
-					<p>
-						<span style="font-size:18px;">    沈阳军区第16集团军前任军长高光辉，出生于1963年4月，吉林东丰人，国防大学军事学硕士，曾由排长直接提拔为代理连长、连长，由连长直接提拔为营长，2009年接替侯继振（升任沈阳军区参谋长）由师长直接提拔为集团军军长，从而成为当时最年轻的集团军军长，是第十二届全国人大代表。</span></p>
-					<p>
-						<span style="font-size:18px;">    第16集团军隶属沈阳军区，中央军委副主席范长龙曾任该集团军军长（1995年至2000年），此前被开除党籍的原中央军委副主席徐才厚曾任该集团军政委（1990年至1992年）。</span></p>
-				</div>
-			</div>
-		</div>
-	</div>
-</div>
-<span id="cke_bm_272E" style="display: none;"> </span><span id="cke_bm_273E" style="display: none;"> </span><span id="cke_bm_274E" style="display: none;"> </span><span id="cke_bm_275E" style="display: none;"> </span><span id="cke_bm_276E" style="display: none;"> </span><br></p>
 <p>
 	<small> ============== 31天前</small>
 </p>
