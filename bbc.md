@@ -33,7 +33,7 @@
 </h2>
 <p>希腊激进左翼联盟领袖齐普拉斯当选总理七个月后宣布内阁全体辞职，请求尽快提前大选。分析认为，他胜选的希望并不小。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯及内阁辞职　请求尽早大选</a>
 </h2>
