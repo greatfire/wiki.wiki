@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d144r8xvkm3as4.cloudfront.net/technology/20150820/c20airbnb/" target="nyt-mirror">Airbnb将正式进军中国市场</a>
+</h2>
+<p>Airbnb将仿照LinkedIn模式，与本土合作伙伴田溯宁的宽带产业基金和沈南鹏的红杉中国合作，打通政府关系，设立中国区CEO。中国政府或要求掌握客户资料。                Chester Higgins Jr./The New York Times                Airbnb首席执行官布莱恩·切斯基。该公司开始大力扩张中国业务，增加中国旅行者对Airbnb的使用量。                香港——对于美国的大型互联网公司而言，“中国是禁区”是一个长期而普遍的共识。北京对无法控制外国网站感到担心，再加上一些规定要求公司对用户进行审查和监控，很多初创企业因...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
 </h2>
 <p>前中国央行货币政策委员会委员李稻葵在专访中详细梳理了这次突然到来的汇率变化背后可能的动机、由来和影响，并试图回应中国政府面对的有关人民币贬值的质疑。上周，当中国央行宣布对汇率机制做出重大调整的时候，它坚持这是一次性的调整，目的是为了让人民币对美元的汇率更真实反映国际市场的变化。国际货币基金组织(International Monetary Fund)称赞此举“应该可以允许市场的力量在决定汇率上发挥更大的作用”。中国一直在游说国际货币基金组织，争取“特别提款权”(Special Drawing Rights)地位，而这将有助于人民币成为全球储备货币。但是在接下来三天，人民币价格骤降超过4％，据报...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>45岁的朝鲜裁缝金莲姬（音）从抵达韩国之初就开始后悔，为了回到朝鲜，她伪造护照，甚至声称帮朝鲜做间谍，只求被韩国遣返。她说不想要自由和物质享受，只想回到家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。如今她在一家废品回收厂工作。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。    ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/china/20150820/c20tianjin/" target="nyt-mirror">媒体曝光天津瑞海公司政府关系</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d27vvsfi5kg7xy.cloudfront.net/science/20150818/cc18redpandas/" target="nyt-mirror">濒临灭绝的小熊猫（英文）</a>
 </h2>
 <p>目前全球野生小熊猫的数量约为10000只，绝大部分生活在中国西南和尼泊尔的山区。砍伐森林导致的栖息地减少、疾病、气候变化和繁衍率低下正在威胁它们的生存。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                在史密森尼生物保护研究所，工作人员在喂食前给一只小熊猫称重。                                    Drew Angerer for The New York Times                    小熊猫通常体长2英尺（约0.6米，不包括它们...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d27vvsfi5kg7xy.cloudfront.net/technology/20150818/cc18bezos/" target="nyt-mirror">贝佐斯：这不是我认识的亚马逊（英文）</a>
-</h2>
-<p>他发表了一份内部备忘录，称纽约时报报道中的亚马逊不是自己所知的亚马逊，鼓励员工阅读报道，如果发现其中提到的行为，可以向公司或者他本人汇报，强调亚马逊对类似行为“零容忍”。（中文网欢迎读者试译本文。）摘要：在《纽约时报》关于亚马逊公司文化和员工工作环境的文章发表后，亚马逊CEO贝佐斯迅速做出回应。他发表了一份内部备忘录，称报道中的亚马逊不是自己所知的亚马逊，“在如今竞争激烈的科技公司招聘市场，任何公司采取这样的政策都无法生存。”同时他鼓励员工阅读时报的报道，如果发现其中提到的行为，可以向他本人直接汇报，强调亚马逊对类似行为“零容忍”。For 20 years, Amazon has revele...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
