@@ -117,19 +117,19 @@
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判无期徒刑</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判终生监禁</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_skorea_china_wwii_victory" target="bbc-mirror">朴槿惠将访华出席中国抗战胜利纪念活动</a>
 </h2>
