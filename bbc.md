@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_deny_shelling" target="bbc-mirror">朝鲜军方否认曾在边境向韩方开火</a>
+</h2>
+<p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯及内阁辞职　请求尽早大选</a>
 </h2>
 <p>希腊总理齐普拉斯周四向总统递交本人及全体内阁的辞呈，请求尽早举行大选。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_xijinping_investigation_tianjin_blast" target="bbc-mirror">天津爆炸： 习近平再次强调彻查责任</a>
 </h2>
 <p>天津爆炸发生后，习近平已三次通过不同方式要求彻查事故责任。国务院事故调查组中公安部技术侦查人员已进驻天津海事局进行事故调查。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150820_fooc_paris_cyclists_jump_red_lights" target="bbc-mirror">记者来鸿：巴黎为何鼓励骑车者“闯”红灯？</a>
-</h2>
-<p>巴黎市政府大刀阔斧推出新的交通规则，允许骑车人“闯红灯”。其背后的逻辑和考量是什么呢？</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>

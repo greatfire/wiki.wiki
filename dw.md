@@ -42,7 +42,7 @@
 希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ9M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“东方政策”设计师埃贡·巴尔辞世</a>
 </h2>
@@ -309,7 +309,7 @@
 <i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜炮击边界 已回击</a>
 </h2>
@@ -489,7 +489,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GI6t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朴槿惠将赴京参加二战胜利庆典活动</a>
 </h2>
