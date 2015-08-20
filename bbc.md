@@ -21,7 +21,7 @@
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
