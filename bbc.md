@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
+</h2>
+<p>澳洲执法人员制止七名年轻市民出境，担心他们前往中东参与战斗。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_tianjin_blast_report_conflict" target="bbc-mirror">爆炸污染有多严重　媒体矛盾报道让市民揪心</a>
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
 </h2>
 <p>周三（19日）英国主流媒体关注了一位在曼谷爆炸案中罹难的香港女学生和天津爆炸的理赔金额。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
-</h2>
-<p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
