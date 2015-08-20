@@ -75,7 +75,7 @@
 </h2>
 <p>中国人喜欢关注美国、俄罗斯和日本，其实，与美欧俄日相比，我认为英国这支文明更值得我们关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150819_press_review_uk" target="bbc-mirror">英媒：曼谷爆炸受害女孩、天津保险理赔</a>
 </h2>
