@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯及内阁辞职　请求尽早大选</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>驻北爱尔兰的12名英军士兵被派往非洲加蓬，协助当地打击偷猎大象和非法象牙交易活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物标准</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国著名“气功大师”王林的辩护律师陈有西对BBC中文网表示，当局星期四（20日）正式逮捕王林，符合中国刑事诉讼法，但是逮捕王林并不代表他一定会被定罪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_iran_embassy" target="bbc-mirror">英国即将重开驻伊朗大使馆</a>
 </h2>
