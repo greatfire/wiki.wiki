@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_wanglin_arrested" target="bbc-mirror">律师：王林被捕并不代表一定会被定罪</a>
+</h2>
+<p>中国著名“气功大师”王林的辩护律师陈有西对BBC中文网表示，当局星期四（20日）正式逮捕王林，符合中国刑事诉讼法，但是逮捕王林并不代表他一定会被定罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_iran_embassy" target="bbc-mirror">英国即将重开驻伊朗大使馆</a>
+</h2>
+<p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
 </h2>
 <p>下周，全国人大常委会会议将三审刑法修正案(九)。其中有关存废“嫖宿幼女罪”一事成为社会各界关注的焦点。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>韩国总统府青瓦台周四（8月20日）透露，韩国总统朴槿惠将于9月2日至4日访华，并出席在北京举行的纪念抗日战争胜利的相关活动。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致被错估”</a>
-</h2>
-<p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致数值被错估”</a>
-</h2>
-<p>研究人员发现，中国火电厂使用煤炭类别未被厘清，可能导致外界大幅高估了中国的碳排放总量。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
