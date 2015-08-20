@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
+</h2>
+<p>根据一项对50万人进行的研究，超长时间工作会增加可能中风的危险。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_migrants" target="bbc-mirror">英法成立联合指挥中心对付非法移民问题</a>
 </h2>
 <p>英法宣布成立联合指挥中心应对偷渡危机之际，英国内政大臣特雷莎·梅已经抵达法国港口城市加莱。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
 </h2>
@@ -39,19 +45,19 @@
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力向BBC记者回忆当时的经历。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150820_coc_renminbi" target="bbc-mirror">大家谈中国：人民币的操控性贬值</a>
 </h2>
 <p>此番人民币突然、急速而大幅贬值，应该被视为中国大陆官方策划已久的行动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_xijinping_investigation_tianjin_blast" target="bbc-mirror">天津爆炸： 习近平再次强调彻查责任</a>
 </h2>
 <p>天津爆炸发生后，习近平已三次通过不同方式要求彻查事故责任。国务院事故调查组中公安部技术侦查人员已进驻天津海事局进行事故调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150820_fooc_paris_cyclists_jump_red_lights" target="bbc-mirror">记者来鸿：巴黎为何鼓励骑车者“闯”红灯？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>韩国总统府青瓦台周四（8月20日）透露，韩国总统朴槿惠将于9月2日至4日访华，并出席在北京举行的纪念抗日战争胜利的相关活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_emission" target="bbc-mirror">中国碳排放：“搞错煤炭品种导致被错估”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
 </h2>
 <p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
-</h2>
-<p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
