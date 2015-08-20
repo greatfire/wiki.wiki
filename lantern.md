@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1mnkrvnepjcvk.cloudfront.net"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p>">https://                    <p data-translate="connection_timed_out">The initial connection between CloudFlare's network and the origin web server timed out. As a result, the web page can not be displayed.</p></a><br/><a href="https://    <span class="cf-footer-separator">&bull;</span>">https://    <span class="cf-footer-separator">&bull;</span></a><br/><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]-->">https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]--></a><br/><a href="https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3>">https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3></a><br/></td>    </tr>
+        <td><a href="https://d1mnkrvnepjcvk.cloudfront.net">https://d1mnkrvnepjcvk.cloudfront.net</a><br/><a href="https://d1jsis8l2w7u4.cloudfront.net">https://d1jsis8l2w7u4.cloudfront.net</a><br/><a href="https://d3ntym2i5uqzjr.cloudfront.net">https://d3ntym2i5uqzjr.cloudfront.net</a><br/><a href="https://d13pr2xjj04d90.cloudfront.net">https://d13pr2xjj04d90.cloudfront.net</a><br/><a href="https://d3nz70itdw9p79.cloudfront.net">https://d3nz70itdw9p79.cloudfront.net</a><br/></td>    </tr>
 </table>

@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJ5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布辞职</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)希腊总理齐普拉斯周四晚间发表电视讲话，宣布辞去职务，并且呼吁下月提前举行大选。</p>
+<p>
+分析人士指出，在9月份的大选中，齐普拉斯有望再次获胜，得以重新组阁。</p>
+<p>
+在上周五(8月14日)希腊议会有关新一轮救助项目前提条件的投票中，执政党左翼联盟中有43名议员投了反对票，该党在300人的议会中总共有149个席位。依靠反对党的支持票，齐普拉斯内阁才在此次表决中过关。</p>
+<p>
+不过，由于在今后的投票中，内阁不可能总是依靠反对党的支持，因此重新大选势在必行。分析人士估计，通过新一轮议会大选，齐普拉斯能够撇开党内的反对者；而左翼联盟的分裂也有一定的可能性。</p>
+<p>
+尽管在与欧盟、欧元区、国际货币基金组织的谈判中出现了180度的态度转向，齐普拉斯目前在民众中依然拥有相当高的支持率。</p>
+<p>
+希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJ7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国巴西首度举行政府磋商</a>
 </h2>
 <p>
@@ -93,7 +112,7 @@
 德国之声中文网稍候将继续跟进详细内容</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
 </h2>
@@ -832,69 +851,6 @@ rechts
 <a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E8%A1%80%E6%B4%97%E5%8F%A4%E5%9F%8E%E5%B8%95%E5%B0%94%E7%B1%B3%E6%8B%89/a-18473526">"伊斯兰国"占领了帕尔米拉</a>。这个位于叙利亚中部的绿洲城市已被列入联合国教科文组织的世界文化遗产名单。该城有大量保存完好的公元初的古迹废墟。7月份，IS民兵摧毁了帕尔米拉一个公元二世纪的著名狮子雕塑。据称早在6月份，IS民兵就在城市埋设了地雷，因此人们一直担心
 <a href="http://dw.com/zh/%E5%AF%B9%E5%8F%A4%E5%9F%8E%E5%B8%95%E5%B0%94%E7%B1%B3%E6%8B%89%E7%9A%84%E6%8B%85%E5%BF%A7/a-18466535">极端分子有可能炸毁古遗迹</a>。今年年初，伊拉克的IS武装分子就摧毁了该国的许多古遗址。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHqG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日媒调查显示多数人赞成停止道歉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）二战结束70周年前夕，日本首相安倍晋三对战争表示深切悔恨，并重申往届政府的道歉立场。但他在上周五的讲话中同时表示，未来的世代不应承担道歉的宿命。</p>
-<p>
-日本《读卖新闻》刊登的这项调查发现，63%的受访者认同，日本未来不应再说道歉，27%认为应当继续道歉。不过，三分之二的受访者同时表示，支持安倍重申往届政府的道歉立场。</p>
-<p>
-日本的邻国对安倍的讲话提出批评，认为他对该国的侵略历史未予以适当的谢罪。</p>
-<p>
-《读卖新闻》上周末对1761个日本家庭进行的调查发现，选民对安倍的讲话反响不一。48%表示赞许，34%表示反对。</p>
-<p>
-日本的盟国--美国和英国对安倍的讲话表示欢迎。安倍下滑的支持率有所回升，升幅为2%，达到45%。</p>
-<p>
-与此同时，也有批评认为，安倍在讲话中仅间接回应其前任对日本历史的悔罪。</p>
-<p>
-日本明仁天皇周六对二战表示"深刻的悔恨"。这场战争发生在其父昭和天皇在位期间。 </p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
-(14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%8C%E6%88%98%E8%AF%9D%E9%A2%98%E6%97%A5%E6%9C%AC%E5%89%8D%E6%94%BF%E8%A6%81%E9%83%BD%E8%AF%B4%E4%BA%86%E4%BA%9B%E4%BB%80%E4%B9%88/a-18649142" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">二战话题：日本前政要都说了些什么？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三就纪念二战结束70周年发表声明，对日本二战行为表示“深刻”反省和歉意。深受日本20世纪军国主义之害的中、韩两国警告说，如果安倍不能像多名前首相那样深刻忏悔和道歉，势将严重损害日本对外关系。 (14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>自安倍2012年底任首相以来，他对日本战争历史的态度一直引人关注。他推动扩大日本自卫队的行动权限，在国内也受到反对。</p>
-<p>
-东京国际基督教大学助理教授纳吉（Stephen Nagy）认为，安倍的讲话对日本国内民众而言是适当的。"第二代、第三代（日本人）并不感到自己有责任道歉。"纳吉提到日本战后的和平主义，以及对其他国家提供的数十亿美元的援助项目。</p>
-<p>
-安倍在讲话中直接提及中国人民承受的痛苦，间接提及所谓的"慰安妇"。纳吉认为，由于后者，韩国与日本的关系有望显著改善。</p>
-<p>
-日本政策研究大学院院长增山干高认为："由于西方和东南亚国家对安倍的讲话表示欢迎，北京和首尔如果继续在历史问题上对日本持强硬态度，可能会显得不太合适。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
