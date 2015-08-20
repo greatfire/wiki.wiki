@@ -190,7 +190,7 @@
 <i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜炮击边界 已回击</a>
 </h2>
@@ -370,7 +370,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GI6t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朴槿惠将赴京参加二战胜利庆典活动</a>
 </h2>
@@ -411,7 +411,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 太平洋地区的第二次世界大战随着日本的战败投降而宣告结束。1945年9月2日，日本代表在美国的密苏里号战舰上签署了投降协议书。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GI4G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国预计今年将接收80万难民</a>
 </h2>

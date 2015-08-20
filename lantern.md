@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://                  "
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://</div><!-- /#cf-wrapper -->"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://                  ">https://                  </a><br/><a href="https://                    <h2 data-translate="what_happened">What happened?</h2>">https://                    <h2 data-translate="what_happened">What happened?</h2></a><br/><a href="https://        <div class="cf-section cf-highlight cf-status-display">">https://        <div class="cf-section cf-highlight cf-status-display"></a><br/><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />">https://<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" /></a><br/></td>    </tr>
+        <td><a href="https://</div><!-- /#cf-wrapper -->">https://</div><!-- /#cf-wrapper --></a><br/><a href="https://                </div>">https://                </div></a><br/><a href="<meta http-equiv="refresh" content="0">"><meta http-equiv="refresh" content="0"></a><br/><a href="https://">https://</a><br/><a href="https://">https://</a><br/></td>    </tr>
 </table>
