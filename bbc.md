@@ -21,7 +21,13 @@
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
+</h2>
+<p>英国内政大臣和法国内政部长8月20日签署合作协议，承诺两国共同打击偷渡、解决英法边境口岸的移民危机。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_japan_mayingjiu_lidenghui" target="bbc-mirror">马英九：李登辉言论出卖台湾作贱自己</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150820_vid_tianjin_blast_fire_fighter" target="bbc-mirror">视频：受伤消防员谈天津爆炸现场经历</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
 </h2>
 <p>澳洲执法人员制止七名年轻市民出境，担心他们前往中东参与战斗。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_tianjin_blast_report_conflict" target="bbc-mirror">爆炸污染有多严重　媒体矛盾报道让市民揪心</a>
-</h2>
-<p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
