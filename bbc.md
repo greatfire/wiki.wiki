@@ -21,7 +21,7 @@
 </h2>
 <p>根据一项对50万人进行的研究，超长时间工作会增加可能中风的危险。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_migrants" target="bbc-mirror">英法成立联合指挥中心对付非法移民问题</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
 </h2>
