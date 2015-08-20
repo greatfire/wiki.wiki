@@ -24,7 +24,7 @@
 德国之声中文网稍候将继续跟进详细内容</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
 </h2>
@@ -266,7 +266,7 @@
 另一方面，德国有许多人对即将到来的难民心怀恐惧，这也是社会现实。特别在东部地区，以及贫穷和工作资格较低的人群，非常担心自己的住房、工作、社会福利会被拿走一部分。政界要树立可信度，也必须认真对待这些忧虑，并提供一种安全感：德国能做到！如果德国不能，谁能呢？</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIBF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币明年10月前无望“入篮”</a>
 </h2>
