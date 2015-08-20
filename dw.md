@@ -67,7 +67,7 @@
 平壤国防委员会声称，首尔捏造关于地雷的证据，要求韩国提供录像证据。地雷爆炸导致一名韩国士兵失去双腿，另一名士兵失去一条腿。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GICw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：难民的挑战</a>
 </h2>
