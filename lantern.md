@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://            <h1>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" type="text/css" media="screen,projection" />"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://            <h1>">https://            <h1></a><br/><a href="https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]-->">https://<!--[if lte IE 9]><script type="text/javascript" src="/cdn-cgi/scripts/jquery.min.js"></script><![endif]--></a><br/><a href="https://<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->">https://<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--></a><br/><a href="https://            <div class="cf-columns two">">https://            <div class="cf-columns two"></a><br/><a href="https://">https://</a><br/></td>    </tr>
+        <td><a href="https://<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" type="text/css" media="screen,projection" />">https://<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" type="text/css" media="screen,projection" /></a><br/><a href="https://                          <h5 data-translate="if_website_visitor">If you're a visitor of this website:</h5>">https://                          <h5 data-translate="if_website_visitor">If you're a visitor of this website:</h5></a><br/><a href="https://">https://</a><br/><a href="https://</div><!-- /.error-footer -->">https://</div><!-- /.error-footer --></a><br/><a href="https://  <p>">https://  <p></a><br/></td>    </tr>
 </table>
