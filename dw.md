@@ -93,7 +93,7 @@ rechts
 目前，德国各州已经呼吁联邦政府调拨更多资金，以应对难民问题。北威州州长克拉夫特(Hannelore Kraft)呼吁联邦政府应当尽快明确其出资方式。柏林的社会部长查亚(Mario Czaja)认为，联邦政府应该自己运行难民临时收容机构。而众多县市则要求各州必须尽快修建更多的收容营。德国城市协会主席罗瑟(Eva Lohse)指出，目前至少需要15万个收容床位--而今年上半年的床位数量仅有约5万。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧元区财长批准向希腊发放首笔援助款</a>
 </h2>
@@ -171,7 +171,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方悬赏百万追缉爆炸案嫌犯</a>
 </h2>

@@ -21,7 +21,7 @@
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">港证劵公司前高层谋杀情妇罪成判终生监禁</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判终生监禁</a>
+</h2>
+<p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150819_trailer_google_hangout" target="bbc-mirror">视频讨论：中英教育的差异和优劣</a>
 </h2>
 <p>BBC中文网将在格林尼治时间2015年8月21日（周五）1200-1300（即北京时间晚上7点至8点）举行一个Google Hangout视频讨论会，邀请教育专家、老师和家长就中英教育方法的差异以及优劣比较进行深入的讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150819_profile_seb_coe" target="bbc-mirror">新闻人物：国际田联新主席塞巴斯蒂安·科</a>
-</h2>
-<p>英国前奥运1500米跑金牌得主塞巴斯蒂安·科当选新一届国际田联主席，他的生平充满传奇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
