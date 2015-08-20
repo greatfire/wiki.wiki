@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ6v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：谁没有正视历史？</a>
 </h2>
@@ -158,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIix?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“金元帅”的飞行梦与私人跑道</a>
 </h2>
