@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_migrants" target="bbc-mirror">英法成立联合指挥中心对付非法移民问题</a>
+</h2>
+<p>英法宣布成立联合指挥中心应对偷渡危机之际，英国内政大臣特雷莎·梅已经抵达法国港口城市加莱。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_mayingjiu_world_war2" target="bbc-mirror">马英九称毛出现开罗宣言电影为＂大笑话＂</a>
 </h2>
 <p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>巴黎市政府大刀阔斧推出新的交通规则，允许骑车人“闯红灯”。其背后的逻辑和考量是什么呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_japan_space_rocket" target="bbc-mirror">日本向国际空间站发射无人货运飞船</a>
 </h2>
 <p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
-</h2>
-<p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力接受BBC专访，回忆当时救火和爆炸经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
