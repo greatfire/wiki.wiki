@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150820_press_review_uk" target="bbc-mirror">英媒：货币已不再是出口贸易的武器</a>
+</h2>
+<p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
 <p>根据一项对50万人进行的研究，超长时间工作会增加可能中风的危险。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>澳洲执法人员制止七名年轻市民出境，担心他们前往中东参与战斗。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_tianjin_blast_report_conflict" target="bbc-mirror">爆炸污染有多严重　媒体矛盾报道让市民揪心</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
 <p>斯洛伐克政府表示，不接受穆斯林难民，只接受叙利亚难民中的基督教信徒，理由是穆斯林将难以融入斯洛伐克社会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_imf_basket_revision_postpone" target="bbc-mirror">IMF特别提款权货币组合调整推迟9个月</a>
-</h2>
-<p>国际货币基金组织(IMF)宣布，原定今年年底对特别提款权（SDR）的调整将延期9个月，推迟到明年9月底。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
