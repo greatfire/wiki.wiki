@@ -121,7 +121,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIjz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：反法西斯还是法西斯的胜利？</a>
 </h2>
@@ -300,7 +300,7 @@ IMF储备货币篮目前包括的货币有美元、欧元、英镑和日元，�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIAt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当局承诺“受损房屋需回购的一定回购”</a>
 </h2>

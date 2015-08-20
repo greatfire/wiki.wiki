@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://  <div class="cf-icon-error-container">"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://  <div class="cf-icon-error-container">">https://  <div class="cf-icon-error-container"></a><br/><a href="https://</div><!-- /#cf-wrapper -->">https://</div><!-- /#cf-wrapper --></a><br/><a href="https://              <small class="heading-ray-id">Ray ID: 218f52d5d6372018 &bull; 2015-08-20 16:02:52 UTC</small>">https://              <small class="heading-ray-id">Ray ID: 218f52d5d6372018 &bull; 2015-08-20 16:02:52 UTC</small></a><br/><a href="https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3>">https://  <h3 class="cf-status-name" data-translate="cloud_label">CloudFlare</h3></a><br/><a href="https://<!--[if gte IE 10]><!--><script type="text/javascript" src="/cdn-cgi/scripts/zepto.min.js"></script><!--<![endif]-->">https://<!--[if gte IE 10]><!--><script type="text/javascript" src="/cdn-cgi/scripts/zepto.min.js"></script><!--<![endif]--></a><br/></td>    </tr>
+        <td><a href="https://<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->">https://<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--></a><br/><a href="https://">https://</a><br/><a href="https://  </div>">https://  </div></a><br/><a href="https://</div>">https://</div></a><br/><a href="https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p>">https://      <p data-translate="try_again_in_a_few">Please try again in a few minutes.</p></a><br/></td>    </tr>
 </table>
