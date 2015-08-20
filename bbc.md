@@ -45,7 +45,7 @@
 </h2>
 <p>巴黎市政府大刀阔斧推出新的交通规则，允许骑车人“闯红灯”。其背后的逻辑和考量是什么呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_australia_jihadist" target="bbc-mirror">七澳洲人疑似前往中东参加圣战被禁止出境</a>
 </h2>
