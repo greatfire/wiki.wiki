@@ -21,7 +21,7 @@
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
 </h2>
