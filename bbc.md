@@ -21,7 +21,7 @@
 </h2>
 <p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本宇宙航空研究开发机构消息称，向国际空间站运送物资的货运飞船“鹳”5号机发射成功。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_tianjin_blast_firefighter_testimony" target="bbc-mirror">专访：受伤消防员谈天津爆炸现场经历</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>国际体育商品巨头阿迪达斯与中国教育部达成协议，资助中国基层的足球发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_taipei_shanghai_mayor" target="bbc-mirror">台北市长柯文哲结束上海之行返回台湾</a>
 </h2>
