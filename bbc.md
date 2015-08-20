@@ -63,7 +63,7 @@
 </h2>
 <p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力向BBC记者回忆当时的经历。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150820_coc_renminbi" target="bbc-mirror">大家谈中国：人民币的操控性贬值</a>
 </h2>
 <p>此番人民币突然、急速而大幅贬值，应该被视为中国大陆官方策划已久的行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_xijinping_investigation_tianjin_blast" target="bbc-mirror">天津爆炸： 习近平再次强调彻查责任</a>
 </h2>
 <p>天津爆炸发生后，习近平已三次通过不同方式要求彻查事故责任。国务院事故调查组中公安部技术侦查人员已进驻天津海事局进行事故调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150820_fooc_paris_cyclists_jump_red_lights" target="bbc-mirror">记者来鸿：巴黎为何鼓励骑车者“闯”红灯？</a>
 </h2>

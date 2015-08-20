@@ -24,7 +24,7 @@
 德国之声中文网稍候将继续跟进详细内容</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
 </h2>
@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GIix?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“金元帅”的飞行梦与私人跑道</a>
 </h2>
@@ -212,7 +212,7 @@
 平壤国防委员会声称，首尔捏造关于地雷的证据，要求韩国提供录像证据。地雷爆炸导致一名韩国士兵失去双腿，另一名士兵失去一条腿。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GICw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：难民的挑战</a>
 </h2>
