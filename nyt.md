@@ -32,7 +32,7 @@
 </h2>
 <p>Airbnb将仿照LinkedIn模式，与本土合作伙伴田溯宁的宽带产业基金和沈南鹏的红杉中国合作，打通政府关系，设立中国区CEO。中国政府或要求掌握客户资料。                Chester Higgins Jr./The New York Times                Airbnb首席执行官布莱恩·切斯基。该公司开始大力扩张中国业务，增加中国旅行者对Airbnb的使用量。                香港——对于美国的大型互联网公司而言，“中国是禁区”是一个长期而普遍的共识。北京对无法控制外国网站感到担心，再加上一些规定要求公司对用户进行审查和监控，很多初创企业因...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
 </h2>
