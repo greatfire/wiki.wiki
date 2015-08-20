@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
+</h2>
+<p>驻北爱尔兰的12名英军士兵被派往非洲加蓬，协助当地打击偷猎大象和非法象牙交易活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物标准</a>
+</h2>
+<p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_wanglin_arrested" target="bbc-mirror">律师：王林被捕并不代表一定会被定罪</a>
 </h2>
 <p>中国著名“气功大师”王林的辩护律师陈有西对BBC中文网表示，当局星期四（20日）正式逮捕王林，符合中国刑事诉讼法，但是逮捕王林并不代表他一定会被定罪。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>天津官方一直强调环境污染在可控状况，但19日两家重量级中国官媒互相矛盾的报道却再次引发了民众的焦虑情绪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_thailand_bombing_terror_link" target="bbc-mirror">曼谷爆炸：初步调查认为不涉国际恐怖组织</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判无期徒刑</a>
 </h2>
 <p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_hongkong_murder" target="bbc-mirror">香港无尸首凶杀案男子罪成判终生监禁</a>
-</h2>
-<p>香港一名证劵公司前高层谋杀情妇罪名成立，被判终身监禁，是香港自1843年开埠以来首宗无尸体、无法证、无招认，依赖环境证据入罪的案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_skorea_china_wwii_victory" target="bbc-mirror">朴槿惠将访华出席中国抗战胜利纪念活动</a>
-</h2>
-<p>韩国总统府青瓦台周四（8月20日）透露，韩国总统朴槿惠将于9月2日至4日访华，并出席在北京举行的纪念抗日战争胜利的相关活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
