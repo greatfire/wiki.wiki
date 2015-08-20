@@ -21,7 +21,7 @@
 </h2>
 <p>埃及保安消息人士说，首都开罗北区一栋国家安全单位大楼周四凌晨遭到一系列炸弹袭击。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150819_slovakia_refugee" target="bbc-mirror">斯洛伐克：只接受叙利亚难民中的基督徒</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>泰国警方公布了案件首要嫌疑人的画像，并悬赏100万泰铢抓拿嫌犯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150819_e-cigarette" target="bbc-mirror">英国NHS可能会为吸烟者提供电子香烟</a>
 </h2>
 <p>为了帮助烟民戒烟，英国全民公费医疗(NHS,也称英国全民医疗保健系统)可能会为吸烟者提供电子香烟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150819_adidas_china_soccer" target="bbc-mirror">阿迪达斯将资助2万所中国中小学发展足球</a>
 </h2>
