@@ -21,7 +21,7 @@
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150821_tw_mainland_relations" target="bbc-mirror">大家谈中国：台湾朝野的“两岸关系”困局</a>
 </h2>
