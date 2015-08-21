@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：天津爆炸动摇了对中国政府的信任</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）德国《法兰克福汇报》再次将目光投向了天津。在一篇题为"中国的灾难"的评论中，作者指出，在天津滨海新区，腐败战胜了市场经济。</p>
+<p>
+文章写道："爆炸案背后被揭露出来的种种消息，并非是由官方主动公布，而是要归功于不顾宣传部门禁令独立调查的中国记者们。这些消息通过社交媒体迅速传播，而宣传审查部门则在此之后才有所动作，让众多网站以及博客作者闭嘴。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%8E%E9%97%A8%E5%A4%B1%E7%81%AB%E6%AE%83%E5%8F%8A%E6%B1%A0%E9%B1%BC/a-18663701" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“城门失火，殃及池鱼？”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>天津海河闸岸边出现上千斤死鱼的照片和视频在互联网遭疯狂转发。网民将这一现象同几公里之外发生的爆炸事故联系在一起，怀疑死鱼与有毒物泄露有关。“恐慌和不信任”弥漫互联网。 (21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E6%A1%88%E7%90%86%E8%B5%94%E9%87%91%E9%A2%9D%E9%9A%BE%E4%BC%B0%E9%87%8F/a-18658761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天津爆炸案理赔金额难估量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>天津爆炸事故对这个繁忙港口造成超过10亿美元损失。部分大型跨国企业依然无法进入厂区，爆炸事故的经济影响或将持续数月之久。 (19.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BD%93%E5%B1%80%E6%89%BF%E8%AF%BA%E5%8F%97%E6%8D%9F%E6%88%BF%E5%B1%8B%E9%9C%80%E5%9B%9E%E8%B4%AD%E7%9A%84%E4%B8%80%E5%AE%9A%E5%9B%9E%E8%B4%AD/a-18659451" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">当局承诺“受损房屋需回购的一定回购”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国当局近日对天津港爆炸地点附近水中的氰化物含量提出警告，称其最高超标277倍。同时，当局也宣布，在经过鉴定后，“受损房屋需要回购的一定回购”。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8B%85%E5%BF%83%E6%AF%92%E7%89%A9%E9%80%B8%E6%95%A3%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F%E7%88%86%E7%82%B8%E5%90%8E%E7%9A%84%E4%BF%A1%E4%BB%BB%E5%8D%B1%E6%9C%BA/a-18655936" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">担心毒物逸散、房屋受损——爆炸后的信任危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二，天津滨海新区的首次降雨增加了民众对有毒物逸散的担忧。分析家认为，“8.12”爆炸让习近平面临严峻考验。这次灾难不仅暴露了安全漏洞，同时也引发信任危机。 (18.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%8E%E9%97%A8%E5%A4%B1%E7%81%AB%E6%AE%83%E5%8F%8A%E6%B1%A0%E9%B1%BC/a-18663701" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“城门失火，殃及池鱼？”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>天津海河闸岸边出现上千斤死鱼的照片和视频在互联网遭疯狂转发。网民将这一现象同几公里之外发生的爆炸事故联系在一起，怀疑死鱼与有毒物泄露有关。“恐慌和不信任”弥漫互联网。 (21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"然而，这并没有什么用。当局遮盖事实、淡化消息的举动越是明显 ，公众就越是不相信官方的'事情并不是那么糟'的许诺。谣言满天飞，恐慌在蔓延，到头来，当局还是得证实，那些独立调查报道的消息大多属实。"</p>
+<p>
+"民众对当局试图掩盖事实感到愤慨。和那些公众关注度相对较低的政治话题不同，对天津爆炸事件消息的审查与封锁直接关系到许多民众的健康以及安全感。这次事件也说明，互联网时代的中国，当局无法再掌控所有的信息。 "</p>
+<p>
+作者随后谈及了天津港的官商勾结、寻租腐败问题，并且指出："通过腐败来架空安全以及环保规范，在中国并非什么新鲜事。环境问题过去也曾引发过更大规模的事故。中国究竟还有多少这样不负责任的企业？有多少安全、环境许可证是通过行贿取得的？在光鲜亮丽的天津滨海新区发生的事故，不禁让人对中国其他地区的工厂、矿山、仓库、核反应堆的安全产生质疑。"</p>
+<p>
+"中国的城市中产阶级已经需要忍受雾霾、食品安全、饮用水污染等诸多问题。他们的担忧在增长。过去几年间，各地已经发生过多次示威，抗议筹建中的化工厂。我们不禁再次要问，为什么在安全法规得以贯彻之前，总是要先发生一起重大事故？"</p>
+<p>
+"天津的灾难发生时，也正值光鲜的中国经济被投下一道阴影之时。经济增长率、出口贸易额都在下滑，人民币正在贬值，股市则不断震荡。在天津这一样板工业区，对待危险品都如此轻率，这动摇了人们的信任。中国政府在面对这些危险时，必须拿出对付国家安全威胁时的强硬来。否则，中国当局就会失去中国民众以及全球的信任。"</p>
+<p>
+<b>瑞士《新苏黎世报》</b>则以"有毒混合物"为题分析指出，天津爆炸后，中国领导层现在正受到越来越大的压力，在政治层面上追究责任。</p>
+<p>
+"天津事故可以分为三个层面。首先，这是一场异常严重的事故，造成许多人伤亡；而长期的环境影响现在还无法预测。而对事故的可能原因，当局至今也是三缄其口。"</p>
+<p>
+"事故的第二层面，即涉事企业的经济背景，也同样扑朔迷离。瑞海国际与政府主管部门的关系逐渐被揭露。……瑞海能够在距离居民区仅几百米的地方获得存放危险品的许可，而中国法律禁止在危险品仓库周边一千米内出现住宅。瑞海与政府部门的良好关系使其可以继续经营，而这家物流企业甚至一度都没有许可证。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18665075/18655092" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655092_404,00.jpg" alt="Yang Dongliang Tianjin China Administrator für Arbeitssicherheit " title="国家安监局局长杨栋梁本周被解职"></a>
+<p>国家安监局局长杨栋梁本周被解职</p>
+</div> <p>
+"这一切都体现了中国的官商勾结与腐败。国家安监局局长杨栋梁落马一案也映衬了这一点，这里也揭开了天津事故的第三层面，即政治层面。杨栋梁曾经在天津的企业界以及政界浸淫近20年，2012年成为国家安监局局长。本周一(8月17日)，他还曾前往事故现场；而在一天后就爆出消息，他因'严重违法违纪'被免职。现在相关部门将对他展开受贿以及腐败调查；而他的儿子已经因为相同的指控坐在监狱里。杨栋梁成为了天津爆炸事故后，第一位付出政治代价的官员。但除此之外，在政治层面上，天津爆炸事故依然扑朔迷离。"</p>
+<p>
+"这起事故惊动了北京的高层。这是因为事故进一步推动人们讨论中共党内的权力斗争。有传言称，爆炸事故让习近平连续两个晚上没有睡觉。无从得知，习近平失眠究竟是因为事故死伤惨重，还是因为担心官商勾结会动摇其权力基础。习近平必须展现出其行动力以及决断力，而这有可能会导致更多官员被解职。"</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方阻挡难民涌入</a>
 </h2>
 <p>
@@ -46,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJRm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂贵的G7峰会 精心的与会礼品</a>
 </h2>
@@ -80,7 +168,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJQ8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">此消彼长？赴港旅游人数下跌</a>
 </h2>
@@ -138,7 +226,7 @@
 在庭审中，被砍六刀的刘进图回忆说，他当时被硬物袭击，之后两名男子乘一辆摩托车飞驰而去。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼：中国填海造岛工程进展迅速</a>
 </h2>
@@ -377,7 +465,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩命令军队进入战时状态</a>
 </h2>
@@ -616,38 +704,6 @@
 <p>
 此前斯洛伐克宣布，该国只接收基督徒，不收容穆斯林难民。斯洛伐克内政部的一名发言人解释称，这是因为主要信奉天主教的斯洛伐克缺少清真寺，穆斯林信徒无法在该国舒适生活，也难以融入社会。但该国政府尚未对难民议题颁布正式决定。<br></p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GIix?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“金元帅”的飞行梦与私人跑道</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）卫星图片显示，金正恩府邸周边修建了多条可供轻型私人飞机停降的小跑道。</p>
-<p>
-华盛顿约翰·霍普金斯大学美韩研究所的梅尔文（Curtis Melvin）显示，这些私人飞机跑道的施工开始于2014年，一些已经在上月完工。</p>
-<p>
-梅尔文对路透社说，这些跑道都在金家府邸附近，一些在与外界隔离的安全圈内，还有一些紧邻金正日曾使用的私人火车站。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18661563/18418929" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18418929_404,00.jpg" alt="Nordkorea Kim Jong Un Berg Paektu "></a>
-
-</div> <p>
-众所周知，朝鲜金氏王朝的第二代掌权者金正日恐惧飞行，出行--包括前往中国和俄罗斯都乘坐火车。</p>
-<p>
-<strong>热爱航空的金正恩</strong></p>
-<p>
-然而金正恩在这方面与其父完全不同。在过去掌权的3年里，他很重视航空业。朝鲜国家电视台播放了他驾驶不同飞机的画面，其中包括他坐在一架战斗机驾驶舱内，以及他驾驶一架类似美国赛斯纳的小型单引擎飞机，据称该飞机生产于朝鲜。</p>
-<p>
-自2011年底上台以来，同样拥有朝鲜军方元帅头衔的金正恩已经主办了两场朝鲜飞行员的“飞行比赛”。</p>
-<p>
-此外，去年4月一场朝鲜国家音乐会上公布的照片展示了少年金正恩。还是小男孩的他穿着儿童空军装在敬礼。</p>
 
 </p>
 <p>
