@@ -93,7 +93,7 @@
 </h2>
 <p>下周，全国人大常委会会议将三审刑法修正案(九)。其中有关存废“嫖宿幼女罪”一事成为社会各界关注的焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_shelling" target="bbc-mirror">朝鲜炮击韩国  紧张局势升温</a>
 </h2>
