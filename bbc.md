@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150821_china_pmi_world_stocks" target="bbc-mirror">中国八月PMI引发全球股市应声跌</a>
+</h2>
+<p>中国八月PMI再跌,导致全球股市普遍较大幅度下滑；分析争论全球新危机是否来临。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
 <p>曾经担任中共中央副主席的汪东兴周五（21日）在北京去世，终年100岁。他曾经在已故中共领导人毛泽东身边工作了30年之久，因此曾被称为是首任“中南海大内总管”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
 </h2>
 <p>驻北爱尔兰的12名英军士兵被派往非洲加蓬，协助当地打击偷猎大象和非法象牙交易活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物标准</a>
-</h2>
-<p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
