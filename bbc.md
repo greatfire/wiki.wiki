@@ -51,13 +51,13 @@
 </h2>
 <p>希腊总理齐普拉斯周四向总统递交本人及全体内阁的辞呈，请求尽早举行大选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯辞职 未提9月提前大选</a>
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
 </h2>
