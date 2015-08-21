@@ -55,7 +55,7 @@
 在庭审中，被砍六刀的刘进图回忆说，他当时被硬物袭击，之后两名男子乘一辆摩托车飞驰而去。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼：中国填海造岛工程进展迅速</a>
 </h2>
@@ -200,7 +200,7 @@
 <a href="http://dw.com/zh/%E5%80%9F%E5%8F%8D%E8%85%90%E4%B9%8B%E5%90%8D%E7%9A%84%E6%9D%83%E5%8A%9B%E6%96%97%E4%BA%89/a-18597642">反腐败运动只是权斗工具</a>，目前的中共领导层在借反腐之名清除异己。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国8月财新制造业PMI初值创六年新低</a>
 </h2>
