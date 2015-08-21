@@ -95,7 +95,7 @@
 希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国巴西首度举行政府磋商</a>
 </h2>
@@ -682,7 +682,7 @@ rechts
 不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHmP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方悬赏百万追缉爆炸案嫌犯</a>
 </h2>
@@ -718,7 +718,7 @@ rechts
 不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHzk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国拖累全世界”</a>
 </h2>
