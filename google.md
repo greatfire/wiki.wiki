@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://cc.rrke.cc/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+<li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
     </ul>
