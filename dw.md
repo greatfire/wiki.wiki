@@ -187,7 +187,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJRm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂贵的G7峰会 精心的与会礼品</a>
 </h2>
@@ -221,7 +221,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJQ8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">此消彼长？赴港旅游人数下跌</a>
 </h2>
@@ -279,7 +279,7 @@
 在庭审中，被砍六刀的刘进图回忆说，他当时被硬物袭击，之后两名男子乘一辆摩托车飞驰而去。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼：中国填海造岛工程进展迅速</a>
 </h2>
@@ -518,7 +518,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩命令军队进入战时状态</a>
 </h2>
