@@ -37,7 +37,7 @@
 这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿选择性允许难民入境</a>
 </h2>
@@ -396,7 +396,7 @@
 据《华尔街日报》报道，美国国防部长卡特（Ash Carter）周四再次证实，美方将在国际法的框架内，继续飞行和航行以及执行必要军事行动。不过目前尚不清楚的是，美军是否真的会派遣飞机或军舰进入中国人造岛屿周围12海里内水域，因为这样的行动可能会引起北京方面的反弹。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJHR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“城门失火，殃及池鱼？”</a>
 </h2>
@@ -501,7 +501,7 @@
 <a href="http://dw.com/zh/%E5%80%9F%E5%8F%8D%E8%85%90%E4%B9%8B%E5%90%8D%E7%9A%84%E6%9D%83%E5%8A%9B%E6%96%97%E4%BA%89/a-18597642">反腐败运动只是权斗工具</a>，目前的中共领导层在借反腐之名清除异己。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国8月财新制造业PMI初值创六年新低</a>
 </h2>
