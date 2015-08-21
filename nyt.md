@@ -32,7 +32,7 @@
 </h2>
 <p>据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。（中文网欢迎读者试译本文。）摘要：希腊总理齐普拉斯宣布将辞职，并提前进行大选。据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。数周前欧元区就新一轮希腊救助协议达成一致，规模高达860亿欧元。Prime Minister Alexis Tsipras of Greece called Thursday for new national elections in a bid to consolidate his power and press ahead with t...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/china/20150821/c21sino-texts/" target="nyt-mirror">高校教材称同性恋为疾病，女大学生起诉教育部</a>
 </h2>
