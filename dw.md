@@ -37,7 +37,7 @@
 这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿选择性允许难民入境</a>
 </h2>
@@ -145,7 +145,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：天津爆炸动摇了对中国政府的信任</a>
 </h2>
@@ -431,7 +431,7 @@
 “8.12”天津爆炸事故发生一周后，根据最新监测结果显示，爆炸核心区和警戒区氰化物超标356倍。在20日进行的天津爆炸事故新闻发布会上，环保部应急中心主任田为勇回应说，如果污染物超标，短期接触，会对人有影响，但是影响不大；若长期接触，就会有比较大的影响。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西欲退出燃煤 保护气候</a>
 </h2>
