@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
+</h2>
+<p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150821_press_review_uk" target="bbc-mirror">英媒：中国经济放缓拖累英国股市</a>
 </h2>
 <p>英国《卫报》网络版在首页报道了中国最新公布的采购经理指数（PMI）跌至六年半以来新低，并导致伦敦股市大幅度下滑的消息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_wangdongxing" target="bbc-mirror">原中共副主席汪东兴病逝  曾率部抓捕“四人帮”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_japan_mayingjiu_lidenghui" target="bbc-mirror">马英九：李登辉言论出卖台湾作贱自己</a>
 </h2>
 <p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
-</h2>
-<p>驻北爱尔兰的12名英军士兵被派往非洲加蓬，协助当地打击偷猎大象和非法象牙交易活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
