@@ -81,7 +81,7 @@
 </h2>
 <p>新一轮约20G的偷情网站Ashely Madison的数据资料于周四（21日）被公开。此次的数据大小是早前本周二被外泄的两倍。而早前付费删掉账户的前用户也不能幸免。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_pmi" target="bbc-mirror">中国PMI指数六年半内新低</a>
 </h2>
