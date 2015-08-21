@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150821_vid_chinese_school_3" target="bbc-mirror">中式教学纪录片三：英国学生感受</a>
+</h2>
+<p>最近引发热烈讨论的BBC纪录片《我们的孩子足够坚强吗？中式学校》最后一集本周在英国播出。这片段看看两名英国学生对中式教学的感受。</p>
+<p>
+	<small> ============== 11小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
 </h2>
 <p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_iran_embassy" target="bbc-mirror">英国即将重开驻伊朗大使馆</a>
 </h2>
 <p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
-</h2>
-<p>下周，全国人大常委会会议将三审刑法修正案(九)。其中有关存废“嫖宿幼女罪”一事成为社会各界关注的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
