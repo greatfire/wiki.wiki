@@ -356,7 +356,7 @@
 在庭审中，被砍六刀的刘进图回忆说，他当时被硬物袭击，之后两名男子乘一辆摩托车飞驰而去。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJJf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼：中国填海造岛工程进展迅速</a>
 </h2>
