@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原中共中央副主席汪东兴病逝</a>
 </h2>
@@ -91,7 +91,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩命令军队进入战时状态</a>
 </h2>
