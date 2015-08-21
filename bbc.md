@@ -81,7 +81,7 @@
 </h2>
 <p>中国著名“气功大师”王林的辩护律师陈有西对BBC中文网表示，当局星期四（20日）正式逮捕王林，符合中国刑事诉讼法，但是逮捕王林并不代表他一定会被定罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_iran_embassy" target="bbc-mirror">英国即将重开驻伊朗大使馆</a>
 </h2>
