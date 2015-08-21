@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/c21markets/" target="nyt-mirror">中国因素拖累美股创18个月新低</a>
+</h2>
+<p>中国股市动荡、人民币贬值令全球市场悲观，周四，道指和标普500指数双双大跌，媒体公司股票遭重创。投资者转向黄金债券市场。本周四，在中国股市大跌和技术性交易员大量抛售的带动下，美国股市出现了18个月来的最差表现。全球股市下跌开始于中国。在能源和地产股的带领下，中国上证综指下跌了逾3%，抛售很快蔓延到欧洲和美国市场，其中标准普尔500指数跌至一个受密切关注的交易水平之下。面对满屏下跌行情，投资者撤退到了通常比较安全的债券、黄金和现金市场。“新兴市场一夜之间遭受重创，跌势迅速蔓延到全球各地，”零售经纪商TD Ameritrade的首席策略师J·J·基纳汉(J.J. Kinahan)说。道琼斯指数报收...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/cc21db-sprout/" target="nyt-mirror">女用春药制造商被收购，价值10亿美元（英文）</a>
 </h2>
 <p>Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。（中文网欢迎读者试译本文。）摘要：加拿大制药巨头瓦兰特(Valeant)周四宣布，以10亿美元收购Sprout制药公司。Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。Sprout Pharmaceuticals, which on Tuesday won regulatory approval for the first pill to aid a woman’s sex...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/cc21greece/" target="nyt-mirror">希腊总理辞职，提前进行大选（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/technology/20150820/cc20uber/" target="nyt-mirror">美检察官指Uber审查司机不力（英文）</a>
 </h2>
 <p>旧金山和洛杉矶的地方检察官称，有证据证明Uber未能发现其25名司机有犯罪纪录，其中包括谋杀、性侵、绑架等重罪。（中文网欢迎读者试译本文。）摘要：Uber向来因安全性备受诟病。近日，旧金山和洛杉矶的地方检察官称，有证据证明Uber未能发现其25名司机有犯罪纪录，其中包括谋杀、性侵、绑架等重罪。与传统出租车公司身份调查相比，Uber的体系只能了解司机七年内的纪录，不够严密。For more than a year, regulators in various cities have questioned whether Uber, the ride-hailing service, vets i...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/asia-pacific/20150820/c20thailand/" target="nyt-mirror">泰国警方锁定爆炸案嫌犯，称系团伙作案</a>
-</h2>
-<p>警方公布嫌疑人画像，悬赏约18万人民币搜捕一名“外国人”，并指出他可能有至少两名同伙。目前警方仍未就作案动机得出结论。曼谷——本周三，泰国当局发布逮捕令，称在本周曼谷佛坛爆炸事件中放置炸弹的是一名“外国人”，警方认为他至少有两名同伙。截止本周三，爆炸动机及该名男子的身份仍不明朗。该男子的影像被安保摄像头拍下，在他把一个背包放在一处地方数分钟之后，人流如织的四面佛坛发生爆炸，导致20人丧生。泰国警方公布了这名男子的画像，其面部特征为白人、阿拉伯人或混血。警方说他在20岁至30岁之间，身高5英尺7英寸（约合1.70米）。尽管警方发言人说，这名男子也可能是进行过伪装的泰国人，但以预谋谋杀罪名签发的逮...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

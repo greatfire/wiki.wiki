@@ -42,7 +42,7 @@
 希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ9M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“东方政策”设计师埃贡·巴尔辞世</a>
 </h2>
