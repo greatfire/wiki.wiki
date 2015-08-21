@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150821_vid_chinese_school_3" target="bbc-mirror">中式教学纪录片三：英国学生感受</a>
 </h2>
