@@ -105,7 +105,7 @@
 </h2>
 <p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
