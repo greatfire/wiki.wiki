@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_profile_tsipras" target="bbc-mirror">新闻人物：齐普拉斯</a>
 </h2>

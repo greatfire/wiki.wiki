@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原中共中央副主席汪东兴病逝</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）新华社8月21日发布消息，“中国共产党的优秀党员，久经考验的忠诚的共产主义战士，无产阶级革命家，曾担任党的重要领导职务的汪东兴同志，因病医治无效，于2015年8月21日5时28分在北京逝世，享年100岁。”</p>
+<p>
+澎湃新闻公布的汪东兴资料显示，汪东兴，（1916-2015） 江西省弋阳县人。</p>
+<p>
+解放战争时期，任中央直属队司令部副参谋长，中央书记处办公处副处长兼警卫处处长。</p>
+<p>
+1949年中华人民共和国成立后，任政务院秘书厅副主任兼警卫处处长，公安部八局副局长、九局局长，公安部副部长，江西省副省长，中共中央办公厅主任兼中央、总参警卫局局长。</p>
+<p>
+多家香港媒体介绍的汪东兴信息还显示，1947年起汪东兴开始担任毛泽东的警卫员长达30年，曾是毛生前十分信任的人之一。</p>
+<p>
+1968年起，汪东兴接替杨尚昆担任中共中央办公厅主任，并继续兼任中央警卫局党委第一书记、总参谋部警卫局局长。</p>
+<p>
+1976年10月，汪东兴以中共中央办公厅主任、兼中央警卫局局长的身份，支持华国锋、叶剑英拘捕四人帮行动。是四人帮抓捕行动怀仁堂事变的决策人之一。</p>
+<p>
+1977年8月开始任中央政治局常委、中共中央副主席。</p>
+<p>
+其中香港《文汇报》还写道，"1978年12月，在十一届三中全会上作为党中央副主席、中央政治局常委的汪东兴受到多名'老同志'的点名批评，被免去其兼任中共中央办公厅主任、党委书记、中央警卫局局长、八三四一部队政委、毛泽东著作出版委员会办公室主任、党委书记，中共中央党校第一副校长、中央专案组组长等职，实际等于被削去了实权。"</p>
+<p>
+后来的一些分析家将汪东兴形容为毛泽东晚间最信任的十个人之一、毛泽东的"大管家"和邓小平的"老伙计"等。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金正恩命令军队进入战时状态</a>
 </h2>
 <p>
@@ -34,7 +62,7 @@
 美国对朝鲜的做法提出批评。“这种挑衅的行为只会使紧张局势升级”，华盛顿国务院方面发表声明称。“我们感到十分担忧”，一名发言人表示，朝鲜应该停止一切挑衅行为。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布辞职 九月再参加大选</a>
 </h2>
@@ -61,7 +89,7 @@
 希腊即将举行新一轮大选的消息传出后，欧盟委员会主席容克(Jean Claude Juncker)表示，重新大选有助于为第三轮救助项目扩大希腊民众的支持基础。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ9M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“东方政策”设计师埃贡·巴尔辞世</a>
 </h2>
@@ -735,70 +763,6 @@ rechts
 另一些网民则将关注点放在黄色T恤衫，寻找其购买地。</p>
 <p>
 不过，这些人肉方法也导致了错误和误会。其中生活在曼谷的澳大利亚模特、演员（Sunny Burns）伯恩斯就因为发型类似而"躺枪"，不得不在周二前往警局澄清。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHzk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国拖累全世界”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《世界报》以"中国底特律"为题，指出以温州为代表的不少中国大城市正面临严重的金融危机，急需进行经济结构转型。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%91%8A%E5%88%AB%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E8%BF%8E%E6%8E%A5%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9/a-18608219" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">告别“中国制造” 迎接“中国消费”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国消费占GDP的比重尚不及德国的一半。中国经济增速跌至25年最低，但上半年消费对GDP增速贡献最大。有智库认为，如果政府兑现经济转型的承诺，将创造巨大的消费规模。 (26.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%94%9F%E5%8D%B1%E6%9C%BA%E4%B9%9F%E5%B0%86%E7%A5%B8%E5%8F%8A%E4%B8%96%E7%95%8C/a-18606331" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国发生危机也将祸及世界</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五的德语媒体关注了中国的宏观经济形势以及朝鲜半岛的危局。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>文章写道："在温州，私人债务明显高于中国的其他地区。据上海的中欧国际商学院的数据，温州的坏账率高达30%。日本投行野村证券认为，温州乃至整个浙江省都面临着大批企业破产的风险。野村证券在最近的一份报告中指出，温州急需进行经济改革，降低负债率。"</p>
-<p>
-"不论是温州，还是中国的其他城市，要摆脱所谓'中等收入陷阱'、进一步致富，都必须让其经济不再依赖房地产业。温州也必须从生产大批廉价小商品向高品质制造业转型。当地的制鞋、服装行业有机会实现这样的产业升级，而打火机生产厂商的转型则会困难得多，毕竟打火机没有什么高附加值产品的潜力。"</p>
-<p>
-"在温州的'曼哈顿'区，许多楼盘空空荡荡，建造了一半的混凝土框架是房地产过热的见证者。尽管如此，这里的房屋面积单价相对平均收入而言依然偏高。野村证券指出，房地产价格与收入水平的扭曲程度，温州可谓是名列前茅……该机构还认为，温州房地产价格高企、而地方财政也严重依赖卖地收入，这为这座城市带来了巨大风险。"</p>
-<p>
-"彭博新闻社近期还猜测，温州是否会成为第一个在高昂债务面前崩溃的城市。该社问道：'温州会不会成为中国的底特律？'"</p>
-<p>
-作者接着指出："其实在许多中国城市，都面临这同样的基本问题。地方政府大举借债，并且寄希望于北京中央政府不会让他们破产。到目前为止，这个算盘也确实是这样打的，也造成了令人担忧的后果：投资银行瑞穗证券亚洲有限公司估计，中国地方债务已经上涨到了25万亿人民币。野村证券估计，到2020年，中国各地方政府还将再新增12万亿人民币的债务。金融分析人士指出，不少中国城市的财政状况已经陷入了十分危险的局面。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18658760/18642331" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18642331_404,00.jpg" alt="China wertet Yuan erneut ab"></a>
-
-</div> <p>
-<b>《法兰克福汇报》</b>也忧心忡忡地关注中国的宏观经济。该报刊登了一篇题为"世界工厂正在输出问题"的客席评论，指出当前中国出口行业的产能过剩正在拖慢全球的经济增长，中国急需进行经济转型。</p>
-<p>
-"尽管中国金融市场很大程度上依然还与外界关联不大，但中国的内部问题也在给外国伙伴造成麻烦。一方面，中国对外国产品的需求在下滑。过去十年间从中国市场受益颇丰的德国高端产品厂商现在不得不调低销售目标，它们无法找到其它市场来补偿中国市场的需求下滑。另一方面，外国企业原先寄予厚望、也在他们的投资计划中有所体现的中国经济改革计划，现在却停滞不前。那些曾经期待上海自贸区能够促成中国全面开放服务业市场的外国企业，现在也必须调低其期望值。其实，上海自贸区从一开始就没有打算要让价格机制以及汇率机制完全脱离政治干预实现市场化，将来也不会有这样的机制。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
