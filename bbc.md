@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
+</h2>
+<p>泰国“国家电视”为不顾民众感情，在事发地重演爆炸案现场的做法道歉。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
 </h2>
 <p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150821_china_pmi_world_stocks" target="bbc-mirror">中国八月PMI引发全球股市应声跌</a>
 </h2>
 <p>中国八月PMI再跌,导致全球股市普遍较大幅度下滑；分析争论全球新危机是否来临。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
 </h2>
 <p>英国内政大臣和法国内政部长8月20日签署合作协议，承诺两国共同打击偷渡、解决英法边境口岸的移民危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_japan_mayingjiu_lidenghui" target="bbc-mirror">马英九：李登辉言论出卖台湾作贱自己</a>
-</h2>
-<p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
