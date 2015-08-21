@@ -75,7 +75,7 @@
 </h2>
 <p>每逢朝韩关系紧张之际，朝鲜往往使用严厉字眼，这次也不例外，不过这次金正恩使用的修辞似乎更具侵略性。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_kmt_leetenghui" target="bbc-mirror">国民党狠批前总统李登辉</a>
 </h2>
