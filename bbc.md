@@ -99,19 +99,19 @@
 </h2>
 <p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150821_china_pmi_world_stocks" target="bbc-mirror">中国八月PMI引发全球股市应声跌</a>
 </h2>
 <p>中国八月PMI再跌,导致全球股市普遍较大幅度下滑；分析争论全球新危机是否来临。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
 <p>曾经担任中共中央副主席的汪东兴周五（21日）在北京去世，终年100岁。他曾经在已故中共领导人毛泽东身边工作了30年之久，因此曾被称为是首任“中南海大内总管”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_li_zhengce" target="bbc-mirror">中纪委：令计划之兄令政策被“双开”</a>
 </h2>
