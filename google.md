@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://soxiakan.com/"
+                <!-- <td><a href="http://g.openibm.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
     </ul>
