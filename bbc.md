@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150821_science_cassini_saturn_moon_4" target="bbc-mirror">卡西尼探测器发回土卫四“告别照”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国中共中央纪律检查委员会周五发布消息，山西省政协原副主席令政策被开除党籍、开除公职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
 </h2>
