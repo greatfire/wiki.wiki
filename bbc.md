@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150821_uk_highcourt_girl" target="bbc-mirror">英国高法：“被洗脑”女孩须离开其家庭</a>
+</h2>
+<p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
+</h2>
+<p>两只成狼和五只幼狼出现在美国加州北部的森林区，这是从1924年以来，加州北部首次发现狼群。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
@@ -99,7 +111,7 @@
 </h2>
 <p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150821_tw_mainland_relations" target="bbc-mirror">大家谈中国：台湾朝野的“两岸关系”困局</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
 <p>曾经担任中共中央副主席的汪东兴周五（21日）在北京去世，终年100岁。他曾经在已故中共领导人毛泽东身边工作了30年之久，因此曾被称为是首任“中南海大内总管”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_li_zhengce" target="bbc-mirror">中纪委：令计划之兄令政策被“双开”</a>
-</h2>
-<p>中国中共中央纪律检查委员会周五发布消息，山西省政协原副主席令政策被开除党籍、开除公职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
-</h2>
-<p>新一轮约20G的偷情网站Ashely Madison的数据资料于周四（21日）被公开。此次的数据大小是早前本周二被外泄的两倍。而早前付费删掉账户的前用户也不能幸免。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
