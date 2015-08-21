@@ -27,13 +27,13 @@
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
 </h2>
 <p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_deny_shelling" target="bbc-mirror">朝鲜军方否认曾在边境向韩方开火</a>
 </h2>
