@@ -63,7 +63,7 @@
 </h2>
 <p>泰国“国家电视”为不顾民众感情，在事发地重演爆炸案现场的做法道歉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
 </h2>
