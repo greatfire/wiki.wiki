@@ -50,7 +50,7 @@
 “8.12”天津爆炸事故发生一周后，根据最新监测结果显示，爆炸核心区和警戒区氰化物超标356倍。在20日进行的天津爆炸事故新闻发布会上，环保部应急中心主任田为勇回应说，如果污染物超标，短期接触，会对人有影响，但是影响不大；若长期接触，就会有比较大的影响。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西欲退出燃煤 保护气候</a>
 </h2>
@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“显示实力 传达信号”</a>
 </h2>
