@@ -27,7 +27,7 @@
 </h2>
 <p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_ana_china_korea_stand" target="bbc-mirror">分析：中国如何面对新一轮朝韩紧张对峙？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>台湾前总统李登辉在对日本媒体作出对历史及台湾政治现况等评论后，遭到国民党从马英九到立委的一系列狠批，李登辉办公室也提出反击。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
