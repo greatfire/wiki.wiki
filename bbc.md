@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_shaolin_investigate" target="bbc-mirror">中国最高人民检察院受理少林寺方丈举报</a>
+</h2>
+<p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
 <p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>卡西尼探测器发回土卫四狄俄涅的“告别照”，开始十数年土星探测历程的告别之旅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150821_press_review_uk" target="bbc-mirror">英媒：中国经济放缓拖累英国股市</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>现状下的“两岸关系”不是台湾之福，也不是中国之福，甚至不是海外华人之福。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_sky_world_championships" target="bbc-mirror">实地报道：蓝天、安检和对焦中的田径世锦赛</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_wangdongxing" target="bbc-mirror">原中共副主席汪东兴病逝  曾率部抓捕“四人帮”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_wwii_parade_security_tightened" target="bbc-mirror">北京动员近百万志愿者维稳保障阅兵安全</a>
 </h2>
 <p>为了保障抗战胜利70周年阅兵活动的安全，北京全市已动员包括"西城大妈"、“朝阳大妈”等“小红帽”在内的近百万志愿者参与维稳工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
-</h2>
-<p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
