@@ -178,7 +178,7 @@
 据《华尔街日报》报道，美国国防部长卡特（Ash Carter）周四再次证实，美方将在国际法的框架内，继续飞行和航行以及执行必要军事行动。不过目前尚不清楚的是，美军是否真的会派遣飞机或军舰进入中国人造岛屿周围12海里内水域，因为这样的行动可能会引起北京方面的反弹。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJHR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“城门失火，殃及池鱼？”</a>
 </h2>
