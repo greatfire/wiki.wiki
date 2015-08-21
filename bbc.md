@@ -27,7 +27,7 @@
 </h2>
 <p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150821_press_review_uk" target="bbc-mirror">英媒：中国经济放缓拖累英国股市</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150821_vid_chinese_school_3" target="bbc-mirror">中式教学纪录片三：英国学生感受</a>
 </h2>
