@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_wwii_parade_security_tightened" target="bbc-mirror">北京动员近百万志愿者维稳保障阅兵安全</a>
+</h2>
+<p>为了保障抗战胜利70周年阅兵活动的安全，北京全市已动员包括"西城大妈"、“朝阳大妈”等“小红帽”在内的近百万志愿者参与维稳工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_mayingjiu_world_war2" target="bbc-mirror">马英九称毛出现开罗宣言电影为＂大笑话＂</a>
 </h2>
 <p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
-</h2>
-<p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
