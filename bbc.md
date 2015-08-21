@@ -87,7 +87,7 @@
 </h2>
 <p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
 </h2>
