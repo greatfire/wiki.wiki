@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/cc21db-sprout/" target="nyt-mirror">女用春药制造商被收购，价值10亿美元（英文）</a>
+</h2>
+<p>Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。（中文网欢迎读者试译本文。）摘要：加拿大制药巨头瓦兰特(Valeant)周四宣布，以10亿美元收购Sprout制药公司。Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。Sprout Pharmaceuticals, which on Tuesday won regulatory approval for the first pill to aid a woman’s sex...</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/cc21greece/" target="nyt-mirror">希腊总理辞职，提前进行大选（英文）</a>
 </h2>
 <p>据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。（中文网欢迎读者试译本文。）摘要：希腊总理齐普拉斯宣布将辞职，并提前进行大选。据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。数周前欧元区就新一轮希腊救助协议达成一致，规模高达860亿欧元。Prime Minister Alexis Tsipras of Greece called Thursday for new national elections in a bid to consolidate his power and press ahead with t...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/china/20150821/c21sino-texts/" target="nyt-mirror">高校教材称同性恋为疾病，女大学生起诉教育部</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/asia-pacific/20150820/c20thailand/" target="nyt-mirror">泰国警方锁定爆炸案嫌犯，称系团伙作案</a>
 </h2>
 <p>警方公布嫌疑人画像，悬赏约18万人民币搜捕一名“外国人”，并指出他可能有至少两名同伙。目前警方仍未就作案动机得出结论。曼谷——本周三，泰国当局发布逮捕令，称在本周曼谷佛坛爆炸事件中放置炸弹的是一名“外国人”，警方认为他至少有两名同伙。截止本周三，爆炸动机及该名男子的身份仍不明朗。该男子的影像被安保摄像头拍下，在他把一个背包放在一处地方数分钟之后，人流如织的四面佛坛发生爆炸，导致20人丧生。泰国警方公布了这名男子的画像，其面部特征为白人、阿拉伯人或混血。警方说他在20岁至30岁之间，身高5英尺7英寸（约合1.70米）。尽管警方发言人说，这名男子也可能是进行过伪装的泰国人，但以预谋谋杀罪名签发的逮...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150820/c20israelchina/" target="nyt-mirror">以色列大力发展中国旅游市场</a>
-</h2>
-<p>加沙冲突令欧美游客数量锐减，以色列政府将中国市场作为新的突破口。为吸引中国游客，直飞航班可能增加、签证要求也有望放宽。去年夏天加沙地带的战争导致前往以色列的游客人数骤减，至今仍未恢复，以色列政府现在把赌注押在中国身上，试图启动该国萎靡不振的旅游业。自去年夏天的冲突以来，前往以色列的欧美游客骤减了20%，但中国旅客增加了30%，因为以色列旅游部为招揽他们进行了一系列投资。今年1月，旅游部为持牌导游开设了中国语言课程，并宣布它正在与中国最大的私营航空公司海南航空磋商，每周在北京和特拉维夫之间开设三个直飞航班。目前北京到特拉维夫的航班由以色列艾拉航空公司(El Al)垄断，所以如果与海南航空达成协议...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
