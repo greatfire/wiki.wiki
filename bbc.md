@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国《卫报》网络版在首页报道了中国最新公布的采购经理指数（PMI）跌至六年半以来新低，并导致伦敦股市大幅度下滑的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_wangdongxing" target="bbc-mirror">原中共副主席汪东兴病逝  曾率部抓捕“四人帮”</a>
 </h2>
