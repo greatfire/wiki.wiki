@@ -21,7 +21,7 @@
 </h2>
 <p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_sky_world_championships" target="bbc-mirror">实地报道：蓝天、安检和对焦中的田径世锦赛</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国中共中央纪律检查委员会周五发布消息，山西省政协原副主席令政策被开除党籍、开除公职。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
 </h2>
