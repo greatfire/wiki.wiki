@@ -21,7 +21,7 @@
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
 </h2>
 <p>两只成狼和五只幼狼出现在美国加州北部的森林区，这是从1924年以来，加州北部首次发现狼群。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
 </h2>
