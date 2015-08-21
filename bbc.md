@@ -57,7 +57,7 @@
 </h2>
 <p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
 </h2>
