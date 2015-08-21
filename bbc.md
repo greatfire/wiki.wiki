@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_nkorea_quasi_state_of_war" target="bbc-mirror">韩半岛紧张 “挑衅”与“战争”的临界点</a>
+</h2>
+<p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
 <p>泰国“国家电视”为不顾民众感情，在事发地重演爆炸案现场的做法道歉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯及内阁辞职　请求尽早大选</a>
 </h2>
 <p>希腊总理齐普拉斯周四向总统递交本人及全体内阁的辞呈，请求尽早举行大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯辞职 未提9月提前大选</a>
-</h2>
-<p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
