@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_pmi" target="bbc-mirror">中国PMI指数六年半内新低</a>
+</h2>
+<p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_wangdongxing" target="bbc-mirror">原中共副主席汪东兴病逝  曾率部抓捕“四人帮”</a>
+</h2>
+<p>一些中国党史分析者将汪东兴称为“中南海大内总管，是毛泽东晚年最信任的人之一。是四人帮抓捕行动怀仁堂事变的决策人之一”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_wwii_parade_security_tightened" target="bbc-mirror">北京动员近百万志愿者维稳保障阅兵安全</a>
 </h2>
 <p>为了保障抗战胜利70周年阅兵活动的安全，北京全市已动员包括"西城大妈"、“朝阳大妈”等“小红帽”在内的近百万志愿者参与维稳工作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150820_stress_stroke" target="bbc-mirror">研究：超长时间工作增加中风危险</a>
 </h2>
 <p>根据一项对50万人进行的研究，超长时间工作会增加可能中风的危险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_migrants" target="bbc-mirror">英法成立联合指挥中心对付非法移民问题</a>
-</h2>
-<p>英法宣布成立联合指挥中心应对偷渡危机之际，英国内政大臣特雷莎·梅已经抵达法国港口城市加莱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_mayingjiu_world_war2" target="bbc-mirror">马英九称毛出现开罗宣言电影为＂大笑话＂</a>
-</h2>
-<p>台湾总统马英九在出席一个二战纪念活动时，称最近中国八一电影制片厂电影开罗宣言出现毛泽东，实在是大笑话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
