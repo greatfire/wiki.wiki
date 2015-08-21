@@ -33,7 +33,7 @@
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150821_science_cassini_saturn_moon_4" target="bbc-mirror">卡西尼探测器发回土卫四“告别照”</a>
 </h2>
