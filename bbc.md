@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150821_press_review_uk" target="bbc-mirror">英媒：中国经济放缓拖累英国股市</a>
+</h2>
+<p>英国《卫报》网络版在首页报道了中国最新公布的采购经理指数（PMI）跌至六年半以来新低，并导致伦敦股市大幅度下滑的消息。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
 </h2>
 <p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物标准</a>
-</h2>
-<p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物的标准</a>
 </h2>
 <p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
 <p>
