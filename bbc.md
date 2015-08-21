@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
+</h2>
+<p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
+</h2>
+<p>根据法国高铁公司发布的消息，在一列阿姆斯特丹开往巴黎的列车上，有一名枪手伤害另外3名乘客。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_eu_migrants" target="bbc-mirror">大批非法移民冲击马其顿边境关卡</a>
 </h2>
 <p>数百名试图从希腊进入马其顿的移民冲击马其顿边境警察的防线。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_ana_china_korea_stand" target="bbc-mirror">分析：中国如何面对新一轮朝韩紧张对峙？</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>台湾前总统李登辉在对日本媒体作出对历史及台湾政治现况等评论后，遭到国民党从马英九到立委的一系列狠批，李登辉办公室也提出反击。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
 </h2>
 <p>新一轮约20G的偷情网站Ashely Madison的数据资料于周四（21日）被公开。此次的数据大小是早前本周二被外泄的两倍。而早前付费删掉账户的前用户也不能幸免。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_pmi" target="bbc-mirror">中国PMI指数六年半内新低</a>
-</h2>
-<p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_wangdongxing" target="bbc-mirror">原中共副主席汪东兴病逝  曾率部抓捕“四人帮”</a>
-</h2>
-<p>一些中国党史分析者将汪东兴称为“中南海大内总管，是毛泽东晚年最信任的人之一。是四人帮抓捕行动怀仁堂事变的决策人之一”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
