@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
+</h2>
+<p>新一轮约20G的偷情网站Ashely Madison的数据资料于周四（21日）被公开。此次的数据大小是早前本周二被外泄的两倍。而早前付费删掉账户的前用户也不能幸免。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_pmi" target="bbc-mirror">中国PMI指数六年半内新低</a>
 </h2>
 <p>由于中国内需及出口疲弱，最新公布的制造业采购经理人指数跌至六年半新低，令市场担忧全球第二大经济体或陷入衰退。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_profile_tsipras" target="bbc-mirror">新闻人物：齐普拉斯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_shelling" target="bbc-mirror">朝鲜炮击韩国  紧张局势升温</a>
 </h2>
 <p>朝鲜军方星期四(20日)下午于西部战线向韩国开炮后，平壤当局在晚间警告首尔不要重启对朝广播，同时又表示愿意改善关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150820_press_review_uk" target="bbc-mirror">英媒：货币已不再是出口贸易的武器</a>
-</h2>
-<p>英国《金融时报》引述世界银行的一份最新研究报告指出，由于世界经济逐步走向一体化，货币作为刺激对外出口贸易武器的角色已经大为削弱。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
