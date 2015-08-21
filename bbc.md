@@ -21,7 +21,7 @@
 </h2>
 <p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
