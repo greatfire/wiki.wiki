@@ -21,7 +21,7 @@
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
