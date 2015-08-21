@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJFZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">令计划之兄令政策被双开</a>
 </h2>
@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原中共中央副主席汪东兴病逝</a>
 </h2>

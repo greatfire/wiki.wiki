@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
+</h2>
+<p>曾经担任中共中央副主席的汪东兴周五（21日）在北京去世，终年100岁。他曾经在已故中共领导人毛泽东身边工作了30年之久，因此曾被称为是首任“中南海大内总管”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_li_zhengce" target="bbc-mirror">中纪委：令计划之兄令政策被“双开”</a>
 </h2>
 <p>中国中共中央纪律检查委员会周五发布消息，山西省政协原副主席令政策被开除党籍、开除公职。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>新一轮约20G的偷情网站Ashely Madison的数据资料于周四（21日）被公开。此次的数据大小是早前本周二被外泄的两倍。而早前付费删掉账户的前用户也不能幸免。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_pmi" target="bbc-mirror">中国PMI指数六年半内新低</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_ana_child_prostitutes" target="bbc-mirror">专家解读：“嫖宿幼女罪”是否应该被废除？</a>
 </h2>
 <p>下周，全国人大常委会会议将三审刑法修正案(九)。其中有关存废“嫖宿幼女罪”一事成为社会各界关注的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_shelling" target="bbc-mirror">朝鲜炮击韩国  紧张局势升温</a>
-</h2>
-<p>朝鲜军方星期四(20日)下午于西部战线向韩国开炮后，平壤当局在晚间警告首尔不要重启对朝广播，同时又表示愿意改善关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
