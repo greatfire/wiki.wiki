@@ -69,7 +69,7 @@
 </h2>
 <p>驻北爱尔兰的12名英军士兵被派往非洲加蓬，协助当地打击偷猎大象和非法象牙交易活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物标准</a>
 </h2>
