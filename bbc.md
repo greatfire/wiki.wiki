@@ -51,7 +51,7 @@
 </h2>
 <p>2015年世界田径锦标赛于8月22日在北京开幕，除了博尔特和加特林的百米对决、杰西卡·厄尼斯-希尔的复出和穆·法拉的卫冕，中国队的这些选手也值得关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_nkorea_quasi_state_of_war" target="bbc-mirror">韩半岛紧张 “挑衅”与“战争”的临界点</a>
 </h2>
