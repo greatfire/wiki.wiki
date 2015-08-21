@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
+</h2>
+<p>2015年世界田径锦标赛于8月22日在北京开幕，除了博尔特和加特林的百米对决、杰西卡·厄尼斯-希尔的复出和穆·法拉的卫冕，中国队的这些选手也值得关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_nkorea_quasi_state_of_war" target="bbc-mirror">韩半岛紧张 “挑衅”与“战争”的临界点</a>
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150821_tw_mainland_relations" target="bbc-mirror">大家谈中国：台湾朝野的“两岸关系”困局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
 </h2>
 <p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_deny_shelling" target="bbc-mirror">朝鲜军方否认曾在边境向韩方开火</a>
-</h2>
-<p>朝鲜官方中央通讯社报道，朝军方发布紧急公报，否认朝方在边境向韩方开火，并要求韩方停止心理战广播，否则朝方将采取强有力的军事行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
