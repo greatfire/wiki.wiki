@@ -21,7 +21,7 @@
 </h2>
 <p>英国《卫报》网络版在首页报道了中国最新公布的采购经理指数（PMI）跌至六年半以来新低，并导致伦敦股市大幅度下滑的消息。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
 </h2>
