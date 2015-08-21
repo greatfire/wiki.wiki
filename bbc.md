@@ -21,7 +21,7 @@
 </h2>
 <p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>泰国“国家电视”为不顾民众感情，在事发地重演爆炸案现场的做法道歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
 </h2>
