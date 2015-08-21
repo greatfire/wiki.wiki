@@ -21,7 +21,7 @@
 </h2>
 <p>为了保障抗战胜利70周年阅兵活动的安全，北京全市已动员包括"西城大妈"、“朝阳大妈”等“小红帽”在内的近百万志愿者参与维稳工作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
 </h2>
