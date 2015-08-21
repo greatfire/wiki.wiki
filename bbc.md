@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
+</h2>
+<p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_ana_china_korea_stand" target="bbc-mirror">分析：中国如何面对新一轮朝韩紧张对峙？</a>
+</h2>
+<p>每逢朝韩关系紧张之际，朝鲜往往使用严厉字眼，这次也不例外，不过这次金正恩使用的修辞似乎更具侵略性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_kmt_leetenghui" target="bbc-mirror">国民党狠批前总统李登辉</a>
 </h2>
 <p>台湾前总统李登辉在对日本媒体作出对历史及台湾政治现况等评论后，遭到国民党从马英九到立委的一系列狠批，李登辉办公室也提出反击。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>中国中共中央纪律检查委员会周五发布消息，山西省政协原副主席令政策被开除党籍、开除公职。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_ashley_madison_more_leaked_data" target="bbc-mirror">偷情网站资料再泄 英美港用户在列</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150821_vid_chinese_school_3" target="bbc-mirror">中式教学纪录片三：英国学生感受</a>
-</h2>
-<p>最近引发热烈讨论的BBC纪录片《我们的孩子足够坚强吗？中式学校》最后一集本周在英国播出。这片段看看两名英国学生对中式教学的感受。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
-</h2>
-<p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
