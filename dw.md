@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJCA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原中共中央副主席汪东兴病逝</a>
 </h2>
@@ -110,7 +110,7 @@
 美国对朝鲜的做法提出批评。“这种挑衅的行为只会使紧张局势升级”，华盛顿国务院方面发表声明称。“我们感到十分担忧”，一名发言人表示，朝鲜应该停止一切挑衅行为。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJ5D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊总理宣布辞职 九月再参加大选</a>
 </h2>
