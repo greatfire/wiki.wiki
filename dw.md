@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJdm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊执政党分裂 25议员另组新党</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）希腊总理齐普拉斯所领导的激进左翼联盟（Syriza）出现内部分裂。据希腊议会主席团表示，左翼党的25名极左派议员周五去信议会宣布脱离政党，自组新议会党派“大众团结”（Popular Unity），由被解职的能源部长拉法赞尼斯（Panagiotis Lafazanis）担任领导。目前激进左翼联盟拥有124席为议会第一大党，其次是拥有76席的保守党新民主党，“大众团结”则成为议会第三大党。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%86%B3%E6%84%8F%E5%86%8D%E6%9D%A5%E4%B8%80%E6%AC%A1/a-18663727" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：齐普拉斯决意再来一次</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊总理齐普拉斯再度展示出自己谙熟选举策略的大师形象。不过，德国之声评论员Jannis Papadimitriou强调，希腊并不能仅通过使用战术就得到拯救。
+
+(21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C-%E4%B9%9D%E6%9C%88%E5%86%8D%E5%8F%82%E5%8A%A0%E5%A4%A7%E9%80%89/a-18662943" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊总理宣布辞职 九月再参加大选</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊总理齐普拉斯周四晚间宣布辞职。这个深陷财政危机的欧元区国家将在9月20日再次举行大选。希腊今年1月刚刚举行过大选，齐普拉斯领导的左翼民粹内阁执政至今仅七个月。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E5%8C%BA%E8%B4%A2%E9%95%BF%E6%89%B9%E5%87%86%E5%90%91%E5%B8%8C%E8%85%8A%E5%8F%91%E6%94%BE%E9%A6%96%E7%AC%94%E6%8F%B4%E5%8A%A9%E6%AC%BE/a-18657775" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元区财长批准向希腊发放首笔援助款</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国联邦议院批准第三轮希腊救助方案后，欧元区财长周三晚间为希腊的第一笔援助款亮起绿灯，让希腊得以于本周四向欧洲央行偿还欠款。
+
+(19.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>齐普拉斯周四晚间宣布辞去总理职务，为9月20日的提前大选铺平道路。根据希腊宪法，总理辞职后，总统将依次授权议会中的三大政党组阁。首先由辞职的总理或其所属政党的其他政治家负责组建政府，若三日后不能成功组阁，议会中席位次多的政党将获得组阁委任。</p>
+<p>
+由于齐普拉斯在宣布辞职时已经表明放弃组阁权，反对党新民主党领袖梅伊马拉吉斯(Vangelis Meimarakis)周五获总统委任，在三日内筹组新政府。若梅伊马拉吉斯无法顺利组阁，议会的第三大势力--即新成立的“众团结”党将获得三天筹组政府的委任。若三个政党皆无法筹组新政府，希腊将必须提前举行大选。分析人士指出，在9月份的大选中，齐普拉斯有望再次获胜，得以重新组阁。</p>
+<p>
+德国总理默克尔强调，无论新议会大选的结果如何，希腊都必须依照承诺实行改革。她表示，齐普拉斯的辞职对国际债权方向雅典提供的为期三年的救助方案并无任何改变。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：天津爆炸动摇了对中国政府的信任</a>
 </h2>
 <p>
@@ -103,7 +156,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿警方阻挡难民涌入</a>
 </h2>
@@ -266,7 +319,7 @@
 据《华尔街日报》报道，美国国防部长卡特（Ash Carter）周四再次证实，美方将在国际法的框架内，继续飞行和航行以及执行必要军事行动。不过目前尚不清楚的是，美军是否真的会派遣飞机或军舰进入中国人造岛屿周围12海里内水域，因为这样的行动可能会引起北京方面的反弹。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJHR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“城门失火，殃及池鱼？”</a>
 </h2>
@@ -640,71 +693,6 @@
 <p>
 <p>
 德国之声中文网稍候将继续跟进详细内容</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJ4c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英法签署协议打击海底隧道偷渡活动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）数周来，上千名难民试图从法国加莱一端的英吉利海底隧道潜入英国。一些人跳上沿隧道前往英国的货运卡车或火车，至今已有不少人因此丧命。为了解决难民问题并避免悲剧一再重演，英国和法国将加强英吉利海峡海底隧道周围的安全警戒。</p>
-<p>
-英国内政大臣特雷萨·梅（Theresa May）与法国内政部长卡泽纳夫（Bernard Cazeneuve）周四宣布成立联合指挥和控制中心，以解决加莱的难民偷渡问题。根据两国签署的协议，英国将部署人员打击偷渡团伙，并加强夜间巡逻，防止非法移民和难民闯入英吉利海峡海底隧道。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18662906/18622988" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622988_404,00.jpg" alt="Frankreich Großbritanien Innenminister Bernard Cazeneuve und Theresa May" title="英国内政大臣特雷萨·梅与法国内政部长卡泽纳夫宣布成立联合指挥中心"></a>
-<p>英国内政大臣特雷萨·梅与法国内政部长卡泽纳夫宣布成立联合指挥中心</p>
-</div>
-<p>两国计划以更高的围栏、监视器、强光照明、红外线探测技术杜绝闯越海底隧道的危险偷渡行为。自今年6月以来，至少10名非法移民因为试图通过海底隧道前往英国而命丧于此。无数难民及非法移民则跳上货运卡车或火车偷渡，近期内还有一人徒步进入海底隧道。英国和法国互相指责对方未善尽移民管理职责。</p>
-<p>
-目前约有3000名非法移民露宿在法国加莱，而且每日抵达的移民人数呈现上升趋势。这一现象已经引起英国官方的密切注意。其它欧洲国家在2015年也涌入大量难民，其中36万人入境德国，16万人涌入希腊海岸。</p>
-<p>
-英国内政大臣特雷萨·梅强调，必须分辨因战乱和镇压而逃亡的难民以及希望寻找更好工作机会的非法移民。她周四表示，这不仅是卡莱的问题，犯罪团伙将移民偷渡出国已经是全球许多地方都开始发生的问题。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18662906/18620394" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18620394_401,00.jpg" alt="Frankreich Flüchtlinge am Eurotunnel bei Calais" title="大量非法移民企图通过英吉利海峡海底隧道前往英国"></a>
-<p>大量非法移民企图通过英吉利海峡海底隧道前往英国</p>
-</div> 
-<p>
-英国和法国因此设立联合警察指挥中心，由警方更有效率地协调信息，打击非法偷渡团伙。法国内政部长卡泽纳夫表示，该国政府今年已破获120个人蛇网络。</p>
-<p>
-英法两国尚未公布新措施所需的资金。据英国官员表示，目前英吉利海峡海底隧道入口周围约有400台监控摄影机、200名法国守卫和500名法国安全力量。</p>
-<p>
-英国已出资建造4米高的边境围墙。欧洲隧道发言人表示，此举有效遏止移民闯入隧道，自紧急安全措施实施以来，试图通过隧道前往英国的案例已经从7月底的每晚2000起降低至150起。</p>
-<p>
-法国内政部长办公室表示，法方将加强对负责救助移民的援助团体和地方官员的支持。卡泽纳夫强调，“人道主义悲剧”导致人们走上闯越英吉利海峡隧道的危险路途。</p>
-<p>
-卡泽纳夫周四晚间预定访问德国讨论难民议题。德国总理默克尔已发出警告称，与希腊危机相比，难民问题将成为欧盟更大的挑战。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18662906/18660284" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18660284_401,00.jpg" alt="Mazedonien Flüchtlingskrise Grenze " title="马其顿8月20日宣布南北边界进入紧急状态"></a>
-<p>马其顿8月20日宣布南北边界进入紧急状态</p>
-</div> 
-<p>
-<b>马其顿宣布进入紧急状态</b></p>
-<p>
-难民危机是欧盟成员国所共同面临的巨大难题。欧盟边境管理局(Frontex)周二通报，上月欧盟边境的移民人数创新高达到10.75万人。成千上万拥入的难民已经使马其顿共和国不堪负荷，该国周四宣布北部和南部边界进入紧急状态。马其顿政府表示，南部边境所面临的庞大压力以及大量难民从希腊涌入，使该国不得不作出上述决定。</p>
-<p>
-一名马其顿内政部发言人表示，希腊每日放行2000名避难申请者前往马其顿。马其顿政府宣布，该国军队将协助维持秩序，并确保当地民众安全。</p>
-<p>
-匈牙利总统阿戴尔(Janos Ader)此前形容该国边界的难民是“围城者”。他在布达佩斯表示，当前正出现大量迁徙潮，这在十年前是难以想象的情况。该国正在与塞尔维亚接壤的边界设置围栏，预计将在本月底完工。此外，匈牙利保守派总理奥尔班（Viktor Orban）所属的执政党计划订立新法规，若法规通过，“非法闯越边境者”或面临最高四年的有期徒刑。</p>
-<p>
-此前斯洛伐克宣布，该国只接收基督徒，不收容穆斯林难民。斯洛伐克内政部的一名发言人解释称，这是因为主要信奉天主教的斯洛伐克缺少清真寺，穆斯林信徒无法在该国舒适生活，也难以融入社会。但该国政府尚未对难民议题颁布正式决定。<br></p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>

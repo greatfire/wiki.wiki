@@ -44,7 +44,7 @@
 </h2>
 <p>Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。（中文网欢迎读者试译本文。）摘要：加拿大制药巨头瓦兰特(Valeant)周四宣布，以10亿美元收购Sprout制药公司。Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。Sprout Pharmaceuticals, which on Tuesday won regulatory approval for the first pill to aid a woman’s sex...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/cc21greece/" target="nyt-mirror">希腊总理辞职，提前进行大选（英文）</a>
 </h2>
@@ -122,7 +122,7 @@
 </h2>
 <p>Airbnb将仿照LinkedIn模式，与本土合作伙伴田溯宁的宽带产业基金和沈南鹏的红杉中国合作，打通政府关系，设立中国区CEO。中国政府或要求掌握客户资料。                Chester Higgins Jr./The New York Times                Airbnb首席执行官布莱恩·切斯基。该公司开始大力扩张中国业务，增加中国旅行者对Airbnb的使用量。                香港——对于美国的大型互联网公司而言，“中国是禁区”是一个长期而普遍的共识。北京对无法控制外国网站感到担心，再加上一些规定要求公司对用户进行审查和监控，很多初创企业因...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
 </h2>
