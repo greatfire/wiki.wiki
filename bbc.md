@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
+</h2>
+<p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_china_russia_navy" target="bbc-mirror">中俄举行海上联合军演 或有意制衡日美</a>
 </h2>
 <p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾总统马英九表示，李登辉是做过12年中华民国总统的人，居然说出出卖台湾、羞辱人民、作贱自己的媚日言论，他感到震惊、痛心、遗憾。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_gabon_ivory_uktroops" target="bbc-mirror">英军士兵赴加蓬协助打击偷猎和象牙走私</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_koreas_tensions" target="bbc-mirror">朝鲜炮轰韩国边境小镇韩发炮还击</a>
 </h2>
 <p>韩国国防部说，军方周四（20日）向朝鲜发射了几十发炮弹，回应朝鲜对韩国一个边境小镇的炮火袭击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150820_vid_tianjin_blast_fire_fighter" target="bbc-mirror">视频：受伤消防员谈天津爆炸现场经历</a>
-</h2>
-<p>天津“8·12”大爆炸死伤惨重，而遇难者中大部分是消防队员。现场被炸伤的消防队员全力向BBC记者回忆当时的经历。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
