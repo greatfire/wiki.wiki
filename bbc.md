@@ -39,13 +39,13 @@
 </h2>
 <p>希腊总理齐普拉斯周四向总统递交本人及全体内阁的辞呈，请求尽早举行大选。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯辞职 未提9月提前大选</a>
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>朝鲜军方星期四(20日)下午于西部战线向韩国开炮后，平壤当局在晚间警告首尔不要重启对朝广播，同时又表示愿意改善关系。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150820_press_review_uk" target="bbc-mirror">英媒：货币已不再是出口贸易的武器</a>
 </h2>
