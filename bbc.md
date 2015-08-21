@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
