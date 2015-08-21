@@ -21,13 +21,13 @@
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
 <p>泰国警方将悬赏提供信息、追捕曼谷四面佛发生的致命炸弹袭击主要嫌疑犯的奖金金额提高3倍。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150821_uk_highcourt_girl" target="bbc-mirror">英国高法：“被洗脑”女孩须离开其家庭</a>
 </h2>
