@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
+</h2>
+<p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_sky_world_championships" target="bbc-mirror">实地报道：蓝天、安检和对焦中的田径世锦赛</a>
+</h2>
+<p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
 <p>曾经担任中共中央副主席的汪东兴周五（21日）在北京去世，终年100岁。他曾经在已故中共领导人毛泽东身边工作了30年之久，因此曾被称为是首任“中南海大内总管”。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>朝鲜最高领导人称，如果韩国在48小时内不停止对朝心理战，朝方将采取能打击韩方心理战手段的军事行动，并积极应对敌人有可能进行的反击。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150821_vid_chinese_school_3" target="bbc-mirror">中式教学纪录片三：英国学生感受</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/08/150820_twletter_politicians_standard" target="bbc-mirror">台湾来鸿：台湾选民对政治人物的标准</a>
 </h2>
 <p>台北市长柯文哲刚结束的上海行引起了台湾一些议论，其中的议论之一来自新党，该党主席郁幕明被媒体引述说柯此行等于是＂帮他伸冤＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_wanglin_arrested" target="bbc-mirror">律师：王林被捕并不代表一定会被定罪</a>
-</h2>
-<p>中国著名“气功大师”王林的辩护律师陈有西对BBC中文网表示，当局星期四（20日）正式逮捕王林，符合中国刑事诉讼法，但是逮捕王林并不代表他一定会被定罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_iran_embassy" target="bbc-mirror">英国即将重开驻伊朗大使馆</a>
-</h2>
-<p>英国外交消息星期四说，英国将于本周末重开在伊朗首都德黑兰的大使馆。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
