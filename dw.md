@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJRm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">昂贵的G7峰会 精心的与会礼品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年6月初，德国南部巴伐利亚州风景如画的小城埃尔茂（Elmau）成了全世界聚焦的地方，因为东道主德国在这里的埃尔茂宫举行了七国集团峰会。默克尔、奥巴马、奥朗德、卡梅伦等国际政坛的重量级人物汇聚在此，探讨重要的国际话题。</p>
+
+<p>
+陪同这些最具影响力的国际政要一同出席埃尔茂G7峰会的是这些国家的与会代表团，总共191位成员。会议地点所在的巴伐利亚州议会反对党绿党议员舒尔茨（Katharina Schulze）要求执政党基社盟（CSU）公布G7峰会发给与会代表的礼物的支出金额。</p>
+
+<p>
+巴伐利亚政府本周对绿党议员这一要求做出回应，公布了礼品清单和价格。根据德新社的报道，巴伐利亚政府给G7各国与会代表团191位成员的纪念品花费为4万7698欧元零43欧分，人均249欧元73欧分。这些纪念品包括一个双肩包，一本介绍巴伐利亚的手册，一件当地的传统工艺瓷器狮子，一把雨伞，一瓶酒和一套笔具。其中价格最高的是瓷器狮子，造价99欧元23欧分。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18664342/17776770" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17776770_401,00.jpg" alt="Bildergalerie Merkel mal anders - wir gratulieren zum 60." title="2007年德国海里根达姆G8峰会，当年还有俄罗斯的参加"></a>
+<p>2007年德国海里根达姆G8峰会，当年还有俄罗斯的参加</p>
+</div> 
+<p>
+巴伐利亚内务部在公布G7礼品清单和支出的同时说明，“在巴伐利亚州政府看来，这些礼物的花费符合这一活动的规格和标准。” 这句话显然是说给批评者听的，因为峰会召开前，由于在安保方面的巨大支出，巴伐利亚政府已经遭到反对党以及保护纳税人利益组织的批评。批评意见认为，为了总共24小时的峰会，兴师动众、劳民伤财是赤裸裸的浪费税收的做法。德国纳税人联合会曾预测，埃尔茂G7峰会总共支出将超过3亿欧元。巴伐利亚政府给出的预算则大大低于这一数字，在2000万欧元左右。巴伐利亚州内务部长不久后将公布这一峰会的实际花费。</p>
+
+<p>
+德国活动主办方给嘉宾、与会者、媒体人士提供“纪念礼包”的做法由来已久，如果是私人商业活动，规格档次不同，礼物的轻重也不同，且公众无兴趣或无法过多指责。换作是官方行为，经费来源以纳税人的钱为主时，就难免格外受到公众和相关组织的监督。主办方也有义务公开支出和花费目的等信息。</p>
+
+<p>
+《明镜周刊》在线版21日的一篇文章将今年6月初巴伐利亚埃尔茂G7峰会活动礼品的开支与2007年德国梅前州海里根达姆（Heiligendamm）G8峰会礼品支出作了比较。当年，海里根达姆八国峰会共向青少年主题峰会的与会者以及媒体工作者赠送了5500个“水手包”，为了突出会议举办地的沿海特色。“水手包”里装有一条毛巾，一个游戏飞盘，一瓶防晒霜，一个笔记本，一本介绍手册和一包零食。除了联邦政府以及赞助商的参与出资外，梅前州政府为此花费了4万9961欧元75欧分。而巴伐利亚州今年G7峰会纪念品的开支，除了前面说的给191位与会代表的4万7698欧元43欧分之外，还有5000个发给会场记者的双肩包以及在慕尼黑机场给前来报道峰会的记者赠送了1万2000块心型姜饼。巴伐利亚G7峰会纪念品开支一共为14万8163欧元43欧分。</p>
+
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJQ8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">此消彼长？赴港旅游人数下跌</a>
 </h2>
 <p>
@@ -148,7 +182,7 @@
 “8.12”天津爆炸事故发生一周后，根据最新监测结果显示，爆炸核心区和警戒区氰化物超标356倍。在20日进行的天津爆炸事故新闻发布会上，环保部应急中心主任田为勇回应说，如果污染物超标，短期接触，会对人有影响，但是影响不大；若长期接触，就会有比较大的影响。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西欲退出燃煤 保护气候</a>
 </h2>
@@ -236,7 +270,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJDN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“显示实力 传达信号”</a>
 </h2>
@@ -623,58 +657,6 @@
 可悲的是，包括西方老牌民主国家在内的国际社会，都直接或者间接地认可这些法西斯表现，是在庆祝反法西斯战争胜利七十周年。世间荒诞，莫过于此！</p>
 <p>
 <i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GIJ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜炮击边界 已回击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国国防部发表声明称，向朝鲜发射炮弹的地点进行了回击。韩朝边境附近村镇是否有人员伤亡，目前尚无具体信息。韩国媒体报道称，韩方一侧的村镇已经进行了人员疏散。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%A0%B8%E6%AD%A6%E5%A8%81%E8%83%81-%E9%9F%A9%E7%BE%8E%E7%85%A7%E6%A0%B7%E5%86%9B%E6%BC%94/a-18654349" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜核武威胁 韩美照样军演</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周一，韩国与美国投入8万兵力启动大规模联合军事演习，模拟应对朝鲜有可能发动的全面进攻。朝鲜对此表示谴责，认为这是“宣战”。 (17.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9F%A9%E5%9B%BD%E5%89%8D%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E8%AE%BF%E6%9C%9D-%E6%9C%9B%E5%A2%9E%E8%BF%9B%E5%AF%B9%E8%AF%9D/a-18628654" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">韩国前第一夫人访朝 望增进对话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前韩国总统金大中遗孀李姬镐于周三（5日）启程访问平壤，并将逗留四天。她希望能借访问增进南北双方对话。 (05.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E6%8B%92%E7%BB%9D%E4%B8%8E%E9%9F%A9%E5%9B%BD%E5%AF%B9%E8%AF%9D/a-18595246" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜拒绝与韩国对话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜拒绝就二战胜利70周年事宜与韩国展开对话。韩国方面日前对此表示了遗憾。而在周日，朝鲜进行了地方选举，参选率达99.97%。 (20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>此前，韩国11年来首次部署高音喇叭广播宣传后，朝鲜威胁对其进行攻击。平壤也部署了自己的高音喇叭装置。</p>
-<p>
-而在此之前，首尔指责平壤在非军事区韩方一侧埋置地雷，本月初造成两名韩国士兵受伤。</p>
-<p>
-朝鲜军方此前发表声明称，韩国设置高音喇叭是宣战声明，若不立即停止，将尽全力以军事行动实现正义。</p>
-<p>
-韩国总统朴槿惠敦促平壤"醒醒"，不要再抱持幻想，以为可以通过挑衅和威胁维持政权。</p>
-<p>
-平壤国防委员会声称，首尔捏造关于地雷的证据，要求韩国提供录像证据。地雷爆炸导致一名韩国士兵失去双腿，另一名士兵失去一条腿。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
