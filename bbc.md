@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150821_tw_mainland_relations" target="bbc-mirror">大家谈中国：台湾朝野的“两岸关系”困局</a>
+</h2>
+<p>现状下的“两岸关系”不是台湾之福，也不是中国之福，甚至不是海外华人之福。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_sky_world_championships" target="bbc-mirror">实地报道：蓝天、安检和对焦中的田径世锦赛</a>
 </h2>
 <p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_greece_pm_resignation" target="bbc-mirror">希腊总理齐普拉斯辞职 未提9月提前大选</a>
 </h2>
 <p>希腊总理齐普拉斯周四对全国发表电视演讲时表示，将向希腊总统递交辞呈，但讲话中并未提到希腊大选日期。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150820_uk_france_calaise" target="bbc-mirror">英法签约共同打击偷渡、缓解移民危机</a>
-</h2>
-<p>英国内政大臣和法国内政部长8月20日签署合作协议，承诺两国共同打击偷渡、解决英法边境口岸的移民危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
