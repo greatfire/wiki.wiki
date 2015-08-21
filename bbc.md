@@ -75,13 +75,13 @@
 </h2>
 <p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150821_china_pmi_world_stocks" target="bbc-mirror">中国八月PMI引发全球股市应声跌</a>
 </h2>
 <p>中国八月PMI再跌,导致全球股市普遍较大幅度下滑；分析争论全球新危机是否来临。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_profile_wang_dongxing" target="bbc-mirror">新闻人物：首任“中南海大内总管”汪东兴</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>为了保障抗战胜利70周年阅兵活动的安全，北京全市已动员包括"西城大妈"、“朝阳大妈”等“小红帽”在内的近百万志愿者参与维稳工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_north_korea_war_state" target="bbc-mirror">金正恩下令进入“准战时状态”   韩疏散居民</a>
 </h2>
