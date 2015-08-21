@@ -37,7 +37,7 @@
 这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿选择性允许难民入境</a>
 </h2>
@@ -316,7 +316,7 @@
 不过，苏锦梁同时表示，香港2015年上半年的旅客人数整体仍增长2.8%。香港市民黄敏端在接受《德国之声》采访时亦表示，她并不觉得街上游客少了。“其实不是太明显，街上也绝不是冷冷清清的，不过拖着行李箱的人的确是少了。”</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJOY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《明报》前总编刘进图遭袭案 被告获19年徒刑</a>
 </h2>
