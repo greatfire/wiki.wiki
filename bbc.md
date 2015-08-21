@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯和中国的海军开始在远东地区符拉迪沃斯托克附近的日本海海域举行“海上联合-2015”军事演习。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150820_nkorea_deny_shelling" target="bbc-mirror">朝鲜军方否认曾在边境向韩方开火</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国内政大臣和法国内政部长8月20日签署合作协议，承诺两国共同打击偷渡、解决英法边境口岸的移民危机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150820_taiwan_japan_mayingjiu_lidenghui" target="bbc-mirror">马英九：李登辉言论出卖台湾作贱自己</a>
 </h2>
