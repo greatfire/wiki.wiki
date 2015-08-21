@@ -57,7 +57,7 @@
 </h2>
 <p>数百名试图从希腊进入马其顿的移民冲击马其顿边境警察的防线。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_shaolin_investigate" target="bbc-mirror">中国最高人民检察院受理少林寺方丈举报</a>
 </h2>
