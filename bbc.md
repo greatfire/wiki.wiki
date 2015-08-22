@@ -57,7 +57,7 @@
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
