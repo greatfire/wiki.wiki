@@ -27,7 +27,7 @@
 </h2>
 <p>数千名难民冲过希腊和马其顿边界的警戒线进入马其顿境内，此前马其顿政府允许一些难民乘坐列车北上。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_italy_migrants_rescued" target="bbc-mirror">地中海难民危机：利比亚外海3千人获救</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>有日媒爆料称首相安倍因“安倍谈话”等政务压力，曾出现呕血现象；遭到安倍事务驳斥。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
 </h2>
