@@ -21,13 +21,13 @@
 </h2>
 <p>一名男子在法国高铁上开枪，令三人受伤，枪手其后被两名美国乘客制服。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_us_air-strike_is_deputy_dead" target="bbc-mirror">美国白宫称空袭炸死“伊斯兰国”二号人物</a>
 </h2>
 <p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_taiwan_typhoon_goni" target="bbc-mirror">“天鹅”逼近 台湾发布近海海上警报</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>泰国警方将悬赏提供信息、追捕曼谷四面佛发生的致命炸弹袭击主要嫌疑犯的奖金金额提高3倍。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150821_uk_highcourt_girl" target="bbc-mirror">英国高法：“被洗脑”女孩须离开其家庭</a>
 </h2>
