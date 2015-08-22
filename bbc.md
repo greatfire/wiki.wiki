@@ -45,7 +45,7 @@
 </h2>
 <p>奥运冠军恩尼斯-希尔和约翰逊-汤普森在北京田径世锦赛女子七项全能中暂排前两名。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_migrants" target="bbc-mirror">马其顿：没有虐待冲击边境难民</a>
 </h2>
