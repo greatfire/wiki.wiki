@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_sports_iaaf_shaozhijie" target="bbc-mirror">世锦赛手记：北京“鸟巢”再次成为焦点</a>
+</h2>
+<p>2015年国际田联世界田径锦标赛在北京正式开幕，继那次创下多项纪录的奥运会之后，“鸟巢”再次成为世界体坛的焦点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
 <p>数千名难民冲过希腊和马其顿边界的警戒线进入马其顿境内，此前马其顿政府允许一些难民乘坐列车北上。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>法国总统奥朗德对在高铁上降服持枪凶手的3名美国人表示感谢，并赞扬他们为英雄。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_shooting" target="bbc-mirror">法国高铁枪击案：枪手被美国人制服</a>
 </h2>
 <p>一名男子在法国高铁上开枪，令三人受伤，枪手其后被两名美国乘客制服。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_us_air-strike_is_deputy_dead" target="bbc-mirror">美国白宫称空袭炸死“伊斯兰国”二号人物</a>
-</h2>
-<p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
