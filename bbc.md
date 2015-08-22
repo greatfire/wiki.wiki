@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_train_hero" target="bbc-mirror">奥朗德盛赞降服高铁枪手的美国“英雄”</a>
+</h2>
+<p>法国总统奥朗德对在高铁上降服持枪凶手的3名美国人表示感谢，并赞扬他们为英雄。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
 </h2>
 <p>马其顿政府允许部分难民乘列车北上，以方便他们最终抵达西欧或北欧国家的愿望。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_tianjin_death_toll" target="bbc-mirror">天津8·12爆炸罹难人数升至121</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_eu_migrants" target="bbc-mirror">大批非法移民冲击马其顿边境关卡</a>
 </h2>
 <p>数百名试图从希腊进入马其顿的移民冲击马其顿边境警察的防线。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_shaolin_investigate" target="bbc-mirror">中国最高人民检察院受理少林寺方丈举报</a>
-</h2>
-<p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
