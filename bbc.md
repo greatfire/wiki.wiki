@@ -63,7 +63,7 @@
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
