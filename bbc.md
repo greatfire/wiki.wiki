@@ -21,13 +21,13 @@
 </h2>
 <p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150822_uk_fighter_crashed" target="bbc-mirror">英国飞行表演意外坠机造成7人死亡</a>
 </h2>
 <p>英国肖勒姆飞行表演（Shoreham Airshow）发生意外，一架霍克猎手战斗机（Hawker Hunter）坠毁撞上多辆汽车，造成7人死亡。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_zibo_chemical_explosion" target="bbc-mirror">中国山东淄博临近居民区化工厂爆炸</a>
 </h2>
