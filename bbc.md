@@ -33,7 +33,7 @@
 </h2>
 <p>意大利海岸防卫队表示，正在进行一次大规模救援行动，拯救利比亚外海将近3,000名海上移民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150822_china_runxinchemical" target="bbc-mirror">新闻焦点：发生爆炸的淄博润兴化工厂</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>奥运冠军恩尼斯-希尔和约翰逊-汤普森在北京田径世锦赛女子七项全能中暂排前两名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_migrants" target="bbc-mirror">马其顿：没有虐待冲击边境难民</a>
 </h2>
