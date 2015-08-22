@@ -69,7 +69,7 @@
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
 </h2>
