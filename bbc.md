@@ -21,7 +21,7 @@
 </h2>
 <p>2015年国际田联世界田径锦标赛在北京正式开幕，继那次创下多项纪录的奥运会之后，“鸟巢”再次成为世界体坛的焦点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
