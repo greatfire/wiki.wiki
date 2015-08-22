@@ -81,7 +81,7 @@
 </h2>
 <p>台湾前总统李登辉在对日本媒体作出对历史及台湾政治现况等评论后，遭到国民党从马英九到立委的一系列狠批，李登辉办公室也提出反击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
