@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
+</h2>
+<p>19岁的厄立特里亚选手格尔麦·格赫布雷斯拉塞（Ghirmay Ghebreslassie）夺得2015年北京田径世锦赛的首枚金牌，并成为史上最年轻的马拉松冠军。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_nkorea_skorea_military_alert" target="bbc-mirror">朝鲜威胁军事打击　韩国提升警戒水平</a>
+</h2>
+<p>朝鲜常驻联合国副代表安明勋星期五（8月21日）再次威胁称，除非韩国周六就停止对朝心理战宣传广播的最后通牒作出回应，否则朝方将作出强烈的军事回应。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_shooting" target="bbc-mirror">法国高铁枪击案：枪手被美国人制服</a>
 </h2>
 <p>一名男子在法国高铁上开枪，令三人受伤，枪手其后被两名美国乘客制服。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
 </h2>
 <p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150821_press_review_uk" target="bbc-mirror">英媒：中国经济放缓拖累英国股市</a>
-</h2>
-<p>英国《卫报》网络版在首页报道了中国最新公布的采购经理指数（PMI）跌至六年半以来新低，并导致伦敦股市大幅度下滑的消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_hk_attackers_sentence" target="bbc-mirror">《明报》前主编遇袭案两被告各被判囚19年</a>
-</h2>
-<p>香港《明报》前总编刘进图去年2月26日在西湾河海旁被斩伤案的两名被告星期五（21日）各被判囚19年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
