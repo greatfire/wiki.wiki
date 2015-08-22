@@ -21,7 +21,7 @@
 </h2>
 <p>一个是从未在药检中出现过问题的世界纪录保持者，一个是两次因兴奋剂被禁赛的“坏人”；在国际田联（IAAF）陷入兴奋剂指控的背景下，一些人将博尔特和加特林在北京田径世锦赛百米短跑上对决看成是田径运动的荣辱之争。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_tianjin_blast_compensation" target="bbc-mirror">天津爆炸：政府计划以市价回购受损房屋</a>
 </h2>
