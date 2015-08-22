@@ -189,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJs8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上千难民通过边界进入马其顿</a>
 </h2>
@@ -510,7 +510,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJle?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：燎原之势始于星火</a>
 </h2>
