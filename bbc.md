@@ -113,6 +113,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜韩国周日将继续进行高层谈判</a>
+</h2>
+<p>当地时间周六（8月22日）18点，朝鲜和韩国双方代表就朝鲜半岛紧张局势举行高级别对话，但未能达成协议，双方同意周日下午继续磋商。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜“最后通牒”倒计时：韩朝高层将见面接触</a>
 </h2>
 <p>在距离朝鲜对韩国发出的“最后通牒”倒数2小时，韩朝高层举行二对二的见面接触。南韩国家安保室长金宽镇与北韩劳动党中央委员会书记金养建将于晚上6点于板门店会面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_nkorea_skorea_military_alert" target="bbc-mirror">朝鲜威胁军事打击　韩国提升警戒水平</a>
 </h2>
 <p>朝鲜常驻联合国副代表安明勋星期五（8月21日）再次威胁称，除非韩国周六就停止对朝心理战宣传广播的最后通牒作出回应，否则朝方将作出强烈的军事回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_shooting" target="bbc-mirror">法国高铁枪击案：枪手被美国人制服</a>
-</h2>
-<p>一名男子在法国高铁上开枪，令三人受伤，枪手其后被两名美国乘客制服。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
