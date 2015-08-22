@@ -39,7 +39,7 @@
 </h2>
 <p>在天津港高危仓库爆炸余波未平之时，山东淄博有传来化工厂爆炸消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_train_hero" target="bbc-mirror">奥朗德盛赞降服高铁枪手的美国“英雄”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>奥运冠军恩尼斯-希尔和约翰逊-汤普森在北京田径世锦赛女子七项全能中暂排前两名。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_migrants" target="bbc-mirror">马其顿：没有虐待冲击边境难民</a>
 </h2>
