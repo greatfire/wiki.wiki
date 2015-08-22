@@ -21,13 +21,13 @@
 </h2>
 <p>一名男子在法国高铁上开枪，令三人受伤，枪手其后被两名美国乘客制服。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_us_air-strike_is_deputy_dead" target="bbc-mirror">美国白宫称空袭炸死“伊斯兰国”二号人物</a>
 </h2>
 <p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_taiwan_typhoon_goni" target="bbc-mirror">“天鹅”逼近 台湾发布近海海上警报</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>数百名试图从希腊进入马其顿的移民冲击马其顿边境警察的防线。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_shaolin_investigate" target="bbc-mirror">中国最高人民检察院受理少林寺方丈举报</a>
 </h2>
