@@ -257,7 +257,7 @@ rechts
 李登辉办公室主任王燕军则响应，国民党不该为了挽救低迷的选情，借机挑起社会仇恨、对立，此为不负责任的做法，无法获得人民支持。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJjZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后通牒到期，谈判即将开始？</a>
 </h2>
