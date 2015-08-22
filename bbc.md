@@ -27,7 +27,7 @@
 </h2>
 <p>泰国警方将悬赏提供信息、追捕曼谷四面佛发生的致命炸弹袭击主要嫌疑犯的奖金金额提高3倍。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150821_uk_highcourt_girl" target="bbc-mirror">英国高法：“被洗脑”女孩须离开其家庭</a>
 </h2>
