@@ -75,7 +75,7 @@
 </h2>
 <p>每逢朝韩关系紧张之际，朝鲜往往使用严厉字眼，这次也不例外，不过这次金正恩使用的修辞似乎更具侵略性。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_kmt_leetenghui" target="bbc-mirror">国民党狠批前总统李登辉</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>卡西尼探测器发回土卫四狄俄涅的“告别照”，开始十数年土星探测历程的告别之旅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
