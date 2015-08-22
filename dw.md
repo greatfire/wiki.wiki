@@ -241,7 +241,7 @@
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方驱散抗议封锁保护难民进住</a>
 </h2>
@@ -391,7 +391,7 @@ rechts
 韩国坚持将继续对朝宣传广播。周五，总统朴槿惠身穿军服出现在电视新闻画面中，她对军队高级指挥官表示，如果朝鲜做出进一步挑衅行为，将"绝不姑息"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHKB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密创始人阿桑奇官司未了</a>
 </h2>
