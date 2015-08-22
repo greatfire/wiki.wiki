@@ -50,7 +50,7 @@
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方驱散抗议封锁保护难民进住</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 此外，阿桑奇也已提出在瑞典对他进行审问。条件是必须保障他不被引渡美国，但是他的这一要求被拒绝。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰法国跨境高铁发生枪击案 三人受伤</a>
 </h2>
