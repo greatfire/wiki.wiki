@@ -21,7 +21,7 @@
 </h2>
 <p>中国官方消息称，天津塘沽港高危化学品大爆炸事件中的死亡人数已经升至121。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_japan_abe_health" target="bbc-mirror">日媒报安倍压力大呕血新闻遭驳斥</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>马其顿警方暴力阻止从希腊冲入边境的难民同时，高调为其边界安全措施辩护。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_anti-doping" target="bbc-mirror">田径世锦赛：博尔特与加特林是正邪之争？</a>
 </h2>
 <p>一个是从未在药检中出现过问题的世界纪录保持者，一个是两次因兴奋剂被禁赛的“坏人”；在国际田联（IAAF）陷入兴奋剂指控的背景下，一些人将博尔特和加特林在北京田径世锦赛百米短跑上对决看成是田径运动的荣辱之争。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_tianjin_blast_compensation" target="bbc-mirror">天津爆炸：政府计划以市价回购受损房屋</a>
 </h2>
