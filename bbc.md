@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博化工厂爆炸9人受伤</a>
+</h2>
+<p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150822_uk_fighter_crashed" target="bbc-mirror">英国飞行表演意外坠机造成7人死亡</a>
+</h2>
+<p>英国肖勒姆飞行表演（Shoreham Airshow）发生意外，一架霍克猎手战斗机（Hawker Hunter）坠毁撞上多辆汽车，造成7人死亡。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_zibo_chemical_explosion" target="bbc-mirror">中国山东淄博临近居民区化工厂爆炸</a>
 </h2>
 <p>在天津港高危仓库爆炸余波未平之时，山东淄博有传来化工厂爆炸消息。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>在距离朝鲜对韩国发出的“最后通牒”倒数2小时，韩朝高层举行二对二的见面接触。南韩国家安保室长金宽镇与北韩劳动党中央委员会书记金养建将于晚上6点于板门店会面。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
 </h2>
 <p>两只成狼和五只幼狼出现在美国加州北部的森林区，这是从1924年以来，加州北部首次发现狼群。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
-</h2>
-<p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
-</h2>
-<p>根据法国高铁公司发布的消息，在一列阿姆斯特丹开往巴黎的列车上，有一名枪手伤害另外3名乘客。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
