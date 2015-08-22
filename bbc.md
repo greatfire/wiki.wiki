@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
+</h2>
+<p>数千名难民冲过希腊和马其顿边界的警戒线进入马其顿境内，此前马其顿政府允许一些难民乘坐列车北上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_italy_migrants_rescued" target="bbc-mirror">地中海难民危机：利比亚外海3千人获救</a>
 </h2>
 <p>意大利海岸防卫队表示，正在进行一次大规模救援行动，拯救利比亚外海将近3,000名海上移民。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_us_air-strike_is_deputy_dead" target="bbc-mirror">美国白宫称空袭炸死“伊斯兰国”二号人物</a>
 </h2>
 <p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_taiwan_typhoon_goni" target="bbc-mirror">“天鹅”逼近 台湾发布近海海上警报</a>
-</h2>
-<p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
