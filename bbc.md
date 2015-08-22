@@ -99,7 +99,7 @@
 </h2>
 <p>19岁的厄立特里亚选手格尔麦·格赫布雷斯拉塞（Ghirmay Ghebreslassie）夺得2015年北京田径世锦赛的首枚金牌，并成为史上最年轻的马拉松冠军。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_nkorea_skorea_military_alert" target="bbc-mirror">朝鲜威胁军事打击　韩国提升警戒水平</a>
 </h2>
