@@ -69,7 +69,7 @@
 </h2>
 <p>朝鲜常驻联合国副代表安明勋星期五（8月21日）再次威胁称，除非韩国周六就停止对朝心理战宣传广播的最后通牒作出回应，否则朝方将作出强烈的军事回应。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_shooting" target="bbc-mirror">法国高铁枪击案：枪手被美国人制服</a>
 </h2>
