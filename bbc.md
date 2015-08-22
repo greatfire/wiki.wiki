@@ -21,13 +21,13 @@
 </h2>
 <p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150822_uk_fighter_crashed" target="bbc-mirror">英国飞行表演意外坠机造成7人死亡</a>
 </h2>
 <p>英国肖勒姆飞行表演（Shoreham Airshow）发生意外，一架霍克猎手战斗机（Hawker Hunter）坠毁撞上多辆汽车，造成7人死亡。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_zibo_chemical_explosion" target="bbc-mirror">中国山东淄博临近居民区化工厂爆炸</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>有日媒爆料称首相安倍因“安倍谈话”等政务压力，曾出现呕血现象；遭到安倍事务驳斥。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国媒体报道，天津市政府已经同意，对在8月12日爆炸中受损的房屋以市场化方式回购，目前正在商讨有关细节。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜“最后通牒”倒计时：韩朝高层将见面接触</a>
 </h2>
