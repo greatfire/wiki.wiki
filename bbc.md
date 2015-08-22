@@ -27,7 +27,7 @@
 </h2>
 <p>中国媒体报道，天津市政府已经同意，对在8月12日爆炸中受损的房屋以市场化方式回购，目前正在商讨有关细节。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜“最后通牒”倒计时：韩朝高层将见面接触</a>
 </h2>
