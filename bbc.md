@@ -21,7 +21,7 @@
 </h2>
 <p>法国总统奥朗德对在高铁上降服持枪凶手的3名美国人表示感谢，并赞扬他们为英雄。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜常驻联合国副代表安明勋星期五（8月21日）再次威胁称，除非韩国周六就停止对朝心理战宣传广播的最后通牒作出回应，否则朝方将作出强烈的军事回应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_shooting" target="bbc-mirror">法国高铁枪击案：枪手被美国人制服</a>
 </h2>
