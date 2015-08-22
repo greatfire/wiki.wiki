@@ -21,7 +21,7 @@
 </h2>
 <p>在距离朝鲜对韩国发出的“最后通牒”倒数2小时，韩朝高层举行二对二的见面接触。南韩国家安保室长金宽镇与北韩劳动党中央委员会书记金养建将于晚上6点于板门店会面。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>根据法国高铁公司发布的消息，在一列阿姆斯特丹开往巴黎的列车上，有一名枪手伤害另外3名乘客。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_eu_migrants" target="bbc-mirror">大批非法移民冲击马其顿边境关卡</a>
 </h2>
