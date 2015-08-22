@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_migrants" target="bbc-mirror">马其顿：没有虐待冲击边境难民</a>
+</h2>
+<p>马其顿警方暴力阻止从希腊冲入边境的难民同时，高调为其边界安全措施辩护。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_anti-doping" target="bbc-mirror">田径世锦赛：博尔特与加特林是正邪之争？</a>
 </h2>
 <p>一个是从未在药检中出现过问题的世界纪录保持者，一个是两次因兴奋剂被禁赛的“坏人”；在国际田联（IAAF）陷入兴奋剂指控的背景下，一些人将博尔特和加特林在北京田径世锦赛百米短跑上对决看成是田径运动的荣辱之争。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
 <p>2015年世界田径锦标赛于8月22日在北京开幕，除了博尔特和加特林的百米对决、杰西卡·厄尼斯-希尔的复出和穆·法拉的卫冕，中国队的这些选手也值得关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_nkorea_quasi_state_of_war" target="bbc-mirror">韩半岛紧张 “挑衅”与“战争”的临界点</a>
-</h2>
-<p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
