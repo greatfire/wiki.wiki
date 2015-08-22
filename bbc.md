@@ -39,7 +39,7 @@
 </h2>
 <p>山东淄博当地时间周六晚发生爆炸起火的化工厂属山东润兴投资集团有限公司，该公司创始于1992年，2003年改制为民营企业。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博化工厂爆炸9人受伤</a>
 </h2>
