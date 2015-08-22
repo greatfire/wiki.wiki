@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150822_china_runxinchemical" target="bbc-mirror">新闻焦点：发生爆炸的淄博润兴化工厂</a>
+</h2>
+<p>山东淄博当地时间周六晚发生爆炸起火的化工厂属山东润兴投资集团有限公司，该公司创始于1992年，2003年改制为民营企业。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博化工厂爆炸9人受伤</a>
 </h2>
 <p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
 <p>泰国警方将悬赏提供信息、追捕曼谷四面佛发生的致命炸弹袭击主要嫌疑犯的奖金金额提高3倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150821_uk_highcourt_girl" target="bbc-mirror">英国高法：“被洗脑”女孩须离开其家庭</a>
-</h2>
-<p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
