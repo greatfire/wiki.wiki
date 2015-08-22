@@ -27,19 +27,19 @@
 </h2>
 <p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博润兴化工厂爆炸9人受伤</a>
 </h2>
 <p>北京时间周六（8月22日）晚山东省淄博市桓台县润兴化工厂爆炸起火，导致9人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150822_uk_fighter_crashed" target="bbc-mirror">英国飞行表演意外坠机造成7人死亡</a>
 </h2>
 <p>英国肖勒姆飞行表演（Shoreham Airshow）发生意外，一架霍克猎手战斗机（Hawker Hunter）坠毁撞上多辆汽车，造成7人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_zibo_chemical_explosion" target="bbc-mirror">中国山东淄博临近居民区化工厂爆炸</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方消息称，天津塘沽港高危化学品大爆炸事件中的死亡人数已经升至121。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_japan_abe_health" target="bbc-mirror">日媒报安倍压力大呕血新闻遭驳斥</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>马其顿警方暴力阻止从希腊冲入边境的难民同时，高调为其边界安全措施辩护。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_anti-doping" target="bbc-mirror">田径世锦赛：博尔特与加特林是正邪之争？</a>
 </h2>
