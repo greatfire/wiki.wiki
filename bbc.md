@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜“最后通牒”倒计时：韩朝高层将见面接触</a>
+</h2>
+<p>在距离朝鲜对韩国发出的“最后通牒”倒数2小时，韩朝高层举行二对二的见面接触。南韩国家安保室长金宽镇与北韩劳动党中央委员会书记金养建将于晚上6点于板门店会面。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
 </h2>
 <p>19岁的厄立特里亚选手格尔麦·格赫布雷斯拉塞（Ghirmay Ghebreslassie）夺得2015年北京田径世锦赛的首枚金牌，并成为史上最年轻的马拉松冠军。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thailand_award" target="bbc-mirror">泰国警方提高悬赏金3倍追捕爆炸嫌疑犯</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>英国高等法院说，一个中学女孩因为其家庭原因接触伊斯兰国组织宣传“被洗脑而变得激进”，她必须离开其家庭。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_us_california_wolf_pack" target="bbc-mirror">美国加州北部百年来首次出现狼群踪影</a>
 </h2>
 <p>两只成狼和五只幼狼出现在美国加州北部的森林区，这是从1924年以来，加州北部首次发现狼群。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_thai_bombing_reenactment" target="bbc-mirror">泰国电视台为“重演”爆炸案道歉</a>
 </h2>
 <p>泰国“国家电视”为不顾民众感情，在事发地重演爆炸案现场的做法道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150821_fooc_mali_postman" target="bbc-mirror">记者来鸿：一个小人物的情怀</a>
-</h2>
-<p>在马里首都巴马科，邮政系统效率十分低下，却出现一位奇葩邮递员。他虽然是小人物，却有着大情怀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
