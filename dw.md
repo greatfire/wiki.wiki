@@ -292,7 +292,7 @@ rechts
 韩国坚持将继续对朝宣传广播。周五，总统朴槿惠身穿军服出现在电视新闻画面中，她对军队高级指挥官表示，如果朝鲜做出进一步挑衅行为，将"绝不姑息"。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHKB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密创始人阿桑奇官司未了</a>
 </h2>
