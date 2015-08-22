@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GJxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：什么在阻挡中国前进？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》以"没有中间阶层的中央大国"为题，刊发评论指出，中共执政所依赖的高收入群体现在已经发现，他们可能在短时间内成为受害者。这一现象将能够对北京的当权者构成长期的威胁。</p>
+<p>
+"数十年来，中国政府看上去都似乎无所不能，而现在，却又一下子一事无成。出口贸易额下跌，经济形势疲软，改革陷于停滞，股市一泻千里。而这个夏天留给人们的记忆，则是天津港冲天的火光。"</p>
+<p>
+"猛烈的爆炸发生在天津的滨海新区，这里有国际化的高科技产业园以及强劲的经济增长，象征着中国的骄傲。滨海新区一度是中国经济奇迹的典型代表，但在一夜之间，这里又成为了中国一党专制失灵的标志。"</p>
+<p>
+"现在，连续30年的高速增长奇迹已然过去。……短短几个星期时间内，中共在多条战线上都失去了大量信任。经济增长疲软时，中共会以危机模式作出反应，这点大家都能接受。但是现在，中共的很多行为已经显露出迷茫、甚至惊慌失措的迹象，这点则让许多人开始担心。人们从前还没有见过中共对局势失去掌控的时候。中国股市的8000万散户是如此信任无所不能的党，他们总是相应党的号召，将他们的财产投资到一个政治赌场里。而如今的股市下滑，让他们的成千上亿积蓄迅速蒸发。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18666305/17851685" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17851685_404,00.jpg" alt="Symbolbild Geld China"></a>
+
+</div> <p>
+"他们都是中共执政所需的新兴中产阶级。这些收入不菲、受过良好教育的城市居民取代了无产阶级，成为了中共的天然支持者。共产主义理想已死，中共统治的合法性来自于民众生活的不断富足。这也是中共面临经济疲软时高度紧张的原因：这会导致(信任)破裂。现在的经济模式已经走到了尽头，中国要前进，必须要经济转型，更加注重创新、重视服务业以及消费需求。习近平2013年就许诺要进行此类改革，但是在国企改革以及地方债高企等几大核心问题前却驻足不前。"</p>
+<p>
+作者指出，中国依然有很大的增长潜力，但是首先需要有勇气来对付现有体制的既得利益者。他在文章末尾写道："也有可能，最终会有越来越多的人意识到，阻挡中国未来前进的，正是中共体制本身。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8%E6%9C%88%E8%B4%A2%E6%96%B0%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E5%88%9D%E5%80%BC%E5%88%9B%E5%85%AD%E5%B9%B4%E6%96%B0%E4%BD%8E/a-18663570" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国8月财新制造业PMI初值创六年新低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>财新传媒发布的最新中国制造业采购经理人指数初值显示，中国8月的制造业PMI初值创下09年3月来最低，显示制造业下滑有所加速。有专家指出，经济仍未见底。 (21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%A4%E5%AE%B6%E5%9B%BD%E6%9C%89%E9%93%B6%E8%A1%8C%E6%B3%A8%E8%B5%84%E8%BF%91%E5%8D%83%E4%BA%BF/a-18657934" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国向两家国有银行注资近千亿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了提振经济，中国央行向国开行和进出口银行注资近1000亿美元，以提振其资本实力和抗风险能力。 (19.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E6%A1%88%E7%90%86%E8%B5%94%E9%87%91%E9%A2%9D%E9%9A%BE%E4%BC%B0%E9%87%8F/a-18658761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天津爆炸案理赔金额难估量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>天津爆炸事故对这个繁忙港口造成超过10亿美元损失。部分大型跨国企业依然无法进入厂区，爆炸事故的经济影响或将持续数月之久。 (19.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8A%E8%AF%81%E6%8C%87%E6%95%B0%E5%91%A8%E4%BA%8C%E6%9A%B4%E8%B7%8C-%E5%88%9B%E4%B8%89%E5%91%A8%E8%B7%8C%E5%B9%85%E4%B9%8B%E6%9C%80/a-18655455" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上证指数周二暴跌 创三周跌幅之最</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市上证指数周二收盘时跌幅超过6%，出现三周来最大跌幅。有股票交易商表示，尽管政府已做出新的承诺，但对国内经济放缓的担忧仍广泛存在。 (18.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>德国《商报》</b>则以"中国撒谎自乱阵脚"为题刊发专栏评论，指出面临股市下滑的中国当局现在想通过行政命令的方法促成经济增长，汇率、媒体、经济增长数字统统被操控，这种做法只会加重危机。</p>
+<p>
+"对于中国的政治高层而言，现在局势非常危险。管控一切的党现在看上去变得不安，尤其是习近平。毕竟，是中国政府吸引数以千万计的散户进入股市，《人民日报》不久前还欢呼牛市终于到来、每个股民都是中国梦的一部分。这种宣传引发了投机狂热，而煽风点火的正是中共。……而现在，中小散户们的积蓄被蒸发。中共将自己包装成计划式增长的保证，将中小股民送入混乱暴跌的股市里。"</p>
+<p>
+"习近平上台时，将自己塑造成严肃政治捍卫者的形象，杜绝造假和腐败。两年前，他还强调，中国富裕应当立足于实体经济而非泡沫。而现在，他自己制造出来的泡沫成为了他的主要问题。"</p>
+<p>
+"'严格的一党专制加自由资本主义'之中国模式也由此显示出了其植根于体制中的深深裂痕。尽管中国的经济令人惊叹地发展到了世界前列，但资本市场却落在后面、跛足不前，而政治体制更是僵化在共产模式之中。在顺风顺水之时，中国模式能够奏效，而在危机时刻，中国模式却有崩溃的危险。这是因为，市场经济、民主、开放本来就是相辅相成、相互依赖的。共产党可以花钱买很多东西，也可以下很多命令，但却无法靠花钱和命令来获得真相。"</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GJvB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东淄博化工厂爆炸</a>
 </h2>
 <p>
@@ -315,7 +391,7 @@ rechts
 韩国坚持将继续对朝宣传广播。周五，总统朴槿惠身穿军服出现在电视新闻画面中，她对军队高级指挥官表示，如果朝鲜做出进一步挑衅行为，将"绝不姑息"。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHKB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密创始人阿桑奇官司未了</a>
 </h2>
@@ -775,41 +851,6 @@ rechts
 天津环境检测中心负责人邓小文周五承认，天津水环境一直不容客观。夏季降雨，地表污染物进入河道就容易造成水体缺氧。造成的死鱼现象天津各个河道都有。</p>
 <p>
 “8.12”天津爆炸事故发生一周后，根据最新监测结果显示，爆炸核心区和警戒区氰化物超标356倍。在20日进行的天津爆炸事故新闻发布会上，环保部应急中心主任田为勇回应说，如果污染物超标，短期接触，会对人有影响，但是影响不大；若长期接触，就会有比较大的影响。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJGc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴西欲退出燃煤 保护气候</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴西希望未来完全退出燃煤、石油、天然气的使用，这在新兴国家中尚属首例。在巴西利亚举行的德国与巴西政府磋商会议上，柏林承诺在未来两年提供约5.5亿欧元资金，主要用于扶持可再生能源和保护热带雨林。巴西的目标是在2020年以前彻底消除对热带雨林乱砍滥伐的现象。两国的共同项目旨在为此提供支持。</p>
-<p>
-<b>保护热带雨林是关键</b></p>
-<p>
-随同访问的有多名德国部长。德国总理默克尔强调保护热带雨林的意义："在阻止和减少乱砍滥伐方面，目前的发展趋势颇具雄心，我们十分满意。"她说，这也是巴西实现气候保护整体目标的关键。德国认为，巴西的气候保护声明是向前迈出的一大步。这是首次有七国集团之外的二十国集团成员作出这样的声明。</p>
-<p>
-除气候保护外，两国也在经贸关系领域进行广泛磋商。巴西是德国在拉美最重要的贸易伙伴。双边贸易占德国与拉美贸易总额的三分之一。与巴西总统罗塞夫会晤后，默克尔表示，有望与该国及南美其它国家达成自贸协定。</p>
-<p>
-默克尔表示，在这一领域，巴西也很有雄心。自1999年起，欧盟与南美共同市场（Mercosur）就自由贸易和减免关税进行着谈判。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18663650/18663028" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18663028_401,00.jpg" alt="Brasilien Angela Merkel und Dilma Rousseff in Brasilia" title="默克尔与罗塞夫"></a>
-<p>默克尔与罗塞夫</p>
-</div> 
-<p>
-<b>经济增长停滞</b></p>
-<p>
-巴西是世界第七大经济体。约1300家德国企业在此落户。不过，巴西经济目前处于危机中。德国企业同时对该国的官僚主义、繁冗的税收制度以及基础设施缺乏提出不满。默克尔访问期间也与德国企业代表会面。默克尔呼吁巴西总统罗塞夫改善投资环境。</p>
-<p>
-巴西过去在经济政策上实行贸易保护主义。如今，罗赛夫面临内政压力。该国爆发大规模抗议，并要求她下台。此外，67岁的她还面临巴西经济增长率大幅下降、通胀率高居不下、失业率不断上升的困境。</p>
-<p>
-建筑招标领域发生的政客腐败丑闻，对罗塞夫的声誉造成巨大影响。目前，她仅有8%的支持率。在这样的危机时期，默克尔仍率领6名部长远道而来进行访问，巴西视之为令人鼓舞的信号。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
