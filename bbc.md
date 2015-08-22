@@ -81,7 +81,7 @@
 </h2>
 <p>两只成狼和五只幼狼出现在美国加州北部的森林区，这是从1924年以来，加州北部首次发现狼群。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_is_syria_marelianmonastery" target="bbc-mirror">伊斯兰国武装分子摧毁叙利亚一古修道院</a>
 </h2>
