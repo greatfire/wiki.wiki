@@ -69,7 +69,7 @@
 </h2>
 <p>有日媒爆料称首相安倍因“安倍谈话”等政务压力，曾出现呕血现象；遭到安倍事务驳斥。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
 </h2>
