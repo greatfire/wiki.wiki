@@ -33,7 +33,7 @@
 </h2>
 <p>有日媒爆料称首相安倍因“安倍谈话”等政务压力，曾出现呕血现象；遭到安倍事务驳斥。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国媒体报道，天津市政府已经同意，对在8月12日爆炸中受损的房屋以市场化方式回购，目前正在商讨有关细节。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_skorea_nkorea_talks" target="bbc-mirror">朝鲜“最后通牒”倒计时：韩朝高层将见面接触</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_taiwan_typhoon_goni" target="bbc-mirror">“天鹅”逼近 台湾发布近海海上警报</a>
 </h2>
