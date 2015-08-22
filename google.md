@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.cytbj.com/"
+                <!-- <td><a href="http://g.banbu.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://www.geekgle.com/">http://www.geekgle.com/</a></li>
-    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
-    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+<li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
     </ul>
