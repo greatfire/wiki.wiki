@@ -75,7 +75,7 @@
 </h2>
 <p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_ana_china_korea_stand" target="bbc-mirror">分析：中国如何面对新一轮朝韩紧张对峙？</a>
 </h2>
