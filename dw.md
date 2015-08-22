@@ -50,7 +50,7 @@
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方驱散抗议封锁保护难民进住</a>
 </h2>
@@ -165,7 +165,7 @@ rechts
 李登辉办公室主任王燕军则响应，国民党不该为了挽救低迷的选情，借机挑起社会仇恨、对立，此为不负责任的做法，无法获得人民支持。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJjZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最后通牒到期，谈判即将开始？</a>
 </h2>
