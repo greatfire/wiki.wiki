@@ -51,7 +51,7 @@
 </h2>
 <p>法国总统奥朗德对在高铁上降服持枪凶手的3名美国人表示感谢，并赞扬他们为英雄。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
 </h2>
