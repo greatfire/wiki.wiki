@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_us_air-strike_is_deputy_dead" target="bbc-mirror">美国白宫称空袭炸死“伊斯兰国”二号人物</a>
+</h2>
+<p>美国白宫说，在美国对伊拉克北部发动的空袭中，极端组织“伊斯兰国”第二号人物哈亚里被炸死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_taiwan_typhoon_goni" target="bbc-mirror">“天鹅”逼近 台湾发布近海海上警报</a>
 </h2>
 <p>在太平洋中部形成的热带风暴“天鹅”正在逼近台湾，台湾的中央气象局周六（22日）清晨发布海上警报。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>伊斯兰国武装分子摧毁了叙利亚中部的卡尔雅它因镇中心的基督教古迹马·埃里安修道院。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_france_hsrail_attack" target="bbc-mirror">荷兰至法国高铁列车惊传枪手伤人事件</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150821_tw_mainland_relations" target="bbc-mirror">大家谈中国：台湾朝野的“两岸关系”困局</a>
 </h2>
 <p>现状下的“两岸关系”不是台湾之福，也不是中国之福，甚至不是海外华人之福。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_sky_world_championships" target="bbc-mirror">实地报道：蓝天、安检和对焦中的田径世锦赛</a>
-</h2>
-<p>2015年世界田径锦标赛前的几天，北京一直保持着蓝天白云的景象。世界上最好的田径选手已经齐集这里，将在8月22日开幕的世锦赛展开角逐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
