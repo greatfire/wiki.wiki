@@ -51,7 +51,7 @@
 </h2>
 <p>根据法国高铁公司发布的消息，在一列阿姆斯特丹开往巴黎的列车上，有一名枪手伤害另外3名乘客。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150821_eu_migrants" target="bbc-mirror">大批非法移民冲击马其顿边境关卡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_ana_china_korea_stand" target="bbc-mirror">分析：中国如何面对新一轮朝韩紧张对峙？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台湾前总统李登辉在对日本媒体作出对历史及台湾政治现况等评论后，遭到国民党从马英九到立委的一系列狠批，李登辉办公室也提出反击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_beijing_china_athletes" target="bbc-mirror">田径世锦赛：哪些是中国队的看点？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>朝鲜在20日下午对韩国炮击后，最高领袖金正恩又宣布21日下午进入“准战时状态”，韩国政府与军方仍保持高度警戒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150821_science_cassini_saturn_moon_4" target="bbc-mirror">卡西尼探测器发回土卫四“告别照”</a>
 </h2>
