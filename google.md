@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     </ul>
