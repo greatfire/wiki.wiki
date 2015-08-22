@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
+</h2>
+<p>马其顿政府允许部分难民乘列车北上，以方便他们最终抵达西欧或北欧国家的愿望。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_tianjin_death_toll" target="bbc-mirror">天津8·12爆炸罹难人数升至121</a>
 </h2>
 <p>中国官方消息称，天津塘沽港高危化学品大爆炸事件中的死亡人数已经升至121。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_shaolin_investigate" target="bbc-mirror">中国最高人民检察院受理少林寺方丈举报</a>
 </h2>
 <p>来自中国的报道称，最高人民检察院已经受理对少林寺方丈释永信的受贿与非法拘禁等不法行为的指控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150821_china_big_figures" target="bbc-mirror">观察：中共如何告别五类政治敏感人物</a>
-</h2>
-<p>中共政坛上有五类中共政坛上有五类政治敏感人物。由于他们的情况和背景不同，中共在处理他们的丧事时也有所区别。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
