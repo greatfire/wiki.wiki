@@ -143,7 +143,7 @@ rechts
 此外，阿桑奇也已提出在瑞典对他进行审问。条件是必须保障他不被引渡美国，但是他的这一要求被拒绝。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰法国跨境高铁发生枪击案 三人受伤</a>
 </h2>
