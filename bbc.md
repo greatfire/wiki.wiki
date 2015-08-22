@@ -57,7 +57,7 @@
 </h2>
 <p>在距离朝鲜对韩国发出的“最后通牒”倒数2小时，韩朝高层举行二对二的见面接触。南韩国家安保室长金宽镇与北韩劳动党中央委员会书记金养建将于晚上6点于板门店会面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
 </h2>
