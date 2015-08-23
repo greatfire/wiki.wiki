@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GK8a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“仇外”的代名词</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五（8月21日）晚间，德累斯顿附近的小镇海德瑙（Heidenau）接纳的第一批难民准备入住当地一座建材城改建的临时难民营，结果却遭到当地数百人的抗议。抗议示威活动最终演变为暴力骚乱。抗议者向警方投掷酒瓶、鞭炮和石块。警方使用了催泪瓦斯。31人在骚乱中受伤。海德瑙镇也被宣布进入紧急状态。</p>
+<p>
+骚乱发生前，1000多人在海德瑙城里举行示威。示威者队伍中包括极右翼分子，但是也有普通市民参加。一位妇女手中举着德意志帝国时期的旗子。还有两名示威者高举着不愿意接受难民的标语牌。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18666996/18665864" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18665864_401,00.jpg" title="示威演变为骚乱"></a>
+<p>示威演变为骚乱</p>
+</div> <p>
+德新社记者在一篇文章中写道："海德瑙人就是用这种方式迎接那些因为战乱和贫困流离失所的人们。"</p>
+<p>
+海德瑙人口数量约为16000。该镇距离德累斯顿只有数公里远。新设置的可容纳600人的难民营位于郊外，与海德瑙的居民区还有着相当的距离。从理论上来说，难民营的存在不会影响到任何居民的生活。</p>
+<p>
+但是数天来，有关接纳难民的问题成为当地街头巷尾热议的话题。仇外的情绪不仅在居民们的言谈话语中感受得到，周五晚间发生的示威骚乱中更是显露得淋漓尽致。一些抗议者用"蠢猪"、"畜牲"之类的恶言辱骂难民。</p>
+<p>
+一名中年妇女甚至向一队走过的年轻男性难民恶狠狠地喊道："你们的女人全都会被强奸，你们再也不能保护她们。"一些手持啤酒瓶的男子就在街对面冷眼看着这一幕发生。几个年轻人轻声唱起被禁的纳粹德国国歌《霍斯特·威塞尔之歌》。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18666996/18665865" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18665865_401,00.jpg" title="住在海德瑙的难民"></a>
+<p>住在海德瑙的难民</p>
+</div> <p>
+新改建的难民营被围上了篱笆。星期六一些难民申请者走出来，紧张地四下张望。28岁来自阿富汗的萨坎只身一人。他说，他的逃亡之路历经3个月，大部分时间都靠徒步行走。说的时候他低着头看自己的脚。萨坎的双脚伤痕累累。</p>
+<p>
+萨坎途径伊朗、伊拉克、土耳其、保加利亚，最终达到萨尔维亚。他从贝尔格莱德坐长途车来到德国。和大部分难民不同，萨坎的英语相当流利。现在他想学习德语，最好以后可以在德国上大学。他说："我在阿富汗找不到机会。"萨坎听不懂示威者们在喊些什么。他说："可能他们不知道我们国家究竟什么样。我们也不知道我们还能做些什么。我们已经回不去了。"</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GK6h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵万人预演</a>
 </h2>
 <p>
@@ -134,7 +171,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GHDm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络专车与出租车之间的乘客争夺战</a>
 </h2>
@@ -915,28 +952,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰法国跨境高铁发生枪击案 三人受伤</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)目前，枪击案嫌犯已经在法国北部的阿拉斯(Arras)车站被逮捕。据多个媒体报道，嫌犯在被捕前，已经被车上乘客合力制服。法国内政部一名发言人表示，目前还不清楚嫌犯的具体身份，也不了解他的作案动机；他还强调，现在就说此案和恐怖主义有关联"未免为时过早"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18665287/18665262" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18665262_404,00.jpg" alt="Frankreich, Mann schießt im Zug von Paris nach Amsterdam" title="Thalys9364次高铁在法国阿拉斯车站临时停车，以处置嫌犯以及伤员"></a>
-<p>Thalys9364次高铁在法国阿拉斯车站临时停车，以处置嫌犯以及伤员</p>
-</div> <p>
-法国《北方之声报》引述检察院消息称，事发时，两名男性乘客听到了嫌犯在厕所内"给重武器上膛的声音"，这两人随即冲入厕所。在之后的枪击中，其中一名乘客中弹，另一人则被利器刺伤。与此同时，还有一名乘客在击碎有机玻璃、按下报警按钮时受到轻伤。</p>
-<p>
-法国《世界报》则报道称，嫌犯是一名26岁摩洛哥裔男子。而制服嫌犯的则是几名恰好搭乘这趟列车的着便装的美国军人。</p>
-<p>
-这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
