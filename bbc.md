@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
+</h2>
+<p>中国为9月3日举行的盛大阅兵式举行预演，1万多名官兵参加，包括来自俄罗斯等外国军队代表。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150823_us_panda_cub" target="bbc-mirror">租借美国大熊猫美香诞下双胞幼崽</a>
 </h2>
 <p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
 </h2>
 <p>奥运冠军恩尼斯-希尔和约翰逊-汤普森在北京田径世锦赛女子七项全能中暂排前两名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_migrants" target="bbc-mirror">马其顿：没有虐待冲击边境难民</a>
-</h2>
-<p>马其顿警方暴力阻止从希腊冲入边境的难民同时，高调为其边界安全措施辩护。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
