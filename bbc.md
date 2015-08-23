@@ -39,7 +39,7 @@
 </h2>
 <p>意大利海岸防卫队表示，正在进行一次大规模救援行动，拯救利比亚外海将近3,000名海上移民。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150822_china_runxinchemical" target="bbc-mirror">新闻焦点：发生爆炸的淄博润兴化工厂</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在天津港高危仓库爆炸余波未平之时，山东淄博有传来化工厂爆炸消息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_train_hero" target="bbc-mirror">奥朗德盛赞降服高铁枪手的美国“英雄”</a>
 </h2>
