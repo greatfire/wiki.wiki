@@ -44,7 +44,7 @@
 </h2>
 <p>一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。（中文网欢迎读者试译本文。）摘要：一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。LONDON — A fighter jet taking part in a British airshow on Saturday crashed into a highway, killing seven people.The crash took place at the Shoreham Airshow in West Sussex, on England’s ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23iengthirith/" target="nyt-mirror">红色高棉女部长死亡（英文）</a>
 </h2>
