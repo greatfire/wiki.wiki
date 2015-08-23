@@ -50,7 +50,7 @@
 </h2>
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/c21carter/" target="nyt-mirror">卡特宣布病情，癌症扩散至脑部</a>
 </h2>
@@ -116,7 +116,7 @@
 </h2>
 <p>科学家指出全球变暖使得加州干旱的严重程度加剧了15-20%，同时警告未来该地区的干旱情况可能继续恶化。（中文网欢迎读者试译本文。）                Damon Winter/The New York Times                一项新的研究表明，全球变暖加剧了加州地区的干旱。                摘要：在周四公布的一项研究结果中，科学家指出，全球变暖使得加州干旱的严重程度加剧了15-20%，同时警告未来该地区的干旱情况可能继续恶化。加州大学本周发布的一项报告显示，今年加州因干旱造成的经济损失高达27亿美元。Global warming caused by ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/health/20150821/cc21dcis/" target="nyt-mirror">乳房切除术必要性再遭质疑（英文）</a>
 </h2>
