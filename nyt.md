@@ -32,7 +32,7 @@
 </h2>
 <p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23nations/" target="nyt-mirror">联合国需要一位女秘书长（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/c21carter/" target="nyt-mirror">卡特宣布病情，癌症扩散至脑部</a>
 </h2>
