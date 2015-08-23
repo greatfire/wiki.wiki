@@ -115,7 +115,7 @@
 技术上，过去65年来，朝鲜半岛仍处于战争状态。近30000名美军常驻韩国。周六，美军方高级官员重申华盛顿对盟国的防御承诺。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKAh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际田联新主席希望"服药 "运动员终身禁赛</a>
 </h2>
@@ -909,7 +909,7 @@ rechts
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方驱散抗议封锁保护难民进住</a>
 </h2>
