@@ -87,7 +87,7 @@
 </h2>
 <p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150823_vid_us_panda_cub" target="bbc-mirror">视频：旅美大熊猫美香诞下宝宝瞬间</a>
 </h2>
