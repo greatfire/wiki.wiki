@@ -366,7 +366,7 @@ rechts
 实际上，世界各地的政府已经在想办法规管这种新兴服务。据中国官方消息，北京政府现正制定出租车改革方案和网络预约出租车管理办法，将于2015年下半年出台。此外，“优步中国战略负责人”柳甄亦在早前接受当地官媒新华社访问时指出，优步目前在美国的51个主要的州和城市获得了官方的法律支持，其中有过半数是2015年上半年开始立法并颁布新规定。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霸道"海鸥来势汹汹  英国民众奇招应对</a>
 </h2>
@@ -410,7 +410,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡塞尔为格林兄弟献上新博物馆</a>
 </h2>

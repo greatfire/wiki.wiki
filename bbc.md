@@ -33,7 +33,7 @@
 </h2>
 <p>在北京田径世锦赛中，英国奥运冠军恩尼斯-希尔获得女子七项全能金牌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一名香港退休城市规划师向政府提议废除中环闹市的电车服务，引发民众对百年电车存废的热烈讨论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
 </h2>
