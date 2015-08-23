@@ -692,7 +692,7 @@ rechts
 这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿选择性允许难民入境</a>
 </h2>

@@ -33,7 +33,7 @@
 </h2>
 <p>旅美大熊猫美香在美国华盛顿国家动物园产下两只幼崽，动物园发放了产婴一刻的片段。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_shandong_chemical_blast" target="bbc-mirror">山东桓台化工厂“开工试产”爆炸致一死九伤</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>朝鲜和韩国高级别对话未能达成协议，双方同意举行第二天磋商，试图化解紧张局势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国板门店举行第二天高层谈判</a>
 </h2>
 <p>朝鲜和韩国高级代表在板门店休战村恢复举行第二天磋商，试图化解紧张局势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_afghanistan_blast" target="bbc-mirror">阿富汗喀布尔爆炸攻击至少12人死</a>
 </h2>
