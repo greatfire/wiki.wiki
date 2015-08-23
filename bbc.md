@@ -81,7 +81,7 @@
 </h2>
 <p>台湾总统马英九表示，不要因中国大陆观光客，就改用简化字，这样反而使陆客失去认识正体字机会。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_iran_embassy_reopen" target="bbc-mirror">英国与伊朗关系解冻 双方重开各自使馆</a>
 </h2>
