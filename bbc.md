@@ -63,7 +63,7 @@
 </h2>
 <p>法国当局正在审讯高铁列车枪击案嫌疑人。此前已证实枪手为25岁摩洛哥男子卡萨尼，据信曾前往叙利亚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_hongkong_tram" target="bbc-mirror">特写：香港电车——百年瑰宝还是碍事鸡肋？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
 </h2>
