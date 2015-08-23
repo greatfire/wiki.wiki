@@ -63,7 +63,7 @@
 </h2>
 <p>在天津港高危仓库爆炸余波未平之时，山东淄博有传来化工厂爆炸消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_train_hero" target="bbc-mirror">奥朗德盛赞降服高铁枪手的美国“英雄”</a>
 </h2>
