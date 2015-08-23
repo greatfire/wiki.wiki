@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_tianjin_death_toll" target="bbc-mirror">天津爆炸：遇难人数升至123</a>
+</h2>
+<p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
+</h2>
+<p>台湾总统马英九表示，不要因中国大陆观光客，就改用简化字，这样反而使陆客失去认识正体字机会。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_iran_embassy_reopen" target="bbc-mirror">英国与伊朗关系解冻 双方重开各自使馆</a>
 </h2>
 <p>英国外交大臣哈蒙德周日（8月23日）在德黑兰重开关闭了近4年的英国驻伊朗大使馆。伊朗驻伦敦大使馆同时重开。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_zibo_chemical_explosion" target="bbc-mirror">中国山东淄博临近居民区化工厂爆炸</a>
 </h2>
 <p>在天津港高危仓库爆炸余波未平之时，山东淄博有传来化工厂爆炸消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_france_train_hero" target="bbc-mirror">奥朗德盛赞降服高铁枪手的美国“英雄”</a>
-</h2>
-<p>法国总统奥朗德对在高铁上降服持枪凶手的3名美国人表示感谢，并赞扬他们为英雄。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_world_macedonia_refugees_train" target="bbc-mirror">马其顿政府允许部分难民乘列车北上</a>
-</h2>
-<p>马其顿政府允许部分难民乘列车北上，以方便他们最终抵达西欧或北欧国家的愿望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
