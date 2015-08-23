@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23nations/" target="nyt-mirror">联合国需要一位女秘书长（英文）</a>
+</h2>
+<p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
 <p>一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。（中文网欢迎读者试译本文。）摘要：一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。LONDON — A fighter jet taking part in a British airshow on Saturday crashed into a highway, killing seven people.The crash took place at the Shoreham Airshow in West Sussex, on England’s ...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23iengthirith/" target="nyt-mirror">红色高棉女部长死亡（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
 </h2>
 <p>前中国央行货币政策委员会委员李稻葵在专访中详细梳理了这次突然到来的汇率变化背后可能的动机、由来和影响，并试图回应中国政府面对的有关人民币贬值的质疑。上周，当中国央行宣布对汇率机制做出重大调整的时候，它坚持这是一次性的调整，目的是为了让人民币对美元的汇率更真实反映国际市场的变化。国际货币基金组织(International Monetary Fund)称赞此举“应该可以允许市场的力量在决定汇率上发挥更大的作用”。中国一直在游说国际货币基金组织，争取“特别提款权”(Special Drawing Rights)地位，而这将有助于人民币成为全球储备货币。但是在接下来三天，人民币价格骤降超过4％，据报...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/c20alibaba/" target="nyt-mirror">阿里与中国兵工集团成立合资公司</a>
-</h2>
-<p>周三，中国国有武器和机械生产商兵工集团与阿里巴巴宣布联手，将开发应用技术，为中国研发的北斗卫星导航系统提供支持，北斗类似于美国开发的GPS系统。香港——在战略投资和收购方面，中国电子商务巨头阿里巴巴的表现一向难以捉摸。过去的两年里，它投资了保险和金融、电影、实体零售，甚至还有一家足球俱乐部。现在，它与另一个看似不可能的公司成为了合作伙伴：中国兵器工业集团，一家国有武器和机械生产商。本周三，兵器工业集团在官网上的一篇文章中表示，它和阿里巴巴合资成立千寻位置网络有限公司，公司注册资本20亿元人民币，双方各占50%的股权。在过去十年中，兵器工业集团曾遭到美国政府的防扩散制裁。对于阿里巴巴而言，它似乎...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
