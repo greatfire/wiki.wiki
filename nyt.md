@@ -32,7 +32,7 @@
 </h2>
 <p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23nations/" target="nyt-mirror">联合国需要一位女秘书长（英文）</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>根据美国全国反暴力计划联盟统计的数据，今年已有17名跨性别者被杀，其中大部分是黑人或西班牙裔，而这个数字在去年为12名。（中文网欢迎读者试译本文。）摘要：周六，一名36岁的跨性别者在堪萨斯城遇害，她被一辆汽车撞到后反复碾压身亡。这位墨西哥移民为摆脱歧视来到美国，却成为一系列针对跨性别者的暴力行为的最新牺牲品。根据美国全国反暴力计划联盟(National Coalition of Anti-Violence Programs)统计的数据，今年已有17名跨性别者被杀，其中大部分是黑人或西班牙裔，而这个数字在去年为12名。跨性别者，尤其是有色人种、女性、穷人，正面临着与日俱增的暴力威胁。The br...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/usa/20150820/cc20stpauls/" target="nyt-mirror">强奸案曝光美国名校不良“传统”（英文）</a>
 </h2>
