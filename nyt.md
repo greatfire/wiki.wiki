@@ -38,7 +38,7 @@
 </h2>
 <p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>美国人史杰鹏用三年时间搭乘火车穿梭于中国繁密的铁路干线，邂逅不同人群，记录车箱内外的见闻。每列火车如同一个独一无二的社会时空，从中可以一窥快速变化的社会。在过去的十年间，美国电影制作人史杰鹏(J. P. Sniadecki)制作了一系列有关中国的纪录片。这六部以中国为主题的影片从截然不同的视角展现了一个巨变中的社会，拍摄地点往往远离大城市。他的最新作品名为《铁道》(The Iron Ministry)，是一部全长纪录片，通过中国铁道交通这个题材，生动地唤起了人们对其从前作品特质的记忆。在接受记者采访时，身为美国西北大学（Northwestern University）广电助理教授的史杰鹏讨论了...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/asia-pacific/20150821/c21pyongyang/" target="nyt-mirror">平壤摇滚之夜：西方流行乐朝鲜首秀</a>
 </h2>
