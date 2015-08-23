@@ -21,7 +21,7 @@
 </h2>
 <p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>阿富汗警方表示，首都喀布尔的外交使馆区发生爆炸，至少12人死，60人伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_sports_iaaf_shaozhijie" target="bbc-mirror">世锦赛手记：北京“鸟巢”再次成为焦点</a>
 </h2>
