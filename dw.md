@@ -88,7 +88,7 @@
 技术上，过去65年来，朝鲜半岛仍处于战争状态。近30000名美军常驻韩国。周六，美军方高级官员重申华盛顿对盟国的防御承诺。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKAh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际田联新主席希望"服药 "运动员终身禁赛</a>
 </h2>
@@ -103,7 +103,7 @@
 塞巴斯蒂安·科说，国际田联发展史上没有记录证明田联做过这样的事，但是这也并不说明，田径运动和兴奋剂无关。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GK97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鲁哈尼+核协议：英国重开德黑兰使馆</a>
 </h2>

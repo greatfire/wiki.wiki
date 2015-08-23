@@ -21,13 +21,13 @@
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
 <p>在北京举行的世界田径锦标赛中，中国选手苏炳添以9秒99的成绩进入男子百米赛跑决赛，成为首名进入这一决赛的亚洲选手。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_tianjin_death_toll" target="bbc-mirror">天津爆炸：遇难人数升至123</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>旅美大熊猫美香在美国华盛顿国家动物园产下两只幼崽，动物园发放了产婴一刻的片段。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_shandong_chemical_blast" target="bbc-mirror">山东桓台化工厂“开工试产”爆炸致一死九伤</a>
 </h2>
