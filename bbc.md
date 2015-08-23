@@ -21,7 +21,7 @@
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
 </h2>
