@@ -21,7 +21,7 @@
 </h2>
 <p>巴基斯坦内政部长说，去年5月在巴基斯坦西北部地区骑自行车自助旅游时遭塔利班绑架的中国男子已获救。中国官方尚未置评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150823_vid_us_panda_cub" target="bbc-mirror">视频：旅美大熊猫美香诞下宝宝瞬间</a>
 </h2>
