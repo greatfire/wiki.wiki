@@ -69,7 +69,7 @@
 </h2>
 <p>英国外交大臣哈蒙德周日（8月23日）在德黑兰重开关闭了近4年的英国驻伊朗大使馆。伊朗驻伦敦大使馆同时重开。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_book_prize" target="bbc-mirror">中国科幻作家刘慈欣凭《三体》获雨果奖</a>
 </h2>
