@@ -33,7 +33,7 @@
 </h2>
 <p>从荷兰阿姆斯特丹驶往法国巴黎的高速列车21日遭到枪手袭击，两名美国士兵英勇将枪手制服。他们在记者会上讲述事情经过。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_chinese_cyclist_release" target="bbc-mirror">中国游客在巴基斯坦遭绑架一年后获救</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_questioned" target="bbc-mirror">法国当局审讯高铁枪击案嫌疑人卡萨尼</a>
 </h2>
