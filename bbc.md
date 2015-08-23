@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_plane_crash" target="bbc-mirror">英国飞行表演飞机坠毁增至11人丧生</a>
+</h2>
+<p>英国警方表示，英格兰南部海岸的索兰航空展发生坠机意外，1架猎鹰式喷气式战斗机坠毁在交通繁忙的道路上，撞上数辆汽车，造成11人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_diary" target="bbc-mirror">世锦赛手记：主角博尔特在北京再登顶</a>
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国板门店举行第二天高层谈判</a>
 </h2>
 <p>朝鲜和韩国高级代表在板门店休战村恢复举行第二天磋商，试图化解紧张局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_afghanistan_blast" target="bbc-mirror">阿富汗喀布尔爆炸攻击至少12人死</a>
-</h2>
-<p>阿富汗警方表示，首都喀布尔的外交使馆区发生爆炸，至少12人死，60人伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
