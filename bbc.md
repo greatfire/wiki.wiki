@@ -21,7 +21,7 @@
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>

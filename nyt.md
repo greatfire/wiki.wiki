@@ -38,7 +38,7 @@
 </h2>
 <p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20130401/c01peoples/" target="nyt-mirror">数码升级版的“清明上河图”</a>
+</h2>
+<p>在纽约公映的纪录片《人民公园》用一个跟拍长镜头审视了中国成都的一个城市公园。主创说电影更多受中国画《清明上河图》影响，镜头给予人民平等的关注，没有等级观念。新纪录片《人民公园》(People’s Park)审视了中国成都一个热闹的城市公园里，人们的各种活动。大家散步、吃东西、社交、练书法、参加各种歌舞活动，从中国戏曲到活力十足的迪斯科。有些人无视镜头；还有人对着镜头表演。影片制作者莉比·蒂娜·科恩(Libbie Dina Cohn)与史杰鹏(J. P. Sniadecki)从头到尾都没有出现在镜头里，但观众能感觉到他们的存在，主要是因为他们所使用的呈现公园众多游客与活动的方式——全片是一幅休闲...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23train/" target="nyt-mirror">欧洲列车乘客勇斗歹徒（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/usa/20150821/c21emails/" target="nyt-mirror">美法官称希拉里使用私人邮件确属违规</a>
 </h2>
 <p>允许FBI调查希拉里的私人邮件账户是否有机密星系，包括已被她删除的邮件。此前希拉里交出了三万多封任国务卿期间的电邮。                Todd Heisler/The New York Times                今年3月，希拉里·克林顿与助手胡玛·阿贝丁在联合国。                一位联邦法官在本周四说，希拉里·罗德姆·克林顿(Hillary Rodham Clinton)违背政府政策，在担任国务卿期间使用了私人电邮帐户，质疑了她一直以来表明自己遵守规则的说法。在据《信息自由法》(Freedom of Information Act)起诉国务院一案的...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/science/20150821/cc21drought/" target="nyt-mirror">研究称全球变暖加剧加州干旱（英文）</a>
-</h2>
-<p>科学家指出全球变暖使得加州干旱的严重程度加剧了15-20%，同时警告未来该地区的干旱情况可能继续恶化。（中文网欢迎读者试译本文。）                Damon Winter/The New York Times                一项新的研究表明，全球变暖加剧了加州地区的干旱。                摘要：在周四公布的一项研究结果中，科学家指出，全球变暖使得加州干旱的严重程度加剧了15-20%，同时警告未来该地区的干旱情况可能继续恶化。加州大学本周发布的一项报告显示，今年加州因干旱造成的经济损失高达27亿美元。Global warming caused by ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
