@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_book_prize" target="bbc-mirror">中国科幻作家刘慈欣凭《三体》获雨果奖</a>
+</h2>
+<p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
 </h2>
 <p>中国为9月3日举行的盛大阅兵式举行预演，1万多名官兵参加，包括来自俄罗斯等外国军队代表。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>2015年国际田联世界田径锦标赛在北京正式开幕，继那次创下多项纪录的奥运会之后，“鸟巢”再次成为世界体坛的焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_japan_abe_health" target="bbc-mirror">日媒报安倍压力大呕血新闻遭驳斥</a>
 </h2>
 <p>有日媒爆料称首相安倍因“安倍谈话”等政务压力，曾出现呕血现象；遭到安倍事务驳斥。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_iaaf_heptathlon" target="bbc-mirror">田径世锦赛：英国选手领先女子七项全能</a>
-</h2>
-<p>奥运冠军恩尼斯-希尔和约翰逊-汤普森在北京田径世锦赛女子七项全能中暂排前两名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
