@@ -122,7 +122,7 @@
 </h2>
 <p>允许FBI调查希拉里的私人邮件账户是否有机密星系，包括已被她删除的邮件。此前希拉里交出了三万多封任国务卿期间的电邮。                Todd Heisler/The New York Times                今年3月，希拉里·克林顿与助手胡玛·阿贝丁在联合国。                一位联邦法官在本周四说，希拉里·罗德姆·克林顿(Hillary Rodham Clinton)违背政府政策，在担任国务卿期间使用了私人电邮帐户，质疑了她一直以来表明自己遵守规则的说法。在据《信息自由法》(Freedom of Information Act)起诉国务院一案的...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/science/20150821/cc21drought/" target="nyt-mirror">研究称全球变暖加剧加州干旱（英文）</a>
 </h2>

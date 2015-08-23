@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GHtc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成为受迫害作家盟友的西方出版商</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）波斯文学是慕尼黑基希海姆出版社（P. Kirchheim ）出版计划中的一个核心部分。出版商说："我尤其对那些投身政治的作家感兴趣，伊朗的这类文学作品是不能忽略的。"9月份，出版社将出版伊朗著名作家车赫坦（Amir Hassan Cheheltan）的新书"伊朗的黎明"。在车赫坦的家乡伊朗，只出版了这本书的部分章节。该书本应在德黑兰获得年度最优秀图书奖，但是最初对该书
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%AE%A1%E6%9F%A5%E4%B8%8B%E7%9A%84%E5%8D%9A%E5%AE%A2%E5%86%99%E4%BD%9C/a-4997708">被审查和删减</a>一无所知的作者坚决抵制这一奖项。</p>
+<p>
+<b>学会克制</b></p>
+<p>
+2009年，车赫坦首次出版了或许他最重要的德文版小说"德黑兰革命道路"。这本书也发行了挪威版和英语电子书籍。但是在车赫坦的原籍国伊朗，始终买不到这本生动描述革命后的德黑兰的小说。曾经担任伊朗作家协会主席的车赫坦已经习惯了克制。慕尼黑出版商基希海姆（Peter Kirchheim）说："他变得非常小心谨慎，也和许多其他伊朗作家一样，越来越多的尝试在外国出书，那里没有人会阻止他。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18658380/18655964" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655964_404,00.jpg" alt="Amir Hassan Cheheltan" title="著名伊朗作家车赫坦"></a>
+<p>著名伊朗作家车赫坦</p>
+</div> <p>
+基希海姆希望通过翻译出版波斯文学作品，让德国读者更深入、更全面的了解这个伟大的文化国家。</p>
+<p>
+<b>危险因素</b></p>
+<p>
+1975年成立的联合出版社出版的作品始终将我们的目光引向那些遥远、陌生、而且政治动荡频发的世界地区。该出版社以"环游世界40年"为题庆祝建社40周年。出版商赖特斯（ Lucien Leitess ）决心出版那些受压制和被忽略的作品。他说："我们出版的作品不是根据其受迫害因素，而是根据作品的文学意义作出选择。这就不可避免地会涉及到世界各地一些
+<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E6%9B%9D%E5%85%89%E4%B8%AD%E5%9B%BD%E6%96%B0%E9%97%BB%E5%AE%A1%E6%9F%A5%E6%96%87%E4%BB%B6/a-18391354">处境危险的作家、记者</a>和其他人。"</p>
+<p>
+赖特斯出版了许多在家乡最有名气，然而也受到威胁和迫害的一些作家的作品：如曾遭伊斯兰分子行刺的埃及诺贝尔文学奖得主纳吉布·马哈福兹（Nagib Machfus）、被迫流亡的阿尔及利亚女作家阿西娅·吉巴尔（Assia Djebar）和被多次逮捕的土耳其作家亚萨尔·凯马尔（Yaşar Kemal ）等人的作品。赖特斯说："对于这些作家来说，我们不仅是他们的书籍出版商，而且也是他们的盟友。我们是这些作家的一个根据地。"</p>
+<p>
+<b>没收手稿</b></p>
+<p>
+反映"中国底层社会"的状况是促使廖奕武撰写其文学访谈录的原因。这位3年前获得德国书业和平奖的流亡者也决心揭露中国官方宣传幌子下的真实情况。他说："我把自己看作是时代的录音机，记下其他人对我讲述的东西。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18658380/16305582" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16305582_404,00.jpg" alt="Liao Yiwu - chinesischer Schriftsteller bekommt Friedenspreis des deutschen Buchhandels 2012 von Gottfried Honnefelder" title="廖亦武获得2012年德国书业和平奖"></a>
+<p>廖亦武获得2012年德国书业和平奖</p>
+</div> <p>
+中国政府以"进行反革命宣传"的罪名判处廖亦武4年有期徒刑。出狱后，他写下了他在监狱中所受的
+<a href="http://dw.com/zh/%E5%BB%96%E4%BA%A6%E6%AD%A6%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%BA%8E%E6%88%91%E6%98%AF%E4%B8%80%E4%B8%AA%E6%81%B6%E6%A2%A6/a-17069970">屈辱和折磨</a>，但是手稿很快被没收。当局明确告诉他，如果该书出版，他将受到惩罚。但是廖亦武拒不让步。为他出版作品的德国费舍尔出版社也是如此。该出版社项目负责人希勒姆（Peter Sillem）回忆当时的情形时说："他明确表示：我要出这本书。同时我们也认识到我们对作者担负的责任，不能给他造成危险。这是一种极其困难的情况"。</p>
+<p>
+<b>通过河内逃亡</b></p>
+<p>
+自从2009年廖亦武的作品"坐台小姐和农民皇帝"德文版发行以来，作者与出版商相互建立了联系。2年后，他们之间发展成为一种"密谋"性质的联络。廖亦武逃离他的家乡，先是抵达越南。费舍尔出版社也卷入了这一逃亡计划。当他在河内机场遇到麻烦时，出版社老板希勒姆坐在他位于法兰克福的办公室内与他进行着电话联络。当廖亦武成功出行抵达柏林时，希勒姆亲自前往柏林迎接。</p>
+<p>
+2011年，费舍尔出版社出版了廖亦武记录监狱生活的新书"为了一首歌和一百首歌"。第二年又出版了反映天安门广场大屠杀的"子弹和鸦片"。现在，居住柏林的廖亦武正在写一部小说。这是他一生中首次能够自由地写作。同这位异议人士的合作给出版商希勒姆留下了深刻的印象。他说："能够帮助一位作家出版被其强权政府禁止的书是一大庆幸。现在这本书已经出版，无人再能阻拦。"</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GHDm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网络专车与出租车之间的乘客争夺战</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）随着智能手机普及，打车程式应运而生。这种专车平台跟传统出租车相比更简单、方便，在某些地方甚至比出租车便宜。来自美国的打车程式优步（Uber）就凭着这份创新在全球打响了名堂。自2009年创立以来，优步已成功进军全球70个城市，其中有十多个在中国。在中国，类似程式“滴滴打车”、“神州专车”等亦在当地市场占有一定地位。</p>
+<p>
+最受这种专车平台影响的，自然是出租车司机。对他们来说，优步、滴滴打车分分秒秒也在抢自己生意。专车平台的司机并不用交大量许可费用，理论上亦可以比传统出租车便宜。跟这竞争对手相比，出租车完全处于劣势，“饭碗”似乎危在旦夕。据2014年《时代周报》一篇报道，优步的出现令旧金山出租车每月平均载客次数由2012年的1424次跌至2014年7月的504次，整整下跌了65%。<br><br>
+打车程式的出现可说是颠覆了整个出租车行业的生态，因此自推出以来便争议不断。印度、泰国、荷兰、德国、法国、台湾等地均完全禁止优步或限制其部分服务，它在西班牙、韩国等地则需暂停运作。近日，优步在香港亦掀起风波，当地警察以 “非法驾驶汽车出租或取酬载客”及“非法将车辆用于租赁”等理由拘捕五名优步司机，优步的职员则因“协助及教唆”这些行为被捕。司机利用优步载客，突然变成了犯罪。<br><br>
+讽刺的是，香港政府曾经支持优步进军当地。电子平台在不同的行业早已不罕见，但运输界仍然相对的守旧。而且竞争可以打破垄断，间接刺激业内服务质素提高,有何不可？到底这程式是个断人衣食的万恶主意，还是让经济多元化的一个机会？<br><br></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18655786/18560270" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18560270_401,00.jpg" title="7月，法国出租车司机抗议优步影响生计"></a>
+<p>7月，法国出租车司机抗议优步影响生计</p>
+</div> <p>
+<strong>不平等竞争</strong><br><br>
+德国德累斯顿大学运输经济学教授斯托普卡（Ulrike Stopka）接受德国之声访问时表示，优步这类平台的问题其实在于它与出租车之间的竞争并不公平。以德国为例，出租车司机需要接受身体检查、交不同税项，优步司机则完全可免。加上客运条例对出租车行业规限甚严，令整个竞争环境不平衡。<br><br>
+“在很多国家，优步要提供服务需要有法律证据支持，但它们在很大程度上、甚至完全没有没有提供这些证明。” 斯托普卡说。她强调优步的旗下的“UberPop”下，司机始终没有接受健康检查。“这终究也关乎到人身安全，跟我们在Airbnb租一个房子不一样。”<br><br>
+她认为，当这种专车平台遵守法律规则，以及当它与其他业内人士在同样的法律规定下提供服务，那行业内出现竞争完全不是问题。<br><br><strong></strong></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18655786/18542777" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18542777_401,00.jpg" title="广州专车司机示威支持打车程式"></a>
+<p>广州专车司机示威支持打车程式</p>
+</div>
+<p></p>
+<p>
+<strong>法律、业界均需追上时代脚步</strong><br><br>
+面对这种新式租车服务在全球运输界出现，斯托普卡认为各地法律必须追上互联网时代的脚步。此外，出租车业界也必须为新的商业模式以及转换了的谋生条件做好准备，并且尝试创新，例如推出一些手机应用程式付费服务、出租车中心应用程式等等。<br><br>
+斯托普卡认为这种新的商业模式不会从市场消失，并会继续发展下去。“不过，这种平台的‘破坏性’应该会随着法律约束减低。而出租车行业则会现代化，以争取和竞争对手站在同一水平上。”</p>
+<p>
+“其实这种情况很常见，到处都有运输行业自由化的现象，例如廉航、汽车共享（Carsharing）等出现便是。”她补充说。<br><br>
+实际上，世界各地的政府已经在想办法规管这种新兴服务。据中国官方消息，北京政府现正制定出租车改革方案和网络预约出租车管理办法，将于2015年下半年出台。此外，“优步中国战略负责人”柳甄亦在早前接受当地官媒新华社访问时指出，优步目前在美国的51个主要的州和城市获得了官方的法律支持，其中有过半数是2015年上半年开始立法并颁布新规定。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GGuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霸道"海鸥来势汹汹  英国民众奇招应对</a>
 </h2>
 <p>
@@ -59,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡塞尔为格林兄弟献上新博物馆</a>
 </h2>
@@ -99,7 +191,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJs8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民由马其顿北上塞尔维亚</a>
 </h2>
@@ -828,147 +920,6 @@ rechts
 </div> 
 
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJdm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊执政党分裂 25议员另组新党</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）希腊总理齐普拉斯所领导的激进左翼联盟（Syriza）出现内部分裂。据希腊议会主席团表示，左翼党的25名极左派议员周五去信议会宣布脱离政党，自组新议会党派“大众团结”（Popular Unity），由被解职的能源部长拉法赞尼斯（Panagiotis Lafazanis）担任领导。目前激进左翼联盟拥有124席为议会第一大党，其次是拥有76席的保守党新民主党，“大众团结”则成为议会第三大党。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%86%B3%E6%84%8F%E5%86%8D%E6%9D%A5%E4%B8%80%E6%AC%A1/a-18663727" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：齐普拉斯决意再来一次</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊总理齐普拉斯再度展示出自己谙熟选举策略的大师形象。不过，德国之声评论员Jannis Papadimitriou强调，希腊并不能仅通过使用战术就得到拯救。
-
-(21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C-%E4%B9%9D%E6%9C%88%E5%86%8D%E5%8F%82%E5%8A%A0%E5%A4%A7%E9%80%89/a-18662943" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊总理宣布辞职 九月再参加大选</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊总理齐普拉斯周四晚间宣布辞职。这个深陷财政危机的欧元区国家将在9月20日再次举行大选。希腊今年1月刚刚举行过大选，齐普拉斯领导的左翼民粹内阁执政至今仅七个月。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E5%85%83%E5%8C%BA%E8%B4%A2%E9%95%BF%E6%89%B9%E5%87%86%E5%90%91%E5%B8%8C%E8%85%8A%E5%8F%91%E6%94%BE%E9%A6%96%E7%AC%94%E6%8F%B4%E5%8A%A9%E6%AC%BE/a-18657775" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧元区财长批准向希腊发放首笔援助款</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国联邦议院批准第三轮希腊救助方案后，欧元区财长周三晚间为希腊的第一笔援助款亮起绿灯，让希腊得以于本周四向欧洲央行偿还欠款。
-
-(19.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>齐普拉斯周四晚间宣布辞去总理职务，为9月20日的提前大选铺平道路。根据希腊宪法，总理辞职后，总统将依次授权议会中的三大政党组阁。首先由辞职的总理或其所属政党的其他政治家负责组建政府，若三日后不能成功组阁，议会中席位次多的政党将获得组阁委任。</p>
-<p>
-由于齐普拉斯在宣布辞职时已经表明放弃组阁权，反对党新民主党领袖梅伊马拉吉斯(Vangelis Meimarakis)周五获总统委任，在三日内筹组新政府。若梅伊马拉吉斯无法顺利组阁，议会的第三大势力--即新成立的“众团结”党将获得三天筹组政府的委任。若三个政党皆无法筹组新政府，希腊将必须提前举行大选。分析人士指出，在9月份的大选中，齐普拉斯有望再次获胜，得以重新组阁。</p>
-<p>
-德国总理默克尔强调，无论新议会大选的结果如何，希腊都必须依照承诺实行改革。她表示，齐普拉斯的辞职对国际债权方向雅典提供的为期三年的救助方案并无任何改变。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJdb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：天津爆炸动摇了对中国政府的信任</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）德国《法兰克福汇报》再次将目光投向了天津。在一篇题为"中国的灾难"的评论中，作者指出，在天津滨海新区，腐败战胜了市场经济。</p>
-<p>
-文章写道："爆炸案背后被揭露出来的种种消息，并非是由官方主动公布，而是要归功于不顾宣传部门禁令独立调查的中国记者们。这些消息通过社交媒体迅速传播，而宣传审查部门则在此之后才有所动作，让众多网站以及博客作者闭嘴。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%8E%E9%97%A8%E5%A4%B1%E7%81%AB%E6%AE%83%E5%8F%8A%E6%B1%A0%E9%B1%BC/a-18663701" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“城门失火，殃及池鱼？”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>天津海河闸岸边出现上千斤死鱼的照片和视频在互联网遭疯狂转发。网民将这一现象同几公里之外发生的爆炸事故联系在一起，怀疑死鱼与有毒物泄露有关。“恐慌和不信任”弥漫互联网。 (21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E6%A1%88%E7%90%86%E8%B5%94%E9%87%91%E9%A2%9D%E9%9A%BE%E4%BC%B0%E9%87%8F/a-18658761" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天津爆炸案理赔金额难估量</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>天津爆炸事故对这个繁忙港口造成超过10亿美元损失。部分大型跨国企业依然无法进入厂区，爆炸事故的经济影响或将持续数月之久。 (19.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BD%93%E5%B1%80%E6%89%BF%E8%AF%BA%E5%8F%97%E6%8D%9F%E6%88%BF%E5%B1%8B%E9%9C%80%E5%9B%9E%E8%B4%AD%E7%9A%84%E4%B8%80%E5%AE%9A%E5%9B%9E%E8%B4%AD/a-18659451" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">当局承诺“受损房屋需回购的一定回购”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国当局近日对天津港爆炸地点附近水中的氰化物含量提出警告，称其最高超标277倍。同时，当局也宣布，在经过鉴定后，“受损房屋需要回购的一定回购”。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%8B%85%E5%BF%83%E6%AF%92%E7%89%A9%E9%80%B8%E6%95%A3%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F%E7%88%86%E7%82%B8%E5%90%8E%E7%9A%84%E4%BF%A1%E4%BB%BB%E5%8D%B1%E6%9C%BA/a-18655936" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">担心毒物逸散、房屋受损——爆炸后的信任危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二，天津滨海新区的首次降雨增加了民众对有毒物逸散的担忧。分析家认为，“8.12”爆炸让习近平面临严峻考验。这次灾难不仅暴露了安全漏洞，同时也引发信任危机。 (18.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%8E%E9%97%A8%E5%A4%B1%E7%81%AB%E6%AE%83%E5%8F%8A%E6%B1%A0%E9%B1%BC/a-18663701" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“城门失火，殃及池鱼？”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>天津海河闸岸边出现上千斤死鱼的照片和视频在互联网遭疯狂转发。网民将这一现象同几公里之外发生的爆炸事故联系在一起，怀疑死鱼与有毒物泄露有关。“恐慌和不信任”弥漫互联网。 (21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"然而，这并没有什么用。当局遮盖事实、淡化消息的举动越是明显 ，公众就越是不相信官方的'事情并不是那么糟'的许诺。谣言满天飞，恐慌在蔓延，到头来，当局还是得证实，那些独立调查报道的消息大多属实。"</p>
-<p>
-"民众对当局试图掩盖事实感到愤慨。和那些公众关注度相对较低的政治话题不同，对天津爆炸事件消息的审查与封锁直接关系到许多民众的健康以及安全感。这次事件也说明，互联网时代的中国，当局无法再掌控所有的信息。 "</p>
-<p>
-作者随后谈及了天津港的官商勾结、寻租腐败问题，并且指出："通过腐败来架空安全以及环保规范，在中国并非什么新鲜事。环境问题过去也曾引发过更大规模的事故。中国究竟还有多少这样不负责任的企业？有多少安全、环境许可证是通过行贿取得的？在光鲜亮丽的天津滨海新区发生的事故，不禁让人对中国其他地区的工厂、矿山、仓库、核反应堆的安全产生质疑。"</p>
-<p>
-"中国的城市中产阶级已经需要忍受雾霾、食品安全、饮用水污染等诸多问题。他们的担忧在增长。过去几年间，各地已经发生过多次示威，抗议筹建中的化工厂。我们不禁再次要问，为什么在安全法规得以贯彻之前，总是要先发生一起重大事故？"</p>
-<p>
-"天津的灾难发生时，也正值光鲜的中国经济被投下一道阴影之时。经济增长率、出口贸易额都在下滑，人民币正在贬值，股市则不断震荡。在天津这一样板工业区，对待危险品都如此轻率，这动摇了人们的信任。中国政府在面对这些危险时，必须拿出对付国家安全威胁时的强硬来。否则，中国当局就会失去中国民众以及全球的信任。"</p>
-<p>
-<b>瑞士《新苏黎世报》</b>则以"有毒混合物"为题分析指出，天津爆炸后，中国领导层现在正受到越来越大的压力，在政治层面上追究责任。</p>
-<p>
-"天津事故可以分为三个层面。首先，这是一场异常严重的事故，造成许多人伤亡；而长期的环境影响现在还无法预测。而对事故的可能原因，当局至今也是三缄其口。"</p>
-<p>
-"事故的第二层面，即涉事企业的经济背景，也同样扑朔迷离。瑞海国际与政府主管部门的关系逐渐被揭露。……瑞海能够在距离居民区仅几百米的地方获得存放危险品的许可，而中国法律禁止在危险品仓库周边一千米内出现住宅。瑞海与政府部门的良好关系使其可以继续经营，而这家物流企业甚至一度都没有许可证。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18665075/18655092" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655092_404,00.jpg" alt="Yang Dongliang Tianjin China Administrator für Arbeitssicherheit " title="国家安监局局长杨栋梁本周被解职"></a>
-<p>国家安监局局长杨栋梁本周被解职</p>
-</div> <p>
-"这一切都体现了中国的官商勾结与腐败。国家安监局局长杨栋梁落马一案也映衬了这一点，这里也揭开了天津事故的第三层面，即政治层面。杨栋梁曾经在天津的企业界以及政界浸淫近20年，2012年成为国家安监局局长。本周一(8月17日)，他还曾前往事故现场；而在一天后就爆出消息，他因'严重违法违纪'被免职。现在相关部门将对他展开受贿以及腐败调查；而他的儿子已经因为相同的指控坐在监狱里。杨栋梁成为了天津爆炸事故后，第一位付出政治代价的官员。但除此之外，在政治层面上，天津爆炸事故依然扑朔迷离。"</p>
-<p>
-"这起事故惊动了北京的高层。这是因为事故进一步推动人们讨论中共党内的权力斗争。有传言称，爆炸事故让习近平连续两个晚上没有睡觉。无从得知，习近平失眠究竟是因为事故死伤惨重，还是因为担心官商勾结会动摇其权力基础。习近平必须展现出其行动力以及决断力，而这有可能会导致更多官员被解职。"</p>
 
 </p>
 <p>
