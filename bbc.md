@@ -21,7 +21,7 @@
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国外交大臣哈蒙德周日（8月23日）在德黑兰重开关闭了近4年的英国驻伊朗大使馆。伊朗驻伦敦大使馆同时重开。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_book_prize" target="bbc-mirror">中国科幻作家刘慈欣凭《三体》获雨果奖</a>
 </h2>
