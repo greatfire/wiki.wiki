@@ -27,7 +27,7 @@
 </h2>
 <p>朝鲜和韩国高级别对话未能达成协议，双方同意举行第二天磋商，试图化解紧张局势。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_afghanistan_blast" target="bbc-mirror">阿富汗喀布尔爆炸攻击至少12人死</a>
 </h2>
