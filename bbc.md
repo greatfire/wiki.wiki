@@ -51,7 +51,7 @@
 </h2>
 <p>法国当局正在审讯高铁列车枪击案嫌疑人。此前已证实枪手为25岁摩洛哥男子卡萨尼，据信曾前往叙利亚。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_hongkong_tram" target="bbc-mirror">特写：香港电车——百年瑰宝还是碍事鸡肋？</a>
 </h2>
