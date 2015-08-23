@@ -32,13 +32,13 @@
 </h2>
 <p>一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。（中文网欢迎读者试译本文。）摘要：一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。LONDON — A fighter jet taking part in a British airshow on Saturday crashed into a highway, killing seven people.The crash took place at the Shoreham Airshow in West Sussex, on England’s ...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23iengthirith/" target="nyt-mirror">红色高棉女部长死亡（英文）</a>
 </h2>
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/c21carter/" target="nyt-mirror">卡特宣布病情，癌症扩散至脑部</a>
 </h2>
