@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GK6h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵万人预演</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）计划于9月3日举行的阅兵式将显示人民解放军迅速增长的实力。一段时间以来，北京强调在南中国海和东海的主权。</p>
+<p>
+图片显示，周日（8月23日），中国导弹运输车驶过天安门广场，军用直升机编队在空中组成“70”的队形。此外还有手持蒙古和古巴国旗的士兵。</p>
+<p>
+官方新华社报道，10000余名中国军事人员、500余辆军车以及约200架军机参加预演。</p>
+<p>
+中国国家媒体报道，白俄罗斯、哈萨克斯坦、吉尔吉斯斯坦和墨西哥也计划参加阅兵式。北京称另有10余个国家参加，但未点明有哪些。</p>
+<p>
+中国表示，阅兵式将纪念日本二战投降70周年，表明北京对和平的承诺。然而，近年来，北京对待主权争议的强硬立场引发其它国家政府不安。9月的阅兵式因此也充满政治的意味。</p>
+<p>
+中国国家媒体称，俄罗斯总统普京、蒙古总统额勒贝格道尔吉、埃及总统塞西和捷克总统泽曼将应邀出席，此外还有中亚国家领导人，但详情不明。</p>
+<p>
+韩国总统朴槿惠表示，她将参加纪念二战战胜日本的一项活动，但其助手称，朴槿惠尚未决定是否出席阅兵式。</p>
+<p>
+周六，中国宣传部门官员带领外国记者参观北京郊外的一个军事基地，数百名士兵身着战斗装束沿一个停机坪行进。</p>
+<p>
+北京上次举办这样的阅兵式是在2009年纪念中华人民共和国建国60周年。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B9%9D%E6%9C%88%E5%A4%A7%E9%98%85%E5%85%B5-%E4%BF%84%E7%BD%97%E6%96%AF%E7%AD%89%E5%9B%BD%E6%8D%A7%E5%9C%BA%E5%8F%82%E9%98%85/a-18664604" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京九月大阅兵 俄罗斯等国捧场参阅</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国官方周五召开新闻发布会宣布，包括俄罗斯在内的十余个国家将参加九月在北京举行的抗战胜利70周年阅兵式。
+(21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E8%BF%98%E6%98%AF%E6%B3%95%E8%A5%BF%E6%96%AF%E7%9A%84%E8%83%9C%E5%88%A9/a-18661627" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：反法西斯还是法西斯的胜利？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府宣传强军梦，收紧社会控制，甚至出现就餐实名制。时评人长平认为，这是以法西斯手段庆祝反法西斯战争胜利七十周年。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%B4%E6%A7%BF%E6%83%A0%E5%B0%86%E8%B5%B4%E4%BA%AC%E5%8F%82%E5%8A%A0%E4%BA%8C%E6%88%98%E8%83%9C%E5%88%A9%E5%BA%86%E5%85%B8%E6%B4%BB%E5%8A%A8/a-18659203" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朴槿惠将赴京参加二战胜利庆典活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首尔方面宣布韩国总统朴槿惠将到中国参加二战胜利纪念活动，并且与习近平举行会晤。目前尚未决定她是否参加天安门广场的阅兵式。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>网友：“威武”、“对比”、“不影响老百姓为上”</b></p>
+<p>
+据《南华早报》报道，在天安门广场和长安街周围，士兵行进的路线被封锁。附近地区禁止停车。地铁1号线自午夜起停运。69条公交线路停运。交通限制定于午后阅兵式结束取消。</p>
+<p>
+网易跟贴中最热贴包括：“好，威武，有希望了。”“中华人民共和国万岁！”“迫不及待。”“期待9.3正式上场！”</p>
+<p>
+网站“自由微博”显示的被屏蔽的网友评论则包括：“美国人为什么不搞大阅兵。[思考]"“真正的高手不需要任何的炫耀！”“最近看新闻，确实感觉很别扭，很不舒服，对比太强烈。一边是天津爆炸案事前治理和事后处理的粗糙紊乱，另一边是抗战大阅兵每个人、每一步、每一方队的精益求精，以及提早的限行和各种防范措施的落实。”“强烈建议阅兵改南苑机场进行，不影响老百姓为上。”</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GHtc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成为受迫害作家盟友的西方出版商</a>
 </h2>
 <p>
@@ -107,7 +175,7 @@ rechts
 实际上，世界各地的政府已经在想办法规管这种新兴服务。据中国官方消息，北京政府现正制定出租车改革方案和网络预约出租车管理办法，将于2015年下半年出台。此外，“优步中国战略负责人”柳甄亦在早前接受当地官媒新华社访问时指出，优步目前在美国的51个主要的州和城市获得了官方的法律支持，其中有过半数是2015年上半年开始立法并颁布新规定。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GGuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"霸道"海鸥来势汹汹  英国民众奇招应对</a>
 </h2>
@@ -151,7 +219,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡塞尔为格林兄弟献上新博物馆</a>
 </h2>
@@ -866,61 +934,6 @@ rechts
 法国《世界报》则报道称，嫌犯是一名26岁摩洛哥裔男子。而制服嫌犯的则是几名恰好搭乘这趟列车的着便装的美国军人。</p>
 <p>
 这列"大力士"高铁列车(Thalys)在阿拉斯停站时，急救人员也抵达了现场。"大力士"高铁公司通过推特表示，所有乘客现在都已经安全。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马其顿选择性允许难民入境</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马其顿警方周五稍早前使用大量催泪瓦斯阻止难民从希腊进入马其顿。希腊电视台播出的画面显示，难民在恐慌中从两国之间的无人区逃回希腊。数小时后，一小部分难民被允许通过边界进入马其顿。</p>
-<p>
-因难民人数居高不下，马其顿周四宣布南方和北方地区进入紧急状态，并封锁与希腊接壤的边界。马其顿政府发表声明称，在紧急状态下，安全力量有权采取“适当行动”，“为更好的保护当地民众”，这是必不可少的。声明称，该地区还设立一个安全力量总部。</p>
-<p>
-本周五，马其顿出动警力及武装车辆防止来自叙利亚等国的难民冲入该国，但据路透社报道，数百人在数小时后顺利进入了马其顿。一名不愿透露姓名的难民对路透社表示：“马其顿警方让开了道路让我们进入，没有人阻拦我们。”</p>
-<p>
-联合国批评马其顿封闭靠近距离该国首都斯科普里约120公里的盖夫盖利亚（Gevgelija）的边境，将数千难民阻挡于门外。联合国难民署发言人弗莱明（Melissa Fleming）表示，不应该阻止难民寻求庇护。弗莱明同时呼吁欧洲各国共同寻找解决办法，不能让马其顿和塞尔维亚独自面对大量难民。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18664576/18663949" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18663949_401,00.jpg" alt="Mazedonien Griechenland Flüchtlinge an der Grenze gestoppt Polizei" title="马其顿安全力量驻守边界防止难民入境"></a>
-<p>马其顿安全力量驻守边界防止难民入境</p>
-</div> 
-
-<p>
-滞留在边境的难民表示，他们担心再次被送回难民潮汹涌的希腊。今年约有16万难民涌入希腊海岸，如度假胜地科斯岛和莱斯沃斯岛，造成当地政府应接不暇。</p>
-
-<p>
-一名在马其顿和希腊边界等待的叙利亚大学生表示：“我们不想回头，走到这里已经使我们筋疲力尽。我们无力继续面对叙利亚的情况。我的父亲死于炸弹攻击。我在家乡举目无亲，只能离开。我想在其他国家完成学业，不想再回到叙利亚。”</p>
-
-<p>
-对数千名来自叙利亚、伊拉克、阿富汗或非洲国家的难民而言，马其顿只是一个前往西欧、中欧的中转站。多数人希望先从塞尔维亚进入匈牙利。但那里会有下一个障碍。匈牙利政府目前正在边界修建四米高的铁丝网，以阻挡越境者。但很多人仍去尝试，那里也已出现人员受伤的情况。</p>
-<p>
-<strong>马其顿允许</strong><strong>“</strong><strong>弱势</strong><strong>”</strong><strong>难民入境</strong></p>
-
-<p>
-马其顿内政部表示将开始允许部分“弱势”难民穿越边界，但并未透露衡量标准。</p>
-
-<p>
-据法新社报道，该国内政部在一份声明中表示，符合弱势条件的有限人数非法移民被允许进入马其顿，并在该国能力所及的范围内获得帮助。</p>
-
-<p>
-声明指出，马其顿警方过去24小时内已向181名难民发放临时过境文件。这些难民多数来自叙利亚、孟加拉和巴基斯坦。在边界被封闭前，该国平均每日发放1300份此类文件。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,18664574_4,00.png" alt="Infografik Karte Flüchtlingsdrama im Balkan Deutsch" title="图中绿线为从希腊经马其顿、塞尔维亚抵达匈牙利边界的路线"><p>图中绿线为从希腊经马其顿、塞尔维亚抵达匈牙利边界的路线</p>
-</div> 
-
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>

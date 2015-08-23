@@ -63,7 +63,7 @@
 </h2>
 <p>阿富汗警方表示，首都喀布尔的外交使馆区发生爆炸，至少12人死，60人伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_sports_iaaf_shaozhijie" target="bbc-mirror">世锦赛手记：北京“鸟巢”再次成为焦点</a>
 </h2>
