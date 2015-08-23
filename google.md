@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://xs.cytbj.com/scholar/"
+                <!-- <td><a href="https://www.nssjs.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+<li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
     </ul>
