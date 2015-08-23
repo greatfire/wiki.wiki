@@ -121,7 +121,7 @@
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJs8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民通过马其顿边界北上塞尔维亚</a>
 </h2>
@@ -406,7 +406,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布“伊斯兰国”二号头目被击毙</a>
 </h2>
