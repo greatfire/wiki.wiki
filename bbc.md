@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_chinese_cyclist_release" target="bbc-mirror">中国游客在巴基斯坦遭绑架一年后获救</a>
+</h2>
+<p>巴基斯坦内政部长说，去年5月在巴基斯坦西北部地区骑自行车自助旅游时遭塔利班绑架的中国男子已获救。中国官方尚未置评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国为9月3日举行的盛大阅兵式举行预演，1万多名官兵参加，包括来自俄罗斯等外国军队代表。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150823_us_panda_cub" target="bbc-mirror">租借美国大熊猫美香诞下双胞幼崽</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_italy_migrants_rescued" target="bbc-mirror">地中海难民危机：利比亚外海3千人获救</a>
 </h2>
 <p>意大利海岸防卫队表示，正在进行一次大规模救援行动，拯救利比亚外海将近3,000名海上移民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150822_china_runxinchemical" target="bbc-mirror">新闻焦点：发生爆炸的淄博润兴化工厂</a>
-</h2>
-<p>山东淄博当地时间周六晚发生爆炸起火的化工厂属山东润兴投资集团有限公司，该公司创始于1992年，2003年改制为民营企业。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
