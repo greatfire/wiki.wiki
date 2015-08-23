@@ -21,7 +21,7 @@
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>巴基斯坦内政部长说，去年5月在巴基斯坦西北部地区骑自行车自助旅游时遭塔利班绑架的中国男子已获救。中国官方尚未置评。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
 </h2>
