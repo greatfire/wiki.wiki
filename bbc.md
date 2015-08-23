@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_britain_win" target="bbc-mirror">田径世锦赛：英选手夺女子七项全能金牌</a>
+</h2>
+<p>在北京田径世锦赛中，英国奥运冠军恩尼斯-希尔获得女子七项全能金牌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
 <p>在北京举行的世界田径锦标赛中，中国选手苏炳添以9秒99的成绩进入男子百米赛跑决赛，成为首名进入这一决赛的亚洲选手。</p>
@@ -35,11 +41,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_hongkong_tram" target="bbc-mirror">特写：香港电车——百年瑰宝还是碍事鸡肋？</a>
+</h2>
+<p>一名香港退休城市规划师向政府提议废除中环闹市的电车服务，引发民众对百年电车存废的热烈讨论。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
 </h2>
 <p>台湾总统马英九表示，不要因中国大陆观光客，就改用简化字，这样反而使陆客失去认识正体字机会。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_iran_embassy_reopen" target="bbc-mirror">英国与伊朗关系解冻 双方重开各自使馆</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150822_china_runxinchemical" target="bbc-mirror">新闻焦点：发生爆炸的淄博润兴化工厂</a>
 </h2>
 <p>山东淄博当地时间周六晚发生爆炸起火的化工厂属山东润兴投资集团有限公司，该公司创始于1992年，2003年改制为民营企业。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博化工厂爆炸9人受伤</a>
-</h2>
-<p>北京时间周六（8月22日）晚山东省淄博市桓台县一个化工厂爆炸起火，导致9人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150822_china_chemical_explosion" target="bbc-mirror">山东淄博润兴化工厂爆炸9人受伤</a>
-</h2>
-<p>北京时间周六（8月22日）晚山东省淄博市桓台县润兴化工厂爆炸起火，导致9人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
