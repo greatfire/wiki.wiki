@@ -21,7 +21,7 @@
 </h2>
 <p>山东淄博桓台县当局证实，当地化工厂爆炸事件共造成一死九伤；中国官方媒体称涉事企业当时正“开工试产”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国将举行第二天高层谈判</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>2015年国际田联世界田径锦标赛在北京正式开幕，继那次创下多项纪录的奥运会之后，“鸟巢”再次成为世界体坛的焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
