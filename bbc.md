@@ -51,7 +51,7 @@
 </h2>
 <p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150823_vid_us_panda_cub" target="bbc-mirror">视频：旅美大熊猫美香诞下宝宝瞬间</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>山东淄博桓台县当局证实，当地化工厂爆炸事件共造成一死九伤；中国官方媒体称涉事企业当时正“开工试产”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国将举行第二天高层谈判</a>
 </h2>
