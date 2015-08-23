@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_afghanistan_blast" target="bbc-mirror">阿富汗喀布尔爆炸攻击至少12人死</a>
+</h2>
+<p>阿富汗警方表示，首都喀布尔的外交使馆区发生爆炸，至少12人死，60人伤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_sports_iaaf_shaozhijie" target="bbc-mirror">世锦赛手记：北京“鸟巢”再次成为焦点</a>
 </h2>
 <p>2015年国际田联世界田径锦标赛在北京正式开幕，继那次创下多项纪录的奥运会之后，“鸟巢”再次成为世界体坛的焦点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150822_beijing_iaaf_marathon" target="bbc-mirror">田径世锦赛：“鸟巢”诞生史上最年轻马拉松冠军</a>
 </h2>
 <p>19岁的厄立特里亚选手格尔麦·格赫布雷斯拉塞（Ghirmay Ghebreslassie）夺得2015年北京田径世锦赛的首枚金牌，并成为史上最年轻的马拉松冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_nkorea_skorea_military_alert" target="bbc-mirror">朝鲜威胁军事打击　韩国提升警戒水平</a>
-</h2>
-<p>朝鲜常驻联合国副代表安明勋星期五（8月21日）再次威胁称，除非韩国周六就停止对朝心理战宣传广播的最后通牒作出回应，否则朝方将作出强烈的军事回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
