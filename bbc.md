@@ -21,7 +21,7 @@
 </h2>
 <p>巴基斯坦内政部长说，去年5月在巴基斯坦西北部地区骑自行车自助旅游时遭塔利班绑架的中国男子已获救。中国官方尚未置评。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
 </h2>
@@ -46,6 +46,12 @@
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_questioned" target="bbc-mirror">法国当局审讯高铁枪击案嫌疑人卡萨尼</a>
+</h2>
+<p>法国当局正在审讯高铁列车枪击案嫌疑人。此前已证实枪手为25岁摩洛哥男子卡萨尼，据信曾前往叙利亚。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_hongkong_tram" target="bbc-mirror">特写：香港电车——百年瑰宝还是碍事鸡肋？</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>山东淄博桓台县当局证实，当地化工厂爆炸事件共造成一死九伤；中国官方媒体称涉事企业当时正“开工试产”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国将举行第二天高层谈判</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_macedonia_greek_border" target="bbc-mirror">数千难民突破马其顿警方封锁线入境</a>
 </h2>
 <p>数千名难民冲过希腊和马其顿边界的警戒线进入马其顿境内，此前马其顿政府允许一些难民乘坐列车北上。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_italy_migrants_rescued" target="bbc-mirror">地中海难民危机：利比亚外海3千人获救</a>
-</h2>
-<p>意大利海岸防卫队表示，正在进行一次大规模救援行动，拯救利比亚外海将近3,000名海上移民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
