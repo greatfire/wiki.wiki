@@ -21,7 +21,7 @@
 </h2>
 <p>中国为9月3日举行的盛大阅兵式举行预演，1万多名官兵参加，包括来自俄罗斯等外国军队代表。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150823_us_panda_cub" target="bbc-mirror">租借美国大熊猫美香诞下双胞幼崽</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>数千名难民冲过希腊和马其顿边界的警戒线进入马其顿境内，此前马其顿政府允许一些难民乘坐列车北上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_italy_migrants_rescued" target="bbc-mirror">地中海难民危机：利比亚外海3千人获救</a>
 </h2>
