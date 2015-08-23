@@ -21,7 +21,7 @@
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
 </h2>
