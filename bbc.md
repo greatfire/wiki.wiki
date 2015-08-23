@@ -21,7 +21,7 @@
 </h2>
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
 </h2>
