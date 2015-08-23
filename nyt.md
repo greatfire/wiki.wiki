@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23afghanistan/" target="nyt-mirror">喀布尔自杀式炸弹袭击（英文）</a>
+</h2>
+<p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23nations/" target="nyt-mirror">联合国需要一位女秘书长（英文）</a>
 </h2>
 <p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/technology/20150820/c20airbnb/" target="nyt-mirror">Airbnb将正式进军中国市场</a>
 </h2>
 <p>Airbnb将仿照LinkedIn模式，与本土合作伙伴田溯宁的宽带产业基金和沈南鹏的红杉中国合作，打通政府关系，设立中国区CEO。中国政府或要求掌握客户资料。                Chester Higgins Jr./The New York Times                Airbnb首席执行官布莱恩·切斯基。该公司开始大力扩张中国业务，增加中国旅行者对Airbnb的使用量。                香港——对于美国的大型互联网公司而言，“中国是禁区”是一个长期而普遍的共识。北京对无法控制外国网站感到担心，再加上一些规定要求公司对用户进行审查和监控，很多初创企业因...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/cc20lidaokui/" target="nyt-mirror">专访：李稻葵谈人民币汇改</a>
-</h2>
-<p>前中国央行货币政策委员会委员李稻葵在专访中详细梳理了这次突然到来的汇率变化背后可能的动机、由来和影响，并试图回应中国政府面对的有关人民币贬值的质疑。上周，当中国央行宣布对汇率机制做出重大调整的时候，它坚持这是一次性的调整，目的是为了让人民币对美元的汇率更真实反映国际市场的变化。国际货币基金组织(International Monetary Fund)称赞此举“应该可以允许市场的力量在决定汇率上发挥更大的作用”。中国一直在游说国际货币基金组织，争取“特别提款权”(Special Drawing Rights)地位，而这将有助于人民币成为全球储备货币。但是在接下来三天，人民币价格骤降超过4％，据报...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
