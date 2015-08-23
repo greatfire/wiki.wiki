@@ -27,7 +27,7 @@
 </h2>
 <p>台湾总统马英九表示，不要因中国大陆观光客，就改用简化字，这样反而使陆客失去认识正体字机会。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_iran_embassy_reopen" target="bbc-mirror">英国与伊朗关系解冻 双方重开各自使馆</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>朝鲜和韩国高级别对话未能达成协议，双方同意举行第二天磋商，试图化解紧张局势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝韩高层继续谈判 韩称“朝大批潜艇异动”</a>
 </h2>
 <p>韩国国防部一名消息人士对韩联社称，朝鲜70多艘潜艇中，70%离开了基地，去向未明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国板门店举行第二天高层谈判</a>
 </h2>
 <p>朝鲜和韩国高级代表在板门店休战村恢复举行第二天磋商，试图化解紧张局势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150822_afghanistan_blast" target="bbc-mirror">阿富汗喀布尔爆炸攻击至少12人死</a>
 </h2>
