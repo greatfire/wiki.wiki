@@ -75,7 +75,7 @@
 </h2>
 <p>一名香港退休城市规划师向政府提议废除中环闹市的电车服务，引发民众对百年电车存废的热烈讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
 </h2>
