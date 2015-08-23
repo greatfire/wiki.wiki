@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
+</h2>
+<p>一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。（中文网欢迎读者试译本文。）摘要：一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。LONDON — A fighter jet taking part in a British airshow on Saturday crashed into a highway, killing seven people.The crash took place at the Shoreham Airshow in West Sussex, on England’s ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23iengthirith/" target="nyt-mirror">红色高棉女部长死亡（英文）</a>
 </h2>
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/c21carter/" target="nyt-mirror">卡特宣布病情，癌症扩散至脑部</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150820/c20alibaba/" target="nyt-mirror">阿里与中国兵工集团成立合资公司</a>
 </h2>
 <p>周三，中国国有武器和机械生产商兵工集团与阿里巴巴宣布联手，将开发应用技术，为中国研发的北斗卫星导航系统提供支持，北斗类似于美国开发的GPS系统。香港——在战略投资和收购方面，中国电子商务巨头阿里巴巴的表现一向难以捉摸。过去的两年里，它投资了保险和金融、电影、实体零售，甚至还有一家足球俱乐部。现在，它与另一个看似不可能的公司成为了合作伙伴：中国兵器工业集团，一家国有武器和机械生产商。本周三，兵器工业集团在官网上的一篇文章中表示，它和阿里巴巴合资成立千寻位置网络有限公司，公司注册资本20亿元人民币，双方各占50%的股权。在过去十年中，兵器工业集团曾遭到美国政府的防扩散制裁。对于阿里巴巴而言，它似乎...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/technology/20150820/c20state/" target="nyt-mirror">广告拦截软件真的能终结网络广告吗？</a>
-</h2>
-<p>全球已有2亿人经常使用广告拦截软件，而且这个数字还在窜升。网络媒体今年因此损失220亿美元。但广告行业也在被迫创新，致力于开发不让用户那么讨厌的广告。“伟大的哲学家霍默·辛普森(Homer Simpson)曾经令人难忘地将酒精描述为“生活中所有问题的源头和解决方案”。互联网广告和它有一点类似，它资助了你在网上进行的各种活动，但又给你带来很多惹人厌的麻烦。你在网络上享受的所有内容基本都是因为有广告收入才得以存在，包括这份你正在阅读的报纸和它又帅又有魅力的科技专栏作者；正如我曾经说过的，如果没有网络广告，世界上很多最有用的技术可能根本不会出现。但与此同时，广告及其赖以追踪你的信息和分析你的需求的巨...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
