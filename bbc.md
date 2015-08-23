@@ -21,7 +21,7 @@
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_questioned" target="bbc-mirror">法国当局审讯高铁枪击案嫌疑人卡萨尼</a>
 </h2>
