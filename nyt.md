@@ -38,7 +38,7 @@
 </h2>
 <p>去年夏天开始的美国非法移民危机蔓延至今。成千上万的儿童独自非法入境美国，导致美国移民法庭人满为患。众多的未成年非法移民案件堆积如山，对律师和法官造成严重负担。（中文网欢迎读者试译本文。）                Andrew Renneisen for The New York Times                16岁的布莱恩在纽约的难民中心。                                    Andrew Renneisen for The New York Times                    上周，一个家庭法庭判决，决定给予孩子们特别的青少年...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/c24palmyra/" target="nyt-mirror">伊斯兰国炸毁叙利亚古城神庙</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
