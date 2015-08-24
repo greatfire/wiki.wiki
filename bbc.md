@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_is_temple" target="bbc-mirror">&quot;伊斯兰国&quot;武装分子摧毁叙利亚一古神庙</a>
+</h2>
+<p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_boss_series_indonesia" target="bbc-mirror">视频：“亚洲老板”之印尼Gojek创始人</a>
+</h2>
+<p>亚洲老板系列关注印度尼西亚Gojek公司的创始人纳迪姆·马卡利姆</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
 </h2>
 <p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_wwii_china_japan_abe" target="bbc-mirror">日本首相安倍晋三决定九月不访华</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
 <p>从荷兰阿姆斯特丹驶往法国巴黎的高速列车21日遭到枪手袭击，两名美国士兵英勇将枪手制服。他们在记者会上讲述事情经过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_chinese_cyclist_release" target="bbc-mirror">中国游客在巴基斯坦遭绑架一年后获救</a>
-</h2>
-<p>巴基斯坦内政部长说，去年5月在巴基斯坦西北部地区骑自行车自助旅游时遭塔利班绑架的中国男子已获救。中国官方尚未置评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
-</h2>
-<p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
