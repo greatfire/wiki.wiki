@@ -42,7 +42,7 @@
 决赛中，苏炳添跑出的成绩为10秒03，居第9位。这是到目前为止中国男子百米选手在世界大赛中取得的最好名次。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKDH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">板门店谈判继续 韩国称朝鲜部署潜艇</a>
 </h2>
