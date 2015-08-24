@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150824/c24db-markets/" target="nyt-mirror">担忧中国前景，全球股市继续下跌</a>
+</h2>
+<p>中国股市周一上午继续下跌，上证综指在接近中午的时候下跌超过8%，恒生指数下跌了近5%。受中国影响，全球市场普遍大跌，大部分亚洲货币也随之贬值。香港——周一，在早盘交易中，亚洲股票市场经历了大幅下滑，全球市场继续猛跌。投资者对中国经济增长放缓的担忧，以及对一度备受青睐的新兴经济不乐观的态度，都引发了近几日来全球金融市场的恐慌。周一，也没有任何迹象显示这种情况开始转好的趋势。尽管政府试图支撑股价的介入力度空前，但抛售仍在最近数周下跌的中国股市加速。上证综指在接近中午的时候就下跌了超过8%，抹去了今年截至目前所有的增长。在香港，恒生指数下跌了近5%。这一低迷扩散到了整个地区。在日本，日经225指数在...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23afghanistan/" target="nyt-mirror">喀布尔自杀式炸弹袭击（英文）</a>
 </h2>
 <p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/c21markets/" target="nyt-mirror">中国因素拖累美股创18个月新低</a>
 </h2>
 <p>中国股市动荡、人民币贬值令全球市场悲观，周四，道指和标普500指数双双大跌，媒体公司股票遭重创。投资者转向黄金债券市场。本周四，在中国股市大跌和技术性交易员大量抛售的带动下，美国股市出现了18个月来的最差表现。全球股市下跌开始于中国。在能源和地产股的带领下，中国上证综指下跌了逾3%，抛售很快蔓延到欧洲和美国市场，其中标准普尔500指数跌至一个受密切关注的交易水平之下。面对满屏下跌行情，投资者撤退到了通常比较安全的债券、黄金和现金市场。“新兴市场一夜之间遭受重创，跌势迅速蔓延到全球各地，”零售经纪商TD Ameritrade的首席策略师J·J·基纳汉(J.J. Kinahan)说。道琼斯指数报收...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/cc21db-sprout/" target="nyt-mirror">女用春药制造商被收购，价值10亿美元（英文）</a>
-</h2>
-<p>Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。（中文网欢迎读者试译本文。）摘要：加拿大制药巨头瓦兰特(Valeant)周四宣布，以10亿美元收购Sprout制药公司。Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。Sprout Pharmaceuticals, which on Tuesday won regulatory approval for the first pill to aid a woman’s sex...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
