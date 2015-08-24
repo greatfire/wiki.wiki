@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_wwii_china_japan_abe" target="bbc-mirror">日本首相安倍晋三决定九月不访华</a>
+</h2>
+<p>日本内阁官房长官正式宣布，首相安倍晋三不会在中国举行抗日战争胜利阅兵式前后访华。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_marathon_talks" target="bbc-mirror">朴槿惠：朝鲜若不道歉韩国将继续喊话</a>
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市暴跌</a>
+</h2>
+<p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高超过8%。港台股市同步暴跌。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市续跌</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>台湾总统马英九表示，台湾并不需要核潜艇，因台湾海面并不适合，所以要自己造柴电潜艇。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_plane_crash" target="bbc-mirror">英国飞行表演飞机坠毁增至11人丧生</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150823_us_panda_cub" target="bbc-mirror">租借美国大熊猫美香诞下双胞幼崽</a>
 </h2>
 <p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150823_vid_us_panda_cub" target="bbc-mirror">视频：旅美大熊猫美香诞下宝宝瞬间</a>
-</h2>
-<p>旅美大熊猫美香在美国华盛顿国家动物园产下两只幼崽，动物园发放了产婴一刻的片段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_shandong_chemical_blast" target="bbc-mirror">山东桓台化工厂“开工试产”爆炸致一死九伤</a>
-</h2>
-<p>山东淄博桓台县当局证实，当地化工厂爆炸事件共造成一死九伤；中国官方媒体称涉事企业当时正“开工试产”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
