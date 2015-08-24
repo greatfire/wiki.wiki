@@ -17,6 +17,124 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GKg5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国式教育再引热议 中国德国教师怎么看</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)"这部纪录片实在让我失望。它既没有反映出中国教育的真正特点，也没有真实反映出英国、或者说欧洲式教育的优缺点。"在接受德国之声采访时，克里提安(Bernhard Krittian)有些激动地说道。他曾经在德国卡尔斯鲁厄市担任一所中学(Fichte-Gymnasium)的副校长，并教授数学以及物理课程。2011年退休后，前往上海的一所重点高中(曹杨二中)任教，并为该校的课程设置提出建议，前后长达三年。可以说，他对中国以及德国的中学教育都有相当深刻的了解。</p>
+<p>
+克里提安在上海注意到，该校的数学、物理课堂，与德国相比，确实更为注重板书教学，而灵活性则有所欠缺。但是，克里提安也强调，中国课堂绝不是像BBC纪录片中所展现的那样"强硬"："中国的教学方式当然是适合中国国情的，而这点在BBC纪录片中是难以体现的。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18669073/18416883" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18416883_404,00.jpg" alt="Bernhard Krittian EINSCHRÄNKUNG " title="德国教师克里提安曾在上海一所中学任教3年。"></a>
+<p>德国教师克里提安曾在上海一所中学任教3年。</p>
+</div> <p>
+同样以批判的眼光看待这部纪录片的，还有来自上海上外附中的青年教师蒋曦晔。她在这所学校承担德语班的德语教学工作，2011年也曾经在德国美茵茨的一所中学参加教师交换项目，为期一年。和克里提安一样，蒋老师也有着两国中学教育的第一线经验。她说："不管是中国还是德国的中学，六年级的小朋友总是很乖，十一年级的学生则都很懂事、懂得如何沟通。八、九年级叛逆期的孩子通常都是最难对付的。BBC偏偏就挑了这个年纪的学生来做试验，明显就是想故意把冲突性、戏剧性摆到台面上让人看。 "</p>
+<p>
+克里提安也说，这部纪录片"似乎就是在刻意迎合社会上对中国以及欧洲教育的种种偏见"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%84%BF%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E5%AD%A6%E7%94%9F%E4%BA%A4%E6%B5%81%E9%A1%B9%E7%9B%AE/a-18635782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国愿与中国加强学生交流项目</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国各州文教部长联席会议主席库尔特（Brunhild Kurth）周五表示，德国愿意与中国扩大中学生交流项目以及在其他教育领域展开合作。为此她将在近日内动身访问中国。
+(08.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E8%BD%BB%E6%9D%BE%E5%A4%87%E8%80%83/a-18436617" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：轻松备考</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>我的大女儿刚刚在科隆完成高中结业考试。从备考到考试内容，这里高级文理中学的结业考都与中国的“高考”有着天壤之别。 (07.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%BC%8F%E6%99%BA%E6%85%A7%E5%8F%A6%E7%9C%BC%E7%9B%B8%E7%9C%8B/a-17513392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对中国式智慧另眼相看</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国教育体制经常受到批评。德国之声专栏作者泽林认为，这些批评言之有理，不过中国学得非常快，以至于现在欧洲教育政策的制定者可以开始向中国学习了。 (21.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E5%88%BA%E6%BF%80%E5%BE%B7%E5%9B%BD%E6%95%99%E8%82%B2%E6%94%B9%E9%9D%A9/a-17269021" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比萨测试刺激德国教育改革</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2001年比萨测试表现惨不忍睹之后，德国教育体制决心向国际看齐。在新一轮测试中，德国学生的表现大幅改善。但是，学生的家庭出身对于其学习能力还是有着很大的影响。 (03.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E6%B5%8B%E8%AF%95%E6%8B%94%E5%B0%96%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2/a-17271319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：国际测试拔尖的另一面</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国学生在2013年国际学生水平测试中又拔得头筹，德语媒体纷纷探讨其原因，其中不乏尖锐批评。
+(04.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8A%E6%B5%B7%E5%AD%A6%E7%94%9F%E5%88%86%E6%9C%80%E9%AB%98/a-17270888" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比萨测试：为什么上海学生分最高？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新比萨（PISA）国际教育测试结果公布。正如三年前首次登上榜首一样，上海今年也遥遥领先。为什么上海的学生们成绩这么好？ (04.12.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BB%B6%E4%BC%B8%E9%98%85%E8%AF%BB%E5%BE%B7%E5%9B%BD%E4%B8%AD%E5%AD%A6%E6%AF%95%E4%B8%9A%E8%80%83%E8%AF%95abitur%E7%AE%80%E4%BB%8B/a-16866809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">延伸阅读：德国中学毕业考试（Abitur）简介</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (07.06.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>引发公众讨论</b> <b>纪录片依然有价值</b></p>
+<p>
+不过，撇开其中的炒作成分，两位教师依然认为，这部纪录片引起了大家对教育问题的讨论，还是有其作用的。德国教师克里提安说，如果让他来主导这场试验，他一定会用"欧洲学生能适应中国课堂吗？"以及"中国教师能适应欧洲课堂吗？"来作为标题。来自上海的蒋老师则对德国之声表示，像BBC纪录片中所展现的这种"强硬"的所谓中国教育方式，其实在如今中国的发达地区也越来越少见了。"时代毕竟不一样了，我们小时候经历过的罚站墙角、赶出课堂，今天自己做老师了，是不会再用这种方法的，况且使用这种手段还会受到学校甚至主管部门的处罚。"蒋老师说，中国这些年的教学方式也一直在进步，教师也越发重视开发学生的自主学习的兴趣，而不再是一味地填鸭式教学，而这"显然和现在舆论经常讨论教育问题很有关系"。</p>
+<p>
+不过，在看到中国教育进步的同时，蒋老师依然认为中国教育远未摆脱应试教育的弊端。"我在课堂上，只要讲到考试内容以外、但依然很有价值的知识点时，学生立刻就会流露出不耐烦的情绪。这种情况，我在德国中学相同年级的教学中完全没有发现。"</p>
+<p>
+在上海曹杨二中任教三年的德国老教师克里提安对于这一点感触更深："我想多讲一点考试之外的知识，结果没过几分钟，许多学生就悄悄地开始在我的课堂上做其他科目的回家作业！"</p>
+<p>
+克里提安认为，他所接触的中国学生，普遍的最大特点是通过大量训练形成的思维惯性。"五、六页纸的物理试卷，满满30道题，限时1个小时。学生迅速扫一眼，甚至不需要看完整道题目，就已经知道了这道题的考点乃至答案。这样的考试，绝对能让德国老师以及学生啧啧称奇。"他说，德国学生则一直被教育要重视每道题背后的思考过程，而非这种惯性驱动的快速解答。"而这些年全球热议的PISA测试，正是更为适合中国、或者说东亚国家较为普遍的教学方式。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18669073/17535005" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17535005_404,00.jpg" alt="PISA Test Deutschland Gymnasium in Straubing"></a>
+
+</div> <p>
+<b>"成绩之外的东西并非不重要"</b></p>
+<p>
+说起PISA测试，从教几十年的克里提安气不打一处来。德国中学生在PISA全球中学生学业水平测试中
+<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E5%88%BA%E6%BF%80%E5%BE%B7%E5%9B%BD%E6%95%99%E8%82%B2%E6%94%B9%E9%9D%A9/a-17269021">成绩不佳</a>；近十年来，全国上下一致努力，推行了众多改革措施，才让德国学生在该测试中进步到中上水平。而中国上海的学生则在该测试中
+<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8A%E6%B5%B7%E5%AD%A6%E7%94%9F%E5%88%86%E6%9C%80%E9%AB%98/a-17270888">排名全球第一</a>。克里提安却认为，德国教育主管部门为了迎合PISA测试而出台的各项改革措施，会"毁了德国中小学教育"。他不断强调，每一种教学方式都有其自身的特点，德国中学生"不是不行，只是他们所受的教育不适应PISA测试而已。在德国教学环境中长大的孩子，永远不会在PISA这样的测试中取得好成绩，可惜我们国家的政治界不愿意去明白这一点。"</p>
+<p>
+克里提安说，德国教育比较注重学生的个性化发展，学生可以基于兴趣，在学校发展一些和考试成绩无关的特长，比如体育、艺术、科技等，学校方面也会根据学生的情况，专门开设一些兴趣小组，满足这些学生的需求。</p>
+<p>
+来自上海的蒋老师也对德国中学教育的全面性印象深刻。"我工作过的那所中学，至少他们的美术课、音乐课，其课堂内容要比我们中国学校的相关课目好许多。"她强调，中国学生的优异成绩背后，
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E6%B5%8B%E8%AF%95%E6%8B%94%E5%B0%96%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2/a-17271319">其实牺牲了许多东西</a>，"而这些并非不重要的东西，却是PISA这样的标准化测试所看不见的。"</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GKeV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中海油南海钻成又一口探井</a>
 </h2>
 <p>
@@ -817,44 +935,6 @@ rechts
 <p>
 数月来，几乎每日都有数百人试图从非洲前往欧洲。地中海中已多次发生难民船悲剧。据有关当局统计，今年已有2500名难民因为危险的航程而丧命。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩高级代表会谈持续至深夜</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六傍晚，朝鲜和韩国高级代表在板门店进行会谈，寻求缓和双方之间剑拔弩张的紧张关系。最新一轮的局势升级已经导致两国军队进入了最高警戒状态，朝鲜半岛再次在武力冲突的边缘徘徊。、</p>
-<p>
-一名韩国政府代表在周日凌晨时表示，会谈还在持续，双方代表进行了短暂休息。</p>
-<p>
-此次会谈双方各有两名高级代表参加，韩国方面由韩国国家安保室长金宽镇（Kim Kwan-Jin）出面，朝鲜方面最高代表则是被视为金正恩政权二号人物的人民军总政治局长黄炳誓（Hwang Pyong-So）。</p>
-<p>
-这两名高层政治人物的上一次会面是在去年10月。当时黄炳誓带领一支多年以来级别最高的代表团访问了韩国。在那次访问期间，双方通过会谈达成协议，同意重启一个高级别对话，但是这一决议后来也是无疾而终。</p>
-<p>
-在板门店的这次会谈是在朝鲜方面发出的最后通牒刚刚到期之后开始举行的。平壤要求首尔停止对朝的宣传广播，否则就要采取军事行动。</p>
-<p>
-尽管外界怀疑平壤将这一威胁付诸行动的可能性，最后通牒的逼近引起了两国边界局势的紧张程度达到了多年来的最高点。朝鲜方面重新部署了炮兵部队，而韩国和美国的战斗机也在进行模拟轰炸飞行。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18665705/17087363" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17087363_404,00.jpg" alt="Grenzanlagen in Panmunjom Südkorea" title="韩国士兵在边防线巡逻"></a>
-<p>韩国士兵在边防线巡逻</p>
-</div> 
-<p>
-在1953年签署朝鲜战争停火协议的板门店举行的这次南北会谈，给双方提供了各退一步的妥协空间，尽管专家认为，寻找一个能够让双方都不丢面子、实际可行的妥协方案也很困难。</p>
-<p>
-根据韩国总统府青瓦台方面透露，是北方首先提出了对话的请求，尽管平壤在近日来始终以威胁言辞和军事部署造成一种咄咄逼人的气势。</p>
-<p>
-国际社会密切关注朝鲜半岛局势进展。联合国秘书长潘基文呼吁双方克制，美国也敦促平壤不要使局势继续升级。</p>
-<p>
-美国在韩国的常驻部队人数有将近3万，而且美军参谋长联席会议主席邓普西周六也再次强调了华盛顿保护盟友的决心。</p>
-<p>
-中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
