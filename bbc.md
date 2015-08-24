@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_submarine_ma" target="bbc-mirror">马英九：台湾不需核潜艇 要自造柴电潜艇</a>
+</h2>
+<p>台湾总统马英九表示，台湾并不需要核潜艇，因台湾海面并不适合，所以要自己造柴电潜艇。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_plane_crash" target="bbc-mirror">英国飞行表演飞机坠毁增至11人丧生</a>
 </h2>
 <p>英国警方表示，英格兰南部海岸的索兰航空展发生坠机意外，1架猎鹰式喷气式战斗机坠毁在交通繁忙的道路上，撞上数辆汽车，造成11人死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝韩高层继续谈判 韩称“朝大批潜艇异动”</a>
 </h2>
 <p>韩国国防部一名消息人士对韩联社称，朝鲜70多艘潜艇中，70%离开了基地，去向未明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国板门店举行第二天高层谈判</a>
-</h2>
-<p>朝鲜和韩国高级代表在板门店休战村恢复举行第二天磋商，试图化解紧张局势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

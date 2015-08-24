@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM 性姿势大全！看看你都用过哪招！以后慢慢尝试<br><img src="http://ww2.sinaimg.cn/large/9e14cb4agw1evcswrfcpfj20c80dcdh7.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3879136109987072" target="freeweibo-mirror">SPAM  //@嘟嘟美女:中兴圣教，寿与天齐！[膜拜]千秋…</a>
 </h2>
@@ -78,13 +78,13 @@
 </h2>
 <p>SPAM 网传：已经被拿下的高法副院长奚晓明的公子家，被抄出20吨现金，如果这是真的，这是多少冤案、枉法多少次的对价？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3879129206596517" target="freeweibo-mirror">//@李彤律师: 转发微博</a>
 </h2>
 <p>//@李彤律师: 转发微博<br><br>RE: 在这里读懂法西斯以及阅兵<br><img src="http://ww1.sinaimg.cn/large/639695d4jw1evctj1mrw1j20ey6307wh.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3879128698645654" target="freeweibo-mirror">//@周泽律师:转发微博</a>
 </h2>
