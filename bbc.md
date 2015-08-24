@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_france_train_awards" target="bbc-mirror">法国总统为制伏列车枪手的“英雄”授勋</a>
 </h2>
