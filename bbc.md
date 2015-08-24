@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市续跌</a>
+</h2>
+<p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高8%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_submarine_ma" target="bbc-mirror">马英九：台湾不需核潜艇 要自造柴电潜艇</a>
 </h2>
 <p>台湾总统马英九表示，台湾并不需要核潜艇，因台湾海面并不适合，所以要自己造柴电潜艇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝鲜韩国将举行第二天高层谈判</a>
 </h2>
 <p>朝鲜和韩国高级别对话未能达成协议，双方同意举行第二天磋商，试图化解紧张局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_korea_tension_morning" target="bbc-mirror">朝韩高层继续谈判 韩称“朝大批潜艇异动”</a>
-</h2>
-<p>韩国国防部一名消息人士对韩联社称，朝鲜70多艘潜艇中，70%离开了基地，去向未明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
