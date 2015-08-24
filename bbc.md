@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_uk_airshow_crash" target="bbc-mirror">“古董飞机”被禁止“高强度特技表演”</a>
+</h2>
+<p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
 <p>双方军队上个星期四曾在边界地区短暂交火，半岛紧张局势迅速加剧，朝鲜最高领导人金正恩当天宣布朝鲜人民军前线联合部队进入“准战时状态”。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>巴西著名作家保罗·科埃略的小说《牧羊少年奇幻之旅》的成功，缘于作者还是译者？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_black_monday_stock_market" target="bbc-mirror">分析：中国股市“黑色星期一”的源头和影响</a>
 </h2>
 <p>股票暴跌的是世界两大经济体的市场连续波动所导致？中国经济面临“硬着陆”风险？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_great_china_market" target="bbc-mirror">中港台股市同步暴跌  台行政院拟启动救市</a>
-</h2>
-<p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
