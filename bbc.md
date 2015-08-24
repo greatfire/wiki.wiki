@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
+</h2>
+<p>中国股市引发全球股市下跌，令人担忧中国经济是否会硬着陆？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_apache_open" target="bbc-mirror">台湾军方开放组团参观航特“反应热烈”</a>
 </h2>
 <p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市续跌</a>
 </h2>
 <p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高8%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_submarine_ma" target="bbc-mirror">马英九：台湾不需核潜艇 要自造柴电潜艇</a>
-</h2>
-<p>台湾总统马英九表示，台湾并不需要核潜艇，因台湾海面并不适合，所以要自己造柴电潜艇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
