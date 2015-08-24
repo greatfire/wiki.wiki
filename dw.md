@@ -115,7 +115,7 @@
 技术上，过去65年来，朝鲜半岛仍处于战争状态。近30000名美军常驻韩国。周六，美军方高级官员重申华盛顿对盟国的防御承诺。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKAh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际田联新主席希望"服药 "运动员终身禁赛</a>
 </h2>
