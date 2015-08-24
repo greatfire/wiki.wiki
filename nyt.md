@@ -38,7 +38,7 @@
 </h2>
 <p>去年夏天开始的美国非法移民危机蔓延至今。成千上万的儿童独自非法入境美国，导致美国移民法庭人满为患。众多的未成年非法移民案件堆积如山，对律师和法官造成严重负担。（中文网欢迎读者试译本文。）                Andrew Renneisen for The New York Times                16岁的布莱恩在纽约的难民中心。                                    Andrew Renneisen for The New York Times                    上周，一个家庭法庭判决，决定给予孩子们特别的青少年...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/c24palmyra/" target="nyt-mirror">伊斯兰国炸毁叙利亚古城神庙</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。这是他赢得的第九块百米金牌。（中文网欢迎读者试译本文。）摘要：29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。因伤长期停赛的博尔特以0.01秒的优势险胜对手加特林，这是他赢得的第九块百米金牌。BEIJING — A night at the world championships that many feared would become a cautionary tale for track and field turned into a tale of two stumbles inst...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/technology/20150824/24unicorns/" target="nyt-mirror">哪些初创企业将加入十亿美元级“独角兽俱乐部”</a>
+</h2>
+<p>市场上已有超过100家达到十亿美元级的初创企业，分析公司CB Insights列出了下一批可能加入“独角兽俱乐部”的公司名单，包括多家来自中国和印度的企业。                Jason Henry for The New York Times                戴着变形金刚头盔的基尔特·麦克马斯特和史蒂夫·康迪克（右）来自软件制造商Cyanogen公司。这家公司被列入10亿美元企业的行列。                                    Jason Henry for The New York Times                    软...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150824/c24db-emerge/" target="nyt-mirror">债券投资人逃离新兴市场</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>在纽约公映的纪录片《人民公园》用一个跟拍长镜头审视了中国成都的一个城市公园。主创说电影更多受中国画《清明上河图》影响，镜头给予人民平等的关注，没有等级观念。新纪录片《人民公园》(People’s Park)审视了中国成都一个热闹的城市公园里，人们的各种活动。大家散步、吃东西、社交、练书法、参加各种歌舞活动，从中国戏曲到活力十足的迪斯科。有些人无视镜头；还有人对着镜头表演。影片制作者莉比·蒂娜·科恩(Libbie Dina Cohn)与史杰鹏(J. P. Sniadecki)从头到尾都没有出现在镜头里，但观众能感觉到他们的存在，主要是因为他们所使用的呈现公园众多游客与活动的方式——全片是一幅休闲...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23train/" target="nyt-mirror">欧洲列车乘客勇斗歹徒（英文）</a>
-</h2>
-<p>三名美国人和一名法国人在欧洲高铁上合力制服携带AK-47的歹徒。他们被法国人奉为英雄，总统奥巴马还亲自致电，表扬他们的勇敢。（中文网欢迎读者试译本文。）摘要：一列从阿姆斯特丹驶向巴黎的快车，一名携带AK-47的歹徒，四名奋不顾身的乘客。这是一个关于勇气的真实故事。三个美国人因为制服这个持枪歹徒，被法国民众呼为英雄，总统奥巴马也给他们打去电话，赞扬他们的勇敢和果断。PARIS — It was 5:45 p.m., a normal Friday afternoon on the sleek high-speed train that takes high-level European dipl...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
