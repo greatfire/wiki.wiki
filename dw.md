@@ -874,7 +874,7 @@ rechts
 <br></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJnl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩高级代表在板门店开始会谈</a>
 </h2>
