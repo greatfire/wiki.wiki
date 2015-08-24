@@ -56,7 +56,7 @@
 </h2>
 <p>29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。这是他赢得的第九块百米金牌。（中文网欢迎读者试译本文。）摘要：29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。因伤长期停赛的博尔特以0.01秒的优势险胜对手加特林，这是他赢得的第九块百米金牌。BEIJING — A night at the world championships that many feared would become a cautionary tale for track and field turned into a tale of two stumbles inst...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/technology/20150824/24unicorns/" target="nyt-mirror">哪些初创企业将加入十亿美元级“独角兽俱乐部”</a>
 </h2>
