@@ -21,7 +21,7 @@
 </h2>
 <p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
 </h2>
