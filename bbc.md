@@ -27,7 +27,7 @@
 </h2>
 <p>双方军队上个星期四曾在边界地区短暂交火，半岛紧张局势迅速加剧，朝鲜最高领导人金正恩当天宣布朝鲜人民军前线联合部队进入“准战时状态”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_ashley_madison" target="bbc-mirror">偷情网站用户自杀 公司悬赏捉拿黑客</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_stock_market_crash" target="bbc-mirror">台湾股市暴跌 政府基金进场救市</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>由于投资者对中国增长放缓的担心持续，上海、香港和台北等亚洲股市周一大跌，殃及全球股市。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_european_shares_slump" target="bbc-mirror">中国股市动荡导致欧洲股市普遍下跌</a>
 </h2>
 <p>受中国经济放缓导致的股市动荡，伦敦、巴黎、法兰克福等欧洲主要股市开盘急跌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150824_fooc_translation_challenges" target="bbc-mirror">记者来鸿：作家和翻译——谁成就谁？</a>
 </h2>
