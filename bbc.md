@@ -27,7 +27,7 @@
 </h2>
 <p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国股市引发全球股市下跌，令人担忧中国经济是否会硬着陆？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_apache_open" target="bbc-mirror">台湾军方开放组团参观航特“反应热烈”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_boss_series_indonesia" target="bbc-mirror">视频：“亚洲老板”之印尼Gojek创始人</a>
 </h2>
 <p>亚洲老板系列关注印度尼西亚Gojek公司的创始人纳迪姆·马卡利姆</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
 </h2>
