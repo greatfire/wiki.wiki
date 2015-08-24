@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GKMp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本确认安倍晋三将不出席中国二战纪念活动</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 菅义伟周一(8月24日)对媒体透露，安倍晋三已经决定不参加9月3日前后在中国举行的纪念活动，原因则是与日本国会的行程有冲突。菅义伟说，日方将继续寻求促进日中两国沟通的其他渠道。</p>
+<p>
+一段时间以来，安倍晋三一直在努力试图改善对华关系，不过进展却十分缓慢。其中的主要原因一方面是日本没有能够作出让邻国满意的对战争悔罪的姿态，另一方面则是由于中国在海上领土争端中越发展现出咄咄逼人的态势。</p>
+<p>
+中国外交部暂时还没有对安倍晋三不参加二战纪念活动一事作出置评。</p>
+<p>
+同样在周一，日本NHK电视台报道称，安倍晋三缺席中国的二战纪念活动，是因为要集中精力来参加日本国会有关集体防卫权的辩论。日本《产经新闻》则认为，安倍晋三决定和其他西方国家领导人一样和中国的阅兵式保持距离，其主要原因是对中国在亚太地区的军事扩张感到忧虑。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18667879/18666902" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18666902_401,00.jpg" alt="China Militärparade Ende 2. Weltkrieg in Peking" title="本周末，北京已经举行了阅兵式预演"></a>
+<p>本周末，北京已经举行了阅兵式预演</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E4%B8%87%E4%BA%BA%E9%A2%84%E6%BC%94/a-18666879" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京大阅兵万人预演 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>战机低空飞越北京，成千上万名中国、俄罗斯等国家士兵为下月纪念二战结束阅兵式举行预演。 (23.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E7%99%BB%E8%BE%89%E5%A3%B0%E7%A7%B0%E5%8F%B0%E6%B9%BE%E5%AF%B9%E6%97%A5%E6%8A%97%E6%88%98%E4%B8%8D%E6%98%AF%E4%BA%8B%E5%AE%9E/a-18665446" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李登辉声称台湾对日抗战不是事实</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾前总统李登辉投书日本杂志指出，二战期间的台湾人，是身为日本人，为了祖国而战，台湾对日抗战不是事实。马英九总统批评，这是作贱自己的媚日言论，蓝营更扬言修法取消李登辉的元首礼遇。 (22.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%B4%E6%A7%BF%E6%83%A0%E5%B0%86%E8%B5%B4%E4%BA%AC%E5%8F%82%E5%8A%A0%E4%BA%8C%E6%88%98%E8%83%9C%E5%88%A9%E5%BA%86%E5%85%B8%E6%B4%BB%E5%8A%A8/a-18659203" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朴槿惠将赴京参加二战胜利庆典活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>首尔方面宣布韩国总统朴槿惠将到中国参加二战胜利纪念活动，并且与习近平举行会晤。目前尚未决定她是否参加天安门广场的阅兵式。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
+(14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%B9%95%E5%83%9A%E7%A7%B0%E6%97%A5%E6%9C%AC%E4%B8%8D%E5%BA%94%E5%B1%88%E4%BB%8E%E5%A4%96%E6%96%B9%E5%8E%8B%E5%8A%9B/a-18616304" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍幕僚称“日本不应屈从外方压力” </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在外界敦促日本首相安倍晋三诚恳道歉、反省战争史之际，安倍的一名幕僚近日表示，日本不应让其他国家将日本的战争过往作为外交资本。 (02.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此前，欧美等国政要已经表态指出，中国在此刻展示军事实力，有可能给本已局势紧张的地区传送错误的信号。就在刚刚过去的周末，中国军方已经在北京进行了
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E4%B8%87%E4%BA%BA%E9%A2%84%E6%BC%94/a-18666879">阅兵式预演</a>，战机低空飞掠市区，坦克也开上了北京市内的街道。</p>
+<p>
+目前，中国与日本在东海存有主权及专署经济区划分争议。中国在南海领土争端中咄咄逼人的行为也引起了不少邻国的担忧。而中日关系还受到历史关系的困扰，中国、韩国等亚洲国家一直认为日本对战争期间的暴行没能作出足够的悔罪姿态。</p>
+<p>
+就在今年4月以及去年11月，习近平与安倍晋三曾经在国际会议上短暂会晤，两国关系稍现缓和，但远谈不上友好。就在周一(8月24日)，中共中央党校出版的《学习时报》还刊发措辞激烈的评论指出："70年前我们靠中华民族的大团结和爱国精神打败日本法西斯侵略者，今天我们还要靠中华民族的大团结和爱国精神来反对日本右翼势力美化侵略历史和复活法西斯军国主义的阴谋。"</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GKE1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">博尔特“飞人”依旧 苏炳添跑进决赛</a>
 </h2>
 <p>
@@ -683,7 +771,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GJxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：什么在阻挡中国前进？</a>
 </h2>
@@ -907,42 +995,6 @@ rechts
 美国在韩国的常驻部队人数有将近3万，而且美军参谋长联席会议主席邓普西周六也再次强调了华盛顿保护盟友的决心。</p>
 <p>
 中国方面也呼吁双方克制。作为朝鲜唯一的外交保护伞和经济支持者，北京与平壤之间的关系也有所冷却。在试图邀请各国政要前来北京参加庆祝抗日战争胜利70周年的系列庆典之际，中国政府将寻求避免任何的地区局势升级。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJmZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">警方驱散抗议封锁保护难民进住</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在德累斯顿附近的小城海登瑙（Heidenau），警方对部分右翼激进分子不得不使用了催泪瓦斯之后，才使寻求庇护者得以入住由昔日的一个建材市场改建的
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E9%A2%91%E7%B9%81%E8%A2%AB%E6%94%BB%E5%87%BB/a-18605277">临时难民营</a>。</p>
-<p>
-周六凌晨1点左右，第一辆满载寻求庇护者的大轿车抵达海登瑙的临时难民营。这个由昔日建材市场改建的营地将安置大约250名难民。在此之前，警方驱散了对附近172号国道的封锁，对方则试图阻止寻求庇护者入住临时难民营。</p>
-<p>
-<b>警察遭石块、瓶子袭击</b></p>
-<p>
-据德累斯顿警方一位发言人说，肇事者向警察投掷石块、瓶子和鞭炮，造成双方多人受伤。但是目前没有出现有人被逮捕的消息。</p>
-<p>
-周五下午，数百人在海登瑙举行示威反对当地政府接收寻求庇护的难民。开始时游行是和平示威。右翼极端政党国家民主党是该次行动的发起者。之后， 十几名示威者封锁了昔日建材市场前的联邦公路。这个两层高、每层面积将近3000平方米的昔日建材市场，将被安排多达600位
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E8%90%A5%E4%BB%8E%E9%94%99%E8%AF%AF%E4%B8%AD%E5%90%B8%E5%8F%96%E6%95%99%E8%AE%AD/a-18490221">难民入住</a>。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18665631/18664452" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18664452_401,00.jpg" alt="BdT Ehemaliger Baumarkt wird Asylbewerberunterkunft" title="昔日建材市场被用来临时安置难民"></a>
-<p>昔日建材市场被用来临时安置难民</p>
-</div> <p>
-当首批难民在警方的干预保护下入住难民营时，现场仍有200余名示威者围观。据记者报道，这些抗议者中有很多人手持酒瓶，看上去已经喝得酩酊大醉或者半醉。在第一辆运载难民的大轿车抵达前，一辆清洁车清扫了联邦公路上遍地的碎玻璃和垃圾。</p>
-<p>
-<b>雇佣私人保安</b></p>
-<p>
-萨克森州警方称已经雇佣一家私人保安公司负责监管临时难民营内的安全秩序，而难民营外的周边地带的安全则由警察负责。萨克森州政府和其他联邦州政府一样目前在紧急寻找安置难民的可能性，因为截至年底，还将有25000名来自战争地区和其他国家的寻求庇护者抵达萨克森州。7月底，今年以来在萨克森州登记注册的
-<a href="http://dw.com/zh/%E5%9C%A8%E5%BE%B7%E7%94%B3%E8%AF%B7%E9%81%BF%E9%9A%BE%E4%BA%BA%E6%95%B0%E5%86%8D%E6%AC%A1%E5%A2%9E%E5%8A%A0/a-17143396">难民申请者</a>就已达15000人，超过2014年全年的数量。</p>
-<p>
-被临时安置在海登瑙的寻求庇护者下周还需到开姆尼茨难民接待中心进行体检。负责接收难民庇护申请的联邦移民难民局萨克森州分局也设在开姆尼茨。从9月份开始，德累斯顿的帐篷难民营也将负责接收避难申请。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
