@@ -146,7 +146,7 @@
 </h2>
 <p>三名美国人和一名法国人在欧洲高铁上合力制服携带AK-47的歹徒。他们被法国人奉为英雄，总统奥巴马还亲自致电，表扬他们的勇敢。（中文网欢迎读者试译本文。）摘要：一列从阿姆斯特丹驶向巴黎的快车，一名携带AK-47的歹徒，四名奋不顾身的乘客。这是一个关于勇气的真实故事。三个美国人因为制服这个持枪歹徒，被法国民众呼为英雄，总统奥巴马也给他们打去电话，赞扬他们的勇敢和果断。PARIS — It was 5:45 p.m., a normal Friday afternoon on the sleek high-speed train that takes high-level European dipl...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
