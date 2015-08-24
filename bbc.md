@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_ashley_madison" target="bbc-mirror">偷情网站用户自杀 公司悬赏捉拿黑客</a>
+</h2>
+<p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
 </h2>
 <p>中国股市引发全球股市下跌，令人担忧中国经济是否会硬着陆？</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_apache_open" target="bbc-mirror">台湾军方开放组团参观航特“反应热烈”</a>
 </h2>
 <p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_france_train_awards" target="bbc-mirror">法国总统为制伏列车枪手的“英雄”授勋</a>
+</h2>
+<p>法国总统奥朗德为在欧洲国际列车上制伏枪击案嫌犯的公民授予法国国家荣誉军团骑士勋章。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_marathon_talks" target="bbc-mirror">朴槿惠：朝鲜若不道歉韩国将继续喊话</a>
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市暴跌</a>
-</h2>
-<p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高超过8%。港台股市同步暴跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市续跌</a>
-</h2>
-<p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高8%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
