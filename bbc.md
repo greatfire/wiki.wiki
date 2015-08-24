@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
+</h2>
+<p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
 </h2>
 <p>英国索兰航空特技表演战机失事瞬间</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_tianjin_death_toll" target="bbc-mirror">天津爆炸：遇难人数升至123</a>
 </h2>
 <p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_questioned" target="bbc-mirror">法国当局审讯高铁枪击案嫌疑人卡萨尼</a>
-</h2>
-<p>法国当局正在审讯高铁列车枪击案嫌疑人。此前已证实枪手为25岁摩洛哥男子卡萨尼，据信曾前往叙利亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
