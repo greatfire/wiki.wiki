@@ -21,7 +21,7 @@
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>一名香港记者采访曼谷爆炸后因携带防弹衣离境遭逮捕，外国记者会批评警方打击记者使用个人防护装备。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150824_cr_yangjun_student_tough" target="bbc-mirror">点评中国：BBC中英教育杨老师的几句话</a>
 </h2>

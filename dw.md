@@ -239,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKas?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“大力士高铁4英雄”荣获法国勋章</a>
 </h2>
@@ -306,7 +306,7 @@ rechts
 难民申请数量的急速增加尤其让德国各地出现住宿安排方面的困扰。巴登-符滕堡州预计会在今年接收10万新难民，这几乎是去年的四倍。在过去的几个月里，德国全境频繁发生针对计划中和使用中的难民庇护中心的袭击事件。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKX3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：意料之中的拒绝</a>
 </h2>
@@ -503,7 +503,7 @@ rechts
 就在今年4月以及去年11月，习近平与安倍晋三曾经在国际会议上短暂会晤，两国关系稍现缓和，但远谈不上友好。就在周一(8月24日)，中共中央党校出版的《学习时报》还刊发措辞激烈的评论指出："70年前我们靠中华民族的大团结和爱国精神打败日本法西斯侵略者，今天我们还要靠中华民族的大团结和爱国精神来反对日本右翼势力美化侵略历史和复活法西斯军国主义的阴谋。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKE1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">博尔特“飞人”依旧 苏炳添跑进决赛</a>
 </h2>
