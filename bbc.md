@@ -21,7 +21,7 @@
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_uk_airshow_crash" target="bbc-mirror">“古董飞机”被禁止“高强度特技表演”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_boss_series_indonesia" target="bbc-mirror">视频：“亚洲老板”之印尼Gojek创始人</a>
 </h2>
 <p>亚洲老板系列关注印度尼西亚Gojek公司的创始人纳迪姆·马卡利姆</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
 </h2>
