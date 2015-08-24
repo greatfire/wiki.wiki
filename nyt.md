@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/cc24europe/" target="nyt-mirror">欧洲反恐新难题（英文）</a>
+</h2>
+<p>欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。（中文网欢迎读者试译本文。）摘要：欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。如何才能既不造成公共场所瘫痪或增加监控强度，又能保障安全？PARIS — Two days after a young Moroccan man was thwarted from an apparent plan to cause carnage on a Paris-bound express train, Euro...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150824/cc24immig/" target="nyt-mirror">移民危机考验美国司法体系（英文）</a>
 </h2>
 <p>去年夏天开始的美国非法移民危机蔓延至今。成千上万的儿童独自非法入境美国，导致美国移民法庭人满为患。众多的未成年非法移民案件堆积如山，对律师和法官造成严重负担。（中文网欢迎读者试译本文。）                Andrew Renneisen for The New York Times                16岁的布莱恩在纽约的难民中心。                                    Andrew Renneisen for The New York Times                    上周，一个家庭法庭判决，决定给予孩子们特别的青少年...</p>
@@ -44,7 +50,7 @@
 </h2>
 <p>昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。伪装者不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？（中文网欢迎读者试译本文。）摘要：昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。但科学家一直不明白，伪装者为了生存，仿佛总是不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？The Canadian tiger swallowtail caterpillar is a plump green creature that spends all its time munching leaves. It ought to be an easy meal for...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150824/cc24bolt/" target="nyt-mirror">博尔特鸟巢夺冠（英文）</a>
 </h2>
@@ -62,7 +68,7 @@
 </h2>
 <p>中国经济跌入近几十年未有过的低谷，考验着中共的执政基础。反腐运动又让大批干部人人自危。习近平在经济和反腐两方面都遇到来自党内老同志的阻力。 香港——在努力设法解决经济增长放缓问题的中国，对于一位高级领导人来说，他的一天这样开始几乎没有任何不同寻常之处。7月24日上午，周本顺参加了一个会议，会议的主题是推进习近平的招牌项目之一，也就是为刺激经济增长、将北京与周边地区一体化建立一个“超级城市”的计划。但是，到那天下午6点10分时，周本顺的职业生涯已经结束，他面对的是多年的监禁。中国共产党负责反腐败的机构宣布，周本顺因“涉嫌严重违纪违法”，目前正在接受调查，这意味着他也丢掉了河北省委书记的位置，河北...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23afghanistan/" target="nyt-mirror">喀布尔自杀式炸弹袭击（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/business/20150821/cc21db-sprout/" target="nyt-mirror">女用春药制造商被收购，价值10亿美元（英文）</a>
 </h2>
 <p>Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。（中文网欢迎读者试译本文。）摘要：加拿大制药巨头瓦兰特(Valeant)周四宣布，以10亿美元收购Sprout制药公司。Sprout开发的女用“春药”Addyi周二刚刚获得美国食品药品管理局(FDA)批准，这是首个在美获得监管批准的帮助提升女性性欲的药物。Sprout Pharmaceuticals, which on Tuesday won regulatory approval for the first pill to aid a woman’s sex...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/cc21greece/" target="nyt-mirror">希腊总理辞职，提前进行大选（英文）</a>
-</h2>
-<p>据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。（中文网欢迎读者试译本文。）摘要：希腊总理齐普拉斯宣布将辞职，并提前进行大选。据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。数周前欧元区就新一轮希腊救助协议达成一致，规模高达860亿欧元。Prime Minister Alexis Tsipras of Greece called Thursday for new national elections in a bid to consolidate his power and press ahead with t...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
