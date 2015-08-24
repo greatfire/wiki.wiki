@@ -69,7 +69,7 @@
 </h2>
 <p>台湾股市周一盘中一度创下史上大跌幅，官员表示已指示四大基金加大对股市护盘的力度。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_is_temple" target="bbc-mirror">&quot;伊斯兰国&quot;武装分子摧毁叙利亚一古神庙</a>
 </h2>
