@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25markets/" target="nyt-mirror">忧中国经济放缓，股灾蔓延全球</a>
+</h2>
+<p>周一，A股市场下跌8.5%，回吐今年全部涨幅。投资者担心中国经济下滑失控，股市“黑色星期一”波及美欧和亚洲市场，道指开盘数分钟内下跌过千点。 有什么最新消息？■美国股市早盘暴跌。■中国作为基准的上证综合指数回吐了今年的全部涨幅。■欧洲股市大幅下跌，截至午后，各主要指数下跌了至少4％。■世界各地的股票暴跌已导致全球股市市值与其6月3日的峰值相比，减少了近10万亿美元。■美国以及国际基准油价已降到六年多来的最低水平。详细情况在中国开始的又一轮股市抛售搅乱了世界各地的市场，美国股市在周一早盘大跌。纽约股市开盘之后，道琼斯工业平均指数马上暴跌了1000多点，跌幅超过5％，这是最近几年中最急剧的股市暴跌...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/cc24europe/" target="nyt-mirror">欧洲反恐新难题（英文）</a>
 </h2>
 <p>欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。（中文网欢迎读者试译本文。）摘要：欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。如何才能既不造成公共场所瘫痪或增加监控强度，又能保障安全？PARIS — Two days after a young Moroccan man was thwarted from an apparent plan to cause carnage on a Paris-bound express train, Euro...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
 <p>一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。（中文网欢迎读者试译本文。）摘要：一架英国战斗机周六在英国肖勒姆航空展上坠毁，掉落在机场附近一条繁忙公路上。事故还造成15人受伤。LONDON — A fighter jet taking part in a British airshow on Saturday crashed into a highway, killing seven people.The crash took place at the Shoreham Airshow in West Sussex, on England’s ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23iengthirith/" target="nyt-mirror">红色高棉女部长死亡（英文）</a>
-</h2>
-<p>被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪是这个政权最有权势的女性。（中文网欢迎读者试译本文。）摘要：被联合国法庭指控犯有大屠杀和反人类罪的红色高棉领导人英蒂迪被证实于周六死亡，终年83岁。英蒂迪与红色高棉领袖波尔布特是内亲，也是这个政权最有权势的女性。1975到1979年间，红色高棉在柬埔寨据估计造成170万人死亡。 Ieng Thirith, the sister-in-law and close collaborator of the genocidal Cambodian leader Pol Pot, died Saturday i...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
