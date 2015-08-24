@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wokandao.com/"
+                <!-- <td><a href="http://www.socks163.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
     </ul>
