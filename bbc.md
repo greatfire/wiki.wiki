@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
+</h2>
+<p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_stock_market_crash" target="bbc-mirror">台湾股市暴跌 政府基金进场救市</a>
 </h2>
 <p>台湾股市周一盘中一度创下史上大跌幅，官员表示已指示四大基金加大对股市护盘的力度。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_plane_crash" target="bbc-mirror">英国飞行表演飞机坠毁增至11人丧生</a>
 </h2>
 <p>英国警方表示，英格兰南部海岸的索兰航空展发生坠机意外，1架猎鹰式喷气式战斗机坠毁在交通繁忙的道路上，撞上数辆汽车，造成11人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_diary" target="bbc-mirror">世锦赛手记：主角博尔特在北京再登顶</a>
-</h2>
-<p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
