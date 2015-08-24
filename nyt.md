@@ -32,7 +32,7 @@
 </h2>
 <p>欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。（中文网欢迎读者试译本文。）摘要：欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。如何才能既不造成公共场所瘫痪或增加监控强度，又能保障安全？PARIS — Two days after a young Moroccan man was thwarted from an apparent plan to cause carnage on a Paris-bound express train, Euro...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150824/cc24immig/" target="nyt-mirror">移民危机考验美国司法体系（英文）</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23britain/" target="nyt-mirror">英国战机航展坠毁，7人丧生（英文）</a>
 </h2>
