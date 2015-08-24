@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_stock_market_crash" target="bbc-mirror">台湾股市暴跌 政府基金进场救市</a>
+</h2>
+<p>台湾股市周一盘中一度创下史上大跌幅，官员表示已指示四大基金加大对股市护盘的力度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_is_temple" target="bbc-mirror">&quot;伊斯兰国&quot;武装分子摧毁叙利亚一古神庙</a>
 </h2>
 <p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市暴跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_diary" target="bbc-mirror">世锦赛手记：主角博尔特在北京再登顶</a>
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
-</h2>
-<p>从荷兰阿姆斯特丹驶往法国巴黎的高速列车21日遭到枪手袭击，两名美国士兵英勇将枪手制服。他们在记者会上讲述事情经过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
