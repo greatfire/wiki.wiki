@@ -21,7 +21,7 @@
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市续跌</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
