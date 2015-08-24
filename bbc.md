@@ -99,7 +99,7 @@
 </h2>
 <p>巴西著名作家保罗·科埃略的小说《牧羊少年奇幻之旅》的成功，缘于作者还是译者？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_black_monday_stock_market" target="bbc-mirror">分析：中国股市“黑色星期一”的源头和影响</a>
 </h2>
