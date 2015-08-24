@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_black_monday_stock_market" target="bbc-mirror">分析：中国股市“黑色星期一”的源头和影响</a>
+</h2>
+<p>股票暴跌的是世界两大经济体的市场连续波动所导致？中国经济面临“硬着陆”风险？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_great_china_market" target="bbc-mirror">中港台股市同步暴跌  台行政院拟启动救市</a>
 </h2>
 <p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_iran_embassy_reopen" target="bbc-mirror">英国与伊朗关系解冻 双方重开各自使馆</a>
 </h2>
 <p>英国外交大臣哈蒙德周日（8月23日）在德黑兰重开关闭了近4年的英国驻伊朗大使馆。伊朗驻伦敦大使馆同时重开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_book_prize" target="bbc-mirror">中国科幻作家刘慈欣凭《三体》获雨果奖</a>
-</h2>
-<p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
