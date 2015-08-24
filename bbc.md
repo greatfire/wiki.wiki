@@ -27,7 +27,13 @@
 </h2>
 <p>英国索兰航空特技表演战机失事瞬间</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_shanghai_rainfall" target="bbc-mirror">上海开启“看海”模式 机场大面积延误</a>
+</h2>
+<p>受台风“天鹅”影响，上海普降暴雨。沪浦东机场和虹桥机场的通行能力分别下降30%和60%左右。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
 </h2>
 <p>在北京举行的世界田径锦标赛中，中国选手苏炳添以9秒99的成绩进入男子百米赛跑决赛，成为首名进入这一决赛的亚洲选手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_tianjin_death_toll" target="bbc-mirror">天津爆炸：遇难人数升至123</a>
-</h2>
-<p>天津大爆炸事故进入第12天，当局表示，目前已经从事故核心区运出3000多吨含氰化物的废水，并有效处置。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
