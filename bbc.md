@@ -69,7 +69,7 @@
 </h2>
 <p>一名香港记者采访曼谷爆炸后因携带防弹衣离境遭逮捕，外国记者会批评警方打击记者使用个人防护装备。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150824_cr_yangjun_student_tough" target="bbc-mirror">点评中国：BBC中英教育杨老师的几句话</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本内阁官房长官正式宣布，首相安倍晋三不会在中国举行抗日战争胜利阅兵式前后访华。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_marathon_talks" target="bbc-mirror">朴槿惠：朝鲜若不道歉韩国将继续喊话</a>
 </h2>
