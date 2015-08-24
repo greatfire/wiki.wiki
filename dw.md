@@ -50,7 +50,7 @@
 <b><font face="Helv" size="2"><font face="Helv" size="2">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</font></font></b></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKtn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰峰会“四减一” 柏林未邀莫斯科</a>
 </h2>
@@ -69,7 +69,7 @@
 普京未受邀参加柏林的会晤。德国政府发言人表示，与莫斯科的紧密联系仍是不可或缺的，此次会谈并非取代四方会谈的形式。默克尔也表示："如果我们感到有必要，会通电话或会晤。我不排除会再次举行四方会谈。"俄外长拉夫罗夫此前呼吁默克尔向波罗申科施压，落实明斯克协议。拉夫罗夫警告，德法的斡旋角色可能受到质疑。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKRb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩朝就解决纠纷达成一致</a>
 </h2>
@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKkZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体评“仇外小镇”现象</a>
 </h2>
