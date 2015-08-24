@@ -57,7 +57,7 @@
 </h2>
 <p>在北京举行的世界田径锦标赛中，中国选手苏炳添以9秒99的成绩进入男子百米赛跑决赛，成为首名进入这一决赛的亚洲选手。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_tianjin_death_toll" target="bbc-mirror">天津爆炸：遇难人数升至123</a>
 </h2>
