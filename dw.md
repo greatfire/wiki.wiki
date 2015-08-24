@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GKRb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩朝就解决纠纷达成一致</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）韩国总统府表示，双方谈判于当地时间快凌晨一点结束。韩国国家安保室长从会议举行地—朝鲜板门店返回首尔后将会发表一份相关声明。韩国总统府没有公布更多细节。</p>
+<p>
+在寻求解决途径的过程中，韩国与朝鲜之间的对立一度相当严重。韩国总统朴槿惠（Park Geun Hye）之前强调，只有朝鲜为最近在边境发生的事件表示道歉，首尔才会停止针对朝鲜的高音喇叭宣传。而观察家们也认为，让
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E5%91%BD%E4%BB%A4%E5%86%9B%E9%98%9F%E8%BF%9B%E5%85%A5%E6%88%98%E6%97%B6%E7%8A%B6%E6%80%81/a-18663371">平壤的共产党当权者</a>道歉似乎不大可能。</p>
+<p>
+<b>谈判与威胁</b></p>
+<p>
+周六开始的首轮会谈无果而终之后，周日重新启动谈判。双方代表是在朝鲜的一个
+<a href="http://dw.com/zh/%E6%9C%80%E5%90%8E%E9%80%9A%E7%89%92%E5%88%B0%E6%9C%9F%E8%B0%88%E5%88%A4%E5%8D%B3%E5%B0%86%E5%BC%80%E5%A7%8B/a-18665445">最后通牒到期</a>后不久开始进行对话。平壤共产党政府要求首尔政府在48小时之内停止在边境地区的高音喇叭宣传并威胁，否则将对韩国采取军事打击行动。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18668175/18663434" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18663434_401,00.jpg" alt="Lautsprecher Südkorea Grenze DMZ Paju Soldat " title="韩国在边境使用高音喇叭对朝宣传"></a>
+<p>韩国在边境使用高音喇叭对朝宣传</p>
+</div> <p>
+<b>边境地区的高音喇叭</b></p>
+<p>
+为了对韩国士兵被疑是朝鲜埋设的地雷炸伤一事进行报复，韩国在边境地区使用超高音扬声器进行对朝宣传。但是朝鲜方面否认与地雷爆炸事件有关。韩国政府还指责朝鲜对上周四两国炮兵部队在边境地区的交火负有责任。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GKkZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体评“仇外小镇”现象</a>
 </h2>
 <p>
@@ -210,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKas?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“大力士高铁4英雄”荣获法国勋章</a>
 </h2>
@@ -277,7 +306,7 @@ rechts
 难民申请数量的急速增加尤其让德国各地出现住宿安排方面的困扰。巴登-符滕堡州预计会在今年接收10万新难民，这几乎是去年的四倍。在过去的几个月里，德国全境频繁发生针对计划中和使用中的难民庇护中心的袭击事件。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKX3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：意料之中的拒绝</a>
 </h2>
@@ -866,46 +895,6 @@ rechts
 英国首相卡梅伦表示，希望英国民众能够表现出更多克制和尊重："我们必须和这个物种共享这个星球。我们要坚持'相互宽容'（live and let live，"自己活也让别人活"）的座右铭。"</p>
 <p>
 人们也想出一些对付海鸥的办法。一些城市增加预算，增加防范措施，减少海鸥栖息的可能。一家苏格兰足球俱乐部请来了一只老鹰来赶走海鸥。它平时会在足球场周围巡视。在比赛开始前，老鹰还要"加班"，进行额外的"巡逻"。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡塞尔为格林兄弟献上新博物馆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）多年前，陈列在卡塞尔（Kassel）远郊观景宫（Palais Bellevue）内的格林兄弟遗产几乎无人问津。在那里，参观者们本可在闲适的氛围下了解格林兄弟的生平及创作。2010年，该市意识到，这两位学者可以打造成国际品牌，成为本市的一大财源。于是，那个小小的观景宫纪念馆的日子便屈指可数了。该市决定，盖一座有崭新理念的现代化建筑，内设大型的现代展览—“格林世界”。9月4日，该博物馆开馆。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18664416/18457040" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18457040_404,00.jpg" alt="Deutschland Denkmal der Brüder Grimm in Kassel" title="格林兄弟雕像"></a>
-<p>格林兄弟雕像</p>
-</div> <p>
-耗资2000万欧元的这一新馆建于俗称的温伯格（Weinberg）高地上，面积1600平方米，介绍雅各布·格林（1785-1863）和威廉·格林（1786-1859）两兄弟内容丰富的一生。格林兄弟在卡塞尔的居住时间前后超过30年。展览中有多媒体成分、儿童体验岛、展示格林兄弟思维和知识世界的想象力丰富的展物。那里陈列有属于世界文献遗产的格林兄弟童话原始手写本及格林兄弟的大量极宝贵遗产。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18664416/16451400" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16451400_404,00.jpg" alt="Deutschland Literatur Geschichte vor 200 Jahren erschienen die Kinder- und Hausmärchen der Brüder Grimm" title="格林童话部分手稿"></a>
-<p>格林童话部分手稿</p>
-</div>
-<p>新博物馆也给两个高端艺术品提供了展地：邦克（Ecke Bonck）为文献展11创作的一个三段式格林兄弟德语词典装置；世界著名的文献展12参与者艾未未涂以汽车颜料的5个巨大树根。2010年，荣获卡塞尔公民奖“理性棱镜奖”（Glas der Vernunft）的这位中国艺术家和维权人士许诺向计划中的新博物馆赠送一件礼物。尽管后来在中国被拘押，他仍兑现了这一诺言。</p>
-<p>
-博物馆主管弗尔克尔（Susanne Völker）表示，让参观者们对格林兄弟的活动有直观了解，这也是新博物馆的目的之一。展览馆展室的安排依据字母表顺序排列，一个固定的组成部分是特别展览会上展出过的一部多媒体“鲜活的书”，通过一个投影仪，格林兄弟会在该“书”中写上些什么。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18664416/18663862" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18663862_404,00.jpg" alt="Ai Weiwei kolorierte Wurzel " title="艾未未赠给“格林世界”的根雕作品"></a>
-<p>艾未未赠给“格林世界”的根雕作品</p>
-</div> <p>
-卡塞尔市长希尔根（Bertram Hilgen）强调，新博物馆要同样吸引游客、文化爱好者和青少年，要成为“与一个文献展城市水平相衬的体验世界”。博物馆建筑的新设计理念之一是，建筑物的平顶24小时开放，人们可以走楼梯登顶，然后，从那里鸟瞰格林兄弟家乡及其故事的童话一般的美景。而这一享受还是免费的。</p>
 
 </p>
 <p>
