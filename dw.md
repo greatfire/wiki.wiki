@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKg5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国式教育再引热议 中国德国教师怎么看</a>
 </h2>
@@ -202,7 +202,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKeV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中海油南海钻成又一口探井</a>
 </h2>
@@ -503,7 +503,7 @@ rechts
 就在今年4月以及去年11月，习近平与安倍晋三曾经在国际会议上短暂会晤，两国关系稍现缓和，但远谈不上友好。就在周一(8月24日)，中共中央党校出版的《学习时报》还刊发措辞激烈的评论指出："70年前我们靠中华民族的大团结和爱国精神打败日本法西斯侵略者，今天我们还要靠中华民族的大团结和爱国精神来反对日本右翼势力美化侵略历史和复活法西斯军国主义的阴谋。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKE1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">博尔特“飞人”依旧 苏炳添跑进决赛</a>
 </h2>
