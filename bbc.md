@@ -75,13 +75,13 @@
 </h2>
 <p>BBC中英教育纪录片中的中国老师，解析“填鸭式”和“放养式”的中英教育，并透露拍摄内幕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_shanghai_rainfall" target="bbc-mirror">上海开启“看海”模式 机场大面积延误</a>
 </h2>
 <p>受台风“天鹅”影响，上海普降暴雨。沪浦东机场和虹桥机场的通行能力分别下降30%和60%左右。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
 </h2>
