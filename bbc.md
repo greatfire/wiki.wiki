@@ -21,7 +21,7 @@
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_france_train_awards" target="bbc-mirror">法国总统为制伏列车枪手的“英雄”授勋</a>
 </h2>
