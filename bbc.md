@@ -33,7 +33,7 @@
 </h2>
 <p>台湾股市周一盘中一度创下史上大跌幅，官员表示已指示四大基金加大对股市护盘的力度。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_is_temple" target="bbc-mirror">&quot;伊斯兰国&quot;武装分子摧毁叙利亚一古神庙</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市暴跌</a>
 </h2>
