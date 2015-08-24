@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
+</h2>
+<p>英国索兰航空特技表演战机失事瞬间</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
 </h2>
 <p>由于投资者对中国增长放缓的担心持续，上海、香港和台北等亚洲股市周一大跌，殃及全球股市。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_european_shares_slump" target="bbc-mirror">中国股市动荡导致欧洲股市普遍下跌</a>
 </h2>
 <p>受中国经济放缓导致的股市动荡，伦敦、巴黎、法兰克福等欧洲主要股市开盘急跌。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150824_fooc_translation_challenges" target="bbc-mirror">记者来鸿：作家和翻译——谁成就谁？</a>
+</h2>
+<p>巴西著名作家保罗·科埃略的小说《牧羊少年奇幻之旅》的成功，缘于作者还是译者？</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_questioned" target="bbc-mirror">法国当局审讯高铁枪击案嫌疑人卡萨尼</a>
 </h2>
 <p>法国当局正在审讯高铁列车枪击案嫌疑人。此前已证实枪手为25岁摩洛哥男子卡萨尼，据信曾前往叙利亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_hongkong_tram" target="bbc-mirror">特写：香港电车——百年瑰宝还是碍事鸡肋？</a>
-</h2>
-<p>一名香港退休城市规划师向政府提议废除中环闹市的电车服务，引发民众对百年电车存废的热烈讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_ma_chinese" target="bbc-mirror">马英九：简化字与正体字之争 并列最好</a>
-</h2>
-<p>台湾总统马英九表示，不要因中国大陆观光客，就改用简化字，这样反而使陆客失去认识正体字机会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

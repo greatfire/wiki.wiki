@@ -58,7 +58,7 @@
 <b>马库斯·蒂滕（</b><b>Markus</b> <b>Tidten</b><b>），德国日本问题研究学者，曾任职柏林智库机构科学与政治基金会（</b><b>SWP</b><b>）。</b></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKSd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"冰冷的数字、鲜活的生命"</a>
 </h2>
