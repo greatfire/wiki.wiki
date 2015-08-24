@@ -32,7 +32,7 @@
 </h2>
 <p>昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。伪装者不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？（中文网欢迎读者试译本文。）摘要：昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。但科学家一直不明白，伪装者为了生存，仿佛总是不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？The Canadian tiger swallowtail caterpillar is a plump green creature that spends all its time munching leaves. It ought to be an easy meal for...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150824/cc24bolt/" target="nyt-mirror">博尔特鸟巢夺冠（英文）</a>
 </h2>
