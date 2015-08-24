@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_apache_open" target="bbc-mirror">台湾军方开放组团参观航特“反应热烈”</a>
+</h2>
+<p>在台湾国防部说，未来将开放民众组团参观陆军航特601旅之后，许多民众号召组团申请参观这支引起争议的部队。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
 </h2>
 <p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_submarine_ma" target="bbc-mirror">马英九：台湾不需核潜艇 要自造柴电潜艇</a>
 </h2>
 <p>台湾总统马英九表示，台湾并不需要核潜艇，因台湾海面并不适合，所以要自己造柴电潜艇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150823_uk_plane_crash" target="bbc-mirror">英国飞行表演飞机坠毁增至11人丧生</a>
-</h2>
-<p>英国警方表示，英格兰南部海岸的索兰航空展发生坠机意外，1架猎鹰式喷气式战斗机坠毁在交通繁忙的道路上，撞上数辆汽车，造成11人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
