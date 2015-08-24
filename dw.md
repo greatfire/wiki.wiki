@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GKZ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市暴跌 北京手里还有牌？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）全球股市遭遇“黑色星期一”。上证综指暴跌8个百分点，创八年半来最大跌幅，回吐今年以来全部涨幅，跌至逾五个月低点，深证成指和恒生指数也创下了5%左右的跌幅；整个亚太股市全线暴跌，日本东证指数一度跌逾5%，新加坡股市也跌至逾三年低点。而在欧洲，德国股市开盘也出师不利，达克斯指数跌破1万点的“魔力界限”，跌幅逾3%。</p>
+<p>
+作为全球第二大经济体的中国股市暴跌引起全球市场连锁反应，已经不是新鲜事物，但是8%的跌幅还是带来了相当震撼的冲击力。总部位于汉诺威的北德意志州立银行（Nord/LB）亚洲市场分析师格罗瑟博士（Dr. Stefan Große）认为，造成这次中国股市暴跌的直接原因应该是上周五公布的财新中国制造业采购经理人指数（PMI）低于市场预期，创下六年多来最低水平。</p>
+<p>
+“面对这一数据，人们原本预期中国人民银行会在周末有所动作，比如降低基准利率或者下调存款准备金率。但是央行没有公布相应的措施，这在市场上造成了一定的失望情绪，从而直接导致了股市的暴跌” ，格罗瑟博士对德国之声记者分析道。不过他认为，从深层次背景来看，今年6月以来中国股市持续受到抛售热潮（Sell-off）的影响，而政府采取的一系列措施至今也未能有效阻止目前的下跌趋势。</p>
+<p>
+<b>养老金"入市"政策发挥作用尚需时间</b></p>
+<p>
+中国经济一段时间以来不断表现出来的增长乏力令市场感到恐慌，随着财新PMI指数创历史新低，意味着制造业的经济活动萎缩加剧，加上出口的疲软，使得市场对于中国政府提出的经济增长目标是否能够实现缺乏信心。尽管如此，金融专家格罗瑟还是认为，如果现在就将中国股市的暴跌上升到"危机"的高度，还有些言过其实：“人们期待着中国政府也许还是可以成功稳住股市，重新建立市场信心。中国人民银行必须要迅速作出反应，它已经发出信号要增加金融领域的流动资金。从目前来看，它还拥有相当充足的行动空间。”</p>
+<p>
+据《华尔街日报》报道，中国央行正在考虑降低存款准备金率，以刺激经济景气。不过这一决定可能不会立刻实施，而是等到本月底或者下月初。该报预测，存款准备金率可能会降低0.5个百分点，这也就意味着将会有6780亿元人民币额外投放到信贷市场上。</p>
+<p>
+上周，北京方面宣布允许养老金进入股市投资。德国“明镜在线”（Spiegel-Online）分析称，这一措施应该可以给股票市场带来一大笔额外的流动资金。因为根据中国国家媒体公布的数据，全国的养老基金掌握的资金数额应该在2万亿元人民币以上。不过，这一新政策看起来并没有立即为拯救股市作出太大的贡献。格罗瑟博士指出，北京的这一救市手段应该是借鉴了日本的经验。因为安倍晋三就曾经采取过类似的措施，并且日本的股市的确是出现了回升。至于它对于中国市场是否也能“灵验”，可能还需要一段时间才能得出结论。不过这位金融分析师也强调，允许养老基金参与股市投资其实是一柄双刃剑：“作为稳定股市的短期措施也许它会有效，但是从长远来看，这也会给养老基金投资收益的可持续性带来很大的风险，毕竟这些基金涉及到退休人员的养老生活保障。”</p>
+<p>
+<b>"局势尚在掌握之中"</b></p>
+<p>
+中国股市的暴跌引起了整个亚洲股市的连锁反应。不过比股市连锁反应更令人担心的，应该还是中国经济增长前景的不确定对亚洲各国经济的影响。"从目前来看，中国经济还没有真正走到将要'硬着陆'的那一步，也没有出现经济危机，目前局势似乎还在政府的掌控之中"，因此格罗瑟博士认为，这种暴跌8%给亚洲乃至世界其它地区带来的震撼应该还只是暂时的。</p>
+<p>
+而德国的达克斯指数之所以也应声暴跌，主要是由于以汽车制造业为主的德国工业对于中国市场的依赖性。从目前来看，欧盟内部的经济景气刚刚有了复苏迹象，欧元汇率近来也有所回升，但是如果中国乃至整个亚洲的股市"地震"继续下去，那么欧洲市场恐怕也无法独善其身。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GKXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">仇外浪潮来袭？德国再传疑似难民营纵火事件</a>
 </h2>
 <p>
@@ -892,82 +919,6 @@ rechts
 涌入欧洲的难民数量不断激增。据意大利海岸警卫队通报，共载有约3000名难民的18艘难民船在地中海遇险，据信这些难民船是在利比亚启航。据意大利海岸警卫队表示，该国收到由14艘橡皮艇和4艘难民船发出的求救信号，这些船只显然都严重超载。救援工作仍在持续中，被救起的难民将被安置于何地，目前暂不清楚。</p>
 <p>
 数月来，几乎每日都有数百人试图从非洲前往欧洲。地中海中已多次发生难民船悲剧。据有关当局统计，今年已有2500名难民因为危险的航程而丧命。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GJxR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：什么在阻挡中国前进？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》以"没有中间阶层的中央大国"为题，刊发评论指出，中共执政所依赖的高收入群体现在已经发现，他们可能在短时间内成为受害者。这一现象将能够对北京的当权者构成长期的威胁。</p>
-<p>
-"数十年来，中国政府看上去都似乎无所不能，而现在，却又一下子一事无成。出口贸易额下跌，经济形势疲软，改革陷于停滞，股市一泻千里。而这个夏天留给人们的记忆，则是天津港冲天的火光。"</p>
-<p>
-"猛烈的爆炸发生在天津的滨海新区，这里有国际化的高科技产业园以及强劲的经济增长，象征着中国的骄傲。滨海新区一度是中国经济奇迹的典型代表，但在一夜之间，这里又成为了中国一党专制失灵的标志。"</p>
-<p>
-"现在，连续30年的高速增长奇迹已然过去。……短短几个星期时间内，中共在多条战线上都失去了大量信任。经济增长疲软时，中共会以危机模式作出反应，这点大家都能接受。但是现在，中共的很多行为已经显露出迷茫、甚至惊慌失措的迹象，这点则让许多人开始担心。人们从前还没有见过中共对局势失去掌控的时候。中国股市的8000万散户是如此信任无所不能的党，他们总是相应党的号召，将他们的财产投资到一个政治赌场里。而如今的股市下滑，让他们的成千上亿积蓄迅速蒸发。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18666305/17851685" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17851685_404,00.jpg" alt="Symbolbild Geld China"></a>
-
-</div> <p>
-"他们都是中共执政所需的新兴中产阶级。这些收入不菲、受过良好教育的城市居民取代了无产阶级，成为了中共的天然支持者。共产主义理想已死，中共统治的合法性来自于民众生活的不断富足。这也是中共面临经济疲软时高度紧张的原因：这会导致(信任)破裂。现在的经济模式已经走到了尽头，中国要前进，必须要经济转型，更加注重创新、重视服务业以及消费需求。习近平2013年就许诺要进行此类改革，但是在国企改革以及地方债高企等几大核心问题前却驻足不前。"</p>
-<p>
-作者指出，中国依然有很大的增长潜力，但是首先需要有勇气来对付现有体制的既得利益者。他在文章末尾写道："也有可能，最终会有越来越多的人意识到，阻挡中国未来前进的，正是中共体制本身。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8%E6%9C%88%E8%B4%A2%E6%96%B0%E5%88%B6%E9%80%A0%E4%B8%9Apmi%E5%88%9D%E5%80%BC%E5%88%9B%E5%85%AD%E5%B9%B4%E6%96%B0%E4%BD%8E/a-18663570" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国8月财新制造业PMI初值创六年新低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>财新传媒发布的最新中国制造业采购经理人指数初值显示，中国8月的制造业PMI初值创下09年3月来最低，显示制造业下滑有所加速。有专家指出，经济仍未见底。 (21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%A4%E5%AE%B6%E5%9B%BD%E6%9C%89%E9%93%B6%E8%A1%8C%E6%B3%A8%E8%B5%84%E8%BF%91%E5%8D%83%E4%BA%BF/a-18657934" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国向两家国有银行注资近千亿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了提振经济，中国央行向国开行和进出口银行注资近1000亿美元，以提振其资本实力和抗风险能力。 (19.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E6%A1%88%E7%90%86%E8%B5%94%E9%87%91%E9%A2%9D%E9%9A%BE%E4%BC%B0%E9%87%8F/a-18658761" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天津爆炸案理赔金额难估量</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>天津爆炸事故对这个繁忙港口造成超过10亿美元损失。部分大型跨国企业依然无法进入厂区，爆炸事故的经济影响或将持续数月之久。 (19.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%8A%E8%AF%81%E6%8C%87%E6%95%B0%E5%91%A8%E4%BA%8C%E6%9A%B4%E8%B7%8C-%E5%88%9B%E4%B8%89%E5%91%A8%E8%B7%8C%E5%B9%85%E4%B9%8B%E6%9C%80/a-18655455" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上证指数周二暴跌 创三周跌幅之最</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市上证指数周二收盘时跌幅超过6%，出现三周来最大跌幅。有股票交易商表示，尽管政府已做出新的承诺，但对国内经济放缓的担忧仍广泛存在。 (18.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>德国《商报》</b>则以"中国撒谎自乱阵脚"为题刊发专栏评论，指出面临股市下滑的中国当局现在想通过行政命令的方法促成经济增长，汇率、媒体、经济增长数字统统被操控，这种做法只会加重危机。</p>
-<p>
-"对于中国的政治高层而言，现在局势非常危险。管控一切的党现在看上去变得不安，尤其是习近平。毕竟，是中国政府吸引数以千万计的散户进入股市，《人民日报》不久前还欢呼牛市终于到来、每个股民都是中国梦的一部分。这种宣传引发了投机狂热，而煽风点火的正是中共。……而现在，中小散户们的积蓄被蒸发。中共将自己包装成计划式增长的保证，将中小股民送入混乱暴跌的股市里。"</p>
-<p>
-"习近平上台时，将自己塑造成严肃政治捍卫者的形象，杜绝造假和腐败。两年前，他还强调，中国富裕应当立足于实体经济而非泡沫。而现在，他自己制造出来的泡沫成为了他的主要问题。"</p>
-<p>
-"'严格的一党专制加自由资本主义'之中国模式也由此显示出了其植根于体制中的深深裂痕。尽管中国的经济令人惊叹地发展到了世界前列，但资本市场却落在后面、跛足不前，而政治体制更是僵化在共产模式之中。在顺风顺水之时，中国模式能够奏效，而在危机时刻，中国模式却有崩溃的危险。这是因为，市场经济、民主、开放本来就是相辅相成、相互依赖的。共产党可以花钱买很多东西，也可以下很多命令，但却无法靠花钱和命令来获得真相。"</p>
 
 </p>
 <p>

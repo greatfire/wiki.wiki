@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_thailand_bombing_hongkong_journo" target="bbc-mirror">曼谷爆炸：香港记者携防弹衣离境被捕</a>
+</h2>
+<p>一名香港记者采访曼谷爆炸后因携带防弹衣离境遭逮捕，外国记者会批评警方打击记者使用个人防护装备。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/08/150824_cr_yangjun_student_tough" target="bbc-mirror">点评中国：BBC中英教育杨老师的几句话</a>
+</h2>
+<p>BBC中英教育纪录片中的中国老师，解析“填鸭式”和“放养式”的中英教育，并透露拍摄内幕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_shanghai_rainfall" target="bbc-mirror">上海开启“看海”模式 机场大面积延误</a>
 </h2>
 <p>受台风“天鹅”影响，上海普降暴雨。沪浦东机场和虹桥机场的通行能力分别下降30%和60%左右。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_asia_shares_down" target="bbc-mirror">“黑色星期一”席卷亚洲　中国股市暴跌</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_beijing_usain_bolt" target="bbc-mirror">博尔特力压加特林摘世锦赛百米金牌</a>
 </h2>
 <p>在北京举行的世界田径锦标赛中，牙买加飞人尤塞恩·博尔特（Usain Bolt）美国选手贾斯汀·加特林（Justin Gatlin）获得男子百米赛跑冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_britain_win" target="bbc-mirror">田径世锦赛：英选手夺女子七项全能金牌</a>
-</h2>
-<p>在北京田径世锦赛中，英国奥运冠军恩尼斯-希尔获得女子七项全能金牌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_100_su" target="bbc-mirror">中国选手苏炳添闯入世锦赛百米决赛</a>
-</h2>
-<p>在北京举行的世界田径锦标赛中，中国选手苏炳添以9秒99的成绩进入男子百米赛跑决赛，成为首名进入这一决赛的亚洲选手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
