@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
+</h2>
+<p>由于投资者对中国增长放缓的担心持续，上海、香港和台北等亚洲股市周一大跌，殃及全球股市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_great_china_market" target="bbc-mirror">中港台股市同步暴跌  台行政院拟启动救市</a>
+</h2>
+<p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_wwii_china_japan_abe" target="bbc-mirror">日本首相安倍晋三决定九月不访华</a>
 </h2>
 <p>日本内阁官房长官正式宣布，首相安倍晋三不会在中国举行抗日战争胜利阅兵式前后访华。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_china_book_prize" target="bbc-mirror">中国科幻作家刘慈欣凭《三体》获雨果奖</a>
 </h2>
 <p>在美国华盛顿举行的第73届雨果奖中，中国科幻作家刘慈欣凭借科幻小说《三体》获最佳长篇故事奖，并成为获得该奖项的首位亚洲人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_wwii_china_military_parade" target="bbc-mirror">北京预演抗日战争胜利阅兵式　万余官兵参加</a>
-</h2>
-<p>中国为9月3日举行的盛大阅兵式举行预演，1万多名官兵参加，包括来自俄罗斯等外国军队代表。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150823_us_panda_cub" target="bbc-mirror">租借美国大熊猫美香诞下双胞幼崽</a>
-</h2>
-<p>中国租借美国的雌性大熊猫美香在华盛顿国家动物园连诞两只宝宝，园方对外证实喜讯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
