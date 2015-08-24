@@ -21,7 +21,7 @@
 </h2>
 <p>尽管北京方面出台了养老金入市的政策，投资者仍然对中国稳定市场的能力缺乏信心而普遍抛售，早盘跌幅最高8%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150823_taiwan_submarine_ma" target="bbc-mirror">马英九：台湾不需核潜艇 要自造柴电潜艇</a>
 </h2>
