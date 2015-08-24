@@ -57,7 +57,7 @@
 </h2>
 <p>股票暴跌的是世界两大经济体的市场连续波动所导致？中国经济面临“硬着陆”风险？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_great_china_market" target="bbc-mirror">中港台股市同步暴跌  台行政院拟启动救市</a>
 </h2>
