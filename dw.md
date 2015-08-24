@@ -50,7 +50,7 @@
 <b><font face="Helv" size="2"><font face="Helv" size="2">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</font></font></b></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKtn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰峰会“四减一” 柏林未邀莫斯科</a>
 </h2>
@@ -711,7 +711,7 @@ rechts
 学生在德黑兰市中心的使馆领地骚乱数小时，扯下英国国旗，撕毁英国女王伊丽莎白二世的画像，破坏办公室，并短暂扣押数名使馆工作人员。双边关系降至冰点，英国驱逐伊朗官员。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GK8a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“仇外”的代名词</a>
 </h2>
