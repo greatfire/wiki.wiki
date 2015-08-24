@@ -254,7 +254,7 @@
       
       </p>
 <p>
-	<small> ============== 5天前</small>
+	<small> ============== 6天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150818/15151.html" target="rmjd-mirror">中国寻找令完成同居女伴的前夫 </a>
 </h2>
