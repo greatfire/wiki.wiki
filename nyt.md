@@ -32,7 +32,7 @@
 </h2>
 <p>欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。（中文网欢迎读者试译本文。）摘要：欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。如何才能既不造成公共场所瘫痪或增加监控强度，又能保障安全？PARIS — Two days after a young Moroccan man was thwarted from an apparent plan to cause carnage on a Paris-bound express train, Euro...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150824/cc24immig/" target="nyt-mirror">移民危机考验美国司法体系（英文）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。这是他赢得的第九块百米金牌。（中文网欢迎读者试译本文。）摘要：29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。因伤长期停赛的博尔特以0.01秒的优势险胜对手加特林，这是他赢得的第九块百米金牌。BEIJING — A night at the world championships that many feared would become a cautionary tale for track and field turned into a tale of two stumbles inst...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150824/c24db-emerge/" target="nyt-mirror">债券投资人逃离新兴市场</a>
 </h2>
