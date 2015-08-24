@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://so.ifukua.com/"
+                <!-- <td><a href="http://m.search.aol.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>

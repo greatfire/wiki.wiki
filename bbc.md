@@ -57,7 +57,7 @@
 </h2>
 <p>博尔特在百米赛夺冠后表示，“每次上到起跑线的时候都能带来很多回忆，我实在是很高兴回到这里。”北京仍是他的福地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150823_france_gunman_soldiers" target="bbc-mirror">法国列车袭击案 美兵讲述制服枪手过程</a>
 </h2>
