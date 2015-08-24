@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
+</h2>
+<p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
+</h2>
+<p>双方军队上个星期四曾在边界地区短暂交火，半岛紧张局势迅速加剧，朝鲜最高领导人金正恩当天宣布朝鲜人民军前线联合部队进入“准战时状态”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_ashley_madison" target="bbc-mirror">偷情网站用户自杀 公司悬赏捉拿黑客</a>
 </h2>
 <p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>法国总统奥朗德为在欧洲国际列车上制伏枪击案嫌犯的公民授予法国国家荣誉军团骑士勋章。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
 </h2>
@@ -87,13 +99,13 @@
 </h2>
 <p>BBC中英教育纪录片中的中国老师，解析“填鸭式”和“放养式”的中英教育，并透露拍摄内幕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_shanghai_rainfall" target="bbc-mirror">上海开启“看海”模式 机场大面积延误</a>
 </h2>
 <p>受台风“天鹅”影响，上海普降暴雨。沪浦东机场和虹桥机场的通行能力分别下降30%和60%左右。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_wwii_china_japan_abe" target="bbc-mirror">日本首相安倍晋三决定九月不访华</a>
-</h2>
-<p>日本内阁官房长官正式宣布，首相安倍晋三不会在中国举行抗日战争胜利阅兵式前后访华。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_marathon_talks" target="bbc-mirror">朴槿惠：朝鲜若不道歉韩国将继续喊话</a>
-</h2>
-<p>韩朝高级别对话断续进行三天两夜仍无结论，韩国总统朴槿惠强调朝鲜必须为其挑衅行为道歉。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
