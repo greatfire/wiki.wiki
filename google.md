@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://cn.5ask.com/"
+                <!-- <td><a href="https://g.lightss.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
+<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     </ul>
