@@ -57,13 +57,13 @@
 </h2>
 <p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_boss_series_indonesia" target="bbc-mirror">视频：“亚洲老板”之印尼Gojek创始人</a>
 </h2>
 <p>亚洲老板系列关注印度尼西亚Gojek公司的创始人纳迪姆·马卡利姆</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>股票暴跌的是世界两大经济体的市场连续波动所导致？中国经济面临“硬着陆”风险？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_great_china_market" target="bbc-mirror">中港台股市同步暴跌  台行政院拟启动救市</a>
 </h2>

@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKkZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体评“仇外小镇”现象</a>
 </h2>
@@ -387,7 +387,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKRb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩朝纠纷难以化解</a>
 </h2>
