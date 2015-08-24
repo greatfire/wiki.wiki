@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150824/cc24immig/" target="nyt-mirror">移民危机考验美国司法体系（英文）</a>
+</h2>
+<p>去年夏天开始的美国非法移民危机蔓延至今。成千上万的儿童独自非法入境美国，导致美国移民法庭人满为患。众多的未成年非法移民案件堆积如山，对律师和法官造成严重负担。（中文网欢迎读者试译本文。）                Andrew Renneisen for The New York Times                16岁的布莱恩在纽约的难民中心。                                    Andrew Renneisen for The New York Times                    上周，一个家庭法庭判决，决定给予孩子们特别的青少年...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/c24palmyra/" target="nyt-mirror">伊斯兰国炸毁叙利亚古城神庙</a>
 </h2>
 <p>ISIS武装分子在叙利亚巴尔米拉古城遗址炸毁了一座神庙。考古学者最担心的事情变成了现实。ISIS宣称反对异教，但也可能是在掠夺文物卖钱。贝鲁特——活动人士周日表示，伊斯兰国(Islamic State)武装分子在叙利亚巴尔米拉古城遗址摧毁了一座神庙。考古学者极为担心的一种情况变成了现实。此前，极端分子占据了这座有2000年历史的罗马时代的城镇，并将一名当地学者斩首。巴尔米拉(Palmyra)是中东的最壮观的考古遗址之一，也是联合国教科文组织(Unesco)认定的世界遗产，它座落在同名的叙利亚现代城市附近。活动人士表示，武装分子使用炸药炸毁了该区域的巴尔夏明神庙(Baalshamin Templ...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/science/20150824/cc24zimmer/" target="nyt-mirror">以假乱真的动物伪装术（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d144r8xvkm3as4.cloudfront.net/world/20150821/cc21greece/" target="nyt-mirror">希腊总理辞职，提前进行大选（英文）</a>
 </h2>
 <p>据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。（中文网欢迎读者试译本文。）摘要：希腊总理齐普拉斯宣布将辞职，并提前进行大选。据政府官员透露大选日期很可能为9月20日。齐普拉斯希望其领导的左翼政党再次获胜，重新组阁。数周前欧元区就新一轮希腊救助协议达成一致，规模高达860亿欧元。Prime Minister Alexis Tsipras of Greece called Thursday for new national elections in a bid to consolidate his power and press ahead with t...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d144r8xvkm3as4.cloudfront.net/china/20150821/c21sino-texts/" target="nyt-mirror">高校教材称同性恋为疾病，女大学生起诉教育部</a>
-</h2>
-<p>中国1997年实现同性恋非罪化，2001年将其从精神疾病名单中删除，但至今大量高校教材仍将同性恋列为精神疾病。陈秋颜要求教育部公开批准此类教材的程序，已被受理。一名学生起诉教育部在教科书中把同性恋列为精神障碍，北京一所法院已同意受理此案。2001年，中华精神科学会把同性恋和双性恋从其诊断手册《中国精神障碍分类与诊断标准》的疾病名单中删除。因为中国已在1997年将双方自愿的同性恋行为列为合法。这名学生是20岁陈秋颜，来自广州中山大学的传媒专业。她说自己去年发现，高校图书馆的教材仍然把同性恋界定为疾病，这令她深感震惊。她看到一篇发表于2013年的心理学文章中写着：“性心理障碍类型有：恋童癖、恋兽癖...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>

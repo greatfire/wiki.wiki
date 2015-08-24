@@ -33,7 +33,7 @@
 </h2>
 <p>英国警方表示，英格兰南部海岸的索兰航空展发生坠机意外，1架猎鹰式喷气式战斗机坠毁在交通繁忙的道路上，撞上数辆汽车，造成11人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150823_beijing_iaaf_diary" target="bbc-mirror">世锦赛手记：主角博尔特在北京再登顶</a>
 </h2>
