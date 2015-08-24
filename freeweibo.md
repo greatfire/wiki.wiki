@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 大阅兵！<br><img src="http://ww2.sinaimg.cn/large/68f3cf9cgw1evdh5kh47fj20do0dwacg.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3879262605899118" target="freeweibo-mirror">美国人不这样，但很有战斗力//@加勒比海风: //@庄主子石…</a>
 </h2>
