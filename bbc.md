@@ -87,7 +87,7 @@
 </h2>
 <p>英国索兰航空特技表演战机失事瞬间</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_thailand_bombing_hongkong_journo" target="bbc-mirror">曼谷爆炸：香港记者携防弹衣离境被捕</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>周一上证指数低收盘暴跌8.48%。港股早盘大幅低开，半日恒指跌去4.64%，创自2014年3月以来新低。台北股市今天收盘下跌跌幅4.83%，一度创下有史以来最大跌幅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
