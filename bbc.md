@@ -33,7 +33,7 @@
 </h2>
 <p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
 </h2>
