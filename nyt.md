@@ -32,7 +32,7 @@
 </h2>
 <p>库克在发给美国媒体人的电邮中说，苹果销售在中国市场保持强劲增长。电邮公开后，受股市普跌冲击的苹果股价一度止跌转涨。旧金山——中国股市出现另一波抛售行情之后，美国股票也在周一上午纷纷下跌，然后苹果公司(Apple)的首席执行官蒂莫西·D·库克(Timothy D. Cook)采取了一个不同寻常的举动来让投资者安心：他向CNBC电视节目“疯狂金钱”(Mad Money)的主持人吉姆·克拉默(Jim Cramer)发了一封电邮。库克在电邮中说，iPhone的激活最近加快了，过去两周里，苹果应用商店App Store在中国也取得了全年最佳业绩。“我每天都能看到苹果在中国的最新业绩，今天早上当然也是如此...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25db-markets/" target="nyt-mirror">全球股市趋稳，沪指早盘再次跳水</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>在意大利，社会交往依旧保守。遇见新朋友并非易事。但在博洛尼亚的一条街区，人们在Facebook上建立社区群组，彼此了解，打破坚冰，使每个人都成了社区大家庭的一员。（中文网欢迎读者试译本文。）                Nadia Shira Cohen for The New York Times                在意大利博洛尼亚Via Fondazza街区的居民们，在一个街区附近的酒吧里。这个街区的Facebook群组已经有1100位成员。                                    Nadia Shira Cohen for The New Yo...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/culture/20150825/c25sino-science-fiction/" target="nyt-mirror">中国作家首次获得雨果奖</a>
 </h2>
