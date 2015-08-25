@@ -57,7 +57,7 @@
 </h2>
 <p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150825_coc_framed_kids_clear_rewarded" target="bbc-mirror">大家谈中国：委屈奖弘扬的是正能量</a>
 </h2>
