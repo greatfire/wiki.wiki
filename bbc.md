@@ -129,13 +129,13 @@
 </h2>
 <p>新加坡政府周二（25日）下午宣布解散国会，并将会在接下来三个月内举行全国大选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会：9月11日举行大选</a>
 </h2>
 <p>新加坡政府周二（25日）下午宣布解散国会，9月11日举行全国大选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
