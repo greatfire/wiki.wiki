@@ -33,7 +33,13 @@
 </h2>
 <p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_beijing_market_voxpop" target="bbc-mirror">视频：北京市民对股市信心忧喜不一</a>
+</h2>
+<p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国大多纸媒对周一发生的股灾反应平淡。为数不多的评论特别指向了对于中国经济基本面以及政府救市措施的质疑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_blog_china_stock_world" target="bbc-mirror">BBC记者博客：中国股灾——为何这不是2008？</a>
-</h2>
-<p>中国“黑色星期一”不一定意味着2008年环球股灾重演。BBC新闻之夜经济事务记者韦尔登解释。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
