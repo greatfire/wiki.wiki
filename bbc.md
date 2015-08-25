@@ -27,7 +27,7 @@
 </h2>
 <p>18岁的王嘉男在8月25日的2015年世界田径锦标赛第四日赛事中夺得铜牌，这是中国跳远史上的第一次。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国经济的增长速度，经济学家说“不可持续”。“不可持续”的增长速度保持了20多年，“狼来了”喊了20多年。“狼”真的来了吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
