@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体看中国：中国必须进行结构转型</a>
+</h2>
+<p>
+<p>
+<b>美国《纽约时报》</b>周二以"中国、日本以及欧洲正在发出经济警讯"为题，刊发社评指出："中、日、欧等地的最新数据显示，经济减速的步伐超出了分析人士此前的预测。这加大了对这些国家决策者的压力，促使他们采取更为可靠的方法来提振经济。"作者认为，最令人担心的是中国："在20年的飞速增长后，中国经济正在减速，而该国领导人却无力巩固其经济。他们没能减低中国对投资的依赖，也没能有效拉动内需增长。"</p>
+<p>
+文章简要回顾了中国当局近期的救市措施，随后写道："许多分析人士都曾满怀希望，认为崛起的中国将是美国之外的又一个重要经济增长点，这将有利于全球经济。但是，这个夏天，中国政府的错误经济措施表明，中国还没有做好准备来接过这个重任。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18671096/18669946" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18669946_404,00.jpg" alt="USA Börse in New York" title="本周一，受中国行情拖累，纽约道琼斯指数创下单日最大跌幅。"></a>
+<p>本周一，受中国行情拖累，纽约道琼斯指数创下单日最大跌幅。</p>
+</div> <p>
+<b>日本《日经新闻》</b>的评论则以"谁是中国的下一个受害者"为题。文章写道："中国疲软的需求正在导致全球大宗市场价格走低，这严重影响到资源出口型国家的经济……许多正在崛起的经济体都和中国有着紧密的经济联系，向中国出口资源。因此，他们持有的美元计价的债务就是一个定时炸弹。这些国家的对华出口疲软，将导致他们赚取外汇能力的变弱。而美元升值也会加重他们的债务负担。如果下一场货币危机到来，这些国家也许就会成为热点之一。"</p>
+
+<div class="col2 right">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18669827">
+
+<input type="hidden" name="player_id" id="player_id_Video18669827" value="18669827"><input type="hidden" name="player_type" id="player_type_Video18669827" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18669827" value="0"><input type="hidden" name="is_old" id="is_old_Video18669827" value="false"><input type="hidden" name="file_name" id="file_name_Video18669827" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150824_001_china_02v_sd.mp4"><input type="hidden" name="file_start" id="file_start_Video18669827" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18669827" value="86"><input type="hidden" name="file_duration" id="file_duration_Video18669827" value="86"><input type="hidden" name="display_date" id="display_date_Video18669827" value=""><input type="hidden" name="media_title" id="media_title_Video18669827" value="中国经济感冒 世界股市暴跌"><input type="hidden" name="linked_title" id="linked_title_Video18669827" value=""><input type="hidden" name="preview_image" id="preview_image_Video18669827" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150824_001_china_02v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18669827" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>中国经济感冒 世界股市暴跌</h2>
+</div>
+</div>
+</div>
+</div>
+</div> <p>
+<b>英国《独立报》</b>的社评以"上海打了一个喷嚏"为题，认为中国金融市场的崩溃是中国经济成熟的必经之路。文章指出："中国政府花费了大量的时间以及金钱，试图干预市场。这种行为是西方国家政府所竭力避免的。诚然，在格林斯潘主导美联储的漫长岁月里，当局对市场调整的习惯性动作就是大刀阔斧地降低利率；但是，在银行以及大型汽车厂商濒临破产之前，美国政府从来没有想过调动基金来直接救市。"</p>
+<p>
+社评在结尾指出，全球股市现在的波动是"中国继续迈向资本主义道路时，我们所必须支付的代价。总体而言，考虑到过去多年的进程，考虑到数以千万计的中国人因为经济自由化而脱贫，我们必须习惯于全球市场的波动。"</p>
+<p>
+<b>西班牙《世界报》</b>刊发评论，文章以"中国需要经济结构改革"为题指出："对于依然处于缓慢复苏期的全球经济而言，中国经济的不确定性是最大的威胁。北京当局动用了货币政策措施，但这还不足以平息市场的恐慌情绪。中国必须进行结构转型，才能让其跑偏的经济重新走上正轨。只有这样，才能让此前火热的中国经济实现软着陆。而中国经济如果崩盘，其后果将和当年雷曼兄弟破产一样具有灾难性。中国为2007年后全球经济危机后的复苏作出了重要贡献，而现在，中国则是国际贸易体系中的核心因素。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18671096/16961617" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16961617_404,00.jpg" alt="China Wirtschaft Premierminister Li Keqiang" title="李克强不相信中国官方的经济数字。"></a>
+<p>李克强不相信中国官方的经济数字。</p>
+</div> <p>
+<b>英国《泰晤士报》</b>则以"中国的猛烈下滑"为题刊发社评。文章指出："这场危机的根源在于北京意向的含糊不清以及中国经济的真实现状。没有人能知道情况到底能变得多么糟糕。正是这种不确定性在主宰着市场。官方的经济增长率为7%，但这不过是一个修饰过的数据。早在2007年，一位中国经济学家就曾经承认，中国的官方GDP数字不可靠，分析人士更应该参考用电量等数字。这位经济学家后来当上了中国总理，他叫李克强。"</p>
+<p>
+作者随后指出，如果中国经济依旧以现在的模式运行，那后果将是灾难性的。"中国需要的是透明度。中国必须让市场机制能够更为自由地起作用，并且加快经济机构转型，从出口拉动型转为内需增长型经济。"文章最后写道，几星期后习近平访问美国以及英国时，(西方的)这些担忧都应该清楚地表达出来，"不过，我们现在还暂时不需要囤积白菜，也不需要冲向取款机提取现金。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GL94?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民营接连发生纵火案</a>
 </h2>
 <p>
@@ -794,45 +866,6 @@ rechts
 塞巴斯蒂安·科在采访中还驳斥了外界对国际田联阻挠一项研究报告发表的指责，据称这份报告指出世界顶尖田径运动员中超过30%的人承认违反过反兴奋剂条例。塞巴斯蒂安·科说："这是一种有选择性的看法，认为国际田联10到15年间在反兴奋剂的问题上没有作为。甚至有些看法认为国际田联在服用兴奋剂的问题上变成帮凶。"</p>
 <p>
 塞巴斯蒂安·科说，国际田联发展史上没有记录证明田联做过这样的事，但是这也并不说明，田径运动和兴奋剂无关。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GK97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鲁哈尼+核协议：英国重开德黑兰使馆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国安理会5个常任理事国加德国与伊朗就核争议达成一致5周后，英国外交大臣哈蒙德为该国驻德黑兰大使馆主持重新开馆仪式。</p>
-<p>
-哈蒙德午间进入使馆，之后在花园中与英国驻德黑兰新任代表沙马（Ajay Sharma）共同主持仪式。</p>
-<p>
-伊朗驻伦敦大使馆也将于周日重新开馆。两国预计将在未来数月任命大使。</p>
-<p>
-按计划，哈蒙德之后与伊朗外长扎里夫举行联合新闻发布会。扎里夫是过去近两年伊朗核谈判的首席代表。伊核争议持续13年。</p>
-<p>
-哈蒙德发推特称："抵达#德黑兰。自2003年以来首次英国部长级访问。英伊关系的历史时刻。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18667029/18666909" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18666909_401,00.jpg" alt="Iran Teheran Britische Botschaft Wiedereröffnung" title="英国外交大臣哈蒙德抵达德黑兰"></a>
-<p>英国外交大臣哈蒙德抵达德黑兰</p>
-</div> <p>
-自7月14日伊核协议达成后，欧洲官员相继访问德黑兰。该协议规定取消对伊朗的经济制裁，条件是限制伊朗核活动。</p>
-<p>
-该协议引发有意与伊朗恢复关系的国家的兴趣。伊朗石油资源丰富，7800万人口被视为一个基本尚未开发的市场。</p>
-<p>
-英伊关系解冻始于2013年鲁哈尼赢得总统选举。他被视为愿与西方改善关系的温和派。</p>
-<p>
-哈蒙德抵达德黑兰后表示："总统鲁哈尼当选以及上月的核协议是重要的里程碑。我相信我们还有潜力走得更远。"</p>
-<p>
-2011年大使馆遭袭后，英国表示，若非伊朗政权的默许，袭击不可能发生。</p>
-<p>
-当时，伊朗议会表决驱逐英国大使、减少贸易关系，以报复对伊朗银行业的制裁。</p>
-<p>
-学生在德黑兰市中心的使馆领地骚乱数小时，扯下英国国旗，撕毁英国女王伊丽莎白二世的画像，破坏办公室，并短暂扣押数名使馆工作人员。双边关系降至冰点，英国驱逐伊朗官员。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
