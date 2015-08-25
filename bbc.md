@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
+</h2>
+<p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝马拉松式谈判达共识　朝解除“准战时状态”</a>
 </h2>
 <p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_uk_airshow_crash" target="bbc-mirror">“古董飞机”被禁止“高强度特技表演”</a>
 </h2>
 <p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150824_press_uk" target="bbc-mirror">英媒：中国的“黑色星期一”与同志假婚</a>
 </h2>
 <p>中国股市周一（24日）大跌，欧洲股市开市之后也随之下跌，被形容是中国的“黑色星期一”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
-</h2>
-<p>英国索兰航空特技表演战机失事瞬间</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
