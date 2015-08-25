@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_tw_shares_up" target="bbc-mirror">台湾股市汇市在国安基金救市下上扬</a>
+</h2>
+<p>台湾股市在政府动用国家金融安定基金进场救市下反转近日跌势收盘上扬，台币汇率同时也止跌回升。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
 </h2>
 <p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_japan_stocks_market" target="bbc-mirror">日本遭遇全球股市暴跌和日元升值双击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_buy-back_flats" target="bbc-mirror">天津开发商愿回购受损房屋 万科暂未表态</a>
-</h2>
-<p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
