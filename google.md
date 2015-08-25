@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.impress.pw/page?q="
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
     </ul>
