@@ -45,13 +45,13 @@
 </h2>
 <p>18岁的王嘉男在8月25日的2015年世界田径锦标赛第四日赛事中夺得铜牌，这是中国跳远史上的第一次。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_us_china_rice_diplomacy" target="bbc-mirror">赖斯访华力争为习近平访美清路除障</a>
 </h2>
 <p>美国国家安全顾问赖斯本周五访华，希望在习近平访美前缓和两国间的紧张关系。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
 </h2>
