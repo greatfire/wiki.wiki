@@ -57,7 +57,7 @@
 </h2>
 <p>法国总统奥朗德为在欧洲国际列车上制伏枪击案嫌犯的公民授予法国国家荣誉军团骑士勋章。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
 </h2>
