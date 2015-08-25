@@ -21,13 +21,19 @@
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
 </h2>
 <p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_ana_china_stock_britain" target="bbc-mirror">分析：中国经济放慢　世界变穷光蛋？</a>
+</h2>
+<p>“黑色星期一”，投资者们大喊形容中国经济一枝独秀的“中国例外主义”走进历史。果真如此？</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_uk_airshow_crash" target="bbc-mirror">“古董飞机”被禁止“高强度特技表演”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_shanghai_rainfall" target="bbc-mirror">上海开启“看海”模式 机场大面积延误</a>
 </h2>
 <p>受台风“天鹅”影响，上海普降暴雨。沪浦东机场和虹桥机场的通行能力分别下降30%和60%左右。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
-</h2>
-<p>由于投资者对中国增长放缓的担心持续，上海、香港和台北等亚洲股市周一大跌，殃及全球股市。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
