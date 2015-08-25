@@ -21,7 +21,7 @@
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
 </h2>
