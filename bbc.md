@@ -39,13 +39,13 @@
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_buy-back_flats" target="bbc-mirror">天津开发商愿回购受损房屋 万科暂未表态</a>
 </h2>
 <p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
 </h2>
