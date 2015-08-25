@@ -56,7 +56,7 @@
 </h2>
 <p>刘慈欣凭小说《三体》中的第一部获2015年最佳科幻小说雨果奖，该书讲述了文革时期一个秘密军事项目与外星人接触的故事。中国作家刘慈欣荣获了2015年最佳科幻小说雨果奖(Hugo Award)。据世界科幻协会(World Science Fiction Society)宣布，这是中国作家第一次获得这个久负盛名的奖项，也是第一次出现多部入围作品最初由英语以外的语言写成的情况。刘慈欣本次获奖的作品是《三体》三部曲中的第一部，其英译本去年由托尔图书出版社(Tor Books)出版。该三部曲在中国非常畅销，故事设置在文革的大背景下，讲述一个秘密军事项目将信号发送到太空中，与外星人建立了接触，但一个处于毁灭...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25investigate/" target="nyt-mirror">时报深度调查特辑</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>印度一位92岁的老人依照耆那教的传统弃绝饮食，历时一周后死亡。他的家人和慕名前来的访客像朝圣一样充满了欣喜之情，认为鉴证了一桩盛事。（中文网欢迎读者试译本文。）                Serena De Sanctis for The New York Times                印度耆那教女性修行者。                                    Serena De Sanctis for The New York Times                    耆那教信徒罗哈的遗像。                    摘要：印度一位92岁...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150825/c25korea/" target="nyt-mirror">朝韩边境局势缓解，韩国关闭扩音喇叭</a>
+</h2>
+<p>朝鲜解除“准战时状态”戒备，两国将恢复举行离散家属团聚。两名韩国士兵在边境被地雷炸伤后两国关系迅速恶化，一度互相炮击。韩国首尔——为了缓和朝鲜半岛向武装冲突迅速升级的紧张局势，朝韩两国在周二凌晨达成协议。韩国同意停止在边境进行的对朝扩音喊话，而朝鲜同意解除意味着高级别军事警戒的“准战时状态”。韩国总统朴槿惠(Park Geun-hye)的青瓦台国家安保室室长金宽镇(Kim Kwan-jin)在新闻发布会上称，朝鲜还对两名韩国士兵在地雷爆炸中受伤致残表示“遗憾”。金宽镇还宣布，两国同意举行韩朝离散家属团聚活动。在1950年到1953年的朝鲜战争期间，不少人与亲属分离。这种团聚被视为双方关系解冻的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25france/" target="nyt-mirror">高铁英雄获法国荣誉军团勋章（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/c24palmyra/" target="nyt-mirror">伊斯兰国炸毁叙利亚古城神庙</a>
 </h2>
 <p>ISIS武装分子在叙利亚巴尔米拉古城遗址炸毁了一座神庙。考古学者最担心的事情变成了现实。ISIS宣称反对异教，但也可能是在掠夺文物卖钱。贝鲁特——活动人士周日表示，伊斯兰国(Islamic State)武装分子在叙利亚巴尔米拉古城遗址摧毁了一座神庙。考古学者极为担心的一种情况变成了现实。此前，极端分子占据了这座有2000年历史的罗马时代的城镇，并将一名当地学者斩首。巴尔米拉(Palmyra)是中东的最壮观的考古遗址之一，也是联合国教科文组织(Unesco)认定的世界遗产，它座落在同名的叙利亚现代城市附近。活动人士表示，武装分子使用炸药炸毁了该区域的巴尔夏明神庙(Baalshamin Templ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/science/20150824/cc24zimmer/" target="nyt-mirror">以假乱真的动物伪装术（英文）</a>
-</h2>
-<p>昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。伪装者不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？（中文网欢迎读者试译本文。）摘要：昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。但科学家一直不明白，伪装者为了生存，仿佛总是不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？The Canadian tiger swallowtail caterpillar is a plump green creature that spends all its time munching leaves. It ought to be an easy meal for...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
