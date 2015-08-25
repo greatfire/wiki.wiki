@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://i.forbook.net/"
+                <!-- <td><a href="http://ggss.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
     </ul>
