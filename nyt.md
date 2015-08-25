@@ -50,7 +50,7 @@
 </h2>
 <p>在意大利，社会交往依旧保守。遇见新朋友并非易事。但在博洛尼亚的一条街区，人们在Facebook上建立社区群组，彼此了解，打破坚冰，使每个人都成了社区大家庭的一员。（中文网欢迎读者试译本文。）                Nadia Shira Cohen for The New York Times                在意大利博洛尼亚Via Fondazza街区的居民们，在一个街区附近的酒吧里。这个街区的Facebook群组已经有1100位成员。                                    Nadia Shira Cohen for The New Yo...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/culture/20150825/c25sino-science-fiction/" target="nyt-mirror">中国作家首次获得雨果奖</a>
 </h2>
