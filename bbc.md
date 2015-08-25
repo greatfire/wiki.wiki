@@ -81,7 +81,7 @@
 </h2>
 <p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_japan_stocks_market" target="bbc-mirror">日本遭遇全球股市暴跌和日元升值双击</a>
 </h2>
