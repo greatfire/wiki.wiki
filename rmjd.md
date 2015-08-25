@@ -14,6 +14,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shehuijilu/20150825/15157.html" target="rmjd-mirror">网曝“职校校长让女生陪酒” </a>
+</h2>
+<p>
+	  <p style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/150825/095S55047-0.jpg"></span></p>
+<p class="picIntro">
+	<span style="font-size:18px;">    网帖照片：KTV里，一女子在唱歌，另一中年男子与一年轻女子坐在一起</span></p>
+<p>
+	<span style="font-size: 18px;">    华商报汉中讯（记者曾春）8月24日，汉中一校长KTV内让女学生陪酒的网帖及照片引起关注。对此，照片中当事“校长”称自己确实和女生喝酒，是女生喊他去KTV。目前，该校上级部门汉台区卫生和计划生育局已介入调查。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    网帖：曝校长让女生陪酒</strong></span></p>
+<p>
+	<span style="font-size:18px;">    网帖称：“在洋县某KTV里，汉中市卫生职业技术学校校长让学校4名女生陪酒，期间还对一名女生动手动脚”。网帖还附有照片：KTV里，一女子（面部被打马赛克）在唱歌，另一中年男子与一年轻女子坐在一起，女子朝男子看着。华商报记者联系发帖人，但未获回复。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    发帖女生：发短信道歉称已删帖</strong></span></p>
+<p>
+	<span style="font-size:18px;">    24日中午，汉中市卫生职业技术学校校长李某称，照片中的男子是学校副校长杜某，但不清楚其身边的女子是否是该校学生。24日下午，杜某在电话中称，照片是真的，事发去年，学校一女生和班主任等去KTV唱歌，也喊了他去，“我去了后，喝酒了，账也是我结的。”</span></p>
+<p>
+	<span style="font-size:18px;">    24日，当晚和杜某一起唱歌的两位班主任之一荣某介绍，当晚不仅有杜某，还有他们班和另外班上的女生以及杜某的两个朋友。另一班主任肖某介绍，当时是学校组织学生到洋县春游，当天一名女生过生日，就喊了班主任、班干部和杜校长一起去KTV唱歌。</span></p>
+<p>
+	<span style="font-size:18px;">    杜某称，发帖的是学校一张姓女生，并提供了其电话。但华商报记者并未联系上该女生。华商报记者随后在李某的手机上看到了张某给杜某所发的道歉短信（为杜某转发给李某）：“杜校长，我错了，我听同学们还有以前的代课老师说我们上出来也没有用，都是中专，医院根本不会要我们，一生气犯下这样的错误，我已经把发的全部删除了！对不起。”</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    主管部门：将加强师德师风建设</strong></span></p>
+<p>
+	<span style="font-size:18px;">    8月24日下午，该校上级主管部门汉台区卫生和计划生育局回复华商报记者：该校是1988年9月在原汉中市卫生进修学校的基础上批准成立的事业单位，隶属汉台区卫计局管理。2005年起，学校以委托管理形式引入社会力量办学，委托管理者为杜某。2014年6月，学校收回自主管理权，目前杜某只负责处理2013级及以前学生的学籍管理、毕业证发放等后续工作。回复还称，杜某不是教职工，作为学校委托管理人参与学校部分业务管理工作。汉台区卫计局将进一步调查核实，如属实将对涉事人员严肃处理，同时也将进一步加强师德师风建设和学生日常管理。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== -1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20150823/15156.html" target="rmjd-mirror">轮奸犯买通司法员受害人成“卖淫女” </a>
 </h2>
 <p>
@@ -124,7 +155,7 @@
       
       </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150821/15155.html" target="rmjd-mirror">最高检已受理对释永信实名举报 </a>
 </h2>
@@ -1381,69 +1412,6 @@
       </p>
 <p>
 	<small> ============== 28天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//fanfuqianshao/20150725/15138.html" target="rmjd-mirror">河北省委书记周本顺涉嫌严重违纪违法被调查 </a>
-</h2>
-<p>
-	  <p align="center">
-	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/150725/1-150H5094439328.jpg" style="width: 400px; height: 514px;"></span></p>
-<p>
-	 </p>
-<p align="center">
-	<span style="font-size:18px;">周本顺</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">河北省委书记、省人大常委会主任周本顺涉嫌严重违纪违法，目前正接受组织调查。</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;"><strong>简历：</strong></span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1972.04--1975.12 长春地质学院石油物探专业学习</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1975.12--1982.10 湖南省地质学校教师、党委秘书、团委副书记</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1982.10--1984.12 湖南省地矿局副科级干部</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1984.12--1992.07 湖南省委政策研究室副科级研究员、副处级研究员、副处长、处长</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">（其间：1991.09--1992.01在湖南省委党校中青年干部培训班学习）</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1992.07--1994.04 湖南省委政策研究室副厅级研究员</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1994.04--1994.10 湖南省委政策研究室主任</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1994.10--1995.08 湖南省邵阳市委副书记</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">1995.08--2000.11 湖南省邵阳市委书记</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">（1993.09--1996.01在湖南大学商学院管理工程专业学习，获工学硕士学位）</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2000.11--2001.11 湖南省公安厅厅长</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2001.11--2003.11 湖南省委常委、政法委书记兼省公安厅厅长</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">（1999.09--2003.06在湖南大学工商管理学院管理科学与工程专业学习，获管理学博士学位）</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2003.11--2008.03 中央政法委员会副秘书长，中央社会治安综合治理委员会委员（2004.01），中央新疆工作协调小组成员（2004.03）[1]</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">（其间：2005.11--2006.11在武汉大学法学院宪法与行政法学专业学习，获法学博士学位；2006.03-2006.07在中央党校省部级干部进修班学习）</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2008.03--2010.05 中央政法委员会委员、秘书长，中央社会治安综合治理委员会副主任，中央新疆工作协调小组成员（2008.07免），中央维护稳定工作领导小组成员（2008.06）[2]</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2010.05--2011.08 中央政法委员会委员、秘书长，中央社会治安综合治理委员会副主任，中央新疆工作协调小组成员兼办公室主任，中央维护稳定工作领导小组成员</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2011.08--2013.03 中央政法委员会委员、秘书长，中央社会管理综合治理委员会委员，中央新疆工作协调小组成员兼办公室主任，中央维护稳定工作领导小组成员[3]</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2013.03--2014.01 河北省委书记，省人大常委会党组书记</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2014.01--2014.03 河北省委书记、省人大常委会主任、党组书记</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">2014.03--河北省委书记、省人大常委会主任</span></p>
-<p style="text-indent: 2em;">
-	<span style="font-size:18px;">第十八届中央委员，中共十五大代表，第十届、十一届全国人大代表，第十一届全国人大常委、内务司法委员会委员。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 31天前</small>
 </p>
 <table>
     <tr>
