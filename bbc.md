@@ -63,7 +63,7 @@
 </h2>
 <p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>

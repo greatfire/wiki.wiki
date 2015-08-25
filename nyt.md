@@ -32,7 +32,7 @@
 </h2>
 <p>研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己也会焦虑。（中文网欢迎读者试译本文。）摘要：研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己最后也会有“数学焦虑征”。A common impairment with lifelong consequences turns out to be highly contagious between parent and child, a new study shows.Th...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25bologna/" target="nyt-mirror">做邻居，从社交媒体开始（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。（中文网欢迎读者试译本文。）摘要：在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。在爱丽舍宫，奥朗德赞扬他们的勇气，说他们代表了面对邪恶恐怖主义时人性的善良。当时，一名歹徒携有AK-47步枪和数百发子弹。PARIS — President François Hollande of France on Monday awarded the Legion of Honor, France’s highest award, to ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
