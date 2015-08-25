@@ -63,7 +63,7 @@
 </h2>
 <p>英国各大报章周二（25日）均在头版头条报道中国股市暴跌引发全球震荡的“黑色星期一”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_tw_shares_up" target="bbc-mirror">台湾股市汇市在国安基金救市下上扬</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
 </h2>
