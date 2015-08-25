@@ -32,7 +32,7 @@
 </h2>
 <p>从中国的厄瓜多尔超级工程，到纽约移民美甲师，从公海谋杀案，到韩国泡菜。这里荟萃了《纽约时报》金牌记者历时数月完成的调查性报道和获奖文章。                David Guttenfelder for The New York Times                隔着大同江看到晨曦中的平壤。城市里最高的建筑是1987年以来一直在建的105层的柳京饭店。                从中国的厄瓜多尔超级水坝工程，到纽约移民美甲师，从手机视频揭示的公海谋杀案，到韩国泡菜。这里荟萃了时报金牌记者耗时数月完成的调查性报道和获奖文章，对社会现象或社会事件提供深度、完整、全面的解读。更...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25santhara/" target="nyt-mirror">印度耆那教徒绝食而死，信仰还是违法？（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。（中文网欢迎读者试译本文。）摘要：在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。在爱丽舍宫，奥朗德赞扬他们的勇气，说他们代表了面对邪恶恐怖主义时人性的善良。当时，一名歹徒携有AK-47步枪和数百发子弹。PARIS — President François Hollande of France on Monday awarded the Legion of Honor, France’s highest award, to ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
