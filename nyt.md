@@ -32,7 +32,7 @@
 </h2>
 <p>印度一位92岁的老人依照耆那教的传统弃绝饮食，历时一周后死亡。他的家人和慕名前来的访客像朝圣一样充满了欣喜之情，认为鉴证了一桩盛事。（中文网欢迎读者试译本文。）                Serena De Sanctis for The New York Times                印度耆那教女性修行者。                                    Serena De Sanctis for The New York Times                    耆那教信徒罗哈的遗像。                    摘要：印度一位92岁...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25france/" target="nyt-mirror">高铁英雄获法国荣誉军团勋章（英文）</a>
 </h2>

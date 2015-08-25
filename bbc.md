@@ -39,7 +39,7 @@
 </h2>
 <p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_stock_market_crash" target="bbc-mirror">台湾股市暴跌 政府基金进场救市</a>
 </h2>
