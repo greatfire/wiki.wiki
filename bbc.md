@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
+</h2>
+<p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_buy-back_flats" target="bbc-mirror">天津开发商愿回购受损房屋 万科暂未表态</a>
 </h2>
 <p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市继续暴跌　上证指数跌破三千大关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
 <p>双方军队上个星期四曾在边界地区短暂交火，半岛紧张局势迅速加剧，朝鲜最高领导人金正恩当天宣布朝鲜人民军前线联合部队进入“准战时状态”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_ashley_madison" target="bbc-mirror">偷情网站用户自杀 公司悬赏捉拿黑客</a>
-</h2>
-<p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
