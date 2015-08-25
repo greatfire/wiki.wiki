@@ -32,7 +32,7 @@
 </h2>
 <p>在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。（中文网欢迎读者试译本文。）摘要：在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。在爱丽舍宫，奥朗德赞扬他们的勇气，说他们代表了面对邪恶恐怖主义时人性的善良。当时，一名歹徒携有AK-47步枪和数百发子弹。PARIS — President François Hollande of France on Monday awarded the Legion of Honor, France’s highest award, to ...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
