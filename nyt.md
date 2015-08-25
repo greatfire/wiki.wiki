@@ -32,7 +32,7 @@
 </h2>
 <p>刘慈欣凭小说《三体》中的第一部获2015年最佳科幻小说雨果奖，该书讲述了文革时期一个秘密军事项目与外星人接触的故事。中国作家刘慈欣荣获了2015年最佳科幻小说雨果奖(Hugo Award)。据世界科幻协会(World Science Fiction Society)宣布，这是中国作家第一次获得这个久负盛名的奖项，也是第一次出现多部入围作品最初由英语以外的语言写成的情况。刘慈欣本次获奖的作品是《三体》三部曲中的第一部，其英译本去年由托尔图书出版社(Tor Books)出版。该三部曲在中国非常畅销，故事设置在文革的大背景下，讲述一个秘密军事项目将信号发送到太空中，与外星人建立了接触，但一个处于毁灭...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25investigate/" target="nyt-mirror">时报深度调查特辑</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>印度一位92岁的老人依照耆那教的传统弃绝饮食，历时一周后死亡。他的家人和慕名前来的访客像朝圣一样充满了欣喜之情，认为鉴证了一桩盛事。（中文网欢迎读者试译本文。）                Serena De Sanctis for The New York Times                印度耆那教女性修行者。                                    Serena De Sanctis for The New York Times                    耆那教信徒罗哈的遗像。                    摘要：印度一位92岁...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25france/" target="nyt-mirror">高铁英雄获法国荣誉军团勋章（英文）</a>
 </h2>
