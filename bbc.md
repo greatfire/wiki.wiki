@@ -21,7 +21,7 @@
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国大多纸媒对周一发生的股灾反应平淡。为数不多的评论特别指向了对于中国经济基本面以及政府救市措施的质疑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
 </h2>
