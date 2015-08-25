@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25france/" target="nyt-mirror">高铁英雄获法国荣誉军团勋章（英文）</a>
+</h2>
+<p>在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。（中文网欢迎读者试译本文。）摘要：在列车上制服持枪歹徒的三名美国人和一名英国人被法国总统奥朗德授予法国荣誉军团勋章，这是法国政府颁发的最高荣誉。在爱丽舍宫，奥朗德赞扬他们的勇气，说他们代表了面对邪恶恐怖主义时人性的善良。当时，一名歹徒携有AK-47步枪和数百发子弹。PARIS — President François Hollande of France on Monday awarded the Legion of Honor, France’s highest award, to ...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
 <p>周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。（中文网欢迎读者试译本文。）摘要：周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。媒体报道，从2001到2012年，共有100多位奥运会和世锦赛奖牌得主血液化验结果可疑。BEIJING — It appeared to be business as usual for Kenya at the world ...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25markets/" target="nyt-mirror">担忧中国经济放缓，股灾蔓延全球</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>中国股市周一上午继续下跌，上证综指在接近中午的时候下跌超过8%，恒生指数下跌了近5%。受中国影响，全球市场普遍大跌，大部分亚洲货币也随之贬值。香港——周一，在早盘交易中，亚洲股票市场经历了大幅下滑，全球市场继续猛跌。投资者对中国经济增长放缓的担忧，以及对一度备受青睐的新兴经济不乐观的态度，都引发了近几日来全球金融市场的恐慌。周一，也没有任何迹象显示这种情况开始转好的趋势。尽管政府试图支撑股价的介入力度空前，但抛售仍在最近数周下跌的中国股市加速。上证综指在接近中午的时候就下跌了超过8%，抹去了今年截至目前所有的增长。在香港，恒生指数下跌了近5%。这一低迷扩散到了整个地区。在日本，日经225指数在...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23afghanistan/" target="nyt-mirror">喀布尔自杀式炸弹袭击（英文）</a>
-</h2>
-<p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
