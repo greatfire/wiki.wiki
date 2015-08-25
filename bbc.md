@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国与环球股市动荡</a>
+</h2>
+<p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
 </h2>
 <p>新加坡政府周二（25日）下午宣布解散国会，并将会在接下来三个月内举行全国大选。</p>
@@ -75,19 +81,19 @@
 </h2>
 <p>“黑色星期一”，投资者们大喊形容中国经济一枝独秀的“中国例外主义”走进历史。果真如此？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_ana_china_stock_britain" target="bbc-mirror">分析：中国经济放慢　世界变穷光蛋？</a>
 </h2>
 <p>“黑色星期一”，投资者们大喊形容中国经济一枝独秀的“中国例外主义”走进历史。果真如此？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
 </h2>
 <p>即将卸任的国际足联主席布拉特对BBC表示，他“是清白的”，“足球界根本就没有腐败”。目前，他领导的国际足联正在接受犯罪调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_france_train_awards" target="bbc-mirror">法国总统为制伏列车枪手的“英雄”授勋</a>
 </h2>
 <p>法国总统奥朗德为在欧洲国际列车上制伏枪击案嫌犯的公民授予法国国家荣誉军团骑士勋章。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
-</h2>
-<p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
