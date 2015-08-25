@@ -33,7 +33,7 @@
 </h2>
 <p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150825_press_uk" target="bbc-mirror">英媒：中国感冒，西方面对的是空药柜</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾股市在政府动用国家金融安定基金进场救市下反转近日跌势收盘上扬，台币汇率同时也止跌回升。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
 </h2>
