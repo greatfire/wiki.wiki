@@ -111,13 +111,13 @@
 </h2>
 <p>“黑色星期一”，投资者们大喊形容中国经济一枝独秀的“中国例外主义”走进历史。果真如此？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_ana_china_stock_britain" target="bbc-mirror">分析：中国经济放慢　世界变穷光蛋？</a>
 </h2>
 <p>“黑色星期一”，投资者们大喊形容中国经济一枝独秀的“中国例外主义”走进历史。果真如此？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
 </h2>
