@@ -21,25 +21,25 @@
 </h2>
 <p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝马拉松式谈判达共识　朝解除“准战时状态”</a>
 </h2>
 <p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_buy-back_flats" target="bbc-mirror">天津开发商愿回购受损房屋 万科暂未表态</a>
 </h2>
 <p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
 </h2>
