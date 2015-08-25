@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/cc25bank/" target="nyt-mirror">中国股市跌破3000点，央行降息降准</a>
+</h2>
+<p>周二晚间，央行宣布下调金融机构人民币贷款和存款基准利率各0.25个百分点，并下调金融机构人民币存款准备金率0.5个百分点。当日中国股市继续大跌。周二晚间，中国人民银行决定，下调金融机构人民币贷款和存款基准利率各0.25个百分点，并下调金融机构人民币存款准备金率0.5个百分点。这是中国央行自2014年11月以来第五次降息，今年以来的第三次降准。央行宣布，自2015年8月26日起，金融机构一年期贷款基准利率下调0.25个百分点至4.6%;一年期存款基准利率下调0.25个百分点至1.75%；其他各档次贷款及存款基准利率、个人住房公积金存贷款利率相应调整。同时，放开一年期以上（不含一年期）定期存款的利...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
 <p>周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。（中文网欢迎读者试译本文。）摘要：周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。媒体报道，从2001到2012年，共有100多位奥运会和世锦赛奖牌得主血液化验结果可疑。BEIJING — It appeared to be business as usual for Kenya at the world ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/science/20150824/cc24zimmer/" target="nyt-mirror">以假乱真的动物伪装术（英文）</a>
 </h2>
 <p>昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。伪装者不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？（中文网欢迎读者试译本文。）摘要：昆虫进化出好像眼睛一样的花纹，是为了吓跑捕食者。但科学家一直不明白，伪装者为了生存，仿佛总是不遗余力地追求尽善尽美，它们的伪装努力真的会得到等比例的生存回报吗？The Canadian tiger swallowtail caterpillar is a plump green creature that spends all its time munching leaves. It ought to be an easy meal for...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150824/cc24bolt/" target="nyt-mirror">博尔特鸟巢夺冠（英文）</a>
-</h2>
-<p>29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。这是他赢得的第九块百米金牌。（中文网欢迎读者试译本文。）摘要：29岁的百米之王尤塞恩·博尔特周日晚在北京鸟巢体育场再次夺得百米冲刺的冠军。因伤长期停赛的博尔特以0.01秒的优势险胜对手加特林，这是他赢得的第九块百米金牌。BEIJING — A night at the world championships that many feared would become a cautionary tale for track and field turned into a tale of two stumbles inst...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
