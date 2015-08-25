@@ -57,7 +57,7 @@
 </h2>
 <p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
 </h2>
