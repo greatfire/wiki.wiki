@@ -386,7 +386,7 @@
       
       </p>
 <p>
-	<small> ============== 7天前</small>
+	<small> ============== 8天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150815/15149.html" target="rmjd-mirror">官方回应“爆炸现场有700吨氰化物” </a>
 </h2>
