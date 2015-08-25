@@ -93,7 +93,7 @@
 </h2>
 <p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_japan_stocks_market" target="bbc-mirror">日本遭遇全球股市暴跌和日元升值双击</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>新加坡政府周二（25日）下午宣布解散国会，并将会在接下来三个月内举行全国大选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会：9月11日举行大选</a>
 </h2>
 <p>新加坡政府周二（25日）下午宣布解散国会，9月11日举行全国大选。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
