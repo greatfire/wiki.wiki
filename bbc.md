@@ -63,7 +63,7 @@
 </h2>
 <p>即将卸任的国际足联主席布拉特对BBC表示，他“是清白的”，“足球界根本就没有腐败”。目前，他领导的国际足联正在接受犯罪调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
 </h2>
