@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150825_beijing_iaaf_jump" target="bbc-mirror">中国小将王嘉男获得男子跳远铜牌</a>
+</h2>
+<p>18岁的王嘉男在8月25日的2015年世界田径锦标赛第四日赛事中夺得铜牌，这是中国跳远史上的第一次。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
 </h2>
 <p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_media_stock_market" target="bbc-mirror">中国媒体谈股灾：强调基本面  狠批“自我砸盘”</a>
 </h2>
 <p>中国大多纸媒对周一发生的股灾反应平淡。为数不多的评论特别指向了对于中国经济基本面以及政府救市措施的质疑。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
-</h2>
-<p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
