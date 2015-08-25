@@ -27,7 +27,7 @@
 </h2>
 <p>即将卸任的国际足联主席布拉特对BBC表示，他“是清白的”，“足球界根本就没有腐败”。目前，他领导的国际足联正在接受犯罪调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>双方军队上个星期四曾在边界地区短暂交火，半岛紧张局势迅速加剧，朝鲜最高领导人金正恩当天宣布朝鲜人民军前线联合部队进入“准战时状态”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_ashley_madison" target="bbc-mirror">偷情网站用户自杀 公司悬赏捉拿黑客</a>
 </h2>
 <p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
 </h2>
