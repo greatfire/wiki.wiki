@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
+</h2>
+<p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150825_press_uk" target="bbc-mirror">英媒：中国感冒，西方面对的是空药柜</a>
 </h2>
 <p>英国各大报章周二（25日）均在头版头条报道中国股市暴跌引发全球震荡的“黑色星期一”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>设立“委屈奖”，还是第一次，这对于那些做了好事却没有好报的人来说，无疑是一种安慰，是一种激励。还是做好人好，好人最终还会有好报。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_ana_china_sneeze" target="bbc-mirror">分析：中国经济感冒了 世界经济有药吗？</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>东京股市周二（8月25日）经大幅波动后，日经平均指数收市跌破18000日元大关，报17806.7，比周一收市下跌3.96%，创过去6个半月来新低。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
 </h2>
 <p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
-</h2>
-<p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝马拉松式谈判达共识　朝解除“准战时状态”</a>
 </h2>
 <p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
 <p>
