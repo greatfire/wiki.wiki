@@ -27,7 +27,7 @@
 </h2>
 <p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_korea_talk" target="bbc-mirror">韩朝双方达成协议以缓和紧张局势</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国股市引发全球股市下跌，令人担忧中国经济是否会硬着陆？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_apache_open" target="bbc-mirror">台湾军方开放组团参观航特“反应热烈”</a>
 </h2>
