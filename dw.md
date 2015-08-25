@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市下跌继续   "必要调整"何时终结</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKuQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：可预见的暴跌</a>
 </h2>
