@@ -42,7 +42,7 @@
 《卫报》股市专家拉提夫（Atif Latif）认为，中国央行作出新一轮决定后，股市的反应正如预期所料。本来人们期待中国央行的决定将在周末推出。"该决定显示中国经济继续面临下行压力，不过现在采取了制止这一下行趋势的措施。"</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLD0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国股市大跌 德国经济捏把汗</a>
 </h2>
@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体看中国：中国必须进行结构转型</a>
 </h2>
@@ -271,7 +271,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKuQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：可预见的暴跌</a>
 </h2>
