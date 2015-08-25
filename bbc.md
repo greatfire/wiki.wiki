@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
+</h2>
+<p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
 </h2>
 <p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_live_china_stock_market_plummet" target="bbc-mirror">最新报道：中国股市暴跌 波及全球市场</a>
 </h2>
 <p>由于投资者对中国增长放缓的担心持续，上海、香港和台北等亚洲股市周一大跌，殃及全球股市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_european_shares_slump" target="bbc-mirror">中国股市动荡导致欧洲股市普遍下跌</a>
-</h2>
-<p>受中国经济放缓导致的股市动荡，伦敦、巴黎、法兰克福等欧洲主要股市开盘急跌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
