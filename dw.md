@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：恐慌、理性与未来</a>
 </h2>
@@ -135,7 +135,7 @@
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLGv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行决定双降  股市立即反弹</a>
 </h2>
@@ -195,7 +195,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体看中国：中国必须进行结构转型</a>
 </h2>
@@ -391,7 +391,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKuQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：可预见的暴跌</a>
 </h2>
