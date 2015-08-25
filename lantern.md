@@ -11,5 +11,5 @@
     </tr>
     
         
-        <td><a href="https://d2qtm1p8gn9m89.cloudfront.net">https://d2qtm1p8gn9m89.cloudfront.net</a><br/><a href="https://d38uwf1bms50yo.cloudfront.net">https://d38uwf1bms50yo.cloudfront.net</a><br/><a href="https://d6htvtmfc6v0c.cloudfront.net">https://d6htvtmfc6v0c.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2qtm1p8gn9m89.cloudfront.net">https://d2qtm1p8gn9m89.cloudfront.net</a><br/><a href="https://d6htvtmfc6v0c.cloudfront.net">https://d6htvtmfc6v0c.cloudfront.net</a><br/><a href="https://d38uwf1bms50yo.cloudfront.net">https://d38uwf1bms50yo.cloudfront.net</a><br/></td>    </tr>
 </table>

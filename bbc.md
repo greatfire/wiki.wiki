@@ -33,7 +33,7 @@
 </h2>
 <p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150825_beijing_iaaf_jump" target="bbc-mirror">中国小将王嘉男获得男子跳远铜牌</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150825_coc_framed_kids_clear_rewarded" target="bbc-mirror">大家谈中国：委屈奖弘扬的是正能量</a>
 </h2>
