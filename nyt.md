@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
+</h2>
+<p>日本首相安倍晋三发表战后70周年谈话后，争论并未消散。尽管认为“安倍谈话”遮遮掩掩，中国政府似乎还是选择勉强接受。“安倍谈话”对中日关系的走向也许并无影响。日本首相安倍晋三发表战后70周年谈话之后已过一段时间，但是相关争论尚未消散。8月14日下午，“安倍谈话”是在各种各样的猜测不断发生，又是国际社会密切关注的相对紧张氛围之下面世的。即使发表之后，盟国、中韩、以及日本国内等对该谈话的反应绝不单一，而陷入相对意义上的混乱。“战后70周年谈话，安倍首相讲什么，恐怕直到最后一刻，连我们都无法知道。他只会跟身边的、可信任的人商量具体的内容与措辞。”7月下旬，东京，日本首相官邸的一名不愿意透露姓名的负责人...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-sorkin/" target="nyt-mirror">经济学家警告中国金融危机难以避免</a>
 </h2>
 <p>哈佛大学经济学教授罗格夫认为，中国长期以债务换增长，金融危机难以避免，硬着陆的可能威胁全球经济。但他也说，中国尚有能力控制危机扩散至全球。肯尼思·罗格夫(Kenneth Rogoff)早就对中国潜在的金融危机发出过警告。罗格夫是哈佛大学的经济学教授，他曾准确地预测了欧元区的债务危机，多年来他也一直在对任何人谁愿意听他的人说，中国将给全球经济带来下一个大的威胁。这回，他又开始看起来是对的了。“就经济上的事情而言，其发生所需的时间比你认为的要长，但发生的速度比你认为可能的要快，”罗格夫周一在马萨诸塞州的坎布里奇，重复了德国经济学家鲁迪·多恩布什(Rudi Dornbusch)喜欢说的话。（罗格夫1...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/technology/20150825/c25apple/" target="nyt-mirror">苹果CEO赞中国区销量，给股市打气</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150824/cc24europe/" target="nyt-mirror">欧洲反恐新难题（英文）</a>
 </h2>
 <p>欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。（中文网欢迎读者试译本文。）摘要：欧洲高铁袭击案化险为夷后，欧洲官员面临安全形势的新难题：恐怖分子变得更加难以预测，袭击目标也更偏向那些安全等级较低的场所。如何才能既不造成公共场所瘫痪或增加监控强度，又能保障安全？PARIS — Two days after a young Moroccan man was thwarted from an apparent plan to cause carnage on a Paris-bound express train, Euro...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150824/cc24immig/" target="nyt-mirror">移民危机考验美国司法体系（英文）</a>
-</h2>
-<p>去年夏天开始的美国非法移民危机蔓延至今。成千上万的儿童独自非法入境美国，导致美国移民法庭人满为患。众多的未成年非法移民案件堆积如山，对律师和法官造成严重负担。（中文网欢迎读者试译本文。）                Andrew Renneisen for The New York Times                16岁的布莱恩在纽约的难民中心。                                    Andrew Renneisen for The New York Times                    上周，一个家庭法庭判决，决定给予孩子们特别的青少年...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
