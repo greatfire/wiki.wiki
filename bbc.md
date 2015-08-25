@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_china_tibet_dalai" target="bbc-mirror">中共官方：不接受达赖喇嘛“中间道路”</a>
+</h2>
+<p>中共中央统战部微信帐号刊登文章指出，中共中央永远不会接受西藏流亡精神领袖达赖喇嘛的“中间道路”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_us_japan_f35_fighters" target="bbc-mirror">美军明年或在日本基地部署F-35战机</a>
 </h2>
 <p>美国太平洋舰队司令、海军上将斯威夫特在记者会上表示，海军陆战队最先进的隐形战机F-35将于“明年或后年”部署在太平洋地区。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>台风天鹅星期二吹袭日本，造成至少13人受伤。大风也造成铁路同航空交通停顿。日本政府也要求十几万受影响居民疏散。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_foreign_leaders_china_parade" target="bbc-mirror">西方国家领袖大多不参加北京阅兵式</a>
 </h2>
 <p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150825_coc_framed_kids_clear_rewarded" target="bbc-mirror">大家谈中国：委屈奖弘扬的是正能量</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
-</h2>
-<p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时播报：中国与环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
