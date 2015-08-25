@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GKyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市下跌继续   "必要调整"何时终结</a>
+</h2>
+<p>
+<p>
+（德国之声中文网） "黑色星期一"过后，中国股市周二开盘时，上证指数指数再跌206点，下滑至3004，损失6.41%；深指下滑6.91，降到10212.47；创业板下跌7.27%，降到1996.04。有分析师对法新社表示，中国股市分析师认为，"恐慌"情绪主宰着当前中国大陆股市。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E7%BB%A7%E7%BB%AD%E4%B8%8B%E8%B7%8C%E6%A8%A1%E5%BC%8F/a-18667901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市继续“下跌模式”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府开展的紧急救市行动似乎并没取得预期效果：周一开盘，中国沪深两市再遇狂跌。而亚洲其他国家的股市也陷入螺旋式下降。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周一，上证指数收盘时同前一日相比下跌8.49%，而这一下行趋势还在继续。</p>
+<p>
+不过，东京股市和香港股市周二开盘时相对前一日有所回升。日经在午盘时同周一收盘相比增加了1.1%，升到18.744，恒生指数也上升了1.62%，回到21 595.74。</p>
+<p>
+源于中国的股市震荡由东至西，正席卷着全球各大市场，亚洲、欧洲乃至美国的股市均难逃一劫，纷纷创下近年来单日最大跌幅。有分析家预计，"全球股市进入了一个恶性循环的状态。"</p>
+<p>
+<b>必要调整</b></p>
+<p>
+周一，出于对中国经济继续放缓的担心，以及对国家货币政策没有宽松迹象的失望，股市作出一路下行的反应，当日收盘时大跌8%以上，为8年来最大跌幅。它并不局限于中国国内，更是影响了全局，全球其他重要股市也纷纷"跳水"。</p>
+<p>
+为确保银行的流动性，中国人民银行于周二向银行注资月230亿美元。一年来，中国股市一路呈牛市气势，但今年6月中旬以来却出现大面积震荡，损失严重，虽然国家做了强有力的干预，并出现短期反弹，但却未能阻止股市继续下行的总趋势。专家认为，鉴于中国经济发展的数据不佳，股市发生的剧烈震荡可以理解为对之前的状态给出"必要的调整"。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GKyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党参选人激辩中国话题</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周一，美国道琼斯指数受
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%84%9F%E5%86%92-%E4%B8%96%E7%95%8C%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C/a-18669837">中国股市"跳水"影响</a>，创下单日最大跌幅，跌幅一度达1000点，收盘前小幅回升，最终以下跌3%收盘。</p>
+<p>
+当天，共和党参选人特朗普(Donald Trump)表示，他"早就警告过美国过于依赖中国"。他对福克斯电视台说："好些年前我就在谈论中国，这是因为要是中国形势变糟，我们也会被拖累；我们和中国的关联太紧密了。我想说，中国正在陷入麻烦之中，所以我们应该开始摆脱对中国的依赖。 " </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18670205/18581594" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18581594_404,00.jpg" alt="Wisconsin Gouverneur Scott Walker" title="沃克尔(Scott Walker)"></a>
+<p>沃克尔(Scott Walker)</p>
+</div> <p>
+威斯康辛州长、共和党热门人选沃克尔(Scott Walker)则向总统奥巴马喊话，要求他对中国"展现脊梁骨"，取消习近平下个月的访美行程。沃克尔说，考虑到中国对美国的大规模网络攻击、南海上的军事化行径、国家继续干预经济、持续打压人权人士，奥巴马应该取消习近平的国事访问。</p>
+<p>
+.</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18670205/18554482" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18554482_404,00.jpg" alt="Chris Christie, Governor von New Jersey" title="克里斯蒂(Chris Christie)"></a>
+<p>克里斯蒂(Chris Christie)</p>
+</div> <p>
+另一名共和党参选人、新泽西州长克里斯蒂(Chris Christie)周一则指责奥巴马政府举债过多。他对福克斯电视台指出，中国现在是美国债券的最大买主，如果中国市场进行一些调整，将对美国产生巨大影响，而这是因为"现在的总统不知道如何对巨额开支说不。"他呼吁白宫终止这种做法，不再大举借债。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GKuQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：可预见的暴跌</a>
 </h2>
 <p>
@@ -746,125 +834,6 @@ rechts
 新改建的难民营被围上了篱笆。星期六一些难民申请者走出来，紧张地四下张望。28岁来自阿富汗的萨坎只身一人。他说，他的逃亡之路历经3个月，大部分时间都靠徒步行走。说的时候他低着头看自己的脚。萨坎的双脚伤痕累累。</p>
 <p>
 萨坎途径伊朗、伊拉克、土耳其、保加利亚，最终达到萨尔维亚。他从贝尔格莱德坐长途车来到德国。和大部分难民不同，萨坎的英语相当流利。现在他想学习德语，最好以后可以在德国上大学。他说："我在阿富汗找不到机会。"萨坎听不懂示威者们在喊些什么。他说："可能他们不知道我们国家究竟什么样。我们也不知道我们还能做些什么。我们已经回不去了。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GK6h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵万人预演</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）计划于9月3日举行的阅兵式将显示人民解放军迅速增长的实力。一段时间以来，北京强调在南中国海和东海的主权。</p>
-<p>
-图片显示，周日（8月23日），中国导弹运输车驶过天安门广场，军用直升机编队在空中组成“70”的队形。此外还有手持蒙古和古巴国旗的士兵。</p>
-<p>
-官方新华社报道，10000余名中国军事人员、500余辆军车以及约200架军机参加预演。</p>
-<p>
-中国国家媒体报道，白俄罗斯、哈萨克斯坦、吉尔吉斯斯坦和墨西哥也计划参加阅兵式。北京称另有10余个国家参加，但未点明有哪些。</p>
-<p>
-中国表示，阅兵式将纪念日本二战投降70周年，表明北京对和平的承诺。然而，近年来，北京对待主权争议的强硬立场引发其它国家政府不安。9月的阅兵式因此也充满政治的意味。</p>
-<p>
-中国国家媒体称，俄罗斯总统普京、蒙古总统额勒贝格道尔吉、埃及总统塞西和捷克总统泽曼将应邀出席，此外还有中亚国家领导人，但详情不明。</p>
-<p>
-韩国总统朴槿惠表示，她将参加纪念二战战胜日本的一项活动，但其助手称，朴槿惠尚未决定是否出席阅兵式。</p>
-<p>
-周六，中国宣传部门官员带领外国记者参观北京郊外的一个军事基地，数百名士兵身着战斗装束沿一个停机坪行进。</p>
-<p>
-北京上次举办这样的阅兵式是在2009年纪念中华人民共和国建国60周年。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E4%B9%9D%E6%9C%88%E5%A4%A7%E9%98%85%E5%85%B5-%E4%BF%84%E7%BD%97%E6%96%AF%E7%AD%89%E5%9B%BD%E6%8D%A7%E5%9C%BA%E5%8F%82%E9%98%85/a-18664604" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京九月大阅兵 俄罗斯等国捧场参阅</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国官方周五召开新闻发布会宣布，包括俄罗斯在内的十余个国家将参加九月在北京举行的抗战胜利70周年阅兵式。
-(21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E8%BF%98%E6%98%AF%E6%B3%95%E8%A5%BF%E6%96%AF%E7%9A%84%E8%83%9C%E5%88%A9/a-18661627" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：反法西斯还是法西斯的胜利？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府宣传强军梦，收紧社会控制，甚至出现就餐实名制。时评人长平认为，这是以法西斯手段庆祝反法西斯战争胜利七十周年。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%B4%E6%A7%BF%E6%83%A0%E5%B0%86%E8%B5%B4%E4%BA%AC%E5%8F%82%E5%8A%A0%E4%BA%8C%E6%88%98%E8%83%9C%E5%88%A9%E5%BA%86%E5%85%B8%E6%B4%BB%E5%8A%A8/a-18659203" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朴槿惠将赴京参加二战胜利庆典活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首尔方面宣布韩国总统朴槿惠将到中国参加二战胜利纪念活动，并且与习近平举行会晤。目前尚未决定她是否参加天安门广场的阅兵式。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>网友：“威武”、“对比”、“不影响老百姓为上”</b></p>
-<p>
-据《南华早报》报道，在天安门广场和长安街周围，士兵行进的路线被封锁。附近地区禁止停车。地铁1号线自午夜起停运。69条公交线路停运。交通限制定于午后阅兵式结束取消。</p>
-<p>
-网易跟贴中最热贴包括：“好，威武，有希望了。”“中华人民共和国万岁！”“迫不及待。”“期待9.3正式上场！”</p>
-<p>
-网站“自由微博”显示的被屏蔽的网友评论则包括：“美国人为什么不搞大阅兵。[思考]"“真正的高手不需要任何的炫耀！”“最近看新闻，确实感觉很别扭，很不舒服，对比太强烈。一边是天津爆炸案事前治理和事后处理的粗糙紊乱，另一边是抗战大阅兵每个人、每一步、每一方队的精益求精，以及提早的限行和各种防范措施的落实。”“强烈建议阅兵改南苑机场进行，不影响老百姓为上。”</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GHtc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">成为受迫害作家盟友的西方出版商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）波斯文学是慕尼黑基希海姆出版社（P. Kirchheim ）出版计划中的一个核心部分。出版商说："我尤其对那些投身政治的作家感兴趣，伊朗的这类文学作品是不能忽略的。"9月份，出版社将出版伊朗著名作家车赫坦（Amir Hassan Cheheltan）的新书"伊朗的黎明"。在车赫坦的家乡伊朗，只出版了这本书的部分章节。该书本应在德黑兰获得年度最优秀图书奖，但是最初对该书
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%AE%A1%E6%9F%A5%E4%B8%8B%E7%9A%84%E5%8D%9A%E5%AE%A2%E5%86%99%E4%BD%9C/a-4997708">被审查和删减</a>一无所知的作者坚决抵制这一奖项。</p>
-<p>
-<b>学会克制</b></p>
-<p>
-2009年，车赫坦首次出版了或许他最重要的德文版小说"德黑兰革命道路"。这本书也发行了挪威版和英语电子书籍。但是在车赫坦的原籍国伊朗，始终买不到这本生动描述革命后的德黑兰的小说。曾经担任伊朗作家协会主席的车赫坦已经习惯了克制。慕尼黑出版商基希海姆（Peter Kirchheim）说："他变得非常小心谨慎，也和许多其他伊朗作家一样，越来越多的尝试在外国出书，那里没有人会阻止他。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18658380/18655964" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655964_404,00.jpg" alt="Amir Hassan Cheheltan" title="著名伊朗作家车赫坦"></a>
-<p>著名伊朗作家车赫坦</p>
-</div> <p>
-基希海姆希望通过翻译出版波斯文学作品，让德国读者更深入、更全面的了解这个伟大的文化国家。</p>
-<p>
-<b>危险因素</b></p>
-<p>
-1975年成立的联合出版社出版的作品始终将我们的目光引向那些遥远、陌生、而且政治动荡频发的世界地区。该出版社以"环游世界40年"为题庆祝建社40周年。出版商赖特斯（ Lucien Leitess ）决心出版那些受压制和被忽略的作品。他说："我们出版的作品不是根据其受迫害因素，而是根据作品的文学意义作出选择。这就不可避免地会涉及到世界各地一些
-<a href="http://dw.com/zh/%E8%AE%B0%E8%80%85%E6%97%A0%E7%96%86%E7%95%8C%E6%9B%9D%E5%85%89%E4%B8%AD%E5%9B%BD%E6%96%B0%E9%97%BB%E5%AE%A1%E6%9F%A5%E6%96%87%E4%BB%B6/a-18391354">处境危险的作家、记者</a>和其他人。"</p>
-<p>
-赖特斯出版了许多在家乡最有名气，然而也受到威胁和迫害的一些作家的作品：如曾遭伊斯兰分子行刺的埃及诺贝尔文学奖得主纳吉布·马哈福兹（Nagib Machfus）、被迫流亡的阿尔及利亚女作家阿西娅·吉巴尔（Assia Djebar）和被多次逮捕的土耳其作家亚萨尔·凯马尔（Yaşar Kemal ）等人的作品。赖特斯说："对于这些作家来说，我们不仅是他们的书籍出版商，而且也是他们的盟友。我们是这些作家的一个根据地。"</p>
-<p>
-<b>没收手稿</b></p>
-<p>
-反映"中国底层社会"的状况是促使廖奕武撰写其文学访谈录的原因。这位3年前获得德国书业和平奖的流亡者也决心揭露中国官方宣传幌子下的真实情况。他说："我把自己看作是时代的录音机，记下其他人对我讲述的东西。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18658380/16305582" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16305582_404,00.jpg" alt="Liao Yiwu - chinesischer Schriftsteller bekommt Friedenspreis des deutschen Buchhandels 2012 von Gottfried Honnefelder" title="廖亦武获得2012年德国书业和平奖"></a>
-<p>廖亦武获得2012年德国书业和平奖</p>
-</div> <p>
-中国政府以"进行反革命宣传"的罪名判处廖亦武4年有期徒刑。出狱后，他写下了他在监狱中所受的
-<a href="http://dw.com/zh/%E5%BB%96%E4%BA%A6%E6%AD%A6%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%BA%8E%E6%88%91%E6%98%AF%E4%B8%80%E4%B8%AA%E6%81%B6%E6%A2%A6/a-17069970">屈辱和折磨</a>，但是手稿很快被没收。当局明确告诉他，如果该书出版，他将受到惩罚。但是廖亦武拒不让步。为他出版作品的德国费舍尔出版社也是如此。该出版社项目负责人希勒姆（Peter Sillem）回忆当时的情形时说："他明确表示：我要出这本书。同时我们也认识到我们对作者担负的责任，不能给他造成危险。这是一种极其困难的情况"。</p>
-<p>
-<b>通过河内逃亡</b></p>
-<p>
-自从2009年廖亦武的作品"坐台小姐和农民皇帝"德文版发行以来，作者与出版商相互建立了联系。2年后，他们之间发展成为一种"密谋"性质的联络。廖亦武逃离他的家乡，先是抵达越南。费舍尔出版社也卷入了这一逃亡计划。当他在河内机场遇到麻烦时，出版社老板希勒姆坐在他位于法兰克福的办公室内与他进行着电话联络。当廖亦武成功出行抵达柏林时，希勒姆亲自前往柏林迎接。</p>
-<p>
-2011年，费舍尔出版社出版了廖亦武记录监狱生活的新书"为了一首歌和一百首歌"。第二年又出版了反映天安门广场大屠杀的"子弹和鸦片"。现在，居住柏林的廖亦武正在写一部小说。这是他一生中首次能够自由地写作。同这位异议人士的合作给出版商希勒姆留下了深刻的印象。他说："能够帮助一位作家出版被其强权政府禁止的书是一大庆幸。现在这本书已经出版，无人再能阻拦。"</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
