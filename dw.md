@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市下跌继续   "必要调整"何时终结</a>
 </h2>
@@ -105,7 +105,7 @@
 为确保银行的流动性，中国人民银行于周二向银行注资月230亿美元。一年来，中国股市一路呈牛市气势，但今年6月中旬以来却出现大面积震荡，损失严重，虽然国家做了强有力的干预，并出现短期反弹，但却未能阻止股市继续下行的总趋势。专家认为，鉴于中国经济发展的数据不佳，股市发生的剧烈震荡可以理解为对之前的状态给出"必要的调整"。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党参选人激辩中国话题</a>
 </h2>
