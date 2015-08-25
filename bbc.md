@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_us_japan_f35_fighters" target="bbc-mirror">美军明年或在日本基地部署F-35战机</a>
+</h2>
+<p>美国太平洋舰队司令、海军上将斯威夫特在记者会上表示，海军陆战队最先进的隐形战机F-35将于“明年或后年”部署在太平洋地区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
 <p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150825_beijing_iaaf_jump" target="bbc-mirror">中国小将王嘉男获得男子跳远铜牌</a>
 </h2>
 <p>18岁的王嘉男在8月25日的2015年世界田径锦标赛第四日赛事中夺得铜牌，这是中国跳远史上的第一次。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_us_china_rice_diplomacy" target="bbc-mirror">赖斯访华力争为习近平访美清路除障</a>
+</h2>
+<p>美国国家安全顾问赖斯本周五访华，希望在习近平访美前缓和两国间的紧张关系。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>英国各大报章周二（25日）均在头版头条报道中国股市暴跌引发全球震荡的“黑色星期一”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_tw_shares_up" target="bbc-mirror">台湾股市汇市在国安基金救市下上扬</a>
 </h2>
@@ -99,13 +111,13 @@
 </h2>
 <p>东京股市周二（8月25日）经大幅波动后，日经平均指数收市跌破18000日元大关，报17806.7，比周一收市下跌3.96%，创过去6个半月来新低。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
 </h2>
 <p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国与环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
-</h2>
-<p>新加坡政府周二（25日）下午宣布解散国会，并将会在接下来三个月内举行全国大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会：9月11日举行大选</a>
-</h2>
-<p>新加坡政府周二（25日）下午宣布解散国会，9月11日举行全国大选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
