@@ -44,7 +44,7 @@
 </h2>
 <p>研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己也会焦虑。（中文网欢迎读者试译本文。）摘要：研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己最后也会有“数学焦虑征”。A common impairment with lifelong consequences turns out to be highly contagious between parent and child, a new study shows.Th...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25bologna/" target="nyt-mirror">做邻居，从社交媒体开始（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>从中国的厄瓜多尔超级工程，到纽约移民美甲师，从公海谋杀案，到韩国泡菜。这里荟萃了《纽约时报》金牌记者历时数月完成的调查性报道和获奖文章。                David Guttenfelder for The New York Times                隔着大同江看到晨曦中的平壤。城市里最高的建筑是1987年以来一直在建的105层的柳京饭店。                从中国的厄瓜多尔超级水坝工程，到纽约移民美甲师，从手机视频揭示的公海谋杀案，到韩国泡菜。这里荟萃了时报金牌记者耗时数月完成的调查性报道和获奖文章，对社会现象或社会事件提供深度、完整、全面的解读。更...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25santhara/" target="nyt-mirror">印度耆那教徒绝食而死，信仰还是违法？（英文）</a>
 </h2>
