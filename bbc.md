@@ -69,7 +69,7 @@
 </h2>
 <p>中国经济的增长速度，经济学家说“不可持续”。“不可持续”的增长速度保持了20多年，“狼来了”喊了20多年。“狼”真的来了吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
