@@ -75,19 +75,19 @@
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时播报：中国与环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国与环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
 </h2>
