@@ -32,7 +32,7 @@
 </h2>
 <p>研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己也会焦虑。（中文网欢迎读者试译本文。）摘要：研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己最后也会有“数学焦虑征”。A common impairment with lifelong consequences turns out to be highly contagious between parent and child, a new study shows.Th...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25bologna/" target="nyt-mirror">做邻居，从社交媒体开始（英文）</a>
 </h2>
