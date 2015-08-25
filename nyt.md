@@ -32,13 +32,13 @@
 </h2>
 <p>在意大利，社会交往依旧保守。遇见新朋友并非易事。但在博洛尼亚的一条街区，人们在Facebook上建立社区群组，彼此了解，打破坚冰，使每个人都成了社区大家庭的一员。（中文网欢迎读者试译本文。）                Nadia Shira Cohen for The New York Times                在意大利博洛尼亚Via Fondazza街区的居民们，在一个街区附近的酒吧里。这个街区的Facebook群组已经有1100位成员。                                    Nadia Shira Cohen for The New Yo...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/culture/20150825/c25sino-science-fiction/" target="nyt-mirror">中国作家首次获得雨果奖</a>
 </h2>
 <p>刘慈欣凭小说《三体》中的第一部获2015年最佳科幻小说雨果奖，该书讲述了文革时期一个秘密军事项目与外星人接触的故事。中国作家刘慈欣荣获了2015年最佳科幻小说雨果奖(Hugo Award)。据世界科幻协会(World Science Fiction Society)宣布，这是中国作家第一次获得这个久负盛名的奖项，也是第一次出现多部入围作品最初由英语以外的语言写成的情况。刘慈欣本次获奖的作品是《三体》三部曲中的第一部，其英译本去年由托尔图书出版社(Tor Books)出版。该三部曲在中国非常畅销，故事设置在文革的大背景下，讲述一个秘密军事项目将信号发送到太空中，与外星人建立了接触，但一个处于毁灭...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25investigate/" target="nyt-mirror">时报深度调查特辑</a>
 </h2>
