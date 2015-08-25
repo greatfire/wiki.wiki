@@ -46,7 +46,7 @@
 以"在德国好好生活"为题的系列公民对话是德国政府的一项行动。此前，默克尔6月在柏林、7月在罗斯托克参加该对话。在马克思洛，她与教会、清真寺、地方经济界、社会与教育界代表、公民志愿者等市民对话。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLSM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国检察机关：列车枪手意图实施恐怖袭击</a>
 </h2>
@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡解散议会 新大选日期已定</a>
 </h2>

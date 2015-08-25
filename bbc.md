@@ -39,7 +39,7 @@
 </h2>
 <p>英国各大报章周二（25日）均在头版头条报道中国股市暴跌引发全球震荡的“黑色星期一”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_tw_shares_up" target="bbc-mirror">台湾股市汇市在国安基金救市下上扬</a>
 </h2>
