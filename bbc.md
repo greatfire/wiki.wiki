@@ -21,7 +21,7 @@
 </h2>
 <p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>来自加拿大警方的消息，在黑客公布偷情网站Ashley Madison的用户信息后，有两位该网站的用户自杀。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_china_stock" target="bbc-mirror">视频：中国股市再跌引发经济硬着陆担忧</a>
 </h2>
