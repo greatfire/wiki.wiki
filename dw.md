@@ -17,6 +17,126 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡解散议会 新大选日期已定</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在总理李显龙的建议下，新加坡总统陈庆炎本周二（8月25日）解散议会。新大选将于9月11日举行，比下届选举最后的期限提前一年多。</p>
+<p>
+李显龙提出解散议会的建议是基于选民对移民问题的担忧以及该国经济增长慢、生活成本高的现状。</p>
+<p>
+按照新加坡法律，总统解散议会后三个月内必须举行新的大选。由于反对党处于四分五裂的状态，执政已长达50多年的人民行动党预计将在89席的议会中继续获得大多数议席。该党
+<a href="http://dw.com/zh/50%E5%B2%81%E7%94%9F%E6%97%A5%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%BA%BA%E6%83%B3%E8%A6%81%E6%9B%B4%E5%A4%9A%E6%94%BF%E6%B2%BB%E8%87%AA%E7%94%B1/a-18635153">政治上实行严格管控</a>，经济上致力于快速发展。在2011年的大选中，人民行动党得票率创历次选举新低。尽管它依靠连记投票制获得80个议席，但其实只获得了60%的选票。本次选举中，它将面对提高得票率的压力。</p>
+<p>
+<b>外来劳工涌入导致气氛紧张</b></p>
+<p>
+据新加坡Blackbox调查机构的调查，新加坡政府今年7月的民众满意度指数为76.4%。在该国前总理、也是现总理李显龙父亲李光耀去世之后的4月，这个数字曾高达80%。被誉为新加坡"国父"的
+<a href="http://dw.com/zh/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%89%8D%E6%80%BB%E7%90%86%E6%9D%8E%E5%85%89%E8%80%80%E5%8E%BB%E4%B8%96/a-18333455">李光耀的逝世</a>激发了民族哀思和爱国主义。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18671598/18347675" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18347675_404,00.jpg" alt="People pay their respects to the late first prime minister Lee Kuan Yew" title="新加坡人悼念“国父”李光耀逝世"></a>
+<p>新加坡人悼念“国父”李光耀逝世</p>
+</div> <p>
+但据调查，新加坡民众今年7月对生活成本的满意度仅为42%，对人口管理的满意度为61%。2004年，新加坡人口为417万人。由于外来劳工和移民增加，尽管本国生育率降低，该国人口去年也增至547万人。外来人口涌入成为气氛紧张的一个原因。新加坡中产阶级抱怨外来移民和他们争抢工作、住房以及包括交通设施在内的公共服务。</p>
+<p>
+<b>选举将为新加坡指明方向</b></p>
+<p>
+上周日，原本至2017年1月才必须举行新选举的李显龙总理在电视讲话中寻求民众的支持。他说："这次选举将至关重要。您将决定新加坡未来五年里由谁执政，不仅如此……您将为新加坡今后50年确定方向，您将决定新加坡的未来。"</p>
+<p>
+新加坡8月9日举行了盛大的阅兵式，庆祝独立50周年，也同时向世人展示人民行动党领导下的经济快速增长和稳定。</p>
+<p>
+在被马来西亚联邦排除在外后，这个城市国家1965年8月9日宣布成立共和国。该国独立后，人民行动党的创建人李光耀一直统治该国并为将新加坡建设成全球最富裕国家之一作出了巨大贡献。 但是，人民行动党也因限制言论自由、关押政治反对派招致批评。在记者无疆界组织2015年的全球新闻自由排行榜上，新加坡在180个国家中排名第153。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GLLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：恐慌、理性与未来</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德语媒体周二大规模关注国际股市震荡。"恐慌反应就是如此，"《每日镜报》写道：</p>
+<p>
+"周一，短短数小时之内，数千亿欧元的市值蒸发。再次是来自中国的消息令投资者感到震惊：尽管国家干预，上海股市仍暴跌，跌幅为八年来最大。乍一看，这样的连锁反应无法用理性去解释。然而，恐慌如此之剧烈，其实情有可原。因为，倘若爆发新的经济危机，对世界的影响将远超过2008年。"</p>
+<p>
+但德国《证券报》强调：</p>
+<p>
+"不应高估以私人投资者为主要驱动力的中国股市的损失对实体经济的影响。尽管这些损失有心理上的影响，但对世界经济的作用却微乎甚微。此外还应考虑到，中国有关部门采取的多样的扶持措施，尚需时间发挥功效。不过，在那之前，对于中国经济增长还将会有多大程度的走弱，这种不确定性将持续存在并令市场不安。"</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
+(25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>在《新奥斯纳布吕克报》看来，股市下跌也有好处：</p>
+<p>
+"如果西方大企业的中国战略分析师--不过也包括中型企业能正确解读这一市场信息：你们要适应一个中国市场仅中速增长的世界。你们的企业要能在新的经济模式下生存，不再追求'量'，而是'质'、创新与能效。金融市场的震荡波有医治的疗效还有另外一个理由：此前的股市繁荣缺乏实质性支撑，而是由货币发行银行的低利率政策所驱动。"</p>
+<p>
+《南德意志报》援引分析人士称，很难判断中国股市是否已经见底：</p>
+<p>
+"北京数月来忙着阻止股市继续下跌。但政府就是无法让投资者恢复长期的信任感。就在周日，他们还批准养老金以不超过30%的比例入市。理论上，这意味着6000亿元人民币可进入股市。然而，即便这一消息，在周一也没有起到任何作用。小股民在两个月前股市首次出乎意料地暴跌之后，失去了乐观情绪。...如今该如何走下去呢？'就算有可能扭转颓势，也只能在技术层面上实现，'香港中投证券分析师亚历克斯·郭说道。他指的是国家再度干预，以加强市场信心。...鉴于持续走跌，央行可能提前干预。...但这是否能重建信任，根据过去数周的经验，很值得怀疑。很难判断市场是否已经见底，郭分析师说。只有一点比较确定：中国正经历一场'小型股灾'。"</p>
+<p>
+<i>摘译自其它媒体，不代表德国之声观点</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLGv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行决定双降  股市立即反弹</a>
 </h2>
 <p>
@@ -726,121 +846,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKMp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本确认安倍晋三将不出席中国二战纪念活动</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 菅义伟周一(8月24日)对媒体透露，安倍晋三已经决定不参加9月3日前后在中国举行的纪念活动，原因则是与日本国会的行程有冲突。菅义伟说，日方将继续寻求促进日中两国沟通的其他渠道。</p>
-<p>
-一段时间以来，安倍晋三一直在努力试图改善对华关系，不过进展却十分缓慢。其中的主要原因一方面是日本没有能够作出让邻国满意的对战争悔罪的姿态，另一方面则是由于中国在海上领土争端中越发展现出咄咄逼人的态势。</p>
-<p>
-中国外交部暂时还没有对安倍晋三不参加二战纪念活动一事作出置评。</p>
-<p>
-同样在周一，日本NHK电视台报道称，安倍晋三缺席中国的二战纪念活动，是因为要集中精力来参加日本国会有关集体防卫权的辩论。日本《产经新闻》则认为，安倍晋三决定和其他西方国家领导人一样和中国的阅兵式保持距离，其主要原因是对中国在亚太地区的军事扩张感到忧虑。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18667879/18666902" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18666902_401,00.jpg" alt="China Militärparade Ende 2. Weltkrieg in Peking" title="本周末，北京已经举行了阅兵式预演"></a>
-<p>本周末，北京已经举行了阅兵式预演</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E4%B8%87%E4%BA%BA%E9%A2%84%E6%BC%94/a-18666879" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京大阅兵万人预演 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>战机低空飞越北京，成千上万名中国、俄罗斯等国家士兵为下月纪念二战结束阅兵式举行预演。 (23.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E7%99%BB%E8%BE%89%E5%A3%B0%E7%A7%B0%E5%8F%B0%E6%B9%BE%E5%AF%B9%E6%97%A5%E6%8A%97%E6%88%98%E4%B8%8D%E6%98%AF%E4%BA%8B%E5%AE%9E/a-18665446" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李登辉声称台湾对日抗战不是事实</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾前总统李登辉投书日本杂志指出，二战期间的台湾人，是身为日本人，为了祖国而战，台湾对日抗战不是事实。马英九总统批评，这是作贱自己的媚日言论，蓝营更扬言修法取消李登辉的元首礼遇。 (22.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%B4%E6%A7%BF%E6%83%A0%E5%B0%86%E8%B5%B4%E4%BA%AC%E5%8F%82%E5%8A%A0%E4%BA%8C%E6%88%98%E8%83%9C%E5%88%A9%E5%BA%86%E5%85%B8%E6%B4%BB%E5%8A%A8/a-18659203" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朴槿惠将赴京参加二战胜利庆典活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>首尔方面宣布韩国总统朴槿惠将到中国参加二战胜利纪念活动，并且与习近平举行会晤。目前尚未决定她是否参加天安门广场的阅兵式。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
-(14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%B9%95%E5%83%9A%E7%A7%B0%E6%97%A5%E6%9C%AC%E4%B8%8D%E5%BA%94%E5%B1%88%E4%BB%8E%E5%A4%96%E6%96%B9%E5%8E%8B%E5%8A%9B/a-18616304" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍幕僚称“日本不应屈从外方压力” </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在外界敦促日本首相安倍晋三诚恳道歉、反省战争史之际，安倍的一名幕僚近日表示，日本不应让其他国家将日本的战争过往作为外交资本。 (02.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此前，欧美等国政要已经表态指出，中国在此刻展示军事实力，有可能给本已局势紧张的地区传送错误的信号。就在刚刚过去的周末，中国军方已经在北京进行了
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5%E4%B8%87%E4%BA%BA%E9%A2%84%E6%BC%94/a-18666879">阅兵式预演</a>，战机低空飞掠市区，坦克也开上了北京市内的街道。</p>
-<p>
-目前，中国与日本在东海存有主权及专署经济区划分争议。中国在南海领土争端中咄咄逼人的行为也引起了不少邻国的担忧。而中日关系还受到历史关系的困扰，中国、韩国等亚洲国家一直认为日本对战争期间的暴行没能作出足够的悔罪姿态。</p>
-<p>
-就在今年4月以及去年11月，习近平与安倍晋三曾经在国际会议上短暂会晤，两国关系稍现缓和，但远谈不上友好。就在周一(8月24日)，中共中央党校出版的《学习时报》还刊发措辞激烈的评论指出："70年前我们靠中华民族的大团结和爱国精神打败日本法西斯侵略者，今天我们还要靠中华民族的大团结和爱国精神来反对日本右翼势力美化侵略历史和复活法西斯军国主义的阴谋。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKE1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">博尔特“飞人”依旧 苏炳添跑进决赛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）牙买加飞人博尔特以9秒79的成绩蝉联冠军。他不但刷新个人赛季最好成绩，同时这也是他第3次获得世锦赛百米金牌。美国选手加特林仅以0.01秒差距屈居亚军。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18667333/18667291" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667291_401,00.jpg" alt="15. Leichtathletik-Weltmeisterschaft in Peking 2015 Usain Bolt " title="博尔特的招牌动作"></a>
-<p>博尔特的招牌动作</p>
-</div> <p>
-中国选手苏炳添在半决赛中叩开10秒大关，以9秒99获得并列第八进入决赛。他在半决赛结束后接受中国媒体采访时说："这一枪自己就是当决赛跑的，大家水平很平均。总体还算满意，在家门口能突破10秒大关还是不错的。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18667333/18667278" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667278_401,00.jpg" alt="15. Leichtathletik-Weltmeisterschaft in Peking 2015" title="苏炳添创造了中国男子百米选手在世界大赛中的最好名次"></a>
-<p>苏炳添创造了中国男子百米选手在世界大赛中的最好名次</p>
-</div> <p>
-决赛中，苏炳添跑出的成绩为10秒03，居第9位。这是到目前为止中国男子百米选手在世界大赛中取得的最好名次。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
