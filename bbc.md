@@ -51,7 +51,7 @@
 </h2>
 <p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_ana_china_stock_britain" target="bbc-mirror">分析：中国经济放慢　英国变穷光蛋？</a>
 </h2>
