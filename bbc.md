@@ -87,7 +87,7 @@
 </h2>
 <p>中国大多纸媒对周一发生的股灾反应平淡。为数不多的评论特别指向了对于中国经济基本面以及政府救市措施的质疑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝谈判达共识　朝解除“准战时状态”</a>
 </h2>
