@@ -672,7 +672,7 @@ rechts
 塞巴斯蒂安·科说，国际田联发展史上没有记录证明田联做过这样的事，但是这也并不说明，田径运动和兴奋剂无关。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GK97?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鲁哈尼+核协议：英国重开德黑兰使馆</a>
 </h2>

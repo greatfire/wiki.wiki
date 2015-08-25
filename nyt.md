@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
+</h2>
+<p>周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。（中文网欢迎读者试译本文。）摘要：周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。媒体报道，从2001到2012年，共有100多位奥运会和世锦赛奖牌得主血液化验结果可疑。BEIJING — It appeared to be business as usual for Kenya at the world ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25markets/" target="nyt-mirror">担忧中国经济放缓，股灾蔓延全球</a>
 </h2>
 <p>周一，A股市场下跌8.5%，回吐今年全部涨幅。投资者担心中国经济下滑失控，股市“黑色星期一”波及美欧和亚洲市场，道指开盘数分钟内下跌过千点。 有什么最新消息？■美国股市结束了震荡的一天。标准普尔500指数收盘时跌幅近4%。■中国作为基准的上证综合指数回吐了今年的全部涨幅。■ 投资人面对股市震荡采取避险行为，转向美国和欧洲政府债券。■欧洲股市大幅下跌，截至午后，各主要指数下跌了至少4％。■世界各地的股票暴跌已导致全球股市市值与其6月3日的峰值相比，减少了近10万亿美元。■美国以及国际基准油价已降到六年多来的最低水平。详细情况在中国开始的又一轮股市抛售搅乱了世界各地的市场，美国股市在周一早盘大跌。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150823/cc23afghanistan/" target="nyt-mirror">喀布尔自杀式炸弹袭击（英文）</a>
 </h2>
 <p>阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。（中文网欢迎读者试译本文。）摘要：阿富汗首都喀布尔周六发生自杀式汽车炸弹袭击，造成12人死亡。死者包括三名受雇于一个美国军事承包商的三名美国人。这是美国人今年在阿富汗遭遇的一次最大伤亡。目前阿富汗仍有美军不到1万人。KABUL, Afghanistan — Three foreigners working for the American-led military coalition were among 12 people killed Saturday when their veh...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150823/cc23nations/" target="nyt-mirror">联合国需要一位女秘书长（英文）</a>
-</h2>
-<p>女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。（中文网欢迎读者试译本文。）摘要：女性已经在很多国家担任最高领导人职位，许多国际组织和全球大企业也由女性掌舵。可是在联合国70年的历史上，至今还没有一位女性秘书长。女性领导联合国，这不仅事关性别平等，也关系到改革联合国首脑选举机制这个迫切要求。UNITED NATIONS — The bearded diplomat in a striped tie addressed a roomful of his peers the other morning on the ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
