@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
+</h2>
+<p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_singapore_parliament_dissolved" target="bbc-mirror">新加坡政府解散国会 选举即将举行</a>
+</h2>
+<p>新加坡政府周二（25日）下午宣布解散国会，并将会在接下来三个月内举行全国大选。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_media_stock_market" target="bbc-mirror">中国媒体谈股灾：强调基本面  狠批“自我砸盘”</a>
 </h2>
 <p>中国大多纸媒对周一发生的股灾反应平淡。为数不多的评论特别指向了对于中国经济基本面以及政府救市措施的质疑。</p>
@@ -46,6 +58,12 @@
 <p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市继续暴跌　上证指数跌破三千大关</a>
+</h2>
+<p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_china_amnesty_criminals" target="bbc-mirror">中国为纪念抗战胜利将特赦刑事罪犯</a>
 </h2>
 <p>为配合纪念中国抗战胜利70周年，中国全国人大拟对四类刑事罪犯实行特赦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150824_taiwan_stock_market_crash" target="bbc-mirror">台湾股市暴跌 政府基金进场救市</a>
-</h2>
-<p>台湾股市周一盘中一度创下史上大跌幅，官员表示已指示四大基金加大对股市护盘的力度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_is_temple" target="bbc-mirror">&quot;伊斯兰国&quot;武装分子摧毁叙利亚一古神庙</a>
-</h2>
-<p>“伊斯兰国”武装分子摧毁了叙利亚古城帕尔米拉的一座极为重要的古寺庙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_boss_series_indonesia" target="bbc-mirror">视频：“亚洲老板”之印尼Gojek创始人</a>
-</h2>
-<p>亚洲老板系列关注印度尼西亚Gojek公司的创始人纳迪姆·马卡利姆</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
