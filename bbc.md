@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
+</h2>
+<p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
+</h2>
+<p>即将卸任的国际足联主席布拉特对BBC表示，他“是清白的”，“足球界根本就没有腐败”。目前，他领导的国际足联正在接受犯罪调查。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
 </h2>
 <p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_european_shares_slump" target="bbc-mirror">中国股市动荡导致欧洲股市普遍下跌</a>
 </h2>
 <p>受中国经济放缓导致的股市动荡，伦敦、巴黎、法兰克福等欧洲主要股市开盘急跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150824_fooc_translation_challenges" target="bbc-mirror">记者来鸿：作家和翻译——谁成就谁？</a>
-</h2>
-<p>巴西著名作家保罗·科埃略的小说《牧羊少年奇幻之旅》的成功，缘于作者还是译者？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150824_black_monday_stock_market" target="bbc-mirror">分析：中国股市“黑色星期一”的源头和影响</a>
-</h2>
-<p>股票暴跌的是世界两大经济体的市场连续波动所导致？中国经济面临“硬着陆”风险？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
