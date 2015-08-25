@@ -33,7 +33,7 @@
 </h2>
 <p>设立“委屈奖”，还是第一次，这对于那些做了好事却没有好报的人来说，无疑是一种安慰，是一种激励。还是做好人好，好人最终还会有好报。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>东京股市周二（8月25日）经大幅波动后，日经平均指数收市跌破18000日元大关，报17806.7，比周一收市下跌3.96%，创过去6个半月来新低。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
 </h2>
 <p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
 </h2>
