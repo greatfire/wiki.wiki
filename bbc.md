@@ -39,7 +39,7 @@
 </h2>
 <p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150825_beijing_iaaf_jump" target="bbc-mirror">中国小将王嘉男获得男子跳远铜牌</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台风天鹅星期二吹袭日本，造成至少13人受伤。大风也造成铁路同航空交通停顿。日本政府也要求十几万受影响居民疏散。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_foreign_leaders_china_parade" target="bbc-mirror">西方国家领袖大多不参加北京阅兵式</a>
 </h2>
