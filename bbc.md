@@ -69,7 +69,7 @@
 </h2>
 <p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_beijing_market_voxpop" target="bbc-mirror">视频：北京市民对股市信心忧喜不一</a>
 </h2>
