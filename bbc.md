@@ -75,7 +75,7 @@
 </h2>
 <p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国经济的增长速度，经济学家说“不可持续”。“不可持续”的增长速度保持了20多年，“狼来了”喊了20多年。“狼”真的来了吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
