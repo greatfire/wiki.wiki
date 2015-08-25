@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
+</h2>
+<p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
+</h2>
+<p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
 </h2>
 <p>台风天鹅星期二吹袭日本，造成至少13人受伤。大风也造成铁路同航空交通停顿。日本政府也要求十几万受影响居民疏散。</p>
@@ -124,18 +136,6 @@
 <p>天津爆炸中受损的周边居民达1万7千多户。目前，有五家天津籍地产开放商愿回购受损房屋。但同样受损的开发商万科地产，目前未表态是否愿意回购。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市继续暴跌　上证指数跌破三千大关</a>
-</h2>
-<p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_stocks_continue_tumble" target="bbc-mirror">中国股市周二继续暴跌</a>
-</h2>
-<p>经历了“黑色星期一”之后，尽管亚洲其他股市周二（25日）开盘跌幅低于预期，中国股市继续大幅下跌。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
