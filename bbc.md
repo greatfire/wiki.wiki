@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_foreign_leaders_china_parade" target="bbc-mirror">西方国家领袖大多不参加北京阅兵式</a>
+</h2>
+<p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150825_coc_framed_kids_clear_rewarded" target="bbc-mirror">大家谈中国：委屈奖弘扬的是正能量</a>
+</h2>
+<p>设立“委屈奖”，还是第一次，这对于那些做了好事却没有好报的人来说，无疑是一种安慰，是一种激励。还是做好人好，好人最终还会有好报。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
 <p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_buy-back_flats" target="bbc-mirror">天津开发商愿回购受损房屋 万科暂未表态</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_blatter_says_clean" target="bbc-mirror">布拉特面对贪腐调查说自己“清白”</a>
 </h2>
 <p>即将卸任的国际足联主席布拉特对BBC表示，他“是清白的”，“足球界根本就没有腐败”。目前，他领导的国际足联正在接受犯罪调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_world_market" target="bbc-mirror">受中国股市下跌影响 全球股市大幅下滑</a>
-</h2>
-<p>英国金融时报指数闭市报5898.87点，下跌4.6%；法国和德国股市分别下跌了5.5%和4.96%。美国华尔街道琼斯指数开市最初下跌了6%，但是后来回升。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_uk_airshow_crash" target="bbc-mirror">“古董飞机”被禁止“高强度特技表演”</a>
-</h2>
-<p>索兰航空展日前表演飞机坠毁后，英国航空监管机构发布新规，禁止”古董飞机“在航空展期间进行空中“高强度特技表演“。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
