@@ -111,7 +111,7 @@
 </h2>
 <p>中国“黑色星期一”不一定意味着2008年环球股灾重演。BBC新闻之夜经济事务记者韦尔登解释。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
 </h2>
