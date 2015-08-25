@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_us_nyse_bounce" target="bbc-mirror">美股晚节不保 道指失守16000</a>
+</h2>
+<p>经历周一千点跌后，美股25日曾一度强力反弹，但收盘前却再度失守16000点大关。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
 <p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>设立“委屈奖”，还是第一次，这对于那些做了好事却没有好报的人来说，无疑是一种安慰，是一种激励。还是做好人好，好人最终还会有好报。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_ana_china_sneeze" target="bbc-mirror">分析：中国经济感冒了 世界经济有药吗？</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时播报：中国与环球股市动荡</a>
-</h2>
-<p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国与环球股市动荡</a>
 </h2>
 <p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
