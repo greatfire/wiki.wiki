@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_skorea_nkorea_talks" target="bbc-mirror">韩朝马拉松式谈判达共识　朝解除“准战时状态”</a>
+</h2>
+<p>八月初在非武装地带（DMZ）发生地雷炸伤士兵事件，让韩国决定重启对朝扩音广播，而朝鲜炮击与宣布进入准暂时状态，造成韩半岛紧张。韩朝双方自22日起举行紧急对话，经3天的马拉松式谈判后，终于达成共识。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_nkorea_skorea_talks" target="bbc-mirror">朝韩结束“马拉松式”谈判　半岛紧张局面缓解</a>
 </h2>
 <p>韩朝高级别对话经过为期四天的“马拉松式”谈判，于周二（25日）凌晨达成协议。朝鲜半岛一触即发的紧张局面得到缓解。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150824_vid_shoreham_crash_footage" target="bbc-mirror">视频：英国索兰航空特技表演战机失事瞬间</a>
 </h2>
 <p>英国索兰航空特技表演战机失事瞬间</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150824_thailand_bombing_hongkong_journo" target="bbc-mirror">曼谷爆炸：香港记者携防弹衣离境被捕</a>
-</h2>
-<p>一名香港记者采访曼谷爆炸后因携带防弹衣离境遭逮捕，外国记者会批评警方打击记者使用个人防护装备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
