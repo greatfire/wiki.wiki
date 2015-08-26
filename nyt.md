@@ -32,7 +32,7 @@
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets/" target="nyt-mirror">美股冲高收跌，全球金融动荡持续</a>
 </h2>
