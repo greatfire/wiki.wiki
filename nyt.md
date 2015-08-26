@@ -32,7 +32,7 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>

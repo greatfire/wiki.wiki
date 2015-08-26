@@ -75,7 +75,7 @@
 </h2>
 <p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150825_press_uk" target="bbc-mirror">英媒：中国感冒，西方面对的是空药柜</a>
 </h2>
