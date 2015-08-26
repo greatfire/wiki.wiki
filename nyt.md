@@ -32,7 +32,7 @@
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
