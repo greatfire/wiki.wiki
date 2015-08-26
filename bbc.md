@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">奥巴马安倍通电话同意就全球经济紧密合作</a>
+</h2>
+<p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">日本和美国将就全球经济问题紧密合作</a>
 </h2>
 <p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
 </h2>
 <p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_beijing_market_voxpop" target="bbc-mirror">视频：北京市民对股市信心忧喜不一</a>
-</h2>
-<p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
