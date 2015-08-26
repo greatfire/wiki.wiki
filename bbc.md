@@ -69,7 +69,7 @@
 </h2>
 <p>台湾股市在政府动用国家金融安定基金进场救市下反转近日跌势收盘上扬，台币汇率同时也止跌回升。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
 </h2>
