@@ -111,13 +111,13 @@
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150826_press_china_market" target="bbc-mirror">英媒：中国股灾牵动李克强未来</a>
 </h2>
 <p>英国报章继续分析中国和全球股市波动。有分析指这次危机导致李克强要捍卫自己的前途；另外有评论人士认为这是中国改革的时刻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
 </h2>
