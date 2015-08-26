@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_hongkong_benny_tai" target="bbc-mirror">“占中”发起人戴耀廷将因匿名捐款一事受罚</a>
+</h2>
+<p>“占领中环”发起人兼香港大学法律系副教授戴耀廷早前牵涉匿名捐款风波，香港大学校委会周二开会，接受中央管理小组建议，戴耀廷将会被惩处。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>经历周一千点跌后，美股25日曾一度强力反弹，但收盘前却再度失守16000点大关。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_foreign_leaders_china_parade" target="bbc-mirror">西方国家领袖大多不参加北京阅兵式</a>
 </h2>
 <p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150825_coc_framed_kids_clear_rewarded" target="bbc-mirror">大家谈中国：委屈奖弘扬的是正能量</a>
-</h2>
-<p>设立“委屈奖”，还是第一次，这对于那些做了好事却没有好报的人来说，无疑是一种安慰，是一种激励。还是做好人好，好人最终还会有好报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
