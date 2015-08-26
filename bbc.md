@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
+</h2>
+<p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_china_tibet_dalai" target="bbc-mirror">中共官方：不接受达赖喇嘛“中间道路”</a>
 </h2>
 <p>中共中央统战部微信帐号刊登文章指出，中共中央永远不会接受西藏流亡精神领袖达赖喇嘛的“中间道路”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_us_japan_f35_fighters" target="bbc-mirror">美军明年或在日本基地部署F-35战机</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>经历周一千点跌后，美股25日曾一度强力反弹，但收盘前却再度失守16000点大关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150825_press_uk" target="bbc-mirror">英媒：中国感冒，西方面对的是空药柜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
 </h2>
 <p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_live_global_stock" target="bbc-mirror">实时报道：中国面前　环球股市动荡</a>
-</h2>
-<p>中国“黑色星期一”余波未了，上海、深圳与香港股市继续大幅涨跌，动荡态势延续至亚太以至于欧洲市场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
