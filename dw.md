@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍不稳</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上证指数在周三上午曾一度损失3%，午盘时回升，超前一日0.8%，增至2988。日本日经指数上攀1.3%达18032点，香港恒生则升降不稳，发稿时竟降了0.3%，跌至21337。</p>
+<p>
+数周以来，国际金融市场跌宕起伏，原因是担心中国经济发展持续萎缩。过去10年里，中国保持着全球第二大经济体的地位，并扮演了世界经济发展火车头的角色。在经历了近两个月的股市低迷之后，周一上证指数猛跌8.49%，创单日跌幅最高。次日这一势头仍旧迅猛，再跌7%。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
+(25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"亚洲仍是本次金融市场剧烈震荡的发源地。" 美联社报道，上证综合指数的卢卡斯（Evan Lucas）发表评论指出，由于现今强大的金融系统以及该地区的货币储备，人们对继续发生金融危机的担心可能显得过分。在他看来，市场稳定的因素只能来自该地区，不过中国和日本股市出现的下跌表明，最主要的股盘价以及交易的高度紧张度仍然在可控范围内。</p>
+<p>
+澳大利亚股市周三跌0.5%至5110，但韩国股市增1.7%。台湾股指见红，新西兰和其它东南亚国家普遍微降。</p>
+<p>
+中国央行周二公布降息降准的决定后，美国金融市场曾一度上窜，道琼斯曾一度增441点。但收盘时，道琼斯指数降了204.91点，即1.3%降至15666.44点；纳斯达克收盘时也降低0.4%，降至4506。这是华尔街持续第6天以损失收盘。</p>
+<p>
+欧洲股市也深受北京货币政策的影响，周二上涨幅度明显。当日收盘时普遍上升约4%。</p>
+<p>
+除中国因素外，股市交易员还在等待来自美国美联储的明确信号，即提高该国的近乎零的指导利率，如果今年成行，这也将是近10年来做出这样的调整。但美联储的决定一般认为不会在今年9月前作出。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLml?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鼓励股民的官媒去哪了？</a>
 </h2>
 <p>
@@ -69,7 +141,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLkN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会展开调查</a>
 </h2>
@@ -798,40 +870,6 @@ rechts
 周一，出于对中国经济继续放缓的担心，以及对国家货币政策没有宽松迹象的失望，股市作出一路下行的反应，当日收盘时大跌8%以上，为8年来最大跌幅。它并不局限于中国国内，更是影响了全局，全球其他重要股市也纷纷"跳水"。</p>
 <p>
 为确保银行的流动性，中国人民银行于周二向银行注资月230亿美元。一年来，中国股市一路呈牛市气势，但今年6月中旬以来却出现大面积震荡，损失严重，虽然国家做了强有力的干预，并出现短期反弹，但却未能阻止股市继续下行的总趋势。专家认为，鉴于中国经济发展的数据不佳，股市发生的剧烈震荡可以理解为对之前的状态给出"必要的调整"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKyL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党参选人激辩中国话题</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周一，美国道琼斯指数受
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%84%9F%E5%86%92-%E4%B8%96%E7%95%8C%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C/a-18669837">中国股市"跳水"影响</a>，创下单日最大跌幅，跌幅一度达1000点，收盘前小幅回升，最终以下跌3%收盘。</p>
-<p>
-当天，共和党参选人特朗普(Donald Trump)表示，他"早就警告过美国过于依赖中国"。他对福克斯电视台说："好些年前我就在谈论中国，这是因为要是中国形势变糟，我们也会被拖累；我们和中国的关联太紧密了。我想说，中国正在陷入麻烦之中，所以我们应该开始摆脱对中国的依赖。 " </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18670205/18581594" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18581594_404,00.jpg" alt="Wisconsin Gouverneur Scott Walker" title="沃克尔(Scott Walker)"></a>
-<p>沃克尔(Scott Walker)</p>
-</div> <p>
-威斯康辛州长、共和党热门人选沃克尔(Scott Walker)则向总统奥巴马喊话，要求他对中国"展现脊梁骨"，取消习近平下个月的访美行程。沃克尔说，考虑到中国对美国的大规模网络攻击、南海上的军事化行径、国家继续干预经济、持续打压人权人士，奥巴马应该取消习近平的国事访问。</p>
-<p>
-.</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18670205/18554482" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18554482_404,00.jpg" alt="Chris Christie, Governor von New Jersey" title="克里斯蒂(Chris Christie)"></a>
-<p>克里斯蒂(Chris Christie)</p>
-</div> <p>
-另一名共和党参选人、新泽西州长克里斯蒂(Chris Christie)周一则指责奥巴马政府举债过多。他对福克斯电视台指出，中国现在是美国债券的最大买主，如果中国市场进行一些调整，将对美国产生巨大影响，而这是因为"现在的总统不知道如何对巨额开支说不。"他呼吁白宫终止这种做法，不再大举借债。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
