@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯重伤送医不治</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国CNN电视台报道，弗吉尼亚州WDBJ7电视台的摄影师亚当·沃尔德（Adam Ward）和记者艾利森·帕克尔（Alison Parker）清晨在弗吉尼亚小镇莫内塔进行采访，当地时间6时45分，直播画面中传来枪响，访问也被中断。电视台经理马克斯（Jeffrey Marks）数小时后证实，27岁的沃尔德和24岁的帕克尔皆遇害身亡。一名受访者则受伤送医。</p>
+<p>
+警方在案发后对枪手展开追击。警方透露嫌犯是41岁的弗拉纳根（Vester Flanagan），曾为WDBJ7电视台雇员。美联社报道称，当地时间上午11时30分左右，弗吉尼亚州警方发现嫌犯驾驶的车辆后，嫌犯不肯停车并加速逃逸，其车辆冲出路面并发生车祸。警方发现嫌犯身上已有枪伤。《华盛顿邮报》引述警方表示，嫌犯送医急救无效后死亡。</p>
+<p>
+在枪击案发生后，一名自称拍摄下案发瞬间者将视频放上网，这只影片据信是由枪手的视角拍摄。视频被放上推特和Facebook不久后便遭到移除。此人所使用的推特账号为@bryce_williams7，据法新社报道，威廉斯（Bryce Williams）是弗拉纳根在广播时使用的名字。其中一只视频清楚显示，摄影机在接近该名女记者时，画面上可看到一把手枪。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18673873/18676233" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18676233_401,00.jpg" alt="Virginia - Moneta " title="弗吉尼亚警方追捕枪击案嫌犯"></a>
+<p>弗吉尼亚警方追捕枪击案嫌犯</p>
+</div> 
+<p>
+事发时，两名记者正在Bridgewater购物中心访问地方商会的主席贾德纳（Vicky Gardener），主题为当地旅游业发展。贾德纳在枪击中受伤，已被送医救治。网上贴出的视频显示，枪手开了六到七枪，现场传出尖叫声。枪击发生时，沃尔德的摄影机虽掉落地面但仍继续运作。根据摄影机所拍下的画面，一名穿着黑色长裤和蓝色上衣的男子右手拿着手枪。</p>
+<p>
+WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。电视台网站上指出，两名死亡的记者都是来自该地区，而且各自与伴侣订婚。</p>
+
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯企图饮弹自尽</a>
 </h2>
 <p>
@@ -77,7 +105,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍不稳</a>
 </h2>
@@ -769,78 +797,6 @@ rechts
 <p>
 法国经济部长马克隆（Emmanuel Macron）的看法则比较悲观，他表示，中国经济增长的放缓对全球经济复苏构成威胁，他呼吁应迅速采取措施，以支撑欧元区经济。马克隆周二在柏林出席一个德国驻外大使会议时说："全球经济正在经历复苏，但不如我们所希望的那么有力。这将是一个漫长的过程。一方面我们有机会，同时也面临许多风险，特别是今天的中国。"</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球媒体看中国：中国必须进行结构转型</a>
-</h2>
-<p>
-<p>
-<b>美国《纽约时报》</b>周二以"中国、日本以及欧洲正在发出经济警讯"为题，刊发社评指出："中、日、欧等地的最新数据显示，经济减速的步伐超出了分析人士此前的预测。这加大了对这些国家决策者的压力，促使他们采取更为可靠的方法来提振经济。"作者认为，最令人担心的是中国："在20年的飞速增长后，中国经济正在减速，而该国领导人却无力巩固其经济。他们没能减低中国对投资的依赖，也没能有效拉动内需增长。"</p>
-<p>
-文章简要回顾了中国当局近期的救市措施，随后写道："许多分析人士都曾满怀希望，认为崛起的中国将是美国之外的又一个重要经济增长点，这将有利于全球经济。但是，这个夏天，中国政府的错误经济措施表明，中国还没有做好准备来接过这个重任。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18671096/18669946" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18669946_404,00.jpg" alt="USA Börse in New York" title="本周一，受中国行情拖累，纽约道琼斯指数创下单日最大跌幅。"></a>
-<p>本周一，受中国行情拖累，纽约道琼斯指数创下单日最大跌幅。</p>
-</div> <p>
-<b>日本《日经新闻》</b>的评论则以"谁是中国的下一个受害者"为题。文章写道："中国疲软的需求正在导致全球大宗市场价格走低，这严重影响到资源出口型国家的经济……许多正在崛起的经济体都和中国有着紧密的经济联系，向中国出口资源。因此，他们持有的美元计价的债务就是一个定时炸弹。这些国家的对华出口疲软，将导致他们赚取外汇能力的变弱。而美元升值也会加重他们的债务负担。如果下一场货币危机到来，这些国家也许就会成为热点之一。"</p>
-
-<div class="col2 right">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18669827">
-
-<input type="hidden" name="player_id" id="player_id_Video18669827" value="18669827"><input type="hidden" name="player_type" id="player_type_Video18669827" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18669827" value="0"><input type="hidden" name="is_old" id="is_old_Video18669827" value="false"><input type="hidden" name="file_name" id="file_name_Video18669827" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150824_001_china_02v_sd.mp4"><input type="hidden" name="file_start" id="file_start_Video18669827" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18669827" value="86"><input type="hidden" name="file_duration" id="file_duration_Video18669827" value="86"><input type="hidden" name="display_date" id="display_date_Video18669827" value=""><input type="hidden" name="media_title" id="media_title_Video18669827" value="中国经济感冒 世界股市暴跌"><input type="hidden" name="linked_title" id="linked_title_Video18669827" value=""><input type="hidden" name="preview_image" id="preview_image_Video18669827" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150824_001_china_02v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18669827" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>中国经济感冒 世界股市暴跌</h2>
-</div>
-</div>
-</div>
-</div>
-</div> <p>
-<b>英国《独立报》</b>的社评以"上海打了一个喷嚏"为题，认为中国金融市场的崩溃是中国经济成熟的必经之路。文章指出："中国政府花费了大量的时间以及金钱，试图干预市场。这种行为是西方国家政府所竭力避免的。诚然，在格林斯潘主导美联储的漫长岁月里，当局对市场调整的习惯性动作就是大刀阔斧地降低利率；但是，在银行以及大型汽车厂商濒临破产之前，美国政府从来没有想过调动基金来直接救市。"</p>
-<p>
-社评在结尾指出，全球股市现在的波动是"中国继续迈向资本主义道路时，我们所必须支付的代价。总体而言，考虑到过去多年的进程，考虑到数以千万计的中国人因为经济自由化而脱贫，我们必须习惯于全球市场的波动。"</p>
-<p>
-<b>西班牙《世界报》</b>刊发评论，文章以"中国需要经济结构改革"为题指出："对于依然处于缓慢复苏期的全球经济而言，中国经济的不确定性是最大的威胁。北京当局动用了货币政策措施，但这还不足以平息市场的恐慌情绪。中国必须进行结构转型，才能让其跑偏的经济重新走上正轨。只有这样，才能让此前火热的中国经济实现软着陆。而中国经济如果崩盘，其后果将和当年雷曼兄弟破产一样具有灾难性。中国为2007年后全球经济危机后的复苏作出了重要贡献，而现在，中国则是国际贸易体系中的核心因素。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18671096/16961617" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16961617_404,00.jpg" alt="China Wirtschaft Premierminister Li Keqiang" title="李克强不相信中国官方的经济数字。"></a>
-<p>李克强不相信中国官方的经济数字。</p>
-</div> <p>
-<b>英国《泰晤士报》</b>则以"中国的猛烈下滑"为题刊发社评。文章指出："这场危机的根源在于北京意向的含糊不清以及中国经济的真实现状。没有人能知道情况到底能变得多么糟糕。正是这种不确定性在主宰着市场。官方的经济增长率为7%，但这不过是一个修饰过的数据。早在2007年，一位中国经济学家就曾经承认，中国的官方GDP数字不可靠，分析人士更应该参考用电量等数字。这位经济学家后来当上了中国总理，他叫李克强。"</p>
-<p>
-作者随后指出，如果中国经济依旧以现在的模式运行，那后果将是灾难性的。"中国需要的是透明度。中国必须让市场机制能够更为自由地起作用，并且加快经济机构转型，从出口拉动型转为内需增长型经济。"文章最后写道，几星期后习近平访问美国以及英国时，(西方的)这些担忧都应该清楚地表达出来，"不过，我们现在还暂时不需要囤积白菜，也不需要冲向取款机提取现金。"</p>
 
 </p>
 <p>

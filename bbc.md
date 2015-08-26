@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150826_ww2_morriscohen" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（上）</a>
+</h2>
+<p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_laaf_hospital" target="bbc-mirror">田径世锦赛：男子400米冠军赛后被送往医院</a>
 </h2>
 <p>南非选手瓦伊德·范尼凯克在2015年世界田径锦标赛男子400米决赛中跑出了今年世界最好成绩，但赛后体力透支被送往医院。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_focusonchina_us_china_new_relations" target="bbc-mirror">透视中国：一厢情愿的“新型大国关系”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
 </h2>
 <p>中国股市新一轮暴跌之后，政府似乎没有和上次一样从交易和指数层面“救市”，而是指向了内幕交易等资本市场的顽疾。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">奥巴马安倍通电话同意就全球经济紧密合作</a>
-</h2>
-<p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
