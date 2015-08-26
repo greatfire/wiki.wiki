@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_ny_stock_close" target="bbc-mirror">市场对经济担忧缓和 美股收市强力反弹</a>
+</h2>
+<p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
 <p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
@@ -87,13 +93,13 @@
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
 </h2>
 <p>中国《财经》杂志证实，该杂志记者王晓璐在周二（25日）晚被公安机关传唤。据了解，这极有可能是与她上个月发表的一篇有关中国证监会正研究救市资金退出的报道有关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
 </h2>
 <p>位于加勒比海的蒙特塞拉特岛，曾经受火山的洗礼。目前火山仍处于活跃期，但是岛民们对未来充满希望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
-</h2>
-<p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
