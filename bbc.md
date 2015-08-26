@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_profiles_parker_ward" target="bbc-mirror">新闻人物：美国记者帕克尔和摄影师瓦尔德</a>
+</h2>
+<p>美国弗吉尼亚州WDBJ7电视台女记者帕克尔和摄影师瓦尔德星期三（8月26日）在做电视直播采访时被人开枪打死。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_laaf_hospital" target="bbc-mirror">田径世锦赛：男子400米冠军赛后被送往医院</a>
 </h2>
 <p>南非选手瓦伊德·范尼凯克在2015年世界田径锦标赛男子400米决赛中跑出了今年世界最好成绩，但赛后体力透支被送往医院。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
 </h2>
 <p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶前雇员饮弹自杀”</a>
+</h2>
+<p>美国哥伦比亚广播公司（CBS）电视台的一名记者和一名摄影师，在现场直播采访时遭枪击身亡。凶犯已饮弹自尽，但是警方说他伤势严重。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">日本和美国将就全球经济问题紧密合作</a>
-</h2>
-<p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_hongkong_benny_tai" target="bbc-mirror">“占中”发起人戴耀廷将因匿名捐款一事受罚</a>
-</h2>
-<p>“占领中环”发起人兼香港大学法律系副教授戴耀廷早前牵涉匿名捐款风波，香港大学校委会周二开会，接受中央管理小组建议，戴耀廷将会被惩处。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
