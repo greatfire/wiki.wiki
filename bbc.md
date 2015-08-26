@@ -75,7 +75,7 @@
 </h2>
 <p>经历周一千点跌后，美股25日曾一度强力反弹，但收盘前却再度失守16000点大关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
