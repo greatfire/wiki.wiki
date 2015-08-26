@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLcp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储考虑加息 新兴国家陷入恐慌</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这个问题的答案恐怕在这次全球央行行长会议上，在美国怀俄明州杰克森霍尔（Jackson Hole）这个风景如画的小城是无法得到答案了。因为唯一可以回答这个问题的女士，也就是美联储主席耶伦（Janet Yellen），将缺席这次会议。也许她也已经厌倦了不断地被人问到同一个问题：美联储调息会在9月进行还是等到年底？</p>
+<p>
+对于这样的局面，其实她自己也不无责任：几个月以来，关于这个问题的传言也是左右摇摆不定。这边刚刚传来有关时机已经成熟的消息，那边马上又有声音说，美国经济的复苏势头还不够强劲。然而现在，美国经济景气的马达已经在轰鸣转动，这个全球最大经济体即将实现充分就业。Assenagon资产管理集团的首席经济学家马丁·许夫纳（Martin Hüfner）因此预测，美联储将会在9月份引入加息政策："第一，相关市场已经做好了准备；第二，有必要让金融市场重新恢复理性的运行环境。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18672715/18324210" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18324210_404,00.jpg" alt="Statement von Janet Yellen" title="美联储主席耶伦将缺席央行行长会议"></a>
+<p>美联储主席耶伦将缺席央行行长会议</p>
+</div> <p>
+自从2008年底全球金融危机爆发以来，美联储的基准利率就一直在历史最低点附近徘徊，在零利率和最高0.25%的水平之间波动。由于基准利率比通货膨胀率还要低，因此储户抱怨这是一种对个人财产的隐性剥夺。而金融市场已经过分安于被大量廉价流动资金所围绕的环境，关于加息政策的传言引发了一种类似瘾君子即将被送进戒毒所之前的恐慌反应。</p>
+<p>
+其实在两年前就已经出现过一次类似的局面。当时的美联储主席伯南克（Ben Bernanke）仅仅是暗示了一下可能会停止对债券的收购，就引发了一些新兴工业国家金融市场的震荡和货币汇率的波动。受影响最为严重的是巴西、南非、土耳其、印尼和印度，从那以后这些国家就获得了"脆弱五国"（Fragile Five）这个不是多么光彩的封号。"它们之所以这么容易受到影响，主要是因为经常性项目贸易收支的赤字过高，在2013年的时候，很多人认为一旦美联储加息、美元稳健，这些国家将难以控制贸易赤字局面"，德国商业银行（Commerzbank）金融专家卡尔鲍维茨（Lutz Karpowitz）在一篇分析文章中写道。从这场风波之后，只有印度明显降低了贸易赤字，印尼方面也有一些改观，而其他国家仍然相当脆弱。</p>
+<p>
+"最令我担心的是巴西"，经济学家许夫纳在接受德国之声采访时指出。那里的经济生产陷入崩溃，消费疲软，通货膨胀率已经接近两位数字。俄罗斯目前的状况也十分堪忧。由于原油价格一路下行，卢布的币值也继续看跌。土耳其由于政治局面不稳定，其货币里拉也正面临巨大压力。而墨西哥--差不多也就在这次央行行长年会召开地的大门口--则正面临新一轮危机。新兴工业国家的动荡正在不断扩散，脆弱国家的名单越来越长。</p>
+<p>
+似乎这一切的风起云涌还不够刺激，最近一段时间以来，一株"中国病毒"又开始蔓延。经济增长的速度低于预期，出口减弱，股市一再跌到谷底。政府试图阻止这一趋势继续发展，但是成效并不显著。中国人民银行已经连续两次令人民币贬值4%，这导致全球股市遭遇震荡。这一病毒已经蔓延到整个新兴工业国家阵营，根据荷兰资产管理公司NN投资伙伴（NN Investment Partner）的统计，在过去15个月里，新兴市场上一共流失了将近1万亿美元的资金。德国经济学家许夫纳认为，中国或者巴西的问题虽然和美国基准利率没有直接关系，但是美联储的加息可能会加速上述不良发展的趋势，使形势继续恶化。</p>
+<p>
+接下来的一切就像连锁反应一样，"可能很快我们就会看到类似上世纪末亚洲金融危机时的场景，各国不得不采取控制资本流动的措施，实施保护主义政策"，许夫纳预测道。</p>
+<p>
+虽然这次欧洲并不处在风暴中心，相反美元的强劲还使欧元区受益匪浅，但是如果新兴工业国家的动荡继续加剧，欧洲可能也无法独善其身。</p>
+<p>
+当下世界最不希望看到的就是全球性的经济危机。因为如今人们已经几乎没有什么可以抗击危机的手段了。"和2008年时不一样，这次我们在货币政策领域已经不再有行动空间来抵御危机了"，许夫纳说。因为利率已经低到不能再低了。由于大多数国家如今都是债台高筑，所以要再推行像2008年那样的大规模刺激经济方案恐怕也是有心无力了。</p>
+<p>
+鉴于这一系列的恐怖前景，美联储的决策者们也许真的会重新考虑，是否要在9月份对货币政策实行2006年以来的首次收紧。而在杰克森霍尔，央行行长还可以好好探讨一下，如何把随着宽松货币政策一道召唤来的幽灵重新送走。</p>
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLav?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是烟贼而非恐怖分子？</a>
 </h2>
 <p>
@@ -765,124 +800,6 @@ rechts
 发言人还说：“极端右翼分子和新纳粹试图围绕一个难民营传播他们陈腐的仇恨信息，这着实令人厌恶。居民、甚至包括有孩子的家庭也参与其中支持这件可怕的事情，实在可耻。”</p>
 <p>
 德国政府的回应可让人久等了。周末，在推特上，就有3000多用户使用#merkelschweigt（默克尔沉默）作为关键词发表了对总理缄默不语的批评。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKg5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国式教育再引热议 中国德国教师怎么看</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"这部纪录片实在让我失望。它既没有反映出中国教育的真正特点，也没有真实反映出英国、或者说欧洲式教育的优缺点。"在接受德国之声采访时，克里提安(Bernhard Krittian)有些激动地说道。他曾经在德国卡尔斯鲁厄市担任一所中学(Fichte-Gymnasium)的副校长，并教授数学以及物理课程。2011年退休后，前往上海的一所重点高中(曹杨二中)任教，并为该校的课程设置提出建议，前后长达三年。可以说，他对中国以及德国的中学教育都有相当深刻的了解。</p>
-<p>
-克里提安在上海注意到，该校的数学、物理课堂，与德国相比，确实更为注重板书教学，而灵活性则有所欠缺。但是，克里提安也强调，中国课堂绝不是像BBC纪录片中所展现的那样"强硬"："中国的教学方式当然是适合中国国情的，而这点在BBC纪录片中是难以体现的。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18669073/18416883" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18416883_404,00.jpg" alt="Bernhard Krittian EINSCHRÄNKUNG " title="德国教师克里提安曾在上海一所中学任教3年。"></a>
-<p>德国教师克里提安曾在上海一所中学任教3年。</p>
-</div> <p>
-同样以批判的眼光看待这部纪录片的，还有来自上海上外附中的青年教师蒋曦晔。她在这所学校承担德语班的德语教学工作，2011年也曾经在德国美茵茨的一所中学参加教师交换项目，为期一年。和克里提安一样，蒋老师也有着两国中学教育的第一线经验。她说："不管是中国还是德国的中学，六年级的小朋友总是很乖，十一年级的学生则都很懂事、懂得如何沟通。八、九年级叛逆期的孩子通常都是最难对付的。BBC偏偏就挑了这个年纪的学生来做试验，明显就是想故意把冲突性、戏剧性摆到台面上让人看。 "</p>
-<p>
-克里提安也说，这部纪录片"似乎就是在刻意迎合社会上对中国以及欧洲教育的种种偏见"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%84%BF%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E5%AD%A6%E7%94%9F%E4%BA%A4%E6%B5%81%E9%A1%B9%E7%9B%AE/a-18635782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国愿与中国加强学生交流项目</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国各州文教部长联席会议主席库尔特（Brunhild Kurth）周五表示，德国愿意与中国扩大中学生交流项目以及在其他教育领域展开合作。为此她将在近日内动身访问中国。
-(08.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%97%B2%E8%AF%9D%E5%BE%B7%E5%9B%BD%E8%BD%BB%E6%9D%BE%E5%A4%87%E8%80%83/a-18436617" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">闲话德国：轻松备考</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>我的大女儿刚刚在科隆完成高中结业考试。从备考到考试内容，这里高级文理中学的结业考都与中国的“高考”有着天壤之别。 (07.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%BC%8F%E6%99%BA%E6%85%A7%E5%8F%A6%E7%9C%BC%E7%9B%B8%E7%9C%8B/a-17513392" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对中国式智慧另眼相看</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国教育体制经常受到批评。德国之声专栏作者泽林认为，这些批评言之有理，不过中国学得非常快，以至于现在欧洲教育政策的制定者可以开始向中国学习了。 (21.03.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E5%88%BA%E6%BF%80%E5%BE%B7%E5%9B%BD%E6%95%99%E8%82%B2%E6%94%B9%E9%9D%A9/a-17269021" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比萨测试刺激德国教育改革</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2001年比萨测试表现惨不忍睹之后，德国教育体制决心向国际看齐。在新一轮测试中，德国学生的表现大幅改善。但是，学生的家庭出身对于其学习能力还是有着很大的影响。 (03.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E6%B5%8B%E8%AF%95%E6%8B%94%E5%B0%96%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2/a-17271319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：国际测试拔尖的另一面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国学生在2013年国际学生水平测试中又拔得头筹，德语媒体纷纷探讨其原因，其中不乏尖锐批评。
-(04.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8A%E6%B5%B7%E5%AD%A6%E7%94%9F%E5%88%86%E6%9C%80%E9%AB%98/a-17270888" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">比萨测试：为什么上海学生分最高？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新比萨（PISA）国际教育测试结果公布。正如三年前首次登上榜首一样，上海今年也遥遥领先。为什么上海的学生们成绩这么好？ (04.12.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BB%B6%E4%BC%B8%E9%98%85%E8%AF%BB%E5%BE%B7%E5%9B%BD%E4%B8%AD%E5%AD%A6%E6%AF%95%E4%B8%9A%E8%80%83%E8%AF%95abitur%E7%AE%80%E4%BB%8B/a-16866809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">延伸阅读：德国中学毕业考试（Abitur）简介</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (07.06.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>引发公众讨论</b> <b>纪录片依然有价值</b></p>
-<p>
-不过，撇开其中的炒作成分，两位教师依然认为，这部纪录片引起了大家对教育问题的讨论，还是有其作用的。德国教师克里提安说，如果让他来主导这场试验，他一定会用"欧洲学生能适应中国课堂吗？"以及"中国教师能适应欧洲课堂吗？"来作为标题。来自上海的蒋老师则对德国之声表示，像BBC纪录片中所展现的这种"强硬"的所谓中国教育方式，其实在如今中国的发达地区也越来越少见了。"时代毕竟不一样了，我们小时候经历过的罚站墙角、赶出课堂，今天自己做老师了，是不会再用这种方法的，况且使用这种手段还会受到学校甚至主管部门的处罚。"蒋老师说，中国这些年的教学方式也一直在进步，教师也越发重视开发学生的自主学习的兴趣，而不再是一味地填鸭式教学，而这"显然和现在舆论经常讨论教育问题很有关系"。</p>
-<p>
-不过，在看到中国教育进步的同时，蒋老师依然认为中国教育远未摆脱应试教育的弊端。"我在课堂上，只要讲到考试内容以外、但依然很有价值的知识点时，学生立刻就会流露出不耐烦的情绪。这种情况，我在德国中学相同年级的教学中完全没有发现。"</p>
-<p>
-在上海曹杨二中任教三年的德国老教师克里提安对于这一点感触更深："我想多讲一点考试之外的知识，结果没过几分钟，许多学生就悄悄地开始在我的课堂上做其他科目的回家作业！"</p>
-<p>
-克里提安认为，他所接触的中国学生，普遍的最大特点是通过大量训练形成的思维惯性。"五、六页纸的物理试卷，满满30道题，限时1个小时。学生迅速扫一眼，甚至不需要看完整道题目，就已经知道了这道题的考点乃至答案。这样的考试，绝对能让德国老师以及学生啧啧称奇。"他说，德国学生则一直被教育要重视每道题背后的思考过程，而非这种惯性驱动的快速解答。"而这些年全球热议的PISA测试，正是更为适合中国、或者说东亚国家较为普遍的教学方式。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18669073/17535005" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17535005_404,00.jpg" alt="PISA Test Deutschland Gymnasium in Straubing"></a>
-
-</div> <p>
-<b>"成绩之外的东西并非不重要"</b></p>
-<p>
-说起PISA测试，从教几十年的克里提安气不打一处来。德国中学生在PISA全球中学生学业水平测试中
-<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E5%88%BA%E6%BF%80%E5%BE%B7%E5%9B%BD%E6%95%99%E8%82%B2%E6%94%B9%E9%9D%A9/a-17269021">成绩不佳</a>；近十年来，全国上下一致努力，推行了众多改革措施，才让德国学生在该测试中进步到中上水平。而中国上海的学生则在该测试中
-<a href="http://dw.com/zh/%E6%AF%94%E8%90%A8%E6%B5%8B%E8%AF%95%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8A%E6%B5%B7%E5%AD%A6%E7%94%9F%E5%88%86%E6%9C%80%E9%AB%98/a-17270888">排名全球第一</a>。克里提安却认为，德国教育主管部门为了迎合PISA测试而出台的各项改革措施，会"毁了德国中小学教育"。他不断强调，每一种教学方式都有其自身的特点，德国中学生"不是不行，只是他们所受的教育不适应PISA测试而已。在德国教学环境中长大的孩子，永远不会在PISA这样的测试中取得好成绩，可惜我们国家的政治界不愿意去明白这一点。"</p>
-<p>
-克里提安说，德国教育比较注重学生的个性化发展，学生可以基于兴趣，在学校发展一些和考试成绩无关的特长，比如体育、艺术、科技等，学校方面也会根据学生的情况，专门开设一些兴趣小组，满足这些学生的需求。</p>
-<p>
-来自上海的蒋老师也对德国中学教育的全面性印象深刻。"我工作过的那所中学，至少他们的美术课、音乐课，其课堂内容要比我们中国学校的相关课目好许多。"她强调，中国学生的优异成绩背后，
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E6%B5%8B%E8%AF%95%E6%8B%94%E5%B0%96%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2/a-17271319">其实牺牲了许多东西</a>，"而这些并非不重要的东西，却是PISA这样的标准化测试所看不见的。"</p>
 
 </p>
 <p>
