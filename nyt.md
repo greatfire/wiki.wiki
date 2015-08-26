@@ -74,13 +74,19 @@
 </h2>
 <p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26nocera/" target="nyt-mirror">“唱空中国”的查诺斯说对了</a>
+</h2>
+<p>在大多数专家看好中国经济的时候，查诺斯一直在做空，他坚信中国的债务泡沫难以维系。如今股市的崩盘告诉我们，要留心听这些怀疑论者。2009年秋天， 吉姆‧查诺斯(Jim Chanos)开始对中国经济提出疑问。他的好奇心之所以被激发，是因为他注意到在金融危机中，原材料生产者几乎没有受到影响；的确，当其他行业在金融海啸的余波中步履跄踉，它们却在进帐大笔利润。查诺斯在研究个中关窍时，发现这主要的是出自中国对原材料的强大需求。在避开金融危机之余，中国人购买了全球40%的铜出口、50%的铁矿石，其他所有一切的购买量都十分惊人。这层领悟很快就促使查诺斯做出大胆的宣告：中国正处在一个难以维持的信用泡沫中。你可能...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26ap-as-chinastocks/" target="nyt-mirror">中国政府减缓救市意味着什么？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25db-markets/" target="nyt-mirror">全球股市趋稳，沪指早盘再次跳水</a>
 </h2>
 <p>沪指周二开盘大跌6.4%，其他地区性股市在近日首次由下跌转为上涨。日本股市开盘大幅走低，但随后在午前恢复。国际和美国油价基准出现暂时性反弹。最新消息在中国，作为基准的上证指数开盘下跌6.4%。亚洲其他主要市场趋于平稳或有小幅回升，由下跌转为上涨。日本股市开盘大幅走低，但随后恢复。尽管对于供应过剩的关切依然存在，但国际和美国油价基准出现了暂时性的反弹。周一，美国股市交易震荡，标准普尔500指数以近4%的跌幅报收。详细情况在三天的崩溃抹去了全球股市近3万亿美元的市值后，周二股市显露出抛售压力减轻的迹象。震荡持续主导亚洲股市早盘，但许多地区性股市在近日首次由下跌转为上涨。日本股市开盘大幅走低，但随后...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/education/20150825/cc25math/" target="nyt-mirror">别把数学焦虑征传给孩子（英文）</a>
-</h2>
-<p>研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己也会焦虑。（中文网欢迎读者试译本文。）摘要：研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑征”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己最后也会有“数学焦虑征”。A common impairment with lifelong consequences turns out to be highly contagious between parent and child, a new study shows.Th...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
