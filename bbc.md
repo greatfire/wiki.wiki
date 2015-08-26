@@ -27,7 +27,7 @@
 </h2>
 <p>中国国家主席习近平将在下个月访问美国，预料“中美新型大国关系”将再次成为重要的新闻主题词汇。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
 </h2>
