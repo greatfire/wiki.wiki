@@ -32,7 +32,7 @@
 </h2>
 <p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
