@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
+</h2>
+<p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
 <p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
 </h2>
 <p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_focusonchina_us_china_new_relations" target="bbc-mirror">透视中国：一厢情愿的“新型大国关系”</a>
-</h2>
-<p>中国国家主席习近平将在下个月访问美国，预料“中美新型大国关系”将再次成为重要的新闻主题词汇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
