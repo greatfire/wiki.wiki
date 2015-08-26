@@ -41,7 +41,7 @@
 法兰克福检察院对调查进展保持沉默。检方一名发言人不愿对媒体的相关报道置评，但强调：所找到的是一枚能被引爆的炸弹；对企图从事严重危害国家暴力行动的调查仍将继续进行。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLao?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马向安倍说Sorry</a>
 </h2>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
+</h2>
+<p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
 </h2>
 <p>中国股市新一轮暴跌之后，政府似乎没有和上次一样从交易和指数层面“救市”，而是指向了内幕交易等资本市场的顽疾。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_tw_shares_up" target="bbc-mirror">台湾股市汇市在国安基金救市下上扬</a>
 </h2>
 <p>台湾股市在政府动用国家金融安定基金进场救市下反转近日跌势收盘上扬，台币汇率同时也止跌回升。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_sg_election_two_parties" target="bbc-mirror">分析：新加坡大选将决定是否迈向两党制</a>
-</h2>
-<p>新加坡政府将于9月11日周五定为第17届国会选举投票日。政治观察家认为，本届大选的结果将确立新加坡政治是否真的走向两党制的道路。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
