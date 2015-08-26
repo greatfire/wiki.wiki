@@ -21,7 +21,7 @@
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
 </h2>
