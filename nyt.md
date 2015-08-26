@@ -44,7 +44,7 @@
 </h2>
 <p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
