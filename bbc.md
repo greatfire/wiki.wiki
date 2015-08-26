@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平将在下个月访问美国，预料“中美新型大国关系”将再次成为重要的新闻主题词汇。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_china_tibet_dalai" target="bbc-mirror">中共官方：不接受达赖喇嘛“中间道路”</a>
 </h2>
