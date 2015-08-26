@@ -41,7 +41,7 @@
 法兰克福检察院对调查进展保持沉默。检方一名发言人不愿对媒体的相关报道置评，但强调：所找到的是一枚能被引爆的炸弹；对企图从事严重危害国家暴力行动的调查仍将继续进行。</p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLao?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马向安倍说Sorry</a>
 </h2>
@@ -72,7 +72,7 @@
 安倍和奥巴马还在电话中就朝韩局势以及中国国家主席习近平即将于9月出访美国交换了意见。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍旧不稳</a>
 </h2>
