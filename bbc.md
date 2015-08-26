@@ -21,7 +21,7 @@
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
