@@ -27,13 +27,13 @@
 </h2>
 <p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150826_trailer_google_hangout" target="bbc-mirror">视频讨论：股市动荡及对中国和世界的影响</a>
 </h2>
 <p>中国股市持续动荡。中国政府拚血本砸钱直接救市、出台系列措施间接托市，似乎仍无法稳住市场挽回投资者信心。BBC中文网邀请了在北京、香港和伦敦的三位经济学教授参加我们的“股市动荡及对中国和世界经济的影响”谷歌环聊直播讨论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_journalists_killed" target="bbc-mirror">美国两名记者在电视采访直播中遭枪击丧生</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150826_press_china_market" target="bbc-mirror">英媒：中国股灾牵动李克强未来</a>
 </h2>
 <p>英国报章继续分析中国和全球股市波动。有分析指这次危机导致李克强要捍卫自己的前途；另外有评论人士认为这是中国改革的时刻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
 </h2>
