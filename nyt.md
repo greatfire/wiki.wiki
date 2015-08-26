@@ -74,7 +74,7 @@
 </h2>
 <p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
 </h2>
@@ -92,7 +92,7 @@
 </h2>
 <p>哈佛大学经济学教授罗格夫认为，中国长期以债务换增长，金融危机难以避免，硬着陆的可能威胁全球经济。但他也说，中国尚有能力控制危机扩散至全球。肯尼思·罗格夫(Kenneth Rogoff)早就对中国潜在的金融危机发出过警告。罗格夫是哈佛大学的经济学教授，他曾准确地预测了欧元区的债务危机，多年来他也一直在对任何人谁愿意听他的人说，中国将给全球经济带来下一个大的威胁。这回，他又开始看起来是对的了。“就经济上的事情而言，其发生所需的时间比你认为的要长，但发生的速度比你认为可能的要快，”罗格夫周一在马萨诸塞州的坎布里奇，重复了德国经济学家鲁迪·多恩布什(Rudi Dornbusch)喜欢说的话。（罗格夫1...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets-new/" target="nyt-mirror">沪市大起大落，降息效果不明显</a>
 </h2>

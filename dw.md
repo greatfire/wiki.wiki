@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍旧不稳</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上证指数在周三上午曾一度损失3%，午盘时回升，超前一日0.8%，增至2988。日本日经指数上攀1.3%达18032点，香港恒生则升降不稳，发稿时竟降了0.3%，跌至21337。</p>
+<p>
+数周以来，国际金融市场跌宕起伏，原因是担心中国经济发展持续萎缩。过去10年里，中国保持着全球第二大经济体的地位，并扮演了世界经济发展火车头的角色。在经历了近两个月的股市低迷之后，周一上证指数猛跌8.49%，创单日跌幅最高。次日这一势头仍旧迅猛，再跌7%。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
+(25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"亚洲仍是本次金融市场剧烈震荡的发源地。" 美联社报道，上证综合指数的卢卡斯（Evan Lucas）发表评论指出，由于现今强大的金融系统以及该地区的货币储备，人们对继续发生金融危机的担心可能显得过分。在他看来，市场稳定的因素只能来自该地区，不过中国和日本股市出现的下跌表明，最主要的股盘价以及交易的高度紧张度仍然在可控范围内。</p>
+<p>
+澳大利亚股市周三跌0.5%至5110，但韩国股市增1.7%。台湾股指见红，新西兰和其它东南亚国家普遍微降。</p>
+<p>
+中国央行周二公布降息降准的决定后，美国金融市场曾一度上窜，道琼斯曾一度增441点。但收盘时，道琼斯指数降了204.91点，即1.3%降至15666.44点；纳斯达克收盘时也降低0.4%，降至4506。这是华尔街持续第6天以损失收盘。</p>
+<p>
+欧洲股市也深受北京货币政策的影响，周二上涨幅度明显。当日收盘时普遍上升约4%。</p>
+<p>
+除中国因素外，股市交易员还在等待来自美国美联储的明确信号，即提高该国的近乎零的指导利率，如果今年成行，这也将是近10年来做出这样的调整。但美联储的决定一般认为不会在今年9月前作出。</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLXr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势继续朝向缓和</a>
 </h2>
 <p>
@@ -817,33 +889,6 @@ rechts
 <a href="http://dw.com/zh/%E8%8D%B7%E5%85%B0%E6%B3%95%E5%9B%BD%E8%B7%A8%E5%A2%83%E9%AB%98%E9%93%81%E5%8F%91%E7%94%9F%E6%9E%AA%E5%87%BB%E6%A1%88-%E4%B8%89%E4%BA%BA%E5%8F%97%E4%BC%A4/a-18665287">制服枪手并严重受伤</a>的另一名乘客以及希望不公开身份，事发时第一个扑向歹徒的一名法国人将在稍后择日接受勋章。<br><br>
 挺身而出 见义勇为<br><br>
 现年25岁的摩洛哥籍枪手阿尤布·卡扎尼携带一支卡拉什尼科夫冲锋枪、一支手枪和一把尖刀登上火车。调查人员估计，这名已经被作为伊斯兰激进分子引起秘密情报部门注意的歹徒试图进行一场袭击行动。法国总统奥朗德在授奖仪式上表示：“他有足够的武器弹药制造一场大屠杀。如果不是遭到几位乘客的干预，他一定会这样做了。”据阿尤布·卡扎尼的律师说，卡扎尼驳斥了这种说法，称只是试图进行抢劫。<br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKZ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市暴跌 北京手里还有牌？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）全球股市遭遇“黑色星期一”。上证综指暴跌8个百分点，创八年半来最大跌幅，回吐今年以来全部涨幅，跌至逾五个月低点，深证成指和恒生指数也创下了5%左右的跌幅；整个亚太股市全线暴跌，日本东证指数一度跌逾5%，新加坡股市也跌至逾三年低点。而在欧洲，德国股市开盘也出师不利，达克斯指数跌破1万点的“魔力界限”，跌幅逾3%。</p>
-<p>
-作为全球第二大经济体的中国股市暴跌引起全球市场连锁反应，已经不是新鲜事物，但是8%的跌幅还是带来了相当震撼的冲击力。总部位于汉诺威的北德意志州立银行（Nord/LB）亚洲市场分析师格罗瑟博士（Dr. Stefan Große）认为，造成这次中国股市暴跌的直接原因应该是上周五公布的财新中国制造业采购经理人指数（PMI）低于市场预期，创下六年多来最低水平。</p>
-<p>
-“面对这一数据，人们原本预期中国人民银行会在周末有所动作，比如降低基准利率或者下调存款准备金率。但是央行没有公布相应的措施，这在市场上造成了一定的失望情绪，从而直接导致了股市的暴跌” ，格罗瑟博士对德国之声记者分析道。不过他认为，从深层次背景来看，今年6月以来中国股市持续受到抛售热潮（Sell-off）的影响，而政府采取的一系列措施至今也未能有效阻止目前的下跌趋势。</p>
-<p>
-<b>养老金"入市"政策发挥作用尚需时间</b></p>
-<p>
-中国经济一段时间以来不断表现出来的增长乏力令市场感到恐慌，随着财新PMI指数创历史新低，意味着制造业的经济活动萎缩加剧，加上出口的疲软，使得市场对于中国政府提出的经济增长目标是否能够实现缺乏信心。尽管如此，金融专家格罗瑟还是认为，如果现在就将中国股市的暴跌上升到"危机"的高度，还有些言过其实：“人们期待着中国政府也许还是可以成功稳住股市，重新建立市场信心。中国人民银行必须要迅速作出反应，它已经发出信号要增加金融领域的流动资金。从目前来看，它还拥有相当充足的行动空间。”</p>
-<p>
-据《华尔街日报》报道，中国央行正在考虑降低存款准备金率，以刺激经济景气。不过这一决定可能不会立刻实施，而是等到本月底或者下月初。该报预测，存款准备金率可能会降低0.5个百分点，这也就意味着将会有6780亿元人民币额外投放到信贷市场上。</p>
-<p>
-上周，北京方面宣布允许养老金进入股市投资。德国“明镜在线”（Spiegel-Online）分析称，这一措施应该可以给股票市场带来一大笔额外的流动资金。因为根据中国国家媒体公布的数据，全国的养老基金掌握的资金数额应该在2万亿元人民币以上。不过，这一新政策看起来并没有立即为拯救股市作出太大的贡献。格罗瑟博士指出，北京的这一救市手段应该是借鉴了日本的经验。因为安倍晋三就曾经采取过类似的措施，并且日本的股市的确是出现了回升。至于它对于中国市场是否也能“灵验”，可能还需要一段时间才能得出结论。不过这位金融分析师也强调，允许养老基金参与股市投资其实是一柄双刃剑：“作为稳定股市的短期措施也许它会有效，但是从长远来看，这也会给养老基金投资收益的可持续性带来很大的风险，毕竟这些基金涉及到退休人员的养老生活保障。”</p>
-<p>
-<b>"局势尚在掌握之中"</b></p>
-<p>
-中国股市的暴跌引起了整个亚洲股市的连锁反应。不过比股市连锁反应更令人担心的，应该还是中国经济增长前景的不确定对亚洲各国经济的影响。"从目前来看，中国经济还没有真正走到将要'硬着陆'的那一步，也没有出现经济危机，目前局势似乎还在政府的掌控之中"，因此格罗瑟博士认为，这种暴跌8%给亚洲乃至世界其它地区带来的震撼应该还只是暂时的。</p>
-<p>
-而德国的达克斯指数之所以也应声暴跌，主要是由于以汽车制造业为主的德国工业对于中国市场的依赖性。从目前来看，欧盟内部的经济景气刚刚有了复苏迹象，欧元汇率近来也有所回升，但是如果中国乃至整个亚洲的股市"地震"继续下去，那么欧洲市场恐怕也无法独善其身。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
