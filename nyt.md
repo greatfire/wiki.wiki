@@ -44,13 +44,13 @@
 </h2>
 <p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
 </h2>

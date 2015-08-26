@@ -117,13 +117,13 @@
 </h2>
 <p>“占领中环”发起人兼香港大学法律系副教授戴耀廷早前牵涉匿名捐款风波，香港大学校委会周二开会，接受中央管理小组建议，戴耀廷将会被惩处。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_wwii_70th_exibition_hk" target="bbc-mirror">香港最大规模抗战纪念展揭幕</a>
 </h2>
 <p>香港最大规模抗战纪念展周二（25日）于香港中央图书馆揭幕。香港首处被列入国家级抗战遗址的“乌蛟腾抗日英烈纪念碑”东江纵队老兵，回顾了当年的抗日事迹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
