@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
+</h2>
+<p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
@@ -50,7 +56,7 @@
 </h2>
 <p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
 </h2>
@@ -68,7 +74,7 @@
 </h2>
 <p>哈佛大学经济学教授罗格夫认为，中国长期以债务换增长，金融危机难以避免，硬着陆的可能威胁全球经济。但他也说，中国尚有能力控制危机扩散至全球。肯尼思·罗格夫(Kenneth Rogoff)早就对中国潜在的金融危机发出过警告。罗格夫是哈佛大学的经济学教授，他曾准确地预测了欧元区的债务危机，多年来他也一直在对任何人谁愿意听他的人说，中国将给全球经济带来下一个大的威胁。这回，他又开始看起来是对的了。“就经济上的事情而言，其发生所需的时间比你认为的要长，但发生的速度比你认为可能的要快，”罗格夫周一在马萨诸塞州的坎布里奇，重复了德国经济学家鲁迪·多恩布什(Rudi Dornbusch)喜欢说的话。（罗格夫1...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/technology/20150825/c25apple/" target="nyt-mirror">苹果CEO赞中国区销量，给股市打气</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25markets/" target="nyt-mirror">担忧中国经济放缓，股灾蔓延全球</a>
 </h2>
 <p>周一，A股市场下跌8.5%，回吐今年全部涨幅。投资者担心中国经济下滑失控，股市“黑色星期一”波及美欧和亚洲市场，道指开盘数分钟内下跌过千点。 有什么最新消息？■美国股市结束了震荡的一天。标准普尔500指数收盘时跌幅近4%。■中国作为基准的上证综合指数回吐了今年的全部涨幅。■ 投资人面对股市震荡采取避险行为，转向美国和欧洲政府债券。■欧洲股市大幅下跌，截至午后，各主要指数下跌了至少4％。■世界各地的股票暴跌已导致全球股市市值与其6月3日的峰值相比，减少了近10万亿美元。■美国以及国际基准油价已降到六年多来的最低水平。详细情况在中国开始的又一轮股市抛售搅乱了世界各地的市场，美国股市在周一早盘大跌。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25startup/" target="nyt-mirror">股市下跌，创业企业的冬天来了？</a>
-</h2>
-<p>风险资本投资者开始担心，股市大跌是否会让如火如荼的私有企业估值市场降温。需要新融资的硅谷科技创业公司料将首当其冲。                    Peter Earl McCollough for The New York Times                    知名风险投资人比尔·格利                    旧金山——股票市场暴跌以后，不是只有上市公司股东在考虑自己的投资组合会受什么影响。风险资本投资者也会开始担心，股市大跌是否会让正使人飘飘然的私有企业估值市场降温，尤其是硅谷的科技创业公司。上周已创下自2011年以来最大跌幅的美国股市，本周一又再度下挫。人...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
