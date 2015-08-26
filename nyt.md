@@ -32,7 +32,7 @@
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
 </h2>
