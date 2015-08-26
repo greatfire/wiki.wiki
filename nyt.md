@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26migrants/" target="nyt-mirror">21世纪偷渡欧洲必备神器：智能手机（英文）</a>
+</h2>
+<p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/education/20150825/cc25math/" target="nyt-mirror">别把数学焦虑症传给孩子（英文）</a>
 </h2>
 <p>研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑症”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己也会焦虑。（中文网欢迎读者试译本文。）摘要：研究人员根据一个以一、二年级的小学生为对象的实验发现，有“数学焦虑症”的父母越帮孩子做数学作业，他们的孩子就可能数学学得越差，甚至孩子自己最后也会有“数学焦虑症”。A common impairment with lifelong consequences turns out to be highly contagious between parent and child, a new study shows.Th...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150825/c25sino-lawyer/" target="nyt-mirror">中国维权律师被禁止出国</a>
-</h2>
-<p>维权律师梁小军携妻儿准备赴美时被禁止出境，以防止其“危害国家安全”。自7月的打压行动以来，他是第八位被边控的律师。上周四在北京首都机场，梁小军与妻子和八岁的儿子在行李全数交付托运后，排队等待边检。他们当时是要前往纽约的哥伦比亚大学。身为律师与中国反死刑联盟创办成员的梁小军周一在北京接受采访时说，他准备去那里“上个一学期课，也可能待上更长时间”。梁小军在他发布的Twitter讯息中，描述自己是如何被拦下并被告知不能出境。他写道：“我们早有心理准备。只是心疼孩子幼小的心灵不得不面对专制下的残酷现实。”梁小军是中国广大维权律师群体中的一员，自今年7月初开始，他们之中有上百人已在全国打压维权律师及相关...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
