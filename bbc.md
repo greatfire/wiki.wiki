@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续暴跌</a>
+</h2>
+<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
 </h2>
 <p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_japan_stocks_market" target="bbc-mirror">日本遭遇全球股市暴跌和日元升值双击</a>
 </h2>
 <p>东京股市周二（8月25日）经大幅波动后，日经平均指数收市跌破18000日元大关，报17806.7，比周一收市下跌3.96%，创过去6个半月来新低。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_leung_cy_hongkong_industry_policy" target="bbc-mirror">梁振英借论战阐述香港产业政策</a>
-</h2>
-<p>梁振英周二在香港报纸以“适度有为”撰文，回应自由党主席钟国斌认为“积极不干预”政策行之有效、提醒政府切勿过界的评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

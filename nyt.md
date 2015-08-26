@@ -32,19 +32,19 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>
 <p>人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets/" target="nyt-mirror">美股冲高收跌，全球金融动荡持续</a>
 </h2>
 <p>美股周二短暂反弹后以下跌报收，使近期市场动荡走向终点的希望化为泡影。中国方面，沪指再次下挫，央行宣布降息降准。欧洲及亚洲其他市场有小幅回升。最新消息：■ 周二美国股市以下跌报收，回吐了当天早些时候的较大涨幅。■ 中国基准的上证指数跌7.6%，之后中国官员宣布降息，并放宽了银行准备金要求。■ 亚洲其他市场大多数保持稳定或小幅上扬。日本是例外，收跌4%。■ 欧洲股市出现反弹，收复了本周一的大部分失地。欧洲Stoxx 50指数(Euro Stoxx 50)收涨4.7%。英国FTSE 100指数收涨3.1%。■ 尽管对于供应过剩的关切依然存在，但国际和美国油价基准出现反弹。详细情况：周二午盘，一波强劲...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26migrants/" target="nyt-mirror">21世纪偷渡欧洲必备神器：智能手机（英文）</a>
 </h2>
