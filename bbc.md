@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
+</h2>
+<p>中国股市新一轮暴跌之后，政府似乎没有和上次一样从交易和指数层面“救市”，而是指向了内幕交易等资本市场的顽疾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">日本和美国将就全球经济问题紧密合作</a>
 </h2>
 <p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_hongkong_benny_tai" target="bbc-mirror">“占中”发起人戴耀廷将因匿名捐款一事受罚</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_beijing_market_voxpop" target="bbc-mirror">视频：北京市民对股市信心忧喜不一</a>
 </h2>
 <p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
-</h2>
-<p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
