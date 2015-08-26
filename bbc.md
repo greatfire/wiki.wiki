@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶是前雇员”</a>
+</h2>
+<p>该电视台前雇员心怀不满，将他近距离枪杀记者的视频上传社交网站。警方说，这名嫌犯的名字叫韦斯特·李·弗拉纳根（Vester Lee Flanagan）。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150826_trailer_google_hangout" target="bbc-mirror">视频讨论：股市动荡及对中国和世界的影响</a>
 </h2>
 <p>中国股市持续动荡。中国政府拚血本砸钱直接救市、出台系列措施间接托市，似乎仍无法稳住市场挽回投资者信心。BBC中文网邀请了在北京、香港和伦敦的三位经济学教授参加我们的“股市动荡及对中国和世界经济的影响”谷歌环聊直播讨论。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
 </h2>
 <p>中国《财经》杂志证实，该杂志记者王晓璐在周二（25日）晚被公安机关传唤。据了解，这极有可能是与她上个月发表的一篇有关中国证监会正研究救市资金退出的报道有关。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
-</h2>
-<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
