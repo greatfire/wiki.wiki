@@ -44,7 +44,7 @@
 </h2>
 <p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets/" target="nyt-mirror">美股冲高收跌，全球金融动荡持续</a>
 </h2>
