@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_wwii_70th_exibition_hk" target="bbc-mirror">香港最大规模抗战纪念展揭幕</a>
+</h2>
+<p>香港最大规模抗战纪念展周二（25日）于香港中央图书馆揭幕。香港首处被列入国家级抗战遗址的“乌蛟腾抗日英烈纪念碑”东江纵队老兵，回顾了当年的抗日事迹。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
 </h2>
 <p>台风天鹅星期二吹袭日本，造成至少13人受伤。大风也造成铁路同航空交通停顿。日本政府也要求十几万受影响居民疏散。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_foreign_leaders_china_parade" target="bbc-mirror">西方国家领袖大多不参加北京阅兵式</a>
-</h2>
-<p>主要西方国家领导人将不参加下周中国纪念二战结束的阅兵式，在中国主席习近平今年最高姿态的活动中陪同他的只有俄国，苏丹，委内瑞拉和朝鲜官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
