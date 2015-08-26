@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国弗吉尼亚两记者直播时被枪杀</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国CNN电视台报道，弗吉尼亚州WDBJ7电视台的摄影师亚当·沃尔德（Adam Ward）和记者艾利森·帕克尔（Alison Parker）清晨在弗吉尼亚小镇莫内塔进行采访，当地时间6时45分，直播画面中传来枪响。</p>
+<p>
+电视台经理马克斯（Jeffrey Marks）表示，27岁的沃尔德和24岁的帕克尔都已身亡。“我们不清楚动机，不知道谁是疑犯或谁是凶手。”</p>
+<p>
+事发时，两名记者正在一家购物中心访问地方商会的主席贾德纳（Vicky Gardener），主题为当地旅游业发展。贾德纳在枪击中受伤，目前正在医院的加护病房中。</p>
+<p>
+网上贴出的视频显示，枪手开了六到七枪，帕克尔闻声后放声尖叫。枪击发生时，沃尔德的摄影机仍在运作，拍下的画面或有助于辨识枪手身份。</p>
+<p>
+WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">It is with extreme sadness that we report WDBJ7's Alison Parker and Adam Ward were killed in an attack this morning.
+<a href="http://t.co/oC9s4vLJXV">http://t.co/oC9s4vLJXV</a></p>— WDBJ7 (@WDBJ7) <a href="https://twitter.com/WDBJ7/status/636526048969101312">August 26, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p></p>
+<p>
+当地媒体引述弗吉尼亚州长麦考利夫（Terry McAuliffe)表示，嫌犯是一名心怀不满的电视台前工作人员。</p>
+<p>
+警方目前正搜索这名在Bridgewater购物商场开枪的嫌疑犯。根据瓦尔德所持的摄影机所拍下的画面，一名穿着黑色长裤和蓝色上衣的男子拿着手枪出现。当地学校已宣布在警方逮捕嫌犯前暂时关闭。</p>
+
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍不稳</a>
 </h2>
 <p>
@@ -168,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLk3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国目前最急需什么？</a>
 </h2>
@@ -204,7 +237,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体：北京总是慢一步</a>
 </h2>
@@ -816,60 +849,6 @@ rechts
 <p>
 弗里德兰难民营也在高级政客的访问之列。联邦内政部长德迈齐埃（Thomas de Maizière）和下萨克森州内政部长皮斯托里乌斯（Boris Pistorius）将应邀访问该难民安置中心，与这里的难民和后来移民见面。弗里德兰难民营成立于70年代。从2011年开始，这里也被作为下萨克森州寻求庇护者的接待中心。原设计只能安置700人的这个难民接待中心，目前居住着2500难民。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GKyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">股市下跌继续   "必要调整"何时终结</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） "黑色星期一"过后，中国股市周二开盘时，上证指数指数再跌206点，下滑至3004，损失6.41%；深指下滑6.91，降到10212.47；创业板下跌7.27%，降到1996.04。有分析师对法新社表示，中国股市分析师认为，"恐慌"情绪主宰着当前中国大陆股市。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E7%BB%A7%E7%BB%AD%E4%B8%8B%E8%B7%8C%E6%A8%A1%E5%BC%8F/a-18667901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市继续“下跌模式”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府开展的紧急救市行动似乎并没取得预期效果：周一开盘，中国沪深两市再遇狂跌。而亚洲其他国家的股市也陷入螺旋式下降。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周一，上证指数收盘时同前一日相比下跌8.49%，而这一下行趋势还在继续。</p>
-<p>
-不过，东京股市和香港股市周二开盘时相对前一日有所回升。日经在午盘时同周一收盘相比增加了1.1%，升到18.744，恒生指数也上升了1.62%，回到21 595.74。</p>
-<p>
-源于中国的股市震荡由东至西，正席卷着全球各大市场，亚洲、欧洲乃至美国的股市均难逃一劫，纷纷创下近年来单日最大跌幅。有分析家预计，"全球股市进入了一个恶性循环的状态。"</p>
-<p>
-<b>必要调整</b></p>
-<p>
-周一，出于对中国经济继续放缓的担心，以及对国家货币政策没有宽松迹象的失望，股市作出一路下行的反应，当日收盘时大跌8%以上，为8年来最大跌幅。它并不局限于中国国内，更是影响了全局，全球其他重要股市也纷纷"跳水"。</p>
-<p>
-为确保银行的流动性，中国人民银行于周二向银行注资月230亿美元。一年来，中国股市一路呈牛市气势，但今年6月中旬以来却出现大面积震荡，损失严重，虽然国家做了强有力的干预，并出现短期反弹，但却未能阻止股市继续下行的总趋势。专家认为，鉴于中国经济发展的数据不佳，股市发生的剧烈震荡可以理解为对之前的状态给出"必要的调整"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
