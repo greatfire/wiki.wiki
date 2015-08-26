@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_journalists_killed" target="bbc-mirror">美国两名记者在电视采访直播中遭枪击丧生</a>
+</h2>
+<p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
+</h2>
+<p>中国《财经》杂志证实，该杂志记者王晓璐在周二（25日）晚被公安机关传唤。据了解，这极有可能是与她上个月发表的一篇有关中国证监会正研究救市资金退出的报道有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150826_press_china_market" target="bbc-mirror">英媒：中国股灾牵动李克强未来</a>
 </h2>
 <p>英国报章继续分析中国和全球股市波动。有分析指这次危机导致李克强要捍卫自己的前途；另外有评论人士认为这是中国改革的时刻。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
 </h2>
 <p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_china_tibet_dalai" target="bbc-mirror">中共官方：不接受达赖喇嘛“中间道路”</a>
-</h2>
-<p>中共中央统战部微信帐号刊登文章指出，中共中央永远不会接受西藏流亡精神领袖达赖喇嘛的“中间道路”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_us_japan_f35_fighters" target="bbc-mirror">美军明年或在日本基地部署F-35战机</a>
-</h2>
-<p>美国太平洋舰队司令、海军上将斯威夫特在记者会上表示，海军陆战队最先进的隐形战机F-35将于“明年或后年”部署在太平洋地区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
