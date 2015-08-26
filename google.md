@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://dian168.cc/google.html"
+                <!-- <td><a href="http://www.gugesou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+<li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
