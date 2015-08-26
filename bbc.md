@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">日本和美国将就全球经济问题紧密合作</a>
+</h2>
+<p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_hongkong_benny_tai" target="bbc-mirror">“占中”发起人戴耀廷将因匿名捐款一事受罚</a>
 </h2>
 <p>“占领中环”发起人兼香港大学法律系副教授戴耀廷早前牵涉匿名捐款风波，香港大学校委会周二开会，接受中央管理小组建议，戴耀廷将会被惩处。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
 </h2>
 <p>2015年8月24日恒生指数报21251点，一天跌1158点或5.17%。这是连续第七日下跌，港人最为关心楼市动向，楼价趋跌是下一波？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150825_vid_goni_japan" target="bbc-mirror">视频：强烈台风天鹅袭击日本</a>
-</h2>
-<p>台风天鹅星期二吹袭日本，造成至少13人受伤。大风也造成铁路同航空交通停顿。日本政府也要求十几万受影响居民疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
