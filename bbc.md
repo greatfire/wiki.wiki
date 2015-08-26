@@ -93,7 +93,7 @@
 </h2>
 <p>香港最大规模抗战纪念展周二（25日）于香港中央图书馆揭幕。香港首处被列入国家级抗战遗址的“乌蛟腾抗日英烈纪念碑”东江纵队老兵，回顾了当年的抗日事迹。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
