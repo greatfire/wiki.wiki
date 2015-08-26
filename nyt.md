@@ -32,13 +32,13 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>
 <p>人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets/" target="nyt-mirror">美股冲高收跌，全球金融动荡持续</a>
 </h2>
