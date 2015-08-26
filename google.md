@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.go2121.com/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
     </ul>
