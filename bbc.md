@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
+</h2>
+<p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
 </h2>
 <p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国股市新一轮暴跌之后，政府似乎没有和上次一样从交易和指数层面“救市”，而是指向了内幕交易等资本市场的顽疾。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">奥巴马安倍通电话同意就全球经济紧密合作</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>香港最大规模抗战纪念展周二（25日）于香港中央图书馆揭幕。香港首处被列入国家级抗战遗址的“乌蛟腾抗日英烈纪念碑”东江纵队老兵，回顾了当年的抗日事迹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
 </h2>
 <p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150825_press_uk" target="bbc-mirror">英媒：中国感冒，西方面对的是空药柜</a>
-</h2>
-<p>英国各大报章周二（25日）均在头版头条报道中国股市暴跌引发全球震荡的“黑色星期一”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
