@@ -27,7 +27,7 @@
 </h2>
 <p>美国弗吉尼亚州WDBJ7电视台女记者帕克尔和摄影师瓦尔德星期三（8月26日）在做电视直播采访时被人开枪打死。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150826_ww2_morriscohen" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（上）</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>据代理服务器（VPN）Astrill用户反映，近期VPN手机端无法使用。Astrill提示说，中国官方在北京阅兵前夕屏蔽服务器，所以用户手机登陆将受影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_focusonchina_us_china_new_relations" target="bbc-mirror">透视中国：一厢情愿的“新型大国关系”</a>
 </h2>
