@@ -606,7 +606,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GKg5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国式教育再引热议 中国德国教师怎么看</a>
 </h2>

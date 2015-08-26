@@ -32,13 +32,13 @@
 </h2>
 <p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
