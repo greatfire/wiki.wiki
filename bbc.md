@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续震荡</a>
+</h2>
+<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续震荡。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
 </h2>
 <p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_ana_china_sneeze" target="bbc-mirror">分析：中国经济感冒了 世界经济有药吗？</a>
 </h2>
 <p>中国经济的增长速度，经济学家说“不可持续”。“不可持续”的增长速度保持了20多年，“狼来了”喊了20多年。“狼”真的来了吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
-</h2>
-<p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
