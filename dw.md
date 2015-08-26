@@ -50,7 +50,7 @@
 鉴于这一系列的恐怖前景，美联储的决策者们也许真的会重新考虑，是否要在9月份对货币政策实行2006年以来的首次收紧。而在杰克森霍尔，央行行长还可以好好探讨一下，如何把随着宽松货币政策一道召唤来的幽灵重新送走。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLav?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">是烟贼而非恐怖分子？</a>
 </h2>
