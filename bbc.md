@@ -39,7 +39,7 @@
 </h2>
 <p>美国弗吉尼亚州WDBJ7电视台女记者帕克尔和摄影师瓦尔德星期三（8月26日）在做电视直播采访时被人开枪打死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150826_ww2_morriscohen" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（上）</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
