@@ -51,7 +51,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯重伤送医不治</a>
 </h2>
@@ -213,7 +213,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLml?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鼓励股民的官媒去哪了？</a>
 </h2>
