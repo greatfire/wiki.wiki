@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26safari/" target="nyt-mirror">狩猎向导遭狮子袭击身亡（英文）</a>
+</h2>
+<p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150825/cc25clarey/" target="nyt-mirror">肯尼亚体坛的兴奋剂疑云（英文）</a>
 </h2>
 <p>周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。（中文网欢迎读者试译本文。）摘要：周一在北京田径世锦赛上，肯尼亚选手一如既往地夺得各项长跑冠军。但近年来违禁药品的调查已经让肯尼亚的体育成绩蒙上了一层阴影。2012年至今，已有30名肯尼亚运动员检出禁药。媒体报道，从2001到2012年，共有100多位奥运会和世锦赛奖牌得主血液化验结果可疑。BEIJING — It appeared to be business as usual for Kenya at the world ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150825/c25markets/" target="nyt-mirror">担忧中国经济放缓，股灾蔓延全球</a>
-</h2>
-<p>周一，A股市场下跌8.5%，回吐今年全部涨幅。投资者担心中国经济下滑失控，股市“黑色星期一”波及美欧和亚洲市场，道指开盘数分钟内下跌过千点。 有什么最新消息？■美国股市结束了震荡的一天。标准普尔500指数收盘时跌幅近4%。■中国作为基准的上证综合指数回吐了今年的全部涨幅。■ 投资人面对股市震荡采取避险行为，转向美国和欧洲政府债券。■欧洲股市大幅下跌，截至午后，各主要指数下跌了至少4％。■世界各地的股票暴跌已导致全球股市市值与其6月3日的峰值相比，减少了近10万亿美元。■美国以及国际基准油价已降到六年多来的最低水平。详细情况在中国开始的又一轮股市抛售搅乱了世界各地的市场，美国股市在周一早盘大跌。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
