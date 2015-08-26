@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
+</h2>
+<p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_profiles_parker_ward" target="bbc-mirror">新闻人物：美国记者帕克尔和摄影师瓦尔德</a>
 </h2>
 <p>美国弗吉尼亚州WDBJ7电视台女记者帕克尔和摄影师瓦尔德星期三（8月26日）在做电视直播采访时被人开枪打死。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
 </h2>
 <p>中国《财经》杂志证实，该杂志记者王晓璐在周二（25日）晚被公安机关传唤。据了解，这极有可能是与她上个月发表的一篇有关中国证监会正研究救市资金退出的报道有关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国国家主席习近平将在下个月访问美国，预料“中美新型大国关系”将再次成为重要的新闻主题词汇。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_inside_trading_investigated" target="bbc-mirror">观察：股市动荡与监管者落马</a>
-</h2>
-<p>中国股市新一轮暴跌之后，政府似乎没有和上次一样从交易和指数层面“救市”，而是指向了内幕交易等资本市场的顽疾。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
