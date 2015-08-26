@@ -21,7 +21,7 @@
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>“占领中环”发起人兼香港大学法律系副教授戴耀廷早前牵涉匿名捐款风波，香港大学校委会周二开会，接受中央管理小组建议，戴耀廷将会被惩处。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_wwii_70th_exibition_hk" target="bbc-mirror">香港最大规模抗战纪念展揭幕</a>
 </h2>
