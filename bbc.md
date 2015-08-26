@@ -17,15 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
+</h2>
+<p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
 </h2>
 <p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
+</h2>
+<p>位于加勒比海的蒙特塞拉特岛，曾经受火山的洗礼。目前火山仍处于活跃期，但是岛民们对未来充满希望。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>香港最大规模抗战纪念展周二（25日）于香港中央图书馆揭幕。香港首处被列入国家级抗战遗址的“乌蛟腾抗日英烈纪念碑”东江纵队老兵，回顾了当年的抗日事迹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_france_train_shooting_man_charged" target="bbc-mirror">法国列车枪击案：袭击疑犯有蓄谋</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
 </h2>
 <p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150825_beijing_iaaf_jump" target="bbc-mirror">中国小将王嘉男获得男子跳远铜牌</a>
-</h2>
-<p>18岁的王嘉男在8月25日的2015年世界田径锦标赛第四日赛事中夺得铜牌，这是中国跳远史上的第一次。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_us_china_rice_diplomacy" target="bbc-mirror">赖斯访华力争为习近平访美清路除障</a>
-</h2>
-<p>美国国家安全顾问赖斯本周五访华，希望在习近平访美前缓和两国间的紧张关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
