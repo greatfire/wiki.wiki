@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
