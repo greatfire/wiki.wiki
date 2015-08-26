@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
+</h2>
+<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续暴跌</a>
 </h2>
 <p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
 </h2>
 <p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_china_tibet_dalai" target="bbc-mirror">中共官方：不接受达赖喇嘛“中间道路”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150825_fooc_gowingup_in_jpinterment_camp" target="bbc-mirror">记者来鸿： 潍县集中营童年岁月</a>
 </h2>
 <p>二次大战期间，日军在山东潍县设立了一座集中营，关押了两千多名在华同盟国侨民。当时年仅9岁的戴爱美成为其中一名囚犯。她回忆起集中营中度过的童年岁月。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_japan_stocks_market" target="bbc-mirror">日本遭遇全球股市暴跌和日元升值双击</a>
-</h2>
-<p>东京股市周二（8月25日）经大幅波动后，日经平均指数收市跌破18000日元大关，报17806.7，比周一收市下跌3.96%，创过去6个半月来新低。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
