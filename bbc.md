@@ -105,7 +105,7 @@
 </h2>
 <p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
