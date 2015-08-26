@@ -21,7 +21,7 @@
 </h2>
 <p>中共中央统战部微信帐号刊登文章指出，中共中央永远不会接受西藏流亡精神领袖达赖喇嘛的“中间道路”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150825_us_japan_f35_fighters" target="bbc-mirror">美军明年或在日本基地部署F-35战机</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国股市近日再度大跌，北京市民接受BBC记者访问，谈论他们的感受，当中有人信心满满，也有人表示担忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_hkreview_hk_stock_properties" target="bbc-mirror">香港观察：股市震荡，港楼遭殃？</a>
 </h2>
