@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_migrants_dead_bodies" target="bbc-mirror">移民危机：利比亚沿海一艘船上发现50具尸体</a>
+</h2>
+<p>意大利海岸警卫队说，在利比亚沿海截获的一艘载有移民的船的货舱里发现50具尸体。</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
 </h2>
 <p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
@@ -123,15 +129,9 @@
 </h2>
 <p>法国检方表示，一名全副武装的男子上周在欧洲国际列车上试图发动攻击的事件是有目标的蓄谋行动。</p>
 <p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
-</h2>
-<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
-<p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续暴跌</a>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续下跌</a>
 </h2>
 <p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
 <p>
