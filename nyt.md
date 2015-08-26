@@ -32,7 +32,7 @@
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>美股周二短暂反弹后以下跌报收，使近期市场动荡走向终点的希望化为泡影。中国方面，沪指再次下挫，央行宣布降息降准。欧洲及亚洲其他市场有小幅回升。最新消息：■ 周二美国股市以下跌报收，回吐了当天早些时候的较大涨幅。■ 中国基准的上证指数跌7.6%，之后中国官员宣布降息，并放宽了银行准备金要求。■ 亚洲其他市场大多数保持稳定或小幅上扬。日本是例外，收跌4%。■ 欧洲股市出现反弹，收复了本周一的大部分失地。欧洲Stoxx 50指数(Euro Stoxx 50)收涨4.7%。英国FTSE 100指数收涨3.1%。■ 尽管对于供应过剩的关切依然存在，但国际和美国油价基准出现反弹。详细情况：周二午盘，一波强劲...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26migrants/" target="nyt-mirror">21世纪偷渡欧洲必备神器：智能手机（英文）</a>
 </h2>
