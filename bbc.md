@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
+</h2>
+<p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150826_trailer_google_hangout" target="bbc-mirror">视频讨论：股市动荡及对中国和世界的影响</a>
+</h2>
+<p>中国股市持续动荡。中国政府拚血本砸钱直接救市、出台系列措施间接托市，似乎仍无法稳住市场挽回投资者信心。BBC中文网邀请了在北京、香港和伦敦的三位经济学教授参加我们的“股市动荡及对中国和世界经济的影响”谷歌环聊直播讨论。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_journalists_killed" target="bbc-mirror">美国两名记者在电视采访直播中遭枪击丧生</a>
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>位于加勒比海的蒙特塞拉特岛，曾经受火山的洗礼。目前火山仍处于活跃期，但是岛民们对未来充满希望。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
 </h2>
@@ -87,13 +99,13 @@
 </h2>
 <p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_japan_us_cooperation" target="bbc-mirror">日本和美国将就全球经济问题紧密合作</a>
 </h2>
 <p>日本政府官员透露，日本首相安倍晋三与美国总统奥巴马周三曾通电话，两国同意就全球经济问题紧密合作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_hongkong_benny_tai" target="bbc-mirror">“占中”发起人戴耀廷将因匿名捐款一事受罚</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续下跌。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_china_stock_market_slide_continue" target="bbc-mirror">中国释放“救市”信号   上证指数周三继续震荡</a>
-</h2>
-<p>尽管中国当局连夜出台措施安抚市场，中国股市周三（26日）开盘继续震荡。上证综指早盘一度跌破2900点，跌幅超过2%。深证成指也一度下跌超过2%。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_live_global_stock" target="bbc-mirror">实时播报：跟进中国股市</a>
-</h2>
-<p>中国央行宣布采取减息措施后世界市场波动未止，BBC中文网继续为您实时跟进市况发展。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

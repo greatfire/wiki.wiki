@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://<script type="text/javascript" src="/cdn-cgi/scripts/cf.common.js"></script>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://            <div class="cf-columns two">"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://<script type="text/javascript" src="/cdn-cgi/scripts/cf.common.js"></script>">https://<script type="text/javascript" src="/cdn-cgi/scripts/cf.common.js"></script></a><br/><a href="https://</div><!-- /.error-footer -->">https://</div><!-- /.error-footer --></a><br/><a href="https://                </div>">https://                </div></a><br/><a href="https://                <div class="cf-column">">https://                <div class="cf-column"></a><br/><a href="https://  <h3 class="cf-status-name" data-translate="server_label">Host</h3>">https://  <h3 class="cf-status-name" data-translate="server_label">Host</h3></a><br/></td>    </tr>
+        <td><a href="https://            <div class="cf-columns two">">https://            <div class="cf-columns two"></a><br/><a href="https://  <h3 class="cf-status-name" data-translate="browser_label">Browser</h3>">https://  <h3 class="cf-status-name" data-translate="browser_label">Browser</h3></a><br/><a href="https://  <div class="cf-icon-error-container">">https://  <div class="cf-icon-error-container"></a><br/><a href="https://">https://</a><br/><a href="https://    <span class="cf-footer-separator">&bull;</span>">https://    <span class="cf-footer-separator">&bull;</span></a><br/></td>    </tr>
 </table>
