@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.geekgle.com/"
+                <!-- <td><a href="http://www.guge.link/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://guge.io/">https://guge.io/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+<li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     </ul>
