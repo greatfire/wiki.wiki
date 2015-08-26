@@ -56,7 +56,7 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>
@@ -80,13 +80,13 @@
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
 <p>日本首相安倍晋三发表战后70周年谈话后，争论并未消散。尽管认为“安倍谈话”遮遮掩掩，中国政府似乎还是选择勉强接受。“安倍谈话”对中日关系的走向也许并无影响。日本首相安倍晋三发表战后70周年谈话之后已过一段时间，但是相关争论尚未消散。8月14日下午，“安倍谈话”是在各种各样的猜测不断发生，又是国际社会密切关注的相对紧张氛围之下面世的。即使发表之后，盟国、中韩、以及日本国内等对该谈话的反应绝不单一，而陷入相对意义上的混乱。“战后70周年谈话，安倍首相讲什么，恐怕直到最后一刻，连我们都无法知道。他只会跟身边的、可信任的人商量具体的内容与措辞。”7月下旬，东京，日本首相官邸的一名不愿意透露姓名的负责人...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-sorkin/" target="nyt-mirror">经济学家警告中国金融危机难以避免</a>
 </h2>
