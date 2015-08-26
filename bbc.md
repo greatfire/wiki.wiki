@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
+</h2>
+<p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
 <p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150825_us_nyse_bounce" target="bbc-mirror">美股晚节不保 道指失守16000</a>
 </h2>
 <p>经历周一千点跌后，美股25日曾一度强力反弹，但收盘前却再度失守16000点大关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_china_cerrency_likeqiang" target="bbc-mirror">李克强:当前人币不存在持续贬值基础</a>
-</h2>
-<p>中国央视引述李克强的话说，当前世界经济形势扑朔迷离，中国经济受到一些影响，但经济整体平稳运行的基本面没有变。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
