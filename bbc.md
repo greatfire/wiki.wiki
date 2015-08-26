@@ -21,7 +21,7 @@
 </h2>
 <p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_profiles_parker_ward" target="bbc-mirror">新闻人物：美国记者帕克尔和摄影师瓦尔德</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>南非选手瓦伊德·范尼凯克在2015年世界田径锦标赛男子400米决赛中跑出了今年世界最好成绩，但赛后体力透支被送往医院。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_migrants_dead_bodies" target="bbc-mirror">移民危机：利比亚沿海一艘船上发现50具尸体</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>位于加勒比海的蒙特塞拉特岛，曾经受火山的洗礼。目前火山仍处于活跃期，但是岛民们对未来充满希望。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_crackdown_vpn" target="bbc-mirror">北京阅兵前夕 代理服务器遭屏蔽</a>
 </h2>
