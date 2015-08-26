@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
+</h2>
+<p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_us_china_rice_diplomacy" target="bbc-mirror">赖斯访华力争为习近平访美清路除障</a>
 </h2>
 <p>美国国家安全顾问赖斯本周五访华，希望在习近平访美前缓和两国间的紧张关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150825_tianjin_death_toll_aug25" target="bbc-mirror">天津爆炸：确认罹难人数升至135</a>
-</h2>
-<p>中国官方消息称，天津港大爆炸事件确认罹难人数升至135；部分地区监测出氰化氢。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
