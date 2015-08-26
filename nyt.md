@@ -56,7 +56,7 @@
 </h2>
 <p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150826/c26chappatte/" target="nyt-mirror">中国股市继续大跌</a>
 </h2>
@@ -80,7 +80,7 @@
 </h2>
 <p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26kato/" target="nyt-mirror">“安倍谈话”踩踏习近平的底线了吗？</a>
 </h2>
@@ -93,6 +93,12 @@
 <p>哈佛大学经济学教授罗格夫认为，中国长期以债务换增长，金融危机难以避免，硬着陆的可能威胁全球经济。但他也说，中国尚有能力控制危机扩散至全球。肯尼思·罗格夫(Kenneth Rogoff)早就对中国潜在的金融危机发出过警告。罗格夫是哈佛大学的经济学教授，他曾准确地预测了欧元区的债务危机，多年来他也一直在对任何人谁愿意听他的人说，中国将给全球经济带来下一个大的威胁。这回，他又开始看起来是对的了。“就经济上的事情而言，其发生所需的时间比你认为的要长，但发生的速度比你认为可能的要快，”罗格夫周一在马萨诸塞州的坎布里奇，重复了德国经济学家鲁迪·多恩布什(Rudi Dornbusch)喜欢说的话。（罗格夫1...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/c26chinamedia/" target="nyt-mirror">股市惊涛骇浪，中国官媒集体噤声</a>
+</h2>
+<p>周二《人民日报》头版赞扬西藏的发展。《新闻联播》也回避股市暴跌。面对这场爆炸性新闻事件，中共选择超然于涌动的民情之外。                    The New York Times                    周二的《人民日报》未提及股市。                    香港——在中国股市暴跌、引发全球性抛售之后，中共党报《人民日报》本周二报道的却是其他新闻。该报头版没有提及股市震荡，而是报道了西藏的经济发展。事实上，在这期报纸的全部24个版面里，没有一句话提到了股市，整份报纸都在关注即将到来的日本二战战败70周年纪念。这样的沉默很能说明问题，虽然有意逐鹿白宫的...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150826/c26db-markets-new/" target="nyt-mirror">沪市大起大落，降息效果不明显</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25investigate/" target="nyt-mirror">时报深度调查特辑</a>
 </h2>
 <p>从中国的厄瓜多尔超级工程，到纽约移民美甲师，从公海谋杀案，到韩国泡菜。这里荟萃了《纽约时报》金牌记者历时数月完成的调查性报道和获奖文章。                David Guttenfelder for The New York Times                隔着大同江看到晨曦中的平壤。城市里最高的建筑是1987年以来一直在建的105层的柳京饭店。                从中国的厄瓜多尔超级水坝工程，到纽约移民美甲师，从手机视频揭示的公海谋杀案，到韩国泡菜。这里荟萃了时报金牌记者耗时数月完成的调查性报道和获奖文章，对社会现象或社会事件提供深度、完整、全面的解读。更...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150825/cc25santhara/" target="nyt-mirror">印度耆那教徒绝食而死，信仰还是违法？（英文）</a>
-</h2>
-<p>印度一位92岁的老人依照耆那教的传统弃绝饮食，历时一周后死亡。他的家人和慕名前来的访客像朝圣一样充满了欣喜之情，认为鉴证了一桩盛事。（中文网欢迎读者试译本文。）                Serena De Sanctis for The New York Times                印度耆那教女性修行者。                                    Serena De Sanctis for The New York Times                    耆那教信徒罗哈的遗像。                    摘要：印度一位92岁...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
