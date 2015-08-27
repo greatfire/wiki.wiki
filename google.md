@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://home.tb.ask.com/"
+                <!-- <td><a href="http://www.wow.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+<li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
     </ul>

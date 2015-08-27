@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
+</h2>
+<p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
 </h2>
 <p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：全球股市向上攀爬</a>
 </h2>
 <p>亚洲股市红盘收市、欧洲股市发奋图强。BBC中文网为您跟进最新发展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
-</h2>
-<p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
