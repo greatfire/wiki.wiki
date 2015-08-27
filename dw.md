@@ -64,7 +64,7 @@
 中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
 </h2>
@@ -109,7 +109,7 @@
 过渡政府女总理萨努也是最高法院首位女院长。她于1950年出生。今年2月，她曾致信欧盟委员会主席容克，呼吁终结希腊的节约政策，称这导致希腊民众的困苦处境。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国打破境外人士在华购房限制</a>
 </h2>
@@ -270,7 +270,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南中国海船只</a>
 </h2>
@@ -331,7 +331,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
 </h2>

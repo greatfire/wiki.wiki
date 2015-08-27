@@ -817,7 +817,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1wzob3z9di11s.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1h4mpndgjupho.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -827,5 +827,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%
                 <td></td>
                 
         
-        <td><a href="https://d1wzob3z9di11s.cloudfront.net">https://d1wzob3z9di11s.cloudfront.net</a><br/><a href="https://d1h4mpndgjupho.cloudfront.net">https://d1h4mpndgjupho.cloudfront.net</a><br/><a href="https://dzlz7hgboo5rh.cloudfront.net">https://dzlz7hgboo5rh.cloudfront.net</a><br/><a href="https://d13ouxg2qxl56u.cloudfront.net">https://d13ouxg2qxl56u.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1h4mpndgjupho.cloudfront.net">https://d1h4mpndgjupho.cloudfront.net</a><br/><a href="https://d1wzob3z9di11s.cloudfront.net">https://d1wzob3z9di11s.cloudfront.net</a><br/><a href="https://dzlz7hgboo5rh.cloudfront.net">https://dzlz7hgboo5rh.cloudfront.net</a><br/><a href="https://d13ouxg2qxl56u.cloudfront.net">https://d13ouxg2qxl56u.cloudfront.net</a><br/></td>    </tr>
 </table>
