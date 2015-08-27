@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_bolt" target="bbc-mirror">田径世锦赛：博尔特200米再胜加特林</a>
+</h2>
+<p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
 </h2>
 <p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150827_fooc_bangkok" target="bbc-mirror">记者来鸿：悲剧现场是自拍的地方吗？</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_indonesia_taiwan_drug" target="bbc-mirror">印尼扫毒行动逮捕30余名台湾籍嫌疑人</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
-</h2>
-<p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案凶手弗拉纳根</a>
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
