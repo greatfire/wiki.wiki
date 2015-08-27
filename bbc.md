@@ -21,7 +21,7 @@
 </h2>
 <p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>香港去年“雨伞运动”的学生领袖黄之锋、周永康及罗冠聪正式被警方起诉, 三人将于9月2日东区法院提堂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_beijing_parade_lien-chan" target="bbc-mirror">台泛蓝军政人士对出席中国阅兵反应不一</a>
 </h2>
