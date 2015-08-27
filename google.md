@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://g.openibm.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+<li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
     <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>

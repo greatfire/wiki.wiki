@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GMgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅与乌东叛乱势力达成停火新共识</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲安全与合作组织官员萨迪克（Martin Sajdik）对路透社表示，冲突方同意共同采取措施，落实明斯克协议，巩固乌东地区和平。</p>
+<p>
+欧安组织主持了乌克兰、俄罗斯和分离主义势力领导人组成的"联系小组"此次会议。</p>
+<p>
+萨迪克在白俄罗斯首都明斯克向记者通报说，"联系小组所有三方均认为，从乌克兰本学年新学期开学起，实现稳固停火非常重要"。</p>
+<p>
+乌东叛乱势力谈判代表杰伊涅科（Vladislav Deineko）表示，各方达成一致，从9月1日起停止交火。他称， "我们有望从9月2日起，成功地完全结束交战。此刻，所有各方都表达了实现停火的强烈愿望"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18676810/18676461" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18676461_404,00.jpg" alt="Weißrussland Belarus Minsk Friedensverhandlungen Ukraine" title="出席明斯克停火谈判的乌东分离主义势力的两名代表（2015.8.26）"></a>
+<p>出席明斯克停火谈判的乌东分离主义势力的两名代表（2015.8.26）</p>
+</div> <p>
+此一宣布前数小时，基辅当局通报说，在过去24小时内有两名乌克兰政府军士兵在分离主义武装的一次袭击中丧生。</p>
+<p>
+<b>明斯克协议</b></p>
+<p>
+自去年4月，俄罗斯在前乌克兰总统亚努科维奇被罢黜后吞并克里米亚半岛以来爆发的冲突已导致至少6400人丧生。</p>
+<p>
+在法德两国领导人和欧安组织斡旋下，基辅政府和分离主义势力的代表今年2月在明斯克达成并签署一项协议，同意撤走重武器，并实施给予东乌地区特别自治地位计划。</p>
+<p>
+不过，欧安组织观察员指出，协议并未得到令人满意的实施，在叛乱势力控制的顿巴斯地区，几乎每天有人员伤亡。</p>
+<p>
+西方国家指控俄罗斯在冲突中支持乌东叛乱武装，莫斯科则予以否认。</p>
+<p>
+本周三，美国总统奥巴马重申了关于俄罗斯在履行明斯克协议方面所必需承担的责任之重要性。白宫在一份声明中强调指出，乌东地区近期以来的暴力局面是俄罗斯和分离主义势力违反明斯克协议、加强其攻势的结果。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GMf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率降至4年最低</a>
 </h2>
 <p>
@@ -731,89 +768,6 @@ rechts
 <p>
 在被马来西亚联邦排除在外后，这个城市国家1965年8月9日宣布成立共和国。该国独立后，人民行动党的创建人李光耀一直统治该国并为将新加坡建设成全球最富裕国家之一作出了巨大贡献。 但是，人民行动党也因限制言论自由、关押政治反对派招致批评。在记者无疆界组织2015年的全球新闻自由排行榜上，新加坡在180个国家中排名第153。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLLN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：恐慌、理性与未来</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德语媒体周二大规模关注国际股市震荡。"恐慌反应就是如此，"《每日镜报》写道：</p>
-<p>
-"周一，短短数小时之内，数千亿欧元的市值蒸发。再次是来自中国的消息令投资者感到震惊：尽管国家干预，上海股市仍暴跌，跌幅为八年来最大。乍一看，这样的连锁反应无法用理性去解释。然而，恐慌如此之剧烈，其实情有可原。因为，倘若爆发新的经济危机，对世界的影响将远超过2008年。"</p>
-<p>
-但德国《证券报》强调：</p>
-<p>
-"不应高估以私人投资者为主要驱动力的中国股市的损失对实体经济的影响。尽管这些损失有心理上的影响，但对世界经济的作用却微乎甚微。此外还应考虑到，中国有关部门采取的多样的扶持措施，尚需时间发挥功效。不过，在那之前，对于中国经济增长还将会有多大程度的走弱，这种不确定性将持续存在并令市场不安。"</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
-(25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>在《新奥斯纳布吕克报》看来，股市下跌也有好处：</p>
-<p>
-"如果西方大企业的中国战略分析师--不过也包括中型企业能正确解读这一市场信息：你们要适应一个中国市场仅中速增长的世界。你们的企业要能在新的经济模式下生存，不再追求'量'，而是'质'、创新与能效。金融市场的震荡波有医治的疗效还有另外一个理由：此前的股市繁荣缺乏实质性支撑，而是由货币发行银行的低利率政策所驱动。"</p>
-<p>
-《南德意志报》援引分析人士称，很难判断中国股市是否已经见底：</p>
-<p>
-"北京数月来忙着阻止股市继续下跌。但政府就是无法让投资者恢复长期的信任感。就在周日，他们还批准养老金以不超过30%的比例入市。理论上，这意味着6000亿元人民币可进入股市。然而，即便这一消息，在周一也没有起到任何作用。小股民在两个月前股市首次出乎意料地暴跌之后，失去了乐观情绪。...如今该如何走下去呢？'就算有可能扭转颓势，也只能在技术层面上实现，'香港中投证券分析师亚历克斯·郭说道。他指的是国家再度干预，以加强市场信心。...鉴于持续走跌，央行可能提前干预。...但这是否能重建信任，根据过去数周的经验，很值得怀疑。很难判断市场是否已经见底，郭分析师说。只有一点比较确定：中国正经历一场'小型股灾'。"</p>
-<p>
-<i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
