@@ -21,7 +21,7 @@
 </h2>
 <p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国首都华盛顿国家动物园证实旅美大熊猫美香5天前产下的一只幼崽不幸夭折。另一只体重较重的幼崽身体健康，体重137.7克，排便排尿正常。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_toyota_restart" target="bbc-mirror">天津爆炸：一汽丰田重启天津生产线</a>
 </h2>
