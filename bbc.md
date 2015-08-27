@@ -87,7 +87,7 @@
 </h2>
 <p>日本丰田汽车宣布，受中国天津滨海爆炸事故影响而暂停的工厂，将逐步恢复运营。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
 </h2>
@@ -125,17 +125,17 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：全球股市向上攀爬</a>
+</h2>
+<p>亚洲股市红盘收市、欧洲股市发奋图强。BBC中文网为您跟进最新发展。</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
 </h2>
 <p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
-</h2>
-<p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
