@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blasts_suspects" target="bbc-mirror">天津爆炸：检方对11名官员采取刑事强制措施</a>
+</h2>
+<p>新华社说，中国检察机关依法对天津港“8·12”特别重大火灾爆炸事故有关责任人员，包括11位官员依法立案侦查并采取刑事强制措施。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
+</h2>
+<p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
 </h2>
 <p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150826_press_china_market" target="bbc-mirror">英媒：中国股灾牵动李克强未来</a>
-</h2>
-<p>英国报章继续分析中国和全球股市波动。有分析指这次危机导致李克强要捍卫自己的前途；另外有评论人士认为这是中国改革的时刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150826_fooc_montserrat" target="bbc-mirror">记者来鸿：火山洗礼后的“翡翠岛”</a>
-</h2>
-<p>位于加勒比海的蒙特塞拉特岛，曾经受火山的洗礼。目前火山仍处于活跃期，但是岛民们对未来充满希望。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

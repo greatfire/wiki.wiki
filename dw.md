@@ -141,7 +141,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍不稳</a>
 </h2>
@@ -213,7 +213,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLml?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">鼓励股民的官媒去哪了？</a>
 </h2>

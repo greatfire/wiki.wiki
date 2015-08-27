@@ -32,7 +32,7 @@
 </h2>
 <p>比利时护士奥古斯塔·奇韦周日辞世，享年94岁。在二战的一场血腥战役中，盟军面临德军顽强抵抗，死伤惨重。奇韦抢救了无数伤员。但此后67年，她一直默默无闻。（中文网欢迎读者试译本文。）摘要：比利时护士奥古斯塔·奇韦周日辞世，享年94岁。在二战的一场血腥战役中，盟军面临德军顽强抵抗，死伤惨重。奇韦作为战地护士，成功抢救了无数伤员。但此后她一直默默无闻，直到67年后，她的英雄事迹才被一位历史学者发现，公布于世。Augusta Chiwy, a Belgian nurse whose unsung bravery in saving countless American soldiers wounded...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150827/c27db-markets/" target="nyt-mirror">美股上涨，沪市收跌</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。人民币贬值和经济增速下滑加剧投资人的担忧情绪，中国和世界股市大幅动荡下挫。周二，沪市继续大跌，收盘时下跌7.6%。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150827/cc27hong/" target="nyt-mirror">中国官方和民间就纪念抗战形成新对抗</a>
 </h2>
