@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.iyism.com/"
+                <!-- <td><a href="https://goge.ml/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.kvm.la/">http://g.kvm.la/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
+<li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
     </ul>
