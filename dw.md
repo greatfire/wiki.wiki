@@ -79,7 +79,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯企图饮弹自尽</a>
 </h2>
@@ -656,7 +656,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLKo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡解散议会 新大选日期已定</a>
 </h2>
