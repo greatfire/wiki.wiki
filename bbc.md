@@ -57,7 +57,7 @@
 </h2>
 <p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_profiles_parker_ward" target="bbc-mirror">新闻人物：美国记者帕克尔和摄影师瓦尔德</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>南非选手瓦伊德·范尼凯克在2015年世界田径锦标赛男子400米决赛中跑出了今年世界最好成绩，但赛后体力透支被送往医院。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_migrants_dead_bodies" target="bbc-mirror">移民危机：利比亚沿海一艘船上发现50具尸体</a>
 </h2>
