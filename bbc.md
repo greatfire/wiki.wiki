@@ -21,7 +21,13 @@
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_indonesia_taiwan_drug" target="bbc-mirror">印尼扫毒行动逮捕30余名台湾籍嫌疑人</a>
+</h2>
+<p>印尼警方在万隆逮捕了30名台湾籍的贩毒嫌疑人，据称现场查获了2.5公斤的安非他命。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_background_tianjin_port" target="bbc-mirror">新闻背景：“天津港”是个什么级别的单位</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>周四（8月27日）才满19岁的王嘉男在8月25日为中国创造了历史，赢得男子跳远史上的第一枚奖牌。另一名中国选手苏炳添在男子100米决赛中最后一个冲过终点，不过能够出现在决赛起点上的他已经令中国观众足够自豪。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_us_batman_gunman_sentence" target="bbc-mirror">《蝙蝠侠》枪击案凶手被判12个无期徒刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_laaf_hospital" target="bbc-mirror">田径世锦赛：男子400米冠军赛后被送往医院</a>
 </h2>
 <p>南非选手瓦伊德·范尼凯克在2015年世界田径锦标赛男子400米决赛中跑出了今年世界最好成绩，但赛后体力透支被送往医院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_migrants_dead_bodies" target="bbc-mirror">移民危机：利比亚沿海一艘船上发现50具尸体</a>
-</h2>
-<p>意大利海岸警卫队说，在利比亚沿海截获的一艘载有移民的船的货舱里发现50具尸体。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
