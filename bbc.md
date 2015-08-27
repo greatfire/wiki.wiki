@@ -51,7 +51,7 @@
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_china_parade_hao" target="bbc-mirror">台前行政院长郝柏村公开信吁中共还原抗战真相</a>
 </h2>
