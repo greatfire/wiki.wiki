@@ -21,7 +21,7 @@
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_meixiang_small_cub_dies" target="bbc-mirror">旅美熊猫双胞胎幼崽 一只夭折</a>
 </h2>
