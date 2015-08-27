@@ -108,7 +108,7 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国弗吉尼亚两记者直播时被枪杀</a>
 </h2>
@@ -267,7 +267,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLkN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国证监会展开调查</a>
 </h2>
@@ -803,7 +803,7 @@ rechts
 《卫报》股市专家拉提夫（Atif Latif）认为，中国央行作出新一轮决定后，股市的反应正如预期所料。本来人们期待中国央行的决定将在周末推出。"该决定显示中国经济继续面临下行压力，不过现在采取了制止这一下行趋势的措施。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
