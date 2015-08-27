@@ -63,7 +63,7 @@
 </h2>
 <p>日本丰田汽车宣布，受中国天津滨海爆炸事故影响而暂停的工厂，将逐步恢复运营。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
 </h2>
