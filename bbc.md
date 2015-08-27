@@ -93,7 +93,7 @@
 </h2>
 <p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
 </h2>
