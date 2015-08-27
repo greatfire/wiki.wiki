@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
+</h2>
+<p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案凶手弗拉纳根</a>
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>周四（8月27日）才满19岁的王嘉男在8月25日为中国创造了历史，赢得男子跳远史上的第一枚奖牌。另一名中国选手苏炳添在男子100米决赛中最后一个冲过终点，不过能够出现在决赛起点上的他已经令中国观众足够自豪。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_us_batman_gunman_sentence" target="bbc-mirror">《蝙蝠侠》枪击案凶手被判12个无期徒刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀 疑凶前雇员饮弹自杀</a>
 </h2>
 <p>该电视台前雇员心怀不满，将他近距离枪杀记者的视频上传社交网站。警方说，嫌犯的名字叫弗拉纳根。当地媒体说嫌犯饮弹自杀，但不清楚他是否死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150826_trailer_google_hangout" target="bbc-mirror">视频讨论：股市动荡及对中国和世界的影响</a>
-</h2>
-<p>中国股市持续动荡。中国政府拚血本砸钱直接救市、出台系列措施间接托市，似乎仍无法稳住市场挽回投资者信心。BBC中文网邀请了在北京、香港和伦敦的三位经济学教授参加我们的“股市动荡及对中国和世界经济的影响”谷歌环聊直播讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
