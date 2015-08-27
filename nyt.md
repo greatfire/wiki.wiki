@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150827/cc27beirut/" target="nyt-mirror">黎巴嫩垃圾危机引发暴乱（英文）</a>
+</h2>
+<p>黎巴嫩垃圾堆积如山，政府无力应对。许多政治和社会团体组织示威活动，抗议政府长期以来对公共基础服务的治理不当。对垃圾处理公司的竞标也体现出政府的腐败问题。（中文网欢迎读者试译本文。）摘要：黎巴嫩贝鲁特城市垃圾堆积如山，市政系统缺乏有效应对，引发民众抗议。许多政治和社会团体组织示威活动，抗议政府长期以来对公共基础服务的治理不当。对垃圾处理公司的竞标也体现出政府的腐败问题。BEIRUT, Lebanon — The haplessness of the Lebanese government was evident on Tuesday when its attempts to contain a ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/op-ed/20150826/c26iht-edshu/" target="nyt-mirror">天津大爆炸突显中国增长失控</a>
 </h2>
 <p>一个不对生命负责，只对权力负责的体制，如何可能把防止各种工业灾害当做重中之重呢？这注定了中国政府很难具备与高经济增长相匹配的能力。台湾台北——天津是中国北部重要的海港工业城市，距北京仅半个多小时的高铁车程。中国政府最近启动的超级城市计划，即以它和北京为中心。世界500强企业有大约100家前来投资，据称，天津将因此崛起，成为未来中国超级城市的典范。但是，8月12日晚间的一声巨响，给这梦想抹上了一层浓厚的血色。这是天津开发区瑞海危险品仓库大爆炸的巨响，附近建筑皆沦为废墟，爆炸导致100多人死亡，数以千计的当地居民流离失所，其中很多人仍对政府的不力应对感到愤怒。这只是此起彼伏的化工爆炸的一环：此前一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26migrants/" target="nyt-mirror">21世纪偷渡欧洲必备神器：智能手机（英文）</a>
 </h2>
 <p>无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。（中文网欢迎读者试译本文。）摘要：科技改变着21世纪难民危机的样态，其中最重要的一种改变，就是它让人群的迁移更容易。无数为了逃避战乱和贫穷而进入欧洲的人，除了食品和水之外，都携带智能手机。进入欧洲的第一件事，就是上网确定方位和行进路线。BELGRADE, Serbia — The tens of thousands of migrants who have flooded into the Balkans in recent weeks need food, water an...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150826/cc26painting/" target="nyt-mirror">台湾男孩捅破世界名画（英文）</a>
-</h2>
-<p>一名12岁的男孩在博物馆参观时绊倒，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。（中文网欢迎读者试译本文。）摘要：一名12岁台湾男孩在博物馆参观时脚下一绊，为了保持平衡，他本能地伸手，结果在一幅300年前的油画上捅出一个拳头大的洞。这幅画的作者是意大利画家波尔波拉，估价150万美元。据说策展人劝大家不要难为这个孩子。A 12-year-old in Taiwan lived out many museum-goers’ nightmare (and many parents’) when he tripped and cau...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
