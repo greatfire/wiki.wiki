@@ -21,7 +21,7 @@
 </h2>
 <p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_meixiang_small_cub_dies" target="bbc-mirror">旅美熊猫双胞胎幼崽 一只夭折</a>
 </h2>
