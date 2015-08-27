@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_background_tianjin_port" target="bbc-mirror">新闻背景：“天津港”是个什么级别的单位</a>
+</h2>
+<p>天津港集团总裁兼天津港股份董事长郑庆跃成为目前被立案调查的最高级别官员。事故发生后被媒体反复曝光的“天津港”，再一次走到前台，天津港的概念逐渐清晰。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_hongkong_student_leaders_charges" target="bbc-mirror">香港“雨伞运动”学生领袖被正式检控</a>
 </h2>
 <p>香港去年“雨伞运动”的学生领袖黄之锋、周永康及罗冠聪正式被警方起诉, 三人将于9月2日东区法院提堂。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
 </h2>
 <p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶前雇员饮弹自杀”</a>
-</h2>
-<p>美国哥伦比亚广播公司（CBS）电视台的一名记者和一名摄影师，在现场直播采访时遭枪击身亡。凶犯已饮弹自尽，但是警方说他伤势严重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
