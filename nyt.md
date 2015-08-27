@@ -56,7 +56,7 @@
 </h2>
 <p>比利时护士奥古斯塔·奇韦周日辞世，享年94岁。在二战的一场血腥战役中，盟军面临德军顽强抵抗，死伤惨重。奇韦抢救了无数伤员。但此后67年，她一直默默无闻。（中文网欢迎读者试译本文。）摘要：比利时护士奥古斯塔·奇韦周日辞世，享年94岁。在二战的一场血腥战役中，盟军面临德军顽强抵抗，死伤惨重。奇韦作为战地护士，成功抢救了无数伤员。但此后她一直默默无闻，直到67年后，她的英雄事迹才被一位历史学者发现，公布于世。Augusta Chiwy, a Belgian nurse whose unsung bravery in saving countless American soldiers wounded...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150827/c27db-markets/" target="nyt-mirror">美股上涨，沪市收跌</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>数日来横扫全球股市的风暴本周三似乎有所减弱。美股一度飙升，道指跃升600点。上海股市又下跌1.3%。分析人士谨慎关注中国行情及其连带效应。最新消息：■ 标准普尔500指数和道琼斯(Dow Jones)工业平均指数收盘时上涨近4%，道指大涨逾600点。■ 纽约联邦储备银行(Federal Reserve Bank of New York)行长威廉·C·达德利(William C. Dudley)表示，他认为9月加息可能为时太早。■ 沪市巨幅震荡，尽管中国已宣布降息，周三仍以1.3%的跌幅报收。■ 欧洲股市收盘时，各大主要指数跌幅均超过1%。详细情况：数日来横扫全球股市的风暴本周三似乎有所减弱。美...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本房屋空置率大幅攀升，多地现“鬼屋”</a>
+</h2>
+<p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。当年鼓励建设的政策导致拆毁空屋的成本高昂。                Kentaro Takahashi for The New York Times                防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                                    Kentaro Takahashi for The New York Times                    横须贺市一山谷底部已被出售的土地。            ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150827/c27db-signs/" target="nyt-mirror">全球股市危机早有预兆</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
 </h2>
 <p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150826/cc26korea/" target="nyt-mirror">朝韩协议透露了什么（英文）</a>
-</h2>
-<p>南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。（中文网欢迎读者试译本文。）摘要：朝韩两国达成协议，停止双方的军事对峙。观察人士称，南北方都需要对国内表现强硬，同时也都需要在剑拔弩张之际表现政治家的作风。所以它们虽然咒骂对方领导人，但最终总是握手言和。SEOUL, South Korea — The agreement that ended a tense military standoff on the Korean Peninsula on Tuesday taught a lesson about North-Sou...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
