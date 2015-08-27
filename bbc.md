@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_us_batman_gunman_sentence" target="bbc-mirror">《蝙蝠侠》枪击案凶手被判12个无期徒刑</a>
+</h2>
+<p>三年前在美国科罗拉多州电影院放映《蝙蝠侠》时开枪，造成12人死亡的枪手霍姆斯于美国时间周三（26日）被判处12个无期徒刑，最高刑期3318年。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_prosecution" target="bbc-mirror">天津爆炸追责：交委天津港七名厅官被立案</a>
 </h2>
 <p>包括7名厅级官员在内的11名公职人员被检查机关立案侦查，包括瑞海公司高管在内的14名公司人员以犯罪嫌疑人身份被刑事拘留或监视居住。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
 </h2>
 <p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
-</h2>
-<p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
