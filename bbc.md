@@ -21,7 +21,7 @@
 </h2>
 <p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本丰田汽车宣布，受中国天津滨海爆炸事故影响而暂停的工厂，将逐步恢复运营。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
 </h2>
