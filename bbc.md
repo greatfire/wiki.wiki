@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
+</h2>
+<p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
 <p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>三年前在美国科罗拉多州电影院放映《蝙蝠侠》时开枪，造成12人死亡的枪手霍姆斯于美国时间周三（26日）被判处12个无期徒刑，最高刑期3318年。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_prosecution" target="bbc-mirror">天津爆炸追责：交委天津港七名厅官被立案</a>
-</h2>
-<p>包括7名厅级官员在内的11名公职人员被检查机关立案侦查，包括瑞海公司高管在内的14名公司人员以犯罪嫌疑人身份被刑事拘留或监视居住。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
