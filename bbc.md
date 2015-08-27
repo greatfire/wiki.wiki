@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_meixiang_small_cub_dies" target="bbc-mirror">旅美熊猫双胞胎幼崽 一只夭折</a>
+</h2>
+<p>美国首都华盛顿国家动物园证实旅美大熊猫美香5天前产下的一只幼崽不幸夭折。另一只体重较重的幼崽身体健康，体重137.7克，排便排尿正常。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_toyota_restart" target="bbc-mirror">天津爆炸：一汽丰田重启天津生产线</a>
+</h2>
+<p>日本丰田汽车宣布，受中国天津滨海爆炸事故影响而暂停的工厂，将逐步恢复运营。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案凶手弗拉纳根</a>
+</h2>
+<p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_men_100m" target="bbc-mirror">世锦赛手记：中国田径在进步吗？</a>
 </h2>
 <p>周四（8月27日）才满19岁的王嘉男在8月25日为中国创造了历史，赢得男子跳远史上的第一枚奖牌。另一名中国选手苏炳添在男子100米决赛中最后一个冲过终点，不过能够出现在决赛起点上的他已经令中国观众足够自豪。</p>
@@ -45,7 +63,7 @@
 </h2>
 <p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150826_trailer_google_hangout" target="bbc-mirror">视频讨论：股市动荡及对中国和世界的影响</a>
 </h2>
 <p>中国股市持续动荡。中国政府拚血本砸钱直接救市、出台系列措施间接托市，似乎仍无法稳住市场挽回投资者信心。BBC中文网邀请了在北京、香港和伦敦的三位经济学教授参加我们的“股市动荡及对中国和世界经济的影响”谷歌环聊直播讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_journalists_killed" target="bbc-mirror">美国两名记者在电视采访直播中遭枪击丧生</a>
-</h2>
-<p>在美国佛吉尼亚州，两名记者在一次电视采访直播中被人开枪打死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_finance_journalist" target="bbc-mirror">中国财经记者被指散布“虚假信息”遭传唤</a>
-</h2>
-<p>中国《财经》杂志证实，该杂志记者王晓璐在周二（25日）晚被公安机关传唤。据了解，这极有可能是与她上个月发表的一篇有关中国证监会正研究救市资金退出的报道有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
-</h2>
-<p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
