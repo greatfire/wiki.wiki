@@ -21,7 +21,7 @@
 </h2>
 <p>天津港集团总裁兼天津港股份董事长郑庆跃成为目前被立案调查的最高级别官员。事故发生后被媒体反复曝光的“天津港”，再一次走到前台，天津港的概念逐渐清晰。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_hongkong_student_leaders_charges" target="bbc-mirror">香港“雨伞运动”学生领袖被正式检控</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_meixiang_small_cub_dies" target="bbc-mirror">旅美熊猫双胞胎幼崽 一只夭折</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>三年前在美国科罗拉多州电影院放映《蝙蝠侠》时开枪，造成12人死亡的枪手霍姆斯于美国时间周三（26日）被判处12个无期徒刑，最高刑期3318年。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_prosecution" target="bbc-mirror">天津爆炸追责：交委天津港七名厅官被立案</a>
 </h2>
