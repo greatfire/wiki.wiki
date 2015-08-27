@@ -21,7 +21,7 @@
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_democracy" target="bbc-mirror">环时发文称中国最大的民主国家引热议</a>
 </h2>
