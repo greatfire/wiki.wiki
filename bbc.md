@@ -17,23 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
+</h2>
+<p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
@@ -117,25 +123,19 @@
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案凶手弗拉纳根</a>
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_men_100m" target="bbc-mirror">世锦赛手记：中国田径在进步吗？</a>
 </h2>
 <p>周四（8月27日）才满19岁的王嘉男在8月25日为中国创造了历史，赢得男子跳远史上的第一枚奖牌。另一名中国选手苏炳添在男子100米决赛中最后一个冲过终点，不过能够出现在决赛起点上的他已经令中国观众足够自豪。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_us_batman_gunman_sentence" target="bbc-mirror">《蝙蝠侠》枪击案凶手被判12个无期徒刑</a>
-</h2>
-<p>三年前在美国科罗拉多州电影院放映《蝙蝠侠》时开枪，造成12人死亡的枪手霍姆斯于美国时间周三（26日）被判处12个无期徒刑，最高刑期3318年。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
