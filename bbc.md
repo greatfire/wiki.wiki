@@ -21,7 +21,7 @@
 </h2>
 <p>美国首都华盛顿国家动物园证实旅美大熊猫美香5天前产下的一只幼崽不幸夭折。另一只体重较重的幼崽身体健康，体重137.7克，排便排尿正常。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_toyota_restart" target="bbc-mirror">天津爆炸：一汽丰田重启天津生产线</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>包括7名厅级官员在内的11名公职人员被检查机关立案侦查，包括瑞海公司高管在内的14名公司人员以犯罪嫌疑人身份被刑事拘留或监视居住。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blasts_suspects" target="bbc-mirror">天津爆炸：检方对11名官员采取刑事强制措施</a>
 </h2>
 <p>新华社说，中国检察机关依法对天津港“8·12”特别重大火灾爆炸事故有关责任人员，包括11位官员依法立案侦查并采取刑事强制措施。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
 </h2>
