@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
+</h2>
+<p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_background_tianjin_port" target="bbc-mirror">新闻背景：“天津港”是个什么级别的单位</a>
 </h2>
 <p>天津港集团总裁兼天津港股份董事长郑庆跃成为目前被立案调查的最高级别官员。事故发生后被媒体反复曝光的“天津港”，再一次走到前台，天津港的概念逐渐清晰。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_migrants_dead_bodies" target="bbc-mirror">移民危机：利比亚沿海一艘船上发现50具尸体</a>
 </h2>
 <p>意大利海岸警卫队说，在利比亚沿海截获的一艘载有移民的船的货舱里发现50具尸体。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
-</h2>
-<p>美国联邦调查局说，该局派遣了探员前往佛吉尼亚莫内塔调查几个小时前发生的电视台记者与摄影被枪杀案件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
