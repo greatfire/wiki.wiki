@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
     </ul>

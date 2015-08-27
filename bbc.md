@@ -63,7 +63,7 @@
 </h2>
 <p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_profiles_parker_ward" target="bbc-mirror">新闻人物：美国记者帕克尔和摄影师瓦尔德</a>
 </h2>
