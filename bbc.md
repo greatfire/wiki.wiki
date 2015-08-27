@@ -39,13 +39,13 @@
 </h2>
 <p>菲律宾军方发言人说，因为受中国骚扰，菲律宾要求美国提供“军事协助”，帮助菲律宾向驻南海的军队提供补给和换防。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
 </h2>
 <p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150827_uk_immigration_china" target="bbc-mirror">英国移民人数创纪录 欧盟外中国人最多</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在位于曼谷市中心的四面佛遭受致命炸弹袭击的现场，印度教信徒很快又回到这里进行朝拜，与此同时，人们也回到这里用手机自拍留念。这是不是我们对悲剧的一种自然反应呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：应该理性一点</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
