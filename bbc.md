@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
+</h2>
+<p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
+</h2>
+<p>菲律宾军方发言人说，因为受中国骚扰，菲律宾要求美国提供“军事协助”，帮助菲律宾向驻南海的军队提供补给和换防。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
 </h2>
 <p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_china_parade_hao" target="bbc-mirror">台前行政院长郝柏村公开信吁中共还原抗战真相</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_background_tianjin_port" target="bbc-mirror">新闻背景：“天津港”是个什么级别的单位</a>
 </h2>
 <p>天津港集团总裁兼天津港股份董事长郑庆跃成为目前被立案调查的最高级别官员。事故发生后被媒体反复曝光的“天津港”，再一次走到前台，天津港的概念逐渐清晰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_hongkong_student_leaders_charges" target="bbc-mirror">香港“雨伞运动”学生领袖被正式检控</a>
-</h2>
-<p>香港去年“雨伞运动”的学生领袖黄之锋、周永康及罗冠聪正式被警方起诉, 三人将于9月2日东区法院提堂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_beijing_parade_lien-chan" target="bbc-mirror">台泛蓝军政人士对出席中国阅兵反应不一</a>
-</h2>
-<p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
