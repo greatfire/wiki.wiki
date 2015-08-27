@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 不能我一个人看，分享给大家~[阴险]</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880595011135892" target="freeweibo-mirror">这律师多次、在多场合表示爱美国…而且和前驻华大使一起喝下午茶…</a>
 </h2>
