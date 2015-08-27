@@ -75,19 +75,19 @@
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在位于曼谷市中心的四面佛遭受致命炸弹袭击的现场，印度教信徒很快又回到这里进行朝拜，与此同时，人们也回到这里用手机自拍留念。这是不是我们对悲剧的一种自然反应呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：应该理性一点</a>
 </h2>
