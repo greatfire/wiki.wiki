@@ -21,7 +21,7 @@
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_background_tianjin_port" target="bbc-mirror">新闻背景：“天津港”是个什么级别的单位</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>香港去年“雨伞运动”的学生领袖黄之锋、周永康及罗冠聪正式被警方起诉, 三人将于9月2日东区法院提堂。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_beijing_parade_lien-chan" target="bbc-mirror">台泛蓝军政人士对出席中国阅兵反应不一</a>
 </h2>
