@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管只是过渡政府，瓦西莉基·萨努（Vasiliki Thanou）仍是希腊首位女总理。总统帕夫洛普洛斯周四（8月27日）授权萨努组建过渡政府。此前，议会政党的组阁尝试失败。</p>
+<p>
+由此，希腊提前大选扫清道路。一周前，齐普拉斯宣布辞职。国家电视台报道称，选举将于9月20日举行。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%89%A7%E6%94%BF%E5%85%9A%E5%88%86%E8%A3%82-25%E8%AE%AE%E5%91%98%E5%8F%A6%E7%BB%84%E6%96%B0%E5%85%9A/a-18665086" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊执政党分裂 25议员另组新党</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊总理齐普拉斯所领导的激进左翼联盟内部发生分裂，25名议员脱党成立新党。希腊执政党内部部分议员反对齐普拉斯与国际债权方新近达成的第三轮救助方案。
+(21.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C-%E4%B9%9D%E6%9C%88%E5%86%8D%E5%8F%82%E5%8A%A0%E5%A4%A7%E9%80%89/a-18662943" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊总理宣布辞职 九月再参加大选</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希腊总理齐普拉斯周四晚间宣布辞职。这个深陷财政危机的欧元区国家将在9月20日再次举行大选。希腊今年1月刚刚举行过大选，齐普拉斯领导的左翼民粹内阁执政至今仅七个月。 (20.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>过渡政府总理定于周四晚宣誓就职。她将于周五任命内阁。届时也将正式宣布大选日期。</p>
+<p>
+过去数日，希腊议会第二大党保守派新民主党、以及齐普拉斯所在党成员脱党成立的议会第三大党人民团结党均组阁失败。齐普拉斯在宣布辞职时已经表明他所在议会第一大党放弃组阁权。</p>
+<p>
+齐普拉斯上周辞职，以期重新获得选民支持，以落实与欧盟达成的严格节约方案。节约措施是欧盟第三期高达860亿欧元援助的条件。</p>
+<p>
+过渡政府女总理萨努也是最高法院首位女院长。她于1950年出生。今年2月，她曾致信欧盟委员会主席容克，呼吁终结希腊的节约政策，称这导致希腊民众的困苦处境。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GMyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国打破境外人士在华购房限制</a>
 </h2>
 <p>
@@ -763,41 +808,6 @@ rechts
 <p>
 西班牙的左倾自由派报纸《国家报》（El País）周三就中国经济写道：“多年以来，金融领域的危机就已不再是地区性的事件。扩散到不同的市场，是全球化和资本自由流动的一个基本特征。中国股市的大跌在全球范围造成资金损失，有可能成为削弱全球经济增长的一个主要因素。而中国金融业发展水平不高、监管机构的随意性以及政府不够明确、自相矛盾的决策可能加重已有的问题。管理部门的干预往往导致事态更糟糕，而其结果是灾难性的。”</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLcp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联储考虑加息 新兴国家陷入恐慌</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这个问题的答案恐怕在这次全球央行行长会议上，在美国怀俄明州杰克森霍尔（Jackson Hole）这个风景如画的小城是无法得到答案了。因为唯一可以回答这个问题的女士，也就是美联储主席耶伦（Janet Yellen），将缺席这次会议。也许她也已经厌倦了不断地被人问到同一个问题：美联储调息会在9月进行还是等到年底？</p>
-<p>
-对于这样的局面，其实她自己也不无责任：几个月以来，关于这个问题的传言也是左右摇摆不定。这边刚刚传来有关时机已经成熟的消息，那边马上又有声音说，美国经济的复苏势头还不够强劲。然而现在，美国经济景气的马达已经在轰鸣转动，这个全球最大经济体即将实现充分就业。Assenagon资产管理集团的首席经济学家马丁·许夫纳（Martin Hüfner）因此预测，美联储将会在9月份引入加息政策："第一，相关市场已经做好了准备；第二，有必要让金融市场重新恢复理性的运行环境。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18672715/18324210" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18324210_404,00.jpg" alt="Statement von Janet Yellen" title="美联储主席耶伦将缺席央行行长会议"></a>
-<p>美联储主席耶伦将缺席央行行长会议</p>
-</div> <p>
-自从2008年底全球金融危机爆发以来，美联储的基准利率就一直在历史最低点附近徘徊，在零利率和最高0.25%的水平之间波动。由于基准利率比通货膨胀率还要低，因此储户抱怨这是一种对个人财产的隐性剥夺。而金融市场已经过分安于被大量廉价流动资金所围绕的环境，关于加息政策的传言引发了一种类似瘾君子即将被送进戒毒所之前的恐慌反应。</p>
-<p>
-其实在两年前就已经出现过一次类似的局面。当时的美联储主席伯南克（Ben Bernanke）仅仅是暗示了一下可能会停止对债券的收购，就引发了一些新兴工业国家金融市场的震荡和货币汇率的波动。受影响最为严重的是巴西、南非、土耳其、印尼和印度，从那以后这些国家就获得了"脆弱五国"（Fragile Five）这个不是多么光彩的封号。"它们之所以这么容易受到影响，主要是因为经常性项目贸易收支的赤字过高，在2013年的时候，很多人认为一旦美联储加息、美元稳健，这些国家将难以控制贸易赤字局面"，德国商业银行（Commerzbank）金融专家卡尔鲍维茨（Lutz Karpowitz）在一篇分析文章中写道。从这场风波之后，只有印度明显降低了贸易赤字，印尼方面也有一些改观，而其他国家仍然相当脆弱。</p>
-<p>
-"最令我担心的是巴西"，经济学家许夫纳在接受德国之声采访时指出。那里的经济生产陷入崩溃，消费疲软，通货膨胀率已经接近两位数字。俄罗斯目前的状况也十分堪忧。由于原油价格一路下行，卢布的币值也继续看跌。土耳其由于政治局面不稳定，其货币里拉也正面临巨大压力。而墨西哥--差不多也就在这次央行行长年会召开地的大门口--则正面临新一轮危机。新兴工业国家的动荡正在不断扩散，脆弱国家的名单越来越长。</p>
-<p>
-似乎这一切的风起云涌还不够刺激，最近一段时间以来，一株"中国病毒"又开始蔓延。经济增长的速度低于预期，出口减弱，股市一再跌到谷底。政府试图阻止这一趋势继续发展，但是成效并不显著。中国人民银行已经连续两次令人民币贬值4%，这导致全球股市遭遇震荡。这一病毒已经蔓延到整个新兴工业国家阵营，根据荷兰资产管理公司NN投资伙伴（NN Investment Partner）的统计，在过去15个月里，新兴市场上一共流失了将近1万亿美元的资金。德国经济学家许夫纳认为，中国或者巴西的问题虽然和美国基准利率没有直接关系，但是美联储的加息可能会加速上述不良发展的趋势，使形势继续恶化。</p>
-<p>
-接下来的一切就像连锁反应一样，"可能很快我们就会看到类似上世纪末亚洲金融危机时的场景，各国不得不采取控制资本流动的措施，实施保护主义政策"，许夫纳预测道。</p>
-<p>
-虽然这次欧洲并不处在风暴中心，相反美元的强劲还使欧元区受益匪浅，但是如果新兴工业国家的动荡继续加剧，欧洲可能也无法独善其身。</p>
-<p>
-当下世界最不希望看到的就是全球性的经济危机。因为如今人们已经几乎没有什么可以抗击危机的手段了。"和2008年时不一样，这次我们在货币政策领域已经不再有行动空间来抵御危机了"，许夫纳说。因为利率已经低到不能再低了。由于大多数国家如今都是债台高筑，所以要再推行像2008年那样的大规模刺激经济方案恐怕也是有心无力了。</p>
-<p>
-鉴于这一系列的恐怖前景，美联储的决策者们也许真的会重新考虑，是否要在9月份对货币政策实行2006年以来的首次收紧。而在杰克森霍尔，央行行长还可以好好探讨一下，如何把随着宽松货币政策一道召唤来的幽灵重新送走。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
