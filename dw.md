@@ -64,7 +64,7 @@
 中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
 </h2>
@@ -209,7 +209,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
 </h2>
@@ -507,7 +507,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 《中国证券报》分析说， 人民币市场上贬值预期仍旧较浓，特别是央行周二晚间实施降准降息的货币宽松政策后，进一步触动了市场对资金外流及人民币汇率贬值的担忧。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯饮弹自尽</a>
 </h2>
