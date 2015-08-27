@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
+</h2>
+<p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_democracy" target="bbc-mirror">环时发文称中国最大的民主国家引热议</a>
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
@@ -29,11 +35,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：应该理性一点</a>
+</h2>
+<p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
 </h2>
 <p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
@@ -81,13 +93,13 @@
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案凶手弗拉纳根</a>
 </h2>
 <p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_men_100m" target="bbc-mirror">世锦赛手记：中国田径在进步吗？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_ny_stock_close" target="bbc-mirror">市场对经济担忧缓和 美股收市强力反弹</a>
-</h2>
-<p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
-</h2>
-<p>中国中材国际工程公司同尼日利亚丹格特集团签署43.4亿美元的协议，将为这家尼日利亚公司在非洲和亚洲兴建水泥厂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
