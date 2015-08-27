@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GMf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率降至4年最低</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）按照中国货币网的信息，周四（2015.8.27）人民币对美元汇率为6.4085,同前一日相比只贬值0.07%。不过，这是自2011年8月以来的新低。人民币不能自由兑换，但中国允许人民币对美元的汇率在中间价上下2%的范围内波动。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%8D%E5%BA%A6%E4%B8%8B%E8%B0%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%B1%87%E7%8E%87/a-18642349" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行再度下调人民币汇率 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继本周二降低人民币汇率中间价之后，中国央行周三再次下调汇率。有业内人士估计，这一趋势将持续下去。 (12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%B0%86%E7%BB%A7%E7%BB%AD%E6%8E%A8%E5%8A%A8%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%AC%E5%80%BC/a-18644479" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">知情人士：中国央行将继续推动人民币贬值</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社转述消息人士的信息称，中国让人民币贬值之举反映出越来越多政府圈内人士要求通过货币政策帮助困境中的出口商。他们还将保持对央行的压力，促其在今后数月中让人民币继续下行。 (12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+中国央行在股市持续走低并出现大面积恐慌之后于周二宣布降息降准，此前股市同今年6月实现股值最高峰相比猛跌40%以上。中国央行宣布双降之后，有分析说人民币将加速贬值。</p>
+<p>
+今年8月11日，中国央行做出贬值人民币近2%的决定，并称此举有助于增强人民币的市场自由化趋势。但金融市场则把中国央行的贬值举措解读为经济发展疲软的信号，此后，人民币汇率一路下行。</p>
+<p>
+《中国证券报》分析说， 人民币市场上贬值预期仍旧较浓，特别是央行周二晚间实施降准降息的货币宽松政策后，进一步触动了市场对资金外流及人民币汇率贬值的担忧。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯饮弹自尽</a>
 </h2>
 <p>
@@ -774,33 +814,6 @@ rechts
 "北京数月来忙着阻止股市继续下跌。但政府就是无法让投资者恢复长期的信任感。就在周日，他们还批准养老金以不超过30%的比例入市。理论上，这意味着6000亿元人民币可进入股市。然而，即便这一消息，在周一也没有起到任何作用。小股民在两个月前股市首次出乎意料地暴跌之后，失去了乐观情绪。...如今该如何走下去呢？'就算有可能扭转颓势，也只能在技术层面上实现，'香港中投证券分析师亚历克斯·郭说道。他指的是国家再度干预，以加强市场信心。...鉴于持续走跌，央行可能提前干预。...但这是否能重建信任，根据过去数周的经验，很值得怀疑。很难判断市场是否已经见底，郭分析师说。只有一点比较确定：中国正经历一场'小型股灾'。"</p>
 <p>
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLGv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行决定双降  股市立即反弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）为抵制经济发展的持续冷却，中国央行周二宣布，自明日（8月26日）起下调人民币一年期贷款利率0.25个百分点，降至 4.6%。与此同时，降低人民币一年期存款准备金率0.25个百分点，降至1.75%。</p>
-<p>
-此外，中国人民银行还宣布，为确保各大金融机构的流动性，从今年9月6日起，下调银行存款准备金率0.5%个百分点，降至18%， 并额外降低县域农村商业银行、农村商业银行、农村信用社等金融机构准备金率0.5%个百分点。</p>
-<p>
-中国央行在谈到本次降息降准的主要考虑时，认为中国目前经济增长仍处下行压力之下，金融市场近期出现了剧烈波动，在此背景下，需要更加灵活地运用货币政策工具。</p>
-<p>
-本周一，中国股市创下8.49%的单日最大跌幅。周二上证等再跌约7%。而此前不久，中国央行作出人民币相对于美元大幅贬值的决定。</p>
-<p>
-本次下调利率是2014年11月以来的第5次，今年以来降准第4次。而上一次同时"双降"是在今年6月底。</p>
-<p>
-<b>迟到的预期："双降"救市</b></p>
-<p>
-中国央行降息降准的消息周二公布后，国际市场立即作出反应。</p>
-<p>
-据路透社报道，英国股市有望于周二出现2011年以来单日涨幅最高日。 中盘时，英国富时100指数上升了184.41点，即3.1%，上升至6083.28。</p>
-<p>
-欧洲股市周二大多回升至少4%，由此基本平衡了周一创下的损失。人们估计，美国股市周二开盘将取胜周一的收盘水平。此外原油等标志性原材料价格也将在多时低迷之后出现反弹。</p>
-<p>
-《卫报》股市专家拉提夫（Atif Latif）认为，中国央行作出新一轮决定后，股市的反应正如预期所料。本来人们期待中国央行的决定将在周末推出。"该决定显示中国经济继续面临下行压力，不过现在采取了制止这一下行趋势的措施。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
