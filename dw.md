@@ -64,7 +64,7 @@
 中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
 </h2>
@@ -209,7 +209,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
 </h2>
@@ -430,7 +430,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅与乌东叛乱势力达成停火新共识</a>
 </h2>
