@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GMvp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民藏身冷柜车 数十人丧命</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）成千上万的难民希望通过"巴尔干路线"前往欧洲，他们并不都是为了逃避战火和迫害。许多人只是想摆脱经济困境，他们把自己的命运交到偷渡蛇头的手中，结果可能是一场悲剧。</p>
+<p>
+数十名难民的尸体在奥地利被发现的消息，给正在该国首都维也纳举行的"巴尔干西部峰会"蒙上阴影。据奥地利通讯社APA援引警方消息报道，在位于布尔根兰州（Burgenland）的A4高速公路紧急停车带上停放的一辆冷藏货车里，发现了数十具尸体。有关部门已经成立了危机指挥小组协调调查工作。</p>
+<p>
+就在当天早些时候，奥地利总理费曼（Werner Faymann）还呼吁加强打击蛇头的斗争。正的维也纳召开的有关巴尔干西部国家难民问题的会议上，与会各国一致认为，目前欧盟面对的难民潮危机只能通过欧盟共同的策略来解决。</p>
+<p>
+奥地利发生的这一悲剧中确切的死亡人数一开始并不清楚。奥地利通讯社援引布尔根兰州警方负责人的话称，估计死者人数在20到50人之间。奥地利内政部一位发言人在维也纳表示，"这是一辆装满尸体的卡车。"警方正在全力追查组织这次运输的蛇头。奥地利内政部长莱特纳（Johanna Mikl-Leitner）表示："蛇头就是犯罪分子。如果现在还有谁认为，那是些帮助人逃难的好心人的话，谁就是不可救药。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18677737/18677384" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18677384_401,00.jpg" alt="Konferenz Österreich Wien Balkan" title="巴尔干难民问题会议在维也纳举行"></a>
+<p>巴尔干难民问题会议在维也纳举行</p>
+</div> 
+<p>
+正在维也纳参加有关难民问题会议的德国总理默克尔也对这一悲剧事件表示难过。"听到这个噩耗，我们都很震惊。"她说，这显示了难民问题的紧迫性，欧盟必须本着团结互助的精神尽快找到解决途径。</p>
+<p>
+许多难民选择所谓的"巴尔干线路"，经土耳其、希腊、马其顿、塞尔维亚到匈牙利。但匈牙利并不是终点，而是中转站。多数难民希望继续前往中欧和西欧国家。</p>
+<p>
+维也纳会议的与会国一致认为，像在匈牙利边境修建铁丝网这样的措施不能真正起到作用。德国外长施泰因迈尔（Frank-Walter Steinmeier）说："我们不是铁丝网的拥护者，我们不认为边境铁丝网最终能解决难民问题。"</p>
+<p>
+应邀参加维也纳会议的除了德国总理默克尔，还有意大利总理伦齐（Matteo Renzi）、欧盟外交事务专员莫格里尼（Federica Mogherini）以及马其顿、阿尔巴尼亚、塞尔维亚、波黑、科索沃和黑山这几个巴尔干国家的政府首脑。</p>
+<p>
+今年以来，在德国申请避难的人中，有45%来自以上6个国家。联合国难民事务专员古铁雷斯呼吁建立一个合法接纳难民的的新制度。他说："如果我们在打击人贩蛇头、保护难民的同时，建立允许他们合法申请避难的制度，才会取得成功。"</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
 </h2>
 <p>
@@ -76,7 +110,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南中国海船只</a>
 </h2>
@@ -137,7 +171,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
 </h2>
@@ -755,78 +789,6 @@ rechts
 中国外交部发言人华春莹评价安倍讲话时曾表示："日本理应对那场军国主义侵略战争的性质和战争责任作出清晰明确的交代，向受害国人民作出诚挚道歉。"她还表示："中方敦促日方切实恪守中日邦交正常化以来日方在历史问题上向中方作出的郑重表态和承诺，正视和深刻反省侵略历史，坚持和平发展道路，以实际行动取信于亚洲邻国和国际社会。" </p>
 <p>
 安倍和奥巴马还在电话中就朝韩局势以及中国国家主席习近平即将于9月出访美国交换了意见。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍旧不稳</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上证指数在周三上午曾一度损失3%，午盘时回升，超前一日0.8%，增至2988。日本日经指数上攀1.3%达18032点，香港恒生则升降不稳，发稿时竟降了0.3%，跌至21337。</p>
-<p>
-数周以来，国际金融市场跌宕起伏，原因是担心中国经济发展持续萎缩。过去10年里，中国保持着全球第二大经济体的地位，并扮演了世界经济发展火车头的角色。在经历了近两个月的股市低迷之后，周一上证指数猛跌8.49%，创单日跌幅最高。次日这一势头仍旧迅猛，再跌7%。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
-(25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"亚洲仍是本次金融市场剧烈震荡的发源地。" 美联社报道，上证综合指数的卢卡斯（Evan Lucas）发表评论指出，由于现今强大的金融系统以及该地区的货币储备，人们对继续发生金融危机的担心可能显得过分。在他看来，市场稳定的因素只能来自该地区，不过中国和日本股市出现的下跌表明，最主要的股盘价以及交易的高度紧张度仍然在可控范围内。</p>
-<p>
-澳大利亚股市周三跌0.5%至5110，但韩国股市增1.7%。台湾股指见红，新西兰和其它东南亚国家普遍微降。</p>
-<p>
-中国央行周二公布降息降准的决定后，美国金融市场曾一度上窜，道琼斯曾一度增441点。但收盘时，道琼斯指数降了204.91点，即1.3%降至15666.44点；纳斯达克收盘时也降低0.4%，降至4506。这是华尔街持续第6天以损失收盘。</p>
-<p>
-欧洲股市也深受北京货币政策的影响，周二上涨幅度明显。当日收盘时普遍上升约4%。</p>
-<p>
-除中国因素外，股市交易员还在等待来自美国美联储的明确信号，即提高该国的近乎零的指导利率，如果今年成行，这也将是近10年来做出这样的调整。但美联储的决定一般认为不会在今年9月前作出。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
