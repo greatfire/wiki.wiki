@@ -21,7 +21,7 @@
 </h2>
 <p>天津港集团总裁兼天津港股份董事长郑庆跃成为目前被立案调查的最高级别官员。事故发生后被媒体反复曝光的“天津港”，再一次走到前台，天津港的概念逐渐清晰。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_hongkong_student_leaders_charges" target="bbc-mirror">香港“雨伞运动”学生领袖被正式检控</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_ny_stock_close" target="bbc-mirror">市场对经济担忧缓和 美股收市强力反弹</a>
 </h2>
