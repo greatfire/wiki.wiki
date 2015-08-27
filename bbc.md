@@ -39,7 +39,7 @@
 </h2>
 <p>美国弗吉尼亚州WDBJ7电视台女记者帕克尔和摄影师瓦尔德星期三（8月26日）在做电视直播采访时被人开枪打死。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150826_ww2_morriscohen" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（上）</a>
 </h2>
