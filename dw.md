@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：守护“元”</a>
 </h2>
@@ -366,7 +366,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMl8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">收容叙难民  默克尔获奥巴马赞扬</a>
 </h2>
