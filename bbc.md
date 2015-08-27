@@ -39,7 +39,7 @@
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>亚洲股市红盘收市、欧洲股市发奋图强。BBC中文网为您跟进最新发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
 </h2>
 <p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

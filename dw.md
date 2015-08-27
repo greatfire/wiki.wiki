@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾军方发言人帕迪拉上校周四表示，鉴于中国在南海区域的迅速扩张，马尼拉政府开始寻求美国的协助，旨在监督南中国海的"实时"发展变化。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E7%96%91%E6%83%8A%E7%8E%B0%E4%B8%AD%E5%9B%BD%E6%B5%AE%E6%A0%87/a-18566012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议海域疑惊现中国浮标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社援引菲律宾海军圈内人士称，该国海军在有主权争议的礼乐滩附近水域发现了数百个黄色浮标，还有一个带有中文的巨大钢铁标记物。 (07.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%84%8F%E5%9C%A8%E5%8D%97%E6%B5%B7-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8B%9F%E5%9C%A8%E8%A5%BF%E6%B5%B7%E5%B2%B8%E4%BF%AE%E5%BB%BA%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0/a-18445226" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">意在南海 菲律宾拟在西海岸修建海军基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾军方高层周一表示，在该国西海岸修建海军基地是菲军当前的最紧要任务。总参谋长卡塔潘说，基地完工后，美国、日本、越南的海军舰艇也将能够停靠。本周二，菲律宾还和日本举行二战后首次双边联合军演。 (12.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%A1%E8%BD%AE%E6%B8%B8%E5%8D%97%E6%B5%B7%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E5%87%BA%E6%96%B0%E6%8B%9B/a-18444062" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">渡轮游南海？菲律宾又出新招</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当中国在南海争议岛礁上大兴土木时，菲律宾方面表示计划将岛礁作为旅游景点推广，以促进和平。 (11.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E5%A4%AA%E5%86%8D%E5%B9%B3%E8%A1%A1%E7%BE%8E%E8%8F%B2%E5%90%AF%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E6%BC%94/a-18393339" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚太再平衡”：美菲启动大规模军演</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾与美国周一开始举行15年来最大规模的联合军演。与此同时，菲总统阿基诺将致力于东盟峰会通过联合声明，谴责中国在争议海域填海造地。 (20.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+帕迪拉说，菲律宾外交部向美国太平洋司令部总司令哈里斯海军上将（Harry Harris）发出正式请求，希望美方向菲律宾一艘民用船只提供空中保护。该船定期向菲律宾称"阿云礁"（Ayungin Shoal）、中国称仁爱礁的岛礁运送给养，该礁位于中菲有领海主权争议的地方。</p>
+<p>
+帕迪拉还说，"我们希望美国军队关注我们的船只，每次驻守岛礁的军人换岗或者补充那里的给养时，都会受到中方阻挠。"</p>
+<p>
+哈斯里周四亲临离中国修建海上人工岛不远的巴拉望岛，以获取第一手资料。</p>
+<p>
+南中国海的地理位置至关重要，每年经过南中国海的全球海运贸易高达5万亿美元。对南海提出部分主权要求的国家包括菲律宾、越南、马来西亚、台湾、文莱以及中国，中国方面对该地的主权声索涵盖几乎所有的南海海域。</p>
+<p>
+菲律宾海军中将洛佩茨（ Alexander Lopez）对记者表示，美国太平洋司令部已答应帮助其最老的朋友，但也想尽力避免冲突。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
 </h2>
 <p>
@@ -741,37 +802,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLSw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔与公民对话：认可与融合</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国基民盟籍总理默克尔呼吁民众，视有外国背景者为平等的公民。"我们要小心，不要让已有曾孙在这里的人承受某种眼光，好像他前天才初来乍到，"默克尔在杜伊斯堡市城区马克斯洛（Marxloh）的公民对话上说道。一个不"敞开心扉"的社会不能指责移民"不融合"。</p>
-<p>
-杜伊斯堡市马克思洛区在整个德国都算得上是最贫穷的地区之一。犯罪率超过平均水平。这里有19000名居民，失业率达16%。64%的居民有外国背景。</p>
-<p>
-<b>"28个里面的三四个无法承受所有的负担"</b></p>
-<p>
-这是德国政府举行的一系列公民对话之一。此次60名参与者向默克尔提出有关融合以及来自欧盟国家如保加利亚和罗马尼亚的所谓经济难民等问题。默克尔表示，对杜伊斯堡马克思洛这样的穷困城区而言，这是一场"承受负担的考验"。罗马尼亚和保加利亚没有 "内战"，因此不能发出这样的信号："谁都可以来。"总理说，这是"不可行的"。</p>
-<p>
-默克尔呼吁，鉴于今年预期有80万名难民来到德国，必须"紧锣密鼓地"为难民准备合适的初步安置点。与此同时，总理表示支持加快难民审批程序，并呼吁欧盟内部加强团结。她说："28个里面的三四个无法承担所有的负担。"此外，不应让那些没有受到迫害的人产生他们也能留在德国的错觉。"如果这样，我们就无法帮助那些需要帮助的人。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18672102/18671226" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671226_401,00.jpg" alt="Deutschland Angela Merkel Bürgerdialog in Duisburg" title="默克尔在杜伊斯堡"></a>
-<p>默克尔在杜伊斯堡</p>
-</div> <p>
-<b>呼吁制定欧盟统一的"较安全来源国"清单</b></p>
-<p>
-本周一，默克尔与法国总统奥朗德共同表示，欧盟成员国应达成统一的"较安全来源国"清单。该清单将有助于将这些国家的难民申请者更快地遣返回国，因为他们不被视为受到政治迫害。</p>
-<p>
-以"在德国好好生活"为题的系列公民对话是德国政府的一项行动。此前，默克尔6月在柏林、7月在罗斯托克参加该对话。在马克思洛，她与教会、清真寺、地方经济界、社会与教育界代表、公民志愿者等市民对话。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
