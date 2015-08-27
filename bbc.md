@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_men_100m" target="bbc-mirror">世锦赛手记：中国田径在进步吗？</a>
+</h2>
+<p>周四（8月27日）才满19岁的王嘉男在8月25日为中国创造了历史，赢得男子跳远史上的第一枚奖牌。另一名中国选手苏炳添在男子100米决赛中最后一个冲过终点，不过能够出现在决赛起点上的他已经令中国观众足够自豪。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_us_batman_gunman_sentence" target="bbc-mirror">《蝙蝠侠》枪击案凶手被判12个无期徒刑</a>
 </h2>
 <p>三年前在美国科罗拉多州电影院放映《蝙蝠侠》时开枪，造成12人死亡的枪手霍姆斯于美国时间周三（26日）被判处12个无期徒刑，最高刑期3318年。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>包括7名厅级官员在内的11名公职人员被检查机关立案侦查，包括瑞海公司高管在内的14名公司人员以犯罪嫌疑人身份被刑事拘留或监视居住。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blasts_suspects" target="bbc-mirror">天津爆炸：检方对11名官员采取刑事强制措施</a>
 </h2>
 <p>新华社说，中国检察机关依法对天津港“8·12”特别重大火灾爆炸事故有关责任人员，包括11位官员依法立案侦查并采取刑事强制措施。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_live_global_stock" target="bbc-mirror">实时播报：中国、亚太股市跟进</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_beijing_iaaf_kenya" target="bbc-mirror">两肯尼亚选手药检未过关被国际田联禁赛</a>
 </h2>
 <p>国际田联周三（26日）说，两名肯尼亚田径代表队的选手因为赛前药检不合格，而被禁止出赛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_sacking" target="bbc-mirror">安监总局局长杨栋梁涉“严重违纪”被免职</a>
-</h2>
-<p>中国媒体报道，国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌“严重违纪违法”，已经被免去其领导职务，但是没有说明他的问题是否与天津爆炸事件有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
