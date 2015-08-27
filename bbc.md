@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_prosecution" target="bbc-mirror">天津爆炸追责：交委天津港七名厅官被立案</a>
+</h2>
+<p>包括7名厅级官员在内的11名公职人员被检查机关立案侦查，包括瑞海公司高管在内的14名公司人员以犯罪嫌疑人身份被刑事拘留或监视居住。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blasts_suspects" target="bbc-mirror">天津爆炸：检方对11名官员采取刑事强制措施</a>
 </h2>
 <p>新华社说，中国检察机关依法对天津港“8·12”特别重大火灾爆炸事故有关责任人员，包括11位官员依法立案侦查并采取刑事强制措施。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_ny_stock_close" target="bbc-mirror">市场对经济担忧缓和 美股收市强力反弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_syria_assad_allies" target="bbc-mirror">叙总统阿萨德相信仍然有主要盟友的支持</a>
 </h2>
 <p>叙利亚总统阿萨德说，他有信心地认为，伊朗和俄国等“主要盟友”还会继续支持他的政权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150826_coc_local_leaders" target="bbc-mirror">大家谈中国：基层干部该向“非理性”要尊严</a>
-</h2>
-<p>个别基层干部的恶劣行径犹如“一颗耗子屎打烂了整锅汤”，严重影响了整个基层干部的群体形象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
