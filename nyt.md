@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/opinion/20150827/c27lardy/" target="nyt-mirror">中国陷入危机是个假警报</a>
+</h2>
+<p>股市大跌并不代表中国经济的基本面崩溃，只是在进行迟到的调整。中国的人均收入仍在增加，服务业仍在发展，这不是像走向硬着陆的态势。华盛顿——很多人认为，中国陷入了金融及经济危机，在世界各地引发不安和恐慌。中国股市暴跌首先拖累了其他新兴市场，现在已经波及到美国，致使美国股市及其他全球市场的股票市值蒸发数万亿美元。由于中国是世界第二大经济体，与世界各国的金融关系日益紧密，中国的发展明显对发达国家及新兴市场具有巨大的潜在影响。但实际情况并不支持这种普遍说法。中国政府报告称该国上半年的经济增长速度达到7%，几乎没有证据证明中国经济发展大幅放缓。工资增长率达到每年约10%；创造非农工作岗位的速度达到近年最高...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本房屋空置率大幅攀升，多地现“鬼屋”</a>
 </h2>
 <p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。当年鼓励建设的政策导致拆毁空屋的成本高昂。                Kentaro Takahashi for The New York Times                防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                                    Kentaro Takahashi for The New York Times                    横须贺市一山谷底部已被出售的土地。            ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26safari/" target="nyt-mirror">狩猎向导遭狮子袭击身亡（英文）</a>
 </h2>
 <p>在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。（中文网欢迎读者试译本文。）摘要：在津巴布韦一座国家公园，一名狩猎游向导被证实因遭遇狮子袭击而死亡。这正是明星狮子塞西尔曾居住的公园，它后来被一个美国牙医猎杀。A tour guide died after being mauled by a lion in the same park in Zimbabwe where Cecil, a well-known lion, was killed by an American dentist.Camp Hwange Zim...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150826/cc26genocide/" target="nyt-mirror">危地马拉前独裁者面临种族灭绝罪审判（英文）</a>
-</h2>
-<p>危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。（中文网欢迎读者试译本文。）摘要：周二危地马拉法庭裁决，该国前独裁者埃弗拉因·里奥斯·蒙特因对玛雅印第安人的迫害，受到种族灭绝罪指控，应该接受一次新的审判。但因其患有痴呆症，法庭允许进行非公开的审理。MEXICO CITY — A Guatemalan court ruled on Tuesday that the former dictator Gen. Efraín Ríos Montt must face a new genocide trial in the perse...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
