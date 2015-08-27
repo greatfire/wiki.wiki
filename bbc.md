@@ -21,7 +21,7 @@
 </h2>
 <p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：我应该理性一点</a>
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
 </h2>
