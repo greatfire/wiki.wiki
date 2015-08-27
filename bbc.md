@@ -69,7 +69,7 @@
 </h2>
 <p>意大利海岸警卫队说，在利比亚沿海截获的一艘载有移民的船的货舱里发现50具尸体。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美国FBI急赴佛吉尼亚调查记者枪杀案</a>
 </h2>
