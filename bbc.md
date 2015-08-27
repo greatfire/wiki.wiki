@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_us_stockmarkets" target="bbc-mirror">美国经济数据强劲美股连续两天大涨</a>
+</h2>
+<p>美国最新公布的经济数据好过预期，美联储不太可能在9月份大幅加息的迹象，使得华尔街股市连续两天大涨。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_libya_migrant_boats" target="bbc-mirror">利比亚两艘移民船翻沉“数百人丧生”</a>
 </h2>
 <p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
@@ -111,13 +117,13 @@
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：我应该理性一点</a>
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_indonesia_taiwan_drug" target="bbc-mirror">印尼扫毒行动逮捕30余名台湾籍嫌疑人</a>
-</h2>
-<p>印尼警方在万隆逮捕了30名台湾籍的贩毒嫌疑人，据称现场查获了2.5公斤的安非他命。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
