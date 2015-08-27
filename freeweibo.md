@@ -36,7 +36,7 @@
 </h2>
 <p>这律师多次、在多场合表示爱美国…而且和前驻华大使一起喝下午茶的人… http://t.cn/Ryh5q8Y //@佚名涛:“当局”听着怎么这么别扭！//@贾贸律师:死磕律师开始表演了，亲自上了，发了声明，此前是委托别人发的…<br><br>RE: 已经忍了48小时！只有到温州公安要说法了。张凯案律师团已经组建，详细信息很快发布。请大家关注！@平安温州<br><img src="http://ww4.sinaimg.cn/large/728e6175jw1evhjiytcaxj20hs0ugjw9.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880593298935365" target="freeweibo-mirror">史律师，你在切割俺们啊，以后俺们还要不要在江湖上玩耍了？[嘻…</a>
 </h2>
@@ -72,13 +72,13 @@
 </h2>
 <p>SPAM  //@雁塔小木屋4:赞一个，够不要脸//@王修216: [good]//@夜之沉风:这一种吃自己大便的勇气[good]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880579759701801" target="freeweibo-mirror">已经忍了48小时！只有到温州公安要说法了。张凯案律师团已经组…</a>
 </h2>
 <p>已经忍了48小时！只有到温州公安要说法了。张凯案律师团已经组建，详细信息很快发布。请大家关注！@平安温州<br><img src="http://ww4.sinaimg.cn/large/728e6175jw1evhjiytcaxj20hs0ugjw9.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880571920925520" target="freeweibo-mirror">邓亚萍呢？//@北京李清: 转发微博</a>
 </h2>
@@ -114,7 +114,7 @@
 </h2>
 <p>SPAM #军训进行时# 看着一支支不知番号的戎装队伍，记起毛伟人说过的话：学生要以学为主，兼学别样，既不但学文，也要学工、学农、学军……。纵观象牙塔里培育出的雨后春笋般的“小眼镜”，愈发觉得伟人的话震耳发聩。但不知入学“军训”是什么目的，能起到什么作用——是“学军”吗？<br><img src="http://ww2.sinaimg.cn/large/7ca637f5jw1evhc6zsivwj218g0p0jy5.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880515385610670" target="freeweibo-mirror">在哈佛大学的一次演讲中，希拉里说：“中国百分之八九十的权贵亲…</a>
 </h2>
