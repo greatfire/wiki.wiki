@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GN6m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏丹称巴希尔将访华</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%8F%E4%B8%B9%E6%80%BB%E7%BB%9F%E7%8B%BC%E7%8B%88%E9%80%83%E7%A6%BB%E5%8D%97%E9%9D%9E/a-18517610" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">苏丹总统狼狈逃离南非</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>受到国际逮捕令通缉的苏丹总统巴希尔周一提前结束了在南非的行程，赶在南非法院下达逮捕令之前离开了南非，飞回喀土穆。
+(15.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%98%85%E5%85%B5-%E5%98%89%E5%AE%BE%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89/a-18670564" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国大阅兵 嘉宾名单出炉</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>举行阅兵仪式本身足够引发关注，更具吸引力的是谁应邀参加，而最让人关注的谁远离这场活动。从中国周二公布的消息看，西方国家纷纷缺席。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E8%8B%8F%E4%B8%B9%E7%94%A8%E4%B8%AD%E4%BF%84%E6%AD%A6%E5%99%A8%E6%9D%80%E6%88%AE%E5%B9%B3%E6%B0%91/a-15730726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大赦国际：苏丹用中俄武器杀戮平民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大赦国际批评中国、俄罗斯和白俄罗斯向苏丹出售武器，实际上违反了联合国对苏丹达尔富尔地区的武器禁运制裁。该组织认为，这些武器也被用来屠杀无辜平民。 (09.02.2012)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）苏丹总统巴希尔受到国际刑事法庭通缉，他被控犯有种族灭绝和战争罪行。6月，巴希尔前往南非参加非洲联盟峰会期间，因南非一家法院考虑下达对其的逮捕令，而提前结束行程返回苏丹。这一消息成为国际媒体关注的话题。</p>
+<p>
+周三晚间，苏丹候任驻联合国大使奥马尔·达哈卜·穆罕默德向记者表示，巴希尔未来数日将对中国进行双边访问。</p>
+<p>
+中国政府公布的9月3日纪念二战结束阅兵式应邀出席的外国领导人名单中，也包括苏丹总统巴希尔。</p>
+<p>
+中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
 </h2>
 <p>
@@ -418,7 +467,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率降至4年最低</a>
 </h2>
@@ -771,43 +820,6 @@ rechts
 如果默克尔总理的访问获得成功，那么她可能促使普通百姓变换思维。每日销售数百万份的《图片报》今天已先行一步：突然间小心翼翼地避开了"难民潮"以及"难民洪流"这类的概念。今天该报的主题是"共助难民 - 我现在该怎样出力"。这正是德国目前最需激发的精神。</p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体：北京总是慢一步</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)英国财经杂志《经济学人》（The Economist）刊登题为"中国股市继续下滑 头脑冷静者胜出"的分析文章指出：“人们有理由对中国经济的前景感到担忧。经济增长率放缓，投资冷却的幅度更强烈，中国对商品的胃口不像从前那么难以满足了。这对所有地方的商品出口者来说都是一个重大打击。而政府一开始对股市抛售风潮的不力反应，不禁让人们对政策制定者的能力以及他们有关深化市场改革的承诺提出质疑，而这一改革是中国经济亟需的。尽管如此，对中国经济短期内前景的担忧则是夸大其词。”</p>
-<p>
-对于中国周二推出的降准降息的决定，《华尔街时报》在线版刊登"中国降息你应知道的五件事"的背景文章。对“中国是否还拥有市场信誉”的问题，文章写道：“本月早些时候央行让人民币贬值，使人们对北京经济调控能力的信心受到打击。不仅如此，尽管推出了激进的政府救市措施，股市仍继续今年6月就已开始的下跌趋势。投资者和经济学家们早就期待央行采取降低利率和存款准备金率的措施了，这说明北京总是慢一步。”</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18672923/18672385" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18672385_404,00.jpg" alt="China Börsen Talfahrt gestoppt" title="北京经济调控能力的信心受到打击"></a>
-<p>北京经济调控能力的信心受到打击</p>
-</div> 
-
-<p>
-对于“这是否意味着北京向改革迈进？”的问题，文章接着说：“中国央行同时放开一年期以上定期存款的利率浮动上限。这将从根本上提高中国以国有银行占主导的银行业的竞争力，标志着政府朝着放开金融系统管制的方向走出了又一步。这一步骤并入周二降准降息的一揽子措施显示中国的改革派迫使最高领导层作出了让步，尽管他们还是遵从领导的旨意，以惯用的政府杠杆的老方法刺激经济。” </p>
-<p>
-美国《外交政策》（Foreign Policy）月刊载文分析了中国股市下滑对美中关系的影响，认为这一背景使得习近平9月对美国的访问不会轻松。文章指出，目前中国股市对华尔街的冲击有限，黑色星期一没有成为现实。“但这不意味着中国经济减速对全球不会造成切实影响。根据彭博财经的大宗商品指数，原油、咖啡等商品的价格已降至上世纪末以来的最低，部分原因就是来自中国的需求趋弱。富达国际投资（ Fidelity Worldwide Investment）的首席投资平衡专家罗西（Dominic Rossi）警告说，依赖对中国出口的新兴工业国家受到中国经济增长放缓的冲击尤其大。”</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18672923/18655997" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655997_404,00.jpg" alt="18.08.2015 DW MIG Schmieding" title="全球原料商品需求下降"></a>
-<p>全球原料商品需求下降</p>
-</div> 
-<p>
-“（华盛顿战略和国际问题研究中心的中国问题专家）肯尼迪（Scott Kennedy）表示，周一的股市大出血使得中国人的自信心极大受损。当2008年全球经济陷入衰退之时，中国经济曾一枝独秀。这使得中国作为世界第二大经济体的信心大增。但现在，人们逐渐看清，北京的干预措施不足以阻止外部的经济力量凶猛地冲击中国的经济。”</p>
-<p>
-西班牙的左倾自由派报纸《国家报》（El País）周三就中国经济写道：“多年以来，金融领域的危机就已不再是地区性的事件。扩散到不同的市场，是全球化和资本自由流动的一个基本特征。中国股市的大跌在全球范围造成资金损失，有可能成为削弱全球经济增长的一个主要因素。而中国金融业发展水平不高、监管机构的随意性以及政府不够明确、自相矛盾的决策可能加重已有的问题。管理部门的干预往往导致事态更糟糕，而其结果是灾难性的。”</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
