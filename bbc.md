@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150827_uk_immigration_china" target="bbc-mirror">英国移民人数创纪录 欧盟外中国人最多</a>
+</h2>
+<p>英国国家统计局说，在截至2015年3月份的过去一年里，英国净移民数量达到33万人，创历史纪录的新高。来自欧盟以外地区的移民，中国人最多。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_bolt" target="bbc-mirror">田径世锦赛：博尔特200米再胜加特林</a>
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_tianjin_blast_toyota_restart" target="bbc-mirror">天津爆炸：一汽丰田重启天津生产线</a>
 </h2>
 <p>日本丰田汽车宣布，受中国天津滨海爆炸事故影响而暂停的工厂，将逐步恢复运营。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_profile_vester-flanagan_human-powder-keg" target="bbc-mirror">新闻人物：弗吉尼亚枪击案疑凶弗拉纳根</a>
-</h2>
-<p>美国警方确认，被指枪杀弗吉尼亚州WDBJ7电视台两名记者的男子是韦斯特·李·弗拉纳根（Vester Lee Flanagan），他是被害者电视台的前雇员。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
