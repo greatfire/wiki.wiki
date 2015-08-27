@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.cytbj.com/"
+                <!-- <td><a href="http://so.ifukua.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+<li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>

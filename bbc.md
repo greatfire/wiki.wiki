@@ -69,19 +69,19 @@
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_twletter_election" target="bbc-mirror">台湾来鸿：总统选举的第二名之战</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>印尼警方在万隆逮捕了30名台湾籍的贩毒嫌疑人，据称现场查获了2.5公斤的安非他命。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
