@@ -33,7 +33,7 @@
 </h2>
 <p>韩国总统府发言人闵庚旭在星期三（8月26日）表示，从全局考虑，朴槿惠决定出席中国抗战纪念活动及阅兵式。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150826_ny_stock_close" target="bbc-mirror">市场对经济担忧缓和 美股收市强力反弹</a>
 </h2>
