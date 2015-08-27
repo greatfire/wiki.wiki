@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_beijing_parade_lien-chan" target="bbc-mirror">台泛蓝军政人士对出席中国阅兵反应不一</a>
+</h2>
+<p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_meixiang_small_cub_dies" target="bbc-mirror">旅美熊猫双胞胎幼崽 一只夭折</a>
 </h2>
 <p>美国首都华盛顿国家动物园证实旅美大熊猫美香5天前产下的一只幼崽不幸夭折。另一只体重较重的幼崽身体健康，体重137.7克，排便排尿正常。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶是前雇员”</a>
 </h2>
 <p>该电视台前雇员心怀不满，将他近距离枪杀记者的视频上传社交网站。警方说，这名嫌犯的名字叫韦斯特·李·弗拉纳根（Vester Lee Flanagan）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀 疑凶前雇员饮弹自杀</a>
-</h2>
-<p>该电视台前雇员心怀不满，将他近距离枪杀记者的视频上传社交网站。警方说，嫌犯的名字叫弗拉纳根。当地媒体说嫌犯饮弹自杀，但不清楚他是否死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
