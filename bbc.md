@@ -27,7 +27,7 @@
 </h2>
 <p>美国隔夜股市大幅抽升，中国大陆与香港股市也重新上扬。BBC中文网为您跟进最新发展。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_korea_parade" target="bbc-mirror">韩国确认朴槿惠出席北京抗战胜利阅兵式</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
