@@ -27,7 +27,7 @@
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150827_fooc_bangkok" target="bbc-mirror">记者来鸿：悲剧现场是自拍的地方吗？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_indonesia_taiwan_drug" target="bbc-mirror">印尼扫毒行动逮捕30余名台湾籍嫌疑人</a>
 </h2>

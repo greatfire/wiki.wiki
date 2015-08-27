@@ -76,7 +76,68 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南中国海船只</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾军方发言人帕迪拉上校周四表示，鉴于中国在南海区域的迅速扩张，马尼拉政府开始寻求美国的协助，旨在监督南中国海的"实时"发展变化。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E7%96%91%E6%83%8A%E7%8E%B0%E4%B8%AD%E5%9B%BD%E6%B5%AE%E6%A0%87/a-18566012" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议海域疑惊现中国浮标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社援引菲律宾海军圈内人士称，该国海军在有主权争议的礼乐滩附近水域发现了数百个黄色浮标，还有一个带有中文的巨大钢铁标记物。 (07.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%84%8F%E5%9C%A8%E5%8D%97%E6%B5%B7-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8B%9F%E5%9C%A8%E8%A5%BF%E6%B5%B7%E5%B2%B8%E4%BF%AE%E5%BB%BA%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0/a-18445226" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">意在南海 菲律宾拟在西海岸修建海军基地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾军方高层周一表示，在该国西海岸修建海军基地是菲军当前的最紧要任务。总参谋长卡塔潘说，基地完工后，美国、日本、越南的海军舰艇也将能够停靠。本周二，菲律宾还和日本举行二战后首次双边联合军演。 (12.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%A1%E8%BD%AE%E6%B8%B8%E5%8D%97%E6%B5%B7%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E5%87%BA%E6%96%B0%E6%8B%9B/a-18444062" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">渡轮游南海？菲律宾又出新招</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当中国在南海争议岛礁上大兴土木时，菲律宾方面表示计划将岛礁作为旅游景点推广，以促进和平。 (11.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E5%A4%AA%E5%86%8D%E5%B9%B3%E8%A1%A1%E7%BE%8E%E8%8F%B2%E5%90%AF%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E6%BC%94/a-18393339" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚太再平衡”：美菲启动大规模军演</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾与美国周一开始举行15年来最大规模的联合军演。与此同时，菲总统阿基诺将致力于东盟峰会通过联合声明，谴责中国在争议海域填海造地。 (20.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+帕迪拉说，菲律宾外交部向美国太平洋司令部总司令哈里斯海军上将（Harry Harris）发出正式请求，希望美方向菲律宾一艘民用船只提供空中保护。该船定期向菲律宾称"阿云礁"（Ayungin Shoal）、中国称仁爱礁的岛礁运送给养，该礁位于中菲有领海主权争议的地方。</p>
+<p>
+帕迪拉还说，"我们希望美国军队关注我们的船只，每次驻守岛礁的军人换岗或者补充那里的给养时，都会受到中方阻挠。"</p>
+<p>
+哈斯里周四亲临离中国修建海上人工岛不远的巴拉望岛，以获取第一手资料。</p>
+<p>
+南中国海的地理位置至关重要，每年经过南中国海的全球海运贸易高达5万亿美元。对南海提出部分主权要求的国家包括菲律宾、越南、马来西亚、台湾、文莱以及中国，中国方面对该地的主权声索涵盖几乎所有的南海海域。</p>
+<p>
+菲律宾海军中将洛佩茨（ Alexander Lopez）对记者表示，美国太平洋司令部已答应帮助其最老的朋友，但也想尽力避免冲突。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
 </h2>
@@ -175,7 +236,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅与乌东叛乱势力达成停火新共识</a>
 </h2>
@@ -252,7 +313,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 《中国证券报》分析说， 人民币市场上贬值预期仍旧较浓，特别是央行周二晚间实施降准降息的货币宽松政策后，进一步触动了市场对资金外流及人民币汇率贬值的担忧。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯饮弹自尽</a>
 </h2>
@@ -765,39 +826,6 @@ rechts
 欧洲股市也深受北京货币政策的影响，周二上涨幅度明显。当日收盘时普遍上升约4%。</p>
 <p>
 除中国因素外，股市交易员还在等待来自美国美联储的明确信号，即提高该国的近乎零的指导利率，如果今年成行，这也将是近10年来做出这样的调整。但美联储的决定一般认为不会在今年9月前作出。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLXr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜半岛局势继续朝向缓和</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）韩国中央通讯社周三（8月26日）援引军方圈内人士报道说，韩方已取消最高战备级别状态，不过，部队仍处于高度戒备态势。</p>
-
-<p>
-经为期3天马拉松式谈判，韩朝两国高级代表日前在板门店达成协议，并由此避免了危机的加剧。</p>
-
-<p>
-根据所达成的协议，韩国终止沿边境线对朝鲜的高音喇叭宣传；朝鲜方面则称承诺，取消“准战争态势”。双方商定，继续就旨在改善双边关系的一系列议题举行深入谈判，议题中包括离散家属团聚问题。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18672407/18646967" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18646967_404,00.jpg" alt="Südkorea Park Geun-hye" title="韩国总统朴槿惠"></a>
-<p>韩国总统朴槿惠</p>
-</div> 
-
-<p>
-韩国国防部今天在首尔宣布，一但启动双方所达成的磋商机制，韩方也愿意就取消制裁问议题进行谈判。韩国国防部一名发言人表示，他认为，该问题可以经由对话得到解决。</p>
-
-<p>
-2010年5月，首尔政府实施对朝鲜制裁，理由是，朝鲜鱼雷击沉一艘韩国军舰，导致46名官兵丧生。制裁措施涉及贸易、旅游以及对韩国公民的私人援助。朝鲜方面否认与韩国军舰沉没事件有任何牵连，并要求韩方取消制裁措施。</p>
-
-<p>
-自1950至1953的朝鲜战争结束以来，韩朝两国在国际法意义上仍相互处于战争状态。</p>
 
 </p>
 <p>
