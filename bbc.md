@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_hongkong_student_leaders_charges" target="bbc-mirror">香港“雨伞运动”学生领袖被正式检控</a>
+</h2>
+<p>香港去年“雨伞运动”的学生领袖黄之锋、周永康及罗冠聪正式被警方起诉, 三人将于9月2日东区法院提堂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_beijing_parade_lien-chan" target="bbc-mirror">台泛蓝军政人士对出席中国阅兵反应不一</a>
 </h2>
 <p>台湾泛蓝的军政界人士对于是否出席中国在九月三日举行的大阅兵反应不一，连战预计出席，宋楚瑜不出席，郝柏村则否认接获邀请。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>市场对中国股市下滑及经济放缓忧虑有所减少，加上乐观的美国耐用品订单数据，刺激美国股市大幅反弹，三大股指均创年内最大单日涨幅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150826_china_nigeria_deal" target="bbc-mirror">中国中材同非洲丹格特集团签署巨额协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶前雇员饮弹自杀”</a>
 </h2>
 <p>美国哥伦比亚广播公司（CBS）电视台的一名记者和一名摄影师，在现场直播采访时遭枪击身亡。凶犯已饮弹自尽，但是警方说他伤势严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150826_us_virginia_shooting_fbi" target="bbc-mirror">美电视记者遭枪杀“疑凶是前雇员”</a>
-</h2>
-<p>该电视台前雇员心怀不满，将他近距离枪杀记者的视频上传社交网站。警方说，这名嫌犯的名字叫韦斯特·李·弗拉纳根（Vester Lee Flanagan）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
