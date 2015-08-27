@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMgs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基辅与乌东叛乱势力达成停火新共识</a>
 </h2>
@@ -156,7 +156,7 @@
 《中国证券报》分析说， 人民币市场上贬值预期仍旧较浓，特别是央行周二晚间实施降准降息的货币宽松政策后，进一步触动了市场对资金外流及人民币汇率贬值的担忧。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯饮弹自尽</a>
 </h2>

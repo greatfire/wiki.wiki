@@ -21,7 +21,7 @@
 </h2>
 <p>总统大选应该议论的是谁会当选总统，但是自从亲民党主席宋楚瑜宣布参选总统后，近来总统选举的讨论焦点，却一直围绕着「谁是老二？」</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_indonesia_taiwan_drug" target="bbc-mirror">印尼扫毒行动逮捕30余名台湾籍嫌疑人</a>
 </h2>
