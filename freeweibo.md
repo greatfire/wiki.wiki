@@ -84,7 +84,7 @@
 </h2>
 <p>“楼对面的楼顶有狙击手，家里必须没人”。法西尸大月饼我们吃不起<br><img src="http://ww4.sinaimg.cn/large/005CsTSHgw1evh29ix9thj30gn0m00wu.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880428916158994" target="freeweibo-mirror">感觉我们大陆的历史课本确实谎言太多。上学时候，抗日战场一直是…</a>
 </h2>
@@ -108,7 +108,7 @@
 </h2>
 <p>SPAM 不是应该北斗七星阵吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880345013142502" target="freeweibo-mirror">[笑哈哈] //@麒哥归来:[笑哈哈]//@杨佩昌:[笑哈哈…</a>
 </h2>

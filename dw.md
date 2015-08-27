@@ -76,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南中国海船只</a>
 </h2>
@@ -137,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
 </h2>
@@ -273,7 +273,7 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率降至4年最低</a>
 </h2>
