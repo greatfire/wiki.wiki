@@ -52,7 +52,7 @@
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMvp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民藏身冷柜车 数十人丧命</a>
 </h2>
@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
 </h2>
