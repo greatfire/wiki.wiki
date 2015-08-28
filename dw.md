@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNXu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战赴陆出席阅兵 台北心有千千结</a>
 </h2>
@@ -619,7 +619,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNFL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案：警方锁定排查土耳其人</a>
 </h2>
