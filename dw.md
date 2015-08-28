@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNSW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年已有31万难民穿越地中海</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)联合国难民署表示，2014年全年的穿越地中海人数有21.9万。去年渡海难民的死亡人数为3500人。</p>
+<p>
+就在本周四(8月27日)，一艘难民船在北非海岸因超载而沉没。利比亚当局称，船上约有200人丧生。这一数字尚未被统计在联合国难民署的数据之内。</p>
+<p>
+联合国难民署一名发言人周五在日内瓦表示，许多难民遇难的原因都是由于船只严重超载。这名发言人指出，同样在本周四，有50名难民在一人满为患的船舱内窒息而亡。</p>
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18665104">
+
+<input type="hidden" name="player_id" id="player_id_Video18665104" value="18665104"><input type="hidden" name="player_type" id="player_type_Video18665104" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18665104" value="0"><input type="hidden" name="is_old" id="is_old_Video18665104" value="false"><input type="hidden" name="file_name" id="file_name_Video18665104" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150821_003_asyl_01v_sd.mp4"><input type="hidden" name="file_start" id="file_start_Video18665104" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18665104" value="146"><input type="hidden" name="file_duration" id="file_duration_Video18665104" value="146"><input type="hidden" name="display_date" id="display_date_Video18665104" value=""><input type="hidden" name="media_title" id="media_title_Video18665104" value="汹涌的难民潮"><input type="hidden" name="linked_title" id="linked_title_Video18665104" value=""><input type="hidden" name="preview_image" id="preview_image_Video18665104" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150821_003_asyl_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18665104" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>汹涌的难民潮</h2>
+</div>
+</div>
+</div>
+</div>
+</div> <p>
+不少幸免于难的难民也透露，他们被"蛇头"强迫钻入甲板下的船舱内。想要走上甲板的难民，必须向蛇头交钱"购买"甲板上的位置。一名从伊拉克逃出的医生向媒体披露，他向蛇头缴纳了3000欧元，方才让他与妻子以及两岁的儿子前往上层的甲板。</p>
+<p>
+欧盟现在计划从10月起加大在地中海打击偷渡犯罪的力度。德新社从欧盟机构内部了解到，执法部门正在向政界施压，希望在9月初就能达成相关的政治决定。届时，参与行动的士兵将被允许在公海上搜查偷渡人贩所使用的船只。而涉嫌充当"蛇头"的人也将能够被逮捕。目前，参与行动的士兵还只能通过问讯被救起的难民来搜集人贩团伙的信息。</p>
+<p>
+据估计，当前每天都有数千名难民跨越地中海。其中大部分都是先到达希腊海岛，然后再辗转穿越马其顿、塞尔维亚，最终通过匈牙利前往西欧地区。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新数据重击安倍经济学</a>
 </h2>
 <p>
@@ -820,67 +873,6 @@ rechts
 应邀参加维也纳会议的除了德国总理默克尔，还有意大利总理伦齐（Matteo Renzi）、欧盟外交事务专员莫格里尼（Federica Mogherini）以及马其顿、阿尔巴尼亚、塞尔维亚、波黑、科索沃和黑山这几个巴尔干国家的政府首脑。</p>
 <p>
 今年以来，在德国申请避难的人中，有45%来自以上6个国家。联合国难民事务专员古铁雷斯呼吁建立一个合法接纳难民的的新制度。他说："如果我们在打击人贩蛇头、保护难民的同时，建立允许他们合法申请避难的制度，才会取得成功。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南海船只</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾军方发言人帕迪拉上校周四表示，鉴于中国在南海区域的迅速扩张，马尼拉政府开始寻求美国的协助，旨在监督南中国海的"实时"发展变化。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E7%96%91%E6%83%8A%E7%8E%B0%E4%B8%AD%E5%9B%BD%E6%B5%AE%E6%A0%87/a-18566012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议海域疑惊现中国浮标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社援引菲律宾海军圈内人士称，该国海军在有主权争议的礼乐滩附近水域发现了数百个黄色浮标，还有一个带有中文的巨大钢铁标记物。 (07.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%84%8F%E5%9C%A8%E5%8D%97%E6%B5%B7-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8B%9F%E5%9C%A8%E8%A5%BF%E6%B5%B7%E5%B2%B8%E4%BF%AE%E5%BB%BA%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0/a-18445226" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">意在南海 菲律宾拟在西海岸修建海军基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾军方高层周一表示，在该国西海岸修建海军基地是菲军当前的最紧要任务。总参谋长卡塔潘说，基地完工后，美国、日本、越南的海军舰艇也将能够停靠。本周二，菲律宾还和日本举行二战后首次双边联合军演。 (12.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%A1%E8%BD%AE%E6%B8%B8%E5%8D%97%E6%B5%B7%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E5%87%BA%E6%96%B0%E6%8B%9B/a-18444062" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">渡轮游南海？菲律宾又出新招</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>当中国在南海争议岛礁上大兴土木时，菲律宾方面表示计划将岛礁作为旅游景点推广，以促进和平。 (11.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E5%A4%AA%E5%86%8D%E5%B9%B3%E8%A1%A1%E7%BE%8E%E8%8F%B2%E5%90%AF%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E6%BC%94/a-18393339" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚太再平衡”：美菲启动大规模军演</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾与美国周一开始举行15年来最大规模的联合军演。与此同时，菲总统阿基诺将致力于东盟峰会通过联合声明，谴责中国在争议海域填海造地。 (20.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-帕迪拉说，菲律宾外交部向美国太平洋司令部总司令哈里斯海军上将（Harry Harris）发出正式请求，希望美方向菲律宾一艘民用船只提供空中保护。该船定期向菲律宾称"阿云礁"（Ayungin Shoal）、中国称仁爱礁的岛礁运送给养，该礁位于中菲有领海主权争议的地方。</p>
-<p>
-帕迪拉还说，"我们希望美国军队关注我们的船只，每次驻守岛礁的军人换岗或者补充那里的给养时，都会受到中方阻挠。"</p>
-<p>
-哈斯里周四亲临离中国修建海上人工岛不远的巴拉望岛，以获取第一手资料。</p>
-<p>
-南中国海的地理位置至关重要，每年经过南中国海的全球海运贸易高达5万亿美元。对南海提出部分主权要求的国家包括菲律宾、越南、马来西亚、台湾、文莱以及中国，中国方面对该地的主权声索涵盖几乎所有的南海海域。</p>
-<p>
-菲律宾海军中将洛佩茨（ Alexander Lopez）对记者表示，美国太平洋司令部已答应帮助其最老的朋友，但也想尽力避免冲突。</p>
 
 </p>
 <p>
