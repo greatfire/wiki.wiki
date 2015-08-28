@@ -81,7 +81,7 @@
 </h2>
 <p>中国政府宣布养老金即将入市，BBC中文网简介英国养老金制度，以期为读者提供参考。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
 </h2>
