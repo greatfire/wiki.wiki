@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_bodies" target="bbc-mirror">奥地利货车内发现71具非法移民尸体</a>
+</h2>
+<p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
 </h2>
 <p>截至2014年底，中国养老金累计结余3.5万亿，可用于投资股市的金额最高为6000亿元人民币。在此之前，中国的养老金由各级政府分散进行投资和管理。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
-</h2>
-<p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
