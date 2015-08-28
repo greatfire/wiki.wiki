@@ -39,7 +39,7 @@
 </h2>
 <p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
 </h2>
