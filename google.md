@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/"
+                <!-- <td><a href="http://www.wokandao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
     <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
     </ul>

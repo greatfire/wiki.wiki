@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_twkmd_dissuade_lien_chan_to_beijing_parade" target="bbc-mirror">国民党加大力度劝阻连战出席中国阅兵</a>
+</h2>
+<p>台湾执政的国民党加大劝阻连战出席中国在九月三日阅兵的力度，陆委会再度表示不赞成态度，郝龙斌则说他的父亲郝柏村曾劝阻连＂切勿出席＂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
+</h2>
+<p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">赖斯：中美均需有效解决双方分歧</a>
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
@@ -27,7 +39,7 @@
 </h2>
 <p>英国《泰晤士报》周五（28日）发表了该报财经专栏撰稿人科林斯的一篇评论文章。文章认为，印度的民主政治体制将使其经济超越中国。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>社交网站“脸书”（Facebook）创办人马克·扎克伯格（Mark Zuckerberg）表示，“脸书”的单日用户登陆已达10亿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_us_stockmarkets" target="bbc-mirror">美国经济数据强劲美股连续两天大涨</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
 </h2>
 <p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
-</h2>
-<p>菲律宾军方发言人说，因为受中国骚扰，菲律宾要求美国提供“军事协助”，帮助菲律宾向驻南海的军队提供补给和换防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
-</h2>
-<p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
