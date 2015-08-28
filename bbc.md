@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
+</h2>
+<p>匈牙利警方说，就在奥地利发现有71具移民尸体卡车的案件，已经逮捕4名嫌疑人。奥地利内政部长称此案对欧洲是警钟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_taiwan_hatano_easy_card" target="bbc-mirror">台湾拟推出印有日本女优形象的悠游卡</a>
 </h2>
 <p>台湾公司曾一度决定撤回这款卡，但经过公司讨论后，台湾悠游卡公司说，他们将于9月1日推出这款悠游卡。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国最高人民检察院官方网站周五（28日）发表消息称，河南省人民检察院依法对人民网总裁廖玒及董事兼副总裁陈智霞立案侦查并采取强制措施。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150828_zuckerberg_facebook_billion_users" target="bbc-mirror">扎克伯格：Facebook单日登陆用户达十亿</a>
 </h2>
 <p>社交网站“脸书”（Facebook）创办人马克·扎克伯格（Mark Zuckerberg）表示，“脸书”的单日用户登陆已达10亿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_us_stockmarkets" target="bbc-mirror">美国经济数据强劲美股连续两天大涨</a>
-</h2>
-<p>美国最新公布的经济数据好过预期，美联储不太可能在9月份大幅加息的迹象，使得华尔街股市连续两天大涨。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
