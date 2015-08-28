@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
+</h2>
+<p>截至2014年底，中国养老金累计结余3.5万亿，可用于投资股市的金额最高为6000亿元人民币。在此之前，中国的养老金由各级政府分散进行投资和管理。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_corruption" target="bbc-mirror">官方证实人民网两主管因涉嫌贿赂被查</a>
 </h2>
 <p>中国最高人民检察院官方网站周五（28日）发表消息称，河南省人民检察院依法对人民网总裁廖玒及董事兼副总裁陈智霞立案侦查并采取强制措施。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_virginia-shooting_gun_reform_appeal" target="bbc-mirror">美枪击案受害者父亲促推动枪支改革法案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平在大选中访美将受到更多批评</a>
 </h2>
 <p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
-</h2>
-<p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

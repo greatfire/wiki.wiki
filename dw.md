@@ -17,6 +17,102 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNFL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案：警方锁定排查土耳其人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，泰国警方周四透露，他们正在对曼谷爆炸案发生之前几天抵达该地的土耳其公民信息进行排查，但是土耳其方面表示目前没有受到泰国警方关于协助调查的请求。8月17日发生在曼谷旅游景点四面佛的爆炸事件造成20人死亡，其中包括多名中国公民。</p>
+<p>
+<b>曼谷爆炸案可能是对泰国引渡维吾尔人的报复？</b></p>
+<p>
+泰国警方和一些安全专家提出，来自维吾尔人可能与这一爆炸案有关联。这些生活在中国西部的少数民族认为受到了中国政府的压迫。</p>
+<p>
+上个月，泰国向中国引渡了超过100名维吾尔人，引起了人权组织的指责以及发生在泰国驻伊斯坦布尔大使馆门前的抗议。不少土耳其人对维吾尔人的命运十分关心，因为他们与之拥有共同的文化和宗教背景。</p>
+<p>
+泰国媒体报道称，警方正在对15到20名在爆炸案发生前两周内入境泰国的土耳其人进行调查。泰国警方发言人普拉育（Prawut Thavornsiri）对媒体记者证实，警方的确在进行相关的排查。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678947/18663051" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18663051_404,00.jpg" alt="Thailand Bombenanschlag Bangkok Trauernde" title="为遇难者默哀"></a>
+<p>为遇难者默哀</p>
+</div> <p>
+土耳其外交部发言人比尔吉奇（Tanju Bilgic）表示已经得知泰国媒体报道的相关消息，但是泰国警方没有向安卡拉发出提供信息或者协助调查的请求。</p>
+<p>
+"我们的外长昨天与新上任的泰国外长通了电话，他们就双边关系以及合作反恐进行了交谈，但是并没有谈到这个具体案例"，他对记者表示，"我们告诉泰国警方：如果得到确切信息，请知会我们。但是目前我们还没有得到任何信息。"</p>
+<p>
+警方掌握的有关爆炸案的主要证据资料就是当时现场的监控录像，其中显示一名身穿黄色T恤衫的深色头发男子在进入四面佛神龛之后放下了一个背包，然后在炸弹爆炸之前离开了现场。</p>
+<p>
+在20名遇难者中，有14人都是外国游客，分别来自中国大陆、香港、英国、印尼、马来西亚和新加坡。</p>
+<p>
+<b>专家：策划者可能为土耳其极右组织</b></p>
+<p>
+《简氏防务周刊》（Jane's Defence Weekly）驻曼谷的安全分析师戴维斯（Anthony Davis）周一在驻泰外国记者俱乐部会议上表示，有动机和能力去策划实施这样一起袭击案的组织为数不多。</p>
+<p>
+戴维斯认为，作案者很可能是一个名叫"灰狼"（Grey Wolves）的极端民族主义组织。据信该组织近年来还没有参与组织过什么引人注目的军事行动，除了和政治敌人在街头发生暴力对抗之外。</p>
+<p>
+戴维斯猜测，他们组织策划这起爆炸案的动机可能是对泰国当局向中国引渡维吾尔人采取报复。尤其值得注意的是，在上个月发生在泰国驻伊斯坦布尔使馆门前的相关抗议活动中，有一群暴徒袭击了使馆，而这个灰狼组织的成员是"冲在最前面"的。</p>
+<p>
+<b>两起爆炸案连续发生，是否相互关联？</b></p>
+<p>
+另据法新社报道，泰国一家法院周四对发生在曼谷南郊一座栈桥的爆炸案嫌犯发出了逮捕令，该爆炸发生在四面佛爆炸案之后的次日，虽然没有造成人员伤亡，但却给原本已经阴云密布的泰国首都更增加了紧张气氛。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678947/18655570" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655570_404,00.jpg" alt="Thailand zweite Bombe in Bangkok Wasserpolizei" title="8月18日第二起爆炸案发生后，警方在现场进行搜查"></a>
+<p>8月18日第二起爆炸案发生后，警方在现场进行搜查</p>
+</div> <p>
+泰国警方发言人普拉育表示，曼谷市南部刑事法院周四对一名不明国籍的男性犯罪嫌疑人发出了逮捕令。从第二起爆炸案现场的安全监控录像来看，一名身穿蓝色上衣的男子将一个背包踢到栈桥下的运河中，同时河水中就发生了爆炸，附近的人们惊慌逃生，但所幸没有造成伤亡。</p>
+<p>
+普拉育在接受法新社记者电话采访时证实，警方通缉的嫌犯就是监控录像中显示的这名男子。在被问到这第二起爆炸案是否与之前造成严重伤亡的四面佛爆炸袭击有关时，这位发言人表示，警方目前尚未作出两起爆炸案存在相互关联的结论。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GNFC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中央对天津隐瞒灾情很恼火</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）拒香港《南华早报》报道，中共高层对天津当局试图压低8·12滨海大爆炸事故造成的伤亡数字及危害感到震怒。该报援引多名消息人士表示，事故发生不到一周，中宣部就召开会议，只有少数被遴选的媒体获邀参加，中宣部鼓励与会媒体调查营运涉事危化品仓库的企业天津瑞海国际物流有限公司。</p>
+<p>
+8月19日，新华网发表报道"瑞海公司调查"，通过走访已被拘留的多名瑞海高管，试图揭示该公司高层的"神秘背景"，即与政府部门的密切关系。一名消息人士向《南华早报》表示："党的最高领导层不满天津当局一开始处置爆炸的方法，这就是为什么我们看到国家级媒体深入调查那家公司（瑞海）。"</p>
+<p>
+该报还引述一名天津港警方消息人士称，天津港警员奉命参与到爆炸事发地搜索遇难者遗体，但他们找到的遗体，当时并未被加入到官方的遇难人数统计中。</p>
+<p>
+爆炸发生之后，当局最初发布的死亡数字是14人，之后很快上升至44人。根据27日公布的官方数字，事故死亡人数升至145人，另有28人失联。此外仍有474名伤者在医院治疗，其中7人未脱离生命危险。</p>
+<p>
+<b>"令中央尴尬"</b></p>
+<p>
+香港《明报》在线版27日引述北京消息人士称，中共中央近日在内部文件中，批评天津市政府隐瞒爆炸事故伤亡数字以及危险品贮存量，令中央在部署救灾、甚至领导人现场视察等均陷于被动和尴尬的处境。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678938/18663542" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18663542_401,00.jpg" alt="Tianjin Explosion Katastrophe Umweltkatastrophe tote Fische Fischschwarm Haihe Fluss Binhai China " title="环境善后处理仍在进行"></a>
+<p>环境善后处理仍在进行</p>
+</div> <p>
+据新华社8月27日报道，检查机关以涉嫌玩忽职守罪，对交通运输部、天津市交通运输委员会、市政府、监管机构以及天津港集团共11名责任人立案侦查并采取刑事强制措施。此外，危化品仓库所属的瑞海物流公司和为其出具安评报告的咨询企业中滨海盛的共12名高管以涉嫌重大责任事故罪、非法储存危险物质罪被立案侦查、刑事拘留。</p>
+<p>
+被捕的官员中包括交通运输部的一名副巡视员、天津市交通运输委员会主任、天津港有限公司总裁、滨海新区规划和国土资源管理局副局长。经调查，发生爆炸的危险品仓库储存了700吨剧毒氰化钠和数百吨其它危险化学品。</p>
+<p>
+<b>环保部：24小时监测 及时发布</b></p>
+<p>
+环境保护部部长陈吉宁28日在一次会议上宣布，将对天津港事故区域进行全天候的环境监测，并及时发布数据。</p>
+<p>
+陈吉宁表示，会继续对事故区域周边大气、土壤、水质等进行24小时不间断监测，及时、准确向社会发布监测数据。有关部门还会加快封存污水，尽快完成高浓度污水的处置工作，降低环境风险。另一项重要工作是核心区清理和洗消，确保不发生次生环境污染。</p>
+<p>
+环保部还承诺做好应急监测数据、污染处置进展、污染物超标危害公众解读等信息公开工作，及时全面公开空气质量和水环境质量监测信息，准确回应社会关注的焦点、热点问题，保障公众对环境信息的知情权。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNF6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁能在赛场上阻挡博尔特？摄像大哥！</a>
 </h2>
 <p>
@@ -63,7 +159,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
@@ -102,7 +198,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙难民悲剧阴影  西巴尔干会议乏善可陈</a>
 </h2>
@@ -733,111 +829,6 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 <p>
 WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。电视台网站上指出，两名死亡的记者都是来自该地区，而且各自与伴侣订婚。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国弗吉尼亚两记者直播时被枪杀</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国CNN电视台报道，弗吉尼亚州WDBJ7电视台的摄影师亚当·沃尔德（Adam Ward）和记者艾利森·帕克尔（Alison Parker）清晨在弗吉尼亚小镇莫内塔进行采访，当地时间6时45分，直播画面中传来枪响。</p>
-<p>
-电视台经理马克斯（Jeffrey Marks）表示，27岁的沃尔德和24岁的帕克尔都已身亡。“我们不清楚动机，不知道谁是疑犯或谁是凶手。”</p>
-<p>
-事发时，两名记者正在一家购物中心访问地方商会的主席贾德纳（Vicky Gardener），主题为当地旅游业发展。贾德纳在枪击中受伤，目前正在医院的加护病房中。</p>
-<p>
-网上贴出的视频显示，枪手开了六到七枪，帕克尔闻声后放声尖叫。枪击发生时，沃尔德的摄影机仍在运作，拍下的画面或有助于辨识枪手身份。</p>
-<p>
-WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">It is with extreme sadness that we report WDBJ7's Alison Parker and Adam Ward were killed in an attack this morning.
-<a href="http://t.co/oC9s4vLJXV">http://t.co/oC9s4vLJXV</a></p>— WDBJ7 (@WDBJ7) <a href="https://twitter.com/WDBJ7/status/636526048969101312">August 26, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p></p>
-<p>
-当地媒体引述弗吉尼亚州长麦考利夫（Terry McAuliffe)表示，嫌犯是一名心怀不满的电视台前工作人员。</p>
-<p>
-警方目前正搜索这名在Bridgewater购物商场开枪的嫌疑犯。根据瓦尔德所持的摄影机所拍下的画面，一名穿着黑色长裤和蓝色上衣的男子拿着手枪出现。当地学校已宣布在警方逮捕嫌犯前暂时关闭。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLXx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国降息降准后，欧洲升，美国降，亚洲仍不稳</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上证指数在周三上午曾一度损失3%，午盘时回升，超前一日0.8%，增至2988。日本日经指数上攀1.3%达18032点，香港恒生则升降不稳，发稿时竟降了0.3%，跌至21337。</p>
-<p>
-数周以来，国际金融市场跌宕起伏，原因是担心中国经济发展持续萎缩。过去10年里，中国保持着全球第二大经济体的地位，并扮演了世界经济发展火车头的角色。在经历了近两个月的股市低迷之后，周一上证指数猛跌8.49%，创单日跌幅最高。次日这一势头仍旧迅猛，再跌7%。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%B3%E5%AE%9A%E5%8F%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E7%AB%8B%E5%8D%B3%E5%8F%8D%E5%BC%B9/a-18671357" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行决定双降 股市立即反弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央行周二作出降息降准的决定，这是两个月内第二次调整货币政策。政策一经出台，全球证券市场立即出现回升反弹之势。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C-%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%8D%8F%E6%8A%8A%E6%B1%97/a-18671114" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市大跌 德国经济捏把汗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市走势已在全球市场引起连锁反应。法兰克福达克斯指数周一再次跌落至1万点以下。中国的景气变化对德法等欧洲国家的经济是否会造成影响，目前各界看法不一。
-(25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E4%B8%8B%E8%B7%8C%E7%BB%A7%E7%BB%AD-%E5%BF%85%E8%A6%81%E8%B0%83%E6%95%B4%E4%BD%95%E6%97%B6%E7%BB%88%E7%BB%93/a-18670209" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市下跌继续 "必要调整"何时终结</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继周一上证猛跌创纪录的8.49%之后，次日仍呈下行趋势。市场上的恐慌情绪依然继续蔓延。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"亚洲仍是本次金融市场剧烈震荡的发源地。" 美联社报道，上证综合指数的卢卡斯（Evan Lucas）发表评论指出，由于现今强大的金融系统以及该地区的货币储备，人们对继续发生金融危机的担心可能显得过分。在他看来，市场稳定的因素只能来自该地区，不过中国和日本股市出现的下跌表明，最主要的股盘价以及交易的高度紧张度仍然在可控范围内。</p>
-<p>
-澳大利亚股市周三跌0.5%至5110，但韩国股市增1.7%。台湾股指见红，新西兰和其它东南亚国家普遍微降。</p>
-<p>
-中国央行周二公布降息降准的决定后，美国金融市场曾一度上窜，道琼斯曾一度增441点。但收盘时，道琼斯指数降了204.91点，即1.3%降至15666.44点；纳斯达克收盘时也降低0.4%，降至4506。这是华尔街持续第6天以损失收盘。</p>
-<p>
-欧洲股市也深受北京货币政策的影响，周二上涨幅度明显。当日收盘时普遍上升约4%。</p>
-<p>
-除中国因素外，股市交易员还在等待来自美国美联储的明确信号，即提高该国的近乎零的指导利率，如果今年成行，这也将是近10年来做出这样的调整。但美联储的决定一般认为不会在今年9月前作出。</p>
 
 </p>
 <p>
