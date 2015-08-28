@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
+</h2>
+<p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
 </h2>
 <p>中国国务院港澳辦副主任馮巍周三（26日）罕见地到香港与民主党主席刘慧卿等民主黨主席劉慧卿等5人會面午宴，引发民主党内外的一些批评意见，但刘慧卿则否认“密室会面”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国弗吉尼亚州枪击案受害者艾利森·帕克尔的父亲安迪·帕克尔，呼吁美国总统奥巴马推动更严厉的枪械法。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150828_zuckerberg_facebook_billion_users" target="bbc-mirror">扎克伯格：Facebook单日登陆用户达十亿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
 </h2>
 <p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_democracy" target="bbc-mirror">环时发文称中国最大的民主国家引热议</a>
-</h2>
-<p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
