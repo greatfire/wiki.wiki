@@ -68,7 +68,7 @@
 据估计，当前每天都有数千名难民跨越地中海。其中大部分都是先到达希腊海岛，然后再辗转穿越马其顿、塞尔维亚，最终通过匈牙利前往西欧地区。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新数据重击安倍经济学</a>
 </h2>
@@ -340,7 +340,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赖斯访华为习近平访美铺路</a>
 </h2>
@@ -682,7 +682,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN6m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏丹称巴希尔将访华</a>
 </h2>
