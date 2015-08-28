@@ -21,7 +21,7 @@
 </h2>
 <p>刘虹在女子20公里竞走决赛中赢得冠军，这是中国在2015年北京田径世锦赛上的第一枚金牌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_asia_stock_market_recovery" target="bbc-mirror">中国股市继续回暖　亚太股市普遍上扬</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
 </h2>
