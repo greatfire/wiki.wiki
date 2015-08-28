@@ -27,7 +27,7 @@
 </h2>
 <p>台湾执政的国民党加大劝阻连战出席中国在九月三日阅兵的力度，陆委会再度表示不赞成态度，郝龙斌则说他的父亲郝柏村曾劝阻连＂切勿出席＂。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_virginia-shooting_gun_reform_appeal" target="bbc-mirror">美枪击案受害者父亲促推动枪支改革法案</a>
 </h2>
