@@ -39,7 +39,7 @@
 </h2>
 <p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
 </h2>
