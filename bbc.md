@@ -27,7 +27,7 @@
 </h2>
 <p>美国最新公布的经济数据好过预期，美联储不太可能在9月份大幅加息的迹象，使得华尔街股市连续两天大涨。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_libya_migrant_boats" target="bbc-mirror">利比亚两艘移民船翻沉“数百人丧生”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
 </h2>
