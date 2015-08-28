@@ -57,7 +57,7 @@
 </h2>
 <p>中国政府宣布养老金即将入市，BBC中文网简介英国养老金制度，以期为读者提供参考。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国务院港澳辦副主任馮巍周三（26日）罕见地到香港与民主党主席刘慧卿等民主黨主席劉慧卿等5人會面午宴，引发民主党内外的一些批评意见，但刘慧卿则否认“密室会面”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_liuhong" target="bbc-mirror">田径世锦赛：刘虹夺得中国队首金</a>
 </h2>
