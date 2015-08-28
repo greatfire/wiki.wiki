@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_taiwan_hatano_easy_card" target="bbc-mirror">台湾拟推出印有日本女优形象的悠游卡</a>
+</h2>
+<p>台湾公司曾一度决定撤回这款卡，但经过公司讨论后，台湾悠游卡公司说，他们将于9月1日推出这款悠游卡。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_twkmd_dissuade_lien_chan_to_beijing_parade" target="bbc-mirror">国民党加大力度劝阻连战出席中国阅兵</a>
 </h2>
 <p>台湾执政的国民党加大劝阻连战出席中国在九月三日阅兵的力度，陆委会再度表示不赞成态度，郝龙斌则说他的父亲郝柏村曾劝阻连＂切勿出席＂。</p>
@@ -40,6 +46,12 @@
 <p>英国《泰晤士报》周五（28日）发表了该报财经专栏撰稿人科林斯的一篇评论文章。文章认为，印度的民主政治体制将使其经济超越中国。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_china_pension_stocks_uk_us_laws" target="bbc-mirror">简介：英国经验看中国养老金入市</a>
+</h2>
+<p>中国政府宣布养老金即将入市，BBC中文网简介英国养老金制度，以期为读者提供参考。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_us_stockmarkets" target="bbc-mirror">美国经济数据强劲美股连续两天大涨</a>
 </h2>
 <p>美国最新公布的经济数据好过预期，美联储不太可能在9月份大幅加息的迹象，使得华尔街股市连续两天大涨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_libya_migrant_boats" target="bbc-mirror">利比亚两艘移民船翻沉“数百人丧生”</a>
-</h2>
-<p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
-</h2>
-<p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
