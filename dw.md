@@ -84,7 +84,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNN4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国当代青年艺术：亦中亦西，传统多元</a>
 </h2>
@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNKL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印巴边界交火 导致大量伤亡</a>
 </h2>
@@ -481,7 +481,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙难民悲剧阴影  西巴尔干会议乏善可陈</a>
 </h2>
