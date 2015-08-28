@@ -21,7 +21,7 @@
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">赖斯：中美均需有效解决双方分歧</a>
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150828_press_uk" target="bbc-mirror">英媒：“印度龟”将超越“中国兔”</a>
 </h2>
