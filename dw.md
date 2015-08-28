@@ -146,7 +146,7 @@ rechts
 第一次连习会在2013年于北京人民大会堂举行。第二次在2014年的钓鱼台宾馆。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的市场与真相</a>
 </h2>
@@ -336,7 +336,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利难民悲剧调查获重大进展</a>
 </h2>
@@ -581,7 +581,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阅兵在即！北京"封城"晒"蓝天"</a>
 </h2>

@@ -63,7 +63,7 @@
 </h2>
 <p>孩子纯洁的心灵容不得铜锈腐蚀，小学教育容不得股票“作乱”，振兴金融、股票不是从孩子做起，而是从产品市场魅力做起。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_bodies" target="bbc-mirror">奥地利货车内发现71具非法移民尸体</a>
 </h2>
