@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNXu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战赴陆出席阅兵 台北心有千千结</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国民党前主席连战将于9月1日以私人身份访问北京，主要是参加9 月1日第3次连习会，和包括9月3日北京阅兵典礼在内的抗战胜利70周年系列活动，预计9月4日返回台北。</p>
+<p>
+连战核心幕僚前国民党副秘书长张荣恭表示，连战是以个人身份，不是以国民党前主席身份前往，所以行前没有向马英九总统、也没有向国民党主席朱立伦报告。此行的重点有二：纪念抗战和促进两岸关系。</p>
+<p>
+<b>不顾马英九劝阻</b></p>
+<p>
+连战虽然以私人身份出席北京的阅兵，但因大陆从未声明放弃武力犯台、也还有1000枚以上的飞弹对准台湾、而且两岸基本上处于军事对峙，连战的赴陆在台湾引发极大争议。反对党指责他出席北京的大阅兵将影响"敌我意识"，有碍社会观瞻。民进党智库新台湾国策智库副执行长林廷辉在接受德国之声访问时指出，这个阅兵并非是单纯的阅兵，也非单纯为了庆祝抗战胜利而举行，事实上是中国想借此展现国力。在此前提下，连战和其他退役将领在参加阅兵前，宜三思而行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680098/18666897" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18666897_404,00.jpg" alt="China Militärparade Ende 2. Weltkrieg in Peking" title="上周末，北京已经举行了阅兵式预演"></a>
+<p>上周末，北京已经举行了阅兵式预演</p>
+</div> <p>
+台湾行政院大陆委员会多次说明政府立场：为顾及社会观感，受邀者应避免出席此类活动。如果一定要去，则应坚持对等、尊严原则，而且要充分彰显中华民国政府领导对日抗战的历史事实。总统府也一再重申陆委会的立场。</p>
+<p>
+<b>诠释抗战史</b> <b>两岸大不同</b></p>
+<p>
+针对各界的致意张荣恭说，连战会在适当的情况和场合表达：抗战是由中华民国政府领导、蒋中正指挥下进行的。连战还期许，两岸可以共同重新审视近代史。林廷辉则怀疑连战在北京有机会可以忠实呈现中华民国的抗战史观。林称，中共并不否认抗战时期中华民国政府的存在，以及对日抗战中所扮演的角色。重点是，中共认为自己对日抗战的贡献大于中华民国政府，对日抗战是由中共主导的。这样的历史诠释失之偏颇，对中华民国政府不公平。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680098/18561075" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561075_404,00.jpg" alt="Veteranen gedenken Sieg über japan in Taiwan" title="7月初，台湾也举行仪式纪念二战胜利70周年。"></a>
+<p>7月初，台湾也举行仪式纪念二战胜利70周年。</p>
+</div> <p>
+远景基金会副执行长孙扬明在接受德国之声访问时也指出，中共对中国近代史的陈述和事实大相径庭，声称抗日战争是由中国共产党主导，而非国民政府。</p>
+<p>
+国民党总统候选人洪秀柱对连战将赴大陆参加纪念抗战70周年活动称，只要有利于两岸交流的她都支持，同时认为连战心中自有一把尺，会有适当的盘算。洪几乎是唯一公开支持连战访大陆的台湾政治人物。孙扬明相信连战应该会陈述中华民国的史观，但连战将在什么场合、在什么条件下、对什么人说、如何呈述他的史观，以及媒体会如何报道连战的说法。这些都将产生不同的政治效应。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E5%B0%86%E8%B5%B4%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5-%E5%8F%B0%E9%99%86%E5%A7%94%E4%BC%9A%E5%8A%9D%E6%B0%91%E4%BC%97%E5%88%AB%E5%8E%BB/a-18678607" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战将赴北京大阅兵 台陆委会劝民众别去</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离北京大阅兵倒计时一周，台湾陆委会再次向受邀参加大陆抗战纪念活动的台湾民众发出呼吁，尽量避免，最好不要出席。大陆国台办周五证实，国民党前主席连战将亲赴阅兵典礼。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%9C%A8%E5%8D%B3%E5%8C%97%E4%BA%AC%E5%B0%81%E5%9F%8E%E6%99%92%E8%93%9D%E5%A4%A9/a-18679011" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵在即！北京"封城"晒"蓝天"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京试图再造"蓝天"：PM2.5连续一周创均值史上最低。一周进行28次环境督察，对首都及周边地区的交通、车辆和企业严格管控的目的只有一个：确保"阅兵蓝"。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E7%BA%AA%E5%BF%B5%E6%8A%97%E6%88%98%E5%BC%82%E8%A7%81%E5%A4%9A/a-18561050" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾纪念抗战"异见"多</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为纪念抗战胜利70周年，台湾国防部7月4日举行战力展演，但是立委林郁方却批评，这个活动在日本压力下，已经走味，连名称都变了，不过，国防部强调名称从没变过。 (04.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%83%B3%E9%82%80%E8%AF%B7%E8%80%81%E5%85%B5%E5%85%88%E6%AD%A3%E8%A7%86%E5%8E%86%E5%8F%B2/a-18537869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">想邀请老兵？先正视历史！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着抗战胜利70周年纪念活动的临近，中国官媒表示，欢迎台湾前国民党抗日老兵参加9月3日的阅兵活动。对此，台湾国防部提醒民众“不容青史尽成灰”。 (24.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>统战手腕？</b></p>
+<p>
+林廷辉称，北京希望透过连战和其他台湾的退役将领的参与阅兵，营造出"两岸共同对抗外侮"的概念，也就是"中华民族联手抗日"的气氛，以这样的气氛来加强"两岸一家亲"的印象。说穿了就是一种"统战"的手法。与此同时，林也提醒中共要面对中华民国继续在台湾存在的事实，中华民国并没有灭亡，中共应思考，究竟要如何诠释这段历史事实。</p>
+<p>
+孙扬明认为很多台湾的退役将领可能基于对"中华民族的认同"，而不顾政府的道德劝说，即将出席北京的大阅兵，但，历史的记忆究竟为何？孙称，抗战毫无疑问是国民政府主导的，毛泽东当时从延安出来，虽然有参加抗战的事实，但是更多的时候是在扯国民政府的后腿。部分将去北京参观阅兵的人，他们的旧袍泽当年可能就是被解放军打死，孙不知道这些人面对解放军的军容壮大和武器展示，情何以堪？</p>
+<p>
+<b>连习会传递讯息</b></p>
+<p>
+林廷辉还认为，习近平在访美之前会趁着连习会释放讯息给台湾，希望"两岸和平发展"。不论谁是台湾未来的领导人，希望能遵守"一个中国"的框架，承认"九二共识"等。林不认为习会提出新的说法，但会坚持既有的立场。</p>
+<p>
+第一次连习会在2013年于北京人民大会堂举行。第二次在2014年的钓鱼台宾馆。</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的市场与真相</a>
 </h2>
 <p>
@@ -148,7 +240,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNNk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民网总裁涉嫌贿赂被立案侦查</a>
 </h2>
@@ -183,7 +275,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界最大食品大战"番茄大战"70周年</a>
 </h2>
@@ -841,43 +933,6 @@ rechts
 <p>
 据新华社本周四援引发改委报道，中国将"继续坚持稳中求进的工作总基调，坚持以提高经济发展质量和效益为中心……及时加强预调微调和定向调控……"该文还表示，预计下半年中国经济增速有望保持平稳，主要经济指标能够完成全年预期目标。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：守护“元”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》发文"元的守护者"（Hüter des Yuans）。文章写道，沪深股市两天恐慌性抛售后，中国央行行长周小川下调利率。</p>
-<p>
-"这位央行行长恐怕不是单枪匹马作出这一决定。但这并不意味着，周小川的想法不在最高层的决策考虑之中。"</p>
-<p>
-"67岁的周小川在共产党内是大力支持经济改革的高层人士之一。不过，目前的形势对他却有些艰难。改革停滞，甚至总理李克强都难以说服党内同侪推动结构改革。此外，周所来自的政治阵营目前也并不处于上风。他属于前总书记江泽民阵营。江泽民的'上海帮'在现任总书记习近平那里并不受欢迎。尽管如此，习近平还是让自2002年即任央行行长的周小川在超过退休年龄之后第二次连任，这极不寻常，--据说是在江泽民的亲自干预之下。"</p>
-<p>
-"不过党总书记习近平对周小川的金融与经济政策经验也提不出什么异议。此外，这位央行行长还是一位'红二代'，他的父亲早年即加入共产党，是江泽民的导师。"</p>
-<p>
-"过去数年里，周小川多次表态支持金融体制等经济改革。在国外的亮相为他赢得国际伙伴的尊重。他的目标之一是，在任期结束前使人民币元成为国际货币基金组织储备货币。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18677787/17107810" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17107810_401,00.jpg" alt="Wang Jianlin Präsident der Dalian Wanda Group" title="王健林（资料图片，2013年）"></a>
-<p>王健林（资料图片，2013年）</p>
-</div> <p>
-<b>首富、首负？</b></p>
-<p>
-《南德意志报》发文"负号的人"（Der Minus-Mann），近观在股市损失36亿美元的中国首富王健林。</p>
-<p>
-"他才刚刚成为中国首富，他的财产就开始动摇。一周前，61岁的房地产投资商王健林还上了头条，因为他据估计426亿美元的财产超过了香港巨贾李嘉诚，由此成为亚洲最富有的人。然后是股市崩盘。周一，王健林甚至再次超过几位世界首富，包括微软创始人比尔·盖茨和投资巨头巴菲特--不过，这次比的不是正数、而是负数的金额。"</p>
-<p>
-"没有谁对中国股市的崩盘有王健林这样强烈的体会。周一，这位投资人损失36亿美元，约合31亿欧元。这是他目前财产的约10%。相关数字来自财经通讯社彭博社每天的亿万富翁指数统计。中国第二富有的马云也损失部分财产。不过，5450万美元的损失与王健林相比是小巫见大巫。"</p>
-<p>
-"比尔·盖茨也损失32亿美元，巴菲特损失20亿美元，--至少是纸面上。等到出售其股份的时候，损失才落到实处。"</p>
-<p>
-<i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
