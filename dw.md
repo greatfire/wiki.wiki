@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利难民悲剧调查获重大进展</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）奥地利政府周五（8月28日）通报说，昨天在奥境内发现的一辆停在一条高速公路旁的冷柜货车内至少有70具尸体。由于很多尸体严重腐烂，很难马上就提供确切数字。</p>
+</div>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18679166" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18679166_404,00.jpg" alt="Österreich PK Pressekonferenz Polizei Behörde LKW Flüchtlinge Tote " title="新闻会现场（2015.8.28）"></a>
+<p>新闻会现场（2015.8.28）</p>
+</div>
+<p>根据当地警察局发言人多斯科奇尔（Hans Peter Doskozil）提供的消息，该辆冷藏运输车此前被弄到毗邻匈牙利边界的小镇尼克尔斯多夫（Nickelsdorf），并在那里的一个冷藏室内被打开。尸体都将送往维也纳法医所检验。多斯科奇尔表示，有关难民们是否如多方猜测的那样是在运输过程中窒息而死，目前还很难说。他指出，法医学家们将会确定每一个人的死亡原因。</p>
+<p>
+<strong>深夜越境</strong></p>
+<p>
+根据首批调查结果，有关方面确信，这些难民并非在奥境内死亡，而是在前往奥地利行车途中，时间大约在被发现前的一天半到两天。多斯科奇尔说，所发现的这辆人口走私车是一辆有匈牙利行驶许可证的车，在布达佩斯以东地区启程，可能于夜间越界进入奥地利。他猜测，人口走私贩们已离开奥地利。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18678829" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678829_404,00.jpg" alt="Österreich Tote Flüchtlinge in LKW entdeckt Nickelsdorf" title="“死亡难民车”即有可能是在夜间从匈牙利越界进入奥地利"></a>
+<p>“死亡难民车”即有可能是在夜间从匈牙利越界进入奥地利</p>
+</div> <p>
+对人口走私贩的缉捕行动正全力展开，为此已成立一个危机小组。负责相关案件调查的检察官福克斯（Johann Fuchs）许诺，“我们会竭尽全力，找到司机和他的幕后指使人，把这一犯罪行为查个水落石出”。他透露，已与匈牙利刑事犯罪侦缉部门建立了联系。</p>
+<p>
+<strong>“没有慈悲的逃难帮手”</strong></p>
+<p>
+奥地利内政部长米克尔—莱特纳（Mikl-Leitner）强调指出，这一悲剧让所有人震惊，“人口走私贩是刑事犯罪分子，而如果有谁到现在都还认为，世上有慈悲为怀的逃难帮手，那就无可救药了”。她表示，这一悲剧应是向全欧洲发出的一个信号，必须在欧盟外部边境地区设置难民可在那里马上得到保护的外围接纳站点。奥地利司法部长布兰德施泰特（Wolfgang Brandstetter）指出，必须在全欧洲范围内坚决打击人口走私贩。</p>
+<p>
+<strong>数名嫌疑人在匈牙利被捕</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18678640" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678640_404,00.jpg" alt="Österreich Tote Flüchtlinge in LKW entdeckt Parndorf Neusiedl am See" title="警方准备将“死亡难民车”拖走（2015.8.27）"></a>
+<p>警方准备将“死亡难民车”拖走（2015.8.27）</p>
+</div>
+<p>据奥地利布尔根兰州（Burgenland）警方周五在埃森施塔特（Eisenstadt）举行的新闻会上通报，与此案有关，在邻国匈牙利逮捕了多人，其中3人依然被拘留。他们分别是两名保加利亚籍人士和一名持匈牙利身份证的男子；两名保加利亚籍男子中有一名是黎巴嫩人，并是冷柜车的所有人；持有匈牙利身份证的男子可能是驾车者。</p>
+<p>
+警方发言人多斯科奇尔透露，曾一度逮捕7人，现在，调查集中于这三人。</p>
+<p>
+他透露，随着冷柜车被打开，发现了71人的尸体，其中8名女性、4名少年，其中一名婴儿。此外，从死者们身上找到了“一种叙利亚旅行证件”，因此，可以认为，死者们都是叙利亚难民，从而可排除死者来自非洲的可能性。他表示，尸检还在进行中。检察院方面指出，或许还要延续若干天，才能基本澄清死因和确切的时间点。</p>
+<p>
+警方相信，难民是因窒息而死亡。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18679149" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18679149_404,00.jpg" alt="Tote Flüchtlinge in LKW entdeckt Österreich Polizei Sarg Bergung " title="尸检确定每个受害人死亡个因（2015.8.28）"></a>
+<p>尸检确定每个受害人死亡个因（2015.8.28）</p>
+</div>
+<p>在当局举行记者会证实逮捕多人前，奥地利发行量最大的日报《皇冠报》率先在其网站上作了相关报道，但未说明消息来源。奥地利内政部起初不愿证实这一报道，匈牙利警方亦不予置评。</p>
+<p>
+为能尽快确认死者身份，奥地利警方已设置一条热线，供忧虑的亲属们使用。多斯科奇尔宣布，将加强在边境地区的“纵深地带”的监控，但不会进行直接边界检查。奥地利内政部长米克尔—莱特纳也作了类似的表态。她强调，所进行的是“边境地区监控”。她同时要求建立“进入欧洲的合法通道”。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNN4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国当代青年艺术：亦中亦西，传统多元</a>
 </h2>
 <p>
@@ -85,7 +154,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNKL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印巴边界交火 导致大量伤亡</a>
 </h2>
@@ -835,44 +904,6 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 联合国移民及难民事务署高级专员古特雷斯新近也赞扬了德国在收容庇护申请者问题上在欧盟所起的带头作用。美国政府不久前宣布，在未来12个月内收容最多1万名叙利亚难民。</p>
 <p>
 白宫表示，奥巴马与默克尔总理通电话的根本原因是亲俄分离主义势力在乌东地区武力行为的增加。这位美国总统赞扬了乌克兰在履行明斯克和平协议方面取得的进展，并呼吁俄罗斯采取同样步骤。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMjU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国司法部长约谈“脸书”</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）右翼极端和仇外势力利用网络平台进行煽动宣传并组织游行。德国联邦司法和消费者保护部部长海科·马斯（Heiko Maas)早就有对此进行整顿的打算。在致"脸书"（Facebook）公司的一封信中，这位社民党籍政治家呼吁其对所有仇外言论采取极其强硬的措施。</p>
-<p>
-柏林出版的《日报》引用了这封信的内容。马斯在信中邀请都柏林有关负责人以及"脸书"公司德国分部前往德国司法部进行磋商，"讨论改善脸书共同标准的效力和透明度的可能性"，并提议将会谈时间定在9月14日。这位联邦司法部长还写道，在令人发指的仇外势力袭击难民以及难民住所的事件发生后，许多公民就因特网上的种族主义煽动言论向司法部进行投诉。"脸书用户尤其指出，贵公司尽管得到具体举报，但并未有效地制止种族主义和仇外帖子及评论。"</p>
-<p>
-"标准"只是做样子</p>
-<p>
-信中写道，脸书用户在举报这样的言论之后，往往只得到检查显示文章并不触犯脸书"共同标准"的回复。马斯说，因特网用户及公民完全无法理解，为什么有的内容，比如展示人体某个部位的照片会因道德上的顾虑以"共同标准 "为名被脸书自动删除，而种族主义和仇外言论却不会被马上删除。马斯批评说，这样一来，所谓的"共同标准"只是做个样子。</p>
-<p>
-马斯提醒说，脸书自己表示会删除所有散播仇恨的信息，比如攻击他人的籍贯以及宗教信仰的内容。信中写道："但是，贵公司自己定的这些规定看来并没有得到有效的执行和遵守，尽管那样的言论常常满足对其进行刑事追究的条件，尤其是煽动民众、公开怂恿民众犯罪的言论。"马斯指出，按照有关法律，脸书必须立即删除触犯法律的言论。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18676972/18673243" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18673243_404,00.jpg" alt="Heidenau - Bundeskanzlerin Angela Merkel" title="德国总理默克尔在德东城市海德瑙看望难民"></a>
-<p>德国总理默克尔在德东城市海德瑙看望难民</p>
-</div> 
-<p>
-<b>因特网并非不受法律的空间</b></p>
-<p>
-马斯还强调，他的倡议绝非针对言论自由的权利，但因特网并非是一个可以肆意散布种族煽动和其它违法言论、却不受法律制裁的地方。</p>
-<p>
-本周四（8月27日），马斯前往萨克森的海德瑙（Heidenau)，并将和中学生们讨论最近发生的极右翼示威者的
-以及难民的急迫处境等话题。他呼吁公民不要把街头等公共空间拱手让给仇外势力举行示威活动。</p>
-<p>
-继社民党主席加布里尔（Sigmar Gabriel)之后，本周三，
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%9A%BE%E6%B0%91%E8%90%A5-%E8%AA%93%E4%B8%8D%E5%AE%B9%E5%BF%8D%E4%BB%87%E5%A4%96%E8%A1%8C%E4%B8%BA/a-18673876">德国总理默克尔</a>也探望了海德瑙的一处难民住所。</p>
-
 
 </p>
 <p>
