@@ -51,7 +51,7 @@
 </h2>
 <p>英国国家统计局说，在截至2015年3月份的过去一年里，英国净移民数量达到33万人，创历史纪录的新高。来自欧盟以外地区的移民，中国人最多。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_bolt" target="bbc-mirror">田径世锦赛：博尔特200米再胜加特林</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150827_fooc_bangkok" target="bbc-mirror">记者来鸿：悲剧现场是自拍的地方吗？</a>
 </h2>
