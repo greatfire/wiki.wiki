@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_court" target="bbc-mirror">美国法院：国安搜集电话记录“没违法”</a>
+</h2>
+<p>美国上诉法院推翻了原来判定美国国家安全局大量搜集电话记录是违法行为的法院裁决。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_neworleans" target="bbc-mirror">飓风10年后美国前总统布什访新奥尔良</a>
 </h2>
 <p>卡特琳娜飓风风灾10年后，美国前总统布什重返这座当时他的政府因救灾迟缓受到猛批的城市。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾执政的国民党加大劝阻连战出席中国在九月三日阅兵的力度，陆委会再度表示不赞成态度，郝龙斌则说他的父亲郝柏村曾劝阻连＂切勿出席＂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
 </h2>
 <p>中国国务院港澳辦副主任馮巍周三（26日）罕见地到香港与民主党主席刘慧卿等民主黨主席劉慧卿等5人會面午宴，引发民主党内外的一些批评意见，但刘慧卿则否认“密室会面”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_liuhong" target="bbc-mirror">田径世锦赛：刘虹夺得中国队首金</a>
-</h2>
-<p>刘虹在女子20公里竞走决赛中赢得冠军，这是中国在2015年北京田径世锦赛上的第一枚金牌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
