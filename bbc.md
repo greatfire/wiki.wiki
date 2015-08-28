@@ -21,7 +21,7 @@
 </h2>
 <p>刘虹在女子20公里竞走决赛中赢得冠军，这是中国在2015年北京田径世锦赛上的第一枚金牌。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_asia_stock_market_recovery" target="bbc-mirror">中国股市继续回暖　亚太股市普遍上扬</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>菲律宾军方发言人说，因为受中国骚扰，菲律宾要求美国提供“军事协助”，帮助菲律宾向驻南海的军队提供补给和换防。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
 </h2>
 <p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150827_uk_immigration_china" target="bbc-mirror">英国移民人数创纪录 欧盟外中国人最多</a>
 </h2>
