@@ -69,7 +69,7 @@
 </h2>
 <p>菲律宾军方发言人说，因为受中国骚扰，菲律宾要求美国提供“军事协助”，帮助菲律宾向驻南海的军队提供补给和换防。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
 </h2>
