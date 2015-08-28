@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://search.52393.com/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://g.eeload.com/">http://g.eeload.com/</a></li>
+<li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>
