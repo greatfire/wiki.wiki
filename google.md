@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.higuge.com/"
+                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+<li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
     <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
     </ul>

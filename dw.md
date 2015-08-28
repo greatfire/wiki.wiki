@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阅兵在即！北京"封城"晒"蓝天"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）为迎接下周四的"九三北京大阅兵"，中国当局可谓下足了功夫。纪念活动期间，北京城实施全面管制措施。从交通工具、加油站、公园、景点，博物馆甚至到医院都要进行严格的控制。</p>
+<p>
+新华社报道，9月3日到5日期间，北京对医院、公园、博物馆的开放时间做出了新的规定。北京多家医院分时段暂停接诊，急诊除外。其中包括阜外心血管医院、北京同仁医院、北京协和医院东西院区及北京友谊医院。</p>
+<p>
+9月3日当天上午至12点30分，北京两大机场将关闭。另外，从本周初开始，北京市环保部门已连续一周进行了28次环境督察活动，以确保北京届时有蓝天。还对周边延庆、顺义、大兴等地的施工工地、企业、进京车辆的落实情况进行监督。</p>
+<p>
+9月1日到9月4日期间，阅兵核心区的长途汽车站将停止运营。京津高铁部分车次也将受阻限。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18679011/18666897" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18666897_401,00.jpg" alt="China Militärparade Ende 2. Weltkrieg in Peking" title="北京上次举办这样的阅兵式是在2009年纪念中华人民共和国建国60周年。"></a>
+<p>北京上次举办这样的阅兵式是在2009年纪念中华人民共和国建国60周年。</p>
+</div> <p>
+<b>"蓝天可以有"</b></p>
+<p>
+北京试图再造"蓝天"的举动似乎获得了短暂的成果。北京气象部门和环境部门周五（8月28日）发布消息称，截至发稿前，北京连续8天出现PM2.5浓度连续一级优等水平，达到小时浓度13微克每立方米。</p>
+<p>
+但这一切都是通过近2000家企业暂时停产、车辆严格限行实现的。网民在社交媒体上评论说，"原来北京可以有蓝天，原来蓝天是可控的，北京做到了！"</p>
+<p>
+因9月3号大阅兵，车流量下降，但行人流量增加，交通压力增大。为此网络间也有相关调侃称，"从9月1日起实行路人限行。单眼皮单日出行，双眼皮双日出行，一单一双夜间出行，戴墨镜出行者按故意遮挡号牌处理，对盲人出行者按无牌号处理，对割双眼皮出行者按套牌处理，请相互转告。 "</p>
+<p>
+<b>做好最高级别应急准备</b></p>
+<p>
+有网民还表示，"希望北京多办几个国际大赛，多办几次阅兵，北京人民想要真正的蓝天。"</p>
+<p>
+这样的愿望目前恐怕还无法实现，北京市环境监测中心周五报告，进入9月前三天，北京的气象条件将不利于污染物的扩散，如果有必要，北京将升级为更严格的空气保障措施，实施最高一级应急措施的准备。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNFL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案：警方锁定排查土耳其人</a>
 </h2>
 <p>
@@ -72,7 +110,7 @@ rechts
 普拉育在接受法新社记者电话采访时证实，警方通缉的嫌犯就是监控录像中显示的这名男子。在被问到这第二起爆炸案是否与之前造成严重伤亡的四面佛爆炸袭击有关时，这位发言人表示，警方目前尚未作出两起爆炸案存在相互关联的结论。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNFC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中央对天津隐瞒灾情很恼火</a>
 </h2>
@@ -111,7 +149,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNF6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁能在赛场上阻挡博尔特？摄像大哥！</a>
 </h2>
@@ -159,7 +197,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
@@ -797,35 +835,6 @@ WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐
 </div> 
 <p>
 事发时，两名记者正在Bridgewater购物中心访问地方商会的主席贾德纳（Vicky Gardener），主题为当地旅游业发展。贾德纳在枪击中受伤，已被送医救治。网上贴出的视频显示，枪手开了六到七枪，现场传出尖叫声。枪击发生时，沃尔德的摄影机虽掉落地面但仍继续运作。根据摄影机所拍下的画面，一名穿着黑色长裤和蓝色上衣的男子右手拿着手枪。</p>
-<p>
-WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。电视台网站上指出，两名死亡的记者都是来自该地区，而且各自与伴侣订婚。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLvV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">弗吉尼亚枪杀案嫌犯企图饮弹自尽</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国CNN电视台报道，弗吉尼亚州WDBJ7电视台的摄影师亚当·沃尔德（Adam Ward）和记者艾利森·帕克尔（Alison Parker）清晨在弗吉尼亚小镇莫内塔进行采访，当地时间6时45分，直播画面中传来枪响。电视台经理马克斯（Jeffrey Marks）随后证实，27岁的沃尔德和24岁的帕克尔都已身亡。</p>
-<p>
-警方在案发后对枪手展开追击。CNN电视台报道称，疑犯已举枪企图自尽，目前生命垂危。警方透露嫌犯是41岁的弗拉纳根（Vester Flanagan），曾为WDBJ7电视台雇员。</p>
-<p>
-在枪击案发生后，一名自称拍摄下案发瞬间者将视频放上网，这只影片据信是由枪手的视角拍摄。视频被放上推特和Facebook不久后便遭到移除。此人所使用的推特账号为@bryce_williams7，据法新社报道，威廉斯（Bryce Williams）是弗拉纳根在广播时使用的名字。其中一只视频清楚显示，摄影机在接近该名女记者时，画面上可看到一把手枪。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">It is with extreme sadness that we report WDBJ7's Alison Parker and Adam Ward were killed in an attack this morning.
-<a href="http://t.co/oC9s4vLJXV">http://t.co/oC9s4vLJXV</a></p>— WDBJ7 (@WDBJ7) <a href="https://twitter.com/WDBJ7/status/636526048969101312">August 26, 2015</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-事发时，两名记者正在Bridgewater购物中心访问地方商会的主席贾德纳（Vicky Gardener），主题为当地旅游业发展。贾德纳在枪击中受伤，目前正在医院的加护病房中。网上贴出的视频显示，枪手开了六到七枪，帕克尔闻声后放声尖叫。枪击发生时，沃尔德的摄影机仍在运作。根据瓦尔德所持的摄影机所拍下的画面，一名穿着黑色长裤和蓝色上衣的男子拿着手枪出现。</p>
 <p>
 WDBJ7电视台经理马克斯称这起事件是“针对两名优秀记者的恐怖犯罪”。电视台网站上指出，两名死亡的记者都是来自该地区，而且各自与伴侣订婚。</p>
 
