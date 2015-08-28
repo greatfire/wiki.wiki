@@ -84,7 +84,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNN4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国当代青年艺术：亦中亦西，传统多元</a>
 </h2>
@@ -230,7 +230,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英移民数量刷新纪录 中印均有贡献</a>
 </h2>
@@ -442,7 +442,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
