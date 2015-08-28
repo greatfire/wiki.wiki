@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://gu.sweet360.net/"
+                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.banbu.cc/">http://g.banbu.cc/</a></li>
-    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
-    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+<li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
     </ul>
