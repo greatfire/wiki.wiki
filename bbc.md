@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
+</h2>
+<p>中国国务院港澳辦副主任馮巍周三（26日）罕见地到香港与民主党主席刘慧卿等民主黨主席劉慧卿等5人會面午宴，引发民主党内外的一些批评意见，但刘慧卿则否认“密室会面”。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_liuhong" target="bbc-mirror">田径世锦赛：刘虹夺得中国队首金</a>
 </h2>
 <p>刘虹在女子20公里竞走决赛中赢得冠军，这是中国在2015年北京田径世锦赛上的第一枚金牌。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_democracy" target="bbc-mirror">环时发文称中国最大的民主国家引热议</a>
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150827_fooc_bangkok" target="bbc-mirror">记者来鸿：悲剧现场是自拍的地方吗？</a>
-</h2>
-<p>在位于曼谷市中心的四面佛遭受致命炸弹袭击的现场，印度教信徒很快又回到这里进行朝拜，与此同时，人们也回到这里用手机自拍留念。这是不是我们对悲剧的一种自然反应呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
