@@ -440,7 +440,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNN4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国当代青年艺术：亦中亦西，传统多元</a>
 </h2>
@@ -544,7 +544,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赖斯访华为习近平访美铺路</a>
 </h2>
