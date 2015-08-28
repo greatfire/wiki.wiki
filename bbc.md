@@ -21,7 +21,7 @@
 </h2>
 <p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
 </h2>
