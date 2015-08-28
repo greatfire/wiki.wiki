@@ -33,7 +33,7 @@
 </h2>
 <p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
 </h2>
