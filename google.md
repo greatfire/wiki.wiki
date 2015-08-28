@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://xs.cytbj.com/">http://xs.cytbj.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+<li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
     </ul>
