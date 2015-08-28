@@ -72,7 +72,7 @@ rechts
 普拉育在接受法新社记者电话采访时证实，警方通缉的嫌犯就是监控录像中显示的这名男子。在被问到这第二起爆炸案是否与之前造成严重伤亡的四面佛爆炸袭击有关时，这位发言人表示，警方目前尚未作出两起爆炸案存在相互关联的结论。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNFC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：中央对天津隐瞒灾情很恼火</a>
 </h2>
@@ -111,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNF6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁能在赛场上阻挡博尔特？摄像大哥！</a>
 </h2>
@@ -159,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
@@ -198,7 +198,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙难民悲剧阴影  西巴尔干会议乏善可陈</a>
 </h2>
