@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_asia_stock_market_recovery" target="bbc-mirror">中国股市继续回暖　亚太股市普遍上扬</a>
+</h2>
+<p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150828_zuckerberg_facebook_billion_users" target="bbc-mirror">扎克伯格：Facebook单日登陆用户达十亿</a>
 </h2>
 <p>社交网站“脸书”（Facebook）创办人马克·扎克伯格（Mark Zuckerberg）表示，“脸书”的单日用户登陆已达10亿。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_china_parade_hao" target="bbc-mirror">台前行政院长郝柏村公开信吁中共还原抗战真相</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/08/150827_vid_china_shares_investor" target="bbc-mirror">损失六万美元股民：我应该理性一点</a>
 </h2>
 <p>在北京的祈先生今年五月在中国股市投下了相等于15万美元的投资，现在回头看说当时应该理性一点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_vietnam_student_arrest" target="bbc-mirror">越南学生因抗议“高考改革”遭逮捕</a>
-</h2>
-<p>越南青年黄成因抗议政府就大学入学考试制度进行的改革而遭逮捕。他表示，许多家庭为了孩子的高考受尽了折磨，有些家庭甚至为此“破碎”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
