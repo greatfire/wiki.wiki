@@ -39,7 +39,7 @@
 </h2>
 <p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国国家统计局说，在截至2015年3月份的过去一年里，英国净移民数量达到33万人，创历史纪录的新高。来自欧盟以外地区的移民，中国人最多。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_bolt" target="bbc-mirror">田径世锦赛：博尔特200米再胜加特林</a>
 </h2>
