@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
+</h2>
+<p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
+</h2>
+<p>澳大利亚维多利亚州警方说取消了在墨尔本街头检查签证的“坚毅”计划，此一多部门计划在宣布之后引起了民愤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_court" target="bbc-mirror">美国法院：国安搜集电话记录“没违法”</a>
 </h2>
 <p>美国上诉法院推翻了原来判定美国国家安全局大量搜集电话记录是违法行为的法院裁决。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
 </h2>
 <p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议新华社文章和中国征兵视频</a>
-</h2>
-<p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
-</h2>
-<p>中国国务院港澳辦副主任馮巍周三（26日）罕见地到香港与民主党主席刘慧卿等民主黨主席劉慧卿等5人會面午宴，引发民主党内外的一些批评意见，但刘慧卿则否认“密室会面”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
