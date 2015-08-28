@@ -21,7 +21,7 @@
 </h2>
 <p>美国上诉法院推翻了原来判定美国国家安全局大量搜集电话记录是违法行为的法院裁决。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_neworleans" target="bbc-mirror">飓风10年后美国前总统布什访新奥尔良</a>
 </h2>
