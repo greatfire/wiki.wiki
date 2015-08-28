@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNSW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年已有31万难民穿越地中海</a>
 </h2>
@@ -344,7 +344,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNKL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印巴边界交火 导致大量伤亡</a>
 </h2>
@@ -671,7 +671,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙难民悲剧阴影  西巴尔干会议乏善可陈</a>
 </h2>
