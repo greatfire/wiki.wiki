@@ -33,7 +33,7 @@
 </h2>
 <p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>台湾前行政院长郝柏村在香港媒体发表公开信，呼吁中国决策领导人还原抗战历史真相。他说，这会赢得两岸人民的掌声，“有利于两岸在九二共识基础上的和平发展”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
 </h2>
