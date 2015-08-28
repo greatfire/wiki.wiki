@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
+</h2>
+<p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150828_press_uk" target="bbc-mirror">英媒：“印度龟”将超越“中国兔”</a>
 </h2>
 <p>英国《泰晤士报》周五（28日）发表了该报财经专栏撰稿人科林斯的一篇评论文章。文章认为，印度的民主政治体制将使其经济超越中国。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150828_fooc_usa_cia" target="bbc-mirror">记者来鸿：中情局会招聘盲人歌星汪达吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/08/150827_ww2_morriscohen_part2" target="bbc-mirror">参加抗战的孙中山侍卫马坤传奇（下）</a>
 </h2>
 <p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150827_uk_immigration_china" target="bbc-mirror">英国移民人数创纪录 欧盟外中国人最多</a>
-</h2>
-<p>英国国家统计局说，在截至2015年3月份的过去一年里，英国净移民数量达到33万人，创历史纪录的新高。来自欧盟以外地区的移民，中国人最多。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
