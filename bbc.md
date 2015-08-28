@@ -27,7 +27,7 @@
 </h2>
 <p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150828_fooc_usa_cia" target="bbc-mirror">记者来鸿：中情局会招聘盲人歌星汪达吗？</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议新华社文章和中国征兵视频</a>
 </h2>
 <p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
 </h2>
