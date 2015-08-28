@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赖斯访华为习近平访美铺路</a>
 </h2>
@@ -391,7 +391,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GN6m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏丹称巴希尔将访华</a>
 </h2>
