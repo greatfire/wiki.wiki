@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNKL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印巴边界交火 导致大量伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对边境附近村落"无端开火、开炮"--印巴这样指责对方。巴基斯坦军方发布的一份声明称，印度袭击巴基斯坦城市锡亚尔科特周边造成了6名平民死亡、46人受伤。在凌晨的炮击中，Kanganpur村和Bajra Gari村受袭最严重。</p>
+<p>
+工业城市锡亚尔科特靠近印巴边界，位于有主权争议的克什米尔地区。该城市周边村落经常处于印方的炮火之下。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18679257/18669584" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18669584_404,00.jpg" alt="Kaschmir Grenzstreitigkeiten Indien Pakistan Verletzung Waffenruhe" title="边境争议地带克什米尔地区"></a>
+<p>边境争议地带克什米尔地区</p>
+</div> <p>
+印方边境安全部队高层官员帕瑞克（Dharmendra Parikh）说，在十几个边防哨所和一些印度村落在午夜遭遇炮火后，3名印度平民丧生、1人受伤。早些时候，另一名印度官员辛格（Simrandeep Singh）表示，袭击也造成了16人受伤。</p>
+<p>
+辛格称，开火的目标是边境哨所和查谟-克什米尔邦首府查谟西南25公里处的村落。</p>
+<p>
+<b>边境紧张</b></p>
+<p>
+印巴两国都宣布对克什米尔地区拥有主权。在两国因克什米尔等问题无法达成一致、取消了两国安全顾问之间的对话后，两国紧张对峙升级。</p>
+<p>
+自2003年起，两国大体上实现了边境停火，但是枪战和边境冲突仍然很常见。本月早些时候，大约9名平民丧生、多人受伤。</p>
+<p>
+印方指责巴方，武装、训练叛乱分子，试图将克什米尔地区从印度分离出来、或者并入巴基斯坦。而伊斯兰堡则否认这一指控。</p>
+<p>
+迄今为止，超过6.8万人在暴乱中丧生。印巴两国为了争夺对克什米尔的控制权，已进行了两场战争。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赖斯访华为习近平访美铺路</a>
 </h2>
 <p>
@@ -125,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNFL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案：警方锁定排查土耳其人</a>
 </h2>
@@ -807,46 +841,6 @@ IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反
 <p>
 本周三，美国总统奥巴马重申了关于俄罗斯在履行明斯克协议方面所必需承担的责任之重要性。白宫在一份声明中强调指出，乌东地区近期以来的暴力局面是俄罗斯和分离主义势力违反明斯克协议、加强其攻势的结果。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币汇率降至4年最低</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）按照中国货币网的信息，周四（2015.8.27）人民币对美元汇率为6.4085,同前一日相比只贬值0.07%。不过，这是自2011年8月以来的新低。人民币不能自由兑换，但中国允许人民币对美元的汇率在中间价上下2%的范围内波动。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%86%8D%E5%BA%A6%E4%B8%8B%E8%B0%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%B1%87%E7%8E%87/a-18642349" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央行再度下调人民币汇率 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继本周二降低人民币汇率中间价之后，中国央行周三再次下调汇率。有业内人士估计，这一趋势将持续下去。 (12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%B0%86%E7%BB%A7%E7%BB%AD%E6%8E%A8%E5%8A%A8%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%AC%E5%80%BC/a-18644479" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">知情人士：中国央行将继续推动人民币贬值</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社转述消息人士的信息称，中国让人民币贬值之举反映出越来越多政府圈内人士要求通过货币政策帮助困境中的出口商。他们还将保持对央行的压力，促其在今后数月中让人民币继续下行。 (12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-中国央行在股市持续走低并出现大面积恐慌之后于周二宣布降息降准，此前股市同今年6月实现股值最高峰相比猛跌40%以上。中国央行宣布双降之后，有分析说人民币将加速贬值。</p>
-<p>
-今年8月11日，中国央行做出贬值人民币近2%的决定，并称此举有助于增强人民币的市场自由化趋势。但金融市场则把中国央行的贬值举措解读为经济发展疲软的信号，此后，人民币汇率一路下行。</p>
-<p>
-《中国证券报》分析说， 人民币市场上贬值预期仍旧较浓，特别是央行周二晚间实施降准降息的货币宽松政策后，进一步触动了市场对资金外流及人民币汇率贬值的担忧。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

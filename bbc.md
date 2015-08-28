@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
+</h2>
+<p>孩子纯洁的心灵容不得铜锈腐蚀，小学教育容不得股票“作乱”，振兴金融、股票不是从孩子做起，而是从产品市场魅力做起。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_bodies" target="bbc-mirror">奥地利货车内发现71具非法移民尸体</a>
 </h2>
 <p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150827_beijing_iaaf_bolt" target="bbc-mirror">田径世锦赛：博尔特200米再胜加特林</a>
 </h2>
 <p>8月27日，博尔特以19秒55夺得北京田径世锦赛男子200米短跑金牌，这是他个人的第10个世界冠军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_china_parade_hao" target="bbc-mirror">台前行政院长郝柏村公开信吁中共还原抗战真相</a>
-</h2>
-<p>台湾前行政院长郝柏村在香港媒体发表公开信，呼吁中国决策领导人还原抗战历史真相。他说，这会赢得两岸人民的掌声，“有利于两岸在九二共识基础上的和平发展”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
