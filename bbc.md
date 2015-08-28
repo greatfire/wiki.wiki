@@ -27,7 +27,7 @@
 </h2>
 <p>利比亚城市Zuwara的官员和居民说，有两艘载有500人的移民船在附近海域翻沉，担心会有数百人丧生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_media_arrest" target="bbc-mirror">中国媒体指人民网两名高管被带走调查</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾前行政院长郝柏村在香港媒体发表公开信，呼吁中国决策领导人还原抗战历史真相。他说，这会赢得两岸人民的掌声，“有利于两岸在九二共识基础上的和平发展”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
 </h2>
@@ -93,19 +93,19 @@
 </h2>
 <p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
 </h2>
 <p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_china_democracy" target="bbc-mirror">环时发文称中国最大的民主国家引热议</a>
 </h2>
 <p>《环球时报》周四（27日）发表了一篇署名文章，声称中国才是最大的民主国家，立即引起不少网友的评论。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150827_fooc_bangkok" target="bbc-mirror">记者来鸿：悲剧现场是自拍的地方吗？</a>
 </h2>
