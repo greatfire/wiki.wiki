@@ -72,7 +72,7 @@
 </h2>
 <p>缅甸曾被国际互联网业界认为是管制最严厉的国家。2005年的一个国际组织调查指出，缅甸政府过滤了85%含有对政府敏感信息的页面。目前，缅甸已经对全球最受欢迎的社交网站Facebook解禁，今天全球仅剩4个国家仍然对Facebook实施封锁，其中包括朝鲜、古巴、伊朗和＂理直气壮＂的＂世界上最大的民主国家＂。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3880744499405271" target="freeweibo-mirror">善恶到头终有报[偷笑] //@地瓜熊老六:不可以啊……[泪]…</a>
 </h2>
@@ -101,6 +101,12 @@
 	<a href="https://freeweibo.com/weibo/3880736728144315" target="freeweibo-mirror">[吃惊]//@雷颐:转发微博</a>
 </h2>
 <p>[吃惊]//@雷颐:转发微博<br><br>RE: 昨天有事去王府井，南河沿。行人要安检，车要安检。临街店铺歇业。上厕所要身份证。——啊，我们的70周年！</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3880733510659809" target="freeweibo-mirror">【漫画：人民网的投名状】人民网老大说：警察蜀黍，你不能这样对…</a>
+</h2>
+<p>【漫画：人民网的投名状】人民网老大说：警察蜀黍，你不能这样对我！我为国家培养了韩寒，作业本！还为洋大人开了专栏！你不可以这样对我……不可以……作者：@地瓜熊老六 @对儿双生 #抗战胜利70周年纪念##指尖护卫大阅兵#<br><img src="http://ww4.sinaimg.cn/large/005AX0pcgw1evi161tru3j30hs3eytku.jpg"></p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -133,12 +139,6 @@
 <p>SPAM 多亏他没来，不然都看他了！[doge]<br><br>RE: 普京，习总，金正恩，三人站一起，可以组成最具诗意组合“普习金”（如果金正恩也来参加大阅兵就完美了，我P了张图）<br><img src="http://ww2.sinaimg.cn/large/005yXe3qgw1evhpinhdggj30q10c10vv.jpg"></p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3880631811231339" target="freeweibo-mirror">普京，习总，金正恩，三人站一起，可以组成最具诗意组合“普习金…</a>
-</h2>
-<p>普京，习总，金正恩，三人站一起，可以组成最具诗意组合“普习金”（如果金正恩也来参加大阅兵就完美了，我P了张图）<br><img src="http://ww2.sinaimg.cn/large/005yXe3qgw1evhpinhdggj30q10c10vv.jpg"></p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
