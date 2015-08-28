@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新数据重击安倍经济学</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（8月28日）公布的新的日本经济数据显示，尽管日本央行向经济注入大量便宜现金，日本年通胀率7月份仍降至零。</p>
+<p>
+消费者支出也出现下滑，实际家庭支出同比下降0.2%，这是继6月份该数据下降2%后第二个月出现下跌。</p>
+<p>
+这些令人失望的数据表明，这个全球第三大经济体仍然继续走在挣扎的路上。今年第二季度，
+<a href="http://dw.com/zh/%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BA%A6%E6%97%A5%E6%9C%AC%E7%BB%8F%E6%B5%8E%E8%90%8E%E7%BC%A9/a-18653242">日本经济出现0.4%的萎缩</a>。</p>
+<p>
+昙花一现</p>
+<p>
+两年前，日本首相安倍晋三推出了被称为"安倍经济学"的新经济政策，旨在刺激增长，抑制10多来的通缩局面。该计划包括加大政府支出、央行实行宽松的货币政策以及推进改革，给严格管理下的日本经济松绑。</p>
+<p>
+2013年，日本银行（BOJ）推出了将每年资产购买规模提高至80万亿日元的计划。如今，越来越多人猜测，日本银行还将加大资产购买规模，以期实现通胀达到2%的目标。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18679674/18213270" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18213270_404,00.jpg" alt="japanischer Zentralbankchef Haruhiko Kuroda" title="日本央行行长黑田东彦(Haruhiko Kuroda)"></a>
+<p>日本央行行长黑田东彦(Haruhiko Kuroda)</p>
+</div> <p>
+还将如何调整？</p>
+<p>
+日本银行行长黑田东彦(Haruhiko Kuroda)周五表示，如果需要，央行还将进行调整。目前，日本的主权债务已经攀升至11万亿美元，相当于其国内生产总值的245%。这也限制了安倍晋三为谋求增长提高支出的行动能力。2014年，安倍晋三甚至被迫通过增加销售税的手段控制债务。</p>
+<p>
+中国经济增长放缓影响大</p>
+<p>
+除了销售税增加的因素外，分析家还认为，中国经济增长疲软也是日本经济低迷的原因。日本对中国的出口占该国总出口的18.3%，仅次于对美出口（18.6%）。</p>
+<p>
+此外，日本对亚太地区的出口占其总出口的一半以上。这就意味着，日本对其它亚洲其它国家的出口也受到波及。</p>
+<p>
+法国外贸银行（Natixis）对日本最新经济数据的分析指出，"如果考虑到其它亚洲国家和中国盘枝错节的关系，很明显，中国经济的运行状况对日本来说甚至比美国更重要，至少在外贸方面。</p>
+<p>
+不过，鉴于日本银行可能采取更多经济刺激参措施，比如通过日元进一步贬值促进出口，日本股市周五攀升3个百分点。另外一个好消息来自就业市场。日本7月的失业率降至3.3%，下降幅度为`0.1%.</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GNNk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民网总裁涉嫌贿赂被立案侦查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中新网8月28日援引最高检网站消息报道，经最高人民检察院指定管辖，河南省检察院以涉嫌贿赂犯罪，对人民网股份有限公司总裁廖玒，人民网股份有限公司董事、副总裁陈智霞立案侦查并采取强制措施。案件侦查工作正在进行中。</p>
+<p>
+前一天，网易、财新网与《南方周末》已报道了廖玒和陈智霞被检察机关带走调查的消息。</p>
+<p>
+廖玒现年52岁。2010年6月至今，他出任人民网的副董事长、总裁。2010年6月至2015年4月，他还兼任人民网的总编辑。在廖玒任上，2012年4月，人民网在上海证券交易所成功上市，成为"第一家在国内A股上市的新闻网站"、"第一家在国内A股整体上市的媒体企业"。</p>
+<p>
+网易刊登背景报道介绍，廖玒曾经援引过新华社前总编辑南振中"两个舆论场"的观点来说明人民网的定位：第一个舆论场是党报和国家电视台等组成的官方舆论场，另外一个是民间舆论场。这两个舆论场重叠的部分越大，舆论引导的针对性和有效性越强；重叠的越小，舆论引导的针对性和有效性就越弱；如果两个舆论场根本不能重叠，主流媒体就有丧失舆论影响力的危险。基于这一宗旨，人民网十分重视对于民间舆论场的影响力。在两会期间，人民网开设专栏"我有问题问总理"，常设板块地方领导留言板、部委领导留言板。</p>
+<p>
+<strong>"穹顶之下"后卸任总编</strong></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18679468/18287536" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18287536_404,00.jpg" alt="China Moderatorin und Journalistin Chai Jing" title="人民网首发柴静的《穹顶之下》"></a>
+<p>人民网首发柴静的《穹顶之下》</p>
+</div> <p>
+2015年2月28日，柴静调查雾霾的纪录片《穹顶之下》在人民网首发，人民网视频部曾对柴静进行专访，并发表相关评论。据网易报道，随着纪录片的巨大影响力以及随之而起的争议，人民网也受到了相当的压力。此事过后，廖玒不再任人民网总编辑一职，内部人士分析，从那时开始，廖玒就在被逐渐架空。</p>
+<p>
+《南方周末》引述消息人士指，廖玒和今年5月人民网副总编徐辉受调查有关，当时徐辉被指涉及"有偿不闻"的新闻腐败问题。科技企业界指，徐辉收受舆论监督对象的贿赂。</p>
+<p>
+法新社有关报道提到，上周，中国检查机关对原21世纪传媒总裁沈颢等30名被告和15家媒体单位提起公诉。对其指控也涉及媒体利用负面报道和"有偿不闻"的方式对企业进行敲诈。</p>
+<p>
+《南华早报》报道则提到，国家网信办刚刚高调宣布为期半年的打击网络敲诈和有偿刪帖行动"圆满结束"，成果包括清理关停了近50個中央新闻网站的地方频道和专业频道、约谈了"中国经济网""中国青年网"等136家网站等。</p>
+<p>
+《南华早报》援引消息称，人民日报地方部主任牛一兵将出任人民网总裁。人民网股份有限公司的公告称，人民网的控股股东人民日报社已提名地方部主任牛一兵作为人民网董事推荐人选，人民网将于近日召开董事会，审议相关事项。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界最大食品大战"番茄大战"70周年</a>
 </h2>
 <p>
@@ -252,7 +329,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英移民数量刷新纪录 中印均有贡献</a>
 </h2>
@@ -464,7 +541,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
@@ -804,102 +881,6 @@ rechts
 南中国海的地理位置至关重要，每年经过南中国海的全球海运贸易高达5万亿美元。对南海提出部分主权要求的国家包括菲律宾、越南、马来西亚、台湾、文莱以及中国，中国方面对该地的主权声索涵盖几乎所有的南海海域。</p>
 <p>
 菲律宾海军中将洛佩茨（ Alexander Lopez）对记者表示，美国太平洋司令部已答应帮助其最老的朋友，但也想尽力避免冲突。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾请求美国实时保护南中国海船只</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾军方发言人帕迪拉上校周四表示，鉴于中国在南海区域的迅速扩张，马尼拉政府开始寻求美国的协助，旨在监督南中国海的"实时"发展变化。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E7%96%91%E6%83%8A%E7%8E%B0%E4%B8%AD%E5%9B%BD%E6%B5%AE%E6%A0%87/a-18566012" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议海域疑惊现中国浮标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社援引菲律宾海军圈内人士称，该国海军在有主权争议的礼乐滩附近水域发现了数百个黄色浮标，还有一个带有中文的巨大钢铁标记物。 (07.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%84%8F%E5%9C%A8%E5%8D%97%E6%B5%B7-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%8B%9F%E5%9C%A8%E8%A5%BF%E6%B5%B7%E5%B2%B8%E4%BF%AE%E5%BB%BA%E6%B5%B7%E5%86%9B%E5%9F%BA%E5%9C%B0/a-18445226" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">意在南海 菲律宾拟在西海岸修建海军基地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾军方高层周一表示，在该国西海岸修建海军基地是菲军当前的最紧要任务。总参谋长卡塔潘说，基地完工后，美国、日本、越南的海军舰艇也将能够停靠。本周二，菲律宾还和日本举行二战后首次双边联合军演。 (12.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%A1%E8%BD%AE%E6%B8%B8%E5%8D%97%E6%B5%B7%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%8F%88%E5%87%BA%E6%96%B0%E6%8B%9B/a-18444062" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">渡轮游南海？菲律宾又出新招</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>当中国在南海争议岛礁上大兴土木时，菲律宾方面表示计划将岛礁作为旅游景点推广，以促进和平。 (11.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E5%A4%AA%E5%86%8D%E5%B9%B3%E8%A1%A1%E7%BE%8E%E8%8F%B2%E5%90%AF%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E6%BC%94/a-18393339" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚太再平衡”：美菲启动大规模军演</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾与美国周一开始举行15年来最大规模的联合军演。与此同时，菲总统阿基诺将致力于东盟峰会通过联合声明，谴责中国在争议海域填海造地。 (20.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-帕迪拉说，菲律宾外交部向美国太平洋司令部总司令哈里斯海军上将（Harry Harris）发出正式请求，希望美方向菲律宾一艘民用船只提供空中保护。该船定期向菲律宾称"阿云礁"（Ayungin Shoal）、中国称仁爱礁的岛礁运送给养，该礁位于中菲有领海主权争议的地方。</p>
-<p>
-帕迪拉还说，"我们希望美国军队关注我们的船只，每次驻守岛礁的军人换岗或者补充那里的给养时，都会受到中方阻挠。"</p>
-<p>
-哈斯里周四亲临离中国修建海上人工岛不远的巴拉望岛，以获取第一手资料。</p>
-<p>
-南中国海的地理位置至关重要，每年经过南中国海的全球海运贸易高达5万亿美元。对南海提出部分主权要求的国家包括菲律宾、越南、马来西亚、台湾、文莱以及中国，中国方面对该地的主权声索涵盖几乎所有的南海海域。</p>
-<p>
-菲律宾海军中将洛佩茨（ Alexander Lopez）对记者表示，美国太平洋司令部已答应帮助其最老的朋友，但也想尽力避免冲突。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GMrK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华尔街带动中国股市反弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）亚洲股市本周四（8月27日）呈回升态势。沪综指创一个半月来最大单日涨幅，反弹5.3%，报收3083.59点，突破3000点大关。中国第二大股市深圳股市收涨3.3%，港股恒生指数涨幅为3.6%。</p>
-<p>
-东京和首尔股市也出现小幅上升，东京股指和首尔股指分别上涨1.08%以及0.73%。</p>
-<p>
-法新社报道，分析师认为，重量级股票，比如银行和保险公司的股票带动了沪指上涨。中国证券金融股份有限公司可能已在政府委托下采取了出资购买股票的措施。此外，中国政府还采取了一系列
-。</p>
-<p>
-华尔街率先反弹</p>
-<p>
-本周三，华尔街股市就已结束了连续6天下跌，出现明显反弹。道琼斯指数收涨3.95%，标普500指数和纳斯达克指数分别收涨3.9%和4.2%。先前，美国制造业报告显示，三年以上耐用品的订单今年7月增长了2%。</p>
-<p>
-IG Markets的分析师安格斯·尼科尔森(Angus Nicholson)认为，股市反弹一方面是基于强劲的耐用品需求增长，另一方面是因为纽约联储主席杜德利（William Dudley)在讲话中暗示，美联储可能不会在9月的会议上宣布加息，而是将等到今年晚些时候。杜德利表示，启动货币政策正常化进程的迫切性较几周前降低。尽管联邦公开市场委员会的决定取决于多种因素，但中国经济疲软可能将影响全球增长，抑制美国的需求。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18677458/17956740" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17956740_404,00.jpg" alt="Produktion von Adidas Sportbekleidung in China" title="阿迪达斯在中国仍如沐春风"></a>
-<p>阿迪达斯在中国仍如沐春风</p>
-</div>
-<p>德国公司感受不一</p>
-<p>
-《法兰克福汇报》本周四报道，德国阿迪达斯总裁赫尔伯特·海纳(Herbert Hainer)表示，该公司在中国并没有感受到危机，也看不到销售减速的迹象。"运动服装依然流行，需求量大。另一方面，阿迪达斯品牌也是身份的象征。"</p>
-<p>
-而由于来自中国的需求停滞，大众汽车上月则下调了全球销量预期。至今年7月底，大众在中国销售汽车近200万辆，比去年同期减少5%。</p>
 
 </p>
 <p>
