@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_corruption" target="bbc-mirror">官方证实人民网两主管因涉嫌贿赂被查</a>
+</h2>
+<p>中国最高人民检察院官方网站周五（28日）发表消息称，河南省人民检察院依法对人民网总裁廖玒及董事兼副总裁陈智霞立案侦查并采取强制措施。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
 </h2>
 <p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_virginia-shooting_gun_reform_appeal" target="bbc-mirror">美枪击案受害者父亲促推动枪支改革法案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_zhuangdaohe_housearrest" target="bbc-mirror">中国人权律师与美国官员会面后遭当局软禁</a>
 </h2>
 <p>中国人权律师庄道鹤告诉BBC英国广播公司，他与美国一名政府官员讨论中国宗教自由问题后遭当局软禁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_xinjiang_sentence" target="bbc-mirror">新疆45人因“非法越境”被法院判处徒刑</a>
-</h2>
-<p>中国媒体星期四（27日）报道，新疆45人因“非法越境”被判处徒刑，而世界维吾尔代表大会则对判决做出谴责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
