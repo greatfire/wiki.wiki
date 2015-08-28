@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_neworleans" target="bbc-mirror">飓风10年后美国前总统布什访新奥尔良</a>
+</h2>
+<p>卡特琳娜飓风风灾10年后，美国前总统布什重返这座当时他的政府因救灾迟缓受到猛批的城市。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_merrit_kidney" target="bbc-mirror">田径世锦赛：美选手梅里特换肾前摘铜牌</a>
+</h2>
+<p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
+</h2>
+<p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
 </h2>
 <p>匈牙利警方说，就在奥地利发现有71具移民尸体卡车的案件，已经逮捕4名嫌疑人。奥地利内政部长称此案对欧洲是警钟。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_liuhong" target="bbc-mirror">田径世锦赛：刘虹夺得中国队首金</a>
 </h2>
 <p>刘虹在女子20公里竞走决赛中赢得冠军，这是中国在2015年北京田径世锦赛上的第一枚金牌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_asia_stock_market_recovery" target="bbc-mirror">中国股市继续回暖　亚太股市普遍上扬</a>
-</h2>
-<p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_virginia-shooting_gun_reform_appeal" target="bbc-mirror">美枪击案受害者父亲促推动枪支改革法案</a>
-</h2>
-<p>美国弗吉尼亚州枪击案受害者艾利森·帕克尔的父亲安迪·帕克尔，呼吁美国总统奥巴马推动更严厉的枪械法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150828_zuckerberg_facebook_billion_users" target="bbc-mirror">扎克伯格：Facebook单日登陆用户达十亿</a>
-</h2>
-<p>社交网站“脸书”（Facebook）创办人马克·扎克伯格（Mark Zuckerberg）表示，“脸书”的单日用户登陆已达10亿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
