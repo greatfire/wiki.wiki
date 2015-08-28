@@ -89,7 +89,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNXu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战赴陆出席阅兵 台北心有千千结</a>
 </h2>
@@ -798,7 +798,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
