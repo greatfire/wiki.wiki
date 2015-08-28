@@ -21,7 +21,7 @@
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
 </h2>
