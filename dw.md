@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决海德瑙集会禁令部分违法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德累斯顿行政法院周五针对一项紧急申请作出宣判，萨克森州海德瑙镇的集会禁令违法。这项紧急申请是由一名计划参加周五的难民欢迎活动者所提出。稍早之前，海德瑙地方政府决定禁止所有公众集会，原因是难民支持者和极右翼示威者都预定在周五举行集会。当地官员表示，警方无法“排除两方阵营暴力相向的可能”。然而，德累斯顿法院认为海德瑙当局的理由并不充分，因为“其它地区和联邦州的警力也可提供协助”。“此外，警方拥有包括高压水枪等资源能防止意外发生。”</p>
+<p>
+在德累斯顿行政法院作出判决不久后，萨克森州高等行政法院宣布，海德瑙镇的集会禁令未完全失效。高等行政法院称，除了周五为新成立的难民收容所举行的欢迎活动不受禁令限制外，本周末其它公众集会都被禁止。</p>
+<p>
+反移民示威者和安全力量上周在海德瑙小镇发生冲突，造成数十名警察受伤。海德瑙所发生的骚乱很快便点燃了德国的反移民情绪。作为回应，多个活动团体决定周五在海德瑙镇举行欢迎难民的集会，现场将有音乐演出、足球赛和募款活动。</p>
+<p>
+<strong>集会禁令引发批评</strong></p>
+<p>
+海德瑙的集会禁令此前遭到包括德国绿党主席厄兹德米尔(Cem Özdemir)在内的多名政治家批评。厄兹德米尔表示，无论海德瑙是否取消禁令，他都将前往该镇：“不能因为萨克森州政府力不从心，就让民主陷入4天的瘫痪。我将前往当地，并且呼吁所有今天没有要事在身的人们共襄盛举。”</p>
+<p>
+德国警察工会主席拉德克（Jörg Radek）批评集会禁令让反右翼势力者被“扇了一耳光”，也是对海德瑙的暴力分子低头。</p>
+<p>
+德国总理默克尔和社民党主席加布里尔日前分别造访海德瑙镇了解情况，并表达了对难民的支持。加布里尔甚至称右翼示威分子是"流氓无赖"，社民党总部随后受到炸弹威胁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680252/18678818" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678818_404,00.jpg" alt="Jürgen Opitz " title="海德瑙镇镇长奥皮茨"></a>
+<p>海德瑙镇镇长奥皮茨</p>
+</div> <p>
+对于加布里尔的用词，海德瑙镇镇长奥皮茨（Jürgen Opitz）表示不以为然。他在接受德国之声采访时称，他强烈不愿以此类用词称呼该镇的居民。奥皮茨同时强调，海德瑙镇上也有许多人向难民伸出援手，只是没有出现在新闻画面上。</p>
+<p>
+德国司法部长海科·马斯（Heiko Maas)周四也造访了海德瑙镇，并指责了右翼团体的恐吓行为。他表示：“一名女孩告诉我们，她害怕的不敢在夜里上街，不是畏惧避难申请者，而是极右翼极端分子。”</p>
+<p>
+德国预计今年将接收80万难民，相关部门正致力解决避难申请者的住房和安全问题。</p>
+
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决海德瑙集会禁令违法</a>
 </h2>
 <p>
@@ -146,7 +181,7 @@ rechts
 第一次连习会在2013年于北京人民大会堂举行。第二次在2014年的钓鱼台宾馆。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国的市场与真相</a>
 </h2>
@@ -336,7 +371,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利难民悲剧调查获重大进展</a>
 </h2>
@@ -581,7 +616,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNGN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阅兵在即！北京"封城"晒"蓝天"</a>
 </h2>
@@ -898,51 +933,6 @@ rechts
 中国政府公布的9月3日纪念二战结束阅兵式应邀出席的外国领导人名单中，也包括苏丹总统巴希尔。</p>
 <p>
 中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GN5J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊任命过渡政府女总理</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）尽管只是过渡政府，瓦西莉基·萨努（Vasiliki Thanou）仍是希腊首位女总理。总统帕夫洛普洛斯周四（8月27日）授权萨努组建过渡政府。此前，议会政党的组阁尝试失败。</p>
-<p>
-由此，希腊提前大选扫清道路。一周前，齐普拉斯宣布辞职。国家电视台报道称，选举将于9月20日举行。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%89%A7%E6%94%BF%E5%85%9A%E5%88%86%E8%A3%82-25%E8%AE%AE%E5%91%98%E5%8F%A6%E7%BB%84%E6%96%B0%E5%85%9A/a-18665086" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊执政党分裂 25议员另组新党</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊总理齐普拉斯所领导的激进左翼联盟内部发生分裂，25名议员脱党成立新党。希腊执政党内部部分议员反对齐普拉斯与国际债权方新近达成的第三轮救助方案。
-(21.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E6%80%BB%E7%90%86%E5%AE%A3%E5%B8%83%E8%BE%9E%E8%81%8C-%E4%B9%9D%E6%9C%88%E5%86%8D%E5%8F%82%E5%8A%A0%E5%A4%A7%E9%80%89/a-18662943" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">希腊总理宣布辞职 九月再参加大选</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>希腊总理齐普拉斯周四晚间宣布辞职。这个深陷财政危机的欧元区国家将在9月20日再次举行大选。希腊今年1月刚刚举行过大选，齐普拉斯领导的左翼民粹内阁执政至今仅七个月。 (20.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>过渡政府总理定于周四晚宣誓就职。她将于周五任命内阁。届时也将正式宣布大选日期。</p>
-<p>
-过去数日，希腊议会第二大党保守派新民主党、以及齐普拉斯所在党成员脱党成立的议会第三大党人民团结党均组阁失败。齐普拉斯在宣布辞职时已经表明他所在议会第一大党放弃组阁权。</p>
-<p>
-齐普拉斯上周辞职，以期重新获得选民支持，以落实与欧盟达成的严格节约方案。节约措施是欧盟第三期高达860亿欧元援助的条件。</p>
-<p>
-过渡政府女总理萨努也是最高法院首位女院长。她于1950年出生。今年2月，她曾致信欧盟委员会主席容克，呼吁终结希腊的节约政策，称这导致希腊民众的困苦处境。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
