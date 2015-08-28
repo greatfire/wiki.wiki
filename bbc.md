@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150828_fooc_usa_cia" target="bbc-mirror">记者来鸿：中情局会招聘盲人歌星汪达吗？</a>
+</h2>
+<p>美国中情局开始招募残障人士，旨在建立一个多元化的情报机构，残障人士工作有何特点，他们执行任务时感受如何？记者走进这个神秘机构进行了一番采访</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
 </h2>
 <p>截至2014年底，中国养老金累计结余3.5万亿，可用于投资股市的金额最高为6000亿元人民币。在此之前，中国的养老金由各级政府分散进行投资和管理。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国公共卫生健康机构希望不久的将来医生能把电子烟当处方药开。了得！？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_corruption" target="bbc-mirror">官方证实人民网两主管因涉嫌贿赂被查</a>
 </h2>
@@ -45,7 +51,13 @@
 </h2>
 <p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议新华社文章和中国征兵视频</a>
+</h2>
+<p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_hk_democrats_beijing_officials_meeting" target="bbc-mirror">京官罕见到港密会民主党高层引关注</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_taiwan_china_parade_hao" target="bbc-mirror">台前行政院长郝柏村公开信吁中共还原抗战真相</a>
 </h2>
 <p>台湾前行政院长郝柏村在香港媒体发表公开信，呼吁中国决策领导人还原抗战历史真相。他说，这会赢得两岸人民的掌声，“有利于两岸在九二共识基础上的和平发展”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_austria_migrants_death" target="bbc-mirror">奥地利遗弃货车中发现至少20具移民尸体</a>
-</h2>
-<p>奥地利总理法伊曼说，最新发生的悲剧再次证明了联合打击组织偷渡犯罪以拯救生命的必要性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150827_press_us_xi_visit" target="bbc-mirror">英媒：习近平访美时将遇“政治风暴”</a>
-</h2>
-<p>英国《金融时报》的一篇文章说，当习近平抵达华盛顿对美国进行首次国事访问时，他将会陷入一种中国共产党在自己的国家所不能容忍的政治风暴。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
