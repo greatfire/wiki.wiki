@@ -219,7 +219,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNSW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年已有31万难民穿越地中海</a>
 </h2>
@@ -586,7 +586,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNGd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英移民数量刷新纪录 中印均有贡献</a>
 </h2>
@@ -798,7 +798,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利卡车内死亡难民人数超70</a>
 </h2>
