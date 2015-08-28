@@ -33,7 +33,7 @@
 </h2>
 <p>美国弗吉尼亚州枪击案受害者艾利森·帕克尔的父亲安迪·帕克尔，呼吁美国总统奥巴马推动更严厉的枪械法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150828_zuckerberg_facebook_billion_users" target="bbc-mirror">扎克伯格：Facebook单日登陆用户达十亿</a>
 </h2>
