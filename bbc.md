@@ -45,7 +45,7 @@
 </h2>
 <p>英国《泰晤士报》周五（28日）发表了该报财经专栏撰稿人科林斯的一篇评论文章。文章认为，印度的民主政治体制将使其经济超越中国。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_china_pension_stocks_uk_us_laws" target="bbc-mirror">简介：英国经验看中国养老金入市</a>
 </h2>
