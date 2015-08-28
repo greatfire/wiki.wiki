@@ -27,7 +27,7 @@
 </h2>
 <p>在极其不稳定的一周中，中国内地股市先抑后扬，周五（28日）继续回升。周五上午，上证综指上涨超过2%，重回3100点。投资者希望恐慌和抛售会到此告一段落。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_virginia-shooting_gun_reform_appeal" target="bbc-mirror">美枪击案受害者父亲促推动枪支改革法案</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>社交网站“脸书”（Facebook）创办人马克·扎克伯格（Mark Zuckerberg）表示，“脸书”的单日用户登陆已达10亿。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150827_us_stockmarkets" target="bbc-mirror">美国经济数据强劲美股连续两天大涨</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>当世界各地纪念第二次世界大战结束70周年之际，一位曾追随孙中山的“洋保镖”、后参加中国抗日战争的英国加拿大人马坤的历史传奇重新受到关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150827_uk_immigration_china" target="bbc-mirror">英国移民人数创纪录 欧盟外中国人最多</a>
 </h2>
