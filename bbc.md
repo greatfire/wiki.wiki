@@ -21,7 +21,7 @@
 </h2>
 <p>中国最高人民检察院官方网站周五（28日）发表消息称，河南省人民检察院依法对人民网总裁廖玒及董事兼副总裁陈智霞立案侦查并采取强制措施。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>据《财新网》和《南方周末》报道，多个可靠消息源确认，人民网副董事长兼总裁廖玒及董事兼副总裁陈智霞近日被检察机关带走调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_philippines_us" target="bbc-mirror">菲律宾寻求美国在南中国海提供“协助”</a>
 </h2>
