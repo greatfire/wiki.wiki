@@ -45,7 +45,7 @@
 </h2>
 <p>美国最新公布的经济数据好过预期，美联储不太可能在9月份大幅加息的迹象，使得华尔街股市连续两天大涨。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150827_libya_migrant_boats" target="bbc-mirror">利比亚两艘移民船翻沉“数百人丧生”</a>
 </h2>
