@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150828_press_uk" target="bbc-mirror">英媒：“印度龟”将超越“中国兔”</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>美国中情局开始招募残障人士，旨在建立一个多元化的情报机构，残障人士工作有何特点，他们执行任务时感受如何？记者走进这个神秘机构进行了一番采访</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
 </h2>
 <p>截至2014年底，中国养老金累计结余3.5万亿，可用于投资股市的金额最高为6000亿元人民币。在此之前，中国的养老金由各级政府分散进行投资和管理。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150828_britain_focus_e_cigarettes" target="bbc-mirror">漫话英伦：公费医疗过烟瘾 电子香烟当药开？</a>
 </h2>
