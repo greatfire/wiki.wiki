@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九周六（29日）重申，台湾官方的立场是，国民党前主席连战“不宜参加”出席中国大陆抗战阅兵活动。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_4x100_race" target="bbc-mirror">田径世锦赛：中国队破男子4x100米亚洲纪录</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平将于下月访美，加上中国股市近日曾剧烈波动，共和党各总统候选人分别抨击中国。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_china_un_wwii_parade_ban" target="bbc-mirror">潘基文：期待前往中国出席纪念二战结束活动</a>
 </h2>
