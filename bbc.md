@@ -45,7 +45,7 @@
 </h2>
 <p>卡特琳娜飓风风灾10年后，美国前总统布什重返这座当时他的政府因救灾迟缓受到猛批的城市。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_merrit_kidney" target="bbc-mirror">田径世锦赛：美选手梅里特换肾前摘铜牌</a>
 </h2>
