@@ -54,7 +54,7 @@
 目前，中国90后的年轻人有1.4亿，他们当中许多人都像张健丽一样，希望从中国的繁荣中分得杯羹。但也有不随大流的，如温丽丽："对我来说，最好的选择不是生活在中国。回国前，有朋友问我是否留在国外，但我还是回来了。现在很后悔。"她说，她很想去泰国，那里更自由，靠近大海。"在那里，就不用想政治上的事儿了。"</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海德瑙右翼反难民示威者再发冲突</a>
 </h2>
@@ -163,7 +163,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLeA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国看欧盟：有缺陷的巨人</a>
 </h2>
@@ -213,7 +213,7 @@ rechts
 有时，中国也打多边牌，但并不一定是和欧盟。比如中国就和16个中东欧国家举行了自己的峰会，这其中就包括欧盟的几个东欧成员国。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">募兵制跳票，蓝绿互推责任</a>
 </h2>
