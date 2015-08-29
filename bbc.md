@@ -45,7 +45,7 @@
 </h2>
 <p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾公司曾一度决定撤回这款卡，但经过公司讨论后，台湾悠游卡公司说，他们将于9月1日推出这款悠游卡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_twkmd_dissuade_lien_chan_to_beijing_parade" target="bbc-mirror">国民党加大力度劝阻连战出席中国阅兵</a>
 </h2>
