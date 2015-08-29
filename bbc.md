@@ -75,7 +75,7 @@
 </h2>
 <p>一个抗战，两种表述。“九三阅兵”种种亮点非但未缓解，反而激化了两岸的积怨与对抗。原因何在？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>联合国秘书长潘基文周五（8月28日）通过社交媒体平台发表录像致辞说，他期待前往中国参加二战结束和联合国成立70周年庆祝活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
