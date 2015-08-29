@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3632g00rlcup5.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1v3cu8jz6phcx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,149 @@
                 <td></td>
                 
         
-        <td><a href="https://d3632g00rlcup5.cloudfront.net">https://d3632g00rlcup5.cloudfront.net</a><br/><a href="https://d3hgk6wuyapfl3.cloudfront.net">https://d3hgk6wuyapfl3.cloudfront.net</a><br/><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://d3632g00rlcup5.cloudfront.net">https://d3632g00rlcup5.cloudfront.net</a><br/><a href="https://d3hgk6wuyapfl3.cloudfront.net">https://d3hgk6wuyapfl3.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/08/%E4%BB%95%E5%9B%BE%EF%BD%9C%E9%A3%8E%E9%99%B5%E5%A4%9C%E8%AF%9D%E9%82%A3%E6%99%9A%EF%BC%8C%E9%83%AD%E8%8A%99%E6%98%AF%E5%A6%82%E4%BD%95%E7%AE%A1%E5%88%B6%E8%88%86%E8%AE%BA%E7%9A%84/" target="cdt-mirror">仕图｜风陵夜话那晚，郭芙是如何管制舆论的</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/08/64012.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/64012.jpg" alt="640" width="500" height=""></a></p>
+<p>研读《神雕侠侣》的人，最重要的场景可能就是“风陵渡口”。</p>
+<p>“一见杨过误终身”并不恰当，郭襄还没有见，只是听了杨过的事，就喜欢他了。</p>
+<p>郭襄的喜欢不是情欲，不少青春期少女，虽然也恋爱，有的也会有性，但其实还没有心灵上的性别，风陵渡口的时候，郭襄就是没有性别的状态，但是郭芙早早就是女性的了，在她操纵大小武和杨过的时候就特别明显。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/08/64023.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/64023.jpg" alt="6402" width="360" height="311"></a></p>
+<p>但是我要说的不是感情，而是郭芙在一夜奇妙的表现，她几次的攻击性。昔日那个鲁莽但多情的红衣少女，突然变得就不对了。</p>
+<blockquote><p>果然听得一个女子声音说道：“掌柜的，给备两间宽敞干净的上房。”掌柜的陪笑道： “对不起您老，小店早已住得满满的，委实腾不出地方来啦。”那女子说道：“好罢，那么便一间好了。”那掌柜道：“当真对不住，贵客光临，小店便要请也请不到，可是今儿实在是客人都住满了。”那女子挥动马鞭，“啪”的一声，在空中虚击一记，斥道：“废话！你开客店的，不备店房，又开甚么店？你叫人家让让不成么？多给你店钱便是了。”说着便向堂上闯了进来。</p></blockquote>
+<p>打尖住店时问有房没房，是各种武侠小说里常见的场景，耶律少奶奶（好吧，还是更喜欢自己郭大姑娘的身份吧）先是要房，发现客满，就开始发脾气。</p>
+<p>郭姑娘不喜欢按照市场规律办事，耶律郭芙是白富美，公公是高官，姥爷是海岛地主，娘家爸爸是大侠，其实本可以做得更体面。可以参考一下提利昂·兰尼斯特的做法，那就是喊红，希望能有人帮他让出来房间。</p>
+<blockquote><p>“老板，”一个随从的声音从她身后传来，“找个人帮我们喂马，我们家兰尼斯特大人要房间和洗热水澡。”<br>
+“诸神在上。”罗德利克道，凯特琳急忙伸手制止他，她的手指紧紧攫住他的前臂。<br>
+玛莎·海德露出那招牌式的可怖的腥红微笑，忙着打躬作揖。“大人，真对不住，可咱们真的客满了。”<br>
+凯特琳看到他们一行四人：一个穿着守夜人黑衫的老头，两个仆从……还有他，小个子好端端地站在那里。“我手下睡马厩就好，至于我嘛，你也看得出来，我不需要多大的房间。”他自我解嘲地嘻嘻一笑。“所以只要火够温暖，稻草里没太多跳蚤，我就很乐意啦。”<br>
+玛莎·海德急得不知如何是好。“大人，我们真是没办法，都是这比武大会害的，人多得不像话，喔……”<br>
+提利昂·兰尼斯特从口袋里取出一枚钱币，上抛过头，接住，又弹一遍。即使坐在房间对面的凯特琳也看得见那是闪闪发亮的黄金。<br>
+一名穿着褪色蓝斗篷的自由骑手摇晃着站起身。“大人，您若不嫌弃，就将就将就我的房间吧。”<br>
+“这家伙聪明，”兰尼斯特边说边把金币丢过来，自由骑手在空中伸手接住。“身手也不赖。”侏儒转身对玛莎·海德说，“吃的方面，我想应该没问题吧？”<br>
+“什么都行，大人，您要吃什么都行。”老板娘再三保证。吃到噎死最好，凯特琳心想，然而她眼前浮现的却是布兰浑身浴血，难以呼吸的景象。</p></blockquote>
+<p>郭芙是用鞭子在威胁，说对方“废话”，一副主管单位负责人的姿态，这就非常不好。</p>
+<blockquote><p>店伙躬身陪笑道：“奶奶，你瞧，这些客官们都是找不到店房的。你三位若是不嫌委屈，小的让大家挪个地方，就在这儿烤烤火，胡乱将就一晚，明儿冰结得实了，就不定就能过河。”那少妇心中好不耐烦，但瞧这情景却也是实情，蹙起眉头不语。坐在火堆旁的一个中年女人说道：“奶奶，你就坐在这儿，烤烤火，赶了寒气再说。”那美貌少妇道：“好，多谢你啦。”从在那中年妇人身旁的男客赶紧向旁挪移，让出老大一片地方来。</p>
+<p>三人坐下不久，店伙便送上饭菜。菜肴倒也丰盛，鸡肉俱有，另有一大壶白酒。那美貌少妇酒量甚豪，喝了一碗又是一碗，那少年和那文秀少女也陪她喝些，听他三人称呼乃是姊弟。那少年年纪似较小女为大，却叫她“姊姊”。</p></blockquote>
+<p>二十年前，好多家庭都有的吃饭时候听新闻联播的习惯，郭芙和弟弟妹妹吃饭的时候，风陵渡新闻联播开始了：</p>
+<blockquote><p>众人围坐在火堆之旁，听着门外风声呼呼，一时都无睡意。<br>
+一个山西口音的汉子说道：“这天气真是折磨人，一会儿解冻，一会儿结冰，老天爷可真不给人好日子过。”一个湖北口音的矮个子道：“你别怨天怨地啦，咱们在这儿有个热火儿烤，有口安稳饭吃，还争甚么？你只要在我们襄阳围城中住过，天下再苦的地方都变成安乐窝。”<br>
+那美貌少妇听到“襄阳围城”四字，向弟妹二人望了一眼。</p></blockquote>
+<p>头条是天气预报？不，其实是寒暄。湖北台选送的新闻上了头条：</p>
+<p>《襄阳军民苦中作乐，击退蒙古侵略者数年进攻》。</p>
+<p>郭芙对这条新闻表示了关注，因为自己的爸爸上了头条。要知道群众对谈论理想、娶了漂亮女人的实力派特别苛刻，汪老师上头条多难啊。</p>
+<p>随后是评论员文章：</p>
+<blockquote><p>那广东人道：“这十多年来，倘若不是襄阳坚守不屈，大宋半壁江山只怕早已不在了。”</p>
+<p>众人纷纷问起襄阳守城的情形，那湖北人说得有声有色，把郭靖、黄蓉夫妇夸得便如天神一般，众人赞声不绝。</p></blockquote>
+<p>然后是第二条，四川台报道。</p>
+<blockquote><p>一个四川口音的客人忽然叹道：“其实守城的好官各地都有，只是朝廷忠奸不分，往往奸臣享尽荣华富贵，忠臣却含冤而死。前朝的岳爷爷不必说了，比如我们四川，朝廷就屈杀了好几位守土的大忠臣。”那湖北人道：“那是谁啊？倒要请教。”那四川人道：“蒙古鞑子攻打四川十多年，全赖余玠余大帅守御，全川百姓都当他万家生佛一般。那知皇上听信了奸臣丁大全的话，说余大帅甚么擅权，又是甚么跋扈，赐下药酒，逼得他自杀了，换了一个懦弱无能的奸党来做元帅。后来鞑子一攻，川北当场便守不住。阵前兵将是余大帅的旧部，大家一样拼命死战。但那元帅只会奉承上司，一到打仗，调兵遣将甚么都不在行，自然抵挡不住了。丁大全、陈大方这伙奸党庇护那狗屁元帅，反冤枉力战不屈的王惟忠将军通敌，竟将他全家逮京，把王将军斩首了。”他说到这里，声音竟有些呜咽，众人同声叹息。</p></blockquote>
+<p>对了，这是一条负面报道。但是与郭芙没有直接关系，郭芙对这条消息没有任何的关注。</p>
+<blockquote><p>那四川人问道：“他叫作‘神雕侠’？”那汉子道：“是啊，这位大侠行侠仗义，好打抱不平，可是从来不肯说自己姓名，江湖上朋友见他和一头怪鸟形影不离，便送了一个外号，叫作‘神雕大侠’。他说‘大侠’两字决不敢当，旁人只好叫他作‘神雕侠’，其实凭他的所作所为，称一声‘大侠’又有甚么当不起呢？他要是当不起，谁还当得起？”<br>
+那美貌少妇突然插口道：“你是大侠，我也是大侠，哼，大侠也未免太多啦。”</p></blockquote>
+<p>郭芙在这里突然发难，倒不是因为负面报道，其实这也不是负面报道，因为后面出现了一个正面人物。</p>
+<p>她所恼怒的，是作为第二条的新闻比第一条时间要长，报道要精细，而且几乎和他的爸爸平起平坐。</p>
+<p>神雕侠是一个江湖上的二把手，报道篇幅比老大还要大，这像话吗？其实神雕侠自己是咀嚼的，一直说自己不是大侠，就是为了敬重江湖上的老同志。这句很厉害，阅评意见来了！</p>
+<blockquote><p>那四川人凛然道：“这位奶奶说那里话来？江湖上的事儿小人虽然不懂，但那位神雕大侠为了救王将军之命，从江西赶到临安，四日四夜，目不交睫，没睡上半个时辰。他和王将军素不相识，只是怜他尽忠报国，却被奸臣陷害，便这等奋不顾身的干冒大险，为王将军伸冤存孤，你说该不该称他一声大侠呢？”</p></blockquote>
+<p>四川台摆事实，讲道理，解释了自己的报道篇幅，按照今天的话，写了一个情况说明。但是最大的问题就是居然敢用反问句！</p>
+<blockquote><p>那少妇哼了一声，待要驳斥，她身旁的文秀少女说道：“姊姊，这位英雄如此作为，那也当得起称一声‘大侠’了。”她语言清脆，一入耳中，人人都觉说不出的舒服好听。</p></blockquote>
+<p>我们把郭襄这样的同志称为江湖上的开明派和健康力量，遗憾的是，这样的同志跟郭襄一样，往往当不上一把手。</p>
+<blockquote><p>那少妇道：“你懂甚么？”</p>
+<p>转头向那四川人道：“你怎能知道得这般清楚？还不是道听途说？江湖上的传闻，十成中倒有九成靠不住。”</p></blockquote>
+<p>郭芙开始质疑四川台报道失实。</p>
+<blockquote><p>那四川人沉吟半晌，正色道：“小人姓王，王惟忠将军便是先父。小人的性命是神雕大侠所救。小人身为钦犯，朝廷颁下海捕文书，要小人头上的脑袋。但既涉及救命恩人的名声，小人可不敢贪生怕死，隐瞒不说。”<br>
+众人听他这么说，都是一呆。那广东人大拇指一翘，大声道：“小王将军，你是个好汉子，有那个不要脸的胆敢去向官府出首告密，大伙儿给他个白刀子进，红刀子出。”众人轰然称是。那美妇人听他如此说，也已不能反驳。</p></blockquote>
+<p>王记者表示自己有录音！而且是卧底采访的，郭芙同志这时被打脸啪啪的。这时候观众朋友们纷纷表示了对舆论监督的支持。</p>
+<blockquote><p>小王将军叹道：“主上若不昏庸无道，奸臣便不能作恶。去了个秦桧，来个韩佗胄；去了韩佗胄，来个史弥远；去了史弥远，又来丁大全。眼见贾似道日渐得势，这又是个祸国殃民之徒。唉，奸臣一个接着一个，我大宋江山，眼见难保呢。”那大汉道：“除非请神雕侠做宰相，那才能打退鞑子，天下太平。”</p>
+<p>那美貌少妇插口道：“哼，他也配做宰相？”那大汉怒道：“他不配难道你配？”那少妇怒气上冲，喝道：“你是甚么东西，胆敢对我无礼？”眼见那大汉手中执着根拨火铁棒，她随手从地下拾起一段木柴，在拨火棒上一敲。那大汉手臂一震，只觉半身酸麻，当的一声，火棒脱手落在地下，火堆中火星溅了起来，烧焦了他数十根胡子。众人失声惊叫。</p></blockquote>
+<p>神情粗豪的大汉，没有交代单位名，套用今天的话，是个自媒体吧，郭芙对他突然就发威了，大家一交手，自媒体明白了自己量级太低。</p>
+<p>打也打不过他，岂不是事事要由他！</p>
+<blockquote><p>那大汉性子虽躁，但领教了她如此武功，吃了亏竟是不敢发作，只是咕咕哝哝的摸着胡子，连酒也不想喝了。</p></blockquote>
+<p>今天我们也常见这样的，说环境不好，转行做公关去了。</p>
+<p>健康力量要赶紧哄一哄：</p>
+<blockquote><p>那文秀少女道：“人家说那神雕侠说得好好的，你干么老是不爱听？”好转头向那大汉嫣然微笑，道：“大叔，你别见怪。”那大汉本来满腔怒气，但见她这么甜甜一笑，怒火登时消于无形，咧着大口报以一笑，想说句客气话，却不知如何措词才好。</p></blockquote>
+<p>媒体圈都是这么痴汉的，遇到温和的健康力量，就觉得改良有希望。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/08/64033.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/64033.jpg" alt="6403" width="360" height="184"></a></p>
+<blockquote><p>那少女道：“大叔，那神雕侠你是怎么认得他的？”那大汉向少妇望了一眼，迟疑着不说。那少女道：“你说好啦，只要不得罪我姊姊便成。神雕侠多大年纪啦？他的神雕好不好看？”不等大汉回答，转头向那少妇道：“姊姊，不知他那头神雕跟咱们一对白雕儿比起来又怎样？”</p></blockquote>
+<p>然后郭家二姑娘开始出题目，引导一下报道方向，你们自媒体尽量往娱乐、颜值方面发展。</p>
+<blockquote><p>那少妇道：“跟咱们的双雕比？天下那有甚么雕儿鹰儿，能比得上咱们的双雕。”那少女道：“那也不见得。爹爹常说：‘学武之人须知天外有天，人上有人，决计不可自满。’ 人既如此，比咱们的雕儿更好的禽鸟，想来也是有的。”那少妇道：“你小小年纪，懂得甚么。咱们出来之时，爹妈叫你听我的话，你不记得了么？”那少女笑道：“那也得瞧你说得对不对啊。弟弟，你说我的话对，还是姊姊的话对？”</p></blockquote>
+<p>然后你会发现老同志就连娱乐报道也要插嘴。</p>
+<blockquote><p>她身旁那少年虽然生得高大壮实，却是满脸稚气，迟疑了一会，道：“我不知道。爹爹说咱两个该听大姊姊的话，叫你别跟大姊姊顶嘴。”那少妇甚是得意，道：“可不是么？” 那少女见弟弟帮了大姊，也不生气，笑道：“你甚么也不懂的。”回头又向那粗豪汉子道： “大叔，你再说神雕侠的故事罢！”</p></blockquote>
+<p>然后代表郭家的保守老同志，总能团结到大多数。</p>
+<blockquote><p>那少女提起酒壶给他斟了一碗酒，笑道：“我怎会不信？快点儿讲罢！”又叫道：“店小二，再打十斤酒，切二十斤牛肉，我姊姊请众位伯伯叔叔喝酒，驱驱寒气。”店小二连声答应，吆喝着吩咐下去。众人笑逐颜开，齐声道谢。过不多时，三名店伙将酒肉送上来。</p>
+<p>那美貌少妇沉着脸道：“我便是要请客，也不请胡说八道之人。店小二，这酒肉的钱可不能开在我的帐上。”店小二一愣，望望少妇，又望望少女，不知如何是好。那少女从头上拔下一枚金钗，递给店小二，说道：“这是真金的钗儿，值得十几两银子罢。你拿去给我换了。再打十斤酒，切二十斤羊肉。”</p></blockquote>
+<p>老同志撤资，不让你干了。</p>
+<blockquote><p>那少妇怒道：“妹妹，你定要跟我赌气，是不是？单是钗头这颗明珠，总值百多两银子，你死赖活赖的跟朱伯伯要来，却这么随随便便的请人喝酒。瞧你回到襄阳时，妈问起来时怎么交代？”那少女伸伸舌头，笑道：“我说在道上掉了，找来找去找不到？”那少妇道： “我才不跟你圆谎呢。”那少女伸筷夹了一块牛肉，放在口中吃了。说道：“吃也吃过了，难道还能退么？各位请啊，不用客气。”<br>
+众人见她姊妹二人斗气，都觉有趣，心中均喜那少女天真潇洒，便是不会喝酒之人也都端起酒碗喝了几口，暗中帮那少女。那少妇赌气闭上眼睛，伸手塞住耳朵。</p></blockquote>
+<p>而健康开明的力量得到了资本的支持，也让大家普大喜奔。</p>
+<blockquote><p>那少女听得悠然神往，随手端起酒碗，喝了一大口，轻轻说道：“你们许多人都见过神雕侠，我却没福见过。若能见他一面，能听他说几句话，我……我又可比甚么都欢喜。”<br>
+那少妇大声道：“这人武功自然是好的，但跟爹爹相比，可又差得远啦。你小娃儿不知世事，让人家加油添酱的一说，便道这人如何如何了不起。其实这人你也见过的，他还抱过你呢。”</p></blockquote>
+<p>传绯闻。</p>
+<blockquote><p>那少女红晕双颊，啐道：“你做姊姊的，说话也这般颠三倒四，有谁信你的？”那少妇道：“你不信也由得你。这个甚么神雕侠姓杨名过，小时候在咱们桃花岛住过的。他那条手臂，便是……便道……嗯，你生下来没到一天，你就抱过你了。”</p></blockquote>
+<p>被叫破之后才加以解释。</p>
+<p>注意那句“跟爹爹相比，那可是差得远啦！”</p>
+<p>在古天乐版的《神雕侠侣》电视剧里，还有一句特别露骨的表达，说：</p>
+<p>“我们爹爹那样的，才是真正的大侠。”</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/08/64041.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/64041.jpg" alt="6404" width="360" height="278"></a></p>
+<p>这就是明确的报道提示了。不光要告诉你什么不能写，还得告诉你什么应该写。</p>
+<p>电视剧里，周围的一群人听了，赶紧“失敬失敬”，顶礼起郭伯伯仁波切来。</p>
+<p>这里我们可以看得出郭家管理江湖舆论的一些策略：</p>
+<p><strong>监控重要的公众场合，比如渡口的客栈。</strong></p>
+<p><strong>以粗鲁的手段为主，公开处罚一批人，让人猜尺度，猜线在哪。</strong></p>
+<p><strong>温和派的同志受到压力。</strong></p>
+<p><strong>质疑报道的真实性，必要的时候可以制造误会。</strong></p>
+<p><strong>大家都怕了郭家了，再发报道提示</strong></p>
+<p>管制的合法性建立在郭大侠独撑着国家民族的基础上，换句话说，大宋民族到了最危险的时刻了。</p>
+<p>但是管制真的有用吗？我们读完了全书，会明白这样一个逻辑：</p>
+<p>杨过不肯称大侠，是因为他认为只有郭靖是大侠。</p>
+<p>杨过能走上一条大侠的道路，老师和父亲就是郭靖。</p>
+<p>杨过做得越多，人品越好，郭靖就越值得人敬重。</p>
+<p>而这些事实，除非郭襄那样鼓励人去报道，去言说，才可能被人们知道。</p>
+<p>所以，他们真的觉得甩甩鞭子，用内力震对方一下，就能解决问题了吗？</p>
+<p>p.s</p>
+<p>在一个师妹替朋友的采访（奇怪，居然还有人采访我这样的小号，看来平台真是萧条了）中被问道：</p>
+<p>仕图最像哪个门派？</p>
+<p>嗯，仕图非门非派，要我说，我们更像是风陵渡口的那家客栈。</p>
+<p>“风陵渡口，大家坐在一起，聊一些故事，谈论某个人物。郭姑娘来呢，金钗拔下，换酒喝。不来也没关系，就聊天，聊一晚上，也挺好。”</p>
+<p>其实，大多时候，都没有郭姑娘来，耶律少奶奶这样养眼的都是妄想，套用《鹿鼎记》里苏菲亚公主的说法：</p>
+<p><strong>他们不好，都是头老子。</strong></p>
+<h2>附作者转载声明：</h2>
+<p>须注明作者微信公号及二维码：<br><strong>仕图（shi4tu2）</strong></p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2014/10/8.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2014/10/8.jpg" alt="仕图" width="258" height="258"></a></p>
+<hr><p><small>© Sandra F. for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/08/%E4%BB%95%E5%9B%BE%EF%BD%9C%E9%A3%8E%E9%99%B5%E5%A4%9C%E8%AF%9D%E9%82%A3%E6%99%9A%EF%BC%8C%E9%83%AD%E8%8A%99%E6%98%AF%E5%A6%82%E4%BD%95%E7%AE%A1%E5%88%B6%E8%88%86%E8%AE%BA%E7%9A%84/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E5%BC%95%E5%AF%BC/?category=18271" rel="tag">舆论引导</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/08/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E9%95%BF%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB%E8%BF%8E%E6%9D%A5%E9%98%85%E5%85%B5%E6%96%B0%E5%B8%B8%E6%80%81%EF%BC%9F/" target="cdt-mirror">德国之声｜长平：中国政治迎来“阅兵新常态”？</a>
+</h2>
+<p><p><strong>大阅兵前夕出现的种种荒唐现象，会在9月3日之后消失吗？时评人长平认为，强化社会控制可能成为一种“新常态”。</strong></p>
+<div><a href="http://chinadigitaltimes.net/chinese/files/2015/08/018666902_30300.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/018666902_30300.jpg" alt="8月23日，北京举行大阅兵预演" width="575" height=""></a><p>8月23日，北京举行大阅兵预演</p></div>
+<p>（德国之声中文网）尽管互联网在中国遭到前所未有的管制，但是关于阅兵的种种荒唐事，仍然不断地传出。不仅北京食客面临就餐实名制，河北居民还被要求”庄严承诺”：不仅在9月3日阅兵当天，而且在整个演练期间，”不打开临街房屋的门窗”，”不使用燃（煤）气，并切断总开关”。要知道，附近餐馆被要求大量歇业，甚至政府部门在私人灶台上贴上封条，断炊这么多天何以果腹？天安门附近的居民更被派出所要求离开自己的家，自己想办法解决临时居所，否则有可能被扔进情况不明的”集体管理宿舍”。</p>
+<p>中国经济大幅滑坡，很多企业经营艰难，中国政府不仅不设法相助，还为了制造几天”阅兵蓝”，下令周边多个省市多类企业停产，致使产生链断裂，大量工人失业。在股市几近崩溃，而且带来全球股灾的时候，中国政府不惜在金融市场上胡乱砸钱，企图换来几天”阅兵市”。</p>
+<p>凡此种种说明，以抗日战争及反法西斯战争胜利七十周年纪念为名的大阅兵，既无意于反省法西斯主义–否则不会荒唐地模仿纳粹的阅兵和洗脑，也无意于让老百姓安居乐业，甚至也无意于党媒宣传中一再声称的”国力强盛”。中共惟一在意的，就是要让习近平站在阅兵车上，对着脖子上别着别针、不得不抬头挺胸的士兵们挥手致意，找到一种君临天下的感觉。</p>
+<p>人们忍受着种种不便甚至羞辱，心里盼望着9月3日快快到来，以为就像任何平常的一天一样，它很快就会过去。然后，生活恢复常态。尽管不再有”阅兵蓝”，但至少能够住在自己的家里，给自己做饭吃；尽管不再有”阅兵市”，股市长衰不振，但至少不会被诱骗入市，在一夜之间输得精光。</p>
+<p><strong>“新话”中的政治信息</strong></p>
+<p>然而，在很大程度上，这可能只是一种幻想。正如网民找出中央电视台对一个搞阅兵仪式的中学校长的批评，”阅兵瘾是一种病，得治”。美美地吸上一次毒，不仅无法帮助瘾君子摆脱毒瘾，而且会让他们变本加厉。逆势而行，克服种种阻力成功阅兵，会让专制者觉得自己无所不能。侵害民权一路畅通，丝毫无碍，会让他们更加轻视权利的吁告。</p>
+<p>同样的局势曾经出现在2008年北京奥运会期间。为了奥运会的脸面，北京严格安检，驱赶外地人，全国媒体受到严格控制。当时人们也想，大概就是这么一段时间吧，等奥运会过去了，一切都会恢复正常。然而，奥运会结束之后，中共首先总结了社会控制经验，将所谓奥运管理模式进一步扩大。直到今天，在媒体舆论管制等方面，中国从未走出北京奥运会的阴影。</p>
+<p>习近平深知经济快速增长模式已走到尽头，把即将来到的萧条命名为”新常态”，写进党的会议文件，要求企业能够接受和适应。随后，喉舌专家们又反复解读说，中共领导人讲话中提及的新词汇、新表述，也就是党的理论家通常所称的”新话”，往往包含着重要的政治信息。</p>
+<p>政治上的”新常态”是什么？从宣称”不能以后三十年否定前三十年”开始，炮轰”西方宪政民主”，阻断香港真普选之路，出台国家安全法，到大肆抓捕人权律师，习近平政府已经给出了明确的答案，那就是重复毛泽东的脚步，强化个人独裁专制。大阅兵不仅是给习近平”加冕”，也是给这种政治”新常态”定性。</p>
+<p><em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
+<p>请在<a href="https://getlantern.org/">这里</a>下载最新版Lantern 2.0，翻墙快速易用小巧安全。</p>
+<hr><p><small>© 翻翻更健康 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/08/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E9%95%BF%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB%E8%BF%8E%E6%9D%A5%E9%98%85%E5%85%B5%E6%96%B0%E5%B8%B8%E6%80%81%EF%BC%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E9%98%85%E5%85%B5%E8%93%9D/?category=18271" rel="tag">"阅兵蓝"</a>, <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%B5/?category=18271" rel="tag">93阅兵</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%89%B9%E5%8B%92/?category=18271" rel="tag">习特勒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E5%B8%B8%E6%80%81/?category=18271" rel="tag">新常态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%9D%E9%98%B3%E5%8C%BA%E7%BE%A4%E4%BC%97/?category=18271" rel="tag">朝阳区群众</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/08/%E6%98%8E%E6%8A%A5%EF%BD%9C%E9%83%9D%E6%9F%8F%E6%9D%91%EF%B8%B0%E7%82%BA%E9%82%84%E5%8E%9F%E6%8A%97%E6%88%B0%E6%AD%B7%E5%8F%B2%E7%9C%9F%E7%9B%B8-%E8%87%B4%E5%A4%A7%E9%99%B8%E7%95%B6%E5%B1%80%E7%9A%84/" target="cdt-mirror">明报｜郝柏村︰為還原抗戰歷史真相 致大陸當局的公開信</a>
 </h2>
 <p><p><img src="http://chinadigitaltimes.net/chinese/files/2015/08/20150701-062325_U714_M70602_039d.jpg" alt="20150701-062325_U714_M70602_039d" width="551" height="367"></p>
@@ -683,89 +823,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/08/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E5%BF%85%E9%A1%BB%E7%90%86%E7%9B%B4%E6%B0%94%E5%A3%AE%E5%9C%B0%E8%AF%B4%E4%B8%AD%E5%9B%BD%E6%98%AF/" target="cdt-mirror">【异闻观止】环球时报：必须理直气壮地说中国是最大民主国家</a>
-</h2>
-<p><p>原标题：究竟谁是最大的民主国家</p>
-<p>作者：韩 震</p>
-<p>西方媒体和舆论总是把印度说成是“最大的民主国家”，美国总统奥巴马和印度总理莫迪会面时，也说什么加强“两个最大的民主国家”之间的合作，等等。另外，西方媒体也把香港的反对派说成是“泛民主派”，而把维护基本法的党派说成是“建制派”，我们许多媒体也在无意中接受了这种说法。殊不知，这种说法本身就是一种价值观操作，其目的是把中国排除在“民主国家”的行列之外，使人们形成中国是非民主国家的价值判断。</p>
-<p>与“人权”“自由”等价值概念一样，“民主”是具有二元对立或定性的价值概念。一旦命名，就会形成民主或非民主、自由或不自由、尊重人权或不尊重人权的评估或判断。我们必须摆脱西方的话语操作，避免落入他们的话语陷阱之中。我们不仅要批评西方民主的虚妄性，而且一定要阐明我们国家的民主性质，要认真对待民主价值的命名权，争夺民主价值观的话语权。</p>
-<p>首先，我们要认识到西方的民主只是民主在当下历史条件下的一种历史形态。当下西方的民主形态是21世纪发达资本主义国家的制度体现，其本质仍然是维护资本利益的有效机制。另外，我们也必须认识到，西式民主在不同国家有着非常不同的表现形式。西方民主都不是一致的，凭什么要用他们的民主标准来判断世界各国民主与非民主的分野呢？</p>
-<p>其次，我们要认清西方的民主形式未必适合其他文化背景和不同历史发展条件的国家。“阿拉伯之春”和“茉莉花革命”等惨烈现实告诉我们，一个国家如果没有稳定和秩序，不仅难以享受民主成果，其结果甚至会与文明进步的目标背道而驰。</p>
-<p>再次，我们要确认我国的政治制度是属于民主制度范畴的，我们的民主制度是真实的、有效的民主。中国的人民代表大会制度就是当代中国的民主制度，在这种制度下我们的人民代表不仅按人数比例选举代表，而且让中国的各民族、各阶层都有自己的代表参与国家事务的协商和决策，实现了国家领导人依据制度设计换届，并按照选贤用能的原则把一批又一批的领导者推到各级领导岗位上。不像某些国家，尽管有着民主之名，却在资本和利益集团的运作下，只能在某几个有势力的政治世家中选择领导者。当然，我们的民主制度也在发展过程中，仍有很大改善和提升空间。</p>
-<p>最后，要论证我们的民主制度是最符合中国历史发展实际的民主，也是最有利于中国人民根本利益的民主形态。民主的目的不是为了民主的某种形态或形式，而是为了社会协商和社会善治。中国的民主不仅是政治的，而且涉及经济、文化、社会等各个领域；中国的民主不仅是投票权，而且是对经济、政治、文化、社会各领域中广泛问题的民主协商；中国的民主不仅是国家政治运作的层面，而且是在基层社会各方面的民主实践。正是有这样广泛而深厚的民主制度安排和民主实践，中国特色社会主义才得以激发全社会的活力，让我们短短几十年里就取得了快速发展的奇迹。</p>
-<p>总之，我们必须认识到，这个世界存在着各式各样的民主尝试，中国的民主也是真实的、有效的民主形态。由此，我们必须理直气壮地说，中国才是最大的民主国家，中国还是民主治理比较广泛而又有效的国家。如果我们不做此认定，就等于承认自己是不民主的国家了。▲（作者是北京外国语大学党委书记、中国文化走出去协同创新中心主任）</p>
-<p><strong>以下为数字时代编辑摘自网友评论：</strong></p>
-<p>明堂辟幽：中国是最大的不要脸的国家。</p>
-<p>谢文：谁敢说我们不民主，我们就把他删贴封号，不行就抓起来，剩下一个红彤彤的民主世界。</p>
-<p>回到新闻联播里：读环球真的很丢人。</p>
-<p>亚茉莉：我们必须年年喊，天天喊：“我们是民主国家！我们是民主国家！”这样坚持不懈，我们就真成了民主国家。</p>
-<p>春风解我衣：[doge]我的妈呀，这脸皮得多厚才能说出这样的话。</p>
-<p>曾孓坤-_-：混球就是来给党拉仇恨的。</p>
-<p>Zannmuling：中国是民主国家，哈哈哈哈哈哈哈哈哈哈。</p>
-<p>公平正义立国之本：无耻之徒撒谎教授治理大学，还不把大学搞得跟假大空培训学院差不多？</p>
-<p>作家崔成浩：朝鲜才是最大的民主国家，连名字都有民主二字！</p>
-<p>天涯赵瑜：小札：这些年来，我一直有一个疑问，我们真的是世界上最大的民主国家吗？环球时报终于给了我们一个肯定的回答。这真让人欣慰。那么，我一直还有一个疑问，那就是，我们真的不是一个热爱骗人的国家吗？</p>
-<p>民爱主乐：誰不承認我天朝是民主國家，就斃了他！</p>
-<p>富敏荣律师 ：【转神评】理不直而气壮，义不正而词严！无耻近乎勇。</p>
-<p>小角色VVV：吃饭的时候看到这消息，着实伤胃。</p>
-<p>安徽农村外出务工人员：三十多岁了，选票长啥样都没见过！</p>
-<p>神之爱子LPT：指鹿为马永远是一切独裁体制的“优良传统”。</p>
-<p>青岛leicam7：哈哈，看完这个joke，大便格外通畅！</p>
-<p>没有门牙的灰洲人小丁丁：醉了，连条像样的例子都举不出来，通篇照本宣科，五毛课文背得好哇。</p>
-<p>辛亥信条：我激动得赶紧跑去广场打上【民主】【宪政】的横幅，不一会就被警察抓了，说我颠覆国家政权。</p>
-<p> </p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/08/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E5%BF%85%E9%A1%BB%E7%90%86%E7%9B%B4%E6%B0%94%E5%A3%AE%E5%9C%B0%E8%AF%B4%E4%B8%AD%E5%9B%BD%E6%98%AF/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%93%E5%88%B6/?category=18271" rel="tag">体制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%B6%E5%BA%A6/?category=18271" rel="tag">制度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB/?category=18271" rel="tag">民主</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5/?category=18271" rel="tag">环球时报</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/08/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E9%83%BD%E5%88%AB%E5%8A%A8%EF%BC%8C%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E5%8F%97%E6%8D%9F%E6%88%BF%E5%B1%8B%E8%AE%A9%E9%A2%86%E5%AF%BC%E5%85%88/" target="cdt-mirror">【网络民议】都别动，天津爆炸受损房屋让领导先住！</a>
-</h2>
-<p><p><strong><a href="http://estate.caijing.com.cn/20150827/3955831.shtml">新京报｜天津港爆炸受损房屋查勘：12栋楼房基本满足使用要求</a></strong></p>
-<blockquote><p>记者了解到，天津市房屋安全鉴定检测中心是天津市国土资源和房屋管理局下属的具有一级资质的房屋安全鉴定机构。</p>
-<p>天津市房屋安全鉴定检测中心总工程师赵亿介绍，目前已对受爆炸事故影响最严重的海港城清水蓝湾1号楼、2号楼、3号楼、4号楼、5号楼、6号楼、8号楼、10号楼，启航嘉园1号楼、2号楼、3号楼，金域蓝湾5号楼共12栋楼房进行了紧急现场查勘检测和安全鉴定。</p>
-<p>经现场查勘，该建筑地基未发现不均匀沉降，未发现不稳定而产生的滑移等损坏现象。<strong>基础未发现因老化、腐蚀、酥碎、折断等产生的结构明显倾斜、位移、裂缝扭曲等现象，基础不存在滑动趋向。</strong></p>
-<p>上部承重结构方面，仅海港城清水蓝湾1号楼1904室的卧室及走廊因过火造成楼板底部钢筋保护层大面积脱落、钢筋外露。</p>
-<p>此外，<strong>建筑倾斜观测数据满足标准要求。</strong></p>
-<p>依据中华人民共和国行业标准《危险房屋鉴定标准》JGJ125-99（2004年版），海港城清水蓝湾1号楼综合判断结果为B级，<strong>其余11栋建筑物综合判断结果为A级。</strong></p>
-<p>赵亿解释说，<strong>A级为结构承载力能满足正常使用要求，未发现危险点，房屋结构安全</strong>；B级为结构承载力基本满足正常使用要求，个别结构构件处于危险状态，但不影响主体结构，基本满足正常使用要求。</p></blockquote>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/08/61e04755jw1evgwt8fultj20c80gbjsd.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/08/61e04755jw1evgwt8fultj20c80gbjsd.jpg" alt="61e04755jw1evgwt8fultj20c80gbjsd" width="440" height="587"></a></p>
-<blockquote><p>相关阅读：</p>
-<ul><li><a title="【视频推荐】谁用了我的豆半：天津滨海爆炸受损最严重小区室内视频" href="http://chinadigitaltimes.net/chinese/2015/08/%E3%80%90%E8%A7%86%E9%A2%91%E6%8E%A8%E8%8D%90%E3%80%91%E8%B0%81%E7%94%A8%E4%BA%86%E6%88%91%E7%9A%84%E8%B1%86%E5%8D%8A%EF%BC%9A%E5%A4%A9%E6%B4%A5%E6%BB%A8%E6%B5%B7%E7%88%86%E7%82%B8%E5%8F%97%E6%8D%9F/">【视频推荐】谁用了我的豆半：天津滨海爆炸受损最严重小区室内视频</a></li>
-<li>中国数字时代<a href="http://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8/">天津爆炸事故</a>专题</li>
-</ul></blockquote>
-<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
-<p><a href="http://weibo.com/5452390670" target="_blank">_彳余乄G</a>：这房子不敢住，请专家入住卖给专家，你们还是自己消化吧！<img title="[嘻嘻]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/tootha_org.gif" alt="[嘻嘻]"><img title="[拜拜]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]"><img title="[鄙视]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]"></p>
-<p><a href="http://weibo.com/1410793175" target="_blank">宁远0812</a>：一切要先照顾到领带，还是让领导搬进去吧。<img title="[吐]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/9e/t_org.gif" alt="[吐]"></p>
-<p><a href="http://weibo.com/Tscale" target="_blank">神鸟乌鸦</a>：这个“明显”用的好<img title="[doge]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]"></p>
-<p><a href="http://weibo.com/3114385053" target="_blank">一博赟天</a>：基本<img title="[吃惊]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/f4/cj_org.gif" alt="[吃惊]"> 基本<img title="[哈哈]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6a/laugh.gif" alt="[哈哈]"> 基本<img title="[笑cry]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/34/xiaoku_org.gif" alt="[笑cry]"></p>
-<p>@请用Y拼写我的名字：都别动，让领导先住！</p>
-<p>@北京老妪: 注意用词：基本满足！什么是基本满足？暂时塌不了呗。</p>
-<p>@bluewind1979：满足就是满足，不满足就是不满足，基本是啥，别含糊</p>
-<p>@笑尘烂柯：基本个锤子，人家买的好好的房子就该你们震来震去？你们震的，你们查勘的，当然基本没问题。</p>
-<p>@小毛拉爷：基本满足。。汉字的博大精深！</p>
-<p>@管荣君同志：总之，楼是没有给政府添乱。以后谁要再主张回购，那可就是跟政府过意不去了。</p>
-<p>@s朵啦A萌s：呵呵。就该让你们这些人去住，我们海港城业主不会就此放弃维权</p>
-<p>@马儿不吃草呀：典型的报喜不报忧，不觉得用这样的说法安抚大众情绪太牵强了吗？</p>
-<p>@金甲将倾：既当选手又当裁判，你们还要不要点脸？</p>
-<p>@斯贝尔布什-弗洛克：国家真是强大了，房子质量真过硬，炸成这B样了 都没事。。。</p>
-<p>@日耳曼之鹰：请党员干部带头先住，充分发挥先进性</p>
-<p>@摩菲儿：也就是说修修补补再用很多年呗？真是麻烦查勘单位了。</p>
-<p>@乔本莫非：作为人民的公仆，理应冲锋在前，请让领导们先行，都搬过来住在这些房子里，专家学者教授也都相伴左右。</p>
-<p><a href="http://weibo.com/2990118024" target="_blank">吴竹_Lin</a>：没问题？做成监狱把这次事故昨晚负责人都关进去把<img title="[微笑]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]"></p>
-<p><a href="http://weibo.com/zhengzhoujungang" target="_blank">丁国钧</a>：平时装修动下承重墙都可能危机整栋楼的安全，看图片炸成这样居然说没事！我信了<img title="[挖鼻]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]"><img title="[挖鼻]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]"><img title="[挖鼻]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]"></p>
-<p>@tairako：把基本问题避开了，1KM以内不能有居住，不能再有两个并列！这才是基本！</p>
-<hr><p><small>© Sandra F. for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/08/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E9%83%BD%E5%88%AB%E5%8A%A8%EF%BC%8C%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E5%8F%97%E6%8D%9F%E6%88%BF%E5%B1%8B%E8%AE%A9%E9%A2%86%E5%AF%BC%E5%85%88/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%9A%E6%80%A7%E5%A4%A7%E5%8F%91/?category=18271" rel="tag">党性大发</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8/?category=18271" rel="tag">天津爆炸</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%83%85%E7%BB%AA%E7%A8%B3%E5%AE%9A/?category=18271" rel="tag">情绪稳定</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%9F%E8%B0%A2%E5%9B%BD%E5%AE%B6/?category=18271" rel="tag">感谢国家</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%88%91%E5%8F%8D%E6%AD%A3%E4%BF%A1%E4%BA%86/?category=18271" rel="tag">我反正信了</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A0%96%E5%AE%B6/?category=18271" rel="tag">砖家</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%A9%E9%A2%86%E5%AF%BC%E5%85%88%E8%B5%B0/?category=18271" rel="tag">让领导先走</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -777,7 +834,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%9A%E6%80%A7
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3hgk6wuyapfl3.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1v3cu8jz6phcx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -787,5 +844,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%9A%E6%80%A7
                 <td></td>
                 
         
-        <td><a href="https://d3hgk6wuyapfl3.cloudfront.net">https://d3hgk6wuyapfl3.cloudfront.net</a><br/><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://d3632g00rlcup5.cloudfront.net">https://d3632g00rlcup5.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://d3632g00rlcup5.cloudfront.net">https://d3632g00rlcup5.cloudfront.net</a><br/><a href="https://d3hgk6wuyapfl3.cloudfront.net">https://d3hgk6wuyapfl3.cloudfront.net</a><br/></td>    </tr>
 </table>
