@@ -330,7 +330,7 @@
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">半岛电视台3名记者重审后获刑三年</a>
 </h2>
@@ -592,7 +592,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLeA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国看欧盟：有缺陷的巨人</a>
 </h2>
@@ -642,7 +642,7 @@ rechts
 有时，中国也打多边牌，但并不一定是和欧盟。比如中国就和16个中东欧国家举行了自己的峰会，这其中就包括欧盟的几个东欧成员国。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">募兵制跳票，蓝绿互推责任</a>
 </h2>
