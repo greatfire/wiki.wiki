@@ -93,7 +93,7 @@
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150829_nasa_mars_isolation" target="bbc-mirror">美国航天局启动模拟火星生活实验</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>一个抗战，两种表述。“九三阅兵”种种亮点非但未缓解，反而激化了两岸的积怨与对抗。原因何在？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
