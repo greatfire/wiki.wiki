@@ -27,7 +27,7 @@
 </h2>
 <p>奥地利警察从一辆载有26名非法移民的小货车当中救出3名儿童。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_cpc" target="bbc-mirror">中宣部要求学校“开学第一课”重爱国爱党</a>
 </h2>
