@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.eeeke.com/"
+                <!-- <td><a href="http://ggss.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
     </ul>
