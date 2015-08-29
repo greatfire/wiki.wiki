@@ -21,7 +21,7 @@
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_column_euro_refugees" target="bbc-mirror">国际纵横：愈演愈烈的欧洲移民危机</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_japan_china_southkorea_territorial_claims" target="bbc-mirror">中韩对日本官方设钓鱼岛独岛网页作出回应</a>
 </h2>
