@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_4x100_race" target="bbc-mirror">田径世锦赛：中国队破男子4x100米亚洲纪录</a>
+</h2>
+<p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_us_china_republican_candidates" target="bbc-mirror">美国共和党总统候选人分别抨击中国</a>
 </h2>
 <p>中国国家主席习近平将于下月访美，加上中国股市近日曾剧烈波动，共和党各总统候选人分别抨击中国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_pension_reform" target="bbc-mirror">分析：中国尝试集中管理养老金投资</a>
 </h2>
 <p>截至2014年底，中国养老金累计结余3.5万亿，可用于投资股市的金额最高为6000亿元人民币。在此之前，中国的养老金由各级政府分散进行投资和管理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150828_britain_focus_e_cigarettes" target="bbc-mirror">漫话英伦：公费医疗过烟瘾 电子香烟当药开？</a>
-</h2>
-<p>英国公共卫生健康机构希望不久的将来医生能把电子烟当处方药开。了得！？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
