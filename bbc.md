@@ -57,13 +57,13 @@
 </h2>
 <p>匈牙利警方说，就在奥地利发现有71具移民尸体卡车的案件，已经逮捕4名嫌疑人。奥地利内政部长称此案对欧洲是警钟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_taiwan_hatano_easy_card" target="bbc-mirror">台湾拟推出印有日本女优形象的悠游卡</a>
 </h2>
 <p>台湾公司曾一度决定撤回这款卡，但经过公司讨论后，台湾悠游卡公司说，他们将于9月1日推出这款悠游卡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_twkmd_dissuade_lien_chan_to_beijing_parade" target="bbc-mirror">国民党加大力度劝阻连战出席中国阅兵</a>
 </h2>
