@@ -57,7 +57,7 @@
 </h2>
 <p>奥地利警察从一辆载有26名非法移民的小货车当中救出3名儿童。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_cpc" target="bbc-mirror">中宣部要求学校“开学第一课”重爱国爱党</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_bomber_suspect" target="bbc-mirror">泰警：男嫌拥有爆炸物 持多本护照</a>
 </h2>
