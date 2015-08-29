@@ -33,7 +33,7 @@
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_bankok_arrest" target="bbc-mirror">泰国宣布逮捕一名四面佛寺爆炸案嫌疑人</a>
 </h2>
