@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_feud" target="bbc-mirror">泰国：土籍男子作案属“个人复仇”</a>
+</h2>
+<p>泰国警方称，逮捕的土耳其籍嫌犯参与爆炸案动机是“个人复仇”，并非国际恐怖分子。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男队4x100夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
 </h2>
 <p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_bomber_suspect" target="bbc-mirror">泰警：男嫌拥有爆炸物 持多本护照</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
-</h2>
-<p>澳大利亚维多利亚州警方说取消了在墨尔本街头检查签证的“坚毅”计划，此一多部门计划在宣布之后引起了民愤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
