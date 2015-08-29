@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g4w.me/"
+                <!-- <td><a href="https://www.mnsoso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+<li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
     <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
     </ul>

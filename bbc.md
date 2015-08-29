@@ -51,13 +51,13 @@
 </h2>
 <p>联合国秘书长潘基文周五（8月28日）通过社交媒体平台发表录像致辞说，他期待前往中国参加二战结束和联合国成立70周年庆祝活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
