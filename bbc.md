@@ -57,7 +57,7 @@
 </h2>
 <p>从地中海沉船数百殁到奥地利货车陈尸数十，来自亚非的移民潮冲击着欧洲的承受力底线……</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_beijing" target="bbc-mirror">观点：北京抗战阅兵 对岸为何不领情？</a>
 </h2>
