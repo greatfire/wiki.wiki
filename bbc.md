@@ -45,7 +45,7 @@
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150829_nasa_mars_isolation" target="bbc-mirror">美国航天局启动模拟火星生活实验</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_japan_china_southkorea_territorial_claims" target="bbc-mirror">中韩对日本官方设钓鱼岛独岛网页作出回应</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>联合国秘书长潘基文周五（8月28日）通过社交媒体平台发表录像致辞说，他期待前往中国参加二战结束和联合国成立70周年庆祝活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
