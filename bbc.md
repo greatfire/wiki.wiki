@@ -21,13 +21,13 @@
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_bomber_suspect" target="bbc-mirror">泰警：男嫌拥有爆炸物 持多本护照</a>
 </h2>
