@@ -21,25 +21,25 @@
 </h2>
 <p>泰国警方称，逮捕的土耳其籍嫌犯参与爆炸案动机是“个人复仇”，并非国际恐怖分子。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男队4x100夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">北京世锦：中国4x100男子夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男子4x100夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_uk_refugee" target="bbc-mirror">联合国警告：勿让难民潮变“团结危机”</a>
 </h2>
 <p>联合国表示，在数以百计难民为试图进入欧洲而丧生之际，多方协力方能共度时艰。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾总统马英九周六（29日）重申，台湾官方的立场是，国民党前主席连战“不宜参加”出席中国大陆抗战阅兵活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_4x100_race" target="bbc-mirror">田径世锦赛：中国队破男子4x100米亚洲纪录</a>
 </h2>
