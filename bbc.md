@@ -21,7 +21,7 @@
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统马英九周六（29日）重申，台湾官方的立场是，国民党前主席连战“不宜参加”出席中国大陆抗战阅兵活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_4x100_race" target="bbc-mirror">田径世锦赛：中国队破男子4x100米亚洲纪录</a>
 </h2>
