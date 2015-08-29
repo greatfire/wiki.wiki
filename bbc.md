@@ -21,7 +21,7 @@
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国上诉法院推翻了原来判定美国国家安全局大量搜集电话记录是违法行为的法院裁决。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_neworleans" target="bbc-mirror">飓风10年后美国前总统布什访新奥尔良</a>
 </h2>

@@ -24,7 +24,7 @@
 </h2>
 <p>关于和尚兄弟的最新消息。<br><img src="http://ww1.sinaimg.cn/large/857a392dgw1evj56p35lvj20ez0qoq6e.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881080992538654" target="freeweibo-mirror">杨是故意的//@HowardXue:对方队车队的服务人员严格…</a>
 </h2>
