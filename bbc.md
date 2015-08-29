@@ -117,13 +117,13 @@
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_uk_refugee" target="bbc-mirror">联合国警告：勿让难民潮变“团结危机”</a>
 </h2>
 <p>联合国表示，在数以百计难民为试图进入欧洲而丧生之际，多方协力方能共度时艰。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
 </h2>
