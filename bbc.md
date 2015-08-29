@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_uk_refugee" target="bbc-mirror">联合国警告：勿让难民潮变“团结危机”</a>
+</h2>
+<p>联合国表示，在数以百计难民为试图进入欧洲而丧生之际，多方协力方能共度时艰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>一个抗战，两种表述。“九三阅兵”种种亮点非但未缓解，反而激化了两岸的积怨与对抗。原因何在？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>联合国秘书长潘基文周五（8月28日）通过社交媒体平台发表录像致辞说，他期待前往中国参加二战结束和联合国成立70周年庆祝活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_twkmd_dissuade_lien_chan_to_beijing_parade" target="bbc-mirror">国民党加大力度劝阻连战出席中国阅兵</a>
 </h2>
 <p>台湾执政的国民党加大劝阻连战出席中国在九月三日阅兵的力度，陆委会再度表示不赞成态度，郝龙斌则说他的父亲郝柏村曾劝阻连＂切勿出席＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
-</h2>
-<p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
