@@ -81,7 +81,7 @@
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150829_nasa_mars_isolation" target="bbc-mirror">美国航天局启动模拟火星生活实验</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
