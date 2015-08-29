@@ -21,7 +21,7 @@
 </h2>
 <p>“鸟巢”安静得很快，但我们知道在一天之后的颁奖礼这里还会再沸腾一次。这只是块银牌，但感觉上，这就像是中国足球队打进世界杯决赛或者广东宏远打败了洛杉矶湖人——不是，但很像。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_malaysia_publicmeeting_lyy" target="bbc-mirror">吉隆坡大规模集会 要求总理纳吉布下台</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
 </h2>
 <p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_bomber_suspect" target="bbc-mirror">泰警：男嫌拥有爆炸物 持多本护照</a>
 </h2>

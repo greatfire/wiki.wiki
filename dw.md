@@ -141,7 +141,7 @@
 作者最后指出："最糟糕的情况莫过于一个分崩离析的中国。13亿人口陷入困境，进入无政府状态，出现巨大的难民潮--这股难民潮的规模将大到难以想像，远远大于我们欧洲今天在地中海所面临的难民潮。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNtP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利货车惨案嫌疑人被羁押调查</a>
 </h2>
@@ -390,7 +390,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰逮捕1名爆炸案嫌犯  3名维吾尔人被传讯</a>
 </h2>
