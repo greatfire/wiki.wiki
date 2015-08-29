@@ -17,6 +17,111 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNtS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：远东的问题要用远期视角来看</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<strong>《汉堡晚报》</strong>的评论以"
+<a href="http://www.abendblatt.de/meinung/article205613291/Boersencrash-in-China-Mehr-als-ein-Sack-Reis.html" rel="nofollow" target="external" class="icon external">中国股灾可不只是鸡毛蒜皮</a>"为题，认为一方面中国的经济形势十分危险，另一方面，乐观主义的情绪也在回归。文章写道："股市无常。一个星期前，投资者面对一路狂跌的指数还在瑟瑟发抖，短短几天后，乐观情绪又重新回来了，就好像在中国只是不小心打翻了一袋米而已(译注：德语谚语，意指鸡毛蒜皮的小事)。而事实上，中国的经济形势十分危险。不少上市德国企业都在中国开展大量业务，比如那些大型汽车厂商，他们有足够的理由忧心忡忡地看向未来。"</p>
+<p>
+作者还给德国股民提了两个谨慎投资的建议："首先，少买那些高度依赖中国业务的企业的股票。其次，别把股市投资当作短期的储蓄策略，我们必须要用长远的目光来看待远东的经济问题。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18681434/18230216" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18230216_404,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China" title="德国大众等企业对中国市场忧心忡忡"></a>
+<p>德国大众等企业对中国市场忧心忡忡</p>
+</div> <p>
+<strong>德国《世界报》</strong>则以"
+<a href="http://www.welt.de/print/die_welt/debatte/article145764916/In-Angstgewittern.html" rel="nofollow" target="external" class="icon external">在恐慌风暴中</a>"为题，呼吁大家不要慌。</p>
+<p>
+"连续几个星期，中国股市都在一路下行。有观点认为，这只是对之前夸张狂热市场的修正；但这种说法难以解释为什么德国上市公司的市值在两周内也缩水了2000亿欧元。如此大的损失，无论如何都应该意味着明确的衰退信号。"</p>
+<p>
+文章到这里，忽然话锋一转，认为中国股灾尚无法与2008年金融危机相提并论："美国的贷款及金融体系当年崩溃时，欧洲的银行也受到了强烈冲击，并且忍痛进行了紧急抛售。但这次中国的股市却不是这种情况。这有点难以接受：即便大众汽车在华销量下滑，但是这并非世界末日。"</p>
+<p>
+"如果北京当局开始搞货币贬值竞赛，那形势就会完全不同。但是，两周前，人民币突然贬值后，北京当局并没有向外界传送货币猛烈贬值的信号。如果中国真想搞货币战争，那它现在也必然知道这意味着什么：全球经济崩溃。中国还清楚知道，如果外界失去了对中国的信任，也会对中国自己的出口贸易构成打击。正是这些因素可以让我们相信，一个理性的中国当局会避免上述风险。因此，过去一周来金融市场出现的各种极端情况，很有可能以这种形式留在我们的记忆里：恐慌情绪的新纪录。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E7%9C%9F%E7%9B%B8/a-18679840" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的市场与真相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的经济形势以及即将举行的抗战胜利阅兵式是本期德语媒体关注的话题。
+(28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%AE%88%E6%8A%A4%E5%85%83/a-18677787" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：守护“元”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国财经金融的动荡中，两个人引起德语媒体的关注。一个是中国央行行长周小川，一个是中国首富王健林。 (27.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9D%83%E5%8A%9B%E7%9A%84%E8%BE%B9%E7%95%8C/a-18673972" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：权力的边界</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《法兰克福汇报》撰文指出中国政府的两难境地。《商报》则问道：危机？什么危机？ (26.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%80%BB%E6%98%AF%E6%85%A2%E4%B8%80%E6%AD%A5/a-18672923" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际媒体：北京总是慢一步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市本周的走势，以及周二中国央行作出降准降息的决定，继续成为国际媒体讨论的焦点。 (26.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%81%90%E6%85%8C%E7%90%86%E6%80%A7%E4%B8%8E%E6%9C%AA%E6%9D%A5/a-18671633" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：恐慌、理性与未来</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市下跌引发全球连锁反应。股市损失对实体经济影响甚微？股市下跌也有好处？德语媒体从不同角度去分析。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>瑞士《阿尔高报》</strong>的评论则以"
+<a href="http://www.aargauerzeitung.ch/kommentare-aargau/wochenkommentar-aargau/wehe-wenn-der-riese-china-taumelt-129491124" rel="nofollow" target="external" class="icon external">糟了，巨人中国步履蹒跚</a>"为题，指出中国股灾让大家意识到，全球福祉和中国是多么地息息相关。</p>
+<p>
+"中国情况好坏对我们的影响要比我们所希望的更大。我们必须意识到，世界现在是多么地依赖中国，我们也必须意识到，尽管中国对外一直展现出稳定的形象，但这个13亿人口的大国实际上是多么地脆弱。中国正在进行着人类历史上绝无仅有的试验：从来没有一个国家有过如此庞大的人口，从来没有那么多人口以那么快的速度致富，从来没有一个地区如此大面积地改造自然环境，从来也未曾有过计划生育政策，而其后果还完全不可预测。在历史上，还从来没有一个政府需要为13亿人口提供食品、住房、教育、就业。面对这些情况，我们只能祈祷上天，希望一切都好。"</p>
+<p>
+"没有任何一个国家能像中国一样，让西方(舆论)如此分裂。有人赞扬中国的快速进步以及经济成就，他们说：'快看，威权政府能够多么高效地前进。'他们很乐意以中国飞速修建机场、铁路为例，同时还指出在我们的民主体制中仅是审批过程就能花费几十年。而痛恨中国的人则指责中国侵犯人权、占领西藏、没有政治自由，他们指出现在的中国政府正在进一步收紧空间，并且扼杀一切批评声音。"</p>
+<p>
+文章随后辩驳了这两种观点，认为赞扬威权体制的人，是在怀念西方已然翻过的历史旧页。但是如果中国一夜之间实行民主也会立刻导致崩溃。"所以，我们不妨多来点实用主义思想，并且认识到，其他文化圈有着不同的运转方式。"</p>
+<p>
+作者最后指出："最糟糕的情况莫过于一个分崩离析的中国。13亿人口陷入困境，进入无政府状态，出现巨大的难民潮--这股难民潮的规模将大到难以想像，远远大于我们欧洲今天在地中海所面临的难民潮。"</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNtP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利货车惨案嫌疑人被羁押调查</a>
 </h2>
 <p>
@@ -53,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警称曼谷爆炸案“可能非恐袭”</a>
 </h2>
@@ -777,59 +882,6 @@ rechts
 <p>
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNSW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">今年已有31万难民穿越地中海</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)联合国难民署表示，2014年全年的穿越地中海人数有21.9万。去年渡海难民的死亡人数为3500人。</p>
-<p>
-就在本周四(8月27日)，一艘难民船在北非海岸因超载而沉没。利比亚当局称，船上约有200人丧生。这一数字尚未被统计在联合国难民署的数据之内。</p>
-<p>
-联合国难民署一名发言人周五在日内瓦表示，许多难民遇难的原因都是由于船只严重超载。这名发言人指出，同样在本周四，有50名难民在一人满为患的船舱内窒息而亡。</p>
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18665104">
-
-<input type="hidden" name="player_id" id="player_id_Video18665104" value="18665104"><input type="hidden" name="player_type" id="player_type_Video18665104" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18665104" value="0"><input type="hidden" name="is_old" id="is_old_Video18665104" value="false"><input type="hidden" name="file_name" id="file_name_Video18665104" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi150821_003_asyl_01v_sd.mp4"><input type="hidden" name="file_start" id="file_start_Video18665104" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18665104" value="146"><input type="hidden" name="file_duration" id="file_duration_Video18665104" value="146"><input type="hidden" name="display_date" id="display_date_Video18665104" value=""><input type="hidden" name="media_title" id="media_title_Video18665104" value="汹涌的难民潮"><input type="hidden" name="linked_title" id="linked_title_Video18665104" value=""><input type="hidden" name="preview_image" id="preview_image_Video18665104" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150821_003_asyl_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18665104" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>汹涌的难民潮</h2>
-</div>
-</div>
-</div>
-</div>
-</div> <p>
-不少幸免于难的难民也透露，他们被"蛇头"强迫钻入甲板下的船舱内。想要走上甲板的难民，必须向蛇头交钱"购买"甲板上的位置。一名从伊拉克逃出的医生向媒体披露，他向蛇头缴纳了3000欧元，方才让他与妻子以及两岁的儿子前往上层的甲板。</p>
-<p>
-欧盟现在计划从10月起加大在地中海打击偷渡犯罪的力度。德新社从欧盟机构内部了解到，执法部门正在向政界施压，希望在9月初就能达成相关的政治决定。届时，参与行动的士兵将被允许在公海上搜查偷渡人贩所使用的船只。而涉嫌充当"蛇头"的人也将能够被逮捕。目前，参与行动的士兵还只能通过问讯被救起的难民来搜集人贩团伙的信息。</p>
-<p>
-据估计，当前每天都有数千名难民跨越地中海。其中大部分都是先到达希腊海岛，然后再辗转穿越马其顿、塞尔维亚，最终通过匈牙利前往西欧地区。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
