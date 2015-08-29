@@ -21,7 +21,7 @@
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_column_euro_refugees" target="bbc-mirror">国际纵横：愈演愈烈的欧洲移民危机</a>
 </h2>
