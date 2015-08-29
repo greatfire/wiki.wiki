@@ -21,7 +21,7 @@
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_bankok_arrest" target="bbc-mirror">泰国宣布逮捕一名四面佛寺爆炸案嫌疑人</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国国家主席习近平将于下月访美，加上中国股市近日曾剧烈波动，共和党各总统候选人分别抨击中国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_china_un_wwii_parade_ban" target="bbc-mirror">潘基文：期待前往中国出席纪念二战结束活动</a>
 </h2>
