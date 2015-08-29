@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_japan_china_southkorea_territorial_claims" target="bbc-mirror">中韩对日本官方设钓鱼岛独岛网页作出回应</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>澳大利亚维多利亚州警方说取消了在墨尔本街头检查签证的“坚毅”计划，此一多部门计划在宣布之后引起了民愤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_court" target="bbc-mirror">美国法院：国安搜集电话记录“没违法”</a>
 </h2>
