@@ -51,13 +51,13 @@
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
 </h2>
 <p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_bomber_suspect" target="bbc-mirror">泰警：男嫌拥有爆炸物 持多本护照</a>
 </h2>

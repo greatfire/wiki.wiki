@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM 自发学习！[哈哈]<br><br>RE: 网评员培训，转发学习http://t.cn/RyzvWmA</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881318171418804" target="freeweibo-mirror">网评员培训，转发学习http://t.cn/RyzvWmA</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>博主风格一变，粉丝突然都喊着要取关  </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881289482070125" target="freeweibo-mirror">//@善待他人就是善待自己: 转发微博</a>
 </h2>
