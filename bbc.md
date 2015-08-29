@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_china_un_wwii_parade_ban" target="bbc-mirror">潘基文：期待前往中国出席纪念二战结束活动</a>
+</h2>
+<p>联合国秘书长潘基文周五（8月28日）通过社交媒体平台发表录像致辞说，他期待前往中国参加二战结束和联合国成立70周年庆祝活动。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_hostage_obrien" target="bbc-mirror">美国政府首次指派“人质事务”总统特使</a>
 </h2>
 <p>为改革美国回应其公民被绑架的做法，美国政府首次任命了总统特使，在美国公民被绑架时出面处理。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150828_china_corruption" target="bbc-mirror">官方证实人民网两主管因涉嫌贿赂被查</a>
 </h2>
 <p>中国最高人民检察院官方网站周五（28日）发表消息称，河南省人民检察院依法对人民网总裁廖玒及董事兼副总裁陈智霞立案侦查并采取强制措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_japan_china_protest_diplomacy" target="bbc-mirror">日本强烈抗议中国新华社文章和海军征兵视频</a>
-</h2>
-<p>日本内阁官房长官菅义伟周五（8月28日）在记者会上强烈批评中国新华社撰文追究日本天皇的战争责任。菅义伟说，日本政府周四已通过外交渠道向中国提出了强烈抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
