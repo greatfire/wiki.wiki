@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰逮捕1名爆炸案嫌犯  3名维吾尔人被传讯</a>
 </h2>
@@ -244,7 +244,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GLeA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国看欧盟：有缺陷的巨人</a>
 </h2>
@@ -294,7 +294,7 @@ rechts
 有时，中国也打多边牌，但并不一定是和欧盟。比如中国就和16个中东欧国家举行了自己的峰会，这其中就包括欧盟的几个东欧成员国。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">募兵制跳票，蓝绿互推责任</a>
 </h2>
