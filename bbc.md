@@ -21,7 +21,19 @@
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_column_euro_refugees" target="bbc-mirror">国际纵横：愈演愈烈的欧洲移民危机</a>
+</h2>
+<p>从地中海沉船数百殁到奥地利货车陈尸数十，来自亚非的移民潮冲击着欧洲的承受力底线……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_beijing" target="bbc-mirror">观点：北京抗战阅兵 对岸为何不领情？</a>
+</h2>
+<p>一个抗战，两种表述。“九三阅兵”种种亮点非但未缓解，反而激化了两岸的积怨与对抗。原因何在？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">赖斯：中美均需有效解决双方分歧</a>
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150828_press_uk" target="bbc-mirror">英媒：“印度龟”将超越“中国兔”</a>
-</h2>
-<p>英国《泰晤士报》周五（28日）发表了该报财经专栏撰稿人科林斯的一篇评论文章。文章认为，印度的民主政治体制将使其经济超越中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_china_pension_stocks_uk_us_laws" target="bbc-mirror">简介：英国经验看中国养老金入市</a>
-</h2>
-<p>中国政府宣布养老金即将入市，BBC中文网简介英国养老金制度，以期为读者提供参考。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
