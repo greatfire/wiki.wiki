@@ -179,7 +179,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警称曼谷爆炸案“可能非恐袭”</a>
 </h2>
@@ -432,7 +432,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GMnh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在富裕与叛逆之间的年轻一代</a>
 </h2>
