@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">募兵制跳票，蓝绿互推责任</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾国防部表示，依《募兵制实施计划》，原自2016年1月1日起，役男不再征集服义务役，并改服替代役，惟为因应当前敌情威胁、区域情势升温、军队高战备新兴兵力陆续成军需求与有效执行战备演训、灾害防救及突发状况处置，经评估，明年将续征部分役男入营服役，影响人数约2万3100员。</p>
+<p>
+全募兵制是马英九总统在2009年竞选时开出的支票，但时程
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8B%9F%E5%85%B5%E4%B8%8D%E8%B6%B3-%E5%85%A8%E5%8B%9F%E5%85%B5%E5%88%B6%E5%BB%B6%E5%90%8E/a-17098383">一再延宕</a>。全募兵制本预定2014年实施，由于募兵情况不理想，前国防部长严明任内决定延后2年，改为2016年施行。</p>
+<p>
+<b>总统府指前朝政策所致</b></p>
+<p>
+面对外界批评马英九总统募兵制政见再次跳票，总统府27日二度驳斥，指当时之所以推动募兵制，是因为民进党执政时，在2004年到2008年间将征兵役期从2年缩短到1年，造成士兵在完成入伍、专长与下部队基础训练共计10个多月后，只剩下1个多月就要退伍的荒谬现象，严重影响国军战力，才使得马政府推动募兵制成为必然结果。总统府发言人陈以信并要求2006年到2007年间担任行政院副院长的蔡英文，应该诚实、负责地说明当初缩短役期的原委，而不该刻意回避，否则才真是意图推卸政治责任。</p>
+<p>
+陈以信重申，依据《宪法》规定，人民有服兵役的义务，政府不可能废除征兵制而推动全面募兵，势必采取维持"募征并行"的弹性做法，因此，未来役男仍须接受4个月的军事训练役，换言之，征兵制并未废除，只是改变方式。</p>
+<p>
+<b>蔡英文将提</b><b>"</b><b>改良式募兵制</b><b>"</b></p>
+<p>
+由于国防部突然宣布募兵制将延后一年实施，反复未定的兵役政策增加在读学生的隐忧，不少人决定休学先当兵，避免政策再变，造成影响。民进党总统参选人蔡英文表示，马英九已经执政7年多，应该有足够时间思考，并确保政策可以有效执行，若此时还把责任转嫁给上一任政府，这是很不负责任的做法。蔡英文批评，兵役牵涉到生涯规划，现在跳票后，造成很多年轻人困扰，对他们是很大的伤害。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680725/16819636" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16819636_401,00.jpg" alt="Taiwan Militär Übungen" title="台湾募兵制改革一再延宕"></a>
+<p>台湾募兵制改革一再延宕</p>
+</div>
+<p>蔡英文说，幕僚正在研拟"改良式募兵制"的具体政策内容，主要论点是募兵制实行困难并不在于薪资，而是生涯规划问题。因此，未来加入军队不仅要职能训练，更要专业训练，确保退役后的生涯发展能完整接轨。</p>
+<p>
+<b>2017</b><b>年能否实施募兵制有待观察</b></p>
+<p>
+由于马英九2016年5月就将卸任，军方主事者也将人事异动，2017年实施全募兵制这张支票能否兑现还有但观察。尤其推动募兵制后，台湾军队总兵员将逐步降低到17∼19万人，立法院军系立委与反对精简的军中将领意见相通，其实并不希望募兵制兑现。</p>
+<p>
+国防部表示，去年志愿士兵招募比前2年超出约4000员，今年也能达成阶段规画目标。另志愿士兵留营率比前2年平均留营率大幅提升，综观军队志愿役人力，自今年起呈稳定趋势成长。军方说，台湾推动募兵制执行迄今仅3年多，已见成效，并与先进国家转型过程类同，均以逐年增加募兵、减少征兵方式，完成人力转换。军方高层官员估计，这次再延1年，若配合兵力结构调整，2017年有机会达成全募兵制目标。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决海德瑙集会禁令部分违法</a>
 </h2>
 <p>
@@ -884,55 +922,6 @@ rechts
 <p>
 此次会议发表了众多意向声明，但很少具体结果。第三次西巴尔干会议计划明年在法国举行。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GN6m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏丹称巴希尔将访华</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%8F%E4%B8%B9%E6%80%BB%E7%BB%9F%E7%8B%BC%E7%8B%88%E9%80%83%E7%A6%BB%E5%8D%97%E9%9D%9E/a-18517610" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">苏丹总统狼狈逃离南非</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>受到国际逮捕令通缉的苏丹总统巴希尔周一提前结束了在南非的行程，赶在南非法院下达逮捕令之前离开了南非，飞回喀土穆。
-(15.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%98%85%E5%85%B5-%E5%98%89%E5%AE%BE%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89/a-18670564" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国大阅兵 嘉宾名单出炉</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>举行阅兵仪式本身足够引发关注，更具吸引力的是谁应邀参加，而最让人关注的谁远离这场活动。从中国周二公布的消息看，西方国家纷纷缺席。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E8%8B%8F%E4%B8%B9%E7%94%A8%E4%B8%AD%E4%BF%84%E6%AD%A6%E5%99%A8%E6%9D%80%E6%88%AE%E5%B9%B3%E6%B0%91/a-15730726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大赦国际：苏丹用中俄武器杀戮平民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大赦国际批评中国、俄罗斯和白俄罗斯向苏丹出售武器，实际上违反了联合国对苏丹达尔富尔地区的武器禁运制裁。该组织认为，这些武器也被用来屠杀无辜平民。 (09.02.2012)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）苏丹总统巴希尔受到国际刑事法庭通缉，他被控犯有种族灭绝和战争罪行。6月，巴希尔前往南非参加非洲联盟峰会期间，因南非一家法院考虑下达对其的逮捕令，而提前结束行程返回苏丹。这一消息成为国际媒体关注的话题。</p>
-<p>
-周三晚间，苏丹候任驻联合国大使奥马尔·达哈卜·穆罕默德向记者表示，巴希尔未来数日将对中国进行双边访问。</p>
-<p>
-中国政府公布的9月3日纪念二战结束阅兵式应邀出席的外国领导人名单中，也包括苏丹总统巴希尔。</p>
-<p>
-中国并非国际刑事法庭签约国。2005年，联合国将达尔富尔案件移送国际刑事法庭。安理会表决时，中国与美国、巴西和阿尔及利亚投了弃权票。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
