@@ -21,7 +21,7 @@
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_column_euro_refugees" target="bbc-mirror">国际纵横：愈演愈烈的欧洲移民危机</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本周五在内阁官房网站设立两个网页，展示历史文件，日本官方指这些文件支持尖阁诸岛及竹岛是日本的固有领土，引起中韩两国反对。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_us_china_republican_candidates" target="bbc-mirror">美国共和党总统候选人分别抨击中国</a>
 </h2>
