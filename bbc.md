@@ -57,7 +57,7 @@
 </h2>
 <p>匈牙利警方说，就在奥地利发现有71具移民尸体卡车的案件，已经逮捕4名嫌疑人。奥地利内政部长称此案对欧洲是警钟。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_taiwan_hatano_easy_card" target="bbc-mirror">台湾拟推出印有日本女优形象的悠游卡</a>
 </h2>
