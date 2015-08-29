@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
+</h2>
+<p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150828_china_pension_stocks_uk_us_laws" target="bbc-mirror">简介：英国经验看中国养老金入市</a>
 </h2>
 <p>中国政府宣布养老金即将入市，BBC中文网简介英国养老金制度，以期为读者提供参考。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
-</h2>
-<p>孩子纯洁的心灵容不得铜锈腐蚀，小学教育容不得股票“作乱”，振兴金融、股票不是从孩子做起，而是从产品市场魅力做起。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
