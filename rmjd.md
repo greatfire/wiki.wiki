@@ -14,6 +14,184 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//yongguandangan/20150829/15160.html" target="rmjd-mirror">最高人民法院副院长奚晓明被免职 </a>
+</h2>
+<p>
+	  <div class="searchDiv02 js_titleName ss_none">
+	<!--/s_news_content_ad_label_pdgm_120x25-->
+	<div class="navFind" id="js_search" style="position: relative; z-index: 80;">
+		 </div>
+</div>
+<div class="main" itemscope="" itemtype="http://schema.org/NewsArticle">
+	<div class="left">
+		<div id="artical">
+			<div class="clearfix" id="artical_sth">
+				<div class="share ipad_block" style="z-index: 1000;">
+					<div class="js_weixin" style="left: -36px; width: 232px; height: 0px; bottom: 30px; overflow: hidden; position: absolute; z-index: 103;">
+						<div class="ts_wx" style="height: 112px; z-index: 1000; cursor: auto; background-image: url(http://y0.ifengimg.com/commonpage/0304/arrow.gif); background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">
+							<div style="padding: 6px; width: 100%; height: 100%; position: relative; z-index: 1000;">
+								<img class="js_wx_qrcod" src="http://www.rmjdw.com/uploads/allimg/150829/1946322426-0.png" style="width: 86px; height: 86px; margin-right: 14px; float: left;"><a class="js_cmtUrl js_commentNumber" href="http://comment.ifeng.com/view.php?docUrl=http%3A%2F%2Fnews.ifeng.com%2Fa%2F20150829%2F44546499_0.shtml&docName=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%89%AF%E9%99%A2%E9%95%BF%E5%A5%9A%E6%99%93%E6%98%8E%E8%A2%AB%E5%85%8D%E8%81%8C&skey=ac9b69" style="line-height: 24px;" target="_blank"><em class="js_cmtNum">5</em><span class="ss_none">评论</span></a>
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="js_img_share_area" id="artical_real">
+				<div class="js_selection_area" id="main_content">
+					<!--mainContent begin-->
+					<p class="detailPic" style="text-align: center;">
+						<span id="cke_bm_131S" style="display: none;"> </span><img alt="" height="382" src="http://www.rmjdw.com/uploads/allimg/150829/194632F37-1.jpg" width="566"></p>
+					<p class="picIntro" style="text-align: center;">
+						<span style="font-size:18px;">奚晓明资料图</span><span id="cke_bm_131E" style="display: none;"> </span></p>
+					<p>
+						<span style="font-size:18px;">    十二届全国人大常委会第十六次会议29日经过表决，免去奚晓明的最高人民法院副院长、审判委员会委员、审判员职务。</span></p>
+					<p>
+						<span style="font-size:18px;">    2015年7月12日，中共中央纪委监察部网站发布消息称，奚晓明涉嫌严重违纪违法，目前正接受组织调查。</span></p>
+					<p>
+						<span style="font-size:18px;">    奚晓明生于1954年6月，江苏常州人，1972年1月参加工作，1975年9月加入中国共产党，北京大学法律系经济法专业毕业，研究生学历，法学博士学位。</span></p>
+					<p>
+						<span style="font-size:18px;">    奚晓明曾任最高法院研究室书记员、最高法院研究室审判员、最高法院经济审判庭副庭长、最高人民法院审判委员会委员等职，2004年6月起，奚晓明任最高人民法院党组成员、副院长、审判委员会委员。</span></p>
+					<p>
+						<span style="font-size:18px;">    据了解，奚晓明是中共十八大后，中国最高审判机关落马的首个省部级官员。(完)</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    延伸阅读：</strong></span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    落马大法官奚晓明 将最荒唐的判决写入指导书</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    7月12日，中纪委网站发布消息，最高人民法院副院长、党组成员奚晓明涉嫌严重违纪违法，目前正接受组织调查。</span></p>
+					<p>
+						<span style="font-size:18px;">    奚晓明被查，疑涉及山西张新明与吕中楼的矿山股权纠纷案——张新明的代理律师李飞是奚晓明大学同学，但李飞坚决否认涉案。</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    民法学界称，张新明案是最高法院的一次“最荒唐的判决”。作为“学者型法官”，奚晓明将此案编入了最高法院指导审判的书中。</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    此外，张新明案判决是提交“最高人民法院审判委员会民事、行政审判专业委员会讨论组”决定的。奚晓明（上周之前）只是这个讨论组的其中一员。</span></p>
+					<p>
+						<span style="font-size:18px;">    时隔7年，继黄松有之后，1949年后落马的最高级别司法官员再添一位。</span></p>
+					<p>
+						<span style="font-size:18px;">    中纪委2015年7月12日发布的消息仅36个字：最高人民法院副院长、党组成员奚晓明涉嫌严重违纪违法，目前正接受组织调查。</span></p>
+					<p>
+						<span style="font-size:18px;">    当日，最高法院官网已将奚晓明的名字抹去。他在最高法院工作了33年，担任副院长11年。</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    1.“几十年来最荒唐的审判”</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    北京日报官方微信公众号“长安街知事”当日披露，奚晓明被指与山西的官商有勾结，去年曾被中纪委约谈过。</span></p>
+					<p>
+						<span style="font-size:18px;">    多家媒体报道称，奚晓明疑涉入前山西两大煤商张新明与吕中楼的股权转让纠纷案。</span></p>
+					<p>
+						<span style="font-size:18px;">    案子的大概缘由是：山西省金业集团董事长张新明购买金海煤矿时遇到资金短缺，以股权转让等方式向吕中楼持有的山西沁和投资有限公司借款，最后将股权悉数转给沁和。沁和最终共支付4.23亿元（张新明所承认的数额），获得在该煤矿占股62%。</span></p>
+					<p>
+						<span style="font-size:18px;">    不久，该煤矿市价飙升至百亿元，张新明想要回股权遭拒，于是以转让价格过低为由发起诉讼，要求废止当年的转让合同。山西省高院一审支持了张新明的诉求。</span></p>
+					<p>
+						<span style="font-size:18px;">    此案上诉至最高法院后，于2012年9月作出判决：判令沁和归还张新明46%的股权。案号为“（2011）民二终字第76号”。</span></p>
+					<p>
+						<span style="font-size:18px;">    2013年1月，针对“76号判决”召开的两场研讨会在北京召开，国内最著名的民法和民诉法学者几乎悉数到场。</span></p>
+					<p>
+						<span style="font-size:18px;">    几乎从不参加个案讨论的中国社科院法学所研究员梁慧星主动参会，“这样高级别的、如此糊涂的判决，如果再不出来说句话，实在是对不起法律的良心了。”</span></p>
+					<p>
+						<span style="font-size:18px;">    “如果煤炭价不涨，也就没有了这个案子。现在煤炭价涨了，才有了这个案子。”梁慧星解释，最高法院依据公平原则作出判决是错误的，既然双方当事人都是商人，那么双方约定的就是公平的，只要不违法，不损害国家和社会利益，法院就没有权利干预。</span></p>
+					<p>
+						<span style="font-size:18px;">    “这个判决颠覆了十几项法律原则和制度，”梁慧星说，最高法院的判决具有全国性的指导作用，如果下级法院都效仿，“那法律关系就乱了，社会就乱了，社会稳定就不存在了，法治国家就很难实现了。”</span></p>
+					<p>
+						<span style="font-size:18px;">    西南政法大学民商法学院教授谭启平的话更直接：“这个判决是我几十年来看到的最荒唐的判决。”</span></p>
+					<p>
+						<span style="font-size:18px;">    最高法院民二庭负责审理此案。但如此重大的案子，在有大量新证据提交的情况下，最高法院却没有开庭审理。</span></p>
+					<p>
+						<span style="font-size:18px;">    张新明最终如愿以偿的拿回了股权。</span></p>
+					<p>
+						<span style="font-size:18px;">    据财新网报道，张新明在最高法院的一位上诉代理律师，系奚晓明在吉林大学的同学。张新明在此案的诉讼中，被疑得到奚晓明的帮助。</span></p>
+					<p>
+						<span style="font-size:18px;">    南方周末记者查实，张新明的上诉代理律师是山西黄河律师事务所主任李飞，他与奚晓明确实同在1982年1月毕业于吉林大学法律系。律所的网站介绍，当事人对他的评价是“聘请了李律师，我们放心”。</span></p>
+					<p>
+						<span style="font-size:18px;">   因涉及华润并购案，张新明已于2014年8月被有关部门控制。</span></p>
+					<p>
+						<span style="font-size:18px;">    2015年7月13日，李飞在电话中对南方周末记者表示，“我可以负责任地讲，这个事情（奚晓明被查）与我们和这个案子（张新明案）一点儿也没关系。”</span></p>
+					<p>
+						<span style="font-size:18px;">    南方周末记者注意到，“76号判决”并非合议庭作出，而是提交“最高人民法院审判委员会民事、行政审判专业委员会讨论组”决定的。</span></p>
+					<p>
+						<span style="font-size:18px;">    南方周末记者从最高法院内部人士处获悉，这个讨论组成员包括了多位最高法院领导，以及有审委会委员身份的相关审判庭的庭长们。奚晓明（上周之前）只是其中一员。</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    2.很多工具书的主编</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    在被查之前的最高法院领导班子中，奚晓明是唯一有过公安经历的大法官。他在沈阳当了六年警察后，考入吉林大学法律系。1982年1月大学毕业后进入最高法院，并工作至今。</span></p>
+					<p>
+						<span style="font-size:18px;">    奚晓明先在研究室待了11年。此后，他的工作重心一直都在民商事审判。</span></p>
+					<p>
+						<span style="font-size:18px;">    1993年7月起，奚晓明担任最高法院经济审判庭副庭长。2000年经济审判庭变更为民事审判第二庭，担任庭长，并升任最高法院审判委员会委员。2004年6月，奚晓明升任最高法院党组成员、副院长。</span></p>
+					<p>
+						<span style="font-size:18px;">    在最高法院的四个民事审判庭中，民一庭管“家长里短”及房地产纠纷，民三庭专事知识产权审判，民四庭负责涉外和海事海商审判。民二庭负责商事审判，因此又俗称“商事庭”。接近最高法院的人士确认，被查之前，奚晓明分管的主要是民一庭和民二庭。</span></p>
+					<p>
+						<span style="font-size:18px;">    近年来每召开全国民商事审判工作会议，代表最高法院出席并讲话的，就是主管民商事审判的副院长奚晓明。广义的民商事，包括了民二、民三、民四等三个审判庭的管辖范围；狭义的民商事，指的就是民二庭的管辖范围。</span></p>
+					<p>
+						<span style="font-size:18px;">   商事审判对专业能力要求尤其高。最高法院一位庭长告诉南方周末记者，在最高法院内部，奚晓明的人品及能力，均有很好的口碑。</span></p>
+					<p>
+						<span style="font-size:18px;">    在研究室工作期间，奚晓明拿到了北京大学的民法学硕士学位；2002年7月又获得北京大学法学博士学位。南方周末记者了解到，他的导师是民法大家魏振瀛教授。</span></p>
+					<p>
+						<span style="font-size:18px;">    2007年10月23日，奚晓明被中国人民大学聘为兼职教授。人大法学院院长称之为“真正的学者型法官”，“在民商法学界有相当大的影响”。</span></p>
+					<p>
+						<span style="font-size:18px;">    在被查之前的这两个月里，奚晓明又多了两个学术头衔：最高法院民法典编纂工作研究小组组长和最高法环境资源司法研究中心主任。前者尤为重要。编纂民法典是中国几代法律人的梦想，曾四次启动但均搁置。</span></p>
+					<p>
+						<span style="font-size:18px;">    到了最高法院民二庭的案子，除了涉及的法律关系比较复杂之外，由于涉案金额往往动辄几亿甚至数十亿，给了外界更多想象的空间。</span></p>
+					<p>
+						<span style="font-size:18px;">    7月12日，奚晓明的博士生同学、律师张庆方所撰写的《致奚晓明同学》透露了如下细节：奚院长是个非常谨慎的人，这当然和他是经济庭出来的有关。因为经常要对重大的经济利益之争做出决断，他自然就免不了经常成为攻击的焦点。这也导致他在仕途中的每一个重要关口，都伴随着众多的举报。</span></p>
+					<p>
+						<span style="font-size:18px;">    除了审判工作之外，最高法院的重要功能是对下指导。许多司法解释，如《担保法》司法解释、《破产法》司法解释的很多条文都出自奚晓明之手。</span></p>
+					<p>
+						<span style="font-size:18px;">    一位中级法院民庭庭长告诉南方周末记者，每次有法律或司法解释出台，最高法院就会出一套书，此外还有常年出版的审判指导用书。这些书往往由最高法院的相关审判庭编写，主编一般由主管副院长挂名。</span></p>
+					<p>
+						<span style="font-size:18px;">    这两类书，许多民事法官人手一套，使用率非常高。上述庭长说，这些书里提到的案例，即使不属于最高法院正式公布的“指导性案例”或“典型案例”，也都被认为具有相当的指导作用。</span></p>
+					<p>
+						<span style="font-size:18px;">    而颇受争议的张新明与吕中楼的股权转让纠纷案，被列为“指导案例”，写进了奚晓明主编的《最高人民法院商事审判指导案例(2012)公司与<a href="http://auto.ifeng.com/news/finance/" target="_blank">金融</a>》一书中，其裁判要点是：如何判断股权转让协议是否应予解除。</span></p>
+					<p>
+						<span style="font-size:18px;"><strong>    3.两个悲剧的“学者型法官”</strong></span></p>
+					<p>
+						<span style="font-size:18px;">    展现在公众面前的中国最高法院大法官，往往是他们的会议讲话或者所出版的指导类书籍，亲自审案的案例，非常少见。</span></p>
+					<p>
+						<span style="font-size:18px;">    自2002年3月首次评定、晋升大法官，13年以来，中国产生了3位首席大法官和110多位大法官。而南方周末记者在公开资料里，仅找到18次大法官审案案例。</span></p>
+					<p>
+						<span style="font-size:18px;">    其中，由原最高法院副院长黄松有审理的就占了4例。他最后一次开庭审案，是在2007年12月4日。</span></p>
+					<p>
+						<span style="font-size:18px;">    整整6年后，2013年12月4日，终于又有最高法院大法官披挂上阵，他就是奚晓明。</span></p>
+					<p>
+						<span style="font-size:18px;">    这是第十三个全国法制宣传日，最高人民法院公众开放日。最高法院第一大法庭，奚晓明敲响法槌，审理腾讯与奇虎360扣扣保镖不正当竞争纠纷上诉案。</span></p>
+					<p>
+						<span style="font-size:18px;">    这起“中国互联网反不正当竞争第一案”，被媒体称作“3Q大战”。二审开庭及宣判均以“全媒体”形式全程直播。</span></p>
+					<p>
+						<span style="font-size:18px;">    根据在场媒体的描述，审判长奚晓明迅速将“3Q大战”的争议归纳为5个焦点问题。庭审中，大法官不时有针对性地发问，对互联网行业新的技术名词、经营模式皆信手拈来。</span></p>
+					<p>
+						<span style="font-size:18px;">    2014年2月24日，长达76页3.6万余字的判决书公布。</span></p>
+					<p>
+						<span style="font-size:18px;">    大概是有太多的相似之处，不少媒体将奚晓明与黄松有相提并论。</span></p>
+					<p>
+						<span style="font-size:18px;">    两个人都是民法学界业内公认的“学者型法官”，拥有博士学位，只是擅长的细分领域不同：黄松有擅长的是婚姻等传统的民事审判，而奚晓明更偏重商事和知识产权审判。</span></p>
+					<p>
+						<span style="font-size:18px;">    若要论学术成就，或许黄松有还更高一筹。他居然在落马后获得了钱端升法学研究成果奖二等奖。</span></p>
+					<p>
+						<span style="font-size:18px;">    黄松有的研究甚至超越了民事领域。2001年6月28日，就因冒名上学引发的<a href="http://renwuku.news.ifeng.com/index/detail/274/qiyu" target="_blank">齐玉</a>苓诉陈晓琪案，最高法院作出了一份批复，认为陈晓琪等以侵犯姓名权的手段，侵犯了齐玉苓“依据宪法规定所享有的受教育的基本权利”，并造成了具体的损害后果，应承担相应的民事责任。</span></p>
+					<p>
+						<span style="font-size:18px;">    齐玉苓案因此被称为“宪法司法化第一案”。时任最高法院民一庭庭长黄松有还专门在《人民法院报》就此批复撰文《宪法司法化及其意义》，认为“我国在司法实践中可以逐步将宪法引入诉讼程序，直接作为法院审理案件的法律依据而在裁判文书中援引。”</span></p>
+					<p>
+						<span style="font-size:18px;">    2008年12月24日，黄松有被免职还不到两个月，最高法院废止这份批复。“宪法司法化”的呼声也从此偃旗息鼓。</span></p>
+					<p>
+						<span style="font-size:18px;">    黄松有被查后，“学者型法官”的名声一夜之间跌入谷底。根据2010年1月的判决，黄松有因犯受贿罪和贪污罪被判无期徒刑。而坊间则更津津乐道的，是有关他喜欢幼女的癖好。</span></p>
+					<p>
+						<span style="font-size:18px;">    2012年，当嫖宿幼女罪争议白热化的时候，甚至有不少人相信，嫖宿幼女罪是黄松有所制定。实际上，这个罪名是1997年刑法大修时写入的，当时黄还只是广东的一名法官。而关于他玩弄幼女的传闻，也无据可查。</span></p>
+					<p>
+						<span style="font-size:18px;">    失去的不仅是自由与声誉。</span></p>
+					<p>
+						<span style="font-size:18px;">    人民法院出版社一位编辑告诉南方周末记者，2007年出版的《<中华人民共和国物权法>条文理解与适用》，原本的署名是“黄松有主编、最高人民法院物权法研究小组编著”，2013年再版时，“黄松有主编”被删除。</span></p>
+					<p>
+						<span style="font-size:18px;">    人走茶凉。黄松有落马后，《民事审判指导与参考》主编也换成了奚晓明。</span></p>
+					<p>
+						<span style="font-size:18px;">    这回，出版社或许又要有所准备了——奚晓明主编的书，可远远多于黄松有。南方周末记者在亚马逊网站上查找到“奚晓明”的词条达360多条，其中大量的图书为其主编的工具书。</span></p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<span id="cke_bm_129E" style="display: none;"> </span><span id="cke_bm_130E" style="display: none;"> </span><br></p>
+<p>
+	<small> ============== -1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150827/15159.html" target="rmjd-mirror">美国共和党竞选人为何喜欢抨击中国？  </a>
 </h2>
 <p>
@@ -1196,92 +1374,6 @@
       </p>
 <p>
 	<small> ============== 28天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//shidaixianfeng/20150728/15140.html" target="rmjd-mirror">胡德平：父亲不解反左起来的毛泽东为何搞文革 </a>
-</h2>
-<p>
-	  <p>
-	<span style="font-size:18px;">     人民出版社今年一月出版的《那些人，那些事》，我没有全部读完，只能零碎谈些观感。</span></p>
-<span style="font-size:18px;"><!---SSE NEWSADSTART SSE---><!-- /etc/endpage/inc1312/ep_hd_left3.shtml Start --><!-- /etc/endpage/inc1312/ep_left3.shtml Start --><!-- /etc/endpage/inc1312/ep_left3.shtml End --><!-- /etc/endpage/inc1312/ep_hd_left3.shtml End --><!---SSE NEWSADEND SSE---></span>
-<p>
-	<span style="font-size:18px;">    首先感谢王灵书同志对当代中国一些著名人物做的直接采访和间接访谈的工作。正如书中内容简介那样：“因为是独家特稿，既有对人物、事件的真实描述，又有独到见解的理性评说，值得细细品读、思考，更值得研究这一段历史的专家、学者借鉴。”</span></p>
-<p>
-	 </p>
-<p>
-	<span style="font-size:18px;">    作者在书中写到师哲同志，要说师哲同志的历史，就离不开他在中苏两党两国关系的工作、生活与思考，他也是中苏关系发展史中的一位重要见证人。中苏关系也是干部、群众关心的一个历史问题，尤其是在大论战时期中，思考过这一课题的人们。</span></p>
-<p>
-	<span style="font-size:18px;">    师哲同志对我党“九评”的评语是：“‘九评'经不住历史的检验，站不住脚了。”他也承认有个争夺国际运动领导权的问题，但他又补充说了一句：“毛泽东心里明白，但赫鲁晓夫心里不明白。”师哲同志这种分析是有他工作、生活的基础为根据的。他毕竟从1940年开始就在主席身边工作了十八年，先后担任过中央书记处办公室主任，中央政治局秘书处主任的职务，又有相当的中外文化基础。因此，他对毛主席心灵细微处，或不易表露出来的感情、思想倾向有着常人难以有的洞察力。</span></p>
-<p>
-	<span style="font-size:18px;">    他这种认识和阎明复同志在《回忆录》一书中的分析基本一致。我认为作者做这一记录很有价值！有一处我要澄清一下。在明复同志《回忆录》的座谈会上，我说过中共批判苏共修正主义，如果与事实不符，那么为何三十年后苏共又垮台了呢？明复同志回忆录中的观点可能是，苏共的垮台，不是因为它是修正主义，而是党内几十年的“左”，导致了苏共生命力的枯竭和领导力的死亡。如果是这样，我非常赞成。</span></p>
-<p>
-	<span style="font-size:18px;">    和阎明复、师哲两位同志一样，纪登奎同志也对中苏论战持同一观点。王灵书同志在1988年单独和纪登奎同志有一次长谈。纪对王说：“很可惜，‘九评'文字虽好，但经不住历史检验。现在九篇文章中，除了批评斯大林个人迷信部分等外，其他大部分都站不住了。”关于毛泽东是否要和苏联领导人争国际领袖的问题，纪登奎认为：“这个后来有，但开始没有，开始主要是为了维护国家主权。”这种区分的分析提出来是非常好的，但历史分析，还要更多的史料面世、研究才能有更强的说服力。党史专家，研究国际共运的专家，国家领导人的认识和一般干部、群众应有所区别。以史为鉴，目的还是着眼未来，搞清一切细节很难如愿。</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="胡德平(资料图)" border="0" height="509" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG2K61-0.jpg" title="胡德平(资料图)" width="387"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">胡德平(资料图)</span></p>
-<p>
-	<span style="font-size:18px;">    说到我的父亲耀邦同志和纪登奎的关系，作者书中写的一段历史似有矛盾之处，我想提出来做一辨析看看有无道理。书中写到：</span></p>
-<p>
-	<span style="font-size:18px;">    党的十一届三中全会后，耀邦有一次谈到纪登奎说，这个人最年轻，也最危险，是一颗“定时炸弹”。</span></p>
-<p>
-	<span style="font-size:18px;">    后来，过了一年多，耀邦看了许多材料，又了解了关于纪登奎同志的不少情况，完全改变了他原来对纪登奎的看法。</span></p>
-<p>
-	<span style="font-size:18px;">    文革中，父亲给我讲过：当他1964年即将到陕西工作之前，他的团中央第一书记的职务并未免除，只是改由胡克实同志主持团中央的工作。究竟由谁就任以后的团中央第一书记呢？他向中央推荐了两个人，一个是纪登奎，另一个是赵紫阳。我相信这在中央组织部的档案中会有保存。这点在作者的书中也有蛛丝马迹的反映，其一，耀邦同志说，纪登奎同志文革前就是接班人苗子。耀邦同志为何知道纪登奎在文革前就是接班人的苗子，可见他对纪还是相当了解；况且纪登奎同志1937年参加革命后，并在晋东及和顺县、鲁西区党委做过青救会的工作。青救会就是由中共领导的青年团改名的统一战线的青年组织。从这两个原因分析，耀邦同志推荐纪是可信的。其二，耀邦同志说，纪登奎同志在文革中的错误主要发生在文革前期，非中后期，而且主要是在河南工作期间。既然纪在中后期，在中央工作没有什么错误，怎么以后又会成为一颗定时炸弹呢？其三，邀邦同志认为纪登奎同志到中央后做过一些好事，如解放干部，缺点只是好事做的不够。在解放干部的问题上，大家都知道高级干部的解放决定权在毛主席，纪的权力再大，也是有限的，责任不在纪，所以耀邦同志说，纪只是有缺点，连错误都不算。其四，毛主席和纪登奎的关系，父亲也是知道的。他在文革中曾告诉我，毛主席和登奎的交往。所以父亲一直不认为登奎是“双突”上来的干部。</span></p>
-<p>
-	<span style="font-size:18px;">    父亲和纪登奎同志在文革中的接触，正如书中所说，大约在1972年确有过两次谈话，纪对父亲首先还是多方问候，身体怎么样呀？这几年怎么样呀？听说你家来的人太多了，如何如何呀？最后问父亲，现在想做什么工作呀？至于分配工作，父亲对纪说：“是想做点工作。中央今天下命令，我明天就走。但我有个要求，临走之前我要同毛主席谈次话！”第二天，纪又和父亲谈了一次话，他问父亲还有什么要求，父亲说：“我说一句很感性的话，就在你面前摆这么一个资格。就请主席接见一下，二十分钟可以，十分钟也可以。”若干年后，父亲解释他为什么要见主席一次的原因。他当时的想法是想在主席面前冒一次险，文革不能这么搞下去了，也不是全盘否定。同时，他也想到，如到下面工作，主席也高龄了，他可能永远见不了面了，而他又是在毛主席耳提面命的提携下成长起来的中共干部，这一切都不能使之忘怀，毛泽东是反左起来的，以实事求是的态度团结了全党，“文革”到今天实在让他不理解。所以他才提出这一要求。父亲的这种执着是否太天真了呢？</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="1957年，胡耀邦与毛泽东、周恩来合影(资料图)" border="0" height="411" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG255F-1.jpg" style="cursor: pointer;" title="点击查看原图" width="600"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">1957年，胡耀邦与毛泽东、周恩来合影(资料图)</span></p>
-<p>
-	<span style="font-size:18px;">    那两次谈话纪一直没有说中央想分配他做什么工作，而是希望父亲主动说出来。父亲也没主动提意见，以后这事就无下文了。父亲认为这两次谈话，有打太极拳的味道，对自己的表态也不后悔。现在看到作者记述纪登奎同志的话说：毛主席到了晚年，就几乎谁也不相信了。我们见他也不那么容易……见他时，说话也不随便，生怕哪句话说错了，跟20世纪五六十年代见他不一样了。党内生活不正常，这是党的悲剧，也是他个人的悲剧。实际情况不就是这样嘛，当时父亲提出要见主席的要求，况且还是一个被打倒之后，虽然已获解放，但还未工作的人，想见主席，岂不奢望太重，自不量力了吗？重要的是，至今有人不承认文革给党和国家造成悲剧的事实，请看看纪登奎同志的回忆还是极有参考价值的。</span></p>
-<p>
-	<span style="font-size:18px;">    感谢王灵书同志，用了很大篇幅写了我的父亲，以表达他的怀念之情。尤其是写到在追悼会后，母亲在葬花前的讲话和1990年母亲在父亲墓碑前的讲话，书中对每个字的记录，字字清晰，就如录音一样，母亲就是这么讲的，非常真实。</span></p>
-<p>
-	<span style="font-size:18px;">    容我再补充一点，纪登奎同志和父亲谈完话后就告诉母亲：“家里一个也不动，你简单给我整理一下，今天下命令，我明天就走，人总要搞点志气嘛，没得志气不行！”1975年全党又掀起“批林批孔”运动。母亲当时已在北京纺织局工作，她的见识没有父亲高。但也不是母亲一切都不如父亲那么勇敢无畏！有一次母亲让我帮她整理一下她的“批林批孔”发言稿，母子俩句句推敲，字字斟酌。父亲在旁拍着腿说：“言多必失！言多必失！不要发言，要发言也要少讲，少讲。”看到父亲那么真诚实意的阻拦，那么为母亲着想，我们母子俩不禁哈哈大笑起来。母亲说：“这有什么，这有什么，不就是谈认识嘛。”父亲最后无耐地说：“好嘛，好嘛！你们以后看嘛！”父亲虽然这么说，但奇怪的是，以后父亲似乎更爽朗了，开玩笑的时候更多了，有事和母亲商量的时候也更多了。</span></p>
-<p>
-	<span style="font-size:18px;">    父亲去世以后，全家陷入巨大的悲痛之中，母亲不经意说了一句话：“孩子们的压力太大了，我不能给他们再加压力。”整个追悼会前后，她没有掉一滴眼泪！</span></p>
-<p>
-	<span style="font-size:18px;">    作者从二十一个侧面写了父亲的工作和生活。历史让我又一次感到真善美的力量。</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="邓小平与胡耀邦、赵紫阳（中）(资料图)" border="0" height="474" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG22437-2.jpg" title="邓小平与胡耀邦、赵紫阳（中）(资料图)" width="600"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">邓小平与胡耀邦、赵紫阳（中）(资料图)</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="1981年,邓小平,陈云,胡耀邦在人民大会堂(资料图)" border="0" height="480" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG2I46-3.jpg" style="cursor: pointer;" title="点击查看原图" width="600"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">1981年,邓小平,陈云,胡耀邦在人民大会堂(资料图)</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="1986年2月，胡耀邦在云南省委书记普朝柱（右一）和贵州省委书记胡锦涛（左二）陪同下参加罗平县板桥区长底乡的春节民族团结联欢会（右二为罗平县布依族副县长熊秀芬，右五为中办副主任温家宝）。" border="0" height="301" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG241I-4.jpg" style="cursor: pointer;" title="点击查看原图" width="600"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">1986年2月，胡耀邦在云南省委书记普朝柱（右一）和贵州省委书记胡锦涛（左二）陪同下参加罗平县板桥区长底乡的春节民族团结联欢会（右二为罗平县布依族副县长熊秀芬，右五为中办副主任温家宝）。</span></p>
-<span style="font-size:18px;"><!--SSE PAGEBREAK SSE--></span>
-<p style="text-align: center;">
-	<span style="font-size:18px;"><img alt="对越作战时期胡耀邦视察法卡山前线阵地(资料图)" border="0" height="620" id="currentImg" src="http://www.rmjdw.com/uploads/allimg/150728/1AG23140-5.jpg" title="对越作战时期胡耀邦视察法卡山前线阵地(资料图)" width="600"></span></p>
-<p style="text-align: center;">
-	<!--redundency--></p>
-<p class="news_img_title" style="text-align: center;">
-	<span style="font-size:18px;">对越作战时期胡耀邦视察法卡山前线阵地(资料图)</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 32天前</small>
 </p>
 <table>
     <tr>

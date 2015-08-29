@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛再度摘金</a>
+</h2>
+<p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_aus_migrant_children" target="bbc-mirror">奥地利拦截移民小货车救出3名儿童</a>
 </h2>
 <p>奥地利警察从一辆载有26名非法移民的小货车当中救出3名儿童。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
 <p>台湾总统马英九周六（29日）重申，台湾官方的立场是，国民党前主席连战“不宜参加”出席中国大陆抗战阅兵活动。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_4x100_race" target="bbc-mirror">田径世锦赛：中国队破男子4x100米亚洲纪录</a>
-</h2>
-<p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
