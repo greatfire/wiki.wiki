@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.xilesou.com/"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="http://www.eeeke.com/">http://www.eeeke.com/</a></li>
-    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
+<li><a href="http://www.egeso.com/">http://www.egeso.com/</a></li>
+    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
     </ul>
