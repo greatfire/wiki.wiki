@@ -105,7 +105,7 @@
 </h2>
 <p>一个抗战，两种表述。“九三阅兵”种种亮点非但未缓解，反而激化了两岸的积怨与对抗。原因何在？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
 </h2>
