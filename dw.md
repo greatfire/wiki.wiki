@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GNoL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大马黄衫军集结首都要求总理下台</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周末，马来西亚首都吉隆坡的街道放眼望去如同一片黄色海洋。发起此次抗议活动的是民主运动团体“净选盟4.0”（Bersih 4.0）。此前马来西亚已将净选盟的黄色T恤及相关印刷品列为禁物，但仍无法阻止大批的“黄衫军”走上街头。</p>
+<p>
+参与示威的退休教师Sheila Devaraj说出了许多民众的心声：“我们要告诉纳吉布，人民不再需要他。我们感到愤怒。”她表示，在马来西亚面临物价高涨、经济低迷以及货币贬值的窘境时，纳吉布的贪腐丑闻是对“生活艰辛的百姓又一次侮辱”。</p>
+<p>
+马来西亚反对派团体净选盟号召支持者自当地时间8月29日下午2时至8月30日晚间11时59分进行34小时的集会。马来西亚当局为防止示威民众进入市中心的独立广场，已派遣大量警力驻守，并且在街道上设立路障。示威活动截至目前为止和平进行。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18681117/18680857" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18680857_401,00.jpg" alt="Proteste gegen die Regierung in Kuala Lumpur Malaysia" title="民主运动团体净选盟4.0发起大规模集会游行"></a>
+<p>民主运动团体净选盟4.0发起大规模集会游行</p>
+</div> <p>
+马来西亚总理纳吉布称民众在周一国家独立纪念日前进行示威缺乏尊重。大马官方媒体马来西亚国家新闻社引述纳吉布对示威者称：“难道你们的爱国之心和对祖国的热爱如此肤浅和贫乏？”自1957年执政的马来西亚“国民阵线”（BN）长期以来因为腐败、裙带关系以及纳吉布的专制风格饱受抨击。</p>
+<p>
+纳吉布近日来更深陷腐败丑闻。美国《华尔街日报》七月披露，纳吉布的个人帐户自2013年开始约有7亿美金入账。据马来西亚政府成员表示，这笔金额是来自沙特阿拉伯不明金主的“政治献金”。两周前，反对党“人民公正党”就纳吉布私人账户获得7亿美金一事向法院提出民事诉讼。纳吉布本人则否认贪污，并指此事是反对派施加的“阴谋”。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方逮捕爆炸案嫌犯 3名维吾尔人被传讯</a>
 </h2>
 <p>
@@ -142,7 +168,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰逮捕1名爆炸案嫌犯  3名维吾尔人被传讯</a>
 </h2>
@@ -223,7 +249,40 @@
 目前，中国90后的年轻人有1.4亿，他们当中许多人都像张健丽一样，希望从中国的繁荣中分得杯羹。但也有不随大流的，如温丽丽："对我来说，最好的选择不是生活在中国。回国前，有朋友问我是否留在国外，但我还是回来了。现在很后悔。"她说，她很想去泰国，那里更自由，靠近大海。"在那里，就不用想政治上的事儿了。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GNjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦宪法法院推翻对海德瑙的集会禁令</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国东部的萨克森小镇海德瑙近日频登媒体头条：难民收容所遭攻击，极右翼团体和仇外分子制造骚乱，德国总理、总统分别前往当地难民收容所探视。周五（8月28日）晚，当地法院对右翼势力下达集会禁令，但右翼示威者仍然坚持在当地紧急难民收容所前举行集会。</p>
+<p>
+周五晚间，大批警力和十几辆警车包围了在海德瑙举行集会的极右翼示威者。右翼激进分子聚集在紧急难民营对面的一家超市外。一名警方发言人表示，“为避免进一步引发骚动，警方对约180名极右翼分子采取了驱离措施。”当晚未发生其他犯罪行为。<br><br><strong>手握啤酒瓶的示威者</strong></p>
+<p>
+周五当晚，警方用十余辆警车包围了示威者，许多参与集会者手中都握着啤酒瓶。右翼抗议者必须进行身份检查，并拍照存档，之后被逐个带走。据记者报道，现场没有发生抵抗。</p>
+<p>
+右翼示威者聚集的超市对面过去是一家建材市场，现在被用于收容难民的临时住所。难民住所和反对接纳难民的极右翼示威者阵营间仅隔一条马路。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680839/18678490" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18678490_401,00.jpg" alt="Deutschland Linke Demonstranten in Heidenau" title="左派欢迎难民的集会"></a>
+<p>左派欢迎难民的集会</p>
+</div> <p>
+<strong>有关禁令的争论</strong></p>
+<p>
+包岑（Bautzen）高等行政法院周五宣布，除“德累斯顿无纳粹”组织（Dresden Nazifrei）的难民欢迎活动不受禁令限制外，本周末其余公众集会都被禁止。禁令在德国上下引发不满。</p>
+<p>
+周六，联邦宪法法院推翻了这一禁令。法官们认为，没有足够的证据支持此前宣布的“警方紧急状态”。在这个周末，一切公众集会都可以正常进行。</p>
+<p>
+对于禁令的取消，一名Facebook用户评论道，“如今，这被那些纳粹们看作是自己的胜利，继续骂骂咧咧、酗酒闹事，而不懂这（取消禁令）原本是法治国家的良好体现”。</p>
+<p>
+另一名网友则评论道，保护集会自由不受“紧急状态”这样的理由威胁是好的。但联邦宪法法院“没有决定，酒鬼们可以闹事，而避免这一点的发生，正应该是行政管理的任务”。</p>
+</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海德瑙右翼反难民示威者再发冲突</a>
 </h2>
@@ -273,7 +332,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文为北京行"辩护" 日本称是草率决定</a>
 </h2>
@@ -297,7 +356,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNi2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平说期待访美 赖斯谈求同存异</a>
 </h2>
@@ -751,97 +810,6 @@ rechts
 《南华早报》报道则提到，国家网信办刚刚高调宣布为期半年的打击网络敲诈和有偿刪帖行动"圆满结束"，成果包括清理关停了近50個中央新闻网站的地方频道和专业频道、约谈了"中国经济网""中国青年网"等136家网站等。</p>
 <p>
 《南华早报》援引消息称，人民日报地方部主任牛一兵将出任人民网总裁。人民网股份有限公司的公告称，人民网的控股股东人民日报社已提名地方部主任牛一兵作为人民网董事推荐人选，人民网将于近日召开董事会，审议相关事项。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界最大食品大战"番茄大战"70周年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三（8月26日），靠近西班牙海港城市瓦伦西亚的小镇布尼奥尔举行了第70届"番茄大战"。</p>
-<p>
-在长达一个多小时的时间里，世界各地22000名参加者疯狂投掷了7卡车的170吨西红柿。</p>
-<p>
-一名30岁的澳大利亚游客詹姆斯（ Evaran James）说，"这简直太疯狂了，这就像是一场盛大的狂欢。"</p>
-<p>
-为防止番茄汁进入眼睛，一些人还带上了护目镜。番茄大战开始前，临街的商铺会关闭，墙体外和屋顶已披上遮挡物，以起到保护作用。</p>
-<p>
-据布尼奥尔公布的数据显示，参加者中20%来自西班牙本土，15%来自英国，10%来自日本，还有9%来自印度，5%来自澳大利亚，以及一些美国游客。</p>
-<p>
-2013年开始，"番茄大战"参与者必须支付门票。</p>
-<p>
-布尼奥尔是番茄盛产地区，"番茄大战"要追溯到1945年，当时互相投掷番茄的活动还仅在儿童之间展开。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利难民悲剧调查获重大进展</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）奥地利政府周五（8月28日）通报说，昨天在奥境内发现的一辆停在一条高速公路旁的冷柜货车内至少有70具尸体。由于很多尸体严重腐烂，很难马上就提供确切数字。</p>
-</div>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18679166" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18679166_404,00.jpg" alt="Österreich PK Pressekonferenz Polizei Behörde LKW Flüchtlinge Tote " title="新闻会现场（2015.8.28）"></a>
-<p>新闻会现场（2015.8.28）</p>
-</div>
-<p>根据当地警察局发言人多斯科奇尔（Hans Peter Doskozil）提供的消息，该辆冷藏运输车此前被弄到毗邻匈牙利边界的小镇尼克尔斯多夫（Nickelsdorf），并在那里的一个冷藏室内被打开。尸体都将送往维也纳法医所检验。多斯科奇尔表示，有关难民们是否如多方猜测的那样是在运输过程中窒息而死，目前还很难说。他指出，法医学家们将会确定每一个人的死亡原因。</p>
-<p>
-<strong>深夜越境</strong></p>
-<p>
-根据首批调查结果，有关方面确信，这些难民并非在奥境内死亡，而是在前往奥地利行车途中，时间大约在被发现前的一天半到两天。多斯科奇尔说，所发现的这辆人口走私车是一辆有匈牙利行驶许可证的车，在布达佩斯以东地区启程，可能于夜间越界进入奥地利。他猜测，人口走私贩们已离开奥地利。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18678829" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678829_404,00.jpg" alt="Österreich Tote Flüchtlinge in LKW entdeckt Nickelsdorf" title="“死亡难民车”即有可能是在夜间从匈牙利越界进入奥地利"></a>
-<p>“死亡难民车”即有可能是在夜间从匈牙利越界进入奥地利</p>
-</div> <p>
-对人口走私贩的缉捕行动正全力展开，为此已成立一个危机小组。负责相关案件调查的检察官福克斯（Johann Fuchs）许诺，“我们会竭尽全力，找到司机和他的幕后指使人，把这一犯罪行为查个水落石出”。他透露，已与匈牙利刑事犯罪侦缉部门建立了联系。</p>
-<p>
-<strong>“没有慈悲的逃难帮手”</strong></p>
-<p>
-奥地利内政部长米克尔—莱特纳（Mikl-Leitner）强调指出，这一悲剧让所有人震惊，“人口走私贩是刑事犯罪分子，而如果有谁到现在都还认为，世上有慈悲为怀的逃难帮手，那就无可救药了”。她表示，这一悲剧应是向全欧洲发出的一个信号，必须在欧盟外部边境地区设置难民可在那里马上得到保护的外围接纳站点。奥地利司法部长布兰德施泰特（Wolfgang Brandstetter）指出，必须在全欧洲范围内坚决打击人口走私贩。</p>
-<p>
-<strong>数名嫌疑人在匈牙利被捕</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18678640" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678640_404,00.jpg" alt="Österreich Tote Flüchtlinge in LKW entdeckt Parndorf Neusiedl am See" title="警方准备将“死亡难民车”拖走（2015.8.27）"></a>
-<p>警方准备将“死亡难民车”拖走（2015.8.27）</p>
-</div>
-<p>据奥地利布尔根兰州（Burgenland）警方周五在埃森施塔特（Eisenstadt）举行的新闻会上通报，与此案有关，在邻国匈牙利逮捕了多人，其中3人依然被拘留。他们分别是两名保加利亚籍人士和一名持匈牙利身份证的男子；两名保加利亚籍男子中有一名是黎巴嫩人，并是冷柜车的所有人；持有匈牙利身份证的男子可能是驾车者。</p>
-<p>
-警方发言人多斯科奇尔透露，曾一度逮捕7人，现在，调查集中于这三人。</p>
-<p>
-他透露，随着冷柜车被打开，发现了71人的尸体，其中8名女性、4名少年，其中一名婴儿。此外，从死者们身上找到了“一种叙利亚旅行证件”，因此，可以认为，死者们都是叙利亚难民，从而可排除死者来自非洲的可能性。他表示，尸检还在进行中。检察院方面指出，或许还要延续若干天，才能基本澄清死因和确切的时间点。</p>
-<p>
-警方相信，难民是因窒息而死亡。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18678864/18679149" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18679149_404,00.jpg" alt="Tote Flüchtlinge in LKW entdeckt Österreich Polizei Sarg Bergung " title="尸检确定每个受害人死亡个因（2015.8.28）"></a>
-<p>尸检确定每个受害人死亡个因（2015.8.28）</p>
-</div>
-<p>在当局举行记者会证实逮捕多人前，奥地利发行量最大的日报《皇冠报》率先在其网站上作了相关报道，但未说明消息来源。奥地利内政部起初不愿证实这一报道，匈牙利警方亦不予置评。</p>
-<p>
-为能尽快确认死者身份，奥地利警方已设置一条热线，供忧虑的亲属们使用。多斯科奇尔宣布，将加强在边境地区的“纵深地带”的监控，但不会进行直接边界检查。奥地利内政部长米克尔—莱特纳也作了类似的表态。她强调，所进行的是“边境地区监控”。她同时要求建立“进入欧洲的合法通道”。</p>
 
 </p>
 <p>
