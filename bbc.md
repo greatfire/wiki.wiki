@@ -21,7 +21,7 @@
 </h2>
 <p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_us_china_republican_candidates" target="bbc-mirror">美国共和党总统候选人分别抨击中国</a>
 </h2>
