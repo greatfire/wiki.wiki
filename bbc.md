@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚维多利亚州警方说取消了在墨尔本街头检查签证的“坚毅”计划，此一多部门计划在宣布之后引起了民愤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_court" target="bbc-mirror">美国法院：国安搜集电话记录“没违法”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_investigations" target="bbc-mirror">匈牙利警方就奥地利货车惨案逮捕4人</a>
 </h2>
