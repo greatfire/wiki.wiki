@@ -192,7 +192,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本批“草率决定” 潘基文称“应有之义”</a>
 </h2>
