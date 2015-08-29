@@ -533,7 +533,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">潘基文为北京行"辩护" 日本称是草率决定</a>
 </h2>
@@ -557,7 +557,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNi2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平说期待访美 赖斯谈求同存异</a>
 </h2>
