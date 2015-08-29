@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.mnsoso.com/"
+                <!-- <td><a href="http://free123.cc/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
+    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
     </ul>

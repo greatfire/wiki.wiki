@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_france_train_shootings_security_meeting" target="bbc-mirror">法国列车袭击案：欧盟巴黎举行紧急磋商</a>
+</h2>
+<p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
 <p>台湾总统马英九周六（29日）重申，台湾官方的立场是，国民党前主席连战“不宜参加”出席中国大陆抗战阅兵活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150828_coc_pupils_learn_stock" target="bbc-mirror">大家谈中国：小学生学股票没有必要</a>
 </h2>
 <p>孩子纯洁的心灵容不得铜锈腐蚀，小学教育容不得股票“作乱”，振兴金融、股票不是从孩子做起，而是从产品市场魅力做起。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_austria_lorry_bodies" target="bbc-mirror">奥地利货车内发现71具非法移民尸体</a>
-</h2>
-<p>奥地利官员说，他们在一辆货车上找到的非法移民的尸体已经增加到71具。最新报道说，警方在匈牙利逮捕了三名保加利亚人，怀疑是卡车司机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
