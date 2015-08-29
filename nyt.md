@@ -92,7 +92,7 @@
 </h2>
 <p>周四，牙买加飞人博尔特摘得世锦赛男子200米金牌。在庆祝胜利时，他被一位中国电视记者撞翻在地（中文网邀请读者试译此文）。周四晚间，在北京举行的世界田径锦标赛上，牙买加田径选手博尔特赢得了男子200米金牌。正当博尔特在鸟巢体育场奔跑着庆祝胜利的时候，被一个骑着Segway电动滑板车，手持摄像机的中国电视记者撞翻在地。博尔特毫发无损，他事后开玩笑说，这名记者是受雇于自己的老对手美国短跑选手加特林(Justin Gatlin)来攻击他的。BEIJING — American sprinters like Justin Gatlin? Usain Bolt keeps beating them and...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150827/cc27intel/" target="nyt-mirror">奥巴马得到的ISIS情报可靠吗？（英文）</a>
 </h2>
