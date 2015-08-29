@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本周五在内阁官房网站设立两个网页，展示历史文件，日本官方指这些文件支持尖阁诸岛及竹岛是日本的固有领土，引起中韩两国反对。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_us_china_republican_candidates" target="bbc-mirror">美国共和党总统候选人分别抨击中国</a>
 </h2>
