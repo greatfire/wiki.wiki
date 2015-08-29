@@ -190,7 +190,7 @@
 </div>
 <span id="cke_bm_129E" style="display: none;"> </span><span id="cke_bm_130E" style="display: none;"> </span><br></p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150827/15159.html" target="rmjd-mirror">美国共和党竞选人为何喜欢抨击中国？  </a>
 </h2>
