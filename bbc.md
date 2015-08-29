@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男子4x100夺银</a>
+</h2>
+<p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
+</h2>
+<p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>中国国家主席习近平将于下月访美，加上中国股市近日曾剧烈波动，共和党各总统候选人分别抨击中国。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_china_un_wwii_parade_ban" target="bbc-mirror">潘基文：期待前往中国出席纪念二战结束活动</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_neworleans" target="bbc-mirror">飓风10年后美国前总统布什访新奥尔良</a>
 </h2>
 <p>卡特琳娜飓风风灾10年后，美国前总统布什重返这座当时他的政府因救灾迟缓受到猛批的城市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/08/150828_china_iaaf_merrit_kidney" target="bbc-mirror">田径世锦赛：美选手梅里特换肾前摘铜牌</a>
-</h2>
-<p>在他即将接受肾脏移植手术前几天，美国跨栏选手埃里斯·梅里特在北京田径世锦赛男子110米栏决赛中收获铜牌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_poland_nazi_train" target="bbc-mirror">波兰官员：雷达影像应该是纳粹宝藏列车</a>
-</h2>
-<p>波兰文化部副部长祖卓斯基说，他99%确定一个利用穿地雷达所拍摄的影像就是二战纳粹军队使用的列车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
