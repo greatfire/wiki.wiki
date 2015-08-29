@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
+</h2>
+<p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_australia_abf_melbourne" target="bbc-mirror">澳大利亚当局难敌众怒取消街头检查签证</a>
 </h2>
 <p>澳大利亚维多利亚州警方说取消了在墨尔本街头检查签证的“坚毅”计划，此一多部门计划在宣布之后引起了民愤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_us_court" target="bbc-mirror">美国法院：国安搜集电话记录“没违法”</a>
-</h2>
-<p>美国上诉法院推翻了原来判定美国国家安全局大量搜集电话记录是违法行为的法院裁决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
