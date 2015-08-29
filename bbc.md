@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_aus_migrant_children" target="bbc-mirror">奥地利拦截移民小货车救出3名儿童</a>
+</h2>
+<p>奥地利警察从一辆载有26名非法移民的小货车当中救出3名儿童。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_cpc" target="bbc-mirror">中宣部要求学校“开学第一课”重爱国爱党</a>
 </h2>
 <p>中国媒体报道，中共中央宣传部、教育部联合下发最新通知，要求各大中小学校组织开展以爱国为主题的“开学第一课”活动。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150829_nasa_mars_isolation" target="bbc-mirror">美国航天局启动模拟火星生活实验</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>欧盟内政部长和交通官员即将在巴黎召开紧急会议，磋商如何加强欧洲国际列车的安全措施。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_taiwan_china_ma-yingjeou_lienchan" target="bbc-mirror">马英九：连战“不宜参加”北京抗战阅兵</a>
 </h2>
@@ -123,19 +129,13 @@
 </h2>
 <p>中国以打破亚洲纪录的成绩闯进2015年世界田径锦标赛男子4x100米接力决赛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_japan_china_southkorea_territorial_claims" target="bbc-mirror">中韩对日本官方设钓鱼岛独岛网页作出回应</a>
 </h2>
 <p>日本周五在内阁官房网站设立两个网页，展示历史文件，日本官方指这些文件支持尖阁诸岛及竹岛是日本的固有领土，引起中韩两国反对。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_us_china_republican_candidates" target="bbc-mirror">美国共和党总统候选人分别抨击中国</a>
-</h2>
-<p>中国国家主席习近平将于下月访美，加上中国股市近日曾剧烈波动，共和党各总统候选人分别抨击中国。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
