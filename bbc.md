@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_bankok_arrest" target="bbc-mirror">泰国宣布逮捕一名四面佛寺爆炸案嫌疑人</a>
+</h2>
+<p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
 </h2>
 <p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">习近平会见美国国家安全事务助理赖斯</a>
-</h2>
-<p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150828_china_us_rice_visit" target="bbc-mirror">赖斯：中美均需有效解决双方分歧</a>
 </h2>
 <p>中国国家主席习近平下月前往美国访问前，星期五（28日）在北京与美国安全顾问赖斯举行了会谈。</p>
 <p>
