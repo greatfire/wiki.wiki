@@ -48,7 +48,7 @@
 </h2>
 <p>[吃惊] //@邵明波:转发微博</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881538145745214" target="freeweibo-mirror">一道選擇題，可以顛覆“國家論”，讓“愛國者”精神徹底崩潰——…</a>
 </h2>
