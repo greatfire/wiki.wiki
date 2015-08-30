@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.phvb.cn/"
+                <!-- <td><a href="http://www.eeeke.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
-    <li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+<li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
+    <li><a href="http://g.openibm.com/">http://g.openibm.com/</a></li>
+    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
     </ul>
