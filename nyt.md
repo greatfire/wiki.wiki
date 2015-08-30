@@ -110,7 +110,7 @@
 </h2>
 <p>自然道的CEO杨兴平认为，政府监管弊端导致中国股市泡沫，大部分散户的赌徒思想提升了投资风险。需要向老子学习财富观念。杨兴平(Charles Yang)是上海自然道信息科技有限公司的创始人兼首席执行官。自然道是一家投资管理公司，致力于“控制风险，提高收益”。但最近几个月，这项任务变得尤为艰巨。在中国出生的杨兴平，曾在西安交通大学学习工科，拥有加州大学洛杉矶分校(University of California,Los Angeles)的博士学位。他曾担任TCL通讯(TCL Mobile Communication)负责人，他还创办了多普达通讯有限公司(Dopod Communication)，并...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150828/cc28track/" target="nyt-mirror">央视记者撞翻飞人博尔特（英文）</a>
 </h2>
