@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
+</h2>
+<p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
 </h2>
 <p>奥地利的警方表示，在小货车中被救的三名叙利亚儿童和他们的家人从接受治疗的医院中失踪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_malaysia_publicmeeting_lyy" target="bbc-mirror">吉隆坡大规模集会 要求总理纳吉布下台</a>
 </h2>
 <p>马来西亚国庆日之前，数十万民众不顾当局禁令威胁，涌入吉隆坡独立广场进行大规模集会，要求体制改革及促请丑闻缠身的总理纳吉布下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_deathpenalty" target="bbc-mirror">中国刑法再次修正取消9个死刑罪名</a>
-</h2>
-<p>中国周六（8月29日）宣布新的刑法修正案，取消9个死刑罪名，并进一步提高了对死缓罪犯执行死刑的门槛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
