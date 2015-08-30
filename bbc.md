@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
+</h2>
+<p>奥地利的警方表示，在小货车中被救的三名叙利亚儿童和他们的家人从接受治疗的医院中失踪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150830_uk_immigration_may" target="bbc-mirror">英内政大臣：欧盟内无国界加剧移民危机</a>
 </h2>
 <p>英国内政大臣特里萨·梅在《泰晤士报》发表文章说，只有那些已经找到工作的人，才可以被允许进入英国。她强调目前移民人数难以维持。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_deathpenalty" target="bbc-mirror">中国刑法再次修正取消9个死刑罪名</a>
 </h2>
 <p>中国周六（8月29日）宣布新的刑法修正案，取消9个死刑罪名，并进一步提高了对死缓罪犯执行死刑的门槛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛摘金</a>
-</h2>
-<p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
