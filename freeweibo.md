@@ -60,7 +60,7 @@
 </h2>
 <p>//@何葆国: //@陶然万柳世界: //@晋商-孙志强:受教了[微笑]。我只是觉得某政权虽然自诩“中流砥柱”，但“一分抗日,二分敷衍,七分发展,十分宣传”的小人行径终究是无耻的。//@漫游者粒子: 现在的天皇少年时也因为战争随学校疏散到边远地区，是坚定的反战者，也是优秀的科学家。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881559801180313" target="freeweibo-mirror">SPAM 没事，还有西北风。//@雪南兰: 一大奇观//@巴…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM 呵呵<br><br>RE: 明君圣师都出来了……一帮奴才……<br><img src="http://ww2.sinaimg.cn/large/b0016548gw1evkiu7mvukj20hs0hst9g.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881514305615484" target="freeweibo-mirror">明君圣师都出来了……一帮奴才……</a>
 </h2>
