@@ -240,7 +240,7 @@
 德国联邦国防军仍在当地驻扎着大约800名士兵。他们主要任务是帮助阿富汗培训当地安全力量。今年德阿两国还将庆祝百年外交往来。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO1V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯不配合 身份疑团丛生</a>
 </h2>
