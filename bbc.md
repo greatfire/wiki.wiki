@@ -21,7 +21,7 @@
 </h2>
 <p>应该说非洲小国肯尼亚夺冠书写了32年田径锦标赛的新篇章可以算是本届大赛中的一大看点。除此之外，还有哪些呢？</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中海油的加拿大子公司尼克森上月发生严重漏油事故，加拿大监管当局周六下令该公司暂停运作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_lawyers" target="bbc-mirror">失踪维权律师家属致函中国公安部长</a>
 </h2>
