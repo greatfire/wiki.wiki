@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_malaysia_protest" target="bbc-mirror">马来西亚“净选盟”反腐败集会进入第二天</a>
+</h2>
+<p>要求马来西亚总理纳吉布为金融丑闻下台的“净选盟”集会进入第二天，预料数以万计群众将继续据守街头。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
 </h2>
 <p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_bankok_arrest" target="bbc-mirror">泰国宣布逮捕一名四面佛寺爆炸案嫌疑人</a>
 </h2>
 <p>泰国警方称，逮捕一名四面佛寺爆炸男嫌；另有泰媒称，嫌犯持土耳其护照。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_uk_refugee" target="bbc-mirror">联合国警告：勿让难民潮变“团结危机”</a>
-</h2>
-<p>联合国表示，在数以百计难民为试图进入欧洲而丧生之际，多方协力方能共度时艰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
