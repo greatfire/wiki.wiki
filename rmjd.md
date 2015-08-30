@@ -190,7 +190,7 @@
 </div>
 <span id="cke_bm_129E" style="display: none;"> </span><span id="cke_bm_130E" style="display: none;"> </span><br></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150827/15159.html" target="rmjd-mirror">美国共和党竞选人为何喜欢抨击中国？  </a>
 </h2>
@@ -672,7 +672,7 @@
       
       </p>
 <p>
-	<small> ============== 12天前</small>
+	<small> ============== 13天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//jiaodianwangtan/20150815/15149.html" target="rmjd-mirror">官方回应“爆炸现场有700吨氰化物” </a>
 </h2>
