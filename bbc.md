@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_putin_medvedev_gym" target="bbc-mirror">普京和梅德韦杰夫相约健身、烧烤加品茶</a>
+</h2>
+<p>在位于索契的政府官邸内，俄国总统普京和总理梅德韦杰夫一起前往健身房锻炼。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
 </h2>
 <p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中共中央纪委监察部网站消息称，武汉钢铁(集团)原董事长、党委书记邓崎琳涉嫌严重违纪违法，目前正接受组织调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_japan_security_protest" target="bbc-mirror">日本民众加入“百万人大行动”抗议安保法案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
 </h2>
 <p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_chinese_silver" target="bbc-mirror">世锦赛手记：中国队是如何跑进世界前二的？</a>
-</h2>
-<p>“鸟巢”安静得很快，但我们知道在一天之后的颁奖礼这里还会再沸腾一次。这只是块银牌，但感觉上，这就像是中国足球队打进世界杯决赛或者广东宏远打败了洛杉矶湖人——不是，但很像。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
