@@ -21,13 +21,13 @@
 </h2>
 <p>英国内政大臣特里萨·梅在《泰晤士报》发表文章说，只有那些已经找到工作的人，才可以被允许进入英国。她强调目前移民人数难以维持。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_factories_relocation" target="bbc-mirror">天津爆炸：中国逾千化工企业需搬迁改造</a>
 </h2>
 <p>中国工业和信息化部部长苗圩透露，天津爆炸事故发生后，各省近日纷纷上报搬迁改造项目计划，全国约有一千多个化工企业需要搬迁改造。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
 </h2>
