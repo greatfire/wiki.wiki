@@ -33,25 +33,25 @@
 </h2>
 <p>马来西亚国庆日之前，数十万民众不顾当局禁令威胁，涌入吉隆坡独立广场进行大规模集会，要求体制改革及促请丑闻缠身的总理纳吉布下台。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_deathpenalty" target="bbc-mirror">中国刑法再次修正取消9个死刑罪名</a>
 </h2>
 <p>中国周六（8月29日）宣布新的刑法修正案，取消9个死刑罪名，并进一步提高了对死缓罪犯执行死刑的门槛。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛摘金</a>
 </h2>
 <p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛再度摘金</a>
 </h2>
 <p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_aus_migrant_children" target="bbc-mirror">奥地利拦截移民小货车救出3名儿童</a>
 </h2>
