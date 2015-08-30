@@ -45,7 +45,7 @@
 </h2>
 <p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
 </h2>
