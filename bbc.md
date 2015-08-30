@@ -21,7 +21,7 @@
 </h2>
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_us_katrina_anniversary" target="bbc-mirror">美国新奥尔良纪念卡特琳娜风灾十周年</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_chinese_silver" target="bbc-mirror">世锦赛手记：中国队是如何跑进世界前二的？</a>
 </h2>
