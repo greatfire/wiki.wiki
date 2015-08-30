@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
+</h2>
+<p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
 </h2>
 <p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>“鸟巢”安静得很快，但我们知道在一天之后的颁奖礼这里还会再沸腾一次。这只是块银牌，但感觉上，这就像是中国足球队打进世界杯决赛或者广东宏远打败了洛杉矶湖人——不是，但很像。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_malaysia_publicmeeting_lyy" target="bbc-mirror">吉隆坡大规模集会 要求总理纳吉布下台</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
 </h2>
 <p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_uk_refugee" target="bbc-mirror">联合国警告：勿让难民潮变“团结危机”</a>
 </h2>
 <p>联合国表示，在数以百计难民为试图进入欧洲而丧生之际，多方协力方能共度时艰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_breaking_thai_arrest_turkish" target="bbc-mirror">最新消息：泰逮捕四面佛寺爆炸嫌犯</a>
-</h2>
-<p>泰逮捕四面佛寺爆炸嫌犯。有警方透露称，嫌犯持有土耳其护照。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
