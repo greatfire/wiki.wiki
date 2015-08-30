@@ -21,7 +21,7 @@
 </h2>
 <p>十年前，卡特琳娜飓风重创美国南部。周日（30日），在受灾最严重的新奥尔良市举行了纪念仪式。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_malaysia_protest" target="bbc-mirror">马来西亚“净选盟”反腐败集会进入第二天</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>“鸟巢”安静得很快，但我们知道在一天之后的颁奖礼这里还会再沸腾一次。这只是块银牌，但感觉上，这就像是中国足球队打进世界杯决赛或者广东宏远打败了洛杉矶湖人——不是，但很像。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_malaysia_publicmeeting_lyy" target="bbc-mirror">吉隆坡大规模集会 要求总理纳吉布下台</a>
 </h2>
