@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
+</h2>
+<p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至150人 失联23人</a>
 </h2>
 <p>天津滨海新区大爆炸，截至周日下午3时遇难者人数增至150人。事故发生半个多月后，天津官方宣布现场周边受损房屋的处置方式.</p>
@@ -28,6 +34,12 @@
 <p>中共中央纪委监察部网站消息称，武汉钢铁(集团)原董事长、党委书记邓崎琳涉嫌严重违纪违法，目前正接受组织调查。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_japan_security_protest" target="bbc-mirror">日本民众加入“百万人大行动”抗议安保法案</a>
+</h2>
+<p>日本各地的民众加入“全国100万人大行动”，共同反对《安保法案》，呼吁取消该法案。人群中既有学生，也有带着孩子的家长。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150830_canada_cnooc_nexen" target="bbc-mirror">中海油子公司漏油事故 加拿大下令停业</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_cpc" target="bbc-mirror">中宣部要求学校“开学第一课”重爱国爱党</a>
 </h2>
 <p>中国媒体报道，中共中央宣传部、教育部联合下发最新通知，要求各大中小学校组织开展以爱国为主题的“开学第一课”活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_feud" target="bbc-mirror">泰国：土籍男子作案属“个人复仇”</a>
-</h2>
-<p>泰国警方称，逮捕的土耳其籍嫌犯参与爆炸案动机是“个人复仇”，并非国际恐怖分子。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男队4x100夺银</a>
-</h2>
-<p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
