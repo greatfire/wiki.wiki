@@ -39,7 +39,7 @@
 </h2>
 <p>奥地利的警方表示，在小货车中被救的三名叙利亚儿童和他们的家人从接受治疗的医院中失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150830_uk_immigration_may" target="bbc-mirror">英内政大臣：欧盟内无国界加剧移民危机</a>
 </h2>
