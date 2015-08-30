@@ -785,7 +785,7 @@ rechts
 另一名网友则评论道，保护集会自由不受“紧急状态”这样的理由威胁是好的。但联邦宪法法院“没有决定，酒鬼们可以闹事，而避免这一点的发生，正应该是行政管理的任务”。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNjr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海德瑙右翼反难民示威者再发冲突</a>
 </h2>
@@ -803,7 +803,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNiA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本批“草率决定” 潘基文称“应有之义”</a>
 </h2>
