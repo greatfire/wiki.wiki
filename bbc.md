@@ -75,7 +75,7 @@
 </h2>
 <p>日本各地的民众加入“全国100万人大行动”，共同反对《安保法案》，呼吁取消该法案。人群中既有学生，也有带着孩子的家长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150830_canada_cnooc_nexen" target="bbc-mirror">中海油子公司漏油事故 加拿大下令停业</a>
 </h2>
