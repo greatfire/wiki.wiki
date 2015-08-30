@@ -51,7 +51,7 @@
 </h2>
 <p>马来西亚国庆日之前，数十万民众不顾当局禁令威胁，涌入吉隆坡独立广场进行大规模集会，要求体制改革及促请丑闻缠身的总理纳吉布下台。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_deathpenalty" target="bbc-mirror">中国刑法再次修正取消9个死刑罪名</a>
 </h2>
