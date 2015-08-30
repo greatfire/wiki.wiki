@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/08/150830_canada_cnooc_nexen" target="bbc-mirror">中海油子公司漏油事故 加拿大下令停业</a>
+</h2>
+<p>中海油的加拿大子公司尼克森上月发生严重漏油事故，加拿大监管当局周六下令该公司暂停运作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
 </h2>
 <p>中国官方拍摄的抗战电影《百团大战》自8月28日上映以来总票房已经接近亿元人民币，但却引发“偷票房”争议。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_chinese_silver" target="bbc-mirror">世锦赛手记：中国队是如何跑进世界前二的？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
 </h2>
 <p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
-</h2>
-<p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
