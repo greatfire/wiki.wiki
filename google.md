@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.imgoogle.cn/"
+                <!-- <td><a href="http://www.google-cn.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="https://www.52guge.com/">https://www.52guge.com/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     </ul>
