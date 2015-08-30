@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉“土耳其嫌犯”非法藏武</a>
+</h2>
+<p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉”土耳其嫌犯“非法藏武</a>
 </h2>
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_us_katrina_anniversary" target="bbc-mirror">美国新奥尔良纪念卡特琳娜风灾十周年</a>
 </h2>
 <p>十年前，卡特琳娜飓风重创美国南部。周日（30日），在受灾最严重的新奥尔良市举行了纪念仪式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_malaysia_protest" target="bbc-mirror">马来西亚“净选盟”反腐败集会进入第二天</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>“鸟巢”安静得很快，但我们知道在一天之后的颁奖礼这里还会再沸腾一次。这只是块银牌，但感觉上，这就像是中国足球队打进世界杯决赛或者广东宏远打败了洛杉矶湖人——不是，但很像。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_malaysia_publicmeeting_lyy" target="bbc-mirror">吉隆坡大规模集会 要求总理纳吉布下台</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
 </h2>
 <p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/08/150829_nasa_mars_isolation" target="bbc-mirror">美国航天局启动模拟火星生活实验</a>
-</h2>
-<p>美国国家航空航天局正式启动模拟火星状态，为期一年的宇航员隔离生活实验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
