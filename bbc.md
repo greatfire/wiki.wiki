@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_zhongjiwei_" target="bbc-mirror">中秋国庆将至 中纪委望群众举报反四风</a>
+</h2>
+<p>中央纪委监察部近日要求加大中秋节、国庆节前后监督执纪问责力度，坚决防止“四风”反弹，欢迎群众举报。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_beijing2015_finsih" target="bbc-mirror">2015世锦赛落幕 回顾精彩看点</a>
 </h2>
 <p>应该说非洲小国肯尼亚夺冠书写了32年田径锦标赛的新篇章可以算是本届大赛中的一大看点。除此之外，还有哪些呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
 </h2>
 <p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
-</h2>
-<p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
