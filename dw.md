@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GO2M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长呼吁恢复喀布尔同塔利班的谈判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）此次为期一天的阿富汗之行开始时，施泰因迈尔说，目前该国正处在一个"艰难的时刻"。过去数周里曾发生多起造成无数伤亡的袭击事件，8月中旬，一名德籍发展援助人士在当地被绑架。因此，对施泰因迈尔的访问两国政府采取了最严格的保安措施。</p>
+<p>
+<b>机会不可葬送</b></p>
+<p>
+施泰因迈尔在喀布尔会晤了阿富汗总统加尼（Aschraf Ghani）以及多位政府成员，并敦促其重启同极端伊斯兰组织塔利班的和平谈判。施泰因迈尔说，曾开始的和平谈判提供了唯一的契机，决不可将之葬送。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%91%E5%B1%95%E6%8F%B4%E5%8A%A9%E4%BA%BA%E5%91%98%E5%9C%A8%E5%96%80%E5%B8%83%E5%B0%94%E9%81%AD%E7%BB%91%E6%9E%B6/a-18653366" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国发展援助人员在喀布尔遭绑架</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据阿富汗媒体报道，德国国际合作公司的一名工作人员在阿富汗首都喀布尔市中心被劫持。 (17.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E8%A2%96%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0/a-18622139" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班新领袖首次发声</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>曼苏尔接替奥马尔出任塔利班领导人后，外界曾认为阿富汗和平出现曙光。但是，曾被视为塔利班内鸽派人物的曼苏尔却发出了鹰派的声调。 (01.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%83%BD%E5%90%A6%E6%8E%A8%E8%BF%9B%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B9%B3%E8%BF%9B%E7%A8%8B/a-18619761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班新领导人能否推进阿富汗和平进程？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>塔利班周五正式宣布原二号人物曼苏尔为新领导人，这意味着该极端组织在阿富汗进行了14年武装暴动后，迎来了一个历史性权力转移。这将给阿富汗和平进程带来哪些影响？ (31.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"德阿两国就打击恐怖主义和暴力达成了共同战略，其中关键之举在于当地的稳定和发展。"德国外长认为，阿富汗如果不能实现和解，以及不能实现同邻国巴基斯坦的接近，当地的安全状况便得不到改善，也不会加速实现重建家园的计划，而以上两项任务必须坚持下去，因为只有这样，阿富汗人民在经历了多年的苦难之后，才会有更好生活的前景。</p>
+<p>
+<b>中断对话</b></p>
+<p>
+今年7月，阿富汗政府同塔利班代表在巴基斯坦山城穆里举行了正式会晤。此后发生了暴力袭击，加尼总统下令中断会谈。</p>
+<p>
+有人估计，袭击事件同塔利班资深指挥官奥马尔（Mullah Omar） 死后该组织上层发生权斗不无关系。新指挥官曼苏尔（Akhar Mohammed Mansur）上台伊始便宣称"将圣战继续下去"。</p>
+<p>
+<b>德国支持阿富汗政府</b></p>
+<p>
+德国外长表示，即便德国战斗部队已撤离阿富汗9月有余，但柏林政府仍将继续支持阿富汗政府。自2001年塔利班被推翻以来，德国对阿富汗的资金援助已累计超过40亿欧元。</p>
+<p>
+德国联邦国防军仍在当地驻扎着大约800名士兵。他们主要任务是帮助阿富汗培训当地安全力量。今年德阿两国还将庆祝百年外交往来。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GO1V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯不配合 身份疑团丛生</a>
 </h2>
 <p>
@@ -784,45 +844,6 @@ rechts
 <img width="340" height="191" border="0" src="http://dw.com/image/0,,18678818_404,00.jpg" alt="Jürgen Opitz " title="海德瑙镇镇长奥皮茨"></a>
 <p>海德瑙镇镇长奥皮茨</p>
 </div> <p>
-对于加布里尔的用词，海德瑙镇镇长奥皮茨（Jürgen Opitz）表示不以为然。他在接受德国之声采访时称，他强烈不愿以此类用词称呼该镇的居民。奥皮茨同时强调，海德瑙镇上也有许多人向难民伸出援手，只是没有出现在新闻画面上。</p>
-<p>
-德国司法部长海科·马斯（Heiko Maas)周四也造访了海德瑙镇，并指责了右翼团体的恐吓行为。他表示：“一名女孩告诉我们，她害怕的不敢在夜里上街，不是畏惧避难申请者，而是极右翼极端分子。”</p>
-<p>
-德国预计今年将接收80万难民，相关部门正致力解决避难申请者的住房和安全问题。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决海德瑙集会禁令违法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德累斯顿行政法院周五针对一项紧急申请作出宣判，萨克森州海德瑙镇的集会禁令违法。这项紧急申请是由一名计划参加周五的难民欢迎活动者所提出。</p>
-<p>
-稍早之前，海德瑙地方政府决定禁止所有公众集会，原因是难民支持者和极右翼示威者都预定在周五举行集会。当地官员表示，警方无法“排除两方阵营暴力相向的可能”。</p>
-<p>
-然而，德累斯顿法院认为海德瑙当局的理由并不充分，因为“其它地区和联邦州的警力也可提供协助”。“此外，警方拥有包括高压水枪等资源能防止意外发生。”</p>
-<p>
-反移民示威者和安全力量上周在海德瑙小镇发生冲突，造成数十名警察受伤。海德瑙所发生的骚乱很快便点燃了德国的反移民情绪。作为回应，多个活动团体决定周五在海德瑙镇举行欢迎难民的集会，现场将有音乐演出、足球赛和募款活动。</p>
-<p>
-<strong>集会禁令引发批评</strong></p>
-
-<p>
-海德瑙的集会禁令此前遭到包括德国绿党主席厄兹德米尔(Cem Özdemir)在内的多名政治家批评。厄兹德米尔表示，无论海德瑙是否取消禁令，他都将前往该镇：“不能因为萨克森州政府力不从心，就让民主陷入4天的瘫痪。我将前往当地，并且呼吁所有今天没有要事在身的人们共襄盛举。”</p>
-<p>
-德国警察工会主席拉德克（Jörg Radek）批评集会禁令让反右翼势力者被“扇了一耳光”，也是对海德瑙的暴力分子低头。</p>
-<p>
-德国总理默克尔和社民党主席加布里尔日前分别造访海德瑙镇了解情况，并表达了对难民的支持。加布里尔甚至称右翼示威分子是"流氓无赖"，社民党总部随后受到炸弹威胁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680252/18678818" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678818_404,00.jpg" alt="Jürgen Opitz " title="海德瑙镇镇长奥皮茨"></a>
-<p>海德瑙镇镇长奥皮茨</p>
-</div> 
-<p>
 对于加布里尔的用词，海德瑙镇镇长奥皮茨（Jürgen Opitz）表示不以为然。他在接受德国之声采访时称，他强烈不愿以此类用词称呼该镇的居民。奥皮茨同时强调，海德瑙镇上也有许多人向难民伸出援手，只是没有出现在新闻画面上。</p>
 <p>
 德国司法部长海科·马斯（Heiko Maas)周四也造访了海德瑙镇，并指责了右翼团体的恐吓行为。他表示：“一名女孩告诉我们，她害怕的不敢在夜里上街，不是畏惧避难申请者，而是极右翼极端分子。”</p>
