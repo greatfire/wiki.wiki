@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_factories_relocation" target="bbc-mirror">天津爆炸：中国逾千化工企业需搬迁改造</a>
+</h2>
+<p>中国工业和信息化部部长苗圩透露，天津爆炸事故发生后，各省近日纷纷上报搬迁改造项目计划，全国约有一千多个化工企业需要搬迁改造。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
 </h2>
 <p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_aus_migrant_children" target="bbc-mirror">奥地利拦截移民小货车救出3名儿童</a>
 </h2>
 <p>奥地利警察从一辆载有26名非法移民的小货车当中救出3名儿童。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_cpc" target="bbc-mirror">中宣部要求学校“开学第一课”重爱国爱党</a>
-</h2>
-<p>中国媒体报道，中共中央宣传部、教育部联合下发最新通知，要求各大中小学校组织开展以爱国为主题的“开学第一课”活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
