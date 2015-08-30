@@ -39,7 +39,7 @@
 </h2>
 <p>要求马来西亚总理纳吉布为金融丑闻下台的“净选盟”集会进入第二天，预料数以万计群众将继续据守街头。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>马来西亚国庆日之前，数十万民众不顾当局禁令威胁，涌入吉隆坡独立广场进行大规模集会，要求体制改革及促请丑闻缠身的总理纳吉布下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_deathpenalty" target="bbc-mirror">中国刑法再次修正取消9个死刑罪名</a>
 </h2>
