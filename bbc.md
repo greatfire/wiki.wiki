@@ -27,7 +27,7 @@
 </h2>
 <p>在位于索契的政府官邸内，俄国总统普京和总理梅德韦杰夫一起前往健身房锻炼。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
 </h2>
