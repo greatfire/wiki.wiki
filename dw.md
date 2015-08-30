@@ -17,6 +17,107 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京10多万人抗议安倍新安保法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日的抗议活动是日本"全国百万民众大游行"的一部分。首先抵达东京的人群在国会前示威，警察"寡不敌众"，无法将人群引向旁边的侧道；后来连周边的公园也都挤满抗议者。示威发起方称有12万人到场。本周末，全日本共举行300场抗议活动，对安倍的新安保法案说不。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E7%94%A8%E5%8F%A6%E7%B1%BB%E5%85%AC%E5%85%B3%E4%B8%BA%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E9%80%A0%E5%8A%BF/a-18606116" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍用另类公关为新《安保法》造势</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道指出，日本首相安倍利用电视节目、社交媒体甚至动画片的方式为自己更为大胆的防卫政策做宣传，争取民众的认可，不过到目前为止，这些措施还看不到收效。 (25.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%86%85%E9%98%81%E6%89%B9%E5%87%86%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18450432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍内阁批准新安保法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本内阁周四（2014.5.14）通过了新安保相关法案。该法案将在该国的安全政策上产生深远影响：它允许日本自卫队二战以来首次在海外作战。但日本民间分化，很多人对这样的变化充满忧虑。 (14.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+抗议群众高呼"不要为战争立法！"、"行动起来推翻新法案！"以及"安倍下台"等口号。</p>
+<p>
+一名参加活动的教授法语的女讲师对记者说，"光坐在电视机前抱怨，毫无用处。如果我不参加行动加以阻止新安保法的话，今后我将无法面对我的孩子。"她带着4岁的儿子一同加入了抗议的洪流。</p>
+<p>
+去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
+<p>
+目前这套法案正在上院讨论，而安倍主导的执政党及其联盟在上院占有多数席位，上院希望在9月27日休会前通过相关法案。</p>
+<p>
+在日本社会普遍反对修改和平宪法的背景下，安倍在国内的支持率下跌。媒体公布的民调显示，目前反对政府的人数超过了支持者，而且一半以上的日本民众反对新安全法案。</p>
+<p>
+本次周日大游行为2012年夏季以来最大规模。那时，人们因2011年3月富岛核电厂为核泄漏灾难举行抗议。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GO45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：三地齐步难，做空中国易</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《信报》特约评论员练乙铮发表文章，认为在北京阅兵的准备工夫密锣紧鼓之际，在朝鲜半岛挑起事端，是朝鲜领导人金正恩的阴谋。"他眼见中国领导人为了庆祝抗日战争胜利70周年大事铺张搞军演，观礼请帖发到全世界，西方大国反应未见热烈，却偏偏遇上大陆社会经济出问题，天津危化爆，股汇齐泻，影响所及，怨声遍全球，于是觉得有机可乘，趁势在'38线'发难"。为了让韩国总统朴槿惠出席阅兵典礼，北京重金收买朝鲜收兵。</p>
+<p>
+<b>失意政客把持两岸交流</b></p>
+<p>
+台湾《苹果日报》发表评论《连战先生们，请自重》，作者李坤隆认为，当中共要举行阅兵，对于台湾某些政治人物而言，参加与否就成为各方讨论的焦点。"连战此行是以个人身份低调前往大陆"，这是一个自欺欺人的说法。 "身份界定绝对不是自己说了就算，否则，连战先生为什么不大方的以'中华民国前副总统'的身份到大陆去呢？"</p>
+<p>
+李坤隆认为，抗战对于国民党及台湾而言，不仅是对抗日本帝国，更是对抗共产党，所谓的"攘外安内"。"在这样的历史事实前面，在别人的场子中，如何能够'适当表达纪念抗战历史的意义？" 李坤隆说，两岸之间的交流是必然的趋势与发展，不过这么多年来，两岸之间的交流都被特定人所把持，这些人又有许多是失意的政客或是别有所图的政治人物。"如果中共有心设计，加上这些人愿意配合，那么，对台湾的伤害将会与日俱增"。</p>
+<p>
+<b>香港抗战经历不同于大陆</b></p>
+<p>
+时评家李怡在香港《苹果日报》发表文章《重光纪念：香港的独特历史和命运》说，全世界都经历二次大战，但每一个国家都有不同的经历，即使同属于反法西斯的同盟国，东欧国家与西欧国家也命运不同。中国经历的是八年抗战，香港是三年八个月，因香港是英国殖民地，在中日战争开始四年多，日本发动太平洋战争后才被卷入。</p>
+<p>
+李怡认为，除了开战与终战不同之外，更重要的是，香港保卫战也远比大陆的抗战单纯。中国的抗战历史，由于国共斗争，一直有全然不同的事实阐述和解释。 "这次以纪念抗战70年的名义搞阅兵，也只是借历史过桥来为习近平立军威，俾能掌握军队实权，并向老百姓显示权威。"李怡倡导香港人纪念重光日，"只有认识和记住我们的历史，才能维护我们的身份，和持续抗争以守护香港人的独特命运"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18682093/18572394" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18572394_404,00.jpg" alt="Symbolbild Börse China"></a>
+
+</div> <p>
+<b>唱空中国的人说对了</b></p>
+<p>
+《纽约时报》发表评论《"唱空中国"的查诺斯说对了》,作者乔•诺切拉指出，2009年秋天，曾经做空安然公司的凯尼克斯联合基金(Kynikos Associates)创办人吉姆‧查诺斯(Jim Chanos)开始对中国经济提出疑问。查诺斯在研究中发现，在避开金融危机之余，中国人购买了全球40%的铜出口、50%的铁矿石，其他所有一切的购买量都十分惊人。这层领悟很快就促使查诺斯做出大胆的宣告：中国正处在一个难以维持的信用泡沫中。</p>
+<p>
+诺切拉指出，随着股市的崩盘，查诺斯的看法无疑显得更可信了。中国不是股市动荡的唯一原因，却是最重要的一个。中国经济在动摇，股市在崩溃，政府官员笨手笨脚地想撑起它们，结果只是让一些原本相信政府拯救经济易如反掌的人清醒过来。人们对中国及其领导人失去了信心，从而导致全球股市的恐慌。</p>
+<p>
+<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GO2M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长呼吁恢复喀布尔同塔利班的谈判</a>
 </h2>
 <p>
@@ -780,79 +881,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">募兵制跳票，蓝绿互推责任</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾国防部表示，依《募兵制实施计划》，原自2016年1月1日起，役男不再征集服义务役，并改服替代役，惟为因应当前敌情威胁、区域情势升温、军队高战备新兴兵力陆续成军需求与有效执行战备演训、灾害防救及突发状况处置，经评估，明年将续征部分役男入营服役，影响人数约2万3100员。</p>
-<p>
-全募兵制是马英九总统在2009年竞选时开出的支票，但时程
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%8B%9F%E5%85%B5%E4%B8%8D%E8%B6%B3-%E5%85%A8%E5%8B%9F%E5%85%B5%E5%88%B6%E5%BB%B6%E5%90%8E/a-17098383">一再延宕</a>。全募兵制本预定2014年实施，由于募兵情况不理想，前国防部长严明任内决定延后2年，改为2016年施行。</p>
-<p>
-<b>总统府指前朝政策所致</b></p>
-<p>
-面对外界批评马英九总统募兵制政见再次跳票，总统府27日二度驳斥，指当时之所以推动募兵制，是因为民进党执政时，在2004年到2008年间将征兵役期从2年缩短到1年，造成士兵在完成入伍、专长与下部队基础训练共计10个多月后，只剩下1个多月就要退伍的荒谬现象，严重影响国军战力，才使得马政府推动募兵制成为必然结果。总统府发言人陈以信并要求2006年到2007年间担任行政院副院长的蔡英文，应该诚实、负责地说明当初缩短役期的原委，而不该刻意回避，否则才真是意图推卸政治责任。</p>
-<p>
-陈以信重申，依据《宪法》规定，人民有服兵役的义务，政府不可能废除征兵制而推动全面募兵，势必采取维持"募征并行"的弹性做法，因此，未来役男仍须接受4个月的军事训练役，换言之，征兵制并未废除，只是改变方式。</p>
-<p>
-<b>蔡英文将提</b><b>"</b><b>改良式募兵制</b><b>"</b></p>
-<p>
-由于国防部突然宣布募兵制将延后一年实施，反复未定的兵役政策增加在读学生的隐忧，不少人决定休学先当兵，避免政策再变，造成影响。民进党总统参选人蔡英文表示，马英九已经执政7年多，应该有足够时间思考，并确保政策可以有效执行，若此时还把责任转嫁给上一任政府，这是很不负责任的做法。蔡英文批评，兵役牵涉到生涯规划，现在跳票后，造成很多年轻人困扰，对他们是很大的伤害。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680725/16819636" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16819636_401,00.jpg" alt="Taiwan Militär Übungen" title="台湾募兵制改革一再延宕"></a>
-<p>台湾募兵制改革一再延宕</p>
-</div>
-<p>蔡英文说，幕僚正在研拟"改良式募兵制"的具体政策内容，主要论点是募兵制实行困难并不在于薪资，而是生涯规划问题。因此，未来加入军队不仅要职能训练，更要专业训练，确保退役后的生涯发展能完整接轨。</p>
-<p>
-<b>2017</b><b>年能否实施募兵制有待观察</b></p>
-<p>
-由于马英九2016年5月就将卸任，军方主事者也将人事异动，2017年实施全募兵制这张支票能否兑现还有但观察。尤其推动募兵制后，台湾军队总兵员将逐步降低到17∼19万人，立法院军系立委与反对精简的军中将领意见相通，其实并不希望募兵制兑现。</p>
-<p>
-国防部表示，去年志愿士兵招募比前2年超出约4000员，今年也能达成阶段规画目标。另志愿士兵留营率比前2年平均留营率大幅提升，综观军队志愿役人力，自今年起呈稳定趋势成长。军方说，台湾推动募兵制执行迄今仅3年多，已见成效，并与先进国家转型过程类同，均以逐年增加募兵、减少征兵方式，完成人力转换。军方高层官员估计，这次再延1年，若配合兵力结构调整，2017年有机会达成全募兵制目标。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决海德瑙集会禁令部分违法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德累斯顿行政法院周五针对一项紧急申请作出宣判，萨克森州海德瑙镇的集会禁令违法。这项紧急申请是由一名计划参加周五的难民欢迎活动者所提出。稍早之前，海德瑙地方政府决定禁止所有公众集会，原因是难民支持者和极右翼示威者都预定在周五举行集会。当地官员表示，警方无法“排除两方阵营暴力相向的可能”。然而，德累斯顿法院认为海德瑙当局的理由并不充分，因为“其它地区和联邦州的警力也可提供协助”。“此外，警方拥有包括高压水枪等资源能防止意外发生。”</p>
-<p>
-在德累斯顿行政法院作出判决不久后，萨克森州高等行政法院宣布，海德瑙镇的集会禁令未完全失效。高等行政法院称，除了周五为新成立的难民收容所举行的欢迎活动不受禁令限制外，本周末其它公众集会都被禁止。</p>
-<p>
-反移民示威者和安全力量上周在海德瑙小镇发生冲突，造成数十名警察受伤。海德瑙所发生的骚乱很快便点燃了德国的反移民情绪。作为回应，多个活动团体决定周五在海德瑙镇举行欢迎难民的集会，现场将有音乐演出、足球赛和募款活动。</p>
-<p>
-<strong>集会禁令引发批评</strong></p>
-<p>
-海德瑙的集会禁令此前遭到包括德国绿党主席厄兹德米尔(Cem Özdemir)在内的多名政治家批评。厄兹德米尔表示，无论海德瑙是否取消禁令，他都将前往该镇：“不能因为萨克森州政府力不从心，就让民主陷入4天的瘫痪。我将前往当地，并且呼吁所有今天没有要事在身的人们共襄盛举。”</p>
-<p>
-德国警察工会主席拉德克（Jörg Radek）批评集会禁令让反右翼势力者被“扇了一耳光”，也是对海德瑙的暴力分子低头。</p>
-<p>
-德国总理默克尔和社民党主席加布里尔日前分别造访海德瑙镇了解情况，并表达了对难民的支持。加布里尔甚至称右翼示威分子是"流氓无赖"，社民党总部随后受到炸弹威胁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680252/18678818" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18678818_404,00.jpg" alt="Jürgen Opitz " title="海德瑙镇镇长奥皮茨"></a>
-<p>海德瑙镇镇长奥皮茨</p>
-</div> <p>
-对于加布里尔的用词，海德瑙镇镇长奥皮茨（Jürgen Opitz）表示不以为然。他在接受德国之声采访时称，他强烈不愿以此类用词称呼该镇的居民。奥皮茨同时强调，海德瑙镇上也有许多人向难民伸出援手，只是没有出现在新闻画面上。</p>
-<p>
-德国司法部长海科·马斯（Heiko Maas)周四也造访了海德瑙镇，并指责了右翼团体的恐吓行为。他表示：“一名女孩告诉我们，她害怕的不敢在夜里上街，不是畏惧避难申请者，而是极右翼极端分子。”</p>
-<p>
-德国预计今年将接收80万难民，相关部门正致力解决避难申请者的住房和安全问题。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
