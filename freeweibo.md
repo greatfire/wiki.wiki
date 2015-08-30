@@ -84,7 +84,7 @@
 </h2>
 <p>慢慢你就会不习惯的。//@出云小夜美: 唉···习惯了/@老许祈福-8s: //@网易大明夜不收:俺也诅咒，俺是汉人。//@大形无诱0://@摸着石头过河---水太深:转发微博</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881626696010820" target="freeweibo-mirror">……//@吴铭:历史虚无主义。</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>SPAM 发表了一篇转载博文《[转载]希望中国看近平》http://t.cn/RyzTtiB<br><img src="http://ww1.sinaimg.cn/large/5408ee85jw1evktbz366ej20f90ehdgj.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3881603325879746" target="freeweibo-mirror">汪精卫~~~奋不顾身~~~网贴看多了就真认为汪是自视中华难敌…</a>
 </h2>
