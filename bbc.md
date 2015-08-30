@@ -57,7 +57,7 @@
 </h2>
 <p>天津滨海新区大爆炸，截至周日下午3时遇难者人数增至150人。事故发生半个多月后，天津官方宣布现场周边受损房屋的处置方式.</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_steel_corruption" target="bbc-mirror">中国央企腐败严重 武钢原董事长被查</a>
 </h2>
