@@ -79,7 +79,71 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京12万人抗议安倍新安保法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日的抗议活动是日本"全国百万民众大游行"的一部分。首先抵达东京的人群在国会前示威，警察"寡不敌众"，无法将人群引向旁边的侧道；后来连周边的公园也都挤满抗议者。示威发起方称有12万人到场。本周末，全日本共举行300场抗议活动，对安倍的新安保法案说不。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E7%94%A8%E5%8F%A6%E7%B1%BB%E5%85%AC%E5%85%B3%E4%B8%BA%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E9%80%A0%E5%8A%BF/a-18606116" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍用另类公关为新《安保法》造势</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道指出，日本首相安倍利用电视节目、社交媒体甚至动画片的方式为自己更为大胆的防卫政策做宣传，争取民众的认可，不过到目前为止，这些措施还看不到收效。 (25.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%86%85%E9%98%81%E6%89%B9%E5%87%86%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18450432" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍内阁批准新安保法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本内阁周四（2014.5.14）通过了新安保相关法案。该法案将在该国的安全政策上产生深远影响：它允许日本自卫队二战以来首次在海外作战。但日本民间分化，很多人对这样的变化充满忧虑。 (14.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+抗议群众高呼"不要为战争立法！"、"行动起来推翻新法案！"以及"安倍下台"等口号。</p>
+<p>
+一名参加活动的教授法语的女讲师对记者说，"光坐在电视机前抱怨，毫无用处。如果我不参加行动加以阻止新安保法的话，今后我将无法面对我的孩子。"她带着4岁的儿子一同加入了抗议的洪流。</p>
+<p>
+去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
+<p>
+目前这套法案正在上院讨论，而安倍主导的执政党及其联盟在上院占有多数席位，上院希望在9月27日休会前通过相关法案。</p>
+<p>
+在日本社会普遍反对修改和平宪法的背景下，安倍在国内的支持率下跌。媒体公布的民调显示，目前反对政府的人数超过了支持者，而且一半以上的日本民众反对新安全法案。</p>
+<p>
+本次周日大游行为2012年夏季以来最大规模。那时，人们因2011年3月富岛核电厂为核泄漏灾难举行抗议。</p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：三地齐步难，做空中国易</a>
 </h2>
@@ -116,7 +180,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO2M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长呼吁恢复喀布尔同塔利班的谈判</a>
 </h2>
@@ -828,56 +892,6 @@ rechts
 <p>
 去年11月，习近平在北京接待了前来参加APEC峰会的奥巴马，双方当时发表联合声明，表示要减少温室气体排放、加强双边关系。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GLeA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国看欧盟：有缺陷的巨人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国是世界第二大经济体，自2013年以来还是世界上最大的贸易国。尤其出于经济利益的考虑，北京把目光瞄准了拥有5亿消费者的欧盟。双方日贸易额超过10亿欧元。欧盟也因此成为中国最重要的贸易伙伴。不过，不管欧洲作为经济伙伴对中国有多重要，处于中国外交关系中心地位的仍是美国，这也是因其在亚太地区的军事存在。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18672798/18655997" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18655997_404,00.jpg" alt="18.08.2015 DW MIG Schmieding" title="欧中关系主要体现在经济层面"></a>
-<p>欧中关系主要体现在经济层面</p>
-</div> <p>
-"有缺陷的巨人"</p>
-<p>
-在中国眼中，欧洲的形象主要是积极的，但头上的光环却在褪色。欧洲常被人形容为"经济上的巨人，政治上的侏儒"，而中国社科学欧洲问题专家裘元伦却认为，这样的看法已经过时了，因为欧盟的竞争力在倒退。这位来自北京的教授评价说，今日的欧盟只是一个有缺陷的巨人。</p>
-<p>
-2003年，欧盟和中国将双方关系提升到"全面战略伙伴"地位。这是中国外交关系的第二个高度。欧洲对外关系委员会中国问题专家顾德明（Francois Godemont）指出，在实践中，这种伙伴关系主要体现为频繁的互访："除了每年的峰会外，还有70、80个例行论坛。"为此需要投入很多人力。中国外交部欧洲司有约160名员工，中国驻欧盟使团约70人，中国驻欧盟大使相当于副部长级别。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18672798/18550470" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18550470_404,00.jpg" alt="Chinesischer Premier Li Keqiang mit EU-Kommissionspräsident Juncker und Donald Tusk" title="欧中每年都举行峰会"></a>
-<p>欧中每年都举行峰会</p>
-</div>
-<p><b>欧盟并非名副其实的战略伙伴</b></p>
-<p>
-但在中国方面看来，欧中"战略伙伴"关系有一个重大缺陷：对北京来说，欧盟并非一个名副其实的战略伙伴，这主要归因欧洲人自身，归因于欧洲缺乏团结。欧洲问题专家裘元伦指出，欧盟在贸易领域遵循共同的政策，但在政治和社会问题上并非如此。谈到欧洲人与中国人传统的冲突点，裘元伦向德国之声表示："比如在人权方面，欧盟每一个国家对中国有不同的看法。在这样一个很复杂的情况下，中国方面自然会比较愿意听到对中国较友好的那些国家的评价。"有人因此讽刺道，欧盟并非有一种中国政策，而是有29种：每个成员国一种，外加来自布鲁塞尔的政策。裘元伦很外交地评论说，他认为如果布鲁塞尔作为一个整体跟中国达成协议更好。他说："当然中国也非常重视跟欧盟每一个国家，尤其是跟重要国家的来往。重要国家当然包括德国、法国、英国等等。"此外，他接着说道，如果中国在柏林取得突破，就有助于在布鲁塞尔达到更大的成就。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18672798/18430573" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18430573_404,00.jpg" alt="China Peking Besuch Federica Mogherini " title="中国和欧盟之间对话频繁"></a>
-<p>中国和欧盟之间对话频繁</p>
-</div>
-<p><b>重要的决定并非在布鲁塞尔做出</b></p>
-<p>
-柏林和北京之间的关系确实格外密切，这也是源于经济方面的动力。与德国的贸易占中国与欧盟贸易的近40%。中国与德国建立了"战略伙伴"关系，同样也与法国、英国、意大利、西班牙和葡萄牙建立了这一关系。而德中关系的特别之处在与政府间磋商机制。两国每年交替在德国和中国举行囊括双方几乎所有内阁成员的磋商。德国只和其他8个国家有这样高规格、高频率的论坛。中国问题专家顾德明（Francois Godemont）虽然对这一交流的价值表示肯定，但也表示，这是一种对布鲁塞尔的削弱，因为"重要的决定和重要的对话看起来在别的地方进行"。</p>
-<p>
-他说，总体而言，中国奉行实用主义。北京每次都寻找最符合其利益的对话伙伴，但这绝非反欧盟，而是双边对话经常更能够达到目的。这位来自法国的中国问题专家说："中国和权力中心直接协商，其对象常常是一些国家。"此外，欧盟的决策机制也非常复杂。和成员国单独合作比和欧盟合作容易得多。</p>
-<p>
-有时，中国也打多边牌，但并不一定是和欧盟。比如中国就和16个中东欧国家举行了自己的峰会，这其中就包括欧盟的几个东欧成员国。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
