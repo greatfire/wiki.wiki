@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
+</h2>
+<p>中国官方拍摄的抗战电影《百团大战》自8月28日上映以来总票房已经接近亿元人民币，但却引发“偷票房”争议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉“土耳其嫌犯”非法藏武</a>
 </h2>
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_austria_lorry_charge" target="bbc-mirror">匈奥货车偷渡惨案嫌犯布达佩斯出庭</a>
 </h2>
 <p>涉嫌导致71名偷渡者惨死的4名嫌疑人在匈牙利法庭出庭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_turkish_bomber" target="bbc-mirror">泰国警方证实逮捕男嫌是土耳其籍</a>
-</h2>
-<p>泰国警方公布逮捕的一名四面佛寺爆炸男嫌照片，并证实他是土耳其国籍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
