@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNtS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：远东的问题要用远期视角来看</a>
 </h2>
@@ -237,7 +237,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNoL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大马黄衫军集结首都要求总理下台</a>
 </h2>
