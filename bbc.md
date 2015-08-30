@@ -75,7 +75,7 @@
 </h2>
 <p>中海油的加拿大子公司尼克森上月发生严重漏油事故，加拿大监管当局周六下令该公司暂停运作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_lawyers" target="bbc-mirror">失踪维权律师家属致函中国公安部长</a>
 </h2>
