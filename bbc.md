@@ -63,7 +63,7 @@
 </h2>
 <p>要求马来西亚总理纳吉布为金融丑闻下台的“净选盟”集会进入第二天，预料数以万计群众将继续据守街头。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
 </h2>
