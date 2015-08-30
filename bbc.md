@@ -39,7 +39,7 @@
 </h2>
 <p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至150人 失联23人</a>
 </h2>
