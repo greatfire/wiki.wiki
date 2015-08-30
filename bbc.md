@@ -21,7 +21,7 @@
 </h2>
 <p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">北京世锦：中国4x100男子夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男子4x100夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
 </h2>
