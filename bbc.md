@@ -63,13 +63,13 @@
 </h2>
 <p>一群中国失踪律师与维权人士家属在联合国“强迫失踪受害者国际日”之际去函中国公安部长郭声琨，要求资讯公开、依法办案。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
 </h2>
 <p>中国官方拍摄的抗战电影《百团大战》自8月28日上映以来总票房已经接近亿元人民币，但却引发“偷票房”争议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉“土耳其嫌犯”非法藏武</a>
 </h2>
@@ -82,6 +82,12 @@
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_china_taiwan" target="bbc-mirror">连战在劝阻及抗议中出发参加北京阅兵</a>
+</h2>
+<p>曾任台湾副总统及国民党主席的连战在国民党劝阻下仍按计划前往北京参加阅兵，其在机场出发时遭到台联党的抗议。</p>
+<p>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_us_katrina_anniversary" target="bbc-mirror">美国新奥尔良纪念卡特琳娜风灾十周年</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛摘金</a>
-</h2>
-<p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛再度摘金</a>
 </h2>
 <p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
