@@ -87,7 +87,7 @@
 </h2>
 <p>曾任台湾副总统及国民党主席的连战在国民党劝阻下仍按计划前往北京参加阅兵，其在机场出发时遭到台联党的抗议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_us_katrina_anniversary" target="bbc-mirror">美国新奥尔良纪念卡特琳娜风灾十周年</a>
 </h2>
