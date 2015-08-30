@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GO1V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被捕嫌犯不配合 身份疑团丛生</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这名28岁的外籍男子周六（8月29日）在曼谷郊区被逮捕，警方在其家中找到疑似用于制造曼谷四面佛爆炸案炸弹的材料和数本假护照。该名男子目前被军事拘押在某秘密地点。</p>
+<p>
+泰国陆军总司令乌东德（Udomdej Sitabutr）周日对法新社说，由于嫌犯不配合、没有提供有用信息，目前调查没有取得进展。他同时表示，将继续对其进行拷问。</p>
+<p>
+<b>2号嫌犯？</b></p>
+<p>
+据路透社援引泰当局表示，警方正对约1000部手机进行监控、核查搜获的约200本护照上的照片。</p>
+<p>
+泰警方和当地居民称，被捕男子所在公寓是租的，总共4个房间。住在同一层的一男一女两名住户告诉路透社，住在该公寓的不止被捕嫌犯一人，他们还常常见到一长相类似的高个子男子每日进进出出。不过自周五起，他们没有再看到这名高个子男子。</p>
+<p>
+这两名住户称，被捕的这名男子深居简出，他们经常看到此人在房间外跪着祷告。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18655647_4,00.jpg" alt="Thailand Anschlag in Bangkok Videoaufnahme des Verdächtigen EINSCHRÄNKUNG" title="监控录像中的黄衣男子"><p>监控录像中的黄衣男子</p>
+</div> <p>
+<b>泰方称"可能非恐怖袭击"</b></p>
+<p>
+8月17日发生在曼谷四面佛景点的爆炸案造成20人丧生，是泰国迄今为止最为严重的炸弹袭击。遇难者中包括7名中国游客。</p>
+<p>
+警方的主要调查线索来自监控录像。四面佛周围的监控录像显示，一名身着黄色T恤衫、深色头发的年轻人匆匆将一个背包放下后走开。监控录像还显示此人后来乘坐摩的离开爆炸现场。</p>
+<p>
+一些安全专家猜测，嫌疑人可能是维吾尔人，或者具有相同宗教背景的人。作案原因可能与泰国遣返上百名被中国通缉的维吾尔人有关。</p>
+<p>
+泰国警方和军政府尽量避免给人留下这种印象--这是一起由国际恐怖分子发动的、专门针对中国游客的袭击案。</p>
+<p>
+泰国警方发言人普拉育（Prawut Thavornsiri）称，警方认为嫌犯是某人口买卖团伙成员，该团伙为非法移民提供假文件。爆炸袭击是对泰当局近来打击活动的报复。</p>
+<p>
+"他们（该团伙）对于警方逮捕非法入境者不满"，他在接受泰国媒体电话采访时说，但没有明述调查人员是如何获得此信息的。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18681933/18680921" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18680921_404,00.jpg" alt="Polizei nimmt Verdächtigen des Bangkok-Attentats fest" title="泰警方此前公布的主要嫌犯画像"></a>
+<p>泰警方此前公布的主要嫌犯画像</p>
+</div> <p>
+<b>大量假土耳其护照</b></p>
+<p>
+泰警方周六发布的图片显示，在被捕嫌犯住所发现了大量土耳其护照。警方表示，他们认为这些护照是伪造的。</p>
+<p>
+泰当局至今没有公布被捕男子的国籍。普拉育对媒体称，调查人员正"与数领馆"合作、用多名翻译，来确认该男子身份。在被问及都包括哪些语种翻译时，普拉育只表示包括英文而没有谈及其他。泰国防部长也对法新社表示，被捕嫌犯讲一些英文。</p>
+<p>
+普拉育说，目前泰警方正在搜捕该团伙的其他成员，并对嫌犯的DNA取样。然而这位警方发言人拒绝透露搜捕嫌犯的数量，并称警方认为这名被捕男子有可能就是监控录像中的黄衣男子。</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GNwL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲考虑适度加强铁路安检</a>
 </h2>
 <p>
@@ -773,98 +829,6 @@ rechts
 <p>
 德国预计今年将接收80万难民，相关部门正致力解决避难申请者的住房和安全问题。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNXu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战赴陆出席阅兵 台北心有千千结</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国民党前主席连战将于9月1日以私人身份访问北京，主要是参加9 月1日第3次连习会，和包括9月3日北京阅兵典礼在内的抗战胜利70周年系列活动，预计9月4日返回台北。</p>
-<p>
-连战核心幕僚前国民党副秘书长张荣恭表示，连战是以个人身份，不是以国民党前主席身份前往，所以行前没有向马英九总统、也没有向国民党主席朱立伦报告。此行的重点有二：纪念抗战和促进两岸关系。</p>
-<p>
-<b>不顾马英九劝阻</b></p>
-<p>
-连战虽然以私人身份出席北京的阅兵，但因大陆从未声明放弃武力犯台、也还有1000枚以上的飞弹对准台湾、而且两岸基本上处于军事对峙，连战的赴陆在台湾引发极大争议。反对党指责他出席北京的大阅兵将影响"敌我意识"，有碍社会观瞻。民进党智库新台湾国策智库副执行长林廷辉在接受德国之声访问时指出，这个阅兵并非是单纯的阅兵，也非单纯为了庆祝抗战胜利而举行，事实上是中国想借此展现国力。在此前提下，连战和其他退役将领在参加阅兵前，宜三思而行。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680098/18666897" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18666897_404,00.jpg" alt="China Militärparade Ende 2. Weltkrieg in Peking" title="上周末，北京已经举行了阅兵式预演"></a>
-<p>上周末，北京已经举行了阅兵式预演</p>
-</div> <p>
-台湾行政院大陆委员会多次说明政府立场：为顾及社会观感，受邀者应避免出席此类活动。如果一定要去，则应坚持对等、尊严原则，而且要充分彰显中华民国政府领导对日抗战的历史事实。总统府也一再重申陆委会的立场。</p>
-<p>
-<b>诠释抗战史</b> <b>两岸大不同</b></p>
-<p>
-针对各界的致意张荣恭说，连战会在适当的情况和场合表达：抗战是由中华民国政府领导、蒋中正指挥下进行的。连战还期许，两岸可以共同重新审视近代史。林廷辉则怀疑连战在北京有机会可以忠实呈现中华民国的抗战史观。林称，中共并不否认抗战时期中华民国政府的存在，以及对日抗战中所扮演的角色。重点是，中共认为自己对日抗战的贡献大于中华民国政府，对日抗战是由中共主导的。这样的历史诠释失之偏颇，对中华民国政府不公平。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18680098/18561075" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561075_404,00.jpg" alt="Veteranen gedenken Sieg über japan in Taiwan" title="7月初，台湾也举行仪式纪念二战胜利70周年。"></a>
-<p>7月初，台湾也举行仪式纪念二战胜利70周年。</p>
-</div> <p>
-远景基金会副执行长孙扬明在接受德国之声访问时也指出，中共对中国近代史的陈述和事实大相径庭，声称抗日战争是由中国共产党主导，而非国民政府。</p>
-<p>
-国民党总统候选人洪秀柱对连战将赴大陆参加纪念抗战70周年活动称，只要有利于两岸交流的她都支持，同时认为连战心中自有一把尺，会有适当的盘算。洪几乎是唯一公开支持连战访大陆的台湾政治人物。孙扬明相信连战应该会陈述中华民国的史观，但连战将在什么场合、在什么条件下、对什么人说、如何呈述他的史观，以及媒体会如何报道连战的说法。这些都将产生不同的政治效应。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E5%B0%86%E8%B5%B4%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5-%E5%8F%B0%E9%99%86%E5%A7%94%E4%BC%9A%E5%8A%9D%E6%B0%91%E4%BC%97%E5%88%AB%E5%8E%BB/a-18678607" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战将赴北京大阅兵 台陆委会劝民众别去</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距离北京大阅兵倒计时一周，台湾陆委会再次向受邀参加大陆抗战纪念活动的台湾民众发出呼吁，尽量避免，最好不要出席。大陆国台办周五证实，国民党前主席连战将亲赴阅兵典礼。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%9C%A8%E5%8D%B3%E5%8C%97%E4%BA%AC%E5%B0%81%E5%9F%8E%E6%99%92%E8%93%9D%E5%A4%A9/a-18679011" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵在即！北京"封城"晒"蓝天"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京试图再造"蓝天"：PM2.5连续一周创均值史上最低。一周进行28次环境督察，对首都及周边地区的交通、车辆和企业严格管控的目的只有一个：确保"阅兵蓝"。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E7%BA%AA%E5%BF%B5%E6%8A%97%E6%88%98%E5%BC%82%E8%A7%81%E5%A4%9A/a-18561050" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾纪念抗战"异见"多</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为纪念抗战胜利70周年，台湾国防部7月4日举行战力展演，但是立委林郁方却批评，这个活动在日本压力下，已经走味，连名称都变了，不过，国防部强调名称从没变过。 (04.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%83%B3%E9%82%80%E8%AF%B7%E8%80%81%E5%85%B5%E5%85%88%E6%AD%A3%E8%A7%86%E5%8E%86%E5%8F%B2/a-18537869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">想邀请老兵？先正视历史！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着抗战胜利70周年纪念活动的临近，中国官媒表示，欢迎台湾前国民党抗日老兵参加9月3日的阅兵活动。对此，台湾国防部提醒民众“不容青史尽成灰”。 (24.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>统战手腕？</b></p>
-<p>
-林廷辉称，北京希望透过连战和其他台湾的退役将领的参与阅兵，营造出"两岸共同对抗外侮"的概念，也就是"中华民族联手抗日"的气氛，以这样的气氛来加强"两岸一家亲"的印象。说穿了就是一种"统战"的手法。与此同时，林也提醒中共要面对中华民国继续在台湾存在的事实，中华民国并没有灭亡，中共应思考，究竟要如何诠释这段历史事实。</p>
-<p>
-孙扬明认为很多台湾的退役将领可能基于对"中华民族的认同"，而不顾政府的道德劝说，即将出席北京的大阅兵，但，历史的记忆究竟为何？孙称，抗战毫无疑问是国民政府主导的，毛泽东当时从延安出来，虽然有参加抗战的事实，但是更多的时候是在扯国民政府的后腿。部分将去北京参观阅兵的人，他们的旧袍泽当年可能就是被解放军打死，孙不知道这些人面对解放军的军容壮大和武器展示，情何以堪？</p>
-<p>
-<b>连习会传递讯息</b></p>
-<p>
-林廷辉还认为，习近平在访美之前会趁着连习会释放讯息给台湾，希望"两岸和平发展"。不论谁是台湾未来的领导人，希望能遵守"一个中国"的框架，承认"九二共识"等。林不认为习会提出新的说法，但会坚持既有的立场。</p>
-<p>
-第一次连习会在2013年于北京人民大会堂举行。第二次在2014年的钓鱼台宾馆。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

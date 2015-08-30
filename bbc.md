@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_lawyers" target="bbc-mirror">失踪维权律师家属致函中国公安部长</a>
+</h2>
+<p>一群中国失踪律师与维权人士家属在联合国“强迫失踪受害者国际日”之际去函中国公安部长郭声琨，要求资讯公开、依法办案。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
 </h2>
 <p>中国官方拍摄的抗战电影《百团大战》自8月28日上映以来总票房已经接近亿元人民币，但却引发“偷票房”争议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男子4x100夺银</a>
 </h2>
 <p>北京世锦赛，中国男子4x100接力队夺银，书写历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_child_prostitutes" target="bbc-mirror">中国取消“嫖宿幼女罪” 加大打拐力度</a>
-</h2>
-<p>中国人大周六（8月29日）通过刑法修正案，取消嫖宿幼女罪，今后此类行为一律按强奸罪量刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
