@@ -21,7 +21,7 @@
 </h2>
 <p>以“散播虚假消息”罪名被埃及法庭定罪的三名半岛电视台记者被判处三年有期徒刑。美国批评，英加澳联合国均表示关注。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_china_chenguangcheng" target="bbc-mirror">陈光诚：中国法治倒退但公民更加觉醒</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>中国周六（8月29日）宣布新的刑法修正案，取消9个死刑罪名，并进一步提高了对死缓罪犯执行死刑的门槛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛摘金</a>
 </h2>
 <p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/08/150829_mo_farah_beijing_5000m" target="bbc-mirror">英国运动员莫·法拉北京世锦赛再度摘金</a>
 </h2>
 <p>索马里出生的英国运动员莫·法拉在北京举行的田径世锦赛创下纪录，赢得男子5000米金牌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_aus_migrant_children" target="bbc-mirror">奥地利拦截移民小货车救出3名儿童</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>泰国警方称，逮捕的土耳其籍嫌犯参与爆炸案动机是“个人复仇”，并非国际恐怖分子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男队4x100夺银</a>
 </h2>
