@@ -75,7 +75,7 @@
 </h2>
 <p>泰国警方称，逮捕的土耳其籍嫌犯参与爆炸案动机是“个人复仇”，并非国际恐怖分子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_athletics_china_silver" target="bbc-mirror">世锦赛：中国男队4x100夺银</a>
 </h2>
