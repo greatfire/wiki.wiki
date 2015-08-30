@@ -51,7 +51,7 @@
 </h2>
 <p>中国盲人维权人士陈光诚对BBC中文网表示，他认为中国现在法治状况令人担忧，但公民觉醒的趋势不可阻挡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150829_beijing_iaaf_chinese_silver" target="bbc-mirror">世锦赛手记：中国队是如何跑进世界前二的？</a>
 </h2>
