@@ -237,7 +237,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNoL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大马黄衫军集结首都要求总理下台</a>
 </h2>
@@ -263,7 +263,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GNlE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方逮捕爆炸案嫌犯 3名维吾尔人被传讯</a>
 </h2>
