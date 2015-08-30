@@ -39,7 +39,7 @@
 </h2>
 <p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
 </h2>
