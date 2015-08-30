@@ -81,7 +81,7 @@
 </h2>
 <p>一群中国失踪律师与维权人士家属在联合国“强迫失踪受害者国际日”之际去函中国公安部长郭声琨，要求资讯公开、依法办案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
 </h2>
