@@ -63,7 +63,7 @@
 </h2>
 <p>中国媒体报道，中共中央宣传部、教育部联合下发最新通知，要求各大中小学校组织开展以爱国为主题的“开学第一课”活动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_thai_arrest_feud" target="bbc-mirror">泰国：土籍男子作案属“个人复仇”</a>
 </h2>
