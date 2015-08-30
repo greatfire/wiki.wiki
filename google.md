@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.phvb.cn/"
+                <!-- <td><a href="https://g4w.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     </ul>
