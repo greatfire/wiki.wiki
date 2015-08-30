@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googlestable.cn/"
+                <!-- <td><a href="http://g.itechzero.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+<li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="https://g.iyism.com/">https://g.iyism.com/</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
     </ul>
