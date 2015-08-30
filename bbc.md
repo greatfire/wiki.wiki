@@ -27,7 +27,7 @@
 </h2>
 <p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至150人 失联23人</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>要求马来西亚总理纳吉布为金融丑闻下台的“净选盟”集会进入第二天，预料数以万计群众将继续据守街头。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150829_egypt_al_jazeera_journalists" target="bbc-mirror">西方关注埃及判半岛电视台记者三年徒刑</a>
 </h2>
