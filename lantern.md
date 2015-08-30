@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1dcdunukzve53.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2oplqa7wql1q7.cloudfront.net"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://d1dcdunukzve53.cloudfront.net">https://d1dcdunukzve53.cloudfront.net</a><br/><a href="https://d2oplqa7wql1q7.cloudfront.net">https://d2oplqa7wql1q7.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2oplqa7wql1q7.cloudfront.net">https://d2oplqa7wql1q7.cloudfront.net</a><br/><a href="https://d1dcdunukzve53.cloudfront.net">https://d1dcdunukzve53.cloudfront.net</a><br/></td>    </tr>
 </table>
