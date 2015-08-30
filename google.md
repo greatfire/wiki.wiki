@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.qiasou.com/"
+                <!-- <td><a href="https://www.ggncr.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://www.wokandao.com/">http://www.wokandao.com/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+<li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
+    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
     </ul>
