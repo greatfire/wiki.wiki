@@ -81,7 +81,7 @@
 </h2>
 <p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150831_fooc_cuban_old_cars" target="bbc-mirror">记者来鸿：哈瓦那的纠结—难忘昔日浪漫</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
 </h2>
