@@ -57,7 +57,7 @@
 </h2>
 <p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_tianjin_property_compensation" target="bbc-mirror">中国官媒称房地产商愿意回购天津受损房</a>
 </h2>
