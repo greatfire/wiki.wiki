@@ -29,9 +29,21 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150831_fooc_cuban_old_cars" target="bbc-mirror">记者来鸿：哈瓦那的纠结—难忘昔日浪漫</a>
+</h2>
+<p>街头老爷车，诉说着古巴的历史、吸引着游客的目光。解除了制裁和禁运，哈瓦那会否失去一些独特的魅力和风采？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_malaysia_protest" target="bbc-mirror">“净选盟”反腐败集会后马来西亚平静度国庆</a>
 </h2>
 <p>马来西亚一连两天的“净选盟”反腐败集会和平结束后，总理纳吉布在国庆讲话中表明不会为金融丑闻下台。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_china_stock_media_trial" target="bbc-mirror">观察：从王晓璐“认罪”再看“媒体审判”</a>
+</h2>
+<p>和陈永洲一样，王晓璐迅速在中国中央电视台现身。又见记者上央视“认罪”或“悔过”，媒体审判媒体，媒体的底线何在？在司法审判之前给“嫌疑人”定性定罪，“媒体审判”的底线何在？</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast" target="bbc-mirror">曼谷爆炸：警方另一地点发现更多炸弹物料</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至158人 失联15人</a>
 </h2>
 <p>天津滨海新区大爆炸，截至周一遇难者人数增至158人。事故发生半个多月后，天津官方宣布现场周边受损房屋的处置方式.</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至150人 失联23人</a>
-</h2>
-<p>天津滨海新区大爆炸，截至周日下午3时遇难者人数增至150人。事故发生半个多月后，天津官方宣布现场周边受损房屋的处置方式.</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_steel_corruption" target="bbc-mirror">中国央企腐败严重 武钢原董事长被查</a>
-</h2>
-<p>中共中央纪委监察部网站消息称，武汉钢铁(集团)原董事长、党委书记邓崎琳涉嫌严重违纪违法，目前正接受组织调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
