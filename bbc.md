@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_li_yifei_investigation" target="bbc-mirror">彭博社：警方带走英仕曼集团中国区主管</a>
+</h2>
+<p>彭博社周一（31日）引述知情人士称，英国对冲基金英仕曼集团中国区主席李亦非被中国警方带走，协助调查近期证券市场的大幅波动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ukraine_protest_blast" target="bbc-mirror">乌克兰国会示威现场发生爆炸百余人受伤</a>
 </h2>
 <p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_internet_rumour" target="bbc-mirror">天津爆炸股市跌宕：中国惩处“造谣者”</a>
 </h2>
 <p>中国当局发起专项行动，打击整治网络谣言。惩处编造传播谣言者，关停网络帐号。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_zhongjiwei_" target="bbc-mirror">中秋国庆将至 中纪委望群众举报反四风</a>
-</h2>
-<p>中央纪委监察部近日要求加大中秋节、国庆节前后监督执纪问责力度，坚决防止“四风”反弹，欢迎群众举报。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
