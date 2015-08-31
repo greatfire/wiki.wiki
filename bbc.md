@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
+</h2>
+<p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_li_yifei_investigation" target="bbc-mirror">彭博社：警方带走英仕曼集团中国区主管</a>
 </h2>
 <p>彭博社周一（31日）引述知情人士称，英国对冲基金英仕曼集团中国区主席李亦非被中国警方带走，协助调查近期证券市场的大幅波动。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast" target="bbc-mirror">曼谷爆炸：警方另一地点发现更多炸弹物料</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_schools" target="bbc-mirror">天津滨海新区数百所中小学如期开学</a>
 </h2>
 <p>天津港爆炸事故进入第19天，滨海新区300余所中小学31日如期开学。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_internet_rumour" target="bbc-mirror">天津爆炸股市跌宕：中国惩处“造谣者”</a>
-</h2>
-<p>中国当局发起专项行动，打击整治网络谣言。惩处编造传播谣言者，关停网络帐号。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
