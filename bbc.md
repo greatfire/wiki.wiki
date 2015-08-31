@@ -39,7 +39,7 @@
 </h2>
 <p>中国当局发起专项行动，打击整治网络谣言。惩处编造传播谣言者，关停网络帐号。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_zhongjiwei_" target="bbc-mirror">中秋国庆将至 中纪委望群众举报反四风</a>
 </h2>
