@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
 </h2>
