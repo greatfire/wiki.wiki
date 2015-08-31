@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.wcuckoo.com/search/"
+                <!-- <td><a href="https://www.57soso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="http://dian168.cc/google.html">http://dian168.cc/google.html</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+<li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     </ul>
