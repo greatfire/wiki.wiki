@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为解决难民危机争议   欧盟将召开特别会议</a>
 </h2>
@@ -315,7 +315,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎阅兵北京动真格 “白加黑”不间断严查</a>
 </h2>
