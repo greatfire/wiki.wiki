@@ -116,7 +116,7 @@
 "伊斯兰国"在叙利亚与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOcE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不要政客！</a>
 </h2>
@@ -635,7 +635,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOI2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸股市暴跌：近200人遭惩 记者认错</a>
 </h2>
@@ -671,7 +671,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOI2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸股市暴跌：近200人遭惩 记者忏悔</a>
 </h2>
@@ -707,7 +707,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京10多万人抗议安倍新安保法</a>
 </h2>
