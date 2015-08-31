@@ -184,7 +184,7 @@ rechts
 与此同时，又有成千上万难民乘坐小艇从土耳其沿岸下海抵达希腊。上周五，在欧盟成员国外部边界行动合作管理机构"Frontex"（European Agency for the Management of Operational Cooperation at the External Borders of the Member States of the European Union）的一艘巡逻艇和爱琴海上一艘偷渡船上的人口走私贩的交火中，一名17岁难民不幸饮弹身亡。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲尽快解决难民危机争议   欧盟决定召开部长级特别会议</a>
 </h2>
@@ -299,7 +299,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOPH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京阅兵式让受邀者左右为难</a>
 </h2>
@@ -412,7 +412,7 @@ rechts
 今年6月以来，中国股市市值蒸发近40%，其主要原因在于今年到目前为止中国经济增长明显放缓以及8月人民币出人意料地贬值。打击虚假信息现在成为中国官方救市的又一项措施。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">津爆地区“校舍可修、心病难除”</a>
 </h2>

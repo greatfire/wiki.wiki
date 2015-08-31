@@ -21,7 +21,7 @@
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast" target="bbc-mirror">曼谷爆炸：警方另一地点发现更多炸弹物料</a>
 </h2>
