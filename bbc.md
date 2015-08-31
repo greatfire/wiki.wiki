@@ -39,7 +39,7 @@
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
