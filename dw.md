@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为解决难民危机争议   欧盟将召开特别会议</a>
 </h2>
@@ -442,7 +442,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOI2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸股市暴跌：近200人遭惩 记者认错</a>
 </h2>
@@ -478,7 +478,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOI2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸股市暴跌：近200人遭惩 记者忏悔</a>
 </h2>
@@ -514,7 +514,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京10多万人抗议安倍新安保法</a>
 </h2>
