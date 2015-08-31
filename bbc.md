@@ -75,7 +75,7 @@
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国官媒报道，在天津大爆炸中房屋受损的居民可以选择把房子卖给房地产开发商，或选择让政府给他们维修。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
 </h2>
