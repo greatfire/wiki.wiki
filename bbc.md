@@ -105,7 +105,7 @@
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>马来西亚一连两天的“净选盟”反腐败集会和平结束后，总理纳吉布在国庆讲话中表明不会为金融丑闻下台。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_china_stock_media_trial" target="bbc-mirror">观察：从王晓璐“认罪”再看“媒体审判”</a>
 </h2>
