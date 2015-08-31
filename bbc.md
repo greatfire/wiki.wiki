@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
+</h2>
+<p>《金融时报》周一（8月31日）刊登文章说，中国股市震荡，使得美国联邦储备委员会就是否应该加息的讨论加剧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_cr_china_stock_and_economics" target="bbc-mirror">点评中国：股市崩盘不等于中国经济硬着陆</a>
 </h2>
 <p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150831_fooc_cuban_old_cars" target="bbc-mirror">记者来鸿：哈瓦那的纠结—难忘昔日浪漫</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_factories_relocation" target="bbc-mirror">天津爆炸：中国逾千化工企业需搬迁改造</a>
 </h2>
 <p>中国工业和信息化部部长苗圩透露，天津爆炸事故发生后，各省近日纷纷上报搬迁改造项目计划，全国约有一千多个化工企业需要搬迁改造。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
-</h2>
-<p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
