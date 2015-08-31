@@ -63,7 +63,7 @@
 </h2>
 <p>英国内政大臣特里萨·梅在《泰晤士报》发表文章说，只有那些已经找到工作的人，才可以被允许进入英国。她强调目前移民人数难以维持。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_factories_relocation" target="bbc-mirror">天津爆炸：中国逾千化工企业需搬迁改造</a>
 </h2>
