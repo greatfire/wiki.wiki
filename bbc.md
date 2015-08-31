@@ -39,7 +39,7 @@
 </h2>
 <p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_us_china_hacking" target="bbc-mirror">美媒：华盛顿拟制裁中国网络经济间谍</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
