@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
+</h2>
+<p>由日本AV（成人录影）女优波多野结衣为卡面人物的台北悠游卡周二（9月1日）开放电话预售。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
 </h2>
 <p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_china_stock_media_trial" target="bbc-mirror">观察：从王晓璐“认罪”再看“媒体审判”</a>
 </h2>
 <p>和陈永洲一样，王晓璐迅速在中国中央电视台现身。又见记者上央视“认罪”或“悔过”，媒体审判媒体，媒体的底线何在？在司法审判之前给“嫌疑人”定性定罪，“媒体审判”的底线何在？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_eu_migrant_crisis_talk" target="bbc-mirror">欧盟召集特别会议商讨移民危机</a>
-</h2>
-<p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
