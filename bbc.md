@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
+</h2>
+<p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
+</h2>
+<p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_tianjin_property_compensation" target="bbc-mirror">中国官媒称房地产商愿意回购天津受损房</a>
+</h2>
+<p>中国官媒报道，在天津大爆炸中房屋受损的居民可以选择把房子卖给房地产开发商，或选择让政府给他们维修。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
 </h2>
 <p>《金融时报》周一（8月31日）刊登文章说，中国股市震荡，使得美国联邦储备委员会就是否应该加息的讨论加剧。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
 </h2>
 <p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
-</h2>
-<p>奥地利的警方表示，在小货车中被救的三名叙利亚儿童和他们的家人从接受治疗的医院中失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150830_uk_immigration_may" target="bbc-mirror">英内政大臣：欧盟内无国界加剧移民危机</a>
-</h2>
-<p>英国内政大臣特里萨·梅在《泰晤士报》发表文章说，只有那些已经找到工作的人，才可以被允许进入英国。她强调目前移民人数难以维持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_factories_relocation" target="bbc-mirror">天津爆炸：中国逾千化工企业需搬迁改造</a>
-</h2>
-<p>中国工业和信息化部部长苗圩透露，天津爆炸事故发生后，各省近日纷纷上报搬迁改造项目计划，全国约有一千多个化工企业需要搬迁改造。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
