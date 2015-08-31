@@ -69,7 +69,7 @@
 </h2>
 <p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
