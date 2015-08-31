@@ -32,7 +32,7 @@
 </h2>
 <p>拥有2000多年历史的贝尔神庙是古城巴尔米拉的遗迹。权利活动者说，ISIS周日实施爆炸，对该神庙造成了严重破坏。此前，该武装组织已经炸毁了古城的另一座神庙。                    Sergey Ponomarev for The New York Times                    2014年，一名叙利亚人在巴尔米拉贝尔神庙附近行走。                    贝鲁特——权利活动者说，伊斯兰国(Islamic State)武装分子上周日用一场巨大的爆炸，对叙利亚境内的贝尔神庙(Bel Temple)进行了严重破坏。该神庙被认为是世界上最重要的古迹之一。...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150829/c31china/" target="nyt-mirror">人民网两名高管因涉嫌受贿被刑拘</a>
 </h2>
