@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.go2121.com/"
+                <!-- <td><a href="http://www.socks163.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="https://g.ftfish.com/">https://g.ftfish.com/</a></li>
+<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://so.xspace.in/">https://so.xspace.in/</a></li>
+    <li><a href="http://www.google-cn.net/">http://www.google-cn.net/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
     </ul>
