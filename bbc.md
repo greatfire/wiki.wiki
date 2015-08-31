@@ -33,7 +33,7 @@
 </h2>
 <p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国官媒报道，在天津大爆炸中房屋受损的居民可以选择把房子卖给房地产开发商，或选择让政府给他们维修。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
 </h2>

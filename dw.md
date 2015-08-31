@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOgr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔促灵活应对难民挑战</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"又毁叙利亚一座千年神庙</a>
 </h2>
@@ -208,7 +208,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">还我本色：北美最高峰更名“德纳里”</a>
 </h2>
@@ -231,7 +231,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟推出制裁  惩罚中国网络间谍</a>
 </h2>
