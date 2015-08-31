@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast" target="bbc-mirror">曼谷爆炸：警方另一地点发现更多炸弹物料</a>
+</h2>
+<p>泰国警方表示在曼谷第二处地点发现了一批炸弹原材料，并同时通缉四面佛爆炸案两名新的嫌疑人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
 </h2>
 <p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_pla_film" target="bbc-mirror">中共官方抗战片《百团大战》票房近亿引争议</a>
 </h2>
 <p>中国官方拍摄的抗战电影《百团大战》自8月28日上映以来总票房已经接近亿元人民币，但却引发“偷票房”争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉“土耳其嫌犯”非法藏武</a>
-</h2>
-<p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
