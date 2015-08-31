@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
+</h2>
+<p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>和陈永洲一样，王晓璐迅速在中国中央电视台现身。又见记者上央视“认罪”或“悔过”，媒体审判媒体，媒体的底线何在？在司法审判之前给“嫌疑人”定性定罪，“媒体审判”的底线何在？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_eu_migrant_crisis_talk" target="bbc-mirror">欧盟召集特别会议商讨移民危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_putin_medvedev_gym" target="bbc-mirror">普京和梅德韦杰夫相约健身、烧烤加品茶</a>
 </h2>
 <p>在位于索契的政府官邸内，俄国总统普京和总理梅德韦杰夫一起前往健身房锻炼。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_eni_italy_egypt_gas" target="bbc-mirror">意大利能源巨头在埃及发现大型天然气田</a>
-</h2>
-<p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
