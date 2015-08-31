@@ -75,7 +75,7 @@
 </h2>
 <p>我们的这个时代或许已经越来越不需要现场观看的体育运动，但是运动会仍然在告诉我们，竞技运动的震撼依然在于每一个当时当下的瞬间。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_schools" target="bbc-mirror">天津滨海新区数百所中小学如期开学</a>
 </h2>
