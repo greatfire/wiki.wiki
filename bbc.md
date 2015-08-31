@@ -51,7 +51,7 @@
 </h2>
 <p>中央纪委监察部近日要求加大中秋节、国庆节前后监督执纪问责力度，坚决防止“四风”反弹，欢迎群众举报。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_beijing2015_finsih" target="bbc-mirror">2015世锦赛落幕 回顾精彩看点</a>
 </h2>
