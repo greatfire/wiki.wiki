@@ -87,13 +87,13 @@
 </h2>
 <p>警察目前通缉的两人一名是26岁的泰国女子，另一名则为40多岁的外国男子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
