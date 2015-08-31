@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ukraine_protest_blast" target="bbc-mirror">乌克兰国会示威现场发生爆炸百余人受伤</a>
+</h2>
+<p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_zhongjiwei_" target="bbc-mirror">中秋国庆将至 中纪委望群众举报反四风</a>
 </h2>
 <p>中央纪委监察部近日要求加大中秋节、国庆节前后监督执纪问责力度，坚决防止“四风”反弹，欢迎群众举报。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_beijing2015_finsih" target="bbc-mirror">2015世锦赛落幕 回顾精彩看点</a>
-</h2>
-<p>应该说非洲小国肯尼亚夺冠书写了32年田径锦标赛的新篇章可以算是本届大赛中的一大看点。除此之外，还有哪些呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
