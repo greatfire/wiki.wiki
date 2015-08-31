@@ -39,7 +39,7 @@
 </h2>
 <p>应该说非洲小国肯尼亚夺冠书写了32年田径锦标赛的新篇章可以算是本届大赛中的一大看点。除此之外，还有哪些呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_putin_medvedev_gym" target="bbc-mirror">普京和梅德韦杰夫相约健身、烧烤加品茶</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>奥地利的警方表示，在小货车中被救的三名叙利亚儿童和他们的家人从接受治疗的医院中失踪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150830_uk_immigration_may" target="bbc-mirror">英内政大臣：欧盟内无国界加剧移民危机</a>
 </h2>
