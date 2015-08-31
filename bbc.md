@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_japan_defence_budget" target="bbc-mirror">日防卫预算申请额创新高 重点防卫西南诸岛</a>
+</h2>
+<p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
 </h2>
 <p>由日本AV（成人录影）女优波多野结衣为卡面人物的台北悠游卡周二（9月1日）开放电话预售。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>德国总理默克尔警告说，“整个欧洲”在处理进入欧盟国家的难民和移民问题上，都要“行动起来”，否则“就是欧盟的失败”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>《金融时报》周一（8月31日）刊登文章说，中国股市震荡，使得美国联邦储备委员会就是否应该加息的讨论加剧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_cr_china_stock_and_economics" target="bbc-mirror">点评中国：股市崩盘不等于中国经济硬着陆</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_malaysia_protest" target="bbc-mirror">“净选盟”反腐败集会后马来西亚平静度国庆</a>
 </h2>
 <p>马来西亚一连两天的“净选盟”反腐败集会和平结束后，总理纳吉布在国庆讲话中表明不会为金融丑闻下台。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_china_stock_media_trial" target="bbc-mirror">观察：从王晓璐“认罪”再看“媒体审判”</a>
-</h2>
-<p>和陈永洲一样，王晓璐迅速在中国中央电视台现身。又见记者上央视“认罪”或“悔过”，媒体审判媒体，媒体的底线何在？在司法审判之前给“嫌疑人”定性定罪，“媒体审判”的底线何在？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

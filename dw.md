@@ -582,7 +582,7 @@ rechts
 今年6月以来，中国股市市值蒸发近40%，其主要原因在于今年到目前为止中国经济增长明显放缓以及8月人民币出人意料地贬值。打击虚假信息现在成为中国官方救市的又一项措施。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">津爆地区“校舍可修、心病难除”</a>
 </h2>
