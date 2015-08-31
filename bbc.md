@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_cr_china_stock_and_economics" target="bbc-mirror">点评中国：股市崩盘不等于中国经济硬着陆</a>
+</h2>
+<p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
 </h2>
 <p>英国长寿音乐剧《悲惨世界》的美国百老汇团队证实，其历来最年轻的男主角失足坠楼身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸遇难增至158人 失联15人</a>
-</h2>
-<p>天津滨海新区大爆炸，截至周一遇难者人数增至158人。事故发生半个多月后，天津官方宣布现场周边受损房屋的处置方式.</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
