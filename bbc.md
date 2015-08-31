@@ -69,7 +69,7 @@
 </h2>
 <p>中国工业和信息化部部长苗圩透露，天津爆炸事故发生后，各省近日纷纷上报搬迁改造项目计划，全国约有一千多个化工企业需要搬迁改造。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_les_miz_broadway_death" target="bbc-mirror">《悲惨世界》百老汇版男主角失足坠楼身亡</a>
 </h2>
