@@ -27,7 +27,7 @@
 </h2>
 <p>彭博社周一（31日）引述知情人士称，英国对冲基金英仕曼集团中国区主席李亦非被中国警方带走，协助调查近期证券市场的大幅波动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ukraine_protest_blast" target="bbc-mirror">乌克兰国会示威现场发生爆炸百余人受伤</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
 </h2>
