@@ -21,7 +21,7 @@
 </h2>
 <p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>街头老爷车，诉说着古巴的历史、吸引着游客的目光。解除了制裁和禁运，哈瓦那会否失去一些独特的魅力和风采？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_malaysia_protest" target="bbc-mirror">“净选盟”反腐败集会后马来西亚平静度国庆</a>
 </h2>
