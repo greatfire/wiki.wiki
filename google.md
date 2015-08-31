@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googlestable.cn/"
+                <!-- <td><a href="https://guge.droider.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
-    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
     </ul>
