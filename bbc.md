@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
+</h2>
+<p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
+</h2>
+<p>我们的这个时代或许已经越来越不需要现场观看的体育运动，但是运动会仍然在告诉我们，竞技运动的震撼依然在于每一个当时当下的瞬间。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_schools" target="bbc-mirror">天津滨海新区数百所中小学如期开学</a>
 </h2>
 <p>天津港爆炸事故进入第19天，滨海新区300余所中小学31日如期开学。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉”土耳其嫌犯“非法藏武</a>
 </h2>
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_wwii_china_taiwan" target="bbc-mirror">连战在劝阻及抗议中出发参加北京阅兵</a>
-</h2>
-<p>曾任台湾副总统及国民党主席的连战在国民党劝阻下仍按计划前往北京参加阅兵，其在机场出发时遭到台联党的抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_us_katrina_anniversary" target="bbc-mirror">美国新奥尔良纪念卡特琳娜风灾十周年</a>
-</h2>
-<p>十年前，卡特琳娜飓风重创美国南部。周日（30日），在受灾最严重的新奥尔良市举行了纪念仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
