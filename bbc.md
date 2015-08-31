@@ -63,7 +63,7 @@
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast_suspects" target="bbc-mirror">泰国警方再公布两名爆炸嫌疑人通缉令</a>
 </h2>
