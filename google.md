@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ggncr.com/">https://www.ggncr.com/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
     </ul>
