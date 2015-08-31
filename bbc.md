@@ -21,13 +21,13 @@
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
 <p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_malaysia_protest" target="bbc-mirror">“净选盟”反腐败集会后马来西亚平静度国庆</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>天津港爆炸事故进入第19天，滨海新区300余所中小学31日如期开学。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_internet_rumour" target="bbc-mirror">天津爆炸股市跌宕：中国惩处“造谣者”</a>
 </h2>
