@@ -27,7 +27,7 @@
 </h2>
 <p>中国当局发起专项行动，打击整治网络谣言。惩处编造传播谣言者，关停网络帐号。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_zhongjiwei_" target="bbc-mirror">中秋国庆将至 中纪委望群众举报反四风</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>意大利能源集团公司埃尼（Eni）说，他们在埃及沿海发现全世界最大的天然气田之一。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_austra_syrian_children" target="bbc-mirror">移民危机：三名被救儿童从奥地利医院失踪</a>
 </h2>
