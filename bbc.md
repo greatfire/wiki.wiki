@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_eu_migrant_crisis_talk" target="bbc-mirror">欧盟召集特别会议商讨移民危机</a>
+</h2>
+<p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
 </h2>
 <p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉“土耳其嫌犯”非法藏武</a>
-</h2>
-<p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_thailand_blast_charges" target="bbc-mirror">曼谷爆炸：警方起诉”土耳其嫌犯“非法藏武</a>
 </h2>
 <p>泰国警方起诉涉嫌与曼谷四面佛爆炸案有关的一名“土耳其男子”非法管有武器罪。</p>
 <p>
