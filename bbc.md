@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast_suspects" target="bbc-mirror">泰国警方再公布两名爆炸嫌疑人通缉令</a>
+</h2>
+<p>警察目前通缉的两人一名是26岁的泰国女子，另一名则为40多岁的外国男子。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国官媒报道，在天津大爆炸中房屋受损的居民可以选择把房子卖给房地产开发商，或选择让政府给他们维修。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
 </h2>
 <p>我们的这个时代或许已经越来越不需要现场观看的体育运动，但是运动会仍然在告诉我们，竞技运动的震撼依然在于每一个当时当下的瞬间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_schools" target="bbc-mirror">天津滨海新区数百所中小学如期开学</a>
-</h2>
-<p>天津港爆炸事故进入第19天，滨海新区300余所中小学31日如期开学。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
