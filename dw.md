@@ -88,7 +88,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOPH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京阅兵式让受邀者左右为难</a>
 </h2>
@@ -150,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎阅兵北京动真格 “白加黑”不间断严查</a>
 </h2>
