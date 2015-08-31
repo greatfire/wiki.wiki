@@ -75,7 +75,7 @@
 </h2>
 <p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
 </h2>
