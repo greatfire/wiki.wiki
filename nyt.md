@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150831/cc31tesla/" target="nyt-mirror">特斯拉新车获美权威杂志最高评分（英文）</a>
+</h2>
+<p>美国《消费者报告》近日为特斯拉S P85D打出100分中的103分，打破历史纪录。（中文网欢迎读者试译本文。）                Karsten Moran for The New York Times                《消费者报告》的杰克·费舍尔称，特斯拉S P86D的表现是“所见车型中最接近完美的”。                摘要：美国权威杂志《消费者报告》近日为特斯拉的S P85D车型打出100分中的103分，这一得分也打破了该杂志汽车评分的历史记录。编辑后被要求调整评分机制，于是将评分调至满分100分，并称汽车“宽敞、奢华、舒适和安静”。这款新车售价为$...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150831/cc31sharapova/" target="nyt-mirror">莎拉波娃宣布因腿伤退出美网（英文）</a>
 </h2>
 <p>曾获得2006年美网公开赛冠军的莎拉波娃周日宣布退出本届美网。今年7月，她在温网半决赛中输给小威廉姆斯，后因腿伤未参加任何比赛。（中文网欢迎读者试译本文。）摘要：曾获得2006年美网公开赛冠军的玛丽亚·莎拉波娃周日宣布，因腿部伤势退出本届美网公开赛。此前，莎拉波娃曾五次获得大满贯冠军。今年7月，她在温布尔登网球锦标赛的半决赛中被塞雷娜·威廉姆斯击败，之后便因伤势未参加任何公开赛事。Maria Sharapova, the 2006 United States Open champion, withdrew from the Open on Sunday, citing a leg injury...</p>
@@ -80,7 +86,7 @@
 </h2>
 <p>人们普遍认为，蟒蛇的必杀技是缠绕猎物令其窒息而死。这种观点直到最近才被被美国科学家的一项研究推翻。（中文网欢迎读者试译本文。）摘要：长久以来，人们普遍认为，蟒蛇之所以致命，是因为它们紧紧缠绕住猎物令其窒息而死。但近期的一项科学研究提出了新的观点——蟒蛇的猎物并非因为窒息而死亡，而是因为血液循环被阻断，心脏和体内其他器官无法获得血液，最终毙命。It’s pretty obvious that boa constrictors squeeze the life out of their prey.But how, exactly? Do they suffocate them?That expla...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150830/cc30db-bitcoin/" target="nyt-mirror">华尔街为什么看上比特币（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150828/c28xinjiang/" target="nyt-mirror">新疆45人被判刑，涉暴恐或逃亡</a>
 </h2>
 <p>新疆法院以资助涉嫌恐怖袭击的组织或协助海外逃亡等罪名，将45人判刑，从名字判断被告均为维吾尔人。据活动人士称，逃离中国的维吾尔人一直在增加。香港——中国主要的官方新闻机构新华社周四报道，最近，在动荡的中国西部地区新疆，多地法院以资助有恐怖袭击嫌疑的组织或帮助他人逃亡海外等罪名，将45人判刑。新华社的报道没有指明这些被告来自什么民族，但据名字推断，他们是维吾尔人，即新疆地区讲突厥语系语言的少数民族。该民族越来越抵触中国政府的政策，尤其是对他们的文化和穆斯林信仰做出的限制。中国政府做出这些判决，是为显示官方不会容忍新疆地区的暴力反抗。近些年，这一地区已经发生多起维吾尔人暴力袭击事件，很多情况下他们...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150828/c28sino-charlesyang/" target="nyt-mirror">用道家思想炒股的中国投资人</a>
-</h2>
-<p>自然道的CEO杨兴平认为，政府监管弊端导致中国股市泡沫，大部分散户的赌徒思想提升了投资风险。需要向老子学习财富观念。杨兴平(Charles Yang)是上海自然道信息科技有限公司的创始人兼首席执行官。自然道是一家投资管理公司，致力于“控制风险，提高收益”。但最近几个月，这项任务变得尤为艰巨。在中国出生的杨兴平，曾在西安交通大学学习工科，拥有加州大学洛杉矶分校(University of California,Los Angeles)的博士学位。他曾担任TCL通讯(TCL Mobile Communication)负责人，他还创办了多普达通讯有限公司(Dopod Communication)，并...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
