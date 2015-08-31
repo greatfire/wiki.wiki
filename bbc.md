@@ -21,7 +21,7 @@
 </h2>
 <p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_un_rejects_complaint" target="bbc-mirror">日不满潘基文拟北京阅兵 联合国做出回应</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>由日本AV（成人录影）女优波多野结衣为卡面人物的台北悠游卡周二（9月1日）开放电话预售。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>德国总理默克尔警告说，“整个欧洲”在处理进入欧盟国家的难民和移民问题上，都要“行动起来”，否则“就是欧盟的失败”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>《金融时报》周一（8月31日）刊登文章说，中国股市震荡，使得美国联邦储备委员会就是否应该加息的讨论加剧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_cr_china_stock_and_economics" target="bbc-mirror">点评中国：股市崩盘不等于中国经济硬着陆</a>
 </h2>
