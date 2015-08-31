@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"又毁叙利亚一座千年神庙</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 恐怖组织"伊斯兰国"（IS）在叙利亚中部城市巴尔米拉（Palmyra)继续毁坏古迹。已有近两千年历史的巴尔夏明神庙据悉已被部分损毁。该消息由总部设在伦敦的"叙利亚人权观察组织"发布，信息来源于其当地活动人士网络，缺少独立的信息源予以证实。这片地区被联合国教科文组织列入世界文化遗产，巴尔夏明神庙是该地区最大的古建筑群的组成部分，在公元一世纪时曾是中东地区最重要的宗教场所之一。</p>
+<p>
+该消息在上周初公布，"伊斯兰国"成员事后在网上发布了爆炸的照片，显示这座举世无双的建筑物已被炸毁。此外，他们还发布了身份不明者在神庙布置爆炸物、爆炸产生的巨大烟柱以及爆炸后的废墟等照片。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18671504" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671504_401,00.jpg" alt="Syrien Tempel Baal Shamin in Palmyra Sprengung" title="伊斯兰国发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙"></a>
+<p>"伊斯兰国"发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙</p>
+</div> <p>
+联合国秘书长潘基文对破坏神庙的行为以及此前对该市首席考古学家哈立德·阿萨德（Chaled al-Assaad）的谋杀进行谴责。这位82岁的老人被残忍地杀害的消息震惊国际社会。据阿萨德的儿子说，其父被斩首并分尸。潘基文在纽约发表声明称："四年以来，恐怖分子在叙利亚对平民和文化遗产进行持续的大肆摧毁，这些野蛮行径罄竹难书。"他呼吁各国政府须联合起来迅速行动，以制止这类恐怖行为。潘基文强调，对世界文化遗址如巴尔米拉古城的破坏行为是战争罪行。联合国教科文组织也将本次炸毁古庙的行径斥为战争罪行。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18682829" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18682829_401,00.jpg" alt="Syrien Palmyra Baaltempel zerstört von IS" title="卫星图显示巴尔夏明神庙被炸前后的对比"></a>
+<p>卫星图显示巴尔夏明神庙被炸前后的对比</p>
+</div> <p>
+巴尔米拉古城曾是盛极一时的商都，被看作中东地区最重要的古建筑群之一。"伊斯兰国"自今年五月底将其从政府手中夺取过来时就引起了全球关注，担心这些极端分子会将其视为"多神崇拜的物证"而逐渐摧毁--如同他们在伊拉克北部的多次所作所为。迄今为止，他们已在巴尔米拉城炸毁了一座约有2000年历史的大型狮像、两座伊斯兰教先知的古墓以及从走私犯手中抢夺的宝贵雕像。据悉，巴尔米拉古城还被埋下大量地雷和炸药。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18667809" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667809_401,00.jpg" alt="Syrien: Der Baalschamin-Tempel in Palmyra vor der Zerstörung" title="巴尔米拉古城的巴尔夏明神庙将不复存在"></a>
+<p>巴尔米拉古城的巴尔夏明神庙将不复存在</p>
+</div> <p>
+"伊斯兰国"在叙利亚与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GOcE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：不要政客！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）终于有了一个知道该干什么的人了。或者说，至少是一个能指示方向的人， 而且，总是掷地有声，且自信满满、无所顾忌。此人就是唐纳德·特朗普（Donald Trump）。不过，数字、事实或论据不是他的强项。一旦要作选战演讲，或对着电视摄像头，沐浴在人海中的这位69岁男士便大话连连，自称胜券在握，因为自己生来就是胜者，是亿万富翁。这给不少人留下深刻印象。眼下，特朗普在所有民调中居领先地位。</p>
+<p>
+位居第二的是本·卡尔松（Ben Carson），一位退休神经外科医生。他讲话的声音比特罗普轻一些。每每历数美国疾病所在，这位大夫的脸上便会掠过一丝淡淡的笑意。他诟病国家机构过于臃肿。为此，他开出药方：大幅减税。至于由此可能会给教育和环境政策带来副作用，他则只字不提。对外交和国家安全政策，他实际上一窍不通。不过，这似乎也不让他感到有何不妥。</p>
+<p>
+然而，若论履行美国总统职责，这一点至关重要。</p>
+<p>
+<b>政界让人失望</b></p>
+<p>
+卡莉·菲奥莉纳（Carly Fiorina）也无政治历练可言。令人惊讶是，竟有那么多美国人还就看中这一点。若不然，如何解释，这位60岁女强人怎么在民调中能将其他共和党重量级人士甩到后面。在演讲中，她提到自己曾任惠普首席执行官的资历。其实作为女高管，她在那里并不成功。</p>
+<p>
+那么，菲奥利纳和其他缺乏政治经验的候选人怎么会如此受欢迎？</p>
+<p>
+最重要的原因是：美国人对政界感到失望。过去数年里，他们可以观察到，传统的政界更多的是在同自己打交道，而不是制定法律。在国会，共和党人和民主党人相互掣肘；政党的信誉一落千丈。</p>
+<p>
+<b>娱乐价值</b></p>
+<p>
+许多美国人孜孜于见到政界"新面孔"，便不足怪了：特朗普和那些政治外行人唤起了他们的希望，希望出现一个有新气象的、贴近公民的政府。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18684210/18386281" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18386281_404,00.jpg" alt="Soric Miodrag Kommentarbild App" title="评论作者Miodrag Soric"></a>
+<p>评论作者Miodrag Soric</p>
+</div> 
+<p>
+即使希望落空，它依然有着某种娱乐价值。特朗普根本不在意有什么禁忌。他全然不顾政治正确，对政治对手侮辱有加。其实，这虽可能引来一阵轻松的欢笑，但并不能解决任何问题，更无助于移民政策。</p>
+<p>
+非政治家入政界：美国已然有过这一现象。上世纪90年代初叶，亿万富翁罗斯·佩罗（Ross Perot）便强调过，没有任何院外集团人士可以"收买"他。如今，特朗普也作同样的宣称。</p>
+<p>
+历史会重复吗？1992年，比尔·克林顿成了总统，原因是，佩罗作为独立候选人出场，从而分裂了保守派阵营。</p>
+<p>
+2016年，特朗普会扮演这一角色？</p>
+<p>
+事情尚未走到这一步。</p>
+
+<p>
+<strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</em>。</strong></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">还我本色：北美最高峰 更名“德纳里”</a>
 </h2>
 <p>
@@ -184,7 +270,7 @@ rechts
 与此同时，又有成千上万难民乘坐小艇从土耳其沿岸下海抵达希腊。上周五，在欧盟成员国外部边界行动合作管理机构"Frontex"（European Agency for the Management of Operational Cooperation at the External Borders of the Member States of the European Union）的一艘巡逻艇和爱琴海上一艘偷渡船上的人口走私贩的交火中，一名17岁难民不幸饮弹身亡。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲尽快解决难民危机争议   欧盟决定召开部长级特别会议</a>
 </h2>
@@ -299,7 +385,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOPH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京阅兵式让受邀者左右为难</a>
 </h2>
@@ -412,7 +498,7 @@ rechts
 今年6月以来，中国股市市值蒸发近40%，其主要原因在于今年到目前为止中国经济增长明显放缓以及8月人民币出人意料地贬值。打击虚假信息现在成为中国官方救市的又一项措施。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOHz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">津爆地区“校舍可修、心病难除”</a>
 </h2>
@@ -842,132 +928,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNwL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲考虑适度加强铁路安检</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)法国、德国、英国、意大利、西班牙、比利时、荷兰、卢森堡以及瑞士的内政与交通部长在巴黎表示，今后将加强高铁运输的安全监控措施。在重要车站，相关部门将酌情加强对乘客以及行李的监控；而重要跨境线路的车次今后则可能采取实名制售票。除了9国部长，欧盟委员会也派员出席了此次会议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18681613/17601947" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17601947_404,00.jpg" alt="Alstom, Siemens, TGV, ICE" title="今后跨境高铁车次可能将实行实名制售票。"></a>
-<p>今后跨境高铁车次可能将实行实名制售票。</p>
-</div> <p>
-与会的德国内政部长德梅齐埃(Thomas de Maizière)已经明确表示，铁路运输的安全措施不会像航空一般严格。他说："我们无法、也不愿意对德国或欧洲的铁路运输实行全面的乘客及行李安检。"德梅齐埃还表示，今后，各国应当加强合作，有效地沟通相关嫌疑犯的信息。</p>
-<p>
-德国交通部长多布林特(Alexander Dobrindt)也对媒体表示，火车站无法像机场一样设置安检，"否则这会严重损害交通的便捷以及大家的自由"。他还指出，航空旅客与铁路乘客运输量的巨大差异，也导致无法在每列火车上都设置安保人员。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNtS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：远东的问题要用远期视角来看</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<strong>《汉堡晚报》</strong>的评论以"
-<a href="http://www.abendblatt.de/meinung/article205613291/Boersencrash-in-China-Mehr-als-ein-Sack-Reis.html" rel="nofollow" target="external" class="icon external">中国股灾可不只是鸡毛蒜皮</a>"为题，认为一方面中国的经济形势十分危险，另一方面，乐观主义的情绪也在回归。文章写道："股市无常。一个星期前，投资者面对一路狂跌的指数还在瑟瑟发抖，短短几天后，乐观情绪又重新回来了，就好像在中国只是不小心打翻了一袋米而已(译注：德语谚语，意指鸡毛蒜皮的小事)。而事实上，中国的经济形势十分危险。不少上市德国企业都在中国开展大量业务，比如那些大型汽车厂商，他们有足够的理由忧心忡忡地看向未来。"</p>
-<p>
-作者还给德国股民提了两个谨慎投资的建议："首先，少买那些高度依赖中国业务的企业的股票。其次，别把股市投资当作短期的储蓄策略，我们必须要用长远的目光来看待远东的经济问题。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18681434/18230216" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18230216_404,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China" title="德国大众等企业对中国市场忧心忡忡"></a>
-<p>德国大众等企业对中国市场忧心忡忡</p>
-</div> <p>
-<strong>德国《世界报》</strong>则以"
-<a href="http://www.welt.de/print/die_welt/debatte/article145764916/In-Angstgewittern.html" rel="nofollow" target="external" class="icon external">在恐慌风暴中</a>"为题，呼吁大家不要慌。</p>
-<p>
-"连续几个星期，中国股市都在一路下行。有观点认为，这只是对之前夸张狂热市场的修正；但这种说法难以解释为什么德国上市公司的市值在两周内也缩水了2000亿欧元。如此大的损失，无论如何都应该意味着明确的衰退信号。"</p>
-<p>
-文章到这里，忽然话锋一转，认为中国股灾尚无法与2008年金融危机相提并论："美国的贷款及金融体系当年崩溃时，欧洲的银行也受到了强烈冲击，并且忍痛进行了紧急抛售。但这次中国的股市却不是这种情况。这有点难以接受：即便大众汽车在华销量下滑，但是这并非世界末日。"</p>
-<p>
-"如果北京当局开始搞货币贬值竞赛，那形势就会完全不同。但是，两周前，人民币突然贬值后，北京当局并没有向外界传送货币猛烈贬值的信号。如果中国真想搞货币战争，那它现在也必然知道这意味着什么：全球经济崩溃。中国还清楚知道，如果外界失去了对中国的信任，也会对中国自己的出口贸易构成打击。正是这些因素可以让我们相信，一个理性的中国当局会避免上述风险。因此，过去一周来金融市场出现的各种极端情况，很有可能以这种形式留在我们的记忆里：恐慌情绪的新纪录。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E7%9C%9F%E7%9B%B8/a-18679840" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国的市场与真相</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的经济形势以及即将举行的抗战胜利阅兵式是本期德语媒体关注的话题。
-(28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%AE%88%E6%8A%A4%E5%85%83/a-18677787" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：守护“元”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国财经金融的动荡中，两个人引起德语媒体的关注。一个是中国央行行长周小川，一个是中国首富王健林。 (27.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9D%83%E5%8A%9B%E7%9A%84%E8%BE%B9%E7%95%8C/a-18673972" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：权力的边界</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《法兰克福汇报》撰文指出中国政府的两难境地。《商报》则问道：危机？什么危机？ (26.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E5%AA%92%E4%BD%93%E5%8C%97%E4%BA%AC%E6%80%BB%E6%98%AF%E6%85%A2%E4%B8%80%E6%AD%A5/a-18672923" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际媒体：北京总是慢一步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市本周的走势，以及周二中国央行作出降准降息的决定，继续成为国际媒体讨论的焦点。 (26.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%81%90%E6%85%8C%E7%90%86%E6%80%A7%E4%B8%8E%E6%9C%AA%E6%9D%A5/a-18671633" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：恐慌、理性与未来</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市下跌引发全球连锁反应。股市损失对实体经济影响甚微？股市下跌也有好处？德语媒体从不同角度去分析。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%A8%E7%90%83%E5%AA%92%E4%BD%93%E7%9C%8B%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%9B%BD%E5%BF%85%E9%A1%BB%E8%BF%9B%E8%A1%8C%E7%BB%93%E6%9E%84%E8%BD%AC%E5%9E%8B/a-18671096" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">全球媒体看中国：中国必须进行结构转型</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周中国股市的暴跌行情，引起了全球众多媒体的关注。 (25.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%8F%AF%E9%A2%84%E8%A7%81%E7%9A%84%E6%9A%B4%E8%B7%8C/a-18669962" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：可预见的暴跌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数天以来，全球各大股市走低。让人不禁要问：中国是否将引发新的世界危机？不少迹象表明答案是否定的。德国之声评论员Henrik Böhme认为，现在只是过热的市场回归常温。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>瑞士《阿尔高报》</strong>的评论则以"
-<a href="http://www.aargauerzeitung.ch/kommentare-aargau/wochenkommentar-aargau/wehe-wenn-der-riese-china-taumelt-129491124" rel="nofollow" target="external" class="icon external">糟了，巨人中国步履蹒跚</a>"为题，指出中国股灾让大家意识到，全球福祉和中国是多么地息息相关。</p>
-<p>
-"中国情况好坏对我们的影响要比我们所希望的更大。我们必须意识到，世界现在是多么地依赖中国，我们也必须意识到，尽管中国对外一直展现出稳定的形象，但这个13亿人口的大国实际上是多么地脆弱。中国正在进行着人类历史上绝无仅有的试验：从来没有一个国家有过如此庞大的人口，从来没有那么多人口以那么快的速度致富，从来没有一个地区如此大面积地改造自然环境，从来也未曾有过计划生育政策，而其后果还完全不可预测。在历史上，还从来没有一个政府需要为13亿人口提供食品、住房、教育、就业。面对这些情况，我们只能祈祷上天，希望一切都好。"</p>
-<p>
-"没有任何一个国家能像中国一样，让西方(舆论)如此分裂。有人赞扬中国的快速进步以及经济成就，他们说：'快看，威权政府能够多么高效地前进。'他们很乐意以中国飞速修建机场、铁路为例，同时还指出在我们的民主体制中仅是审批过程就能花费几十年。而痛恨中国的人则指责中国侵犯人权、占领西藏、没有政治自由，他们指出现在的中国政府正在进一步收紧空间，并且扼杀一切批评声音。"</p>
-<p>
-文章随后辩驳了这两种观点，认为赞扬威权体制的人，是在怀念西方已然翻过的历史旧页。但是如果中国一夜之间实行民主也会立刻导致崩溃。"所以，我们不妨多来点实用主义思想，并且认识到，其他文化圈有着不同的运转方式。"</p>
-<p>
-作者最后指出："最糟糕的情况莫过于一个分崩离析的中国。13亿人口陷入困境，进入无政府状态，出现巨大的难民潮--这股难民潮的规模将大到难以想像，远远大于我们欧洲今天在地中海所面临的难民潮。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
