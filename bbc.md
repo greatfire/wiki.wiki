@@ -33,7 +33,7 @@
 </h2>
 <p>据《华盛顿邮报》报道，美国政府正在考虑制裁中国一些公司及个人，怀疑他们通过黑客窃取美国商业机密获益。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_merkel_migrant_crisis" target="bbc-mirror">默克尔：欧盟应行动起来 共同应对移民危机</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_tianjin_property_compensation" target="bbc-mirror">中国官媒称房地产商愿意回购天津受损房</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马来西亚一连两天的“净选盟”反腐败集会和平结束后，总理纳吉布在国庆讲话中表明不会为金融丑闻下台。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_china_stock_media_trial" target="bbc-mirror">观察：从王晓璐“认罪”再看“媒体审判”</a>
 </h2>
