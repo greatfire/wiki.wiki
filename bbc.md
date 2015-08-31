@@ -123,7 +123,7 @@
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
