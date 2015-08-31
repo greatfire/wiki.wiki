@@ -185,7 +185,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</em>。</strong></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">还我本色：北美最高峰 更名“德纳里”</a>
 </h2>
