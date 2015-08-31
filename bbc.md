@@ -27,7 +27,7 @@
 </h2>
 <p>我们的这个时代或许已经越来越不需要现场观看的体育运动，但是运动会仍然在告诉我们，竞技运动的震撼依然在于每一个当时当下的瞬间。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_tianjin_schools" target="bbc-mirror">天津滨海新区数百所中小学如期开学</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>中央纪委监察部近日要求加大中秋节、国庆节前后监督执纪问责力度，坚决防止“四风”反弹，欢迎群众举报。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_beijing2015_finsih" target="bbc-mirror">2015世锦赛落幕 回顾精彩看点</a>
 </h2>
 <p>应该说非洲小国肯尼亚夺冠书写了32年田径锦标赛的新篇章可以算是本届大赛中的一大看点。除此之外，还有哪些呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_putin_medvedev_gym" target="bbc-mirror">普京和梅德韦杰夫相约健身、烧烤加品茶</a>
 </h2>

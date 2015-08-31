@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.kuaiso.hk/"
+                <!-- <td><a href="http://www.helpme.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
-    <li><a href="https://www.booo.so/">https://www.booo.so/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="https://cc.rrke.cc/">https://cc.rrke.cc/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
+    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://sosolu.com/">http://sosolu.com/</a></li>
     </ul>
