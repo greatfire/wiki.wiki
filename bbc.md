@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_walker_calls_border_wall" target="bbc-mirror">美参选人称不排除美加之间筑墙引发争议</a>
+</h2>
+<p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_un_rejects_complaint" target="bbc-mirror">日不满潘基文拟北京阅兵 联合国做出回应</a>
 </h2>
 <p>联合国表示，将不会理会日本就联合国秘书长潘基文计划参加北京阅兵仪式表示出的不满，并表示二战纪念活动是回顾历史的好机会。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>据《华盛顿邮报》报道，美国政府正在考虑制裁中国一些公司及个人，怀疑他们通过黑客窃取美国商业机密获益。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_merkel_migrant_crisis" target="bbc-mirror">默克尔：欧盟应行动起来 共同应对移民危机</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_tianjin_property_compensation" target="bbc-mirror">中国官媒称房地产商愿意回购天津受损房</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
 <p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/08/150831_fooc_cuban_old_cars" target="bbc-mirror">记者来鸿：哈瓦那的纠结—难忘昔日浪漫</a>
-</h2>
-<p>街头老爷车，诉说着古巴的历史、吸引着游客的目光。解除了制裁和禁运，哈瓦那会否失去一些独特的魅力和风采？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
