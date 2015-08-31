@@ -21,7 +21,7 @@
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>马来西亚一连两天的“净选盟”反腐败集会和平结束后，总理纳吉布在国庆讲话中表明不会为金融丑闻下台。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_eu_migrant_crisis_talk" target="bbc-mirror">欧盟召集特别会议商讨移民危机</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>泰国警方表示在曼谷第二处地点发现了一批炸弹原材料，并同时通缉四面佛爆炸案两名新的嫌疑人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
 </h2>
