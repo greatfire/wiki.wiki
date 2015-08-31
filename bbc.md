@@ -21,7 +21,7 @@
 </h2>
 <p>中国股市大病了，全球的股市重感冒，在所难免。全球性经济增长，正在面临巨大挑战，如何抗拒危机，需要各国政府的睿智和精诚合作。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>天津港爆炸事故进入第19天，滨海新区300余所中小学31日如期开学。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_internet_rumour" target="bbc-mirror">天津爆炸股市跌宕：中国惩处“造谣者”</a>
 </h2>
