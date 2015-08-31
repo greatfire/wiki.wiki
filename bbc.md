@@ -63,7 +63,7 @@
 </h2>
 <p>欧盟宣布将在九月召开特别会议，商讨如何应对欧盟日渐升高的非法移民危机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast" target="bbc-mirror">曼谷爆炸：警方另一地点发现更多炸弹物料</a>
 </h2>
