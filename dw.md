@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京12万人抗议安倍新安保法</a>
 </h2>
@@ -143,7 +143,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：三地齐步难，做空中国易</a>
 </h2>
@@ -180,7 +180,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO2M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长呼吁恢复喀布尔同塔利班的谈判</a>
 </h2>
