@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟推出制裁  惩罚中国网络间谍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥巴马政府正在制定对中国企业和个人实施制裁的一个整体方案。这种做法前所未有，制裁对象是在窃取美国贸易情报过程中获取好处的个人和公司。</p>
+<p>
+《华盛顿邮报》的报道称，美国政府还没有就启动这项制裁做出最终决定，但内部消息人士认为，估计今后两周内就会开始实施。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%8B%85%E5%BF%83%E9%BB%91%E5%AE%A2%E8%A2%AD%E5%87%BB%E5%AF%BC%E8%87%B4%E7%89%B9%E5%B7%A5%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-18607729" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国担心黑客袭击导致特工身份曝光</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着进一步信息浮出水面，有美国情报机构官员担心中国已经掌握了大量美国特工的个人资料。部分官员表示，这意味着许多间谍身份即将曝光。对于美国情报机构来说，是巨大打击。 (25.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%BB%8F%E6%B5%8E%E9%97%B4%E8%B0%8D%E6%A1%88%E7%9F%A5%E5%A4%9A%E5%B0%91/a-18462792" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中经济间谍案知多少</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国周二指控6名中国公民犯有经济间谍罪。近年来，美国发生多起中国为受益方的窃取商业机密案件。
+(20.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AF%BB%E6%B1%82%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E6%8A%B5%E5%BE%A1%E9%BB%91%E5%AE%A2/a-18144692" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国寻求与中国合作抵御黑客</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜否认与索尼电影遭黑客攻击有关。美国政府如今寻求中国的支持。奥巴马总统周日接受CNN采访时还表示，美国正在考虑是否将朝鲜纳入支持恐怖主义的国家名单。 (21.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+文章写道，如果制裁落实，将发生在中国国家主席习近平对美国进行首次国事访问前夕的敏感时刻。</p>
+<p>
+虽然美中两国在一系列领域存在纠纷与冲突，如中国在南中国海的强硬行为、人民币贬值以及中国股市剧烈动荡引发的相互指责与不安，但它们之间的贸易往来却在不断加深，也正因如此，华府内有意见认为，不宜对中国采取过为强硬的手段。</p>
+<p>
+不过，习近平到访之前推动制裁中国这一事实本身，已反映出美国面对互联网不断受到袭击的现状陷入了彻底悲观。</p>
+<p>
+<b>FBI</b><b>：中国是网络入侵最活跃的国家</b></p>
+<p>
+今年4月奥巴马总统签署了一项政令，授权政府部门冻结参与网络经济间谍的个人与企业的资产以及银行账户。如果目前的制裁计划启动，将是对这一政令的首次践行。</p>
+<p>
+中国并不是实施网络入侵、窃取商业情报的唯一国家，但《华盛顿邮报》认为，中国却是在这一领域表现最活跃的国家。上月，美国联邦调查局（FBI）的一份报告指出，去年经济间谍案同比上升了53%，其中中国所占份额最高。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683712/17651082" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17651082_404,00.jpg" alt="China USA Cyberspionage FBI Kombobild" title="被美国司法部起诉的5人"></a>
+<p>被美国司法部起诉的5人</p>
+</div> 
+<p>
+文章引用一名官员的话指出，制裁可以向北京发出两个信号，一个是美国政府开始回击；另一个是告诉美国私人经济领域，"我们同你们在一起"，并告诉中国：到此为止！</p>
+<p>
+<b>估计中国会反击</b></p>
+<p>
+美国政府向来自中国的网络入侵第一次出重拳是在2014年5月。那时，5名中国军队系统的黑客因潜入美国钢铁公司等企业网络而受到美国联邦司法部的起诉。</p>
+<p>
+美国政府内部对制裁也存在顾虑。一些官员认为，还是谨慎为好，以免引发不必要的纠纷。美国政府一些官员担心对中国的制裁开始后，中国会采取报复行动，比如中止合同、禁止美国公司进入某类市场等等。但"主战派"的国家安全部门以及负责本次制裁的联邦财政部则在积极活动，推动制裁计划最终出台。</p>
+<p>
+<b>怎样划定制裁对象？</b></p>
+<p>
+奥巴马4月签署的行政令授权联邦财政部部长同司法部部长以及国务卿进行协商后，做出有关制裁范围的决定，制裁对象包括给国家安全、经济以及外交造成危害的个人和公司。这个范围究竟有多大，牵涉了多少个人和公司，目前还不清楚。文章援引知情官员的话称，都是大型国际公司。而这些公司一旦受到制裁，今后将很难继续在国际金融领域展开活动。</p>
+<p>
+制裁对象将由美国财政部、司法部、总统府以及情报部门协调后共同决定。去年，司法部为准备起诉案件收集了有关中国经济间谍的资料，这些资料现在都可以为划定制裁对象做参考。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为解决难民危机争议   欧盟将召开特别会议</a>
 </h2>
 <p>
@@ -933,32 +1014,6 @@ rechts
 <p>
 泰国警方发出的第二张通缉令中的亚裔男子在引爆之前投掷河中的爆炸装置后逃离现场，发生在曼谷码头的爆炸案未造成人员伤亡。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GNoL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大马黄衫军集结首都要求总理下台</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周末，马来西亚首都吉隆坡的街道放眼望去如同一片黄色海洋。发起此次抗议活动的是民主运动团体“净选盟4.0”（Bersih 4.0）。此前马来西亚已将净选盟的黄色T恤及相关印刷品列为禁物，但仍无法阻止大批的“黄衫军”走上街头。</p>
-<p>
-参与示威的退休教师Sheila Devaraj说出了许多民众的心声：“我们要告诉纳吉布，人民不再需要他。我们感到愤怒。”她表示，在马来西亚面临物价高涨、经济低迷以及货币贬值的窘境时，纳吉布的贪腐丑闻是对“生活艰辛的百姓又一次侮辱”。</p>
-<p>
-马来西亚反对派团体净选盟号召支持者自当地时间8月29日下午2时至8月30日晚间11时59分进行34小时的集会。马来西亚当局为防止示威民众进入市中心的独立广场，已派遣大量警力驻守，并且在街道上设立路障。示威活动截至目前为止和平进行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18681117/18680857" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18680857_401,00.jpg" alt="Proteste gegen die Regierung in Kuala Lumpur Malaysia" title="民主运动团体净选盟4.0发起大规模集会游行"></a>
-<p>民主运动团体净选盟4.0发起大规模集会游行</p>
-</div> <p>
-马来西亚总理纳吉布称民众在周一国家独立纪念日前进行示威缺乏尊重。大马官方媒体马来西亚国家新闻社引述纳吉布对示威者称：“难道你们的爱国之心和对祖国的热爱如此肤浅和贫乏？”自1957年执政的马来西亚“国民阵线”（BN）长期以来因为腐败、裙带关系以及纳吉布的专制风格饱受抨击。</p>
-<p>
-纳吉布近日来更深陷腐败丑闻。美国《华尔街日报》七月披露，纳吉布的个人帐户自2013年开始约有7亿美金入账。据马来西亚政府成员表示，这笔金额是来自沙特阿拉伯不明金主的“政治献金”。两周前，反对党“人民公正党”就纳吉布私人账户获得7亿美金一事向法院提出民事诉讼。纳吉布本人则否认贪污，并指此事是反对派施加的“阴谋”。</p>
 
 </p>
 <p>
