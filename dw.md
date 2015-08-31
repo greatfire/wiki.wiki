@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOgr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔促灵活应对难民挑战</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）面对迅速增长的难民人数 ，德国总理默克尔发出呼吁，希望政府部门能够更为灵活地处理难民事务。在夏休后的第一个例行新闻发布会上，默克尔表示，德国人严谨、彻底的作风虽好，"但现在德国人应该展现出灵活的应变能力。"德国已经经受住多次考验，这次一定也可以渡过难关。她说："我们现在必须要提高办事效率。"德国必须"展现勇气，暂时抛开一些陈规。"</p>
+<p>
+默克尔也提出建议，应为德国老师开设速成班，为难民提供更多德语课程。目标还包括，德国劳工部要向每一个最初安置难民的收容所派遣工作人员，扩大这种收容所的难民容纳量，加快避难申请的审核速度。</p>
+<p>
+这位德国总理也向各州政府做出承诺，联邦政府会提供资金支持缓解难民难题。但她并没有透露具体的数字。</p>
+<p>
+默克尔称，解决难民问题是一个与"每个人相关的全民任务"，并且需要长期的应对时间。她说："我们能够做到。"欧洲作为一个整体也应该积极参与到这项工作之中。</p>
+<p>
+德国政府对仇外情绪和袭击难民营事件十分担忧。默克尔表示，将会以"法治国家的全部力量"打击不法行为。</p>
+<p>
+她强调说："全球各国都把德国看作是一个充满希望和机会的国家。德国并不总是给人留下如此印象。我们尊重每一个人的人权。"受政治迫害而逃亡的人在德国拥有庇护权。来自战争地区的难民在德国也应该得到帮助。</p>
+<p>
+她还向所有欧盟成员国发出呼吁："欧洲作为一个整体，必须有所行动。在难民问题上，各国应分担责任。普遍人权是成立欧盟的一个动力来源。欧洲如果在难民问题上失败，与之有着紧密联系的普遍人权也将受到破坏，这将不是我们所想见到的欧洲。"</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOdU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：股市震出个替罪羊？</a>
 </h2>
 <p>
@@ -54,7 +76,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"又毁叙利亚一座千年神庙</a>
 </h2>
@@ -163,7 +185,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">还我本色：北美最高峰更名“德纳里”</a>
 </h2>
@@ -186,7 +208,7 @@
 <a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟推出制裁  惩罚中国网络间谍</a>
 </h2>
@@ -486,7 +508,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迎阅兵北京动真格 “白加黑”不间断严查</a>
 </h2>
@@ -848,66 +870,6 @@ rechts
 诺切拉指出，随着股市的崩盘，查诺斯的看法无疑显得更可信了。中国不是股市动荡的唯一原因，却是最重要的一个。中国经济在动摇，股市在崩溃，政府官员笨手笨脚地想撑起它们，结果只是让一些原本相信政府拯救经济易如反掌的人清醒过来。人们对中国及其领导人失去了信心，从而导致全球股市的恐慌。</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GO2M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长呼吁恢复喀布尔同塔利班的谈判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）此次为期一天的阿富汗之行开始时，施泰因迈尔说，目前该国正处在一个"艰难的时刻"。过去数周里曾发生多起造成无数伤亡的袭击事件，8月中旬，一名德籍发展援助人士在当地被绑架。因此，对施泰因迈尔的访问两国政府采取了最严格的保安措施。</p>
-<p>
-<b>机会不可葬送</b></p>
-<p>
-施泰因迈尔在喀布尔会晤了阿富汗总统加尼（Aschraf Ghani）以及多位政府成员，并敦促其重启同极端伊斯兰组织塔利班的和平谈判。施泰因迈尔说，曾开始的和平谈判提供了唯一的契机，决不可将之葬送。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%91%E5%B1%95%E6%8F%B4%E5%8A%A9%E4%BA%BA%E5%91%98%E5%9C%A8%E5%96%80%E5%B8%83%E5%B0%94%E9%81%AD%E7%BB%91%E6%9E%B6/a-18653366" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国发展援助人员在喀布尔遭绑架</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据阿富汗媒体报道，德国国际合作公司的一名工作人员在阿富汗首都喀布尔市中心被劫持。 (17.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E8%A2%96%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0/a-18622139" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班新领袖首次发声</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>曼苏尔接替奥马尔出任塔利班领导人后，外界曾认为阿富汗和平出现曙光。但是，曾被视为塔利班内鸽派人物的曼苏尔却发出了鹰派的声调。 (01.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A1%94%E5%88%A9%E7%8F%AD%E6%96%B0%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%83%BD%E5%90%A6%E6%8E%A8%E8%BF%9B%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B9%B3%E8%BF%9B%E7%A8%8B/a-18619761" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塔利班新领导人能否推进阿富汗和平进程？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>塔利班周五正式宣布原二号人物曼苏尔为新领导人，这意味着该极端组织在阿富汗进行了14年武装暴动后，迎来了一个历史性权力转移。这将给阿富汗和平进程带来哪些影响？ (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"德阿两国就打击恐怖主义和暴力达成了共同战略，其中关键之举在于当地的稳定和发展。"德国外长认为，阿富汗如果不能实现和解，以及不能实现同邻国巴基斯坦的接近，当地的安全状况便得不到改善，也不会加速实现重建家园的计划，而以上两项任务必须坚持下去，因为只有这样，阿富汗人民在经历了多年的苦难之后，才会有更好生活的前景。</p>
-<p>
-<b>中断对话</b></p>
-<p>
-今年7月，阿富汗政府同塔利班代表在巴基斯坦山城穆里举行了正式会晤。此后发生了暴力袭击，加尼总统下令中断会谈。</p>
-<p>
-有人估计，袭击事件同塔利班资深指挥官奥马尔（Mullah Omar） 死后该组织上层发生权斗不无关系。新指挥官曼苏尔（Akhar Mohammed Mansur）上台伊始便宣称"将圣战继续下去"。</p>
-<p>
-<b>德国支持阿富汗政府</b></p>
-<p>
-德国外长表示，即便德国战斗部队已撤离阿富汗9月有余，但柏林政府仍将继续支持阿富汗政府。自2001年塔利班被推翻以来，德国对阿富汗的资金援助已累计超过40亿欧元。</p>
-<p>
-德国联邦国防军仍在当地驻扎着大约800名士兵。他们主要任务是帮助阿富汗培训当地安全力量。今年德阿两国还将庆祝百年外交往来。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
