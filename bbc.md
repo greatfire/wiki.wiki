@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_us_china_hacking" target="bbc-mirror">美媒：华盛顿拟制裁中国网络经济间谍</a>
+</h2>
+<p>据《华盛顿邮报》报道，美国政府正在考虑制裁中国一些公司及个人，怀疑他们通过黑客窃取美国商业机密获益。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_merkel_migrant_crisis" target="bbc-mirror">默克尔：欧盟应行动起来 共同应对移民危机</a>
+</h2>
+<p>德国总理默克尔警告说，“整个欧洲”在处理进入欧盟国家的难民和移民问题上，都要“行动起来”，否则“就是欧盟的失败”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
 </h2>
 <p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>警察目前通缉的两人一名是26岁的泰国女子，另一名则为40多岁的外国男子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>泰国警方表示在曼谷第二处地点发现了一批炸弹原材料，并同时通缉四面佛爆炸案两名新的嫌疑人。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_stock_journalist_arrest" target="bbc-mirror">中国股市动荡：《财经》王晓璐现身电视 媒体报道矛盾</a>
-</h2>
-<p>在电视采访画面中，王晓璐并未承认“伙同他人编造并传播证券、期货交易虚假信息”的指证。国际保护记者委员会发表声明，要求释放王晓璐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_ana_iaaf_beijing_wrap" target="bbc-mirror">世锦赛手记：那些当时当下的瞬间</a>
-</h2>
-<p>我们的这个时代或许已经越来越不需要现场观看的体育运动，但是运动会仍然在告诉我们，竞技运动的震撼依然在于每一个当时当下的瞬间。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
