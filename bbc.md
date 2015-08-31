@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
+</h2>
+<p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
 </h2>
 <p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_malaysia_protest" target="bbc-mirror">“净选盟”反腐败集会后马来西亚平静度国庆</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150830_china_steel_corruption" target="bbc-mirror">中国央企腐败严重 武钢原董事长被查</a>
 </h2>
 <p>中共中央纪委监察部网站消息称，武汉钢铁(集团)原董事长、党委书记邓崎琳涉嫌严重违纪违法，目前正接受组织调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150830_japan_security_protest" target="bbc-mirror">日本民众加入“百万人大行动”抗议安保法案</a>
-</h2>
-<p>日本各地的民众加入“全国100万人大行动”，共同反对《安保法案》，呼吁取消该法案。人群中既有学生，也有带着孩子的家长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
