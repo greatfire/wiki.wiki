@@ -33,7 +33,7 @@
 </h2>
 <p>BBC纪录片《我们的孩子足够坚强吗？中式学校》中的中国老师之一杨军来到BBC中文网做客，在闲聊之间对中英教育方式、中英学生特点进行了比较。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150901_uk_sperm_bank" target="bbc-mirror">英国国家精子库登记捐献者人数稀少</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江间谍案</a>
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_wwii_general_hayes" target="bbc-mirror">视频：BBC记者追访先辈将军二战在华行踪</a>
 </h2>
