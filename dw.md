@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPlp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克做客中国艺术展  "中国8"有续集</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总统高克本周二（9月1日）在杜塞尔多夫观看了
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8-%E8%89%BA%E6%9C%AF%E5%B1%95%E5%8F%82%E5%B1%95%E4%BD%9C%E5%93%81-%E7%AC%91/a-18656681">大型中国当代艺术展"中国8"</a>。他表示，德国也会在中国举办一个规模类似的德国现代艺术展。</p>
+<p>
+"中国8"艺术展展出了约120位中国艺术家的500多件作品。该展览在德国鲁尔区和莱茵兰8个城市的9座博物馆展出。自5月中旬开展以来已接待了近10万名访客。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18688649/18688695" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18688695_404,00.jpg" alt="Bundespräsident Joachim Gauck China 8 Ausstellung mit dem chinesischen Botschafter Shi Mingde" title="德国总统高克与中国驻德国大使史明德在“中国8”艺术展"></a>
+<p>德国总统高克与中国驻德国大使史明德在“中国8”艺术展</p>
+</div> <p>
+高克参观的是"中国8"的主展场--杜塞尔多夫"北莱茵威斯特法伦会展中心"（NRW-Forum）。参观结束后他强调，挑选中国艺术作品的时候"中国当局没有能进行干预……这很值得注意，我想要明确对此作出表扬。"</p>
+<p>
+在展览开始之前有批评者认为，中国当局筛选了参展艺术家的名单。"中国8"艺术主管瓦尔特·斯迈林（Walter Smerling）再次反驳了该指控，他向德新社表示："事实是，我们没有被审查。"</p>
+<p>
+按照中方的请求，斯迈林将负责德国当代艺术在中国的展览项目。</p></p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPl6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国政府继续投资新兴市场</a>
 </h2>
 <p>
@@ -527,7 +551,7 @@ rechts
 在中国十大城市，8月份的房价均价为19962元/平方米，同比增长3.83%，环比增长1.3%。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实“伊斯兰国”毁坏千年神庙</a>
 </h2>
@@ -689,46 +713,6 @@ rechts
 <p>
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"又毁叙利亚一座千年神庙</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 恐怖组织"伊斯兰国"（IS）在叙利亚中部城市巴尔米拉（Palmyra)继续毁坏古迹。已有近两千年历史的巴尔夏明神庙据悉已被部分损毁。该消息由总部设在伦敦的"叙利亚人权观察组织"发布，信息来源于其当地活动人士网络，缺少独立的信息源予以证实。这片地区被联合国教科文组织列入世界文化遗产，巴尔夏明神庙是该地区最大的古建筑群的组成部分，在公元一世纪时曾是中东地区最重要的宗教场所之一。</p>
-<p>
-该消息在上周初公布，"伊斯兰国"成员事后在网上发布了爆炸的照片，显示这座举世无双的建筑物已被炸毁。此外，他们还发布了身份不明者在神庙布置爆炸物、爆炸产生的巨大烟柱以及爆炸后的废墟等照片。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18671504" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671504_401,00.jpg" alt="Syrien Tempel Baal Shamin in Palmyra Sprengung" title="伊斯兰国发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙"></a>
-<p>"伊斯兰国"发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙</p>
-</div> <p>
-联合国秘书长潘基文对破坏神庙的行为以及此前对该市首席考古学家哈立德·阿萨德（Chaled al-Assaad）的谋杀进行谴责。这位82岁的老人被残忍地杀害的消息震惊国际社会。据阿萨德的儿子说，其父被斩首并分尸。潘基文在纽约发表声明称："四年以来，恐怖分子在叙利亚对平民和文化遗产进行持续的大肆摧毁，这些野蛮行径罄竹难书。"他呼吁各国政府须联合起来迅速行动，以制止这类恐怖行为。潘基文强调，对世界文化遗址如巴尔米拉古城的破坏行为是战争罪行。联合国教科文组织也将本次炸毁古庙的行径斥为战争罪行。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18682829" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18682829_401,00.jpg" alt="Syrien Palmyra Baaltempel zerstört von IS" title="卫星图显示巴尔夏明神庙被炸前后的对比"></a>
-<p>卫星图显示巴尔夏明神庙被炸前后的对比</p>
-</div> <p>
-巴尔米拉古城曾是盛极一时的商都，被看作中东地区最重要的古建筑群之一。"伊斯兰国"自今年五月底将其从政府手中夺取过来时就引起了全球关注，担心这些极端分子会将其视为"多神崇拜的物证"而逐渐摧毁--如同他们在伊拉克北部的多次所作所为。迄今为止，他们已在巴尔米拉城炸毁了一座约有2000年历史的大型狮像、两座伊斯兰教先知的古墓以及从走私犯手中抢夺的宝贵雕像。据悉，巴尔米拉古城还被埋下大量地雷和炸药。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18667809" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667809_401,00.jpg" alt="Syrien: Der Baalschamin-Tempel in Palmyra vor der Zerstörung" title="巴尔米拉古城的巴尔夏明神庙将不复存在"></a>
-<p>巴尔米拉古城的巴尔夏明神庙将不复存在</p>
-</div> <p>
-"伊斯兰国"在叙利亚与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
