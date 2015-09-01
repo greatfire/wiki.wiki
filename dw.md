@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPdd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉嫌抄袭，东京弃用2020年奥运会“T”字徽标</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近来围绕2020年东京奥运会的争议不断：预算超标，会徽被指抄袭。周二（9月1日），东京奥组委决定放弃使用争议标识。日本NHK和TBS电视台也对此进行了报道。</p>
+<p>
+该会徽的设计者、日本设计师佐野研二郎（Kenjiro Sano）被指，抄袭比利时设计师戴比（Olivier Debie）为比利时一家剧院设计的标志。</p>
+<p>
+戴比在8月中旬表示，将采取法律行动。他此前要求奥组委禁止使用佐野研二郎设计的会徽，但遭到驳回。</p>
+<p>
+<b>明显的相似</b></p>
+<p>
+戴比指责佐野研二郎，无法证实会徽是自己设计的。"佐野无法解释该标志的艺术创作过程"，戴比及其律师在一份联合声明中说。戴比的律师要求立即停止使用该会徽。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18688141/18685248" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18685248_401,00.jpg" alt="Belgien Theatre de Liege Plagiatsverdacht Olympisches Logo Tokyo 2020"></a>
+
+</div> <p>
+佐野研二郎为日本东京奥运会设计的徽标与戴比的设计形状类似，都采用了字母T作为主概念。在佐野的设计中，几何图案组成的字母T，镶嵌着一个红色圆点。而戴比此前为比利时剧院设计的标志由形状类似的图案组成，只少了红点。</p>
+<p>
+据报道，佐野解释称，T代表着"Tokyo"(东京)、"Team"（团队)和"明天"（Tomorrow），而红色原点既代表日本国旗上的日之丸，也代表跳动的心。他说，自己此前根本没见过戴比的设计，称戴比的指责"毫无根据"。</p>
+<p>
+尽管如此，原本已经因为预算大幅增加而处于重压之下的日本政府决定避免事端扩大，息事宁人、重新选择徽标。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台“共谍案”宣判 解放军前上尉获刑四年</a>
 </h2>
 <p>
@@ -132,7 +164,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOwD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案调查获重大进展</a>
 </h2>
@@ -195,7 +227,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOva?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：遏制气候变暖动作太慢</a>
 </h2>
@@ -756,48 +788,6 @@ rechts
 <p>
 制裁对象将由美国财政部、司法部、总统府以及情报部门协调后共同决定。去年，司法部为准备起诉案件收集了有关中国经济间谍的资料，这些资料现在都可以为划定制裁对象做参考。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为解决难民危机争议   欧盟将召开特别会议</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）鉴于数十万难民继续如潮水般涌来，欧盟意图迅速解决延续了数月的关于如何公平分配移民的争议。为此，欧盟成员国内政部长和司法部长将于下月14日召开难民危机特别会议。欧盟本届轮值主席国卢森堡政府指出，欧盟境内外难民潮达到了从未有过的规模，特别会议上将就这一局势和加强欧盟对难民潮回应的政治措施举行磋商。</p>
-<p>
-此前，德国内政部长德迈齐埃和法、英两国内政部长提出了召开特别会议的要求。三位部长在一份共同声明中表示，会议的目标必须是，制订具体步骤，以便使定于10月8日举行的定期欧盟理事会会议有可能做出决定。三国内政部长要求制订出适用于欧盟全境的标准，确认哪些国家是所谓的"安全来源国"。迄今，各成员国可自行确定相关标准。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683452/18682017" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18682017_404,00.jpg" alt="Frankreich Innenminister Thomas de Maiziere in Paris" title="德国内政部长德迈齐埃强调，若每年新增80万难民，长此以往，德国也“吃不消”。（2015.8.29）"></a>
-<p>德国内政部长德迈齐埃强调，若每年新增80万难民，长此以往，德国也“吃不消”。（2015.8.29）</p>
-</div> 
-<p>
-德法英三国部长还强调了关于设置俗称的"热区（Hotspots）"的要求。"热区"意指在象意大利和希腊这样的国家设置的难民中心，难民抵达后可在那里通过指印登记在册，从而可以确认那些毫无疑问需要得到庇护的人士。</p>
-<p>
-欧委会副主席蒂默曼斯（Frans Timmermans）和移民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）周一（8月31日）上午视察法国北部城市加莱。那里滞留着数以千计的准备前往英国的难民。在法国总理瓦尔斯（Manuel Valls）和内政部长卡泽纳夫（Bernard Cazeneuve）的陪同下，欧委会的这两名代表将访问加莱的临时难民营地及欧洲海底隧道。加莱地区难民滞留问题长期得不到解决，难民数量越来越多，他们有意前往英国，希望在那里获得更好的庇护及就业条件。据估计，目前约有3000难民滞留在当地。他们当中有很多人试图攀上火车或卡车，经由英吉利海峡隧道，非法进入英国。</p>
-<p>
-联邦德国政府日前再度强调，将严格控制在基本法意义上不属于受政治迫害的难民的准入数量。默克尔总理表示，"为能帮助那些危难人群，我们就必须对那些并非处于危急状态的人们说，他们不能在我们这里居留"。内政部长德迈齐埃强调指出，长此以往，德国难以承受如此规模的难民潮，若每年新增80万，"这太多了"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683452/18681292" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18681292_404,00.jpg" alt="Bildergalerie Flüchtlinge an der serbisch-ungarischen Grenze " title="铁丝网无法阻挡难民潮（2015.8.28）"></a>
-<p>铁丝网无法阻挡难民潮（2015.8.28）</p>
-</div>
-<p>联邦德国政府新近将本年度新增难民预估值从45万大幅提升至80万。黑森州和勃兰登堡州州长甚至不排除今年涌入德国的难民数量会达到100万的可能性。</p>
-<p>
-<b>铁丝网阻断难民流？</b></p>
-<p>
-到目前为止，欧盟内，德国和瑞典等少数几个国家收容了大部分难民。出于对本国公民抵制的害怕情绪，众多其它欧盟成员国拒绝收容难民。匈牙利已在与塞尔维亚的175公里共同边界上全面建成引起争议的铁丝网。右翼保守派政府希望，有了铁丝网，沿俗称的"巴尔干路线"从东南欧、经由匈牙利、最后进入北欧和西欧的难民数量会大大减少。</p>
-<p>
-与此同时，又有成千上万难民乘坐小艇从土耳其沿岸下海抵达希腊。上周五，在欧盟成员国外部边界行动合作管理机构"Frontex"（European Agency for the Management of Operational Cooperation at the External Borders of the Member States of the European Union）的一艘巡逻艇和爱琴海上一艘偷渡船上的人口走私贩的交火中，一名17岁难民不幸饮弹身亡。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

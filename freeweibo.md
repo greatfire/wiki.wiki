@@ -36,7 +36,7 @@
 </h2>
 <p>找个领导站在后头，就不用纪念什么反法西斯胜利了。因为......。[嘻嘻]<br><br>RE: 北京灯市口地铁口——不知是啥 反法西斯的新式武器？[疑问][思考]<br><img src="http://ww3.sinaimg.cn/large/005SuA62gw1evn5shgquxj30go0m80ub.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882365405201888" target="freeweibo-mirror">SPAM 你到底懂不懂呀？[嘻嘻]拒马，可现在哪来的马？//…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>【阅兵：“办喜事花钱”】党报回应阅兵浪费的质疑，听着像是高级黑——说阅兵相当于普通人家里办喜事花钱，这不就等于说阅兵主要就是个显摆排场么？再说了，就算是办喜事，你不是一直强调要节俭办喜事么？怎么现在又铺张有理了呢？何况，钱是纳税人的钱，问过纳税人的感受么？http://t.cn/RywVZSV</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882312548800325" target="freeweibo-mirror">SPAM //@肖雪慧43:那场剧叫人大跌眼镜[吃惊]</a>
 </h2>
