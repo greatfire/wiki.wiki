@@ -57,7 +57,7 @@
 </h2>
 <p>据《华盛顿邮报》报道，美国政府正在考虑制裁中国一些公司及个人，怀疑他们通过黑客窃取美国商业机密获益。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_merkel_migrant_crisis" target="bbc-mirror">默克尔：欧盟应行动起来 共同应对移民危机</a>
 </h2>
