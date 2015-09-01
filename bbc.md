@@ -87,19 +87,19 @@
 </h2>
 <p>泰国总理星期二（9月1日）宣布，警方逮捕了涉嫌在曼谷四面佛寺放置爆炸物的外籍嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕爆炸案第二名嫌疑人</a>
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">最新消息：泰国逮捕爆炸案第二男嫌</a>
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_liangzhu_peking_university" target="bbc-mirror">北大教授梁柱论抗战功绩文章触发巨大争论</a>
 </h2>
