@@ -123,7 +123,7 @@
 </h2>
 <p>香港特首梁振英最近提出“适度有为”的施政管治理念，意味着行政干预的力度在加强。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕曼谷爆炸案第二名嫌疑人</a>
 </h2>
