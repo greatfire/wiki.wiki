@@ -123,7 +123,7 @@
 </h2>
 <p>《金融时报》星期二（9月1日）刊登一篇评论文章，论述中国实行黩武政治的危险。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_us_clinton_emails_released" target="bbc-mirror">希拉里任国务卿时的数千电子邮件被公开</a>
 </h2>
