@@ -63,7 +63,7 @@
 </h2>
 <p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_li_yifei_investigation" target="bbc-mirror">彭博社：警方带走英仕曼集团中国区主管</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast_suspects" target="bbc-mirror">泰国警方再公布两名爆炸嫌疑人通缉令</a>
 </h2>
