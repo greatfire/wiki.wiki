@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_ana_china_economy_japan_reax" target="bbc-mirror">观察：日本对中国经济疑心重重臆测横生</a>
+</h2>
+<p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_china_defense_report" target="bbc-mirror">台湾国防部称解放军在七个时机对台动武</a>
 </h2>
 <p>台湾国防部在其年度的“中共军力报告书”中说，中国人民解放军可能会在台湾宣布独立等七个时机对台动武。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_chemical_blast" target="bbc-mirror">山东利津化工厂爆炸“一人死亡”</a>
 </h2>
 <p>中国山东利津县一家化工厂发生燃爆，据报有一人死亡，是该省两周内第二起化工厂爆炸事故。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_lien_chan" target="bbc-mirror">连战称中共领导“敌后战场”　国民党回应驳斥</a>
+</h2>
+<p>台湾国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
 </h2>
 <p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_tianjin_property_compensation" target="bbc-mirror">中国官媒称房地产商愿意回购天津受损房</a>
-</h2>
-<p>中国官媒报道，在天津大爆炸中房屋受损的居民可以选择把房子卖给房地产开发商，或选择让政府给他们维修。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/08/150831_press_review" target="bbc-mirror">英媒：中国股市震荡加剧美联储加息困局</a>
-</h2>
-<p>《金融时报》周一（8月31日）刊登文章说，中国股市震荡，使得美国联邦储备委员会就是否应该加息的讨论加剧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
