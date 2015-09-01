@@ -110,7 +110,7 @@
 </h2>
 <p>因产能过剩而持续亏损的“僵尸工厂”遍布中国，政府为了保障就业，维持社会稳定，不愿看到工厂破产、工人失业，工厂和职工于是在半死不活中苦苦支撑。                Adam Dean for The New York Times                                                    Adam Dean for The New York Times                    长治水泥集团空置厂区中一间空荡荡的保安室。这家国有企业坐落在长治市附近，有部分厂区被废弃。                                 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150831/c31tianjin/" target="nyt-mirror">天津瑞海公司，一颗制度造就的定时炸弹</a>
 </h2>

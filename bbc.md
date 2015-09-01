@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_us_clinton_emails_released" target="bbc-mirror">希拉里任国务卿时的数千电子邮件被公开</a>
+</h2>
+<p>希拉里·克林顿在担任美国国务卿时的数千件电子邮件被公开，这将影响到她在大选中的选情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150901_coc_gender_imbalance" target="bbc-mirror">大家谈中国：解决性别失衡的根本办法</a>
 </h2>
 <p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
@@ -63,7 +69,13 @@
 </h2>
 <p>为保障北京9月3日阅兵仪式顺利举行，北京市开学时间顺延，核心区医院停诊，加强取缔违法露天烧烤、工厂排放。从1日起，全国主要电视台停播娱乐类节目，改播抗战系列节目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_macau_austerity" target="bbc-mirror">赌收连跌15个月　澳门宣布实施紧缩措施</a>
+</h2>
+<p>澳门博彩收入连续15个月大幅下跌，特区政府宣布采取财政紧缩措施，削减开支14亿澳门元。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_japan_defence_budget" target="bbc-mirror">日防卫预算申请额创新高 重点防卫西南诸岛</a>
 </h2>
 <p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
-</h2>
-<p>由日本AV（成人录影）女优波多野结衣为卡面人物的台北悠游卡周二（9月1日）开放电话预售。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
-</h2>
-<p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
