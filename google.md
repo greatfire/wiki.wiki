@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gool.wang/"
+                <!-- <td><a href="https://www.roolin.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+<li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
     </ul>
