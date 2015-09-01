@@ -21,7 +21,7 @@
 </h2>
 <p>中国官方8月制造业PMI指数为49.7%，降至临界点以下。受此消息影响，中国上证综指早上大跌近4%，盘中跌破3100点。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_walker_calls_border_wall" target="bbc-mirror">美参选人称不排除美加之间筑墙引发争议</a>
 </h2>
