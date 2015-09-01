@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚难招架</a>
 </h2>
@@ -132,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOva?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：遏制气候变暖动作太慢</a>
 </h2>
