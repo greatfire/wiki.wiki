@@ -28,7 +28,7 @@
 从1999年开始，欧盟和其他19个国家在G20国集团的机制下举行非正式性会晤。在过去的几年中，会晤多在11月份举行。而在2017年9月，德国将举行新一届联邦政府的选举。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不是奇迹之地</a>
 </h2>
