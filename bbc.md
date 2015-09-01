@@ -33,7 +33,7 @@
 </h2>
 <p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150901_hkreview_liang_positive_non-intervention" target="bbc-mirror">香港观察：香港如何“适度有为”？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_ana_china_economy_japan_reax" target="bbc-mirror">观察：日本对中国经济疑心重重臆测横生</a>
 </h2>
