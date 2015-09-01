@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_uk_china_teaching_yangjun" target="bbc-mirror">BBC纪录片引热议 杨军老师比较中英学生</a>
+</h2>
+<p>BBC纪录片《我们的孩子足够坚强吗？中式学校》中的中国老师之一杨军来到BBC中文网做客，在闲聊之间对中英教育方式、中英学生特点进行了比较。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150901_uk_sperm_bank" target="bbc-mirror">英国国家精子库登记捐献者人数稀少</a>
 </h2>
 <p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_liangzhu_peking_university" target="bbc-mirror">北大教授梁柱论抗战功绩文章触发巨大争论</a>
-</h2>
-<p>中国北京大学教授梁柱的一篇旧文最近在网络上引发巨大争议。梁柱周一通过中国官媒环球时报回应称，有人篡改了自己文章的标题，传递文章中并不存在的观点。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
