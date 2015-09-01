@@ -14,6 +14,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//gonggao/2015/0901/15165.html" target="rmjd-mirror">人民监督网发布安卓版可免翻墙 </a>
+</h2>
+<p>
+	  <div class="content" style="margin: 0px; padding: 12px 16px; list-style-type: none; zoom: 1; font-size: 14px; line-height: 25px; color: rgb(51, 51, 51);">
+	<div class="textbox" style="margin: 0px; padding: 3px 0px 0px; list-style-type: none; font-size: 16px; line-height: 30.3999996185303px; text-align: justify;">
+		<div class="text" id="Main_Content_Val" style="margin: 0px; padding: 0px; list-style-type: none; line-height: 30.3999996185303px;">
+			<span style="margin: 0px; padding: 0px; list-style-type: none; font-size: 18px;"><span style="color:#000000;">著名的GreatFire.org国际组织发布了</span><strong style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;">人民监督网安卓版</span><a href="https://play.google.com/store/apps/details?id=org.greatfire.rmjdw" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://play.google.com/store/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>apps/details?id=org.greatfire.<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>rmjdw</span></span></a></strong><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;"> </span></span><span style="color:#000000;">可以免翻墙访问人民监督网所有内容。<br style="margin: 0px; padding: 0px; list-style-type: none;"><br style="margin: 0px; padding: 0px; list-style-type: none;">
+			此外GreatFire.org 国际组织的自由浏览：<br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;">直接下载地址</strong></span><br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;"><a href="https://github.com/greatfire/z/raw/master/FreeBrowser.apk" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://github.com/greatfire/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>z/raw/master/FreeBrowser.apk</span></span></a></strong><br style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;"><strong style="margin: 0px; padding: 0px; list-style-type: none;">Play下载地址</strong></span><br style="margin: 0px; padding: 0px; list-style-type: none;"><strong style="margin: 0px; padding: 0px; list-style-type: none;"><a href="https://play.google.com/store/apps/details?id=org.greatfire.freebrowser" style="margin: 0px; padding: 0px; list-style-type: none; color: rgb(51, 102, 153); outline-style: none; text-decoration: none; border: 0px;" target="_blank"><span style="color:#ff0000;"><span style="margin: 0px; padding: 0px; list-style-type: none;">https://play.google.com/store/<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>apps/details?id=org.greatfire.<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>freebrowser</span></span></a></strong><br style="margin: 0px; padding: 0px; list-style-type: none;"><br style="margin: 0px; padding: 0px; list-style-type: none;"><span style="color:#000000;">推荐使用直接下载版本。 Google Play不允许App进行自动升级，直接下载版本没有这个问题，<wbr style="margin: 0px; padding: 0px; list-style-type: none;"></wbr>可以免翻墙升级。</span></span>
+</div>
+		<div>
+			 </div>
+	</div>
+</div>
+<br></p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//tebiebaodao/20150901/15164.html" target="rmjd-mirror">人民监督网发布安卓版 可以免翻墙浏览 </a>
 </h2>
 <p>
@@ -1483,59 +1500,6 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       </p>
 <p>
 	<small> ============== 29天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//yongguandangan/20150802/15141.html" target="rmjd-mirror">吉林省副省长谷春立被查 </a>
-</h2>
-<p>
-	  <p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="262" src="http://www.rmjdw.com/uploads/allimg/150802/103AaD5-0.jpg" width="350"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">谷春立</span></p>
-<p>
-	<span style="font-size: 18px;">    谷春立，1957年出生，汉族，辽宁锦州人。1975年参加工作，1984年加入中国共产党，在职研究生学历，科技哲学博士，高级经济师。</span></p>
-<p>
-	<span style="font-size:18px;">    现任吉林省副省长。</span></p>
-<p>
-	<span style="font-size:18px;">    1975年，辽中县长滩乡东长村知青；</span></p>
-<p>
-	<span style="font-size:18px;">    1978年，东北工学院沈阳分院机械系机械制造工艺及设备专业学习；</span></p>
-<p>
-	<span style="font-size:18px;">    1982年，沈阳化工设备总厂秘书、车间副主任、技术科长；</span></p>
-<p>
-	<span style="font-size:18px;">    1990年，辽宁省计委长期规划处主任科员、办公室党组秘书、人事处副处长；</span></p>
-<p>
-	<span style="font-size:18px;">    1993年，辽宁创业集团总经理助理兼综合业务部部长；</span></p>
-<p>
-	<span style="font-size:18px;">    1994年，辽宁省国际工程咨询研究中心办公室主任；</span></p>
-<p>
-	<span style="font-size:18px;">    1995年，沈阳市计经委专职委员；</span></p>
-<p>
-	<span style="font-size:18px;">    1995年，沈阳市经贸委专职委员；</span></p>
-<p>
-	<span style="font-size:18px;">    1996年，沈阳市经贸委副主任；</span></p>
-<p>
-	<span style="font-size:18px;">    1998年，沈阳市纺织局局长、党委副书记；（1997—2000在东北大学文法学院科技哲学专业在职研究生学习，获哲学博士学位）</span></p>
-<p>
-	<span style="font-size:18px;">    2001年，沈阳市经贸委主任、党组书记；</span></p>
-<p>
-	<span style="font-size:18px;">    2002年，沈阳市市长助理、铁西区委书记、代区长，沈阳经济技术开发区党工委书记、管委会主任；</span></p>
-<p>
-	<span style="font-size:18px;">    2002年，沈阳市委常委、铁西区委书记、区长，沈阳经济技术开发区管委会主任；</span></p>
-<p>
-	<span style="font-size:18px;">    2005年，沈阳市委常委、铁西区委书记；</span></p>
-<p>
-	<span style="font-size:18px;">    2005年，鞍山市委副书记、副市长、代市长；</span></p>
-<p>
-	<span style="font-size:18px;">    2006年，鞍山市委副书记、市长；</span></p>
-<p>
-	<span style="font-size:18px;">    2010年，鞍山市委书记；</span></p>
-<p>
-	<span style="font-size:18px;">    2013年，吉林省副省长</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 30天前</small>
 </p>
 <table>
     <tr>

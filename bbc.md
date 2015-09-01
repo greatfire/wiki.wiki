@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国警方逮捕第二名曼谷爆炸案嫌疑人</a>
+</h2>
+<p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰国媒体称嫌疑人持中国护照。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
 </h2>
 <p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>香港特首梁振英最近提出“适度有为”的施政管治理念，意味着行政干预的力度在加强。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕曼谷爆炸案第二名嫌疑人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_parade_restrictions" target="bbc-mirror">中国下令停播娱乐节目五天纪念抗战引热议</a>
 </h2>
 <p>为保障北京9月3日阅兵仪式顺利举行，北京市开学时间顺延，核心区医院停诊，加强取缔违法露天烧烤、工厂排放。从1日起，全国主要电视台停播娱乐类节目，改播抗战系列节目。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_macau_austerity" target="bbc-mirror">赌收连跌15个月　澳门宣布实施紧缩措施</a>
-</h2>
-<p>澳门博彩收入连续15个月大幅下跌，特区政府宣布采取财政紧缩措施，削减开支14亿澳门元。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
