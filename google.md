@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.socks163.com/?from=techzero"
+                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
+<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
     </ul>
