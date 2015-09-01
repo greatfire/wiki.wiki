@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_china_defense_report" target="bbc-mirror">台湾国防部称解放军在七个时机对台动武</a>
 </h2>
