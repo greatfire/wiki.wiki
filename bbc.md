@@ -21,7 +21,7 @@
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
 </h2>

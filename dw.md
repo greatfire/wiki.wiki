@@ -134,6 +134,69 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1GOwD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案调查获重大进展</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）泰国当局称，曼谷“8.17”爆炸袭击事件中的涉嫌炸弹置放人已被抓获。政府总理巴育今天在首都曼谷宣布了这位“主嫌犯”被捕的消息，并称，此人是一名外国人。泰国电视台报道说，此人携带一本中国护照。</p>
+
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,18655647_4,00.jpg" alt="Thailand Anschlag in Bangkok Videoaufnahme des Verdächtigen EINSCHRÄNKUNG" title="监视录像拍下的这位主要涉嫌人士镜头"><p>监视录像拍下的这位主要涉嫌人士镜头</p>
+</div>
+<p>这是继上周六逮捕一人后，警方围绕四面佛袭击案逮捕的第二名嫌疑人士。</p>
+
+<p>
+虽然已经过去两周，军方和警方依然不愿对此次恐怖袭击的动机作出猜测。不过，随着第二人被捕，关于袭击可能具有维族背景的迹象增加。</p>
+
+<p>
+此次爆炸袭击事件导致20人丧生，120多人受伤。遇难者中很多是外国人，其中5名中国人，分别来自内地和香港。</p>
+
+<p>
+<strong>维族黄衣男子？</strong></p>
+<p>
+分析人士认为，四面佛坛爆炸袭击是对泰国当局将一批进入泰国的维族人遣送回中国的报复行为。维吾尔人与土耳其人在种族上有亲缘关系。</p>
+
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18685449/18683101" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18683101_404,00.jpg" alt="Thailand Bombenanschlag Bauteile für eine Bombe" title="警方在嫌疑人住宅搜出的部分制作炸弹部件"></a>
+<p>警方在嫌疑人住宅搜出的部分制作炸弹部件</p>
+</div>
+<p>警方相信，今天在泰柬边境清孔口岸（Sa Kaeo）捕获的这名男子就是在8月17日爆炸前不久在现场置放炸弹的那名身着黄色体恤衫的男子。现场监视录像机摄下了当时的情景。录像显示，他在爆炸地点放下一个背包，随后悄然离开。数分钟后，炸弹爆炸。曼谷警方一名发言人说，“我们相信，他直接参与了行动”。清孔口岸距首都曼谷以西约200公里，是泰柬之间的主要通道之一。</p>
+
+<p>
+泰国电视台播放了在这名男子身上搜出的护照。护照显示，他现年26岁，来自中国西北部动荡地区新疆。该地区生活着众多穆斯林维吾尔族人。不清楚的是，在他身上搜出的护照是否属于伪造。上周六被捕的另一名嫌疑人士携带一本伪造的土耳其护照。泰国警方没有说明此人的国籍。</p>
+
+<p>
+今年7月，泰国成为维吾尔族人和土耳其人一系列复仇行动的目标，原因是，泰国当局不顾当事人的反对，将百名非法入境的维吾尔族人遣送回中国。国际人权组织指出，维族人在中国遭受迫害。土耳其政府收容了不少维族人。</p>
+
+<p>
+<strong>还有多人在逃</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18685449/18685276" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685276_404,00.jpg" alt="Thailand Bombenanschlag Gedenken am Tatort" title="泰国公民在四面佛坛祭奠殉难者（2015.9.1）"></a>
+<p>泰国公民在四面佛坛祭奠殉难者（2015.9.1）</p>
+</div>
+<p>在发生了泰国当局将维族人遣送回中国事件后，一些愤怒的土耳其人在泰国驻伊斯坦布尔领事馆前举行示威抗议活动，并砸破事馆窗户。据生活在泰国的国际著名安全问题专家戴维斯（Anthony Davis）提供的信息，土耳其激进右翼组织“灰狼”在攻击领事馆事件中起着领头作用。他指出，该组织具备制造“8.17”曼谷事件这样的炸弹袭击的特殊能力。</p>
+
+<p>
+在逮捕了2人后，泰国警方目前还在缉捕另外5人。警方虽确知上周六被捕人的国籍，但未对外公布。据称，此人说出了另外3名土耳其人的名字。泰国军方发言人透露，当局已发出对这3人的通缉令。此外，警方还在缉捕一名泰国女性和另一名国籍不明的男子。泰国媒体称，这位女性目前在土耳其，已婚，并否认与袭击事件有任何牵连。</p>
+
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOva?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：遏制气候变暖动作太慢</a>
 </h2>
 <p>
@@ -698,48 +761,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为解决难民危机争议   欧盟将召开特别会议</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）鉴于数十万难民继续如潮水般涌来，欧盟意图迅速解决延续了数月的关于如何公平分配移民的争议。为此，欧盟成员国内政部长和司法部长将于下月14日召开难民危机特别会议。欧盟本届轮值主席国卢森堡政府指出，欧盟境内外难民潮达到了从未有过的规模，特别会议上将就这一局势和加强欧盟对难民潮回应的政治措施举行磋商。</p>
-<p>
-此前，德国内政部长德迈齐埃和法、英两国内政部长提出了召开特别会议的要求。三位部长在一份共同声明中表示，会议的目标必须是，制订具体步骤，以便使定于10月8日举行的定期欧盟理事会会议有可能做出决定。三国内政部长要求制订出适用于欧盟全境的标准，确认哪些国家是所谓的"安全来源国"。迄今，各成员国可自行确定相关标准。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683452/18682017" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18682017_404,00.jpg" alt="Frankreich Innenminister Thomas de Maiziere in Paris" title="德国内政部长德迈齐埃强调，若每年新增80万难民，长此以往，德国也“吃不消”。（2015.8.29）"></a>
-<p>德国内政部长德迈齐埃强调，若每年新增80万难民，长此以往，德国也“吃不消”。（2015.8.29）</p>
-</div> 
-<p>
-德法英三国部长还强调了关于设置俗称的"热区（Hotspots）"的要求。"热区"意指在象意大利和希腊这样的国家设置的难民中心，难民抵达后可在那里通过指印登记在册，从而可以确认那些毫无疑问需要得到庇护的人士。</p>
-<p>
-欧委会副主席蒂默曼斯（Frans Timmermans）和移民事务委员阿夫拉莫普洛斯（Dimitris Avramopoulos）周一（8月31日）上午视察法国北部城市加莱。那里滞留着数以千计的准备前往英国的难民。在法国总理瓦尔斯（Manuel Valls）和内政部长卡泽纳夫（Bernard Cazeneuve）的陪同下，欧委会的这两名代表将访问加莱的临时难民营地及欧洲海底隧道。加莱地区难民滞留问题长期得不到解决，难民数量越来越多，他们有意前往英国，希望在那里获得更好的庇护及就业条件。据估计，目前约有3000难民滞留在当地。他们当中有很多人试图攀上火车或卡车，经由英吉利海峡隧道，非法进入英国。</p>
-<p>
-联邦德国政府日前再度强调，将严格控制在基本法意义上不属于受政治迫害的难民的准入数量。默克尔总理表示，"为能帮助那些危难人群，我们就必须对那些并非处于危急状态的人们说，他们不能在我们这里居留"。内政部长德迈齐埃强调指出，长此以往，德国难以承受如此规模的难民潮，若每年新增80万，"这太多了"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683452/18681292" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18681292_404,00.jpg" alt="Bildergalerie Flüchtlinge an der serbisch-ungarischen Grenze " title="铁丝网无法阻挡难民潮（2015.8.28）"></a>
-<p>铁丝网无法阻挡难民潮（2015.8.28）</p>
-</div>
-<p>联邦德国政府新近将本年度新增难民预估值从45万大幅提升至80万。黑森州和勃兰登堡州州长甚至不排除今年涌入德国的难民数量会达到100万的可能性。</p>
-<p>
-<b>铁丝网阻断难民流？</b></p>
-<p>
-到目前为止，欧盟内，德国和瑞典等少数几个国家收容了大部分难民。出于对本国公民抵制的害怕情绪，众多其它欧盟成员国拒绝收容难民。匈牙利已在与塞尔维亚的175公里共同边界上全面建成引起争议的铁丝网。右翼保守派政府希望，有了铁丝网，沿俗称的"巴尔干路线"从东南欧、经由匈牙利、最后进入北欧和西欧的难民数量会大大减少。</p>
-<p>
-与此同时，又有成千上万难民乘坐小艇从土耳其沿岸下海抵达希腊。上周五，在欧盟成员国外部边界行动合作管理机构"Frontex"（European Agency for the Management of Operational Cooperation at the External Borders of the Member States of the European Union）的一艘巡逻艇和爱琴海上一艘偷渡船上的人口走私贩的交火中，一名17岁难民不幸饮弹身亡。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOQ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲尽快解决难民危机争议   欧盟决定召开部长级特别会议</a>
 </h2>
 <p>
 
