@@ -98,7 +98,7 @@
 </h2>
 <p>曾获得2006年美网公开赛冠军的莎拉波娃周日宣布退出本届美网。今年7月，她在温网半决赛中输给小威廉姆斯，后因腿伤未参加任何比赛。（中文网欢迎读者试译本文。）摘要：曾获得2006年美网公开赛冠军的玛丽亚·莎拉波娃周日宣布，因腿部伤势退出本届美网公开赛。此前，莎拉波娃曾五次获得大满贯冠军。今年7月，她在温布尔登网球锦标赛的半决赛中被塞雷娜·威廉姆斯击败，之后便因伤势未参加任何公开赛事。Maria Sharapova, the 2006 United States Open champion, withdrew from the Open on Sunday, citing a leg injury...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150830/cc30quotes/" target="nyt-mirror">“历史就在你身后，你听见了吗？”</a>
 </h2>
