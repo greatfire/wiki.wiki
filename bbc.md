@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
+</h2>
+<p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150901_press_review" target="bbc-mirror">英媒：北京军国主义的危险·美中网络谍战</a>
 </h2>
 <p>《金融时报》星期二（9月1日）刊登一篇评论文章，论述中国实行黩武政治的危险。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_walker_calls_border_wall" target="bbc-mirror">美参选人称不排除美加之间筑墙引发争议</a>
 </h2>
 <p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_un_rejects_complaint" target="bbc-mirror">日不满潘基文拟北京阅兵 联合国做出回应</a>
-</h2>
-<p>联合国表示，将不会理会日本就联合国秘书长潘基文计划参加北京阅兵仪式表示出的不满，并表示二战纪念活动是回顾历史的好机会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
