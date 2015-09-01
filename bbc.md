@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
+</h2>
+<p>2005年，国民党前主席、曾经是副总统的连战到中国“破冰”，为两岸正式交流铺路但是这次却是阅兵之旅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江间谍案</a>
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_wwii_general_hayes" target="bbc-mirror">视频：BBC记者追访先辈将军二战在华行踪</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_china_defense_report" target="bbc-mirror">台湾国防部称解放军在七个时机对台动武</a>
-</h2>
-<p>台湾国防部在其年度的“中共军力报告书”中说，中国人民解放军可能会在台湾宣布独立等七个时机对台动武。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
