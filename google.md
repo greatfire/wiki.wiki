@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.yh.gs/"
+                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="https://www.gugeqq.com/">https://www.gugeqq.com/</a></li>
+<li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
     </ul>
