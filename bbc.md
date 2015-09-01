@@ -27,7 +27,7 @@
 </h2>
 <p>联合国表示，将不会理会日本就联合国秘书长潘基文计划参加北京阅兵仪式表示出的不满，并表示二战纪念活动是回顾历史的好机会。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_japan_defence_budget" target="bbc-mirror">日防卫预算申请额创新高 重点防卫西南诸岛</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>彭博社周一（31日）引述知情人士称，英国对冲基金英仕曼集团中国区主席李亦非被中国警方带走，协助调查近期证券市场的大幅波动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ukraine_protest_blast" target="bbc-mirror">乌克兰国会示威现场发生爆炸百余人受伤</a>
 </h2>
