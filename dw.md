@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实“伊斯兰国”毁坏千年神庙</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 恐怖组织“伊斯兰国”（IS）在叙利亚中部城市巴尔米拉（Palmyra)继续毁坏古迹。有近两千年历史的巴尔夏明神庙据悉遭到损毁。该消息最早由总部设在伦敦的“叙利亚人权观察组织”发布，也得到了联合国卫星图像证实。</p>
+<p>
+在8月27日的卫星图像上，还可以看到高柱围绕的矩形结构，而在周一（8月31日）的图像上，外缘的高柱已经所剩无几。</p>
+<p>
+联合国训练与调查研究所（UNITAR）周一晚上证实，“伊斯兰国”在周日对这座有两千年历史的神庙造成了严重破坏，神庙主建筑和一排高柱都遭到损毁。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">UNOSAT satellite analysis confirms Temple of <a href="https://twitter.com/hashtag/Bel?src=hash">#Bel</a> <a href="https://twitter.com/hashtag/Palmyra?src=hash">#Palmyra</a> <a href="https://twitter.com/hashtag/Syria?src=hash">#Syria</a> main building destroyed <a href="https://twitter.com/UNESCO">@UNESCO</a> <a href="https://twitter.com/UrtheCast">@UrtheCast</a> <a href="https://twitter.com/UNITAR">@UNITAR</a> <a href="http://t.co/IZWRN0Tsil">pic.twitter.com/IZWRN0Tsil</a></p>— UNOSAT (@UNOSAT) <a href="https://twitter.com/UNOSAT/status/638463273944391680">August 31, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<strong>遭严厉谴责</strong></p>
+<p>
+“伊斯兰国”上周已对神庙造成部分破坏，其成员事后在网上发布了爆炸的照片，显示这座举世无双的建筑物已被炸毁。此外，他们还发布了身份不明者在神庙布置爆炸物、爆炸产生的巨大烟柱以及爆炸后的废墟等照片。</p>
+<p>
+联合国秘书长潘基文对破坏神庙的行为，以及此前对该市首席考古学家哈立德·阿萨德（Chaled al-Assaad）的谋杀进行谴责。这位82岁的老人被残忍杀害的消息震惊国际社会。据阿萨德的儿子说，其父被斩首并分尸。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18671504" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671504_401,00.jpg" alt="Syrien Tempel Baal Shamin in Palmyra Sprengung" title="伊斯兰国发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙"></a>
+<p>"伊斯兰国"发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙</p>
+</div> <p>
+潘基文在纽约发表声明称："四年以来，恐怖分子在叙利亚对平民和文化遗产进行持续的大肆摧毁，这些野蛮行径罄竹难书。"他呼吁各国政府须联合起来迅速行动，以制止这类恐怖行为。</p>
+<p>
+潘基文强调，对世界文化遗址如巴尔米拉古城的破坏行为是战争罪行。联合国教科文组织也将本次炸毁古庙的行径斥为战争罪行。</p>
+<p>
+<strong>人们的担忧被证实</strong><br><br>
+巴尔米拉古城曾是盛极一时的商都，被看作中东地区最重要的古建筑群之一。巴尔夏明神庙于公元前32年开始动工、公元2世纪完工，在历史上曾是教堂、也曾充当清真寺，与黎巴嫩的巴勒贝克神庙一并被历史学家看作是中东最重要的古庙。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18667809" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667809_401,00.jpg" alt="Syrien: Der Baalschamin-Tempel in Palmyra vor der Zerstörung" title="遭破坏前的巴尔夏明神庙"></a>
+<p>遭破坏前的巴尔夏明神庙</p>
+</div> <p>
+今年五月底“伊斯兰国”将巴尔米拉古城从叙利亚政府手中夺取过来，引起了全球的关注，担心这些极端分子会将被看作是"多神崇拜的物证"而逐渐摧毁--如同他们在伊拉克北部的多次所作所为。</p>
+<p>
+此前，“伊斯兰国”已在巴尔米拉城炸毁了一座约有2000年历史的大型狮像、两座伊斯兰教先知的古墓以及从走私犯手中抢夺的宝贵雕像。</p>
+<p>
+在叙利亚，"伊斯兰国"与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOo1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东利津化工厂发生爆炸</a>
 </h2>
 <p>
@@ -755,70 +811,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京10多万人抗议安倍新安保法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日的抗议活动是日本"全国百万民众大游行"的一部分。首先抵达东京的人群在国会前示威，警察"寡不敌众"，无法将人群引向旁边的侧道；后来连周边的公园也都挤满抗议者。示威发起方称有12万人到场。本周末，全日本共举行300场抗议活动，对安倍的新安保法案说不。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E7%94%A8%E5%8F%A6%E7%B1%BB%E5%85%AC%E5%85%B3%E4%B8%BA%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E9%80%A0%E5%8A%BF/a-18606116" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍用另类公关为新《安保法》造势</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道指出，日本首相安倍利用电视节目、社交媒体甚至动画片的方式为自己更为大胆的防卫政策做宣传，争取民众的认可，不过到目前为止，这些措施还看不到收效。 (25.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%86%85%E9%98%81%E6%89%B9%E5%87%86%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18450432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍内阁批准新安保法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本内阁周四（2014.5.14）通过了新安保相关法案。该法案将在该国的安全政策上产生深远影响：它允许日本自卫队二战以来首次在海外作战。但日本民间分化，很多人对这样的变化充满忧虑。 (14.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-抗议群众高呼"不要为战争立法！"、"行动起来推翻新法案！"以及"安倍下台"等口号。</p>
-<p>
-一名参加活动的教授法语的女讲师对记者说，"光坐在电视机前抱怨，毫无用处。如果我不参加行动加以阻止新安保法的话，今后我将无法面对我的孩子。"她带着4岁的儿子一同加入了抗议的洪流。</p>
-<p>
-去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
-<p>
-目前这套法案正在上院讨论，而安倍主导的执政党及其联盟在上院占有多数席位，上院希望在9月27日休会前通过相关法案。</p>
-<p>
-在日本社会普遍反对修改和平宪法的背景下，安倍在国内的支持率下跌。媒体公布的民调显示，目前反对政府的人数超过了支持者，而且一半以上的日本民众反对新安全法案。</p>
-<p>
-本次周日大游行为2012年夏季以来最大规模。那时，人们因2011年3月富岛核电厂为核泄漏灾难举行抗议。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
