@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_hk_china_press_freedom" target="bbc-mirror">香港记协促北京释放《财经》记者王晓璐</a>
+</h2>
+<p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
 <p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕曼谷爆炸案第二名嫌疑人</a>
 </h2>
 <p>泰国总理星期二（9月1日）宣布，警方逮捕了涉嫌在曼谷四面佛寺放置爆炸物的外籍嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕爆炸案第二名嫌疑人</a>
-</h2>
-<p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
