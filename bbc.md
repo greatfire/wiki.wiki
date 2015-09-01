@@ -63,7 +63,7 @@
 </h2>
 <p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
 </h2>
