@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
+</h2>
+<p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
 </h2>
 <p>中国副总理张高丽说，要求彻查事故原因，不放过任何一个线索，不放过任何一个嫌疑人。据报，由于天降大雨，事故现场出现小范围火苗，已被扑灭。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150901_coc_gender_imbalance" target="bbc-mirror">大家谈中国：解决性别失衡的根本办法</a>
 </h2>
 <p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
-</h2>
-<p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
