@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习连会谈抗战 连战称中共领导“敌后战场”</a>
 </h2>
