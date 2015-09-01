@@ -21,19 +21,19 @@
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">最新消息：泰国逮捕爆炸案第二男嫌</a>
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_liangzhu_peking_university" target="bbc-mirror">北大教授梁柱论抗战功绩文章触发巨大争论</a>
 </h2>
 <p>中国北京大学教授梁柱的一篇旧文最近在网络上引发巨大争议。梁柱周一通过中国官媒环球时报回应称，有人篡改了自己文章的标题，传递文章中并不存在的观点。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_parade_restrictions" target="bbc-mirror">中国下令停播娱乐节目五天纪念抗战引热议</a>
 </h2>
