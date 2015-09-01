@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google-cn.net/"
+                <!-- <td><a href="https://duliziyou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="https://g.wen.lu/">https://g.wen.lu/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
-    <li><a href="http://so.ifukua.com/">http://so.ifukua.com/</a></li>
+<li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="https://www.guge163.com/">https://www.guge163.com/</a></li>
     </ul>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_china_official_pmi_august" target="bbc-mirror">中国制造业PMI跌破临界点  上证指数大跌</a>
+</h2>
+<p>中国官方8月制造业PMI指数为49.7%，降至临界点以下。受此消息影响，中国上证综指早上大跌近4%，盘中跌破3100点。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_walker_calls_border_wall" target="bbc-mirror">美参选人称不排除美加之间筑墙引发争议</a>
 </h2>
 <p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_us_china_hacking" target="bbc-mirror">美媒：华盛顿拟制裁中国网络经济间谍</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_wwii_japan_bankimoon" target="bbc-mirror">日本再次对潘基文参加北京阅兵表示不满</a>
 </h2>
 <p>在被问到有关联合国秘书长潘基文应邀到北京参加阅兵典礼，日本政府官房长官菅义伟说，联合国的立场应该是保持中立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_jiangzemin" target="bbc-mirror">中央党校官员解释为何移动江泽民题词巨石</a>
-</h2>
-<p>中共中央党校官员星期一（8月31日）否认移动前总书记江泽民亲笔题字的“中共中央党校”巨石招牌是对江泽民的不尊重。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
