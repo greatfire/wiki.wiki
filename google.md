@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://webwebweb.com/"
+                <!-- <td><a href="https://www.booo.so/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="https://luoli.science/">https://luoli.science/</a></li>
+<li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="http://www.gugesou.com/">http://www.gugesou.com/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
     </ul>
