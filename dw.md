@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习连会谈抗战 连战称中共领导“敌后战场”</a>
 </h2>
@@ -257,7 +257,7 @@
 在叙利亚，"伊斯兰国"与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOo1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东利津化工厂发生爆炸</a>
 </h2>
