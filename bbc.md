@@ -57,7 +57,7 @@
 </h2>
 <p>2005年，国民党前主席、曾经是副总统的连战到中国“破冰”，为两岸正式交流铺路但是这次却是阅兵之旅。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_boss_4_tim_fung" target="bbc-mirror">视频：“亚洲老板”之澳洲Airtasker创办人</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>BBC记者傅东飞在二战70周年，追踪其伯公（二战时期英国在华总指挥）见证日本投降的足迹。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国警方逮捕第二名曼谷爆炸案嫌疑人</a>
 </h2>
