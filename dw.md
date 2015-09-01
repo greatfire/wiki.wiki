@@ -39,7 +39,7 @@
 <p>
 按照中方的请求，斯迈林将负责德国当代艺术在中国的展览项目。</p></p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPl6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国政府继续投资新兴市场</a>
 </h2>
@@ -114,7 +114,7 @@
 摘译自其它媒体，不代表德国之声观点</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPeD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里"电邮门"继续发酵 数千封邮件被公开</a>
 </h2>
