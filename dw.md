@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台“共谍案”宣判 解放军前上尉获刑四年</a>
 </h2>
@@ -328,7 +328,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习连会谈抗战 连战称中共领导“敌后战场”</a>
 </h2>
