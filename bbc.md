@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150901_uk_sperm_bank" target="bbc-mirror">英国国家精子库登记捐献者人数稀少</a>
+</h2>
+<p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
 </h2>
 <p>2005年，国民党前主席、曾经是副总统的连战到中国“破冰”，为两岸正式交流铺路但是这次却是阅兵之旅。</p>
@@ -130,12 +136,6 @@
 <p>澳门博彩收入连续15个月大幅下跌，特区政府宣布采取财政紧缩措施，削减开支14亿澳门元。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
-</h2>
-<p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
