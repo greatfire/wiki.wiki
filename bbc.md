@@ -57,7 +57,7 @@
 </h2>
 <p>德国总理默克尔警告说，“整个欧洲”在处理进入欧盟国家的难民和移民问题上，都要“行动起来”，否则“就是欧盟的失败”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
 </h2>
