@@ -63,7 +63,7 @@
 </h2>
 <p>为保障北京9月3日阅兵仪式顺利举行，北京市开学时间顺延，核心区医院停诊，加强取缔违法露天烧烤、工厂排放。从1日起，全国主要电视台停播娱乐类节目，改播抗战系列节目。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
 </h2>
