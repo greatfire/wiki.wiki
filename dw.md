@@ -53,7 +53,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</em>。</strong></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOuQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查称央行“双降”带动楼市回暖、房价上升</a>
 </h2>
@@ -102,7 +102,7 @@
 在中国十大城市，8月份的房价均价为19962元/平方米，同比增长3.83%，环比增长1.3%。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实“伊斯兰国”毁坏千年神庙</a>
 </h2>
