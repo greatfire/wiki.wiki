@@ -39,7 +39,7 @@
 <p>
 按照中方的请求，斯迈林将负责德国当代艺术在中国的展览项目。</p></p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPl6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国政府继续投资新兴市场</a>
 </h2>
