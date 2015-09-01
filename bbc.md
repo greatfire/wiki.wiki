@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
+</h2>
+<p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江间谍案</a>
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_wwii_general_hayes" target="bbc-mirror">视频：BBC记者追访先辈将军二战在华行踪</a>
+</h2>
+<p>BBC记者傅东飞在二战70周年，追踪其伯公（二战时期英国在华总指挥）见证日本投降的足迹。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>《金融时报》星期二（9月1日）刊登一篇评论文章，论述中国实行黩武政治的危险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_us_clinton_emails_released" target="bbc-mirror">希拉里任国务卿时的数千电子邮件被公开</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150901_hkreview_liang_positive_non-intervention" target="bbc-mirror">香港观察：香港如何“适度有为”？</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_ana_china_economy_japan_reax" target="bbc-mirror">观察：日本对中国经济疑心重重臆测横生</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_lien_chan" target="bbc-mirror">连战称中共领导“敌后战场”　国民党回应驳斥</a>
-</h2>
-<p>台湾国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_china_official_pmi_august" target="bbc-mirror">中国制造业PMI跌破临界点  上证指数大跌</a>
-</h2>
-<p>中国官方8月制造业PMI指数为49.7%，降至临界点以下。受此消息影响，中国上证综指早上大跌近4%，盘中跌破3100点。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
