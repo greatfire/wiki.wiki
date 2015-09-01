@@ -129,7 +129,7 @@
 </h2>
 <p>希拉里·克林顿在担任美国国务卿时的数千件电子邮件被公开，这将影响到她在大选中的选情。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150901_coc_gender_imbalance" target="bbc-mirror">大家谈中国：解决性别失衡的根本办法</a>
 </h2>
