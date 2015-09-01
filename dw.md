@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习连会谈抗战 连战称中共领导“敌后战场”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平周二在北京人民大会堂会见了出席抗战胜利70周年纪念活动的台湾前副总统、国民党前主席连战，以及台湾各界代表人士。这是习近平与连战的第三次会面。</p>
+<p>
+习近平在"习连会"上表示："中国人民抗日战争胜利是近代以来中国抗击外敌入侵的第一次完全胜利，是包括台湾同胞在内的全民族团结奋斗的结果。两岸同胞要牢记历史、缅怀先烈、团结一心、维护胜利成果，携手推动两岸关系和平发展，为实现中华民族伟大复兴共同努力。"他还强调，两岸自2008年以来在"九二共识"、反对"台独"的基础上，开辟了两岸关系和平发展道路。</p>
+<p>
+连战则称，"九二共识"是两岸当局于1992年通过授权管道所达成的，不是国共之间冒然而出，"信守这一立场，两岸的制度性协商才能向前推进，为人民谋幸福、为台海开太平"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18685189/17441760" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17441760_401,00.jpg" alt="China Taiwan Parteien Lien Chan bei Xi Jinping in Peking" title="习近平和连战2014年2月曾举行会谈"></a>
+<p>习近平和连战2014年2月曾举行会谈</p>
+</div> 
+<p>
+<b>连战称中共领导"敌后战场"</b></p>
+<p>
+连战在谈到八年抗战时表示，八年全面抗战是炎黄子孙中华儿女用生命捍卫了尊严、抵御外侮，包括台湾民众在日本殖民统治的五十年里，先后不断以武装、非武装方式抵抗侵略、反对压迫，"最终得以和大陆同胞一起迎接胜利 "，并且根据《开罗宣言》，台湾获得光复。</p>
+<p>
+连战称，抗战期间，中国国民党军队在蒋介石领导下"正面战场"，部署了一系列会战和大仗，深深重挫了日军，中国共产党军队在毛泽东领导下"敌后战场"，有力牵制、歼击了日军和伪军。他还对习近平近期提出的，两岸"共用史料、共写史书"表示赞同。</p>
+<p>
+对于连战指共军于敌后歼灭日军，台湾总统府表达严正立场称，"对日抗战不论正面或敌后战场，都是由国民政府所领导，这是绝对不容否认的事实"。总统府发言人陈以信重申立场说，"国人不宜参加"北京的阅兵活动。</p>
+<p>
+<b>民进党批连战出卖国家</b></p>
+<p>
+台湾《苹果日报》引述民进党立委蔡煌琅批评，连战发言站在中共史观扭曲历史、讨好中国与习近平。他认为连战的说法是"出卖国家"。民进党立委黄伟哲则批评，连战"共用史料、共写史书"是把中共对抗日的贡献放大，连战的说法倾中，呼应中国立场，也没为台湾史观发声，令人失望。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%98%85%E5%85%B5%E5%BC%8F%E8%AE%A9%E5%8F%97%E9%82%80%E8%80%85%E5%B7%A6%E5%8F%B3%E4%B8%BA%E9%9A%BE/a-18683407" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京阅兵式让受邀者左右为难 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周四将举行九三大阅兵，多国政要预定出席。德国前总理施罗德因计划参加阅兵式遭受民间团体批评。台湾前副总统连战则不顾政界的反弹执意前往北京观礼。 (31.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E8%B5%B4%E9%99%86%E5%87%BA%E5%B8%AD%E9%98%85%E5%85%B5-%E5%8F%B0%E5%8C%97%E5%BF%83%E6%9C%89%E5%8D%83%E5%8D%83%E7%BB%93/a-18680098" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战赴陆出席阅兵 台北心有千千结</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>连战将出席9月3日北京的大阅兵，之前将在9月1日和习近平第3次会面。台湾各界质疑他为中共对抗战史的诠释背书。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E5%B0%86%E8%B5%B4%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5-%E5%8F%B0%E9%99%86%E5%A7%94%E4%BC%9A%E5%8A%9D%E6%B0%91%E4%BC%97%E5%88%AB%E5%8E%BB/a-18678607" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战将赴北京大阅兵 台陆委会劝民众别去</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离北京大阅兵倒计时一周，台湾陆委会再次向受邀参加大陆抗战纪念活动的台湾民众发出呼吁，尽量避免，最好不要出席。大陆国台办周五证实，国民党前主席连战将亲赴阅兵典礼。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>《联合报》则引述国民党总统参选人洪秀柱表示，连战对两岸和平交流和有贡献，不过中华民国带领抗战的史实一定要在关键场合告诉众人，坚持中华民国的态度，不容任何人曲解抹杀。她认为，连战的声望及社会地位使他在大陆的一切言行受到关注，因此必须注意台湾人民的观点和感受。</p>
+<p>
+连战此次以"个人身份"率团前往北京参与中国的抗战胜利纪念活动，行前已在台湾政坛引发争议。台湾总统马英九及国民党此前皆劝说连战"不宜参加"阅兵式。</p>
+<p>
+民进党发言人郑运鹏则重申了该党主席蔡英文此前的立场称，连战身为台湾前副元首，其做法与台湾人民的认知和观感背道而驰，更将对国际释放错误信息。</p>
+<p>
+国民党党内也出现对连战访问北京的反弹声音。台湾《自由时报》报道，国民党议员蔡育辉认为，连战前往中国阅兵并不妥当，"会被当成统战的对象"，这对国民党和台湾都不好，他主张应开除连战党籍。</p>
+<p>
+国民党副主席郝龙斌日前也称，其父亲、前行政院长郝柏村和许多退休将领都曾经表示，若领取中华民国的俸禄就不应该站到中共的阅兵台上观礼，否则就应该"放弃退休俸"。郝柏村更发表公开信，强调没有蒋介石的领导，"就没有抗战的胜利，以及中华民族的雪耻复兴，这是铁一般的事实"。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOuM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧洲不能成为封闭的堡垒</a>
 </h2>
 <p>
@@ -786,42 +864,6 @@ rechts
 她接着说，"自己很无奈，能做的就是今后都要购买饮用水来喝。"</p>
 <p>
 当被问及什么时候才会消除顾虑，她沉默了一会儿回答说，"不知道。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOI2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津爆炸股市暴跌：近200人遭惩 记者认罪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国官媒31日报道，针对近期少数网民围绕股市波动、天津港爆炸事故、抗战胜利70周年纪念活动等一些重大突发事件和国家重要活动，在互联网和微博、微信大肆编造传播谣言的情况，公安部部署各地公安机关开展专项打击整治行动。</p>
-<p>
-新华社还称，截至目前，依法查处编造传播谣言的违法犯罪人员197人，责成相关网站关停网络账号165个。报道并没有指出整治活动开始的具体时间，以及"违法犯罪人员将获何种处罚。</p>
-<p>
-报道举例称"一男子因股市大跌在北京金融街跳楼自杀"、 "天津港爆炸死亡1300多人，附近居民小区一个活口没剩"等均为谣言。</p>
-<p>
-针对中国天津港"8·12"瑞海公司危险品仓库特别重大火灾爆炸事故，官方公布的最新数据时：截至周日下午3时，爆炸事故遇难人数升至150人，失联人员23人。</p>
-<p>
-天津滨海新区爆炸事故发生后，中国当局加大对网上言论的打击力度。据《中国青年报》14日报道，国家互联网信息办公室目前已要求北京市网信办依法关闭@六撮一周、@香港日报社、@抨击大哥等一批造谣、传谣的微博账号。</p>
-<p>
-<b>王晓璐被依法采取刑事强制措施</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18682958/18610824" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18610824_404,00.jpg" alt="China Börsenaufsichtsbehörde " title="经过数周多次股市动荡后，中国证监会强化了对涉嫌非法相关经营活动的调查。"></a>
-<p>经过数周多次股市动荡后，中国证监会强化了对涉嫌非法相关经营活动的调查。</p>
-</div>
-<p>新华网31日在另一篇报道中写道，《财经》杂志社记者王晓璐因涉嫌伙同他人编造并传播证券、期货交易虚假信息，中国证监会工作人员刘书帆因涉嫌内幕交易、伪造公文印章、受贿等犯罪，于8月30日被依法采取刑事强制措施。</p>
-<p>
-中央电视台《朝闻天下》当天播出了王晓璐接受采访的画面，电视上的他表示："我通过私下打听获得新闻素材，主观判断，撰写报道。我不应在敏感时候发表对市场有重大负面影响的报道，不应该仅仅为了轰动效应，给国家和股民带来这么大损失。我很后悔。"</p>
-<p>
-新华网的报道介绍："7月20日，《财经》杂志社及财经网发布记者王晓璐撰写的报道《证监会研究维稳资金退出方案》。受该报道影响，股市出现异常波动。当日，证监会新闻发言人表示，该报道不实，并强调有关媒体对市场有重大影响的报道不与监管部门核实是不负责任的。"</p>
-<p>
-《财经》之后在其网站发表声明称："杂志社对记者在职务范围内的正常采写行为承担责任，并维护记者依法履行职务的权利，关注其享有的其他合法权益。"</p>
 
 </p>
 <p>

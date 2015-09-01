@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150901_coc_gender_imbalance" target="bbc-mirror">大家谈中国：解决性别失衡的根本办法</a>
+</h2>
+<p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
 </h2>
 <p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150901_hkreview_liang_positive_non-intervention" target="bbc-mirror">香港观察：香港如何“适度有为”？</a>
+</h2>
+<p>香港特首梁振英最近提出“适度有为”的施政管治理念，意味着行政干预的力度在加强。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -77,6 +89,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_lien_chan" target="bbc-mirror">连战称中共领导“敌后战场”　总统府回应驳斥</a>
+</h2>
+<p>国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_lien_chan" target="bbc-mirror">连战称中共领导“敌后战场”　国民党回应驳斥</a>
 </h2>
 <p>台湾国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
 </h2>
 <p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_us_china_hacking" target="bbc-mirror">美媒：华盛顿拟制裁中国网络经济间谍</a>
-</h2>
-<p>据《华盛顿邮报》报道，美国政府正在考虑制裁中国一些公司及个人，怀疑他们通过黑客窃取美国商业机密获益。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_merkel_migrant_crisis" target="bbc-mirror">默克尔：欧盟应行动起来 共同应对移民危机</a>
-</h2>
-<p>德国总理默克尔警告说，“整个欧洲”在处理进入欧盟国家的难民和移民问题上，都要“行动起来”，否则“就是欧盟的失败”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
-</h2>
-<p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
