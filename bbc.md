@@ -21,7 +21,7 @@
 </h2>
 <p>美国对北京邀请被国际刑事法院通缉的苏丹总统巴希尔访华出席阅兵式表示不满，中方回应说，中国不是国际刑事法院罗马规约的缔约国。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_hk_china_press_freedom" target="bbc-mirror">香港记协促北京释放《财经》记者王晓璐</a>
 </h2>
