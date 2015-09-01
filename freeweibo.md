@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM 习 主 席 放 生，全民拜佛！ http://t.cn/RyZDaG1</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882189361837182" target="freeweibo-mirror">SPAM 这算什么？//@袁裕来律师: 我是来删帖的。//@…</a>
 </h2>
