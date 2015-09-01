@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://safesearch.avira.com/"
+                <!-- <td><a href="http://www.opengg.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="https://www.guge138.com/">https://www.guge138.com/</a></li>
-    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
-    <li><a href="http://free123.cc/">http://free123.cc/</a></li>
+<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
+    <li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
     </ul>
