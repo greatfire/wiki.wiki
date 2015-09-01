@@ -39,7 +39,7 @@
 </h2>
 <p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
 </h2>
