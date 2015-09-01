@@ -112,7 +112,7 @@
 中国目前依然拥有全球最大规模的外汇储备。并不断为此寻找可以获利的投资机会。据路透社报道，今年年中，中国外汇储备规模已达3.7万亿美元。其中大部分被用于持有包括美国国债在内的美元投资项目。央行行长周小川今年在接受中国媒体采访时曾表示，中国外汇储备比较多，可以拿出一定比例做中长期项目直接投资。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPks?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：德国或为2017年G20峰会主席国</a>
 </h2>
@@ -309,7 +309,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPXa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">娱乐节目为纪念抗战让路 中国观众表示不满</a>
 </h2>
