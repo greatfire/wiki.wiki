@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_boss_4_tim_fung" target="bbc-mirror">视频：“亚洲老板”之澳洲Airtasker创办人</a>
+</h2>
+<p>澳大利亚Airtasker跑腿服务网站的创办人及总裁Tim Fung 说，他的创业灵感来自他小时候父亲请他拔掉白头发来赚取零花钱的往事。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150901_press_review" target="bbc-mirror">英媒：北京军国主义的危险·美中网络谍战</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>希拉里·克林顿在担任美国国务卿时的数千件电子邮件被公开，这将影响到她在大选中的选情。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150901_coc_gender_imbalance" target="bbc-mirror">大家谈中国：解决性别失衡的根本办法</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
 </h2>
 <p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_ana_china_economy_japan_reax" target="bbc-mirror">观察：日本对中国经济疑心重重臆测横生</a>
-</h2>
-<p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>

@@ -452,7 +452,7 @@ rechts
 在中国十大城市，8月份的房价均价为19962元/平方米，同比增长3.83%，环比增长1.3%。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实“伊斯兰国”毁坏千年神庙</a>
 </h2>
