@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_video_premiership_transfer" target="bbc-mirror">视频：英超联赛转会费能否创新高？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>澳大利亚Airtasker跑腿服务网站的创办人及总裁Tim Fung 说，他的创业灵感来自他小时候父亲请他拔掉白头发来赚取零花钱的往事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>泰国总理星期二（9月1日）宣布，警方逮捕了涉嫌在曼谷四面佛寺放置爆炸物的外籍嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕爆炸案第二名嫌疑人</a>
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
