@@ -28,7 +28,7 @@
 从1999年开始，欧盟和其他19个国家在G20国集团的机制下举行非正式性会晤。在过去的几年中，会晤多在11月份举行。而在2017年9月，德国将举行新一届联邦政府的选举。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不是奇迹之地</a>
 </h2>
@@ -562,7 +562,7 @@ rechts
 在叙利亚，"伊斯兰国"与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOo1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东利津化工厂发生爆炸</a>
 </h2>
