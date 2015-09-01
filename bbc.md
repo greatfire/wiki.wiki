@@ -27,7 +27,7 @@
 </h2>
 <p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
 </h2>
