@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOgr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔促灵活应对难民挑战</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"伊斯兰国"又毁叙利亚一座千年神庙</a>
 </h2>
