@@ -63,7 +63,7 @@
 </h2>
 <p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_li_yifei_investigation" target="bbc-mirror">彭博社：警方带走英仕曼集团中国区主管</a>
 </h2>
