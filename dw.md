@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚不堪重负</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据法新社报道，本周一（8月31日），已有3650人在维也纳下车，几乎所有余下的难民乘客都前往慕尼黑。本周二中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
+<p>
+面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
+<p>
+越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，负责维护安全秩序的警察撤离了火车站。自本周一（8月31日），众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18686288">
+
+<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>德国总理直面难民问题</h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
+<p>
+匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPlp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克做客中国艺术展  "中国8"有续集</a>
 </h2>
 <p>
@@ -302,7 +354,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOwD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案调查获重大进展</a>
 </h2>
@@ -365,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOva?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：遏制气候变暖动作太慢</a>
 </h2>
@@ -673,45 +725,6 @@ rechts
 她强调说："全球各国都把德国看作是一个充满希望和机会的国家。德国并不总是给人留下如此印象。我们尊重每一个人的人权。"受政治迫害而逃亡的人在德国拥有庇护权。来自战争地区的难民在德国也应该得到帮助。</p>
 <p>
 她还向所有欧盟成员国发出呼吁："欧洲作为一个整体，必须有所行动。在难民问题上，各国应分担责任。普遍人权是成立欧盟的一个动力来源。欧洲如果在难民问题上失败，与之有着紧密联系的普遍人权也将受到破坏，这将不是我们所想见到的欧洲。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOdU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：股市震出个替罪羊？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《记者成了替罪羊》（Ein Journalist als Sündenbock）是《新苏黎世报》本周一（8月31日）一篇文章的标题。文中指出，从王晓璐事件可以看到，中国距离法治国家还有着很大的差距。</p>
-<p>
-央视本周一播出了王晓璐的视频画面，电视上的他表示："我不应在敏感时候发表对市场有重大负面影响的报道，不应该仅仅为了轰动效应，给国家和股民带来这么大损失。我很后悔。"</p>
-<p>
-《记者成了替罪羊》的作者Matthias Müller对此评价道："中国政府对王晓璐采取的措施以及针对其荒谬的指控再次显示，中国距离法治国家还有多大的差距。在没有经过法律程序的情况下，王晓璐在镜头前认罪。"</p>
-<p>
-作者接着写道，对王晓璐来说，认罪可能会带来严重的后果。根据中国当局2年前推出的一项新法律，在网络上散布谣言或面临最高至3年的徒刑。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18684288/18682963" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18682963_401,00.jpg" alt="Screenshot YouTube China Finanzjournalist Wang Xiaolu"></a>
-
-</div>
-<p>文章提到了中国股市近来的震荡："数周以来，中国当局采取种种救市措施，但效果始终差强人意，为了平静股市，他们必须恢复已受损的形象，找到一只替罪羊。之前就有外国投资者做空中国股市一说。当指控没有收获到预想的回应时，当权者现在把矛头对准了《财经》记者。"</p>
-<p>
-文章最后写道，这种做法从某种角度显示了中国当局的无奈，并且，尽管"找到了"股市暴跌的"始作俑者"，本周一上海的股市跌势依然未止。</p>
-<p>
-言论自由更受管制</p>
-<p>
-《南德意志报》也关注到王晓璐事件。标题为《北京政府指记者应为股市暴跌负责》（Peking macht Reporter für Börsen-Crash verantwortlich）的一篇文章关注到当局针对他编造并传播证券、期货交易虚假信息的指控。</p>
-<p>
-文章指出， 通常来讲，中国政府所谓的虚假消息指的是他们不愿意见到的坏消息："那些对最近股市震荡做出负面评价的股市分析人士十分清楚，这样做有可能会有危险。北京当局希望能见到股市稳定和回暖，因为，只有这样，中小投资者的资金才能继续流向市场。"</p>
-<p>
-文章接着写道："目前，中国政府不得不面临众多负面的消息。自6月起中国股市已经累计下跌约40%。原因包括经济增长放缓，人民币8月意外贬值。"</p>
-<p>
-作者指出，根据中国官媒新华社的报道，有197人因编造传播谣言被查处，165个网络账号被关停。文章写道："中国政府从两年前开始打击网络谣言。新华社的报道中提到了一个专项整治行动。人们并不知道这个行动的持续时间。两年前，中国通过一项新法律，其中规定，被视为谣言的信息，如果被浏览5000次以上，或被转发次到500次以上，原帖作者可能要面临最高3年的监禁。人权人士对越来越严厉的网络管制提出了尖锐的批评。"</p>
-<p>
-<i>摘译自其它媒体，不代表德国之声观点</i></p>
 
 </p>
 <p>
