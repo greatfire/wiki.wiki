@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPeD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里"电邮门"继续发酵 数千封邮件被公开</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国民主党总统参选人希拉里·克林顿在担任国务卿期间曾经使用私人电子邮件服务器的做法招致了竞争对手的抨击和媒体的批评。美国国务院周一（8月31日）公开了希拉里约7000页的电子邮件内容，这些信息都是希拉里使用非官方服务器发送的。</p>
+<p>
+可能对她更为不利的是，其中一些电邮或被列为"机密"或者是保密程度更高，这意味着，这些信息本不应被发出。美国务院发言人托纳（Mark Toner）向媒体表示："我估计大约有150封电邮是（机密文件）。"他还表示，工作人员会继续对电邮信息进行审核。 </p>
+<p>
+如果审查确定希拉里在不安全的服务器上共享了涉密内容，这名总统候选人或者她的工作人员可能会面临法律制裁。</p>
+<p>
+希拉里在任国务卿期间曾经使用私人邮件地址收发过公用信件。《纽约时报》之前报道称，希拉里担任国务卿的4年间没有官方邮件帐号，所以她一直使用私人邮件地址收发信件。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18688177/18515986" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515986_404,00.jpg" alt="USA Hillary Clinton Präsidentschaftskandidatin" title="希拉里计划在2016年选举中竞选美国总统"></a>
+<p>希拉里计划在2016年选举中竞选美国总统</p>
+</div>
+<p>通常情况下，美国各部部长的电子邮件都会被保存在政府数据库中以方便未来有可能的查阅。批评人士指责希拉里故意回避这一要求。</p>
+<p>
+美国有一项法律规定，政府官员的全部邮件和信件都被看作是官方文件，必须保存。希拉里的继任克里使用的是国务院的官方邮件地址。</p>
+<p>
+批评者还表示，使用私人邮件地址更容易被黑客袭击，希拉里的做法给国家安全带来危险。</p>
+<p>
+希拉里坚称，她使用私人电邮服务器发出的邮件没有任何被列为"机密"的内容 ，也没有任何"最高机密"。</p>
+<p>
+这批被公开的邮件，有些十分普通，有些内容神秘，有些已受到了大幅删节。 人们可以从邮件内容看到，她的团队十分关心媒体对希拉里的报道--正面和负面的报道都被转发。另外，希拉里也和外界的朋友和顾问定期通信。</p>
+<p>
+美国共和党主席普里巴斯（Reince Priebus）表示，这次公开邮件进一步证明希拉里"无所顾忌地试图绕过旨在保障透明度的法律"的做法。在一份声明中他表示："希拉里·克林顿电邮丑闻显示她不是一名值得信赖的总统候选人。"</p>
+<p>
+希拉里2009至2013年任国务卿期间，先后收发电邮约6.2万封，她表示，其中约半数为官方通邮，其余为私人信件。她向国务院提交了超过3万封官方电邮。</p>
+<p>
+今年7月末，希拉里表示，她坚信自己"从来没有发送或接收当时已被列为机密的任何信息。 "</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPdd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉嫌抄袭，东京弃用2020年奥运会“T”字徽标</a>
 </h2>
 <p>
@@ -47,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台“共谍案”宣判 解放军前上尉获刑四年</a>
 </h2>
@@ -67,7 +106,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚难招架</a>
 </h2>
@@ -326,7 +365,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOuM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧洲不能成为封闭的堡垒</a>
 </h2>
@@ -707,87 +746,6 @@ rechts
 <p>
 透过此行，奥巴马同时成为了第一位在任内造访
 <a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟推出制裁  惩罚中国网络间谍</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥巴马政府正在制定对中国企业和个人实施制裁的一个整体方案。这种做法前所未有，制裁对象是在窃取美国贸易情报过程中获取好处的个人和公司。</p>
-<p>
-《华盛顿邮报》的报道称，美国政府还没有就启动这项制裁做出最终决定，但内部消息人士认为，估计今后两周内就会开始实施。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%8B%85%E5%BF%83%E9%BB%91%E5%AE%A2%E8%A2%AD%E5%87%BB%E5%AF%BC%E8%87%B4%E7%89%B9%E5%B7%A5%E8%BA%AB%E4%BB%BD%E6%9B%9D%E5%85%89/a-18607729" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国担心黑客袭击导致特工身份曝光</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着进一步信息浮出水面，有美国情报机构官员担心中国已经掌握了大量美国特工的个人资料。部分官员表示，这意味着许多间谍身份即将曝光。对于美国情报机构来说，是巨大打击。 (25.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%BB%8F%E6%B5%8E%E9%97%B4%E8%B0%8D%E6%A1%88%E7%9F%A5%E5%A4%9A%E5%B0%91/a-18462792" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中经济间谍案知多少</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国周二指控6名中国公民犯有经济间谍罪。近年来，美国发生多起中国为受益方的窃取商业机密案件。
-(20.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AF%BB%E6%B1%82%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E6%8A%B5%E5%BE%A1%E9%BB%91%E5%AE%A2/a-18144692" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国寻求与中国合作抵御黑客</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜否认与索尼电影遭黑客攻击有关。美国政府如今寻求中国的支持。奥巴马总统周日接受CNN采访时还表示，美国正在考虑是否将朝鲜纳入支持恐怖主义的国家名单。 (21.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-文章写道，如果制裁落实，将发生在中国国家主席习近平对美国进行首次国事访问前夕的敏感时刻。</p>
-<p>
-虽然美中两国在一系列领域存在纠纷与冲突，如中国在南中国海的强硬行为、人民币贬值以及中国股市剧烈动荡引发的相互指责与不安，但它们之间的贸易往来却在不断加深，也正因如此，华府内有意见认为，不宜对中国采取过为强硬的手段。</p>
-<p>
-不过，习近平到访之前推动制裁中国这一事实本身，已反映出美国面对互联网不断受到袭击的现状陷入了彻底悲观。</p>
-<p>
-<b>FBI</b><b>：中国是网络入侵最活跃的国家</b></p>
-<p>
-今年4月奥巴马总统签署了一项政令，授权政府部门冻结参与网络经济间谍的个人与企业的资产以及银行账户。如果目前的制裁计划启动，将是对这一政令的首次践行。</p>
-<p>
-中国并不是实施网络入侵、窃取商业情报的唯一国家，但《华盛顿邮报》认为，中国却是在这一领域表现最活跃的国家。上月，美国联邦调查局（FBI）的一份报告指出，去年经济间谍案同比上升了53%，其中中国所占份额最高。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683712/17651082" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17651082_404,00.jpg" alt="China USA Cyberspionage FBI Kombobild" title="被美国司法部起诉的5人"></a>
-<p>被美国司法部起诉的5人</p>
-</div> 
-<p>
-文章引用一名官员的话指出，制裁可以向北京发出两个信号，一个是美国政府开始回击；另一个是告诉美国私人经济领域，"我们同你们在一起"，并告诉中国：到此为止！</p>
-<p>
-<b>估计中国会反击</b></p>
-<p>
-美国政府向来自中国的网络入侵第一次出重拳是在2014年5月。那时，5名中国军队系统的黑客因潜入美国钢铁公司等企业网络而受到美国联邦司法部的起诉。</p>
-<p>
-美国政府内部对制裁也存在顾虑。一些官员认为，还是谨慎为好，以免引发不必要的纠纷。美国政府一些官员担心对中国的制裁开始后，中国会采取报复行动，比如中止合同、禁止美国公司进入某类市场等等。但"主战派"的国家安全部门以及负责本次制裁的联邦财政部则在积极活动，推动制裁计划最终出台。</p>
-<p>
-<b>怎样划定制裁对象？</b></p>
-<p>
-奥巴马4月签署的行政令授权联邦财政部部长同司法部部长以及国务卿进行协商后，做出有关制裁范围的决定，制裁对象包括给国家安全、经济以及外交造成危害的个人和公司。这个范围究竟有多大，牵涉了多少个人和公司，目前还不清楚。文章援引知情官员的话称，都是大型国际公司。而这些公司一旦受到制裁，今后将很难继续在国际金融领域展开活动。</p>
-<p>
-制裁对象将由美国财政部、司法部、总统府以及情报部门协调后共同决定。去年，司法部为准备起诉案件收集了有关中国经济间谍的资料，这些资料现在都可以为划定制裁对象做参考。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

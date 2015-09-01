@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
+</h2>
+<p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国北京大学教授梁柱的一篇旧文最近在网络上引发巨大争议。梁柱周一通过中国官媒环球时报回应称，有人篡改了自己文章的标题，传递文章中并不存在的观点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_parade_restrictions" target="bbc-mirror">中国下令停播娱乐节目五天纪念抗战引热议</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾国防部在其年度的“中共军力报告书”中说，中国人民解放军可能会在台湾宣布独立等七个时机对台动武。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_chemical_blast" target="bbc-mirror">山东利津化工厂爆炸“一人死亡”</a>
-</h2>
-<p>中国山东利津县一家化工厂发生燃爆，据报有一人死亡，是该省两周内第二起化工厂爆炸事故。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
