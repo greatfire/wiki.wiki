@@ -57,7 +57,7 @@
 </h2>
 <p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_un_rejects_complaint" target="bbc-mirror">日不满潘基文拟北京阅兵 联合国做出回应</a>
 </h2>
