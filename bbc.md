@@ -39,7 +39,7 @@
 </h2>
 <p>在民意支持率不敌特朗普后，美国共和党总统候选人沃克把在美国和加拿大边境修建隔离墙的呼吁，称作是“合法诉求”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_un_rejects_complaint" target="bbc-mirror">日不满潘基文拟北京阅兵 联合国做出回应</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>由日本AV（成人录影）女优波多野结衣为卡面人物的台北悠游卡周二（9月1日）开放电话预售。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/08/150831_uk_faslane_investment" target="bbc-mirror">英国斥资5亿英镑翻新战略核潜艇基地</a>
 </h2>
