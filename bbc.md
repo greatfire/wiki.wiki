@@ -45,7 +45,7 @@
 </h2>
 <p>英国财相奥斯本宣布，将在未来10年投资5亿英镑翻新位于苏格兰的法斯兰皇家海军战略核潜艇基地。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_us_china_hacking" target="bbc-mirror">美媒：华盛顿拟制裁中国网络经济间谍</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>警察目前通缉的两人一名是26岁的泰国女子，另一名则为40多岁的外国男子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
