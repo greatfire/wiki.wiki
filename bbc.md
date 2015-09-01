@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
+</h2>
+<p>中国副总理张高丽说，要求彻查事故原因，不放过任何一个线索，不放过任何一个嫌疑人。据报，由于天降大雨，事故现场出现小范围火苗，已被扑灭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_china_sudan_us" target="bbc-mirror">美不满北京邀苏丹总统阅兵 中国做出回应</a>
 </h2>
 <p>美国对北京邀请被国际刑事法院通缉的苏丹总统巴希尔访华出席阅兵式表示不满，中方回应说，中国不是国际刑事法院罗马规约的缔约国。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150901_hkreview_liang_positive_non-intervention" target="bbc-mirror">香港观察：香港如何“适度有为”？</a>
-</h2>
-<p>香港特首梁振英最近提出“适度有为”的施政管治理念，意味着行政干预的力度在加强。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
