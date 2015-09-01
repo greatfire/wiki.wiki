@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">最新消息：泰国逮捕爆炸案第二男嫌</a>
+</h2>
+<p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_liangzhu_peking_university" target="bbc-mirror">北大教授梁柱论抗战功绩文章触发巨大争论</a>
 </h2>
 <p>中国北京大学教授梁柱的一篇旧文最近在网络上引发巨大争议。梁柱周一通过中国官媒环球时报回应称，有人篡改了自己文章的标题，传递文章中并不存在的观点。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
 <p>在美国总统奥巴马启程前往阿拉斯加州巡视，表达对环境变化的重视之前，当局宣布将北美海拔最高的山改回原住民名称。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_thailand_blast_suspects" target="bbc-mirror">泰国警方再公布两名爆炸嫌疑人通缉令</a>
-</h2>
-<p>警察目前通缉的两人一名是26岁的泰国女子，另一名则为40多岁的外国男子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
