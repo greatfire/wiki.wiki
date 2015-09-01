@@ -93,7 +93,7 @@
 </h2>
 <p>台湾国防部在其年度的“中共军力报告书”中说，中国人民解放军可能会在台湾宣布独立等七个时机对台动武。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_chemical_blast" target="bbc-mirror">山东利津化工厂爆炸“一人死亡”</a>
 </h2>
