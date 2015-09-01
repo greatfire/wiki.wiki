@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚难招架</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周二（9月1日）中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
+<p>
+面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
+<p>
+越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，负责维护安全秩序的警察撤离了火车站。自本周一（8月31日），众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18686288">
+
+<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>德国总理直面难民问题</h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
+<p>
+匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPXa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">娱乐节目为纪念抗战让路 中国观众表示不满</a>
 </h2>
 <p>
@@ -81,7 +133,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习连会谈抗战 连战称中共领导“敌后战场”</a>
 </h2>
@@ -777,68 +829,6 @@ rechts
 总部位于巴黎的无国界记者组织28日也发布新闻稿敦促中国当局立即释放王晓璐。该组织指出，当局对王晓璐的指控是荒谬的，显示中国政府企图控制媒体对股市价格波动报道的控制。</p>
 <p>
 新华网的报道介绍："7月20日，《财经》杂志社及财经网发布记者王晓璐撰写的报道《证监会研究维稳资金退出方案》。受该报道影响，股市出现异常波动。当日，证监会新闻发言人表示，该报道不实，并强调有关媒体对市场有重大影响的报道不与监管部门核实是不负责任的。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOPH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京阅兵式让受邀者左右为难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北京即将在本周四（9月3日）举行抗战胜利70周年阅兵活动。中国外交部副部长张明上周已在记者会上宣布，包括俄罗斯总统普京、韩国总统朴槿惠等30国元首和政府首脑等外国领导人将出席抗战胜利70周年纪念活动。</p>
-<p>
-日本内阁官房长官菅义伟周一表示，该国首相安倍晋三因为日本国会的状况决定推迟访华。但日媒猜测，安倍推迟行程的原因是因担心中国的阅兵式存在反日色彩。</p>
-<p>
-路透社指出，西方主要国家领导人将不会出席北京阅兵式，届时站在中国国家主席习近平及俄罗斯总统普京身旁的将会是与中国交好的国家领导人，如苏丹总统巴希尔、委内瑞拉总统马杜罗和朝鲜代表等。金正恩亲信、朝鲜劳动党中央书记崔龙海将出席阅兵式。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683407/17967420" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17967420_404,00.jpg" alt="Russland-Tag in Rostock-Warnemünde 1.10.2014" title="德国前总理施罗德预定出席阅兵被批评是“缺乏政治嗅觉”"></a>
-<p>德国前总理施罗德预定出席阅兵被批评是“缺乏政治嗅觉”</p>
-</div> 
-<p>
-欧盟和美国官员不断表达担忧称，中国借阅兵展现军力的做法，很可能在区域局势紧张之际向邻国发出错误信息。路透社指出，此次出席阅兵的最高层西方国家领导人是捷克总统泽曼。</p>
-<p>
-美国、欧盟、德国、加拿大等将派驻华使节参加，法国、英国和澳大利亚则派高层官员出席。法国外长法比尤斯预定于本周前往北京，他在今年5月也曾出席俄罗斯纪念二战胜利70周年阅兵式。</p>
-<p>
-此外，此次将前往北京观礼的还包括德国前总理施罗德、英国前首相布莱尔、日本前首相村山富市等6名前政要。</p>
-<p>
-德国"被压迫民族协会"（Gesellschaft für bedrohte Völker）严厉批评前总理施罗德周四出席北京阅兵式的计划。该协会的中国问题专家德里尤斯（Ulrich Delius）周一表示，施罗德的出席"令人汗颜、缺乏政治嗅觉"，因为北京通过阅兵式展现军力的行为将加剧东亚的紧张局势。"此外，这场在天安门广场举行的阅兵式是对大屠杀受害者的奚落，25年前，这些受害者因呼吁更多民主而在此地遭到坦克镇压。只要这场血腥事件的死难者一日不能获得平反，所有民主人士都不应参与天安门广场的阅兵活动。"</p>
-<p>
-该协会预定于9月3日当天上午在柏林的中国大使馆门前示威，抗议施罗德出席北京阅兵式。</p>
-<p>
-<b>连战不顾马英九劝阻前往北京</b></p>
-<p>
-值得注意的是，台湾前副总统、国民党前主席连战也将出席阅兵式，此一决定在台湾政坛引发争议。周日晚间，连战不顾总统马英九以及国民党劝阻，按计划率代表团抵达北京。连战还预定与习近平会面。台湾陆委会及总统马英九上周先后表明，连战"不宜参加"北京的抗战纪念活动。台湾副总统吴敦义则称，连战若执意出席典礼，盼望他能"坚持史实的认定"，坚定说出中华民国政府主导8年抗战的史实。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683407/18680161" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18680161_404,00.jpg" alt="Taiwan Wahlen Lien Chan" title="台湾前副总统连战周日率团抵达北京"></a>
-<p>台湾前副总统连战周日率团抵达北京</p>
-</div> 
-<p>
-台湾《自由时报》引述民进党主席蔡英文表示，两岸对历史有不同诠释，中方也未放弃对台使用武力，连战身为前副总统，"参加阅兵确实与台湾人民观感背道而驰，也很可能对国际社会释放错误讯息"。</p>
-<p>
-连战幕僚曾称，连战是以"个人身份"受邀前往，但台湾《联合报》上周末发表社论写道，连战是仍在领取礼遇的卸任副总统，不能"动辄躲在'个人身份'的名义下进行两岸政治活动，却不顾自己的地位象征"。社论还指出，两岸历经最近的关系变化与抗日诠释权的龃龉，连战若能在其中扮演维持对话空间的角色，未尝不是好事，问题在于"连战有没有意识到目前两岸关系的微妙变化，能不能感受到台湾社会的反中情绪如何发酵，以及他自己的因应能不能掌握得恰到好处"。</p>
-<p>
-<b>日本批评潘基文</b></p>
-<p>
-中国此次还邀请了11个国际组织出席阅兵式，其中10个决定参与，包括联合国秘书长潘基文、红十字会国际委员会主席莫尔雷等人都将与会。潘基文将于9月2日至6日对中国进行访问。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18683407/18515825" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18515825_404,00.jpg" alt="Ban Ki-moon" title="联合国秘书长潘基文将出席北京阅兵式"></a>
-<p>联合国秘书长潘基文将出席北京阅兵式</p>
-</div> 
-<p>
-针对潘基文将出席北京阅兵，日本外务省认为这是草率的决定，并质疑联合国秘书长出席北京阅兵式的中立性。对此，潘基文在纽约接受中国媒体采访时表示："目前全世界都在纪念人类历史上最悲惨的战争结束70周年，同时纪念联合国的创立。回顾历史，铭记我们得到了怎样的教训，同时也应当在汲取历史教训的基础上走向更光明的未来，这就是我接受习近平主席邀请访华的原因。"</p>
 
 </p>
 <p>
