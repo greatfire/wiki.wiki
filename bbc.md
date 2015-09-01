@@ -27,7 +27,7 @@
 </h2>
 <p>联合国表示，将不会理会日本就联合国秘书长潘基文计划参加北京阅兵仪式表示出的不满，并表示二战纪念活动是回顾历史的好机会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_japan_defence_budget" target="bbc-mirror">日防卫预算申请额创新高 重点防卫西南诸岛</a>
 </h2>
