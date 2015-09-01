@@ -27,7 +27,7 @@
 </h2>
 <p>国人“重男轻女”陈旧观念固然是造成男女性别比例失衡的重要原因，但计划生育和性别鉴定无疑也是重要的推手。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
 </h2>
