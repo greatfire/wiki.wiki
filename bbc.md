@@ -21,7 +21,7 @@
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾国防部在其年度的“中共军力报告书”中说，中国人民解放军可能会在台湾宣布独立等七个时机对台动武。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_chemical_blast" target="bbc-mirror">山东利津化工厂爆炸“一人死亡”</a>
 </h2>
