@@ -99,7 +99,7 @@
 </h2>
 <p>《金融时报》星期二（9月1日）刊登一篇评论文章，论述中国实行黩武政治的危险。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_us_clinton_emails_released" target="bbc-mirror">希拉里任国务卿时的数千电子邮件被公开</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150901_hkreview_liang_positive_non-intervention" target="bbc-mirror">香港观察：香港如何“适度有为”？</a>
 </h2>
