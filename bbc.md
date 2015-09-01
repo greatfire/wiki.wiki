@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
+</h2>
+<p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_ana_china_economy_japan_reax" target="bbc-mirror">观察：日本对中国经济疑心重重臆测横生</a>
 </h2>
 <p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
 </h2>
 <p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/08/150831_coc_play_games_inhouse" target="bbc-mirror">大家谈中国：城市到处“霾”，何以谈“反宅”？</a>
-</h2>
-<p>，“宅”现象在年轻人中越来越严重，有人甚至长达一个月“足不出户”。如今到处都是雾霾，走出去就得充当“城市之肺”，如此，谁还愿意走出家门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
