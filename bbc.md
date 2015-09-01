@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家统计局周二（9月1日）发表8月份制造业采购经理指数PMI49.7%，比7月下跌0.3%的统计，令东京股市时隔5个工作日再次浮现对中国经济前景深刻疑虑的气氛，日经平均指数上午收市下跌2.38%。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_china_defense_report" target="bbc-mirror">台湾国防部称解放军在七个时机对台动武</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国山东利津县一家化工厂发生燃爆，据报有一人死亡，是该省两周内第二起化工厂爆炸事故。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_lien_chan" target="bbc-mirror">连战称中共领导“敌后战场”　国民党回应驳斥</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国官方8月制造业PMI指数为49.7%，降至临界点以下。受此消息影响，中国上证综指早上大跌近4%，盘中跌破3100点。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_world_walker_calls_border_wall" target="bbc-mirror">美参选人称不排除美加之间筑墙引发争议</a>
 </h2>
