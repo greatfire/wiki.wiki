@@ -63,7 +63,7 @@
 </h2>
 <p>中国北京大学教授梁柱的一篇旧文最近在网络上引发巨大争议。梁柱周一通过中国官媒环球时报回应称，有人篡改了自己文章的标题，传递文章中并不存在的观点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_parade_restrictions" target="bbc-mirror">中国下令停播娱乐节目五天纪念抗战引热议</a>
 </h2>
