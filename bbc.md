@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_parade_restrictions" target="bbc-mirror">中国下令停播娱乐节目五天纪念抗战引热议</a>
+</h2>
+<p>为保障北京9月3日阅兵仪式顺利举行，北京市开学时间顺延，核心区医院停诊，加强取缔违法露天烧烤、工厂排放。从1日起，全国主要电视台停播娱乐类节目，改播抗战系列节目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_singapore_election" target="bbc-mirror">新加坡国会选举开战 料选情激烈</a>
 </h2>
 <p>不久前才热烈庆祝50周年国庆的新加坡周二（1日）掀开国会选举战，各在野党也将在短短九天时间里使出策略赢取选票，挑战长期执政的人民行动党。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>台湾国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_china_official_pmi_august" target="bbc-mirror">中国制造业PMI跌破临界点  上证指数大跌</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_is_syria_temple_bel" target="bbc-mirror">遭IS破坏的叙利亚贝尔神庙“依然伫立”</a>
 </h2>
 <p>叙利亚文物部门主管表示，尽管该国帕尔米拉古城的贝尔神庙遭到伊斯兰国武装（IS）的爆炸破坏，但仍然伫立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/08/150831_china_lien_memorial" target="bbc-mirror">连战题字并赠台版史籍给北京抗战纪念馆</a>
-</h2>
-<p>前国民党主席连战前往北京宛平的中国抗日战争纪念馆参观，除了题字之外，还赠送了一套台湾国史馆出版的史籍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
