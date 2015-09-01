@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
+</h2>
+<p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_video_premiership_transfer" target="bbc-mirror">视频：英超联赛转会费能否创新高？</a>
 </h2>
 <p>英超联赛球员转会窗口周二（9月1日）关闭，各俱乐部抓紧最后时机，买卖心仪球员。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕爆炸案第二名嫌疑人</a>
 </h2>
 <p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">最新消息：泰国逮捕爆炸案第二男嫌</a>
-</h2>
-<p>泰国警方宣布逮捕了涉嫌在曼谷四面佛寺放置爆炸物的嫌疑人——这是逮捕的第二名涉案嫌疑。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
