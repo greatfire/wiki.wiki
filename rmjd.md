@@ -1298,7 +1298,7 @@
       
       </p>
 <p>
-	<small> ============== 25天前</small>
+	<small> ============== 26天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fazhizhongguo/20150804/15143.html" target="rmjd-mirror">令计划之弟潜逃美国加州 </a>
 </h2>
