@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.socks163.com/?from=techzero"
+                <!-- <td><a href="http://www.xiexingwen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
-    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+<li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="https://guge.io/">https://guge.io/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
     </ul>

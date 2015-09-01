@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPlp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克做客中国艺术展  "中国8"有续集</a>
 </h2>
@@ -237,7 +237,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台“共谍案”宣判 解放军前上尉获刑四年</a>
 </h2>
