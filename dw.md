@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPks?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒：德国或为2017年G20峰会主席国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《经济周刊》（Wirtschaftswoche）本周二报道了这一消息，声称德国成为2017年G20主席国一事已成定局，但要等到今年11月在土耳其安塔利亚召开下一届20国集团峰会时才会正式对外公布。同时，德国《明镜周刊》（Der Spiegel）数月前也推出了类似报道。</p>
+<p>
+对此，德国联邦政府的一名发言人重复了今年早些时候的一份声明，指出："将于今年11月在土耳其就2017年G20国集团会议主席国的事宜作出定夺。按照协议的轮换制度，2017年的主席国应该是一个欧洲国家。2016年，中国将作为主席国承办G20国集团峰会。"</p>
+<p>
+从1999年开始，欧盟和其他19个国家在G20国集团的机制下举行非正式性会晤。在过去的几年中，会晤多在11月份举行。而在2017年9月，德国将举行新一届联邦政府的选举。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPi0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不是奇迹之地</a>
 </h2>
 <p>
@@ -147,7 +160,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚难招架</a>
 </h2>
@@ -406,7 +419,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOuM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧洲不能成为封闭的堡垒</a>
 </h2>
@@ -741,29 +754,6 @@ rechts
 
 <p>
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</em>。</strong></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">还我本色：北美最高峰 更名“德纳里”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国白宫于周日（30日）发表声明称，由阿拉斯加州1975年发起的正名程序终于有了定案，北美最高山将由“麦金利山”正式（Mount McKinley）改名为“德纳里峰”（Mount Denali）。</p>
-<p>
-在阿拉斯加原住民的语言中，“德纳里”指的就是“高峰”（The High One），当地人一直以此名称呼它。直到1896年，这座山被定名为“麦金利山”，以纪念1901年被枪杀的美国第25名总统威廉·麦金利（William McKinley）。不过，麦金利自己从来也没有到过当地。</p>
-<p>
-阿拉斯加州自70年代起已经开始争取恢复这座山的原称。因此这次改名，可以说是尊重了原住民的意见，结束了40年的名称争议。</p>
-<p>
-德纳里峰山以6168米的高度号称全北美最高峰，顺理成章地，它亦名列于世界7大洲最高峰（Seven Summits）之一。那儿天气极端恶劣，强风及低至零下70度的温度亦令这座山难以攀登。</p>
-<p>
-<strong>阿拉斯加与气候变化</strong></p>
-<p>
-就在更名后翌日，奥巴马已于周一（31日）抵达阿拉斯加州，并将在当地逗留三天作视察。他早前曾表示，部分位于北极圈内的阿拉斯加的居民已经感觉到
-<a href="http://dw.com/zh/%E5%9C%B0%E7%90%83%E4%BA%9F%E5%BE%85%E6%8B%AF%E6%95%91-%E5%90%84%E5%9B%BD%E4%BB%8D%E5%9C%A8%E7%AE%97%E8%AE%A1/a-18095832">气候变化</a>的后果。他此行将会询问当地人气候变化有否影响他们的生活，并将在安克雷奇（Anchorage）与多国外长共同参加北极地区会议。</p>
-<p>
-透过此行，奥巴马同时成为了第一位在任内造访
-<a href="http://dw.com/zh/%E5%8C%97%E6%9E%81%E9%92%BB%E6%8E%A2-%E5%A3%B3%E7%89%8C%E7%9F%B3%E6%B2%B9%E5%85%AC%E5%8F%B8%E8%8E%B7%E8%AE%B8%E5%8F%AF%E8%AF%81/a-18446096">阿拉斯加北极圈</a>（Alaskan Arctic）的美国总统。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
