@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150901_fooc_shanghai_father" target="bbc-mirror">记者来鸿：寻找我的上海父亲</a>
+</h2>
+<p>二战后，英国强行遣返战时征召的中国水手，许多家庭妻离子散。几十年后，被“抛弃”的女儿仍在寻找从未谋面的中国爸爸。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_bomb_arrest" target="bbc-mirror">泰国警方逮捕曼谷爆炸案第二名嫌疑人</a>
 </h2>
 <p>泰国总理星期二（9月1日）宣布，警方逮捕了涉嫌在曼谷四面佛寺放置爆炸物的外籍嫌疑人——这是逮捕的第二名涉案嫌疑人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_ashley_madison_new_users" target="bbc-mirror">偷情网站Ashley Madison“仍在扩张”　</a>
 </h2>
 <p>遭黑客攻击大批用户信息被公布的偷情网站Ashley Madison表示，该公司并未停止招募新用户</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_li_yifei_investigation" target="bbc-mirror">彭博社：警方带走英仕曼集团中国区主管</a>
-</h2>
-<p>彭博社周一（31日）引述知情人士称，英国对冲基金英仕曼集团中国区主席李亦非被中国警方带走，协助调查近期证券市场的大幅波动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
