@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GOo1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山东利津化工厂发生爆炸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（9月1日），山东东营市利津县宣传部通过其新浪官方微博"利津发布"表示，利津刁囗滨源化工爆燃事故后续处理全面展开。</p>
+<p>
+通报介绍，此前当地市、县政府曾对该企业进行了安全督查，并告诫其不得从事试生产作业，但该企业擅自投料调试。据悉，目前，涉事企业负责人及相关6名负责人已被警方依法控制，事故调查组已进驻现场并展开工作。</p>
+<p>
+利津县宣传部还强调，事故发生后，当地环保部门立即启动应急响应，安排专业人员布点对环境空气质量进行检测，截至1日8点，环境空气稳定达标，事故废水得到封堵，未发生外溢。</p>
+<p>
+这是两周内山东发生的第二起化工厂爆炸事故。8月22日晚间，
+<a href="http://dw.com/zh/%E5%B1%B1%E4%B8%9C%E6%B7%84%E5%8D%9A%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8/a-18666165">淄博桓台县润兴化工科技公司发生爆炸</a>，造成一人死亡、九人受伤。据当地媒体报道，该化工厂距离最近的民宅不足一公里。在润兴化工厂发生爆炸事故的10天前，淄博安监局刚刚下发通知，对全市化工和危险化学品企业进行安全生产大检查。</p>
+<p>
+
+<a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C%E8%BF%91200%E9%80%A0%E8%B0%A3%E8%80%85%E9%81%AD%E6%83%A9/a-18682958">接二连三的工厂爆炸事故</a>令民众表示堪忧。利津消息公布后，网民纷纷提出疑问："为何爆炸事故不断？"</p>
+<p>
+另外，近期还发生了一些未引起煤体广泛关注的工厂爆炸事故。例如：据解放网报道，8月30日晚23时20分许，位于浙江湖州德清经济开发区的浙江映甫防护用品有限公司发生火灾，该公司生产车间内的液化气钢瓶因高温烘烤先后发生三次爆炸。火势不久后得到控制，火灾未造成人员伤亡。</p>
+<p>
+央广网8月1日报道称，位于江苏常州武进区奔牛镇的燕进石化厂，7月31日7点半左右发生爆炸事故，现场震感强烈，火势较猛。"因为发生火灾是在工厂的下班期间，没有人员伤亡。粉尘的污染严重一些。"</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GOa3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰国会门前发生爆炸  造成多人受伤</a>
 </h2>
 <p>
@@ -733,70 +757,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京10多万人抗议安倍新安保法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周日的抗议活动是日本"全国百万民众大游行"的一部分。首先抵达东京的人群在国会前示威，警察"寡不敌众"，无法将人群引向旁边的侧道；后来连周边的公园也都挤满抗议者。示威发起方称有12万人到场。本周末，全日本共举行300场抗议活动，对安倍的新安保法案说不。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E7%94%A8%E5%8F%A6%E7%B1%BB%E5%85%AC%E5%85%B3%E4%B8%BA%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E9%80%A0%E5%8A%BF/a-18606116" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍用另类公关为新《安保法》造势</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道指出，日本首相安倍利用电视节目、社交媒体甚至动画片的方式为自己更为大胆的防卫政策做宣传，争取民众的认可，不过到目前为止，这些措施还看不到收效。 (25.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E9%A6%96%E7%9B%B8%E6%B0%91%E6%84%8F%E6%94%AF%E6%8C%81%E7%8E%87%E5%88%9B%E6%96%B0%E4%BD%8E/a-18595757" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍首相民意支持率创新低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上周在国会众议院强行通过新《安保法》的日本政府民意支持率明显下滑。批评者指责新《安保法》有违日本现行和平宪法。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E5%86%85%E9%98%81%E6%89%B9%E5%87%86%E6%96%B0%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18450432" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍内阁批准新安保法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本内阁周四（2014.5.14）通过了新安保相关法案。该法案将在该国的安全政策上产生深远影响：它允许日本自卫队二战以来首次在海外作战。但日本民间分化，很多人对这样的变化充满忧虑。 (14.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-抗议群众高呼"不要为战争立法！"、"行动起来推翻新法案！"以及"安倍下台"等口号。</p>
-<p>
-一名参加活动的教授法语的女讲师对记者说，"光坐在电视机前抱怨，毫无用处。如果我不参加行动加以阻止新安保法的话，今后我将无法面对我的孩子。"她带着4岁的儿子一同加入了抗议的洪流。</p>
-<p>
-去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
-<p>
-目前这套法案正在上院讨论，而安倍主导的执政党及其联盟在上院占有多数席位，上院希望在9月27日休会前通过相关法案。</p>
-<p>
-在日本社会普遍反对修改和平宪法的背景下，安倍在国内的支持率下跌。媒体公布的民调显示，目前反对政府的人数超过了支持者，而且一半以上的日本民众反对新安全法案。</p>
-<p>
-本次周日大游行为2012年夏季以来最大规模。那时，人们因2011年3月富岛核电厂为核泄漏灾难举行抗议。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GO41?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京12万人抗议安倍新安保法</a>
 </h2>
 <p>
 <p>
