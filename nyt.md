@@ -92,7 +92,7 @@
 </h2>
 <p>美国《消费者报告》近日为特斯拉S P85D打出100分中的103分，打破历史纪录。（中文网欢迎读者试译本文。）                Karsten Moran for The New York Times                《消费者报告》的杰克·费舍尔称，特斯拉S P86D的表现是“所见车型中最接近完美的”。                摘要：美国权威杂志《消费者报告》近日为特斯拉的S P85D车型打出100分中的103分，这一得分也打破了该杂志汽车评分的历史记录。编辑后被要求调整评分机制，于是将评分调至满分100分，并称汽车“宽敞、奢华、舒适和安静”。这款新车售价为$...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/sports/20150831/cc31sharapova/" target="nyt-mirror">莎拉波娃宣布因腿伤退出美网（英文）</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>人们普遍认为，蟒蛇的必杀技是缠绕猎物令其窒息而死。这种观点直到最近才被被美国科学家的一项研究推翻。（中文网欢迎读者试译本文。）摘要：长久以来，人们普遍认为，蟒蛇之所以致命，是因为它们紧紧缠绕住猎物令其窒息而死。但近期的一项科学研究提出了新的观点——蟒蛇的猎物并非因为窒息而死亡，而是因为血液循环被阻断，心脏和体内其他器官无法获得血液，最终毙命。It’s pretty obvious that boa constrictors squeeze the life out of their prey.But how, exactly? Do they suffocate them?That expla...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150830/cc30db-bitcoin/" target="nyt-mirror">华尔街为什么看上比特币（英文）</a>
 </h2>
