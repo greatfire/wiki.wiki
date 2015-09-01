@@ -45,7 +45,7 @@
 </h2>
 <p>台湾国民党前主席连战周二上午与中共总书记习近平会面，他形容蒋介石领导“正面战场”，毛泽东领导“敌后战场”。台湾总统府发言人回应说，对日抗战不论正面或敌后战场，都是由国民政府领导，是“绝对不容否认的史实”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_china_official_pmi_august" target="bbc-mirror">中国制造业PMI跌破临界点  上证指数大跌</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
 </h2>
