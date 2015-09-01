@@ -33,7 +33,7 @@
 </h2>
 <p>日本防卫省为应对中日钓鱼岛主权争议，拟提高明年4月起的新一年度防卫预算，增至历来最多的423亿美元，比今年度上升2.2%。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_taipei_cards_sale" target="bbc-mirror">台北开卖AV女优版悠游卡 争议继续发酵</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在乌克兰国会表决给予叛军控制的该国东部地区更多自治权力之后，大楼外示威的现场传出爆炸声。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/08/150831_usa_alaska_mountain" target="bbc-mirror">北美洲最高山：从麦金利山改为迪纳里山</a>
 </h2>
