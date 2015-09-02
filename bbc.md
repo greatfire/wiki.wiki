@@ -45,7 +45,7 @@
 </h2>
 <p>英国政府将对就欧盟资格去留公投的竞选拉票的规则方案进行重大调整。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
 </h2>
