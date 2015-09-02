@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_europe_migrant" target="bbc-mirror">欧洲难民潮：希腊宣称无法照顾众多难民</a>
+</h2>
+<p>数千多名难民搭乘渡轮抵达希腊本土的港口，而欧洲各国也正在准备商讨如何对应大批涌入的难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
 </h2>
 <p>9月2日，中共中央政治局7名常委悉数出席为30名抗张功臣办法纪念章。颁奖名单上出现了国民党军队著名将领的后代，还有12位“中国人民的老朋友”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国刑法修正案实施后，拐卖妇女儿童案件将一律对买主采取刑事拘留等强制措施，追究刑事责任。根据修订前的中国刑法，拐卖妇女儿童案只追究卖方刑事责任。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_secret_steroids_labs_shut-down" target="bbc-mirror">美破获地下“类固醇作坊” 原料与中国有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150901_uk_sperm_bank" target="bbc-mirror">英国国家精子库登记捐献者人数稀少</a>
 </h2>
 <p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
-</h2>
-<p>2005年，国民党前主席、曾经是副总统的连战到中国“破冰”，为两岸正式交流铺路但是这次却是阅兵之旅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
