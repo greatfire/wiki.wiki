@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_hongkong_hku_convocation" target="bbc-mirror">港大旧生通过议案要求校委会确认副校长任命</a>
+</h2>
+<p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
 </h2>
 <p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>谷歌发表第六次改版商标，大幅改动原有设计，以迎接“多样化装置上网”、“智能整合”的新时代。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江间谍案</a>
 </h2>
 <p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_wwii_general_hayes" target="bbc-mirror">视频：BBC记者追访先辈将军二战在华行踪</a>
-</h2>
-<p>BBC记者傅东飞在二战70周年，追踪其伯公（二战时期英国在华总指挥）见证日本投降的足迹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
