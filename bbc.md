@@ -57,7 +57,7 @@
 </h2>
 <p>9月2日，中共中央政治局7名常委悉数出席为30名抗张功臣办法纪念章。颁奖名单上出现了国民党军队著名将领的后代，还有12位“中国人民的老朋友”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150902_fooc_us_family_russian_cousins" target="bbc-mirror">记者来鸿：“令人心碎”的一段美俄边界</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_skorea_president_china_diplomacy" target="bbc-mirror">朴槿惠：“对中国舒缓韩朝关系角色致谢”</a>
 </h2>

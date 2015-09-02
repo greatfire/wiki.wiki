@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://duliziyou.com/!scholar.google.com/schhp"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://www.qiasou.com/">http://www.qiasou.com/</a></li>
+<li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
     </ul>
