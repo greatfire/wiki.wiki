@@ -21,13 +21,13 @@
 </h2>
 <p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150902_google_new_logo" target="bbc-mirror">谷歌商标大改版：迎接智能整合新时代</a>
 </h2>
 <p>谷歌发表第六次改版商标，大幅改动原有设计，以迎接“多样化装置上网”、“智能整合”的新时代。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_video_premiership_transfer" target="bbc-mirror">视频：英超联赛转会费能否创新高？</a>
 </h2>
