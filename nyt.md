@@ -110,7 +110,7 @@
 </h2>
 <p>数千伊拉克民众发起抗议，要求改善电力，改革司法、整治贪腐、政教分离。当局承诺鲜有兑现。（中文网欢迎读者试译本文。）摘要：连续五个星期五，数千名伊拉克民众在巴格达城市中心的解放广场聚集，他们大多数是世俗的年轻人，起初，要求在热浪中改善电力，但请愿列表越来越长：修复司法、拷问腐败官员、政教分离。抗议使得该国对抗伊斯兰国的斗争黯然失色。当局迅速做出承诺，将官员革职数名高官。但几周之后，鲜有措施得到实际实施。民众大为失望。BAGHDAD — Surrounded by the clamor of protest — a sea of Iraqi flags, vendors selling coffe...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/usa/20150901/cc01taxi/" target="nyt-mirror">纽约市正式推广新出租车车型（英文）</a>
 </h2>
