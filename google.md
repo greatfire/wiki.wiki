@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://free123.cc/"
+                <!-- <td><a href="http://www.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+<li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
     <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.wow.com/">http://www.wow.com/</a></li>
+    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
     </ul>
