@@ -33,7 +33,7 @@
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>谷歌发表第六次改版商标，大幅改动原有设计，以迎接“多样化装置上网”、“智能整合”的新时代。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
 </h2>
