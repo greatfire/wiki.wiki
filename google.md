@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googlestable.cn/"
+                <!-- <td><a href="http://soxiakan.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g4w.me/">https://g4w.me/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://gu.sweet360.net/">https://gu.sweet360.net/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+<li><a href="http://google.cytbj.com/">http://google.cytbj.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
+    <li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
     </ul>
