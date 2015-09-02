@@ -27,7 +27,7 @@
 </h2>
 <p>谷歌发表第六次改版商标，大幅改动原有设计，以迎接“多样化装置上网”、“智能整合”的新时代。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
 </h2>
