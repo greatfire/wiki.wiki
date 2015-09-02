@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
+</h2>
+<p>中国刑法修正案实施后，拐卖妇女儿童案件将一律对买主采取刑事拘留等强制措施，追究刑事责任。根据修订前的中国刑法，拐卖妇女儿童案只追究卖方刑事责任。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_secret_steroids_labs_shut-down" target="bbc-mirror">美破获地下“类固醇作坊” 原料与中国有关</a>
 </h2>
 <p>美国官员说，美国执法部门已关闭19个非法生产和走私类固醇药品和其它体能增进药物的地下实验室，并逮捕90多人。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国对北京邀请被国际刑事法院通缉的苏丹总统巴希尔访华出席阅兵式表示不满，中方回应说，中国不是国际刑事法院罗马规约的缔约国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_hk_china_press_freedom" target="bbc-mirror">香港记协促北京释放《财经》记者王晓璐</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
 </h2>
 <p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150901_press_review" target="bbc-mirror">英媒：北京军国主义的危险·美中网络谍战</a>
-</h2>
-<p>《金融时报》星期二（9月1日）刊登一篇评论文章，论述中国实行黩武政治的危险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
