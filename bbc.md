@@ -33,7 +33,7 @@
 </h2>
 <p>东京奥林匹克组织委员会宣布停止使用2020年东京奥运、残奥既定标志的风波，周三（9月2日）继续在发酵，新的焦点是谁该为经济损失赔偿？谁该负政治责任？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_hongkong_hku_convocation" target="bbc-mirror">港大旧生通过议案要求校委会确认副校长任命</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150902_google_new_logo" target="bbc-mirror">谷歌商标大改版：迎接智能整合新时代</a>
 </h2>
