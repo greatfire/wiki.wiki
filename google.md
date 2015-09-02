@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.xiankaba.club/"
+                <!-- <td><a href="http://www.gugebiao.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+<li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
     </ul>
