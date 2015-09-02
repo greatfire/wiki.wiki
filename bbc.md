@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
+</h2>
+<p>9月2日，中共中央政治局7名常委悉数出席为30名抗张功臣办法纪念章。颁奖名单上出现了国民党军队著名将领的后代，还有12位“中国人民的老朋友”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
 </h2>
 <p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_boss_4_tim_fung" target="bbc-mirror">视频：“亚洲老板”之澳洲Airtasker创办人</a>
 </h2>
 <p>澳大利亚Airtasker跑腿服务网站的创办人及总裁Tim Fung 说，他的创业灵感来自他小时候父亲请他拔掉白头发来赚取零花钱的往事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
-</h2>
-<p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
