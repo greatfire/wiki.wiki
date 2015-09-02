@@ -70,7 +70,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">采访：北京迎普京——“一个强大的反方联盟”</a>
 </h2>
@@ -125,7 +125,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审   “电影局的一小步、电影人的一大步”</a>
 </h2>
@@ -147,7 +147,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ44?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习阅兵对外更对内 连战到场不为怪</a>
 </h2>
@@ -230,7 +230,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵 国共难释怀</a>
 </h2>
