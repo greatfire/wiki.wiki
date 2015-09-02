@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
+</h2>
+<p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
+</h2>
+<p>金融时报专栏文章说，股市动荡、经济放缓，都不应是北京最大的担忧。对中国最大的威胁是战争，中国的“和平崛起”突然被军事冲突打断。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
+</h2>
+<p>马来西亚警方说，将会向前首相马哈蒂尔要求，就其最近在反政府示威行动中作出的指称提供笔录。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_europe_migrant" target="bbc-mirror">欧洲难民潮：希腊宣称无法照顾众多难民</a>
 </h2>
 <p>数千多名难民搭乘渡轮抵达希腊本土的港口，而欧洲各国也正在准备商讨如何对应大批涌入的难民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
 <p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_video_premiership_transfer" target="bbc-mirror">视频：英超联赛转会费能否创新高？</a>
-</h2>
-<p>英超联赛球员转会窗口周二（9月1日）关闭，各俱乐部抓紧最后时机，买卖心仪球员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_uk_china_teaching_yangjun" target="bbc-mirror">BBC纪录片引热议 杨军老师比较中英学生</a>
-</h2>
-<p>BBC纪录片《我们的孩子足够坚强吗？中式学校》中的中国老师之一杨军来到BBC中文网做客，在闲聊之间对中英教育方式、中英学生特点进行了比较。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150901_uk_sperm_bank" target="bbc-mirror">英国国家精子库登记捐献者人数稀少</a>
-</h2>
-<p>英国一年前在伯明翰市成立的国家精子库，到目前为止登记捐献精子的男子只有9人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
