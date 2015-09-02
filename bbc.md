@@ -63,7 +63,7 @@
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国刑法修正案实施后，拐卖妇女儿童案件将一律对买主采取刑事拘留等强制措施，追究刑事责任。根据修订前的中国刑法，拐卖妇女儿童案只追究卖方刑事责任。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_secret_steroids_labs_shut-down" target="bbc-mirror">美破获地下“类固醇作坊” 原料与中国有关</a>
 </h2>
