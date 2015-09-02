@@ -33,7 +33,7 @@
 </h2>
 <p>美国对北京邀请被国际刑事法院通缉的苏丹总统巴希尔访华出席阅兵式表示不满，中方回应说，中国不是国际刑事法院罗马规约的缔约国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_hk_china_press_freedom" target="bbc-mirror">香港记协促北京释放《财经》记者王晓璐</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>BBC记者傅东飞在二战70周年，追踪其伯公（二战时期英国在华总指挥）见证日本投降的足迹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国警方逮捕第二名曼谷爆炸案嫌疑人</a>
 </h2>
