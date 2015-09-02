@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM 軍人都驕傲，瞧不起敗兵。那日軍肯定瞧不起中國各色兵。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882621576416315" target="freeweibo-mirror">SPAM 水军[哈哈]</a>
 </h2>
