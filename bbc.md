@@ -69,7 +69,7 @@
 </h2>
 <p>由于出现更多证据显示，中国经济增长减缓，加重市场对这个世界第二大经济体的担忧，再度重创全球股市，欧美主要股指大幅下滑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
 </h2>
