@@ -33,7 +33,7 @@
 </h2>
 <p>BBC的记者雷杰鸣沿途跟踪报道了一个叫努尔（Nour）的叙利亚移民，她穿越了2000多英里路程，穿过了9个不同的国家，最终实现了在瑞典申请庇护的梦想。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
 </h2>
