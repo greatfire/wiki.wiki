@@ -63,7 +63,7 @@
 </h2>
 <p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
 </h2>
