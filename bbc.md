@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_skorea_president_china_diplomacy" target="bbc-mirror">朴槿惠：“对中国舒缓韩朝关系角色致谢”</a>
+</h2>
+<p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
 <p>东京奥林匹克组织委员会宣布停止使用2020年东京奥运、残奥既定标志的风波，周三（9月2日）继续在发酵，新的焦点是谁该为经济损失赔偿？谁该负政治责任？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
 </h2>
 <p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
-</h2>
-<p>台北地方法院对镇小江间谍案作出一审宣判，对这起被台媒形容为近年最大＂共谍情报网＂案，仅两人被判四年及三年刑期，其余则都被判缓刑或罚款。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

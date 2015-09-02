@@ -116,7 +116,7 @@
 </h2>
 <p>尼桑NV200周二成为纽约市新出租车新标准。该车型具有更大的乘坐空间，并增加充电设备。纽约官员希望以此应对Uber带来的行业挑战。（中文网欢迎读者试译本文。）                Joshua Bright for The New York Times                时报广场上的尼桑NV200。这辆迷你面包车提供更多的腿部伸展空间和手机充电设备，已成为纽约市的标准出租车车型。                                    Joshua Bright for The New York Times                    出租车司机希...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150901/c01migrants/" target="nyt-mirror">移民危机加重，欧洲开放边境受到挑战</a>
 </h2>
