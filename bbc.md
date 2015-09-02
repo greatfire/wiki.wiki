@@ -21,7 +21,7 @@
 </h2>
 <p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
 </h2>
