@@ -21,7 +21,7 @@
 </h2>
 <p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
 </h2>
