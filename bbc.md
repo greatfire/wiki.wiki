@@ -45,7 +45,7 @@
 </h2>
 <p>马来西亚警方说，将会向前首相马哈蒂尔要求，就其最近在反政府示威行动中作出的指称提供笔录。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_europe_migrant" target="bbc-mirror">欧洲难民潮：希腊宣称无法照顾众多难民</a>
 </h2>
