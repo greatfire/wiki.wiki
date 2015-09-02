@@ -39,7 +39,7 @@
 </h2>
 <p>数千多名难民搭乘渡轮抵达希腊本土的港口，而欧洲各国也正在准备商讨如何对应大批涌入的难民。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
 </h2>
