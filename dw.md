@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵 国共难释怀</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)9月3日的阅兵式，北京邀请了多个国家的首脑、政要以及战争老兵参加。许多欧美国家的政府官员都婉拒了邀请。而大陆当局的邀请函，也发送给了一些台湾的政界人士。</p>
+<p>
+尽管近年来台海两岸的局势出现了明显缓和，但是双方至今没有签署和平协议。中共当局依然坚持台湾是其领土的一部分，并且表示不放弃武力统一台湾的可能性；而当前台湾执政的国民党当局也仍然将大陆视作中华民国的一部分。</p>
+<p>
+究竟谁才能代表中国？这一争议也体现在对抗日战争的解读上。今年初以来，台湾陆委会已经多次要求退休政府官员以及退役军人不要接受大陆纪念抗战活动的邀请。不过，台湾的现行法律并不禁止退休官员及军人访问大陆。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18689441/18685399" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685399_404,00.jpg" alt="China Lien Chan und Xi Jinping Treffen in Peking" title="连战与习近平周二在北京会晤"></a>
+<p>连战与习近平周二在北京会晤</p>
+</div> <p>
+尽管如此，大部分政界人士依然响应了陆委会的号召。但依然有例外：比如曾经担任副总统的国民党前主席连战，他已经在8月30日前往北京。即便马英九总统亲自出马呼吁，也无法阻止连战。后者强调，他参加阅兵完全是以个人身份。</p>
+<p>
+本周二(9月1日)，连战与习近平进行了会晤。据连战的发言人透露，双方主要就两岸合作编写历史教材一事进行了讨论。</p>
+<p>
+台湾国立金门大学国际暨大陆事务学系的政治学者邱垂正认为，连战此行北京，可能也夹杂着个人经济利益。他在接受德国之声采访时指出，连战的家族与大陆有着紧密的商贸往来。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18689441/18640151" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640151_404,00.jpg" alt="Japan Kapitulation USS Missouri 2. September 1945" title="登上美军密苏里号战列舰参加日本投降仪式的，也是中华民国政府的代表。"></a>
+<p>登上美军"密苏里"号战列舰参加日本投降仪式的，也是中华民国政府的代表。</p>
+</div> <p>
+<b>对历史的不同解读</b></p>
+<p>
+除了连战，还有不少现居台湾的抗战老兵也将出席北京的阅兵式，这也在台湾引发了不安。国民党方面担心，台湾老兵参加北京阅兵，将会在无形中为中共的历史解读撑腰。中共一直宣称自己在1937年至1945年间是"抗日战争的中流砥柱"。</p>
+<p>
+台北中央研究院近代史研究所的陈仪深教授在接受德国之声采访时指出，北京选择的阅兵日期就令国民党非常尴尬。他解释说，按照惯例，国民党政府也会在9月3日"军人节"纪念抗战胜利。当时登上美军"密苏里"号战列舰参加受降仪式的，也是中华民国政府的代表。陈仪深认为，北京将阅兵日期选在9月3日，在台北方面看来就是在挑战国民党在抗战中的领导地位。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%89%8D%E5%A4%9C-%E5%98%89%E5%AE%BE%E5%90%8D%E5%8D%95%E5%8F%88%E5%87%BA%E5%8F%98%E5%8C%96/a-18689247" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵前夜 嘉宾名单又出变化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于北京的邀请，一些受邀者在"来与不来"这一问题上显得十分就纠结。临近阅兵举行的最后时刻，印尼和巴布亚新几内亚对是否出席做出了新的决定。 (02.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%9E%E4%BC%9A%E8%B0%88%E6%8A%97%E6%88%98-%E8%BF%9E%E6%88%98%E7%A7%B0%E4%B8%AD%E5%85%B1%E9%A2%86%E5%AF%BC%E6%95%8C%E5%90%8E%E6%88%98%E5%9C%BA/a-18685189" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习连会谈抗战 连战称中共领导“敌后战场”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾前副总统连战周二与中国国家主席习近平会面，双方再次重申九二共识。连战表示，八年抗战时国民党领导“正面战场”，中共领导“敌后战场”，此一说法遭台湾总统府严辞驳斥。 (01.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%98%85%E5%85%B5%E5%BC%8F%E8%AE%A9%E5%8F%97%E9%82%80%E8%80%85%E5%B7%A6%E5%8F%B3%E4%B8%BA%E9%9A%BE/a-18683407" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京阅兵式让受邀者左右为难 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国周四将举行九三大阅兵，多国政要预定出席。德国前总理施罗德因计划参加阅兵式遭受民间团体批评。台湾前副总统连战则不顾政界的反弹执意前往北京观礼。 (31.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%8E%E9%98%85%E5%85%B5%E5%8C%97%E4%BA%AC%E5%8A%A8%E7%9C%9F%E6%A0%BC-%E7%99%BD%E5%8A%A0%E9%BB%91%E4%B8%8D%E9%97%B4%E6%96%AD%E4%B8%A5%E6%9F%A5/a-18683186" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">迎阅兵北京动真格 “白加黑”不间断严查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距北京大阅兵还有不到三天，中国当局再发禁令：北京城内六区及通州上空1日起禁止放飞任何鸟类、风筝等影响飞行安全的物体。“阅兵蓝”的背后是企业停产和更严格的管控。 (31.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E8%B5%B4%E9%99%86%E5%87%BA%E5%B8%AD%E9%98%85%E5%85%B5-%E5%8F%B0%E5%8C%97%E5%BF%83%E6%9C%89%E5%8D%83%E5%8D%83%E7%BB%93/a-18680098" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战赴陆出席阅兵 台北心有千千结</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>连战将出席9月3日北京的大阅兵，之前将在9月1日和习近平第3次会面。台湾各界质疑他为中共对抗战史的诠释背书。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E5%B0%86%E8%B5%B4%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5-%E5%8F%B0%E9%99%86%E5%A7%94%E4%BC%9A%E5%8A%9D%E6%B0%91%E4%BC%97%E5%88%AB%E5%8E%BB/a-18678607" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战将赴北京大阅兵 台陆委会劝民众别去</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离北京大阅兵倒计时一周，台湾陆委会再次向受邀参加大陆抗战纪念活动的台湾民众发出呼吁，尽量避免，最好不要出席。大陆国台办周五证实，国民党前主席连战将亲赴阅兵典礼。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB%E8%BF%8E%E6%9D%A5%E9%98%85%E5%85%B5%E6%96%B0%E5%B8%B8%E6%80%81/a-18679862" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：中国政治迎来“阅兵新常态”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大阅兵前夕出现的种种荒唐现象，会在9月3日之后消失吗？时评人长平认为，强化社会控制可能成为一种“新常态”。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>台湾的特殊历史地位</b></p>
+<p>
+陈仪深教授认为，国民党将自己视作抗战的主体固然有其历史正确性，但是对那场战争的纪念却和台湾本地的民众没有太大的关联。1945年10月之前，台湾都是日本的殖民地，根本没有参与抗日战争。恰恰相反：许多来自台湾的青年还参加了日本皇军，甚至前往中国大陆参战。1945年之后，国民党政府才接管了台湾。但是，在过去几十年间，台北的中华民国政府却无意从台湾本土的视角去解读历史。陈仪深指出，美军轰炸机在二战期间也对日治台湾进行过空袭，但是至今台湾却没有任何纪念碑纪念空袭受害者。</p>
+<p>
+<b>阅兵另有意图</b></p>
+<p>
+国立金门大学的邱垂正则注意到了北京方面在阅兵式背后的其他意图。他说，随着反腐运动的深入，习近平在大陆政坛广泛树敌，而他在军中推行的改革措施也受到了尖锐批评。邱垂正认为，在这一时刻，阅兵之类的大型活动将有助于巩固权力，确保习近平在军内的威信。此外，邱垂正还指出，北京也意图通过阅兵来震慑日本等与中国存有领土争议的邻国。</p>
+<p>
+邱垂正认为，纪念战争，最重要的意义应该是吸取历史教训、避免灾难重演；纪念战争受害者可以通过音乐会、展览、学术论坛等多种形式进行，而阅兵这种意在展示军事实力的行为则是不合时宜的，这与人类追求自由与和平的潮流不相称。</p>
+<p>
+自从台湾1991年废止凌驾于《中华民国宪法》之上的《动员戡乱时期临时条款》之后，台北当局就放弃了以军事武力解决"大陆问题"的选项。邱垂正指出，与此相反，大陆方面至今依然有千余枚导弹瞄准台湾。他想问一下参加北京阅兵的台湾退休官员及退役军人：当那些通常瞄准台湾的武器通过阅兵观礼台前时，他们是否也会鼓掌？</p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPui?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国呼吁北京方面释放人权律师和宗教人士</a>
 </h2>
 <p>
@@ -759,62 +875,6 @@ rechts
 去年，中国经济增长率为7.4%，这是1990年来的最低水平。在今年第一、第二季度，增速再次放缓至7%。</p>
 <p>
 在中国十大城市，8月份的房价均价为19962元/平方米，同比增长3.83%，环比增长1.3%。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国证实“伊斯兰国”毁坏千年神庙</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 恐怖组织“伊斯兰国”（IS）在叙利亚中部城市巴尔米拉（Palmyra)继续毁坏古迹。有近两千年历史的巴尔夏明神庙据悉遭到损毁。该消息最早由总部设在伦敦的“叙利亚人权观察组织”发布，也得到了联合国卫星图像证实。</p>
-<p>
-在8月27日的卫星图像上，还可以看到高柱围绕的矩形结构，而在周一（8月31日）的图像上，外缘的高柱已经所剩无几。</p>
-<p>
-联合国训练与调查研究所（UNITAR）周一晚上证实，“伊斯兰国”在周日对这座有两千年历史的神庙造成了严重破坏，神庙主建筑和一排高柱都遭到损毁。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">UNOSAT satellite analysis confirms Temple of <a href="https://twitter.com/hashtag/Bel?src=hash">#Bel</a> <a href="https://twitter.com/hashtag/Palmyra?src=hash">#Palmyra</a> <a href="https://twitter.com/hashtag/Syria?src=hash">#Syria</a> main building destroyed <a href="https://twitter.com/UNESCO">@UNESCO</a> <a href="https://twitter.com/UrtheCast">@UrtheCast</a> <a href="https://twitter.com/UNITAR">@UNITAR</a> <a href="http://t.co/IZWRN0Tsil">pic.twitter.com/IZWRN0Tsil</a></p>— UNOSAT (@UNOSAT) <a href="https://twitter.com/UNOSAT/status/638463273944391680">August 31, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-<strong>遭严厉谴责</strong></p>
-<p>
-“伊斯兰国”上周已对神庙造成部分破坏，其成员事后在网上发布了爆炸的照片，显示这座举世无双的建筑物已被炸毁。此外，他们还发布了身份不明者在神庙布置爆炸物、爆炸产生的巨大烟柱以及爆炸后的废墟等照片。</p>
-<p>
-联合国秘书长潘基文对破坏神庙的行为，以及此前对该市首席考古学家哈立德·阿萨德（Chaled al-Assaad）的谋杀进行谴责。这位82岁的老人被残忍杀害的消息震惊国际社会。据阿萨德的儿子说，其父被斩首并分尸。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18671504" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671504_401,00.jpg" alt="Syrien Tempel Baal Shamin in Palmyra Sprengung" title="伊斯兰国发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙"></a>
-<p>"伊斯兰国"发布的照片显示，两名男子将炸药桶搬入巴尔夏明神庙</p>
-</div> <p>
-潘基文在纽约发表声明称："四年以来，恐怖分子在叙利亚对平民和文化遗产进行持续的大肆摧毁，这些野蛮行径罄竹难书。"他呼吁各国政府须联合起来迅速行动，以制止这类恐怖行为。</p>
-<p>
-潘基文强调，对世界文化遗址如巴尔米拉古城的破坏行为是战争罪行。联合国教科文组织也将本次炸毁古庙的行径斥为战争罪行。</p>
-<p>
-<strong>人们的担忧被证实</strong><br><br>
-巴尔米拉古城曾是盛极一时的商都，被看作中东地区最重要的古建筑群之一。巴尔夏明神庙于公元前32年开始动工、公元2世纪完工，在历史上曾是教堂、也曾充当清真寺，与黎巴嫩的巴勒贝克神庙一并被历史学家看作是中东最重要的古庙。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684236/18667809" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18667809_401,00.jpg" alt="Syrien: Der Baalschamin-Tempel in Palmyra vor der Zerstörung" title="遭破坏前的巴尔夏明神庙"></a>
-<p>遭破坏前的巴尔夏明神庙</p>
-</div> <p>
-今年五月底“伊斯兰国”将巴尔米拉古城从叙利亚政府手中夺取过来，引起了全球的关注，担心这些极端分子会将被看作是"多神崇拜的物证"而逐渐摧毁--如同他们在伊拉克北部的多次所作所为。</p>
-<p>
-此前，“伊斯兰国”已在巴尔米拉城炸毁了一座约有2000年历史的大型狮像、两座伊斯兰教先知的古墓以及从走私犯手中抢夺的宝贵雕像。</p>
-<p>
-在叙利亚，"伊斯兰国"与其他武装力量及总统阿萨德（Baschar al-Assad）领导的叙利亚政府军对抗，目前已控制了叙利亚及邻国伊拉克的大面积领土，并致力于在这些地区建立一个政教合一的伊斯兰国。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
