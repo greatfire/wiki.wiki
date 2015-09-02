@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮抵德 巴伐利亚不堪重负</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据法新社报道，本周一（8月31日），已有3650人在维也纳下车，几乎所有余下的难民乘客都前往慕尼黑。本周二中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
+<p>
+面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
+<p>
+越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，该国警方近日曾一度取消了对上车乘客的检查。因此从本周一（8月31日）开始，众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
+<p>
+随后，匈牙利警方恢复了对布达佩斯火车站的乘客进行检查。警方要求只有携带有效身份证，或护照以及欧盟签证的乘客才能进站上车。这种做法激起了数百名民众在火车站附近发起抗议活动。据目击者向德新社透露，周二夜间有数千名难民在布达佩斯东站附近过夜。从表面上看，他们中的绝大多数来自阿拉伯地区。未经证实的媒体报道称，匈牙利政府目前正计划动用大型客车将难民带离火车站地区。</p>
+
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18686288">
+
+<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>德国总理直面难民问题</h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
+<p>
+匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
+
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPr3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南阅兵纪念二战胜利暨独立70周年</a>
 </h2>
 <p>
@@ -95,7 +151,7 @@
 而在一天后，中国也将在首都北京举行盛大的阅兵式，并且展示最新的导弹、战机等军事装备。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚不堪重负</a>
 </h2>
@@ -764,29 +820,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOa3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰国会门前发生爆炸  造成多人受伤</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) (德国之声中文网) 国会议员格拉什琴科(Anton Geraschtschenko)对媒体表示，有人在混乱中引爆了一枚手榴弹。而基辅警方则称，已经有一名嫌疑人被捕。</p>
-<p>
-法新社援引乌克兰当局称，一名国民警卫队士兵在冲突中死亡，另有数人受伤。警方表示有近百人受伤，市政府引述救援人员表示，已确认56名伤者的身份，其中54人是警员，另两人为记者。</p>
-<p>
-本周一，乌克兰国会门前聚集了3000多名示威者，抗议国会的一项宪法修正案。示威者向警方投掷了石块、酒瓶、烟雾弹。在国会大楼内该法案的一读中，议员们共投出了265票支持票(总有效票数为368票)。而反对该修正案的极右翼民粹政党则一度占据了国会主席台，试图阻止投票进程。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18684075/18684063" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18684063_404,00.jpg" alt="Ukraine Kiew Auseinandersetzungen an der Werchowna Rada" title="国会门前聚集了约3000名示威者"></a>
-<p>国会门前聚集了约3000名示威者</p>
-</div> <p>
-该修正案的反对者认为，此案拟制定特别法，适用于由分离势力控制的卢甘斯克以及顿涅茨克；这实际上就是在渐进式地放弃乌克兰领土。而在去年9月通过的一部法律中，也规定了在此后三年内，乌东部地区拥有自设法庭、警察机构的特权；该法律也曾遭到乌克兰民族主义者的反对。不过，在今年2月由俄、乌、德、法四国签署的明斯克和平方案中，则明确了乌东部顿巴斯地区应当享有更大的自治权。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
