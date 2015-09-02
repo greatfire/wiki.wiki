@@ -39,7 +39,7 @@
 </h2>
 <p>BBC的记者雷杰鸣沿途跟踪报道了一个叫努尔（Nour）的叙利亚移民，她穿越了2000多英里路程，穿过了9个不同的国家，最终实现了在瑞典申请庇护的梦想。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>白令海峡中的两座小岛，间隔只有两英里，一个属于美国，一个属于俄国。冷战铁幕降下来了，但是，一条冰幕仍然难以逾越。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
 </h2>
