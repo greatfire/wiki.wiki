@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
+</h2>
+<p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150902_google_new_logo" target="bbc-mirror">谷歌商标大改版：迎接智能整合新时代</a>
+</h2>
+<p>谷歌发表第六次改版商标，大幅改动原有设计，以迎接“多样化装置上网”、“智能整合”的新时代。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_criminal_law_abducted_women" target="bbc-mirror">中国修订刑法：拐卖妇女儿童买方一律入罪</a>
 </h2>
 <p>中国刑法修正案实施后，拐卖妇女儿童案件将一律对买主采取刑事拘留等强制措施，追究刑事责任。根据修订前的中国刑法，拐卖妇女儿童案只追究卖方刑事责任。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>美国官员说，美国执法部门已关闭19个非法生产和走私类固醇药品和其它体能增进药物的地下实验室，并逮捕90多人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_economy_stockmarket_china" target="bbc-mirror">中国制造业数据差 全球股市受重挫</a>
 </h2>
 <p>由于出现更多证据显示，中国经济增长减缓，加重市场对这个世界第二大经济体的担忧，再度重创全球股市，欧美主要股指大幅下滑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_wwii_general_hayes" target="bbc-mirror">视频：BBC记者追访先辈将军二战在华行踪</a>
 </h2>
 <p>BBC记者傅东飞在二战70周年，追踪其伯公（二战时期英国在华总指挥）见证日本投降的足迹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国警方逮捕第二名曼谷爆炸案嫌疑人</a>
-</h2>
-<p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰国媒体称嫌疑人持中国护照。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
-</h2>
-<p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
