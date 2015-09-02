@@ -36,13 +36,13 @@
 </h2>
 <p>SPAM 造谣 人民政府不会怕人民 //@兔子老愚:回覆@祖传老司机:滑稽戏 //@祖传老司机:这才是真正的法西斯<br><br>RE: 北京地铁好威武[酷]<br><img src="http://ww1.sinaimg.cn/large/006cSyQigw1evn8arunvuj30d60hsjsk.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882526038727897" target="freeweibo-mirror">法西斯在这国成为一个很微妙的词语 //@喷嚏网铂程://@雷…</a>
 </h2>
 <p>法西斯在这国成为一个很微妙的词语 //@喷嚏网铂程://@雷颐: //@法律案例-文史典故:中國不是《國際刑事法院羅馬規約》的締約國</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882525229219831" target="freeweibo-mirror">哈哈 //@LifeTime:印度上来一位小号邓小平，中国迎…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>SPAM 无耻！//@自由的章鱼哥12:什么谎都敢撒</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882376797552501" target="freeweibo-mirror">9月1日，新《廣告法》正式施行……從今日起，“太陽最紅毛主席…</a>
 </h2>
