@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GPr3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南阅兵纪念二战胜利暨独立70周年</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)当地时间早上7点，河内的昇龙皇城(又称河内故宫)上空鸣响了21响礼炮，三万多名士兵及民众组队通过巴亭广场，接受检阅。在巴亭广场的一侧，坐落着胡志明主席纪念堂。1945年9月2日，胡志明就是在这片广场上宣告越南独立。越南国家主席张晋创在阅兵式的讲话中表示，在过去的70年里，越南"取得了巨大成就，但是这与我们所拥有的潜力相比还很不够。"张晋创说，越南面临着经济落后的风险。他强调，如果不能给人民带来自由与幸福，那"独立就毫无意义"。</p>
+<p>
+参加阅兵、接受检阅的三万人中，除了军队、民兵、警察方阵，还有农民、工人以及参战老兵。少数民族也身着传统服饰接受检阅。按照计划，国庆当天的庆祝活动将持续一天，周三晚间还将举行焰火晚会。</p>
+<p>
+就在上周，越南还宣布特赦1.8万余名犯人，以庆祝国庆。获得特赦的囚犯中，包括犯下谋杀、强奸等暴力罪行的人。而人权组织则批评称，该国狱中的140名政治犯无一获得赦免。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18688973/18688982" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18688982_404,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="参阅方队通过胡志明纪念堂门前"></a>
+<p>参阅方队通过胡志明纪念堂门前</p>
+</div> <p>
+<b>四千年历史、数十年战乱</b></p>
+<p>
+越南文化拥有近4000年的历史，但是在一千多年的跨度内，越南被中国统治；而在19世纪后，越南又一度沦为法国殖民地。在二战中，胡志明领导的游击队协助盟军一同抗击日本侵略者。1945年8月，胡志明的武装控制了河内，这也宣告了越南历史进入了共产党的时代。</p>
+<p>
+1945年9月2日，胡志明在河内发表《独立宣言》，宣布越南从日本手中独立，废除君主制、与法国脱离关系，建立越南民主共和国。不过不久后，法国就在美国的支持下在越南展开军事行动，试图将这片殖民地打造成对抗共产主义势力的堡垒。胡志明的部队也被迫撤退至乡村地区。</p>
+<p>
+越南的战事因此又持续了30年：先是抗击法国殖民者，再是越南内战，而美国也直接参与到了这场战争中。1975年，北越的共产党政权最终接管了整个越南。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18688973/18558429" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_401,00.jpg" alt="Vietnam feiert 70 Jahre Unabhängigkeitserklärung " title="6月底的卫星照片显示永暑礁上的机场跑道扩建已经接近完工。"></a>
+<p>6月底的卫星照片显示永暑礁上的机场跑道扩建已经接近完工。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%B5%B7%E6%B2%B9%E5%8D%97%E6%B5%B7%E9%92%BB%E6%88%90%E5%8F%88%E4%B8%80%E5%8F%A3%E6%8E%A2%E4%BA%95/a-18668975" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中海油南海钻成又一口探井</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国媒体报道，中海油在接近越南海岸的一处钻井平台钻出一口探井。这一钻探行动在去年曾引起中国和越南在南中国海油气开发问题上的矛盾争议。
+(24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%85%B3%E5%88%87%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%81%9C%E6%AD%A2%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%9C%B0/a-18632263" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟关切南海问题 中国称已停止填海造地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东盟外长会议于周四落幕。东盟各国在联合声明中对南海上填海造地活动表达“严重关切”。中国外长王毅周三则表示，北京已停止填海造地工程。 (06.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E5%B7%A5%E7%A8%8B%E8%BF%9B%E5%85%A5%E5%90%8E%E6%9C%9F%E9%98%B6%E6%AE%B5/a-18623924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">永暑礁飞机跑道工程进入“后期阶段”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国机构公布卫星图片指出，中国或准备在南海争议海域建第二条飞机跑道。鉴于中国在南海作风日益强势，美国可能在东盟会议上将南海议题提出讨论。但中国副外长周一表示，东盟不是讨论此议题的合适场所。 (03.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>机遇与挑战</b></p>
+<p>
+越南在今年4月30日已经举行过纪念南北统一40周年的阅兵游行。和这次国庆阅兵一样，那次阅兵也并没有展示坦克、火炮等重型装备。</p>
+<p>
+周三坐在观礼台上检阅部队的，除了国家主席张晋创，还有总理阮晋勇、越共主席阮富仲以及数十个国家的大使等。</p>
+<p>
+在检阅完部队后，张晋创发表讲话指出，越南目前面临着巨大的机遇，也面临着不小的挑战，"党政干部的腐败以及官僚作风正在瓦解民众对党的信心。"他还提到了与中国的海上领土争端，认为随着中国在争议海域大兴土木，领土争端"正在升级"。</p>
+<p>
+而在一天后，中国也将在首都北京举行盛大的阅兵式，并且展示最新的导弹、战机等军事装备。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚不堪重负</a>
 </h2>
 <p>
@@ -703,28 +783,6 @@ rechts
 <p>国会门前聚集了约3000名示威者</p>
 </div> <p>
 该修正案的反对者认为，此案拟制定特别法，适用于由分离势力控制的卢甘斯克以及顿涅茨克；这实际上就是在渐进式地放弃乌克兰领土。而在去年9月通过的一部法律中，也规定了在此后三年内，乌东部地区拥有自设法庭、警察机构的特权；该法律也曾遭到乌克兰民族主义者的反对。不过，在今年2月由俄、乌、德、法四国签署的明斯克和平方案中，则明确了乌东部顿巴斯地区应当享有更大的自治权。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOgr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔促灵活应对难民挑战</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）面对迅速增长的难民人数 ，德国总理默克尔发出呼吁，希望政府部门能够更为灵活地处理难民事务。在夏休后的第一个例行新闻发布会上，默克尔表示，德国人严谨、彻底的作风虽好，"但现在德国人应该展现出灵活的应变能力。"德国已经经受住多次考验，这次一定也可以渡过难关。她说："我们现在必须要提高办事效率。"德国必须"展现勇气，暂时抛开一些陈规。"</p>
-<p>
-默克尔也提出建议，应为德国老师开设速成班，为难民提供更多德语课程。目标还包括，德国劳工部要向每一个最初安置难民的收容所派遣工作人员，扩大这种收容所的难民容纳量，加快避难申请的审核速度。</p>
-<p>
-这位德国总理也向各州政府做出承诺，联邦政府会提供资金支持缓解难民难题。但她并没有透露具体的数字。</p>
-<p>
-默克尔称，解决难民问题是一个与"每个人相关的全民任务"，并且需要长期的应对时间。她说："我们能够做到。"欧洲作为一个整体也应该积极参与到这项工作之中。</p>
-<p>
-德国政府对仇外情绪和袭击难民营事件十分担忧。默克尔表示，将会以"法治国家的全部力量"打击不法行为。</p>
-<p>
-她强调说："全球各国都把德国看作是一个充满希望和机会的国家。德国并不总是给人留下如此印象。我们尊重每一个人的人权。"受政治迫害而逃亡的人在德国拥有庇护权。来自战争地区的难民在德国也应该得到帮助。</p>
-<p>
-她还向所有欧盟成员国发出呼吁："欧洲作为一个整体，必须有所行动。在难民问题上，各国应分担责任。普遍人权是成立欧盟的一个动力来源。欧洲如果在难民问题上失败，与之有着紧密联系的普遍人权也将受到破坏，这将不是我们所想见到的欧洲。"</p>
 
 </p>
 <p>
