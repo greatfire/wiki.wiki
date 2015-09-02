@@ -57,7 +57,7 @@
 </h2>
 <p>金融时报专栏文章说，股市动荡、经济放缓，都不应是北京最大的担忧。对中国最大的威胁是战争，中国的“和平崛起”突然被军事冲突打断。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
