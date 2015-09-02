@@ -21,7 +21,7 @@
 </h2>
 <p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150902_google_new_logo" target="bbc-mirror">谷歌商标大改版：迎接智能整合新时代</a>
 </h2>
