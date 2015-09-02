@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
+</h2>
+<p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_skorea_president_china_diplomacy" target="bbc-mirror">朴槿惠：“对中国舒缓韩朝关系角色致谢”</a>
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>美国官员说，美国执法部门已关闭19个非法生产和走私类固醇药品和其它体能增进药物的地下实验室，并逮捕90多人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_economy_stockmarket_china" target="bbc-mirror">中国制造业数据差 全球股市受重挫</a>
 </h2>
 <p>由于出现更多证据显示，中国经济增长减缓，加重市场对这个世界第二大经济体的担忧，再度重创全球股市，欧美主要股指大幅下滑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
-</h2>
-<p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
