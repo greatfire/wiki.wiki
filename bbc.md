@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150902_fooc_us_family_russian_cousins" target="bbc-mirror">记者来鸿：“令人心碎”的一段美俄边界</a>
+</h2>
+<p>白令海峡中的两座小岛，间隔只有两英里，一个属于美国，一个属于俄国。冷战铁幕降下来了，但是，一条冰幕仍然难以逾越。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
 </h2>
 <p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国刑法修正案实施后，拐卖妇女儿童案件将一律对买主采取刑事拘留等强制措施，追究刑事责任。根据修订前的中国刑法，拐卖妇女儿童案只追究卖方刑事责任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_secret_steroids_labs_shut-down" target="bbc-mirror">美破获地下“类固醇作坊” 原料与中国有关</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_lienchan_china" target="bbc-mirror">分析：“连爷爷”看阅兵和国民党的分歧</a>
 </h2>
 <p>2005年，国民党前主席、曾经是副总统的连战到中国“破冰”，为两岸正式交流铺路但是这次却是阅兵之旅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150901_vid_boss_4_tim_fung" target="bbc-mirror">视频：“亚洲老板”之澳洲Airtasker创办人</a>
-</h2>
-<p>澳大利亚Airtasker跑腿服务网站的创办人及总裁Tim Fung 说，他的创业灵感来自他小时候父亲请他拔掉白头发来赚取零花钱的往事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
