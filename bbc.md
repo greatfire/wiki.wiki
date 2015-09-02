@@ -33,7 +33,7 @@
 </h2>
 <p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国官员说，美国执法部门已关闭19个非法生产和走私类固醇药品和其它体能增进药物的地下实验室，并逮捕90多人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_economy_stockmarket_china" target="bbc-mirror">中国制造业数据差 全球股市受重挫</a>
 </h2>
 <p>由于出现更多证据显示，中国经济增长减缓，加重市场对这个世界第二大经济体的担忧，再度重创全球股市，欧美主要股指大幅下滑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
 </h2>
