@@ -122,7 +122,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">采访：北京迎普京——“一个强大的反方联盟”</a>
 </h2>
@@ -177,7 +177,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审   “电影局的一小步、电影人的一大步”</a>
 </h2>
@@ -199,7 +199,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ44?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习阅兵对外更对内 连战到场不为怪</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 2013年习近平上台以来，中国官方加大了对宗教团体和公民社会的打压。今年7月，中国近200名律师和人权人士遭官方拘捕或约谈。美国政府一再指责北京方面限制人权和宗教自由。这一系列事件将为习近平9月访美蒙上阴影。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮抵德 巴伐利亚不堪重负</a>
 </h2>
