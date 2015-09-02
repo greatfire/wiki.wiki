@@ -38,7 +38,7 @@
 </h2>
 <p>赛会组织者未表明会徽设计师是否抄袭，但称考虑到公众意见，决定停止使用原定会徽，将另行征选。该会徽与比利时一家剧院的标志颇为相似。（中文网欢迎读者试译本文。）摘要：赛会组织者未表明会徽设计师是否抄袭，但称考虑到公众意见，决定停止使用原定会徽，将另行举办征选。该会徽与比利时一家剧院的标志颇为相似。上个月，该标志的比利时设计师将国际奥委会告上了法庭。日本首相安倍晋三称委员会做出了“恰当的决定”。TOKYO — Organizers of the 2020 Olympics in Tokyo said on Tuesday that they were abandoning a logo recent...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150902/c02kentucky/" target="nyt-mirror">肯塔基州罗恩县地方官拒为同性伴侣颁发结婚证</a>
 </h2>
