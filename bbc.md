@@ -81,7 +81,7 @@
 </h2>
 <p>人民日报发表署名文章称，“真要说‘秀’，我们‘秀’的也不是肌肉。 那北京阅兵想”秀’什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_tokyo_olympics_logo_scrap" target="bbc-mirror">东京2020奥运会标涉嫌剽窃被废</a>
 </h2>
