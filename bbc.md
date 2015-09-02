@@ -87,7 +87,7 @@
 </h2>
 <p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
 </h2>
