@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
+</h2>
+<p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
 </h2>
 <p>国民党前主席连战在北京同习近平会面时有关中国抗战说法，引起了包括台湾军方及国民党人士在内的批评。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>金融时报专栏文章说，股市动荡、经济放缓，都不应是北京最大的担忧。对中国最大的威胁是战争，中国的“和平崛起”突然被军事冲突打断。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>东京奥林匹克组织委员会宣布停止使用2020年东京奥运、残奥既定标志的风波，周三（9月2日）继续在发酵，新的焦点是谁该为经济损失赔偿？谁该负政治责任？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_hongkong_hku_convocation" target="bbc-mirror">港大旧生通过议案要求校委会确认副校长任命</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_economy_stockmarket_china" target="bbc-mirror">中国制造业数据差 全球股市受重挫</a>
 </h2>
 <p>由于出现更多证据显示，中国经济增长减缓，加重市场对这个世界第二大经济体的担忧，再度重创全球股市，欧美主要股指大幅下滑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
-</h2>
-<p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
