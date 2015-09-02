@@ -51,7 +51,7 @@
 </h2>
 <p>白令海峡中的两座小岛，间隔只有两英里，一个属于美国，一个属于俄国。冷战铁幕降下来了，但是，一条冰幕仍然难以逾越。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
 </h2>
