@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
 </h2>
