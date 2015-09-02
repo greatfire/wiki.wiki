@@ -39,7 +39,7 @@
 </h2>
 <p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150902_eu_referendum_rule" target="bbc-mirror">英国将对欧盟公投拉票规则做“重大改变”</a>
 </h2>
