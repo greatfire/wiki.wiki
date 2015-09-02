@@ -27,7 +27,7 @@
 </h2>
 <p>中国副总理张高丽说，要求彻查事故原因，不放过任何一个线索，不放过任何一个嫌疑人。据报，由于天降大雨，事故现场出现小范围火苗，已被扑灭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_china_sudan_us" target="bbc-mirror">美不满北京邀苏丹总统阅兵 中国做出回应</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>澳大利亚Airtasker跑腿服务网站的创办人及总裁Tim Fung 说，他的创业灵感来自他小时候父亲请他拔掉白头发来赚取零花钱的往事。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_ana_beijing_show" target="bbc-mirror">分析：北京阅兵“秀”什么？</a>
 </h2>
