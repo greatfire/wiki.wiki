@@ -33,7 +33,7 @@
 </h2>
 <p>BBC的记者雷杰鸣沿途跟踪报道了一个叫努尔（Nour）的叙利亚移民，她穿越了2000多英里路程，穿过了9个不同的国家，最终实现了在瑞典申请庇护的梦想。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
 </h2>
