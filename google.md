@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
+<li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
     </ul>
