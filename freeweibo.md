@@ -78,7 +78,7 @@
 </h2>
 <p>哈哈 //@LifeTime:印度上来一位小号邓小平，中国迎来小号毛泽东。[汗]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882521634373604" target="freeweibo-mirror">有意思。</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>【中国面临的最大威胁并非经济】FT专栏作家拉赫曼：对中国繁荣前景的最大威胁，并非来自股市崩盘或信贷泡沫，而是来自战争，来自中国的“和平崛起”突然被军事冲突打断。在9月3日的阅兵式上接受敬礼时，中国领导人不应忘记这种威胁。 http://t.cn/RywTzij<br><img src="http://ww2.sinaimg.cn/large/6538fd8cjw1evnp72rft1j20fu08xmz3.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882415737162304" target="freeweibo-mirror">SPAM 奉天承运，吾老昭曰，举国上下，孤独寂寞者众。 甲午…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>//@水兵李铭: //@玳簋21:转发微博</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882394820517346" target="freeweibo-mirror">//@邵明波://@金陵酒徒仓氏: [阴险] //@秦州閑人…</a>
 </h2>
