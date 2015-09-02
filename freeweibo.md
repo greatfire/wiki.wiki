@@ -96,7 +96,7 @@
 </h2>
 <p>9月1日，新《廣告法》正式施行……從今日起，“太陽最紅毛主席最親”涉嫌廣告語違法……（圖via @吾黑畫）<br><img src="http://ww3.sinaimg.cn/large/006862Njgw1evn9xc2jptj30960dcgmu.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882369935144633" target="freeweibo-mirror">SPAM //@诗人刀哥: 这样实用，阻挡十三亿人毫无问题！…</a>
 </h2>

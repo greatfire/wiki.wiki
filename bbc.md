@@ -51,7 +51,7 @@
 </h2>
 <p>英超联赛球员转会窗口周二（9月1日）关闭，各俱乐部抓紧最后时机，买卖心仪球员。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_uk_china_teaching_yangjun" target="bbc-mirror">BBC纪录片引热议 杨军老师比较中英学生</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>东京2020奥组委宣布，鉴于奥运会标是否有剽窃之嫌的争议太多，所以决定废旧立新。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_taiwan_espionage_zhenxiaojiang" target="bbc-mirror">台北地方法院轻判镇小江“共谍”案</a>
 </h2>
