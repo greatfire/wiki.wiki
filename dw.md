@@ -173,7 +173,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQA0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">采访：北京迎普京——“一个强大的反方联盟”</a>
 </h2>
@@ -228,7 +228,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审   “电影局的一小步、电影人的一大步”</a>
 </h2>
@@ -250,7 +250,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ44?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习阅兵对外更对内 连战到场不为怪</a>
 </h2>
@@ -449,7 +449,7 @@ rechts
 自从台湾1991年废止凌驾于《中华民国宪法》之上的《动员戡乱时期临时条款》之后，台北当局就放弃了以军事武力解决"大陆问题"的选项。邱垂正指出，与此相反，大陆方面至今依然有千余枚导弹瞄准台湾。他想问一下参加北京阅兵的台湾退休官员及退役军人：当那些通常瞄准台湾的武器通过阅兵观礼台前时，他们是否也会鼓掌？</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPui?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国呼吁北京方面释放人权律师和宗教人士</a>
 </h2>
