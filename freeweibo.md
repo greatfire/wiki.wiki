@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 发现一个琥 珀 蜜 蜡 的徽博！超赞哦~~</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882677260461080" target="freeweibo-mirror">SPAM //@孟庆德微博二代:[吃惊] //@卖炭翁二表妹…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM 这个笑话好好笑。。。<br><br>RE: 谷歌新旧logo对比图（中国版）。<br><img src="http://ww2.sinaimg.cn/large/7e948b4djw1evnxz606kkj20c80dw3yt.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882649019871840" target="freeweibo-mirror">[嘻嘻]//@大连_阿东: [哈哈]//@尘满天--: //…</a>
 </h2>
