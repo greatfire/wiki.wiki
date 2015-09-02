@@ -114,13 +114,13 @@
 </h2>
 <p>中华人民共和国反腐败、反非法、反倒退三军集结完毕，请全民检阅…… http://t.cn/RywOu5z</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882657459000666" target="freeweibo-mirror">//@谷大白话: 转发微博 http://t.cn/RyAh…</a>
 </h2>
 <p>//@谷大白话: 转发微博 http://t.cn/RyAhaD5<br><br>RE: 谷歌新旧logo对比图（中国版）。<br><img src="http://ww2.sinaimg.cn/large/7e948b4djw1evnxz606kkj20c80dw3yt.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882653889617841" target="freeweibo-mirror">SPAM 这个笑话好好笑。。。</a>
 </h2>
