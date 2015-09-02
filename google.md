@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://search.disconnect.me/"
+                <!-- <td><a href="http://www.opengg.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.higuge.com/">https://www.higuge.com/</a></li>
+<li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>

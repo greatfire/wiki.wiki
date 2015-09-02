@@ -24,7 +24,7 @@
 </h2>
 <p>这是中华民族欠他们的债。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882529524383418" target="freeweibo-mirror">//@韩雨亭微观世界: 为了意识形态，以及被剥夺了话语权，抗…</a>
 </h2>
