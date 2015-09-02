@@ -111,13 +111,13 @@
 </h2>
 <p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰国媒体称嫌疑人持中国护照。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_thai_chinese_bomber_arrest" target="bbc-mirror">泰国逮捕第二名嫌疑人“持中国护照”</a>
 </h2>
 <p>泰国宣布，逮捕第二名曼谷四面佛寺爆炸案外籍嫌疑人；另有泰媒称嫌疑人持中国护照。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150901_press_review" target="bbc-mirror">英媒：北京军国主义的危险·美中网络谍战</a>
 </h2>
