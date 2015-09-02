@@ -21,7 +21,7 @@
 </h2>
 <p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150902_eu_referendum_rule" target="bbc-mirror">英国将对欧盟公投拉票规则做“重大改变”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>金融时报专栏文章说，股市动荡、经济放缓，都不应是北京最大的担忧。对中国最大的威胁是战争，中国的“和平崛起”突然被军事冲突打断。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>东京奥林匹克组织委员会宣布停止使用2020年东京奥运、残奥既定标志的风波，周三（9月2日）继续在发酵，新的焦点是谁该为经济损失赔偿？谁该负政治责任？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_hongkong_hku_convocation" target="bbc-mirror">港大旧生通过议案要求校委会确认副校长任命</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150902_google_new_logo" target="bbc-mirror">谷歌商标大改版：迎接智能整合新时代</a>
 </h2>
