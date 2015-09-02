@@ -111,7 +111,7 @@
 </h2>
 <p>美国官员说，美国执法部门已关闭19个非法生产和走私类固醇药品和其它体能增进药物的地下实验室，并逮捕90多人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150901_economy_stockmarket_china" target="bbc-mirror">中国制造业数据差 全球股市受重挫</a>
 </h2>
