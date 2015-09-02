@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://g.phvb.cn/">http://g.phvb.cn/</a></li>
-    <li><a href="http://muzhi.wallpai.com/scholar/">http://muzhi.wallpai.com/scholar/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+<li><a href="http://xs.cytbj.com/scholar/">http://xs.cytbj.com/scholar/</a></li>
+    <li><a href="http://i.forbook.net/">http://i.forbook.net/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
     </ul>
