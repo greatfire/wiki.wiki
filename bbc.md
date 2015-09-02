@@ -81,13 +81,13 @@
 </h2>
 <p>马来西亚警方说，将会向前首相马哈蒂尔要求，就其最近在反政府示威行动中作出的指称提供笔录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_europe_migrant" target="bbc-mirror">欧洲难民潮：希腊宣称无法照顾众多难民</a>
 </h2>
 <p>数千多名难民搭乘渡轮抵达希腊本土的港口，而欧洲各国也正在准备商讨如何对应大批涌入的难民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
 </h2>
