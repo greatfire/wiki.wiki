@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
+</h2>
+<p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_hk_china_press_freedom" target="bbc-mirror">香港记协促北京释放《财经》记者王晓璐</a>
 </h2>
 <p>中国《财经》杂志记者王晓璐被警方带走并实施刑事强制措施，香港记者协会表示，事件威胁新闻工作者履行天职的职能，促请当局尽快释放王晓璐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_eu_migrants" target="bbc-mirror">匈牙利警方封锁火车站 数百移民抗议</a>
-</h2>
-<p>匈牙利警方封锁了布达佩斯的一个主要的火车站以防非法移民从哪里乘车前往欧盟其它国家，数百名移民在火车站外举行抗议活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
