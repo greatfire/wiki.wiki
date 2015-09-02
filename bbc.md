@@ -57,7 +57,7 @@
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>9月2日，中共中央政治局7名常委悉数出席为30名抗张功臣办法纪念章。颁奖名单上出现了国民党军队著名将领的后代，还有12位“中国人民的老朋友”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150902_fooc_us_family_russian_cousins" target="bbc-mirror">记者来鸿：“令人心碎”的一段美俄边界</a>
 </h2>
