@@ -21,7 +21,7 @@
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
 </h2>
