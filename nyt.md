@@ -38,13 +38,19 @@
 </h2>
 <p>赛会组织者未表明会徽设计师是否抄袭，但称考虑到公众意见，决定停止使用原定会徽，将另行征选。该会徽与比利时一家剧院的标志颇为相似。（中文网欢迎读者试译本文。）摘要：赛会组织者未表明会徽设计师是否抄袭，但称考虑到公众意见，决定停止使用原定会徽，将另行举办征选。该会徽与比利时一家剧院的标志颇为相似。上个月，该标志的比利时设计师将国际奥委会告上了法庭。日本首相安倍晋三称委员会做出了“恰当的决定”。TOKYO — Organizers of the 2020 Olympics in Tokyo said on Tuesday that they were abandoning a logo recent...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/education/20150902/c02wordplay-gaokao/" target="nyt-mirror">在斯坦福旁观中美学生数学对抗赛</a>
 </h2>
 <p>美国教育机构数学联盟每年在斯坦福大学举行中美对抗赛，通过有趣的数学问题激发孩子的兴趣和创造力。这对于被高考紧紧束缚的中国学生来说，是一个全新的体验。声名狼藉的中国高考相当于美国的学术能力评估测试(SAT)，但强度高得多。长达九个小时的高考的成绩是中国大学录取的唯一标准，备考是一件让学生和家长操心多年的事情。（如果你还没读过Brook Larmer的报道“毛坦厂中学，中国应试教育工厂”，请点击此处。）对很多人来说，高考的不幸后果是，学术能力被冗长的备考过程毁掉而不是增强了。学生们的热情和好奇心受到摧残。虽然在中国有很多人知道高考的巨大影响，但这种考试有1300年的历史，并不会被轻易取缔。因此，打...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="https://dghiur1u8xlqa.cloudfront.net/world/20150902/cc02turkey/" target="nyt-mirror">权利组织声援在土耳其被捕Vice记者（英文）</a>
+</h2>
+<p>土耳其法庭周一判决两名Vice记者和一名新闻助理协助恐怖组织犯罪。新闻机构和组织坚决否认。（中文网欢迎读者试译本文。）摘要：土耳其法庭周一判决，此前在该国东南部被抓的两名英籍Vice记者和一名伊拉克籍新闻助理“知情并自愿地协助恐怖武装组织”。Vice和众多权利组织予以否认及声援。ISTANBUL — Terrorism charges in Turkey against three Vice News journalists were denounced Tuesday as baseless by media advocacy groups and a lawyer for the men....</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150901/cc01history/" target="nyt-mirror">红色的阅兵式，蓝色的抗战史？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://dghiur1u8xlqa.cloudfront.net/business/20150831/c31zombies/" target="nyt-mirror">“僵尸工厂”拖累困境中的中国经济</a>
 </h2>
 <p>因产能过剩而持续亏损的“僵尸工厂”遍布中国，政府为了保障就业，维持社会稳定，不愿看到工厂破产、工人失业，工厂和职工于是在半死不活中苦苦支撑。                Adam Dean for The New York Times                                                    Adam Dean for The New York Times                    长治水泥集团空置厂区中一间空荡荡的保安室。这家国有企业坐落在长治市附近，有部分厂区被废弃。                                 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150831/c31tianjin/" target="nyt-mirror">天津瑞海公司，一颗制度造就的定时炸弹</a>
-</h2>
-<p>一场伤亡惨重、次生危害难以估计的大爆炸之后，天津瑞海物流公司成了一个标志，形象地呈现高速工业化在缺乏监管、腐败猖獗的制度下，会酝酿出怎样的灾难。 中国天津——这对合伙人之一是当地警察局长的儿子，另一位曾担任一家国营化工企业的高管。他们在一次宴会上见面后，在天津开了一家公司，从事中国制造的最危险的化学品的出口业务，公司的口号是“优服务、高效益”。公司成立了不到两年，瑞海国际物流就已颇有名声，希望向海外客户运送危险物品的企业纷纷找上门来。这个小众市场曾一直被懒散的国有企业主导着。瑞海国际提供的服务价格低廉，不需办繁复的手续，还能很快得到政府部门的批准。业务很火。公司似乎是滨海新区的又一个成功故事，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
