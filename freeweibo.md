@@ -54,7 +54,7 @@
 </h2>
 <p>北京现在安检老严了，昨天有人拿着一面党旗坐地铁过安检，出来之后变成了一块红布，镰刀，锤子都被没收了…转<br><img src="http://ww1.sinaimg.cn/large/e6a570c1jw1evo50957mhj20qo0fp75q.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3882637267771260" target="freeweibo-mirror">//@黄山下的老愚民: //@无蛋可疼_: //@街头V海:…</a>
 </h2>
