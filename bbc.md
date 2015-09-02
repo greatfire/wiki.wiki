@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
+</h2>
+<p>国民党前主席连战在北京同习近平会面时有关中国抗战说法，引起了包括台湾军方及国民党人士在内的批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150902_vd_nour_syria_refugee" target="bbc-mirror">从叙利亚到瑞典：女子两千英里的避难之旅</a>
+</h2>
+<p>BBC的记者雷杰鸣沿途跟踪报道了一个叫努尔（Nour）的叙利亚移民，她穿越了2000多英里路程，穿过了9个不同的国家，最终实现了在瑞典申请庇护的梦想。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
 </h2>
 <p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_china_shandong_explosion" target="bbc-mirror">山东东营利津化工厂爆炸至少5人死亡</a>
 </h2>
 <p>山东东营利津化工厂发生爆炸事故，造成至少5人死亡，搜救工作仍在继续。企业负责人已被当地警方控制，事故原因正在进一步调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150901_tianjin_blast_death_toll" target="bbc-mirror">天津爆炸：遇难升至159人 14人失联</a>
-</h2>
-<p>中国副总理张高丽说，要求彻查事故原因，不放过任何一个线索，不放过任何一个嫌疑人。据报，由于天降大雨，事故现场出现小范围火苗，已被扑灭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150901_china_sudan_us" target="bbc-mirror">美不满北京邀苏丹总统阅兵 中国做出回应</a>
-</h2>
-<p>美国对北京邀请被国际刑事法院通缉的苏丹总统巴希尔访华出席阅兵式表示不满，中方回应说，中国不是国际刑事法院罗马规约的缔约国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
