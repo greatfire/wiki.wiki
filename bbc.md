@@ -27,7 +27,7 @@
 </h2>
 <p>试图前往奥地利和德国的难民同匈牙利警察发生冲突，在布达佩斯以西大约40公里的小镇比奇凯出现扭打场面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一张来自土耳其的相片，显示的是一名警察在海边抱着一个幼童的遗体，幼童据说是因为船只翻覆而被淹死的难民。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_nkorea_russia" target="bbc-mirror">韩国舆论：中国逐渐近韩国、远朝鲜</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国多份报章在9月3日均就中国官方为纪念抗战胜利70周年举行大阅兵发表报道和评论。 其中《卫报》网络版更制作了直播页面，同步报道北京阅兵式的实况。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_parade_voxpop2" target="bbc-mirror">视频：中国老百姓谈北京大阅兵感受（二）</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
 </h2>
 <p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
