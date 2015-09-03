@@ -21,7 +21,7 @@
 </h2>
 <p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
 </h2>
