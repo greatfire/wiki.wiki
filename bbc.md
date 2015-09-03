@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
+</h2>
+<p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
 </h2>
 <p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150902_fooc_us_family_russian_cousins" target="bbc-mirror">记者来鸿：“令人心碎”的一段美俄边界</a>
 </h2>
 <p>白令海峡中的两座小岛，间隔只有两英里，一个属于美国，一个属于俄国。冷战铁幕降下来了，但是，一条冰幕仍然难以逾越。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
-</h2>
-<p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
