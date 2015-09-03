@@ -45,7 +45,7 @@
 </h2>
 <p>法国司法当局证实，调查人员在机翼残骸上发现了三个号码，其中一个号码与失踪HM370襟副翼的序列号一致。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">难民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
 </h2>
