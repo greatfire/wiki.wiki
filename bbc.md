@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
+</h2>
+<p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵</a>
+</h2>
+<p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
@@ -53,6 +65,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_googlehangout_panel_discussion_beijing_parade" target="bbc-mirror">视频讨论预告：北京阅兵是为了“秀肌肉”吗?</a>
+</h2>
+<p>BBC中文网将于9月4日（周五）北京时间傍晚7点到7点45分举行一场谷歌环聊（Google Hangout）视频讨论，从阅兵看纪念抗战的意义，并邀请中、港、台和日本的嘉宾参加。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_gal_beijing_military_parade" target="bbc-mirror">图辑：北京举行“9·3”大阅兵</a>
 </h2>
 <p>中国星期四（9月3日）在北京举行抗战胜利七十周年阅兵仪式，展示中国的军事实力。习近平亦宣布裁军30万。</p>
@@ -69,13 +87,13 @@
 </h2>
 <p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military_parade" target="bbc-mirror">中国抗日胜利七十周年阅兵“秀”实力</a>
 </h2>
 <p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_live_wwii_china_military_parade" target="bbc-mirror">实时播报：中国抗日战争胜利70周年阅兵</a>
 </h2>
 <p>中国举行盛大阅兵式纪念二次大战抗日战争胜利70周年，俄罗斯、韩国等多国领导人出席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
-</h2>
-<p>国民党前主席连战在北京同习近平会面时有关中国抗战说法，引起了包括台湾军方及国民党人士在内的批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150902_vd_nour_syria_refugee" target="bbc-mirror">从叙利亚到瑞典：女子两千英里的避难之旅</a>
-</h2>
-<p>BBC的记者雷杰鸣沿途跟踪报道了一个叫努尔（Nour）的叙利亚移民，她穿越了2000多英里路程，穿过了9个不同的国家，最终实现了在瑞典申请庇护的梦想。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
-</h2>
-<p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
