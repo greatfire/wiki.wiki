@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://goge.ml/"
+                <!-- <td><a href="http://www.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="http://www.xiexingwen.com/">http://www.xiexingwen.com/</a></li>
-    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+<li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
     <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     </ul>

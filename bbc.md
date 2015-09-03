@@ -57,7 +57,7 @@
 </h2>
 <p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_live_wwii_china_military_parade" target="bbc-mirror">实时播报：中国抗日战争胜利70周年阅兵</a>
 </h2>
