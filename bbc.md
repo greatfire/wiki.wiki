@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
+</h2>
+<p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_profile_china_military_parade_history" target="bbc-mirror">新闻焦点：盘点中国军队的历次裁军</a>
 </h2>
 <p>身兼中央军委主席的中共中央总书记习近平3日宣布，中国将裁减军队员额30万。这将是中国军队自中共掌权后第11次裁军行动。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国即将于周四在北京天安门广场举行规模盛大的阅兵仪式，纪念中国抗日战争胜利暨世界反法西斯胜利70周年。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_clinton_rudd" target="bbc-mirror">澳前总理陆克文遭逼退“曾盼希拉里安慰”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
 </h2>
 <p>马来西亚警方说，将会向前首相马哈蒂尔要求，就其最近在反政府示威行动中作出的指称提供笔录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_europe_migrant" target="bbc-mirror">欧洲难民潮：希腊宣称无法照顾众多难民</a>
-</h2>
-<p>数千多名难民搭乘渡轮抵达希腊本土的港口，而欧洲各国也正在准备商讨如何对应大批涌入的难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
