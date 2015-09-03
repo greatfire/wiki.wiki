@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
+</h2>
+<p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military_parade" target="bbc-mirror">中国抗日胜利七十周年阅兵“秀”实力</a>
 </h2>
 <p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150902_china_watch_military_parade" target="bbc-mirror">透视中国: 北京抗战阅兵与历史回顾</a>
 </h2>
 <p>尽管围绕即将进行的阅兵的抗战和二战历史一直争议不断，但对中国当局来说，这次抗战纪念的现实意义重于对历史的回顾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150902_hongkong_wwii_relics" target="bbc-mirror">视频：香港保卫战遗迹</a>
-</h2>
-<p>BBC中文网邀请两位历史专家， 走访香港三个二战遗迹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
