@@ -63,7 +63,7 @@
 </h2>
 <p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150902_eu_referendum_rule" target="bbc-mirror">英国将对欧盟公投拉票规则做“重大改变”</a>
 </h2>
