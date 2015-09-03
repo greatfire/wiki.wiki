@@ -93,7 +93,7 @@
 </h2>
 <p>英国多份报章在9月3日均就中国官方为纪念抗战胜利70周年举行大阅兵发表报道和评论。 其中《卫报》网络版更制作了直播页面，同步报道北京阅兵式的实况。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_parade_voxpop2" target="bbc-mirror">视频：中国老百姓谈北京大阅兵感受（二）</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
 </h2>
