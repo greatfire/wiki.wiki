@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
+</h2>
+<p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
+</h2>
+<p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
 </h2>
 <p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_profile_china_military_parade_history" target="bbc-mirror">新闻焦点：盘点中国军队的历次裁军</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国星期四（9月3日）在北京举行抗战胜利七十周年阅兵仪式，展示中国的军事实力。习近平亦宣布裁军30万。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_pg_beijing_before_parade" target="bbc-mirror">图辑： “9.3阅兵”前夕的北京</a>
 </h2>
 <p>中国即将在周四举行盛大的阅兵典礼，庆祝抗战胜利70周年，阅兵地点--北京天安门广场进入了最后准备的阶段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150902_eu_referendum_rule" target="bbc-mirror">英国将对欧盟公投拉票规则做“重大改变”</a>
-</h2>
-<p>英国政府将对就欧盟资格去留公投的竞选拉票的规则方案进行重大调整。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
-</h2>
-<p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
