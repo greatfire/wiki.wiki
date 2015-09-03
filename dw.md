@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行阅兵 并宣布将裁军30万</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周四，中国举行抗战70周年阅兵式。习近平、江泽民、胡锦涛、李克强、温家宝等中国现任和前任领导人登上天安门城楼。俄罗斯总统普京和韩国总统朴槿惠也站在习近平身侧。此外，受邀出席的多国领导人、使节及国际组织代表也现身阅兵式。</p>
+<p>
+上午10:45，阅兵首先从空中直升机方队开始。随后，抗战老兵及老兵子女乘坐敞棚车通过天安门广场。紧随其后的是各军种徒步方队，以及来自17个国家的外军士兵方队。</p>
+<p>
+在阅兵式上，中国还展示了各类新型武器，其中包括飞越天安门广场的200架飞机、500辆坦克或装甲车、各型导弹系统。中国官方透露，此次参与阅兵的新型武器中，超过八成以前从未露面。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18690987/18690972" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18690972_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="中国在天安门广场举行大规模阅兵"></a>
+<p>中国在天安门广场举行大规模阅兵</p>
+</div> 
+<p>
+<strong>宣布裁军30万</strong></p>
+<p>
+在阅兵仪式开始前，习近平发表讲话称，"中国人民抗日战争胜利，是近代以来中国抗击外敌入侵的第一次完全胜利"。他表示，"在那场战争中，中国人民以巨大民族牺牲支撑起了世界反法西斯战争的东方主战场，为世界反法西斯战争胜利作出了重大贡献"。</p>
+<p>
+习近平称，中国在该场战争中的伤亡人数超过3500万，苏联死亡人数超过2700万。他呼吁不让历史悲剧重演，以作为"对当年为维护人类自由、正义、和平而牺牲的英灵、对惨遭屠杀的无辜亡灵的最好纪念"。</p>
+<p>
+习近平接着强调，中国将"坚持走和平发展道路"，"无论发展到哪一步，中国都永远不称霸、永远不搞扩张，永远不会把自身曾经经历过的悲惨遭遇强加给其他民族"。</p>
+<p>
+他在讲话的最后宣布中国将裁军30万。"中国人民解放军是人民子弟兵，全军将士要牢记，全心全意为人民服务的根本宗旨，忠实履行保卫祖国安全和人民和平生活的神圣职责，忠实执行维护世界和平的神圣使命。我宣布，中国将裁减军队员额30万。"</p>
+<p>
+习近平在讲话的最后强调，"中国将坚持以马克思列宁主义、毛泽东思想、邓小平理论、'三个代表'重要思想、科学发展观为指导，沿着中国特色社会主义道路，按照'四个全面'战略布局"。所谓的"四个全面"是习近平所提出的理论，指得是全面建成小康社会、全面深化改革、全面推进依法治国以及全面从严治党。</p>
+<p>
+在中国宣布裁军30万后，其军力仍有200万人，依旧是全球人数最高的军队。外界认为，中国试图通过9月3日的大规模阅兵展示其军力。美联社指出，习近平宣布裁军将被视为是缓和外界此印象的做法。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18690987/18690999" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18690999_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="习近平、受邀出席的多国领导人及代表登上天安门城楼"></a>
+<p>习近平、受邀出席的多国领导人及代表登上天安门城楼</p>
+</div> 
+<p>
+西方国家保持距离</p>
+<p>
+参加此次阅兵的，除了中国的党政军领导，还包括了联合国秘书长潘基文以及俄罗斯总统普京、韩国总统朴瑾慧等约30名外国政要。</p>
+<p>
+此前，许多西方国家领导人纷纷谢绝了参加中国阅兵观礼的邀请，在中国广受批评的日本首相安倍晋三也回拒了中国方面的邀请。唯一接受邀请的欧盟国家首脑是捷克总统泽曼(Milos Zeman)。德国、美国等国家则派遣了驻华大使出席。</p>
+<p>
+由于中国和邻国在东海以及南海都存有领土争议，此次阅兵也被外界认为是炫耀军力的行为。</p>
+
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布达佩斯的难民——“这里是途中最糟的一段”</a>
 </h2>
 <p>
@@ -846,58 +901,6 @@ rechts
 台湾检调指出，镇小江自2005年开始利用香港居民身份，利用观光、经商名义赴台。法院判决中并未提及，通过镇小江的牵线向中国泄露了哪些机密信息。</p>
 <p>
 台湾媒体此前报道称，中国透过镇小江搜集了有关台湾军备采购计划和长程预警雷达设置等信息。镇小川并非首个在台湾被指控从事间谍活动者。台湾前海军中将柯政盛今年3月同样被以"违反国安法"判决14个月。他被指替中国在台湾海军内发展组织。2011年，台湾陆军通信电子资讯处长罗贤哲少将因替中国刺探情报，被判处无期徒刑。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚难招架</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周二（9月1日）中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
-<p>
-面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
-<p>
-越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，负责维护安全秩序的警察撤离了火车站。自本周一（8月31日），众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18686288">
-
-<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>德国总理直面难民问题</h2>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
-<p>
-匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
 
 </p>
 <p>
