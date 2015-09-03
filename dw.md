@@ -450,7 +450,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审 “电影局一小步、电影人一大步”</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">廖亦武柏林“拷问”艾未未</a>
 </h2>
