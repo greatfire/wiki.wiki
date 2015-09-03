@@ -27,7 +27,7 @@
 </h2>
 <p>中国即将于周四在北京天安门广场举行规模盛大的阅兵仪式，纪念中国抗日战争胜利暨世界反法西斯胜利70周年。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_clinton_rudd" target="bbc-mirror">澳前总理陆克文遭逼退“曾盼希拉里安慰”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国举行盛大阅兵式纪念二次大战抗日战争胜利70周年，俄罗斯、韩国等多国领导人出席。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_taiwan_lianzhan" target="bbc-mirror">连战北京发表抗战讲话在台湾引起批评</a>
 </h2>
