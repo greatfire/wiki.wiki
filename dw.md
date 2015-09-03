@@ -48,7 +48,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行阅兵 并宣布将裁军30万</a>
 </h2>
@@ -154,7 +154,7 @@
 随后，匈牙利警方恢复了对布达佩斯火车站的乘客进行检查。警方要求，只有携带有效身份证或护照以及欧盟签证的乘客才能进站上车。这种做法激起了数百名民众在火车站附近发起抗议活动。周三夜间仍有数千名难民在布达佩斯火车站附近过夜。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQHY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">四面佛坛爆炸案嫌犯：“我当时人在附近”</a>
 </h2>
