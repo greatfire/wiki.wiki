@@ -21,7 +21,7 @@
 </h2>
 <p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
 </h2>
