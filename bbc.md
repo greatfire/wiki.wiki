@@ -39,7 +39,7 @@
 </h2>
 <p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵</a>
 </h2>
