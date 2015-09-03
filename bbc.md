@@ -27,13 +27,13 @@
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵（一）</a>
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
 </h2>
