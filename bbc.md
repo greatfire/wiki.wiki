@@ -105,7 +105,7 @@
 </h2>
 <p>在阅兵式开始前的演讲中，习近平把中国定义为二战中的“东方主战场”，强调中国“为世界反法西斯胜利作出了重要贡献”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_skorea_diplomacy_reax" target="bbc-mirror">朴槿惠出席北京阅兵　韩媒热议“朴习会”</a>
 </h2>
