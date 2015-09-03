@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">中国足球队在“胜利日”未能取胜香港队</a>
+</h2>
+<p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
 </h2>
 <p>法国司法当局证实，调查人员在机翼残骸上发现了三个号码，其中一个号码与失踪HM370襟副翼的序列号一致。</p>
@@ -130,12 +136,6 @@
 <p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
-</h2>
-<p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

@@ -52,7 +52,7 @@
 德意志联邦铁路公司在官方网站上发布消息称，由于布达佩斯东站的局势激化，目前不会有欧洲城市列车从匈牙利出发。所有列车的终点站都是和奥地利或斯洛伐克的接壤地区。同时，波兰和捷克铁路公司的列车也不再开往布达佩斯。奥地利联邦铁路公司的一位发言人透露，该公司会在需要的情况下在边境地区接难民上车，并将其运往维也纳。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQoV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：马马虎虎的权力测验</a>
 </h2>
@@ -327,7 +327,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQYs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网民指尖阅兵欢 有关部门删贴忙</a>
 </h2>
