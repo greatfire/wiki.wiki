@@ -57,19 +57,19 @@
 </h2>
 <p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
 </h2>
 <p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_military_parade_response" target="bbc-mirror">台湾舆论对中国阅兵评论不一</a>
 </h2>
 <p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>身兼中央军委主席的中共中央总书记习近平3日宣布，中国将裁减军队员额30万。这将是中国军队自中共掌权后第11次裁军行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_googlehangout_panel_discussion_beijing_parade" target="bbc-mirror">视频讨论预告：北京阅兵是为了“秀肌肉”吗?</a>
 </h2>
