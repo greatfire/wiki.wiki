@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统参选人希拉里新一批电子邮件显示，澳洲前总理陆克文2010年被迫辞职后，曾希望希拉里打电话安慰他，但等了几天都没有收到回音。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国政府将对就欧盟资格去留公投的竞选拉票的规则方案进行重大调整。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
 </h2>
