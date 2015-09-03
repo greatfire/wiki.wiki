@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国大阅兵 外界关注反舰导弹</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)"弹道反舰导弹绝对是本次阅兵的最大亮点！"美国《防务新闻周刊》驻台北记者、军事问题专家颜文德(Wendell Minnick)对德国之声表示，尽管东风21D型弹道反舰导弹此前已经为外界所关注，但是向公众展示却属首次。颜文德进一步指出，除了东风21D型，此次参与阅兵的更新型的东风26型反舰弹道导弹"简直就是一个惊喜"，因为"之前外界根本不知道这型导弹也有反舰能力。"</p>
+<p>
+中国中央电视台在阅兵式的实况转播中点评指出，一旦发生武装冲突，能以10倍音速飞行的反舰弹道导弹很难被拦截，将是中国的"王牌"，是在"非对称战争中的关键武器"。</p>
+<p>
+反舰弹道导弹能够对美军的航母战斗群构成巨大威胁。数十年来，航母战斗群都是美国向全球投射军事力量的重要手段。颜文德指出，对于中国而言，"拥有了反舰弹道导弹能够有效阻止美国对中国的介入，让美军航母进一步远离中国海岸。"颜文德认为，东风21D型以及东风26型反舰弹道导弹的射程已经可以吓阻美军，让中国近海地区摆脱其航母战斗群的打击范围。</p>
+<p>
+颜文德进一步表示，中国研发并部署了反舰弹道导弹，虽然是直接针对美国海军，但也会对韩国、日本、台湾等周边国家的防务产生影响。"1996年台海危机时，美军航母直接能部署到台海附近；而今天，如果中国与周边发生对峙，美军前去协防威慑的难度就大很多了。" </p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18691591/18690873" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18690873_401,00.jpg" alt="China Militär Parade Peking Weltkrieg Japan "></a>
+
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%91%E6%B0%91%E6%8C%87%E5%B0%96%E9%98%85%E5%85%B5%E6%AC%A2-%E6%9C%89%E5%85%B3%E9%83%A8%E9%97%A8%E5%88%A0%E8%B4%B4%E5%BF%99/a-18691690" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网民指尖阅兵欢 有关部门删贴忙</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阅兵式当天，中国社交网上红旗飘飘，许多人借此表达爱国之情。与此同时，搜集被删微博的网站和推特上有不少吐槽的声音。另外，前领导人的名字搜索规则颇让人不解。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%90%91%E5%89%8D%E7%9C%8B/a-18691048" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本呼吁中国“向前看”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周四，中国举行纪念抗战胜利70周年阅兵。日本方面则发出呼吁，要求中国不要总是关注“不幸的历史”，而是要“向前看”。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E9%98%85%E5%85%B5-%E5%B9%B6%E5%AE%A3%E5%B8%83%E5%B0%86%E8%A3%81%E5%86%9B30%E4%B8%87/a-18690987" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国举行阅兵 并宣布将裁军30万</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四上午，中国在北京天安门广场举行阅兵式，纪念二战胜利70周年。这也是中国首次在国庆以外的时间举行阅兵。在阅兵式开始前，国家主席习近平还宣布中国将裁军30万。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>"裁军决不意味着军力削减"</b></p>
+<p>
+部署反舰弹道导弹也意味着中国军事战略的进一步转型。就在今年5月，中国发布了《中国的军事战略》白皮书。其中指出，中国海军将不再仅仅是近海防御型，而更要增强远洋护卫能力。空军近期也宣布要从"国土防空型"转变为"攻防兼备型"。</p>
+<p>
+颜文德认为，此次阅兵式上，习近平宣布中国裁军30万也是中国军事现代化转型的一部分。"中国需要高科技的、现代化的、信息化的精简的军队，不再需要那么多的步兵。"他指出，对于现阶段的中国军队而言，建立一直能够远程投送的快速反应部队尤为重要，"这和中国近期提出的经济一带一路战略也不无关系。"</p>
+<p>
+在颜文德看来，中国宣布裁军，绝不意味着军力的削减。近年来，中国军费预算保持着每年两位数增长的态势，而在东海、南海的海上领土争端中，中国也愈发采取咄咄逼人的姿态。颜文德指出，裁军只会进一步增强中国的军力。"当今的战争需要的是信息化、网络化、指挥智能化、装备现代化的军队，至于那些忙于种菜、煮饭的士兵，大可以裁掉一些。"</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQYs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网民指尖阅兵欢 有关部门删贴忙</a>
 </h2>
 <p>
@@ -175,7 +240,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审 “电影局一小步、电影人一大步”</a>
 </h2>
@@ -286,7 +351,7 @@ rechts
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQNX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国举行阅兵 并宣布将裁军30万</a>
 </h2>
@@ -873,86 +938,6 @@ rechts
 匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPr3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南阅兵纪念二战胜利暨独立70周年</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)当地时间早上7点，河内的昇龙皇城(又称河内故宫)上空鸣响了21响礼炮，三万多名士兵及民众组队通过巴亭广场，接受检阅。在巴亭广场的一侧，坐落着胡志明主席纪念堂。1945年9月2日，胡志明就是在这片广场上宣告越南独立。越南国家主席张晋创在阅兵式的讲话中表示，在过去的70年里，越南"取得了巨大成就，但是这与我们所拥有的潜力相比还很不够。"张晋创说，越南面临着经济落后的风险。他强调，如果不能给人民带来自由与幸福，那"独立就毫无意义"。</p>
-<p>
-参加阅兵、接受检阅的三万人中，除了军队、民兵、警察方阵，还有农民、工人以及参战老兵。少数民族也身着传统服饰接受检阅。按照计划，国庆当天的庆祝活动将持续一天，周三晚间还将举行焰火晚会。</p>
-<p>
-就在上周，越南还宣布特赦1.8万余名犯人，以庆祝国庆。获得特赦的囚犯中，包括犯下谋杀、强奸等暴力罪行的人。而人权组织则批评称，该国狱中的140名政治犯无一获得赦免。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18688973/18688982" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18688982_404,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="参阅方队通过胡志明纪念堂门前"></a>
-<p>参阅方队通过胡志明纪念堂门前</p>
-</div> <p>
-<b>四千年历史、数十年战乱</b></p>
-<p>
-越南文化拥有近4000年的历史，但是在一千多年的跨度内，越南被中国统治；而在19世纪后，越南又一度沦为法国殖民地。在二战中，胡志明领导的游击队协助盟军一同抗击日本侵略者。1945年8月，胡志明的武装控制了河内，这也宣告了越南历史进入了共产党的时代。</p>
-<p>
-1945年9月2日，胡志明在河内发表《独立宣言》，宣布越南从日本手中独立，废除君主制、与法国脱离关系，建立越南民主共和国。不过不久后，法国就在美国的支持下在越南展开军事行动，试图将这片殖民地打造成对抗共产主义势力的堡垒。胡志明的部队也被迫撤退至乡村地区。</p>
-<p>
-越南的战事因此又持续了30年：先是抗击法国殖民者，再是越南内战，而美国也直接参与到了这场战争中。1975年，北越的共产党政权最终接管了整个越南。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18688973/18558429" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_401,00.jpg" alt="Vietnam feiert 70 Jahre Unabhängigkeitserklärung " title="6月底的卫星照片显示永暑礁上的机场跑道扩建已经接近完工。"></a>
-<p>6月底的卫星照片显示永暑礁上的机场跑道扩建已经接近完工。</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%B5%B7%E6%B2%B9%E5%8D%97%E6%B5%B7%E9%92%BB%E6%88%90%E5%8F%88%E4%B8%80%E5%8F%A3%E6%8E%A2%E4%BA%95/a-18668975" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中海油南海钻成又一口探井</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据中国媒体报道，中海油在接近越南海岸的一处钻井平台钻出一口探井。这一钻探行动在去年曾引起中国和越南在南中国海油气开发问题上的矛盾争议。
-(24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E7%9B%9F%E5%85%B3%E5%88%87%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%B7%B2%E5%81%9C%E6%AD%A2%E5%A1%AB%E6%B5%B7%E9%80%A0%E5%9C%B0/a-18632263" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东盟关切南海问题 中国称已停止填海造地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东盟外长会议于周四落幕。东盟各国在联合声明中对南海上填海造地活动表达“严重关切”。中国外长王毅周三则表示，北京已停止填海造地工程。 (06.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%B8%E6%9A%91%E7%A4%81%E9%A3%9E%E6%9C%BA%E8%B7%91%E9%81%93%E5%B7%A5%E7%A8%8B%E8%BF%9B%E5%85%A5%E5%90%8E%E6%9C%9F%E9%98%B6%E6%AE%B5/a-18623924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">永暑礁飞机跑道工程进入“后期阶段”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国机构公布卫星图片指出，中国或准备在南海争议海域建第二条飞机跑道。鉴于中国在南海作风日益强势，美国可能在东盟会议上将南海议题提出讨论。但中国副外长周一表示，东盟不是讨论此议题的合适场所。 (03.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>机遇与挑战</b></p>
-<p>
-越南在今年4月30日已经举行过纪念南北统一40周年的阅兵游行。和这次国庆阅兵一样，那次阅兵也并没有展示坦克、火炮等重型装备。</p>
-<p>
-周三坐在观礼台上检阅部队的，除了国家主席张晋创，还有总理阮晋勇、越共主席阮富仲以及数十个国家的大使等。</p>
-<p>
-在检阅完部队后，张晋创发表讲话指出，越南目前面临着巨大的机遇，也面临着不小的挑战，"党政干部的腐败以及官僚作风正在瓦解民众对党的信心。"他还提到了与中国的海上领土争端，认为随着中国在争议海域大兴土木，领土争端"正在升级"。</p>
-<p>
-而在一天后，中国也将在首都北京举行盛大的阅兵式，并且展示最新的导弹、战机等军事装备。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
