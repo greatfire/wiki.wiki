@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
+</h2>
+<p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_ana_eu_migrant_crisis" target="bbc-mirror">欧洲难民潮：一张“震惊人心”的相片</a>
+</h2>
+<p>一张来自土耳其的相片，显示的是一名警察在海边抱着一个幼童的遗体，幼童据说是因为船只翻覆而被淹死的难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_nkorea_russia" target="bbc-mirror">韩国舆论：中国逐渐近韩国、远朝鲜</a>
 </h2>
 <p>韩国总统朴槿惠在北京天安门广场参加二战结束70周年阅兵式，韩国舆论多对此抱肯定，认为韩国成功牵引中国扮演解决朝鲜问题的积极角色。</p>
@@ -63,19 +75,19 @@
 </h2>
 <p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
 </h2>
 <p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_military_parade_response" target="bbc-mirror">台湾舆论对中国阅兵评论不一</a>
 </h2>
 <p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>身兼中央军委主席的中共中央总书记习近平3日宣布，中国将裁减军队员额30万。这将是中国军队自中共掌权后第11次裁军行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_googlehangout_panel_discussion_beijing_parade" target="bbc-mirror">视频讨论预告：北京阅兵是为了“秀肌肉”吗?</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
 </h2>
 <p>在阅兵式开始前的演讲中，习近平把中国定义为二战中的“东方主战场”，强调中国“为世界反法西斯胜利作出了重要贡献”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_skorea_diplomacy_reax" target="bbc-mirror">朴槿惠出席北京阅兵　韩媒热议“朴习会”</a>
-</h2>
-<p>赴华参加中国抗战胜利70周年阅兵仪式的韩国总统朴槿惠与中国国家主席习近平会谈。“朴习会”成为星期四（9月3日）韩国各家报纸的报导与评论重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_china_navy" target="bbc-mirror">白令海出现5艘中国军舰 白宫称无威胁</a>
-</h2>
-<p>美国五角大楼官员说，5艘中共海军舰艇出现在白令海海域。白宫发言人表示，没有发现这些中国海军舰只有任何威胁性的活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
