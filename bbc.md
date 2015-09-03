@@ -21,7 +21,7 @@
 </h2>
 <p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
 </h2>
