@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
+</h2>
+<p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
+</h2>
+<p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
@@ -124,18 +136,6 @@
 <p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military_parade" target="bbc-mirror">中国抗日胜利七十周年阅兵“秀”实力</a>
-</h2>
-<p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
-</h2>
-<p>在阅兵式开始前的演讲中，习近平把中国定义为二战中的“东方主战场”，强调中国“为世界反法西斯胜利作出了重要贡献”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
