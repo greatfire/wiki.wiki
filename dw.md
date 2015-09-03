@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQUJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方再次为难民放行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周四，布达佩斯东火车站再次出现拥挤不堪的混乱场面：在火车站前被围困了数天的1000多名打算前往西欧国家的
+<a href="http://dw.com/zh/%E6%8B%9B%E6%9E%B6%E4%B8%8D%E4%BD%8F%E9%9A%BE%E6%B0%91%E6%BD%AE-%E5%8C%88%E7%89%99%E5%88%A9%E8%80%83%E8%99%91%E5%87%BA%E5%8A%A8%E5%86%9B%E9%98%9F/a-18673304">难民疯狂涌入</a>火车站内。电视画面中展现了难民涌向站台，你争我抢挤上火车的混乱场面。一些难民试图从窗口和车门口将他们的孩子塞入车厢。</p>
+<p>
+匈牙利铁路部门宣布，目前没有从布达佩斯开往维也纳的直达列车。奥地利警方证实了这一消息。</p>
+<p>
+本周一（8月31日），匈牙利当局曾取消对滞留布达佩斯火车站的数千难民的封锁，允许他们登上开往奥地利和德国方向的所有列车。但是到了周二上午，当局再次禁止所有没有有效欧盟签证的旅客进站。这一决定导致约2000难民滞留站前广场，许多人对将他们围困在火车站提出抗议。</p>
+<p>
+<b>二战以来最大难民潮</b></p>
+<p>
+这些来自中东和非洲危机国家的难民，试图经匈牙利前往生活和庇护条件更好的西欧或者北欧国家。他们的
+<a href="http://dw.com/zh/%E6%BB%9E%E7%95%99%E5%8C%88%E7%89%99%E5%88%A9%E9%9A%BE%E6%B0%91-%E7%9B%AE%E6%A0%87%E5%BE%B7%E5%9B%BD%E5%A5%A5%E5%9C%B0%E5%88%A9/a-18684224">主要目标之一是德国</a>。目前，欧洲正经历二战以来最大的难民潮。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18691407/18691082" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691082_401,00.jpg" alt="Ungarn Flüchtlinge am Bahnhof Keleti Budapest" title="布达佩斯火车站：难民涌向开往西欧国家的火车"></a>
+<p>布达佩斯火车站：难民涌向开往西欧国家的火车</p>
+</div> 
+<p>
+周四，匈牙利总理维克多·奥尔班（Victor Orban）按计划动身前往布鲁塞尔，与欧盟议会主席舒尔茨（Martin Schulz）、欧盟理事会主席图斯克（Donald Tusk）和欧盟委员会主席容克（Jean-Claude Juncker）就难民问题进行磋商。因为最近几周，匈牙利已经成为欧洲难民危机的中心。</p>
+<p>
+<b>铁丝网无法阻挡难民涌入</b></p>
+<p>
+这位匈牙利右翼保守党总理
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E5%BC%95%E4%BA%89%E8%AE%AE-%E5%B8%83%E8%BE%BE%E4%BD%A9%E6%96%AF%E6%80%81%E5%BA%A6%E5%A4%A7%E8%BD%AC%E5%BC%AF/a-18537898">处理当前难民危机的方式</a>一直受到欧盟领导人的批评。布达佩斯政府下令在与塞尔维亚接壤的边境地区设置3米高、175公里长的铁丝网，以阻止难民非法入境。尽管如此，仍有很多人越过边境，仅在周二（9月1日）一天，就有2000多难民越过铁丝网障碍进入匈牙利。</p>
+<p>
+欧盟委员会已经表示支持布达佩斯政府建立难民注册登记中心。奥尔班希望此次访问布鲁塞尔之际，请求欧盟为解决移民危机提供财政援助。据欧盟委员会公布的消息，匈牙利希望获得800万欧元的紧急援助款用于安置难民。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQSi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾明年启动自造潜艇计划</a>
 </h2>
 <p>
@@ -912,30 +949,6 @@ rechts
 匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
 
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPlp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克做客中国艺术展  "中国8"有续集</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总统高克本周二（9月1日）在杜塞尔多夫观看了
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD8-%E8%89%BA%E6%9C%AF%E5%B1%95%E5%8F%82%E5%B1%95%E4%BD%9C%E5%93%81-%E7%AC%91/a-18656681">大型中国当代艺术展"中国8"</a>。他表示，德国也会在中国举办一个规模类似的德国现代艺术展。</p>
-<p>
-"中国8"艺术展展出了约120位中国艺术家的500多件作品。该展览在德国鲁尔区和莱茵兰8个城市的9座博物馆展出。自5月中旬开展以来已接待了近10万名访客。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18688649/18688695" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18688695_404,00.jpg" alt="Bundespräsident Joachim Gauck China 8 Ausstellung mit dem chinesischen Botschafter Shi Mingde" title="德国总统高克与中国驻德国大使史明德在“中国8”艺术展"></a>
-<p>德国总统高克与中国驻德国大使史明德在“中国8”艺术展</p>
-</div> <p>
-高克参观的是"中国8"的主展场--杜塞尔多夫"北莱茵威斯特法伦会展中心"（NRW-Forum）。参观结束后他强调，挑选中国艺术作品的时候"中国当局没有能进行干预……这很值得注意，我想要明确对此作出表扬。"</p>
-<p>
-在展览开始之前有批评者认为，中国当局筛选了参展艺术家的名单。"中国8"艺术主管瓦尔特·斯迈林（Walter Smerling）再次反驳了该指控，他向德新社表示："事实是，我们没有被审查。"</p>
-<p>
-按照中方的请求，斯迈林将负责德国当代艺术在中国的展览项目。</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
