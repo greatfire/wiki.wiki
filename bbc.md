@@ -27,7 +27,13 @@
 </h2>
 <p>法国司法当局证实，调查人员在机翼残骸上发现了三个号码，其中一个号码与失踪HM370襟副翼的序列号一致。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">难民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
+</h2>
+<p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子经历的惨剧。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">移民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_profile_china_military_parade_history" target="bbc-mirror">新闻焦点：盘点中国军队的历次裁军</a>
-</h2>
-<p>身兼中央军委主席的中共中央总书记习近平3日宣布，中国将裁减军队员额30万。这将是中国军队自中共掌权后第11次裁军行动。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
