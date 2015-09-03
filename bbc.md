@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_europe_migrants_hungary" target="bbc-mirror">欧洲难民潮：难民同匈牙利警察发生冲突</a>
+</h2>
+<p>试图前往奥地利和德国的难民同匈牙利警察发生冲突，在布达佩斯以西大约40公里的小镇比奇凯出现扭打场面。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
 </h2>
 <p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">中国足球队在“胜利日”未能取胜香港队</a>
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
 </h2>
@@ -39,13 +45,13 @@
 </h2>
 <p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子经历的惨剧。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">移民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
 </h2>
 <p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子遇难的遭遇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150903_ana_china_military_cut" target="bbc-mirror">分析：中国阅兵日宣布裁军传递什么信号？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
 </h2>
 <p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_military_parade_response" target="bbc-mirror">台湾舆论对中国阅兵评论不一</a>
-</h2>
-<p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
