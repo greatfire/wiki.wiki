@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.nssjs.com/"
+                <!-- <td><a href="http://g.itechzero.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
     </ul>
