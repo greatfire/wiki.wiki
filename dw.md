@@ -93,7 +93,7 @@
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国大阅兵 外界关注反舰导弹</a>
 </h2>
@@ -252,7 +252,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQSi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾明年启动自造潜艇计划</a>
 </h2>
@@ -283,7 +283,7 @@ rechts
 在其预算计划中，台湾国防部指出，台湾尚欠缺潜艇设计能力，但随着落实第一阶段，台湾将有能力深化其船舶设计能力，推进工业和技术。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国逮捕第三名爆炸案嫌疑人</a>
 </h2>
