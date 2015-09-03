@@ -21,7 +21,7 @@
 </h2>
 <p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统参选人希拉里新一批电子邮件显示，澳洲前总理陆克文2010年被迫辞职后，曾希望希拉里打电话安慰他，但等了几天都没有收到回音。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
 </h2>
