@@ -51,7 +51,7 @@
 </h2>
 <p>韩国总统朴槿惠在北京天安门广场参加二战结束70周年阅兵式，韩国舆论多对此抱肯定，认为韩国成功牵引中国扮演解决朝鲜问题的积极角色。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150903_press_review_china_military" target="bbc-mirror">英媒：中国阅兵非宣扬和平而是炫耀武力</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵（一）</a>
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
 </h2>
