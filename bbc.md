@@ -21,7 +21,7 @@
 </h2>
 <p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
 </h2>
