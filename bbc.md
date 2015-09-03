@@ -27,7 +27,7 @@
 </h2>
 <p>中国即将于周四在北京天安门广场举行规模盛大的阅兵仪式，纪念中国抗日战争胜利暨世界反法西斯胜利70周年。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_clinton_rudd" target="bbc-mirror">澳前总理陆克文遭逼退“曾盼希拉里安慰”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
 </h2>
