@@ -17,6 +17,84 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界媒体热评天安门广场阅兵</a>
+</h2>
+<p>
+<p>
+<strong>华盛顿邮报</strong>：</p>
+<p>
+这场大型活动一方面旨在彰显军力，另一用意是纪念过去，发出的信号含有多个层面，不仅反映出中共对待历史的视角相互矛盾，同时它也在寻求今后带领这个国家前行的合理说法。</p>
+<p>
+面对国内，阅兵式有助于建立政治忠诚和民族骄傲，是对习近平“复兴”中华民族的实践。在中国经济开始挣扎的时候，阅兵给了这个国家的领导人显示强大的机会，高高地挺立并告诉世人，“看，我们已走过了这么远。”</p>
+<p>
+对外部世界，坚强、正步、威武凛然的阅兵也是在提醒人们，一个强大、值得尊敬的国家已今非昔比，不再是那个二战时期深受蹂躏的国家。</p>
+<p>
+<b>CNN：</b></p>
+<p>
+中国近几十年来很少举行这样的阅兵，上一次是2009年，为庆祝中华人民共和国成立60周年，当时的国家主席是胡锦涛。</p>
+<p>
+对习近平而言，风险很大。纪念抗战胜利的阅兵可以让他表现出地区强权，但正是在该地区，许多国家对中国的雄心勃勃充满了忧虑。对内，习近平可借阅兵之机，转移人们对股市地震以及造成150多人死亡的天津港爆炸案的视线，但深层背景下，社会冲突不断激化，部分地区民族矛盾更为加深，而与此同时，伴随着经济增速放缓的不利局面。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18692123/18691789" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691789_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg"></a>
+
+</div> <p>
+<b>BBC：</b></p>
+<p>
+虽然中国不断宣称，今年的活动是表达和平，但人们似乎从排列成V状的战斗机和轰炸机群看到另外一种象征。一名观众对记者说，“我们现在有能力向世界宣告，我们是一个大国。现在宣布我们强大，时间很合适。”旁边的年轻女士也附和这种说法。</p>
+<p>
+中国认为，他们在二战中经历的灾难和作出的牺牲已几乎被遗忘。在筹备这一庆典的日子里，国家媒体发表了诸多加强爱国主义的评论以及对历史事件的看法，电视台原先的娱乐节目被取消，以为专题节目让位。</p>
+<p>
+工厂关闭、禁止烧烤以及限制汽车出行之后，北京平时的雾霭天空出现了非同寻常的湛蓝色。</p>
+<p>
+然而，对中国军力不断增强的担忧，以及有关阅兵式的涵义，仍是让许多西方和亚洲国家的领导人远离这个活动。新加坡国际战略研究所的奈尔（Alexander Neill）表示，“中国同日本的关系紧张，亚太地区军事情势越发严峻，这一背景下，一些国家领导人不愿被看成是这场民族主义、大型反日集会的同谋。”</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18692123/18691279" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691279_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie "></a>
+
+</div> <p>
+<b>美联社：</b></p>
+<p>
+阅兵式是中共庆祝抗战胜利活动的一部份，旨在突出其在70年前打败日本的战争中扮演的重要角色，是民族的大救星。不过历史学家认为，中共的对手国民党在抗战时期的作用更大。纪念活动还降低了美国、英国和其他国家当年的作用，虽然北京试图强调有关活动受到国际社会的广泛支持。</p>
+<p>
+大多数民主国家的高层代表都避开阅兵式，此举显示对中国反日情绪的担忧，他们也对中国近来声索领土主权时的强硬态度深感忧虑。美国只派驻华使节参加阅兵式。美国五角大楼发言人说，美国坚持认为，纪念活动也应包括和解的含义，而“大型阅兵式同这样的思维则并不合拍”。</p>
+<p>
+<b>法新社：</b></p>
+<p>
+军费持续几十年的两位数增长之后，中国的军队已得到彻底的改变。北京在南中国海人工造岛上表现出强大信心，同日本在东海的领土主权争议中也丝毫不退让。</p>
+<p>
+阅兵式上首次亮相的武器包括东风21中程弹道导弹，一种反舰导弹，可以在太平洋执行任务，目标对准美国的航空母舰。数十年来，华盛顿派遣的航母是该地区稳定的关键因素，并彰显美国在全球的实力。中国央视的一名评论员将这一武器描绘成“王牌”。中国海军正越来越频繁地远征海外，阅兵式举行的同时，美国五角大楼通报消息称，首次在白令海发现了中方的5艘舰船。</p>
+<p>
+在习近平统治下，北京正在一步步告别邓小平“韬光养晦”的教诲，走上强硬路线，不仅对外，同时也对国内的反对派。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18692123/18691198" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18691198_401,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie "></a>
+
+</div> <p>
+<b>法新社：</b></p>
+<p>
+日本政府认为，习近平周四在阅兵式的讲话中没有要同日本拉近距离的表示，“令人失望”。日本政府首席发言人菅义伟(Yoshihide Suga)对记者说，“东京要求北京不要将此次活动举办成反日行动，而是要在其中加进日中相互接近的内容。” 习近平主席交今天的讲话中没有包含以上内容，令人失望。</p>
+<p>
+<b>路透社：</b></p>
+<p>
+阅兵式开始前，习近平宣布中国将压缩军队兵力13%。目前中国各军兵种总人数为230万，世界之最。中国国防部表示，裁军事宜将于2017年底完成。此举是酝酿长久的军队合理化计划的一部份，其中包括扩大购买海军和空军先进武器的开支。上世纪八十年代以来，中国军队已三次裁减兵力。</p>
+<p>
+纽约东西问题研究所（ East-West Institute）的奥斯丁（Greg Austin）说，减少部队的士兵人数同降低部队的实力毫不相干。他以海军、网络以及外层空间为例说，“调整资金，提高综合作战能力以及使用先进技术，这是中国作出的提高军事实力的重要决定，有助于扩大战略影响。”</p>
+<p>
+<i>摘译自其它媒体，不代表德国之声观点</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQXH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国大阅兵 外界关注反舰导弹</a>
 </h2>
 <p>
@@ -262,7 +340,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">廖亦武柏林“拷问”艾未未</a>
 </h2>
@@ -882,62 +960,6 @@ rechts
 不久前，美国常驻联合国大使萨曼莎·鲍尔(Samantha Power)开启了一场为期一个月的呼吁释放20名女性良心犯的运动，这其中包括3名中国女性。维权律师王宇就是其中一人。王宇于7月9日凌晨起失踪。她的代理律师李昱函称，天津警方现指控王宇涉嫌煽动颠覆国家政权。王宇曾代理过曹顺利案、维吾尔学者伊力哈木案，并为法轮功学员辩护。</p>
 <p>
 2013年习近平上台以来，中国官方加大了对宗教团体和公民社会的打压。今年7月，中国近200名律师和人权人士遭官方拘捕或约谈。美国政府一再指责北京方面限制人权和宗教自由。这一系列事件将为习近平9月访美蒙上阴影。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮抵德 巴伐利亚不堪重负</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据法新社报道，本周一（8月31日），已有3650人在维也纳下车，几乎所有余下的难民乘客都前往慕尼黑。本周二中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
-<p>
-面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
-<p>
-越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，该国警方近日曾一度取消了对上车乘客的检查。因此从本周一（8月31日）开始，众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
-<p>
-随后，匈牙利警方恢复了对布达佩斯火车站的乘客进行检查。警方要求只有携带有效身份证，或护照以及欧盟签证的乘客才能进站上车。这种做法激起了数百名民众在火车站附近发起抗议活动。据目击者向德新社透露，周二夜间有数千名难民在布达佩斯东站附近过夜。从表面上看，他们中的绝大多数来自阿拉伯地区。未经证实的媒体报道称，匈牙利政府目前正计划动用大型客车将难民带离火车站地区。</p>
-
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18686288">
-
-<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>德国总理直面难民问题</h2>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
-<p>
-匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
