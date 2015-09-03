@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150903_press_review_china_military" target="bbc-mirror">英媒：中国阅兵非宣扬和平而是炫耀武力</a>
+</h2>
+<p>英国多份报章在9月3日均就中国官方为纪念抗战胜利70周年举行大阅兵发表报道和评论。 其中《卫报》网络版更制作了直播页面，同步报道北京阅兵式的实况。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_parade_voxpop2" target="bbc-mirror">视频：中国老百姓谈北京大阅兵感受（二）</a>
+</h2>
+<p>中国老百姓谈北京大阅兵感受（二）</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
 </h2>
 <p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
@@ -111,7 +123,7 @@
 </h2>
 <p>赴华参加中国抗战胜利70周年阅兵仪式的韩国总统朴槿惠与中国国家主席习近平会谈。“朴习会”成为星期四（9月3日）韩国各家报纸的报导与评论重点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_china_navy" target="bbc-mirror">白令海出现5艘中国军舰 白宫称无威胁</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_parade" target="bbc-mirror">北京大阅兵在即 核心区处于高度戒备</a>
 </h2>
 <p>中国即将于周四在北京天安门广场举行规模盛大的阅兵仪式，纪念中国抗日战争胜利暨世界反法西斯胜利70周年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_clinton_rudd" target="bbc-mirror">澳前总理陆克文遭逼退“曾盼希拉里安慰”</a>
-</h2>
-<p>美国总统参选人希拉里新一批电子邮件显示，澳洲前总理陆克文2010年被迫辞职后，曾希望希拉里打电话安慰他，但等了几天都没有收到回音。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
-</h2>
-<p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
