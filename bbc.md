@@ -39,7 +39,7 @@
 </h2>
 <p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国老百姓谈北京大阅兵感受（二）</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
 </h2>
