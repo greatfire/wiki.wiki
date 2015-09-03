@@ -70,7 +70,7 @@
 <i>摘译自其它媒体，不代表德国之声观点</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一张让人动容的照片</a>
 </h2>
@@ -433,7 +433,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">廖亦武柏林“拷问”艾未未</a>
 </h2>

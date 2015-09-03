@@ -27,7 +27,7 @@
 </h2>
 <p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
 </h2>
