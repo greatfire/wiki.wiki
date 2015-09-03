@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
+</h2>
+<p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_military_parade_response" target="bbc-mirror">台湾舆论对中国阅兵评论不一</a>
+</h2>
+<p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
 </h2>
 <p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
 </h2>
 <p>调查泰国首都曼谷四面佛爆炸案的警察说，周末发现的炸弹制造工具上的指纹与周二逮捕的嫌疑人指纹相符。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150902_press_review" target="bbc-mirror">英媒：对中国的最大威胁不是经济而是战争</a>
-</h2>
-<p>金融时报专栏文章说，股市动荡、经济放缓，都不应是北京最大的担忧。对中国最大的威胁是战争，中国的“和平崛起”突然被军事冲突打断。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_malaysia_mahatir_police" target="bbc-mirror">马来西亚警方将就收贿指称向前首相取证</a>
-</h2>
-<p>马来西亚警方说，将会向前首相马哈蒂尔要求，就其最近在反政府示威行动中作出的指称提供笔录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
