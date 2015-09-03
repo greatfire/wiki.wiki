@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQYs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网民指尖阅兵欢 有关部门删贴忙</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阅兵式举行前夕，官媒央视网发表评论员文章指出，"在爱国方面，任何公民都不能置身事外，大阅兵既是在阅'兵'，更是在阅我们的爱国情感"。文章继续写道，"指尖护卫大阅兵"大型网络互动活动无形中已经放大了阅兵的爱国功能，推动着千千万万网友参与到大阅兵中，用键盘抒发出自己的爱国情感。</p>
+<p>
+果然，阅兵式举行这一天，不少人的朋友圈都被阅兵式、五星红旗的照片以及各种爱国宣言和激动感言刷屏。</p>
+<p>
+大阅兵也成为微博上的最热门话题。一批内地和港台明星纷纷以晒敬礼照的方式表达爱国之情。</p>
+<p>
+<b>网民想多了？</b></p>
+<p>
+从转发和评论数来看，香港演员吴孟达的博文尤其受到关注。他写道："空谈误国！实干兴邦！ 近平同志的发言鼓舞人心！正义必胜！和平必胜！人民必胜！ 我骄傲，我是中国人！我自豪，我是中共党员！祝愿伟大祖国昌盛富强！祝愿伟大的中国人民幸福安康！"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18691690/18690956" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690956_404,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="不少朋友圈被阅兵式的照片刷屏"></a>
+<p>不少朋友圈被阅兵式的照片刷屏</p>
+</div>
+<p>四个小时后，他又发文解释说："关于上条博文大家都发来疑问，特在此澄清：我不是中共党员，由于比较激动，引用他人话语时忘记加引号，若因此给大家带来误解，我深表歉意！"</p>
+<p>
+另有网民发现，阅兵仪式上，习近平在乘坐检阅车返回金水桥的检阅路上，是用左手敬礼。对此，有人不解，有人脑力大开，甚至引经据典，解释"左手敬礼表示不尚武力。"</p>
+<p>
+针对各种猜测，人民网之后回应说："其实，只是镜头角度误区。真实情况是， 习近平在向三军将士招手致意。"</p>
+<p>
+<b>"严格查禁网路言论"</b></p>
+<p>
+9月3日当天，在专门搜集遭屏蔽和删除的微博的网站--自由微博上，"阅兵"、"习近平"、"蛤"、"江泽民"、"天津"成为热门搜索的关键词。被删的博文包括"阅兵不如悦民"、"到底花了多少钱？"等言论。</p>
+<p>
+值得注意的是，中国多家媒体报道了"习近平与各国嘉宾登城楼，江泽民胡锦涛等登上城楼"。但是在新浪搜索"江泽民"时，得到的结果却是：根据相关法律法规和政策，"江泽民"搜索结果未予显示。而搜索"胡锦涛"则没有问题。</p>
+<p>
+香港《苹果日报》指出："中国当局对今天的阅兵慎重其事，也严格查禁网路言论……即便中国想堵住负评，仍有网友巧妙突破言论管制嘲讽，用谐音'月饼'取代阅兵"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18691690/18691195" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18691195_404,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie Jiang Zemin Hu Jintao" title="前领导人也登上城楼"></a>
+<p>前领导人也登上城楼</p>
+</div>
+<p>阅兵在推特中文圈中也引起热议，但是其中不乏吐槽的声音。网民"已呆"总结说："有人讲推特中文圈和微信是两个中国，一个是你国，一个是我国。我感觉不到这一点，我分明觉得是一个国家，一个民族。尽管观点有差异，但是健忘的国民性却是一模一样的。我敢打赌，过不了多久，无论是微信还是推特，谁还会继续热烈吐槽今天的大阅兵？就像前不久的塘沽大爆炸，今天还有老百姓在提吗？"</p>
+<p>
+<b>网上网下齐爱国？</b></p>
+<p>
+新华网早在阅兵演练后的8月24日注意到阅兵激发爱国情，该网指出："网民高度关注阅兵相关报道，在新闻跟帖、社区论坛等互动环节由衷抒发内心喜悦和自豪，网上爱国主义热潮涌动，爱国爱军爱家成为网上最强音。"</p>
+<p>
+与此同时，据中国媒体8月底报道，中共中央宣传部、教育部联合下发最新通知，要求各大中小学校在今年秋季"开学第一课"，"把中国共产党和中国东方主战场在二次世界大战中的作用作为一条红线，贯穿抗战历史教育活动的始终，唱响爱党爱国的时代主旋律。"</p>
+
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQUJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方再次为难民放行</a>
 </h2>
 <p>
@@ -52,7 +109,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQSi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾明年启动自造潜艇计划</a>
 </h2>
@@ -83,7 +140,7 @@
 在其预算计划中，台湾国防部指出，台湾尚欠缺潜艇设计能力，但随着落实第一阶段，台湾将有能力深化其船舶设计能力，推进工业和技术。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国逮捕第三名爆炸案嫌疑人</a>
 </h2>
@@ -899,58 +956,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPZh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">惊现难民潮 巴伐利亚不堪重负</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据法新社报道，本周一（8月31日），已有3650人在维也纳下车，几乎所有余下的难民乘客都前往慕尼黑。本周二中午，超过2000名难民抵达慕尼黑火车站。人们给这些难民提供食物和水，难民还要接受体检，并在当地警局登记。几乎在同一时间，约200难民抵达斯图加特和法兰克福。警方表示，其中包括许多家庭。大部分难民来自叙利亚和阿富汗。</p>
-<p>
-面对急剧增长的寻求庇护者数量以及来自匈牙利的难民潮，巴伐利亚州迫切向其他州寻求帮助。巴伐利亚州社会福利部部长穆勒（ Emilia Müller）表示："仅凭巴伐利亚州一己之力不能解决难民问题。"她表示，最近平均每天有近2000难民抵达巴伐利亚州。</p>
-<p>
-越来越多的难民越过塞尔维亚边界涌向匈牙利首都，尽管在匈牙利-塞尔维亚边境地带新修了铁丝网，每天仍有成百上千人越过边界。匈牙利首都布达佩斯火车总站的目击者称，负责维护安全秩序的警察撤离了火车站。自本周一（8月31日），众多难民陆续登上开往维也纳、慕尼黑和柏林等方向的列车。</p>
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18686288">
-
-<input type="hidden" name="player_id" id="player_id_Video18686288" value="18686288"><input type="hidden" name="player_type" id="player_type_Video18686288" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18686288" value="1"><input type="hidden" name="is_old" id="is_old_Video18686288" value="false"><input type="hidden" name="file_name" id="file_name_Video18686288" value="vdt_zh/2015/bchi150901_001_merkel_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18686288" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18686288" value="114"><input type="hidden" name="file_duration" id="file_duration_Video18686288" value="114"><input type="hidden" name="display_date" id="display_date_Video18686288" value=""><input type="hidden" name="media_title" id="media_title_Video18686288" value="德国总理直面难民问题"><input type="hidden" name="linked_title" id="linked_title_Video18686288" value=""><input type="hidden" name="preview_image" id="preview_image_Video18686288" value="/image/0,,18683890_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18686288" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>德国总理直面难民问题</h2>
-</div>
-</div>
-</div>
-</div>
-</div>
-<p>本周二，德国总理默克尔和西班牙首相拉霍伊（Mariano Rajoy）向欧盟国家和欧盟委员会发出呼吁，希望他们能在难民政策上分担责任。默克尔表示，她认为，欧洲必须在与各方都相关的问题上共同找到解决办法。她与拉霍伊都敦促实施另一种安置寻求庇护者的分配方案。</p>
-<p>
-匈牙利保守派总理奥尔班（Viktor Orban）宣布将会与其他欧盟领导人召开会议商讨难民问题。欧盟委员会证实欧委会主席容克将在周四与奥尔班举行会晤。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
