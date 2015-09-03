@@ -51,7 +51,7 @@
 </h2>
 <p>国民党前主席连战在北京同习近平会面时有关中国抗战说法，引起了包括台湾军方及国民党人士在内的批评。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150902_vd_nour_syria_refugee" target="bbc-mirror">从叙利亚到瑞典：女子两千英里的避难之旅</a>
 </h2>
