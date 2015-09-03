@@ -46,7 +46,7 @@
 在其预算计划中，台湾国防部指出，台湾尚欠缺潜艇设计能力，但随着落实第一阶段，台湾将有能力深化其船舶设计能力，推进工业和技术。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQPk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国逮捕第三名爆炸案嫌疑人</a>
 </h2>
