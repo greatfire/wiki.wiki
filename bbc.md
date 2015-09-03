@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military_parade" target="bbc-mirror">中国抗日胜利七十周年阅兵“秀”实力</a>
+</h2>
+<p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
+</h2>
+<p>在阅兵式开始前的演讲中，习近平把中国定义为二战中的“东方主战场”，强调中国“为世界反法西斯胜利作出了重要贡献”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_skorea_diplomacy_reax" target="bbc-mirror">朴槿惠出席北京阅兵　韩媒热议“朴习会”</a>
+</h2>
+<p>赴华参加中国抗战胜利70周年阅兵仪式的韩国总统朴槿惠与中国国家主席习近平会谈。“朴习会”成为星期四（9月3日）韩国各家报纸的报导与评论重点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_china_navy" target="bbc-mirror">白令海出现5艘中国军舰 白宫称无威胁</a>
 </h2>
 <p>美国五角大楼官员说，5艘中共海军舰艇出现在白令海海域。白宫发言人表示，没有发现这些中国海军舰只有任何威胁性的活动。</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_live_wwii_china_military_parade" target="bbc-mirror">实时播报：中国抗日战争胜利70周年阅兵</a>
 </h2>
@@ -113,27 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_skorea_president_china_diplomacy" target="bbc-mirror">朴槿惠：“对中国舒缓韩朝关系角色致谢”</a>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150902_hongkong_wwii_relics" target="bbc-mirror">视频：香港保卫战遗迹</a>
 </h2>
-<p>韩国总统朴槿惠为出席中国的“抗战胜利纪念日”阅兵仪式，周三（9月2日）起展开三天两夜的访华行程。她与中国国家主席习近平见面，对日前韩半岛情势紧张时，中国扮演韩朝间沟通桥梁角色表达感谢。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_japan_olympics_logo" target="bbc-mirror">东京奥运既定标志停用剽窃嫌疑迭起</a>
-</h2>
-<p>东京奥林匹克组织委员会宣布停止使用2020年东京奥运、残奥既定标志的风波，周三（9月2日）继续在发酵，新的焦点是谁该为经济损失赔偿？谁该负政治责任？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_hongkong_hku_convocation" target="bbc-mirror">港大旧生通过议案要求校委会确认副校长任命</a>
-</h2>
-<p>香港大学毕业生评议会以大比数投票，要求校委会确认副校长任命、及修改香港大学条例，特首不再担任香港大学校监。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_us_china_church_lawyer" target="bbc-mirror">美国要求中国释放浙江教会维权律师张凯</a>
-</h2>
-<p>美国外交官证实，中国教会维权律师张凯在与他会面前夕遭浙江温州警方抓捕，美方要求放人。</p>
+<p>BBC中文网邀请两位历史专家， 走访香港三个二战遗迹。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
