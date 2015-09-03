@@ -39,7 +39,7 @@
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国举行抗战胜利七十周年阅兵，展示多种武器，当中最惹人关注的是首次现身的东风-21D导弹，它被外界称为“航空母舰杀手”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_profile_china_military_parade_history" target="bbc-mirror">新闻焦点：盘点中国军队的历次裁军</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>BBC中文网将于9月4日（周五）北京时间傍晚7点到7点45分举行一场谷歌环聊（Google Hangout）视频讨论，从阅兵看纪念抗战的意义，并邀请中、港、台和日本的嘉宾参加。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_gal_beijing_military_parade" target="bbc-mirror">图辑：北京举行“9·3”大阅兵</a>
 </h2>
 <p>中国星期四（9月3日）在北京举行抗战胜利七十周年阅兵仪式，展示中国的军事实力。习近平亦宣布裁军30万。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
 </h2>
