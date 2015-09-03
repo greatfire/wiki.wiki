@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵（一）</a>
+</h2>
+<p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
@@ -39,19 +45,19 @@
 </h2>
 <p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
 </h2>
 <p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_military_parade_response" target="bbc-mirror">台湾舆论对中国阅兵评论不一</a>
 </h2>
 <p>中国在北京举行的九三阅兵连日来受到台湾媒体关注，除了关注焦点之一的连战外，台媒也对阅兵作了其它方面评论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_df-21d_missile_launchers" target="bbc-mirror">北京阅兵：“航母杀手”东风-21D导弹首现身</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>身兼中央军委主席的中共中央总书记习近平3日宣布，中国将裁减军队员额30万。这将是中国军队自中共掌权后第11次裁军行动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_googlehangout_panel_discussion_beijing_parade" target="bbc-mirror">视频讨论预告：北京阅兵是为了“秀肌肉”吗?</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
 </h2>
 <p>由于人数创纪录的移民在欧盟内流动，欧盟国家争相推出应对移民潮的紧急措施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_live_wwii_china_military_parade" target="bbc-mirror">实时播报：中国抗日战争胜利70周年阅兵</a>
-</h2>
-<p>中国举行盛大阅兵式纪念二次大战抗日战争胜利70周年，俄罗斯、韩国等多国领导人出席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
