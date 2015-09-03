@@ -27,7 +27,7 @@
 </h2>
 <p>在阅兵式开始前的演讲中，习近平把中国定义为二战中的“东方主战场”，强调中国“为世界反法西斯胜利作出了重要贡献”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_skorea_diplomacy_reax" target="bbc-mirror">朴槿惠出席北京阅兵　韩媒热议“朴习会”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国五角大楼官员说，5艘中共海军舰艇出现在白令海海域。白宫发言人表示，没有发现这些中国海军舰只有任何威胁性的活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_parade" target="bbc-mirror">北京大阅兵在即 核心区处于高度戒备</a>
 </h2>

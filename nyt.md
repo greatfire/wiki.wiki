@@ -134,7 +134,7 @@
 </h2>
 <p>土耳其法庭周一判决两名Vice记者和一名新闻助理协助恐怖组织犯罪。新闻机构和组织坚决否认。（中文网欢迎读者试译本文。）摘要：土耳其法庭周一判决，此前在该国东南部被抓的两名英籍Vice记者和一名伊拉克籍新闻助理“知情并自愿地协助恐怖武装组织”。Vice和众多权利组织予以否认及声援。ISTANBUL — Terrorism charges in Turkey against three Vice News journalists were denounced Tuesday as baseless by media advocacy groups and a lawyer for the men....</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://dghiur1u8xlqa.cloudfront.net/china/20150901/cc01history/" target="nyt-mirror">红色的阅兵式，蓝色的抗战史？</a>
 </h2>
