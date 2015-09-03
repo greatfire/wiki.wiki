@@ -21,7 +21,7 @@
 </h2>
 <p>前往中国大陆参加“抗战七十周年阅兵仪式”的国民党前主席连战搭机返台，随行人员入境时遭到台联人士丢鞋抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_europe_migrants_hungary" target="bbc-mirror">欧洲难民潮：难民同匈牙利警察发生冲突</a>
 </h2>
@@ -33,13 +33,13 @@
 </h2>
 <p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">中国足球队在“胜利日”未能取胜香港队</a>
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子经历的惨剧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">移民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
 </h2>
 <p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子遇难的遭遇。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150903_ana_china_military_cut" target="bbc-mirror">分析：中国阅兵日宣布裁军传递什么信号？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国老百姓谈北京大阅兵感受（二）</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵（一）</a>
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
 </h2>
