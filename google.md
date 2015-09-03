@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://webwebweb.com/"
+                <!-- <td><a href="http://suche.web.de/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
-    <li><a href="http://ggss.cc/">http://ggss.cc/</a></li>
-    <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+<li><a href="https://duliziyou.com/">https://duliziyou.com/</a></li>
+    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
     </ul>

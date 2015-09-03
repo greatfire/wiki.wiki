@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一张让人动容的照片</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一名死亡儿童横尸海滩，这是一幅令人深感震惊的画面。它向人们展示了一段徒劳、可怕、通向死亡的逃亡路程。他们想逃离饱受内战蹂躏的叙利亚。这是一个瞬间的画面，在叙利亚每天都在发生这样的事情。但这张照片展示了内战的可怕与残酷。这个画面令人震撼，令人心痛无语，令人感到无力，也令我们默默地陷入沉思。</p>
+<p>
+这是一张令我们所有人都深受触动的照片，也许是本年度，甚至是最近10年中最具震撼力的照片。它体现了最近几个月来所有令我们深受触动和感到愤怒的东西。同时这也是一张可怕的照片。它是否应该、是否可以、是否必须被公诸于众？ 我们德国之声一定要展示这幅画面吗？</p>
+<p>
+我们有足够的具有说服力和值得深思的理由不展示这幅照片。因为这
+<a href="http://dw.com/zh/%E5%8F%97%E6%AD%A7%E8%A7%86%E7%9A%84%E9%9A%BE%E6%B0%91%E5%84%BF%E7%AB%A5/a-17912765">事关孩子的尊严</a>以及我们媒体的理性克制。但是我们决定予以展示，不是为了引起轰动效应、不是为了提高"点击率"、也不是为了扩大我们的电视收视率。我们展示这幅照片，是因为我们所有人的心灵受到震撼。</p>
+<p>
+我们之所以决定展示，因为它是难民悲剧的象征：这个
+<a href="http://dw.com/zh/%E5%A4%A7%E6%89%B9%E9%9A%BE%E6%B0%91%E5%84%BF%E7%AB%A5%E6%82%A3%E6%9C%89%E5%BF%83%E7%90%86%E7%96%BE%E7%97%85/a-15845448">无辜孩子</a>的父母为了给他一个更人道、更美好的未来，将他带上了充满生命危险的路程，导致他在大海中丧生。我们展示这张照片，也是因为它给我们敲响了警钟，令我们在编辑部会议上陷入沉思和无语。难民的苦难和死亡令我们震动。我们展示这个画面，是因为我们感受到了难民的苦难，在紧张的新闻报道工作中，我们在这张图片前停下了脚步。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</em></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQgB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么要刊登这张照片？</a>
 </h2>
 <p>
@@ -33,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界媒体热评天安门广场阅兵</a>
 </h2>
@@ -358,7 +378,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">廖亦武柏林“拷问”艾未未</a>
 </h2>
@@ -840,122 +860,6 @@ rechts
 <p>
 如果欧盟内政部长们在两周后才召开的特别会议上不能迅速就彻底改革都柏林协议以及建立共同的庇护申请中心获得共识，并就分配标准达成协议，欧盟就会重回栏杆、栅栏和界墙的时代。这将给难民带来何种悲惨命运已是不言而喻，同时也将意味着欧洲一体化大业陷入危急状态。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GPyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京大阅兵 国共难释怀</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)9月3日的阅兵式，北京邀请了多个国家的首脑、政要以及战争老兵参加。许多欧美国家的政府官员都婉拒了邀请。而大陆当局的邀请函，也发送给了一些台湾的政界人士。</p>
-<p>
-尽管近年来台海两岸的局势出现了明显缓和，但是双方至今没有签署和平协议。中共当局依然坚持台湾是其领土的一部分，并且表示不放弃武力统一台湾的可能性；而当前台湾执政的国民党当局也仍然将大陆视作中华民国的一部分。</p>
-<p>
-究竟谁才能代表中国？这一争议也体现在对抗日战争的解读上。今年初以来，台湾陆委会已经多次要求退休政府官员以及退役军人不要接受大陆纪念抗战活动的邀请。不过，台湾的现行法律并不禁止退休官员及军人访问大陆。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18689441/18685399" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685399_404,00.jpg" alt="China Lien Chan und Xi Jinping Treffen in Peking" title="连战与习近平周二在北京会晤"></a>
-<p>连战与习近平周二在北京会晤</p>
-</div> <p>
-尽管如此，大部分政界人士依然响应了陆委会的号召。但依然有例外：比如曾经担任副总统的国民党前主席连战，他已经在8月30日前往北京。即便马英九总统亲自出马呼吁，也无法阻止连战。后者强调，他参加阅兵完全是以个人身份。</p>
-<p>
-本周二(9月1日)，连战与习近平进行了会晤。据连战的发言人透露，双方主要就两岸合作编写历史教材一事进行了讨论。</p>
-<p>
-台湾国立金门大学国际暨大陆事务学系的政治学者邱垂正认为，连战此行北京，可能也夹杂着个人经济利益。他在接受德国之声采访时指出，连战的家族与大陆有着紧密的商贸往来。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18689441/18640151" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640151_404,00.jpg" alt="Japan Kapitulation USS Missouri 2. September 1945" title="登上美军密苏里号战列舰参加日本投降仪式的，也是中华民国政府的代表。"></a>
-<p>登上美军"密苏里"号战列舰参加日本投降仪式的，也是中华民国政府的代表。</p>
-</div> <p>
-<b>对历史的不同解读</b></p>
-<p>
-除了连战，还有不少现居台湾的抗战老兵也将出席北京的阅兵式，这也在台湾引发了不安。国民党方面担心，台湾老兵参加北京阅兵，将会在无形中为中共的历史解读撑腰。中共一直宣称自己在1937年至1945年间是"抗日战争的中流砥柱"。</p>
-<p>
-台北中央研究院近代史研究所的陈仪深教授在接受德国之声采访时指出，北京选择的阅兵日期就令国民党非常尴尬。他解释说，按照惯例，国民党政府也会在9月3日"军人节"纪念抗战胜利。当时登上美军"密苏里"号战列舰参加受降仪式的，也是中华民国政府的代表。陈仪深认为，北京将阅兵日期选在9月3日，在台北方面看来就是在挑战国民党在抗战中的领导地位。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%85%E5%85%B5%E5%89%8D%E5%A4%9C-%E5%98%89%E5%AE%BE%E5%90%8D%E5%8D%95%E5%8F%88%E5%87%BA%E5%8F%98%E5%8C%96/a-18689247" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阅兵前夜 嘉宾名单又出变化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于北京的邀请，一些受邀者在"来与不来"这一问题上显得十分就纠结。临近阅兵举行的最后时刻，印尼和巴布亚新几内亚对是否出席做出了新的决定。 (02.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%9E%E4%BC%9A%E8%B0%88%E6%8A%97%E6%88%98-%E8%BF%9E%E6%88%98%E7%A7%B0%E4%B8%AD%E5%85%B1%E9%A2%86%E5%AF%BC%E6%95%8C%E5%90%8E%E6%88%98%E5%9C%BA/a-18685189" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习连会谈抗战 连战称中共领导“敌后战场”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾前副总统连战周二与中国国家主席习近平会面，双方再次重申九二共识。连战表示，八年抗战时国民党领导“正面战场”，中共领导“敌后战场”，此一说法遭台湾总统府严辞驳斥。 (01.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E9%98%85%E5%85%B5%E5%BC%8F%E8%AE%A9%E5%8F%97%E9%82%80%E8%80%85%E5%B7%A6%E5%8F%B3%E4%B8%BA%E9%9A%BE/a-18683407" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京阅兵式让受邀者左右为难 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国周四将举行九三大阅兵，多国政要预定出席。德国前总理施罗德因计划参加阅兵式遭受民间团体批评。台湾前副总统连战则不顾政界的反弹执意前往北京观礼。 (31.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%8E%E9%98%85%E5%85%B5%E5%8C%97%E4%BA%AC%E5%8A%A8%E7%9C%9F%E6%A0%BC-%E7%99%BD%E5%8A%A0%E9%BB%91%E4%B8%8D%E9%97%B4%E6%96%AD%E4%B8%A5%E6%9F%A5/a-18683186" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">迎阅兵北京动真格 “白加黑”不间断严查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距北京大阅兵还有不到三天，中国当局再发禁令：北京城内六区及通州上空1日起禁止放飞任何鸟类、风筝等影响飞行安全的物体。“阅兵蓝”的背后是企业停产和更严格的管控。 (31.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E8%B5%B4%E9%99%86%E5%87%BA%E5%B8%AD%E9%98%85%E5%85%B5-%E5%8F%B0%E5%8C%97%E5%BF%83%E6%9C%89%E5%8D%83%E5%8D%83%E7%BB%93/a-18680098" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战赴陆出席阅兵 台北心有千千结</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>连战将出席9月3日北京的大阅兵，之前将在9月1日和习近平第3次会面。台湾各界质疑他为中共对抗战史的诠释背书。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%9E%E6%88%98%E5%B0%86%E8%B5%B4%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%98%85%E5%85%B5-%E5%8F%B0%E9%99%86%E5%A7%94%E4%BC%9A%E5%8A%9D%E6%B0%91%E4%BC%97%E5%88%AB%E5%8E%BB/a-18678607" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">连战将赴北京大阅兵 台陆委会劝民众别去</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距离北京大阅兵倒计时一周，台湾陆委会再次向受邀参加大陆抗战纪念活动的台湾民众发出呼吁，尽量避免，最好不要出席。大陆国台办周五证实，国民党前主席连战将亲赴阅兵典礼。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB%E8%BF%8E%E6%9D%A5%E9%98%85%E5%85%B5%E6%96%B0%E5%B8%B8%E6%80%81/a-18679862" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：中国政治迎来“阅兵新常态”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大阅兵前夕出现的种种荒唐现象，会在9月3日之后消失吗？时评人长平认为，强化社会控制可能成为一种“新常态”。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>台湾的特殊历史地位</b></p>
-<p>
-陈仪深教授认为，国民党将自己视作抗战的主体固然有其历史正确性，但是对那场战争的纪念却和台湾本地的民众没有太大的关联。1945年10月之前，台湾都是日本的殖民地，根本没有参与抗日战争。恰恰相反：许多来自台湾的青年还参加了日本皇军，甚至前往中国大陆参战。1945年之后，国民党政府才接管了台湾。但是，在过去几十年间，台北的中华民国政府却无意从台湾本土的视角去解读历史。陈仪深指出，美军轰炸机在二战期间也对日治台湾进行过空袭，但是至今台湾却没有任何纪念碑纪念空袭受害者。</p>
-<p>
-<b>阅兵另有意图</b></p>
-<p>
-国立金门大学的邱垂正则注意到了北京方面在阅兵式背后的其他意图。他说，随着反腐运动的深入，习近平在大陆政坛广泛树敌，而他在军中推行的改革措施也受到了尖锐批评。邱垂正认为，在这一时刻，阅兵之类的大型活动将有助于巩固权力，确保习近平在军内的威信。此外，邱垂正还指出，北京也意图通过阅兵来震慑日本等与中国存有领土争议的邻国。</p>
-<p>
-邱垂正认为，纪念战争，最重要的意义应该是吸取历史教训、避免灾难重演；纪念战争受害者可以通过音乐会、展览、学术论坛等多种形式进行，而阅兵这种意在展示军事实力的行为则是不合时宜的，这与人类追求自由与和平的潮流不相称。</p>
-<p>
-自从台湾1991年废止凌驾于《中华民国宪法》之上的《动员戡乱时期临时条款》之后，台北当局就放弃了以军事武力解决"大陆问题"的选项。邱垂正指出，与此相反，大陆方面至今依然有千余枚导弹瞄准台湾。他想问一下参加北京阅兵的台湾退休官员及退役军人：当那些通常瞄准台湾的武器通过阅兵观礼台前时，他们是否也会鼓掌？</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
