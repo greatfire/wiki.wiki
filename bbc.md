@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
+</h2>
+<p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
+</h2>
+<p>法国司法当局证实，调查人员在机翼残骸上发现了三个号码，其中一个号码与失踪HM370襟副翼的序列号一致。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150903_ana_china_military_cut" target="bbc-mirror">分析：中国阅兵日宣布裁军传递什么信号？</a>
 </h2>
 <p>中国在阅兵日宣布裁军30万。如果裁军是“和平的姿态”、“意想不到的橄榄枝”，中国为什么要展示非防御性武器来纪念抗战胜利与和平呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_ana_eu_migrant_crisis" target="bbc-mirror">欧洲难民潮：一张“震惊人心”的相片</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_googlehangout_panel_discussion_beijing_parade" target="bbc-mirror">视频讨论预告：北京阅兵是为了“秀肌肉”吗?</a>
 </h2>
 <p>BBC中文网将于9月4日（周五）北京时间傍晚7点到7点45分举行一场谷歌环聊（Google Hangout）视频讨论，从阅兵看纪念抗战的意义，并邀请中、港、台和日本的嘉宾参加。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_gal_beijing_military_parade" target="bbc-mirror">图辑：北京举行“9·3”大阅兵</a>
-</h2>
-<p>中国星期四（9月3日）在北京举行抗战胜利七十周年阅兵仪式，展示中国的军事实力。习近平亦宣布裁军30万。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
-</h2>
-<p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
