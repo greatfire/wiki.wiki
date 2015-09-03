@@ -105,13 +105,13 @@
 </h2>
 <p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military_parade" target="bbc-mirror">中国抗日胜利七十周年阅兵“秀”实力</a>
 </h2>
 <p>中国举行七十周年抗战胜利的阅兵仪式，仪式盛大史无前例，展示中国的军事实力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_xi_reduce_military" target="bbc-mirror">习近平阅兵讲演宣布中国裁军30万</a>
 </h2>
