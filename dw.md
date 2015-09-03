@@ -54,7 +54,7 @@
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场</b></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：阅兵式的“谎言”和“真相”</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">廖亦武柏林“拷问”艾未未</a>
 </h2>
