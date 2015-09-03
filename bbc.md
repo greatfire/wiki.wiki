@@ -21,7 +21,7 @@
 </h2>
 <p>美国五角大楼官员说，5艘中共海军舰艇出现在白令海海域。白宫发言人表示，没有发现这些中国海军舰只有任何威胁性的活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_parade" target="bbc-mirror">北京大阅兵在即 核心区处于高度戒备</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国政府将对就欧盟资格去留公投的竞选拉票的规则方案进行重大调整。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_thai_blast_fingerprints" target="bbc-mirror">曼谷爆炸案：“指纹与逮捕嫌疑人相符”</a>
 </h2>
