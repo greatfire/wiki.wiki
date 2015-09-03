@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googke.me/"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://s.bt.gg/">https://s.bt.gg/</a></li>
-    <li><a href="https://goge.ml/">https://goge.ml/</a></li>
+<li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
+    <li><a href="http://g.itechzero.com/">http://g.itechzero.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="https://www.xiankaba.club/">https://www.xiankaba.club/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
     </ul>
