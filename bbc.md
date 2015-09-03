@@ -27,7 +27,7 @@
 </h2>
 <p>试图前往奥地利和德国的难民同匈牙利警察发生冲突，在布达佩斯以西大约40公里的小镇比奇凯出现扭打场面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一张来自土耳其的相片，显示的是一名警察在海边抱着一个幼童的遗体，幼童据说是因为船只翻覆而被淹死的难民。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_nkorea_russia" target="bbc-mirror">韩国舆论：中国逐渐近韩国、远朝鲜</a>
 </h2>
