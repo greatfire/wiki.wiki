@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_lienchan" target="bbc-mirror">连战返台快速通关 随行人员遭丢鞋抗议</a>
+</h2>
+<p>前往中国大陆参加“抗战七十周年阅兵仪式”的国民党前主席连战搭机返台，随行人员入境时遭到台联人士丢鞋抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_europe_migrants_hungary" target="bbc-mirror">欧洲难民潮：难民同匈牙利警察发生冲突</a>
 </h2>
 <p>试图前往奥地利和德国的难民同匈牙利警察发生冲突，在布达佩斯以西大约40公里的小镇比奇凯出现扭打场面。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国老百姓谈北京大阅兵感受（二）</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_military_parade" target="bbc-mirror">台湾出席北京阅兵名单曝光惹争议</a>
-</h2>
-<p>中国国民党前主席，台湾前副总统连战夫妇与新党主席郁慕明等人，周四（3日）登上天安门城楼观看阅兵仪式。此次受邀的台湾观礼代表约300人，名单随照片曝光引发争议。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
