@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统参选人希拉里新一批电子邮件显示，澳洲前总理陆克文2010年被迫辞职后，曾希望希拉里打电话安慰他，但等了几天都没有收到回音。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_eu_migrants" target="bbc-mirror">欧盟国家争相推出应对移民潮紧急措施</a>
 </h2>
