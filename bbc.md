@@ -63,7 +63,7 @@
 </h2>
 <p>中国在阅兵日宣布裁军30万。如果裁军是“和平的姿态”、“意想不到的橄榄枝”，中国为什么要展示非防御性武器来纪念抗战胜利与和平呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_ana_eu_migrant_crisis" target="bbc-mirror">欧洲难民潮：一张“震惊人心”的相片</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
 </h2>
