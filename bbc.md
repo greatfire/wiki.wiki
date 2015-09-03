@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150903_ana_china_military_cut" target="bbc-mirror">分析：中国阅兵日宣布裁军传递什么信号？</a>
+</h2>
+<p>中国在阅兵日宣布裁军30万。如果裁军是“和平的姿态”、“意想不到的橄榄枝”，中国为什么要展示非防御性武器来纪念抗战胜利与和平呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
 </h2>
 <p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
 </h2>
 <p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_parade_japan_reax" target="bbc-mirror">日本议论中国纪念抗战胜利大阅兵</a>
-</h2>
-<p>中国9·3大阅兵日本传媒虽没直播，但官民都紧盯着中国这个纪念抗战胜利70周年的重大仪式目的是什么。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
