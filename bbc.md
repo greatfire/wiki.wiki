@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_gal_beijing_military_parade" target="bbc-mirror">图辑：北京举行“9·3”大阅兵</a>
+</h2>
+<p>中国星期四（9月3日）在北京举行抗战胜利七十周年阅兵仪式，展示中国的军事实力。习近平亦宣布裁军30万。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_parade_jiang" target="bbc-mirror">江泽民李鹏曾庆红现身北京阅兵式</a>
 </h2>
 <p>大批“老领导”现身阅兵式，包括前中共领导人江泽民，以及被传闻热议的李鹏和曾庆红。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国即将于周四在北京天安门广场举行规模盛大的阅兵仪式，纪念中国抗日战争胜利暨世界反法西斯胜利70周年。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150902_us_clinton_rudd" target="bbc-mirror">澳前总理陆克文遭逼退“曾盼希拉里安慰”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150902_china_vday_medal" target="bbc-mirror">12位“中国人民的老朋友”获颁抗战纪念章</a>
 </h2>
 <p>9月2日，中共中央政治局7名常委悉数出席为30名抗张功臣办法纪念章。颁奖名单上出现了国民党军队著名将领的后代，还有12位“中国人民的老朋友”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150902_fooc_us_family_russian_cousins" target="bbc-mirror">记者来鸿：“令人心碎”的一段美俄边界</a>
-</h2>
-<p>白令海峡中的两座小岛，间隔只有两英里，一个属于美国，一个属于俄国。冷战铁幕降下来了，但是，一条冰幕仍然难以逾越。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
