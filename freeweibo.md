@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3883432616326535" target="freeweibo-mirror">投降日军的伪军将领称，他们投降日军的目的，就是为了和日军联手…</a>
+</h2>
+<p>投降日军的伪军将领称，他们投降日军的目的，就是为了和日军联手消灭共产党。由此可见他们没投降日军前，这些“友军”对共军是什么样的态度。 http://t.cn/Ry2H06X</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3883413298153946" target="freeweibo-mirror">SPAM 男女拍拖，到底拍几耐就可以做爱？D女仔居然咁嚟回答…</a>
 </h2>
 <p>SPAM 男女拍拖，到底拍几耐就可以做爱？D女仔居然咁嚟回答！吓咗我一跳！男女都应该睇睇。睇内容请加 微-信-号：gzhappy123，然后发送数字：888，即显示内容!!<br><img src="http://ww3.sinaimg.cn/large/983b0720gw1evqkyr0m6pj20cw08yq4a.jpg"></p>
@@ -60,7 +66,7 @@
 </h2>
 <p>SPAM 长微博已经是这种形态了啊？！ http://t.cn/Ry2JZ8v</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883351163695152" target="freeweibo-mirror">//@王小峰_带三个表: 怎么举报？//@侯虹斌: 这是一个…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3883341726504175" target="freeweibo-mirror">SB！</a>
 </h2>
 <p>SB！</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3883340044036178" target="freeweibo-mirror">昨天微信本想拉黑所有月餅SB的，可是最後祗刪掉了兩個。一個是…</a>
-</h2>
-<p>昨天微信本想拉黑所有月餅SB的，可是最後祗刪掉了兩個。一個是普京的粉，那種一見就褲子濕還非要說出來的勁兒，實在讓人受不了，並且其一貫SB。喜歡普京的兲朝女，一般都有共同點，就是對權勢的極度熱愛。另一個是在現場，已經自我暈菜，與平時差別巨大。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>

@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”再毁珍贵古迹</a>
 </h2>
@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">300名难民逃离匈牙利境内一处难民登记所</a>
 </h2>
@@ -102,7 +102,7 @@
 有报道称，埃廉·库尔迪家的一个亲戚目前住在加拿大温哥华，所以埃廉·库尔迪一家原本也想逃到加拿大。这家人先从叙利亚北部逃亡到土耳其，然后原本计划通过地中海到达希腊的一个岛，但是却在途中发生不幸。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼决定取消高铁项目 考虑改建中速铁路</a>
 </h2>
@@ -438,7 +438,7 @@ rechts
 大多数德国人赞同这一道德责任。精英们更不用说了。可惜，一小撮人中伤、反对难民。不用说，这很不好，不过，那毕竟只是极少数。然而，谁都不应完全排除这样一种可能性，即：从令人惊讶的助人为乐状态中会产生出一个不堪重负的社会；同情蜕变为拒绝。因此，政界该行动了。政府应该说明，它有何种计划，并说明在国家层面和欧洲层面，什么是行的，什么不行了。我们正处在非常状态中。国家已显出不知所措。至少到目前为止，它比其公民更显得不堪重负。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国认为难民潮是挑战更是机遇</a>
 </h2>
