@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150904_coc_china_viewpoint_ticket_price" target="bbc-mirror">大家谈中国：景区门票定价也要“先国家之忧而忧”</a>
+</h2>
+<p>中秋节和十一长假即将到来，各地、景区在门票价格上“磨刀霍霍”，准备大涨价狠宰一把。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_europe_migrants_hungary" target="bbc-mirror">欧洲难民潮：难民同匈牙利警察发生冲突</a>
 </h2>
 <p>试图前往奥地利和德国的难民同匈牙利警察发生冲突，在布达佩斯以西大约40公里的小镇比奇凯出现扭打场面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
-</h2>
-<p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
