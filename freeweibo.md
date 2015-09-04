@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM //@逆风蝴蝶: 最右你是要把孙子挂上去？那不和金三一样了？ //@朱孝顶律师: //@刘志强律师: //@密大罗: //@远东大民:尼玛！这不欺负人吗。爷爷还挂在天安门墙上。却让孙子坐在地上！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883197077223541" target="freeweibo-mirror">知道呀，宋祖英//@madeinchinavictor：因为…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>不承认中华民国的法统，却继承中华民国的功业，不要脸。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883144782603196" target="freeweibo-mirror">SPAM 所谓“左手敬礼”的经典，就是当代版的“秉烛”。NM…</a>
 </h2>
