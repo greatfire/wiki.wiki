@@ -21,7 +21,7 @@
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
@@ -32,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_shirne" target="bbc-mirror">曼谷爆炸中遭损坏的四面佛金像修复</a>
 </h2>
 <p>泰国的艺术家已经把在上个月的曼谷爆炸中损毁的四面佛雕像修复。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_thai_shrine" target="bbc-mirror">视频：曼谷四面佛修复完毕举行开光仪式</a>
+</h2>
+<p>上个月在曼谷四面佛修复完毕举行开光仪式。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
 </h2>
 <p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">世界杯：“中港大战”气氛紧张下握手言和</a>
 </h2>
 <p>在中国深圳举行的世界杯足球亚洲区C组小组赛中，做客的香港队与主队中国国家队经90分钟激战后以0比0打成平手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">中国足球队在“胜利日”未能取胜香港队</a>
-</h2>
-<p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
