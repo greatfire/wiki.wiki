@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_indonesia_china_japan_train" target="bbc-mirror">印尼放弃中日高铁方案改建中速铁路</a>
+</h2>
+<p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
+</h2>
+<p>越南驻菲律宾大使张兆棠说，越菲两国将加强合作，按照国际法以最为和平的方式解决所有同南中国海相关的问题。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_lienchan" target="bbc-mirror">连战返台快速通关 随行人员遭丢鞋抗议</a>
 </h2>
 <p>前往中国大陆参加“抗战七十周年阅兵仪式”的国民党前主席连战搭机返台，随行人员入境时遭到台联人士丢鞋抗议。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵（一）</a>
 </h2>
 <p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_china_military" target="bbc-mirror">中国军方透露裁军细节引发网民热议</a>
-</h2>
-<p>中国国防部发言人杨宇军表示，最新裁军重点是压减老旧装备部队，精简机关和非战斗机构人员，调整优化军队结构。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150903_fooc_somalia_piracy" target="bbc-mirror">记者来鸿：海盗要杀回马枪？</a>
-</h2>
-<p>海盗销声匿迹？不过是在休眠而已。索马里警告，不创造就业机会、改善岸上治安、打击非法捕捞，海盗必将死灰复燃。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
