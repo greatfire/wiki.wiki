@@ -75,7 +75,7 @@
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_shirne" target="bbc-mirror">曼谷爆炸中遭损坏的四面佛金像修复</a>
 </h2>
