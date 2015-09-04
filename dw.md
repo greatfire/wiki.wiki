@@ -158,7 +158,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”再毁珍贵古迹</a>
 </h2>
@@ -182,7 +182,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">300名难民逃离匈牙利境内一处难民登记所</a>
 </h2>
@@ -315,7 +315,7 @@ rechts
 目前，日本是印尼的第二大投资国，中国则排名第十。而中国则是印尼最大的贸易伙伴，紧随其后的则是日本。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR0q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳欲加入美日印军演 越南菲律宾成战略伙伴</a>
 </h2>
@@ -514,7 +514,7 @@ rechts
 <a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%9A%BE%E6%B0%91%E8%90%A5-%E8%AA%93%E4%B8%8D%E5%AE%B9%E5%BF%8D%E4%BB%87%E5%A4%96%E8%A1%8C%E4%B8%BA/a-18673876">难民重新寻找住处</a>。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确定！留尼汪岛飞机残骸来自MH370</a>
 </h2>
