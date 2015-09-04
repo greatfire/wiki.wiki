@@ -21,7 +21,7 @@
 </h2>
 <p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_peston_iv_liuxiaoming" target="bbc-mirror">视频：中国驻英大使刘晓明接受BBC采访</a>
 </h2>
