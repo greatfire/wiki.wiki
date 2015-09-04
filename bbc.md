@@ -93,7 +93,7 @@
 </h2>
 <p>韩国总统朴槿惠在北京天安门广场参加二战结束70周年阅兵式，韩国舆论多对此抱肯定，认为韩国成功牵引中国扮演解决朝鲜问题的积极角色。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150903_press_review_china_military" target="bbc-mirror">英媒：中国阅兵非宣扬和平而是炫耀武力</a>
 </h2>
