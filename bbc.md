@@ -93,7 +93,7 @@
 </h2>
 <p>曾任台湾副总统与国民党主席的连战在参加中国阅兵返台后，遭到抗议及司法告发，国民党称将会由考纪会或中常会“共同讨论”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_uk_refugees" target="bbc-mirror">英国承诺将接受更多的叙利亚难民</a>
 </h2>
