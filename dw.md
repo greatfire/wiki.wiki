@@ -36,7 +36,7 @@
 调查人员仍在继续寻找马航MH370客机的其余残片。法国军方出动了军机和舰只在印度洋1000平方公里的海域进行搜索。留尼汪岛的海岸线也被多次搜寻。虽然搜索人员找到一些疑似物件，但是这些物件都不是来自马航失联客机。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQjT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：感动之国</a>
 </h2>
