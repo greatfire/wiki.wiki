@@ -62,7 +62,7 @@
 有报道称，埃廉·库尔迪家的一个亲戚目前住在加拿大温哥华，所以埃廉·库尔迪一家原本也想逃到加拿大。这家人先从叙利亚北部逃亡到土耳其，然后原本计划通过地中海到达希腊的一个岛，但是却在途中发生不幸。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼决定取消高铁项目 考虑改建中速铁路</a>
 </h2>
@@ -276,7 +276,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQkd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“维吾尔人是曼谷悲剧的核心”</a>
 </h2>
