@@ -57,7 +57,7 @@
 </h2>
 <p>美国芝加哥一男子不小心误把自拍裸照发给了他求职的公司经理，结果丢掉了本已得到的工作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150904_coc_china_viewpoint_ticket_price" target="bbc-mirror">大家谈中国：景区门票定价也要“先国家之忧而忧”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_shirne" target="bbc-mirror">曼谷爆炸中遭损坏的四面佛金像修复</a>
 </h2>
