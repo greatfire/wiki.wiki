@@ -303,7 +303,7 @@ rechts
 据德新社掌握的信息，奥迪汽车公司总裁施泰德（Rupert Stadler）是接替珀奇作为大众财务总监一职的人选之一。但是据记者从大众集团内部了解，候选人有好几个，具体要安排谁来担任继任者，目前尚未最终敲定。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR0Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战参加中国阅兵式 国民党考虑党纪处分</a>
 </h2>
