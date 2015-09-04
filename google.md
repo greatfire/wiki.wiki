@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cellmean.com/"
+                <!-- <td><a href="http://gfsoso.hao136.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
-    <li><a href="https://hk.g.net.co/">https://hk.g.net.co/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+<li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
+    <li><a href="https://g.lightss.org/">https://g.lightss.org/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
     </ul>
