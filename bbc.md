@@ -105,7 +105,7 @@
 </h2>
 <p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_europe_migrant_crisis_update" target="bbc-mirror">欧洲难民潮：难民与匈牙利警方继续对峙</a>
 </h2>
