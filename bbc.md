@@ -39,7 +39,7 @@
 </h2>
 <p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
 </h2>
