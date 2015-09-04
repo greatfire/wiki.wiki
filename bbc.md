@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
+</h2>
+<p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_tw_kmd_judge_lienchan" target="bbc-mirror">国民党称将由考纪会或中常会“讨论”连战</a>
 </h2>
 <p>曾任台湾副总统与国民党主席的连战在参加中国阅兵返台后，遭到抗议及司法告发，国民党称将会由考纪会或中常会“共同讨论”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>面对日益加深的难民危机，英国首相卡梅伦宣布，英国将接受“数以千计”的更多的叙利亚难民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_church_lawyer_police_notice" target="bbc-mirror">浙江教会维权律师张凯被控窃取机密罪名</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">难民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
 </h2>
 <p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子经历的惨剧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">移民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
-</h2>
-<p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子遇难的遭遇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
