@@ -17,6 +17,106 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GQv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国认为难民潮是挑战更是机遇</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德国雇主联合会主席克拉默(Ingo Kramer)日前在接受《南德意志报》采访时呼吁应当尽快允许难民进入德国就业市场。他指出，目前的避难申请者依然会连续多个月被排除在就业市场之外，这种情况亟待改变。克拉默还呼吁当局应当从难民入境的第一天起就提供德语课程，并且对培训期的年轻人颁发居留权。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%88%E7%89%99%E5%88%A9%E8%AD%A6%E6%96%B9%E5%90%91%E9%9A%BE%E6%B0%91%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8/a-18692877" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">匈牙利警方向难民采取行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>匈牙利的难民危机有彻底失控的危险。在一辆开往奥地利方向的列车中，警方和难民发生冲突。对于那里的难民来说，通往西欧的大门禁闭。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%88%E7%89%99%E5%88%A9%E8%AD%A6%E6%96%B9%E5%86%8D%E6%AC%A1%E4%B8%BA%E9%9A%BE%E6%B0%91%E6%94%BE%E8%A1%8C/a-18691407" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">匈牙利警方再次为难民放行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>匈牙利警方再次解除对布达佩斯火车站广场上难民的围困，滞留在火车站前的难民潮水般涌进火车站，你推我挤地抢着登上开往德国方向的列车。火车站内拥挤不堪，一片混乱。
+(03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%83%E8%BE%BE%E4%BD%A9%E6%96%AF%E7%9A%84%E9%9A%BE%E6%B0%91%E8%BF%99%E9%87%8C%E6%98%AF%E9%80%94%E4%B8%AD%E6%9C%80%E7%B3%9F%E7%9A%84%E4%B8%80%E6%AE%B5/a-18690761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">布达佩斯的难民——“这里是途中最糟的一段”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于大多数目前身处布达佩斯的难民而言，在抵达欧洲喜悦过后必须面对现实：他们被困在了火车站，气氛很糟，四处是警察。 (02.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%BD%AE%E6%B6%8C%E5%85%A5%E5%BE%B7%E5%9B%BD/a-18689786" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民潮涌入德国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>他们的目的地很明确，那就是德国。不过，在布达佩斯凯莱蒂火车站等待的难民恐怕无法继续前行了。匈牙利警方早上进行了清场，不允许难民再进入火车站。
+(02.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8A%B3%E5%8A%A8%E5%B8%82%E5%9C%BA%E5%A4%8F%E5%AD%A3%E6%9C%AA%E6%B7%A1/a-18688739" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国劳动市场夏季未淡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国8月份失业人数虽受夏休影响略有上升，不过总体来讲失业率持稳，根据德国劳动局，德国今年8月失业率是自1991年以来8月份失业率的最低水平。涌入德国的大量难民或会让需要员工的企业从中受益。 (01.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%BF%83%E7%81%B5%E6%B4%BB%E5%BA%94%E5%AF%B9%E9%9A%BE%E6%B0%91%E6%8C%91%E6%88%98/a-18684497" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔促灵活应对难民挑战</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔在夏休后的首场新闻发布会上着重谈及了难民问题，她向各部门发出呼吁，希望他们在处理难民问题上增加应变能力。 (31.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%BB%9E%E7%95%99%E5%8C%88%E7%89%99%E5%88%A9%E9%9A%BE%E6%B0%91-%E7%9B%AE%E6%A0%87%E5%BE%B7%E5%9B%BD%E5%A5%A5%E5%9C%B0%E5%88%A9/a-18684224" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">滞留匈牙利难民 目标德国、奥地利</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>数以千计的难民滞留布达佩斯火车站。目击者称，迄今负责维护安全秩序的警察现在撤离火车站。奥地利开始加强边境监管。
+(31.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> 克拉默说："我们现在的做法是把他们关在收容营里，这只能造成争斗和破坏。"他还强调，对于德国劳动力市场来说，日益增多的难民是一个机遇："今后20年里，我们需要的劳动力远远高于这个国家本身所能提供的。"</p>
+<p>
+德国联邦劳动局局长维泽(Frank-Jürgen Weise)则对周五出版的《图片报》表示，经济界的空缺岗位数量正处在历史高位，寻找合适的应聘者的难度越来越大。维泽指出，如果不考虑外来移民，在2025年德国的适龄劳动人口将减少650万。维泽强调，对拥有一定资质的移民的需求"是非常明确的"。他呼吁应当简化现有规定，减少官僚作风，让移民尽快地融入德国社会。维泽还透露，联邦劳动局将能够增加人手以应对大量涌入的难民。</p>
+<p>
+德国教育部长万卡(Johanna Wanka)也表示，入境的难民将使德国受益。她说："如果1989年柏林墙开放时，我们只算经济账的话，那当时的那种乐观以及团结的气氛也根本不会存在。"</p>
+<p>
+万卡指出，为了让难民能够融入社会、进入就业市场，还有许多工作要做。"关键问题是，难民能够德国带来什么？"万卡说，由于人口结构的变化，德国需要移民来维持人口数量的稳定。她还强调，德国的教育培训体系被认为是高效、能够抵御危机的，并因此充满信心地表示，能够为年轻移民提供相应的职业培训。</p>
+<p>
+德国城市协会主席罗瑟(Eva Lohse)周五则对《莱茵邮报》表示，为应对大量入境难民，全国每年需要大约30万套新增住宅，其中至少3~4万必须是政府补贴的社会保障住房。罗瑟透露，目前的年新增住宅数量只有上述需求的一半。</p>
+<p>
+她在接受《莱茵邮报》采访时，也再次呼吁联邦以及各州应当出资减轻各县市的财政负担，从而更有力地应对难民问题。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18693067/18692908" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692908_404,00.jpg" alt="Ungarn Bicske Flüchtlinge Zug Polizei" title="周四晚间，大约有500名难民在比奇凯镇与警方对峙。"></a>
+<p>周四晚间，大约有500名难民在比奇凯镇与警方对峙。</p>
+</div> <p>
+本周五及周六，欧盟各国外长将在卢森堡召开为期两天的会议，讨论当前的难民问题。会议将着重关注难民来源国以及过境国的状况。就在会议开始前，德国与法国共同发出倡议，呼吁在欧盟内为各个成员国规定接收难民的比例。连续数月来，欧盟各国为各自接收难民的多寡争吵不休。今年5月，欧盟一度作出决定，由各成员国自愿决定难民接收数量；但即便是这样一个计划，也由于东欧国家的反对而无法实施。本周五，即在欧盟外长会议期间，波兰、捷克、斯洛伐克以及匈牙利共四个东欧国家的首脑将在布拉格会晤，协商难民政策；这四个国家目前因坚决反对规定难民接收比例而饱受外界批评。</p>
+<p>
+目前，匈牙利境内正滞留大量的过境难民，局势混乱。周四晚间，大约有500名难民在比奇凯镇与警方对峙，拒绝进入匈牙利的难民营。此前，聚集在布达佩斯的大量难民在警方解除火车站的封锁后，涌上了向西行驶的火车，希望能够前往奥地利、德国等西欧国家。但是火车在行驶了仅数十公里后即被警方拦下，后者试图让火车上的难民先前往附近的难民营。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GQs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方向难民采取行动</a>
 </h2>
 <p>
@@ -864,28 +964,6 @@ rechts
 <i>希格特（</i><i>Jens Siegert</i><i>）是德国海因里希·伯尔基金会驻莫斯科办事处的负责人，已在俄罗斯生活了很多年。</i></p>
 <p>
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审 “电影局的一小步、电影人的一大步”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）该片导演王超29日在新浪认证微博上宣布："电影局的一小步，就是电影人的一大步。新片《寻找罗麦》刚过审。不易，可喜。"</p>
-<p>
-之后新浪认证为韩庚的微博发文称："寻找罗麦，久别重逢"，而韩庚工作室更在微博转发回应"大约在冬季"，外界猜测，这是在暗示影片有望在年底上映。</p>
-<p>
-电影人程青松指出，这是第一部审查通过、可以公映的、主线是同志情感的内地电影。</p>
-<p>
-法新社介绍，这是一部中法合拍的电影，故事围绕一名中国男子和一名法国男子的秘密关系展开。 </p>
-<p>
-中国同志导演、LGBT（同性恋者、双性恋者及跨性别人群）活动者范坡坡向法新社介绍，这部影片可以在电影院上映的事实并不意味着同志电影以后也可以在中国上映。"中国的电影评估系统仍不稳定，因为规则不清楚，它很大程度上由各个审查者的心情决定。"</p>
-<p>
-"同性恋"在中国很长一段时间都是禁忌话题。中国于1997年取消刑法中针对同性恋的"流氓罪"，并于2001年把同性恋从官方精神病分类列表中删除，但是部分医院依旧承诺通过提供"同性恋转换治疗"，治疗方式包括电击。中国尚不承认同性伴侣关系，也没有出台法律规定歧视同性恋是违法的。</p>
-<p>
-然而，越来越多为同性恋、双性恋和变性者发声的组织在中国成立。但是多数LGBT公益组织由于各种原因在中国通常以企业形式注册。曾经仅在北京和上海等大城市可见的同性恋酒吧现在也开到了略小的城市。尽管如此，想要出柜的中国人依旧面临来自亲朋好友和社会的压力，最终不少人还是选择满足众人的期望和异性结婚。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>

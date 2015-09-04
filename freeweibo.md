@@ -54,7 +54,7 @@
 </h2>
 <p>SB！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883335958840815" target="freeweibo-mirror">SPAM [哈哈]//@煙巳惔嘸菋:[哈哈]//@孟庆明v:…</a>
 </h2>
