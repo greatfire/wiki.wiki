@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GR3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼决定取消高铁项目 考虑改建中速铁路</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)总统佐科·维多多(Joko Widodo)周四晚间宣布，该国工业城市万隆和首都雅加达之间没有必要修建高铁，因为列车难以在较短的站距内加速到300公里以上的时速。</p>
+<p>
+分析人士之前指出，印尼高铁项目对于东南亚的高铁计划具有指标意义，夺得该项目就意味着在东南亚地区的其他高铁项目中也抢占了先机。</p>
+<p>
+此前，围绕着价值50亿美元的印尼高铁项目，中日两国展开了激烈争夺。而在印尼总统维多多拍板取消高铁计划后，总统发言人马斯杜基(Teten Masduki)对媒体表示，取消高铁建设"最为符合印尼的国家利益"。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4200480_4,00.jpg" alt="BdT Armut in Indonesien" title="印尼铁路系统亟待升级"><p>印尼铁路系统亟待升级</p>
+</div> 
+<p>
+马斯杜基进一步表示，政府听取了独立咨询方的建议；前者指出，相比高铁，修建中速铁路是一个更好的选择，其价格相对低廉，而旅途时间却并没有显著增加。</p>
+<p>
+印尼当局现在倾向于在相隔150公里的万隆与雅加达之间修建中速铁路，并欢迎中国、日本以及其他国家重新投标。日本驻印尼大使谷崎泰明周五对媒体表示，中日两国之前的高铁项目标书都没有被印尼方面接受，日方对印尼取消高铁计划表示遗憾。</p>
+<p>
+按照原先的计划，万隆与雅加达之间的高铁线路是全长763公里的印尼高铁的一部分，该线路将连接雅加达与泗水这两座印尼最大的城市。印尼总统府表示，印尼依然有意建设一条贯穿整个爪哇岛的高速铁路。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18693615/16479782" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16479782_401,00.jpg" alt="Bildergalerie Hochgeschwindigkeitszüge Japan Shinkansen-Baureihe E2" title="日本也在全球范围内推销其高铁系统。"></a>
+<p>日本也在全球范围内推销其高铁系统。</p>
+</div> 
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%88%97%E8%BD%A6%E7%9A%84%E8%AF%B1%E6%83%91/a-18481528" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国列车的诱惑 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德媒N-TV的一篇评论谈到了德铁公司在购买中国列车的计划。而拜仁慕尼黑本周在天猫开设官方旗舰店，这引起了《法兰克福汇报》的关注。 (28.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%93%81%E8%B7%AF%E5%B7%A8%E6%97%A0%E9%9C%B8%E5%A8%81%E8%83%81%E8%A5%BF%E9%97%A8%E5%AD%90/a-18258391" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国铁路巨无霸威胁西门子？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周末的德语媒体，将目光投向了中国的铁路装备制造业。此外，中国人看病时偏好使用静脉滴注也吸引了一些报刊的关注。 (14.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%A8%E8%A5%BF%E5%93%A5%E7%AA%81%E7%84%B6%E5%8F%96%E6%B6%88%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%93%81%E4%B8%AD%E6%A0%87%E7%BB%93%E6%9E%9C/a-18046557" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墨西哥突然取消中国高铁中标结果</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当地时间周四晚间，墨西哥总统突然宣布，取消先前公布的由中国铁建建设该国首条高铁的中标结果。 (07.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E9%AB%98%E9%80%9F%E5%88%97%E8%BD%A6%E5%8F%82%E4%B8%8E%E5%85%A8%E7%90%83%E7%AB%9E%E4%BA%89/a-17758585" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国制造”高速列车参与全球竞争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的高速列车制造商不断增加向西方国家出口产品。专家表示，欧洲行业内的老牌企业急需制定对策，应对来自中国的竞争。 (05.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>中国日本曾激烈争夺此项目</b></p>
+<p>
+路透社周五还尝试联系了中国驻印尼使馆，但使馆一名官员表示，在印尼方面披露更多信息之前他不愿对此置评。经济学人智库亚洲区经济分析师拉弗蒂(Tom Rafferty)指出，印尼高铁项目一度是中国的重点海外项目，本有望成为"一带一路"规划公布后的首个重要海外投资。拉弗蒂认为，中国企业对海外市场的政治风险并不是一直非常敏感，"但在印尼高铁这一案例中，中方投入了非常多的精力用于游说以及市场推广。"拉弗蒂指出，取消高铁项目，将动摇中国资本对印尼市场的信心。</p>
+<p>
+而日本驻印尼大使谷崎泰明则表示，这一决定不会影响日本对印尼的投资。他还说，东京方面还在等待更多的细节信息，以决定是否参与中速铁路项目的竞标。</p>
+<p>
+对于印尼高铁项目，日本此前一度志在必得。今年3月，日本方面还耗资300万美元完成了可行性研究。不过，印尼方面后来决定引入竞争者，希望以此来压低报价。</p>
+<p>
+目前，日本是印尼的第二大投资国，中国则排名第十。而中国则是印尼最大的贸易伙伴，紧随其后的则是日本。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GR0q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳欲加入美日印军演 越南菲律宾成战略伙伴</a>
 </h2>
 <p>
@@ -365,7 +451,7 @@ rechts
 目前，匈牙利境内正滞留大量的过境难民，局势混乱。周四晚间，大约有500名难民在比奇凯镇与警方对峙，拒绝进入匈牙利的难民营。此前，聚集在布达佩斯的大量难民在警方解除火车站的封锁后，涌上了向西行驶的火车，希望能够前往奥地利、德国等西欧国家。但是火车在行驶了仅数十公里后即被警方拦下，后者试图让火车上的难民先前往附近的难民营。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方向难民采取行动</a>
 </h2>
@@ -834,28 +920,6 @@ rechts
 部分人猜测，最可能犯下此案的是不满泰国将维族难民遣送回中国的土耳其极右翼组织。泰国政府目前已发出8张拘捕令，警方锁定的嫌疑人中，只有旺娜及达武特奥卢为泰国籍。</p>
 <p>
 对于媒体报道土耳其人可能涉案，土耳其驻泰国大使馆周四表示质疑。土耳其使馆在其网站上发表声明称，泰国政府迄今未发出任何官方照会通知该国被捕嫌疑人中有土耳其公民。声明还指出，大使馆已经表明，持有土耳其假护照的一名被捕嫌疑人并非该国公民。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GQ9J?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">同志片过审 “电影局一小步、电影人一大步”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）该片导演王超29日在新浪认证微博上宣布："电影局的一小步，就是电影人的一大步。新片《寻找罗麦》刚过审。不易，可喜。"</p>
-<p>
-之后新浪认证为韩庚的微博发文称："寻找罗麦，久别重逢"，而韩庚工作室更在微博转发回应"大约在冬季"，外界猜测，这是在暗示影片有望在年底上映。</p>
-<p>
-电影人程青松指出，这是第一部审查通过、可以公映的、主线是同志情感的内地电影。</p>
-<p>
-法新社介绍，这是一部中法合拍的电影，故事围绕一名中国男子和一名法国男子的秘密关系展开。 </p>
-<p>
-中国同志导演、LGBT（同性恋者、双性恋者及跨性别人群）活动者范坡坡向法新社介绍，这部影片可以在电影院上映的事实并不意味着同志电影以后也可以在中国上映。"中国的电影评估系统仍不稳定，因为规则不清楚，它很大程度上由各个审查者的心情决定。"</p>
-<p>
-"同性恋"在中国很长一段时间都是禁忌话题。中国于1997年取消刑法中针对同性恋的"流氓罪"，并于2001年把同性恋从官方精神病分类列表中删除，但是部分医院依旧承诺通过提供"同性恋转换治疗"，治疗方式包括电击。中国尚不承认同性伴侣关系，也没有出台法律规定歧视同性恋是违法的。</p>
-<p>
-然而，越来越多为同性恋、双性恋和变性者发声的组织在中国成立。但是多数LGBT公益组织由于各种原因在中国通常以企业形式注册。曾经仅在北京和上海等大城市可见的同性恋酒吧现在也开到了略小的城市。尽管如此，想要出柜的中国人依旧面临来自亲朋好友和社会的压力，最终不少人还是选择满足众人的期望和异性结婚。</p>
 
 </p>
 <p>
