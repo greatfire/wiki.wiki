@@ -56,7 +56,7 @@ rechts
 作者之后又提出两个问题：中国的邻国应如何回应，迄今为止主导亚太的美国应该做些什么。文章继续分析："中国引发了一场军备竞赛。日本已经在寻求提升军力。在日本看来，推行和解政策愈加困难。天安门广场上的爱国主义阅兵释放出两个信号：希望和平和刺激军备。而后者却会带来具体的效应。"</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR9b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或在中国发行人民币债券</a>
 </h2>
@@ -303,7 +303,7 @@ rechts
 据德新社掌握的信息，奥迪汽车公司总裁施泰德（Rupert Stadler）是接替珀奇作为大众财务总监一职的人选之一。但是据记者从大众集团内部了解，候选人有好几个，具体要安排谁来担任继任者，目前尚未最终敲定。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR0Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">连战参加中国阅兵式 国民党考虑党纪处分</a>
 </h2>

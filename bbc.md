@@ -93,7 +93,7 @@
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_indonesia_china_japan_train" target="bbc-mirror">印尼放弃中日高铁方案改建中速铁路</a>
 </h2>
 <p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
 </h2>
