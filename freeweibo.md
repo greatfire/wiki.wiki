@@ -72,13 +72,13 @@
 </h2>
 <p>天呐！俺咋就木看到这么多八哥？哦，因为一耳朵没听，一眼没看[挖鼻] //@不要V的2012:此文反动 //@段子女作家: //@遗失De曼珠沙华://@闲着无聊036://@曹先生2012w: //@反对洗脑教育2: 转发微博<br><br>RE: 阅兵传奇<br><img src="http://ww4.sinaimg.cn/large/005QnUoJgw1evpjdx2rzxj30c82bf7jq.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883234993828079" target="freeweibo-mirror">[哈哈]//@50年矛苔: [哈哈]//@小草命大：[哈哈]…</a>
 </h2>
 <p>[哈哈]//@50年矛苔: [哈哈]//@小草命大：[哈哈]//@明年today: [哈哈]//@晨曦98990://@我是-花姐:[笑cry]//@説叁道肆V: 转发微博</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883197077223541" target="freeweibo-mirror">知道呀，宋祖英//@madeinchinavictor：因为…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM 所谓“左手敬礼”的经典，就是当代版的“秉烛”。NMD拍马屁酸文人！</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883142433617020" target="freeweibo-mirror">SPAM 月饼。。</a>
 </h2>

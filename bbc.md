@@ -21,7 +21,7 @@
 </h2>
 <p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_indonesia_china_japan_train" target="bbc-mirror">印尼放弃中日高铁方案改建中速铁路</a>
 </h2>
