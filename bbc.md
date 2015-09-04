@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150904_fooc_jpteenagers_deadliest_day" target="bbc-mirror">记者来鸿：日本学生“最致命”的一天</a>
+</h2>
+<p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_europe_migrant_crisis_update" target="bbc-mirror">欧洲难民潮：难民与匈牙利警方继续对峙</a>
 </h2>
 <p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
 </h2>
 <p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
-</h2>
-<p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
