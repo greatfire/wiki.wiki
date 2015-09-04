@@ -99,7 +99,7 @@
 </h2>
 <p>面对日益加深的难民危机，英国首相卡梅伦宣布，英国将接受“数以千计”的更多的叙利亚难民。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_church_lawyer_police_notice" target="bbc-mirror">浙江教会维权律师张凯被控窃取机密罪名</a>
 </h2>
