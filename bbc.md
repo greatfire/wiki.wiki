@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
+</h2>
+<p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
 </h2>
 <p>随着中国对区域的影响力与日俱增，澳大利亚希望加入美国、印度和日本在印度洋举行的海上联合军演，并扩大参与多国军演活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_military_parade_reax" target="bbc-mirror">美国国防部：阅兵不是我们的风格</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_parade_voxpop2" target="bbc-mirror">视频：中国老百姓谈北京大阅兵感受（二）</a>
 </h2>
 <p>中国老百姓谈北京大阅兵感受（二）</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
-</h2>
-<p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
