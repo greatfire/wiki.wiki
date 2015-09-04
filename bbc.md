@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_suspect" target="bbc-mirror">泰国警方称曼谷爆炸案主要嫌犯仍然在逃</a>
+</h2>
+<p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_hugoboss_bicester_death" target="bbc-mirror">雨果博斯因比斯特购物村死亡事件被罚款</a>
 </h2>
 <p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_is_syria_tower_tomb" target="bbc-mirror">叙利亚称IS炸毁帕尔米拉古城三座塔墓</a>
+</h2>
+<p>叙利亚官员说，伊斯兰国（IS）武装炸毁了帕尔米拉古城的三座塔墓，其中包括建于公元103年的伊拉贝尔塔墓。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
-</h2>
-<p>随着中国对区域的影响力与日俱增，澳大利亚希望加入美国、印度和日本在印度洋举行的海上联合军演，并扩大参与多国军演活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_military_parade_reax" target="bbc-mirror">美国国防部：阅兵不是我们的风格</a>
-</h2>
-<p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
