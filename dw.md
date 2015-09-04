@@ -548,7 +548,7 @@ rechts
 <a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%9A%BE%E6%B0%91%E8%90%A5-%E8%AA%93%E4%B8%8D%E5%AE%B9%E5%BF%8D%E4%BB%87%E5%A4%96%E8%A1%8C%E4%B8%BA/a-18673876">难民重新寻找住处</a>。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确定！留尼汪岛飞机残骸来自MH370</a>
 </h2>
