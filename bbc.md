@@ -21,7 +21,7 @@
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_indonesia_china_japan_train" target="bbc-mirror">印尼放弃中日高铁方案改建中速铁路</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>前往中国大陆参加“抗战七十周年阅兵仪式”的国民党前主席连战搭机返台，随行人员入境时遭到台联人士丢鞋抗议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_europe_migrants_hungary" target="bbc-mirror">欧洲难民潮：难民同匈牙利警察发生冲突</a>
 </h2>
