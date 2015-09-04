@@ -21,7 +21,7 @@
 </h2>
 <p>欧盟面临空前的难民潮，如何处理和解决当前的难民危机不但考验欧盟领导人的决策智慧，可能也需要全球的合作与努力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_naked_selfies" target="bbc-mirror">自拍裸照送老板 美国小伙砸饭碗</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
 </h2>
