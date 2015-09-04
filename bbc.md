@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
+</h2>
+<p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150903_press_review_china_military" target="bbc-mirror">英媒：中国阅兵非宣扬和平而是炫耀武力</a>
 </h2>
 <p>英国多份报章在9月3日均就中国官方为纪念抗战胜利70周年举行大阅兵发表报道和评论。 其中《卫报》网络版更制作了直播页面，同步报道北京阅兵式的实况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_parade_voxpop2" target="bbc-mirror">视频：中国老百姓谈北京大阅兵感受（二）</a>
-</h2>
-<p>中国老百姓谈北京大阅兵感受（二）</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
