@@ -21,7 +21,7 @@
 </h2>
 <p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_indonesia_china_japan_train" target="bbc-mirror">印尼放弃中日高铁方案改建中速铁路</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>越南驻菲律宾大使张兆棠说，越菲两国将加强合作，按照国际法以最为和平的方式解决所有同南中国海相关的问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_lienchan" target="bbc-mirror">连战返台快速通关 随行人员遭丢鞋抗议</a>
 </h2>
