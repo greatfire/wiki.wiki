@@ -75,7 +75,7 @@
 </h2>
 <p>中国在阅兵日宣布裁军30万。如果裁军是“和平的姿态”、“意想不到的橄榄枝”，中国为什么要展示非防御性武器来纪念抗战胜利与和平呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
 </h2>
