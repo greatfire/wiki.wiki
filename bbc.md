@@ -27,13 +27,13 @@
 </h2>
 <p>BBC经济事务编辑佩斯顿（Robert Peston）就9月3日北京大阅兵采访中国驻英大使刘晓明。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_ana_eu_refugees_answer" target="bbc-mirror">前所未有的欧盟难民危机：困境与出路</a>
 </h2>
 <p>欧盟面临空前的难民潮，如何处理和解决当前的难民危机不但考验欧盟领导人的决策智慧，可能也需要全球的合作与努力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_naked_selfies" target="bbc-mirror">自拍裸照送老板 美国小伙砸饭碗</a>
 </h2>
