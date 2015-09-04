@@ -33,13 +33,13 @@
 </h2>
 <p>泰国的艺术家已经把在上个月的曼谷爆炸中损毁的四面佛雕像修复。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_thai_shrine" target="bbc-mirror">视频：曼谷四面佛修复完毕举行开光仪式</a>
 </h2>
 <p>上个月在曼谷四面佛修复完毕举行开光仪式。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_tw_kmd_judge_lienchan" target="bbc-mirror">国民党称将由考纪会或中常会“讨论”连战</a>
 </h2>
