@@ -64,7 +64,7 @@
 但是，钱伯斯也担忧地表示，泰国当局也可能将维吾尔人当作"方便的替罪羊"，现在排除其他潜在嫌疑人尚为时过早，例如马来（Malay）穆斯林起义（尽管这个可能性很小），也可能是泰国警方或军方成员寻求败坏军政政权的名声（因为他们作为安全部门有在泰国制造爆炸事件的最大能力）。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国一难民营发生火灾 一人重伤</a>
 </h2>
@@ -86,7 +86,7 @@
 <a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%9A%BE%E6%B0%91%E8%90%A5-%E8%AA%93%E4%B8%8D%E5%AE%B9%E5%BF%8D%E4%BB%87%E5%A4%96%E8%A1%8C%E4%B8%BA/a-18673876">难民重新寻找住处</a>。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确定！留尼汪岛飞机残骸来自MH370</a>
 </h2>
@@ -137,7 +137,7 @@
 大多数德国人赞同这一道德责任。精英们更不用说了。可惜，一小撮人中伤、反对难民。不用说，这很不好，不过，那毕竟只是极少数。然而，谁都不应完全排除这样一种可能性，即：从令人惊讶的助人为乐状态中会产生出一个不堪重负的社会；同情蜕变为拒绝。因此，政界该行动了。政府应该说明，它有何种计划，并说明在国家层面和欧洲层面，什么是行的，什么不行了。我们正处在非常状态中。国家已显出不知所措。至少到目前为止，它比其公民更显得不堪重负。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国认为难民潮是挑战更是机遇</a>
 </h2>
