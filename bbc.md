@@ -21,7 +21,7 @@
 </h2>
 <p>中秋节和十一长假即将到来，各地、景区在门票价格上“磨刀霍霍”，准备大涨价狠宰一把。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
 </h2>
