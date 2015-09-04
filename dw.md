@@ -64,7 +64,7 @@
 但是，钱伯斯也担忧地表示，泰国当局也可能将维吾尔人当作"方便的替罪羊"，现在排除其他潜在嫌疑人尚为时过早，例如马来（Malay）穆斯林起义（尽管这个可能性很小），也可能是泰国警方或军方成员寻求败坏军政政权的名声（因为他们作为安全部门有在泰国制造爆炸事件的最大能力）。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国一难民营发生火灾 一人重伤</a>
 </h2>
@@ -86,7 +86,7 @@
 <a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%9A%BE%E6%B0%91%E8%90%A5-%E8%AA%93%E4%B8%8D%E5%AE%B9%E5%BF%8D%E4%BB%87%E5%A4%96%E8%A1%8C%E4%B8%BA/a-18673876">难民重新寻找住处</a>。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQyQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">确定！留尼汪岛飞机残骸来自MH370</a>
 </h2>
@@ -237,7 +237,7 @@
 目前，匈牙利境内正滞留大量的过境难民，局势混乱。周四晚间，大约有500名难民在比奇凯镇与警方对峙，拒绝进入匈牙利的难民营。此前，聚集在布达佩斯的大量难民在警方解除火车站的封锁后，涌上了向西行驶的火车，希望能够前往奥地利、德国等西欧国家。但是火车在行驶了仅数十公里后即被警方拦下，后者试图让火车上的难民先前往附近的难民营。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方向难民采取行动</a>
 </h2>
