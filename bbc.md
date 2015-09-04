@@ -39,13 +39,13 @@
 </h2>
 <p>BBC经济事务编辑佩斯顿（Robert Peston）就9月3日北京大阅兵采访中国驻英大使刘晓明。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_ana_eu_refugees_answer" target="bbc-mirror">前所未有的欧盟难民危机：困境与出路</a>
 </h2>
 <p>欧盟面临空前的难民潮，如何处理和解决当前的难民危机不但考验欧盟领导人的决策智慧，可能也需要全球的合作与努力。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_naked_selfies" target="bbc-mirror">自拍裸照送老板 美国小伙砸饭碗</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
 </h2>
 <p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
 </h2>
