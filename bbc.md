@@ -75,7 +75,7 @@
 </h2>
 <p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_football_china_hk" target="bbc-mirror">中国足球队在“胜利日”被香港代表队逼平</a>
 </h2>
