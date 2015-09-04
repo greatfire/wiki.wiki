@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
+</h2>
+<p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_nkorea_russia" target="bbc-mirror">韩国舆论：中国逐渐近韩国、远朝鲜</a>
 </h2>
 <p>韩国总统朴槿惠在北京天安门广场参加二战结束70周年阅兵式，韩国舆论多对此抱肯定，认为韩国成功牵引中国扮演解决朝鲜问题的积极角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150903_press_review_china_military" target="bbc-mirror">英媒：中国阅兵非宣扬和平而是炫耀武力</a>
-</h2>
-<p>英国多份报章在9月3日均就中国官方为纪念抗战胜利70周年举行大阅兵发表报道和评论。 其中《卫报》网络版更制作了直播页面，同步报道北京阅兵式的实况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
