@@ -21,7 +21,7 @@
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_tw_kmd_judge_lienchan" target="bbc-mirror">国民党称将由考纪会或中常会“讨论”连战</a>
 </h2>
