@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
+</h2>
+<p>美国财政部长雅各布·卢星期五（9月4日）在土耳其首都安卡拉会见中国财政部长楼继伟，呼吁中国认真传递经济政策的意图。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_suspect" target="bbc-mirror">泰国警方称曼谷爆炸案主要嫌犯仍然在逃</a>
 </h2>
 <p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_is_syria_tower_tomb" target="bbc-mirror">叙利亚称IS炸毁帕尔米拉古城三座塔墓</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>面对日益加深的难民危机，英国首相卡梅伦宣布，英国将接受“数以千计”的更多的叙利亚难民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_church_lawyer_police_notice" target="bbc-mirror">浙江教会维权律师张凯被控窃取机密罪名</a>
 </h2>
 <p>张凯家属收到的监视居住通知书上除了“聚众扰乱社会秩序”罪名外，“危害国家安全”罪则确定为“为境外窃取、收买、非法提供国家秘密、情报”罪名。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150904_fooc_jpteenagers_deadliest_day" target="bbc-mirror">记者来鸿：日本学生“最致命”的一天</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
-</h2>
-<p>美国海军指，在阿拉斯加白令海附近的五艘中国军舰已经开始回航。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
