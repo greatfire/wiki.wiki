@@ -45,13 +45,13 @@
 </h2>
 <p>中秋节和十一长假即将到来，各地、景区在门票价格上“磨刀霍霍”，准备大涨价狠宰一把。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
 </h2>
 <p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
 </h2>
