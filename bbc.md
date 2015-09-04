@@ -39,13 +39,13 @@
 </h2>
 <p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
 </h2>
 <p>越南驻菲律宾大使张兆棠说，越菲两国将加强合作，按照国际法以最为和平的方式解决所有同南中国海相关的问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_taiwan_china_lienchan" target="bbc-mirror">连战返台快速通关 随行人员遭丢鞋抗议</a>
 </h2>
