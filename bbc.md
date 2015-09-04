@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_australia_india_us_navy-drills" target="bbc-mirror">澳洲希望加入美印在印度洋海上联合军演</a>
+</h2>
+<p>随着中国对区域的影响力与日俱增，澳大利亚希望加入美国、印度和日本在印度洋举行的海上联合军演，并扩大参与多国军演活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_military_parade_reax" target="bbc-mirror">美国国防部：阅兵不是我们的风格</a>
 </h2>
 <p>美国国防部发言人彼得‧库克说美国军队是世界上最强大的军队，不需以阅兵令其他人知道美国军队的能力。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_us_taiwan_china_wreath" target="bbc-mirror">中国大使因台湾花圈缺席美二战纪念活动</a>
 </h2>
 <p>由于台湾的花圈出现青天白日标志，中国驻美大使崔天凯缺席一项半官方的二战对日作战胜利日纪念仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_wwii_china_military_parade_voxes" target="bbc-mirror">视频：北京民众看抗日战争胜利大阅兵</a>
-</h2>
-<p>中国举行大阅兵纪念抗日战争胜利70周年，BBC驻北京采访队看看围观市民对这场阅兵有何看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
