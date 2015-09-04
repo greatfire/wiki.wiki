@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_uk_refugees" target="bbc-mirror">英国承诺将接受更多的叙利亚难民</a>
+</h2>
+<p>面对日益加深的难民危机，英国首相卡梅伦宣布，英国将接受“数以千计”的更多的叙利亚难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_church_lawyer_police_notice" target="bbc-mirror">浙江教会维权律师张凯被控窃取机密罪名</a>
+</h2>
+<p>张凯家属收到的监视居住通知书上除了“聚众扰乱社会秩序”罪名外，“危害国家安全”罪则确定为“为境外窃取、收买、非法提供国家秘密、情报”罪名。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150904_fooc_jpteenagers_deadliest_day" target="bbc-mirror">记者来鸿：日本学生“最致命”的一天</a>
 </h2>
 <p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_europe_migrant_crisis_update" target="bbc-mirror">欧洲难民潮：难民与匈牙利警方继续对峙</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>随着中国对区域的影响力与日俱增，澳大利亚希望加入美国、印度和日本在印度洋举行的海上联合军演，并扩大参与多国军演活动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_military_parade_reax" target="bbc-mirror">美国国防部：阅兵不是我们的风格</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150903_ana_china_military_cut" target="bbc-mirror">分析：中国阅兵日宣布裁军传递什么信号？</a>
 </h2>
 <p>中国在阅兵日宣布裁军30万。如果裁军是“和平的姿态”、“意想不到的橄榄枝”，中国为什么要展示非防御性武器来纪念抗战胜利与和平呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150903_vid_china_weaponry_display" target="bbc-mirror">视频：中国大阅兵展示新型重武器</a>
-</h2>
-<p>盛大的阅兵仪式除了由各国政要出席，场面宏大，更是展示了一些首次露面的重型先进武器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150903_parade_foreign_pla" target="bbc-mirror">北京大阅兵：解放军的战略方向在哪？</a>
-</h2>
-<p>在北京反法西斯战争胜利70周年接受检阅的解放军自内战以来一直没有更名，有人认为解放军不能改名的原因主要是中国仍然面临统一的问题...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
