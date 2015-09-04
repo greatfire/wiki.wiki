@@ -21,7 +21,7 @@
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_naval_ships" target="bbc-mirror">美海军：阿拉斯加附近的中国军舰已开始回航</a>
 </h2>

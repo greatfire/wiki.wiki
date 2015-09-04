@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”再毁珍贵古迹</a>
 </h2>
@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">300名难民逃离匈牙利境内一处难民登记所</a>
 </h2>
@@ -221,7 +221,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GR0r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众：新任监事会主席的桂冠落定</a>
 </h2>
