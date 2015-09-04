@@ -51,13 +51,13 @@
 </h2>
 <p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
 </h2>
 <p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>印尼高级官员表示，印尼决定取消修建该国首条高速铁路的计划，并要求原本竞争高铁项目的中日两国，就修建一条中速铁路提交新的工程方案。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_vietnam_philippines_agreement" target="bbc-mirror">越南菲律宾将签署“战略伙伴关系”协议</a>
 </h2>
