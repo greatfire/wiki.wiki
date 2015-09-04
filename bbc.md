@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
+</h2>
+<p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
 </h2>
 <p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_ana_eu_migrant_crisis" target="bbc-mirror">欧洲难民潮：一张“震惊人心”的相片</a>
 </h2>
 <p>一张来自土耳其的相片，显示的是一名警察在海边抱着一个幼童的遗体，幼童据说是因为船只翻覆而被淹死的难民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_nkorea_russia" target="bbc-mirror">韩国舆论：中国逐渐近韩国、远朝鲜</a>
-</h2>
-<p>韩国总统朴槿惠在北京天安门广场参加二战结束70周年阅兵式，韩国舆论多对此抱肯定，认为韩国成功牵引中国扮演解决朝鲜问题的积极角色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
