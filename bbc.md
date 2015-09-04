@@ -21,13 +21,13 @@
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_tw_kmd_judge_lienchan" target="bbc-mirror">国民党称将由考纪会或中常会“讨论”连战</a>
 </h2>
 <p>曾任台湾副总统与国民党主席的连战在参加中国阅兵返台后，遭到抗议及司法告发，国民党称将会由考纪会或中常会“共同讨论”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_uk_refugees" target="bbc-mirror">英国承诺将接受更多的叙利亚难民</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_europe_migrant_crisis_update" target="bbc-mirror">欧洲难民潮：难民与匈牙利警方继续对峙</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>随着中国对区域的影响力与日俱增，澳大利亚希望加入美国、印度和日本在印度洋举行的海上联合军演，并扩大参与多国军演活动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_us_china_military_parade_reax" target="bbc-mirror">美国国防部：阅兵不是我们的风格</a>
 </h2>
