@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”再毁珍贵古迹</a>
 </h2>
@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">300名难民逃离匈牙利境内一处难民登记所</a>
 </h2>
@@ -538,7 +538,7 @@ rechts
 目前，匈牙利境内正滞留大量的过境难民，局势混乱。周四晚间，大约有500名难民在比奇凯镇与警方对峙，拒绝进入匈牙利的难民营。此前，聚集在布达佩斯的大量难民在警方解除火车站的封锁后，涌上了向西行驶的火车，希望能够前往奥地利、德国等西欧国家。但是火车在行驶了仅数十公里后即被警方拦下，后者试图让火车上的难民先前往附近的难民营。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQs1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利警方向难民采取行动</a>
 </h2>

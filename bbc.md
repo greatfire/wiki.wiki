@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
+</h2>
+<p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_shirne" target="bbc-mirror">曼谷爆炸中遭损坏的四面佛金像修复</a>
+</h2>
+<p>泰国的艺术家已经把在上个月的曼谷爆炸中损毁的四面佛雕像修复。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_china_hk_football" target="bbc-mirror">中国足球队在“胜利日”未能取胜香港队</a>
 </h2>
 <p>中国国家足球队未能如愿在庆祝二战终战70周年的“胜利日”赢得胜利，在2018年世界杯亚洲区预选赛第二轮赛事中主场被香港代表队逼平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_mh370_debris_confirmed" target="bbc-mirror">法国证实留尼汪岛飞机残骸属于MH370</a>
-</h2>
-<p>法国司法当局证实，调查人员在机翼残骸上发现了三个号码，其中一个号码与失踪HM370襟副翼的序列号一致。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150903_eu_migrant_father" target="bbc-mirror">难民危机：幼童伏尸沙滩 父亲讲述惨剧</a>
-</h2>
-<p>三岁幼童难民伏尸土耳其沙滩被警察抱起的照片在网站上流传，幼童的父亲接受BBC采访，叙述孩子和妻子经历的惨剧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
