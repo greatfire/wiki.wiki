@@ -54,7 +54,7 @@
 大多数德国奶农由于固定支出很高，缺乏周转资金，所以在奶价一路下跌的背景下陷入生存危机。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRVr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爆炸地欲建生态园  网民感叹无人问“津”</a>
 </h2>
@@ -228,7 +228,7 @@ rechts
 他还补充道，两辆运送难民的专列火车即将从边境小城尼克尔斯多夫出发前往维也纳。所有通往奥地利的高速公路都已经封锁。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRPH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20聚焦中国 德财长力挺北京货币政策</a>
 </h2>
