@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_migrants_austria_hungary" target="bbc-mirror">难民乘巴士从匈牙利抵达奥地利边境</a>
+</h2>
+<p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
 </h2>
 <p>越战结束四十年，越南与美国的关系改善不少，而越南人对美国的观感亦有所变化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_church_lawyer_police_notice" target="bbc-mirror">浙江教会维权律师张凯被控窃取机密罪名</a>
 </h2>
 <p>张凯家属收到的监视居住通知书上除了“聚众扰乱社会秩序”罪名外，“危害国家安全”罪则确定为“为境外窃取、收买、非法提供国家秘密、情报”罪名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150904_fooc_jpteenagers_deadliest_day" target="bbc-mirror">记者来鸿：日本学生“最致命”的一天</a>
-</h2>
-<p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
