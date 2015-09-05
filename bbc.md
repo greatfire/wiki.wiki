@@ -69,7 +69,7 @@
 </h2>
 <p>包括大批叙利亚难民在内的约4千名移民周六（9月5日）早上通过匈奥边境进入奥地利，得到奥地利方面安置。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_tianjin_update" target="bbc-mirror">天津港爆炸遗址将建成海港生态公园</a>
 </h2>
