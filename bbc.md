@@ -39,7 +39,7 @@
 </h2>
 <p>根据美国劳工部最新数据，美国在8月的就业增长数据低于此前预期，不过失业率达到2008年4月以来的最低点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_is_syria_tower_tomb" target="bbc-mirror">叙利亚称IS炸毁帕尔米拉古城三座塔墓</a>
 </h2>
 <p>叙利亚官员说，伊斯兰国（IS）武装炸毁了帕尔米拉古城的三座塔墓，其中包括建于公元103年的伊拉贝尔塔墓。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_peston_iv_liuxiaoming" target="bbc-mirror">视频：中国驻英大使刘晓明接受BBC采访</a>
 </h2>
