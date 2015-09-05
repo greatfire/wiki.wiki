@@ -60,7 +60,7 @@ rechts
 民进党立委李应元认为，这是洪秀柱个人选战节奏的盘整，也是国民党整体选战节奏的盘整，反而对民进党来讲，更需要小心，到底会有怎么样的变化，要更战战兢兢。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首批难民进入奥地利：不敢相信这是真的</a>
 </h2>
@@ -816,7 +816,7 @@ rechts
 德意志联邦铁路公司在官方网站上发布消息称，由于布达佩斯东站的局势激化，目前不会有欧洲城市列车从匈牙利出发。所有列车的终点站都是和奥地利或斯洛伐克的接壤地区。同时，波兰和捷克铁路公司的列车也不再开往布达佩斯。奥地利联邦铁路公司的一位发言人透露，该公司会在需要的情况下在边境地区接难民上车，并将其运往维也纳。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQoV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：马马虎虎的权力测验</a>
 </h2>
