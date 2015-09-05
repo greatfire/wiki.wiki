@@ -57,7 +57,7 @@
 </h2>
 <p>美国芝加哥一男子不小心误把自拍裸照发给了他求职的公司经理，结果丢掉了本已得到的工作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150904_coc_china_viewpoint_ticket_price" target="bbc-mirror">大家谈中国：景区门票定价也要“先国家之忧而忧”</a>
 </h2>
