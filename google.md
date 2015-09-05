@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://suche.web.de/"
+                <!-- <td><a href="https://search.disconnect.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="https://duliziyou.com/!scholar.google.com/schhp">https://duliziyou.com/!scholar.google.com/schhp</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://www.opengg.cn/">http://www.opengg.cn/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
     </ul>

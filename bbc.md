@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
+</h2>
+<p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
 </h2>
 <p>人权组织表示，伊斯兰国武装（IS）与叙利亚叛军在该国北部战略重镇马雷亚的激烈战斗造成47人死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_usa_economy_august" target="bbc-mirror">美国经济：八月份就业增长超过17万</a>
 </h2>
 <p>根据美国劳工部最新数据，美国在8月的就业增长数据低于此前预期，不过失业率达到2008年4月以来的最低点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
-</h2>
-<p>在一千多名难民周五（9月4日）试图从布达佩斯步行前往奥地利之际，匈牙利决定派巴士遣送他们。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
