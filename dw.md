@@ -64,7 +64,7 @@
 拥有3万粉丝、新浪认证为"医疗律师刘晔"前几天写的一条博文也遭遇屏蔽："满屏都是阅兵，天津爆炸竟没消息了，比如氰化钠清除了多少，核心区内外土壤、水质的氰化物浓度是多少？阅兵，不过是高级的、精致的洗脑术而已。阅兵步伐精确到0.3秒，居民小区离危化仓库随意到数百米，二者是相关的。"</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">洪秀柱闭关 外界议论纷纷</a>
 </h2>
@@ -109,7 +109,7 @@ rechts
 民进党立委李应元认为，这是洪秀柱个人选战节奏的盘整，也是国民党整体选战节奏的盘整，反而对民进党来讲，更需要小心，到底会有怎么样的变化，要更战战兢兢。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">洪秀柱闭关，外界议论纷纷</a>
 </h2>
@@ -154,7 +154,7 @@ rechts
 民进党立委李应元认为，这是洪秀柱个人选战节奏的盘整，也是国民党整体选战节奏的盘整，反而对民进党来讲，更需要小心，到底会有怎么样的变化，要更战战兢兢。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首批难民进入奥地利：不敢相信这是真的</a>
 </h2>
