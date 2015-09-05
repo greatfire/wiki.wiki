@@ -51,7 +51,7 @@
 </h2>
 <p>在一千多名难民周五（9月4日）试图从布达佩斯步行前往奥地利之际，匈牙利决定派巴士遣送他们。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
 </h2>
