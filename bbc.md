@@ -39,7 +39,7 @@
 </h2>
 <p>在杜尚别及周边地区发生的枪战已经造成至少10人死亡，其中包括8名警察。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_usa_economy_august" target="bbc-mirror">美国经济：八月份就业增长超过17万</a>
 </h2>
