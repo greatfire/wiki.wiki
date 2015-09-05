@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_japan_naraha" target="bbc-mirror">福岛核事故后续：日本允许楢叶町居民返回</a>
 </h2>
