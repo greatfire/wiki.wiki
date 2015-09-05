@@ -21,7 +21,7 @@
 </h2>
 <p>国民党前主席连战办公室周六（9月5日）发表书面声明，说明连战日前出席北京大阅兵活动意义，反驳对其批评。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_westpoint" target="bbc-mirror">美国西点军校“枕头大战”数十人重伤</a>
 </h2>
