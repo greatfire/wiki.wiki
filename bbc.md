@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
+</h2>
+<p>包括大批叙利亚难民在内的约4千名移民周六（9月5日）早上通过匈奥边境进入奥地利，得到奥地利方面安置。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_tianjin_update" target="bbc-mirror">天津港爆炸遗址将建成海港生态公园</a>
+</h2>
+<p>中国媒体称，天津港火灾爆炸事故遗址将在彻底清理后建设成为海港生态公园。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_column_migrants" target="bbc-mirror">国际纵横：叙利亚3岁难民一家人的悲剧</a>
 </h2>
 <p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_naked_selfies" target="bbc-mirror">自拍裸照送老板 美国小伙砸饭碗</a>
 </h2>
 <p>美国芝加哥一男子不小心误把自拍裸照发给了他求职的公司经理，结果丢掉了本已得到的工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150904_coc_china_viewpoint_ticket_price" target="bbc-mirror">大家谈中国：景区门票定价也要“先国家之忧而忧”</a>
-</h2>
-<p>中秋节和十一长假即将到来，各地、景区在门票价格上“磨刀霍霍”，准备大涨价狠宰一把。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
-</h2>
-<p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
