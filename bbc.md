@@ -21,7 +21,7 @@
 </h2>
 <p>据报道，离开中国大陆五年的互联网公司谷歌（Google）正在与有关部门商讨在该地区开设安卓系统（Android）的网上应用商店“Google Play”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_migrants_austria_hungary" target="bbc-mirror">难民乘巴士从匈牙利抵达奥地利边境</a>
 </h2>
