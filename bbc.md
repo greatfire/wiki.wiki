@@ -63,7 +63,7 @@
 </h2>
 <p>在杜尚别及周边地区发生的枪战已经造成至少10人死亡，其中包括8名警察。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
