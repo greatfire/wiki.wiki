@@ -57,7 +57,7 @@
 </h2>
 <p>美国肯塔基州一名政府职员拒绝向同性恋人发放结婚证书判囚后，该办事处开始为同性恋伴侣发放结婚证书。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_google_china" target="bbc-mirror">谷歌或将在中国大陆开设网上应用商店</a>
 </h2>
