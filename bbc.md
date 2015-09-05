@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
+</h2>
+<p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
+</h2>
+<p>美国肯塔基州一名政府职员拒绝向同性恋人发放结婚证书判囚后，该办事处开始为同性恋伴侣发放结婚证书。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_google_china" target="bbc-mirror">谷歌或将在中国大陆开设网上应用商店</a>
 </h2>
 <p>据报道，离开中国大陆五年的互联网公司谷歌（Google）正在与有关部门商讨在该地区开设安卓系统（Android）的网上应用商店“Google Play”。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_hugoboss_bicester_death" target="bbc-mirror">雨果博斯因比斯特购物村死亡事件被罚款</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_thai_shrine" target="bbc-mirror">视频：曼谷四面佛修复完毕举行开光仪式</a>
 </h2>
 <p>上个月在曼谷四面佛修复完毕举行开光仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_tw_kmd_judge_lienchan" target="bbc-mirror">国民党称将由考纪会或中常会“讨论”连战</a>
-</h2>
-<p>曾任台湾副总统与国民党主席的连战在参加中国阅兵返台后，遭到抗议及司法告发，国民党称将会由考纪会或中常会“共同讨论”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_uk_refugees" target="bbc-mirror">英国承诺将接受更多的叙利亚难民</a>
-</h2>
-<p>面对日益加深的难民危机，英国首相卡梅伦宣布，英国将接受“数以千计”的更多的叙利亚难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
