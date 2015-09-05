@@ -21,7 +21,7 @@
 </h2>
 <p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_guatemala_ex-leader_denies_corruption" target="bbc-mirror">危地马拉前总统佩雷斯受审声称清白</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在一千多名难民周五（9月4日）试图从布达佩斯步行前往奥地利之际，匈牙利决定派巴士遣送他们。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
 </h2>
