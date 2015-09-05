@@ -45,7 +45,7 @@
 </h2>
 <p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_hugoboss_bicester_death" target="bbc-mirror">雨果博斯因比斯特购物村死亡事件被罚款</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>BBC经济事务编辑佩斯顿（Robert Peston）就9月3日北京大阅兵采访中国驻英大使刘晓明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_ana_eu_refugees_answer" target="bbc-mirror">前所未有的欧盟难民危机：困境与出路</a>
 </h2>
