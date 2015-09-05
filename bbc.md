@@ -57,7 +57,7 @@
 </h2>
 <p>美国著名军校西点军校纪念夏季训练的结束的“枕头大战”导致至少30名学员受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国媒体称，天津港火灾爆炸事故遗址将在彻底清理后建设成为海港生态公园。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_column_migrants" target="bbc-mirror">国际纵横：叙利亚3岁难民一家人的悲剧</a>
 </h2>
