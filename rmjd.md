@@ -829,7 +829,7 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       
       </p>
 <p>
-	<small> ============== 15天前</small>
+	<small> ============== 16天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150820/15154.html" target="rmjd-mirror">朝鲜在西部地区向韩国开火 </a>
 </h2>
