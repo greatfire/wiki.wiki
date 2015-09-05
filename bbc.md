@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_euro_2016_england_qualify" target="bbc-mirror">英格兰轻取圣马力诺提前晋级欧洲杯</a>
+</h2>
+<p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_japan_naraha" target="bbc-mirror">福岛核事故后续：日本允许楢叶町居民返回</a>
+</h2>
+<p>福岛核电站发生泄漏事故4年之后，日本邀请受影响的楢叶町居民重返家园。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash_update" target="bbc-mirror">塔吉克枪战后安全部队击毙13名枪手</a>
 </h2>
 <p>塔吉克斯坦当局表示，在两栋政府大楼遭遇枪击后，安全部队击毙了13名枪手，逮捕了32人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
 </h2>
 <p>美国财政部长雅各布·卢星期五（9月4日）在土耳其首都安卡拉会见中国财政部长楼继伟，呼吁中国认真传递经济政策的意图。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_suspect" target="bbc-mirror">泰国警方称曼谷爆炸案主要嫌犯仍然在逃</a>
-</h2>
-<p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_hugoboss_bicester_death" target="bbc-mirror">雨果博斯因比斯特购物村死亡事件被罚款</a>
-</h2>
-<p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
