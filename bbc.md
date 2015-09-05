@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_munich_refugees" target="bbc-mirror">首批难民抵达德国慕尼黑受到民众欢迎</a>
+</h2>
+<p>约一万名难民历尽千辛万苦途径匈牙利和奥地利，抵达德国慕尼黑市。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_taiwan_lianzhan" target="bbc-mirror">连战反驳对其出席中共抗战胜利阅兵批评</a>
 </h2>
 <p>国民党前主席连战办公室周六（9月5日）发表书面声明，说明连战日前出席北京大阅兵活动意义，反驳对其批评。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_is_syria_tower_tomb" target="bbc-mirror">叙利亚称IS炸毁帕尔米拉古城三座塔墓</a>
 </h2>
 <p>叙利亚官员说，伊斯兰国（IS）武装炸毁了帕尔米拉古城的三座塔墓，其中包括建于公元103年的伊拉贝尔塔墓。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_peston_iv_liuxiaoming" target="bbc-mirror">视频：中国驻英大使刘晓明接受BBC采访</a>
-</h2>
-<p>BBC经济事务编辑佩斯顿（Robert Peston）就9月3日北京大阅兵采访中国驻英大使刘晓明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

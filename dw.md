@@ -61,7 +61,7 @@
 最后，G20只是就竞争性的货币贬值发出了警告，但没有提及某一国家。谁要是想，也可以把这个当作是向北京的当权者们发出的宣告。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国——新的问题之国”</a>
 </h2>
@@ -101,7 +101,7 @@
 <em>摘译自其它媒体，不代表德国之声观点</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国——新的问题国家”</a>
 </h2>
@@ -141,7 +141,7 @@
 <em>摘译自其它媒体，不代表德国之声观点</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRba?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方搜寻爆炸案第10名嫌犯</a>
 </h2>
