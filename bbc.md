@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
+</h2>
+<p>人权组织表示，伊斯兰国武装（IS）与叙利亚叛军在该国北部战略重镇马雷亚的激烈战斗造成47人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_euro_2016_england_qualify" target="bbc-mirror">英格兰轻取圣马力诺提前晋级欧洲杯</a>
 </h2>
 <p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
 </h2>
 <p>在一千多名难民周五（9月4日）试图从布达佩斯步行前往奥地利之际，匈牙利决定派巴士遣送他们。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
-</h2>
-<p>美国财政部长雅各布·卢星期五（9月4日）在土耳其首都安卡拉会见中国财政部长楼继伟，呼吁中国认真传递经济政策的意图。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
