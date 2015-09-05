@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_taiwan_lianzhan" target="bbc-mirror">连战反驳对其出席中共抗战胜利阅兵批评</a>
+</h2>
+<p>国民党前主席连战办公室周六（9月5日）发表书面声明，说明连战日前出席北京大阅兵活动意义，反驳对其批评。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_westpoint" target="bbc-mirror">美国西点军校“枕头大战”数十人重伤</a>
+</h2>
+<p>美国著名军校西点军校纪念夏季训练的结束的“枕头大战”导致至少30名学员受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
 <p>包括大批叙利亚难民在内的约4千名移民周六（9月5日）早上通过匈奥边境进入奥地利，得到奥地利方面安置。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中美洲危地马拉前总统奥托·佩雷斯（Otto Pérez Molina）因涉贪辞职并被拘捕后，否认所有导致他落马的贪腐指控。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_peston_iv_liuxiaoming" target="bbc-mirror">视频：中国驻英大使刘晓明接受BBC采访</a>
 </h2>
 <p>BBC经济事务编辑佩斯顿（Robert Peston）就9月3日北京大阅兵采访中国驻英大使刘晓明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_ana_eu_refugees_answer" target="bbc-mirror">前所未有的欧盟难民危机：困境与出路</a>
-</h2>
-<p>欧盟面临空前的难民潮，如何处理和解决当前的难民危机不但考验欧盟领导人的决策智慧，可能也需要全球的合作与努力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_naked_selfies" target="bbc-mirror">自拍裸照送老板 美国小伙砸饭碗</a>
-</h2>
-<p>美国芝加哥一男子不小心误把自拍裸照发给了他求职的公司经理，结果丢掉了本已得到的工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
