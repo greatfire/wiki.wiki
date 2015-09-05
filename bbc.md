@@ -21,7 +21,7 @@
 </h2>
 <p>国民党前主席连战办公室周六（9月5日）发表书面声明，说明连战日前出席北京大阅兵活动意义，反驳对其批评。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_westpoint" target="bbc-mirror">美国西点军校“枕头大战”数十人重伤</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国媒体称，天津港火灾爆炸事故遗址将在彻底清理后建设成为海港生态公园。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_column_migrants" target="bbc-mirror">国际纵横：叙利亚3岁难民一家人的悲剧</a>
 </h2>
