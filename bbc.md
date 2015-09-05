@@ -63,7 +63,7 @@
 </h2>
 <p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash" target="bbc-mirror">塔吉克斯坦首都发生枪战致至少10人死</a>
 </h2>
