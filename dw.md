@@ -61,7 +61,7 @@
 最后，G20只是就竞争性的货币贬值发出了警告，但没有提及某一国家。谁要是想，也可以把这个当作是向北京的当权者们发出的宣告。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国——新的问题之国”</a>
 </h2>
@@ -273,7 +273,7 @@
 拥有3万粉丝、新浪认证为"医疗律师刘晔"前几天写的一条博文也遭遇屏蔽："满屏都是阅兵，天津爆炸竟没消息了，比如氰化钠清除了多少，核心区内外土壤、水质的氰化物浓度是多少？阅兵，不过是高级的、精致的洗脑术而已。阅兵步伐精确到0.3秒，居民小区离危化仓库随意到数百米，二者是相关的。"</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">洪秀柱闭关 外界议论纷纷</a>
 </h2>
