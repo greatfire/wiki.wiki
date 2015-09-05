@@ -27,7 +27,7 @@
 </h2>
 <p>泰国警方说，已被逮捕的两名曼谷四面佛爆炸案嫌犯都不是主凶，最重要的嫌疑人仍然在逃。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_hugoboss_bicester_death" target="bbc-mirror">雨果博斯因比斯特购物村死亡事件被罚款</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>中秋节和十一长假即将到来，各地、景区在门票价格上“磨刀霍霍”，准备大涨价狠宰一把。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
