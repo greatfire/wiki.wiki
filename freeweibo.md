@@ -42,7 +42,7 @@
 </h2>
 <p>自己打自己嘴巴[怒]//@袁裕来律师: 另一种观点。//@文紫川: 二战后发动战争最多的国家：美国<br><br>RE: 【深度好文|法西斯并未离我们远去】http://t.cn/RyLG5HQ专制国家天生有更强的打仗动因，因为专制国家的决策由统治者说了算，而统治者自己并不直接承担战争的代价。仗打赢了，自己扩充疆土和财宝；即便打输了，一般也是割地赔款了事，只要不做亡国之君就不会危及自己家族的生活。<br><img src="http://ww2.sinaimg.cn/large/41693645jw1evrifj5t01j20t318gag0.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883755758900696" target="freeweibo-mirror">另一种观点。//@文紫川: 二战后发动战争最多的国家：美国</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>天津今天又爆炸了？不是谣言吧？//@施力勤: //@连鹏:这盛世，无人问“津”......//@洪晃ilook:转发微博<br><br>RE: #天津塘沽大爆炸#今天上午，海港城有几百请愿的聚集在新区政府门口，后被劝去了信访办。又抓了几个人警车拉走了。同样也是刚刚，核心区又爆炸了，一声巨响。本来灾民就有心理阴影，下雨打雷都惊恐。。<br><img src="http://ww3.sinaimg.cn/large/6ca0a725jw1evrh370xmxj20p018g41x.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883739480141498" target="freeweibo-mirror">并不是所有抗战老兵记忆都不靠谱，共产党的老兵明显比国民党的靠…</a>
 </h2>
@@ -126,13 +126,13 @@
 </h2>
 <p>[吃惊]//@任志强: [吃惊] //@洪晃ilook:转发微博<br><br>RE: #天津塘沽大爆炸#今天上午，海港城有几百请愿的聚集在新区政府门口，后被劝去了信访办。又抓了几个人警车拉走了。同样也是刚刚，核心区又爆炸了，一声巨响。本来灾民就有心理阴影，下雨打雷都惊恐。。<br><img src="http://ww3.sinaimg.cn/large/6ca0a725jw1evrh370xmxj20p018g41x.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883712854807936" target="freeweibo-mirror">//@但斌:转发微博</a>
 </h2>
 <p>//@但斌:转发微博<br><br>RE: 【自从发明了五毛 整个网络都不好了】负责任说真话的名博慢慢消灭殆尽，网上已经找不到几篇有价值的东西。狼多肉少，五毛太多，公知不够用了。[嘻嘻]<br><img src="http://ww1.sinaimg.cn/large/6b804b51jw1evrf0xojdnj20c807tt8w.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883709360930735" target="freeweibo-mirror">唉！//@BIG雪狐: 这人只能生活在黑乎乎的太平洋深沟的最…</a>
 </h2>
