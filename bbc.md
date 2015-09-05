@@ -21,7 +21,7 @@
 </h2>
 <p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_japan_naraha" target="bbc-mirror">福岛核事故后续：日本允许楢叶町居民返回</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国著名军校西点军校纪念夏季训练的结束的“枕头大战”导致至少30名学员受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
