@@ -27,7 +27,7 @@
 </h2>
 <p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
 </h2>
