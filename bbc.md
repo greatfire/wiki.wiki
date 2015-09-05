@@ -57,7 +57,7 @@
 </h2>
 <p>美国财政部长雅各布·卢星期五（9月4日）在土耳其首都安卡拉会见中国财政部长楼继伟，呼吁中国认真传递经济政策的意图。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_suspect" target="bbc-mirror">泰国警方称曼谷爆炸案主要嫌犯仍然在逃</a>
 </h2>
