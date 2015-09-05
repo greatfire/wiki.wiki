@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googke.me/"
+                <!-- <td><a href="http://search.52393.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="https://www.sslpxy.com/">https://www.sslpxy.com/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="https://www.nssjs.com/">https://www.nssjs.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
     </ul>
