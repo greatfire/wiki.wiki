@@ -14,6 +14,111 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//shidaixianfeng/20150905/15168.html" target="rmjd-mirror">中纪委密集“调兵遣将”，有啥大动作？ </a>
+</h2>
+<p>
+	  <p>
+	<span style="font-size:18px;">    7月以来，中纪委内设机构和部分驻部委纪检组，进行了较为密集的人事调整。中国纪检监察学院原副院长李永忠接受“政事儿”专访时说，负责监察职能的官员，不能在一个位置上干的时间过长。</span></p>
+<p>
+	<span style="font-size:18px;">    近期，中纪委的密集人事调整，吸引了不少媒体关注。</span></p>
+<p>
+	<span style="font-size:18px;">    最近一周内，中纪委宣传部、中纪委组织部，新任负责人先后到位。黄河水利委员会原主任陈小江，出任中纪委宣传部部长；曾任中纪委组织部常务副部长的周亮，晋升为中纪委组织部部长。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="414" src="http://www.rmjdw.com/uploads/allimg/150905/09191K343-0.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">陈小江</span></p>
+<p>
+	<span style="font-size:18px;">    自7月以来两个月时间，包括中纪委宣传部、中纪委组织部在内，中纪委的案件审理室、信访室、法规室、国际合作局等6个内设机构，均有人事调整，共涉及7人。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    6内设机构两月内调整负责人</strong></span></p>
+<p>
+	<span style="font-size:18px;">    7月10日的“国务院任免”名单中，出现了肖培的名字，从中纪委宣传部部长岗位调任监察部副部长。目前，在监察部“一正四副”的领导班子中，肖培是排名第三的副部长。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="409" src="http://www.rmjdw.com/uploads/allimg/150905/09191J322-1.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">肖培</span></p>
+<p>
+	<span style="font-size:18px;">    7月10日当天发表的《肖培任监察部副部长13天前为政治局讲课》一文报道过： 6月26日下午，中央政治局就加强反腐倡廉法规制度建设进行第二十四次集体学习，在此次集体学习中，为政治局就相关议题进行讲解，并谈了意见和建议的正是肖培。他当时坐在中央政治委员的内圈座位上，与中央政治局委员、上海市委书记<a href="http://renwuku.news.ifeng.com/index/detail/22/hanzheng" target="_blank">韩正</a>比邻而坐。</span></p>
+<p>
+	<span style="font-size:18px;">    肖培留下的中纪委宣传部部长岗位，空缺了一个多月后，黄河水利委员会原主任陈小江已在8月26日补位。陈小江是有高级编辑职称的副部级官员，曾长期在中国电力报、中国水利报任职。</span></p>
+<p>
+	<span style="font-size:18px;">    7月12日，有媒体报道，中纪委法规室原主任侯觉非已调任中纪委驻国家工商总局纪检组监察局局长。侯觉非7月3日就已履新，当天，团十七届中央书记处举行第十八次集体学习，受团中央书记处第一书记<a href="http://renwuku.news.ifeng.com/index/detail/211/qinyizhi" target="_blank">秦宜智</a>委托，侯觉非以驻国家工商总局纪检组监察局局长身份，参加了这个活动。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="291" src="http://www.rmjdw.com/uploads/allimg/150905/09191I293-2.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">侯觉非</span></p>
+<p>
+	<span style="font-size:18px;">    8月21日，国务院任免国家工作人员，国家预防腐败局原副局长、中纪委原国际合作局局长傅奎卸任。6天后，傅奎调任湖南省委常委、省纪委书记。国际合作局是去年3月中纪委机构改革后的新设机构，由原国家预防腐败局办公室、外事局整合而成。担任国际合作局时，傅奎还有一个身份——中央追逃办负责人。</span></p>
+<p>
+	<span style="font-size:18px;">    8月24日，国家发改委官网更新了领导架构，中纪委信访室原主任任建华，任驻国家发改委纪检组组长。</span></p>
+<p>
+	<span style="font-size:18px;">    8月25日，人力资源和社会保障部官网显示，中纪委案件审理室原主任耿文清已于今年7月担任中纪委驻人力资源和社会保障部纪检组组长。</span></p>
+<p style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="283" src="http://www.rmjdw.com/uploads/allimg/150905/09191L1V-3.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">耿文清</span></p>
+<p>
+	<span style="font-size:18px;">    9月1日出版的《中国纪检监察报》透露，空缺了四个多月的中纪委组织部部长岗位，由曾任中纪委组织部常务副部长的周亮接任。中纪委组织部去年成立后，首任部长由张立军担任，今年3月，张立军调任中纪委驻全国人大机关纪检组长。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    新增2名纪检“新兵”</strong></span></p>
+<p>
+	<span style="font-size:18px;">    上述6位中纪委内设机关负责人的调整，5人自内设机构调出：肖培、侯觉非、傅奎、任建华、耿文清。不过5人仍在纪检系统工作，肖培任监察部副部长，侯觉非、任建华、耿文清任派驻纪检机构负责人，傅奎任省级纪委书记。</span></p>
+<p>
+	<span style="font-size:18px;">    5人调出后，除了中纪委宣传部，案件审理室、信访室、法规室、国际合作局的负责人由谁担任，官方暂未对外公布。其中，国际合作局的接任人，备受关注。国际合作局担负国际追逃追赃重任，对外交能力、国际事务熟悉程度都有较高要求。政事儿(微信ID：gcxxjgzh)自消息人士处获悉，有关部门已有人选。</span></p>
+<p>
+	<span style="font-size:18px;">    <a href="http://renwuku.news.ifeng.com/index/detail/182/chenwenqing" target="_blank">陈文清</a>今年5月卸任中纪委副书记后，中纪委领导班子到目前还是“一正七副”，十七届中纪委和十八届中纪委刚组建时，领导班子都是“一正八副”。按惯例，中纪委六次全会或增选一位副书记。</span></p>
+<p>
+	<span style="font-size:18px;">    同样未对外公布接任人选的还有中纪委办公厅主任岗位。今年1月，中纪委原副秘书长、办公厅主任刘明波“空降”安徽，调任安徽纪委常务副书记，中纪委办公厅主任有谁接任，官方也未公开发布消息。</span></p>
+<p>
+	<span style="font-size:18px;">    政事儿(微信ID：gcxxjgzh)注意到，这段时间中纪委进了“新人”，除了接替肖培担任中纪委宣传部部长的陈小江，还有由北京市委政法委书记转任中纪委秘书长(正部长级)的杨晓超。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="杨晓超" height="377" src="http://www.rmjdw.com/uploads/allimg/150905/09191M415-4.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">杨晓超</span></p>
+<p>
+	<span style="font-size:18px;">    此外，今年5月中纪委书记<a href="http://renwuku.news.ifeng.com/index/detail/54/wangqishan" target="_blank">王岐山</a>到浙江调研时，主持召开了部分省区市纪委书记座谈会，央视《新闻联播》画面显示，施克辉跟时任中纪委法规室主任的侯觉非相邻而坐。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="311" src="http://www.rmjdw.com/uploads/allimg/150905/09191I9B-5.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">施克辉</span></p>
+<p>
+	<span style="font-size:18px;">    7月，王岐山到陕西调研时，主持召开了部分省区党委书记、纪委书记座谈会。施克辉再次出现在央视《新闻联播》的画面中，与中纪委研究室主任苗庆旺等4人分别坐在长方形会议桌两侧。</span></p>
+<p>
+	<span style="font-size:18px;">    施克辉长期在浙江工作，曾任浙江省委办公厅综合二处副处长、文电处处长、副巡视员、副厅长级秘书，省委办公厅副主任等职。2013年任浙江省委副秘书长(正厅长级)。施克辉为何会陪同王岐山调研，并参与部分省区纪委书记座谈会这样的座谈会?他是否已调到中纪委工作?对此，官方尚未发布消息。</span></p>
+<p>
+	<span style="font-size:18px;">    施克辉此前并无纪检工作经验。杨晓超2013年出任北京市副市长之前，当过北京市审计局局长、北京市财政局局长，同样没有从事过纪检工作。陈小江也如此。杨晓超和陈小江都相当于是中纪委新增的纪检系统“新兵”。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    核心业务部门接连换将</strong></span></p>
+<p>
+	<span style="font-size:18px;">    政事儿(微信ID：gcxxjgzh)发现，今年以来，中纪委一直在“调兵遣将”，不断调整内设机构负责人。</span></p>
+<p>
+	<span style="font-size:18px;">    去年机构改革后，除了12个负责办案、直接跟地区或部门对口的纪检监察室，中纪委的内设机构还有15个。这15个部门的负责人，今年以来超半数换将。</span></p>
+<p>
+	<span style="font-size:18px;">今年1月，中纪委原副秘书长、办公厅主任刘明波“空降”安徽，任安徽纪委常务副书记;2月，中纪委研究室原主任李雪勤调任中央第八巡视组副组长;4月，中纪委案件监督管理室原主任田野调任中纪委驻水利部纪检组组长;5月，中纪委党风政风监督室原主任许传智出任驻国家民委纪检组长。</span></p>
+<p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="刘明波" height="313" src="http://www.rmjdw.com/uploads/allimg/150905/09191H495-6.jpg" width="550"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">刘明波</span></p>
+<p>
+	<span style="font-size:18px;">    7月到8月，调兵遣将达到了高潮，如上述调整了组织部、宣传部、案件审理室、信访室、法规室、国际合作局等6个内设机构的负责人。</span></p>
+<p>
+	<span style="font-size:18px;">    这些调整负责人的内设机构，都是核心业务部门，担负重要职责。例如案件审理室，负责审理中纪委、监察部直接检查处理的案件，和省部级党组织、政府部门报批或备案的案件;信访室则受理对党组织、党员和监察对象违反党纪政纪行为的检举、控告。</span></p>
+<p>
+	<span style="font-size:18px;">    到目前，未有调整的内设机构(不包括12个纪检监察室)只有5个：中央巡视工作领导小组办公室、纪检监察干部监督室，以及机关事务管理局、机关党委、离退休干部局。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    为何要密集“调兵遣将”</strong></span></p>
+<p>
+	<span style="font-size:18px;">    中纪委的一举一动，经常被视为反腐的新“信号”。如此密集的内设机构人事调整，释放的是什么“信号”呢?</span></p>
+<p>
+	<span style="font-size:18px;">    中国纪检监察学院原副院长李永忠接受政事儿(微信ID：gcxxjgzh)专访时说，“明末清初时期的思想家顾炎武总结历史经验教训，得出一个结论：'夫守令之官，不可以不久也。监临之任，不可以久也。久则情亲而弊生，望轻而法玩'。意思就是说，县令这样的父母官，干的时间久一点比较好;负责监察职能的官员，不能在一个位置上干的时间过长，时间长容易形成徇私、徇情等弊端，不利于监督。这段时间，中纪委内设机关负责人调整的力度很大，也是出于这方面的考虑，出于干部交流的需要”。</span></p>
+<p>
+	<span style="font-size:18px;">    李永忠认为，密集调整核心业务部门负责人，更重要的原因在于“练兵”和人才积累，“十八大以来的反腐力度很大，但现在的反腐斗争形势依然严峻。怎样保证'反腐败永远在路上'?最重要的就是制度反腐，制度治党。去年10月8日，<a href="http://renwuku.news.ifeng.com/index/detail/5/xijinping" target="_blank">习近平</a>总书记在群众路线教育实践活动总结大会上的讲话，就提出了'制度治党'的要求。现在我国距离制度反腐、制度治党，还有一段不短的距离。怎样实现这个过度?纪检部门能不能充分发挥自己的作用很重要。这就对纪检的人才储备、人才积累提出了高要求，必须有一大批精兵强将。'输出'内设机构负责人，到派驻纪检机构和地方纪委任职，都能丰富工作经验和阅历”。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//gonggao/2015/0901/15165.html" target="rmjd-mirror">人民监督网发布安卓版可免翻墙 </a>
 </h2>
 <p>
@@ -1416,90 +1521,6 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       </p>
 <p>
 	<small> ============== 32天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150803/15142.html" target="rmjd-mirror">港媒爆令计划27情人5私生子 </a>
-</h2>
-<p>
-	  <div>
-	<span style="font-size:18px;">    中共前统战部部长、前中办主任令计划因贪污、与多名女性通奸、进行权色交易等多项罪名，日前被移送司法处理。据报，令计划拥有27名情妇，与7人建立了定期同居关系，且生有5名私生子。</span><br><br><span style="font-size: 18px;">    令计划支付7名了结费4200多万</span><span style="font-size: 18px;">据港媒《争鸣》杂志报导，令计划交待，并经过中纪委调查核实，从1999年10月升任中办调研室主任后，令计划长期外出便服巡视，并以考察为名到高级会所，非对外开放宾馆玩弄女性。从抄获的日记中追查到，与其往来的女性有27名之众，而且与7名建立了定期同居关系。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    2003年7月至2012年2月，令计划先后给7名情妇支付的了结费从600万到1200万元（人民币，下同）不等，合计共4200多万元，另外还生了5名随母姓的私生子，这些费用都来自收受的贿赂。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    报导称，令计划搞婚外情有规律，每周两次，时间选择在凌晨，以到中央驻地巡视工作为名，清晨7点前返回中南海，主持中办每日例会。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    2007 年，令计划升任中办主任、中央书记处书记、胡锦涛办公室主任后，受到职务和时间上的局限，因此索性把情人带入中南海内的招待所，在登记薄上填写“中央领导家属”。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    7月20日，令计划被“双开”、移送司法处理。在中共官方通报中，令计划不仅与多名女性通奸，进行权色交易；收受巨额贿赂；而且还盗取中共“大量核心机密”等多项“违法违纪”。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<strong><span style="font-size: 18px;">    用“红机”话务员情妇监控高层 盗密件2700份</span></strong>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    据海外中文媒体5月披露，令计划买通中南海电话局（俗称三九局）专管“红机”女话务员，通过她们对中南海大佬的通话信息进行监控。被监听者甚至包括令计划的老板、时任总书记胡锦涛，以及众多政治局委员、常委、高层等。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    有消息称，令还与其中一名“红机”女话务员有染。消息指，三九局“红机班”的女兵都是经严格挑选、受过严格保密训练和教育的，但令计划作为中办主任、中南海大内总管，他提出的要求，往往被下面的人视为“上级指示”，故“红机”的女兵不以为异，只会服从，应其要求将有关通话记录“报告”给令。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    报导称，当局调查发现，令计划落马前有目的盗取中办机密文件2700多份，涉及中共政治、军事、经济、文化等方面；相信部分已被令的胞弟令完成带到美国，成为要胁中南海的筹码。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<strong><span style="font-size: 18px;">    令计划央视情人不止一个</span></strong>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">     2014年9月，中共央视时政新闻部副主任冯卓失联。3个月后，中共政协副主席、统战部部长令计划被调查。据港媒披露，冯卓与令计划有染，疑因卷入令案被有关部门带走调查。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    冯卓于1998年入职央视，两年后被挑选入被视为央视新闻中心核心部门的时政新闻部，2008年更晋升至副主任。央视知情人士曾提到，冯卓是令计划的情人从2005年起就在内部流传，冯卓能从一个普通记者最后当上新闻中心副主任，如果上面没有靠山，仅凭她的业务能力是难以做到的。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    据报，令计划通过央视情人冯卓，是其操控央视的途径之一。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    另有海外传媒报导，令计划还与多名央视女主播“有染”，如央视财经频道美女主播欧阳智薇神秘“失踪”，或都与令计划有关。</span>
-</div>
-<div>
-	 </div>
-<div>
-	<span style="font-size:18px;">    港媒《东方日报》报导，知情人士还称，令计划在央视不只有一个情人。</span>
-</div>
-<div>
-	 </div>
-
-      
-      </p>
-<p>
-	<small> ============== 33天前</small>
 </p>
 <table>
     <tr>
