@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_guatemala_ex-leader_denies_corruption" target="bbc-mirror">危地马拉前总统佩雷斯受审声称清白</a>
+</h2>
+<p>中美洲危地马拉前总统奥托·佩雷斯（Otto Pérez Molina）因涉贪辞职并被拘捕后，否认所有导致他落马的贪腐指控。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
 </h2>
 <p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash" target="bbc-mirror">塔吉克斯坦首都发生枪战致至少10人死</a>
+</h2>
+<p>在杜尚别及周边地区发生的枪战已经造成至少10人死亡，其中包括8名警察。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
 </h2>
 <p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_bangkok_shirne" target="bbc-mirror">曼谷爆炸中遭损坏的四面佛金像修复</a>
-</h2>
-<p>泰国的艺术家已经把在上个月的曼谷爆炸中损毁的四面佛雕像修复。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_thai_shrine" target="bbc-mirror">视频：曼谷四面佛修复完毕举行开光仪式</a>
-</h2>
-<p>上个月在曼谷四面佛修复完毕举行开光仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
