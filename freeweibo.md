@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3883608504749232" target="freeweibo-mirror">//@陈军--价值投资者:刮目相看！//@安普若-外号安校长…</a>
+</h2>
+<p>//@陈军--价值投资者:刮目相看！//@安普若-外号安校长:我凤姐的勇气折服。<br><br>RE: 去年的南京大屠杀纪念，今年是二战胜利阅兵，目的都只有一个，就是让愚昧的群众在仇恨和骄傲这些虚无缥缈的情绪中，忘记自己的饥饿，失业和无望的生活。在国际上，美国和俄国比中国更有资格举行庆祝二战胜利阅兵。在国内，国民党比共产党更有资格阅兵。所谓的庆祝二战胜利阅兵，不过是个国际笑话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3883501642095403" target="freeweibo-mirror">//@2可器: //@垂直的风:保重！ //@陈光武律师:/…</a>
 </h2>
 <p>//@2可器: //@垂直的风:保重！ //@陈光武律师://@骑牛隐士: //@崔小平律师: 国保胡搞，伤透钟律的心。何时才真有法治，不知道。<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
@@ -96,31 +102,31 @@
 </h2>
 <p>他本人为何不发微博呢？没有微博？//@周蓬安: 朋友圈的东西弄这里，经过他本人同意了吗？//@王鹏律师: 保重，做好预案！//@爱新觉罗载勋: 嗯嗯，在黨史上，張國燾是第一人，你是第二人，尚無他人。但是我們無法受理退黨手續，只能責成你的組織關係管理單位按照開除黨籍處理，并通報全黨。<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883496369587450" target="freeweibo-mirror">表里如一，这个要支持。不过鉴于公知的信誉，先晒晒党证吧。</a>
 </h2>
 <p>表里如一，这个要支持。不过鉴于公知的信誉，先晒晒党证吧。<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883494545444061" target="freeweibo-mirror">先把党员证晒出来</a>
 </h2>
 <p>先把党员证晒出来<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883493564318614" target="freeweibo-mirror">//@淡竹尚有仁://@沥泉枪挑:[鼓掌]//@鱼儿时评:/…</a>
 </h2>
 <p>//@淡竹尚有仁://@沥泉枪挑:[鼓掌]//@鱼儿时评://@黄河水长浪打浪://@王建国: //@民间治堵人陈哲宏: //@陈晨czy://@崔小平律师: 国保胡搞，伤透钟律的心。何时才真有法治，不知道。<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883493358129605" target="freeweibo-mirror">是条汉子！//@一品泥人: //@碧海彩霞: //@老齊備用…</a>
 </h2>
 <p>是条汉子！//@一品泥人: //@碧海彩霞: //@老齊備用號: //@老沈重回49: [赞]//@还是南开老魏: [赞][威武]//@戎戎日60记: [good][威武]<br><br>RE: 【公开退党声明】因为深感失望，自今天开始，本人公开退出中国共产党组织，不再相信共产主义！特此声明！上海钟锦化律师。<br><img src="http://ww2.sinaimg.cn/large/9c85ac23gw1evqrhtazp4j20ci0m8401.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883485989587260" target="freeweibo-mirror">如梅之傲骨，与松比挺拨！//@刘二狗蛋: //@燕小小云:我…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3883476035781070" target="freeweibo-mirror">SPAM 七二一方针……</a>
 </h2>
 <p>SPAM 七二一方针……<br><br>RE: 新四军5师15旅营长周村在接受香港某电视台采访时说，他在抗日战争中没怎么受伤，但在后来的内战中受了很多伤（请看下面的屏幕照片）…… 这话信息量好大！<br><img src="http://ww1.sinaimg.cn/large/4b5412b5gw1evqryagettj218g0oy0yd.jpg"></p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3883474139779605" target="freeweibo-mirror">新四军5师15旅营长周村在接受香港某电视台采访时说，他在抗日…</a>
-</h2>
-<p>新四军5师15旅营长周村在接受香港某电视台采访时说，他在抗日战争中没怎么受伤，但在后来的内战中受了很多伤（请看下面的屏幕照片）…… 这话信息量好大！<br><img src="http://ww1.sinaimg.cn/large/4b5412b5gw1evqryagettj218g0oy0yd.jpg"></p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
