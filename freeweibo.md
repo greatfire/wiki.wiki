@@ -66,7 +66,7 @@
 </h2>
 <p>并不是所有抗战老兵记忆都不靠谱，共产党的老兵明显比国民党的靠谱，地位高的比地位低的靠谱。<br><img src="http://ww2.sinaimg.cn/large/67780590jw1evrme0tkhaj20e40epaax.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3883735487146966" target="freeweibo-mirror">SPAM 发表了一篇转载博文《[转载]也谈“不为帝王唱赞歌”…</a>
 </h2>
