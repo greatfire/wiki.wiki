@@ -39,7 +39,7 @@
 </h2>
 <p>中美洲危地马拉前总统奥托·佩雷斯（Otto Pérez Molina）因涉贪辞职并被拘捕后，否认所有导致他落马的贪腐指控。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_usa_economy_august" target="bbc-mirror">美国经济：八月份就业增长超过17万</a>
 </h2>
