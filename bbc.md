@@ -57,7 +57,7 @@
 </h2>
 <p>中美洲危地马拉前总统奥托·佩雷斯（Otto Pérez Molina）因涉贪辞职并被拘捕后，否认所有导致他落马的贪腐指控。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在杜尚别及周边地区发生的枪战已经造成至少10人死亡，其中包括8名警察。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
