@@ -33,7 +33,7 @@
 </h2>
 <p>包括大批叙利亚难民在内的约4千名移民周六（9月5日）早上通过匈奥边境进入奥地利，得到奥地利方面安置。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_tianjin_update" target="bbc-mirror">天津港爆炸遗址将建成海港生态公园</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash" target="bbc-mirror">塔吉克斯坦首都发生枪战致至少10人死</a>
 </h2>
