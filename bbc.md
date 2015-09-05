@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_column_migrants" target="bbc-mirror">国际纵横：叙利亚3岁难民一家人的悲剧</a>
+</h2>
+<p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_guatemala_ex-leader_denies_corruption" target="bbc-mirror">危地马拉前总统佩雷斯受审声称清白</a>
 </h2>
 <p>中美洲危地马拉前总统奥托·佩雷斯（Otto Pérez Molina）因涉贪辞职并被拘捕后，否认所有导致他落马的贪腐指控。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_zhang_zhen_passed_away" target="bbc-mirror">前中共开国中将张震病逝终年101岁</a>
 </h2>
 <p>张震出生于1914年10月5日，原名张见生，早在1930年就加入中共和参加红军，后来也参加过抗日战争和国共内战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150904_press_review" target="bbc-mirror">英媒：北京大阅兵展示自信和王牌武器</a>
-</h2>
-<p>英国各部都报道了北京大阅兵，都提到了中国展示的航母杀手东风-21D反舰导弹。报道说，阅兵旨在向国际和国内观众展示中国受外国欺凌的历史一去不返。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
