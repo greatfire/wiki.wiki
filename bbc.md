@@ -21,7 +21,7 @@
 </h2>
 <p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_guatemala_ex-leader_denies_corruption" target="bbc-mirror">危地马拉前总统佩雷斯受审声称清白</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国肯塔基州一名政府职员拒绝向同性恋人发放结婚证书判囚后，该办事处开始为同性恋伴侣发放结婚证书。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_google_china" target="bbc-mirror">谷歌或将在中国大陆开设网上应用商店</a>
 </h2>
