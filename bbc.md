@@ -21,7 +21,7 @@
 </h2>
 <p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>据报道，离开中国大陆五年的互联网公司谷歌（Google）正在与有关部门商讨在该地区开设安卓系统（Android）的网上应用商店“Google Play”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_migrants_austria_hungary" target="bbc-mirror">难民乘巴士从匈牙利抵达奥地利边境</a>
 </h2>
