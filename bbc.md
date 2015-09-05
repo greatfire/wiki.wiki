@@ -75,7 +75,7 @@
 </h2>
 <p>根据美国劳工部最新数据，美国在8月的就业增长数据低于此前预期，不过失业率达到2008年4月以来的最低点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
 </h2>
