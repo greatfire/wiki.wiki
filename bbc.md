@@ -21,7 +21,7 @@
 </h2>
 <p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_guatemala_ex-leader_denies_corruption" target="bbc-mirror">危地马拉前总统佩雷斯受审声称清白</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>根据美国劳工部最新数据，美国在8月的就业增长数据低于此前预期，不过失业率达到2008年4月以来的最低点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
 </h2>
