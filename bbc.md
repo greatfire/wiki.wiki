@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
+</h2>
+<p>越战结束四十年，越南与美国的关系改善不少，而越南人对美国的观感亦有所变化。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_hillary_clinton_private_email" target="bbc-mirror">希拉里表示对使用私人电邮帐号感到“遗憾”</a>
 </h2>
 <p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>著名时装公司雨果博斯（Hugo Boss）在英国比斯特购物村的一家商店曾在两年前发生一起顾客死亡事件，现在这家公司被判罚120万英镑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_is_syria_tower_tomb" target="bbc-mirror">叙利亚称IS炸毁帕尔米拉古城三座塔墓</a>
 </h2>
 <p>叙利亚官员说，伊斯兰国（IS）武装炸毁了帕尔米拉古城的三座塔墓，其中包括建于公元103年的伊拉贝尔塔墓。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150904_vid_peston_iv_liuxiaoming" target="bbc-mirror">视频：中国驻英大使刘晓明接受BBC采访</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150904_fooc_jpteenagers_deadliest_day" target="bbc-mirror">记者来鸿：日本学生“最致命”的一天</a>
 </h2>
 <p>九月伊始开学季。但在日本，有青少年宁死也不愿意返校！9月1日成为未成年人自杀人数最多的一天。怎样防止孩子轻生？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_europe_migrant_crisis_update" target="bbc-mirror">欧洲难民潮：难民与匈牙利警方继续对峙</a>
-</h2>
-<p>匈牙利警方与大批途径匈牙利准备前往德国的难民的对峙星期五（9月4日）持续到第二天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
