@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRWe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奶价暴跌 德国奶农苦不堪言</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 民进党立委李应元认为，这是洪秀柱个人选战节奏的盘整，也是国民党整体选战节奏的盘整，反而对民进党来讲，更需要小心，到底会有怎么样的变化，要更战战兢兢。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">洪秀柱闭关，外界议论纷纷</a>
 </h2>
@@ -317,7 +317,7 @@ rechts
 民进党立委李应元认为，这是洪秀柱个人选战节奏的盘整，也是国民党整体选战节奏的盘整，反而对民进党来讲，更需要小心，到底会有怎么样的变化，要更战战兢兢。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首批难民进入奥地利：不敢相信这是真的</a>
 </h2>
