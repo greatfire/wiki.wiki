@@ -39,7 +39,7 @@
 </h2>
 <p>美国著名军校西点军校纪念夏季训练的结束的“枕头大战”导致至少30名学员受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
