@@ -75,7 +75,7 @@
 </h2>
 <p>越战结束四十年，越南与美国的关系改善不少，而越南人对美国的观感亦有所变化。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_hillary_clinton_private_email" target="bbc-mirror">希拉里表示对使用私人电邮帐号感到“遗憾”</a>
 </h2>
