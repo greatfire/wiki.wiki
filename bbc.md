@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_hillary_clinton_private_email" target="bbc-mirror">希拉里表示对使用私人电邮帐号感到“遗憾”</a>
+</h2>
+<p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150904_hungary_refugee_bus" target="bbc-mirror">匈牙利将派巴士送难民至奥地利边境</a>
+</h2>
+<p>在一千多名难民周五（9月4日）试图从布达佩斯步行前往奥地利之际，匈牙利决定派巴士遣送他们。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_us_china_economy" target="bbc-mirror">美国财长卢敦促中国避免竞争性货币贬值</a>
 </h2>
 <p>美国财政部长雅各布·卢星期五（9月4日）在土耳其首都安卡拉会见中国财政部长楼继伟，呼吁中国认真传递经济政策的意图。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150904_britain_focus_queen_record" target="bbc-mirror">漫话英伦：9月9日英国女王破纪录</a>
 </h2>
 <p>9月9日英国夏令时晚6点30分左右，英国女王伊丽莎白二世将打破一个历史纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">中港球赛：港队守门员称“被大陆球员辱骂”</a>
-</h2>
-<p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150904_china_hk_football_follow-up" target="bbc-mirror">香港足总：不要放大叶鸿辉被“辱骂”事件</a>
-</h2>
-<p>中国国家队在世界杯预选赛与中国香港队战平后，港队守门员叶鸿辉在社交媒体上发帖称自己曾被对方球员辱骂，中国队队长郑智予以否认。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
