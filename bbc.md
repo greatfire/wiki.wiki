@@ -21,7 +21,7 @@
 </h2>
 <p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_austria_germany_migrants" target="bbc-mirror">数千移民获准进入德国和奥地利</a>
 </h2>
