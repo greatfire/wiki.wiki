@@ -17,6 +17,296 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GREn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蛇头：危险的朋友 残酷的剥削者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）究竟有多少人在蛇头的帮助下非法进入其它国家，这个数字永远不会弄清楚。但是现在根据欧盟边境管理局（Frontex）提供的数字，仅在7月份，就有10万7500人越过欧盟外部边界。他们中的大部分人是在蛇头的帮助下踏上前往欧洲的旅途的。此外，我们还掌握着另一些数字：8月底，在奥地利高速公路旁一辆被遗弃的
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%97%8F%E8%BA%AB%E5%86%B7%E6%9F%9C%E8%BD%A6-%E6%95%B0%E5%8D%81%E4%BA%BA%E4%B8%A7%E5%91%BD/a-18677737">大卡车内发现71具难民尸体</a>。同样是在8月底，两艘船上的大约500难民在叙利亚海岸前因沉船葬身大海。4月份，一艘运载难民的轮船在意大利兰佩杜萨岛海岸前沉船，造成大约800难民遇难。据联合国难民署公布的数字，仅今年以来就有2400多人在穿越地中海逃亡时丧生。</p>
+<p>
+还有一个数字人们一定想知道，这就是那些将几乎绝望的难民送上陈旧不堪的破船或者通风很差的货车之后就对其命运撒手不管的蛇头究竟收了多少钱？对这个数字只能进行猜测。联合国毒品和犯罪问题办公室（UNODC)估计，那些向欧洲输送难民和非法移民的蛇头每年的收入总共高达1.5亿欧元，而实际数字可能更高。因为这是根据蛇头平均每年向欧洲走私人口55000人的陈旧数字进行的估算。如果按照7月份进入欧盟国家的难民数字来估算，蛇头的年收入总额可达3亿欧元。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18694289/18685243" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685243_404,00.jpg" alt="Deutschland Flüchtlinge aus Syrien bei Passau" title="不顾旅途艰辛、危险和蛇头要价高涌向欧洲的移民"></a>
+<p>不顾旅途艰辛、危险和蛇头要价高涌向欧洲的移民</p>
+</div> 
+<p>
+<b>利润可观的市场</b></p>
+<p>
+走私人口是一个利润相当可观的市场。打击跨国有组织犯罪全球倡议组织的雷塔诺（Tuesday Reitano ）就发现，这个市场门槛很低。雷塔诺在接受德国之声采访时谈到了穿越英吉利海峡隧道的那些零散蛇头。他们从加莱将一、两名非法移民带到多佛，一次收费大约1500欧元。</p>
+<p>
+因此说，打击蛇头的斗争就好比打一条怪蛇：斩掉一个蛇头，又长出3个新蛇头。不过欧盟边境管理局主管有组织犯罪问题的拉申巴赫（Michael Rauschenbach）并不这么认为。他认为首先要详细了解蛇头的内幕。他说："重要的是要向欧盟边境管理局提供尽可能多的信息，如移民原籍国的蛇头团伙以及有组织犯罪情况，前往欧洲国家途中的中转路线以及移民最终落脚的国家等。"</p>
+<p>
+欧盟国家可以在这些信息的基础上协调行动，对蛇头团伙展开调查。拉申巴赫说："我们不仅对欧盟或者欧盟以外的某个蛇头团伙给予打击，而且要对其整个体系给予打击。我们必须逮捕提供财政支持的幕后策划者，使其整个体系陷于瘫痪。"</p>
+<p>
+<b>几次逮捕行动 只是杯水车薪</b></p>
+<p>
+欧盟边境管理局打击蛇头的行动也不时会取得一些成功。例如今年6月底破获西班牙的一个中国蛇头团伙，6月初在德国逮捕多名蛇头以及3月份在全欧范围内逮捕一个蛇头组织的77名成员。然而，这些成就看来不过是杯水车薪。因为蛇头团伙很难从组织结构上被清除干净。</p>
+<p>
+刑事犯罪问题专家雷纳托说，一般来说，蛇头几乎只贩运自己国家的人，尼日利亚人不会贩运叙利亚人，叙利亚人不会贩运非洲人。他们走私人口的巨额款项主要通过正规银行体系之外的渠道，也就是通过非正式的哈瓦拉汇款体系进行转汇。因此，试图根据汇款渠道顺藤摸瓜进行调查总是无果而终。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18694289/18485870" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18485870_404,00.jpg" alt="Niger Agadez Sahara Flüchtlinge " title="穿越北非和利比亚的偷渡路线最便宜也最危险"></a>
+<p>穿越北非和利比亚的偷渡路线最便宜也最危险</p>
+</div>
+<p>蛇头屡禁不止的更深层原因是：这一具有诱惑力的市场继续存在。叙利亚内战促使成千上万的
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%BD%AE%E6%BC%82%E6%B4%8B%E8%BF%87%E6%B5%B7%E5%AF%BB%E6%96%B0%E7%94%9F/a-18395730">难民涌向欧洲</a>。还有一些人是为逃离迫害或者迫于经济困境前往富裕的北方寻求出路。用意大利刑事犯罪问题专家尼科拉（Andrea di Nicola）的话说，蛇头体系是由绝望者的巨大需求带动的一个生意兴隆的市场。他在接受德国之声采访时引用了移民对他说过的话："如果留在家乡不会有活路。只有利用蛇头提供的服务，我才有生存的机会。我知道有可能会死在路上。但这总比死在家里好。"</p>
+<p>
+<b>两种完全不同的贩运系统</b></p>
+<p>
+刑事犯罪问题专家雷纳托谈到前往欧洲各条贩运线路的巨大差别。例如西非移民每走一程就要提前支付下一程的费用。"所以说这样的做法危险最大。因为不管移民是否能够到达其目的地，人贩子早已将钱装入自己的腰包。"</p>
+<p>
+但来自厄立特里亚或叙利亚的难民情况则完全不同。这些难民同蛇头讨价还价发展了一种特定的体系。双方谈好价格之后，将钱交给一个中立机构保存，只有在移民抵达目的地或者中转站之后，钱才能被动用。</p>
+<p>
+叙利亚难民阿拉霍德（Alaa Houd）介绍了他是如何从土耳其来到希腊的。他说："我必须先将路费存储在一家货币兑换处。路费是1150欧元。这笔钱在该货币兑换处存一周时间，最后不是退给我就是被中间人拿走。如果一周内不能出发，我就可以重新取回我的钱，而我和中介都需要各付50欧元的寄存费。"<br></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)"说朝鲜语，那是会挨罚的！"金顺实对德国之声记者说，那时，整个朝鲜半岛上，日本当局都禁止说朝鲜语；学生在课堂上必须说日语。</p>
+<p>
+1910年，朝鲜半岛就落入了日本殖民统治。对于当地普通民众而言，处处受压迫也就成了家常便饭。金顺实说："不需要任何人给我解释，我自己就能明白我的祖国是不自由的。"金顺实只有在家里的时候，才能和父母以及兄弟姐妹们说朝鲜语。每天早晨，信奉天主教的这一家都会做祷告，父母不仅仅对孩子们念诵圣经，还会讲述本国的历史故事--包括日本以及朝鲜半岛。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18650856" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18650856_404,00.jpg" alt="Südkorea 70 Kriegsende Anti Shinzo Abe Demonstration" title="近期韩国民众针对安倍晋三举行了抗议。"></a>
+<p>近期韩国民众针对安倍晋三举行了抗议。</p>
+</div> 
+<p>
+<b>"我叫什么名字？"</b></p>
+<p>
+相对他人而言，金顺实一家当时生活地还算不错。她的父亲在大学里主修经济学，毕业后先是在银行里工作，后来开办了企业，小有名气，那是一家生产出口鱼肉罐头的企业。金顺实的父亲至少无需像其他人一样，被强迫去煤矿挖煤；或者像农民那样，向占领者上缴全部的收成。不过，他们一家依然能够切身体会到压迫的存在：全家人必须将姓氏改成日本姓。"我们不再姓金，改姓金田。"他们的名则可以保留，但也必须按照日语发音。</p>
+<p>
+1945年8月15日，日本天皇通过广播发布了《停战诏书》。金顺实至今都能清晰地回忆起这一天的情景。13岁的她，当时和几名亲友一同收听到了这一广播，"我当时非常高兴，谢天谢地！"但夹杂在喜悦之中的，还有恐惧和不安，"我们不知道我们是否能够相信这一广播，也不知道我们是否被允许高兴。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/17856363" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17856363_404,00.jpg" alt="Südkoreas Präsidentin Park Geun-hye Gedenkfeier 15.08.2014 Seoul" title="韩国总统在今年二战胜利的纪念仪式的。"></a>
+<p>韩国总统在今年二战胜利的纪念仪式的。</p>
+</div> 
+<p>
+而一个更为根本的问题也随之浮出水面：朝鲜半岛已经经历了35年的日本殖民统治，"日本输掉了战争，那我们朝鲜人又算什么？我们已经习惯了屈于日本人之下当二等公民的日子，而现在，我们自己也搞不清我们究竟属于谁。"金顺实介绍说，当时许多青少年已经完全没有"朝鲜人"这一身份认同感，许多人也不会写朝鲜文。毕竟，学校里是不教朝鲜语的。</p>
+<p>
+金顺实倒是没有体验到这种身份认同的撕裂。"我一直认同自己是朝鲜人，当然这也和我的家庭有关系。我们是一个坚强又稳固的家庭，而且日子也一直过得比别人好。"金顺实说，当时的朝鲜半岛处处可见贫困，许多人都没有足够的口粮。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18636803" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18636803_404,00.jpg" alt="Japan 70. Jahrestag Atombombenabwurf Zweiter Weltkrieg in Nagasaki" title="安倍晋三在今年的原子弹受害者纪念仪式上"></a>
+<p>安倍晋三在今年的原子弹受害者纪念仪式上</p>
+</div> 
+<p>
+<b>挥之不去</b></p>
+<p>
+二战结束后，金顺实继续完成了女子高中的学业，随后开始在汉城(现称首尔)上大学，主修神学。但是没过多久，朝鲜半岛又迎来了一次重创。这里成为了美苏两大阵营冷战的前沿，朝韩一分为二，而在1950年更是爆发了朝鲜战争。惨烈的战争过后，交战双方在1953年于板门店签署了停战协议--但是并非和平条约。经历了这两场战争，整个朝鲜半岛可谓一贫如洗；而直到今天，半岛依然处于敌对分裂状态，时局也依然紧张。</p>
+<p>
+就在这样的环境下，金顺实依然完成了大学学业。毕业后，她先是在韩国一所中学教书，科目则是朝鲜语。二十来岁时，她结婚了，婚后育有两名子女，她也随之当了几年的家庭主妇。后来，她重新踏入职场；而这次，她在日治时期学的日语派上了用场：金顺实成为了日语教师，过了几年又改行去了旅行社，成为了口译员以及导游。</p>
+<p>
+1973年，她带着孩子离开了韩国，投奔已经定居德国的丈夫。如今，她已经在法兰克福生活了四十多年。在德国的日子里，金顺实继续她的翻译工作，将一部日文小说以及一些文献资料翻译成朝鲜语。此外，金顺实自己也写小说，她的一部短篇作品还曾获得过国际笔会韩国分部的文学奖。</p>
+<p>
+在金顺实的文学作品中，家乡总是作品的主题。她会写到六七十年代在德国的韩国客席劳工，也会写到朝鲜战争导致的家庭分裂。朝鲜半岛的苦难战争史及其延续至今的影响，是金顺实脑中挥之不去的议题。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%97%B6%E9%97%B4%E6%B5%81%E9%80%9D%E7%BD%AA%E8%B4%A3%E6%B0%B8%E5%AD%98/a-18650124" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：时间流逝，罪责永存！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在纪念二战结束70周年的声明中，日本首相安倍晋三尽管作出了一些反省表示，但依然没有真正的和解姿态。德国之声记者Alexander Freund认为，其实大家本来也不指望持保守民族主义立场的安倍晋三能够作出真正的道歉姿态。 (14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
+(14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E6%9C%89%E5%A4%9A%E5%A4%A7%E8%AF%9A%E6%84%8F%E5%8F%8D%E7%9C%81%E4%BA%8C%E6%88%98/a-18632642" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本首相有多大诚意“反省”二战？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着二战结束70周年纪念日渐渐来临，日本首相安倍晋三在这一天发表讲话中的具体措辞成为各方关注的焦点。包括日本政界在内的多方人士担心，安倍会淡化其前任的道歉。 (06.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AD%A3%E8%A7%86%E5%8F%B2%E5%AE%9E%E4%B8%8E%E5%8F%97%E5%AE%B3%E8%80%85%E7%9C%9F%E8%AF%9A%E7%9B%B8%E5%AF%B9/a-18475883" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“正视史实，与受害者真诚相对”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本16家学术机构联名发表声明，呼吁首相安倍晋三正视“慰安妇”历史，批评政府无视历史学研究成果，损害日本在人权问题上的国际形象。 (26.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>愤怒与失望</b></p>
+<p>
+日本对战争历史的态度，自然也是金顺实非常关注的话题。而身处德国，更能让她有所比较。1970年，时任德国总理在华沙下跪的一幕，令她印象深刻。而日本首相安倍晋三在今年8月15日的讲话，则让她感到失望。</p>
+<p>
+安倍在讲话中，表达了对日本过去历史的"深刻忏悔"，但却避免直接表示"道歉"。他还强调，年轻一代不能永远背负着道歉的义务。这一讲话引起了中国、韩国以及朝鲜的强烈不满。对于旅居德国的金顺实而言，她则感到愤怒："我希望他能真正道歉，而像这样的表态却是很不够的。日本人只会纪念广岛以及长崎的原子弹受害者。而其实，日本当年和纳粹德国一样，在朝鲜半岛、中国大陆以及东南亚地区犯下了滔天罪行。"</p>
+<p>
+韩国总统朴瑾慧也认为，安倍晋三的讲话和期望值有着很大落差。她说，日本要重新赢得邻国的信任，唯有依靠真诚。</p>
+<p>
+日本与邻国的历史问题中，慰安妇是一个突出的议题。历史学家估计，被强征为慰安妇的女性最多可能达20万人。今天，依然有在世的慰安妇在苦苦等待日本方面的道歉与赔偿。</p>
+<p>
+<b>和日本人的私交不受影响</b></p>
+<p>
+金顺实也许也认识一位"慰安妇"。当年她的一位同班同学，有一天突然消失了。金顺实猜测，她一定是被抓去充当"慰安妇"。"我不知道她的具体命运。我们不会就这么突兀地去谈这件事，但却有着不少传言。很多年后，我在街上又看到了她，不过我们没有再说过话。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18642322" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18642322_404,00.jpg" alt="Südkorea Anti-Japan Proteste in Seoul" title="8月12日，在世“慰安妇”正在首尔举行抗议。"></a>
+<p>8月12日，在世“慰安妇”正在首尔举行抗议。</p>
+</div> 
+<p>
+自从来了德国，金顺实也免不了和这里的日本人打交道。她说，她和日本人的私人交往并没有问题。她所不满的是日本政府，"我的日常生活并没有受到这些事情的影响，但当年的事情我却无法忘却。"金顺实对德国之声记者说，只要日本方面不作出明确道歉，陈年伤疤就算过去几十年也无法真正愈合。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）安德鲁·布拉查夫（Andrew Bradshaw）对一年前被赶出家门的情形始终难以忘怀。当时，他和他的女朋友刚刚开车离开家，便看到有8辆货车和警车迎面驶来。他说："我知道他们是冲我来的。因此便掉转车头返了回来。"由于他无力继续偿还购房贷款，房子被银行没收。现在布拉查夫住在女友那里。如果不是有女友方帮助，他或许早已流浪街头。</p>
+<p>
+在爱尔兰，有很多像布拉查夫这样还不起贷款的人。爱尔兰各地行政法院的文件柜，摞满了强迫搬迁的卷宗。据媒体报道，有些城市每天有50套住宅被银行强行收回。这是爱尔兰经济发展过程中一个常常被忽略的阴暗面。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18688168/16510244" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16510244_404,00.jpg" alt="Anglo Irish Bank in Dublin" title="爱尔兰无力还贷者房子被银行没收"></a>
+<p>爱尔兰无力还贷者房子被银行没收</p>
+</div> 
+<p>
+<b>"生活没得到任何改善"</b></p>
+<p>
+2011年，特里什·布尔奈特（Trish Burnett）参与成立了一个反对银行没收房屋的组织。该组织遍布全国各地，其目标是制止银行拍卖被其没收的房地产。该组织批评指出，尽管在爱尔兰不断传出经济增长的好消息，但是仍有许多人失去他们的住宅。2010年，布尔奈特的房子也被银行强行收回。他说： "如果和这些无力还贷者进行交谈，你会发现，他们的生活丝毫没有得到改善。"</p>
+<p>
+前不久，人们对银行没收房子的愤怒尤其达到高潮。原因是爱尔兰商业银行Permanent TSB 在全球金融危机的高潮时期算错了抵押贷款的利息，导致大约1300名顾客为其抵押贷款多支付了太多的利息。有些家庭甚至因此财政透支，房子被收回。</p>
+<p>
+<b>"凯尔特凤凰"</b></p>
+<p>
+几年前，
+<a href="http://dw.com/zh/%E7%88%B1%E5%B0%94%E5%85%B04%E5%AE%B6%E9%93%B6%E8%A1%8C%E4%BB%8D%E7%84%B6%E9%9C%80%E8%A6%81%E6%B3%A8%E8%B5%84/a-6490077">爱尔兰的银行</a>和国家财政陷入困境，但是今天，欧盟将爱尔兰视为欧洲节约政策
+<a href="http://dw.com/zh/%E7%BD%91%E7%BB%9C%E5%AA%92%E4%BD%93%E5%8F%91%E5%B1%95%E8%BF%85%E9%80%9F-%E7%88%B1%E5%B0%94%E5%85%B0%E7%BB%8F%E6%B5%8E%E7%9C%8B%E5%A5%BD/a-1605781">成功的一个样板</a>。去年10月，德国财政部长朔依布勒（Wolfgang Schäuble）称赞爱尔兰的成就令人"羡慕"。爱尔兰实行了大刀阔斧的改革和严厉的节约措施之后，经济重新获得增长。陷入财政危机前的爱尔兰因经济增长强劲曾被称为"凯尔特（爱尔兰人被视为凯尔特人后裔）之虎"，如今则被誉为"浴火重生的凤凰。"</p>
+<p>
+然而，金融危机的影响依然存在。许多爱尔兰人要为高价购买的房地产支付过高的抵押贷款。高估的房价导致了所谓的房地产泡沫破灭，深受其害的不仅仅是银行。无力向银行分期支付房贷者，其房子早晚会被银行强行收回。布拉查夫是因为一次事故丧失工作能力，因此无力再继续支付房贷。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18688168/16583264" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16583264_404,00.jpg" alt="Constantin Gurdgiev Trinity College in Dublin" title="都柏林金融专家古尔德基夫为很多爱尔兰人的生活境况担忧"></a>
+<p>都柏林金融专家古尔德基夫为很多爱尔兰人的生活境况担忧</p>
+</div>
+<p>生活在都柏林的金融专家古尔德基夫（Constantin Gurdgiev）说:"当下
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%AD%A6%E4%B9%A0%E7%88%B1%E5%B0%94%E5%85%B0%E5%A5%BD%E6%A6%9C%E6%A0%B7/a-18477576">爱尔兰的经济增长数据确实喜人</a>。""但是四分之三的增长来自跨国公司和合法避税。"</p>
+<p>
+<b>负面的发展状况</b></p>
+<p>
+根据古尔德基夫提供的数据，自从人口460万的爱尔兰2008年陷入金融危机以来，总共有27000套房屋被银行强行收回。2015年第一季度，没收房屋的平均案例继续增加。作为爱尔兰抵押贷款者协会管理委员会主任，古尔德基夫担心很多爱尔兰人的境况会变得更加糟糕。</p>
+<p>
+由于银行改变了抵押贷款的基本条件，使一部分无力偿贷者的境况雪上加霜。金融专家古尔德基夫说，一些银行拖延收回房地产的原因是房地产市场逐渐复苏。银行希望晚些时候没收欠款者的房屋能够卖出更好的价钱。古尔德基夫说："在银行收回房子之前，房主仍要支付难以承受的高额房贷。"</p>
+<p>
+曾经在汽车制造厂工作的布拉查夫已经没有精力再同银行抗争。5年来，他竭尽全力试图保住他的房子，但一切都是徒劳的。他说："我现在的想法是，忘记所有这一切，重新向前迈进，尝试新的生活。"</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GQrz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民以及随之而来的花销问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《南德意志报》本周发表了题为"用数字来推翻成见"的移民专题文章，其中写道，德国政府2013年为难民申请者总共支出了大约15亿欧元，如果将各联邦州、各城镇每年为每位难民支出的1.25万欧元花销考虑进来，在2015年的总开销将达到100亿欧元。这个数字听起来很多，然而对比德国政府的整体预算3010亿欧元来说，其实不算太大，只占3.31%。</p>
+<p>
+不过劳工部长纳勒斯（Andrea Nahles）在周二（9月1日）表示，为了难民的生计、语言学习和培训，有可能2016年还额外需要18亿至33亿欧元。这部分开销在2019年将上升至70亿。很多目前来德不久的难民将在明年进入就业市场。</p>
+<p>
+劳工部长纳勒斯已经与财政部长朔伊布勒交换过看法。纳勒斯表示，对此财政部长并没有大跌眼镜，德国政府内部就任务规模和所需资源的看法是一致的。即将召开的预算讨论将为此奠定基础。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18692875/18616908" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18616908_404,00.jpg" alt="Andrea Nahles " title="德国劳工部长纳勒斯"></a>
+<p>德国劳工部长纳勒斯</p>
+</div> 
+<p>
+2016年，预计将增加24万至46万有资格领取社会救济的人，有能力在劳动市场立足的预计有17.5万至33.5万。</p>
+<p>
+<b>劳动局预计大批难民将涌入劳务市场</b></p>
+<p>
+纳勒斯表示，2019年有资格领取社会救济的人数将可能增至100万，具体人数取决于同行的家庭成员数量，以及联邦劳动局为新来者介绍工作的成功与否。依据预测，每年将有80万难民到来，其中35%到45%的避难身份将获承认。</p>
+<p>
+德国联邦劳动局也预测，大批难民将在明年进入劳务市场。据劳动局今年7月的统计，过去十年来自十国的难民中有16.1万处于失业状态。但劳工部长纳勒斯强调，德国在很多领域缺乏专业人才，依赖移民。"那些以难民身份来到我们这里的人，应该尽快（转变身份）成为我们的邻居和同事。"</p>
+<p>
+另外，纳勒斯也呼吁投入更多资金和力量，帮助难民融入德国社会。</p>
+<p>
+《南德意志报》的文章援引欧洲经济研究中心的一项调查指出，在德生活的外国人每年为德国社会做出巨大贡献。根据该调查，在2012年，660万在德外籍公民为德国总共创收220亿欧元。</p>
+
+<div class="picBox	
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18692875/18385858" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,18385858_404,00.jpg" alt="Steffen Angenendt" title="德国科学与政治基金会经济学者安吉登"></a>
+<p>德国科学与政治基金会经济学者安吉登</p>
+</div> 
+<p>
+<b>"令人怀疑的讨论"</b></p>
+<p>
+然而德国科学与政治基金会的学者、多年来充当联邦政府和经济界顾问的安吉登（Steffen Angenendt）提醒说，不应该将难民问题放在一个"支出与回报"的利益框架内讨论。</p>
+<p>
+他说："难道说，当一个难民每年能给我们带来2000欧元的纯收益时，我们就接收他，否则就不接收？对我而言，整个讨论非常令人怀疑。"</p>
+<p>
+安吉登对德国之声表示，要衡量难民带来的花销以及其未来可能给劳务市场等带来的收益非常难。"不久前，我们几位经济学者对此进行了讨论，每个人得出的数字都不同，而我们计算的仅仅是移民。"他表示，对于难民，要计算起来更难。</p>
+<p>
+这位德国科学与政治基金会的学者说，当然应该帮助难民尽快进入劳务市场，然而也必须意识到，"我们不是因为这些人是劳动力所以接受他们，而是因为他们需要保护，必须先明确这一点。"</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GRht?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20：放中国一马</a>
 </h2>
 <p>
@@ -632,213 +922,6 @@ rechts
 <p>
 今年八月，82岁的叙利亚考古学者哈利德·阿萨德（Chaled al-Assad ）被"伊斯兰国"斩首。哈利德·阿萨德生前曾担任帕尔米拉的考古主管，致力于文物保护。在叙利亚内战爆发前，帕尔米拉曾经是叙利亚重要的观光圣地。"伊斯兰国"的原教旨主义者认为，伊斯兰教出现前的宗教场所是"多神文化的证明"，不属于伊斯兰教，应当被摧毁。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GRA5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">300名难民逃离匈牙利境内一处难民登记所</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）9月4日匈牙利境内又有一辆搭载难民的火车被警方拦停。车上120名难民全部被送进难民营。这辆火车按计划应该从布达佩斯开往距离奥地利边境不远处的城市杰尔。另有报道称，目前正有数百名难民离开布达佩斯火车站步行向奥地利方向进发。从布达佩斯到达奥地利边境的距离大约长达175公里。</p>
-<p>
-另外，一天前在比奇凯镇大约500名难民拒绝登上准备将他们送往一处难民营的汽车。这些难民坚持要求前往维也纳或者德国。这些难民周四从布达佩斯登上一辆开往肖普朗的火车。肖普朗位于奥地利和匈牙利的边境。</p>
-<p>
-<b>"身份检查"</b></p>
-<p>
-但是这辆火车在距离布达佩斯以西40公里处的比奇凯镇被警方拦下。警方要求车上所有的人都下车。车站外停了很多旅游车，翻译们告诉这些难民，他们将被送往镇上的难民营。警方解释说，这么做的目的是为了对难民的身份进行审核。布达佩斯火车站东站的局面过于混乱，警方无法查对难民的身份。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18693997/18692507" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18692507_401,00.jpg" alt="Ungarn Budapest Ostbahnhof Flüchtlinge Zug "></a>
-
-</div> <p>
-匈牙利移民部的一名负责人明确表示，在比奇凯镇自愿接受检查的难民将被送往难民营安置，而拒绝接受检查的则将被遣返。按照匈牙利的法律规定，如果对难民进行遣返，这些难民将被送回他们入境匈牙利前停留的最后一个国家。所以在目前的情况下，多数难民将会被送回塞尔维亚。</p>
-<p>
-据匈牙利国家通讯社报道，这些登上火车的难民从9月3日开始拒绝接受警方提供的食物。一些志愿者给难民送来食物和水，但是警察没有允许这些志愿者登上火车。</p>
-<p>
-新围墙？</p>
-<p>
-此外，匈牙利保守派总理奥尔班的一番言论也引起舆论骚动。他说，如果继续有更多的难民从克罗地亚入境匈牙利，他就准备在两国边境地区修建一道铁丝网围墙。他表示，不愿意让更多的穆斯林进入到匈牙利。</p>
-<p>
-奥尔班同时再次要求德国做出明确的表态，在接纳来自叙利亚难民的问题上持什么样的态度。他说，在这个问题上匈牙利和德国之间存在矛盾。他说，德国表示，停止执行"都柏林协议"，允许叙利亚难民在德国申请难民。而这种表态让难民们理解为是德国发出了邀请。这种"沟通错误"给匈牙利制造出一种十分糟糕的局面。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18693997/18693233" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18693233_401,00.jpg" alt="Ungarn Flüchtlinge am Bahnhof in Bicske"></a>
-
-</div> <p>
-<b>加拿大表示愿意接纳更多叙利亚难民</b></p>
-<p>
-叙利亚3岁男童埃廉·库尔迪在土耳其海滩遇难的照片被媒体发表后，加拿大魁北克省表示愿意接受数百至数千名叙利亚难民。魁北克省长库亚尔（Philippe Couillard）："需要用一个孩子遇难的照片来唤醒世人的良知，这实在是一种悲剧。"</p>
-<p>
-"对他（埃廉·库尔迪）而言已经太晚了，但是我们现在有时间向其他人伸出手，正如魁北克在过往的历史中一再做到的。"库亚尔指的是上世纪70年代，魁北克曾接纳了数千名越南难民。他说，魁北克可以接受数百甚至数千名叙利亚难民。</p>
-<p>
-有报道称，埃廉·库尔迪家的一个亲戚目前住在加拿大温哥华，所以埃廉·库尔迪一家原本也想逃到加拿大。这家人先从叙利亚北部逃亡到土耳其，然后原本计划通过地中海到达希腊的一个岛，但是却在途中发生不幸。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GR3v?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼决定取消高铁项目 考虑改建中速铁路</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)总统佐科·维多多(Joko Widodo)周四晚间宣布，该国工业城市万隆和首都雅加达之间没有必要修建高铁，因为列车难以在较短的站距内加速到300公里以上的时速。</p>
-<p>
-分析人士之前指出，印尼高铁项目对于东南亚的高铁计划具有指标意义，夺得该项目就意味着在东南亚地区的其他高铁项目中也抢占了先机。</p>
-<p>
-此前，围绕着价值50亿美元的印尼高铁项目，中日两国展开了激烈争夺。而在印尼总统维多多拍板取消高铁计划后，总统发言人马斯杜基(Teten Masduki)对媒体表示，取消高铁建设"最为符合印尼的国家利益"。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,4200480_4,00.jpg" alt="BdT Armut in Indonesien" title="印尼铁路系统亟待升级"><p>印尼铁路系统亟待升级</p>
-</div> 
-<p>
-马斯杜基进一步表示，政府听取了独立咨询方的建议；前者指出，相比高铁，修建中速铁路是一个更好的选择，其价格相对低廉，而旅途时间却并没有显著增加。</p>
-<p>
-印尼当局现在倾向于在相隔150公里的万隆与雅加达之间修建中速铁路，并欢迎中国、日本以及其他国家重新投标。日本驻印尼大使谷崎泰明周五对媒体表示，中日两国之前的高铁项目标书都没有被印尼方面接受，日方对印尼取消高铁计划表示遗憾。</p>
-<p>
-按照原先的计划，万隆与雅加达之间的高铁线路是全长763公里的印尼高铁的一部分，该线路将连接雅加达与泗水这两座印尼最大的城市。印尼总统府表示，印尼依然有意建设一条贯穿整个爪哇岛的高速铁路。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18693615/16479782" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16479782_401,00.jpg" alt="Bildergalerie Hochgeschwindigkeitszüge Japan Shinkansen-Baureihe E2" title="日本也在全球范围内推销其高铁系统。"></a>
-<p>日本也在全球范围内推销其高铁系统。</p>
-</div> 
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E5%88%97%E8%BD%A6%E7%9A%84%E8%AF%B1%E6%83%91/a-18481528" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国列车的诱惑 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德媒N-TV的一篇评论谈到了德铁公司在购买中国列车的计划。而拜仁慕尼黑本周在天猫开设官方旗舰店，这引起了《法兰克福汇报》的关注。 (28.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%93%81%E8%B7%AF%E5%B7%A8%E6%97%A0%E9%9C%B8%E5%A8%81%E8%83%81%E8%A5%BF%E9%97%A8%E5%AD%90/a-18258391" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国铁路巨无霸威胁西门子？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周末的德语媒体，将目光投向了中国的铁路装备制造业。此外，中国人看病时偏好使用静脉滴注也吸引了一些报刊的关注。 (14.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%A8%E8%A5%BF%E5%93%A5%E7%AA%81%E7%84%B6%E5%8F%96%E6%B6%88%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%93%81%E4%B8%AD%E6%A0%87%E7%BB%93%E6%9E%9C/a-18046557" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墨西哥突然取消中国高铁中标结果</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>当地时间周四晚间，墨西哥总统突然宣布，取消先前公布的由中国铁建建设该国首条高铁的中标结果。 (07.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E9%AB%98%E9%80%9F%E5%88%97%E8%BD%A6%E5%8F%82%E4%B8%8E%E5%85%A8%E7%90%83%E7%AB%9E%E4%BA%89/a-17758585" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国制造”高速列车参与全球竞争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的高速列车制造商不断增加向西方国家出口产品。专家表示，欧洲行业内的老牌企业急需制定对策，应对来自中国的竞争。 (05.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>中国日本曾激烈争夺此项目</b></p>
-<p>
-路透社周五还尝试联系了中国驻印尼使馆，但使馆一名官员表示，在印尼方面披露更多信息之前他不愿对此置评。经济学人智库亚洲区经济分析师拉弗蒂(Tom Rafferty)指出，印尼高铁项目一度是中国的重点海外项目，本有望成为"一带一路"规划公布后的首个重要海外投资。拉弗蒂认为，中国企业对海外市场的政治风险并不是一直非常敏感，"但在印尼高铁这一案例中，中方投入了非常多的精力用于游说以及市场推广。"拉弗蒂指出，取消高铁项目，将动摇中国资本对印尼市场的信心。</p>
-<p>
-而日本驻印尼大使谷崎泰明则表示，这一决定不会影响日本对印尼的投资。他还说，东京方面还在等待更多的细节信息，以决定是否参与中速铁路项目的竞标。</p>
-<p>
-对于印尼高铁项目，日本此前一度志在必得。今年3月，日本方面还耗资300万美元完成了可行性研究。不过，印尼方面后来决定引入竞争者，希望以此来压低报价。</p>
-<p>
-目前，日本是印尼的第二大投资国，中国则排名第十。而中国则是印尼最大的贸易伙伴，紧随其后的则是日本。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GR0q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳欲加入美日印军演 越南菲律宾成战略伙伴</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）面对中国在印度洋地区的影响力日益增强，澳大利亚计划扩大参与多国军演，并有意加入印度、美国和日本在印度洋举行的联合海上军演。</p>
-<p>
-澳大利亚国防部长安德鲁斯（Kevin Andrews）在印度首都新德里访问时表示，扩大演习范围，使更多国家参与，将有助于在该地区避免军事误解。他说："共同军演是避免产生误判的一种途径。"他还指出，在保障国际贸易通道自由通畅方面，印度和澳大利亚有着共同的利益。</p>
-<p>
-印度和美国一年一度在印度洋上举行名为Malabar的军事演习。今年，日本将首次参与这一军演。路透社报道称，这体现了中国在该地区活动引发的担忧促使以上各盟国意图加强相互间的军事联系。</p>
-<p>
-中国在南中国海宣示主权的活动引起周边国家以及日本和美国这两个亚太地区海上军事大国的不满。而去年中国两艘潜艇访问斯里兰卡则让印度吃惊不小。</p>
-<p>
-安德鲁斯表示，澳大利亚对南中国海战略对峙的升级感到担忧，这会给亚洲带来"擦枪走火"的军事风险。</p>
-<p>
-澳大利亚国防部长访问印度，正值两国筹备下月首次联合海上军演之际。安德鲁斯表示，澳大利亚将继续加深与印度的防务合作，将逐步扩大演习的范围。</p>
-<p>
-据路透社报道，2007年印度曾与美国在孟加拉湾举行多国联合军演，并邀请日本、澳大利亚和新加坡参与，引起了北京方面的不安。</p>
-<p>
-<b>越南、菲律宾拟建战略伙伴关系</b></p>
-<p>
-另据法新社报道，在北京举行纪念抗战胜利70周年的盛大阅兵仪式的当天，菲律宾和越南宣布，计划在年底前签署一项战略伙伴关系协议。</p>
-<p>
-越南和菲律宾政府均表示，伙伴关系协定将加强两国在国防、政治和经济领域的联系。菲律宾外长罗萨里奥（Albert del Rosario）表示："作为战略伙伴，我们将在尽可能高的层次上进行合作。"越南驻菲律宾大使张兆棠表示："我们将深化合作，以期通过最和平的方式，在国际法框架内解决所有有关南中国海的问题。" </p>
-<p>
-越南将成为第二个与菲律宾建立战略伙伴关系的国家。菲律宾已同日本建立战略伙伴关系。今年两国曾举行联合军事演习，此外有关日本向菲律宾提供武器装备，包括反潜侦查机和雷达技术在内的谈判也在进行之中。</p>
-<p>
-罗萨里奥表示，与越南的战略伙伴关系协议，可能将在今年11月于马尼拉举行的亚太经合组织成员国峰会期间签署。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GR0r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众：新任监事会主席的桂冠落定</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大众汽车公司的监事会未来也将由一名奥地利人领导。今年11月，现任的大众财务总监珀奇（Hans Dieter Pötsch）将接管这家欧洲最大汽车制造商的监事会的领导职务。周四，保时捷控股公司（Porsche SE）和大众汽车股份公司在斯图加特和沃尔夫斯堡宣布了上述消息。</p>
-<p>
-大众方面的声明表示："大众汽车股份公司监事会的主席团和提名委员会对任命珀奇先生进入监事会并当选为主席表示支持。"</p>
-<p>
-珀奇将在今年11月召开的特别股东大会上首先被选为监事会成员。随后，监事会再通过选举将其选为新任主席。"我们将致力于使珀奇当选为大众汽车公司监事会的主席"，这家保时捷汽车的母公司宣布。</p>
-<p>
-<b>权力斗争的结束</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18693425/18414377" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18414377_404,00.jpg" alt="28.04.2015 DW Made in Germany VW Piech" title="执掌大众王国多年的皮耶希"></a>
-<p>执掌大众王国多年的皮耶希</p>
-</div> <p>
-在大众"王国"内权力之争引起地震之后，对珀奇的提名等于是大股东之间缔结的和平条约。保时捷家族和之前在权力斗争中败阵而辞职的"族长"费尔迪南德·皮耶希（Ferdinand Piëch）就监事会主席的新人选达成了一致。这场从今年年初开始打响的权力之战可以说暂时告终。目前尚不清楚的是，集团总裁文德恩（Martin Winterkorn）是否还有在皮耶希辞职之后珀奇接手的过渡时期夺取监事会主席一职的野心。本周三大众汽车公司已经公布，文德恩作为公司董事长的工作合约已经续签至2018年。</p>
-<p>
-<b>广泛的支持</b></p>
-<p>
-熟悉珀奇的人都认为他是一个冷静、内敛、沉稳的人，同时也善于团队合作。"珀奇先生以其战略远见、对汽车工业的深刻了解以及在金融市场的资深经验脱颖而出"，大众监事会副主席胡贝尔（Berthold Huber）这样评价道。</p>
-<p>
-64岁的珀奇被视为2012年8月1日大众汽车公司完成全面收购保时捷汽车这宗大交易的总指挥之一。与此同时，他还是保时捷控股的财务总监，未来也将继续保留这一职务。</p>
-<p>
-"珀奇在汽车行业拥有出色的专业素质，并且熟知大众汽车集团的方方面面"，下萨克森州州长兼大众监事会成员魏尔（Stephan Weil，社民党）说。他还指出，珀奇可以保障大众董事会和监事会之间的充满信任的合作。</p>
-<p>
-大众汽车企业职工委员会主席奥斯特洛（Bernd Osterloh）也代表雇员方立场，对珀奇在11月的股东大会上当选表示了支持："我们认为珀奇先生是领导监事会的合适人选。他在雇员代表方和股东代表方都享有很高的声望"，奥斯特洛说。他认为，珀奇即拥有企业发展的战略眼光，又有对金融市场的深入了解，同时还具有产业工程师的背景。</p>
-<p>
-<b>少数的保留意见</b></p>
-<p>
-这一人事决定也遭到了一些质疑。"我们对于珀奇先生作为财务总监十分尊重，但是我们反对他直接转入监事会担任主席"，德国投资银行Union Investment的基金经理施派希（Ingo Speich）指出，监事会主席必须要保持批评性的客观中立态度，才能对企业业务发展提出应有的质询。</p>
-<p>
-据德新社掌握的信息，奥迪汽车公司总裁施泰德（Rupert Stadler）是接替珀奇作为大众财务总监一职的人选之一。但是据记者从大众集团内部了解，候选人有好几个，具体要安排谁来担任继任者，目前尚未最终敲定。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
