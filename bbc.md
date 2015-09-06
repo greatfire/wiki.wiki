@@ -105,7 +105,7 @@
 </h2>
 <p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
 </h2>
