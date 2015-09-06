@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_spain_rally_accident" target="bbc-mirror">西班牙拉力赛车失控六名观众死亡</a>
+</h2>
+<p>在西班牙西北部加利西亚省举行的一场拉力赛中，一辆车失控超出赛道，造成包括一名孕妇在内的六人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize" target="bbc-mirror">韩国济州岛附近渔船翻沉多人死亡或失踪</a>
 </h2>
 <p>韩国媒体援引海警部门称，济州楸子岛附近海域有渔船翻沉，十多人死亡或失踪。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>塔吉克斯坦当局表示，在两栋政府大楼遭遇枪击后，安全部队击毙了13名枪手，逮捕了32人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_munich_refugees" target="bbc-mirror">首批难民抵达德国慕尼黑受到民众欢迎</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_migrants_austria_hungary" target="bbc-mirror">难民乘巴士从匈牙利抵达奥地利边境</a>
 </h2>
 <p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
-</h2>
-<p>越战结束四十年，越南与美国的关系改善不少，而越南人对美国的观感亦有所变化。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
