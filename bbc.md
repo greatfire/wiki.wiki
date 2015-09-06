@@ -21,7 +21,7 @@
 </h2>
 <p>法国情报部门的一名潜水员为30年前在新西兰水域炸毁绿色和平号旗舰“彩虹勇士”号公开道歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场 高唱国歌</a>
 </h2>
