@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_teachers" target="bbc-mirror">中国推教师职称改革 中小学教师也能当教授</a>
+</h2>
+<p>在教师节即将来临之际，国务院决定全面推开中小学教师职称制度改革，可能将让很多中小学教师受益。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_poll_times" target="bbc-mirror">民调：伊丽莎白二世是“王中之王”</a>
 </h2>
 <p>英国媒体6日刊登民意调查结果显示，英国人认为现任女王伊丽莎白二世是“最伟大”的君主。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize_v2" target="bbc-mirror">韩国船难再起：济州岛附近翻船致10人死亡</a>
 </h2>
 <p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_austria_germany_migrants" target="bbc-mirror">数千移民获准进入德国和奥地利</a>
-</h2>
-<p>德国和奥地利接收了此前滞留匈牙利多日的数千名难民，欧盟官员则表示，各国需要尽快合作应对移民危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
