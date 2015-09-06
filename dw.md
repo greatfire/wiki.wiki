@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
 </h2>
@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
 </h2>
@@ -253,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQrz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民以及随之而来的花销问题</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 这位德国科学与政治基金会的学者说，当然应该帮助难民尽快进入劳务市场，然而也必须意识到，"我们不是因为这些人是劳动力所以接受他们，而是因为他们需要保护，必须先明确这一点。"</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRht?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20：放中国一马</a>
 </h2>
