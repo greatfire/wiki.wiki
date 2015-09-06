@@ -69,7 +69,7 @@
 </h2>
 <p>日本最大黑帮组织山口组近日激烈的人事斗争暂时尘埃落定，帮中分裂出一个全新组织。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_us_russia_syria_military" target="bbc-mirror">克里：美国担心俄国深度军事介入叙利亚</a>
 </h2>
