@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_europe_convoy" target="bbc-mirror">德奥活动人士自发组织接难民入境</a>
+</h2>
+<p>由德国和奥地利活动人士自发组织的车队进入匈牙利边境地区把很多移民接到西欧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_wu_china_xi" target="bbc-mirror">观点：习近平会不会废止“国保”？</a>
 </h2>
 <p>近日多家海外媒体报道了中国可能撤销“国保”的消息。虽然官方至今没有证实，但是，这个一向神秘的机构成为了关注的焦点。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">观点：从抗战胜利70周年阅兵看对台威胁</a>
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
 </h2>
 <p>泰国的临时改革理事会否决了由军政府起草的新宪法拟案，分析家预计这可能会令原定于明年举行的大选延期。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
-</h2>
-<p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
