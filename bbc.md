@@ -33,7 +33,7 @@
 </h2>
 <p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_stock_market_zhou" target="bbc-mirror">周小川称中国股市调整大致到位引热议</a>
 </h2>
