@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
+</h2>
+<p>英国财政大臣奥斯本宣布，将使用国际援助预算，帮助地方政府接纳叙利亚难民。首相卡梅伦将于7日在议会宣布计划详情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_europe_convoy" target="bbc-mirror">德奥活动人士自发组织接难民入境</a>
 </h2>
 <p>由德国和奥地利活动人士自发组织的车队进入匈牙利边境地区把很多移民接到西欧。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认13人死亡</a>
 </h2>
 <p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_tibet_relation" target="bbc-mirror">中国首次交代西藏班禅喇嘛“正常生活”</a>
 </h2>
 <p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
-</h2>
-<p>泰国的临时改革理事会否决了由军政府起草的新宪法拟案，分析家预计这可能会令原定于明年举行的大选延期。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
