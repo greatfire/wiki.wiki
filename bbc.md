@@ -75,7 +75,7 @@
 </h2>
 <p>中国人民银行行长在G20财长和央行行长会议上称中国股市的“调整”已大致到位，网民对此议论纷纷。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize_v2" target="bbc-mirror">韩国船难再起：济州岛附近翻船致10人死亡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>韩国媒体援引海警部门称，济州楸子岛附近海域有渔船翻沉，十多人死亡或失踪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150906_iv_tolein" target="bbc-mirror">独家专访：首位打入英国舞曲榜的中国音乐人</a>
 </h2>
