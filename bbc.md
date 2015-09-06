@@ -27,19 +27,19 @@
 </h2>
 <p>英国媒体6日刊登民意调查结果显示，英国人认为现任女王伊丽莎白二世是“最伟大”的君主。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
 </h2>
 <p>英国财政大臣奥斯本宣布，将使用国际援助预算，帮助地方政府接纳叙利亚难民。首相卡梅伦将于7日在议会宣布计划详情。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_europe_convoy" target="bbc-mirror">德奥活动人士自发组织接难民入境</a>
 </h2>
 <p>由德国和奥地利活动人士自发组织的车队进入匈牙利边境地区把很多移民接到西欧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_wu_china_xi" target="bbc-mirror">观点：习近平会不会废止“国保”？</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">观点：从抗战胜利70周年阅兵看对台威胁</a>
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
 </h2>
