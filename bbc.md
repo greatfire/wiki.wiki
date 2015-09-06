@@ -21,7 +21,7 @@
 </h2>
 <p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>福岛核电站发生泄漏事故4年之后，日本邀请受影响的楢叶町居民重返家园。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash_update" target="bbc-mirror">塔吉克枪战后安全部队击毙13名枪手</a>
 </h2>
 <p>塔吉克斯坦当局表示，在两栋政府大楼遭遇枪击后，安全部队击毙了13名枪手，逮捕了32人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_munich_refugees" target="bbc-mirror">首批难民抵达德国慕尼黑受到民众欢迎</a>
 </h2>
