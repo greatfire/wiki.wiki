@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_french_apology_greenpeace" target="bbc-mirror">法国特工为多年前炸毁绿色和平旗舰道歉</a>
+</h2>
+<p>法国情报部门的一名潜水员为30年前在新西兰水域炸毁绿色和平号旗舰“彩虹勇士”号公开道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场 高唱国歌</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>德国和奥地利接收了此前滞留匈牙利多日的数千名难民，欧盟官员则表示，各国需要尽快合作应对移民危机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_tibet_relation" target="bbc-mirror">中国首次交代西藏班禅喇嘛“正常生活”</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>泰国的临时改革理事会否决了由军政府起草的新宪法拟案，分析家预计这可能会令原定于明年举行的大选延期。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
 </h2>
 <p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_spain_rally_accident" target="bbc-mirror">西班牙拉力赛车失控六名观众死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_japan_naraha" target="bbc-mirror">福岛核事故后续：日本允许楢叶町居民返回</a>
 </h2>
 <p>福岛核电站发生泄漏事故4年之后，日本邀请受影响的楢叶町居民重返家园。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash_update" target="bbc-mirror">塔吉克枪战后安全部队击毙13名枪手</a>
-</h2>
-<p>塔吉克斯坦当局表示，在两栋政府大楼遭遇枪击后，安全部队击毙了13名枪手，逮捕了32人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
