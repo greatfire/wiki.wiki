@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_women_volleyball" target="bbc-mirror">中国女排力压日本队 12年后重夺世界冠军</a>
+</h2>
+<p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
+</h2>
+<p>中国文化部、体育总局、民政部和住房城乡建设部联合下发通知，要求把广场舞纳入当地政府重要议事日程。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">观点：从抗战胜利70周年阅兵看对台威胁</a>
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>日本最大黑帮组织山口组近日激烈的人事斗争暂时尘埃落定，帮中分裂出一个全新组织。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_us_russia_syria_military" target="bbc-mirror">克里：美国担心俄国深度军事介入叙利亚</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize" target="bbc-mirror">韩国济州岛附近渔船翻沉多人死亡或失踪</a>
 </h2>
 <p>韩国媒体援引海警部门称，济州楸子岛附近海域有渔船翻沉，十多人死亡或失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150906_iv_tolein" target="bbc-mirror">独家专访：首位打入英国舞曲榜的中国音乐人</a>
-</h2>
-<p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
-</h2>
-<p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
