@@ -27,7 +27,7 @@
 </h2>
 <p>中国文化部、体育总局、民政部和住房城乡建设部联合下发通知，要求把广场舞纳入当地政府重要议事日程。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">特稿：从北京抗战阅兵看台海军事格局</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_stock_market_zhou" target="bbc-mirror">周小川称中国股市调整大致到位引热议</a>
 </h2>
