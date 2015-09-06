@@ -158,7 +158,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
 </h2>
@@ -289,7 +289,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
 </h2>

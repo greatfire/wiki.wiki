@@ -99,7 +99,7 @@
 </h2>
 <p>韩国媒体援引海警部门称，济州楸子岛附近海域有渔船翻沉，十多人死亡或失踪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150906_iv_tolein" target="bbc-mirror">独家专访：首位打入英国舞曲榜的中国音乐人</a>
 </h2>
