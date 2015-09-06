@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150906_iv_tolein" target="bbc-mirror">独家专访：首位打入英国舞曲榜的中国音乐人</a>
+</h2>
+<p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
 </h2>
 <p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_hillary_clinton_private_email" target="bbc-mirror">希拉里表示对使用私人电邮帐号感到“遗憾”</a>
 </h2>
 <p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_usa_economy_august" target="bbc-mirror">美国经济：八月份就业增长超过17万</a>
-</h2>
-<p>根据美国劳工部最新数据，美国在8月的就业增长数据低于此前预期，不过失业率达到2008年4月以来的最低点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
