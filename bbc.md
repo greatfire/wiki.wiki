@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize" target="bbc-mirror">韩国济州岛附近渔船翻沉多人死亡或失踪</a>
+</h2>
+<p>韩国媒体援引海警部门称，济州楸子岛附近海域有渔船翻沉，十多人死亡或失踪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150906_iv_tolein" target="bbc-mirror">独家专访：首位打入英国舞曲榜的中国音乐人</a>
 </h2>
 <p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_vietnam_us_relations_what_people_say" target="bbc-mirror">美越关系：平民百姓怎样说？</a>
 </h2>
 <p>越战结束四十年，越南与美国的关系改善不少，而越南人对美国的观感亦有所变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_hillary_clinton_private_email" target="bbc-mirror">希拉里表示对使用私人电邮帐号感到“遗憾”</a>
-</h2>
-<p>美国前国务卿希拉里·克林顿在接受美国媒体采访时表示，她希望自己当年在担任国务卿期间“做了不同选择”，不曾使用非官方服务器发送和储存电子邮件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
