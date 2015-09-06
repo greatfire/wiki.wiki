@@ -33,7 +33,7 @@
 </h2>
 <p>近日多家海外媒体报道了中国可能撤销“国保”的消息。虽然官方至今没有证实，但是，这个一向神秘的机构成为了关注的焦点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_women_volleyball" target="bbc-mirror">中国女排力压日本队 12年后重夺世界冠军</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场高唱国歌引热议</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_japan_gang_yakuza" target="bbc-mirror">日本百年黑社会组织山口组分裂为二</a>
 </h2>
