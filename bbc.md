@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
+</h2>
+<p>泰国的临时改革理事会否决了由军政府起草的新宪法拟案，分析家预计这可能会令原定于明年举行的大选延期。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
 </h2>
 <p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_tianjin_update" target="bbc-mirror">天津港爆炸遗址将建成海港生态公园</a>
 </h2>
 <p>中国媒体称，天津港火灾爆炸事故遗址将在彻底清理后建设成为海港生态公园。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_column_migrants" target="bbc-mirror">国际纵横：叙利亚3岁难民一家人的悲剧</a>
-</h2>
-<p>9月2日，土耳其海滩上发现了来自叙利亚的小难民艾伦科迪的尸体。照片公布后，国际社会震惊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
