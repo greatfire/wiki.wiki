@@ -45,7 +45,7 @@
 </h2>
 <p>在西班牙西北部加利西亚省举行的一场拉力赛中，一辆车失控超出赛道，造成包括一名孕妇在内的六人死亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize" target="bbc-mirror">韩国济州岛附近渔船翻沉多人死亡或失踪</a>
 </h2>
