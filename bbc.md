@@ -39,7 +39,7 @@
 </h2>
 <p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
 </h2>
