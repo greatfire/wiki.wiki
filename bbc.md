@@ -69,25 +69,25 @@
 </h2>
 <p>中国领导人习近平在北京大阅兵时强调和平，菲律宾国防部呼吁北京以行动展现诚意，应该停止在南海填海造岛及建工事。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_french_apology_greenpeace" target="bbc-mirror">法国特工为多年前炸毁绿色和平旗舰道歉</a>
 </h2>
 <p>法国情报部门的一名潜水员为30年前在新西兰水域炸毁绿色和平号旗舰“彩虹勇士”号公开道歉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场 高唱国歌</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场高唱国歌引热议</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_japan_gang_yakuza" target="bbc-mirror">日本百年黑社会组织山口组分裂为二</a>
 </h2>
