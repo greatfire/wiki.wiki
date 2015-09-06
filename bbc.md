@@ -99,13 +99,13 @@
 </h2>
 <p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认13人死亡</a>
 </h2>
 <p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
 </h2>
