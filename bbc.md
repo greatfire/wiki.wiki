@@ -21,13 +21,13 @@
 </h2>
 <p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
 </h2>
 <p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国著名军校西点军校纪念夏季训练的结束的“枕头大战”导致至少30名学员受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
