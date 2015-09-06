@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize_v2" target="bbc-mirror">韩国船难再起：济州岛附近翻船致10人死亡</a>
+</h2>
+<p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
+</h2>
+<p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_spain_rally_accident" target="bbc-mirror">西班牙拉力赛车失控六名观众死亡</a>
 </h2>
 <p>在西班牙西北部加利西亚省举行的一场拉力赛中，一辆车失控超出赛道，造成包括一名孕妇在内的六人死亡。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>人权组织表示，伊斯兰国武装（IS）与叙利亚叛军在该国北部战略重镇马雷亚的激烈战斗造成47人死亡。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_euro_2016_england_qualify" target="bbc-mirror">英格兰轻取圣马力诺提前晋级欧洲杯</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
 </h2>
 <p>美国肯塔基州一名政府职员拒绝向同性恋人发放结婚证书判囚后，该办事处开始为同性恋伴侣发放结婚证书。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150905_google_china" target="bbc-mirror">谷歌或将在中国大陆开设网上应用商店</a>
-</h2>
-<p>据报道，离开中国大陆五年的互联网公司谷歌（Google）正在与有关部门商讨在该地区开设安卓系统（Android）的网上应用商店“Google Play”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_migrants_austria_hungary" target="bbc-mirror">难民乘巴士从匈牙利抵达奥地利边境</a>
-</h2>
-<p>在匈牙利政府出人意料地宣布派巴士遣送难民之后，难民已逐渐开始抵达奥地利边境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
