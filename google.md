@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.hxgoogle.com/"
+                <!-- <td><a href="http://www.xilesou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     <li><a href="http://www.xilesou.com/">http://www.xilesou.com/</a></li>
-    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
+    <li><a href="http://gl.impress.pw/page?q=">http://gl.impress.pw/page?q=</a></li>
+    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>

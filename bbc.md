@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_us_russia_syria_military" target="bbc-mirror">克里：美国担心俄国深度军事介入叙利亚</a>
+</h2>
+<p>美国对俄罗斯加强在叙利亚军事集结的报道深感担忧，警告此举可能会引发与反伊斯兰国联盟发生冲突的风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
 </h2>
 <p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国人民银行行长在G20财长和央行行长会议上称中国股市的“调整”已大致到位，网民对此议论纷纷。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize_v2" target="bbc-mirror">韩国船难再起：济州岛附近翻船致10人死亡</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_eu_migrants" target="bbc-mirror">奥地利周六准备从匈牙利接收上万名移民</a>
 </h2>
 <p>包括大批叙利亚难民在内的约4千名移民周六（9月5日）早上通过匈奥边境进入奥地利，得到奥地利方面安置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_tianjin_update" target="bbc-mirror">天津港爆炸遗址将建成海港生态公园</a>
-</h2>
-<p>中国媒体称，天津港火灾爆炸事故遗址将在彻底清理后建设成为海港生态公园。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
