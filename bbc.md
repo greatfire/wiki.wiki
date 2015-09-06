@@ -117,7 +117,7 @@
 </h2>
 <p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府新宪法草案</a>
 </h2>
