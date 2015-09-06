@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.sslpxy.com/"
+                <!-- <td><a href="http://google.mjisu.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+<li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
+    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
+    <li><a href="https://www.57soso.com/">https://www.57soso.com/</a></li>
     <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
     </ul>
