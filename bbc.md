@@ -21,7 +21,7 @@
 </h2>
 <p>凭原创单曲打入英国舞曲排行榜的中国电子音乐人Tolein接受BBC中文网独家专访，谈自身经验，并对电子音乐在中国的发展发表看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_germany_refugees" target="bbc-mirror">德国：当前安置难民措施非长久之计</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>福岛核电站发生泄漏事故4年之后，日本邀请受影响的楢叶町居民重返家园。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash_update" target="bbc-mirror">塔吉克枪战后安全部队击毙13名枪手</a>
 </h2>
