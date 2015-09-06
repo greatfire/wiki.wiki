@@ -39,7 +39,7 @@
 </h2>
 <p>福岛核电站发生泄漏事故4年之后，日本邀请受影响的楢叶町居民重返家园。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash_update" target="bbc-mirror">塔吉克枪战后安全部队击毙13名枪手</a>
 </h2>
