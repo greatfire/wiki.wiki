@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：当今世界如何反对法西斯？</a>
 </h2>
@@ -166,7 +166,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GREn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蛇头：危险的朋友 残酷的剥削者</a>
 </h2>
