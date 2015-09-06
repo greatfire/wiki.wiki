@@ -27,7 +27,7 @@
 </h2>
 <p>德国和奥地利接收了此前滞留匈牙利多日的数千名难民，欧盟官员则表示，各国需要尽快合作应对移民危机。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_tibet_relation" target="bbc-mirror">中国首次交代西藏班禅喇嘛“正常生活”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_spain_rally_accident" target="bbc-mirror">西班牙拉力赛车失控六名观众死亡</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_japan_naraha" target="bbc-mirror">福岛核事故后续：日本允许楢叶町居民返回</a>
 </h2>
