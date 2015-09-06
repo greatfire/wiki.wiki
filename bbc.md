@@ -69,7 +69,7 @@
 </h2>
 <p>约一万名难民历尽千辛万苦途径匈牙利和奥地利，抵达德国慕尼黑市。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_taiwan_lianzhan" target="bbc-mirror">连战反驳对其出席中共抗战胜利阅兵批评</a>
 </h2>
