@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认13人死亡</a>
+</h2>
+<p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
 </h2>
 <p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_stock_market_zhou" target="bbc-mirror">周小川称中国股市调整大致到位引热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_munich_refugees" target="bbc-mirror">首批难民抵达德国慕尼黑受到民众欢迎</a>
 </h2>
 <p>约一万名难民历尽千辛万苦途径匈牙利和奥地利，抵达德国慕尼黑市。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150905_china_taiwan_lianzhan" target="bbc-mirror">连战反驳对其出席中共抗战胜利阅兵批评</a>
-</h2>
-<p>国民党前主席连战办公室周六（9月5日）发表书面声明，说明连战日前出席北京大阅兵活动意义，反驳对其批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
