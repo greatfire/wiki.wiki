@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
 </h2>
@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
 </h2>
@@ -253,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GQrz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民以及随之而来的花销问题</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 这位德国科学与政治基金会的学者说，当然应该帮助难民尽快进入劳务市场，然而也必须意识到，"我们不是因为这些人是劳动力所以接受他们，而是因为他们需要保护，必须先明确这一点。"</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRht?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20：放中国一马</a>
 </h2>
@@ -349,6 +349,54 @@ rechts
 "货币战争"这个词也没有在G20峰会的公告中出现。中国以及其他亚洲新兴国家的货币贬值后，部分国家的财长认为有这样的风险存在。华盛顿不断指责北京方面通过让本国货币贬值在全球贸易竞争中获取优势。</p>
 <p>
 最后，G20只是就竞争性的货币贬值发出了警告，但没有提及某一国家。谁要是想，也可以把这个当作是向北京的当权者们发出的宣告。</p>
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GRfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民陆续抵德 慕尼黑张开双臂迎接</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这个周六（9月5日），大约500名难民从布达佩斯火车东站出发，徒步前往维也纳。而在昨天，已经有大约1000名难民踏上了西行的旅程。</p>
+<p>
+昨夜，匈牙利政府用大巴车将约4500名难民送往匈牙利与奥地利的边境地带。不过匈牙利当局称，这种难民运输只是一次性的，没有重复运输的计划。与此同时，几百名难民从布达佩斯郊外的收容所出发，前往布达佩斯。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18695966/18695741" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18695741_401,00.jpg" alt="Deutschland Flüchtlinge Bahnhof München" title="第一批抵达慕尼黑的难民"></a>
+<p>第一批抵达慕尼黑的难民</p>
+</div> <p>
+<b>"欢迎来到德国慕尼黑"</b></p>
+<p>
+昨夜从匈牙利乘坐特别列车出发的第一批难民已在周六午间抵达慕尼黑。巴伐利亚州为难民的到来做了良好的准备。</p>
+<p>
+针对难民的交通运输问题，很多大巴车准备就绪。为避免第一批到达的难民继续在火车站等待，登记地点被改为收容所。</p>
+<p>
+这些远道而来的难民们虽然面露疲态，但却不乏喜悦。他们终于到达了自己心中的目的地--德国。</p>
+<p>
+据媒体报道称，总共有5000至10000人正在前往德国的路上，巴伐利亚州将迎来新到难民人数的最高峰。他们将先被带往慕尼黑，然后安排到各地。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18695966/18695770" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18695770_401,00.jpg" alt="Deutschland Flüchtlinge Bahnhof München"></a>
+
+</div> <p>
+<b>"逐渐接近极限"</b></p>
+<p>
+据德国联邦警署统计，仅本周六就将有5000至7000名难民从匈牙利抵达巴伐利亚州。警署发言人表示，这多达前几天的三倍，逐渐达到了可以招架的极限。</p>
+<p>
+萨克森、萨克森-安哈尔特、图林根三州打算接收500名从匈牙利来德的难民。萨安州政府官员称，一辆从奥地利出发的特别列车在周六前往图林根州的萨尔费尔德，抵达后将直接被大巴车接往三州的住宿点。</p>
+<p>
+匈牙利总理奥班（Viktor Orban）宣布，如果提案获得议会通过，将从9月15日起派警力和兵力看守该国南部边境。</p>
+<p>
+德国外长施泰因迈尔（Frank-Walter Steinmeier）在卢森堡与欧盟各国外长会面时建议，就难民危机问题举行欧盟国家与政府首脑峰会，以及举行更多欧盟内政部长与外长特别会议，以便为峰会举行做准备。</p>
+
 </p>
 <p>
 	<small> ============== 1天前</small>
@@ -897,30 +945,6 @@ rechts
 斯托查克表示，若决定发行，将会是基准规模的债券，因为对投资者而言，小规模的数额较缺乏吸引力。"华尔街见闻"报道称，基准规模一般为5亿至10亿美元，人民币债券的发行可能会包含在俄罗斯2016年预算案不到70亿美元的外债举借中。</p>
 <p>
 彭博社引述斯托查克称，2016年的外债举借将依赖市场情况而定。俄罗斯财长部并不计划在7月首次发行通胀挂钩债券后再次发行此类债券，原因是目前没有急迫的卢布融资需求。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GRA3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”再毁珍贵古迹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）恐怖组织"伊斯兰国"（IS）日前摧毁了叙利亚古城帕尔米拉(Palmyra)的多间古庙。据叙利亚当局周五表示，"伊斯兰国"又炸毁了三座著名塔墓。叙利亚文物部门负责人透露，被毁的是"保存最完好而且最美的"塔墓。美国波士顿东方文化研究联盟（ASOR）所公布的卫星图片甚至显示，被毁的塔墓共有七座之多。</p>
-<p>
-被摧毁的塔墓分别建于公元44年至103年之间，其中一座是著名的四层伊勒贝尔（Elhabel）塔墓。历史文化名城帕尔米拉在1980年被评为联合国教科文组织世界文化遗产。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18693995/18684842" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18684842_401,00.jpg" alt="Palmyra zerstörung baal-tempel satellitenaufnahmen UN 1.9.15" title="卫星图象显示，贝尔古庙被夷为平地"></a>
-<p>卫星图象显示，贝尔古庙被夷为平地</p>
-</div> <p>
-今年五月，"伊斯兰国"占领了帕尔米拉，首先摧毁了数座陵墓、粉碎雕像并破坏了许多古城遗址。在炸毁巴尔夏明古庙后，上周日"伊斯兰国"摧毁了有近两千年历史的古罗马遗迹贝尔庙。卫星图象证实，贝尔庙的主要结构以及周围的圆柱已经被夷为平地。</p>
-<p>
-今年八月，82岁的叙利亚考古学者哈利德·阿萨德（Chaled al-Assad ）被"伊斯兰国"斩首。哈利德·阿萨德生前曾担任帕尔米拉的考古主管，致力于文物保护。在叙利亚内战爆发前，帕尔米拉曾经是叙利亚重要的观光圣地。"伊斯兰国"的原教旨主义者认为，伊斯兰教出现前的宗教场所是"多神文化的证明"，不属于伊斯兰教，应当被摧毁。</p>
 
 </p>
 <p>
