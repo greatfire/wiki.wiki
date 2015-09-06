@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://sou.cloudapp.net/"
+                <!-- <td><a href="http://www.googke.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/">http://0s.o53xo.m5xw6z3mmuxgizi.erenta.ru/</a></li>
+<li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
+    <li><a href="http://www.googke.me/">http://www.googke.me/</a></li>
+    <li><a href="http://google.mjisu.com/">http://google.mjisu.com/</a></li>
     <li><a href="http://sou.cloudapp.net/">http://sou.cloudapp.net/</a></li>
     </ul>

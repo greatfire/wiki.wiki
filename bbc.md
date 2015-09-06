@@ -51,7 +51,7 @@
 </h2>
 <p>中国文化部、体育总局、民政部和住房城乡建设部联合下发通知，要求把广场舞纳入当地政府重要议事日程。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">特稿：从北京抗战阅兵看台海军事格局</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国对俄罗斯加强在叙利亚军事集结的报道深感担忧，警告此举可能会引发与反伊斯兰国联盟发生冲突的风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认15人死亡</a>
 </h2>
