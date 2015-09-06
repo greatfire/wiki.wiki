@@ -33,13 +33,13 @@
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">观点：从抗战胜利70周年阅兵看对台威胁</a>
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
 </h2>
