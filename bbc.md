@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
+</h2>
+<p>中国领导人习近平在北京大阅兵时强调和平，菲律宾国防部呼吁北京以行动展现诚意，应该停止在南海填海造岛及建工事。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_french_apology_greenpeace" target="bbc-mirror">法国特工为多年前炸毁绿色和平旗舰道歉</a>
 </h2>
 <p>法国情报部门的一名潜水员为30年前在新西兰水域炸毁绿色和平号旗舰“彩虹勇士”号公开道歉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
 </h2>
 <p>人权组织表示，伊斯兰国武装（IS）与叙利亚叛军在该国北部战略重镇马雷亚的激烈战斗造成47人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_euro_2016_england_qualify" target="bbc-mirror">英格兰轻取圣马力诺提前晋级欧洲杯</a>
-</h2>
-<p>2016年欧洲杯预选赛英格兰6:0轻取圣马力诺，提前晋级欧洲杯决赛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
