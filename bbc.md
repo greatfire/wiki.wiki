@@ -33,13 +33,13 @@
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场高唱国歌引热议</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_japan_gang_yakuza" target="bbc-mirror">日本百年黑社会组织山口组分裂为二</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>在西班牙西北部加利西亚省举行的一场拉力赛中，一辆车失控超出赛道，造成包括一名孕妇在内的六人死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize" target="bbc-mirror">韩国济州岛附近渔船翻沉多人死亡或失踪</a>
 </h2>
