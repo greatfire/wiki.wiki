@@ -33,7 +33,7 @@
 </h2>
 <p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_austria_germany_migrants" target="bbc-mirror">数千移民获准进入德国和奥地利</a>
 </h2>
