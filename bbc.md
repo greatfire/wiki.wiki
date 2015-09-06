@@ -21,7 +21,7 @@
 </h2>
 <p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
 </h2>
