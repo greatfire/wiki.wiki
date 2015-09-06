@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_austria_germany_migrants" target="bbc-mirror">数千移民获准进入德国和奥地利</a>
+</h2>
+<p>德国和奥地利接收了此前滞留匈牙利多日的数千名难民，欧盟官员则表示，各国需要尽快合作应对移民危机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_tibet_relation" target="bbc-mirror">中国首次交代西藏班禅喇嘛“正常生活”</a>
+</h2>
+<p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
 </h2>
 <p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>德国和匈牙利表示，最新帮助安置难民措施仅仅是为了避免危机，不能成为长期先例。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_is_syria_fighting" target="bbc-mirror">叙利亚城镇“激烈战斗47人丧生”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150905_uk_mr_bean_25th_anniversary" target="bbc-mirror">“憨豆先生”重出江湖：驾车在白金汉宫外兜风</a>
 </h2>
 <p>“憨豆先生”（Mr Bean）重出江湖？为庆祝《憨豆先生》系列电视剧开播25周年，憨豆先生与他的好朋友泰迪熊，安坐绑在车顶上的靠椅，在伦敦的白金汉宫外兜风。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_tajikistan_clash" target="bbc-mirror">塔吉克斯坦首都发生枪战致至少10人死</a>
-</h2>
-<p>在杜尚别及周边地区发生的枪战已经造成至少10人死亡，其中包括8名警察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_us_kim_davis_license" target="bbc-mirror">美国反同性婚姻政府职员坚拒发放结婚证书</a>
-</h2>
-<p>美国肯塔基州一名政府职员拒绝向同性恋人发放结婚证书判囚后，该办事处开始为同性恋伴侣发放结婚证书。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
