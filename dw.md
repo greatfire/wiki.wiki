@@ -238,7 +238,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
 </h2>
@@ -369,7 +369,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
 </h2>
@@ -905,7 +905,7 @@ rechts
 他还补充道，两辆运送难民的专列火车即将从边境小城尼克尔斯多夫出发前往维也纳。所有通往奥地利的高速公路都已经封锁。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRTJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利启动难民大巴 上万人涌向德奥</a>
 </h2>
@@ -940,7 +940,7 @@ rechts
 他还补充道，两辆运送难民的专列火车即将从边境小城尼克尔斯多夫出发前往维也纳。所有通往奥地利的高速公路都已经封锁。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
