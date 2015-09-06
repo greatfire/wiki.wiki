@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_poll_times" target="bbc-mirror">民调：伊丽莎白二世是“王中之王”</a>
+</h2>
+<p>英国媒体6日刊登民意调查结果显示，英国人认为现任女王伊丽莎白二世是“最伟大”的君主。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
 </h2>
 <p>英国财政大臣奥斯本宣布，将使用国际援助预算，帮助地方政府接纳叙利亚难民。首相卡梅伦将于7日在议会宣布计划详情。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_austria_germany_migrants" target="bbc-mirror">数千移民获准进入德国和奥地利</a>
 </h2>
 <p>德国和奥地利接收了此前滞留匈牙利多日的数千名难民，欧盟官员则表示，各国需要尽快合作应对移民危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_tibet_relation" target="bbc-mirror">中国首次交代西藏班禅喇嘛“正常生活”</a>
-</h2>
-<p>中国国务院发表最新《西藏白皮书》之际，首次交代失踪20年的十一世班禅喇嘛“正常地生活”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
