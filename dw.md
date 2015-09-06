@@ -77,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：当今世界如何反对法西斯？</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
 </h2>
@@ -351,7 +351,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GPe4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">爱尔兰经济复苏的阴暗面</a>
 </h2>
