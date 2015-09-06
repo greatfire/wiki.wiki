@@ -21,7 +21,7 @@
 </h2>
 <p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>泰国的临时改革理事会否决了由军政府起草的新宪法拟案，分析家预计这可能会令原定于明年举行的大选延期。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_thai_constitution" target="bbc-mirror">泰国临时议会否决军政府宪法</a>
 </h2>
 <p>由泰国军政府委派的改革理事会否决新宪法草案，军政府此前称这是明年民主选举恢复前的关键一步。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_spain_rally_accident" target="bbc-mirror">西班牙拉力赛车失控六名观众死亡</a>
 </h2>
