@@ -87,7 +87,7 @@
 </h2>
 <p>人权组织表示，伊斯兰国武装（IS）与叙利亚叛军在该国北部战略重镇马雷亚的激烈战斗造成47人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150905_euro_2016_england_qualify" target="bbc-mirror">英格兰轻取圣马力诺提前晋级欧洲杯</a>
 </h2>
