@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googleforchina.com/"
+                <!-- <td><a href="http://m.wcuckoo.com/search/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="https://g4w.me/">https://g4w.me/</a></li>
     <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="https://www.mnsoso.com/">https://www.mnsoso.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
     </ul>
