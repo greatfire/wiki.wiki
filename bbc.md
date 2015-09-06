@@ -75,7 +75,7 @@
 </h2>
 <p>美国对俄罗斯加强在叙利亚军事集结的报道深感担忧，警告此举可能会引发与反伊斯兰国联盟发生冲突的风险。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认15人死亡</a>
 </h2>
