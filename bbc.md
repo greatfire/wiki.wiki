@@ -21,7 +21,7 @@
 </h2>
 <p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
