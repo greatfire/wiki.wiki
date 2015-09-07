@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_tibet_anniversary" target="bbc-mirror">环时：“达赖集团迫害”西藏十一世班禅</a>
+</h2>
+<p>社论说，中国政府对那个男孩行踪进行保密是必要的。不被政治势力纠缠也是那个家庭的强烈愿望。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_environmnet_law" target="bbc-mirror">环保部：中国空气清洁立法不可太理想化</a>
 </h2>
 <p>中国环保部副部长称，从长远的角度看，制定中国特色的“清洁空气法”是未来的发展方向。但现阶段立法不能过于理想化。</p>
@@ -77,6 +83,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_identity" target="bbc-mirror">分析：“台湾认同”的政治意义和作用</a>
+</h2>
+<p>前总统李登辉的“日本祖国论”先前在台湾掀起了不小的波浪，也让台湾认同问题成了一个政治热点。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
 </h2>
 <p>英国财政大臣奥斯本宣布，将使用国际援助预算，帮助地方政府接纳叙利亚难民。首相卡梅伦将于7日在议会宣布计划详情。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
 </h2>
 <p>中国领导人习近平在北京大阅兵时强调和平，菲律宾国防部呼吁北京以行动展现诚意，应该停止在南海填海造岛及建工事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_french_apology_greenpeace" target="bbc-mirror">法国特工为多年前炸毁绿色和平旗舰道歉</a>
-</h2>
-<p>法国情报部门的一名潜水员为30年前在新西兰水域炸毁绿色和平号旗舰“彩虹勇士”号公开道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场 高唱国歌</a>
-</h2>
-<p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
