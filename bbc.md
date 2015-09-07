@@ -21,7 +21,7 @@
 </h2>
 <p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
+</h2>
+<p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
 <p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>英国广播公司（BBC）公布未来10年计划，发誓要与科学家艺术家携手，“让英国成为世界最强的文化力量”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_cr_china_taiwan_parade" target="bbc-mirror">点评中国：旁观海峡两岸的“领导抗战”之争</a>
 </h2>
 <p>多年来，大陆的抗战宣传一直使用“中流砥柱”一词，演绎中共在抗日战争中的“领导”作用。台湾领导人马英九先生对此颇有异议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_tibet_anniversary" target="bbc-mirror">环时：“达赖集团迫害”西藏十一世班禅</a>
 </h2>
@@ -95,6 +101,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_wwii_china_taiwan_parade" target="bbc-mirror">观点：北京阅兵预示两岸关系新变数</a>
+</h2>
+<p>中国独立评论员赵楚看两岸纪念抗战胜利：“两岸实际处于微妙的竞争状态……这预示着下一阶段的两岸关系面临变数。”</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
 </h2>
 <p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_identity" target="bbc-mirror">分析：“台湾认同”的政治意义和作用</a>
 </h2>
 <p>前总统李登辉的“日本祖国论”先前在台湾掀起了不小的波浪，也让台湾认同问题成了一个政治热点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
-</h2>
-<p>英国财政大臣奥斯本宣布，将使用国际援助预算，帮助地方政府接纳叙利亚难民。首相卡梅伦将于7日在议会宣布计划详情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_europe_convoy" target="bbc-mirror">德奥活动人士自发组织接难民入境</a>
-</h2>
-<p>由德国和奥地利活动人士自发组织的车队进入匈牙利边境地区把很多移民接到西欧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
