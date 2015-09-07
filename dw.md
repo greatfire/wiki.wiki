@@ -138,7 +138,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汉莎飞行员将再次罢工</a>
 </h2>
@@ -189,7 +189,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案一嫌疑人承认私藏炸药</a>
 </h2>
@@ -359,7 +359,7 @@ rechts
 近期，德国已经发生多起针对难民收容所的纵火事件。就在周日凌晨，内卡尔格明德(Neckargemünd)的一处难民营遭到不明身份者的烟雾弹袭击，事发时营内共居住有50名避难申请者。当地警方同样不排除仇外势力作案的可能。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS0S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国向下修正去年GDP增长值</a>
 </h2>
@@ -395,7 +395,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRua?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾：中国不要光口头宣扬和平</a>
 </h2>
