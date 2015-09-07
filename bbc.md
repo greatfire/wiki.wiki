@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_environmnet_law" target="bbc-mirror">环保部：中国空气清洁立法不可太理想化</a>
+</h2>
+<p>中国环保部副部长称，从长远的角度看，制定中国特色的“清洁空气法”是未来的发展方向。但现阶段立法不能过于理想化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>危地马拉大选在前总统佩雷斯因贪污丑闻下台的低迷气氛下举行，但选举投票率却创下78%的新高。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
 </h2>
 <p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场 高唱国歌</a>
-</h2>
-<p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场高唱国歌引热议</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
 <p>
