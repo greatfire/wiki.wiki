@@ -111,7 +111,7 @@
 </h2>
 <p>台湾军队开始进行年度汉光演习的实兵演练，此一针对解放军攻台的防卫演习将持续五天四夜。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
 </h2>
