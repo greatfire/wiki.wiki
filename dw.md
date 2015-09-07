@@ -59,7 +59,7 @@
 <i>（本文摘自其它媒体，不代表德国之声观点。）</i></p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSG7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政府军空袭库尔德工人党武装</a>
 </h2>
@@ -256,7 +256,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS3S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">班禅喇嘛失踪20年  中国称其在“正常生活”</a>
 </h2>
