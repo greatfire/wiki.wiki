@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计划：将成立对朝鲜广播</a>
+</h2>
+<p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
 </h2>
 <p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_japan_gang_yakuza" target="bbc-mirror">日本百年黑社会组织山口组分裂为二</a>
 </h2>
 <p>日本最大黑帮组织山口组近日激烈的人事斗争暂时尘埃落定，帮中分裂出一个全新组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_us_russia_syria_military" target="bbc-mirror">克里：美国担心俄国深度军事介入叙利亚</a>
-</h2>
-<p>美国对俄罗斯加强在叙利亚军事集结的报道深感担忧，警告此举可能会引发与反伊斯兰国联盟发生冲突的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
