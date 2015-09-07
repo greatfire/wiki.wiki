@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
+</h2>
+<p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
 </h2>
 <p>旅台中国时事评论员笑蜀：抓捕民营教育企业家信力建“是政权基础空心化的明显信号”。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水化工厂爆炸无伤亡 燃烧物为甲醇</a>
 </h2>
 <p>浙江丽水一化工厂发生爆炸引发火灾，现场燃烧物为甲醇，火情已基本得到控制，现场无人员伤亡和被困情况。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国环保部副部长称，从长远的角度看，制定中国特色的“清洁空气法”是未来的发展方向。但现阶段立法不能过于理想化。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>危地马拉大选在前总统佩雷斯因贪污丑闻下台的低迷气氛下举行，但选举投票率却创下78%的新高。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
 </h2>
 <p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
 </h2>
 <p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150906_investing_rules" target="bbc-mirror">洞悉五种投资神话 轻松熬过股市震荡</a>
-</h2>
-<p>股票市场不景气，最先跟着跌落的会是什么？ 不是所持股票的价格，而是我们的逻辑能力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
