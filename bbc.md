@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
+</h2>
+<p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150906_investing_rules" target="bbc-mirror">洞悉五种投资神话 轻松熬过股市震荡</a>
+</h2>
+<p>股票市场不景气，最先跟着跌落的会是什么？ 不是所持股票的价格，而是我们的逻辑能力。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_teachers" target="bbc-mirror">中国推教师职称改革 中小学教师也能当教授</a>
 </h2>
 <p>在教师节即将来临之际，国务院决定全面推开中小学教师职称制度改革，可能将让很多中小学教师受益。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
 </h2>
 <p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_stock_market_zhou" target="bbc-mirror">周小川称中国股市调整大致到位引热议</a>
-</h2>
-<p>中国人民银行行长在G20财长和央行行长会议上称中国股市的“调整”已大致到位，网民对此议论纷纷。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_south_korea_capsize_v2" target="bbc-mirror">韩国船难再起：济州岛附近翻船致10人死亡</a>
-</h2>
-<p>韩国济州楸子岛钓鱼船翻覆事故至今已致10人死亡，尚有10余人失踪。事件反映韩国运输安全体系仍待整顿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
