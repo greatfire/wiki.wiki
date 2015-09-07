@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
+</h2>
+<p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
+</h2>
+<p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_tesco_korea" target="bbc-mirror">英超市特易购出售在韩国的Homeplus业务</a>
 </h2>
 <p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>英国首相卡梅伦宣布，英国将在未来五年内接收不超过两万名叙利亚难民。他表示，英国同时将尽其所能帮助结束叙利亚内战。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>最近因为国民党前主席连战到北京参加“9.3阅兵”，引起了台湾总统马英九强烈的批评和国民党的指责。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_bangkok_meteor" target="bbc-mirror">视频：行车拍摄视频显示曼谷天上坠落火球</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
 <p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_military_drill" target="bbc-mirror">台湾开始进行汉光演习实兵演练</a>
-</h2>
-<p>台湾军队开始进行年度汉光演习的实兵演练，此一针对解放军攻台的防卫演习将持续五天四夜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
-</h2>
-<p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
