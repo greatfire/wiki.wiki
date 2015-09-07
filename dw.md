@@ -59,7 +59,7 @@
 <i>（本文摘自其它媒体，不代表德国之声观点。）</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSG7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政府军空袭库尔德工人党武装</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS2Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周日德国多处难民营发生火灾 5人受伤</a>
 </h2>
