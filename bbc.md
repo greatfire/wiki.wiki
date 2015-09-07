@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_ramp_london" target="bbc-mirror">视频：伦敦办公楼方便骑自行车族</a>
+</h2>
+<p>伦敦一个新的便利骑自行车族的办公大楼开张。在伦敦中心芬斯伯里广场的Triton Court的Alphabeta大楼的核心部分有一条很陡的骑车道。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
 </h2>
 <p>亚洲股市在美国最新失业数字公布之后走势分歧，中国则放话要“把稳定市场、修复市场、建设市场有机结合起来”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_wwii_china_taiwan_parade" target="bbc-mirror">观点：北京阅兵预示两岸关系新变数</a>
-</h2>
-<p>中国独立评论员赵楚看两岸纪念抗战胜利：“两岸实际处于微妙的竞争状态……这预示着下一阶段的两岸关系面临变数。”</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
