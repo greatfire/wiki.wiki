@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
+</h2>
+<p>亚洲股市在美国最新失业数字公布之后走势分歧，中国则放话要“把稳定市场、修复市场、建设市场有机结合起来”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
 </h2>
 <p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认13人死亡</a>
 </h2>
 <p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_taiwan_election_kmt" target="bbc-mirror">台湾大选：国民党洪秀柱“闭关”后称将持续参选总统</a>
-</h2>
-<p>台湾国民党总统参选人洪秀柱“闭关”引起退选猜测，她在“出关”之际称谣言应“到此为止”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
