@@ -51,7 +51,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
