@@ -21,7 +21,7 @@
 </h2>
 <p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾军队开始进行年度汉光演习的实兵演练，此一针对解放军攻台的防卫演习将持续五天四夜。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
 </h2>
