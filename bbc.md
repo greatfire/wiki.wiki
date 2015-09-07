@@ -81,13 +81,13 @@
 </h2>
 <p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水化工厂爆炸无伤亡 燃烧物为甲醇</a>
 </h2>
 <p>浙江丽水一化工厂发生爆炸引发火灾，现场燃烧物为甲醇，火情已基本得到控制，现场无人员伤亡和被困情况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
 </h2>

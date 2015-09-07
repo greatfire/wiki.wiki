@@ -292,7 +292,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS3S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">班禅喇嘛失踪20年  中国称其在“正常生活”</a>
 </h2>
