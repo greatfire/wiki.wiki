@@ -237,7 +237,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汉莎飞行员将再次罢工</a>
 </h2>
@@ -288,7 +288,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案一嫌疑人承认私藏炸药</a>
 </h2>
@@ -641,7 +641,7 @@ rechts
 自从2014年发生军事政变之后，泰国实行的是由军政府制定的过渡性宪法。该国多年来处于政治分裂之中，支持前总理他信·西瓦那（Thaksin Shinawatra）的为泰党阵营和代表保守派精英阶层的民主党阵营之间呈水火不容之势。2001年以来举行的历届大选都是为泰党取胜，但是这期间有三位总理被法庭裁定解职下台，并且发生过两次军事政变，一次是2006年推翻他信政府导致其流亡海外，第二次就是在去年5月，陆军总司令巴育（Prayuth Chan-ocha）宣布接掌政权，并称此举是为了恢复和平。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRog?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国告诫俄勿军事干预叙利亚</a>
 </h2>
