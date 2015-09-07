@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
+</h2>
+<p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
+</h2>
+<p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
 </h2>
 <p>亚洲股市在美国最新失业数字公布之后走势分歧，中国则放话要“把稳定市场、修复市场、建设市场有机结合起来”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_us_russia_syria_military" target="bbc-mirror">克里：美国担心俄国深度军事介入叙利亚</a>
 </h2>
 <p>美国对俄罗斯加强在叙利亚军事集结的报道深感担忧，警告此举可能会引发与反伊斯兰国联盟发生冲突的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认15人死亡</a>
-</h2>
-<p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_shandong_blast" target="bbc-mirror">山东东营化工厂爆炸官方确认13人死亡</a>
-</h2>
-<p>东营市政府的通知曾经过修改，最初的通知中还包括 “部分死亡人员遗体爆炸时形成碎片，查找比对工作较为困难，持续过程较长。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
