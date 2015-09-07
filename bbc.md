@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
+</h2>
+<p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
 <p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>社论说，中国政府对那个男孩行踪进行保密是必要的。不被政治势力纠缠也是那个家庭的强烈愿望。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_environmnet_law" target="bbc-mirror">环保部：中国空气清洁立法不可太理想化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_women_volleyball" target="bbc-mirror">中国女排力压日本队 12年后重夺世界冠军</a>
 </h2>
 <p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
-</h2>
-<p>中国文化部、体育总局、民政部和住房城乡建设部联合下发通知，要求把广场舞纳入当地政府重要议事日程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
