@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://suche.web.de/"
+                <!-- <td><a href="https://g4w.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.go2121.com/">http://www.go2121.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://nan.so/sites">http://nan.so/sites</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
     </ul>

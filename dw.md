@@ -520,7 +520,7 @@ rechts
 最后，G20只是就竞争性的货币贬值发出了警告，但没有提及某一国家。谁要是想，也可以把这个当作是向北京的当权者们发出的宣告。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民陆续抵德 慕尼黑张开双臂迎接</a>
 </h2>
