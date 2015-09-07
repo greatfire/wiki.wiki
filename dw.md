@@ -66,7 +66,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案一嫌疑人承认私藏炸药</a>
 </h2>
@@ -90,7 +90,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS3L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜男子"精神出轨" 看西片获重罪</a>
 </h2>
