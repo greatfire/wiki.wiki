@@ -81,7 +81,7 @@
 </h2>
 <p>旅台中国时事评论员笑蜀：抓捕民营教育企业家信力建“是政权基础空心化的明显信号”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水一化工厂爆炸 人员伤亡暂不明</a>
 </h2>
