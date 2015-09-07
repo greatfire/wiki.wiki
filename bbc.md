@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_britons_killed" target="bbc-mirror">两英籍IS武装人员被英国空军无人机击毙</a>
+</h2>
+<p>英国首相卡梅伦说，两名英籍的“伊斯兰国”武装人员，日前在叙利亚被英国皇家空军的无人机实施的“自卫行动”中击毙。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
 </h2>
 <p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>多年来，大陆的抗战宣传一直使用“中流砥柱”一词，演绎中共在抗日战争中的“领导”作用。台湾领导人马英九先生对此颇有异议。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_tibet_anniversary" target="bbc-mirror">环时：“达赖集团迫害”西藏十一世班禅</a>
-</h2>
-<p>社论说，中国政府对那个男孩行踪进行保密是必要的。不被政治势力纠缠也是那个家庭的强烈愿望。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
