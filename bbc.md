@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
+</h2>
+<p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
 <p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾军队开始进行年度汉光演习的实兵演练，此一针对解放军攻台的防卫演习将持续五天四夜。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>社论说，中国政府对那个男孩行踪进行保密是必要的。不被政治势力纠缠也是那个家庭的强烈愿望。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_environmnet_law" target="bbc-mirror">环保部：中国空气清洁立法不可太理想化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_poll_times" target="bbc-mirror">民调：伊丽莎白二世是“王中之王”</a>
 </h2>
 <p>英国媒体6日刊登民意调查结果显示，英国人认为现任女王伊丽莎白二世是“最伟大”的君主。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_identity" target="bbc-mirror">分析：“台湾认同”的政治意义和作用</a>
-</h2>
-<p>前总统李登辉的“日本祖国论”先前在台湾掀起了不小的波浪，也让台湾认同问题成了一个政治热点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
