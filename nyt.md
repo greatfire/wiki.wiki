@@ -44,7 +44,7 @@
 </h2>
 <p>这是苹果3年来首次升级Apple TV，重点在于拓展其在游戏领域的应用，除配备可兼做游戏手柄的新遥控器外，还将对第三方开发者开放。（中文网欢迎读者试译本文。）摘要：苹果终于将正式开始向我们的客厅进军了。周三（9月9日）在旧金山举行的苹果新品发布会上，新一代Apple TV将正式面世。这是苹果3年来首次升级Apple TV，重点在于拓展其在游戏领域的应用，为此他们对遥控器进行了重新设计，增加了可以兼做游戏手柄的触控板。同时，新版Apple TV还将支持第三方开发者设计的应用和游戏。 Apple is finally getting serious about pushing into our l...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150907/c07douthat/" target="nyt-mirror">谁该为叙利亚难民危机埋单？</a>
 </h2>
