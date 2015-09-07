@@ -32,7 +32,7 @@
 </h2>
 <p>曾因同性恋身份遭开除的老兵集体向国防部提出申请，要求军方恢复他们“荣誉退伍”的名誉。（中文网欢迎读者试译本文。）                Andrew Spear for The New York Times                8月，唐纳德·霍尔曼在俄亥俄州哥伦布市的家中。1995年，他因被指控为“二级同性恋”而被军队开除                                    Andrew Spear for The New York Times                    大约30年前，约书亚·霍夫曼因为被怀疑为同性恋而被空军开除。        ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150907/c07migrants/" target="nyt-mirror">移民潮之下，欧洲国家态度分化</a>
 </h2>
