@@ -27,7 +27,7 @@
 </h2>
 <p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国独立评论员赵楚看两岸纪念抗战胜利：“两岸实际处于微妙的竞争状态……这预示着下一阶段的两岸关系面临变数。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
 </h2>
