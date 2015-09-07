@@ -93,7 +93,7 @@
 </h2>
 <p>《独立报》发表的一篇文章，引述中国央行行长周小川的话说，中国股市混乱几乎结束。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
