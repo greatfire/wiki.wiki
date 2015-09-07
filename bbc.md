@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
+</h2>
+<p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_cr_china_taiwan_parade" target="bbc-mirror">点评中国：旁观海峡两岸的“领导抗战”之争</a>
+</h2>
+<p>多年来，大陆的抗战宣传一直使用“中流砥柱”一词，演绎中共在抗日战争中的“领导”作用。台湾领导人马英九先生对此颇有异议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_tibet_anniversary" target="bbc-mirror">环时：“达赖集团迫害”西藏十一世班禅</a>
 </h2>
 <p>社论说，中国政府对那个男孩行踪进行保密是必要的。不被政治势力纠缠也是那个家庭的强烈愿望。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>亚洲股市在美国最新失业数字公布之后走势分歧，中国则放话要“把稳定市场、修复市场、建设市场有机结合起来”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_elizabeth" target="bbc-mirror">数字比拼：伊丽莎白二世与维多利亚女王</a>
 </h2>
 <p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150906_investing_rules" target="bbc-mirror">洞悉五种投资神话 轻松熬过股市震荡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">特稿：从北京抗战阅兵看台海军事格局</a>
 </h2>
 <p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">观点：从抗战胜利70周年阅兵看对台威胁</a>
-</h2>
-<p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_philippines_china_sea" target="bbc-mirror">菲律宾：习近平南海问题上不要空喊和平</a>
-</h2>
-<p>中国领导人习近平在北京大阅兵时强调和平，菲律宾国防部呼吁北京以行动展现诚意，应该停止在南海填海造岛及建工事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

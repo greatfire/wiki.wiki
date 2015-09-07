@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS6T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">捷克总统反对收容大量难民</a>
 </h2>
@@ -94,7 +94,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS3S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">班禅喇嘛失踪20年  中国称其在“正常生活”</a>
 </h2>
