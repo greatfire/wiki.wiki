@@ -93,7 +93,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>《独立报》发表的一篇文章，引述中国央行行长周小川的话说，中国股市混乱几乎结束。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
 </h2>
