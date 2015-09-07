@@ -21,7 +21,7 @@
 </h2>
 <p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_duke_duchess_duties" target="bbc-mirror">剑桥公爵夫妇工作育儿两头忙</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水化工厂爆炸无伤亡 燃烧物为甲醇</a>
 </h2>
 <p>浙江丽水一化工厂发生爆炸引发火灾，现场燃烧物为甲醇，火情已基本得到控制，现场无人员伤亡和被困情况。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
 </h2>
