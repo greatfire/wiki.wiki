@@ -27,7 +27,7 @@
 </h2>
 <p>股票市场不景气，最先跟着跌落的会是什么？ 不是所持股票的价格，而是我们的逻辑能力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_teachers" target="bbc-mirror">中国推教师职称改革 中小学教师也能当教授</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
 </h2>
