@@ -51,7 +51,7 @@
 </h2>
 <p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_plans" target="bbc-mirror">BBC：拥抱网络时代 拓展国际台服务</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>亚洲股市在美国最新失业数字公布之后走势分歧，中国则放话要“把稳定市场、修复市场、建设市场有机结合起来”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_wwii_china_taiwan_parade" target="bbc-mirror">观点：北京阅兵预示两岸关系新变数</a>
 </h2>
