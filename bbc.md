@@ -21,7 +21,7 @@
 </h2>
 <p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国首相卡梅伦宣布，英国将在未来五年内接收不超过两万名叙利亚难民。他表示，英国同时将尽其所能帮助结束叙利亚内战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>最近因为国民党前主席连战到北京参加“9.3阅兵”，引起了台湾总统马英九强烈的批评和国民党的指责。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_bangkok_meteor" target="bbc-mirror">视频：行车拍摄视频显示曼谷天上坠落火球</a>
 </h2>
