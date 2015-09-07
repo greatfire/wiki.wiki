@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水一化工厂爆炸 人员伤亡暂不明</a>
+</h2>
+<p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
 <p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_military_drill" target="bbc-mirror">台湾开始进行汉光演习实兵演练</a>
+</h2>
+<p>台湾军队开始进行年度汉光演习的实兵演练，此一针对解放军攻台的防卫演习将持续五天四夜。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_europe_convoy" target="bbc-mirror">德奥活动人士自发组织接难民入境</a>
 </h2>
 <p>由德国和奥地利活动人士自发组织的车队进入匈牙利边境地区把很多移民接到西欧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_wu_china_xi" target="bbc-mirror">观点：习近平会不会废止“国保”？</a>
-</h2>
-<p>近日多家海外媒体报道了中国可能撤销“国保”的消息。虽然官方至今没有证实，但是，这个一向神秘的机构成为了关注的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_women_volleyball" target="bbc-mirror">中国女排力压日本队 12年后重夺世界冠军</a>
-</h2>
-<p>在日本举行的女排世界杯比赛中，中国队以三比一击败东道主日本队，以10胜1平积30分的成绩夺冠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
