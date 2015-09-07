@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSTg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民怒火冲天，欧委会计划紧急救助</a>
 </h2>
@@ -350,7 +350,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS6T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">捷克总统反对收容大量难民</a>
 </h2>
