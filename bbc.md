@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
+</h2>
+<p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_ana_taiwan_china_wwii" target="bbc-mirror">观察：八年抗战之争打败两岸七年交流？</a>
 </h2>
 <p>最近因为国民党前主席连战到北京参加“9.3阅兵”，引起了台湾总统马英九强烈的批评和国民党的指责。</p>
@@ -45,7 +51,13 @@
 </h2>
 <p>法国总统奥朗德宣布，在未来两年内，法国将接收24000名难民。他还提出在巴黎召开难民问题国际会议，讨论如何应对欧洲难民危机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150907_press_review" target="bbc-mirror">英媒：股市动荡结束·警惕月饼腐败</a>
+</h2>
+<p>《独立报》发表的一篇文章，引述中国央行行长周小川的话说，中国股市混乱几乎结束。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计划：将成立对朝鲜广播</a>
-</h2>
-<p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_guatemala_election" target="bbc-mirror">贪腐丑闻下危地马拉大选投票率创新高</a>
-</h2>
-<p>危地马拉大选在前总统佩雷斯因贪污丑闻下台的低迷气氛下举行，但选举投票率却创下78%的新高。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
