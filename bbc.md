@@ -99,13 +99,13 @@
 </h2>
 <p>英国广播公司（BBC）公布未来10年计划，发誓要与科学家艺术家携手，“让英国成为世界最强的文化力量”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_cr_china_taiwan_parade" target="bbc-mirror">点评中国：旁观海峡两岸的“领导抗战”之争</a>
 </h2>
 <p>多年来，大陆的抗战宣传一直使用“中流砥柱”一词，演绎中共在抗日战争中的“领导”作用。台湾领导人马英九先生对此颇有异议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_tibet_anniversary" target="bbc-mirror">环时：“达赖集团迫害”西藏十一世班禅</a>
 </h2>

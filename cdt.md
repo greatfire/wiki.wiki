@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3cg4bilf2bka6.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1t261q6j0xqc9.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d3cg4bilf2bka6.cloudfront.net">https://d3cg4bilf2bka6.cloudfront.net</a><br/><a href="https://d3amp1pbash9ne.cloudfront.net">https://d3amp1pbash9ne.cloudfront.net</a><br/><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://dv0b9qqbhtk4z.cloudfront.net">https://dv0b9qqbhtk4z.cloudfront.net</a><br/><a href="https://d1ixqafv8bd6rz.cloudfront.net">https://d1ixqafv8bd6rz.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1t261q6j0xqc9.cloudfront.net">https://d1t261q6j0xqc9.cloudfront.net</a><br/><a href="https://dv0b9qqbhtk4z.cloudfront.net">https://dv0b9qqbhtk4z.cloudfront.net</a><br/><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://ddb6p1dqze1i8.cloudfront.net">https://ddb6p1dqze1i8.cloudfront.net</a><br/><a href="https://d3amp1pbash9ne.cloudfront.net">https://d3amp1pbash9ne.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E4%B8%AD%E5%9B%BD%E6%8B%92%E6%8F%90%E9%98%85%E5%85%B5%E8%B4%B9%E7%94%A8-%E5%87%BA%E5%B8%AD%E9%98%85%E5%85%B5%E5%9B%BD%E5%AE%B6%E8%8E%B7%E5%9B%9E%E6%8A%A5/" target="cdt-mirror">美国之音 | 中国拒提阅兵费用 出席阅兵国家获回报</a>
@@ -202,7 +202,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BF%A1%E5%8A%9B%E5%BB%BA/?category=18271" rel="tag">信力建</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%BD%91%E6%98%93%E5%8F%A6%E4%B8%80%E9%9D%A2-%E9%A6%99%E6%B8%AF%E7%A9%B7%E4%BA%BA%E6%AF%94%E5%86%85%E5%9C%B0%E7%A9%B7%E4%BA%BA%E6%83%A810%E5%80%8D%EF%BC%9F%E5%88%AB%E9%97%B9%EF%BC%81/" target="cdt-mirror">网易另一面 | 香港穷人比内地穷人惨10倍？别闹！</a>
 </h2>
@@ -887,7 +887,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E8%8A%B1
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dv0b9qqbhtk4z.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3cg4bilf2bka6.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -897,5 +897,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E8%8A%B1
                 <td></td>
                 
         
-        <td><a href="https://dv0b9qqbhtk4z.cloudfront.net">https://dv0b9qqbhtk4z.cloudfront.net</a><br/><a href="https://d1v3cu8jz6phcx.cloudfront.net">https://d1v3cu8jz6phcx.cloudfront.net</a><br/><a href="https://d3cg4bilf2bka6.cloudfront.net">https://d3cg4bilf2bka6.cloudfront.net</a><br/><a href="https://d1t261q6j0xqc9.cloudfront.net">https://d1t261q6j0xqc9.cloudfront.net</a><br/><a href="https://d1ixqafv8bd6rz.cloudfront.net">https://d1ixqafv8bd6rz.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3cg4bilf2bka6.cloudfront.net">https://d3cg4bilf2bka6.cloudfront.net</a><br/><a href="https://dv0b9qqbhtk4z.cloudfront.net">https://dv0b9qqbhtk4z.cloudfront.net</a><br/><a href="https://d1ixqafv8bd6rz.cloudfront.net">https://d1ixqafv8bd6rz.cloudfront.net</a><br/><a href="https://d3amp1pbash9ne.cloudfront.net">https://d3amp1pbash9ne.cloudfront.net</a><br/><a href="https://ddb6p1dqze1i8.cloudfront.net">https://ddb6p1dqze1i8.cloudfront.net</a><br/></td>    </tr>
 </table>
