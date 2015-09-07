@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_duke_duchess_duties" target="bbc-mirror">剑桥公爵夫妇工作育儿两头忙</a>
+</h2>
+<p>在夏季假期结束后，剑桥公爵夫妇得首次认真考虑如何既尽到父母责任，又能担负好王室活动、以及威廉王子从事的空中救护工作。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
 </h2>
 <p>英国王室官员周一表示，威廉王子将会在十月份录制演讲，并会在中央电视台一台播出，王室官员称，央视在中国有最多的受众群。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>伦敦一个新的便利骑自行车族的办公大楼开张。在伦敦中心芬斯伯里广场的Triton Court的Alphabeta大楼的核心部分有一条很陡的骑车道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_taiwan_dengue_fever" target="bbc-mirror">台湾登革热病例迫近六千“疫情严峻”</a>
 </h2>
 <p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
-</h2>
-<p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
