@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_guatemala_election" target="bbc-mirror">贪腐丑闻下危地马拉大选投票率创新高</a>
+</h2>
+<p>危地马拉大选在前总统佩雷斯因贪污丑闻下台的低迷气氛下举行，但选举投票率却创下78%的新高。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
 </h2>
 <p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>英国媒体6日刊登民意调查结果显示，英国人认为现任女王伊丽莎白二世是“最伟大”的君主。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_uk_aid_syria_refugee" target="bbc-mirror">英国将拨发国际援助款救助叙利亚难民</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_thailand_china_tourists" target="bbc-mirror">中国游客大闹曼谷机场高唱国歌引热议</a>
 </h2>
 <p>中国网传视频显示，一群中国游客因航班延误大闹曼谷廊曼机场，并高声唱中国国歌“义勇军进行曲”，引起网民热议</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150906_japan_gang_yakuza" target="bbc-mirror">日本百年黑社会组织山口组分裂为二</a>
-</h2>
-<p>日本最大黑帮组织山口组近日激烈的人事斗争暂时尘埃落定，帮中分裂出一个全新组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
