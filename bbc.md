@@ -39,7 +39,7 @@
 </h2>
 <p>中国环保部副部长称，从长远的角度看，制定中国特色的“清洁空气法”是未来的发展方向。但现阶段立法不能过于理想化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>危地马拉大选在前总统佩雷斯因贪污丑闻下台的低迷气氛下举行，但选举投票率却创下78%的新高。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_eu_migrants_austria" target="bbc-mirror">欧洲难民危机：奥地利拟收紧紧急移民措施</a>
 </h2>
 <p>奥地利宣布将逐渐停止目前的特别措施。刚过去的周末，成千上万的移民得以从匈牙利自由进去欧洲西部。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_asia_stock_market" target="bbc-mirror">亚洲市况分化　中国称股市维稳将继续</a>
 </h2>
