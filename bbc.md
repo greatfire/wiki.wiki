@@ -21,7 +21,7 @@
 </h2>
 <p>英国女王伊丽莎白二世将超过她的曾曾祖母维多利亚女王的在位纪录，两人有很多相似之处，也有很多差异，那么让我们来比较一下。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150906_investing_rules" target="bbc-mirror">洞悉五种投资神话 轻松熬过股市震荡</a>
 </h2>
