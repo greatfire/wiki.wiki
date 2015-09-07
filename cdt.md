@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d34u2lafe4r3tx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1x1ylei5pormw.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,32 @@
                 <td></td>
                 
         
-        <td><a href="https://d34u2lafe4r3tx.cloudfront.net">https://d34u2lafe4r3tx.cloudfront.net</a><br/><a href="https://d2zlcylywo68cp.cloudfront.net">https://d2zlcylywo68cp.cloudfront.net</a><br/><a href="https://d1x1ylei5pormw.cloudfront.net">https://d1x1ylei5pormw.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1x1ylei5pormw.cloudfront.net">https://d1x1ylei5pormw.cloudfront.net</a><br/><a href="https://d2zlcylywo68cp.cloudfront.net">https://d2zlcylywo68cp.cloudfront.net</a><br/><a href="https://d34u2lafe4r3tx.cloudfront.net">https://d34u2lafe4r3tx.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%BD%91%E6%98%93%E5%8F%A6%E4%B8%80%E9%9D%A2-%E9%A6%99%E6%B8%AF%E7%A9%B7%E4%BA%BA%E6%AF%94%E5%86%85%E5%9C%B0%E7%A9%B7%E4%BA%BA%E6%83%A810%E5%80%8D%EF%BC%9F%E5%88%AB%E9%97%B9%EF%BC%81/" target="cdt-mirror">网易另一面 | 香港穷人比内地穷人惨10倍？别闹！</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/09/%E5%8F%A6%E4%B8%80%E9%9D%A2.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/09/%E5%8F%A6%E4%B8%80%E9%9D%A2.jpg" alt="另一面" width="600" height="413"></a></p>
+<p><strong>导言：近日一篇名为《香港穷人比内地穷人惨10倍》的文章在朋友圈中疯传，其主旨不言自明；然而“香港穷人比内地穷人惨”只不过是一种不切实际的想象。</strong></p>
+<p><strong>六十秒读懂专题：香港的贫困线为“相对贫困”，香港的贫困人口收入水平与大陆不可同日而语。而且香港政府会综援计划为低收入人群提供援助金，还会与机构合作向其提供食物与交通津贴。此外，通过公屋与居屋，香港政府解决了近一半人口的居住问题。总而言之，在香港，穷人所享受到的福利要多得多。</strong></p>
+<section><section><blockquote><section>《香港穷人比内地穷人穷10倍》讲的主要是香港电台旨在探讨香港贫富悬殊问题的《穷富翁大作战》节目，此后香港政府推出了多达十项的利民纾困政策，让88.6%的住房条件恶劣居民受益</section></blockquote>
+</section><section></section></section><section><section>田北辰所参加的《穷富翁大作战》是由香港电台公共事务组制作，是一个探讨香港结构性贫穷及贫富悬殊问题的真人秀节目。由多位来自较富裕家庭、拥有高学历或成功经验的香港人，在节目中体验香港基层人士的日常生活。参加者将与基层人士同住多日，或尝试露宿街头，并亲身参与低收入或厌恶性工作如倒垃圾等，以体验基层人士生活。</section><section></section><section>这一节目播出正值香港贫富矛盾激化之时。香港政府也不断推出各种措施，保障低收入者权益。包括额外综援、电费减免、退税等在内，类似的“利民纾困政策”多达十项，覆盖了88.6%的住房条件恶劣居民。</section><section></section></section><section><section><blockquote><section>对于贫困线的划定，一般发达国家用相对标准，发展中国家用绝对标准。中国内地采取的是年收入人民币2300元的绝对贫困标准，而香港则是低于居民收入中位数50%即为贫困</section></blockquote>
+</section><section></section></section><section><section>世界银行曾经提出“绝对贫困”与“相对贫困”两种贫困线划定标准。绝对贫困线是衡量家庭为满足其基本需求而应该能够仰仗的资源的固定标准，换言之，如居民未能应付“基本生活开支”便属于贫穷。世界银行据此划定了两条贫困线：每人每日收入不足2美元的为贫困，不足1.25美元则为极端贫困。</section><section></section><section>除了绝对贫困线外，还有所谓的“相对贫困线”。世界银行对其的看法是：收入少于社会平均值三分之一的，即可视为相对贫困。一般而言，发展中国家划定国内贫困人口时多采用绝对标准，而发达国家多采用相对标准。中国大陆所采取的是绝对贫困线：2011年11月29日，中国宣布大幅上调国家扶贫标准线，从2010年的农民人均纯收入人民币1274元升至2300元。而2013年9月28日，香港特区政府公布了首条官方贫困线。香港规定，收入低于香港居民收入中位数50%的，即为贫困——这无疑是一条相对贫困线。</section><section></section></section><section><section><blockquote><section>在香港，贫困线为月收入人民币2954元以下，中国内地年收入2300元的贫困标准比不上香港一个月；2015年上半年中国人均可支配的月收入为人民币1822元，约为香港的贫困线的二分之一</section></blockquote>
+</section><section></section></section><section><section>以此香港的标准衡量，一人家庭月收入低于3600港元（约合人民币2954元），即符合贫困标准。据香港政府统计处数据，截至2013年年中，香港人口为718万人，扣除政府现金福利补贴后，符合定义的贫困人口为101.8万，占整体人口19.6%。但单纯说“香港有近两成贫困人口”是有危言耸听之嫌的。首先，香港政府对于低收入人群有各种房屋补贴措施，而一旦把公共房屋补贴折算成现金补助，贫困人口将大幅降低至67.4万人；其次，中国大陆年收入2300元的贫困标准尚比不上香港一个月。而月收入人民币2954元在大陆究竟是什么水平？据国家统计局7月15日发布的数据，2015年上半年中国全国居民人均可支配收入为人民币10931元，即每月1822元，被香港的贫困线甩在了后面。</section><section></section><section>而且，中国的贫困线是远低于世界银行所制定的标准的。2008年，北京北京理工大学经济学教授胡星斗在接受德国媒体采访时曾表示，如果按照世界银行所制定的1.25美元的极端贫困标准，中国大约有一两亿人属于绝对贫困；而如果按照2美元的标准，中国估计有4到5亿人，甚至更多仍然是处于贫困中。</section><section></section></section><section><section><blockquote><section>在香港，穷人还能通过“综援”获得援助，60岁以上且需要经常护理的老年人每月能拿到5450港元，如果家里有老人，还可以领每年2000到4000港元的补助金</section></blockquote>
+</section><section></section></section><section><section>香港对于低收入人群有各种各样的福利政策，最重要的就是综合社会保障援助计划（综援）了。该计划旨在向有需要的个人及家庭提供经济援助，使其收入达到一定水平，以应付生活上的基本需要。按照香港社会福利署《综合社会保障援助指引》，凡是取得香港居民身份不少于一年，且在香港居住满一年的个人与家庭均可提出申请。如果申请人的收入以及名下资产符合标准，即可领取援助金。</section><section></section><section>以单身人士为例，如果一个健全成人，其所拥有资产（包括在香港、澳门、内地或海外所拥有的土地、物业、现金、存款等）不超过28000港元（约合人民币22979元），儿童、长者、残疾或经医生证明为健康欠佳人士所拥有资产不超过43500港元（约合人民币35699元）即符合资格。综援分为标准金额、补助金和特别津贴三类。为了防范懒汉，标准金因申请人年龄与健康而异：一个60岁以下的健全成年人每月可领取2255港元，一个健全儿童每月能拿到2710港元，而60岁以上且需要经常护理的老年人每月则能拿到5450港元。对于15到59岁，身体健全的综援申请人，政府还有“自力更生支援计划”，在现金援助外协助其寻找工作。</section><section></section><section>综援中补助金一项主要是针对老弱病残以及单亲家庭等。例如，有年老、残疾或经医生证明为健康欠佳成员的受助家庭，如连续领取援助金达 12个月或以上，可按家庭中这类合资格成员的人数，获发每年一次的长期个案补助金，作为更换家居用品及耐用品之用。如有一名，每年可以多拿2000港元，两名以上每年则可以多拿4010港元。</section></section><section><section><blockquote><section>除了综援外，2011年香港政府出资并向富商筹募100亿港元成立关爱基金，为穷人提供医疗、教育等方面支持，仅2013年，关爱基金就预留约9100万港元为居住条件恶劣且没有领取过综援的居民提供“一次过”津贴</section></blockquote>
+</section><section></section></section><section><section>2009年香港电视台开始制作的穷富翁大作战，让城中担任公职的富豪体验底层生活，也让公众面对贫富悬殊问题。此后香港2011年筹划成立关爱基金。该基金由政府出资50亿港元，同时向商界筹募50亿港元，目的在于为低收入人群提供综援等政策不能提供的多方面支持。</section><section></section><section>关爱基金自成立以来，已经推出了30个援助项目。就医疗、教育、民政、福利等范畴，为弱势群体提供支援。2013年，关爱基金为居住条件恶劣且没有领取过综援的居民提供“一次过”津贴，关爱基金预留了约9,100万港元推行此项目。只要个人月收入不高于8740港元，房屋月租金不超过4370港元，即可按照一人住户3,000港元，二人住户6,000元，三人或以上住户为8,000港元领取该津贴，据基金会统计，该津贴约使近30000人受惠。而对于年长租房者，基金会于同年也设立了“为租住私人楼宇长者提供津贴”项目，津贴金额分别为独居长者每人4000港元，二人长者每户8000港元，而三人或以上长者户则为12000港元。基金预留了约5000万港元推行项目，估计约有11900名年长者受惠。</section></section><section><section><blockquote><section>香港穷人子女在公立学校接受义务教育，几乎可以一分钱不花，综援对于低收入群体还有最高每年6155港元的就学津贴</section></blockquote>
+</section><section></section></section><section><section>在教育方面，香港自2007年开始实行小学至高中十二年义务教育制。2015年2月，香港教育局就十五年免费教育向立法会提交文件，如果得到通过，幼稚园阶段也将纳入香港义务教育体系中。与大陆类似，公立学校在义务教育阶段免收学费，但据人民日报称，每年仍需要缴纳约港币1000元左右的书本费、冷气费等其他费用。对此，综援在“就学开支”一项中有专门的津贴。其规定，就读高中或以下程度的学生，可根据其就学阶段获发定额津贴，以应付与就学有关的选定项目开支（即课本、文具、校服、杂项及一笔过小额开支）。每名学生每学年可获得最高津贴额因阶段而异：幼稚园为3425港元，小学为4625港元，初中为6155港元，高中5450港元。而且该项目还特别规定，如果“实际开支超逾定额津贴金额，会考虑发放额外津贴，以应付实际开支”。所以，如果低收入人群子女在公立学校接受义务教育，几乎可以做到分文不花。</section><section></section></section><section><section><blockquote><section>香港穷人看病住公立医院每天收费100港元，膳食手术药物费用全包，如果付不起，综援还可以减免，甚至低收入者配眼镜都有500港元补贴</section></blockquote>
+</section><section></section></section><section><section>香港特区政府在医疗保障方面的基本理念是：不会有市民因经济原因而得不到适当的医疗照顾，故而香港政府每年投入公共卫生服务的资源相当庞大。以2012年为例，政府公共卫生开支达390亿港元，2013年度的开支超过400亿港元，占政府财政预算近两成。因此，香港市民去公立医院和诊所看病只需支付少许费用。公立医院和诊所的收费标是，普通病房每日收费港币 68港元（2002年11月29日上调为100港元） 一切膳食、住院、化验、药物及手术费用均包括在内。公立普通科门诊诊所每次诊症收费港币37元 ,专科诊所每次诊症收费港币 44 元。即便病人因为经济困难不能负担医疗费用，也可以通过综援的医疗及康复津贴得到补偿或者费用减免：低收入者配眼镜都可以得到港币500元的津贴。</section><section></section></section><section><section><blockquote><section>香港还推出廉租房，每月收入不超10100港元即可申请，平均2.84年入住，此外还通过居屋政策提供经济适用房，通过此类举措，香港政府已解决了近300万低收入群体的居住问题</section></blockquote>
+</section><section></section></section><section><section>因为地狭人稠，香港为改善居民住房条件也推出众多政策。上文提到的“公屋（公共屋邨）”即是其中之一。上世纪60年代，香港屋宇建设委员会即开始推出廉价屋邨（廉租房）。1973年，香港房屋委员会成立，将廉价屋邨更名为公共屋邨，由房屋署统一管理。年满18岁而且拥有香港入境权之人，均可申请此类廉租房，如果收入不超过规定（每人每月10100港元），即可在一段时间后获准入住。因为公屋租金便宜（一般仅占租户每月收入的约10%），所以申请人数众多。为了照顾老人，一般年龄越低，成功分配公屋的机会率就越低，等候时间也会相对较长。至于年龄超过60岁的独居长者可以以“高龄单身人士”而获得优先配位。香港社区组织委员会调查显示，轮候公屋中位数为2年，平均数为2.84年。</section><section></section><section>在廉租房外，香港也推出“居者有其屋”政策，这一政策类似于中国大陆的经济适用房：由房屋委员会兴建房屋，以低于市值的价格销售给低收入市民。该计划曾于2002年被搁置，但2011年又正式恢复。据香港房屋委员会的统计，其现在拥有171个公共屋邨，超过74万个租住单位，这为全香港超过200万人提供了居所，占香港总人口的三分之一，加上通过“居屋”取得住宅的100万人，香港政府实际上已经解决了近一半人口的居住问题。而这一半人口，正是香港的低收入人群。</section></section><section><section><blockquote><section>笼屋里住的并非都是穷人，根据香港社区组织协会2013年调查，笼屋居民收入中位数为每月4400港元，月收入在8000港元以上的占23.4%，笼屋居民不申请廉租房的最大原因是收入超过10100港元限额</section></blockquote>
+</section><section></section></section><section><section>“笼民”几乎已经成了香港穷人水深火热处境的铁证，但据香港社区组织委员会2013年9月1日所发布的调查，笼民这一群体内部的情况也不尽相同。调查显示，笼屋的居住者中，有22%是来港不足7年的新移民。2002年，同样由香港社区组织委员针对笼屋的专门调查显示，这一情形在香港刚刚回归时更为明显，其时有高达49.2%的笼屋居民为1997年-2002年期间入住，其中九成又是2000年-2002年入住笼屋。而且，有超过七成的新移民是由较好环境搬入笼屋的。</section><section></section><section>对于低收入人群，香港有所谓“公屋”的廉租房政策。2013年的调查中，有91.8%的笼屋居民想要申请公屋，但是仅有39.8%的人提出了申请，未申请比例占到了50.6%（还有9.6%的人刚申请还未获批），不申请的最大原因（25%）是自己收入超过了公屋申请的限额——需要指出的是，笼屋居民收入中位数为每月4400港元，2000到4000港元，以及4000到6000港元收入者在笼屋居住者中比重最高，均为31.2%，但此外月收入在8000港元以上的在笼屋居住者中还占有23.4%（当然不排除有人没有如实填写调查问卷的情况）。所以，有部分笼屋居民而是收入略微超过申请限额的“夹心层”，不得已采取了这样的居住方式。</section><section></section></section><section><section><blockquote><section>香港政府还会直接向居民派发现金，通过食物银行向失业、低收入者以及露宿者提供食物，并为跨区工作的低收入居民发放每个月600港元的交通津贴</section></blockquote>
+</section><section></section></section><section><section>在综援之外，香港针对低收入群体也并非没有其他措施。如2011年3月2日，香港第四任财政司司长曾俊华宣布向年满18岁的香港永久性居民一次性发放6000港元，预计耗资360亿港元。这种向居民直接派发现金的行为，是香港开埠以来的首次。此外，香港政府还资助五家机构，提供“食物银行（food bank）”服务。其受助对象以难以应付日常食物开支的市民为主，包括失业人士、低收入人士、新来港人士以及露宿者等。以民间组织乐饷社为例，他们不会购买食物，而是通过有合作关系的公司，收集安全且可以食用，但是失去商业价值而原本将被丢弃的食物（如临近保质期限、标签错误、库存过剩、配方微调等），再将其分配到慈善机构，转发给有需要的人。</section><section></section><section>另外，鉴于部分居住在偏远地区的居民，因交通不便故而放弃跨区工作，香港政府也于2007年起，开始交通费支援计划的试验。居住在屯门、元朗、北区和离岛这四个区域的合法可受雇人士，个人资产总值不超过44000港元的待业者，一年内可以以实报实销的形式领取600港元交通津贴；月收入低于6500港元的跨区工作者，可以申请每个月600港元的交通津贴，为期最长6个月。2008年，香港政府对计划稍作修改，在放宽申请人条件的同时，将津贴期限由6个月又延长为12个月。</section><section></section></section><hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%BD%91%E6%98%93%E5%8F%A6%E4%B8%80%E9%9D%A2-%E9%A6%99%E6%B8%AF%E7%A9%B7%E4%BA%BA%E6%AF%94%E5%86%85%E5%9C%B0%E7%A9%B7%E4%BA%BA%E6%83%A810%E5%80%8D%EF%BC%9F%E5%88%AB%E9%97%B9%EF%BC%81/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2/?category=18271" rel="tag">义务教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%8E%E6%94%B6%E5%85%A5/?category=18271" rel="tag">低收入</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%B1%E5%8A%BF%E7%BE%A4%E4%BD%93/?category=18271" rel="tag">弱势群体</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%85%88%E5%96%84%E6%9C%BA%E6%9E%84/?category=18271" rel="tag">慈善机构</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%89%B6%E8%B4%AB/?category=18271" rel="tag">扶贫</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C/?category=18271" rel="tag">社会保障</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A4%BE%E4%BC%9A%E7%A6%8F%E5%88%A9/?category=18271" rel="tag">社会福利</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A9%B7%E4%BA%BA/?category=18271" rel="tag">穷人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%AB%E5%9B%B0/?category=18271" rel="tag">贫困</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%AB%E5%9B%B0%E4%BA%BA%E5%8F%A3/?category=18271" rel="tag">贫困人口</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%AB%E5%9B%B0%E7%BA%BF/?category=18271" rel="tag">贫困线</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B4%AB%E5%AF%8C%E6%82%AC%E6%AE%8A/?category=18271" rel="tag">贫富悬殊</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E9%87%91%E8%9E%8D%E6%97%B6%E6%8A%A5-%E4%B8%80%E5%9C%BA%E6%9C%AC%E5%8F%AF%E4%BB%A5%E6%97%A0%E5%85%B3%E6%94%BF%E6%B2%BB%E5%92%8C%E5%8E%86%E5%8F%B2%E7%9A%84%E8%AF%89%E8%AE%BC/" target="cdt-mirror">金融时报 | 一场本可以无关政治和历史的诉讼</a>
 </h2>
 <p><p>翁一 为英国《金融时报》中文网撰稿</p>
@@ -922,28 +945,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/93%E9%98%85%E5%85%
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E9%95%BF%E5%B9%B3%EF%BC%9A%E9%BB%91%E5%B9%95%E6%94%BF%E6%B2%BB%E5%A6%82%E4%BD%95%E5%85%AC%E5%BC%80%E6%89%93%E5%90%AC%EF%BC%9F/" target="cdt-mirror">德国之声｜长平：黑幕政治如何“公开打听”？</a>
-</h2>
-<p><p><a href="http://chinadigitaltimes.net/chinese/files/2014/08/BuKujooCAAEQXTn.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2014/08/BuKujooCAAEQXTn.jpg" alt="小乖 央视 郭美美" width="575" height=""></a><br><em>（漫画作者：李小乖）<br></em><br>
-（德国之声中文网）财经记者王晓璐在央视认罪，将中国的舆论审判和媒体打压都提高到了一个新的层次。</p>
-<p>自6月12日以来，中国股市跌幅超过40%。这是中国经济结束高速增长期、挤走股市泡沫的必然结果。加上习近平政府为了”9·3″阅兵，强迫众多企业停产 歇业，肆意抓捕律师及人权人士，令投资者失去信心，纷然逃散。中国政府高层对此心知肚明，早已警示国人要适应经济下滑的”新常态”。但是，他们仍然期待通 过宣传攻势，欺骗股民，在阅兵前后制造繁荣景象。</p>
-<p>引入市场经济三十年来，中共并没有如西方观察人士所设想的那样，更懂得尊重市场规律。事实上，建立在低人权优势上的快速增长，让他们更加盲目自信。维护政权的两大传统法宝，从来未曾改变，近来更直接作用于股市：一是枪杆子，二是笔杆子。</p>
-<p>前者有官方媒体高调报道，公安部副部长孟庆丰带队到证监会，会同证监会排查近期”恶意卖空股票与股指”的线索。众多机构和个人直接受到威胁，”恶意卖空” 者将涉嫌危害国家（政权）安全罪，而且很多人被胁迫定额购买股票。后者则由宣传部门一再发布禁令，”不做深度解读，不猜测、评价股市走向”， “不渲染恐慌、悲情气氛，不使用’暴跌’、’暴涨’、’崩盘’等煽情用语”。</p>
-<p>一切不符合官方企图的分析报道，均有可能以造谣惑众的民意被指控犯罪。据新华社报道，已有超过两百人因为”散布股市谣言”而遭到查处。另一方面，鼓 吹股市繁荣的言论，无论如何错谬，都不会被视为违规。其中著名的例子，一是《人民日报》曾发表评论，宣称4000点才是牛市起点；一是在股市连续暴跌的情 况下，证监会发言人称这只是正常调整。中国股市从来就是”政策市”，这些官方言论对股市的影响，远远超过其他分析报道，让千万股民蒙受损失。</p>
-<p><strong>历史重演”无法无天”</strong></p>
-<p>《财经》杂志社及财经网发布记者王晓璐撰写的报道《证监会研究维稳资金退出方案》。新华社报道说，受该报道影响，股市出现异常波动。没有证据表明，王晓璐 恶意歪曲事实，或者以此牟取私利。他在央视认罪称，自己”通过私下打听获得新闻素材，主观判断，撰写报道”。如果”私下打听，主观判断”就是犯罪，那么世 界上至少一半的优秀新闻记者应该呆在监狱里。</p>
-<p>尤其值得强调的是，极权体制信息封闭，制度扭曲，黑幕运作，根据已有材料分析评论政策走势，不仅为情势所迫，也是新闻记者和时事分析者的职责所在。无论是 朝鲜领导人的健康状况，还是中共体制内的权力斗争，分析偏差错漏者不胜枚举。除非恶意为之，偏差错漏的责任首先在于不透明的专权体制。否则，记者就只能闭 嘴，让专制政府的宣传部门取而代之。</p>
-<p>此前已有若干网络大V和媒体从业者在央视”认罪”，他们被指控散布谣言以谋取私利。经过警方的强势侦查，王晓璐没有谋取私利，因而犯罪动机被指控为”吸引眼球”。倘若这个犯罪动机成立，警方几乎可以随意抓捕记者了，因为他们的工作几乎都是为了”吸引眼球”。</p>
-<p>中国法律明确规定，”未经人民法院依法判决，对任何人不得确定有罪”，而且”不得强迫任何人证实自己有罪”。央视却代表专制机器，无视当局自己制定的法 律，强迫犯罪嫌疑人”主动认罪”。这是臭名昭著的”游街示众”的最新翻版。和肆意抓捕律师及人权人士一样，这等于一再宣示法律失效。毛泽东曾公开宣布不需 要法律，”我们基本不靠那些，主要靠决议，开会”，并自称”和尚打伞，无法无天”。历史悲剧正在我们眼前重演。</p>
-<p><em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
-<hr><p><small>© Sandra F. for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E9%95%BF%E5%B9%B3%EF%BC%9A%E9%BB%91%E5%B9%95%E6%94%BF%E6%B2%BB%E5%A6%82%E4%BD%95%E5%85%AC%E5%BC%80%E6%89%93%E5%90%AC%EF%BC%9F/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=18271" rel="tag">ccav</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E8%A7%86%E5%BF%8F%E6%82%94%E5%8F%B0/?category=18271" rel="tag">央视忏悔台</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E6%99%93%E7%92%90/?category=18271" rel="tag">王晓璐</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%8F%E6%B5%8E%E5%8D%B1%E6%9C%BA/?category=18271" rel="tag">经济危机</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C/?category=18271" rel="tag">股市暴跌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AF%81%E7%9B%91%E5%B1%80/?category=18271" rel="tag">证监局</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -955,7 +956,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=182
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2zlcylywo68cp.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d34u2lafe4r3tx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -965,5 +966,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/ccav/?category=182
                 <td></td>
                 
         
-        <td><a href="https://d2zlcylywo68cp.cloudfront.net">https://d2zlcylywo68cp.cloudfront.net</a><br/><a href="https://d34u2lafe4r3tx.cloudfront.net">https://d34u2lafe4r3tx.cloudfront.net</a><br/><a href="https://d1x1ylei5pormw.cloudfront.net">https://d1x1ylei5pormw.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d34u2lafe4r3tx.cloudfront.net">https://d34u2lafe4r3tx.cloudfront.net</a><br/><a href="https://d1x1ylei5pormw.cloudfront.net">https://d1x1ylei5pormw.cloudfront.net</a><br/><a href="https://d2zlcylywo68cp.cloudfront.net">https://d2zlcylywo68cp.cloudfront.net</a><br/></td>    </tr>
 </table>
