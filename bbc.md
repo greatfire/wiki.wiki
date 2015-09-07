@@ -69,7 +69,7 @@
 </h2>
 <p>在泰国首都曼谷，行车记录仪拍摄的视频显示蓝天上坠落了一个类似陨石的火球。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_ramp_london" target="bbc-mirror">视频：伦敦办公楼方便骑自行车族</a>
 </h2>
