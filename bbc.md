@@ -57,7 +57,7 @@
 </h2>
 <p>台湾登革热疫情升温，目前确诊病例5948起，其中南部台南市确诊5247人，疫情较去年同期严重4倍以上。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_thailand_hk_reporter" target="bbc-mirror">香港记者带防弹衣遭泰拘捕获保释可离境</a>
 </h2>
