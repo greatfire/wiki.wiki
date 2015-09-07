@@ -21,7 +21,7 @@
 </h2>
 <p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_ana_taiwan_china_wwii" target="bbc-mirror">观察：八年抗战之争打败两岸七年交流？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>香港“端传媒”摄影记者关学津因携带防弹背心和头盔在曼谷国际机场被捕，获准保释候审，期间可以离境。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_plans" target="bbc-mirror">BBC：拥抱网络时代 拓展国际台服务</a>
 </h2>
