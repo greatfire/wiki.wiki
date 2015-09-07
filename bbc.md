@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_plans" target="bbc-mirror">BBC：拥抱网络时代 拓展国际台服务</a>
+</h2>
+<p>英国广播公司（BBC）公布未来10年计划，发誓要与科学家艺术家携手，“让英国成为世界最强的文化力量”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_cr_china_taiwan_parade" target="bbc-mirror">点评中国：旁观海峡两岸的“领导抗战”之争</a>
 </h2>
 <p>多年来，大陆的抗战宣传一直使用“中流砥柱”一词，演绎中共在抗日战争中的“领导”作用。台湾领导人马英九先生对此颇有异议。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计划：将成立对朝鲜广播</a>
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_guatemala_election" target="bbc-mirror">贪腐丑闻下危地马拉大选投票率创新高</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>股票市场不景气，最先跟着跌落的会是什么？ 不是所持股票的价格，而是我们的逻辑能力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_china_teachers" target="bbc-mirror">中国推教师职称改革 中小学教师也能当教授</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_square_dangcing" target="bbc-mirror">中国要求各地政府为广场舞提供条件</a>
 </h2>
 <p>中国文化部、体育总局、民政部和住房城乡建设部联合下发通知，要求把广场舞纳入当地政府重要议事日程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150906_ana_taiwan_beijing_parade" target="bbc-mirror">特稿：从北京抗战阅兵看台海军事格局</a>
-</h2>
-<p>中共这次阅兵展示东风系列导弹，就是要警告美国和日本不要介入台湾问题。面对威胁，那么台湾军队能挺得住多久呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
