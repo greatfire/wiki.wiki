@@ -45,7 +45,7 @@
 </h2>
 <p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
 </h2>
