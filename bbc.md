@@ -21,7 +21,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计划：将成立对朝鲜广播</a>
 </h2>
 <p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_guatemala_election" target="bbc-mirror">贪腐丑闻下危地马拉大选投票率创新高</a>
 </h2>
