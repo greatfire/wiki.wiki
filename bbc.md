@@ -63,7 +63,7 @@
 </h2>
 <p>在教师节即将来临之际，国务院决定全面推开中小学教师职称制度改革，可能将让很多中小学教师受益。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150906_queen_poll_times" target="bbc-mirror">民调：伊丽莎白二世是“王中之王”</a>
 </h2>
