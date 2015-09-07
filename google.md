@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://scholar.xilesou.com/">http://scholar.xilesou.com/</a></li>
-    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+<li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>
