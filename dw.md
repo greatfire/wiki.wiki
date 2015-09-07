@@ -64,7 +64,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSQ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：从错误中学习</a>
 </h2>
@@ -100,7 +100,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：统计数据—可以做点小手脚的工具</a>
 </h2>
