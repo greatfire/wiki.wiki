@@ -81,7 +81,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
 </h2>
