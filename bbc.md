@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
+</h2>
+<p>英国首相卡梅伦宣布，英国将在未来五年内接收不超过两万名叙利亚难民。他表示，英国同时将尽其所能帮助结束叙利亚内战。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
 </h2>
 <p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>伦敦一个新的便利骑自行车族的办公大楼开张。在伦敦中心芬斯伯里广场的Triton Court的Alphabeta大楼的核心部分有一条很陡的骑车道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国环保部副部长称，从长远的角度看，制定中国特色的“清洁空气法”是未来的发展方向。但现阶段立法不能过于理想化。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_bbc_north_korea" target="bbc-mirror">BBC未来计画：将成立对朝鲜广播</a>
-</h2>
-<p>英国广播公司（BBC）公布未来计画，将要拓展国际台业务，包括成立第一个对朝鲜的新闻广播。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
