@@ -64,7 +64,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSQ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：从错误中学习</a>
 </h2>
@@ -341,7 +341,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GS3S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">班禅喇嘛失踪20年  中国称其在“正常生活”</a>
 </h2>
