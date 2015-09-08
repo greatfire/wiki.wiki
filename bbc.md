@@ -27,7 +27,7 @@
 </h2>
 <p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_tesco_korea" target="bbc-mirror">英超市特易购出售在韩国的Homeplus业务</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>英国王室官员周一表示，威廉王子将会在十月份录制演讲，并会在中央电视台一台播出，王室官员称，央视在中国有最多的受众群。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_britons_killed" target="bbc-mirror">两英籍IS武装人员被英国空军无人机击毙</a>
 </h2>
 <p>英国首相卡梅伦说，两名英籍的“伊斯兰国”武装人员，日前在叙利亚被英国皇家空军的无人机实施的“自卫行动”中击毙。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
 </h2>
 <p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_ana_taiwan_china_wwii" target="bbc-mirror">观察：八年抗战之争打败两岸七年交流？</a>
 </h2>
