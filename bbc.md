@@ -51,7 +51,7 @@
 </h2>
 <p>英国王室官员周一表示，威廉王子将会在十月份录制演讲，并会在中央电视台一台播出，王室官员称，央视在中国有最多的受众群。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_britons_killed" target="bbc-mirror">两英籍IS武装人员被英国空军无人机击毙</a>
 </h2>
