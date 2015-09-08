@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GSZN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲面临更大难民潮</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国政府副总理兼经济部长加布里尔（Sigmar Gabriel）认为，德国有能力在未来数年继续大规模接收难民。这位德国社民党主席周一（9月7日）晚在德国电视二台上表示，他毫不怀疑，未来数年，德国肯定可以每年容纳50万甚至更多难民。</p>
+<p>
+<b>战火-难民</b></p>
+
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699409/18699188" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18699188_404,00.jpg" alt="Wien Österreich Flüchtlinge Zug Bahnhof" title="维也纳火车站一景"></a>
+<p>维也纳火车站一景</p>
+</div>
+<p>此前，联合国特使德米斯图拉（Staffan de Mistura）表示，来自叙利亚的难民数量还会再度急剧增加。这位联合国高级外交官在布鲁塞尔欧盟总部指出，如果内战扩大到至今未受战火影响的地中海城市拉塔基亚（Latakia），难民人数可能会再增加100万，而其中多数人会试图乘坐小船渡过地中海前往欧洲。此外，恐怖主义武装"伊斯兰国"的继续推进也会导致更大难民潮。德米斯图拉警告说，"趋势令人忧虑"。</p>
+<p>
+<b>时间表</b></p>
+<p>
+德国黑红大联合政府在上周日夜间做出决定，在2016年财政预算中增拨30亿欧元，作为难民资助资金；此外，各州和地方一级另外获得30亿欧元难民经费。根据该决定，科索沃、阿尔巴尼亚和黑山共和国将被定义为"安全国家"，作为交换，这些国家公民获得"合法移民"身份的障碍将明显减少。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699409/18699187" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18699187_404,00.jpg" alt="München Deutschland Flüchtlinge sagen Danke Bayern " title="抵慕尼黑后，难民打出标语，感谢德国人民"></a>
+<p>抵慕尼黑后，难民打出标语，感谢德国人民</p>
+</div>
+<p>根据联邦内政部长德迈齐埃提出的一份时间表，拟议中的相关法律修正案将在6个星期内交由联邦议院审议通过。为此，内阁定于本月29日拟定一揽子法案；10月15日呈交联邦议院表决，一天后呈参议院批准。</p>
+<p>
+不过，一些重要的联邦州认为，总数60亿欧元的这一预算依然不足。它们指出，这一数量的资金现在就已经不够。</p>
+<p>
+从上周六起，鉴于匈牙利呈现的紧急状态，德国接收了成千上万难民。满载从匈牙利出发、途径奥地利的难民的列车继续源源不断抵达慕尼黑。由于慕尼黑的收容能力已尽枯竭，当局不得不寻求将难民分配到其他州的途径。根据一项计划，莱比锡将成为第二个枢纽，在西德和北德地区还将分别再设置一个中转中心。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GRDB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">能“刷脸”的电脑和智能联网的厨房</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当一台笔记本电脑咣当一声摔到展示台的地板上的那一刻，正在观看台湾宏基电脑（Acer）新品展示的观众心里都猛地一紧。当然，正在进行演示的宏基集团总裁陈俊圣（Jason Chen）并不是因为没有拿稳手里的电脑而把它摔到了地上。事实上，这是一款物美价廉且耐磨抗震的Chromebook笔记本电脑，使用谷歌运行系统，并且据说在北美中学生当中的受欢迎程度已经超过了苹果的iPad。</p>
+<p>
+正因为如此，这家台湾企业才致力于继续扩大Chromebook家族的队伍。"我相信，我们的成功史一定会继续书写下去"，陈俊圣说。他在柏林所介绍推荐的电脑和智能手机产品都有一个共同点：价格平易近人，适合普通大众消费。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18694189/18692134" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692134_404,00.jpg" alt="IFA Messe Acer Jason Chen" title="宏基集团总裁陈俊圣"></a>
+<p>宏基集团总裁陈俊圣</p>
+</div> 
+<p>
+宏基的直接竞争对手华硕（Asus）也走了同样的道路， 后者不仅推出了新的笔记本电脑和智能手机，还拿出了一款全新的路由器，该产品据说凭借三个信号发射单元和八个天线，可以提供世界上速度最快的网络连接。这对于网络游戏的玩家来说最具吸引力，因为对于他们来说高带宽的网络连接至关重要。</p>
+<p>
+<b>柏林备受青睐</b></p>
+<p>
+对于很多电脑制造商来说，柏林国际消费电子展的吸引力已经超过了其同行业展会--汉诺威的CeBIT。不管是笔记本电脑、平板电脑还是台式电脑，过去都被视为办公用品，如今已经成为娱乐电子产品的一部分。软件开发商也捕捉到了这一发展趋势。今年，微软公司首次在IFA上参展，并且在那里推介了新的Windows10系统。这一系统可以在电脑上运行，但是智能手机也可以使用，并且配合新一代的英特尔芯片，运行效率更是大幅提高。</p>
+<p>
+"现在，您可以用自己的脸来登录电脑"，英特尔客户端业务主管斯考根（Kirk Skaugen）说。在IFA展会上，他演示了Windows 10系统和一台特制3D照相机在通力合作之下是如何做到真正"刷脸"的，即使是长得几乎完全一样的双胞胎也不会弄错。"如今用户每个人最多要记住28个登陆密码，每天都要进行8到10次各种帐号的登陆"，斯考根认为，这实在是一种负担。</p>
+<p>
+<b>始终保持在线状态</b></p>
+<p>
+方便用户、充满娱乐性乃至引人入胜，当然还要具备实用性--如今一项技术如果想要吸引眼球，招揽顾客，这些要素是必不可少的。而网络连接如今已经是日常标配了。在柏林消费电子展上，有一个趋势是不容忽视的：许多人一天的大部分时间都处于在线状态。在稳定高速的宽带网络连线以及快速的移动数据网络，现如今随时随地上网已经是轻而易举。这其中的关键元素就是智能手机，对于很多人来说，没有它的生活已经无法想像了。</p>
+<p>
+2014年，全球一共售出13亿部智能手机，而且这一数字还有继续上升的趋势。消费者如今更换手机的频率越来越高。在柏林的IFA展区内，各个商家展示了无数的新款智能手机，从价格低廉的入门款，到外形更加纤薄、像素更高、显示屏更光彩夺目的高端智能手机，应有尽有。索尼公司展示了全世界第一部4K智能手机，它的屏幕分辨率是高清电视的4倍。</p>
+<p>
+<b>咖啡机也要网络化</b></p>
+<p>
+各类家用电器厂商都许诺，今后的产品将更加强调舒适性。比如，用户在回家路上就可以提前调好家里的暖气；而当他驾驶的车辆快到家时，家里的灯光、音响也会自动开启。前去超市购物时，用户可以通过智能手机远程查看冰箱里是否还有足够的牛奶。烤箱的温度则能够根据相应的菜谱自动调节。而当家里来客人时，客人可以在客厅选择咖啡种类，在厨房的咖啡机则通过家庭局域网读取客人的需求，自动开始烹制咖啡。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18694189/18690025" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690025_404,00.jpg" alt="Deutschland IFA 2015 Miele Stand Edition Connect" title="德国家电知名品牌Miele推出的智能软件可以监控洗衣机的运行情况"></a>
+<p>德国家电知名品牌Miele推出的智能软件可以监控洗衣机的运行情况</p>
+</div> 
+<p>
+西门子、米勒等家电厂商希望，能够通过这些提升使用舒适性的功能来吸引年轻客户。根据法兰克福未来研究所的一项名为"家庭联网"的调查，16~35岁年龄段的年轻人对烹饪以及其他家务活越来越没有兴趣。研究者之一加特勒(Harry Gatterer)指出，这一年龄段的近一半受访者也表示，如果家电更为智能、更具备联网特性，他们愿意花更多的时间做饭。</p>
+<p>
+<b>数据安全依然是大问题</b></p>
+<p>
+对于年轻一代而言，家庭联网还必须要整合社交网络功能。比如，做饭时候的视频能够立刻上传到社交网络分享。不过，年轻人并不太顾及其自身的数据安全问题，中老年人却对此话题极度关注。研究发现，年纪越是大的用户，对"云数据存储"等服务的信任度就越是低。西部数据等公司就抓住了中老年用户的这一倾向，有针对性地推出了本地数据存储产品。用户可以将数据存储在自家设备上，但依然可以随时随地通过移动设备来访问这些数据。</p>
+<p>
+在本年度的柏林国际消费电子展上，西部数据为其"个人云"产品打造了全新的软件系统，用户可以通过该系统集中管理其文档、照片、视频等数据。该系统还具备分享功能，用户可以邀请朋友访问其"个人云"或者"家庭云"。所有的联网设备都能够自动同步。西部数据承诺所有的数据都加密传输，能够抵御黑客的袭击。</p>
+<p>
+<b>电视机的未来堪忧？</b></p>
+<p>
+电视机也依然在这次展会上占有一席之地，毕竟，电视机现在仍然是使用频率最高的休闲电子产品。不过，关注市场销售数据的人可以发现，电视机的销量正在受到移动设备的蚕食。对此，电视机制造商不断地升级屏幕分辨率。在这次展会上，电视机产品的主流都是4K屏幕分辨率的超清设备。</p>
+<p>
+由于去年的足球世界杯，许多消费者已经提前购买了新电视机。因此，2015年上半年的电视机销量下滑了16%。而且，当前市场上的主流电视机产品刚刚升级到2K分辨率(超清)，用户短期内并不具备升级意愿。尤其是年轻消费者对电视机产品的需求更为不足，他们更偏好移动设备；笨手笨脚的电视机则和年轻人的世界格格不入。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GSZP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工扩大 中短程也将受影响</a>
 </h2>
 <p>
@@ -681,191 +783,6 @@ rechts
 《纽约时报》还写道，美国政府称自己不完全清楚莫斯科的意图。政府有关方面估计，该机场可能会作为向阿萨德政权运送军事物资的中转站，俄罗斯空军也可能从那里对叙利亚政府军提供支持。</p>
 <p>
 以色列媒体先前报道，俄罗斯准备向叙利亚派出军机以抗击"伊斯兰国"武装。社交媒体上发表了俄罗斯飞机和无人机出现在叙利亚的照片。俄罗斯总统普京则称，有关俄罗斯对叙利亚冲突进行军事干预的消息报得太早了点。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GREn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蛇头：危险的朋友 残酷的剥削者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）究竟有多少人在蛇头的帮助下非法进入其它国家，这个数字永远不会弄清楚。但是现在根据欧盟边境管理局（Frontex）提供的数字，仅在7月份，就有10万7500人越过欧盟外部边界。他们中的大部分人是在蛇头的帮助下踏上前往欧洲的旅途的。此外，我们还掌握着另一些数字：8月底，在奥地利高速公路旁一辆被遗弃的
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%97%8F%E8%BA%AB%E5%86%B7%E6%9F%9C%E8%BD%A6-%E6%95%B0%E5%8D%81%E4%BA%BA%E4%B8%A7%E5%91%BD/a-18677737">大卡车内发现71具难民尸体</a>。同样是在8月底，两艘船上的大约500难民在叙利亚海岸前因沉船葬身大海。4月份，一艘运载难民的轮船在意大利兰佩杜萨岛海岸前沉船，造成大约800难民遇难。据联合国难民署公布的数字，仅今年以来就有2400多人在穿越地中海逃亡时丧生。</p>
-<p>
-还有一个数字人们一定想知道，这就是那些将几乎绝望的难民送上陈旧不堪的破船或者通风很差的货车之后就对其命运撒手不管的蛇头究竟收了多少钱？对这个数字只能进行猜测。联合国毒品和犯罪问题办公室（UNODC)估计，那些向欧洲输送难民和非法移民的蛇头每年的收入总共高达1.5亿欧元，而实际数字可能更高。因为这是根据蛇头平均每年向欧洲走私人口55000人的陈旧数字进行的估算。如果按照7月份进入欧盟国家的难民数字来估算，蛇头的年收入总额可达3亿欧元。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18694289/18685243" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18685243_404,00.jpg" alt="Deutschland Flüchtlinge aus Syrien bei Passau" title="不顾旅途艰辛、危险和蛇头要价高涌向欧洲的移民"></a>
-<p>不顾旅途艰辛、危险和蛇头要价高涌向欧洲的移民</p>
-</div> 
-<p>
-<b>利润可观的市场</b></p>
-<p>
-走私人口是一个利润相当可观的市场。打击跨国有组织犯罪全球倡议组织的雷塔诺（Tuesday Reitano ）就发现，这个市场门槛很低。雷塔诺在接受德国之声采访时谈到了穿越英吉利海峡隧道的那些零散蛇头。他们从加莱将一、两名非法移民带到多佛，一次收费大约1500欧元。</p>
-<p>
-因此说，打击蛇头的斗争就好比打一条怪蛇：斩掉一个蛇头，又长出3个新蛇头。不过欧盟边境管理局主管有组织犯罪问题的拉申巴赫（Michael Rauschenbach）并不这么认为。他认为首先要详细了解蛇头的内幕。他说："重要的是要向欧盟边境管理局提供尽可能多的信息，如移民原籍国的蛇头团伙以及有组织犯罪情况，前往欧洲国家途中的中转路线以及移民最终落脚的国家等。"</p>
-<p>
-欧盟国家可以在这些信息的基础上协调行动，对蛇头团伙展开调查。拉申巴赫说："我们不仅对欧盟或者欧盟以外的某个蛇头团伙给予打击，而且要对其整个体系给予打击。我们必须逮捕提供财政支持的幕后策划者，使其整个体系陷于瘫痪。"</p>
-<p>
-<b>几次逮捕行动 只是杯水车薪</b></p>
-<p>
-欧盟边境管理局打击蛇头的行动也不时会取得一些成功。例如今年6月底破获西班牙的一个中国蛇头团伙，6月初在德国逮捕多名蛇头以及3月份在全欧范围内逮捕一个蛇头组织的77名成员。然而，这些成就看来不过是杯水车薪。因为蛇头团伙很难从组织结构上被清除干净。</p>
-<p>
-刑事犯罪问题专家雷纳托说，一般来说，蛇头几乎只贩运自己国家的人，尼日利亚人不会贩运叙利亚人，叙利亚人不会贩运非洲人。他们走私人口的巨额款项主要通过正规银行体系之外的渠道，也就是通过非正式的哈瓦拉汇款体系进行转汇。因此，试图根据汇款渠道顺藤摸瓜进行调查总是无果而终。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18694289/18485870" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18485870_404,00.jpg" alt="Niger Agadez Sahara Flüchtlinge " title="穿越北非和利比亚的偷渡路线最便宜也最危险"></a>
-<p>穿越北非和利比亚的偷渡路线最便宜也最危险</p>
-</div>
-<p>蛇头屡禁不止的更深层原因是：这一具有诱惑力的市场继续存在。叙利亚内战促使成千上万的
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E6%BD%AE%E6%BC%82%E6%B4%8B%E8%BF%87%E6%B5%B7%E5%AF%BB%E6%96%B0%E7%94%9F/a-18395730">难民涌向欧洲</a>。还有一些人是为逃离迫害或者迫于经济困境前往富裕的北方寻求出路。用意大利刑事犯罪问题专家尼科拉（Andrea di Nicola）的话说，蛇头体系是由绝望者的巨大需求带动的一个生意兴隆的市场。他在接受德国之声采访时引用了移民对他说过的话："如果留在家乡不会有活路。只有利用蛇头提供的服务，我才有生存的机会。我知道有可能会死在路上。但这总比死在家里好。"</p>
-<p>
-<b>两种完全不同的贩运系统</b></p>
-<p>
-刑事犯罪问题专家雷纳托谈到前往欧洲各条贩运线路的巨大差别。例如西非移民每走一程就要提前支付下一程的费用。"所以说这样的做法危险最大。因为不管移民是否能够到达其目的地，人贩子早已将钱装入自己的腰包。"</p>
-<p>
-但来自厄立特里亚或叙利亚的难民情况则完全不同。这些难民同蛇头讨价还价发展了一种特定的体系。双方谈好价格之后，将钱交给一个中立机构保存，只有在移民抵达目的地或者中转站之后，钱才能被动用。</p>
-<p>
-叙利亚难民阿拉霍德（Alaa Houd）介绍了他是如何从土耳其来到希腊的。他说："我必须先将路费存储在一家货币兑换处。路费是1150欧元。这笔钱在该货币兑换处存一周时间，最后不是退给我就是被中间人拿走。如果一周内不能出发，我就可以重新取回我的钱，而我和中介都需要各付50欧元的寄存费。"<br></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GOky?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个韩国人的战争记忆</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"说朝鲜语，那是会挨罚的！"金顺实对德国之声记者说，那时，整个朝鲜半岛上，日本当局都禁止说朝鲜语；学生在课堂上必须说日语。</p>
-<p>
-1910年，朝鲜半岛就落入了日本殖民统治。对于当地普通民众而言，处处受压迫也就成了家常便饭。金顺实说："不需要任何人给我解释，我自己就能明白我的祖国是不自由的。"金顺实只有在家里的时候，才能和父母以及兄弟姐妹们说朝鲜语。每天早晨，信奉天主教的这一家都会做祷告，父母不仅仅对孩子们念诵圣经，还会讲述本国的历史故事--包括日本以及朝鲜半岛。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18650856" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18650856_404,00.jpg" alt="Südkorea 70 Kriegsende Anti Shinzo Abe Demonstration" title="近期韩国民众针对安倍晋三举行了抗议。"></a>
-<p>近期韩国民众针对安倍晋三举行了抗议。</p>
-</div> 
-<p>
-<b>"我叫什么名字？"</b></p>
-<p>
-相对他人而言，金顺实一家当时生活地还算不错。她的父亲在大学里主修经济学，毕业后先是在银行里工作，后来开办了企业，小有名气，那是一家生产出口鱼肉罐头的企业。金顺实的父亲至少无需像其他人一样，被强迫去煤矿挖煤；或者像农民那样，向占领者上缴全部的收成。不过，他们一家依然能够切身体会到压迫的存在：全家人必须将姓氏改成日本姓。"我们不再姓金，改姓金田。"他们的名则可以保留，但也必须按照日语发音。</p>
-<p>
-1945年8月15日，日本天皇通过广播发布了《停战诏书》。金顺实至今都能清晰地回忆起这一天的情景。13岁的她，当时和几名亲友一同收听到了这一广播，"我当时非常高兴，谢天谢地！"但夹杂在喜悦之中的，还有恐惧和不安，"我们不知道我们是否能够相信这一广播，也不知道我们是否被允许高兴。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/17856363" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17856363_404,00.jpg" alt="Südkoreas Präsidentin Park Geun-hye Gedenkfeier 15.08.2014 Seoul" title="韩国总统在今年二战胜利的纪念仪式的。"></a>
-<p>韩国总统在今年二战胜利的纪念仪式的。</p>
-</div> 
-<p>
-而一个更为根本的问题也随之浮出水面：朝鲜半岛已经经历了35年的日本殖民统治，"日本输掉了战争，那我们朝鲜人又算什么？我们已经习惯了屈于日本人之下当二等公民的日子，而现在，我们自己也搞不清我们究竟属于谁。"金顺实介绍说，当时许多青少年已经完全没有"朝鲜人"这一身份认同感，许多人也不会写朝鲜文。毕竟，学校里是不教朝鲜语的。</p>
-<p>
-金顺实倒是没有体验到这种身份认同的撕裂。"我一直认同自己是朝鲜人，当然这也和我的家庭有关系。我们是一个坚强又稳固的家庭，而且日子也一直过得比别人好。"金顺实说，当时的朝鲜半岛处处可见贫困，许多人都没有足够的口粮。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18636803" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18636803_404,00.jpg" alt="Japan 70. Jahrestag Atombombenabwurf Zweiter Weltkrieg in Nagasaki" title="安倍晋三在今年的原子弹受害者纪念仪式上"></a>
-<p>安倍晋三在今年的原子弹受害者纪念仪式上</p>
-</div> 
-<p>
-<b>挥之不去</b></p>
-<p>
-二战结束后，金顺实继续完成了女子高中的学业，随后开始在汉城(现称首尔)上大学，主修神学。但是没过多久，朝鲜半岛又迎来了一次重创。这里成为了美苏两大阵营冷战的前沿，朝韩一分为二，而在1950年更是爆发了朝鲜战争。惨烈的战争过后，交战双方在1953年于板门店签署了停战协议--但是并非和平条约。经历了这两场战争，整个朝鲜半岛可谓一贫如洗；而直到今天，半岛依然处于敌对分裂状态，时局也依然紧张。</p>
-<p>
-就在这样的环境下，金顺实依然完成了大学学业。毕业后，她先是在韩国一所中学教书，科目则是朝鲜语。二十来岁时，她结婚了，婚后育有两名子女，她也随之当了几年的家庭主妇。后来，她重新踏入职场；而这次，她在日治时期学的日语派上了用场：金顺实成为了日语教师，过了几年又改行去了旅行社，成为了口译员以及导游。</p>
-<p>
-1973年，她带着孩子离开了韩国，投奔已经定居德国的丈夫。如今，她已经在法兰克福生活了四十多年。在德国的日子里，金顺实继续她的翻译工作，将一部日文小说以及一些文献资料翻译成朝鲜语。此外，金顺实自己也写小说，她的一部短篇作品还曾获得过国际笔会韩国分部的文学奖。</p>
-<p>
-在金顺实的文学作品中，家乡总是作品的主题。她会写到六七十年代在德国的韩国客席劳工，也会写到朝鲜战争导致的家庭分裂。朝鲜半岛的苦难战争史及其延续至今的影响，是金顺实脑中挥之不去的议题。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%97%B6%E9%97%B4%E6%B5%81%E9%80%9D%E7%BD%AA%E8%B4%A3%E6%B0%B8%E5%AD%98/a-18650124" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：时间流逝，罪责永存！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在纪念二战结束70周年的声明中，日本首相安倍晋三尽管作出了一些反省表示，但依然没有真正的和解姿态。德国之声记者Alexander Freund认为，其实大家本来也不指望持保守民族主义立场的安倍晋三能够作出真正的道歉姿态。 (14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%AE%B2%E8%AF%9D%E5%8F%97%E5%A4%9A%E5%9B%BD%E5%85%B3%E6%B3%A8/a-18649110" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍讲话受多国关注</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三表示，日本反复重申对过去战争的深刻反省和由衷歉意，历届内阁的这一立场今后也不会动摇。他说，不应要求未来的世代必须道歉，但日本人仍必须直面历史。各国对他发表的讲话做出回应。
-(14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E6%9C%89%E5%A4%9A%E5%A4%A7%E8%AF%9A%E6%84%8F%E5%8F%8D%E7%9C%81%E4%BA%8C%E6%88%98/a-18632642" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本首相有多大诚意“反省”二战？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着二战结束70周年纪念日渐渐来临，日本首相安倍晋三在这一天发表讲话中的具体措辞成为各方关注的焦点。包括日本政界在内的多方人士担心，安倍会淡化其前任的道歉。 (06.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AD%A3%E8%A7%86%E5%8F%B2%E5%AE%9E%E4%B8%8E%E5%8F%97%E5%AE%B3%E8%80%85%E7%9C%9F%E8%AF%9A%E7%9B%B8%E5%AF%B9/a-18475883" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“正视史实，与受害者真诚相对”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本16家学术机构联名发表声明，呼吁首相安倍晋三正视“慰安妇”历史，批评政府无视历史学研究成果，损害日本在人权问题上的国际形象。 (26.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>愤怒与失望</b></p>
-<p>
-日本对战争历史的态度，自然也是金顺实非常关注的话题。而身处德国，更能让她有所比较。1970年，时任德国总理在华沙下跪的一幕，令她印象深刻。而日本首相安倍晋三在今年8月15日的讲话，则让她感到失望。</p>
-<p>
-安倍在讲话中，表达了对日本过去历史的"深刻忏悔"，但却避免直接表示"道歉"。他还强调，年轻一代不能永远背负着道歉的义务。这一讲话引起了中国、韩国以及朝鲜的强烈不满。对于旅居德国的金顺实而言，她则感到愤怒："我希望他能真正道歉，而像这样的表态却是很不够的。日本人只会纪念广岛以及长崎的原子弹受害者。而其实，日本当年和纳粹德国一样，在朝鲜半岛、中国大陆以及东南亚地区犯下了滔天罪行。"</p>
-<p>
-韩国总统朴瑾慧也认为，安倍晋三的讲话和期望值有着很大落差。她说，日本要重新赢得邻国的信任，唯有依靠真诚。</p>
-<p>
-日本与邻国的历史问题中，慰安妇是一个突出的议题。历史学家估计，被强征为慰安妇的女性最多可能达20万人。今天，依然有在世的慰安妇在苦苦等待日本方面的道歉与赔偿。</p>
-<p>
-<b>和日本人的私交不受影响</b></p>
-<p>
-金顺实也许也认识一位"慰安妇"。当年她的一位同班同学，有一天突然消失了。金顺实猜测，她一定是被抓去充当"慰安妇"。"我不知道她的具体命运。我们不会就这么突兀地去谈这件事，但却有着不少传言。很多年后，我在街上又看到了她，不过我们没有再说过话。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18684752/18642322" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18642322_404,00.jpg" alt="Südkorea Anti-Japan Proteste in Seoul" title="8月12日，在世“慰安妇”正在首尔举行抗议。"></a>
-<p>8月12日，在世“慰安妇”正在首尔举行抗议。</p>
-</div> 
-<p>
-自从来了德国，金顺实也免不了和这里的日本人打交道。她说，她和日本人的私人交往并没有问题。她所不满的是日本政府，"我的日常生活并没有受到这些事情的影响，但当年的事情我却无法忘却。"金顺实对德国之声记者说，只要日本方面不作出明确道歉，陈年伤疤就算过去几十年也无法真正愈合。</p>
 
 </p>
 <p>
