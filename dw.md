@@ -56,7 +56,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRDB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">能“刷脸”的电脑和智能联网的厨房</a>
 </h2>
@@ -117,7 +117,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSZP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工扩大 中短程也将受影响</a>
 </h2>
