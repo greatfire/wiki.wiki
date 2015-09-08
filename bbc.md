@@ -33,7 +33,7 @@
 </h2>
 <p>廉价劣质产品充斥，欧洲药商停产蛇毒血清；无国界医生警告每年全球数万生命受威胁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>数百移民突破匈牙利接壤塞尔维亚边界的警方封锁线，并徒步走向匈牙利首都布达佩斯。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_blog_g20_china" target="bbc-mirror">BBC记者博客：中国经济的三难选择</a>
 </h2>
