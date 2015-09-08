@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_stoke_damage_smokers_quit" target="bbc-mirror">中风致大脑特定区域受损“有助烟民戒烟”</a>
+</h2>
+<p>最新研究发现，大脑一个特定区域可能掌控着人的烟瘾，如果中风后幸存者岛叶皮质受到损坏的话，那么这些烟民就更容易戒烟。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150908_press_china_economy" target="bbc-mirror">英媒：中国经济数据对西方意味着什么？</a>
+</h2>
+<p>英国主要报章9月8日都就中国下调经济数据和外汇储备大幅度减少发表述评和分析。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
 <p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_health_snakebite_antidote_shortage" target="bbc-mirror">全球蛇毒血清货罄   威胁万计生命</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
 </h2>
 <p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_tesco_korea" target="bbc-mirror">英超市特易购出售在韩国的Homeplus业务</a>
-</h2>
-<p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_duke_duchess_duties" target="bbc-mirror">剑桥公爵夫妇工作育儿两头忙</a>
-</h2>
-<p>在夏季假期结束后，剑桥公爵夫妇得首次认真考虑如何既尽到父母责任，又能担负好王室活动、以及威廉王子从事的空中救护工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
