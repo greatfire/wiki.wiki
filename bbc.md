@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
+</h2>
+<p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/09/150908_china_bonjovi_cancelled" target="bbc-mirror">Bon Jovi苦练中文歌 中国巡演被叫停</a>
 </h2>
 <p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_china_trade" target="bbc-mirror">油价下滑　中国8月份进口总额跌14.3%</a>
 </h2>
 <p>在国际油价下跌的背景下，中国8月份人民币计价进口总额大跌14.3%，显示内需仍然疲软。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_anhui_court_apology" target="bbc-mirror">安徽高院登报向十九名蒙冤者道歉</a>
-</h2>
-<p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
