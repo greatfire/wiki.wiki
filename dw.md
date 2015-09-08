@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GSds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京庆西藏自治区 批达赖喇嘛</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）负责宗教团体和少数民族事务的中共第四号人物俞正声在讲话中，强调“达赖集团和国际敌对势力的分裂破坏活动”。</p>
+<p>
+流亡印度的达赖喇嘛表示，他只是在为自己的故乡寻求更大的自治。</p>
+<p>
+在达赖喇嘛曾经的居住地--群山环绕的布达拉宫，俞正声表示，“各族人民坚定不移地进行反分裂斗争，不断挫败达赖集团和国际敌对势力的分裂破坏活动”。</p>
+<p>
+中共中央政治局常委、全国政协主席俞正声是中央代表团团长。听取他讲话的是身着民族服装的藏民和挥舞中国国旗的学生。</p>
+<p>
+领导讲话后是花车游行，以共产党的成就为主题，还有些以布达拉宫等西藏地标性建筑为造型。</p>
+<p>
+周一（9月7日），俞正声视察解放军驻拉萨部队和武警西藏总队，要求“做好与达赖集团长期斗争的思想和行动准备”。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%8F%AD%E7%A6%85%E5%96%87%E5%98%9B%E5%A4%B1%E8%B8%AA20%E5%B9%B4-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%85%B6%E5%9C%A8%E6%AD%A3%E5%B8%B8%E7%94%9F%E6%B4%BB/a-18697430" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">班禅喇嘛失踪20年 中国称其在“正常生活”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府周日首次交代，失踪20年、被十四世达赖喇嘛认可的十一世班禅喇嘛正在“正常地生活”，并且“不希望受到任何的干扰”。官媒次日对一直以来的“保密”作出辩护。 (07.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E6%B5%81%E4%BA%A1%E4%B8%AD%E7%9A%8480%E5%B2%81%E7%94%9F%E6%97%A5/a-18560128" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达赖喇嘛流亡中的80岁生日</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>达赖喇嘛受到全世界的尊敬。这位诺贝尔和平奖获得者在很多民意调查中都被评为最受尊敬的公众人物之一。很多地方都将为他庆祝80岁生日——唯独少了西藏。 (04.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国国家媒体对达赖喇嘛进行抨击。党报《人民日报》旗下的《环球时报》称“达赖集团和西方舆论联合烘托的西藏”是“谎言”，这位诺贝尔和平奖得主“从来不提”“他统治西藏时不光彩的记录”，“一旦有一天西方舆论站出来揭露他，他就是国际上一个超大号的‘王林’”。</p>
+<p>
+今年也是达赖喇嘛80岁寿辰以及达赖喇嘛选定的班禅喇嘛失踪20周年。</p>
+<p>
+周日，一名西藏官员表示，六岁时失踪的这名年轻人“正在接受教育，正常地生活、健康成长，他也不希望受到任何的干扰”。</p>
+<p>
+周一，人权组织自由西藏（Free Tibet）谴责庆祝仪式“或许装点成21世纪的公关盛事，但属于毛时代”。</p>
+<p>
+西藏仍有大规模安保力量，外国媒体的访问受到严格限制，对当地形势的独立评估十分困难。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GSdT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟拿出5亿欧元给农民救急</a>
 </h2>
 <p>
@@ -39,7 +93,7 @@
 不过，可以确定的是，重新恢复今年4月刚刚取消的牛奶生产配额制或者类似的暂时性措施目前并不在考虑范围之内。有些农民认为，正是因为取消配额制之后，奶农可以自行决定产量，才导致市场上严重的供过于求。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSdC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩同意10月举行离散家庭团聚</a>
 </h2>
@@ -710,68 +764,6 @@ rechts
 在批评中国填海造岛等一系列活动方面，菲律宾一直发出最强音。加尔韦斯周日在声明中还表示："菲律宾国防部欢迎中国领导人最近发出的致力于和平的宣言，但为什么他们要展示进攻性武器呢？"</p>
 <p>
 作为该地区军事力量最弱的国家之一，菲律宾一直致力于改善与美国、日本等国的军事关系，与中国抗衡。该国还就南中国海主权争议问题状告中国，要求海牙国际法庭予以仲裁。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GRtA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">抵达—留下—融合</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）超过一半逃往德国的难民因战乱而背井离乡。他们将长期留在德国。</p>
-<p>
-大部分难民来自叙利亚，占难民总数的三分之一强。此外，来自阿富汗和伊拉克的难民分别占难民总数的10%。来自厄立特里亚和索马里的难民分别占4%和2%。</p>
-<p>
-有关"安全来源国"的讨论基本不涉及来自上述地区的难民。他们将在德国获得难民身份，但需要越过一系列的官僚障碍。慈善组织"支持难民"（ProAsyl)，新教慈善协会（Diakonie)，雇员福利机构、明爱慈善机构（Caritas)都呼吁政界采取措施，在难民的居住、登记等方面拿出解决方案，并且在全欧洲层面对此作出回答。</p>
-<p>
-难民必须尽快得到合乎人类尊严的生活。慈善组织和教会组织认为目前最大的问题是为难民提供住所。很多情况下，难民不得不在体操房、旧校舍、兵营或者帐篷里临时过渡。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18696792/18686328" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18686328_401,00.jpg" alt="Deutschland Ankunfts- und Rückführungseinrichtung für Flüchtlinge in Manching" title="巴伐利亚曼兴（Manching)以前的军营被用作难民收容营"></a>
-<p>巴伐利亚曼兴（Manching)以前的军营被用作难民收容营</p>
-</div> 
-<p>
-内政部关于可以将这样的临时过渡期延长至6个月的计划招至慈善组织强烈批评。"支持难民"组织认为，这样的措施会将"融合愿望"扼杀在萌芽中，此外还会增加难民住地出现暴力事件的可能性。越来越多的声音要求将难民安排在私人寓所里。</p>
-<p>
-由于德国人口密集的地方住房紧张，慈善机构呼吁扩建社会福利房。过去几年里，德国的社会福利房数量急剧减少。上个世纪90年代初，德国有近400万套社会福利房，现在仅有150万套。现在的首要任务是避免出现希腊或匈牙利那样让难民流落街头的状况。</p>
-<p>
-<strong>难民登记遇到官僚壁垒</strong></p>
-<p>
-为了加快融合，难民身份必须尽快澄清。慈善机构呼吁尽快让难民参加语言学习班，融入德国的教育系统。目前，这一融合进程因官僚主义壁垒变得更为缓慢。许多情况下，德国警方会对难民展开非法越境调查，之后又中止调查，允许其进入申请避难程序。有关当局目前面临繁重的审批难民申请的任务，仅在7月就有8.9万人来到德国，只有3.4万完成了登记。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18696792/18646214" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18646214_401,00.jpg" alt="Griechenland Kos Flüchtlinge im Stadion" title="希腊科斯岛上的难民收容所"></a>
-<p>希腊科斯岛上的难民收容所</p>
-</div> 
-<p>
-没有登记就意味着不能进行难民申请。在这种情况下，难民们的衣物和食品都得依靠私人捐助，并且无法得到国家提供的医疗服务和零花钱。</p>
-<p>
-此外，由于没有对处理难民材料制定期限，许多难民常常要等待数月才能得到当局的答复。</p>
-<p>
-<strong>都柏林程序失灵</strong></p>
-<p>
-有鉴于匈牙利、希腊和意大利出现的混乱局面，新教慈善机构呼吁允许难民自己选择在哪个欧盟国家提交难民申请。规定难民进入欧盟的第一国必须对难民负责的都柏林程序越来越受到批评。</p>
-<p>
-慈善机构认为，应当允许难民去那些有亲属在那儿的国家。只有这样，融合进程才能取得成功。德国生活着15万叙利亚人，10万伊拉克人和7.2万阿富汗人。贝特斯曼基金会5月的一份调查显示，业已存在的社团对难民融合起着促进作用。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18696792/18629197" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18629197_404,00.jpg" alt="Vatikan Papst Franziskus" title="教宗方济各呼吁天主教社团收容难民"></a>
-<p>教宗方济各呼吁天主教社团收容难民</p>
-</div> 
-<p>
-<strong>教宗呼吁收容难民家庭</strong></p>
-<p>
-鉴于目前的难民危机，教宗方济各在周日（9月6日）圣彼得广场举行的弥撒中呼吁欧洲每个天主教团体都收容一个难民家庭，为迎接12月即将到来的圣年作出具体的姿态。他说，面对成千上万难民为逃离战争和饥馑，寻找新生活而承受的苦难，宣扬"勇气和耐心"是不够的，"基督的希望是斗争性的"。他呼吁欧洲各主教都支持其倡议。</p>
 
 </p>
 <p>
