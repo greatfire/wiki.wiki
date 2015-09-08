@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_drone_britons" target="bbc-mirror">视频：英国空军在叙利亚击杀英国人惹争议</a>
+</h2>
+<p>英国皇家空军上个月在叙利亚利用无人机击杀两名加入伊斯兰国的英国人，引起了不少争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_economy" target="bbc-mirror">经济专家称中国反腐对经济有杀伤作用</a>
 </h2>
 <p>英国布鲁耐尔大学教授刘芍佳说，中国的反腐有正面的作用，但同时对官员工作的热情和积极性有负面影响，不作为的现象非常严重。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>自从马其顿八月底在边境地区宣布进入紧急状态之后，“巴尔干之路”已变成一个尽人皆知的逃亡之路。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_china_trade" target="bbc-mirror">油价下滑　中国8月份进口总额跌14.3%</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
 </h2>
 <p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
-</h2>
-<p>伴随安倍总裁任期9月30日届满举行的这次自民党总裁选举，在安倍成为唯一候选人后，自民党国会议员无需经过投票选举，安倍就自动连任，从而继续任首相。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
