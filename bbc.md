@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_anhui_court_apology" target="bbc-mirror">安徽高院登报向十九名蒙冤者道歉</a>
+</h2>
+<p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_skorea_nkorea_relatives_meeting" target="bbc-mirror">韩朝协议10月下旬举行离散家属会面</a>
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>伴随安倍总裁任期9月30日届满举行的这次自民党总裁选举，在安倍成为唯一候选人后，自民党国会议员无需经过投票选举，安倍就自动连任，从而继续任首相。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50th_anniversary" target="bbc-mirror">中共派俞正声出席西藏自治区成立50年大会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
-</h2>
-<p>法国总统奥朗德宣布，在未来两年内，法国将接收24000名难民。他还提出在巴黎召开难民问题国际会议，讨论如何应对欧洲难民危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
