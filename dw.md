@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GTLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“夏季达沃斯”难成强心针</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国股市不断下跌、一系列经济指数疲软之际，人们都把目光投向中国总理在夏季达沃斯论坛（9月9日至11日）上的讲话。</p>
+<p>
+发改委国际合作司副司长梁林冲介绍说，该论坛将讨论国际社会关注的问题。他说："中国政府希望通过本届达沃斯论坛，阐明中国经济整体向好并将坚持市场化的改革方向……"</p>
+<p>
+中国标杆性的上证指数最近跌至年初水平，引起全球投资者的一轮恐慌抛售。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18702389/18672385" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18672385_404,00.jpg" alt="China Börsen Talfahrt gestoppt" title="中国股市动荡引起全球投资者恐慌"></a>
+<p>中国股市动荡引起全球投资者恐慌</p>
+</div> 
+<p>
+在
+<a href="http://dw.com/zh/%E5%A4%8F%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E8%AE%BA%E5%9D%9B%E5%BC%80%E5%B9%95-%E6%9D%8E%E5%85%8B%E5%BC%BA%E6%89%BF%E8%AF%BA%E6%89%A9%E5%A4%A7%E5%BC%80%E6%94%BE/a-17912819">去年的达沃斯论坛</a>上，李克强总理承诺通过市场改革，为本土以及外国商家创造公平竞争环境，让中国经济变得更为开放。</p>
+<p>
+但分析家认为，中国今后必须加快改革，才能制止经济滑坡，从而达到7%的经济增长目标。</p>
+<p>
+政策追不上现实</p>
+<p>
+欧盟在华商会主席武特克（Jörg Wuttke）指出，中国经济增速放缓，承诺的改革耗时太长才能落实。9月8日公布的欧盟在华商会本年度报告表达了外国企业的担忧。报告中说，"四次连续降息……以及中国股市2015年出现的蒸发和陡降说明，对中国是否有能力达到预期经济增长目标的怀疑在增加。"</p>
+<p>
+人大宏观经济学教授郑超愚说，"虽然中国意识到了问题，但政策仍落后于现实。"</p>
+<p>
+人大经济学教授方芳认为，不管政府是否采取更多拯救措施，股市都可能继续跌。</p>
+<p>
+来自90多个国家的1700多人将参加大连夏季达沃斯论坛。俄罗斯副总理尤里·特鲁特涅夫、蒙古国总理其米德·赛汗比勒格、格鲁吉亚总理伊拉克利·加里巴什维利等将与会。与会的中国政商界人士包括阿里巴巴董事局主席马云、海航集团董事长陈峰、国家互联网信息办公室主任鲁炜、国家发改委主任徐绍史等等。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GTL2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰媒：爆炸案主谋为中国人 于案发前离境</a>
 </h2>
 <p>
@@ -256,7 +293,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国一法院为错判首次"公开道歉"</a>
 </h2>
@@ -757,49 +794,6 @@ rechts
 
 <p>
 <i>（本文摘自其它媒体，不代表德国之声观点。）</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSG7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政府军空袭库尔德工人党武装</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）在发生了库尔德工人党武装在土耳其东南部地区的一次重大袭击事件后，土耳其政府军对该武装的阵地实施了大规模空袭。安卡拉当局通报说，政府军战机轰炸了遭禁的库尔德工人党的13个阵地。土耳其官方通讯社安纳多卢报道说，众多"恐怖分子"(土耳其官方对库尔德叛乱分子的称呼)被打死。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18698215/18697404" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697404_404,00.jpg" alt="Türkei PKK Anschlag in der Hakkari Region" title="土耳其政府军直升机在发生爆炸袭击事件地区巡逻（2015.9.7）"></a>
-<p>土耳其政府军直升机在发生爆炸袭击事件地区巡逻（2015.9.7）</p>
-</div> 
-<p>
-上周日（9月6日），库尔德工人党武装人员在土耳其东南部的达格里恰（Daglica）袭击一支政府军车队。库尔德工人党称，有15名士兵在袭击中丧生。土耳其军方证实了袭击事件，但未提供伤亡数字。军方称，两辆装甲车被炸，"严重受损"。</p>
-
-<p>
-<b>紧急会议</b></p>
-
-<p>
-政府总理达武特奥卢（Ahmet Davutoglu）在安卡拉主持有政府各主管部门及军方领导人出席的危机会议。正在德国访问的反对派政治家、库尔德政党人民民主党（HDP）　主席德米尔塔什（Selahattin Demirtas）中断了在德国的访问回国。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18698215/18697068" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697068_404,00.jpg" alt="Türkei PKK Anschlag" title="土耳其警方车辆在爆炸袭击地区执勤（2015.9.6）"></a>
-<p>土耳其警方车辆在爆炸袭击地区执勤（2015.9.6）</p>
-</div> 
-<p>
-据邀请德米尔塔什来访的德国绿党通报，德米尔塔什原定今天在柏林分别会晤绿党主席厄茨德米尔（Cem Özdemir）、基民盟籍的联邦议院议长（Norbert Lammert）以及社民党主席加布里尔（Sigmar Gabriel），但不及正式日程启动，便已踏上了归程。</p>
-<p>
-<b>和平进程终结？</b></p>
-<p>
-交战消息传来，土耳其货币里拉应声再度下跌。今天早市，土耳其里拉与美元和欧元的兑换率降至历史新低。自今年7月底土耳其政府和库尔德工人党之间的停火状态结束以来，几乎每天发生政府军与这一库尔德叛乱运动的支持者之间的交火。</p>
-<p>
-亦被欧盟定义为恐怖组织的库尔德工人党对安卡拉政府开展武装斗争已逾30年。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
