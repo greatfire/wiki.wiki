@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_world_porn_app_attack" target="bbc-mirror">安卓系统发现最新“黄色”勒索软件</a>
+</h2>
+<p>这款软件貌似提供色情内容，一旦有用户点击，就会先利用前向手机镜头秘密拍下使用者照片，然后将手机锁住并在视屏上显示索要500美元赎金的信息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
 </h2>
 <p>英国首相卡梅伦宣布，英国将在未来五年内接收不超过两万名叙利亚难民。他表示，英国同时将尽其所能帮助结束叙利亚内战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
-</h2>
-<p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
