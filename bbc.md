@@ -87,7 +87,7 @@
 </h2>
 <p>最新研究发现，大脑一个特定区域可能掌控着人的烟瘾，如果中风后幸存者岛叶皮质受到损坏的话，那么这些烟民就更容易戒烟。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150908_press_china_economy" target="bbc-mirror">英媒：中国经济数据对西方意味着什么？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
 </h2>
