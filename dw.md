@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSTg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民怒火冲天，欧委会计划紧急救助</a>
 </h2>
@@ -194,7 +194,7 @@ rechts
 <i>（本文摘自其它媒体，不代表德国之声观点。）</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSG7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政府军空袭库尔德工人党武装</a>
 </h2>
@@ -237,7 +237,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSCt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国汉莎飞行员将再次罢工</a>
 </h2>
