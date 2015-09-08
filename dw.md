@@ -39,7 +39,7 @@
 不过，可以确定的是，重新恢复今年4月刚刚取消的牛奶生产配额制或者类似的暂时性措施目前并不在考虑范围之内。有些农民认为，正是因为取消配额制之后，奶农可以自行决定产量，才导致市场上严重的供过于求。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSdC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝韩同意10月举行离散家庭团聚</a>
 </h2>
@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSbd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国外贸续呈弱势</a>
 </h2>
@@ -216,7 +216,7 @@ rechts
 此次劳资争议的中心议题是汉莎的廉价战略，但该战略并非劳资协定所能规定的范围。飞行员工会也认为，不应阻止汉莎公司将班机转移至其它国内外公司，讨论的争议点在于工资以及汉莎单方面看宣布的过渡和企业退休金问题。2014年初举行的两次征求意见中，绝大多数飞行员支持就此进行劳资抗争。此后，不断发生持续多日的罢工。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民新抵慕尼黑 各国就分配问题争吵不休</a>
 </h2>

@@ -51,7 +51,7 @@
 </h2>
 <p>中国西藏今举行了纪念西藏自治区成立50年活动。中共派中央政治局常委、全国政协主席俞正声等65人参加。此外，约有两万人参加了此活动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_europe_migrant_crisis" target="bbc-mirror">欧洲移民危机：数百人突破匈牙利警方封锁线</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
 </h2>
