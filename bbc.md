@@ -93,7 +93,7 @@
 </h2>
 <p>最新研究发现，大脑一个特定区域可能掌控着人的烟瘾，如果中风后幸存者岛叶皮质受到损坏的话，那么这些烟民就更容易戒烟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150908_press_china_economy" target="bbc-mirror">英媒：中国经济数据对西方意味着什么？</a>
 </h2>
