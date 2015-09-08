@@ -81,7 +81,7 @@
 </h2>
 <p>中国举行了纪念西藏自治区成立50年活动，但西藏被中国实际控制的时间已经长达64年，这是一段充满血泪与恩怨和失望与机遇的复杂历史。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_migrants_germany_500k" target="bbc-mirror">德国“有能力每年安置五十万难民&quot;</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国主要报章9月8日都就中国下调经济数据和外汇储备大幅度减少发表述评和分析。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
