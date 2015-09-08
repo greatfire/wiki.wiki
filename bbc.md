@@ -21,13 +21,13 @@
 </h2>
 <p>英国布鲁耐尔大学教授刘芍佳说，中国的反腐有正面的作用，但同时对官员工作的热情和积极性有负面影响，不作为的现象非常严重。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
 <p>江西安远县原县委书记邝光华身上“求神避邪”的符、钱类东西有六七样之多，但是仍然没有能“保护”自己，因为贪污受贿，被判处15年有期徒刑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50_anniversary_history" target="bbc-mirror">西藏自治区50年:历史恩怨与机遇</a>
 </h2>
