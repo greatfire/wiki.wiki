@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GT7Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸选战开打 反对党力争民主变革</a>
 </h2>
@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSrG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在华欧盟商会诟病中国商务环境</a>
 </h2>
