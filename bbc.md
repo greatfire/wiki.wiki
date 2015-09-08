@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
+</h2>
+<p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
 </h2>
 <p>自从马其顿八月底在边境地区宣布进入紧急状态之后，“巴尔干之路”已变成一个尽人皆知的逃亡之路。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_skorea_nkorea_relatives_meeting" target="bbc-mirror">韩朝协议10月下旬举行离散家属会面</a>
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>BBC《新闻之夜》经济事务记者韦尔登探讨经济学上的三元悖论（impossible trinity）如何左右中国经济发展。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_bangkok_meteor" target="bbc-mirror">视频：行车拍摄视频显示曼谷天上坠落火球</a>
 </h2>
 <p>在泰国首都曼谷，行车记录仪拍摄的视频显示蓝天上坠落了一个类似陨石的火球。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_ramp_london" target="bbc-mirror">视频：伦敦办公楼方便骑自行车族</a>
-</h2>
-<p>伦敦一个新的便利骑自行车族的办公大楼开张。在伦敦中心芬斯伯里广场的Triton Court的Alphabeta大楼的核心部分有一条很陡的骑车道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
