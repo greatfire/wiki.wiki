@@ -33,7 +33,7 @@
 </h2>
 <p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
 </h2>
