@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_blog_g20_china" target="bbc-mirror">BBC记者博客：中国经济的三难选择</a>
+</h2>
+<p>BBC《新闻之夜》经济事务记者韦尔登探讨经济学上的三元悖论（impossible trinity）如何左右中国经济发展。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
 </h2>
 <p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>在夏季假期结束后，剑桥公爵夫妇得首次认真考虑如何既尽到父母责任，又能担负好王室活动、以及威廉王子从事的空中救护工作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150907_press_review" target="bbc-mirror">英媒：股市动荡结束·警惕月饼腐败</a>
 </h2>
 <p>《独立报》发表的一篇文章，引述中国央行行长周小川的话说，中国股市混乱几乎结束。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150907_viewpoint_china_corruption_educationist" target="bbc-mirror">观点：信力建案是政权基础空心化的信号</a>
-</h2>
-<p>旅台中国时事评论员笑蜀：抓捕民营教育企业家信力建“是政权基础空心化的明显信号”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
