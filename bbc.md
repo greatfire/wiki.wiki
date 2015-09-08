@@ -27,7 +27,7 @@
 </h2>
 <p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
 </h2>
