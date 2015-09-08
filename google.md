@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gl.impress.pw/page?q="
+                <!-- <td><a href="http://search.52393.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
-    <li><a href="http://gl.randomk.org/">http://gl.randomk.org/</a></li>
-    <li><a href="http://www.googleforchina.com/">http://www.googleforchina.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+<li><a href="http://search.52393.com/">http://search.52393.com/</a></li>
+    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>
