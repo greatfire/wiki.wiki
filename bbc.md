@@ -111,7 +111,7 @@
 </h2>
 <p>自从马其顿八月底在边境地区宣布进入紧急状态之后，“巴尔干之路”已变成一个尽人皆知的逃亡之路。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_china_trade" target="bbc-mirror">油价下滑　中国8月份进口总额跌14.3%</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
 </h2>
