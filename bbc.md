@@ -21,7 +21,13 @@
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
+</h2>
+<p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>BBC《新闻之夜》经济事务记者韦尔登探讨经济学上的三元悖论（impossible trinity）如何左右中国经济发展。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
 <p>法国总统奥朗德宣布，在未来两年内，法国将接收24000名难民。他还提出在巴黎召开难民问题国际会议，讨论如何应对欧洲难民危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150907_press_review" target="bbc-mirror">英媒：股市动荡结束·警惕月饼腐败</a>
-</h2>
-<p>《独立报》发表的一篇文章，引述中国央行行长周小川的话说，中国股市混乱几乎结束。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
