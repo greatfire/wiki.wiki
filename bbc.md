@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50_anniversary_history" target="bbc-mirror">西藏自治区50年:历史恩怨与机遇</a>
+</h2>
+<p>中国举行了纪念西藏自治区成立50年活动，但西藏被中国实际控制的时间已经长达64年，这是一段充满血泪与恩怨和失望与机遇的复杂历史。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_migrants_germany_500k" target="bbc-mirror">德国“有能力每年安置五十万难民&quot;</a>
+</h2>
+<p>在欧洲面临空前难民危机时刻，左翼社民党德国副总理加布里奥表示，德国可以每年接收50万难民。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_stoke_damage_smokers_quit" target="bbc-mirror">中风致大脑特定区域受损“有助烟民戒烟”</a>
 </h2>
 <p>最新研究发现，大脑一个特定区域可能掌控着人的烟瘾，如果中风后幸存者岛叶皮质受到损坏的话，那么这些烟民就更容易戒烟。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>BBC《新闻之夜》经济事务记者韦尔登探讨经济学上的三元悖论（impossible trinity）如何左右中国经济发展。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
-</h2>
-<p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
-</h2>
-<p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
