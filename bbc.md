@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
+</h2>
+<p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_merkel_migrant_crisis_change_germany" target="bbc-mirror">默克尔：空前的移民潮将会改变德国</a>
 </h2>
 <p>德国总理默克尔说，德国将会加速处理难民申请的速度，修建额外的住房并承诺拨款60亿欧元。她还敦促欧盟各国接收难民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_ana_taiwan_china_wwii" target="bbc-mirror">观察：八年抗战之争打败两岸七年交流？</a>
-</h2>
-<p>最近因为国民党前主席连战到北京参加“9.3阅兵”，引起了台湾总统马英九强烈的批评和国民党的指责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
