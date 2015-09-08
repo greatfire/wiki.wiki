@@ -99,7 +99,7 @@
 </h2>
 <p>法国总统奥朗德宣布，在未来两年内，法国将接收24000名难民。他还提出在巴黎召开难民问题国际会议，讨论如何应对欧洲难民危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150907_press_review" target="bbc-mirror">英媒：股市动荡结束·警惕月饼腐败</a>
 </h2>
