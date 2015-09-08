@@ -21,7 +21,7 @@
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
 </h2>
