@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
+</h2>
+<p>自从马其顿八月底在边境地区宣布进入紧急状态之后，“巴尔干之路”已变成一个尽人皆知的逃亡之路。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_anhui_court_apology" target="bbc-mirror">安徽高院登报向十九名蒙冤者道歉</a>
 </h2>
 <p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_tesco_korea" target="bbc-mirror">英超市特易购出售在韩国的Homeplus业务</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_ramp_london" target="bbc-mirror">视频：伦敦办公楼方便骑自行车族</a>
 </h2>
 <p>伦敦一个新的便利骑自行车族的办公大楼开张。在伦敦中心芬斯伯里广场的Triton Court的Alphabeta大楼的核心部分有一条很陡的骑车道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150907_fooc_himalayas" target="bbc-mirror">记者来鸿：喜马拉雅的环保“极乐世界”</a>
-</h2>
-<p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
