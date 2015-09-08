@@ -93,7 +93,7 @@
 </h2>
 <p>佛教王国不丹长期以追求国民幸福指数著称。搞环保也讲究禅道，不显山不露水，但却成为世界“榜样”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_france_migrants" target="bbc-mirror">难民危机：奥朗德称法国将接收2.4万难民</a>
 </h2>
