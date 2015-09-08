@@ -39,7 +39,7 @@
 </h2>
 <p>英国皇家空军上个月在叙利亚利用无人机击杀两名加入伊斯兰国的英国人，引起了不少争议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_economy" target="bbc-mirror">经济专家称中国反腐对经济有杀伤作用</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国主要报章9月8日都就中国下调经济数据和外汇储备大幅度减少发表述评和分析。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
 </h2>
