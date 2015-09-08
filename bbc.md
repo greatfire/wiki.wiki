@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
+</h2>
+<p>江西安远县原县委书记邝光华身上“求神避邪”的符、钱类东西有六七样之多，但是仍然没有能“保护”自己，因为贪污受贿，被判处15年有期徒刑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50_anniversary_history" target="bbc-mirror">西藏自治区50年:历史恩怨与机遇</a>
 </h2>
 <p>中国举行了纪念西藏自治区成立50年活动，但西藏被中国实际控制的时间已经长达64年，这是一段充满血泪与恩怨和失望与机遇的复杂历史。</p>
@@ -130,12 +136,6 @@
 <p>数百移民突破匈牙利接壤塞尔维亚边界的警方封锁线，并徒步走向匈牙利首都布达佩斯。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_blog_g20_china" target="bbc-mirror">BBC记者博客：中国经济的三难选择</a>
-</h2>
-<p>BBC《新闻之夜》经济事务记者韦尔登探讨经济学上的三元悖论（impossible trinity）如何左右中国经济发展。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
