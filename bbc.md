@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
+</h2>
+<p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
 </h2>
 <p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_world_porn_app_attack" target="bbc-mirror">安卓系统发现最新“黄色”勒索软件</a>
 </h2>
 <p>这款软件貌似提供色情内容，一旦有用户点击，就会先利用前向手机镜头秘密拍下使用者照片，然后将手机锁住并在视屏上显示索要500美元赎金的信息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
-</h2>
-<p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
