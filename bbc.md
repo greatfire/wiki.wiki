@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_vietnanmese_refugee_story" target="bbc-mirror">移民危机：感动数万人的难民脸书留言</a>
+</h2>
+<p>一名越南难民把他当初作为难民来到英国的经历贴到脸书上，到目前为止已经有数万人点赞和分享。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
 <p>江西安远县原县委书记邝光华身上“求神避邪”的符、钱类东西有六七样之多，但是仍然没有能“保护”自己，因为贪污受贿，被判处15年有期徒刑。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国主要报章9月8日都就中国下调经济数据和外汇储备大幅度减少发表述评和分析。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>伴随安倍总裁任期9月30日届满举行的这次自民党总裁选举，在安倍成为唯一候选人后，自民党国会议员无需经过投票选举，安倍就自动连任，从而继续任首相。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50th_anniversary" target="bbc-mirror">中共派俞正声出席西藏自治区成立50年大会</a>
-</h2>
-<p>中国西藏今举行了纪念西藏自治区成立50年活动。中共派中央政治局常委、全国政协主席俞正声等65人参加。此外，约有两万人参加了此活动。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
