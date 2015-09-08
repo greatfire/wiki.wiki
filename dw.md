@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国一法院为错判首次"公开道歉"</a>
 </h2>
@@ -301,7 +301,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GRDB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">能“刷脸”的电脑和智能联网的厨房</a>
 </h2>
