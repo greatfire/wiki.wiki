@@ -27,7 +27,7 @@
 </h2>
 <p>伴随安倍总裁任期9月30日届满举行的这次自民党总裁选举，在安倍成为唯一候选人后，自民党国会议员无需经过投票选举，安倍就自动连任，从而继续任首相。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50th_anniversary" target="bbc-mirror">中共派俞正声出席西藏自治区成立50年大会</a>
 </h2>
