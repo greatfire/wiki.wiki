@@ -51,7 +51,7 @@
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
 </h2>
