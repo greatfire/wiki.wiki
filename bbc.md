@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/09/150908_china_bonjovi_cancelled" target="bbc-mirror">Bon Jovi苦练中文歌 中国巡演被叫停</a>
+</h2>
+<p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_davos_likeqiang" target="bbc-mirror">夏季达沃斯在即 李克强讲话成关注焦点</a>
+</h2>
+<p>大连夏季达沃斯论坛即将开幕，中国总理李克强将发表主题讲话。由于中国经济继续受到下行压力，李克强的讲话将再次成为外界关注的焦点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_drone_britons" target="bbc-mirror">视频：英国空军在叙利亚击杀英国人惹争议</a>
 </h2>
 <p>英国皇家空军上个月在叙利亚利用无人机击杀两名加入伊斯兰国的英国人，引起了不少争议。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国举行了纪念西藏自治区成立50年活动，但西藏被中国实际控制的时间已经长达64年，这是一段充满血泪与恩怨和失望与机遇的复杂历史。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_migrants_germany_500k" target="bbc-mirror">德国“有能力每年安置五十万难民&quot;</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_skorea_nkorea_relatives_meeting" target="bbc-mirror">韩朝协议10月下旬举行离散家属会面</a>
-</h2>
-<p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
-</h2>
-<p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
