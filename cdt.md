@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2bpo9ktffqone.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dotseog07i0j8.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d2bpo9ktffqone.cloudfront.net">https://d2bpo9ktffqone.cloudfront.net</a><br/><a href="https://d32aoep1a8v7ro.cloudfront.net">https://d32aoep1a8v7ro.cloudfront.net</a><br/><a href="https://d3r7fcqm8dgzwl.cloudfront.net">https://d3r7fcqm8dgzwl.cloudfront.net</a><br/><a href="https://dotseog07i0j8.cloudfront.net">https://dotseog07i0j8.cloudfront.net</a><br/><a href="https://d18n2jlfe2ulhe.cloudfront.net">https://d18n2jlfe2ulhe.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dotseog07i0j8.cloudfront.net">https://dotseog07i0j8.cloudfront.net</a><br/><a href="https://d3p7p70qo7dxuk.cloudfront.net">https://d3p7p70qo7dxuk.cloudfront.net</a><br/><a href="https://d32aoep1a8v7ro.cloudfront.net">https://d32aoep1a8v7ro.cloudfront.net</a><br/><a href="https://d18n2jlfe2ulhe.cloudfront.net">https://d18n2jlfe2ulhe.cloudfront.net</a><br/><a href="https://d1imvz68ntq57o.cloudfront.net">https://d1imvz68ntq57o.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%98%8E%E9%95%9C%EF%BD%9C%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%A1%8C%E5%B7%A6%E6%89%8B%E7%A4%BC%E7%9A%84%E5%A4%A7%E4%BA%8B%E6%95%85/" target="cdt-mirror">明镜｜习近平行“左手礼”的大事故</a>
@@ -915,7 +915,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E6%B4%A5
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d18n2jlfe2ulhe.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d32aoep1a8v7ro.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -925,5 +925,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E6%B4%A5
                 <td></td>
                 
         
-        <td><a href="https://d18n2jlfe2ulhe.cloudfront.net">https://d18n2jlfe2ulhe.cloudfront.net</a><br/><a href="https://d3r7fcqm8dgzwl.cloudfront.net">https://d3r7fcqm8dgzwl.cloudfront.net</a><br/><a href="https://dotseog07i0j8.cloudfront.net">https://dotseog07i0j8.cloudfront.net</a><br/><a href="https://d1imvz68ntq57o.cloudfront.net">https://d1imvz68ntq57o.cloudfront.net</a><br/><a href="https://d2rb0pp492fvlr.cloudfront.net">https://d2rb0pp492fvlr.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d32aoep1a8v7ro.cloudfront.net">https://d32aoep1a8v7ro.cloudfront.net</a><br/><a href="https://d1ixqafv8bd6rz.cloudfront.net">https://d1ixqafv8bd6rz.cloudfront.net</a><br/><a href="https://d2bpo9ktffqone.cloudfront.net">https://d2bpo9ktffqone.cloudfront.net</a><br/><a href="https://d3r7fcqm8dgzwl.cloudfront.net">https://d3r7fcqm8dgzwl.cloudfront.net</a><br/><a href="https://d18n2jlfe2ulhe.cloudfront.net">https://d18n2jlfe2ulhe.cloudfront.net</a><br/></td>    </tr>
 </table>
