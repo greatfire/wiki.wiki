@@ -27,7 +27,7 @@
 </h2>
 <p>英国布鲁耐尔大学教授刘芍佳说，中国的反腐有正面的作用，但同时对官员工作的热情和积极性有负面影响，不作为的现象非常严重。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_vietnanmese_refugee_story" target="bbc-mirror">移民危机：感动数万人的难民脸书留言</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在欧洲面临空前难民危机时刻，左翼社民党德国副总理加布里奥表示，德国可以每年接收50万难民。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_stoke_damage_smokers_quit" target="bbc-mirror">中风致大脑特定区域受损“有助烟民戒烟”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_world_porn_app_attack" target="bbc-mirror">安卓系统发现最新“黄色”勒索软件</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_skorea_nkorea_relatives_meeting" target="bbc-mirror">韩朝协议10月下旬举行离散家属会面</a>
 </h2>
 <p>韩朝双方的红十字会代表经两天一夜协商，在睽违1年8个月后，决定将于10月下旬举行200人的离散家属会面。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_taiwan_ban_artificial_trans_fats" target="bbc-mirror">台湾宣布跟进美国全面禁用人工反式脂肪</a>
 </h2>
