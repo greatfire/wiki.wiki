@@ -39,7 +39,7 @@
 </h2>
 <p>最新研究发现，大脑一个特定区域可能掌控着人的烟瘾，如果中风后幸存者岛叶皮质受到损坏的话，那么这些烟民就更容易戒烟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150908_press_china_economy" target="bbc-mirror">英媒：中国经济数据对西方意味着什么？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>这款软件貌似提供色情内容，一旦有用户点击，就会先利用前向手机镜头秘密拍下使用者照片，然后将手机锁住并在视屏上显示索要500美元赎金的信息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
 </h2>
