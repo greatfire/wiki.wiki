@@ -45,7 +45,7 @@
 </h2>
 <p>英国主要报章9月8日都就中国下调经济数据和外汇储备大幅度减少发表述评和分析。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
