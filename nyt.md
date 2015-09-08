@@ -50,7 +50,7 @@
 </h2>
 <p>情报机构认定希拉里任国务卿期间通过私人邮箱发送的邮件中，包含涉及朝鲜核设施情报的机密信息。（中文网欢迎读者试译本文。）摘要：美国中央情报局和国家地理空间情报局认定，希拉里任国务卿期间通过私人邮箱接收的邮件中，包含涉及朝鲜核设施情报的“最高机密”。希拉里及其竞选团队否认该结论，称不同机构对情报的保密级别往往存在不同认定。国务院正逐步公开希拉里任内通过私人邮箱收发的电子邮件。A special intelligence review of two emails that Hillary Rodham Clinton received as secretary of state on her per...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150907/cc07veterans/" target="nyt-mirror">美国同性恋老兵争取恢复名誉（英文）</a>
 </h2>
