@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_china_trade" target="bbc-mirror">油价下滑　中国8月份进口总额跌14.3%</a>
+</h2>
+<p>在国际油价下跌的背景下，中国8月份人民币计价进口总额大跌14.3%，显示内需仍然疲软。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_anhui_court_apology" target="bbc-mirror">安徽高院登报向十九名蒙冤者道歉</a>
 </h2>
 <p>中国安徽省高级人民法院周二在报纸刊登广告，向19名蒙冤者道歉，据报这是是中国首例。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_ana_taiwan_china_wwii" target="bbc-mirror">观察：八年抗战之争打败两岸七年交流？</a>
 </h2>
 <p>最近因为国民党前主席连战到北京参加“9.3阅兵”，引起了台湾总统马英九强烈的批评和国民党的指责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150907_vd_bangkok_meteor" target="bbc-mirror">视频：行车拍摄视频显示曼谷天上坠落火球</a>
-</h2>
-<p>在泰国首都曼谷，行车记录仪拍摄的视频显示蓝天上坠落了一个类似陨石的火球。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
