@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
+</h2>
+<p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
 </h2>
 <p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>这款软件貌似提供色情内容，一旦有用户点击，就会先利用前向手机镜头秘密拍下使用者照片，然后将手机锁住并在视屏上显示索要500美元赎金的信息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_duke_duchess_duties" target="bbc-mirror">剑桥公爵夫妇工作育儿两头忙</a>
 </h2>
 <p>在夏季假期结束后，剑桥公爵夫妇得首次认真考虑如何既尽到父母责任，又能担负好王室活动、以及威廉王子从事的空中救护工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
-</h2>
-<p>英国王室官员周一表示，威廉王子将会在十月份录制演讲，并会在中央电视台一台播出，王室官员称，央视在中国有最多的受众群。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
