@@ -33,7 +33,7 @@
 </h2>
 <p>大连夏季达沃斯论坛即将开幕，中国总理李克强将发表主题讲话。由于中国经济继续受到下行压力，李克强的讲话将再次成为外界关注的焦点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_drone_britons" target="bbc-mirror">视频：英国空军在叙利亚击杀英国人惹争议</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_world_porn_app_attack" target="bbc-mirror">安卓系统发现最新“黄色”勒索软件</a>
 </h2>
