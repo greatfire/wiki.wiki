@@ -33,7 +33,7 @@
 </h2>
 <p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
 </h2>
