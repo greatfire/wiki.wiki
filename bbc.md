@@ -27,7 +27,7 @@
 </h2>
 <p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_alcohol_health" target="bbc-mirror">饮酒对健康究竟有害还是有利？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国超市特易购以42亿英镑的价格出售了其在韩国的业务Homeplus，用来偿还该公司的负债，并刺激在英国的经营。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_duke_duchess_duties" target="bbc-mirror">剑桥公爵夫妇工作育儿两头忙</a>
 </h2>
