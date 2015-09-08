@@ -39,19 +39,19 @@
 </h2>
 <p>在夏季假期结束后，剑桥公爵夫妇得首次认真考虑如何既尽到父母责任，又能担负好王室活动、以及威廉王子从事的空中救护工作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_prince_williams" target="bbc-mirror">威廉王子将录制保护野生动物演讲在央视播出</a>
 </h2>
 <p>英国王室官员周一表示，威廉王子将会在十月份录制演讲，并会在中央电视台一台播出，王室官员称，央视在中国有最多的受众群。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_britons_killed" target="bbc-mirror">两英籍IS武装人员被英国空军无人机击毙</a>
 </h2>
 <p>英国首相卡梅伦说，两名英籍的“伊斯兰国”武装人员，日前在叙利亚被英国皇家空军的无人机实施的“自卫行动”中击毙。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
 </h2>
