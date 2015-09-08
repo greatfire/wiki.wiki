@@ -21,7 +21,7 @@
 </h2>
 <p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_thailand_explosion" target="bbc-mirror">泰警方确认爆炸案一嫌犯持有中国护照</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>廉价劣质产品充斥，欧洲药商停产蛇毒血清；无国界医生警告每年全球数万生命受威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
 </h2>
