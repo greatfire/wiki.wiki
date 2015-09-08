@@ -58,7 +58,7 @@
 （本文摘自其它媒体，不代表德国之声观点。）</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GT7S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其地面部队进入伊拉克</a>
 </h2>
@@ -311,7 +311,7 @@ rechts
 西藏仍有大规模安保力量，外国媒体的访问受到严格限制，对当地形势的独立评估十分困难。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSdT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟拿出5亿欧元给农民救急</a>
 </h2>
@@ -389,7 +389,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSZN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲面临更大难民潮</a>
 </h2>
