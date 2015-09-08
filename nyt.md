@@ -32,7 +32,7 @@
 </h2>
 <p>美国此前对俄方的军事活动提出警告，俄外交部回应对叙利亚的军事援助目的在于打击恐怖分子。（中文网欢迎读者试译本文。）摘要：上周六，美国国务卿克里在电话中就俄罗斯对叙利亚当局的军事援助向俄罗斯外长拉夫罗夫表达了担忧和警告，称这可能进一步加剧冲突。周一，俄罗斯外交部对此做出回应，称俄罗斯对叙利亚的军事援助目的在于打击恐怖分子，“曾经、正在并将继续支持”叙利亚政府。The Foreign Ministry here expressed surprise on Monday over an American warning to Russia against escalating the conflic...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150908/c08justice/" target="nyt-mirror">科技巨头与美国政府的信息争夺战</a>
 </h2>
