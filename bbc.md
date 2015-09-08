@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
+</h2>
+<p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_thailand_explosion" target="bbc-mirror">泰警方确认爆炸案一嫌犯持有中国护照</a>
+</h2>
+<p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
 <p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
@@ -51,13 +63,13 @@
 </h2>
 <p>一名越南难民把他当初作为难民来到英国的经历贴到脸书上，到目前为止已经有数万人点赞和分享。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
 <p>江西安远县原县委书记邝光华身上“求神避邪”的符、钱类东西有六七样之多，但是仍然没有能“保护”自己，因为贪污受贿，被判处15年有期徒刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50_anniversary_history" target="bbc-mirror">西藏自治区50年:历史恩怨与机遇</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150908_fooc_indian_luxury_brand" target="bbc-mirror">记者来鸿：印度很难造出顶尖奢侈品牌？</a>
 </h2>
 <p>印度中产日益壮大、富豪越来越多，舍得买的却几乎都是国际名牌。本土制造的高端奢侈品仍然很少。印度人太精明、喜欢便宜货？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150908_migrant_crisis_exodus_from_balkans" target="bbc-mirror">移民危机：巴尔干大逃亡</a>
-</h2>
-<p>自从马其顿八月底在边境地区宣布进入紧急状态之后，“巴尔干之路”已变成一个尽人皆知的逃亡之路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_china_trade" target="bbc-mirror">油价下滑　中国8月份进口总额跌14.3%</a>
-</h2>
-<p>在国际油价下跌的背景下，中国8月份人民币计价进口总额大跌14.3%，显示内需仍然疲软。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
