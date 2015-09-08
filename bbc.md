@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
+</h2>
+<p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
 </h2>
 <p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
 </h2>
 <p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_cameron_refugee_plan" target="bbc-mirror">难民危机：卡梅伦称英国将接收两万难民</a>
-</h2>
-<p>英国首相卡梅伦宣布，英国将在未来五年内接收不超过两万名叙利亚难民。他表示，英国同时将尽其所能帮助结束叙利亚内战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
