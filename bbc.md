@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
+</h2>
+<p>伴随安倍总裁任期9月30日届满举行的这次自民党总裁选举，在安倍成为唯一候选人后，自民党国会议员无需经过投票选举，安倍就自动连任，从而继续任首相。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50th_anniversary" target="bbc-mirror">中共派俞正声出席西藏自治区成立50年大会</a>
+</h2>
+<p>中国西藏今举行了纪念西藏自治区成立50年活动。中共派中央政治局常委、全国政协主席俞正声等65人参加。此外，约有两万人参加了此活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_europe_migrant_crisis" target="bbc-mirror">欧洲移民危机：数百人突破匈牙利警方封锁线</a>
 </h2>
 <p>数百移民突破匈牙利接壤塞尔维亚边界的警方封锁线，并徒步走向匈牙利首都布达佩斯。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水一化工厂爆炸 人员伤亡暂不明</a>
 </h2>
 <p>7日下午，浙江省丽水市一化工厂发生爆炸并引发火灾，现场浓烟很大。目前，当地消防等部门正在积极组织救援中，人员伤亡情况暂不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_chemical_blast" target="bbc-mirror">浙江丽水化工厂爆炸无伤亡 燃烧物为甲醇</a>
-</h2>
-<p>浙江丽水一化工厂发生爆炸引发火灾，现场燃烧物为甲醇，火情已基本得到控制，现场无人员伤亡和被困情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
-</h2>
-<p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
