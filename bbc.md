@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦说，两名英籍的“伊斯兰国”武装人员，日前在叙利亚被英国皇家空军的无人机实施的“自卫行动”中击毙。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
 </h2>
