@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
+</h2>
+<p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
 </h2>
 <p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_britons_killed" target="bbc-mirror">两英籍IS武装人员被英国空军无人机击毙</a>
 </h2>
 <p>英国首相卡梅伦说，两名英籍的“伊斯兰国”武装人员，日前在叙利亚被英国皇家空军的无人机实施的“自卫行动”中击毙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150907_uk_labour_leadership" target="bbc-mirror">英国工党领袖选举：左翼候选人带来震动</a>
-</h2>
-<p>英国最大的反对党工党正在选举新的领袖，英国夏季时间9月10日中午12点是投票截止时间，投票结果将在星期六（9月12日）宣布。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
