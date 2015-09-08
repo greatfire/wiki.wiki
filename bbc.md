@@ -99,7 +99,7 @@
 </h2>
 <p>台湾食药署宣布将跟进美国，订定“食用氢化油卫生标准”草案，最快于2018年完全禁止食品业者使用人工反式脂肪。中国、香港也有不同规范标准。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_japan_shinzo_abe" target="bbc-mirror">日本首相安倍晋三自动当选连任总裁</a>
 </h2>
