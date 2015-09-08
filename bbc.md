@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_europe_migrant_crisis" target="bbc-mirror">欧洲移民危机：数百人突破匈牙利警方封锁线</a>
+</h2>
+<p>数百移民突破匈牙利接壤塞尔维亚边界的警方封锁线，并徒步走向匈牙利首都布达佩斯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150907_china_peterhahn_released" target="bbc-mirror">在中国被拘捕的韩裔美国人“刑满”获释</a>
 </h2>
 <p>去年在在靠近朝鲜边境被中国逮捕的韩裔美国人韩彼得的律师表示，他目前已经获释。之前国际基督教组织对此事件非常关注。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>喜欢偶尔喝点啤酒或葡萄酒的人们深信这样的习惯对身体是有益的。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150907_tesco_korea" target="bbc-mirror">英超市特易购出售在韩国的Homeplus业务</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150907_south_korea_capsize" target="bbc-mirror">韩国海警：未乘船钓客谎报“海豚号”船情</a>
 </h2>
 <p>韩国海警6到7日在济州岛海域，持续搜索沉没的海钓船“海豚号”10余位失踪乘客，却无进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150907_coc_spots_ticket_prices" target="bbc-mirror">大家谈中国：景区门票狂涨 分级监管势在必行</a>
-</h2>
-<p>景区涨门票，管一管，就静一静，稍微一松懈，老毛病又重犯。这不，又有一批景区到了“三年”解禁的大限，毫无新意，又是“涨”声一片！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
