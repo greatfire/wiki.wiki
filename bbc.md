@@ -39,7 +39,7 @@
 </h2>
 <p>中国西藏今举行了纪念西藏自治区成立50年活动。中共派中央政治局常委、全国政协主席俞正声等65人参加。此外，约有两万人参加了此活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_europe_migrant_crisis" target="bbc-mirror">欧洲移民危机：数百人突破匈牙利警方封锁线</a>
 </h2>
