@@ -75,7 +75,7 @@
 </h2>
 <p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_health_snakebite_antidote_shortage" target="bbc-mirror">全球蛇毒血清货罄   威胁万计生命</a>
 </h2>
