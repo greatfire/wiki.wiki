@@ -33,7 +33,7 @@
 </h2>
 <p>欧盟委员会主席容克呼吁欧盟齐心应对移民危机，宣布欧盟的23个成员国需接收共12万寻求庇护者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_queen_thanks_public" target="bbc-mirror">英女王伊丽莎白二世对各方祝愿表示感谢</a>
 </h2>
