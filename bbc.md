@@ -87,7 +87,7 @@
 </h2>
 <p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国女王伊丽莎白二世将在9月9日英国夏令时间傍晚，成为英国历史上在位最久的君主。BBC整理来自英国报联社（PA）的档案，呈现女王在位63年当中的重要时刻。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
 </h2>
