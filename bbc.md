@@ -81,7 +81,7 @@
 </h2>
 <p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
 </h2>
