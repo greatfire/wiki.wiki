@@ -39,7 +39,7 @@
 </h2>
 <p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/09/150908_china_bonjovi_cancelled" target="bbc-mirror">Bon Jovi苦练中文歌 中国巡演被叫停</a>
 </h2>
