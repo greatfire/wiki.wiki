@@ -32,7 +32,7 @@
 </h2>
 <p>戴维斯因拒绝为同性伴侣颁发结婚证被判入狱。包括大选参选人在内的多名共和党人力挺戴维斯。（中文网欢迎读者试译本文。）摘要：在被关押了5天后，拒绝为同性伴侣颁发结婚证的肯塔基州罗恩县地方官戴维斯获准出狱。数千名支持者庆祝她重获自由，但她和律师都没有表明是否将继续与地方法庭的判决抗争。此前地方法官要求她不得阻碍批准任何合法的婚姻申请，否则可能面临进一步的指控。包括总统竞选参选人迈克·哈克比、泰德·克鲁兹在内的共和党人对戴维斯表示了支持。After five nights in jail for refusing to issue marriage licenses to same-sex coupl...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150909/c09ap-chinacourt/" target="nyt-mirror">中国安徽高院为错判公开道歉</a>
 </h2>
