@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTmm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瞄准网上商机 麦德龙联手阿里巴巴</a>
 </h2>
@@ -284,7 +284,7 @@ rechts
 李克强表示，中国在向更多吸引外资、放开更宽领域的方向转变。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTeL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工被法院叫停</a>
 </h2>
@@ -472,7 +472,7 @@ rechts
 莫少平律师表示，接下来将继续与浦志强见面，等待开庭。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">给难民"使绊" 匈牙利女摄影师被解雇</a>
 </h2>
