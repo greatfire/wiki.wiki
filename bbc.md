@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150909_fooc_train_travel_fun" target="bbc-mirror">记者来鸿：美国铁路—老爷车乐趣无穷</a>
+</h2>
+<p>火车晚点？没问题！悠闲自得地搭乘老爷车穿越美国，与陌生人邂逅酣聊、不经意间目睹奇闻轶事，不也正是粉丝乐趣所在？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
 <p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_economy" target="bbc-mirror">经济专家称中国反腐对经济有杀伤作用</a>
 </h2>
 <p>英国布鲁耐尔大学教授刘芍佳说，中国的反腐有正面的作用，但同时对官员工作的热情和积极性有负面影响，不作为的现象非常严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_vietnanmese_refugee_story" target="bbc-mirror">移民危机：感动数万人的难民脸书留言</a>
-</h2>
-<p>一名越南难民把他当初作为难民来到英国的经历贴到脸书上，到目前为止已经有数万人点赞和分享。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
