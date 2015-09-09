@@ -128,7 +128,7 @@
 </h2>
 <p>以俄罗斯为首的各国能源公司多年来一直试图在北极开采油气资源，但市场变化、环保人士的反对、恶劣的环境及开采难度使油企的海上野心在严酷的现实面前遭遇考验。                James Hill for The New York Times                巴伦支海附近的捷里别尔卡村没有看到期待的钻探热潮。技术挑战仍然很严峻。                                    James Hill for The New York Times                    俄罗斯捷里别尔卡村的东正教十字架，克里姆林宫希望这个位于巴伦支海的贫穷村...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150908/c08sino-shandong/" target="nyt-mirror">山东化工厂爆炸，新华社批地方政府措辞“冷血”</a>
 </h2>
