@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
+</h2>
+<p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_quake_anniversary" target="bbc-mirror">特稿：汶川震后7年 走进四川阿坝藏区</a>
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_eu_migrant_quota" target="bbc-mirror">容克呼吁欧盟各国按配额收容12万难民</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_ana_uk_monarchy" target="bbc-mirror">百年传统：为何英国仍然继续拥抱君主制</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150909_coc_leaders_possessions" target="bbc-mirror">大家谈中国：严查瞒报家产家事的干部</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
 <p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_election" target="bbc-mirror">新加坡大选投票日前夕选情激烈</a>
-</h2>
-<p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
