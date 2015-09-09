@@ -69,7 +69,7 @@
 </h2>
 <p>一名越南难民把他当初作为难民来到英国的经历贴到脸书上，到目前为止已经有数万人点赞和分享。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
