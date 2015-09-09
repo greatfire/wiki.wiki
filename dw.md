@@ -46,7 +46,7 @@
 寻求谈判解决手段的尝试将会演变成"外交弹珠游戏"：希望渺茫，旷日持久。这一尝试需要时间，但是被百般折磨的人民却早就没时间了。但是，军事干预也没用，至少也不会百分之百见效。那到底要怎样才能结束这场疯狂的内战呢？目前无人知道答案。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTOi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟委员会力争推行难民分配固定比例</a>
 </h2>
@@ -116,7 +116,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTL2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰媒：爆炸案主谋为中国人 于案发前离境</a>
 </h2>
