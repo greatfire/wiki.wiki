@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
+</h2>
+<p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
+</h2>
+<p>毛泽东对当代中国意味着什么？习近平是否在学毛泽东、想当毛泽东？21世纪的中国有没有“毛泽东再世”的政治、社会环境？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
 </h2>
 <p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>英国女王伊丽莎白二世将在9月9日英国夏令时间傍晚，成为英国历史上在位最久的君主。BBC整理来自英国报联社（PA）的档案，呈现女王在位63年当中的重要时刻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>欧洲联盟委员会主席容克即将宣布重新安置移民计划，应对二战后遭遇的空前移民危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
 </h2>
 <p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_thailand_explosion" target="bbc-mirror">泰警方确认爆炸案一嫌犯持有中国护照</a>
-</h2>
-<p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
-</h2>
-<p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
