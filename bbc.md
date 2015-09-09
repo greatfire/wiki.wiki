@@ -51,7 +51,7 @@
 </h2>
 <p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_thailand_explosion" target="bbc-mirror">泰警方确认爆炸案一嫌犯持有中国护照</a>
 </h2>
