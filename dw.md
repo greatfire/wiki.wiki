@@ -55,7 +55,7 @@
 另据《南华早报》报道，由于华盛顿的政治气氛被视为对华不够友好，北京将习近平的不少行程安排在西雅图一站。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTBr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Uber抢攻中国市场 已融资12亿美元</a>
 </h2>
@@ -76,7 +76,7 @@
 另据彭博社报道，优步在中国运输市场的主要竞争者"滴滴快的"融资近30亿美元。但"滴滴快的"周二拒绝证实报道内容。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：西方在叙利亚能做什么？</a>
 </h2>
