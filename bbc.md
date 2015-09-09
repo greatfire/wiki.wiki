@@ -21,7 +21,7 @@
 </h2>
 <p>英国女王伊丽莎白二世9月9日成为英国历史上在位最久的君主，为何英国还是继续采用这么“封建”的君主制？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">世界杯预选赛：香港球迷再嘘中国国歌</a>
 </h2>
