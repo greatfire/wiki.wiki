@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
+</h2>
+<p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_election" target="bbc-mirror">新加坡大选投票日前夕选情激烈</a>
 </h2>
 <p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_wwii_china_history_cpc_kmt" target="bbc-mirror">中国学者茅于轼加入抗战历史论战引热议</a>
+</h2>
+<p>中国抗日战争胜利70周年纪念活动结束之际，高龄经济学者茅于轼发微博质疑中共抗战领导地位，引网民热议。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_gal_cn_gueen_elizabeth_63" target="bbc-mirror">图辑：英女王在位63年破纪录</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_thailand_explosion" target="bbc-mirror">泰警方确认爆炸案一嫌犯持有中国护照</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
 <p>江西安远县原县委书记邝光华身上“求神避邪”的符、钱类东西有六七样之多，但是仍然没有能“保护”自己，因为贪污受贿，被判处15年有期徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tibet_50_anniversary_history" target="bbc-mirror">西藏自治区50年:历史恩怨与机遇</a>
-</h2>
-<p>中国举行了纪念西藏自治区成立50年活动，但西藏被中国实际控制的时间已经长达64年，这是一段充满血泪与恩怨和失望与机遇的复杂历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_migrants_germany_500k" target="bbc-mirror">德国“有能力每年安置五十万难民&quot;</a>
-</h2>
-<p>在欧洲面临空前难民危机时刻，左翼社民党德国副总理加布里奥表示，德国可以每年接收50万难民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

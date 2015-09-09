@@ -52,6 +52,18 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150831/cc31cnfilm-cg/" target="nyt-mirror">跟随华语电影游纽约</a>
+</h2>
+<p>无论是蜚声全球的地标，还是不起眼的角落，纽约在华语影视作品里呈现出异常丰富的内涵。跟随这些作品畅游纽约，让银幕传奇与眼前景观融汇在一起，体会其中的传承与变化，不失为一桩乐事。                Todd Heisler/The New York Times                世贸中心一号楼高1776英尺，是西半球最高的建筑。                                    Todd Heisler/The New York Times                    世贸中心一号楼的一间大厅。这栋大楼由SOM建筑设计事务所的戴维·蔡尔斯设计。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150831/cc31filmcity-cg/" target="nyt-mirror">电影之城</a>
+</h2>
+<p>早在19世纪末，便开始有第一批的纪录电影在纽约实地拍摄。华语影视作品中的纽约，有异乡追梦的曲折，有不可思议的情缘，更是上演奇迹的地方。                Christopher Gregory for The New York Times                世贸中心一号楼                                    Han Zhang for The New York Times                    时报广场欢乐的年轻人。                                        Han Zhang for...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150907/c09heng/" target="nyt-mirror">中国裁军30万意味着什么？</a>
 </h2>
 <p>习近平在日前的阅兵式上高调宣布中国将裁军30万。但外界批评中国借阅兵展示军事力量，裁军也只是精简资源节省开支，推进军事现代化。中国宣布裁军30万，规模创近20年之最。相关文章:纽约时报中文网 国际纵览</p>
@@ -133,18 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150907/c07migrants/" target="nyt-mirror">移民潮之下，欧洲国家态度分化</a>
 </h2>
 <p>数以万计的移民潮正在席卷欧洲大陆。以德国为首的部分国家积极收容难民，教皇也公开呼吁接和救助更多人。但大量移民涌入对欧洲政治生态带来挑战，极右势力或因此抬头。匈牙利海杰什丘——对于前往欧洲的难民，一些政界人士和大批志愿者表示欢迎。周日的时候，教皇方济各也加入他们的行列，呼吁所有罗马天主教徒——以及所有的欧洲同胞——接纳“逃离冲突和饥饿之死”的人。这是他第一次对数万难民大规模迁徙到欧洲做出回应，至少是第一次公开回应。这些难民很多来自叙利亚和伊拉克，也有些人来自阿富汗，他们在最近几周里陆续抵达欧洲。梵蒂冈电台(Vatican Radio)称，方济各谈到“数万难民，逃离冲突和饥饿之死，踏上希望的旅程”...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150907/cc07apple/" target="nyt-mirror">苹果将发布新一代Apple TV（英文）</a>
-</h2>
-<p>这是苹果3年来首次升级Apple TV，重点在于拓展其在游戏领域的应用，除配备可兼做游戏手柄的新遥控器外，还将对第三方开发者开放。（中文网欢迎读者试译本文。）摘要：苹果终于将正式开始向我们的客厅进军了。周三（9月9日）在旧金山举行的苹果新品发布会上，新一代Apple TV将正式面世。这是苹果3年来首次升级Apple TV，重点在于拓展其在游戏领域的应用，为此他们对遥控器进行了重新设计，增加了可以兼做游戏手柄的触控板。同时，新版Apple TV还将支持第三方开发者设计的应用和游戏。 Apple is finally getting serious about pushing into our l...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150907/c07sino-comedian/" target="nyt-mirror">相声演员徐德亮诉百度，要求清除个人百科词条</a>
-</h2>
-<p>由于认为词条内容存在恶意诽谤成分，且无法进行修改，徐德亮向法院提起诉讼，要求禁止百度百科上再出现有关他的词条。在网上随处可见虚假信息的中国，此案或开先河。                Adam Dean for The New York Times                8月23日，徐德亮（左）和搭档王文林在北京老舍茶馆表演相声。                相声演员徐德亮知道成为笑柄是什么滋味。五年来，他一直竭力想在中国互联网公司百度的一个类似维基百科(Wikipedia)的热门网站——百度百科上修改关于他的词条，去掉他大学没毕业，以及他的相声作品并非自己所创等内容。大多数情况下...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
