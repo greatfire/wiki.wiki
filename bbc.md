@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_ana_uk_monarchy" target="bbc-mirror">百年传统：为何英国仍然继续拥抱君主制</a>
+</h2>
+<p>英国女王伊丽莎白二世9月9日成为英国历史上在位最久的君主，为何英国还是继续采用这么“封建”的君主制？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
 <p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_election" target="bbc-mirror">新加坡大选投票日前夕选情激烈</a>
 </h2>
 <p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_wwii_china_history_cpc_kmt" target="bbc-mirror">中国学者茅于轼加入抗战历史论战引热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
 </h2>
 <p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
-</h2>
-<p>美国前副总统切尼在华盛顿的一个智库会议上表示，奥巴马政府推动达成的伊朗国际核协议将给美国带来大灾难，遭到一名反战团体成员的抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
