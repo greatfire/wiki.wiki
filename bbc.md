@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
+</h2>
+<p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯韦加斯跑道上起火乘客紧急疏散</a>
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
 </h2>
 <p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_health_snakebite_antidote_shortage" target="bbc-mirror">全球蛇毒血清货罄   威胁万计生命</a>
-</h2>
-<p>廉价劣质产品充斥，欧洲药商停产蛇毒血清；无国界医生警告每年全球数万生命受威胁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
