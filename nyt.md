@@ -32,7 +32,7 @@
 </h2>
 <p>戴维斯因拒绝为同性伴侣颁发结婚证被判入狱。包括大选参选人在内的多名共和党人力挺戴维斯。（中文网欢迎读者试译本文。）摘要：在被关押了5天后，拒绝为同性伴侣颁发结婚证的肯塔基州罗恩县地方官戴维斯获准出狱。数千名支持者庆祝她重获自由，但她和律师都没有表明是否将继续与地方法庭的判决抗争。此前地方法官要求她不得阻碍批准任何合法的婚姻申请，否则可能面临进一步的指控。包括总统竞选参选人迈克·哈克比、泰德·克鲁兹在内的共和党人对戴维斯表示了支持。After five nights in jail for refusing to issue marriage licenses to same-sex coupl...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150909/c09ap-chinacourt/" target="nyt-mirror">中国安徽高院为错判公开道歉</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>因潜在对手放弃竞选，安倍自动连任，任期三年。安倍称将继续推动日本经济复苏，完成“安倍经济学”的理想。解禁自卫权的日本新安保法案下周料将通过。东京——本周二，日本首相安倍晋三(Shinzo Abe)连任执政党自民党(Liberal Democratic Party)的总裁。他的潜在对手野田圣子(Seiko Noda)未能取得足够人数的议员推荐，放弃竞选。安倍晋三将再次担任该党领导人，任期三年。“我想，自民党议员大多认为，我们应该齐心协力，担当起对日本国民的责任，”安倍晋三对记者说。“安倍经济学还只进行到一半。我想把经济复苏的良性循环带到全国每一个角落，促进地方经济振兴，加快灾后的恢复进程。”他口...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150909/c09yuan/" target="nyt-mirror">8月进出口数据显示中国制造业疲软加剧</a>
 </h2>
@@ -110,7 +110,7 @@
 </h2>
 <p>情报机构认定希拉里任国务卿期间通过私人邮箱发送的邮件中，包含涉及朝鲜核设施情报的机密信息。（中文网欢迎读者试译本文。）摘要：美国中央情报局和国家地理空间情报局认定，希拉里任国务卿期间通过私人邮箱接收的邮件中，包含涉及朝鲜核设施情报的“最高机密”。希拉里及其竞选团队否认该结论，称不同机构对情报的保密级别往往存在不同认定。国务院正逐步公开希拉里任内通过私人邮箱收发的电子邮件。A special intelligence review of two emails that Hillary Rodham Clinton received as secretary of state on her per...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150907/cc07veterans/" target="nyt-mirror">美国同性恋老兵争取恢复名誉（英文）</a>
 </h2>
