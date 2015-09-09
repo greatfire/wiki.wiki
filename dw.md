@@ -354,7 +354,7 @@ rechts
 <a href="http://dw.com/zh/%E4%B9%98%E5%8A%A1%E5%91%98%E7%BD%A2%E5%B7%A5%E6%B1%89%E8%8E%8E%E6%8D%9F%E5%A4%B1%E5%B7%A8%E5%A4%A7/a-16213605">汉莎</a>总裁施珀尔（Carsten Spohr）发展廉价航空子公司'欧洲之翼'的计划提出尖锐批评。工会认为公司此举旨在避开德国劳资协定，将就业岗位转移国外，以低廉的工资雇佣国外飞行员。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平向朝鲜发送贺电遭冷遇</a>
 </h2>
