@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_gal_cn_gueen_elizabeth_63" target="bbc-mirror">图辑：英女王在位63年破纪录</a>
 </h2>
