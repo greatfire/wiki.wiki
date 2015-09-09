@@ -95,7 +95,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTKS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国出口创1991年来最高纪录</a>
 </h2>
@@ -752,7 +752,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GSOo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：统计数据—可以做点小手脚的工具</a>
 </h2>
