@@ -21,13 +21,13 @@
 </h2>
 <p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_queen_thanks_public" target="bbc-mirror">英女王伊丽莎白二世对各方祝愿表示感谢</a>
 </h2>
 <p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_ana_uk_monarchy" target="bbc-mirror">百年传统：为何英国仍然继续拥抱君主制</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150909_coc_leaders_possessions" target="bbc-mirror">大家谈中国：严查瞒报家产家事的干部</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
 </h2>
 <p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯韦加斯跑道上起火乘客紧急疏散</a>
 </h2>
