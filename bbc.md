@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_quake_anniversary" target="bbc-mirror">特稿：汶川震后7年 走进四川阿坝藏区</a>
+</h2>
+<p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
+</h2>
+<p>最新民调显示，同中国的关系令美国人感到焦虑，其中排在首位的就是经济问题，包括北京持有的美国国债，就业转移到中国，以及美国的贸易赤字。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_defence" target="bbc-mirror">小野寺五典呼吁中国不要重蹈二战前日本覆辙</a>
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_election" target="bbc-mirror">新加坡大选投票日前夕选情激烈</a>
 </h2>
 <p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_wwii_china_history_cpc_kmt" target="bbc-mirror">中国学者茅于轼加入抗战历史论战引热议</a>
-</h2>
-<p>中国抗日战争胜利70周年纪念活动结束之际，高龄经济学者茅于轼发微博质疑中共抗战领导地位，引网民热议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_gal_cn_gueen_elizabeth_63" target="bbc-mirror">图辑：英女王在位63年破纪录</a>
-</h2>
-<p>英国女王伊丽莎白二世将在9月9日英国夏令时间傍晚，成为英国历史上在位最久的君主。BBC整理来自英国报联社（PA）的档案，呈现女王在位63年当中的重要时刻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
