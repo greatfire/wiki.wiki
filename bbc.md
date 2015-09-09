@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
+</h2>
+<p>为应对海洋活动趋于活跃的中国海军，日本海上自卫队和美国海军部署最新型潜艇水下声波监听系统，由日美共同运用。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
 </h2>
 <p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
 </h2>
 <p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">世界杯预选赛：香港球迷再嘘中国国歌</a>
-</h2>
-<p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
