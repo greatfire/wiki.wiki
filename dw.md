@@ -282,7 +282,7 @@ rechts
 不过，无论朝鲜如何刻意贬低中国的重要性，北京依然是平壤最主要的战略盟友以及外交上的保护者。而朝鲜努力拉拢的俄罗斯，其所能够提供的经济援助规模依然与中国无法相比。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTdw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后李光耀时代 新加坡迎来首次大选</a>
 </h2>
