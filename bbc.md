@@ -105,7 +105,7 @@
 </h2>
 <p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
