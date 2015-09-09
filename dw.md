@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GTQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“科技冷战” 习近平将出席网络论坛</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平9月23日将在西雅图出席北京主办的一场科技论坛。据《纽约时报》报道，中国网信办主任鲁炜将在论坛上扮演重要角色。受到邀请的中国IT巨头包括百度总裁李彦宏和阿里巴巴创始人马云，受到邀请的美国公司则包括苹果、Facebook、IBM、谷歌和Uber。据消息人士透露，苹果总裁库克计划出席论坛。该论坛由微软联合主办。此外，习近平还将与微软创始人比尔·盖茨在后者的湖边别墅共进晚餐。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AF%B4%E6%9C%9F%E5%BE%85%E8%AE%BF%E7%BE%8E-%E8%B5%96%E6%96%AF%E8%B0%88%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82/a-18680726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平说期待访美 赖斯谈求同存异</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五，习近平在人民大会堂会见了美国总统国家安全事务助理赖斯。赖斯此行是为习近平下月访美作准备，而双方的会面也透露出中美关系中的一些紧张与分歧。 (29.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E8%AE%BF%E5%8D%8E%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E9%93%BA%E8%B7%AF/a-18679062" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赖斯访华为习近平访美铺路</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国家安全顾问苏珊·赖斯本周五访问北京，为中国国家主席习近平9月对美国的国事访问扫清障碍。作为全球最大的两个经济体，中美有着诸多共同感兴趣的议题，但在从网络安全到南海争端的各个领域，双方也存在严重分歧。 (28.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>习近平访美前夕，华盛顿发出警告，将对窃取网络贸易机密的公司实施制裁。该警告的对象也包含中国公司。过去数年来，中美两国陷入一种"科技冷战"的局面。与此同时，美中两国对互联网管理的立场也存在重大分歧。美国支持开放互联网，中国则呼吁捍卫"网络主权"。一名不愿透露姓名的美国官员向《纽约时报》表示，由于华盛顿批评网络袭击以及美国在华企业的运作空间收缩，这一科技论坛旨在为习近平访问华盛顿的行程"添脂抹粉"。</p>
+<p>
+位于美国西海岸的西雅图所在的华盛顿州是习近平访美的首站。该州对华出口额居首位。1993年，时任中国国家主席江泽民曾与时任美国总统克林顿在西雅图会晤，为1989年后两国最高级别领导人首次会晤。2006年，时任中国国家主席胡锦涛与比尔·盖茨在西雅图会晤。后者表示愿为胡锦涛提供个人技术咨询。</p>
+<p>
+另据《南华早报》报道，由于华盛顿的政治气氛被视为对华不够友好，北京将习近平的不少行程安排在西雅图一站。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GTBr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Uber抢攻中国市场 已融资12亿美元</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国租车软件优步（Uber）创始人兼CEO卡兰尼克（Travis Kalanick）周一在接受新浪网采访时透露，优步正在中国进行融资，目前12亿美元已经到账，百度参与了本轮的融资。</p>
+<p>
+百度自去年开始便是优步的投资者，并于12月宣布对这家美国企业进行规模约6亿美元的战略性投资。</p>
+<p>
+优步周一也向英国《卫报》证实，在华融资尚未结束，未来几日甚至数周内还将有更多投资。媒体报道称，优步中国业务的融资估值约为80亿美元。《卫报》指出，优步已在11个中国城市运营，希望在一年内将运营城市数增加至50个。</p>
+<p>
+卡兰尼克向新浪网透露，目前参与融资的多数为中国的资方，未来将有包括中国"国字号"在内的投资方加入。</p>
+<p>
+尽管受到部分国家监管机构以及出租车业者的强烈反对，优步仍积极在全球进行扩张。总部位于旧金山的优步目前在全球58个国家约250个城市运营。该公司所开发的应用程序通过地理位置定位，提供使用者与出租车司机联系的平台，颠覆传统的出租车服务模式。</p>
+<p>
+尽管Uber快速增长，其市值超过500亿美元，但该公司在许多国家仍面临难题。在法国出租车司机发起全国性抗议活动并演变成暴力冲突后，优步决定暂停在法国运营其服务。</p>
+<p>
+另据彭博社报道，优步在中国运输市场的主要竞争者"滴滴快的"融资近30亿美元。但"滴滴快的"周二拒绝证实报道内容。</p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GTHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：西方在叙利亚能做什么？</a>
 </h2>
 <p>
@@ -46,7 +107,7 @@
 寻求谈判解决手段的尝试将会演变成"外交弹珠游戏"：希望渺茫，旷日持久。这一尝试需要时间，但是被百般折磨的人民却早就没时间了。但是，军事干预也没用，至少也不会百分之百见效。那到底要怎样才能结束这场疯狂的内战呢？目前无人知道答案。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTOi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟委员会力争推行难民分配固定比例</a>
 </h2>
@@ -682,105 +743,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSUZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数千难民新抵慕尼黑 各国就分配问题争吵不休</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一傍晚，从奥地利驶来的数列特别火车抵达慕尼黑，车上共载有约3000难民。据当地政府发言人称，估计晚间还将有1000人抵达。其中大部分是之前困在匈牙利的叙利亚难民。上周末，已经有约2万名难民来到了巴伐利亚首府。</p>
-<p>
-据巴伐利亚广播和基督教通讯社消息，由于工作量过大，巴伐利亚当局已经无法对所有到达的难民进行登记。不过该州内政部发言人称，并不会因此产生安全问题。那些靠自己在德国寻找出路的外来者将会找到其他落脚点，并在当地接受登记。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699111/18698147" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18698147_404,00.jpg" alt="Deutschland Flüchtlinge in München"></a>
-
-</div> <p>
-<b>莱比锡作为第二个枢纽地？</b></p>
-<p>
-继慕尼黑之后，莱比锡或成为德国另一个抵德难民的接收枢纽地。上巴伐利亚地区行政长官希伦布兰德（ Christoph Hillenbrand）表示，针对该问题的对话已经进入最后决定阶段。西德和北德将各设一个枢纽地。</p>
-<p>
-据估计，今年将有80万难民来德，这将是一个破纪录的数字。</p>
-<p>
-目前，德国政府还没有决定，目前欧盟针对困在匈牙利的难民前往德国所作的破例还将延续多久。联邦政府发言人塞伯特（Steffen Seibert）在柏林强调，鉴于数千名身在匈牙利的难民所面临的处境已经达到令人无法忍受的程度，德国和奥地利周末针对"人道主义紧急形势"做出了决定，"这是一个迅速决定的特例"。</p>
-<p>
-塞伯特表示，这并不改变这个事实--包括匈牙利在内的每个欧盟国家都应该承担共同义务。这其中就包含《都柏林协议》，根据该协议，难民应该先在欧盟入境国走避难申请流程。</p>
-<p>
-<b>针对接收难民比例的争吵</b></p>
-<p>
-面对目前难民问题的紧张局势，欧盟各成员国继续就分配难民问题争执不下。德国和法国要求欧盟各国更公平地分配难民，而东欧为首的成员国对此表示反对。欧盟委员会主席容克将在周三（9月9日）提出针对另外12万名难民的分配方案。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699111/18697720" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697720_404,00.jpg" alt="Paris Hollande PK Anti ISIS Bombardements "></a>
-
-</div> <p>
-预计这一方案将依据人口数量（40%）、经济实力（40%）、失业人数（10%）和迄今为止接收难民的表现（10%）确定难民分配的比例。据通讯社报道，依据该方案德国将再接受3.1万名难民。</p>
-<p>
-<b>法国做好接收准备</b></p>
-<p>
-对于法国而言，这意味着接受2.4万名难民。总统奥朗德已表示为此做好了准备，并警告称，如果欧盟各国无法就一个确定的难民分配达成一致，这将意味着申根条约免通关的自由往来的结束。</p>
-<p>
-与法国政府相对应的是该国极右翼政党"国民阵线"毫无顾忌的民粹主义。其党魁马琳·勒庞（Marine Le Pen）说，法国"既没有钱，也没有兴趣、精力来慷慨地应对世界上的不幸"。她批评巴黎政府对于"泛滥"在法的难民"表现出可耻的散漫"。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSTg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">农民怒火冲天，欧委会计划紧急救助</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲的农民在为生存而斗争。为了表达绝望和不满，数千名欧盟各国农民在布鲁塞尔欧盟所在地举行示威。他们驾驶着拖拉机，一起鸣响喇叭，呼吁政治家立即给予帮助，尤其是帮助奶农度过难关。</p>
-<p>
-呼唤公平的价格</p>
-<p>
-当农民们试图驾驶拖拉机冲破路障时，比利时警方动用了高压水龙。示威者则向安全力量投掷鸡蛋、鞭炮和树枝。他们打出的标语写道："农民需要公平的价格"，"奶品市场着火，政界呼呼大睡！""养活了你们，但我们却垮掉了"。</p>
-<p>
-欧洲农民和农业合作社协会（Ｃｏｐａ　Ｃｏｇｃａ)称，共有６０００名农民驾驶２０００辆车参加了抗议，其中包括８００名德国农民。深受价格跌落之苦的养猪和养牛的农户也参加了抗议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699056/18697692" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697692_404,00.jpg" alt="EU Proteste der Bauern wegen dem Milchpreis in Brüssel" title="800名德国农民参加了布鲁塞尔的抗议"></a>
-<p>800名德国农民参加了布鲁塞尔的抗议</p>
-</div> 
-<p>
-随着原奶价格近期从一公升４０欧分跌至３０欧分，德国８万奶农中许多人收入锐减，面临绝境。</p>
-<p>
-欧盟委员会计划提供５亿欧元紧急援助资金帮助苦难的农民。欧委会一名发言人表示，该计划是为农民解决燃眉之急、稳定市场并改善商业链。此外，欧委会还将帮助农民寻找新的出口机会。一些措施可以迅速得到实施。</p>
-<p>
-卢森堡农业部长艾特根（Fernand Etgen）承诺拿出一个中短期计划，给农民展示新的前景。他说，农业深陷严重的经济危机，许多奶农不能盈利，反倒亏损。卢森堡目前正担任欧委会轮值主席国。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18699056/18698004" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18698004_404,00.jpg" alt="EU Proteste der Bauern wegen dem Milchpreis in Brüssel"></a>
-
-</div> 
-<p>
-援助方案包括对脱脂奶粉和黄油贮藏予以补贴，提前支付欧盟的收入补贴等等。是否应对牛奶市场进行干预仍然引起争议。法国对此表示赞同，德国农业部长施密特（Christian Schmidt）却表示反对。数天前，巴黎政府向农民做出了数百上千万的援助承诺，包括紧急贷款、缓期支付、投资补助等等。</p>
-<p>
-德国农业部长：一升奶价格一欧元</p>
-<p>
-德国农业部长施密特赞同提高牛奶价格。他说："奶比水便宜，这是不行的。"一升奶５５欧分太少了。一升奶一欧元，这样的价格农民也能生活。</p>
-<p>
-牛奶价格下跌的原因包括俄罗斯在乌克兰危机后
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8D%E4%B9%B0%E6%AC%A7%E7%9B%9F%E8%8F%9C%E5%86%9C%E6%B0%91%E6%8D%9F%E5%A4%B1%E8%B0%81%E4%B9%B0%E5%8D%95/a-17863507">禁止从欧盟进口农产品</a>，来自中国的需求下滑以及于四月结束的
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%8F%96%E6%B6%88%E7%89%9B%E5%A5%B6%E9%85%8D%E9%A2%9D%E5%88%B6-%E5%87%A0%E5%AE%B6%E6%AC%A2%E5%96%9C%E5%87%A0%E5%AE%B6%E6%84%81/a-18351632">牛奶配额制</a>。配额制限制了市场的供给，从而保障了农民的收入。不过欧委会表示，不会讨论重新引入配额制。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
