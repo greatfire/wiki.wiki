@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GTeL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工被法院叫停</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）由于汉莎公司与飞行员工会之间旷日持久的劳资纠纷难以解决，周二，汉莎飞行员开始举行最近一年半来的第13次罢工。汉莎航空公司因此请求法兰克福和科隆劳工法院强行发出罢工禁令。但是法官认定罢工合法，工会的诉求目标没有背离罢工的原旨，因此驳回汉莎的诉讼。现在，黑森州地方法院做出了与法兰克福和科隆劳工法院完全不同的裁决。</p>
+<p>
+根据黑森州地方劳工法院的裁决，
+<a href="http://dw.com/zh/%E6%B1%89%E8%8E%8E%E9%A3%9E%E8%A1%8C%E5%91%98%E7%BD%A2%E5%B7%A5-%E4%B8%8A%E5%8D%83%E8%88%AA%E7%8F%AD%E8%A2%AB%E5%8F%96%E6%B6%88/a-18703192">汉莎飞行员</a>必须立即停止罢工。飞行员工会负责人瓦尔（Markus Wahl）在获悉法院的裁决后说，飞行员必须重返工作岗位。所有航班何时恢复正常运行现在还不清楚。他表示："待
+<a href="http://dw.com/zh/%E6%B1%89%E8%8E%8E%E9%A3%9E%E8%A1%8C%E5%91%98%E7%BD%A2%E5%B7%A5%E6%89%A9%E5%A4%A7-%E4%B8%AD%E7%9F%AD%E7%A8%8B%E4%B9%9F%E5%B0%86%E5%8F%97%E5%BD%B1%E5%93%8D/a-18699411">汉莎飞机照常起飞</a>还需要一定的时间。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18703561/17534954" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17534954_401,00.gif" alt="Lufthansa Streik" title="法院裁定汉莎飞行员必须立即重返工作岗位"></a>
+<p>法院裁定汉莎飞行员必须立即重返工作岗位</p>
+</div> 
+<p>
+黑森州地方劳工法院受理了汉莎航空公司的紧急诉求，发出罢工禁令。飞行员工会负责人瓦尔说："法院认定我们的罢工目标-也就是反对缩减提前退休的福利-只是借口，罢工实际上有着另外的目的。"瓦尔说："法院的认定完全出乎我们的预料。"</p>
+<p>
+德国飞行员工会一直对
+<a href="http://dw.com/zh/%E4%B9%98%E5%8A%A1%E5%91%98%E7%BD%A2%E5%B7%A5%E6%B1%89%E8%8E%8E%E6%8D%9F%E5%A4%B1%E5%B7%A8%E5%A4%A7/a-16213605">汉莎</a>总裁施珀尔（Carsten Spohr）发展廉价航空子公司'欧洲之翼'的计划提出尖锐批评。工会认为公司此举旨在避开德国劳资协定，将就业岗位转移国外，以低廉的工资雇佣国外飞行员。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GTep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平向朝鲜发送贺电遭冷遇</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)每年9月9日是朝鲜的国庆节，庆祝1948年朝鲜民主主义人民共和国正式成立。按照外交惯例，对朝鲜友好的国家都会在这一天向朝鲜发送贺电，并且在朝鲜官方报刊上予以刊登。</p>
+<p>
+不过，今年的情况略微有些不同。朝鲜官媒《劳动新闻》周三在头版醒目位置刊登了俄罗斯总统普京、古巴国务委员会主席卡斯特罗的贺电，而习近平的贺电却被刊登在第二版的下半幅。</p>
+<p>
+韩国首尔朝鲜研究大学的杨武仁教授指出，习近平的贺电被冷处理是朝鲜方面有意为之，这体现了平壤方面对中国的日渐不满。"虽然中国依然是最为重要的盟友，但朝鲜方面公开地将中国贬低到俄罗斯与古巴之后。"</p>
+<p>
+中朝之间的紧密友好关系起源于50年代初，当时中国派兵参与朝鲜战争，帮助朝鲜人民军与韩国、美国等国的军队作战。毛泽东曾将中朝关系形容为"唇齿相依"。然而，近年来，中朝关系却明显转冷。北京方面对朝鲜的挑衅策略越发不满，而朝鲜方面则经常不理会中国要求其保持克制。两国在朝鲜核武问题上的分歧尤为显著。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18703591/18689436" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18689436_404,00.jpg" alt="Südkorea China Park Geun-hye und Xi Jinping" title="习近平已经与朴瑾慧6次会晤"></a>
+<p>习近平已经与朴瑾慧6次会晤</p>
+</div> <p>
+2011年底金正恩执掌朝鲜军政以来，至今未曾与习近平会晤。而2013年上任的韩国总统朴瑾慧则已经与习近平进行过6次会面。</p>
+<p>
+杨武仁教授指出，朝鲜认为北京对金正恩缺乏尊重，因此感到恼火："朝鲜觉得北京把金正恩当小孩子看待。"</p>
+<p>
+不过，无论朝鲜如何刻意贬低中国的重要性，北京依然是平壤最主要的战略盟友以及外交上的保护者。而朝鲜努力拉拢的俄罗斯，其所能够提供的经济援助规模依然与中国无法相比。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GTdw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后李光耀时代 新加坡迎来首次大选</a>
 </h2>
 <p>
@@ -86,7 +140,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTYO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工 上千航班被取消</a>
 </h2>
@@ -178,7 +232,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 匈牙利22个民间组织在一份共同声明中呼吁布达佩斯政府在解决难民危机的时候尊重人权。共同声明提出，不要迫使难民去犯罪，而是应该人性地去接纳他们。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTTl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里为“电邮门”道歉</a>
 </h2>
@@ -684,84 +738,6 @@ rechts
 现在到了该重新控制局面的时候了。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSds?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京庆西藏自治区 批达赖喇嘛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）负责宗教团体和少数民族事务的中共第四号人物俞正声在讲话中，强调“达赖集团和国际敌对势力的分裂破坏活动”。</p>
-<p>
-流亡印度的达赖喇嘛表示，他只是在为自己的故乡寻求更大的自治。</p>
-<p>
-在达赖喇嘛曾经的居住地--群山环绕的布达拉宫，俞正声表示，“各族人民坚定不移地进行反分裂斗争，不断挫败达赖集团和国际敌对势力的分裂破坏活动”。</p>
-<p>
-中共中央政治局常委、全国政协主席俞正声是中央代表团团长。听取他讲话的是身着民族服装的藏民和挥舞中国国旗的学生。</p>
-<p>
-领导讲话后是花车游行，以共产党的成就为主题，还有些以布达拉宫等西藏地标性建筑为造型。</p>
-<p>
-周一（9月7日），俞正声视察解放军驻拉萨部队和武警西藏总队，要求“做好与达赖集团长期斗争的思想和行动准备”。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%8F%AD%E7%A6%85%E5%96%87%E5%98%9B%E5%A4%B1%E8%B8%AA20%E5%B9%B4-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%85%B6%E5%9C%A8%E6%AD%A3%E5%B8%B8%E7%94%9F%E6%B4%BB/a-18697430" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">班禅喇嘛失踪20年 中国称其在“正常生活”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府周日首次交代，失踪20年、被十四世达赖喇嘛认可的十一世班禅喇嘛正在“正常地生活”，并且“不希望受到任何的干扰”。官媒次日对一直以来的“保密”作出辩护。 (07.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E6%B5%81%E4%BA%A1%E4%B8%AD%E7%9A%8480%E5%B2%81%E7%94%9F%E6%97%A5/a-18560128" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">达赖喇嘛流亡中的80岁生日</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>达赖喇嘛受到全世界的尊敬。这位诺贝尔和平奖获得者在很多民意调查中都被评为最受尊敬的公众人物之一。很多地方都将为他庆祝80岁生日——唯独少了西藏。 (04.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国国家媒体对达赖喇嘛进行抨击。党报《人民日报》旗下的《环球时报》称“达赖集团和西方舆论联合烘托的西藏”是“谎言”，这位诺贝尔和平奖得主“从来不提”“他统治西藏时不光彩的记录”，“一旦有一天西方舆论站出来揭露他，他就是国际上一个超大号的‘王林’”。</p>
-<p>
-今年也是达赖喇嘛80岁寿辰以及达赖喇嘛选定的班禅喇嘛失踪20周年。</p>
-<p>
-周日，一名西藏官员表示，六岁时失踪的这名年轻人“正在接受教育，正常地生活、健康成长，他也不希望受到任何的干扰”。</p>
-<p>
-周一，人权组织自由西藏（Free Tibet）谴责庆祝仪式“或许装点成21世纪的公关盛事，但属于毛时代”。</p>
-<p>
-西藏仍有大规模安保力量，外国媒体的访问受到严格限制，对当地形势的独立评估十分困难。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSdT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟拿出5亿欧元给农民救急</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在农民的强烈抗议之下，欧盟各国开始引入措施遏制农产品价格的进一步下跌。周一，欧盟各国农业部长在布鲁塞尔通过了欧盟委员会的一份应急方案，其内容包括总额为5亿欧元的紧急救助资金。<br><br>
-在部长们开会的欧盟理事会大楼前，农民举行了大规模的抗议活动。据路透社援引警方消息报道，有来自比利时、法国、荷兰和德国的将近5千名农民，驾驶着1500多辆拖拉机举行示威。比利时首都布鲁塞尔的城内外交通因此而部分陷入瘫痪，有些农民还向警察投掷了鸡蛋。警察动用了高压水龙。<br><br>
-除了5亿欧元的救助款之外，欧盟委员会还计划对各国政府实施援助的规定进行更为灵活的解释。从10月中旬起，各国可以将直接救助补贴金提前支付70%。不过这笔钱原本就是为农民准备的，只不过现在要提前支付给他们。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18699663/18670395" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18670395_404,00.jpg" alt="BdT Deutschland Milchpreis" title="产量过剩导致德国的牛奶快要比水还便宜了"></a>
-<p>产量过剩导致德国的牛奶快要比水还便宜了</p>
-</div>
-<p>为了稳定市场，欧盟委员会还寄希望于继续开发其它大洲的市场。比如消除贸易壁垒，帮助欧洲产品更好地营销等等。据法新社报道，欧盟委员会农业事务专员霍根（Phil Hogan）虽然因病未能参加周一在布鲁塞尔的会议，但是他计划今年内出访中国和日本，为欧盟农产品多做“广告”。<br><br>
-除此之外，欧盟委员会还致力于改善对于农户私人仓储的支持。这样，企业在将自己的奶产品储存起来的同时，还能得到国家的补贴。通过这样的途径，市场上过剩的产品应该就会渐渐消失。<br><br>
-根据欧盟部长理事会的决议声明，各成员国政府将在如何使用这些救助款项方面享有不少自行决定的空间。<br><br>
-不过，可以确定的是，重新恢复今年4月刚刚取消的牛奶生产配额制或者类似的暂时性措施目前并不在考虑范围之内。有些农民认为，正是因为取消配额制之后，奶农可以自行决定产量，才导致市场上严重的供过于求。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
