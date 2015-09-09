@@ -17,6 +17,169 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GTfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“西方与中国之间应当多倾听、少指责”</a>
+</h2>
+<p>
+<p>
+<b>德国之声：施寒微教授，首先祝贺您获得了中国政府颁发的"中华图书特殊贡献奖"！</b></p>
+<p>
+施寒微(Prof. Dr. Helwig Schmidt-Glintzer)：非常感谢！</p>
+<p>
+<b>德国之声：您获奖后有着怎样的感受？</b></p>
+<p>
+施寒微：我很高兴能够获奖，当然我也知道肯定会有人问，到底能不能接受这样一个中国官方颁发的奖项？不过我倒是很乐意接受这样的一个奖。</p>
+<p>
+<b>德国之声：您能具体点说么？为什么很乐意？</b></p>
+<p>
+施寒微：我研究中国已经有55年了，一直关注着中国的发展。而且我不仅仅关注中国的历史、中国的文化传统，也同样关注当代的中国。我当然知道中国很复杂，也知道中国非常大。所以，当我为欧洲担忧的时候，我会把目光投向中国，看看那里的发展。而当我担忧中国的时候，我则会看看欧洲。(中国)就是我的桥梁，这就是我的研究内容。我一直在努力增进人们对中国发展进程的理解。</p>
+<p>
+<b>德国之声：您刚才说，中国是您的桥梁：当中国出现问题的时候，您就参考一下欧洲；为欧洲担心的时候，您就看看中国。而您自己现在也被中国赞扬为文化的桥梁。您觉得，您过去几十年的作品中，也哪部您自己觉得特别满意、特别能够起到"文化桥梁"的作用？</b></p>
+<p>
+施寒微：我想应该是《中国古今文学通史》，这是我最重要的一部著作。这部书中，我试图呈现了过去3000年间，中国知识精英的思想变迁。这本书一直涵盖到了文化大革命之前的文学史。这是一部精彩纷呈的历史，而现在，这部历史还在延续，中国人在文学和思想层面依然活跃而具有创造性。另一本则是我1997年写的《中国通史：多民族的统一国家》。写这本书的背景是1989年天安门镇压事件后，不少人都在问中国是否会崩溃。毕竟中国有着巨大的地区差异，而且一直到1949年前，中国也经常陷入军阀混战。我认为，直到今天，《中国通史：多民族的统一国家》这本书对复杂中国的分析依然有其现实意义。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18703641/18159707" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18159707_404,00.jpg" alt="Symbolbild Aufklärung Imanuel Kant " title="康德等人的启蒙思想是欧洲现代化的重要基石"></a>
+<p>康德等人的启蒙思想是欧洲现代化的重要基石</p>
+</div> <p>
+<b>德国之声：我们也注意到了德国市场上有关中国的图书的销量。似乎还是那些对儒学、道学泛泛而谈的书籍比较能卖，而像您这样剖析当今中国文化的书籍，感兴趣的人就少多了。您怎样看待这一现象？</b></p>
+<p>
+施寒微：这是因为，欧洲读者和中国当代文学难有交集。而另一方面，这也是欧洲自身的问题。数百年来，欧洲人一直关注的是古代中国，并且塑造了一个理想化的中国形象，而却忽略了中国也在不断地走向现代化。我们欧洲的现代化，离不开莱布尼茨(Gottfried Wilhelm Leibniz)、康德(Immanuel Kant)的启蒙哲学。中国当今的知识分子也很关注欧洲的启蒙理性传统。可惜，欧美的知识分子与中国的知识分子几乎没有就现代化进程展开过真正的对话，两边知识分子的互相对话能力很不足。很多研究中国的欧洲人，有意地回避中国正在现代化这一现实，而这一痛苦的进程，我们欧洲在过去几百年也经历过。我认为，在这一领域，西方与中国需要展开进一步的对话。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18703641/17268004" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17268004_404,00.jpg" alt="Autobahnknoten China" title="中国的现代化道路应该怎么走？"></a>
+<p>中国的现代化道路应该怎么走？</p>
+</div> <p>
+<b>德国之声：您刚才也提到了中国与西方现代化进程的异同。而德国舆论一旦提到中国发展进程与西方的差异性，像您这样的西方汉学家很容易就被贴上"中国理解者"</b><b>(China-Versteher)</b><b>的标签，即对中国的立场"过分友好"。您作为在欧洲具有显著地位的汉学家，如何看待这一现象？</b></p>
+<p>
+施寒微：我是在当代德国、当代欧洲长大的，所以对我而言，人权的普世性是毋庸置疑的，这包括人身权利、法治国家等内容。但在另一方面，我们也不能忽视：即便是欧洲已经有幸实现的法治国家、个人自由，我们现在依然需要每天为之奋斗，防止它受到情报机构等国家机关的侵蚀。在中国，百年来人们也在为实现同样的价值而奋斗。只不过在1949年以前，中国不断地陷入血腥的军阀血战，遭到外国势力的干涉，尤其是来自日本的入侵以及苏俄对东北的干涉。1949年后，中国方才得以在国内尝试发展；这一进程也经历了许多场危机，其中包括大跃进、文化大革命等。现在，中国正在成为经济强国，但与此同时，经济上的成功也伴随着巨大的代价。我们必须就这一现代化进行讨论：中国是否需要更多的高速公路？中国是否需要更多的汽车？中国社会如何更合理地分配财富？同时，我们也必须认识到，这些在中国激烈讨论的问题--往往还伴随着强烈的民众抗议事件--其实在欧洲也存在。而中国与欧洲有着不同的社会、经济以及政治传统。所以，我们应该试图去理解对方，而不是忽视自己的问题的同时去指责他人的不足。我们欧洲现在的问题是：中国发生侵犯人权事件时，我们总是以冷嘲热讽的态度去看待中国。固然，这些问题在中国都存在；但这绝对不是自以为是的理由。在这些问题上，重要的是去弄明白为什么中国的现状会是这样，以及中国今后将走怎样的道路。我们必须就此展开对话。对话的机会其实有很多，可惜都没有得到很好的利用。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E4%BA%BA%E7%96%AF%E4%BA%86%E5%90%97/a-18699818" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国人疯了吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国认为在处理解决难民的问题上德国堪当其它国家的榜样。但是欧盟其它国家对德国却更持批评的态度。德国之声评论员Christoph Hasselbach认为这种看法不无道理。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E9%99%86%E7%BB%AD%E6%8A%B5%E5%BE%B7-%E6%85%95%E5%B0%BC%E9%BB%91%E5%BC%A0%E5%BC%80%E5%8F%8C%E8%87%82%E8%BF%8E%E6%8E%A5/a-18695966" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">数千难民陆续抵德 慕尼黑张开双臂迎接</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>几千名难民已从匈牙利首都布达佩斯出发，乘坐火车、大巴甚至步行前往德国、奥地利。据警方估计，总共将有约一万名难民抵达慕尼黑。这个巴伐利亚首府为此进行了良好准备。 (05.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>德国之声：但是，当今德国，一旦汉学家等专业领域的人士试图去理解对方，试图展开对话，很容易就会被称为"中国理解者"。</b></p>
+<p>
+施寒微：我想说，我们其实需要更多的"中国理解者"，也需要更多的"欧洲理解者"。即便是我们欧洲人，对今日欧洲的真正理解程度也是很不足的。中国有许多问题，比如中国各地区之间如何互动、中国的少数民族问题、少数群体问题。欧洲也有许多问题，比如宗教问题：波兰最近表示他们只愿意接收信仰基督教的难民；我们不禁要问：我们欧洲现在处在什么样的位置？在这一背景下，我(作为欧洲人)就会对中国如何处理宗教问题很感兴趣。我不是说在中国发生的一切就是正确的，在欧洲也同样如此。这里的关键就是理解。所以，我觉得"中国理解者"这一称谓并非指责，而是一种赞许。</p>
+<p>
+<b>德国之声：在当今的德语舆论中，不论我们是谈及中国的文化、艺术还是其他话题，几乎不可避免地会牵扯上政治。就好比您，您的研究方向本来是中国文学、中国文学史，但也依然不得不在这些政治话题上亮明立场。作为专业领域的研究者，究竟应该如何避免被人以非黑即白的方式作出判断？</b></p>
+<p>
+施寒微：这确实很困难。我们知道在中国也有不同的观点派别。有些人是对中国当今的发展趋势持负面看法的，他们希望中国能够走另外的道路。比如有些人推崇版图更小一点的古代中国版图，我当然非常能够理解这些观点。我认为，我们应该去理解中国在20世纪为什么会走这样的发展路线。这不仅仅是毛泽东、蒋介石、邓小平谁好谁坏这样的问题。我们必须避免作出片面的判断。比如，1949年，中国终于结束了内战，这对中国民众其实也是带来了相当大的益处的，更多的安全感。这并不意味着今天中国的状况就已经是最理想化的，但是考虑到中国在1949年之后面临那么多困难、(大跃进)这样的重大失误、腐败盛行，却没有像某些其他国家一样分崩离析、民众流离失所，这已经算是一个巨大的成功。因此我认为，对于中国人来说，中国在20世纪的发展是非常正面的。另一方面，中国取得的这些成就依然是不稳固的，不能就此自以为是。我们必须也对此持批判性的立场。在中国国内也有许多人对本国的发展持批判的立场，我们欧洲人也应该倾听这些人的声音。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18703641/18697076" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697076_404,00.jpg" alt="Deutschland Ankunft von Flüchtlingen in München" title="德国民众对入境的难民持积极欢迎的态度。(难民抵达多特蒙德火车站)"></a>
+<p>德国民众对入境的难民持积极欢迎的态度。(难民抵达多特蒙德火车站)</p>
+</div> <p>
+<b>德国之声：我能否这样总结我们今天的采访：您认为，不论是中国，还是欧洲，抑或世界其他地方，其实都面临着不少相似的问题，所以应该互相倾听互相理解？</b></p>
+<p>
+施寒微：可以这样总结。我倒是觉得，中国民众对本国政府的批判性态度相当强烈。这一方面是一种危险，造成当局总是对民众的倾向作出被动的反应；但另一方面，民意表达也带来了重大机遇。以今日欧洲为例，民众对入境的难民持积极欢迎的态度，这对整个事态起到了非常正面的作用。在中国，民意也起到过不少积极作用。比如一些自发形成的抗议活动，使得当局作出了积极的回应。中国也有多元化的声音。至于这种趋势是否会发展成为议会民主、多党制，我想我们还需要继续观察。不同文化之间，应该相互坦诚的交流，而这种交流的前提则是双方不是心怀恐惧的相互指责，而是相互倾听、相互提问。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GTef?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强称中国经济增长在“合理区间”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国总理李克强在大连举行的夏季达沃斯论坛上表示，尽管经济表现近期出现"波动"，北京仍将坚持市场开放的改革路线。</p>
+<p>
+近期中国股市崩盘、制造业和出口下滑，引发国际金融市场忧虑。</p>
+<p>
+中国央行、财政部和证监会上周末发表相似声明称，"股市调整已大致到位，金融市场可望更为稳定"。</p>
+<p>
+<b>"防范系统性金融风险"</b></p>
+<p>
+分析认为，李克强的表态意在安抚外国投资者：中国的市场环境将保持稳定。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18703581/16898238" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16898238_404,00.jpg" alt="China Finanzmarkt Juni 2013"></a>
+
+</div> 近两年来，中国经济持续降温，中国领导人试图实现从依靠出口和投资向扩大内需的转型。但外界仍担心中国经济"硬着陆"及其政治后果，特别是7月和8月贸易与工业表现下滑。
+<p>
+李克强表示，今年约7%的政府经济增长预测是可以接受的，只要能产生足够的就业岗位。</p>
+<p>
+李克强还表示，中国股市"在6、7月份也发生异常波动"，有关方面采取措施稳定市场，"防范住了系统性金融风险"。他说："这样做不是要代替或削弱市场功能。"</p>
+<p>
+<b>人民币汇率改革："躺枪"</b></p>
+<p>
+李克强同时强调，北京并无意图让人民币持续贬值。</p>
+<p>
+中国政府称，人民币汇率的改革旨在加强市场导向，但外界担忧此举旨在刺激中国出口并可能引发全球"货币战"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%8F%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E9%9A%BE%E6%88%90%E5%BC%BA%E5%BF%83%E9%92%88/a-18702389" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“夏季达沃斯”难成强心针</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强将在大连“夏季达沃斯论坛”，即世界经济论坛第九届新领军者年会上公布新经济政策的细节。但分析家认为，在中国经济增速不断放缓的背景下，他很难提振投资者的情绪。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E5%B8%B8%E6%80%81/a-18209955" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：中国的新常态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国之声专栏作者泽林指出，中国总理李克强在达沃斯世界经济论坛上向全世界宣告了中国“新常态”的到来。 (23.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>李克强表示，人民币"持续贬值"将损害中国出口商利益，因为外国客户将推迟下单。他说，出口商向他表示希望汇率保持稳定。"人民币汇率能够在合理、均衡的水平上保持基本稳定。有的时候用中国的话讲'躺着也会中枪'"。</p>
+<p>
+他说，人民币的国际化，将由市场来选择，有一个过程。</p>
+<p>
+李克强还表示，中国政府将进一步向外国企业开放市场。有批评认为，北京在实现以市场力量为经济主体的改革中进程缓慢。</p>
+<p>
+本周，欧洲在华商会发布报告，认为部分领域的监管在"走回头路"。报告提及外国电脑安全产品的市场准入受到限制。</p>
+<p>
+李克强表示，中国在向更多吸引外资、放开更宽领域的方向转变。</p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GTeL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工被法院叫停</a>
 </h2>
 <p>
@@ -41,7 +204,7 @@
 <a href="http://dw.com/zh/%E4%B9%98%E5%8A%A1%E5%91%98%E7%BD%A2%E5%B7%A5%E6%B1%89%E8%8E%8E%E6%8D%9F%E5%A4%B1%E5%B7%A8%E5%A4%A7/a-16213605">汉莎</a>总裁施珀尔（Carsten Spohr）发展廉价航空子公司'欧洲之翼'的计划提出尖锐批评。工会认为公司此举旨在避开德国劳资协定，将就业岗位转移国外，以低廉的工资雇佣国外飞行员。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平向朝鲜发送贺电遭冷遇</a>
 </h2>
@@ -69,7 +232,7 @@
 不过，无论朝鲜如何刻意贬低中国的重要性，北京依然是平壤最主要的战略盟友以及外交上的保护者。而朝鲜努力拉拢的俄罗斯，其所能够提供的经济援助规模依然与中国无法相比。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTdw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后李光耀时代 新加坡迎来首次大选</a>
 </h2>
@@ -308,7 +471,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 另据《南华早报》报道，由于华盛顿的政治气氛被视为对华不够友好，北京将习近平的不少行程安排在西雅图一站。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTBr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Uber抢攻中国市场 已融资12亿美元</a>
 </h2>
@@ -669,75 +832,6 @@ rechts
 
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSqX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国一法院为错判首次"公开道歉"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周一（9月7日），安徽高院在地方报纸上刊登一则"公告"，公告称，安徽法院对该省"豪州兴邦公司集资诈骗案"中原判有罪的19人进行赔礼道歉，恢复其名誉。</p>
-<p>
-2012年，这19人被控使用诈骗方法非法集资罪。</p>
-<p>
-据中国媒体报道称，今年3月20日，安徽高院就做出一系列国家赔偿决定书，确定支付邱超等19人被羁押期间的限制人身自由赔偿金以及20%的精神损害抚慰金。但报道没有解释错判的原因。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18700473/16153400" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16153400_404,00.jpg" alt="China Mordprozess Politiker Bo Xilai Gu Kailai " title="被错判的冤案并不罕见"></a>
-<p>被错判的冤案并不罕见</p>
-</div> <p>
-<strong>“标志性一步”</strong></p>
-<p>
-媒体将安徽高院的"公开道歉"称为"全国首例"。</p>
-<p>
-中国的法院受制于执政党的领导。出于政治因素考量，以及司法程序中过于依赖口供而非证据，导致在死刑等重大案件上的错判并不少见。</p>
-<p>
-而一些冤案在被推翻及当局支付赔偿后，法院几乎从未进行过道歉。</p>
-<p>
-上海交通大学法学教授顾成良（音译）对法新社表示："安徽高院的这种道歉，应该被视为中国司法系统中在对待其错误时取得的进步，具有标志意义。"</p>
-<p>
-他总结说，"这是一个积极的值得肯定的一步。这标志着中国法律制度的进步。标志着法院在作出不公正判决后的一个立场。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GSfy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国人疯了吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周末数千名难民从匈牙利和奥地利入境德国，德国人热情迎接他们的场景着实感人。在德国各地难民们都感受到德国人提供的帮助和温暖，这些是他们长途跋涉的过程中没有经历的。在其它国家这些难民被看作是过境者，并且被迅速送往其它地区。德国联邦总理默克尔说："我们办得到！"很多德国人对此感到自豪，而且他们也有理由为此感到自豪。在德国像是形成了一股新的爱国主义浪潮。人们感到骄傲，因为德国在巨大的阻力下，几乎是在孤立无援的情况下成为成千上万难民的大救星。</p>
-<p>
-上述所言只是德国内部的看法。德国以外的观点则大相径庭。欧洲不少国家并不是以钦佩的眼神注视打量德国的行为，正相反他们对德国的做法表示不解。过去几周欧洲一些国家的媒体纷纷发表评论认为"德国人失去了底限，从一个极端走向另一个极端"。这种毫无顾忌毫无界限是难民就收留的欢迎文化让不少欧洲人感到不寒而栗。</p>
-<p>
-<b>独一无二的德国人</b></p>
-<p>
-这里的问题显然不是欧洲到底要不要接受战争难民的问题。因为答案是显而易见的。现在的问题是局面已经失去了控制，德国完全放弃了对不断增长的难民潮的引导和限制，甚至是有意地让所有难民进入德国境内。这种做法同欧洲其它国家相比显然不同。无论是伦敦、哥本哈根、华沙、里加，布拉格还是布达佩斯，这些国家的政府都表示："如果德国人疯到这种程度，那别裹胁我们一起疯。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18699818/17832283" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17832283_404,00.jpg" alt="Christoph Hasselbach" title="Christoph Hasselbach"></a>
-<p>Christoph Hasselbach</p>
-</div> <p>
-世界上恐怕没有谁能在缺少相关许可的情况下进入到哪个他想去的国家，然后说："我就是要在这里生活！"这个世界上不会有这样的国家，除了德国。而且这不但事关德国，同样也涉及到其它国家。例如匈牙利和奥地利抱怨说，柏林方面一方面吸引难民去德国，另一方面又要求其它国家遵守都柏林协议，照管这些难民。英国人担心这些到达德国的难民以后可能会试图再继续前往英国。因为如果这些难民一旦获得欧盟国家国籍，他们就有权利自由地迁徙到英国。难民问题现在更有可能促成英国退出欧盟。恐怕没有人敢说，英国退出欧盟只是小事一桩。</p>
-<p>
-<b>长期后果</b></p>
-<p>
-虽然英国人现在倍受批评，但是在移民融入的问题上，德国人应该让英国人张嘴说话，因为英国在这方面的经验丰富。绝大多数英国人都拒绝接受更多的移民，这只是一种巧合吗？目前德国国内讨论的差不多只是如何通过行政手段应对解决移民潮，没有人真的去想一想，从长远来看这究竟会带来什么样的后果。</p>
-<p>
-而这却正是一种挑战：正在经历一场根本性变革的社会能不能变得成熟完善？毕竟这样一场变革涉及到生活的方方面面。而且这种可能性到底存在不存在？有一点很重要：这样一场实验，即便失败了，也是不可能中断的。也就是说，我们今天做出的决定会影响到今后的几代人。就像德国人一样，现在不做出调控的人却正是以这种不作为的态度做出了一种决定。</p>
-<p>
-现在到了该重新控制局面的时候了。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

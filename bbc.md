@@ -69,7 +69,7 @@
 </h2>
 <p>中国抗日战争胜利70周年纪念活动结束之际，高龄经济学者茅于轼发微博质疑中共抗战领导地位，引网民热议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_gal_cn_gueen_elizabeth_63" target="bbc-mirror">图辑：英女王在位63年破纪录</a>
 </h2>
