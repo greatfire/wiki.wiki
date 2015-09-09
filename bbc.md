@@ -57,7 +57,7 @@
 </h2>
 <p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>近来的一些评论，给中美两国都提出了这样一个问题：两国应当如何继续交往？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150909_fooc_train_travel_fun" target="bbc-mirror">记者来鸿：美国铁路—老爷车乐趣无穷</a>
 </h2>
 <p>火车晚点？没问题！悠闲自得地搭乘老爷车穿越美国，与陌生人邂逅酣聊、不经意间目睹奇闻轶事，不也正是粉丝乐趣所在？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_general_election" target="bbc-mirror">读者来稿：新加坡的大选季和大卖季</a>
 </h2>
