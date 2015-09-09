@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
+</h2>
+<p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_vid_queen_reign" target="bbc-mirror">视频：女王成为在位时间最长英国君主</a>
 </h2>
 <p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>近来的一些评论，给中美两国都提出了这样一个问题：两国应当如何继续交往？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150909_fooc_train_travel_fun" target="bbc-mirror">记者来鸿：美国铁路—老爷车乐趣无穷</a>
 </h2>
 <p>火车晚点？没问题！悠闲自得地搭乘老爷车穿越美国，与陌生人邂逅酣聊、不经意间目睹奇闻轶事，不也正是粉丝乐趣所在？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_general_election" target="bbc-mirror">读者来稿：新加坡的大选季和大卖季</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
 </h2>
 <p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯韦加斯跑道上起火乘客紧急疏散</a>
-</h2>
-<p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
