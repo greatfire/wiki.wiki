@@ -63,7 +63,7 @@
 </h2>
 <p>欧盟委员会主席容克呼吁欧盟齐心应对移民危机，宣布欧盟的23个成员国需接收共12万寻求庇护者。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_queen_thanks_public" target="bbc-mirror">英女王伊丽莎白二世对各方祝愿表示感谢</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>毛泽东对当代中国意味着什么？习近平是否在学毛泽东、想当毛泽东？21世纪的中国有没有“毛泽东再世”的政治、社会环境？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
 </h2>
