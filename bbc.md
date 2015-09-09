@@ -51,7 +51,7 @@
 </h2>
 <p>毛泽东对当代中国意味着什么？习近平是否在学毛泽东、想当毛泽东？21世纪的中国有没有“毛泽东再世”的政治、社会环境？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
 </h2>
