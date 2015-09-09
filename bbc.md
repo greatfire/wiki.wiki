@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_eu_migrant_quota" target="bbc-mirror">容克呼吁欧盟各国按配额收容12万难民</a>
+</h2>
+<p>欧盟委员会主席容克呼吁欧盟齐心应对移民危机，宣布欧盟的23个成员国需接收共12万寻求庇护者。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_queen_thanks_public" target="bbc-mirror">英女王伊丽莎白二世对各方祝愿表示感谢</a>
 </h2>
 <p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>英国女王伊丽莎白二世将在9月9日英国夏令时间傍晚，成为英国历史上在位最久的君主。BBC整理来自英国报联社（PA）的档案，呈现女王在位63年当中的重要时刻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">世界杯预选赛：香港球迷再嘘中国国歌</a>
-</h2>
-<p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
 </h2>
 <p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
 <p>
