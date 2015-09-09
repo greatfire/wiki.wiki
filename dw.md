@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTL2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰媒：爆炸案主谋为中国人 于案发前离境</a>
 </h2>
@@ -163,7 +163,7 @@
 （本文摘自其它媒体，不代表德国之声观点。）</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GT7S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其地面部队进入伊拉克</a>
 </h2>
