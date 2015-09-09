@@ -39,13 +39,13 @@
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯维加斯跑道上起火乘客紧急疏散</a>
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯维加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_migrant_crisis_eu_plans_quotas" target="bbc-mirror">移民危机：欧盟即将宣布配额计划</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
