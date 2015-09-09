@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
+</h2>
+<p>香港主场球迷在最近一场世界杯预选赛中再次对中国国歌报以嘘声，香港足总官员表示球迷反应“比前两场小”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯韦加斯跑道上起火乘客紧急疏散</a>
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_davos_likeqiang" target="bbc-mirror">夏季达沃斯在即 李克强讲话成关注焦点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_dalian_student" target="bbc-mirror">视频：中国大学生对前景有些什么忧虑？</a>
 </h2>
 <p>中国大学毕业生在经济下滑面前，有哪方面的担忧呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_tw_tsai_double_ten_day" target="bbc-mirror">蔡英文有意出席双十节活动引发各方评论</a>
-</h2>
-<p>台湾反对党民进党主席兼总统参选人蔡英文表示 “有机会参加今年国庆”。国民党表示欢迎， 但同时指出，希望民进党不是基于选举的技术性考虑，而是心中真正有中华民国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
