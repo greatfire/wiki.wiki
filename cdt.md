@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d16mn3mrh1ahq2.cloudfront.net">https://d16mn3mrh1ahq2.cloudfront.net</a><br/><a href="https://d25a5rgbf7bote.cloudfront.net">https://d25a5rgbf7bote.cloudfront.net</a><br/><a href="https://dvewpswql1hhu.cloudfront.net">https://dvewpswql1hhu.cloudfront.net</a><br/><a href="https://d1z2yyj2x19v6b.cloudfront.net">https://d1z2yyj2x19v6b.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d16mn3mrh1ahq2.cloudfront.net">https://d16mn3mrh1ahq2.cloudfront.net</a><br/><a href="https://d1z2yyj2x19v6b.cloudfront.net">https://d1z2yyj2x19v6b.cloudfront.net</a><br/><a href="https://dvewpswql1hhu.cloudfront.net">https://dvewpswql1hhu.cloudfront.net</a><br/><a href="https://d25a5rgbf7bote.cloudfront.net">https://d25a5rgbf7bote.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E6%88%90%E7%AB%8B50%E5%91%A8%E5%B9%B4%E6%8A%A5%E9%81%93/" target="cdt-mirror">【真理部】西藏自治区成立50周年报道</a>
@@ -144,7 +144,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8B%E5%B2%97
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3%E9%83%A8/?category=18271" rel="tag">中宣部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%AA%92%E4%BD%93%E6%9C%AD%E8%AE%B0%EF%BD%9C%E8%A9%B9%E4%B8%87%E6%89%BF%EF%BC%9A%E5%BE%90%E5%BE%90%E8%BE%BE%E5%86%85/" target="cdt-mirror">媒体札记｜詹万承：徐徐达内</a>
 </h2>
@@ -1013,7 +1013,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%8A%A1
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dvewpswql1hhu.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1z2yyj2x19v6b.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -1023,5 +1023,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%8A%A1
                 <td></td>
                 
         
-        <td><a href="https://dvewpswql1hhu.cloudfront.net">https://dvewpswql1hhu.cloudfront.net</a><br/><a href="https://d25a5rgbf7bote.cloudfront.net">https://d25a5rgbf7bote.cloudfront.net</a><br/><a href="https://d1z2yyj2x19v6b.cloudfront.net">https://d1z2yyj2x19v6b.cloudfront.net</a><br/><a href="https://d16mn3mrh1ahq2.cloudfront.net">https://d16mn3mrh1ahq2.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1z2yyj2x19v6b.cloudfront.net">https://d1z2yyj2x19v6b.cloudfront.net</a><br/><a href="https://d25a5rgbf7bote.cloudfront.net">https://d25a5rgbf7bote.cloudfront.net</a><br/><a href="https://dvewpswql1hhu.cloudfront.net">https://dvewpswql1hhu.cloudfront.net</a><br/><a href="https://d16mn3mrh1ahq2.cloudfront.net">https://d16mn3mrh1ahq2.cloudfront.net</a><br/></td>    </tr>
 </table>

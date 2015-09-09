@@ -48,7 +48,7 @@
 <a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A2%9E%E6%8B%A860%E4%BA%BF%E6%AC%A7%E5%85%83%E9%A2%84%E7%AE%97%E6%95%91%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18697199">2016年度预算案</a>的辩论，预计难民问题同样将是辩论的中心议题。按照德国建设部长亨德里克斯(Barbara Hendricks)的估算，为应对大量涌入的难民，德国还需要每年新增35万套价格低廉的住房。亨德里克斯强调，这些住房不仅仅是为难民而建，同样也考虑到德国民众相应群体的需求。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“夏季达沃斯”难成强心针</a>
 </h2>
