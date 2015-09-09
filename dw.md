@@ -41,7 +41,7 @@
 <a href="http://dw.com/zh/%E4%B9%98%E5%8A%A1%E5%91%98%E7%BD%A2%E5%B7%A5%E6%B1%89%E8%8E%8E%E6%8D%9F%E5%A4%B1%E5%B7%A8%E5%A4%A7/a-16213605">汉莎</a>总裁施珀尔（Carsten Spohr）发展廉价航空子公司'欧洲之翼'的计划提出尖锐批评。工会认为公司此举旨在避开德国劳资协定，将就业岗位转移国外，以低廉的工资雇佣国外飞行员。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTep?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平向朝鲜发送贺电遭冷遇</a>
 </h2>
@@ -69,7 +69,7 @@
 不过，无论朝鲜如何刻意贬低中国的重要性，北京依然是平壤最主要的战略盟友以及外交上的保护者。而朝鲜努力拉拢的俄罗斯，其所能够提供的经济援助规模依然与中国无法相比。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTdw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后李光耀时代 新加坡迎来首次大选</a>
 </h2>
@@ -329,7 +329,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 另据彭博社报道，优步在中国运输市场的主要竞争者"滴滴快的"融资近30亿美元。但"滴滴快的"周二拒绝证实报道内容。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：西方在叙利亚能做什么？</a>
 </h2>
@@ -393,7 +393,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 <a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A2%9E%E6%8B%A860%E4%BA%BF%E6%AC%A7%E5%85%83%E9%A2%84%E7%AE%97%E6%95%91%E5%8A%A9%E9%9A%BE%E6%B0%91/a-18697199">2016年度预算案</a>的辩论，预计难民问题同样将是辩论的中心议题。按照德国建设部长亨德里克斯(Barbara Hendricks)的估算，为应对大量涌入的难民，德国还需要每年新增35万套价格低廉的住房。亨德里克斯强调，这些住房不仅仅是为难民而建，同样也考虑到德国民众相应群体的需求。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTLR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“夏季达沃斯”难成强心针</a>
 </h2>
