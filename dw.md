@@ -28,7 +28,7 @@
 阿里巴巴集团于9月通过史上最大IPO融资近250亿美元。目前该公司在中国的市场占有率为80%。阿里巴巴及其附属公司以及合作伙伴活跃在互联网网络和传统实体买卖等多个商业领域之中。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国：镜花水月” 一场中国风的狂欢</a>
 </h2>
@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“西方与中国之间应当多倾听、少指责”</a>
 </h2>
@@ -534,7 +534,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 另据《南华早报》报道，由于华盛顿的政治气氛被视为对华不够友好，北京将习近平的不少行程安排在西雅图一站。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTBr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Uber抢攻中国市场 已融资12亿美元</a>
 </h2>
