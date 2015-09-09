@@ -51,7 +51,7 @@
 </h2>
 <p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_vid_queen_reign" target="bbc-mirror">视频：女王成为在位时间最长英国君主</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国女王伊丽莎白二世9月9日成为英国历史上在位最久的君主，为何英国还是继续采用这么“封建”的君主制？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
