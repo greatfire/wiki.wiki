@@ -45,7 +45,7 @@
       
       </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fanfuqianshao/20150906/15170.html" target="rmjd-mirror">新乡市委原书记李庆贵因廉政主体责任被免 </a>
 </h2>
