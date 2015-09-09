@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d357ka9hpt6sfg.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1m6vxw8mo9h1s.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d357ka9hpt6sfg.cloudfront.net">https://d357ka9hpt6sfg.cloudfront.net</a><br/><a href="https://d1m6vxw8mo9h1s.cloudfront.net">https://d1m6vxw8mo9h1s.cloudfront.net</a><br/><a href="https://d11zyhmnavjso3.cloudfront.net">https://d11zyhmnavjso3.cloudfront.net</a><br/><a href="https://d3n6ciwhybr66v.cloudfront.net">https://d3n6ciwhybr66v.cloudfront.net</a><br/><a href="https://d1t19newrha2kr.cloudfront.net">https://d1t19newrha2kr.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1m6vxw8mo9h1s.cloudfront.net">https://d1m6vxw8mo9h1s.cloudfront.net</a><br/><a href="https://d3n6ciwhybr66v.cloudfront.net">https://d3n6ciwhybr66v.cloudfront.net</a><br/><a href="https://d1imvz68ntq57o.cloudfront.net">https://d1imvz68ntq57o.cloudfront.net</a><br/><a href="https://d309540kw5o8eq.cloudfront.net">https://d309540kw5o8eq.cloudfront.net</a><br/><a href="https://d1h4ywypi92lps.cloudfront.net">https://d1h4ywypi92lps.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90cdtv%E3%80%91%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%A7%98%E5%AF%86%EF%BC%9A%E6%83%8A%E4%BA%BA%E7%9A%84%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D/" target="cdt-mirror">【CDTV】中国的秘密：惊人的贫富差距</a>
@@ -988,7 +988,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d357ka9hpt6sfg.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1imvz68ntq57o.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -998,5 +998,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91
                 <td></td>
                 
         
-        <td><a href="https://d357ka9hpt6sfg.cloudfront.net">https://d357ka9hpt6sfg.cloudfront.net</a><br/><a href="https://d11zyhmnavjso3.cloudfront.net">https://d11zyhmnavjso3.cloudfront.net</a><br/><a href="https://d3n6ciwhybr66v.cloudfront.net">https://d3n6ciwhybr66v.cloudfront.net</a><br/><a href="https://d1t19newrha2kr.cloudfront.net">https://d1t19newrha2kr.cloudfront.net</a><br/><a href="https://d1m6vxw8mo9h1s.cloudfront.net">https://d1m6vxw8mo9h1s.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1imvz68ntq57o.cloudfront.net">https://d1imvz68ntq57o.cloudfront.net</a><br/><a href="https://d1m6vxw8mo9h1s.cloudfront.net">https://d1m6vxw8mo9h1s.cloudfront.net</a><br/><a href="https://d309540kw5o8eq.cloudfront.net">https://d309540kw5o8eq.cloudfront.net</a><br/><a href="https://d3n6ciwhybr66v.cloudfront.net">https://d3n6ciwhybr66v.cloudfront.net</a><br/><a href="https://d1h4ywypi92lps.cloudfront.net">https://d1h4ywypi92lps.cloudfront.net</a><br/></td>    </tr>
 </table>
