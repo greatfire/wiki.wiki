@@ -39,7 +39,7 @@
 </h2>
 <p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国女王伊丽莎白二世将在9月9日英国夏令时间傍晚，成为英国历史上在位最久的君主。BBC整理来自英国报联社（PA）的档案，呈现女王在位63年当中的重要时刻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_uk_queen_longest_ruling" target="bbc-mirror">女王伊莉莎白二世成为英国在位期间最长君主</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>欧洲联盟委员会主席容克即将宣布重新安置移民计划，应对二战后遭遇的空前移民危机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
 </h2>
