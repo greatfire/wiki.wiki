@@ -45,7 +45,7 @@
 </h2>
 <p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_davos_likeqiang" target="bbc-mirror">夏季达沃斯在即 李克强讲话成关注焦点</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国皇家空军上个月在叙利亚利用无人机击杀两名加入伊斯兰国的英国人，引起了不少争议。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_economy" target="bbc-mirror">经济专家称中国反腐对经济有杀伤作用</a>
 </h2>
