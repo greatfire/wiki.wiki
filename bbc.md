@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/09/150909_focusonchina_xi_us_visit" target="bbc-mirror">透视中国：中美能找到共同点吗？</a>
 </h2>
