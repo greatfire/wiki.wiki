@@ -117,7 +117,7 @@
 </h2>
 <p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">世界杯预选赛：香港球迷再嘘中国国歌</a>
 </h2>
