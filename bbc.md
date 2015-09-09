@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯韦加斯跑道上起火乘客紧急疏散</a>
+</h2>
+<p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯维加斯跑道上起火乘客紧急疏散</a>
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯维加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>欧洲联盟委员会主席容克即将宣布重新安置移民计划，应对二战后遭遇的空前移民危机。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_health_snakebite_antidote_shortage" target="bbc-mirror">全球蛇毒血清货罄   威胁万计生命</a>
 </h2>
 <p>廉价劣质产品充斥，欧洲药商停产蛇毒血清；无国界医生警告每年全球数万生命受威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
-</h2>
-<p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
