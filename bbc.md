@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_migrant_crisis_eu_plans_quotas" target="bbc-mirror">移民危机：欧盟即将宣布配额计划</a>
+</h2>
+<p>欧洲联盟委员会主席容克即将宣布重新安置移民计划，应对二战后遭遇的空前移民危机。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150908_uk_china_rollsroyce" target="bbc-mirror">受中国反腐股市影响 劳斯莱斯销售下滑</a>
 </h2>
 <p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_davos_likeqiang" target="bbc-mirror">夏季达沃斯在即 李克强讲话成关注焦点</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
 </h2>
 <p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150908_world_porn_app_attack" target="bbc-mirror">安卓系统发现最新“黄色”勒索软件</a>
-</h2>
-<p>这款软件貌似提供色情内容，一旦有用户点击，就会先利用前向手机镜头秘密拍下使用者照片，然后将手机锁住并在视屏上显示索要500美元赎金的信息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
