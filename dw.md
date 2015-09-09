@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：黄金时代过后还有没有果子摘？</a>
 </h2>
@@ -453,7 +453,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTYO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工 上千航班被取消</a>
 </h2>
@@ -545,7 +545,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 匈牙利22个民间组织在一份共同声明中呼吁布达佩斯政府在解决难民危机的时候尊重人权。共同声明提出，不要迫使难民去犯罪，而是应该人性地去接纳他们。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTTl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里为“电邮门”道歉</a>
 </h2>
@@ -581,7 +581,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“科技冷战” 习近平将出席网络论坛</a>
 </h2>
