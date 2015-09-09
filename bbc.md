@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
+</h2>
+<p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
+</h2>
+<p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_syria_idlib_airbase" target="bbc-mirror">叙利亚反叛分子夺取重要空军基地</a>
 </h2>
 <p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
 <p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/09/150908_china_bonjovi_cancelled" target="bbc-mirror">Bon Jovi苦练中文歌 中国巡演被叫停</a>
-</h2>
-<p>美国摇滚乐队Bon Jovi首次在中国的演唱会被中国当局取消，让歌迷们大失所望。目前取消音乐会的原因还不清楚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_china_davos_likeqiang" target="bbc-mirror">夏季达沃斯在即 李克强讲话成关注焦点</a>
-</h2>
-<p>大连夏季达沃斯论坛即将开幕，中国总理李克强将发表主题讲话。由于中国经济继续受到下行压力，李克强的讲话将再次成为外界关注的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
