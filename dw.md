@@ -598,7 +598,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 另据彭博社报道，优步在中国运输市场的主要竞争者"滴滴快的"融资近30亿美元。但"滴滴快的"周二拒绝证实报道内容。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：西方在叙利亚能做什么？</a>
 </h2>

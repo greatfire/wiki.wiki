@@ -105,13 +105,13 @@
 </h2>
 <p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_election" target="bbc-mirror">新加坡大选投票日前夕选情激烈</a>
 </h2>
 <p>新加坡九天的竞选活动在周三（9日）进入尾声，在“冷静日”之后，选民将在周五做出影响国家未来五年政策方向的重大决定。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_wwii_china_history_cpc_kmt" target="bbc-mirror">中国学者茅于轼加入抗战历史论战引热议</a>
 </h2>
