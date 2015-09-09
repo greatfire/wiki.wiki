@@ -87,13 +87,13 @@
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯韦加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯维加斯跑道上起火乘客紧急疏散</a>
 </h2>
 <p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯维加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_migrant_crisis_eu_plans_quotas" target="bbc-mirror">移民危机：欧盟即将宣布配额计划</a>
 </h2>
