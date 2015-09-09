@@ -27,7 +27,7 @@
 </h2>
 <p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
 </h2>
