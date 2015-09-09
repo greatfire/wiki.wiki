@@ -39,7 +39,7 @@
 </h2>
 <p>为应对海洋活动趋于活跃的中国海军，日本海上自卫队和美国海军部署最新型潜艇水下声波监听系统，由日美共同运用。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>近来的一些评论，给中美两国都提出了这样一个问题：两国应当如何继续交往？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150909_fooc_train_travel_fun" target="bbc-mirror">记者来鸿：美国铁路—老爷车乐趣无穷</a>
 </h2>
 <p>火车晚点？没问题！悠闲自得地搭乘老爷车穿越美国，与陌生人邂逅酣聊、不经意间目睹奇闻轶事，不也正是粉丝乐趣所在？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_general_election" target="bbc-mirror">读者来稿：新加坡的大选季和大卖季</a>
 </h2>
