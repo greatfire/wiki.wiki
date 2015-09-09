@@ -126,7 +126,7 @@
 </h2>
 <p>在这个时代，人人都得背起十字架，无论你愿不愿意，明不明白。<br><img src="http://ww2.sinaimg.cn/large/502310b2jw1evvzgrynvsj20b406smxl.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3885101279042172" target="freeweibo-mirror">我来报告一下事情的最终结果！大跌眼镜！我误会了妹子们！那些妹…</a>
 </h2>
