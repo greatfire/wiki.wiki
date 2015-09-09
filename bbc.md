@@ -21,7 +21,7 @@
 </h2>
 <p>英女王伊莉莎白二世将打破维多利亚女王的记录，成为英国在位期间最长的君主。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_soccer_fans_china_anthem" target="bbc-mirror">香港足总：未知国际足联如何看待嘘国歌</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
