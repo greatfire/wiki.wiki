@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_british_aiways_plane_las-vegas_fire" target="bbc-mirror">英航客机拉斯维加斯跑道上起火乘客紧急疏散</a>
+</h2>
+<p>英国航空公司（BA）一架飞往伦敦的客机在美国拉斯维加斯机场跑道上起火燃烧，机上172名乘客被迫紧急疏散。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_migrant_crisis_eu_plans_quotas" target="bbc-mirror">移民危机：欧盟即将宣布配额计划</a>
 </h2>
 <p>欧洲联盟委员会主席容克即将宣布重新安置移民计划，应对二战后遭遇的空前移民危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150908_hkreview_hk_refugee_situation" target="bbc-mirror">香港观察：香港难民的处境</a>
 </h2>
 <p>不论是欧洲还是香港，难民和移民的处境也苦不堪言，生命和尊严都饱受蹂躏。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150908_gal_hk_uk_architecture" target="bbc-mirror">图辑：在香港感受英式建筑创意</a>
-</h2>
-<p>一场英国设计师的建筑模型与设计原件展，现正于香港中环PMQ 元创方展出，展期至9月23日。上海世博英国馆“种子圣殿”模型也在展品之列。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
