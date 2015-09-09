@@ -86,7 +86,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTYO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉莎飞行员罢工 上千航班被取消</a>
 </h2>
@@ -306,7 +306,7 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 寻求谈判解决手段的尝试将会演变成"外交弹珠游戏"：希望渺茫，旷日持久。这一尝试需要时间，但是被百般折磨的人民却早就没时间了。但是，军事干预也没用，至少也不会百分之百见效。那到底要怎样才能结束这场疯狂的内战呢？目前无人知道答案。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTOi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟委员会力争推行难民分配固定比例</a>
 </h2>
