@@ -63,7 +63,7 @@
 </h2>
 <p>德国总理默克尔说，采取强制配额制决定每个欧盟成员国接收难民人数，是目前应该采取的第一步。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/entertainment/2015/09/150908_china_bonjovi_cancelled" target="bbc-mirror">Bon Jovi苦练中文歌 中国巡演被叫停</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>大连夏季达沃斯论坛即将开幕，中国总理李克强将发表主题讲话。由于中国经济继续受到下行压力，李克强的讲话将再次成为外界关注的焦点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_drone_britons" target="bbc-mirror">视频：英国空军在叙利亚击杀英国人惹争议</a>
 </h2>
