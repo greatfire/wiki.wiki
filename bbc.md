@@ -51,7 +51,7 @@
 </h2>
 <p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/09/150909_focusonchina_xi_us_visit" target="bbc-mirror">透视中国：中美能找到共同点吗？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国抗日战争胜利70周年纪念活动结束之际，高龄经济学者茅于轼发微博质疑中共抗战领导地位，引网民热议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_gal_cn_gueen_elizabeth_63" target="bbc-mirror">图辑：英女王在位63年破纪录</a>
 </h2>
