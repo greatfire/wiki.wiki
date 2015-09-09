@@ -21,7 +21,7 @@
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>领导干部填报个人的家产家事，但不对其进行核实，那么这个防腐败措施就形同虚设。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_syria_idlib_airbase" target="bbc-mirror">叙利亚反叛分子夺取重要空军基地</a>
 </h2>
 <p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/09/150909_focusonchina_xi_us_visit" target="bbc-mirror">透视中国：中美能找到共同点吗？</a>
 </h2>
