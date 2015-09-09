@@ -21,7 +21,7 @@
 </h2>
 <p>中国市场需求量下降，劳斯莱斯豪华轿车的销售额下跌。股市的低迷、经济放缓以及政府反腐使中国买家的购买力受到影响。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150908_us_iran_nuclear" target="bbc-mirror">伊核协议在美争议不断 切尼演讲遭抗议</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>泰国警方说，爆炸案嫌疑犯米尔艾力·玉苏甫已经认罪，他身上有一本中国护照，上面显示出生地是中国新疆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_germany_eu_migrants" target="bbc-mirror">默克尔：实行配额制是解决难民危机第一步</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>大连夏季达沃斯论坛即将开幕，中国总理李克强将发表主题讲话。由于中国经济继续受到下行压力，李克强的讲话将再次成为外界关注的焦点。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150908_vid_drone_britons" target="bbc-mirror">视频：英国空军在叙利亚击杀英国人惹争议</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>英国布鲁耐尔大学教授刘芍佳说，中国的反腐有正面的作用，但同时对官员工作的热情和积极性有负面影响，不作为的现象非常严重。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150908_vietnanmese_refugee_story" target="bbc-mirror">移民危机：感动数万人的难民脸书留言</a>
 </h2>
 <p>一名越南难民把他当初作为难民来到英国的经历贴到脸书上，到目前为止已经有数万人点赞和分享。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150908_coc_talisman_corrupt_officers" target="bbc-mirror">大家谈中国：“护身符”保佑不了贪官</a>
 </h2>
