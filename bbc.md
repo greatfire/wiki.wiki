@@ -57,7 +57,7 @@
 </h2>
 <p>最新民调显示，同中国的关系令美国人感到焦虑，其中排在首位的就是经济问题，包括北京持有的美国国债，就业转移到中国，以及美国的贸易赤字。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_defence" target="bbc-mirror">小野寺五典呼吁中国不要重蹈二战前日本覆辙</a>
 </h2>
