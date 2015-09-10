@@ -50,7 +50,7 @@
 </h2>
 <p>这是最负盛名的美国高中生科学和数学竞赛，孕育过八名诺奖得主。常年资助该赛事的英特尔公司将在2017年撤资，但未解释原因。旧金山——英特尔(Intel)这家全球最大的半导体制造商，打算放弃长久以来对最负盛名的美国高中生科学和数学竞赛的支持。这项竞赛名叫“科学天才奖”(Science Talent Search)，40名决赛入围选手可以来到华盛顿，与政府高官和企业高管会面。其参赛者中曾产生过八名诺贝尔奖得主，以及一些首席执行官、大学教授和获奖科学家。多年来，这个面向“STEM领域”——科学(science)、技术(technology)、工程(engineering)和数学(mathematics...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10apple/" target="nyt-mirror">苹果新品发布会亮点多，iPhone仍是明星</a>
 </h2>
