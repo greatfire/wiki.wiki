@@ -27,7 +27,7 @@
 </h2>
 <p>一对父女协助中国公民假结婚以取得绿卡，周三在美国加州被逮捕。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_bombardier_bii_china" target="bbc-mirror">中国公司欲并购庞巴迪运输公司股权被拒</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
 </h2>
