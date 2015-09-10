@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GUmq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布接受1万叙利亚难民</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）将按照奥巴马总统的愿望，美国今后12个月将接受更多叙利亚难民。白宫发言人恩尼斯特（Josh Earnest）在华盛顿宣布，"总统指示工作人员在下一个财政年度至少允许1万名叙利亚人作为合法难民入境。"2016财政年度从今年10月开始。</p>
+<p>
+<strong>受到国际批评</strong></p>
+<p>
+与欧洲盟友相比，美国接受的叙利亚难民人数很少，因此遭到国际谴责。叙利亚内战爆发4年来，美国迄今共收容了约1500名叙利亚难民。联合国难民署希望美国能收容15000叙利亚人。</p>
+<p>
+白宫发言人恩尼斯特表示，在9月底即将结束的本财政年度中，美国将允许1500名叙利亚难民入境。</p>
+<p>
+仅在约旦的难民营扎塔里（Saatari)就生活着8万叙利亚难民。据估计，叙利亚难民总共多达4百万。</p>
+<p>
+美国政府解释说，接受难民人数相对较低的原因是反恐法中严格的安全审查。来自伊斯兰恐怖组织活跃地区的难民必须接受全面审查，耗时可长达两年。共和党议员警告说，极端分子可能会伪装成难民进入美国。</p>
+
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GUmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北爱首席部长辞职</a>
 </h2>
 <p>
@@ -40,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯否认扩大叙利亚军事部署</a>
 </h2>
@@ -80,7 +101,7 @@
 哈蒙德预计，目前没有迹象显示俄罗斯或伊朗不久后就会放弃对阿萨德政权的支持。同时，没有任何军事解决方案能够让该国的反对派力量或阿萨德政府明显获胜。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUcx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联就香港球迷嘘中国国歌展开调查</a>
 </h2>
@@ -821,79 +842,6 @@ rechts
 <p>
 施寒微：可以这样总结。我倒是觉得，中国民众对本国政府的批判性态度相当强烈。这一方面是一种危险，造成当局总是对民众的倾向作出被动的反应；但另一方面，民意表达也带来了重大机遇。以今日欧洲为例，民众对入境的难民持积极欢迎的态度，这对整个事态起到了非常正面的作用。在中国，民意也起到过不少积极作用。比如一些自发形成的抗议活动，使得当局作出了积极的回应。中国也有多元化的声音。至于这种趋势是否会发展成为议会民主、多党制，我想我们还需要继续观察。不同文化之间，应该相互坦诚的交流，而这种交流的前提则是双方不是心怀恐惧的相互指责，而是相互倾听、相互提问。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GTef?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强称中国经济增长在“合理区间”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国总理李克强在大连举行的夏季达沃斯论坛上表示，尽管经济表现近期出现"波动"，北京仍将坚持市场开放的改革路线。</p>
-<p>
-近期中国股市崩盘、制造业和出口下滑，引发国际金融市场忧虑。</p>
-<p>
-中国央行、财政部和证监会上周末发表相似声明称，"股市调整已大致到位，金融市场可望更为稳定"。</p>
-<p>
-<b>"防范系统性金融风险"</b></p>
-<p>
-分析认为，李克强的表态意在安抚外国投资者：中国的市场环境将保持稳定。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18703581/16898238" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16898238_404,00.jpg" alt="China Finanzmarkt Juni 2013"></a>
-
-</div> 近两年来，中国经济持续降温，中国领导人试图实现从依靠出口和投资向扩大内需的转型。但外界仍担心中国经济"硬着陆"及其政治后果，特别是7月和8月贸易与工业表现下滑。
-<p>
-李克强表示，今年约7%的政府经济增长预测是可以接受的，只要能产生足够的就业岗位。</p>
-<p>
-李克强还表示，中国股市"在6、7月份也发生异常波动"，有关方面采取措施稳定市场，"防范住了系统性金融风险"。他说："这样做不是要代替或削弱市场功能。"</p>
-<p>
-<b>人民币汇率改革："躺枪"</b></p>
-<p>
-李克强同时强调，北京并无意图让人民币持续贬值。</p>
-<p>
-中国政府称，人民币汇率的改革旨在加强市场导向，但外界担忧此举旨在刺激中国出口并可能引发全球"货币战"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%8F%E5%AD%A3%E8%BE%BE%E6%B2%83%E6%96%AF%E9%9A%BE%E6%88%90%E5%BC%BA%E5%BF%83%E9%92%88/a-18702389" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“夏季达沃斯”难成强心针</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国总理李克强将在大连“夏季达沃斯论坛”，即世界经济论坛第九届新领军者年会上公布新经济政策的细节。但分析家认为，在中国经济增速不断放缓的背景下，他很难提振投资者的情绪。 (08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%96%B0%E5%B8%B8%E6%80%81/a-18209955" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：中国的新常态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国之声专栏作者泽林指出，中国总理李克强在达沃斯世界经济论坛上向全世界宣告了中国“新常态”的到来。 (23.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>李克强表示，人民币"持续贬值"将损害中国出口商利益，因为外国客户将推迟下单。他说，出口商向他表示希望汇率保持稳定。"人民币汇率能够在合理、均衡的水平上保持基本稳定。有的时候用中国的话讲'躺着也会中枪'"。</p>
-<p>
-他说，人民币的国际化，将由市场来选择，有一个过程。</p>
-<p>
-李克强还表示，中国政府将进一步向外国企业开放市场。有批评认为，北京在实现以市场力量为经济主体的改革中进程缓慢。</p>
-<p>
-本周，欧洲在华商会发布报告，认为部分领域的监管在"走回头路"。报告提及外国电脑安全产品的市场准入受到限制。</p>
-<p>
-李克强表示，中国在向更多吸引外资、放开更宽领域的方向转变。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
