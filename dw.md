@@ -115,7 +115,7 @@ rechts
 阿里巴巴集团于9月通过史上最大IPO融资近250亿美元。目前该公司在中国的市场占有率为80%。阿里巴巴及其附属公司以及合作伙伴活跃在互联网网络和传统实体买卖等多个商业领域之中。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTi1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国：镜花水月” 一场中国风的狂欢</a>
 </h2>
@@ -165,7 +165,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“西方与中国之间应当多倾听、少指责”</a>
 </h2>
@@ -382,7 +382,7 @@ rechts
 不过，无论朝鲜如何刻意贬低中国的重要性，北京依然是平壤最主要的战略盟友以及外交上的保护者。而朝鲜努力拉拢的俄罗斯，其所能够提供的经济援助规模依然与中国无法相比。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTdw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">后李光耀时代 新加坡迎来首次大选</a>
 </h2>
