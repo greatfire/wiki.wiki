@@ -93,7 +93,7 @@
 </h2>
 <p>《金融时报》发表一篇署名文章，分析印度是否真的能够取代中国成为驱动全球经济的引擎？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_gm_embryos" target="bbc-mirror">研究报告：基因改造胚胎“必不可少”</a>
 </h2>
