@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GUCN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌欲杀回马枪返华之路不轻松</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 五年前，谷歌因拒绝继续配合中国大陆当局审查其搜索结果而决定退出中国。这一决定也导致谷歌公司的大部分产品都和中国这一全球最大规模的互联网市场无缘。</p>
+<p>
+云智联公司CEO、曾经在谷歌中国担任高管的田行智(Andy Tian)指出，一旦谷歌重返中国，就能有机会向其他业务扩张，而Google Play就是一块跳板。</p>
+<p>
+目前，谷歌官方拒绝对其重返中国计划置评，而只是表示，皮查伊(Sundar Pichai)的表态只是在探寻Google Play业务进入中国市场的可能性。</p>
+<p>
+分析人士指出，谷歌五年前退出中国，已经导致该互联网巨头在中国失去了几乎所有的阵地。不论是搜索业务、还是在线视频产品，其在华市场份额都被百度、腾讯、奇虎等中国本土网络企业占据，后者提供的产品取代、甚至超越了谷歌公司的服务。</p>
+<p>
+而且，在中国以及其他亚洲国家市场，移动用户也并不完全依靠应用商店来获取第三方应用程序。比如腾讯公司提供的微信，拥有6亿用户；该软件除了提供主打的即时通信功能外，还支持游戏平台、呼叫出租车、移动金融支付等各类其他功能。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18705671/18640040" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640040_404,00.jpg" alt="Sundar Pichai Google Manager USA " title="总裁皮查伊透露谷歌将重返中国。"></a>
+<p>总裁皮查伊透露谷歌将重返中国。</p>
+</div> <p>
+<b>中国太大</b> <b>不可忽视</b></p>
+<p>
+尽管面临着许多困难，但是谷歌依然无法忽视中国这一巨大的市场。竞争对手苹果公司主动迎合中国大陆的法规，今年第二季度该公司在大中华区的营业额达到了132亿美元；大中华区现在已经成为了苹果公司第二大的销售市场。</p>
+<p>
+业内人士怀疑，谷歌意图通过Google Play应用商店来重返中国的计划很难成功。目前，中国本土企业已经在该市场站稳脚跟，此外，重返中国也意味着谷歌必须遵守当地的法规，其中包括将所有数据存储在中国、按照要求进行相应内容审查等等。这些都将是棘手的问题。</p>
+<p>
+多伦多大学的商业伦理研究专家麦克唐纳(Chris MacDonald)则认为，谷歌公司选择应用商店作为跳板，其实是一条捷径。他指出，中国相关部门会认为，相比搜索业务以及电子邮件业务，应用商店的威胁性相对较小。这能够减小中国政府进行干涉的频率。</p>
+<p>
+麦克唐纳说："中国政府不太可能来问谁下载了俄罗斯方块。如果谷歌公司在华不经营敏感业务，中国政府也将无从去向谷歌讨要敏感信息。"</p>
+<p>
+荷兰Newzoo市场咨询公司总裁沃尔曼(Peter Warman)表示，中国已经在今年成为全球投资市盈率最高的手机游戏市场，盈利总额高达60亿美元。沃尔曼指出，手机应用市场的消费中，游戏消费占据9成。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E6%88%96%E6%9C%80%E6%97%A9%E4%BB%8A%E7%A7%8B%E9%87%8D%E8%BF%94%E4%B8%AD%E5%9B%BD/a-18695212" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌或最早今秋重返中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据媒体报道称，阔别中国五年后，美国互联网巨擘谷歌将有望重返中国市场。也有专家对此表示质疑。 (05.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E9%87%8D%E7%BB%84%E6%9B%B4%E5%90%8Dalphabet-%E4%B8%AD%E5%9B%BD%E8%BF%85%E9%80%9F%E5%B1%8F%E8%94%BD%E6%96%B0%E5%9F%9F%E5%90%8D/a-18640120" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌重组更名Alphabet 中国迅速屏蔽新域名</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>互联网巨头谷歌对企业结构进行全面改组，并成立新的母公司，名为Alphabet。但该公司的域名www.abc.xyz上线不久后便在中国遭到屏蔽。 (11.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E6%92%A4%E6%B6%88%E4%BF%A1%E4%BB%BB%E8%AF%81%E4%B9%A6-%E7%BD%91%E4%BF%A1%E5%8A%9E%E9%9A%BE%E4%BB%A5%E6%8E%A5%E5%8F%97/a-18359034" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌撤消信任证书 网信办：难以接受</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>谷歌和中国当局的关系又出现新的裂痕。谷歌宣布不再承认中国网信办颁发的信任证书，网信办则对此举表示“难以理解和接受”。 (02.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/gmail%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E5%B0%81-%E6%88%96%E5%9B%A0%E9%98%B2%E7%81%AB%E9%95%BF%E5%9F%8E%E4%BD%9C%E7%A5%9F/a-18155438" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">Gmail在中国被封 或因防火长城作祟</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在经过数月登陆不畅等问题后，全球最大电邮服务、谷歌的Gmail在中国被封锁。有呼吁言论自由的权利组织称，是中国的防火长城造成了Gmail的沦陷。中国外交部发言人称不了解相关情况。 (29.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+目前，Google Play应用商店虽然没有遭到中国当局的完全屏蔽，但在中国的用户数量却只有约2100万--远远低于8亿中国手机用户这一数字。沃尔曼指出，中国的本土应用商店主要由奇虎、腾讯以及百度这些本国企业打造，占据了2/3的市场份额。这些企业不太可能将自己的市场优势拱手让人。</p>
+<p>
+此外，还有华为、小米等手机制造商，它们自己就向消费者提供自家的应用商店。亚洲移动市场分析专家普恰(Shiv Putcha)指出，谷歌现在重返中国市场未免有些太晚。还有分析人士则表示，中国市场并不一定需要一个完全由谷歌控制的应用商店。亚太地区移动广告市场协会（MMA）总经理达德瓦(Rohit Dadwal)就指出，中国市场绝非未开垦的处女地，而是一个高度细分的市场，"但是每一个细分市场都有其价值。"</p>
+<p>
+云智联公司CEO田行智指出，谷歌以应用商店为跳板重返中国，最大的收益者将是外国的应用开发人员，他们将得以进入中国市场。荷兰的市场分析专家沃尔曼也表示，当前，中国盈利排名前100的游戏中，只有大约10个是由境外企业开发、发行的。</p>
+<p>
+图片社交应用Nice的产品经理摩尔利(Adam Morley)强调，如果谷歌能够成功重返中国市场，这对整个市场的生态将有正面影响，"但这条道路将十分艰难。"</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GU3w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：数字游戏</a>
 </h2>
 <p>
@@ -845,46 +930,6 @@ Petra L.踢踹绊倒难民的视频在网络上被曝光后，N1TV电视台主�
 <p>
 共和党全国委员会摩尔（Allison Moore）则批评称，"希拉里·克林顿唯一后悔的是事迹暴露而且民调下滑"。她还表示，希拉里"游走在政府透明法规边缘的行为将我们的国家安全置于险境"。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GTQI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“科技冷战” 习近平将出席网络论坛</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平9月23日将在西雅图出席北京主办的一场科技论坛。据《纽约时报》报道，中国网信办主任鲁炜将在论坛上扮演重要角色。受到邀请的中国IT巨头包括百度总裁李彦宏和阿里巴巴创始人马云，受到邀请的美国公司则包括苹果、Facebook、IBM、谷歌和Uber。据消息人士透露，苹果总裁库克计划出席论坛。该论坛由微软联合主办。此外，习近平还将与微软创始人比尔·盖茨在后者的湖边别墅共进晚餐。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AF%B4%E6%9C%9F%E5%BE%85%E8%AE%BF%E7%BE%8E-%E8%B5%96%E6%96%AF%E8%B0%88%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82/a-18680726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平说期待访美 赖斯谈求同存异</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五，习近平在人民大会堂会见了美国总统国家安全事务助理赖斯。赖斯此行是为习近平下月访美作准备，而双方的会面也透露出中美关系中的一些紧张与分歧。 (29.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E8%AE%BF%E5%8D%8E%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E9%93%BA%E8%B7%AF/a-18679062" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赖斯访华为习近平访美铺路</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国家安全顾问苏珊·赖斯本周五访问北京，为中国国家主席习近平9月对美国的国事访问扫清障碍。作为全球最大的两个经济体，中美有着诸多共同感兴趣的议题，但在从网络安全到南海争端的各个领域，双方也存在严重分歧。 (28.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>习近平访美前夕，华盛顿发出警告，将对窃取网络贸易机密的公司实施制裁。该警告的对象也包含中国公司。过去数年来，中美两国陷入一种"科技冷战"的局面。与此同时，美中两国对互联网管理的立场也存在重大分歧。美国支持开放互联网，中国则呼吁捍卫"网络主权"。一名不愿透露姓名的美国官员向《纽约时报》表示，由于华盛顿批评网络袭击以及美国在华企业的运作空间收缩，这一科技论坛旨在为习近平访问华盛顿的行程"添脂抹粉"。</p>
-<p>
-位于美国西海岸的西雅图所在的华盛顿州是习近平访美的首站。该州对华出口额居首位。1993年，时任中国国家主席江泽民曾与时任美国总统克林顿在西雅图会晤，为1989年后两国最高级别领导人首次会晤。2006年，时任中国国家主席胡锦涛与比尔·盖茨在西雅图会晤。后者表示愿为胡锦涛提供个人技术咨询。</p>
-<p>
-另据《南华早报》报道，由于华盛顿的政治气氛被视为对华不够友好，北京将习近平的不少行程安排在西雅图一站。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
