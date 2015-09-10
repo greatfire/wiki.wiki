@@ -32,7 +32,7 @@
 去年夏天，“伊斯兰国”占领伊拉克和叙利亚的大片地区。该极端武装组织多次杀害西方国家人质，并公布一些斩首视频。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTul?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新难民潮：丹麦中断与德国间列车运行</a>
 </h2>
