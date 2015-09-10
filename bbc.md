@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
+</h2>
+<p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
+</h2>
+<p>美国国家情报局局长克拉珀说，中国继续对美国利益发起网络间谍活动，其针对的目标包括美国国家安全信息，敏感的经济数据和知识产权。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
 </h2>
 <p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国总理李克强在夏季达沃斯论坛上回应外界对中国实体经济和资本市场的猜测时表示中国宏观经济“缓中趋稳，稳中向好”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_int_li_ang" target="bbc-mirror">人物访谈：台湾“反父权女性作家”李昂</a>
 </h2>
@@ -111,7 +123,7 @@
 </h2>
 <p>中国军方将在周五至周日于台湾海峡举行实弹射击军事演习。与此同时，海峡对岸的台湾军队现正进行实兵演练的“汉光31号演习”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
 </h2>
 <p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_davos_economy_li-keqiang" target="bbc-mirror">达沃斯论坛：李克强强调中国经济不会硬着陆</a>
-</h2>
-<p>2015夏季达沃斯论坛在大连召开。中国总理李克强在论坛开幕式上发表讲话时强调，中国经济不会硬着陆，这不是空话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_fbi_ohio_professor_china" target="bbc-mirror">美联邦调查局调查一位美籍华裔教授</a>
-</h2>
-<p>美国媒体说，美国联邦调查局正在调查曾经参与美国太空总署火星探测计划的美籍华裔教授是否与中国研究人员分享了美国的机密技术。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
