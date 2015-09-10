@@ -45,7 +45,7 @@
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
 </h2>
