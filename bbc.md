@@ -69,7 +69,7 @@
 </h2>
 <p>中国总理李克强在夏季达沃斯论坛上回应外界对中国实体经济和资本市场的猜测时表示中国宏观经济“缓中趋稳，稳中向好”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_int_li_ang" target="bbc-mirror">人物访谈：台湾“反父权女性作家”李昂</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>考古学者在南非岩穴中发现的尸骨残骸经考证，被命名为纳勒迪人，属人类的一个新物种。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
 </h2>
