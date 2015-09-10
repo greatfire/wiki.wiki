@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
+</h2>
+<p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
 </h2>
 <p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_taiwan_military_drill" target="bbc-mirror">中国军方将于台湾海峡举行实弹军事演习</a>
 </h2>
 <p>中国军方将在周五至周日于台湾海峡举行实弹射击军事演习。与此同时，海峡对岸的台湾军队现正进行实兵演练的“汉光31号演习”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
-</h2>
-<p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
