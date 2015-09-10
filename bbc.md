@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
+</h2>
+<p>德国副总理加布里尔说，欧盟接收16万新避难申请的计划是杯水车薪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_likeqiang_davos_speech" target="bbc-mirror">观察：李克强的达沃斯演讲有何新意？</a>
 </h2>
 <p>中国总理李克强在夏季达沃斯论坛上回应外界对中国实体经济和资本市场的猜测时表示中国宏观经济“缓中趋稳，稳中向好”。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_davos_economy_li-keqiang" target="bbc-mirror">达沃斯论坛：李克强强调中国经济不会硬着陆</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>美国媒体说，美国联邦调查局正在调查曾经参与美国太空总署火星探测计划的美籍华裔教授是否与中国研究人员分享了美国的机密技术。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_sham_marriage" target="bbc-mirror">两名协助中国公民假结婚中介于美国加州被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_bombardier_bii_china" target="bbc-mirror">中国公司欲并购庞巴迪运输公司股权被拒</a>
 </h2>
 <p>中国国有投资公司提出并购该加拿大交通运输制造商铁路业务的大部分股权，但有分析指这宗可能的交易会为加国带来政治压力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
-</h2>
-<p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

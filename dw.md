@@ -46,7 +46,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 香港足总行政总裁薛基辅表示，如果国际足联采取制裁措施，香港方面会认为相关制裁并不公平。他说："如果人们看到，我们是如何努力劝告球迷尊重中国国歌的话，制裁会让我们感到十分失望。"</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：裁什么军，扩什么军？</a>
 </h2>
@@ -252,7 +252,7 @@ rechts
 图片社交应用Nice的产品经理摩尔利(Adam Morley)强调，如果谷歌能够成功重返中国市场，这对整个市场的生态将有正面影响，"但这条道路将十分艰难。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GU3w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：数字游戏</a>
 </h2>
