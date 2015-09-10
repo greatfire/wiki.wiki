@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》发表一篇署名文章，分析印度是否真的能够取代中国成为驱动全球经济的引擎？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_gm_embryos" target="bbc-mirror">研究报告：基因改造胚胎“必不可少”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
 </h2>
