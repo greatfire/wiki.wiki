@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
+</h2>
+<p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_davos_economy_li-keqiang" target="bbc-mirror">达沃斯论坛：李克强强调中国经济不会硬着陆</a>
 </h2>
 <p>2015夏季达沃斯论坛在大连召开。中国总理李克强在论坛开幕式上发表讲话时强调，中国经济不会硬着陆，这不是空话。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_fbi_ohio_professor_china" target="bbc-mirror">美联邦调查局调查一位美籍华裔教授</a>
+</h2>
+<p>美国媒体说，美国联邦调查局正在调查曾经参与美国太空总署火星探测计划的美籍华裔教授是否与中国研究人员分享了美国的机密技术。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
 </h2>
 <p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150909_coc_leaders_possessions" target="bbc-mirror">大家谈中国：严查瞒报家产家事的干部</a>
-</h2>
-<p>领导干部填报个人的家产家事，但不对其进行核实，那么这个防腐败措施就形同虚设。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_syria_idlib_airbase" target="bbc-mirror">叙利亚反叛分子夺取重要空军基地</a>
-</h2>
-<p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
