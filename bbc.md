@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_sham_marriage" target="bbc-mirror">两名协助中国公民假结婚中介于美国加州被捕</a>
+</h2>
+<p>一对父女协助中国公民假结婚以取得绿卡，周三在美国加州被逮捕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
 </h2>
 <p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150909_fooc_train_travel_fun" target="bbc-mirror">记者来鸿：美国铁路—老爷车乐趣无穷</a>
 </h2>
 <p>火车晚点？没问题！悠闲自得地搭乘老爷车穿越美国，与陌生人邂逅酣聊、不经意间目睹奇闻轶事，不也正是粉丝乐趣所在？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_general_election" target="bbc-mirror">读者来稿：新加坡的大选季和大卖季</a>
-</h2>
-<p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
