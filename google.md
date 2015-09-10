@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://www.kuaiso.hk/">http://www.kuaiso.hk/</a></li>
     <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     </ul>

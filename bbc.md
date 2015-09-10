@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
+</h2>
+<p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
 </h2>
 <p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/09/150910_twletter_lienchan_beijing_parade" target="bbc-mirror">台湾来鸿：连战阅兵行反映的台湾社会</a>
+</h2>
+<p>曾任台湾前副总统、行政院长、国民党主席等一系列要职的连战参加中国九三阅兵，连日来在台湾遭到舆论一面倒的批判，然而这似乎反映的仅是台湾社会的一个表象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150910_fooc_azerbaijan_journalist" target="bbc-mirror">记者来鸿：调查高官腐败女记者锒铛入狱</a>
+</h2>
+<p>阿塞拜疆著名女记者因追查官员腐败先是被“抹黑”—遭人偷拍性录像上网公开，现在面临七年牢狱。铁窗之后她仍然决意不罢手。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_defence" target="bbc-mirror">小野寺五典呼吁中国不要重蹈二战前日本覆辙</a>
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
-</h2>
-<p>为应对海洋活动趋于活跃的中国海军，日本海上自卫队和美国海军部署最新型潜艇水下声波监听系统，由日美共同运用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
-</h2>
-<p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_vid_queen_reign" target="bbc-mirror">视频：女王成为在位时间最长英国君主</a>
-</h2>
-<p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
