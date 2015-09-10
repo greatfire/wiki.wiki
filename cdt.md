@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2ddctdleqh2l7.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3v99jlshvdydl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d2ddctdleqh2l7.cloudfront.net">https://d2ddctdleqh2l7.cloudfront.net</a><br/><a href="https://dgi698eqxuykz.cloudfront.net">https://dgi698eqxuykz.cloudfront.net</a><br/><a href="https://d1uddprl7sjss7.cloudfront.net">https://d1uddprl7sjss7.cloudfront.net</a><br/><a href="https://d3fzs14y9gwqjb.cloudfront.net">https://d3fzs14y9gwqjb.cloudfront.net</a><br/><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d3fzs14y9gwqjb.cloudfront.net">https://d3fzs14y9gwqjb.cloudfront.net</a><br/><a href="https://dgi698eqxuykz.cloudfront.net">https://dgi698eqxuykz.cloudfront.net</a><br/><a href="https://d1uddprl7sjss7.cloudfront.net">https://d1uddprl7sjss7.cloudfront.net</a><br/><a href="https://d2ddctdleqh2l7.cloudfront.net">https://d2ddctdleqh2l7.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%AD%A6%E6%9C%AF%E4%B8%AD%E5%9B%BD%EF%BD%9C%E5%8D%9A%E5%AF%BC%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%EF%BC%9A%E5%8D%83%E7%96%AE%E7%99%BE%E5%AD%94%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91/" target="cdt-mirror">学术中国｜博导调查报告：千疮百孔的中国农村</a>
@@ -166,7 +166,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AF%9B%E5%B7%A6
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%85%B1%E7%94%9F%E6%B4%BB/?category=18271" rel="tag">公共生活</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%8D%E5%AF%B9/?category=18271" rel="tag">反对</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%99%E7%AB%8B%E5%B9%B3/?category=18271" rel="tag">孙立平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB/?category=18271" rel="tag">政治</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E5%8C%96/?category=18271" rel="tag">政治化</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E8%A7%81/?category=18271" rel="tag">政见</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%8B%E5%8F%8B%E5%9C%88/?category=18271" rel="tag">朋友圈</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E5%8A%9B/?category=18271" rel="tag">权力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82/?category=18271" rel="tag">求同存异</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8A%AC%E5%84%92/?category=18271" rel="tag">犬儒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8A%AC%E5%84%92%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">犬儒主义</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%AB%AF%E4%BC%A0%E5%AA%92%EF%BD%9C%E7%BB%B4%E5%90%BE%E5%B0%94%E6%97%8F%E5%A4%96%E9%80%83%E4%B8%8E%E5%8A%A0%E5%85%A5%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%A4%A7%E8%B5%B7%E5%BA%95/" target="cdt-mirror">端传媒｜维吾尔族外逃与加入伊斯兰国大起底</a>
 </h2>
@@ -732,7 +732,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3v99jlshvdydl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2ddctdleqh2l7.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -742,5 +742,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
                 <td></td>
                 
         
-        <td><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d1uddprl7sjss7.cloudfront.net">https://d1uddprl7sjss7.cloudfront.net</a><br/><a href="https://d2ddctdleqh2l7.cloudfront.net">https://d2ddctdleqh2l7.cloudfront.net</a><br/><a href="https://dgi698eqxuykz.cloudfront.net">https://dgi698eqxuykz.cloudfront.net</a><br/><a href="https://d3fzs14y9gwqjb.cloudfront.net">https://d3fzs14y9gwqjb.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2ddctdleqh2l7.cloudfront.net">https://d2ddctdleqh2l7.cloudfront.net</a><br/><a href="https://dgi698eqxuykz.cloudfront.net">https://dgi698eqxuykz.cloudfront.net</a><br/><a href="https://d1uddprl7sjss7.cloudfront.net">https://d1uddprl7sjss7.cloudfront.net</a><br/><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d3fzs14y9gwqjb.cloudfront.net">https://d3fzs14y9gwqjb.cloudfront.net</a><br/></td>    </tr>
 </table>
