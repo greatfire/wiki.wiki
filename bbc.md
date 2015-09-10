@@ -117,7 +117,7 @@
 </h2>
 <p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_davos_economy_li-keqiang" target="bbc-mirror">达沃斯论坛：李克强强调中国经济不会硬着陆</a>
 </h2>
