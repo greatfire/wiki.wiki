@@ -38,7 +38,7 @@
 </h2>
 <p>澳大利亚将额外接收1万2千名叙利亚及伊拉克难民，并将在叙境内开展针对伊斯兰国的空袭行动。（中文网欢迎读者试译本文。）摘要：澳大利亚总理阿博特周三宣布，该国将额外接受12000名来自伊拉克和叙利亚的难民，并将在叙利亚境内开展针对伊斯兰国(ISIS)的空袭行动。阿博特表示，接收难民时将优先考虑妇女、儿童、遭迫害的少数族裔家庭，和已经在约旦、黎巴嫩和土耳其寻求暂时避难的人。目前澳大利亚每年按13750人的额度接收难民。Prime Minister Tony Abbott of Australia said on Wednesday that his country would take an add...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150910/cc10queen/" target="nyt-mirror">伊丽莎白女王成为英国在位时间最长君主（英文）</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10techfix/" target="nyt-mirror">测评：iOS 9到底有什么不同？</a>
 </h2>
