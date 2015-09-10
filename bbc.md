@@ -45,7 +45,7 @@
 </h2>
 <p>台湾作家李昂以《杀夫》、《北港香炉人人插》等著作知名，但是也因为大胆描述父权主义社会下的女性而受到批评。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150910_coc_convenient_store" target="bbc-mirror">大家谈中国：无人便利店与社会诚信</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>曾任台湾前副总统、行政院长、国民党主席等一系列要职的连战参加中国九三阅兵，连日来在台湾遭到舆论一面倒的批判，然而这似乎反映的仅是台湾社会的一个表象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150910_fooc_azerbaijan_journalist" target="bbc-mirror">记者来鸿：调查高官腐败女记者锒铛入狱</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
 </h2>
