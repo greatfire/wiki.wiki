@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
+</h2>
+<p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>在遗传学问题上举足轻重的辛克斯顿集团（Hinxton Group）研究小组发表报告说，在胚胎早期编辑遗传密码对研究“有重大价值”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_human_relatives_found" target="bbc-mirror">南非骸骨化石：“纳勒迪人”是人类近亲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
 </h2>
 <p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
-</h2>
-<p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
