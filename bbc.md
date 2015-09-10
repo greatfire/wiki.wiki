@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_bombardier_bii_china" target="bbc-mirror">中国公司欲并购庞巴迪运输公司股权被拒</a>
+</h2>
+<p>中国国有投资公司提出并购该加拿大交通运输制造商铁路业务的大部分股权，但有分析指这宗可能的交易会为加国带来政治压力。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
 </h2>
 <p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_syria_idlib_airbase" target="bbc-mirror">叙利亚反叛分子夺取重要空军基地</a>
 </h2>
 <p>叙利亚西北部伊德利布省的空军基地落在反叛分子手上，意味着阿萨德总统的部队差不多完全失去该省的控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/09/150909_focusonchina_xi_us_visit" target="bbc-mirror">透视中国：中美能找到共同点吗？</a>
-</h2>
-<p>近来的一些评论，给中美两国都提出了这样一个问题：两国应当如何继续交往？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
