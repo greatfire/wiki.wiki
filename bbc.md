@@ -21,7 +21,7 @@
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/09/150910_twletter_lienchan_beijing_parade" target="bbc-mirror">台湾来鸿：连战阅兵行反映的台湾社会</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>2015夏季达沃斯论坛在大连召开。中国总理李克强在论坛开幕式上发表讲话时强调，中国经济不会硬着陆，这不是空话。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_fbi_ohio_professor_china" target="bbc-mirror">美联邦调查局调查一位美籍华裔教授</a>
 </h2>
