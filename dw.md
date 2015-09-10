@@ -200,7 +200,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUHv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯兰式融资 中国企业试水</a>
 </h2>
@@ -213,7 +213,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 一般来说，伊斯兰融资的模式是用例如土地、不动产在内的实体财产为贷款抵押。其背景是古兰经规定不能收取贷款利息。所以，融资方的收益主要来自利润分成。同时，古兰经还禁止投机或承担巨大风险。由全球领先的20个发达和新兴国家组成的G20国集团已经计划让伊斯兰融资模式在全球投资领域中扮演更大的角色。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟接收更多叙利亚难民</a>
 </h2>
