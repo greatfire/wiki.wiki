@@ -21,7 +21,7 @@
 </h2>
 <p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_quake_anniversary" target="bbc-mirror">特稿：汶川震后7年 走进四川阿坝藏区</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_eu_migrant_quota" target="bbc-mirror">容克呼吁欧盟各国按配额收容12万难民</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_ana_uk_monarchy" target="bbc-mirror">百年传统：为何英国仍然继续拥抱君主制</a>
 </h2>
