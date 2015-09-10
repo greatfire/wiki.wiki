@@ -27,7 +27,7 @@
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>为应对海洋活动趋于活跃的中国海军，日本海上自卫队和美国海军部署最新型潜艇水下声波监听系统，由日美共同运用。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>英国女王伊丽莎白二世9月9日成为英国历史上在位最久的君主，为何英国还是继续采用这么“封建”的君主制？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
 <p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
 </h2>
 <p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
 </h2>
