@@ -32,7 +32,7 @@
 </h2>
 <p>澳大利亚将额外接收1万2千名叙利亚及伊拉克难民，并将在叙境内开展针对伊斯兰国的空袭行动。（中文网欢迎读者试译本文。）摘要：澳大利亚总理阿博特周三宣布，该国将额外接受12000名来自伊拉克和叙利亚的难民，并将在叙利亚境内开展针对伊斯兰国(ISIS)的空袭行动。阿博特表示，接收难民时将优先考虑妇女、儿童、遭迫害的少数族裔家庭，和已经在约旦、黎巴嫩和土耳其寻求暂时避难的人。目前澳大利亚每年按13750人的额度接收难民。Prime Minister Tony Abbott of Australia said on Wednesday that his country would take an add...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150910/cc10queen/" target="nyt-mirror">伊丽莎白女王成为英国在位时间最长君主（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>这是最负盛名的美国高中生科学和数学竞赛，孕育过八名诺奖得主。常年资助该赛事的英特尔公司将在2017年撤资，但未解释原因。旧金山——英特尔(Intel)这家全球最大的半导体制造商，打算放弃长久以来对最负盛名的美国高中生科学和数学竞赛的支持。这项竞赛名叫“科学天才奖”(Science Talent Search)，40名决赛入围选手可以来到华盛顿，与政府高官和企业高管会面。其参赛者中曾产生过八名诺贝尔奖得主，以及一些首席执行官、大学教授和获奖科学家。多年来，这个面向“STEM领域”——科学(science)、技术(technology)、工程(engineering)和数学(mathematics...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10apple/" target="nyt-mirror">苹果新品发布会亮点多，iPhone仍是明星</a>
 </h2>
