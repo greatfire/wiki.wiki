@@ -69,7 +69,7 @@
 </h2>
 <p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_ana_uk_monarchy" target="bbc-mirror">百年传统：为何英国仍然继续拥抱君主制</a>
 </h2>
