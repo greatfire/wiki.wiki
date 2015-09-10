@@ -32,7 +32,7 @@
 </h2>
 <p>澳大利亚将额外接收1万2千名叙利亚及伊拉克难民，并将在叙境内开展针对伊斯兰国的空袭行动。（中文网欢迎读者试译本文。）摘要：澳大利亚总理阿博特周三宣布，该国将额外接受12000名来自伊拉克和叙利亚的难民，并将在叙利亚境内开展针对伊斯兰国(ISIS)的空袭行动。阿博特表示，接收难民时将优先考虑妇女、儿童、遭迫害的少数族裔家庭，和已经在约旦、黎巴嫩和土耳其寻求暂时避难的人。目前澳大利亚每年按13750人的额度接收难民。Prime Minister Tony Abbott of Australia said on Wednesday that his country would take an add...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150910/cc10queen/" target="nyt-mirror">伊丽莎白女王成为英国在位时间最长君主（英文）</a>
 </h2>
