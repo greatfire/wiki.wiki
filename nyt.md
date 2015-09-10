@@ -50,13 +50,19 @@
 </h2>
 <p>这是最负盛名的美国高中生科学和数学竞赛，孕育过八名诺奖得主。常年资助该赛事的英特尔公司将在2017年撤资，但未解释原因。旧金山——英特尔(Intel)这家全球最大的半导体制造商，打算放弃长久以来对最负盛名的美国高中生科学和数学竞赛的支持。这项竞赛名叫“科学天才奖”(Science Talent Search)，40名决赛入围选手可以来到华盛顿，与政府高官和企业高管会面。其参赛者中曾产生过八名诺贝尔奖得主，以及一些首席执行官、大学教授和获奖科学家。多年来，这个面向“STEM领域”——科学(science)、技术(technology)、工程(engineering)和数学(mathematics...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10apple/" target="nyt-mirror">苹果新品发布会亮点多，iPhone仍是明星</a>
 </h2>
 <p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10techfix/" target="nyt-mirror">测评：iOS 9到底有什么不同？</a>
+</h2>
+<p>苹果将在一周后发布iOS 9，根据试用者反馈，新的操作系统下，饱受诟病的电量问题有所改善，Siri的智能功能大幅扩展，新推出的新闻应用引人注目。周三，苹果发布了新款iPhone，接下来还会在一周之后发布下一版移动操作系统iOS 9。对于上一版iOS推出时感到失望的消费者来说，这可能会带来一些不快的回忆。去年秋天，苹果发布该操作系统的上一版本iOS 8时，iPhone用户报告了一些严重的问题，其中包括移动电话服务有时会被禁用，以及这款智能手机的指纹识别功能停止工作。这一次，新版本的推出应该更平稳一些。苹果允许用户试用早期版本的iOS 9并给出反馈，这与微软(Microsoft)对最新版本的Win...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150910/c10singapore/" target="nyt-mirror">新加坡大选在即，执政党迎新挑战</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150831/cc31cnfilm-cg/" target="nyt-mirror">跟随华语电影游纽约</a>
 </h2>
 <p>无论是蜚声全球的地标，还是不起眼的角落，纽约在华语影视作品里呈现出异常丰富的内涵。跟随这些作品畅游纽约，让银幕传奇与眼前景观融汇在一起，体会其中的传承与变化，不失为一桩乐事。                Todd Heisler/The New York Times                世贸中心一号楼高1776英尺，是西半球最高的建筑。                                    Todd Heisler/The New York Times                    世贸中心一号楼的一间大厅。这栋大楼由SOM建筑设计事务所的戴维·蔡尔斯设计。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150831/cc31filmcity-cg/" target="nyt-mirror">电影之城</a>
-</h2>
-<p>早在19世纪末，便开始有第一批的纪录电影在纽约实地拍摄。华语影视作品中的纽约，有异乡追梦的曲折，有不可思议的情缘，更是上演奇迹的地方。                Christopher Gregory for The New York Times                世贸中心一号楼                                    Han Zhang for The New York Times                    时报广场欢乐的年轻人。                                        Han Zhang for...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
