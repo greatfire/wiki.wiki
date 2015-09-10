@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.g363.com/"
+                <!-- <td><a href="http://xueshu.cytbj.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+<li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="https://groups.google.com/forum/#!forum/owaug">https://groups.google.com/forum/#!forum/owaug</a></li>
-    <li><a href="http://carbyne.net.cn/">http://carbyne.net.cn/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     </ul>

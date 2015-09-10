@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_taiwan_military_drill" target="bbc-mirror">中国军方将于台湾海峡举行实弹军事演习</a>
+</h2>
+<p>中国军方将在周五至周日于台湾海峡举行实弹射击军事演习。与此同时，海峡对岸的台湾军队现正进行实兵演练的“汉光31号演习”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
 </h2>
 <p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>一对父女协助中国公民假结婚以取得绿卡，周三在美国加州被逮捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_bombardier_bii_china" target="bbc-mirror">中国公司欲并购庞巴迪运输公司股权被拒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
 </h2>
 <p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
-</h2>
-<p>毛泽东对当代中国意味着什么？习近平是否在学毛泽东、想当毛泽东？21世纪的中国有没有“毛泽东再世”的政治、社会环境？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
