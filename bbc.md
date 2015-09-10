@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
+</h2>
+<p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
 </h2>
 <p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>为应对海洋活动趋于活跃的中国海军，日本海上自卫队和美国海军部署最新型潜艇水下声波监听系统，由日美共同运用。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_erawan_shrine_bomb_uighur" target="bbc-mirror">泰中官员称曼谷爆炸案嫌犯之一是中国人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_singapore_general_election" target="bbc-mirror">读者来稿：新加坡的大选季和大卖季</a>
 </h2>
 <p>新加坡第17届国会选举将于9月11日举行。这将是后李光耀时代的首次大选，被广泛视为是新加坡未来政治的分水岭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_hongkong_democratic_party_tik_chi-yuen" target="bbc-mirror">创党成员狄志远宣布退党　香港民主党陷分裂</a>
-</h2>
-<p>民主党创党成员狄志远周三发表公开信，表明将申请退党。民主党发出声明指，尊重狄志远个人决定、中央委员会已接纳狄志远退党申请。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
