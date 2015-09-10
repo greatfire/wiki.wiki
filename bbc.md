@@ -33,7 +33,7 @@
 </h2>
 <p>在遗传学问题上举足轻重的辛克斯顿集团（Hinxton Group）研究小组发表报告说，在胚胎早期编辑遗传密码对研究“有重大价值”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_human_relatives_found" target="bbc-mirror">南非骸骨化石：“纳勒迪人”是人类近亲</a>
 </h2>
