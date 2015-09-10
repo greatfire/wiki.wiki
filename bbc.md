@@ -39,7 +39,7 @@
 </h2>
 <p>2015夏季达沃斯论坛在大连召开。中国总理李克强在论坛开幕式上发表讲话时强调，中国经济不会硬着陆，这不是空话。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_fbi_ohio_professor_china" target="bbc-mirror">美联邦调查局调查一位美籍华裔教授</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
 </h2>

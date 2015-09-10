@@ -56,7 +56,7 @@
 英国的行动范围主要局限在伊拉克。8月，英国曾对叙利亚进行过一次的无人机空袭。伦敦称，那次空袭打死两名英国籍"伊斯兰国"武装成员，是一次"自我防御行动"，因为两人图谋在英国实施恐怖袭击。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTyY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丹麦转变立场，难民又能坐火车入境瑞典</a>
 </h2>
