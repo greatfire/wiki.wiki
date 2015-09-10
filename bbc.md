@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美拒认开设赌场罪 称临时约朋友打牌</a>
+</h2>
+<p>中国北京市东城区人民法院星期四（9月10日）公开庭审被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，并令中国红十字会陷入信誉危机。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
 </h2>
 <p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
 <p>《经济学人》解释外界为何误读中国央行对市场的注资行动，《金融时报》关注雅虎分拆阿里持股遇挫和中国股市远景。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_davos_economy" target="bbc-mirror">达沃斯观察：中国“新常态”需要“试错”</a>
-</h2>
-<p>在世界经济论坛第九届新领军者年会上，嘉宾发言和现场提问总会绕回近期动荡的中国金融市场和变幻莫测的中国经济。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
