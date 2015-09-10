@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10impressions/" target="nyt-mirror">苹果新品试用初体验：3D Touch轻松上手</a>
+</h2>
+<p>新iPhone新增3D Touch功能，通过在触屏上施加不同压力进行不同操作；iPad Pro屏幕硕大，能同时运行两款全尺寸应用；Apple TV升级了遥控器。旧金山——就在开学季和假日购物季到来之际，本周三，苹果公司(Apple)为iPhone、iPad和Apple TV发布了一系列硬件升级。iPhone新增一个名叫3D Touch的三维触控功能，用户可以通过在触摸屏上施加压力来控制一些软件。Apple TV进行了三年多来的第一次大幅升级，搭载了更强劲的芯片，并对遥控器进行了重新设计。苹果的iPad家族也增加了一名个头更大的新成员：12.9英寸的iPad Pro平板，比老款9.7英寸的 iP...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150909/cc09kentucky/" target="nyt-mirror">美国反同性婚姻地方官出狱（英文）</a>
 </h2>
 <p>戴维斯因拒绝为同性伴侣颁发结婚证被判入狱。包括大选参选人在内的多名共和党人力挺戴维斯。（中文网欢迎读者试译本文。）摘要：在被关押了5天后，拒绝为同性伴侣颁发结婚证的肯塔基州罗恩县地方官戴维斯获准出狱。数千名支持者庆祝她重获自由，但她和律师都没有表明是否将继续与地方法庭的判决抗争。此前地方法官要求她不得阻碍批准任何合法的婚姻申请，否则可能面临进一步的指控。包括总统竞选参选人迈克·哈克比、泰德·克鲁兹在内的共和党人对戴维斯表示了支持。After five nights in jail for refusing to issue marriage licenses to same-sex coupl...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150908/cc08russia/" target="nyt-mirror">俄罗斯就军事援助叙利亚强势表态（英文）</a>
 </h2>
 <p>美国此前对俄方的军事活动提出警告，俄外交部回应对叙利亚的军事援助目的在于打击恐怖分子。（中文网欢迎读者试译本文。）摘要：上周六，美国国务卿克里在电话中就俄罗斯对叙利亚当局的军事援助向俄罗斯外长拉夫罗夫表达了担忧和警告，称这可能进一步加剧冲突。周一，俄罗斯外交部对此做出回应，称俄罗斯对叙利亚的军事援助目的在于打击恐怖分子，“曾经、正在并将继续支持”叙利亚政府。The Foreign Ministry here expressed surprise on Monday over an American warning to Russia against escalating the conflic...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150908/c08justice/" target="nyt-mirror">科技巨头与美国政府的信息争夺战</a>
-</h2>
-<p>苹果、谷歌等科技公司采用更严格的加密方案，导致政府更难以从它们手中获取信息。科技公司试图保护用户隐私，同时指出给政府留“后门”可能会遭黑客攻击。华盛顿——今年夏天，在一起涉及枪支和毒品的调查中，美国司法部获得了法院命令，要求苹果(Apple)实时提交使用iPhone的嫌疑人之间的短信。苹果的回应是：iMessage系统是加密的，所以公司无法提交。在此之前的多个月里，政府官员就不断发出警告：随着苹果、谷歌(Google)等科技公司开始采用更加严格的加密方案，这种僵局是不可避免的。一些现任和前任执法人员表示，在此案发生之前，还有其他几次类似的要求也遭到拒绝，导致司法部和联邦调查局(FBI)的一些高...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
