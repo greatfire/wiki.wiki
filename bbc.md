@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_int_li_ang" target="bbc-mirror">人物访谈：台湾“反父权女性作家”李昂</a>
+</h2>
+<p>台湾作家李昂以《杀夫》、《北港香炉人人插》等著作知名，但是也因为大胆描述父权主义社会下的女性而受到批评。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_taiwan_ma_citation" target="bbc-mirror">马英九表彰“中国辛德勒”并向家人致歉</a>
 </h2>
 <p>台湾总统马英九颁发“褒扬令”表扬二战前夕担任中华民国驻奥地利总领事的何凤山，何凤山被形容是“中国辛德勒”。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_davos_economy_li-keqiang" target="bbc-mirror">达沃斯论坛：李克强强调中国经济不会硬着陆</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>美国媒体说，美国联邦调查局正在调查曾经参与美国太空总署火星探测计划的美籍华裔教授是否与中国研究人员分享了美国的机密技术。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_sham_marriage" target="bbc-mirror">两名协助中国公民假结婚中介于美国加州被捕</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国国有投资公司提出并购该加拿大交通运输制造商铁路业务的大部分股权，但有分析指这宗可能的交易会为加国带来政治压力。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审  拒认开设赌场罪</a>
 </h2>
 <p>中国北京市东城区人民法院星期四（9月10日）公开庭审被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，并令中国红十字会陷入信誉危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美因犯“开设赌场罪”一审被判5年</a>
-</h2>
-<p>“中国炫富女”郭美美因“开设赌场罪”在一审中被判5年徒刑，处罚金5万元人民币，另一被告赵晓来被判2年徒刑，罚款两万元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
