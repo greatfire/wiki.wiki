@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_gm_embryos" target="bbc-mirror">研究报告：基因改造胚胎“必不可少”</a>
+</h2>
+<p>在遗传学问题上举足轻重的辛克斯顿集团（Hinxton Group）研究小组发表报告说，在胚胎早期编辑遗传密码对研究“有重大价值”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_human_relatives_found" target="bbc-mirror">南非骸骨化石：“纳勒迪人”是人类近亲</a>
+</h2>
+<p>考古学者在南非岩穴中发现的尸骨残骸经考证，被命名为纳勒迪人，属人类的一个新物种。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
 </h2>
 <p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
@@ -124,18 +136,6 @@
 <p>“中国炫富女”郭美美因“开设赌场罪”在一审中被判5年徒刑，处罚金5万元人民币，另一被告赵晓来被判2年徒刑，罚款两万元。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
-</h2>
-<p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_quake_anniversary" target="bbc-mirror">特稿：汶川震后7年 走进四川阿坝藏区</a>
-</h2>
-<p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
