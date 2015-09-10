@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
+</h2>
+<p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
 </h2>
 <p>作者从台湾在抗战之后台湾一名政治受难者的故事，探讨台湾的“转型正义”。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国军方将在周五至周日于台湾海峡举行实弹射击军事演习。与此同时，海峡对岸的台湾军队现正进行实兵演练的“汉光31号演习”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>一对父女协助中国公民假结婚以取得绿卡，周三在美国加州被逮捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_bombardier_bii_china" target="bbc-mirror">中国公司欲并购庞巴迪运输公司股权被拒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_eu_migrant_quota" target="bbc-mirror">容克呼吁欧盟各国按配额收容12万难民</a>
 </h2>
 <p>欧盟委员会主席容克呼吁欧盟齐心应对移民危机，宣布欧盟的23个成员国需接收共12万寻求庇护者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150909_queen_thanks_public" target="bbc-mirror">英女王伊丽莎白二世对各方祝愿表示感谢</a>
-</h2>
-<p>英女王伊莉莎白二世9月9日成为英国在位时间最长的君主，收到各方祝贺，女王对此表示感谢。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
