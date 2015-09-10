@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_teachers_rural_china" target="bbc-mirror">中国政府采取措施欲保持乡村教师数量</a>
+</h2>
+<p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
 </h2>
 <p>美国苹果公司于美国时间周三（9日）上午举行秋季发表会，介绍最新产品──更大尺寸的iPad、电视、触控笔，以及搭载3D触控及新色玫瑰金的iPhone 6S系列。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_google_hangout_mao_xi" target="bbc-mirror">视频讨论：从毛泽东到习近平</a>
 </h2>
 <p>毛泽东对当代中国意味着什么？习近平是否在学毛泽东、想当毛泽东？21世纪的中国有没有“毛泽东再世”的政治、社会环境？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_growth_li_keqiang" target="bbc-mirror">李克强：中国经济“形有波动、势仍看好”</a>
-</h2>
-<p>中国总理李克强说，上半年城镇调查失业率在5.1%左右，新增城镇就业人数在700万以上，这证明了经济运行保持在合理区间。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
