@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d1fmvuh5s21cav.cloudfront.net">https://d1fmvuh5s21cav.cloudfront.net</a><br/><a href="https://d1ne14om5ap0fg.cloudfront.net">https://d1ne14om5ap0fg.cloudfront.net</a><br/><a href="https://d38zoz2goz0myt.cloudfront.net">https://d38zoz2goz0myt.cloudfront.net</a><br/><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d107rmdsuv6tza.cloudfront.net">https://d107rmdsuv6tza.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1fmvuh5s21cav.cloudfront.net">https://d1fmvuh5s21cav.cloudfront.net</a><br/><a href="https://d38zoz2goz0myt.cloudfront.net">https://d38zoz2goz0myt.cloudfront.net</a><br/><a href="https://d107rmdsuv6tza.cloudfront.net">https://d107rmdsuv6tza.cloudfront.net</a><br/><a href="https://d1ne14om5ap0fg.cloudfront.net">https://d1ne14om5ap0fg.cloudfront.net</a><br/><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%9D%8E%E6%89%BF%E9%B9%8F%EF%BC%9A%E5%A5%87%E5%A5%B3%E5%AD%90-%E9%83%AD%E7%BE%8E%E7%BE%8E/" target="cdt-mirror">李承鹏：奇女子——郭美美</a>
@@ -189,7 +189,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AF%9B%E5%B7%A6
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%85%B1%E7%94%9F%E6%B4%BB/?category=18271" rel="tag">公共生活</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%8D%E5%AF%B9/?category=18271" rel="tag">反对</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%99%E7%AB%8B%E5%B9%B3/?category=18271" rel="tag">孙立平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB/?category=18271" rel="tag">政治</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E5%8C%96/?category=18271" rel="tag">政治化</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E8%A7%81/?category=18271" rel="tag">政见</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%8B%E5%8F%8B%E5%9C%88/?category=18271" rel="tag">朋友圈</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E5%8A%9B/?category=18271" rel="tag">权力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B1%82%E5%90%8C%E5%AD%98%E5%BC%82/?category=18271" rel="tag">求同存异</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8A%AC%E5%84%92/?category=18271" rel="tag">犬儒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8A%AC%E5%84%92%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">犬儒主义</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%AB%AF%E4%BC%A0%E5%AA%92%EF%BD%9C%E7%BB%B4%E5%90%BE%E5%B0%94%E6%97%8F%E5%A4%96%E9%80%83%E4%B8%8E%E5%8A%A0%E5%85%A5%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%A4%A7%E8%B5%B7%E5%BA%95/" target="cdt-mirror">端传媒｜维吾尔族外逃与加入伊斯兰国大起底</a>
 </h2>
@@ -621,7 +621,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%9A%E9%9A%BE
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3%E9%83%A8/?category=18271" rel="tag">中宣部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB/?category=18271" rel="tag">南方周末</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%96%B9%E6%8A%A5%E4%B8%9A/?category=18271" rel="tag">南方报业</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%96%B9%E6%8A%A5%E7%B3%BB/?category=18271" rel="tag">南方报系</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E5%8D%8E%E7%A4%BE/?category=18271" rel="tag">新华社</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">新闻审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E5%BC%95%E5%AF%BC/?category=18271" rel="tag">舆论引导</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E6%88%90%E7%AB%8B50%E5%91%A8%E5%B9%B4%E6%8A%A5%E9%81%93/" target="cdt-mirror">【真理部】西藏自治区成立50周年报道</a>
 </h2>
@@ -737,5 +737,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8B%E5%B2%97
                 <td></td>
                 
         
-        <td><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d1fmvuh5s21cav.cloudfront.net">https://d1fmvuh5s21cav.cloudfront.net</a><br/><a href="https://d107rmdsuv6tza.cloudfront.net">https://d107rmdsuv6tza.cloudfront.net</a><br/><a href="https://d1ne14om5ap0fg.cloudfront.net">https://d1ne14om5ap0fg.cloudfront.net</a><br/><a href="https://d38zoz2goz0myt.cloudfront.net">https://d38zoz2goz0myt.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d107rmdsuv6tza.cloudfront.net">https://d107rmdsuv6tza.cloudfront.net</a><br/><a href="https://d38zoz2goz0myt.cloudfront.net">https://d38zoz2goz0myt.cloudfront.net</a><br/><a href="https://d1ne14om5ap0fg.cloudfront.net">https://d1ne14om5ap0fg.cloudfront.net</a><br/><a href="https://d1fmvuh5s21cav.cloudfront.net">https://d1fmvuh5s21cav.cloudfront.net</a><br/></td>    </tr>
 </table>
