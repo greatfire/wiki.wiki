@@ -87,7 +87,7 @@
 </h2>
 <p>考古学者在南非岩穴中发现的尸骨残骸经考证，被命名为纳勒迪人，属人类的一个新物种。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>阿塞拜疆著名女记者因追查官员腐败先是被“抹黑”—遭人偷拍性录像上网公开，现在面临七年牢狱。铁窗之后她仍然决意不罢手。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
 </h2>
