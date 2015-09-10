@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
+</h2>
+<p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>考古学者在南非岩穴中发现的尸骨残骸经考证，被命名为纳勒迪人，属人类的一个新物种。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>阿塞拜疆著名女记者因追查官员腐败先是被“抹黑”—遭人偷拍性录像上网公开，现在面临七年牢狱。铁窗之后她仍然决意不罢手。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_fbi_ohio_professor_china" target="bbc-mirror">美联邦调查局调查一位美籍华裔教授</a>
 </h2>
 <p>美国媒体说，美国联邦调查局正在调查曾经参与美国太空总署火星探测计划的美籍华裔教授是否与中国研究人员分享了美国的机密技术。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_sham_marriage" target="bbc-mirror">两名协助中国公民假结婚中介于美国加州被捕</a>
-</h2>
-<p>一对父女协助中国公民假结婚以取得绿卡，周三在美国加州被逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
