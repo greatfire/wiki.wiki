@@ -33,7 +33,7 @@
 </h2>
 <p>最新民调显示，同中国的关系令美国人感到焦虑，其中排在首位的就是经济问题，包括北京持有的美国国债，就业转移到中国，以及美国的贸易赤字。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_defence" target="bbc-mirror">小野寺五典呼吁中国不要重蹈二战前日本覆辙</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国女王伊丽莎白二世9月9日成为英国历史上在位最久的君主，为何英国还是继续采用这么“封建”的君主制？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150909_press_review" target="bbc-mirror">英媒：中国的收紧银根为何被视为量宽？</a>
 </h2>
