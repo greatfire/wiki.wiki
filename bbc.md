@@ -87,7 +87,7 @@
 </h2>
 <p>《金融时报》发表一篇署名文章，分析印度是否真的能够取代中国成为驱动全球经济的引擎？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_gm_embryos" target="bbc-mirror">研究报告：基因改造胚胎“必不可少”</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>曾任台湾前副总统、行政院长、国民党主席等一系列要职的连战参加中国九三阅兵，连日来在台湾遭到舆论一面倒的批判，然而这似乎反映的仅是台湾社会的一个表象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150910_fooc_azerbaijan_journalist" target="bbc-mirror">记者来鸿：调查高官腐败女记者锒铛入狱</a>
 </h2>
