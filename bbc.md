@@ -57,7 +57,7 @@
 </h2>
 <p>BBC皇家事务记者威彻尔说，女王并不愿意大张旗鼓地纪念这个日子，希望这仅仅是平常的一天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_eu_migrant_quota" target="bbc-mirror">容克呼吁欧盟各国按配额收容12万难民</a>
 </h2>
