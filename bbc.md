@@ -39,7 +39,7 @@
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>台湾总统马英九颁发“褒扬令”表扬二战前夕担任中华民国驻奥地利总领事的何凤山，何凤山被形容是“中国辛德勒”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150910_press_review" target="bbc-mirror">英媒：印度梦想取代中国成全球经济引擎</a>
 </h2>
