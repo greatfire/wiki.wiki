@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+<li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
     <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
-    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>
