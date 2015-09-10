@@ -57,7 +57,7 @@
 </h2>
 <p>最新民调显示，同中国的关系令美国人感到焦虑，其中排在首位的就是经济问题，包括北京持有的美国国债，就业转移到中国，以及美国的贸易赤字。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_defence" target="bbc-mirror">小野寺五典呼吁中国不要重蹈二战前日本覆辙</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_vid_queen_reign" target="bbc-mirror">视频：女王成为在位时间最长英国君主</a>
 </h2>
