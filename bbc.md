@@ -21,7 +21,7 @@
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在遗传学问题上举足轻重的辛克斯顿集团（Hinxton Group）研究小组发表报告说，在胚胎早期编辑遗传密码对研究“有重大价值”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_human_relatives_found" target="bbc-mirror">南非骸骨化石：“纳勒迪人”是人类近亲</a>
 </h2>
