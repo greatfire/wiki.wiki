@@ -81,7 +81,7 @@
 </h2>
 <p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/09/150910_twletter_lienchan_beijing_parade" target="bbc-mirror">台湾来鸿：连战阅兵行反映的台湾社会</a>
 </h2>
