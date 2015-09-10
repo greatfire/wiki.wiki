@@ -32,7 +32,7 @@
 </h2>
 <p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150909/cc09kentucky/" target="nyt-mirror">美国反同性婚姻地方官出狱（英文）</a>
 </h2>
