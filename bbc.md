@@ -39,7 +39,7 @@
 </h2>
 <p>日本前防卫大臣、众议员小野寺五典在美国华盛顿指责中国在南海“用武力改变现状”。他说，整个国际社会都对中国的行为表示关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_japan_china_submarine" target="bbc-mirror">日美部署最新水下监听系统监视中国潜艇</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>泰国和中国官员都表示，泰国首都曼谷上月发生的四面佛寺庙爆炸案嫌嫌犯之一是中国维吾尔人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150909_vid_queen_reign" target="bbc-mirror">视频：女王成为在位时间最长英国君主</a>
 </h2>
