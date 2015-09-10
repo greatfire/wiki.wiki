@@ -128,13 +128,13 @@
 </h2>
 <p>无论是蜚声全球的地标，还是不起眼的角落，纽约在华语影视作品里呈现出异常丰富的内涵。跟随这些作品畅游纽约，让银幕传奇与眼前景观融汇在一起，体会其中的传承与变化，不失为一桩乐事。                Todd Heisler/The New York Times                世贸中心一号楼高1776英尺，是西半球最高的建筑。                                    Todd Heisler/The New York Times                    世贸中心一号楼的一间大厅。这栋大楼由SOM建筑设计事务所的戴维·蔡尔斯设计。...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150831/cc31filmcity-cg/" target="nyt-mirror">电影之城</a>
 </h2>
 <p>早在19世纪末，便开始有第一批的纪录电影在纽约实地拍摄。华语影视作品中的纽约，有异乡追梦的曲折，有不可思议的情缘，更是上演奇迹的地方。                Christopher Gregory for The New York Times                世贸中心一号楼                                    Han Zhang for The New York Times                    时报广场欢乐的年轻人。                                        Han Zhang for...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150907/c09heng/" target="nyt-mirror">中国裁军30万意味着什么？</a>
 </h2>
