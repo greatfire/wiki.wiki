@@ -33,7 +33,7 @@
 </h2>
 <p>中国教育部此前的统计数字指，农村教师数量在过去几年有显著下降。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_apple_new_products" target="bbc-mirror">苹果新品发表：新色新品新规格</a>
 </h2>
@@ -69,19 +69,19 @@
 </h2>
 <p>中国北京市东城区人民法院今天上午将公开开庭审理被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，令中国红十字会陷入信誉危机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美拒认开设赌场罪 称临时约朋友打牌</a>
 </h2>
 <p>中国北京市东城区人民法院星期四（9月10日）公开庭审被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，并令中国红十字会陷入信誉危机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审  拒认开设赌场罪</a>
 </h2>
 <p>中国北京市东城区人民法院星期四（9月10日）公开庭审被告人郭美美、赵晓来开设赌场一案。郭美美曾自称是 “中国红十字会商业总经理”，因在网络“炫富”引起舆论哗然，并令中国红十字会陷入信誉危机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_isis_hostages_chinese" target="bbc-mirror">伊斯兰国称劫持中国和挪威人质要求赎金</a>
 </h2>
