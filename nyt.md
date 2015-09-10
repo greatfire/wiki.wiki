@@ -44,7 +44,7 @@
 </h2>
 <p>27岁继位、现年89岁的伊丽莎白女王超过其高祖母维多利亚女王，成为英国在位时间最长君主。（中文网欢迎读者试译本文。）摘要：89岁的英国女王伊丽莎白二世在周三正式成为英国在位时间最长的君主。自1952年即位至伦敦时间当天下午5:30，女王在位23226日，16小时及30分钟，超过她的高祖母维多利亚女王。英国首相卡梅伦发表声明，盛赞伊丽莎白女王是“不断变化世界中的磐石”。白金汉宫发表了纪念女王创造在位时间纪录的官方照片，由英国摇滚巨星保罗·麦卡特尼的女儿玛丽·麦卡特尼拍摄。“Her Majesty’s a pretty nice girl, but she doesn’t have a lot t...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150909/c09prize/" target="nyt-mirror">英特尔将停止资助美国“科学天才奖”</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
 <p>
 	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150910/c10sino-migrant/" target="nyt-mirror">中国冷眼旁观移民危机，指西方自食恶果</a>
+</h2>
+<p>民众普遍反对接收中东难民，称中国人依然生活贫苦。政府提供的资金援助有限，并将危机根源归结于西方国家挑起政治变化。今年早些时候，当笼罩在战火中的叙利亚人逃往欧洲、缅甸的罗辛亚人逃离有计划的杀戮时，欧洲外交官向中国的同仁表示，最好能谈谈移民问题。当时有一个绝佳的机会：6月在布鲁塞尔召开的第17次中国欧盟领导人会晤(17th E.U.-China Summit)。一名知情的欧洲外交官匿名表示，中方表示反对，建议讨论残疾这个更为安全的话题。这里蕴含的讯息是：中国认为人道危机不是自己造成的，不愿参与解决危机的行动。在资金方面中国也同样表现出了袖手旁观的态度。根据联合国人道主义事务协调厅(United N...</p>
+<p>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10impressions/" target="nyt-mirror">苹果新品试用初体验：3D Touch轻松上手</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150909/cc09hungary/" target="nyt-mirror">匈牙利女记者踢倒难民引众怒（英文）</a>
 </h2>
 <p>一名匈牙利女记者在拍摄警察与移民的冲突时，绊倒并脚踢一名带孩子的男性，被曝光后遭解雇。（中文网欢迎读者试译本文。）摘要：匈牙利与塞尔维亚边境聚集了大量等待过境的移民，他们与警方的冲突时有发生。一名匈牙利女记者在拍摄警察追捕一群移民时，绊倒并脚踢一名带着孩子的男性，令两人摔倒。这一幕被其他媒体拍到并在社交媒体上传播，引发网友激愤。该女记者随后遭解雇。An Internet television channel associated with Hungary’s far-right Jobbik party fired a camera operator on Tuesday after imag...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150908/cc08russia/" target="nyt-mirror">俄罗斯就军事援助叙利亚强势表态（英文）</a>
-</h2>
-<p>美国此前对俄方的军事活动提出警告，俄外交部回应对叙利亚的军事援助目的在于打击恐怖分子。（中文网欢迎读者试译本文。）摘要：上周六，美国国务卿克里在电话中就俄罗斯对叙利亚当局的军事援助向俄罗斯外长拉夫罗夫表达了担忧和警告，称这可能进一步加剧冲突。周一，俄罗斯外交部对此做出回应，称俄罗斯对叙利亚的军事援助目的在于打击恐怖分子，“曾经、正在并将继续支持”叙利亚政府。The Foreign Ministry here expressed surprise on Monday over an American warning to Russia against escalating the conflic...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
