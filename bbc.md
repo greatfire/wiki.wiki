@@ -33,7 +33,7 @@
 </h2>
 <p>中国国有投资公司提出并购该加拿大交通运输制造商铁路业务的大部分股权，但有分析指这宗可能的交易会为加国带来政治压力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>日前笔者跟随一个海外华文媒体采访团实地走访了中国四川省阿坝藏族羌族自治州，目睹灾区震后七年的重建和面临的挑战。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150909_pew_china_american_worry" target="bbc-mirror">民调显示中美关系经济问题令美国人担忧</a>
 </h2>
