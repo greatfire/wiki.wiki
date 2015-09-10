@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
+</h2>
+<p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
 <p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
 </h2>
 <p>作者从台湾在抗战之后台湾一名政治受难者的故事，探讨台湾的“转型正义”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_taiwan_military_drill" target="bbc-mirror">中国军方将于台湾海峡举行实弹军事演习</a>
-</h2>
-<p>中国军方将在周五至周日于台湾海峡举行实弹射击军事演习。与此同时，海峡对岸的台湾军队现正进行实兵演练的“汉光31号演习”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
