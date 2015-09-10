@@ -45,7 +45,7 @@
 </h2>
 <p>美国国家情报局局长克拉珀说，中国继续对美国利益发起网络间谍活动，其针对的目标包括美国国家安全信息，敏感的经济数据和知识产权。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>无人便利店需要从鼓励正能量释放层面看。尽管它还是“早摘得果子”，可它的意义在无人便利店之外。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_taiwan_ma_citation" target="bbc-mirror">马英九表彰“中国辛德勒”并向家人致歉</a>
 </h2>
 <p>台湾总统马英九颁发“褒扬令”表扬二战前夕担任中华民国驻奥地利总领事的何凤山，何凤山被形容是“中国辛德勒”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150910_press_review" target="bbc-mirror">英媒：印度梦想取代中国成全球经济引擎</a>
 </h2>
