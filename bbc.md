@@ -21,7 +21,7 @@
 </h2>
 <p>2015夏季达沃斯论坛在大连召开。中国总理李克强在论坛开幕式上发表讲话时强调，中国经济不会硬着陆，这不是空话。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_us_sham_marriage" target="bbc-mirror">两名协助中国公民假结婚中介于美国加州被捕</a>
 </h2>
