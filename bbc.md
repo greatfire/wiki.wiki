@@ -63,7 +63,7 @@
 </h2>
 <p>中国国有投资公司提出并购该加拿大交通运输制造商铁路业务的大部分股权，但有分析指这宗可能的交易会为加国带来政治压力。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_guomeimei_trial" target="bbc-mirror">郭美美案北京开审 　拒认开设赌场罪</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>极端组织“伊斯兰国”声称扣押了一名中国人质和一名瑞典人质，并要求得到赎金。挪威人质是奧夫斯塔，中国人质是50岁的范静辉（音译）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150909_china_quake_anniversary" target="bbc-mirror">特稿：汶川震后7年 走进四川阿坝藏区</a>
 </h2>
