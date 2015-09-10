@@ -105,7 +105,7 @@
 </h2>
 <p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
 </h2>
