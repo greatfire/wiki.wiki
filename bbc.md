@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150911_coc_noodle" target="bbc-mirror">大家谈中国：“赵忠祥面馆36元一碗面”给谁吃？</a>
+</h2>
+<p>虽说餐饮消费都是你情我愿的事，但作为一位名人，毕竟与其他商人不同，如果价格太贵，给人一种与百姓有隔阂的感觉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_iv_legitimacy" target="bbc-mirror">分析：王岐山就“执政合法性”谈话新意不大</a>
 </h2>
 <p>中共中央政治局常委兼中纪委书记王岐山高调谈共产党执政“合法性”，分析人士认为，这样做需要一定勇气，但王岐山讲话的内容没有多大新意。</p>
@@ -130,12 +136,6 @@
 <p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
-</h2>
-<p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
