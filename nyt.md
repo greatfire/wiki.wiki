@@ -140,7 +140,7 @@
 </h2>
 <p>新iPhone新增3D Touch功能，通过在触屏上施加不同压力进行不同操作；iPad Pro屏幕硕大，能同时运行两款全尺寸应用；Apple TV升级了遥控器。旧金山——就在开学季和假日购物季到来之际，本周三，苹果公司(Apple)为iPhone、iPad和Apple TV发布了一系列硬件升级。iPhone新增一个名叫3D Touch的三维触控功能，用户可以通过在触摸屏上施加压力来控制一些软件。Apple TV进行了三年多来的第一次大幅升级，搭载了更强劲的芯片，并对遥控器进行了重新设计。苹果的iPad家族也增加了一名个头更大的新成员：12.9英寸的iPad Pro平板，比老款9.7英寸的 iP...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150909/cc09kentucky/" target="nyt-mirror">美国反同性婚姻地方官出狱（英文）</a>
 </h2>

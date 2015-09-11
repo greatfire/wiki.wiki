@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
+</h2>
+<p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_china_economy" target="bbc-mirror">美国著名智库成员呼吁中国经济政策透明</a>
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150910_press_review" target="bbc-mirror">英媒：印度梦想取代中国成全球经济引擎</a>
 </h2>
 <p>《金融时报》发表一篇署名文章，分析印度是否真的能够取代中国成为驱动全球经济的引擎？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_gm_embryos" target="bbc-mirror">研究报告：基因改造胚胎“必不可少”</a>
-</h2>
-<p>在遗传学问题上举足轻重的辛克斯顿集团（Hinxton Group）研究小组发表报告说，在胚胎早期编辑遗传密码对研究“有重大价值”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
