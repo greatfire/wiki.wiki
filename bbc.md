@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_taiwan_tian" target="bbc-mirror">田弘茂：两岸关系可能将取决于习蔡两人关系</a>
+</h2>
+<p>台湾国策研究院院长田弘茂在伦敦表示，一旦民进党在明年大选中获胜的话，台海关系实质上就是习近平与蔡英文两人的关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_result_hm" target="bbc-mirror">新加坡大选：执政党“出乎意料”高票蝉联执政</a>
 </h2>
 <p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
 </h2>
 <p>北京市东城区人民检察院决定放弃起诉曾实名举报中国重庆副市长马正其的《新快报》前记者刘虎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_tenglong_britain_focus_royal_train" target="bbc-mirror">漫话英伦：英国女王的皇家专列</a>
-</h2>
-<p>“人们想象中的女王专列一定像东方快车那样豪华，但实际上专列的内部装饰你在必安居里都能买到。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
