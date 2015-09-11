@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
+</h2>
+<p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150911_press_review" target="bbc-mirror">英媒：中国须给私企更多自由维持经济增长</a>
 </h2>
 <p>《经济学人》刊登文章说，如果中国想要其经济奇迹继续下去，当局必须给私有产业更多自由。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
 </h2>
 <p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">遭伊斯兰国绑架人质之一“可能是中国公民”</a>
+</h2>
+<p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
-</h2>
-<p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
-</h2>
-<p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
-<p>
-	<small> ============== 1天前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>

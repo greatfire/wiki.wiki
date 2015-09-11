@@ -68,7 +68,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV5P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美促北京接收被驱逐出境的中国人</a>
 </h2>
@@ -123,7 +123,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV3g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚：赢了选举搞独立公投</a>
 </h2>
@@ -227,7 +227,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国第四代武装直升机正在研发中</a>
 </h2>
