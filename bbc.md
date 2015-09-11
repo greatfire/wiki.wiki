@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>国际足球管理机构声称正在收集“所有相关信息”，就香港球迷在世界杯预选赛中向中国国歌喝倒彩事件进行调查。香港足总主席则告诉媒体说，国际足联赛监的权力相当大。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_2015" target="bbc-mirror">新加坡举行新一届国会选举投票</a>
 </h2>
