@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
+</h2>
+<p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_iv_legitimacy" target="bbc-mirror">分析：王岐山就“执政合法性”谈话新意不大</a>
+</h2>
+<p>中共中央政治局常委兼中纪委书记王岐山高调谈共产党执政“合法性”，分析人士认为，这样做需要一定勇气，但王岐山讲话的内容没有多大新意。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
 </h2>
 <p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
@@ -87,13 +99,13 @@
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">投票结束 　新加坡静待国会选举结果</a>
 </h2>
 <p>新加坡国会选举投票已经结束，各方静待结果。抽样计票结果会在当地时间十点以前公布，正式结果一般在午夜左右揭晓。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
 <p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_hk_anthem_fifa_investigation" target="bbc-mirror">国际足联调查香港球迷嘘国歌事件</a>
-</h2>
-<p>国际足球管理机构声称正在收集“所有相关信息”，就香港球迷在世界杯预选赛中向中国国歌喝倒彩事件进行调查。香港足总主席则告诉媒体说，国际足联赛监的权力相当大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_2015" target="bbc-mirror">新加坡举行新一届国会选举投票</a>
-</h2>
-<p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
