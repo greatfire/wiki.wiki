@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党大获全胜</a>
 </h2>
@@ -618,7 +618,7 @@ rechts
 另据中国新闻网报道，中国航空工业集团直升机设计研究所所长洪蛟日前表示，到2020年，中国将突破第四代直升机关键技术，具备自主研发第四代直升机的能力，进入世界直升机产业第一梯队。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杨洁篪：网络安全中美可合作 南海问题你别管</a>
 </h2>
@@ -806,7 +806,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
