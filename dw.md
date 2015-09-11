@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北爱首席部长辞职</a>
 </h2>
@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯否认扩大叙利亚军事部署</a>
 </h2>
@@ -101,7 +101,7 @@
 哈蒙德预计，目前没有迹象显示俄罗斯或伊朗不久后就会放弃对阿萨德政权的支持。同时，没有任何军事解决方案能够让该国的反对派力量或阿萨德政府明显获胜。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUcx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联就香港球迷嘘中国国歌展开调查</a>
 </h2>
@@ -169,7 +169,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUHO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官员访国际刑警组织推动反腐合作</a>
 </h2>
@@ -200,7 +200,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUHv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯兰式融资 中国企业试水</a>
 </h2>
@@ -213,7 +213,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 一般来说，伊斯兰融资的模式是用例如土地、不动产在内的实体财产为贷款抵押。其背景是古兰经规定不能收取贷款利息。所以，融资方的收益主要来自利润分成。同时，古兰经还禁止投机或承担巨大风险。由全球领先的20个发达和新兴国家组成的G20国集团已经计划让伊斯兰融资模式在全球投资领域中扮演更大的角色。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国拟接收更多叙利亚难民</a>
 </h2>
@@ -253,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUCN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌欲杀回马枪返华之路不轻松</a>
 </h2>
@@ -750,7 +750,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GTfd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：西方与中国之间应当多倾听、少指责</a>
 </h2>
@@ -844,7 +844,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
