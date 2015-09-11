@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_tenglong_britain_focus_royal_train" target="bbc-mirror">漫话英伦：英国女王的皇家专列</a>
+</h2>
+<p>“人们想象中的女王专列一定像东方快车那样豪华，但实际上专列的内部装饰你在必安居里都能买到。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_clarkson_china_students_killing" target="bbc-mirror">中国留美男生捅刺女同学  被警方开抢击毙</a>
 </h2>
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
 </h2>
 <p>德国副总理加布里尔说，欧盟接收16万新避难申请的计划是杯水车薪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_likeqiang_davos_speech" target="bbc-mirror">观察：李克强的达沃斯演讲有何新意？</a>
-</h2>
-<p>中国总理李克强在夏季达沃斯论坛上回应外界对中国实体经济和资本市场的猜测时表示中国宏观经济“缓中趋稳，稳中向好”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
