@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选抽样结果：执政党遥遥领先</a>
+</h2>
+<p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
 <p>澳大利亚移民和公民部准备迎接大批叙利亚难民，除了做好住宿、服务等安顿服务准备之外，还有一册指南帮助新来者熟悉、融入主流社会。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150911_coc_noodle" target="bbc-mirror">大家谈中国：“赵忠祥面馆36元一碗面”给谁吃？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_china_economy" target="bbc-mirror">美国著名智库成员呼吁中国经济政策透明</a>
-</h2>
-<p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
