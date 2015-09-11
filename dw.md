@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GVJS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔的“败笔”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）就在几天前，德国执政党基民盟/基社盟（CDU/CSU）和社民党（SPD）还共同就如何面对难民潮问题达成了一致。但如今，默克尔在巴伐利亚州的姐妹党派基社盟却毫不给她面子。基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）在接受媒体采访的时候表示："联邦总理默克尔在不要求难民注册的情况下，让他们随意从匈牙利
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%A4%A7%E6%89%B9%E6%8A%B5%E8%BE%BE%E5%BE%B7%E5%9B%BD%E4%B8%8B%E4%B8%80%E6%AD%A5%E6%80%8E%E4%B9%88%E5%8A%9E/a-18696457">进入德国</a>的做法是一种前所未有的政治上的败笔。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18709954/17440592" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17440592_404,00.jpg" alt=" zurückgetretener Bundeslandwirtschaftsminister Hans-Peter Friedrich" title="基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）"></a>
+<p>基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）</p>
+</div>
+<p>弗里德里希的同党人士，巴伐利亚州财政部长索德尔（Markus Söder）担心德国会不堪重负。他在《慕尼黑水星报》(Münchner Merkur）上撰文表示，人们乐于助人的精神和发展中的欢迎文化令人敬佩。但如果今年入境德国的外国人比德国新生儿的数量还多的话，就会给德国社会的文化均衡带来负面影响。</p>
+<p>
+<b>默克尔拒绝为难民数目设上限</b></p>
+<p>
+德国总理默克尔拒绝就给
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%8D%E8%83%BD%E8%AE%A9%E5%BE%B7%E5%9B%BD%E8%A7%A3%E5%86%B3%E6%95%B4%E4%B8%AA%E6%AC%A7%E6%B4%B2%E7%9A%84%E9%97%AE%E9%A2%98/a-18699409">德国接受内战难民</a>的数目设立上限展开任何形式的讨论。她在接受《莱茵邮报》采访时声称："对于受政治迫害的人来说，获得避难的基本权利没有上限。"她的这一说法"也适用于那些从内战的地狱来到我们这里的难民们"。同时她强调，对于那些已经恢复稳定的国家来说，如果那里的人们不再有申请避难的必要，就必须尽快返回家乡。所以，现在很难说德国每年能够承受多少难民。社民党主席加布里尔（Sigmar Gabriel）曾放出了每年50万名难民的数字。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18709954/18688932" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18688932_401,00.jpg" alt="Deutschland Flüchtlinge München Hauptbahnhof" title="9月初抵达慕尼黑火车站的难民"></a>
+<p>9月初抵达慕尼黑火车站的难民</p>
+</div> <p>
+<b>伊斯兰国恐怖分子扮叙利亚难民潜入？</b></p>
+<p>
+基社盟的两位政界人士提醒人们注意，在叙利亚难民中也有一部分假扮平民的伊斯兰国武装分子，他们的数量目前难以估计。基社盟的一位政界人士表示，"世界上没有任何其它国家"会如此"天真而莽撞"的面对这样的危险。</p>
+<p>
+介于匈牙利难民潮爆发，德国政府上周末宣称，愿意收留之前没有在匈牙利进行登记注册的难民。之后，仅在过去一个周末的时间里，就有超过15000名难民
+<a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E6%96%B0%E6%8A%B5%E6%85%95%E5%B0%BC%E9%BB%91-%E5%90%84%E5%9B%BD%E5%B0%B1%E5%88%86%E9%85%8D%E9%97%AE%E9%A2%98%E4%BA%89%E5%90%B5%E4%B8%8D%E4%BC%91/a-18699111">涌入德国。</a></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党有望获得压倒性胜利</a>
 </h2>
 <p>
@@ -428,7 +468,7 @@ rechts
 另据中国新闻网报道，中国航空工业集团直升机设计研究所所长洪蛟日前表示，到2020年，中国将突破第四代直升机关键技术，具备自主研发第四代直升机的能力，进入世界直升机产业第一梯队。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杨洁篪：网络安全中美可合作 南海问题你别管</a>
 </h2>
@@ -616,7 +656,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡举行最激烈大选 朝野对决谁更有戏？</a>
 </h2>
@@ -726,37 +766,6 @@ rechts
 据英国《卫报》报道，该国政府目前正在策划新一轮叙利亚和平进程。其中包括让该国反对派成立的"国家联盟"暂时执政半年。在这段时间里，阿萨德可以继续担任该国总统，但同时他的安全部门将被有所裁减。英国外交大臣哈蒙德(Philip Hammond)表示，愿意"以务实的态度行事……我们不是说，阿萨德和他的追随者从一开始就得让位。"</p>
 <p>
 哈蒙德预计，目前没有迹象显示俄罗斯或伊朗不久后就会放弃对阿萨德政权的支持。同时，没有任何军事解决方案能够让该国的反对派力量或阿萨德政府明显获胜。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GUcx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联就香港球迷嘘中国国歌展开调查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）世界足联（FIFA）本周四宣称，将就球迷在香港与卡塔尔（最后比分：2比3）进行世界杯预选赛期间向中国国歌吹哨喝倒彩的行为展开调查。</p>
-<p>
-据德国体育信息通讯社（SID）报道，如果国际足联最后断定球迷吹哨喝倒彩的做法乃政治示威，香港除了会面临被罚款的威胁以外，还有可能在空无一人的球场中与中国队进行下一场世界杯预选赛。将公众排除在外的做法对于香港来说是一种惩罚，因为香港足球总会（HKFA）已经因球迷在之前两场比赛中的类似行为受到警告。</p>
-<p>
-BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示："在我看来，向国歌喝倒彩的人数以及他们制造的噪音不如之前两场主场比赛那么大……从我在球场的位置看来，他们（的嘘声）和国歌的声响都被支持香港队的人喊出的'We are Hong Kong（我们是香港）'盖过了。"薛基辅表示，香港足总已经采取过措施呼吁球迷尊重国歌。而对香港足总来说，他们无法完全控制球迷表达的方式。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18707319/18557719" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18557719_401,00.jpg" alt="FIFA Logo" title="香港足总表示曾收到国际足球最高管理机构的信件要求关注球迷向中国国歌吹哨起哄的现象"></a>
-<p>香港足总表示曾收到国际足球最高管理机构的信件要求关注球迷向中国国歌吹哨起哄的现象</p>
-</div> <p>
-<b>政治诉求绑架体育</b></p>
-<p>
-香港作为前英国殖民地，在18年前回归中国后，仍然派遣自己的足球队参加包括世界杯，亚洲杯在内的国际性足球赛事。香港回归中国后，部分港人抱怨自己失去了以前的特权和自由。</p>
-<p>
-德国体育信息通讯社报道称，此次香港球迷在赛场内向中国国歌吹哨、喝倒彩的原因是北京领导层尝试
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%94%BF%E5%BA%9C%E6%94%AF%E6%8C%81%E9%A6%99%E6%B8%AF%E5%AE%9E%E7%8E%B0%E7%89%B9%E9%A6%96%E6%99%AE%E9%80%89/a-18394045">给香港特首普选事先确定候选人</a>的做法。反对派人士要求中国领导层遵守香港回归时，中英双方就2017年实现自由
-<a href="http://dw.com/zh/%E8%A2%8B%E4%BD%8F%E5%85%88%E6%88%96%E5%8F%8D%E5%81%87%E6%99%AE%E9%80%89/a-18456316">普选</a>所达成的协议，或至少允许地方选举委员会继续有权推荐候选人。</p>
-<p>
-香港足总行政总裁薛基辅表示，如果国际足联采取制裁措施，香港方面会认为相关制裁并不公平。他说："如果人们看到，我们是如何努力劝告球迷尊重中国国歌的话，制裁会让我们感到十分失望。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
