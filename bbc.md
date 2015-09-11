@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_refugee_germany" target="bbc-mirror">今年穿越地中海到欧洲的难民两倍于去年</a>
+</h2>
+<p>国际移民组织说，今年已经有43.3万难民和移民越过地中海。该组织说这个数字是个新纪录，是2014年的数字的两倍。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_result_hm" target="bbc-mirror">新加坡大选：执政党“出乎意料”高票蝉联执政</a>
 </h2>
 <p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
 </h2>
 <p>沙特民防当局说，在穆斯林的朝觐圣地麦加的大清真寺旁一架吊车坍塌造成至少87人死亡。他们发布推特说，超过180人受伤。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少107人死亡</a>
+</h2>
+<p>沙特民防当局说，在穆斯林朝觐圣地麦加的大清真寺旁一架吊车倒塌造成至少107人死亡，超过230人受伤。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">中国：IS绑架人质之一可能是中国公民</a>
 </h2>
 <p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150911_fooc_north_korean_band" target="bbc-mirror">记者来鸿：金正恩的美女乐队“未蒸发”</a>
-</h2>
-<p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
-</h2>
-<p>北京市东城区人民检察院决定放弃起诉曾实名举报中国重庆副市长马正其的《新快报》前记者刘虎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
