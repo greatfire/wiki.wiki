@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
+</h2>
+<p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
 <p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
 </h2>
 <p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
-</h2>
-<p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
