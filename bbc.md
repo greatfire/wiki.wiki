@@ -33,7 +33,7 @@
 </h2>
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
 </h2>
 <p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
