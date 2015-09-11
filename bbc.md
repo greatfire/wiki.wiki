@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150911_press_review" target="bbc-mirror">英媒：中国须给私企更多自由维持经济增长</a>
+</h2>
+<p>《经济学人》刊登文章说，如果中国想要其经济奇迹继续下去，当局必须给私有产业更多自由。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_japan_beagle_ball" target="bbc-mirror">视频：日本猎兔犬打破吉尼斯接球纪录</a>
 </h2>
 <p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150911_fooc_north_korean_band" target="bbc-mirror">记者来鸿：金正恩的美女乐队“未蒸发”</a>
 </h2>
@@ -71,6 +77,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">投票结束 　新加坡静待国会选举结果</a>
+</h2>
+<p>新加坡国会选举投票已经结束，各方静待结果。抽样计票结果会在当地时间十点以前公布，正式结果一般在午夜左右揭晓。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
 <p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
@@ -87,7 +99,7 @@
 </h2>
 <p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_islamic_states_chemical_weapons" target="bbc-mirror">美官员：“‘伊斯兰国’在制造化学武器”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
 <p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
-</h2>
-<p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
-</h2>
-<p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
