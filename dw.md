@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯否认扩大叙利亚军事部署</a>
 </h2>
@@ -101,7 +101,7 @@
 哈蒙德预计，目前没有迹象显示俄罗斯或伊朗不久后就会放弃对阿萨德政权的支持。同时，没有任何军事解决方案能够让该国的反对派力量或阿萨德政府明显获胜。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUcx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联就香港球迷嘘中国国歌展开调查</a>
 </h2>
@@ -132,7 +132,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 香港足总行政总裁薛基辅表示，如果国际足联采取制裁措施，香港方面会认为相关制裁并不公平。他说："如果人们看到，我们是如何努力劝告球迷尊重中国国歌的话，制裁会让我们感到十分失望。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：裁什么军，扩什么军？</a>
 </h2>

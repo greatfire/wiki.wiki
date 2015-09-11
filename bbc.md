@@ -51,7 +51,7 @@
 </h2>
 <p>美国国家情报局局长克拉珀说，中国继续对美国利益发起网络间谍活动，其针对的目标包括美国国家安全信息，敏感的经济数据和知识产权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
 </h2>
