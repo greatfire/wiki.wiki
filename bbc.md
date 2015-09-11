@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
+</h2>
+<p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_2015" target="bbc-mirror">新加坡举行新一届国会选举投票</a>
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/09/150910_twletter_lienchan_beijing_parade" target="bbc-mirror">台湾来鸿：连战阅兵行反映的台湾社会</a>
 </h2>
 <p>曾任台湾前副总统、行政院长、国民党主席等一系列要职的连战参加中国九三阅兵，连日来在台湾遭到舆论一面倒的批判，然而这似乎反映的仅是台湾社会的一个表象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150910_fooc_azerbaijan_journalist" target="bbc-mirror">记者来鸿：调查高官腐败女记者锒铛入狱</a>
-</h2>
-<p>阿塞拜疆著名女记者因追查官员腐败先是被“抹黑”—遭人偷拍性录像上网公开，现在面临七年牢狱。铁窗之后她仍然决意不罢手。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
