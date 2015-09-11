@@ -75,7 +75,7 @@
 </h2>
 <p>台湾作家李昂以《杀夫》、《北港香炉人人插》等著作知名，但是也因为大胆描述父权主义社会下的女性而受到批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150910_coc_convenient_store" target="bbc-mirror">大家谈中国：无人便利店与社会诚信</a>
 </h2>
