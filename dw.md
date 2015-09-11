@@ -62,7 +62,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVMg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：这不公平</a>
 </h2>
@@ -406,7 +406,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV9C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未呼吁西方加强合作应对难民危机</a>
 </h2>
@@ -425,7 +425,7 @@
 艾未未个人艺术作品回顾展将于9月19日在伦敦开幕，展出至12月13日。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV5P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美促北京接收被美驱逐出境的中国人</a>
 </h2>
@@ -577,7 +577,7 @@ rechts
 英国首相卡梅伦和德国总理默克尔都支持拉霍伊的观点。卡梅伦已经警告加泰罗尼亚，如果一旦脱离西班牙独立，将会同时被“开除”出欧盟。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV2t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国大陆集团中国公司领导大换班</a>
 </h2>
