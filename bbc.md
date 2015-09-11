@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
 </h2>
