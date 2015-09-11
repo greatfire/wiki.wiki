@@ -69,7 +69,7 @@
 </h2>
 <p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
