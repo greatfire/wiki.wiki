@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150911_fooc_north_korean_band" target="bbc-mirror">记者来鸿：金正恩的美女乐队“未蒸发”</a>
+</h2>
+<p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
 </h2>
 <p>北京市东城区人民检察院决定放弃起诉曾实名举报中国重庆副市长马正其的《新快报》前记者刘虎。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
-</h2>
-<p>德国副总理加布里尔说，欧盟接收16万新避难申请的计划是杯水车薪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
