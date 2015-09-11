@@ -66,7 +66,7 @@ rechts
 <a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E8%AE%BF%E5%8D%8E%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E9%93%BA%E8%B7%AF/a-18679062">美国国家安全顾问苏珊·赖斯（Susan Rice）已于上月底访问北京</a>，为习近平的访问铺平道路。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一消防员遗骸被找到 仍有8人下落不明</a>
 </h2>
@@ -102,7 +102,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一消防员被找到 仍有8人下落不明</a>
 </h2>
@@ -138,7 +138,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华润原董事长宋林被“双开”移交司法</a>
 </h2>
@@ -162,7 +162,7 @@ rechts
 <a href="http://dw.com/zh/%E6%B8%AF%E5%AA%92%E6%9B%9D%E6%B8%A9%E5%AE%B6%E5%AE%9D%E7%96%91%E5%8D%B7%E5%85%A5%E5%AE%8B%E6%9E%97%E8%B4%AA%E8%85%90%E6%A1%88/a-17849095">实名举报宋林的李建军曾经向德国之声透露</a>，中共前常委贺国强之子贺锦涛也涉入该案。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUsB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当局可能终止医疗补助   “9·11”幸存者忧虑</a>
 </h2>
@@ -229,7 +229,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布接受1万叙利亚难民</a>
 </h2>
