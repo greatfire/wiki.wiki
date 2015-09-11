@@ -39,13 +39,13 @@
 </h2>
 <p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选：执政党“取得压倒性胜利”</a>
 </h2>
 <p>新加坡周五（9月11日）举行国会大选，初步结果显示寻求蝉联执政的人民行动党“取得压倒性胜利”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
