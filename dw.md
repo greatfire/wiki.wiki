@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北爱首席部长辞职</a>
 </h2>
@@ -132,7 +132,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 香港足总行政总裁薛基辅表示，如果国际足联采取制裁措施，香港方面会认为相关制裁并不公平。他说："如果人们看到，我们是如何努力劝告球迷尊重中国国歌的话，制裁会让我们感到十分失望。"</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUJt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：裁什么军，扩什么军？</a>
 </h2>
@@ -169,7 +169,7 @@ BBC援引香港足总行政总裁薛基辅（Mark Sutcliffe）在赛后表示：
 德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUHO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官员访国际刑警组织推动反腐合作</a>
 </h2>
@@ -253,7 +253,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUCN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌欲杀回马枪返华之路不轻松</a>
 </h2>

@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://df1vi9ulc1hpk.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d13w7bms85pmhf.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://df1vi9ulc1hpk.cloudfront.net">https://df1vi9ulc1hpk.cloudfront.net</a><br/><a href="https://d3ho8kp1ma3fwz.cloudfront.net">https://d3ho8kp1ma3fwz.cloudfront.net</a><br/><a href="https://d3lqwmarwg5b21.cloudfront.net">https://d3lqwmarwg5b21.cloudfront.net</a><br/><a href="https://du3gw2fc2xe9s.cloudfront.net">https://du3gw2fc2xe9s.cloudfront.net</a><br/><a href="https://d251qx792az9l6.cloudfront.net">https://d251qx792az9l6.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d13w7bms85pmhf.cloudfront.net">https://d13w7bms85pmhf.cloudfront.net</a><br/><a href="https://df1vi9ulc1hpk.cloudfront.net">https://df1vi9ulc1hpk.cloudfront.net</a><br/><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://d2yq9szyztkx4b.cloudfront.net">https://d2yq9szyztkx4b.cloudfront.net</a><br/><a href="https://d3k49tn6643mmn.cloudfront.net">https://d3k49tn6643mmn.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%9D%8E%E6%89%BF%E9%B9%8F%EF%BC%9A%E5%A5%87%E5%A5%B3%E5%AD%90-%E9%83%AD%E7%BE%8E%E7%BE%8E/" target="cdt-mirror">李承鹏：奇女子——郭美美</a>
@@ -727,7 +727,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8B%E5%B2%97
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d251qx792az9l6.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3v99jlshvdydl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -737,5 +737,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8B%E5%B2%97
                 <td></td>
                 
         
-        <td><a href="https://d251qx792az9l6.cloudfront.net">https://d251qx792az9l6.cloudfront.net</a><br/><a href="https://du3gw2fc2xe9s.cloudfront.net">https://du3gw2fc2xe9s.cloudfront.net</a><br/><a href="https://d3lqwmarwg5b21.cloudfront.net">https://d3lqwmarwg5b21.cloudfront.net</a><br/><a href="https://d3ho8kp1ma3fwz.cloudfront.net">https://d3ho8kp1ma3fwz.cloudfront.net</a><br/><a href="https://df1vi9ulc1hpk.cloudfront.net">https://df1vi9ulc1hpk.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3v99jlshvdydl.cloudfront.net">https://d3v99jlshvdydl.cloudfront.net</a><br/><a href="https://df1vi9ulc1hpk.cloudfront.net">https://df1vi9ulc1hpk.cloudfront.net</a><br/><a href="https://d2yq9szyztkx4b.cloudfront.net">https://d2yq9szyztkx4b.cloudfront.net</a><br/><a href="https://d13w7bms85pmhf.cloudfront.net">https://d13w7bms85pmhf.cloudfront.net</a><br/><a href="https://d3k49tn6643mmn.cloudfront.net">https://d3k49tn6643mmn.cloudfront.net</a><br/></td>    </tr>
 </table>
