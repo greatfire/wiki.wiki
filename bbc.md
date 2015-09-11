@@ -57,7 +57,7 @@
 </h2>
 <p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_islamic_states_chemical_weapons" target="bbc-mirror">美官员：“‘伊斯兰国’在制造化学武器”</a>
 </h2>
