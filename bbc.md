@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
+</h2>
+<p>沙特民防当局说，在穆斯林的朝觐圣地麦加的大清真寺旁一架吊车坍塌造成至少87人死亡。他们发布推特说，超过180人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_europe_refugee" target="bbc-mirror">匈牙利总理警告要逮捕涌入的非法移民</a>
+</h2>
+<p>匈牙利总理维克多·奥班警告说，从下周开始非法越境进入匈牙利的人将被逮捕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_ivcui" target="bbc-mirror">崔永元：中国需要像BBC这样的公共媒体</a>
 </h2>
 <p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国哥伦比亚广播公司记者采访中国百姓，给他们看美国共和党总统竞选人的大热门人选特朗普照片，问他们是否知道特朗普？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
-</h2>
-<p>涉嫌贪腐的华润集团原党委书记兼董事长宋林被中共开除党籍，中国反腐机构也正式对其严重违纪违法行为立案审查。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
-</h2>
-<p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
