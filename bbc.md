@@ -21,13 +21,13 @@
 </h2>
 <p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_china_economy" target="bbc-mirror">美国著名智库成员呼吁中国经济政策透明</a>
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
 </h2>
