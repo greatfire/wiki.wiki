@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
+</h2>
+<p>涉嫌贪腐的华润集团原党委书记兼董事长宋林被中共开除党籍，中国反腐机构也正式对其严重违纪违法行为立案审查。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_islamic_states_chemical_weapons" target="bbc-mirror">美官员：“‘伊斯兰国’在制造化学武器”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>BBC开展的调查获得的证词显示，自从联合国两年前下令销毁化学武器以来，叙利亚发生60多起化学武器攻击事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_ana_singapore_election" target="bbc-mirror">观点：冷静日里看新加坡大选的主要议题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150910_coc_convenient_store" target="bbc-mirror">大家谈中国：无人便利店与社会诚信</a>
 </h2>
 <p>无人便利店需要从鼓励正能量释放层面看。尽管它还是“早摘得果子”，可它的意义在无人便利店之外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_taiwan_ma_citation" target="bbc-mirror">马英九表彰“中国辛德勒”并向家人致歉</a>
-</h2>
-<p>台湾总统马英九颁发“褒扬令”表扬二战前夕担任中华民国驻奥地利总领事的何凤山，何凤山被形容是“中国辛德勒”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
