@@ -21,7 +21,7 @@
 </h2>
 <p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_hk_anthem_fifa_investigation" target="bbc-mirror">国际足联调查香港球迷嘘国歌事件</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
 </h2>
