@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d31o2vkpez5uym.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3ve2msqjbm44f.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d31o2vkpez5uym.cloudfront.net">https://d31o2vkpez5uym.cloudfront.net</a><br/><a href="https://d3ve2msqjbm44f.cloudfront.net">https://d3ve2msqjbm44f.cloudfront.net</a><br/><a href="https://d3ti5gilrw2sdw.cloudfront.net">https://d3ti5gilrw2sdw.cloudfront.net</a><br/><a href="https://d1yma6hjgjnnjk.cloudfront.net">https://d1yma6hjgjnnjk.cloudfront.net</a><br/><a href="https://ddcf2off3kj5d.cloudfront.net">https://ddcf2off3kj5d.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3ve2msqjbm44f.cloudfront.net">https://d3ve2msqjbm44f.cloudfront.net</a><br/><a href="https://d31o2vkpez5uym.cloudfront.net">https://d31o2vkpez5uym.cloudfront.net</a><br/><a href="https://d3ti5gilrw2sdw.cloudfront.net">https://d3ti5gilrw2sdw.cloudfront.net</a><br/><a href="https://d1yma6hjgjnnjk.cloudfront.net">https://d1yma6hjgjnnjk.cloudfront.net</a><br/><a href="https://ddcf2off3kj5d.cloudfront.net">https://ddcf2off3kj5d.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%9D%8E%E6%89%BF%E9%B9%8F%EF%BC%9A%E5%A5%87%E5%A5%B3%E5%AD%90-%E9%83%AD%E7%BE%8E%E7%BE%8E/" target="cdt-mirror">李承鹏：奇女子——郭美美</a>
@@ -443,7 +443,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%88%E6%AF%8D%E5%A8%98/?category=18271" rel="tag">丈母娘</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%A0%E6%87%82%E7%9A%84/?category=18271" rel="tag">你懂的</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%82%BB%E9%80%BC/?category=18271" rel="tag">傻逼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%AD%E8%89%AF%E5%BF%83/?category=18271" rel="tag">凭良心</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%A0%E8%A8%80%E8%8E%B7%E7%BD%AA/?category=18271" rel="tag">因言获罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E4%BF%9D/?category=18271" rel="tag">国保</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%83%85%E7%BB%AA%E7%A8%B3%E5%AE%9A/?category=18271" rel="tag">情绪稳定</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%97%E4%BA%89/?category=18271" rel="tag">抗争</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9E%81%E6%9D%83/?category=18271" rel="tag">极权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E4%BA%94%E5%9B%9B/?category=18271" rel="tag">王五四</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%91%E6%9A%97/?category=18271" rel="tag">黑暗</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90cdtv%E3%80%91%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%A7%98%E5%AF%86%EF%BC%9A%E6%83%8A%E4%BA%BA%E7%9A%84%E8%B4%AB%E5%AF%8C%E5%B7%AE%E8%B7%9D/" target="cdt-mirror">【CDTV】中国的秘密：惊人的贫富差距</a>
 </h2>
@@ -737,5 +737,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8B%E5%B2%97
                 <td></td>
                 
         
-        <td><a href="https://ddcf2off3kj5d.cloudfront.net">https://ddcf2off3kj5d.cloudfront.net</a><br/><a href="https://d31o2vkpez5uym.cloudfront.net">https://d31o2vkpez5uym.cloudfront.net</a><br/><a href="https://d3ti5gilrw2sdw.cloudfront.net">https://d3ti5gilrw2sdw.cloudfront.net</a><br/><a href="https://d3ve2msqjbm44f.cloudfront.net">https://d3ve2msqjbm44f.cloudfront.net</a><br/><a href="https://d1yma6hjgjnnjk.cloudfront.net">https://d1yma6hjgjnnjk.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://ddcf2off3kj5d.cloudfront.net">https://ddcf2off3kj5d.cloudfront.net</a><br/><a href="https://d31o2vkpez5uym.cloudfront.net">https://d31o2vkpez5uym.cloudfront.net</a><br/><a href="https://d3ti5gilrw2sdw.cloudfront.net">https://d3ti5gilrw2sdw.cloudfront.net</a><br/><a href="https://d1yma6hjgjnnjk.cloudfront.net">https://d1yma6hjgjnnjk.cloudfront.net</a><br/><a href="https://d3ve2msqjbm44f.cloudfront.net">https://d3ve2msqjbm44f.cloudfront.net</a><br/></td>    </tr>
 </table>
