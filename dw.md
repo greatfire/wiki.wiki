@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV98?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访郭晓橹：“写作也关系到尊严”</a>
 </h2>
@@ -469,7 +469,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一消防员被找到 仍有8人下落不明</a>
 </h2>
@@ -505,7 +505,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华润原董事长宋林被“双开”移交司法</a>
 </h2>
