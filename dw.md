@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GV5P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美促北京接收被美驱逐出境的中国人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）6月初，美国移民部门在横跨美国的多个城市逮捕了20几名需要被驱逐出境的中国人。美国当局对这些人说，经过数年的拖延，中国终于开始有所动作，准备提供可将他们驱逐出境的文件材料。</p>
+<p>
+然而，中国还是没能提供所需的材料--这已经不是第一次了。3个月后，被捕者中无一人被驱逐出境，而且有一些人已经被释放。而这些被捕人士属于一个庞大的群体--在美国的近39000名因为触犯美国移民法条例而等待被驱逐出境的中国人。这其中包括900名被美国移民局归类为暴力罪犯的人。</p>
+<p>
+<b>加剧中美间摩擦</b></p>
+<p>
+这个问题可能会成为本月晚些时候习近平访美期间的话题之一。目前中美关系已经因为网络黑客问题和北京军事上日益强势的姿态而产生摩擦。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709083/18484428" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18484428_404,00.jpg" alt="China Yang Xiuzh Fahndung Festnahme" title="中国更急于遣返那些外逃美国的腐败官员"></a>
+<p>中国更急于遣返那些外逃美国的腐败官员</p>
+</div> <p>
+与此同时，中国则在另一个移民领域的问题上不断对美施压：
+<a href="http://dw.com/zh/%E5%A4%A9%E7%BD%91%E8%A1%8C%E5%8A%A8%E9%A6%96%E5%90%8D%E7%BA%A2%E8%89%B2%E9%80%9A%E7%BC%89%E4%BB%A4%E5%AB%8C%E7%8A%AF%E8%90%BD%E7%BD%91/a-18408506">遣返那些外逃美国的腐败官员</a>。</p>
+<p>
+据移民法律师、美国官员和一些被捕者描述，6月份的逮捕行动是数次会议的结果，而这些会议旨在加速这个难产许久、困扰美国许久的问题。</p>
+<p>
+美国官员表示，中国方面在提供遣返被驱逐者所需公民身份证明材料时，动作异常地慢。这些近3.9万人中的一部分在10多年前就被美国下达了驱逐令，而这个群体的人数也在不断增加。</p>
+<p>
+<b>似乎实现了突破</b></p>
+<p>
+美国官员称，今年3月美国移民海关总署署长与中国公安部高层在北京的一场会议上，似乎已就该问题实现了突破，达成了一份有望加速遣返被驱逐者这一过程的《谅解备忘录》。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709083/18598301" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18598301_404,00.jpg" alt="USA New York Skyline One World Trade Center" title="在美国生活着近39000名等待被驱逐出境的中国"></a>
+<p>在美国生活着近39000名等待被驱逐出境的中国</p>
+</div> <p>
+4月份，美国国土安全部部长约翰逊（Jeh Johnson）前往北京。该部新闻秘书称，中方有关部门"同意为那些被下达了驱逐令的中国人开始准备遣返航班"。</p>
+<p>
+依据这份中美达成的协议，两名中国官员赴美，与那些在6月行动中被捕的人及驱逐名单上的另外50多人进行对话--这些人中不少在美国被刑事定罪。中国承诺，将尽快解决他们的案子。</p>
+<p>
+<b>中方为何拖延？</b></p>
+<p>
+一名美国移民海关总署的官员称，过去中国总以难以核实公民身份为由而拖延。然而另一名美国官员则表示拖延的另一个原因是："他们根本就不想让这些人回去。"</p>
+<p>
+奥巴马政府中的一名高级官员对路透社说，在习近平访美前，美国希望看到中国在这个问题上取得进展。这位官员说："我们很清楚地表态，要求他们这样做。"</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GV5P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美促北京接收被驱逐出境的中国人</a>
 </h2>
 <p>
@@ -70,7 +123,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV3g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚：赢了选举搞独立公投</a>
 </h2>
@@ -202,7 +255,7 @@ rechts
 另据中国新闻网报道，中国航空工业集团直升机设计研究所所长洪蛟日前表示，到2020年，中国将突破第四代直升机关键技术，具备自主研发第四代直升机的能力，进入世界直升机产业第一梯队。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杨洁篪：网络安全中美可合作 南海问题你别管</a>
 </h2>
@@ -390,7 +443,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUqQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡举行最激烈大选 朝野对决谁更有戏？</a>
 </h2>
@@ -652,91 +705,6 @@ rechts
 <p>
 涉及收容叙利亚难民，共和党在警告恐怖分子有可能乘虚而入和履行人道责任感之间摇摆不定。然而，在许多在野党政治家眼里，谁该对难民危机负责这一问题的答案再清楚不过--奥巴马及其虚弱的外交行动能力。上届总统候选人、共和党重量级参议员麦凯恩指出，世界现在看到的是多年来美国拒绝干预的冲突所造成的难民大逃亡。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GUCN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌欲杀回马枪返华之路不轻松</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 五年前，谷歌因拒绝继续配合中国大陆当局审查其搜索结果而决定退出中国。这一决定也导致谷歌公司的大部分产品都和中国这一全球最大规模的互联网市场无缘。</p>
-<p>
-云智联公司CEO、曾经在谷歌中国担任高管的田行智(Andy Tian)指出，一旦谷歌重返中国，就能有机会向其他业务扩张，而Google Play就是一块跳板。</p>
-<p>
-目前，谷歌官方拒绝对其重返中国计划置评，而只是表示，皮查伊(Sundar Pichai)的表态只是在探寻Google Play业务进入中国市场的可能性。</p>
-<p>
-分析人士指出，谷歌五年前退出中国，已经导致该互联网巨头在中国失去了几乎所有的阵地。不论是搜索业务、还是在线视频产品，其在华市场份额都被百度、腾讯、奇虎等中国本土网络企业占据，后者提供的产品取代、甚至超越了谷歌公司的服务。</p>
-<p>
-而且，在中国以及其他亚洲国家市场，移动用户也并不完全依靠应用商店来获取第三方应用程序。比如腾讯公司提供的微信，拥有6亿用户；该软件除了提供主打的即时通信功能外，还支持游戏平台、呼叫出租车、移动金融支付等各类其他功能。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18705671/18640040" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640040_404,00.jpg" alt="Sundar Pichai Google Manager USA " title="总裁皮查伊透露谷歌将重返中国。"></a>
-<p>总裁皮查伊透露谷歌将重返中国。</p>
-</div> <p>
-<b>中国太大</b> <b>不可忽视</b></p>
-<p>
-尽管面临着许多困难，但是谷歌依然无法忽视中国这一巨大的市场。竞争对手苹果公司主动迎合中国大陆的法规，今年第二季度该公司在大中华区的营业额达到了132亿美元；大中华区现在已经成为了苹果公司第二大的销售市场。</p>
-<p>
-业内人士怀疑，谷歌意图通过Google Play应用商店来重返中国的计划很难成功。目前，中国本土企业已经在该市场站稳脚跟，此外，重返中国也意味着谷歌必须遵守当地的法规，其中包括将所有数据存储在中国、按照要求进行相应内容审查等等。这些都将是棘手的问题。</p>
-<p>
-多伦多大学的商业伦理研究专家麦克唐纳(Chris MacDonald)则认为，谷歌公司选择应用商店作为跳板，其实是一条捷径。他指出，中国相关部门会认为，相比搜索业务以及电子邮件业务，应用商店的威胁性相对较小。这能够减小中国政府进行干涉的频率。</p>
-<p>
-麦克唐纳说："中国政府不太可能来问谁下载了俄罗斯方块。如果谷歌公司在华不经营敏感业务，中国政府也将无从去向谷歌讨要敏感信息。"</p>
-<p>
-荷兰Newzoo市场咨询公司总裁沃尔曼(Peter Warman)表示，中国已经在今年成为全球投资市盈率最高的手机游戏市场，盈利总额高达60亿美元。沃尔曼指出，手机应用市场的消费中，游戏消费占据9成。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E6%88%96%E6%9C%80%E6%97%A9%E4%BB%8A%E7%A7%8B%E9%87%8D%E8%BF%94%E4%B8%AD%E5%9B%BD/a-18695212" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌或最早今秋重返中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据媒体报道称，阔别中国五年后，美国互联网巨擘谷歌将有望重返中国市场。也有专家对此表示质疑。 (05.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E9%87%8D%E7%BB%84%E6%9B%B4%E5%90%8Dalphabet-%E4%B8%AD%E5%9B%BD%E8%BF%85%E9%80%9F%E5%B1%8F%E8%94%BD%E6%96%B0%E5%9F%9F%E5%90%8D/a-18640120" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌重组更名Alphabet 中国迅速屏蔽新域名</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>互联网巨头谷歌对企业结构进行全面改组，并成立新的母公司，名为Alphabet。但该公司的域名www.abc.xyz上线不久后便在中国遭到屏蔽。 (11.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B0%B7%E6%AD%8C%E6%92%A4%E6%B6%88%E4%BF%A1%E4%BB%BB%E8%AF%81%E4%B9%A6-%E7%BD%91%E4%BF%A1%E5%8A%9E%E9%9A%BE%E4%BB%A5%E6%8E%A5%E5%8F%97/a-18359034" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">谷歌撤消信任证书 网信办：难以接受</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>谷歌和中国当局的关系又出现新的裂痕。谷歌宣布不再承认中国网信办颁发的信任证书，网信办则对此举表示“难以理解和接受”。 (02.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/gmail%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E5%B0%81-%E6%88%96%E5%9B%A0%E9%98%B2%E7%81%AB%E9%95%BF%E5%9F%8E%E4%BD%9C%E7%A5%9F/a-18155438" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">Gmail在中国被封 或因防火长城作祟</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在经过数月登陆不畅等问题后，全球最大电邮服务、谷歌的Gmail在中国被封锁。有呼吁言论自由的权利组织称，是中国的防火长城造成了Gmail的沦陷。中国外交部发言人称不了解相关情况。 (29.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-目前，Google Play应用商店虽然没有遭到中国当局的完全屏蔽，但在中国的用户数量却只有约2100万--远远低于8亿中国手机用户这一数字。沃尔曼指出，中国的本土应用商店主要由奇虎、腾讯以及百度这些本国企业打造，占据了2/3的市场份额。这些企业不太可能将自己的市场优势拱手让人。</p>
-<p>
-此外，还有华为、小米等手机制造商，它们自己就向消费者提供自家的应用商店。亚洲移动市场分析专家普恰(Shiv Putcha)指出，谷歌现在重返中国市场未免有些太晚。还有分析人士则表示，中国市场并不一定需要一个完全由谷歌控制的应用商店。亚太地区移动广告市场协会（MMA）总经理达德瓦(Rohit Dadwal)就指出，中国市场绝非未开垦的处女地，而是一个高度细分的市场，"但是每一个细分市场都有其价值。"</p>
-<p>
-云智联公司CEO田行智指出，谷歌以应用商店为跳板重返中国，最大的收益者将是外国的应用开发人员，他们将得以进入中国市场。荷兰的市场分析专家沃尔曼也表示，当前，中国盈利排名前100的游戏中，只有大约10个是由境外企业开发、发行的。</p>
-<p>
-图片社交应用Nice的产品经理摩尔利(Adam Morley)强调，如果谷歌能够成功重返中国市场，这对整个市场的生态将有正面影响，"但这条道路将十分艰难。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
