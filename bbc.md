@@ -21,7 +21,7 @@
 </h2>
 <p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
