@@ -51,13 +51,13 @@
 </h2>
 <p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选：执政党“取得压倒性胜利”</a>
 </h2>
 <p>新加坡周五（9月11日）举行国会大选，初步结果显示寻求蝉联执政的人民行动党“取得压倒性胜利”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">遭伊斯兰国绑架人质之一“可能是中国公民”</a>
 </h2>
