@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gfss.wallpai.com/"
+                <!-- <td><a href="http://www.gool.wang/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
