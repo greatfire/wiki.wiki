@@ -39,7 +39,7 @@
 </h2>
 <p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选抽样结果：执政党遥遥领先</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">中国：IS绑架人质之一可能是中国公民</a>
 </h2>
 <p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150911_fooc_north_korean_band" target="bbc-mirror">记者来鸿：金正恩的美女乐队“未蒸发”</a>
 </h2>
