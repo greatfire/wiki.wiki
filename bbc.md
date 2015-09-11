@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_2015" target="bbc-mirror">新加坡举行新一届国会选举投票</a>
+</h2>
+<p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
 </h2>
 <p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150910_fooc_azerbaijan_journalist" target="bbc-mirror">记者来鸿：调查高官腐败女记者锒铛入狱</a>
 </h2>
 <p>阿塞拜疆著名女记者因追查官员腐败先是被“抹黑”—遭人偷拍性录像上网公开，现在面临七年牢狱。铁窗之后她仍然决意不罢手。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_taiwan_political_victims" target="bbc-mirror">特稿：台湾政治受难者的难言之隐</a>
-</h2>
-<p>作者从台湾在抗战之后台湾一名政治受难者的故事，探讨台湾的“转型正义”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
