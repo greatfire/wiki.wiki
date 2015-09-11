@@ -21,7 +21,7 @@
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
 </h2>
