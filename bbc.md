@@ -21,7 +21,7 @@
 </h2>
 <p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150911_press_review" target="bbc-mirror">英媒：中国须给私企更多自由维持经济增长</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
