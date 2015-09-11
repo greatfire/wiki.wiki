@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_japan_beagle_ball" target="bbc-mirror">视频：日本猎兔犬打破吉尼斯接球纪录</a>
+</h2>
+<p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
+</h2>
+<p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150911_fooc_north_korean_band" target="bbc-mirror">记者来鸿：金正恩的美女乐队“未蒸发”</a>
 </h2>
 <p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_china_us_cybersecurity_diplomacy" target="bbc-mirror">杨洁篪：中美能在网络安全问题上合作</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
 <p>美国国家情报局局长克拉珀说，中国继续对美国利益发起网络间谍活动，其针对的目标包括美国国家安全信息，敏感的经济数据和知识产权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
-</h2>
-<p>孟加拉国警方证实，被泰国警方怀疑是上月曼谷爆炸案的主嫌在案发前一天，持中国护照潜逃孟加拉国后，飞往中国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_lenin_statue" target="bbc-mirror">被弃多年列宁雕像在柏林出土展览</a>
-</h2>
-<p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
