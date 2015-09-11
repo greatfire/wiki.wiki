@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150910_north_ireland_resign" target="bbc-mirror">北爱尔兰政治危机：首席部长罗宾逊辞职</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>德国柏林墙倒塌四分之一世纪后，曾经矗立在东柏林的一座列宁头像将在博物馆展出。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_migrant_crisis_eu_quota" target="bbc-mirror">移民危机：欧盟配额计划遭批评</a>
 </h2>
 <p>德国副总理加布里尔说，欧盟接收16万新避难申请的计划是杯水车薪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_china_likeqiang_davos_speech" target="bbc-mirror">观察：李克强的达沃斯演讲有何新意？</a>
 </h2>
