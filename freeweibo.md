@@ -60,13 +60,13 @@
 </h2>
 <p>//@江荣生: 恶魔一个，怎么洗也没用！</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3885872095019369" target="freeweibo-mirror">秦始皇也是人民的选择，统一了中国嘛。</a>
 </h2>
 <p>秦始皇也是人民的选择，统一了中国嘛。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3885871025966979" target="freeweibo-mirror">恶魔一个，怎么洗也没用！</a>
 </h2>
