@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dp7q455yqbv2r.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dkixqk3iysstl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://dp7q455yqbv2r.cloudfront.net">https://dp7q455yqbv2r.cloudfront.net</a><br/><a href="https://d2wcdppykh5fct.cloudfront.net">https://d2wcdppykh5fct.cloudfront.net</a><br/><a href="https://d1hllci6ba8q4s.cloudfront.net">https://d1hllci6ba8q4s.cloudfront.net</a><br/><a href="https://dkixqk3iysstl.cloudfront.net">https://dkixqk3iysstl.cloudfront.net</a><br/><a href="https://dv5nf53sr8cni.cloudfront.net">https://dv5nf53sr8cni.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dkixqk3iysstl.cloudfront.net">https://dkixqk3iysstl.cloudfront.net</a><br/><a href="https://dp7q455yqbv2r.cloudfront.net">https://dp7q455yqbv2r.cloudfront.net</a><br/><a href="https://dv5nf53sr8cni.cloudfront.net">https://dv5nf53sr8cni.cloudfront.net</a><br/><a href="https://d2wcdppykh5fct.cloudfront.net">https://d2wcdppykh5fct.cloudfront.net</a><br/><a href="https://d1hllci6ba8q4s.cloudfront.net">https://d1hllci6ba8q4s.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%8A%95%E7%A5%A8%E6%9D%83%E9%83%BD%E6%B2%A1%E6%9C%89%E8%BF%98%E8%AF%B4%E5%95%A5%E5%91%A2%EF%BC%8C%E8%B4%B5%E5%85%9A%E5%BC%80%E5%BF%83/" target="cdt-mirror">【网络民议】连投票权都没有还说啥呢，贵党开心就好</a>
@@ -727,5 +727,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%9A%E9%9A%BE
                 <td></td>
                 
         
-        <td><a href="https://dv5nf53sr8cni.cloudfront.net">https://dv5nf53sr8cni.cloudfront.net</a><br/><a href="https://d1hllci6ba8q4s.cloudfront.net">https://d1hllci6ba8q4s.cloudfront.net</a><br/><a href="https://d2wcdppykh5fct.cloudfront.net">https://d2wcdppykh5fct.cloudfront.net</a><br/><a href="https://dp7q455yqbv2r.cloudfront.net">https://dp7q455yqbv2r.cloudfront.net</a><br/><a href="https://dkixqk3iysstl.cloudfront.net">https://dkixqk3iysstl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dv5nf53sr8cni.cloudfront.net">https://dv5nf53sr8cni.cloudfront.net</a><br/><a href="https://d1hllci6ba8q4s.cloudfront.net">https://d1hllci6ba8q4s.cloudfront.net</a><br/><a href="https://dkixqk3iysstl.cloudfront.net">https://dkixqk3iysstl.cloudfront.net</a><br/><a href="https://dp7q455yqbv2r.cloudfront.net">https://dp7q455yqbv2r.cloudfront.net</a><br/><a href="https://d2wcdppykh5fct.cloudfront.net">https://d2wcdppykh5fct.cloudfront.net</a><br/></td>    </tr>
 </table>
