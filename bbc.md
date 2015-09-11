@@ -93,7 +93,7 @@
 </h2>
 <p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
 </h2>
