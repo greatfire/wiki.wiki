@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_hk_anthem_fifa_investigation" target="bbc-mirror">国际足联调查香港球迷嘘国歌事件</a>
+</h2>
+<p>国际足球管理机构声称正在收集“所有相关信息”，就香港球迷在世界杯预选赛中向中国国歌喝倒彩事件进行调查。香港足总主席则告诉媒体说，国际足联赛监的权力相当大。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_2015" target="bbc-mirror">新加坡举行新一届国会选举投票</a>
 </h2>
 <p>新加坡今日迎来新一届国会选举投票日。本届大选，首次出现了反对党在所有选区都与执政的人民行动党展开竞争的局面。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国国家情报局局长克拉珀说，中国继续对美国利益发起网络间谍活动，其针对的目标包括美国国家安全信息，敏感的经济数据和知识产权。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_thailand_blast_china" target="bbc-mirror">孟加拉警方：曼谷爆炸案主嫌抵达后飞中国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_japan_flood" target="bbc-mirror">日本首相下令全力救助水灾灾民不得犹豫</a>
 </h2>
 <p>日本首相安倍晋三在内阁会议上形容茨城县等地的洪灾灾情是“事态重大的局面”，并且指示出动军警救助灾民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/09/150910_twletter_lienchan_beijing_parade" target="bbc-mirror">台湾来鸿：连战阅兵行反映的台湾社会</a>
-</h2>
-<p>曾任台湾前副总统、行政院长、国民党主席等一系列要职的连战参加中国九三阅兵，连日来在台湾遭到舆论一面倒的批判，然而这似乎反映的仅是台湾社会的一个表象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
