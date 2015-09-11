@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
 </h2>
