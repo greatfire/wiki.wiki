@@ -63,7 +63,7 @@
 </h2>
 <p>美国哥伦比亚广播公司记者采访中国百姓，给他们看美国共和党总统竞选人的大热门人选特朗普照片，问他们是否知道特朗普？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>失宠了？清洗了？谣传一度满天飞。但最近乐队重新登台。看来，不要过多猜测朝鲜那些事；报的那些可怕事，未必都是真的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_journalist_liu_hu" target="bbc-mirror">北京检察机关放弃起诉《新快报》前记者刘虎</a>
 </h2>
