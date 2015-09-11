@@ -39,7 +39,7 @@
 </h2>
 <p>中国国务委员杨洁篪表示，中美两国能就网络安全问题展开合作，并秉着相互尊重的精神与世界其它国家就制定全球网络安全规则展开合作。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_hk_anthem_fifa_investigation" target="bbc-mirror">国际足联调查香港球迷嘘国歌事件</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
