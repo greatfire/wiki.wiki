@@ -665,7 +665,7 @@ rechts
 另据中国新闻网报道，中国航空工业集团直升机设计研究所所长洪蛟日前表示，到2020年，中国将突破第四代直升机关键技术，具备自主研发第四代直升机的能力，进入世界直升机产业第一梯队。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杨洁篪：网络安全中美可合作 南海问题你别管</a>
 </h2>
@@ -752,7 +752,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一消防员被找到 仍有8人下落不明</a>
 </h2>
@@ -788,7 +788,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华润原董事长宋林被“双开”移交司法</a>
 </h2>
