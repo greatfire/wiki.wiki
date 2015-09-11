@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.scholarnet.cn/"
+                <!-- <td><a href="https://g.yh.gs/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
-    <li><a href="http://gfss.wallpai.com/">http://gfss.wallpai.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+<li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
+    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
     </ul>
