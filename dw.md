@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GVMR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">麦加大清真寺塔吊倒塌致多人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）沙特阿拉伯民防单位周五表示，伊斯兰教圣地麦加大清真寺周五发生塔吊倒塌事故，造成至少87人死亡，逾180人受伤。事故发生当时正好是日落祈祷时间。</p>
+<p>
+阿拉伯卫星电视台的画面显示，倒塌的塔吊砸穿屋顶，现场遍布碎片、血迹和尸体。媒体报道称，塔吊是因为强烈暴风而倒塌。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18710139/18710126" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18710126_401,00.jpg" alt="Saudi Arabien Mekka Große Moschee Kran Sturm " title="倒塌的塔吊砸穿清真寺屋顶"></a>
+<p>倒塌的塔吊砸穿清真寺屋顶</p>
+</div> 
+<p>
+麦加即将于本月底展开一年一度的穆斯林朝觐，届时将有数百万穆斯林信徒造访这座伊斯兰教圣城，沙特当局正全力为此进行准备。</p>
+<p>
+去年麦加大清真寺开始扩建工程，基于安全考量，沙特政府在2014年减少朝觐人数。麦加朝圣活动过去也曾发生意外事故，主要原因是信徒希望在返家前完成朝觐仪式而相互推搡。2006年，麦加朝觐者踩踏事件造成数百人丧生。</p>
+
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党大幅领先</a>
 </h2>
 <p>
@@ -382,7 +408,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV3g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加泰罗尼亚：赢了选举搞独立公投</a>
 </h2>
@@ -486,7 +512,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国第四代武装直升机正在研发中</a>
 </h2>
@@ -745,31 +771,6 @@ rechts
 仅在约旦的难民营扎塔里（Saatari)就生活着8万叙利亚难民。据估计，叙利亚难民总共多达4百万。</p>
 <p>
 美国政府解释说，接受难民人数相对较低的原因是反恐法中严格的安全审查。来自伊斯兰恐怖组织活跃地区的难民必须接受全面审查，耗时可长达两年。共和党议员警告说，极端分子可能会伪装成难民进入美国。</p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GUmk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北爱首席部长辞职</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）随着北爱政治危机加剧，北爱尔兰首席部长彼得·罗宾逊（Peter Robinson)在贝尔法斯特宣布辞职，其民主统一党的几乎所有阁员也同时辞职，只有财政部长福斯特(Arlene Foster)留任并暂时接管首席部长职务，以便政府继续运行。北爱政府内部发生争执的原因是对爱尔兰共和军是否继续存在的争论。</p>
-<p>
-本周三罗宾逊就威胁说，如果北爱议会会议不顾新芬党的态度继续举行，他和内阁内的民主统一党党员将辞职。罗宾逊的辞职可能导致提前选举。</p>
-<p>
-爱尔兰共和军仍在活动？</p>
-<p>
-民主统一党对执政伙伴新芬党产生了深深的信任危机。新芬党支持北爱尔兰脱离大不列颠，加入天主教国家爱尔兰。上个月，爱尔兰共和军一名前成员在贝尔法斯特被杀，人们因此怀疑，新芬党曾经的武装力量爱尔兰共和军仍在活动。</p>
-<p>
-新芬党则驳回了指责。本周三，三名嫌疑人被捕，其中包括新芬党一名高级代表。出于对新芬党的抗议，北爱尔兰第二大亲英政党北爱尔兰统一党（Ulster Unionist Party）上周已经退出了执政联盟。</p>
-<p>
-新芬党副内阁部长马丁·麦吉尼斯（Martin McGuinness）在罗宾逊辞职前说，这场争执只涉及明年地方选举前亲英政党间的竞争。</p>
-<p>
-如果贝尔法斯特议会会议中止，英国议会将暂时直接管理北爱尔兰 。</p>
-<p>
-爱尔兰共和军曾长期以暴力方式谋求北尔兰从信奉清教的英国独脱离。1998年的耶稣受难日协议终于开启了爱尔兰的和平进程。</p>
 
 
 </p>
