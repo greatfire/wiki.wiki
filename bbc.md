@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
+</h2>
+<p>澳大利亚移民和公民部准备迎接大批叙利亚难民，除了做好住宿、服务等安顿服务准备之外，还有一册指南帮助新来者熟悉、融入主流社会。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_trump_china" target="bbc-mirror">视频：中国百姓知道谁是特朗普吗？</a>
+</h2>
+<p>美国哥伦比亚广播公司记者采访中国百姓，给他们看美国共和党总统竞选人的大热门人选特朗普照片，问他们是否知道特朗普？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
 </h2>
 <p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>虽说餐饮消费都是你情我愿的事，但作为一位名人，毕竟与其他商人不同，如果价格太贵，给人一种与百姓有隔阂的感觉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_iv_legitimacy" target="bbc-mirror">分析：王岐山就“执政合法性”谈话新意不大</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">遭伊斯兰国绑架人质之一“可能是中国公民”</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>涉嫌贪腐的华润集团原党委书记兼董事长宋林被中共开除党籍，中国反腐机构也正式对其严重违纪违法行为立案审查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
-</h2>
-<p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_islamic_states_chemical_weapons" target="bbc-mirror">美官员：“‘伊斯兰国’在制造化学武器”</a>
-</h2>
-<p>一名美国官员向BBC透露，美国政府内部越来越相信“伊斯兰国”（IS）组织在伊拉克及叙利亚制造和使用粗糙的化学武器。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
