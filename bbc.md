@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_china_economy" target="bbc-mirror">美国著名智库成员呼吁中国经济政策透明</a>
+</h2>
+<p>美国著名智库布鲁金斯学会8月底访问北京，并与中国官员及经济学家会面。其中三位专家对BBC中文网独家讲述这次中国行的亲身感受。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_hongkong_atv_mainland_white_knight" target="bbc-mirror">香港亚视股权易手 山东富商成大股东</a>
 </h2>
 <p>香港亚洲电视股权又再易手，亚视周四宣布，中国文化传媒国际控股由大股东黄炳均购入四成多股权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150910_human_relatives_found" target="bbc-mirror">南非骸骨化石：“纳勒迪人”是人类近亲</a>
 </h2>
 <p>考古学者在南非岩穴中发现的尸骨残骸经考证，被命名为纳勒迪人，属人类的一个新物种。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150910_lawyer_li_heping_wife" target="bbc-mirror">视频：失踪律师李和平妻子坚持丈夫清白</a>
-</h2>
-<p>王峭岭对BBC诉说家中被搜查经过，她说对丈夫被他们信任的政府带走而没有任何说法，深感震惊。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
