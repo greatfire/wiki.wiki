@@ -75,7 +75,7 @@
 </h2>
 <p>虽说餐饮消费都是你情我愿的事，但作为一位名人，毕竟与其他商人不同，如果价格太贵，给人一种与百姓有隔阂的感觉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_iv_legitimacy" target="bbc-mirror">分析：王岐山就“执政合法性”谈话新意不大</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">遭伊斯兰国绑架人质之一“可能是中国公民”</a>
 </h2>
