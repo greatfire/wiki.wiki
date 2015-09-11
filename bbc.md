@@ -57,7 +57,7 @@
 </h2>
 <p>澳大利亚移民和公民部准备迎接大批叙利亚难民，除了做好住宿、服务等安顿服务准备之外，还有一册指南帮助新来者熟悉、融入主流社会。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_trump_china" target="bbc-mirror">视频：中国百姓知道谁是特朗普吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中共中央政治局常委兼中纪委书记王岐山高调谈共产党执政“合法性”，分析人士认为，这样做需要一定勇气，但王岐山讲话的内容没有多大新意。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>《经济学人》刊登文章说，如果中国想要其经济奇迹继续下去，当局必须给私有产业更多自由。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_japan_beagle_ball" target="bbc-mirror">视频：日本猎兔犬打破吉尼斯接球纪录</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>北京市东城区人民检察院决定放弃起诉曾实名举报中国重庆副市长马正其的《新快报》前记者刘虎。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_tenglong_britain_focus_royal_train" target="bbc-mirror">漫话英伦：英国女王的皇家专列</a>
 </h2>
 <p>“人们想象中的女王专列一定像东方快车那样豪华，但实际上专列的内部装饰你在必安居里都能买到。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
