@@ -21,13 +21,13 @@
 </h2>
 <p>涉嫌贪腐的华润集团原党委书记兼董事长宋林被中共开除党籍，中国反腐机构也正式对其严重违纪违法行为立案审查。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
 </h2>
 <p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>俄罗斯在帮助叙利亚总统阿萨德政权方面准备走多远？最近在叙利亚出现了崭新的俄制装甲车辆，俄罗斯从前从未将此类装甲车向盟友提供过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_syria_chemical_weapons" target="bbc-mirror">BBC调查：叙利亚平民继续遭受化武攻击</a>
 </h2>
