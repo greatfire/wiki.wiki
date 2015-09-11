@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVJS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔的“败笔”</a>
 </h2>
@@ -601,7 +601,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又一消防员被找到 仍有8人下落不明</a>
 </h2>
@@ -637,7 +637,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华润原董事长宋林被“双开”移交司法</a>
 </h2>
