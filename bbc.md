@@ -75,7 +75,7 @@
 </h2>
 <p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_us_china_economy" target="bbc-mirror">美国著名智库成员呼吁中国经济政策透明</a>
 </h2>
