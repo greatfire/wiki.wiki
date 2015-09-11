@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cytbj.com/scholar"
+                <!-- <td><a href="http://gfss.wallpai.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
     <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
     </ul>
