@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
+</h2>
+<p>新加坡在周五（11日）举行国会选举。虽然空气中仍可以嗅到焦味，但从印尼飘来、笼罩在选举前夕“冷静日”的烟雾在投票日这天已经消散，选民在晴朗天气里履行公民义务，清楚做出影响国家前途的重大决定。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_communist_party_regime" target="bbc-mirror">王岐山称中共合法性源于历史引发讨论</a>
 </h2>
 <p>中共中央政治局常委兼中央纪委书记王岐山9日表示，中国共产党的合法性源自于历史，是人心向背决定的，是人民的选择。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>9月10日是新加坡大选的冷静日（Cooling-off Day）,于是成为了民众情绪退潮后，理性观察新加坡大选的主要驱动议题的最佳时期。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150910_us_china_cyber_threat" target="bbc-mirror">美情报主管：中国网络间谍威胁美国利益</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_taiwan_ma_citation" target="bbc-mirror">马英九表彰“中国辛德勒”并向家人致歉</a>
 </h2>
 <p>台湾总统马英九颁发“褒扬令”表扬二战前夕担任中华民国驻奥地利总领事的何凤山，何凤山被形容是“中国辛德勒”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150910_press_review" target="bbc-mirror">英媒：印度梦想取代中国成全球经济引擎</a>
-</h2>
-<p>《金融时报》发表一篇署名文章，分析印度是否真的能够取代中国成为驱动全球经济的引擎？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
