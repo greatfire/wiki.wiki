@@ -21,7 +21,7 @@
 </h2>
 <p>涉嫌贪腐的华润集团原党委书记兼董事长宋林被中共开除党籍，中国反腐机构也正式对其严重违纪违法行为立案审查。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election" target="bbc-mirror">激烈竞选活动落幕 　新加坡静待选举结果</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>北爱尔兰首席部长彼得·罗宾逊辞职，他的部长除一人外都宣布了辞职。此举将北爱的权力分享政府带到崩溃边缘。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150910_russia_syria_arms" target="bbc-mirror">叙利亚危机：俄罗斯会如何支持阿萨德？</a>
 </h2>
