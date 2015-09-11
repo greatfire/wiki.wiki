@@ -32,13 +32,13 @@
 </h2>
 <p>鲍康如起诉前雇主性别歧视但最终败诉，该案在硅谷曾引发关于女性地位和职场平等的激烈讨论。（中文网欢迎读者试译本文。）摘要：在起诉前雇主凯鹏华盈(Kleiner Perkins Caufield & Byers)性别歧视败诉近半年后，鲍康如(Ellen Pao)决定放弃上诉。她在周四发表一份公开声明，称无力继续承担与KPCB这样的大公司抗争带来的风险和压力。鲍康如案在硅谷曾引发关于女性地位和职场平等的激烈讨论。Ellen Pao, a tech industry executive who brought an unsuccessful discrimination lawsuit against...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150911/c11china/" target="nyt-mirror">伊斯兰国绑架中国公民索要赎金</a>
 </h2>
 <p>伊斯兰国刊登在线广告，称人质“被政府遗弃”，未标明赎金，但交易“限时有效”。这是ISIS首次公开中国人遭绑架，中国应对ISIS的政策面临挑战。香港——在这张广告中，他有一个编号05675，显示在他黄色连体服口袋的上方。他忧郁地凝视远方，左眼肿胀，面目受伤。赎他的价钱没有标明，但是抓他的人说交易“限时有效”。他叫樊京辉，现年50岁，曾经在北京做中学教师，自称“飘着”。现在他在伊斯兰国(Islamic State)手里。伊斯兰国最近在其英文在线杂志《达比克》(Dabiq)上刊登了广告，要求用赎金交换他的自由。48岁的挪威公民奥勒·约翰·格里姆斯高-奥夫斯塔(Ole Johan Grimsgaard...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150911/c11sino-guomeimei/" target="nyt-mirror">郭美美因“开设赌场罪”获刑五年</a>
 </h2>
