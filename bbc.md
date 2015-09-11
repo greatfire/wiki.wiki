@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150911_press_review" target="bbc-mirror">英媒：中国须给私企更多自由维持经济增长</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>据美国福克斯28台报道，纽约州克拉克森大学的中国留美男生持刀捅刺中国女同学并自残，该男子不顾美警察警告并继续行刺，后被警方开5枪击毙。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_corruption_song_lin" target="bbc-mirror">中纪委就华润原董事长宋林涉贪案立案审查</a>
 </h2>
