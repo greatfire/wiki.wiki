@@ -32,7 +32,7 @@
 </h2>
 <p>鲍康如起诉前雇主性别歧视但最终败诉，该案在硅谷曾引发关于女性地位和职场平等的激烈讨论。（中文网欢迎读者试译本文。）摘要：在起诉前雇主凯鹏华盈(Kleiner Perkins Caufield & Byers)性别歧视败诉近半年后，鲍康如(Ellen Pao)决定放弃上诉。她在周四发表一份公开声明，称无力继续承担与KPCB这样的大公司抗争带来的风险和压力。鲍康如案在硅谷曾引发关于女性地位和职场平等的激烈讨论。Ellen Pao, a tech industry executive who brought an unsuccessful discrimination lawsuit against...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150911/c11china/" target="nyt-mirror">伊斯兰国绑架中国公民索要赎金</a>
 </h2>
