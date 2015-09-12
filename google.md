@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.socks163.com/?from=techzero"
+                <!-- <td><a href="http://gg.cytbj.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
