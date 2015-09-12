@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM @王源宗Bboy  微博被禁言了。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3886237565434531" target="freeweibo-mirror">好多人私信问于是就整理了一下：日本摄影师”一鬼のこ“作品：『…</a>
 </h2>
