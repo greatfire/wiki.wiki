@@ -51,7 +51,7 @@
 </h2>
 <p>美国天普大学原物理系主任郗小星被指向中国泄露美国公司技术，但一批物理学专家指出，检控方掌握的证据当中所显示的根本不是同一项技术。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_cyber_security_diplomacy" target="bbc-mirror">奥巴马：“不能接受”中国对美国的网络攻击</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>国际移民组织说，今年已经有43.3万难民和移民越过地中海。该组织说这个数字是个新纪录，是2014年的数字的两倍。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_result_hm" target="bbc-mirror">新加坡大选：执政党“出乎意料”高票蝉联执政</a>
 </h2>
