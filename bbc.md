@@ -21,7 +21,7 @@
 </h2>
 <p>香港中联办主任张晓明周六出席一个基本法研讨会，会上致词指行政长官拥有行政、立法、司法之上的特殊地位，而且香港不实行三权分立。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店传统</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
 </h2>
