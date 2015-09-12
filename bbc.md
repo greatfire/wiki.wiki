@@ -21,13 +21,13 @@
 </h2>
 <p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
 </h2>
 <p>牛津大学授予香港商界名人李兆基“牛津大学荣誉校长恩德堂”成员的殊荣。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：花甲反体制斗士科尔宾</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_crane_collapse_investigation" target="bbc-mirror">沙特当局调查麦加吊臂车倒塌意外</a>
 </h2>
