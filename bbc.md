@@ -93,7 +93,7 @@
 </h2>
 <p>穆斯林圣地麦加的大清真寺吊车倒塌已造成至少107人死亡，沙特阿拉伯当局暂未能确定伤亡是倒塌意外本身还是之后的踩踏导致。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
 </h2>
