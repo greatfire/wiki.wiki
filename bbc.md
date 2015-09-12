@@ -21,7 +21,7 @@
 </h2>
 <p>劳伦斯‧尼克尔森（Lawrence Nicholson）顶替约翰·威斯勒（John Wissler），出任美国驻日本冲绳海军陆战队第三远征军指挥官，并升任至中将。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
 </h2>
@@ -113,6 +113,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/09/150911_world_outlook_uighurs" target="bbc-mirror">国际纵横：维吾尔人与曼谷爆炸案</a>
+</h2>
+<p>英国皇家联合军事研究所专家潘睿凡（Raffaello Pantucci）从四面佛爆炸案说起，探讨海外中国公民是否面对越来越大的威胁。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_ivcui" target="bbc-mirror">崔永元：中国需要像BBC这样的公共媒体</a>
 </h2>
 <p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选：执政党“取得压倒性胜利”</a>
 </h2>
 <p>新加坡周五（9月11日）举行国会大选，初步结果显示寻求蝉联执政的人民行动党“取得压倒性胜利”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
-</h2>
-<p>澳大利亚移民和公民部准备迎接大批叙利亚难民，除了做好住宿、服务等安顿服务准备之外，还有一册指南帮助新来者熟悉、融入主流社会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
