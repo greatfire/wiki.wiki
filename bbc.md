@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：英国工党新领袖科尔宾</a>
+</h2>
+<p>英国工党党内的长期“反对派”科尔宾，已压倒优势当选新党魁，震荡波传遍政坛……</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_labour_new_leader" target="bbc-mirror">科尔宾高票当选英国工党新党魁</a>
 </h2>
 <p>英国在野党--工党党魁选举结果公布，左翼政客科尔宾第一轮近六成选票当选。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少107人死亡</a>
 </h2>
 <p>沙特民防当局说，在穆斯林朝觐圣地麦加的大清真寺旁一架吊车倒塌造成至少107人死亡，超过230人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_europe_refugee" target="bbc-mirror">匈牙利总理警告要逮捕涌入的非法移民</a>
-</h2>
-<p>匈牙利总理维克多·奥班警告说，从下周开始非法越境进入匈牙利的人将被逮捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

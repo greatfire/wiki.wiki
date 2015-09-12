@@ -62,7 +62,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出席国庆，洪秀柱质疑"分家产"</a>
 </h2>
@@ -123,7 +123,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津港“8·12”事故遇难者人数达173人</a>
 </h2>
