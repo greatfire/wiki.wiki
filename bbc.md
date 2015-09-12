@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_viewpoint_singapore_election" target="bbc-mirror">观点：从新加坡大选看民权与公民社会</a>
+</h2>
+<p>新加坡9月11日大选结果显示，在野党工人党不但未能从执政的人民行动党手中抢得更多议席，反而失去了在上一次大选中取得的骄人成绩，而人民行动党则进一步巩固了其在议会中的优势。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_russia_syria" target="bbc-mirror">俄国货运飞机“携援助物资”抵达叙利亚</a>
 </h2>
 <p>叙利亚官方媒体说，两架俄罗斯货运飞机携带80吨人道主义援助物资在叙利亚降落。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国军舰现身美国外、中国舰艇出入争议水域以及台湾明年初的总统大选令外界担忧东亚的局势是否会出现变化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_professor_charge_chinese_secret" target="bbc-mirror">天普大学美籍华裔教授泄密案撤销控诉</a>
 </h2>
 <p>美国天普大学原物理系主任郗小星被指向中国泄露美国公司技术，但一批物理学专家指出，检控方掌握的证据当中所显示的根本不是同一项技术。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_cyber_security_diplomacy" target="bbc-mirror">奥巴马：“不能接受”中国对美国的网络攻击</a>
-</h2>
-<p>美国总统奥巴马警告说，中国对美国的网络攻击是“不可以接受的”，他会在中国国家主席习近平本月下旬访美之际，向对方传达有关讯息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
