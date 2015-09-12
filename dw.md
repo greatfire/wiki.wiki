@@ -597,7 +597,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV1S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中方回应"IS"绑架人质 黄色囚服有含义？</a>
 </h2>
@@ -637,7 +637,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUuT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国第四代武装直升机正在研发中</a>
 </h2>
