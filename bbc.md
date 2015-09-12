@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店传统</a>
+</h2>
+<p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
 <p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_japan_beagle_ball" target="bbc-mirror">视频：日本猎兔犬打破吉尼斯接球纪录</a>
 </h2>
 <p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
-</h2>
-<p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
