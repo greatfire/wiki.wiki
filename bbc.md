@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_crane_collapse_investigation" target="bbc-mirror">沙特当局调查麦加吊臂车倒塌意外</a>
+</h2>
+<p>穆斯林圣地麦加的大清真寺吊车倒塌已造成至少107人死亡，沙特阿拉伯当局暂未能确定伤亡是倒塌意外本身还是之后的踩踏导致。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
 </h2>
 <p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_trump_china" target="bbc-mirror">视频：中国百姓知道谁是特朗普吗？</a>
 </h2>
 <p>美国哥伦比亚广播公司记者采访中国百姓，给他们看美国共和党总统竞选人的大热门人选特朗普照片，问他们是否知道特朗普？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
-</h2>
-<p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
