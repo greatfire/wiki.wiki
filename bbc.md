@@ -81,7 +81,7 @@
 </h2>
 <p>美国纽约一便衣警察将黑人网球明星错认为诈骗犯，并当街摔倒扭绑，再度引发种族事端。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_japan_us_marine_commander" target="bbc-mirror">美国驻日本冲绳海军陆战队易帅</a>
 </h2>
