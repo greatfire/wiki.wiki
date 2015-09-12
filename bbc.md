@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
+</h2>
+<p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_cyber_security_diplomacy" target="bbc-mirror">奥巴马：“不能接受”中国对美国的网络攻击</a>
 </h2>
 <p>美国总统奥巴马警告说，中国对美国的网络攻击是“不可以接受的”，他会在中国国家主席习近平本月下旬访美之际，向对方传达有关讯息。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>新加坡国会选举12个选区抽样结果出炉，寻求蝉联执政的人民行动党在抽样计票结果中遥遥领先在野党。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选：执政党“取得压倒性胜利”</a>
 </h2>
 <p>新加坡周五（9月11日）举行国会大选，初步结果显示寻求蝉联执政的人民行动党“取得压倒性胜利”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_australia_refugee_help" target="bbc-mirror">澳大利亚政府手册帮新来者“融入主流”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_uk_germany_refugees" target="bbc-mirror">视频：比较英德背景与接收移民关系</a>
 </h2>
 <p>德国说能够处理最近入境的移民难民，英国则拒绝接受收容配额，这个以欧洲人口数据为题材的视频可能给你一些答案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_isis_chinese_hostgage_reax" target="bbc-mirror">遭伊斯兰国绑架人质之一“可能是中国公民”</a>
-</h2>
-<p>中国外交部9月11日表示，日前遭“伊斯兰国”绑架的人质之一的描述与一名海外失踪中国公民的情况相符。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
