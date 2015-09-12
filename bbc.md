@@ -33,7 +33,7 @@
 </h2>
 <p>穆斯林圣地麦加的大清真寺吊车倒塌已造成至少107人死亡，沙特阿拉伯当局暂未能确定伤亡是倒塌意外本身还是之后的踩踏导致。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马警告说，中国对美国的网络攻击是“不可以接受的”，他会在中国国家主席习近平本月下旬访美之际，向对方传达有关讯息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_taiwan_tian" target="bbc-mirror">田弘茂：两岸关系可能将取决于习蔡两人关系</a>
 </h2>
