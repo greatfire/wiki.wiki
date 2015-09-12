@@ -99,7 +99,7 @@
 </h2>
 <p>中共中央政治局常委兼中纪委书记王岐山高调谈共产党执政“合法性”，分析人士认为，这样做需要一定勇气，但王岐山讲话的内容没有多大新意。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
 </h2>
