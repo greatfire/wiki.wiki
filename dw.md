@@ -411,7 +411,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVRr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔吊砸穿麦加清真寺 死亡人数升至百余人</a>
 </h2>
