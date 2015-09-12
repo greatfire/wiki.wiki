@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_labour_new_leader" target="bbc-mirror">科尔宾高票当选英国工党新党魁</a>
+</h2>
+<p>英国在野党--工党党魁选举结果公布，左翼政客科尔宾第一轮近六成选票当选。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_migrant_germany_40k" target="bbc-mirror">德国本周末准备接待四万新移民</a>
+</h2>
+<p>已经接纳数十万中东移民的德国，本周末又将接待约四万人入境。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_thai_malaysia_suspects" target="bbc-mirror">泰媒：马警逮捕两名曼谷爆炸嫌犯</a>
 </h2>
 <p>《曼谷邮报》称，马来西亚逮捕两名四面佛爆炸嫌疑人；泰国警方尚未证实这一消息。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_europe_refugee" target="bbc-mirror">匈牙利总理警告要逮捕涌入的非法移民</a>
 </h2>
 <p>匈牙利总理维克多·奥班警告说，从下周开始非法越境进入匈牙利的人将被逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/09/150911_world_outlook_uighurs" target="bbc-mirror">国际纵横：维吾尔人与曼谷爆炸案</a>
-</h2>
-<p>英国皇家联合军事研究所专家潘睿凡（Raffaello Pantucci）从四面佛爆炸案说起，探讨海外中国公民是否面对越来越大的威胁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_ivcui" target="bbc-mirror">崔永元：中国需要像BBC这样的公共媒体</a>
-</h2>
-<p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
