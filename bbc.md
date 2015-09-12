@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_russia_syria" target="bbc-mirror">俄国货运飞机“携援助物资”抵达叙利亚</a>
+</h2>
+<p>叙利亚官方媒体说，两架俄罗斯货运飞机携带80吨人道主义援助物资在叙利亚降落。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_ana_security_forum" target="bbc-mirror">专家看法：台、日、美、中在东亚的角力</a>
+</h2>
+<p>中国军舰现身美国外、中国舰艇出入争议水域以及台湾明年初的总统大选令外界担忧东亚的局势是否会出现变化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
 </h2>
 <p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_cyber_security_diplomacy" target="bbc-mirror">奥巴马：“不能接受”中国对美国的网络攻击</a>
 </h2>
 <p>美国总统奥巴马警告说，中国对美国的网络攻击是“不可以接受的”，他会在中国国家主席习近平本月下旬访美之际，向对方传达有关讯息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_taiwan_tian" target="bbc-mirror">田弘茂：两岸关系可能将取决于习蔡两人关系</a>
-</h2>
-<p>台湾国策研究院院长田弘茂在伦敦表示，一旦民进党在明年大选中获胜的话，台海关系实质上就是习近平与蔡英文两人的关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_refugee_germany" target="bbc-mirror">今年穿越地中海到欧洲的难民两倍于去年</a>
-</h2>
-<p>国际移民组织说，今年已经有43.3万难民和移民越过地中海。该组织说这个数字是个新纪录，是2014年的数字的两倍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
