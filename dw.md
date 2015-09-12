@@ -252,7 +252,7 @@
 <a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E6%96%B0%E6%8A%B5%E6%85%95%E5%B0%BC%E9%BB%91-%E5%90%84%E5%9B%BD%E5%B0%B1%E5%88%86%E9%85%8D%E9%97%AE%E9%A2%98%E4%BA%89%E5%90%B5%E4%B8%8D%E4%BC%91/a-18699111">涌入德国。</a></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党有望获得压倒性胜利</a>
 </h2>
