@@ -87,7 +87,7 @@
 </h2>
 <p>美国哥伦比亚广播公司记者采访中国百姓，给他们看美国共和党总统竞选人的大热门人选特朗普照片，问他们是否知道特朗普？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
 </h2>
