@@ -21,13 +21,13 @@
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>匈牙利总理维克多·奥班警告说，从下周开始非法越境进入匈牙利的人将被逮捕。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_ivcui" target="bbc-mirror">崔永元：中国需要像BBC这样的公共媒体</a>
 </h2>
 <p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选抽样结果：执政党遥遥领先</a>
 </h2>
