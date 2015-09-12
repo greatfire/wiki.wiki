@@ -87,13 +87,13 @@
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
