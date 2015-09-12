@@ -57,7 +57,7 @@
 </h2>
 <p>前中国中央电视台著名主持人崔永元日前在接受BBC中文网专访时表示，中国需要公共媒体，而BBC就是其中一个成功的例子。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_general_election_result" target="bbc-mirror">新加坡大选抽样结果：执政党遥遥领先</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150911_coc_noodle" target="bbc-mirror">大家谈中国：“赵忠祥面馆36元一碗面”给谁吃？</a>
 </h2>
