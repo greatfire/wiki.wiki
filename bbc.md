@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
+</h2>
+<p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
+</h2>
+<p>牛津大学授予香港商界名人李兆基“牛津大学荣誉校长恩德堂”成员的殊荣。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：花甲反体制斗士科尔宾</a>
 </h2>
 <p>工党党内四十年如一日的“反对派”科尔宾，以压倒优势当选党魁，震荡英国政坛……</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_refugee_germany" target="bbc-mirror">今年穿越地中海到欧洲的难民两倍于去年</a>
 </h2>
 <p>国际移民组织说，今年已经有43.3万难民和移民越过地中海。该组织说这个数字是个新纪录，是2014年的数字的两倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_result_hm" target="bbc-mirror">新加坡大选：执政党“出乎意料”高票蝉联执政</a>
-</h2>
-<p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
-</h2>
-<p>沙特民防当局说，在穆斯林的朝觐圣地麦加的大清真寺旁一架吊车坍塌造成至少87人死亡。他们发布推特说，超过180人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
