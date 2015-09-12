@@ -21,7 +21,7 @@
 </h2>
 <p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_hongkong_zhangxiaoming_powers" target="bbc-mirror">香港中联办张晓明：特首地位超然于三权</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>沙特民防当局说，在穆斯林的朝觐圣地麦加的大清真寺旁一架吊车坍塌造成至少87人死亡。他们发布推特说，超过180人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少107人死亡</a>
 </h2>
 <p>沙特民防当局说，在穆斯林朝觐圣地麦加的大清真寺旁一架吊车倒塌造成至少107人死亡，超过230人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_europe_refugee" target="bbc-mirror">匈牙利总理警告要逮捕涌入的非法移民</a>
 </h2>
