@@ -21,7 +21,7 @@
 </h2>
 <p>劳伦斯‧尼克尔森（Lawrence Nicholson）顶替约翰·威斯勒（John Wissler），出任美国驻日本冲绳海军陆战队第三远征军指挥官，并升任至中将。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
 </h2>
