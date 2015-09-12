@@ -81,7 +81,7 @@
 </h2>
 <p>台湾国策研究院院长田弘茂在伦敦表示，一旦民进党在明年大选中获胜的话，台海关系实质上就是习近平与蔡英文两人的关系。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_refugee_germany" target="bbc-mirror">今年穿越地中海到欧洲的难民两倍于去年</a>
 </h2>
