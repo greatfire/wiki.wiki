@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_eu_migrants_uk" target="bbc-mirror">欧洲各国分别举行声援和反难民集会</a>
+</h2>
+<p>周六（9月12日）成千上万人在西欧各国数大城市集会，声援到欧洲避难的移民。而东欧一些城市也出现反对难民集会。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_russia_syria" target="bbc-mirror">俄国货运飞机“携援助物资”抵达叙利亚</a>
 </h2>
 <p>叙利亚官方媒体说，两架俄罗斯货运飞机携带80吨人道主义援助物资在叙利亚降落。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
 <p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_professor_charge_chinese_secret" target="bbc-mirror">天普大学美籍华裔教授泄密案撤销控诉</a>
-</h2>
-<p>美国天普大学原物理系主任郗小星被指向中国泄露美国公司技术，但一批物理学专家指出，检控方掌握的证据当中所显示的根本不是同一项技术。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
