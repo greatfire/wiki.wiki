@@ -83,7 +83,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVRr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔吊砸穿麦加清真寺 死亡人数升至百余人</a>
 </h2>
@@ -114,7 +114,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GV9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：判了郭美美，还有后来人</a>
 </h2>
