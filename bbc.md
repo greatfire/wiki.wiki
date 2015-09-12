@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马警告说，中国对美国的网络攻击是“不可以接受的”，他会在中国国家主席习近平本月下旬访美之际，向对方传达有关讯息。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_taiwan_tian" target="bbc-mirror">田弘茂：两岸关系可能将取决于习蔡两人关系</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>新加坡国会选举选区最终结果出炉，人民行动党获得压倒性胜利，成功蝉联执政，也收复了一个在野党选区，结果出乎很多人意料。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少87人死亡</a>
 </h2>
