@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 谁差不多就行了？<br><br>RE: 哈儿呢，差不多就行了，出来吧。刘虎已经出来了。<br><img src="http://ww3.sinaimg.cn/large/41693645gw1evze7dmatyj20dc08c0te.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3886189096180444" target="freeweibo-mirror">SPAM →_→ //@作家东海:[最右][话筒] //@-…</a>
 </h2>
