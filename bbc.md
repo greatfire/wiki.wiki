@@ -33,7 +33,7 @@
 </h2>
 <p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_professor_charge_chinese_secret" target="bbc-mirror">天普大学美籍华裔教授泄密案撤销控诉</a>
 </h2>
