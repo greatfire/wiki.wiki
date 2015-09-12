@@ -21,13 +21,13 @@
 </h2>
 <p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
 </h2>
 <p>牛津大学授予香港商界名人李兆基“牛津大学荣誉校长恩德堂”成员的殊荣。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：花甲反体制斗士科尔宾</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_crane_collapse_investigation" target="bbc-mirror">沙特当局调查麦加吊臂车倒塌意外</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
