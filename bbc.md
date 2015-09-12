@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_hongkong_zhangxiaoming_powers" target="bbc-mirror">香港中联办张晓明：特首地位超然于三权</a>
+</h2>
+<p>香港中联办主任张晓明周六出席一个基本法研讨会，会上致词指行政长官拥有行政、立法、司法之上的特殊地位，而且香港不实行三权分立。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店传统</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
 </h2>
 <p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_iv_legitimacy" target="bbc-mirror">分析：王岐山就“执政合法性”谈话新意不大</a>
 </h2>
 <p>中共中央政治局常委兼中纪委书记王岐山高调谈共产党执政“合法性”，分析人士认为，这样做需要一定勇气，但王岐山讲话的内容没有多大新意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
-</h2>
-<p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
