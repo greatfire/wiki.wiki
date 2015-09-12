@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
+</h2>
+<p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
 </h2>
 <p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_hongkong_zhangxiaoming_powers" target="bbc-mirror">香港中联办张晓明：特首地位超然于三权</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_professor_charge_chinese_secret" target="bbc-mirror">天普大学美籍华裔教授泄密案撤销控诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150911_right_to_die_rejected" target="bbc-mirror">英国议会下院拒绝批准“求死权法”提案</a>
 </h2>
 <p>英国议会下院9月11日表决不批准“求死权法”提案。这个提案关系到绝症患者寻求安乐死或在他人协助下结束生命，以及协助绝症患者结束生命的行为是否合法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150911_coc_noodle" target="bbc-mirror">大家谈中国：“赵忠祥面馆36元一碗面”给谁吃？</a>
-</h2>
-<p>虽说餐饮消费都是你情我愿的事，但作为一位名人，毕竟与其他商人不同，如果价格太贵，给人一种与百姓有隔阂的感觉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
