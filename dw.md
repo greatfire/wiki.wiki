@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GUu4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津港“8·12”事故遇难者人数达173人</a>
 </h2>
@@ -157,7 +157,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选结果出炉 执政党大获全胜</a>
 </h2>
