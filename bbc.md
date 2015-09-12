@@ -45,13 +45,13 @@
 </h2>
 <p>工党党内四十年如一日的“反对派”科尔宾，以压倒优势当选党魁，震荡英国政坛……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：英国工党新领袖科尔宾</a>
 </h2>
 <p>英国工党党内的长期“反对派”科尔宾，已压倒优势当选新党魁，震荡波传遍政坛……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_labour_new_leader" target="bbc-mirror">科尔宾高票当选英国工党新党魁</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国纽约一便衣警察将黑人网球明星错认为诈骗犯，并当街摔倒扭绑，再度引发种族事端。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_japan_us_marine_commander" target="bbc-mirror">美国驻日本冲绳海军陆战队易帅</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_hongkong_zhangxiaoming_powers" target="bbc-mirror">香港中联办张晓明：特首地位超然于三权</a>
 </h2>
