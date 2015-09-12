@@ -63,7 +63,7 @@
 </h2>
 <p>国际移民组织说，今年已经有43.3万难民和移民越过地中海。该组织说这个数字是个新纪录，是2014年的数字的两倍。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_singapore_election_result_hm" target="bbc-mirror">新加坡大选：执政党“出乎意料”高票蝉联执政</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>沙特民防当局说，在穆斯林的朝觐圣地麦加的大清真寺旁一架吊车坍塌造成至少87人死亡。他们发布推特说，超过180人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_mecca_crane_disaster" target="bbc-mirror">麦加大清真寺吊车倒塌至少107人死亡</a>
 </h2>
 <p>沙特民防当局说，在穆斯林朝觐圣地麦加的大清真寺旁一架吊车倒塌造成至少107人死亡，超过230人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150911_europe_refugee" target="bbc-mirror">匈牙利总理警告要逮捕涌入的非法移民</a>
 </h2>
