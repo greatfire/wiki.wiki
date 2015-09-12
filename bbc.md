@@ -51,7 +51,7 @@
 </h2>
 <p>已经接纳数十万中东移民的德国，本周末又将接待约四万人入境。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_thai_malaysia_suspects" target="bbc-mirror">泰媒：马警逮捕两名曼谷爆炸嫌犯</a>
 </h2>
