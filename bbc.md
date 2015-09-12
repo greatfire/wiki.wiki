@@ -57,7 +57,7 @@
 </h2>
 <p>匈牙利总理维克多·奥班警告说，从下周开始非法越境进入匈牙利的人将被逮捕。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150911_china_ivcui" target="bbc-mirror">崔永元：中国需要像BBC这样的公共媒体</a>
 </h2>
