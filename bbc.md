@@ -21,7 +21,7 @@
 </h2>
 <p>英国在野党--工党党魁选举结果公布，左翼政客科尔宾第一轮近六成选票当选。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_migrant_germany_40k" target="bbc-mirror">德国本周末准备接待四万新移民</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>《曼谷邮报》称，马来西亚逮捕两名四面佛爆炸嫌疑人；泰国警方尚未证实这一消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_race_police_tennis_star" target="bbc-mirror">美警误摔黑人明星引发警察暴力关注</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>劳伦斯‧尼克尔森（Lawrence Nicholson）顶替约翰·威斯勒（John Wissler），出任美国驻日本冲绳海军陆战队第三远征军指挥官，并升任至中将。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
 </h2>
