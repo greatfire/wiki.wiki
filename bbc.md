@@ -63,7 +63,7 @@
 </h2>
 <p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_crane_collapse_investigation" target="bbc-mirror">沙特当局调查麦加吊臂车倒塌意外</a>
 </h2>
