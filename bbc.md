@@ -23,11 +23,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店</a>
+</h2>
+<p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_scientist_conflict_interest" target="bbc-mirror">华裔纽约大学前教授虚假陈述罪名成立</a>
 </h2>
 <p>美国法庭周四宣判，华裔纽约大学前教授朱宇东虚假陈述罪名成立，需接受五个月的本宅软禁及罚款五万美元。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_professor_charge_chinese_secret" target="bbc-mirror">天普大学美籍华裔教授泄密案撤销控诉</a>
+</h2>
+<p>美国天普大学原物理系主任郗小星被指向中国泄露美国公司技术，但一批物理学专家指出，检控方掌握的证据当中所显示的根本不是同一项技术。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_cyber_security_diplomacy" target="bbc-mirror">奥巴马：“不能接受”中国对美国的网络攻击</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150911_eu_galileo_satellites" target="bbc-mirror">欧洲再发射两枚“伽利略”导航卫星</a>
 </h2>
 <p>欧洲9月11日又发射了两枚伽利略导航卫星，使这个启动后备受技术、资金问题困扰的欧洲太空项目的部署完成了三分之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150911_press_review" target="bbc-mirror">英媒：中国须给私企更多自由维持经济增长</a>
-</h2>
-<p>《经济学人》刊登文章说，如果中国想要其经济奇迹继续下去，当局必须给私有产业更多自由。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150911_vid_japan_beagle_ball" target="bbc-mirror">视频：日本猎兔犬打破吉尼斯接球纪录</a>
-</h2>
-<p>日本的一只9岁猎兔犬打破了自己保持的接球吉尼斯纪录。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
