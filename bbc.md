@@ -21,7 +21,7 @@
 </h2>
 <p>沙特阿拉伯穆斯林圣地麦加发生的吊车倒塌事件已经造成100多人死亡，超过230人受伤。其中3名中国公民也在伤者之列。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>包括叙利亚难民在内的各类移民继续涌入欧洲之际，中东伊斯兰国家召开紧急会议商讨对策。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150913_elton_john_putin" target="bbc-mirror">艾尔顿·约翰：我想和普京谈同性权利</a>
 </h2>
 <p>英国著名歌手艾尔顿·约翰爵士（Sir Elton John）表示他想和俄罗斯总统交谈，他认为普京对待同性权利的态度是“荒唐”的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_king_" target="bbc-mirror">麦加吊车倒塌：沙特国王承诺调查</a>
 </h2>
