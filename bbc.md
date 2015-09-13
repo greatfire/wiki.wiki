@@ -27,7 +27,7 @@
 </h2>
 <p>印度官员说，印度中央邦佩特拉瓦德镇的一个餐馆发生爆炸导致至少89人死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_viewpoint_singapore_election" target="bbc-mirror">观点：从新加坡大选看民权与公民社会</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
 </h2>
