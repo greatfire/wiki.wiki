@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_guide_robbed" target="bbc-mirror">中国导游巴黎附近遭劫被抢走逾两万现金</a>
+</h2>
+<p>法国警方表示，一名中国导游本想出手相助游客，自己最终成为被抢劫对象。背包内的2.5万欧元现金和劳力士表都被劫匪抢走。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
 </h2>
 <p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
-</h2>
-<p>牛津大学授予香港商界名人李兆基“牛津大学荣誉校长恩德堂”成员的殊荣。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
