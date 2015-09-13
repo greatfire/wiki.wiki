@@ -27,7 +27,7 @@
 </h2>
 <p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
 </h2>
