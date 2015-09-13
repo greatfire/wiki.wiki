@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13botswana/" target="nyt-mirror">禁猎令下，非洲小村面临经济困境（英文）</a>
+</h2>
+<p>猎狮事件后，人们呼吁在非洲广泛禁猎。但在博茨瓦纳，两年来的狩猎禁令伤害到村民收入。他们需要从外国狩猎者那里挣到的钱维持基本生活。（中文网欢迎读者试译本文。）                Top left, Andy Loveridge/Wildlife Conservation Research Unit, via Associated Press; photographs by Joao Silva/The New York Times                顺时针：在津巴布韦被猎杀的非洲狮塞西尔掀起了人们对在非洲内实行禁捕的呼吁；农民威廉姆斯·莫老西，曾是狩猎向导；博茨瓦纳的非洲...</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/cc13immortality/" target="nyt-mirror">患癌女子冷冻大脑，望有朝一日意识苏醒（英文）</a>
 </h2>
 <p>23岁的基姆·苏奥齐两年前因癌症去世。根据遗愿，她的大脑被冷冻，希望未来医学能唤醒她的意识。（中文网欢迎读者试译本文。）                Laura Segall for The New York Times                2013年1月，杰克·希斯勒与基姆·苏奥齐在基姆生前的最后几天。                                    Todd Heisler/The New York Times                    储存基姆大脑的储藏间的一部分。8万美元保存费中的三分之一作为了复活的信托基金。               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150909/c09prize/" target="nyt-mirror">英特尔将停止资助美国“科学天才奖”</a>
 </h2>
 <p>这是最负盛名的美国高中生科学和数学竞赛，孕育过八名诺奖得主。常年资助该赛事的英特尔公司将在2017年撤资，但未解释原因。旧金山——英特尔(Intel)这家全球最大的半导体制造商，打算放弃长久以来对最负盛名的美国高中生科学和数学竞赛的支持。这项竞赛名叫“科学天才奖”(Science Talent Search)，40名决赛入围选手可以来到华盛顿，与政府高官和企业高管会面。其参赛者中曾产生过八名诺贝尔奖得主，以及一些首席执行官、大学教授和获奖科学家。多年来，这个面向“STEM领域”——科学(science)、技术(technology)、工程(engineering)和数学(mathematics...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10apple/" target="nyt-mirror">苹果新品发布会亮点多，iPhone仍是明星</a>
-</h2>
-<p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
