@@ -21,7 +21,7 @@
 </h2>
 <p>中国导演管虎执导，探讨中国社会世代差异的电影《老炮儿》获选为第72届威尼斯影展闭幕片。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_viewpoint_artificial_intelligence_and_jobs" target="bbc-mirror">观点：人工智能面前如何保饭碗？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>印度官员说，印度中央邦佩特拉瓦德镇的一个餐馆发生爆炸导致至少89人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_viewpoint_singapore_election" target="bbc-mirror">观点：从新加坡大选看民权与公民社会</a>
 </h2>
