@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/c13spy/" target="nyt-mirror">美国撤销对华裔超导专家的间谍指控</a>
+</h2>
+<p>美国司法部误把正常学术交流的内容当作敏感技术，因此指控美籍物理学教授郗小星为中国做间谍。美国严防中国技术间谍的努力实际上连累了许多华裔公民。                    Mark Makela for The New York Times                    天普大学物理系主任郗小星在位于宾夕法尼亚州宾谷的家中。司法部周五撤销了对他的所有指控。                    华盛顿——今年春天，当美国司法部逮捕天普大学(Temple University)物理系主任，并指控他向中国透露敏感的美国技术时，检方似乎掌握了确凿的证据：这位名为郗小星的教授发给中国科...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13botswana/" target="nyt-mirror">禁猎令下，非洲小村面临经济困境（英文）</a>
 </h2>
 <p>猎狮事件后，人们呼吁在非洲广泛禁猎。但在博茨瓦纳，两年来的狩猎禁令伤害到村民收入。他们需要从外国狩猎者那里挣到的钱维持基本生活。（中文网欢迎读者试译本文。）                Top left, Andy Loveridge/Wildlife Conservation Research Unit, via Associated Press; photographs by Joao Silva/The New York Times                顺时针：在津巴布韦被猎杀的非洲狮塞西尔掀起了人们对在非洲内实行禁捕的呼吁；农民威廉姆斯·莫老西，曾是狩猎向导；博茨瓦纳的非洲...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150910/cc10queen/" target="nyt-mirror">伊丽莎白女王成为英国在位时间最长君主（英文）</a>
 </h2>
 <p>27岁继位、现年89岁的伊丽莎白女王超过其高祖母维多利亚女王，成为英国在位时间最长君主。（中文网欢迎读者试译本文。）摘要：89岁的英国女王伊丽莎白二世在周三正式成为英国在位时间最长的君主。自1952年即位至伦敦时间当天下午5:30，女王在位23226日，16小时及30分钟，超过她的高祖母维多利亚女王。英国首相卡梅伦发表声明，盛赞伊丽莎白女王是“不断变化世界中的磐石”。白金汉宫发表了纪念女王创造在位时间纪录的官方照片，由英国摇滚巨星保罗·麦卡特尼的女儿玛丽·麦卡特尼拍摄。“Her Majesty’s a pretty nice girl, but she doesn’t have a lot t...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150909/c09prize/" target="nyt-mirror">英特尔将停止资助美国“科学天才奖”</a>
-</h2>
-<p>这是最负盛名的美国高中生科学和数学竞赛，孕育过八名诺奖得主。常年资助该赛事的英特尔公司将在2017年撤资，但未解释原因。旧金山——英特尔(Intel)这家全球最大的半导体制造商，打算放弃长久以来对最负盛名的美国高中生科学和数学竞赛的支持。这项竞赛名叫“科学天才奖”(Science Talent Search)，40名决赛入围选手可以来到华盛顿，与政府高官和企业高管会面。其参赛者中曾产生过八名诺贝尔奖得主，以及一些首席执行官、大学教授和获奖科学家。多年来，这个面向“STEM领域”——科学(science)、技术(technology)、工程(engineering)和数学(mathematics...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
