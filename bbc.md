@@ -63,7 +63,7 @@
 </h2>
 <p>中国军舰现身美国外、中国舰艇出入争议水域以及台湾明年初的总统大选令外界担忧东亚的局势是否会出现变化。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
 </h2>
