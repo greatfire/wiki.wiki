@@ -33,7 +33,7 @@
 </h2>
 <p>希腊海岸警卫队说，一艘难民船在爱琴海南部海域翻覆，至少三十人溺毙。其中包括11名孩童，4名婴儿。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_germany_border_migrant" target="bbc-mirror">移民危机：德国将暂时恢复边境控制</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中日韩三国农业部长为期两天的东京会议顺利结束。会议达成三国合作开发疫苗等来对抗口蹄疫、禽流感等畜禽传染病协议，并交换了备忘录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china-guoqi" target="bbc-mirror">中国新一轮国企改方案出炉引发热议</a>
 </h2>
