@@ -63,7 +63,7 @@
 </h2>
 <p>中国导演管虎执导，探讨中国社会世代差异的电影《老炮儿》获选为第72届威尼斯影展闭幕片。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_viewpoint_artificial_intelligence_and_jobs" target="bbc-mirror">观点：人工智能面前如何保饭碗？</a>
 </h2>
