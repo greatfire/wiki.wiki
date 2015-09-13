@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
+</h2>
+<p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_europe_migrants_syria" target="bbc-mirror">欧洲移民危机：伊斯兰国家商讨如何应付叙利亚难民</a>
+</h2>
+<p>包括叙利亚难民在内的各类移民继续涌入欧洲之际，中东伊斯兰国家召开紧急会议商讨对策。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
 </h2>
 <p>香港律政司司长袁国强对新华社称，“既应该从香港角度来看，也应该从中央角度来看，否则便不可能在‘一国’框架下维护‘两制’的共存”。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>英国著名歌手艾尔顿·约翰爵士（Sir Elton John）表示他想和俄罗斯总统交谈，他认为普京对待同性权利的态度是“荒唐”的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_king_" target="bbc-mirror">麦加吊车倒塌：沙特国王承诺调查</a>
 </h2>
 <p>沙特国王萨尔曼周六（9月12日）到访前一天发生吊臂车倒塌意外造成100多人死亡的麦加大清真寺。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_india_blast" target="bbc-mirror">印度中央邦一餐馆爆炸至少89人死亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_thai_malaysia_suspects" target="bbc-mirror">泰媒：马警逮捕两名曼谷爆炸嫌犯</a>
 </h2>
 <p>《曼谷邮报》称，马来西亚逮捕两名四面佛爆炸嫌疑人；泰国警方尚未证实这一消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_race_police_tennis_star" target="bbc-mirror">美警误摔黑人明星引发警察暴力关注</a>
-</h2>
-<p>美国纽约一便衣警察将黑人网球明星错认为诈骗犯，并当街摔倒扭绑，再度引发种族事端。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_japan_us_marine_commander" target="bbc-mirror">美国驻日本冲绳海军陆战队易帅</a>
-</h2>
-<p>劳伦斯‧尼克尔森（Lawrence Nicholson）顶替约翰·威斯勒（John Wissler），出任美国驻日本冲绳海军陆战队第三远征军指挥官，并升任至中将。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
