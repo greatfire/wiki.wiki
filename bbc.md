@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_nintendo_mario_birthday" target="bbc-mirror">而立之年 超级马里奥生日快乐！</a>
+</h2>
+<p>日本游戏开发商任天堂在东京为旗下最为著名的游戏主人公之一马里奥庆祝30岁生日。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_california_fire" target="bbc-mirror">山火凶猛 美国加州宣布进入紧急状态</a>
 </h2>
 <p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_india_blast" target="bbc-mirror">印度中央邦一餐馆爆炸至少89人死亡</a>
 </h2>
 <p>印度官员说，印度中央邦佩特拉瓦德镇的一个餐馆发生爆炸导致至少89人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_viewpoint_singapore_election" target="bbc-mirror">观点：从新加坡大选看民权与公民社会</a>
-</h2>
-<p>新加坡9月11日大选结果显示，在野党工人党不但未能从执政的人民行动党手中抢得更多议席，反而失去了在上一次大选中取得的骄人成绩，而人民行动党则进一步巩固了其在议会中的优势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
