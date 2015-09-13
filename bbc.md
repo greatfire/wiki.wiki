@@ -57,7 +57,7 @@
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
