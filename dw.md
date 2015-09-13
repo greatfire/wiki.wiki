@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GVlX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“坦诚公开”讨论网络安全</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E5%9B%A2%E6%94%B6%E8%B4%AD%E7%BA%BD%E7%BA%A6%E9%85%92%E5%BA%97-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%8D%A2%E4%B8%8B%E6%A6%BB%E5%9C%B0%E7%82%B9/a-18710639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财团收购纽约酒店 奥巴马换下榻地点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>纽约地标性建筑华尔道夫酒店被中国安邦保险集团收购，奥巴马本月底前往纽约出席联合国大会时，将不再下塌该酒店。与此同时，奥巴马表示，绝不容忍来自中国的网络袭击。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%A8%E6%B4%81%E7%AF%AA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%B8%AD%E7%BE%8E%E5%8F%AF%E5%90%88%E4%BD%9C-%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%BD%A0%E5%88%AB%E7%AE%A1/a-18708394" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杨洁篪：网络安全中美可合作 南海问题你别管</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平本月晚些时候将访问美国。国务委员杨洁篪向官媒表示，中美可以在网络安全领域开展合作，并再次呼吁美国不要插手南中国海争端。 (11.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%86%B7%E6%88%98-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%87%BA%E5%B8%AD%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B/a-18702690" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“科技冷战” 习近平将出席网络论坛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将访美，在首站西雅图将出席北京主办的网络科技论坛，美中网络巨头纷纷受到邀请。有分析认为，北京希望借此展现其对美国网络科技产业的影响力。 (09.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）网络安全是华盛顿与北京之间的重要争议话题。中国否认美国有关黑客攻击的指控。</p>
+<p>
+白宫周六（9月12日）发表声明称，美国国家安全顾问苏珊·赖斯（Susan Rice）本周在与中共政法委书记孟建柱的会晤中“坦诚、公开地就网络事务交换了意见”。</p>
+<p>
+声明称，中国代表团也与联邦调查局局长詹姆斯·科米（James Comey）及司法部、国务院、财政部和情报部门代表举行了会晤。</p>
+<p>
+中国官方新华社称，孟建柱访美期间达成重要一致。孟建柱表示，两国同意在打击黑客方面的合作至关重要，中国将惩处任何从中国境内实施黑客攻击、窃取商业机密的人员。</p>
+<p>
+周五，奥巴马再次公开表示，来自中国的网络攻击“不可容忍”。此前，美国政府多名官员曾表示，考虑对网络窃取美国商业机密的中国个人和企业实施制裁。</p>
+<p>
+9月24-25日，习近平将访问白宫。奥巴马上月表示，届时将提及对中国网络安全行为的忧虑。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GVbD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国通缉一名涉嫌爆炸案的“中国籍”男性</a>
 </h2>
 <p>
@@ -744,52 +797,6 @@ rechts
 <p>
 介于匈牙利难民潮爆发，德国政府上周末宣称，愿意收留之前没有在匈牙利进行登记注册的难民。之后，仅在过去一个周末的时间里，就有超过15000名难民
 <a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E6%96%B0%E6%8A%B5%E6%85%95%E5%B0%BC%E9%BB%91-%E5%90%84%E5%9B%BD%E5%B0%B1%E5%88%86%E9%85%8D%E9%97%AE%E9%A2%98%E4%BA%89%E5%90%B5%E4%B8%8D%E4%BC%91/a-18699111">涌入德国。</a></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党有望获得压倒性胜利</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新加坡周五（9月11日）举行国会大选，最终计票结果将等到周六清晨才会出炉。不过抽样计票以及目前的开票显示，执政党人民行动党此次或能取得压倒性胜利，而反对党的得票率并未出现突破。各政党支持者晚间集结在指定地点等待开票结果。</p>
-<p>
-832个投票站从周五当地时间12时开放至晚间8时。除了本地投票站外，新加坡今年在北京、东京、纽约、伦敦等地共设置了10个海外投票站，此前已将选票寄发至选民的国外住址。新加坡总理李显龙在投票后表示，本届大选是新加坡的"重大转捩点"。</p>
-<p>
-新加坡反对党在选前大力拉票，希望能在由执政党人民行动党（PAP）主导的国会中获得更多席位，以更有效地发挥监督政府的作用。人民行动党自1959年以来一直保持执政地位。外界预测该党将取得国会89个席位中的多数议席。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709919/18709432" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18709432_401,00.jpg" alt="Singapur Wahlen Wähler Bürger Warteschlange " title="新加坡周五举行国会大选"></a>
-<p>新加坡周五举行国会大选</p>
-</div> 
-<p>
-新加坡在选前不允许任何机构公布民调，但该国选举局在本届选举打破惯例，首次公布抽样计票结果。抽样方式是从每个投票站中随机抽出100张选票，接着与同一选区内所有投票站抽样计票成绩结合，加权平均统计出个别选区候选人及党派的得票率。此类抽样计票的准确率预计将达95%，误差不超过4个百分点。</p>
-<p>
-新加坡选举局统计，此次共有246万人登记投票，截至当地时间下午5时，209万选民完成投票。新加坡实施强制投票制，21岁以上公民必须履行投票义务。</p>
-<p>
-新加坡的国会席位总数将从87席增加至89席，由全国16个集选区和13个单选区选民选举产生，集选区规模视大小分别选出4至6人，单选区则选出1人。2011年大选时，人民行动党遭遇执政以来最严重挫折，仅获得60.1%选票，在87席的议会中获得81席次。该党在2012年和2013年的补选中相继失利。</p>
-<p>
-被视为新加坡国父的前总理李光耀今年三月辞世。而新加坡刚刚在8月欢庆建国50周年。路透社分析，人民行动党有意利用民众沸腾的爱国情绪以及对李光耀的敬仰博得更多选票。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709919/18709427" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709427_404,00.jpg" alt="Singapur Wahlen Premierminister Lee Hsien Loong Ehefrau Ho Ching " title="新加坡总理李显龙周五前往投票所投票"></a>
-<p>新加坡总理李显龙周五前往投票所投票</p>
-</div> 
-<p>
-人民行动党在竞选活动中强调过去5年的政绩。李光耀之子李显龙在选前以人民行动党党首身份，呼吁选民继续支持该党。李显龙表示："我们不是新加坡的老板，我们也不是新加坡的指挥者或所有者。我们是受委托管理新加坡，就像新加坡的护卫。"</p>
-<p>
-李显龙呼吁民众支持人民行动党候选人，他指出："为了带来好成绩，我需要正确的团队与我合作、与各位合作以推动新加坡。"他认为反对党会弱化团队，带来人民不乐见的结果。</p>
-<p>
-反对派则希望赢得国会更多席位，以平衡执政党影响力并有效监督政府。新加坡最大反对党工人党秘书长刘程强在选前最后一次竞选活动上表示："在民主体制中，允许理性和负责任的反对势力监督政府，能强化国家政治系统的稳定，并使海外投资者对新加坡更具信心。"</p>
-
-
 </p>
 <p>
 	<small> ============== 2天前</small>
