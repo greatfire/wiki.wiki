@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_north_korea_tourism_surfing" target="bbc-mirror">特写：朝鲜能成为新的冲浪天堂吗？</a>
+</h2>
+<p>忘掉纳米比亚、南极洲、英国塞文河口这些冲浪热点，想象一下，朝鲜有可能成为世界级的冲浪胜地吗？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
 <p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：英国工党新领袖科尔宾</a>
 </h2>
 <p>英国工党党内的长期“反对派”科尔宾，已压倒优势当选新党魁，震荡波传遍政坛……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_labour_new_leader" target="bbc-mirror">科尔宾高票当选英国工党新党魁</a>
-</h2>
-<p>英国在野党--工党党魁选举结果公布，左翼政客科尔宾第一轮近六成选票当选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
