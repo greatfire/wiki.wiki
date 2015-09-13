@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_europe_migrants_syria" target="bbc-mirror">欧洲移民危机：伊斯兰国家商讨如何应付叙利亚难民</a>
 </h2>
