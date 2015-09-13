@@ -39,7 +39,7 @@
 </h2>
 <p>忘掉纳米比亚、南极洲、英国塞文河口这些冲浪热点，想象一下，朝鲜有可能成为世界级的冲浪胜地吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
