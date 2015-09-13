@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13quotes/" target="nyt-mirror">“妇女权利就是人权”</a>
+</h2>
+<p>希拉里·克林顿回忆自己20年前在北京的女权主题演讲，并说今天她竞选总统之举正是在实践当年的信念。点击这里浏览上周新闻事件中那些令人印象深刻的三言两语。                    Adam Dean for The New York Times                    8月23日，徐德亮（左）和搭档王文林在北京老舍茶馆表演。                    在这里浏览上周新闻事件中那些令人印象深刻的三言两语。“人权就是妇女的权利，妇女的权利就是人权。”希拉里回忆20年前北京女权演讲 在联合国第四次世界妇女大会(United Nations Fourth World...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150911/cc11pao/" target="nyt-mirror">性别歧视案鲍康如放弃上诉（英文）</a>
 </h2>
 <p>鲍康如起诉前雇主性别歧视但最终败诉，该案在硅谷曾引发关于女性地位和职场平等的激烈讨论。（中文网欢迎读者试译本文。）摘要：在起诉前雇主凯鹏华盈(Kleiner Perkins Caufield & Byers)性别歧视败诉近半年后，鲍康如(Ellen Pao)决定放弃上诉。她在周四发表一份公开声明，称无力继续承担与KPCB这样的大公司抗争带来的风险和压力。鲍康如案在硅谷曾引发关于女性地位和职场平等的激烈讨论。Ellen Pao, a tech industry executive who brought an unsuccessful discrimination lawsuit against...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10state/" target="nyt-mirror">iPhone为何八年来一直独占鳌头？</a>
-</h2>
-<p>每当苹果推出新品时，与万众瞩目的期待伴随而来的往往是吹毛求疵。问世八年，iPhone不断打破其会被市场淘汰的预言，并挤压了三星等竞争对手的市场份额。秘诀何在？接下来的几天，你会听到一些有关新款iPhone手机缺乏革命性改进之类的吹毛求疵。在周三于旧金山举行的产品发布会上，苹果公司(Apple)推出的最新款智能手机6S和6S Plus，只在上一款的基础上增加了少量新功能，包括压力敏感屏幕、更好的摄像头和新外观颜色——粉色，苹果的营销用语称之为“玫瑰金”。每年这个时候，都少不了同样的论调。iPhone系列产品是苹果公司最最重要的产品，而且大多数人也都会认同，它是这个星球上出现的最赚钱的产品，但对很...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10state/" target="nyt-mirror">问世八年，iPhone为何一直独占鳌头？</a>
 </h2>
 <p>每当苹果推出新品时，与万众瞩目的期待伴随而来的往往是吹毛求疵。问世八年，iPhone不断打破其会被市场淘汰的预言，并挤压了三星等竞争对手的市场份额。秘诀何在？接下来的几天，你会听到一些有关新款iPhone手机缺乏革命性改进之类的吹毛求疵。在周三于旧金山举行的产品发布会上，苹果公司(Apple)推出的最新款智能手机6S和6S Plus，只在上一款的基础上增加了少量新功能，包括压力敏感屏幕、更好的摄像头和新外观颜色——粉色，苹果的营销用语称之为“玫瑰金”。每年这个时候，都少不了同样的论调。iPhone系列产品是苹果公司最最重要的产品，而且大多数人也都会认同，它是这个星球上出现的最赚钱的产品，但对很...</p>
 <p>
