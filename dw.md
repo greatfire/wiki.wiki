@@ -73,7 +73,7 @@ rechts
 <p>文德恩：热烈欢迎谷歌、苹果等企业，对于这些企业而言，我们的核心产品也具备足够的吸引力。我很乐意见到为了实现最佳产品而进行的激烈竞争。我坚信大众集团届时依然是市场领导者。我们公司有着11000多名IT专业人员以及数据分析师，因此大众集团可以说已经成为了德国最大的IT企业。我是工程师出身，因此我并不把行业内的这场科技变革视为威胁，而是德国汽车业的一个重大机遇。大众集团也将全力推动这场变革。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVqG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访德国大众董事长：没有理由去唱衰中国经济</a>
 </h2>
@@ -244,7 +244,7 @@ rechts
 <a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581">驳斥</a>了外界对于中国"硬着陆"的担心。不少分析人士认为，中国经济比较有可能出现长期而缓慢的降温，突然暴跌的可能性并不大。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVlX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“坦诚公开”讨论网络安全</a>
 </h2>
