@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china-guoqi" target="bbc-mirror">中国新一轮国企改方案出炉引发热议</a>
+</h2>
+<p>中国国务院印发《关于深化国有企业改革的指导意见》，为下一步国企改革定下框架，媒体称这是中国必经之路，网友也热议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
 <p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_migrant_germany_40k" target="bbc-mirror">德国本周末准备接待四万新移民</a>
 </h2>
 <p>已经接纳数十万中东移民的德国，本周末又将接待约四万人入境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_thai_malaysia_suspects" target="bbc-mirror">泰媒：马警逮捕两名曼谷爆炸嫌犯</a>
-</h2>
-<p>《曼谷邮报》称，马来西亚逮捕两名四面佛爆炸嫌疑人；泰国警方尚未证实这一消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
