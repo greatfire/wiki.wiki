@@ -21,7 +21,7 @@
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
 </h2>
