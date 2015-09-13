@@ -33,7 +33,7 @@
 </h2>
 <p>泰国警方已经从日前在曼谷珠宝展上涉嫌盗窃的中国女游客大肠内取出被偷的6克拉钻石。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_guide_robbed" target="bbc-mirror">中国导游巴黎附近遭劫被抢走逾两万现金</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>忘掉纳米比亚、南极洲、英国塞文河口这些冲浪热点，想象一下，朝鲜有可能成为世界级的冲浪胜地吗？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
