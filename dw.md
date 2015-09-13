@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GVn9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国今年拘捕2300余名“蛇头”嫌疑人</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%9B%87%E5%A4%B4%E5%8D%B1%E9%99%A9%E7%9A%84%E6%9C%8B%E5%8F%8B-%E6%AE%8B%E9%85%B7%E7%9A%84%E5%89%A5%E5%89%8A%E8%80%85/a-18694289" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蛇头：危险的朋友 残酷的剥削者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲内外的难民潮让走私人口的蛇头大发不义之财。他们收取高额费用帮助难民偷渡，肆无忌惮地进行走私人口的非法交易。刑事犯罪问题专家强调，对蛇头必须进行更加严厉的打击。
+(06.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E8%B4%A7%E8%BD%A6%E6%83%A8%E6%A1%88%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E7%BE%81%E6%8A%BC%E8%B0%83%E6%9F%A5/a-18681431" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利货车惨案嫌疑人被羁押调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>匈牙利警方逮捕了四名涉嫌参与奥地利货车惨案的嫌疑人。据推测，被捕嫌犯可能只是人蛇偷渡链中的小角色。此外，奥地利警方周六查获一辆满载难民的货车，及时救出三名脱水的儿童。 (29.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）据《星期日图片报》报道，今年拘捕的“蛇头”犯罪嫌疑人比2014年明显增加。该报援引德国内政部消息称，截至9月8日，已抓获2336人，比去年同期增加40%。</p>
+<p>
+德国内政部长德迈齐埃(Thomas de Maizière)向《图片报》表示，不久前在奥地利发生的骇人听闻的冷冻车事件再度证实“蛇头”的唯利是图以及草菅人命。在该冷冻车内发现窒息死亡的难民71人。德迈齐埃要求尽全力打击有组织的“蛇头”犯罪。</p>
+<p>
+国际刑警组织（Interpol）和欧洲刑警组织（Europol）也呼吁加强打击“蛇头”犯罪的力度。前者正筹备在法国里昂举行包括难民来源国、途经国和目标国在内的警方高级别峰会。</p>
+<p>
+打击“蛇头”犯罪团伙的难度不断增加。欧洲刑警组织负责人文莱特（Rob Wainwright）表示，这些犯罪团伙也使用社交媒体等新的手段实施犯罪。他呼吁欧洲各国加强信息交流。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GVlu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">8月宏观经济数字发布 中国经济继续转冷</a>
 </h2>
 <p>
@@ -782,52 +823,6 @@ rechts
 麦加即将于本月底展开一年一度的朝圣活动，届时将有数百万穆斯林信徒造访这座伊斯兰教圣城，沙特当局正全力为此进行准备。</p>
 <p>
 去年麦加大清真寺开始扩建工程，基于安全考量，沙特政府在2014年减少朝圣人数。麦加朝圣活动过去也曾发生意外事故，主要原因是信徒希望在返家前完成朝圣仪式而相互推搡。2006年，麦加朝圣者踩踏事件造成数百人丧生。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVIt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">新加坡大选：执政党大幅领先</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）新加坡周五（9月11日）举行国会大选，最终计票结果将等到周六清晨才会出炉。不过抽样计票以及目前的开票显示，执政党人民行动党在多个选区取得胜利，而反对党的得票率并未出现突破。各政党支持者晚间集结在指定地点等待开票结果。</p>
-<p>
-832个投票站从周五当地时间12时开放至晚间8时。除了本地投票站外，新加坡今年在北京、东京、纽约、伦敦等地共设置了10个海外投票站，此前已将选票寄发至选民的国外住址。新加坡总理李显龙在投票后表示，本届大选是新加坡的"重大转捩点"。</p>
-<p>
-新加坡反对党在选前大力拉票，希望能在由执政党人民行动党（PAP）主导的国会中获得更多席位，以更有效地发挥监督政府的作用。人民行动党自1959年以来一直保持执政地位。外界预测该党将取得国会89个席位中的多数议席。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709919/18710085" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18710085_401,00.jpg" alt="Singapur PAP Partei Anhänger " title="新加坡执政党支持者观看开票"></a>
-<p>新加坡执政党支持者观看开票</p>
-</div> 
-<p>
-新加坡在选前不允许任何机构公布民调，但该国选举局在本届选举打破惯例，首次公布抽样计票结果。抽样方式是从每个投票站中随机抽出100张选票，接着与同一选区内所有投票站抽样计票成绩结合，加权平均统计出个别选区候选人及党派的得票率。此类抽样计票的准确率预计将达95%，误差不超过4个百分点。</p>
-<p>
-新加坡选举局统计，此次共有246万人登记投票，截至当地时间下午5时，209万选民完成投票。新加坡实施强制投票制，21岁以上公民必须履行投票义务。</p>
-<p>
-新加坡的国会席位总数将从87席增加至89席，由全国16个集选区和13个单选区选民选举产生，集选区规模视大小分别选出4至6人，单选区则选出1人。2011年大选时，人民行动党遭遇执政以来最严重挫折，仅获得60.1%选票，在87席的议会中获得81席次。该党在2012年和2013年的补选中相继失利。</p>
-<p>
-被视为新加坡国父的前总理李光耀今年三月辞世。而新加坡刚刚在8月欢庆建国50周年。路透社分析，人民行动党有意利用民众沸腾的爱国情绪以及对李光耀的敬仰博得更多选票。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18709919/18709427" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709427_404,00.jpg" alt="Singapur Wahlen Premierminister Lee Hsien Loong Ehefrau Ho Ching " title="新加坡总理李显龙周五前往投票所投票"></a>
-<p>新加坡总理李显龙周五前往投票所投票</p>
-</div> 
-<p>
-人民行动党在竞选活动中强调过去5年的政绩。李光耀之子李显龙在选前以人民行动党党首身份，呼吁选民继续支持该党。李显龙表示："我们不是新加坡的老板，我们也不是新加坡的指挥者或所有者。我们是受委托管理新加坡，就像新加坡的护卫。"</p>
-<p>
-李显龙呼吁民众支持人民行动党候选人，他指出："为了带来好成绩，我需要正确的团队与我合作、与各位合作以推动新加坡。"他认为反对党会弱化团队，带来人民不乐见的结果。</p>
-<p>
-反对派则希望赢得国会更多席位，以平衡执政党影响力并有效监督政府。新加坡最大反对党工人党秘书长刘程强在选前最后一次竞选活动上表示："在民主体制中，允许理性和负责任的反对势力监督政府，能强化国家政治系统的稳定，并使海外投资者对新加坡更具信心。"</p>
-
 
 </p>
 <p>
