@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
+</h2>
+<p>中日韩三国农业部长为期两天的东京会议顺利结束。会议达成三国合作开发疫苗等来对抗口蹄疫、禽流感等畜禽传染病协议，并交换了备忘录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china-guoqi" target="bbc-mirror">中国新一轮国企改方案出炉引发热议</a>
 </h2>
 <p>中国国务院印发《关于深化国有企业改革的指导意见》，为下一步国企改革定下框架，媒体称这是中国必经之路，网友也热议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_labour_new_leader" target="bbc-mirror">科尔宾高票当选英国工党新党魁</a>
 </h2>
 <p>英国在野党--工党党魁选举结果公布，左翼政客科尔宾第一轮近六成选票当选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_migrant_germany_40k" target="bbc-mirror">德国本周末准备接待四万新移民</a>
-</h2>
-<p>已经接纳数十万中东移民的德国，本周末又将接待约四万人入境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
