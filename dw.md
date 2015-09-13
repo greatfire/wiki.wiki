@@ -221,7 +221,7 @@ rechts
 （本文摘自其它媒体，不代表德国之声观点。）</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVbD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国通缉一名涉嫌爆炸案的“维族”男性</a>
 </h2>
@@ -270,7 +270,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVYF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长警告莫斯科 基社盟则与普京求合作</a>
 </h2>
@@ -317,7 +317,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVXi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文将出席国庆，洪秀柱质疑"分家产"</a>
 </h2>
