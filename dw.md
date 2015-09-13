@@ -77,7 +77,7 @@
 美国导演双人组考夫曼（Charlie Kaufman）和约翰逊（Duke Johnson）以《失常》一片赢得评审团大奖。意大利演员瓦莱莉·高利诺（Valeria Golina）则凭借电影《为你》（Per amor vostro）出线成为影后。主演《法庭人生》（L'Hermine）的法国男演员法布莱斯·鲁奇尼（Fabrice Luchini）荣膺影帝<b>。</b></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多难民入德    慕尼黑“告急”</a>
 </h2>
