@@ -27,7 +27,7 @@
 </h2>
 <p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>法国警方表示，一名中国导游本想出手相助游客，自己最终成为被抢劫对象。背包内的2.5万欧元现金和劳力士表都被劫匪抢走。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>忘掉纳米比亚、南极洲、英国塞文河口这些冲浪热点，想象一下，朝鲜有可能成为世界级的冲浪胜地吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
