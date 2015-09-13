@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_california_fire" target="bbc-mirror">山火凶猛 美国加州宣布进入紧急状态</a>
+</h2>
+<p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
 </h2>
 <p>希腊海岸警卫队说，一艘难民船在爱琴海南部海域翻覆，至少三十人溺毙。其中包括11名孩童，4名婴儿。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_viewpoint_singapore_election" target="bbc-mirror">观点：从新加坡大选看民权与公民社会</a>
 </h2>
 <p>新加坡9月11日大选结果显示，在野党工人党不但未能从执政的人民行动党手中抢得更多议席，反而失去了在上一次大选中取得的骄人成绩，而人民行动党则进一步巩固了其在议会中的优势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_eu_migrants_uk" target="bbc-mirror">欧洲各国分别举行声援和反难民集会</a>
-</h2>
-<p>周六（9月12日）成千上万人在西欧各国数大城市集会，声援到欧洲避难的移民。而东欧一些城市也出现反对难民集会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
