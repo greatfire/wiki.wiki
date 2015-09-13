@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
+</h2>
+<p>沙特阿拉伯穆斯林圣地麦加发生的吊车倒塌事件已经造成100多人死亡，超过230人受伤。其中3名中国公民也在伤者之列。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
 </h2>
 <p>中日韩三国农业部长为期两天的东京会议顺利结束。会议达成三国合作开发疫苗等来对抗口蹄疫、禽流感等畜禽传染病协议，并交换了备忘录。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：花甲反体制斗士科尔宾</a>
 </h2>
 <p>工党党内四十年如一日的“反对派”科尔宾，以压倒优势当选党魁，震荡英国政坛……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：英国工党新领袖科尔宾</a>
-</h2>
-<p>英国工党党内的长期“反对派”科尔宾，已压倒优势当选新党魁，震荡波传遍政坛……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
