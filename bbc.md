@@ -39,7 +39,7 @@
 </h2>
 <p>由于本周末难民快速、大量涌入，德国将加紧边界控制，暂时恢复边境检查，重点为德国和奥地利边境地区。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_thailand_diamond" target="bbc-mirror">中国游客泰国偷钻石 警方出动肠镜追赃物</a>
 </h2>
