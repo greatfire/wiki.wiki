@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/cc13immortality/" target="nyt-mirror">患癌女子冷冻大脑，望有朝一日意识苏醒（英文）</a>
+</h2>
+<p>23岁的基姆·苏奥齐两年前因癌症去世。根据遗愿，她的大脑被冷冻，希望未来医学能唤醒她的意识。（中文网欢迎读者试译本文。）                Laura Segall for The New York Times                2013年1月，杰克·希斯勒与基姆·苏奥齐在基姆生前的最后几天。                                    Todd Heisler/The New York Times                    储存基姆大脑的储藏间的一部分。8万美元保存费中的三分之一作为了复活的信托基金。               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150911/cc11pao/" target="nyt-mirror">性别歧视案鲍康如放弃上诉（英文）</a>
 </h2>
 <p>鲍康如起诉前雇主性别歧视但最终败诉，该案在硅谷曾引发关于女性地位和职场平等的激烈讨论。（中文网欢迎读者试译本文。）摘要：在起诉前雇主凯鹏华盈(Kleiner Perkins Caufield & Byers)性别歧视败诉近半年后，鲍康如(Ellen Pao)决定放弃上诉。她在周四发表一份公开声明，称无力继续承担与KPCB这样的大公司抗争带来的风险和压力。鲍康如案在硅谷曾引发关于女性地位和职场平等的激烈讨论。Ellen Pao, a tech industry executive who brought an unsuccessful discrimination lawsuit against...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150910/c10apple/" target="nyt-mirror">苹果新品发布会亮点多，iPhone仍是明星</a>
 </h2>
 <p>周三，苹果高官们展示了新品iPhone6S及6S Plus的新功能，以及新款大屏iPad等升级设备。CEO库克称新iPhone是“世界上最先进的智能手机”。苹果公司(Apple)在发布会上展示了大量的新设备，但iPhone仍是其中的明星。本周三，在比尔·格雷厄姆市政礼堂宽敞的大厅里，苹果首席执行官蒂莫西· D·库克(Timothy D. Cook)展示了最新版iPhone，以及其他几款升级设备。库克称新iPhone是“世界上最先进的智能手机”。苹果高管演示了iPhone 6S及6S Plus的新功能，其中大多在外界的预期之中，包括升级的1200万像素摄像头，以及名为3D Touch的三维触控新...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150910/c10scars/" target="nyt-mirror">印度少女遭泼硫酸毁容，录制化妆视频抗议</a>
-</h2>
-<p>一段教女性化妆的视频在网上引起关注。女主角来自印度，在一次袭击事件中被毁容，失去左眼。制作视频的组织希望借此唤起公众对于遭遇强酸攻击事件受害者的关注。在充满活力且助益良多的网络视频教程中，莱什玛·巴诺·奎雷希(Reshma Bano Quereshi)承诺教观众们“如何拥有完美红唇”。但与网上20多万个教涂口红的视频不同，这段视频不只是教你如何撅起嘴唇涂抹。在分享了化妆技巧之后，18岁的奎雷希谈到了她那更引人注目的面部特征。她失去了左眼，去年在印度北部遭到关系疏远的姐夫及一群男子的攻击，他们把她按倒在地，朝她的脸上泼硫酸，导致她的脸上留下累累疤痕。她的姐夫因此被逮捕，但她的家人表示两名同犯没有...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
