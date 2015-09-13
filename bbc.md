@@ -63,7 +63,7 @@
 </h2>
 <p>中日韩三国农业部长为期两天的东京会议顺利结束。会议达成三国合作开发疫苗等来对抗口蹄疫、禽流感等畜禽传染病协议，并交换了备忘录。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china-guoqi" target="bbc-mirror">中国新一轮国企改方案出炉引发热议</a>
 </h2>
