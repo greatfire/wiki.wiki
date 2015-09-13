@@ -21,7 +21,7 @@
 </h2>
 <p>法国警方表示，一名中国导游本想出手相助游客，自己最终成为被抢劫对象。背包内的2.5万欧元现金和劳力士表都被劫匪抢走。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
 </h2>
