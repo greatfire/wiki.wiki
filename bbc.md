@@ -33,7 +33,7 @@
 </h2>
 <p>中国国务院印发《关于深化国有企业改革的指导意见》，为下一步国企改革定下框架，媒体称这是中国必经之路，网友也热议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_north_korea_tourism_surfing" target="bbc-mirror">特写：朝鲜能成为新的冲浪天堂吗？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150913_elton_john_putin" target="bbc-mirror">艾尔顿·约翰：我想和普京谈同性权利</a>
 </h2>
