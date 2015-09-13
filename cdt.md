@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3aovydudxh5bx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://sxdrc0.azurewebsites.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,53 @@
                 <td></td>
                 
         
-        <td><a href="https://d3aovydudxh5bx.cloudfront.net">https://d3aovydudxh5bx.cloudfront.net</a><br/><a href="https://eqla.azurewebsites.net">https://eqla.azurewebsites.net</a><br/><a href="https://sxdrc0.azurewebsites.net">https://sxdrc0.azurewebsites.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/><a href="https://d1vm5jzs6p039v.cloudfront.net">https://d1vm5jzs6p039v.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://sxdrc0.azurewebsites.net">https://sxdrc0.azurewebsites.net</a><br/><a href="https://d3aovydudxh5bx.cloudfront.net">https://d3aovydudxh5bx.cloudfront.net</a><br/><a href="https://eqla.azurewebsites.net">https://eqla.azurewebsites.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/><a href="https://d1vm5jzs6p039v.cloudfront.net">https://d1vm5jzs6p039v.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E5%9D%9A%E5%86%B3%E5%B9%B2%E3%80%81%E5%8A%A0%E6%B2%B9%E5%B9%B2%E3%80%81%E4%B8%80%E5%88%BB%E4%B8%8D%E5%81%9C%E6%AD%87%E5%9C%B0%E5%B9%B2/" target="cdt-mirror">【网络民议】坚决干、加油干、一刻不停歇地干</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/02/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%94%A8%E5%85%B82.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/02/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%94%A8%E5%85%B82.png" alt="习近平用典2" width="500" height="341"></a><br><em>（<span><a href="http://chinadigitaltimes.net/chinese/2015/02/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E5%B7%AE%E8%AF%84%EF%BC%9A%E3%80%8A%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%94%A8%E5%85%B8%E3%80%8B/">豆瓣截图</a></span>）</em></p>
+<p><strong><a href="http://news.163.com/15/0912/20/B3BCLCBS00014SE1.html">习近平在中央政治局第二十六次学习时强调工作</a></strong></p>
+<blockquote><p>中共中央政治局9月11日下午就践行“三严三实”进行第二十六次集体学习。中共中央总书记习近平在主持学习时强调，党中央在部署这次专题教育时明确提出要以上率下，中央政治局这次集体学习以“三严三实”为题，就是落实这一要求的行动。中央政治局每位同志都要以身作则，为全党做好示范。“三严三实”是我们天天要面对的要求，大家要时时铭记、事事坚持、处处上心，<em><strong>随时准备坚持真理、随时准备修正错误，凡是有利于党和人民事业的，就坚决干、加油干、一刻不停歇地干；凡是不利于党和人民事业的，就坚决改、彻底改、一刻不耽误地改</strong></em>。</p></blockquote>
+<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
+<p><a href="http://weibo.com/2672693853" target="_blank">临海-听风-</a>：不能把我们的公仆累死，作为群众建议他们歇息着干。<img title="[偷笑]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/19/heia_org.gif" alt="[偷笑]"></p>
+<p>@管荣君同志：老师：“对党和人民有利的事坚决干。谁能讲一讲对这句话的体会？“小明：”就是如果仅对人民有利而对党不利的事，就坚决不能干。“老师：”小明，你给我滚粗去……”</p>
+<p><a href="http://weibo.com/n/%E6%9D%AF%E4%B8%AD-%E7%BA%A2%E9%85%92?from=feed&loc=at" target="_blank">杯中-红酒</a>:小明扒着门缝：”仅对党有利的事，就坚决往死里干，总可以了啵<img title="[悲伤]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/1a/bs_org.gif" alt="[悲伤]">。“老师：”滚远 ~”</p>
+<p>@LoveForever哩: 不利于自己的就不是真理，对自己有利的就是真理？是不是这个意思？ //@LifeTime:每个人坚持的是不是真理，他怎么知道？如果一个人事先能判断真理，何来错误？</p>
+<p><a href="http://weibo.com/1303564301" target="_blank">哪是真相</a>：党与人民的利益不一致了，听党了；一致了就听人民的<img title="[笑cry]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/34/xiaoku_org.gif" alt="[笑cry]"></p>
+<p><a href="http://weibo.com/5681878485" target="_blank">宇宙真理007</a>：“我们监守自盗，行贿受贿，无论在报纸、新闻还是讲台上，都谎话连篇，我们一面沉溺于自己的谎言，一面为彼此佩戴奖章。”<img title="[doge]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]"><img title="[doge]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]"><img title="[doge]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]"></p>
+<p>@毛豆爱你们：汉语言博大精深，奈何天天用这些灯草和尚的词语，搞得看报告跟看黄书一样，不停地干，加油干，两手都要抓，两手都要硬</p>
+<p>@嗨玛莎: 读过辣么多世界名著 语言贫瘠到如此。</p>
+<p>@没绑定手机号：干他妈个蛋</p>
+<p>@断网改命：夙夜匪懈 一心一德 贯彻始终</p>
+<p>@万水千山仍旧在：【凡是有利于党和人民事业的，就坚决干、加油干、一刻不停歇地干；凡是不利于党和人民事业的，就坚决改、彻底改、一刻不耽误地改。】————官员公布财产喊了有二十多年了，到今天也没有实行，不知道这件事对于“党和人民的事业”是有利还是不利？</p>
+<p>@山水幽燕:我记得一个那时造反派的名句：“活着干，死了算！”</p>
+<p>@载哥载吾：翻开文革的报纸，你更热血沸腾。。。</p>
+<p>@上大夫之刑：王國福説：小車不倒只管推！ 王進喜説：寧可少火二十年，拼命也要拿下大油田。</p>
+<p>@grace啪啪：没文化所以才喊破嗓子说自己读过很多书。你见过哪个肚子里真有货的天天急赤白脸强调自己读过书？</p>
+<p>@大卫水滴石穿：要是党的利益与人民的利益有冲突那怎么干呢？</p>
+<p><a href="http://weibo.com/5687813411" target="_blank">陈年老酸菜小窝</a>：看见了吗，先党后民<img title="[鄙视]" src="http://img.t.sinajs.cn/t4/appstyle/expression/ext/normal/71/bs2_org.gif" alt="[鄙视]"></p>
+<p>@laohanzibj1963：党为啥永远在“人民”（公众）和国家前面。连大阅兵发言的头衔都是先党后国的哈</p>
+<p>@zcyang911：党和民是两个群体啊</p>
+<p>@天蝎鹏程万里2013：强拆有利于党，马上干，全国都给拆过两三长次。</p>
+<p>@直言而不悔：【凡是有利于党和人民事业的，就坚决干、加油干、一刻不停歇地干】- 还嫌贪的，捞的，抢的不够？还要快马加鞭坚决，加油，一刻不停歇的收刮百姓？</p>
+<p>@人形小萝卜：加油干坚决干，把人民榨干</p>
+<p>@我的现任是极品coco：互联网、电视盒子、滴滴打车、互联网金融、燃油税、房价、电信网速网费、垄断垄断垄断</p>
+<p>@人筏：路走错了，越干越完蛋。</p>
+<p>@幸福木目的一些事情：时下流行的话:然并卵</p>
+<blockquote><p><strong>相关阅读：</strong></p>
+<ul><li><a href="http://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%8A%95%E7%A5%A8%E6%9D%83%E9%83%BD%E6%B2%A1%E6%9C%89%E8%BF%98%E8%AF%B4%E5%95%A5%E5%91%A2%EF%BC%8C%E8%B4%B5%E5%85%9A%E5%BC%80%E5%BF%83/">【网络民议】连投票权都没有还说啥呢，贵党开心就好</a></li>
+<li><a href="http://chinadigitaltimes.net/chinese/2015/08/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E5%AE%88%E5%88%99%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%9A%E4%B8%80%E5%B9%B4%E5%90%8E%E8%BF%98%E6%98%AF%E5%BE%97%E7%88%B1%E5%85%9A/" rel="bookmark">中小学生守则修订版：一年后还是得爱党 </a></li>
+<li>中国数字时代<a href="http://chinadigitaltimes.net/chinese/tag/%E4%BC%9F%E5%85%89%E6%AD%A3/">伟光正</a>专题</li>
+</ul></blockquote>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E5%9D%9A%E5%86%B3%E5%B9%B2%E3%80%81%E5%8A%A0%E6%B2%B9%E5%B9%B2%E3%80%81%E4%B8%80%E5%88%BB%E4%B8%8D%E5%81%9C%E6%AD%87%E5%9C%B0%E5%B9%B2/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BA%E4%BA%BA%E6%B0%91%E5%B8%81%E6%9C%8D%E5%8A%A1/?category=18271" rel="tag">"为人民币服务"</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%85%9A%E4%B8%93%E5%88%B6/?category=18271" rel="tag">一党专制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E5%8C%85%E5%AD%90/?category=18271" rel="tag">习包子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BC%9F%E5%85%89%E6%AD%A3/?category=18271" rel="tag">伟光正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%9A%E5%A4%A7%E8%BF%98%E6%98%AF%E6%B3%95%E5%A4%A7/?category=18271" rel="tag">党大还是法大</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%89%A7%E6%94%BF%E5%90%88%E6%B3%95%E6%80%A7/?category=18271" rel="tag">执政合法性</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%B3%95%E5%B9%BF%EF%BD%9C%E9%9D%A2%E5%AF%B9%E5%8D%B1%E6%9C%BA%EF%BC%8C%E4%B8%BA%E4%BA%86%E6%95%91%E5%85%9A%E7%8E%8B%E5%B2%90%E5%B1%B1%E9%A6%96%E6%8F%90%E4%B8%AD%E5%85%B1/" target="cdt-mirror">法广｜面对危机，为了“救党”王岐山首提中共“合法性”</a>
 </h2>
 <p><p>中共最高层首次谈本党合法性，到底发出了什么信号？有看法指这或许打开了潘多拉的匣子；即使接近官方的信息也以为“此举为中共话语体系的一次重大突破”。并不否认有“危机意识”云云。</p>
@@ -888,31 +932,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%85%9A
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E6%97%A0%E9%94%A1%E9%BB%91%E7%9B%91%E7%8B%B1%E6%AD%BB%E7%81%B0%E5%A4%8D%E7%87%83%E5%87%BA%E5%85%A5%E6%88%B4%E9%BB%91%E5%A4%B4%E5%A5%97/" target="cdt-mirror">自由亚洲｜无锡黑监狱死灰复燃出入戴黑头套</a>
-</h2>
-<p><div><a href="http://chinadigitaltimes.net/chinese/files/2015/09/m0910-ql1p1.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/09/m0910-ql1p1.jpg" alt="m0910-ql1p1" width="475" height=""></a><p>图片：无锡和平商务宾馆，被用作羁押访民的黑监狱。（听众独家提供/记者乔龙）</p></div>
-<p>黑监狱近期在江苏省无锡市死灰复燃。该市维稳人员为了防止黑监狱位置曝光，所有送入者，均需戴上黑头套。无锡市滨湖区访民丁永金，沈果冬，许海凤，周静娟等人，在北京阅兵日前夕被抓后，关入黑监狱，本周三获释。</p>
-<p>广为社会诟病的黑监狱最近在江苏无锡死灰复燃。该市滨湖区多位访民因到北京上访，8月28日中午由截访人员遣返原籍，抵达无锡后，程盛欧、周晓凤及程茂娟等人被行政拘留5至10天。另外，太湖街道的丁永金、沈果冬、朱丙泉、王敏菊、许海凤及84岁的周静娟等人被关黑监狱，本周三获释。</p>
-<p>沈果冬的妻子丁红芬周四告诉本台，前一天，她的父亲和丈夫刚被释放。</p>
-<div><a href="http://chinadigitaltimes.net/chinese/files/2015/09/m0910-ql1p3.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/09/m0910-ql1p3.jpg" alt="图片：无锡访民沈果冬从黑监狱获释，公安发的是“取保候审”通知。（听众提供/记者乔龙）" width="475" height=""></a><p>图片：无锡访民沈果冬从黑监狱获释，公安发的是“取保候审”通知。（听众提供/记者乔龙）</p></div>
-<p>“放出来的有我的父亲、老公，还有许海凤，是在昨天晚上，三个人同时放出来的。关押在我们东桥的和平商务宾馆里面。那是一个老黑监狱。许海凤和我的父亲被关进 去的时候，是用黑头套。这次关进去的所有人都每人一个（黑头套）。在里面恐吓我的父亲，说你女儿被抓起来了，还把我的照片给我父亲看。他说你老老实实做笔 录，你不做笔录的话，害了你的女儿。沈果冬被做6份笔录，我父亲被逼做了12份笔录。”</p>
-<p>丁红芬说，被羁押者，每天三次遭到自称是警察的男子审问，她曾15次报警求助，但无人出警。</p>
-<p>她说：“在里面的时候，我父亲丁永金说，把我关在里面是非法拘禁，他们说有手续，已经送到你家里去了。我父亲现在回家了，什么手续都没有。”</p>
-<p>记者：他们一共被关多久？</p>
-<p>回答：我老公被关了7天，我的父亲被关14天。徐海凤被关12天。每一次都要戴头套，进去以后，他们全部控制，身上的包和手机，全部抢走。</p>
-<p>周三从黑监狱获释的何凤珠告诉记者，她的84岁奶奶周静娟，上周曾到北京的英国大使馆求助，后被截访人员带回。</p>
-<p>“我的母亲昨天从黑监狱里面出来，还有丁红芬的父亲丁永金，爱人沈果冬。他们被关十多天，昨天全部放出来了。我母亲从北京被他们带回了以后，套着黑头套，绑架 到黑监狱里。轮番进行逼供。我奶奶8月27日在英国大使馆放了礼炮，又撒传单，当时眼睛受伤。北京朝阳分局昨晚笔录后交给我们当地，把她硬拖上车，手都淤 青了。绑架二十多小时，昨天到无锡。一路上不给吃饭，不给上厕所。到无锡东桥派出所，黑保安的车又来了，把她用黑头套一套，就送到黑监狱里面。”</p>
-<p>何凤珠母亲许海凤对记者讲述遭到保安殴打的过程，她说：“直接绑架到无锡一个黑监狱，下面包车的时候，他们就给我套黑头套。不让我知道黑监狱在哪里。到黑监狱后，每天由我们滨湖公安分局的人，轮番逼供，就说我婆婆到北京上访，到英国大使馆、法国大使馆放炮是我教的。连续八天问同样的内容。我没有让她去，我当然不承认。”</p>
-<p>中国各地政府私设“黑监狱”及虐待访民的情况，在2009年到2012年期间，十分猖獗，自北京安元鼎黑监狱事件曝光后， 各地当局有所收敛。由半公开改为秘密设立黑监狱。丁红芬说：“无锡的黑监狱我初步登记了，有108处，115所。关押的人数有两百多，关押的次数有一千余 次。这些我都有统计，他们签署了名，有电话号码。”</p>
-<p>丁红芬表示，她保留了所有在当地被关过黑监狱的受害者资料，包括名字和联络方式，需要时可以作为证据。</p>
-<hr><p><small>© 好五倍 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E6%97%A0%E9%94%A1%E9%BB%91%E7%9B%91%E7%8B%B1%E6%AD%BB%E7%81%B0%E5%A4%8D%E7%87%83%E5%87%BA%E5%85%A5%E6%88%B4%E9%BB%91%E5%A4%B4%E5%A5%97/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E8%AE%BF%E6%88%AA%E8%AE%BF/?category=18271" rel="tag">上访截访</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C/?category=18271" rel="tag">地方政府</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%89%E5%85%B3%E9%83%A8%E9%97%A8/?category=18271" rel="tag">有关部门</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%B3%95%E6%8B%98%E7%A6%81/?category=18271" rel="tag">非法拘禁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%91%E7%9B%91%E7%8B%B1/?category=18271" rel="tag">黑监狱</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -934,5 +953,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E8%AE%BF
                 <td></td>
                 
         
-        <td><a href="https://d3aovydudxh5bx.cloudfront.net">https://d3aovydudxh5bx.cloudfront.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/><a href="https://d1vm5jzs6p039v.cloudfront.net">https://d1vm5jzs6p039v.cloudfront.net</a><br/><a href="https://sxdrc0.azurewebsites.net">https://sxdrc0.azurewebsites.net</a><br/><a href="https://eqla.azurewebsites.net">https://eqla.azurewebsites.net</a><br/></td>    </tr>
+        <td><a href="https://d3aovydudxh5bx.cloudfront.net">https://d3aovydudxh5bx.cloudfront.net</a><br/><a href="https://d1vm5jzs6p039v.cloudfront.net">https://d1vm5jzs6p039v.cloudfront.net</a><br/><a href="https://eqla.azurewebsites.net">https://eqla.azurewebsites.net</a><br/><a href="https://sxdrc0.azurewebsites.net">https://sxdrc0.azurewebsites.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/></td>    </tr>
 </table>
