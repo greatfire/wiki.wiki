@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
+</h2>
+<p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150913_elton_john_putin" target="bbc-mirror">艾尔顿·约翰：我想和普京谈同性权利</a>
+</h2>
+<p>英国著名歌手艾尔顿·约翰爵士（Sir Elton John）表示他想和俄罗斯总统交谈，他认为普京对待同性权利的态度是“荒唐”的。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_king_" target="bbc-mirror">麦加吊车倒塌：沙特国王承诺调查</a>
 </h2>
 <p>沙特国王萨尔曼周六（9月12日）到访前一天发生吊臂车倒塌意外造成100多人死亡的麦加大清真寺。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
 </h2>
 <p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_hongkong_zhangxiaoming_powers" target="bbc-mirror">香港中联办张晓明：特首地位超然于三权</a>
-</h2>
-<p>香港中联办主任张晓明周六出席一个基本法研讨会，会上致词指行政长官拥有行政、立法、司法之上的特殊地位，而且香港不实行三权分立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_us_china_diplomacy" target="bbc-mirror">白宫：奥巴马取消下塌华尔道夫酒店传统</a>
-</h2>
-<p>美国白宫表示，美国总统奥巴马本月下旬在纽约出席联合国大会期间，将不会住在以前经常下塌的纽约华尔道夫酒店。这家酒店去年已被中国安邦保险集团收购。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
