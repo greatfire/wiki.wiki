@@ -38,7 +38,7 @@
 </h2>
 <p>希拉里·克林顿回忆自己20年前在北京的女权主题演讲，并说今天她竞选总统之举正是在实践当年的信念。点击这里浏览上周新闻事件中那些令人印象深刻的三言两语。                    Adam Dean for The New York Times                    8月23日，徐德亮（左）和搭档王文林在北京老舍茶馆表演。                    在这里浏览上周新闻事件中那些令人印象深刻的三言两语。“人权就是妇女的权利，妇女的权利就是人权。”希拉里回忆20年前北京女权演讲 在联合国第四次世界妇女大会(United Nations Fourth World...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13botswana/" target="nyt-mirror">禁猎令下，非洲小村面临经济困境（英文）</a>
 </h2>
