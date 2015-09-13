@@ -51,7 +51,7 @@
 </h2>
 <p>沙特阿拉伯穆斯林圣地麦加发生的吊车倒塌事件已经造成100多人死亡，超过230人受伤。其中3名中国公民也在伤者之列。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
 </h2>
