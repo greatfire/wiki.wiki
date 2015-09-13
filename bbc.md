@@ -57,13 +57,13 @@
 </h2>
 <p>新加坡9月11日大选结果显示，在野党工人党不但未能从执政的人民行动党手中抢得更多议席，反而失去了在上一次大选中取得的骄人成绩，而人民行动党则进一步巩固了其在议会中的优势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_eu_migrants_uk" target="bbc-mirror">欧洲各国分别举行声援和反难民集会</a>
 </h2>
 <p>周六（9月12日）成千上万人在西欧各国数大城市集会，声援到欧洲避难的移民。而东欧一些城市也出现反对难民集会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_russia_syria" target="bbc-mirror">俄国货运飞机“携援助物资”抵达叙利亚</a>
 </h2>
