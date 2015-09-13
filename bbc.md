@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_venice_film_festival_china" target="bbc-mirror">威尼斯影展：中国影片《老炮儿》获选闭幕片</a>
+</h2>
+<p>中国导演管虎执导，探讨中国社会世代差异的电影《老炮儿》获选为第72届威尼斯影展闭幕片。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_viewpoint_artificial_intelligence_and_jobs" target="bbc-mirror">观点：人工智能面前如何保饭碗？</a>
+</h2>
+<p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
 </h2>
 <p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150913_elton_john_putin" target="bbc-mirror">艾尔顿·约翰：我想和普京谈同性权利</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
 </h2>
 <p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_crane_collapse_investigation" target="bbc-mirror">沙特当局调查麦加吊臂车倒塌意外</a>
-</h2>
-<p>穆斯林圣地麦加的大清真寺吊车倒塌已造成至少107人死亡，沙特阿拉伯当局暂未能确定伤亡是倒塌意外本身还是之后的踩踏导致。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150912_japan_honda_motocycle_china" target="bbc-mirror">日企忧虑中国经济本田摩托车厂回国</a>
-</h2>
-<p>日本六大报之一的《每日新闻》周六（9月12日）发表对123家主要日企做的问卷调查结果，占83％的102家日企回答今年企业的最大忧虑问题是"中国经济前景"。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
