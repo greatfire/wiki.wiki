@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
+</h2>
+<p>希腊海岸警卫队说，一艘难民船在爱琴海南部海域翻覆，至少三十人溺毙。其中包括11名孩童，4名婴儿。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_germany_border_migrant" target="bbc-mirror">移民危机：德国将暂时恢复边境控制</a>
+</h2>
+<p>由于本周末难民快速、大量涌入，德国将加紧边界控制，暂时恢复边境检查，重点为德国和奥地利边境地区。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_thailand_diamond" target="bbc-mirror">中国游客泰国偷钻石 警方出动肠镜追赃物</a>
+</h2>
+<p>泰国警方已经从日前在曼谷珠宝展上涉嫌盗窃的中国女游客大肠内取出被偷的6克拉钻石。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_guide_robbed" target="bbc-mirror">中国导游巴黎附近遭劫被抢走逾两万现金</a>
 </h2>
 <p>法国警方表示，一名中国导游本想出手相助游客，自己最终成为被抢劫对象。背包内的2.5万欧元现金和劳力士表都被劫匪抢走。</p>
@@ -27,7 +45,7 @@
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_eu_migrants_uk" target="bbc-mirror">欧洲各国分别举行声援和反难民集会</a>
 </h2>
 <p>周六（9月12日）成千上万人在西欧各国数大城市集会，声援到欧洲避难的移民。而东欧一些城市也出现反对难民集会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_russia_syria" target="bbc-mirror">俄国货运飞机“携援助物资”抵达叙利亚</a>
-</h2>
-<p>叙利亚官方媒体说，两架俄罗斯货运飞机携带80吨人道主义援助物资在叙利亚降落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_ana_security_forum" target="bbc-mirror">专家看法：台、日、美、中在东亚的角力</a>
-</h2>
-<p>中国军舰现身美国外、中国舰艇出入争议水域以及台湾明年初的总统大选令外界担忧东亚的局势是否会出现变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_egypt_government" target="bbc-mirror">埃及政府总辞 一周内组新内阁</a>
-</h2>
-<p>埃及总统塞西办公室说，政府内阁集体辞职，石油部长被委任在一周内组建新内阁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
