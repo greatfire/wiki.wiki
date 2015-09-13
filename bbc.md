@@ -63,7 +63,7 @@
 </h2>
 <p>中国国务院印发《关于深化国有企业改革的指导意见》，为下一步国企改革定下框架，媒体称这是中国必经之路，网友也热议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_north_korea_tourism_surfing" target="bbc-mirror">特写：朝鲜能成为新的冲浪天堂吗？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>包括叙利亚难民在内的各类移民继续涌入欧洲之际，中东伊斯兰国家召开紧急会议商讨对策。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
 </h2>
