@@ -63,7 +63,7 @@
 </h2>
 <p>香港律政司司长袁国强对新华社称，“既应该从香港角度来看，也应该从中央角度来看，否则便不可能在‘一国’框架下维护‘两制’的共存”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_venice_film_festival_china" target="bbc-mirror">威尼斯影展：中国影片《老炮儿》获选闭幕片</a>
 </h2>
