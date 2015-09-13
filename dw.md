@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GVlu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">8月宏观经济数字发布 中国经济继续转冷</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强称中国经济增长在“合理区间”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在大连的夏季达沃斯论坛上，中国总理李克强试图安抚外国投资者对中国经济放缓的忧虑，称增长在“合理区间”。他还表示，北京不希望人民币持续贬值。 (09.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
+(20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网) 本周日，中国国家统计局公布了8月份规模以上工业增加值数据。扣除了通货膨胀因素后，该指数与去年同期相比上升了6.1%，与今年7月相比则加快了0.1个百分点。</p>
+<p>
+而在此之前，路透社从一些市场分析人士得到的预测数据则略微高于统计局周日发布的数字。与此同时，中国的投资增长也日趋乏力。统计局数据显示，今年前8个月的固定资产投资额与去年同期相比增长10.9%，这也是15年来的最低增幅。分析人士估计，中国经济在今年第三季度的增长率甚至将跌破7%，创下25年来的最低值；而这也将促使北京当局采取进一步刺激经济的措施。</p>
+<p>
+相比之下，国内消费市场的8月份最新数据则好于预期。全国社会消费品零售总额与去年同期相比增长10.4%（扣除通胀因素）。不过，就在五天前，阿里巴巴调低了其销售额预期，令分析人士担心宏观经济转冷也会影响到消费市场。而全国汽车销量也在下滑，中国汽车工业协会的最新数据显示，今年8月全国汽车销量与去年同期相比减少了3%。</p>
+<p>
+<b>硬着陆风险有多大？</b></p>
+<p>
+有分析人士认为，中国经济的总体形势实际上比中国政府所承认的还要更糟糕。作为"克强指数"之一的全国用电量仅比去年同期增长1%。德国商业银行驻新加坡经济学家周浩指出，中国央行可能不得不再次降息，并且放松对银行放贷的管制。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18711718/18709501" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709501_404,00.jpg" alt="China Premierminster Li Keqiang" title="克强指数走低，李克强依然认为中国经济不会硬着陆"></a>
+<p>"克强指数"走低，李克强依然认为中国经济不会"硬着陆"</p>
+</div> <p>
+去年11月以来，中国央行已经连续5次降息，并多次调低银行准备金率，希望以此来提振经济。</p>
+<p>
+今年夏天以来，中国股市的剧烈波动以及人民币的贬值都令外界担心，中国经济有可能会"硬着陆"，并且拖累全球经济。而中国总理李克强则在几天前
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581">驳斥</a>了外界对于中国"硬着陆"的担心。不少分析人士认为，中国经济比较有可能出现长期而缓慢的降温，突然暴跌的可能性并不大。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GVlX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“坦诚公开”讨论网络安全</a>
 </h2>
 <p>
@@ -757,46 +829,6 @@ rechts
 反对派则希望赢得国会更多席位，以平衡执政党影响力并有效监督政府。新加坡最大反对党工人党秘书长刘程强在选前最后一次竞选活动上表示："在民主体制中，允许理性和负责任的反对势力监督政府，能强化国家政治系统的稳定，并使海外投资者对新加坡更具信心。"</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVJS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔的“败笔”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）就在几天前，德国执政党基民盟/基社盟（CDU/CSU）和社民党（SPD）还共同就如何面对难民潮问题达成了一致。但如今，默克尔在巴伐利亚州的姐妹党派基社盟却毫不给她面子。基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）在接受媒体采访的时候表示："联邦总理默克尔在不要求难民注册的情况下，让他们随意从匈牙利
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%A4%A7%E6%89%B9%E6%8A%B5%E8%BE%BE%E5%BE%B7%E5%9B%BD%E4%B8%8B%E4%B8%80%E6%AD%A5%E6%80%8E%E4%B9%88%E5%8A%9E/a-18696457">进入德国</a>的做法是一种前所未有的政治上的败笔。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18709954/17440592" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17440592_404,00.jpg" alt=" zurückgetretener Bundeslandwirtschaftsminister Hans-Peter Friedrich" title="基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）"></a>
-<p>基社盟政治家、前德国内政部长弗里德里希（Hans-Peter Friedrich）</p>
-</div>
-<p>弗里德里希的同党人士，巴伐利亚州财政部长索德尔（Markus Söder）担心德国会不堪重负。他在《慕尼黑水星报》(Münchner Merkur）上撰文表示，人们乐于助人的精神和发展中的欢迎文化令人敬佩。但如果今年入境德国的外国人比德国新生儿的数量还多的话，就会给德国社会的文化均衡带来负面影响。</p>
-<p>
-<b>默克尔拒绝为难民数目设上限</b></p>
-<p>
-德国总理默克尔拒绝就给
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%8D%E8%83%BD%E8%AE%A9%E5%BE%B7%E5%9B%BD%E8%A7%A3%E5%86%B3%E6%95%B4%E4%B8%AA%E6%AC%A7%E6%B4%B2%E7%9A%84%E9%97%AE%E9%A2%98/a-18699409">德国接受内战难民</a>的数目设立上限展开任何形式的讨论。她在接受《莱茵邮报》采访时声称："对于受政治迫害的人来说，获得避难的基本权利没有上限。"她的这一说法"也适用于那些从内战的地狱来到我们这里的难民们"。同时她强调，对于那些已经恢复稳定的国家来说，如果那里的人们不再有申请避难的必要，就必须尽快返回家乡。所以，现在很难说德国每年能够承受多少难民。社民党主席加布里尔（Sigmar Gabriel）曾放出了每年50万名难民的数字。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18709954/18688932" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18688932_401,00.jpg" alt="Deutschland Flüchtlinge München Hauptbahnhof" title="9月初抵达慕尼黑火车站的难民"></a>
-<p>9月初抵达慕尼黑火车站的难民</p>
-</div> <p>
-<b>伊斯兰国恐怖分子扮叙利亚难民潜入？</b></p>
-<p>
-基社盟的两位政界人士提醒人们注意，在叙利亚难民中也有一部分假扮平民的伊斯兰国武装分子，他们的数量目前难以估计。基社盟的一位政界人士表示，"世界上没有任何其它国家"会如此"天真而莽撞"的面对这样的危险。</p>
-<p>
-介于匈牙利难民潮爆发，德国政府上周末宣称，愿意收留之前没有在匈牙利进行登记注册的难民。之后，仅在过去一个周末的时间里，就有超过15000名难民
-<a href="http://dw.com/zh/%E6%95%B0%E5%8D%83%E9%9A%BE%E6%B0%91%E6%96%B0%E6%8A%B5%E6%85%95%E5%B0%BC%E9%BB%91-%E5%90%84%E5%9B%BD%E5%B0%B1%E5%88%86%E9%85%8D%E9%97%AE%E9%A2%98%E4%BA%89%E5%90%B5%E4%B8%8D%E4%BC%91/a-18699111">涌入德国。</a></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
