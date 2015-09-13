@@ -21,7 +21,7 @@
 </h2>
 <p>沙特国王萨尔曼周六（9月12日）到访前一天发生吊臂车倒塌意外造成100多人死亡的麦加大清真寺。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_india_blast" target="bbc-mirror">印度中央邦一餐馆爆炸至少89人死亡</a>
 </h2>
