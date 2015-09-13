@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
+</h2>
+<p>香港律政司司长袁国强对新华社称，“既应该从香港角度来看，也应该从中央角度来看，否则便不可能在‘一国’框架下维护‘两制’的共存”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_venice_film_festival_china" target="bbc-mirror">威尼斯影展：中国影片《老炮儿》获选闭幕片</a>
 </h2>
 <p>中国导演管虎执导，探讨中国社会世代差异的电影《老炮儿》获选为第72届威尼斯影展闭幕片。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_japan_us_marine_commander" target="bbc-mirror">美国驻日本冲绳海军陆战队易帅</a>
 </h2>
 <p>劳伦斯‧尼克尔森（Lawrence Nicholson）顶替约翰·威斯勒（John Wissler），出任美国驻日本冲绳海军陆战队第三远征军指挥官，并升任至中将。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_china_cctv_sun-haiying_8848" target="bbc-mirror">孙海英主演电视剧遭央视停播引热议</a>
-</h2>
-<p>著名演员孙海英主演的军事题材电视剧《8848》突然被中央电视台取消播出。有人认为这是与孙海英经常发表犀利言论有关，但孙海英则予以否认。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
