@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
+</h2>
+<p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
 <p>沙特阿拉伯穆斯林圣地麦加发生的吊车倒塌事件已经造成100多人死亡，超过230人受伤。其中3名中国公民也在伤者之列。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_oxford_uni_lee" target="bbc-mirror">香港富商李兆基获牛津大学慈善名衔</a>
 </h2>
 <p>牛津大学授予香港商界名人李兆基“牛津大学荣誉校长恩德堂”成员的殊荣。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150912_uk_profile_corbyn" target="bbc-mirror">新闻人物：花甲反体制斗士科尔宾</a>
-</h2>
-<p>工党党内四十年如一日的“反对派”科尔宾，以压倒优势当选党魁，震荡英国政坛……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
