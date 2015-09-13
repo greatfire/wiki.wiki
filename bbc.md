@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚官方媒体说，两架俄罗斯货运飞机携带80吨人道主义援助物资在叙利亚降落。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150912_ana_security_forum" target="bbc-mirror">专家看法：台、日、美、中在东亚的角力</a>
 </h2>
