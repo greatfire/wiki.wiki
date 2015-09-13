@@ -38,13 +38,13 @@
 </h2>
 <p>希拉里·克林顿回忆自己20年前在北京的女权主题演讲，并说今天她竞选总统之举正是在实践当年的信念。点击这里浏览上周新闻事件中那些令人印象深刻的三言两语。                    Adam Dean for The New York Times                    8月23日，徐德亮（左）和搭档王文林在北京老舍茶馆表演。                    在这里浏览上周新闻事件中那些令人印象深刻的三言两语。“人权就是妇女的权利，妇女的权利就是人权。”希拉里回忆20年前北京女权演讲 在联合国第四次世界妇女大会(United Nations Fourth World...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13botswana/" target="nyt-mirror">禁猎令下，非洲小村面临经济困境（英文）</a>
 </h2>
 <p>猎狮事件后，人们呼吁在非洲广泛禁猎。但在博茨瓦纳，两年来的狩猎禁令伤害到村民收入。他们需要从外国狩猎者那里挣到的钱维持基本生活。（中文网欢迎读者试译本文。）                Top left, Andy Loveridge/Wildlife Conservation Research Unit, via Associated Press; photographs by Joao Silva/The New York Times                顺时针：在津巴布韦被猎杀的非洲狮塞西尔掀起了人们对在非洲内实行禁捕的呼吁；农民威廉姆斯·莫老西，曾是狩猎向导；博茨瓦纳的非洲...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/cc13immortality/" target="nyt-mirror">患癌女子冷冻大脑，望有朝一日意识苏醒（英文）</a>
 </h2>
