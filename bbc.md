@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
+</h2>
+<p>美国指出最近俄罗斯在叙利亚城市拉塔基亚（Latakia）附近的活动表明莫斯科计划建造一个“转运空军基地”。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_michael_bates_hiking_china" target="bbc-mirror">来稿：英国勋爵在中国的慈善徒步体验</a>
 </h2>
 <p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党重选党魁 阿博特再迎挑战</a>
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
-</h2>
-<p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
