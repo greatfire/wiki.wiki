@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_controversy_basic_law_hong_kong" target="bbc-mirror">香港“行政主导”论继续引发各界争议</a>
+</h2>
+<p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
 </h2>
 <p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150914_press" target="bbc-mirror">英媒：日本救市的失败应是中国的前车之鉴</a>
+</h2>
+<p>金融时报专栏作家吉莲•邰蒂说，中国正在研究日本上世纪80年代的疯狂泡沫，以便让政策制定者引以为戒。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150914_zambia_china_mine" target="bbc-mirror">赞比亚警告或撤销中国有色铜矿经营许可</a>
+</h2>
+<p>赞比亚警告中国有色集团说，要是其继续强迫当地铜矿工人休假，当局不排除撤销其采矿许可。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党重选党魁 阿博特再迎挑战</a>
 </h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
-</h2>
-<p>沙特阿拉伯穆斯林圣地麦加发生的吊车倒塌事件已经造成100多人死亡，超过230人受伤。其中3名中国公民也在伤者之列。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_japan_china_skorea_agriculture" target="bbc-mirror">中日韩农业部长东京会议达成协议</a>
-</h2>
-<p>中日韩三国农业部长为期两天的东京会议顺利结束。会议达成三国合作开发疫苗等来对抗口蹄疫、禽流感等畜禽传染病协议，并交换了备忘录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china-guoqi" target="bbc-mirror">中国新一轮国企改方案出炉引发热议</a>
-</h2>
-<p>中国国务院印发《关于深化国有企业改革的指导意见》，为下一步国企改革定下框架，媒体称这是中国必经之路，网友也热议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
