@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_china_academic_espionage" target="bbc-mirror">环时评华裔学者郗小星获撤控：美国需反思</a>
+</h2>
+<p>中共《环球时报》发社评谈论天普大学华裔教授郗小星获撤销间谍指控，称美国该反思為何“又出假中国间谍”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_egypt_shootings" target="bbc-mirror">埃及军警“错误枪杀墨西哥游客等12人”</a>
 </h2>
 <p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
 </h2>
 <p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150913_elton_john_putin" target="bbc-mirror">艾尔顿·约翰：我想和普京谈同性权利</a>
-</h2>
-<p>英国著名歌手艾尔顿·约翰爵士（Sir Elton John）表示他想和俄罗斯总统交谈，他认为普京对待同性权利的态度是“荒唐”的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
