@@ -33,13 +33,13 @@
 </h2>
 <p>鉴于大批难民快速涌入，德国、奥地利和捷克纷纷宣布加紧边境孔径。联合国难民署则对欧洲各国采取不同的边界控制表示担忧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_nintendo_mario_birthday" target="bbc-mirror">而立之年 超级马里奥生日快乐！</a>
 </h2>
 <p>日本游戏开发商任天堂在东京为旗下最为著名的游戏主人公之一马里奥庆祝30岁生日。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_california_fire" target="bbc-mirror">山火凶猛 美国加州宣布进入紧急状态</a>
 </h2>
