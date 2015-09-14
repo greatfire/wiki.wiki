@@ -80,7 +80,7 @@
 </h2>
 <p>23岁的基姆·苏奥齐两年前因癌症去世。根据遗愿，她的大脑被冷冻，希望未来医学能唤醒她的意识。（中文网欢迎读者试译本文。）                Laura Segall for The New York Times                2013年1月，杰克·希斯勒与基姆·苏奥齐在基姆生前的最后几天。                                    Todd Heisler/The New York Times                    储存基姆大脑的储藏间的一部分。8万美元保存费中的三分之一作为了复活的信托基金。               ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150911/cc11pao/" target="nyt-mirror">性别歧视案鲍康如放弃上诉（英文）</a>
 </h2>
