@@ -21,7 +21,7 @@
 </h2>
 <p>中共《环球时报》发社评谈论天普大学华裔教授郗小星获撤销间谍指控，称美国该反思為何“又出假中国间谍”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_egypt_shootings" target="bbc-mirror">埃及军警“错误枪杀墨西哥游客等12人”</a>
 </h2>
