@@ -21,7 +21,7 @@
 </h2>
 <p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_mainland_cold_prospect" target="bbc-mirror">台前官员：蔡英文胜选两岸或&quot;冷战&quot;</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>习近平访美面临空前挑战。此次习奥会有哪些焦点议题？中美元首能否为构筑和平稳定的中美关系寻求新突破？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
