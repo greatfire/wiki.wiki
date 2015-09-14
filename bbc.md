@@ -75,7 +75,7 @@
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，内阁部长特恩布尔战胜总理阿博特，将出任2013年以来的第四位总理。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_bangkok_bombing_malaysia" target="bbc-mirror">马来西亚逮捕三名曼谷爆炸嫌疑人</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150914_hottest_globe" target="bbc-mirror">气象专家：今后两年地球气温“最高”</a>
 </h2>
