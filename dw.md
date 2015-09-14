@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWJJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮带来会带来怎样的经济后果？</a>
 </h2>
@@ -81,7 +81,7 @@
 德国联合执政的基民盟、基社盟和社民党达成一致，决定明年向各联邦州拨款60亿欧元帮助各州应对处理解决人数不断增加的难民问题。博伊森-霍格雷福说，这当中也会有一部分钱重新流回国库。因为难民潮同时也意味着消费者的数量在增加。消费者的支出也会以增值税的形式重新流回国库。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWGe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忧虑中国—汽车业寄希望于法兰克福国际车展</a>
 </h2>
@@ -245,7 +245,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案谜团未解 当局忙删"维吾尔人"字眼</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哪些国家的难民最容易在德国获得身份？</a>
 </h2>
