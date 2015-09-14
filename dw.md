@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWGe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忧虑中国—汽车业寄希望于法兰克福国际车展</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）抱怨败坏形象。也就为此，在从本月17日至27日举行的第66届法兰克福国际车展上，汽车行业又拿出自信满满的样子，向公众展示创新产品，传播无尽的乐观情绪。然而，鉴于全球最大汽车市场中国的弱势发展，私底下，车业经理们忧心忡忡、议论纷纷。因为，中国无限增长的时代已然过去。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18713624/18705406" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18705406_404,00.jpg" alt="Vorschaugalerie auf die IAA 2015 RollsRoyce" title="预定在车展上展出的新款罗尔斯—罗伊斯"></a>
+<p>预定在车展上展出的新款罗尔斯—罗伊斯</p>
+</div>
+<p>专家们甚至预期，来年中国汽车销量还会下降。杜伊斯堡大学汽车研究中心负责人杜登赫费尔（Dudenhöffer）指出，"所有重要的汽车制造商都仰赖这个世界上最大的轿车市场"。这样，中国汽车市场的变化自然会成为本届法兰克福国际车展各制造商展台旁的一大谈资。</p>
+<p>
+在法兰克福，汽车工业倒实在有理由表现出好心情。在欧洲，汽车销售危机已经克服。德国汽车联合会预期，今年，在西欧，新车销售量将增加约6%，达到1280万台。美国市场也在增长，2015年，新车销售量将创下10年来最高纪录，达到1690万台。</p>
+<p>
+德国汽车联合会主席魏斯曼（Matthias Wissmann）表示，"所有这些都给全球最重要的汽车博览会-法兰克福国际车展以强劲鼓舞"。虽然魏斯曼也注意到"世界上某些地区的挑战"，但对法兰克福车展而言，首先是欧洲的景气发展具决定性意义。他指出，欧洲的情况"良好"，而中国仅是调低了一档，依然还在增长。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18713624/18708179" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18708179_404,00.jpg" alt="911 Carrera S - 911 Carrera Cabriolet" title="新款保时捷Carrera S - 911 "></a>
+<p>新款保时捷Carrera S - 911 </p>
+</div>
+<p>不过，并非所有业界观察者都这么看。企业咨询商-安永公司的专家们新近在一份研究报告中警告说，"新兴国家遏止了全球汽车市场的起势"，虽然，全球16家最大的汽车康采恩今年第二季度在美国及西欧得以增加销售量，"但曾被看好的俄罗斯和巴西的销售市场却早已处于自由落体状态；在中国这个曾长期扮演全球汽车景气主要驱动者角色的国度，各制造商今年第二季度的销售量减少了2%"。研究报告称，中国由此将越来越成为本行业"令人操心的孩子"，需求疲弱趋势何时会告终，根本无法预料。</p>
+<p>
+杜登赫费尔也确信，每4台新车中就有一台是在中国销售的，因此，要平衡在中国的损失，非常困难。他指出，汽车制造商们必须对2016这个困难年份做好准备。德意志银行专家海曼（Eric Heymann）相信，这样，一个时代可能将告终结。他表示，"在中国，过去15年那样的强势增长恐怕不会再达到了"，与此同时，价格和竞争压力将增大。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18713624/18446679" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18446679_404,00.jpg" alt="Symbolbild Deutsche Automarken Audi Mercedes Benz BMW USA China" title="国际各大汽车制造商都在很大程度上倚赖中国市场"></a>
+<p>国际各大汽车制造商都在很大程度上倚赖中国市场</p>
+</div>
+<p>不过，梅策勒银行（Bankhaus Metzler）汽车市场分析家皮珀（Jürgen Pieper）相信，从中期看，汽车制造商们无需害怕。虽然他也不认为，中国市场还会像曾有过的那样火爆，但相信，尽管出现销售危机，汽车业在欧洲或其它地区仍将增长。不过，他强调，未来的增长将只能依靠创新，而不是地区性扩张。他指出，"汽车工业内的技术革命正方兴未艾"。电动马达和自动车会深刻改变街道图景，而这将对汽车行业的盈利和股指产生积极影响。</p>
+<p>
+难怪，第66届法兰克福国际车展把联网和自驾车作为了重点。魏斯曼许诺说，在本届车展上，将能看到朝向自动化驾驶发展的具体步伐："不出几年，车辆将自动驶进停车场，找到泊车位。司机无需再坐在方向盘后面了 "。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统要求彻查埃及误杀游客事件</a>
 </h2>
 <p>
@@ -804,58 +852,6 @@ rechts
 最佳导演银狮奖也落入拉美电影人囊中--阿根廷导演帕布罗·查比罗（Pablo Trapero）的《犯罪家族》（El Clan）。这部警匪电影是根据一个布宜诺斯艾利斯犯罪家族的真实故事改编而成，该片在本国反响热烈、票房大卖。</p>
 <p>
 美国导演双人组考夫曼（Charlie Kaufman）和约翰逊（Duke Johnson）以《失常》一片赢得评审团大奖。意大利演员瓦莱莉·高利诺（Valeria Golina）则凭借电影《为你》（Per amor vostro）出线成为影后。主演《法庭人生》（L'Hermine）的法国男演员法布莱斯·鲁奇尼（Fabrice Luchini）荣膺影帝<b>。</b></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVg2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多难民入德    慕尼黑“告急”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据当地官方消息，周六（9月12日），又有超过7000名难民抵达慕尼黑。</p>
-<p>
-德国总理默克尔加大对其他欧盟国家的压力说："这不仅是德国的责任，也是欧盟成员国的责任。"就上周末允许两万难民从匈牙利进入德国的决定，她在柏林强调，欧盟将会继续收容躲避内战和遭到政治迫害的难民。</p>
-<p>
-默克尔同时指出，没有庇护需要的人，"没有留下来的可能"。她呼吁其他国家行使各自边防和收容难民的职责。</p>
-<p>
-<b>汉堡抗议者与警方发生冲突</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18711354/18710819" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18710819_404,00.jpg" alt="Ausschreitungen am Hamburger Hauptbahnhof" title="汉堡抗议者与警方发生冲突"></a>
-<p>汉堡抗议者与警方发生冲突</p>
-</div>
-<p>在汉堡、伦敦和哥本哈根，上万人走上街头抗议种族主义，支持收容难民。在波兰华沙，5000人游行反对收容难民。</p>
-<p>
-汉堡的左翼抗议人群和警察发生冲突。部分抗议者走上火车铁轨、在火车站内点燃爆竹、并向一列火车投掷石头，火车站随后被封锁，火车和S-Bahn暂时停止运行。一组由32名新纳粹组成的团伙遭到拘留。与此同时，约7500人在汉堡的市政厅市场和平地为支持多样性和宽容而举行集会。</p>
-<p>
-汉堡反对排外抗议的起因是一场原本计划在周六举行的、极右和足球流氓参与的游行活动。这场游行本周被法院禁止。</p>
-<p>
-<b>遭遇收容能力瓶颈</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18711354/18711044" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18711044_404,00.jpg" alt="Bundeskanzlerin Angela Merkel beim Mitgliederkongress #CDUdigital zur Digitalisierung" title="默克尔呼吁其他国家行使各自的职责"></a>
-<p>默克尔呼吁其他国家行使各自的职责</p>
-</div>
-<p>德国外长施泰因迈尔（Frank-Walter Steinmeier）此前估计，本周末还将有4万移民入境。上巴伐利亚行政区的一名发言人表示，现在看来估计不会有这么多人，但是当地的收容能力已经完全饱和。</p>
-<p>
-周六晚上还会有至少两千名难民入境，也就是说，仅周六共有约一万难民来到德国。</p>
-<p>
-慕尼黑当局表示其收容能力逼近极限，数千难民的归属成为问题。向其他联邦州的转移工作进展缓慢。</p>
-<p>
-慕尼黑市长指出，该市正在解决一个"全国性的问题"，并呼吁其他联邦州帮助解决。</p>
-<p>
-德国内政部长德梅齐埃(Thomas de Maizière)向《每日镜报》表示，难民涌入德国的速度应当减缓，欧洲应该尽快想出共同的解决方案。</p>
-<p>
-奥地利也在奋力应对多日以来的难民潮。据当地通讯社报道，周六约有1800名难民在维也纳过夜，其中750人要在火车站的临时收容所里度过。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
