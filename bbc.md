@@ -45,7 +45,7 @@
 </h2>
 <p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
 </h2>
