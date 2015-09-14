@@ -27,7 +27,7 @@
 </h2>
 <p>在外界批评英国在难民问题上没有作为的压力下，首相卡梅伦首次走访黎巴嫩难民营，与即将前往英国的家庭见面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_dalai_interview" target="bbc-mirror">达赖喇嘛：专制政权下的人民不能讲实话</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>9月7日，美国《纽约时报》刊登了整版彩色广告，标题是《热烈欢迎习近平主席访问美国》，而广告商中国时代出版公司的创办人朱大平一下子成为了媒体关注的新闻人物。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_controversy_basic_law_hong_kong" target="bbc-mirror">香港“行政主导”论继续引发各界争议</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
 </h2>
