@@ -33,7 +33,7 @@
 </h2>
 <p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_state_firm_reform" target="bbc-mirror">国资委：防国企资产流失要严格追责</a>
 </h2>
