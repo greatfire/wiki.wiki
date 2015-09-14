@@ -63,7 +63,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
 </h2>
