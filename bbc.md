@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
+</h2>
+<p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党重选党魁 阿博特再迎挑战</a>
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_north_korea_tourism_surfing" target="bbc-mirror">特写：朝鲜能成为新的冲浪天堂吗？</a>
 </h2>
 <p>忘掉纳米比亚、南极洲、英国塞文河口这些冲浪热点，想象一下，朝鲜有可能成为世界级的冲浪胜地吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
-</h2>
-<p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
