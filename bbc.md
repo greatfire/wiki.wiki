@@ -45,7 +45,7 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
 </h2>

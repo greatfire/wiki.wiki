@@ -241,7 +241,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW1T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德奥铁路交通部分恢复运营</a>
 </h2>
@@ -289,7 +289,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚逮捕三名涉曼谷爆炸案嫌犯</a>
 </h2>
