@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">80万还是100万—德国边境检查引效仿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在因特网上发表的致社民党党员的一封信中，德国副总理、社民党主席加布里尔表示，实际难民人数将明显超过官方估计。他写道："许多情况表明，我们今年接受的难民人数并非内政部估计的80万，而是将达到100万。"</p>
+<p>
+加布里尔还为德国暂时在边界，尤其是德奥边界进行边境检查作了辩护。他说："每个在德国土地上申请避难的人在官方做出决定前都可以呆在德国。这一点没有变。"现在的做法并非长期关闭边界或者暂停申请避难的基本权利，而是在"难以预测的特殊情况"下维护对边界的控制，回归有序的程序。他说，这将向欧洲伙伴发出一个明确的信号，也就是德国不可能单独接受所有的难民。德国虽然强大，但"我们过去几天无论如何也已达到了接受的极限"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18713766/18710674" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18710674_404,00.jpg" alt="Sigmar Gabriel auf dem Parteitag SPD-Bezirk Hannover" title="德国副总理、社民党主席加布里尔（Sigmar Gabriel）"></a>
+<p>德国副总理、社民党主席加布里尔（Sigmar Gabriel）</p>
+</div> <p>
+内政部表示异议</p>
+<p>
+德国内政部一名发言人本周一（9月14日）则对加布里尔有关德国今年将接受100万难民的估计表示异议。他说："很清楚，80万的预估是有效的。不过，预估当然只是预估。"</p>
+<p>
+欧委会发言人表示，德国和其他申根国家最长可以实施两个月的边境检查，在不可预见的事件发生后，一开始可以实施10天边境检查，之后可以延长两周。</p>
+<p>
+支持和批评之声</p>
+<p>
+德国经济界的重要协会对新的边境检查表示支持。德国工业联合会、德国建筑师联合会、德国工商大会、德国中小企业联合会在一份声明中表示，"为了避免让德国这样一个管理良好的国家也面临不堪重负的局面，突出找到欧洲解决方案的迫切性，必须进行边境检查。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18713766/18713440" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18713440_404,00.jpg" alt="Ungarn Österreich Grenze bei Nickelsdorf" title="难民试图越过尼科尔斯多夫附近匈牙利与奥地利的边界"></a>
+<p>难民试图越过尼科尔斯多夫附近匈牙利与奥地利的边界</p>
+</div>
+<p>德国绿党则指责边境检查是民族自私政策，会导致边界上发生新的人道主义危机。该党主席西蒙娜·彼得（Simone Peter)说，"这一灾难性的决定将导致整个欧洲的封闭潮。"</p>
+<p>
+左翼党内政问题政治家耶尔普克（Ulla Jelpke）说，"关闭边界和政治上的单独行动不能解决问题。"她指责德国政府的做法欠考虑。支持难民组织（Pro Asyl）指责德国政府为了贯彻政治利益而利用难民。该组织负责人布尔克哈德（Günter Burkhardt）说，"德国把难民当作当权者棋盘上的卒子。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18713766/18713275" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18713275_404,00.jpg" alt="Ungarn Österreich Grenze bei Heiligenkreuz" title="奥匈边界滞留着大量难民"></a>
+<p>奥匈边界滞留着大量难民</p>
+</div>
+<p>奥地利、荷兰也引入边境检查</p>
+<p>
+奥地利内政部长米克尔·莱特纳( Johanna Mikl-Leitner) 周一表示，奥地利将继德国之后引入边界检查，以应对来经匈牙利涌来的难民潮。她说，奥地利目前有1.8万难民，在位于匈牙利、奥地利边界的尼科尔斯多夫（Nickelsdorf)滞留着9000名难民。</p>
+<p>
+匈牙利总理奥尔班要求驻塞尔维亚的警察必须"保卫匈牙利和欧洲"，"保护我们的生活方式"。按照周二即将实施的匈牙利新法律，警察可以触犯刑法为名逮捕或者指控越过边界栅栏的人并将其拘留或关进监狱。</p>
+<p>
+据荷兰ANP通讯社报道，鉴于难民潮，荷兰也将在一些地方引入边境检查。</p>
+<p>
+德国警察工会主席文德（Rainer Wendt)警告不要对边境检查抱太高期望。他说："这不是解决危机的办法，而只是一个组成部分"，更多是为了向欧盟发出信号，促进各成员国团结起来。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：难民危机须防患于未然</a>
 </h2>
 <p>
@@ -54,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWJJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮带来会带来怎样的经济后果？</a>
 </h2>
@@ -81,7 +140,7 @@
 德国联合执政的基民盟、基社盟和社民党达成一致，决定明年向各联邦州拨款60亿欧元帮助各州应对处理解决人数不断增加的难民问题。博伊森-霍格雷福说，这当中也会有一部分钱重新流回国库。因为难民潮同时也意味着消费者的数量在增加。消费者的支出也会以增值税的形式重新流回国库。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWGe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忧虑中国—汽车业寄希望于法兰克福国际车展</a>
 </h2>
@@ -185,7 +244,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国急改通缉令删"维吾尔人"字眼为哪般？</a>
 </h2>
@@ -367,7 +426,7 @@ rechts
 位于上海的JK人寿保险公司基金经理吴侃（音）表示，经济数据报告不令人乐观，因此投资者都选择观望。他还指出，国企改革此前受到市场各界的广泛期待，现在公布的方案内容不够具体，因此市场的反应比较有限。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW3a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国难民政策180度大转弯</a>
 </h2>
@@ -485,7 +544,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVrg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国暂时恢复边境检查</a>
 </h2>
@@ -803,59 +862,6 @@ rechts
 <p>
 今年夏天以来，中国股市的剧烈波动以及人民币的贬值都令外界担心，中国经济有可能会"硬着陆"，并且拖累全球经济。而中国总理李克强则在几天前
 <a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581">驳斥</a>了外界对于中国"硬着陆"的担心。不少分析人士认为，中国经济比较有可能出现长期而缓慢的降温，突然暴跌的可能性并不大。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVlX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中“坦诚公开”讨论网络安全</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E5%9B%A2%E6%94%B6%E8%B4%AD%E7%BA%BD%E7%BA%A6%E9%85%92%E5%BA%97-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%8D%A2%E4%B8%8B%E6%A6%BB%E5%9C%B0%E7%82%B9/a-18710639" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财团收购纽约酒店 奥巴马换下榻地点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>纽约地标性建筑华尔道夫酒店被中国安邦保险集团收购，奥巴马本月底前往纽约出席联合国大会时，将不再下塌该酒店。与此同时，奥巴马表示，绝不容忍来自中国的网络袭击。 (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%A8%E6%B4%81%E7%AF%AA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%B8%AD%E7%BE%8E%E5%8F%AF%E5%90%88%E4%BD%9C-%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%BD%A0%E5%88%AB%E7%AE%A1/a-18708394" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杨洁篪：网络安全中美可合作 南海问题你别管</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平本月晚些时候将访问美国。国务委员杨洁篪向官媒表示，中美可以在网络安全领域开展合作，并再次呼吁美国不要插手南中国海争端。 (11.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%86%B7%E6%88%98-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%87%BA%E5%B8%AD%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B/a-18702690" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“科技冷战” 习近平将出席网络论坛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将访美，在首站西雅图将出席北京主办的网络科技论坛，美中网络巨头纷纷受到邀请。有分析认为，北京希望借此展现其对美国网络科技产业的影响力。 (09.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）网络安全是华盛顿与北京之间的重要争议话题。中国否认美国有关黑客攻击的指控。</p>
-<p>
-白宫周六（9月12日）发表声明称，美国国家安全顾问苏珊·赖斯（Susan Rice）本周在与中共政法委书记孟建柱的会晤中“坦诚、公开地就网络事务交换了意见”。</p>
-<p>
-声明称，中国代表团也与联邦调查局局长詹姆斯·科米（James Comey）及司法部、国务院、财政部和情报部门代表举行了会晤。</p>
-<p>
-中国官方新华社称，孟建柱访美期间达成重要一致。孟建柱表示，两国同意在打击黑客方面的合作至关重要，中国将惩处任何从中国境内实施黑客攻击、窃取商业机密的人员。</p>
-<p>
-周五，奥巴马再次公开表示，来自中国的网络攻击“不可容忍”。此前，美国政府多名官员曾表示，考虑对网络窃取美国商业机密的中国个人和企业实施制裁。</p>
-<p>
-9月24-25日，习近平将访问白宫。奥巴马上月表示，届时将提及对中国网络安全行为的忧虑。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
