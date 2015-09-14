@@ -39,7 +39,7 @@
 </h2>
 <p>台湾前国安会副秘书长、淡江大学教授何思因周一在华盛顿表示，如果蔡英文成为台湾下届领导人，两岸关系有转向“冷和”，甚至“冷战”的可能性。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_eu_migrant_crisis_austria_troops" target="bbc-mirror">移民危机：奥地利拟调动军队缓解现状</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150914_press" target="bbc-mirror">英媒：日本救市的失败应是中国的前车之鉴</a>
 </h2>
