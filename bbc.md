@@ -57,7 +57,7 @@
 </h2>
 <p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>英国气象局专家警告，今后两年全球气温可能会创纪录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
