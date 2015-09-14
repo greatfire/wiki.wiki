@@ -27,7 +27,7 @@
 </h2>
 <p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_mainland_cold_prospect" target="bbc-mirror">台前官员：蔡英文胜选两岸或&quot;冷战&quot;</a>
 </h2>
