@@ -39,7 +39,7 @@
 </h2>
 <p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国气象局专家警告，今后两年全球气温可能会创纪录。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
