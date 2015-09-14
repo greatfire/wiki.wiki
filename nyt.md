@@ -74,7 +74,7 @@
 </h2>
 <p>猎狮事件后，人们呼吁在非洲广泛禁猎。但在博茨瓦纳，两年来的狩猎禁令伤害到村民收入。他们需要从外国狩猎者那里挣到的钱维持基本生活。（中文网欢迎读者试译本文。）                Top left, Andy Loveridge/Wildlife Conservation Research Unit, via Associated Press; photographs by Joao Silva/The New York Times                顺时针：在津巴布韦被猎杀的非洲狮塞西尔掀起了人们对在非洲内实行禁捕的呼吁；农民威廉姆斯·莫老西，曾是狩猎向导；博茨瓦纳的非洲...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/cc13immortality/" target="nyt-mirror">患癌女子冷冻大脑，望有朝一日意识苏醒（英文）</a>
 </h2>
