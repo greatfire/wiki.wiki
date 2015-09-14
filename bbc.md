@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
+</h2>
+<p>在外界批评英国在难民问题上没有作为的压力下，首相卡梅伦首次走访黎巴嫩难民营，与即将前往英国的家庭见面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_dalai_interview" target="bbc-mirror">达赖喇嘛：专制政权下的人民不能讲实话</a>
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_state_firm_reform" target="bbc-mirror">国资委：防国企资产流失要严格追责</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_egypt_shootings" target="bbc-mirror">埃及军警“错误枪杀墨西哥游客等12人”</a>
 </h2>
 <p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
-</h2>
-<p>鉴于大批难民快速涌入，德国、奥地利和捷克纷纷宣布加紧边境孔径。联合国难民署则对欧洲各国采取不同的边界控制表示担忧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
