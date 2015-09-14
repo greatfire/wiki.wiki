@@ -99,7 +99,7 @@
 </h2>
 <p>习近平访美面临空前挑战。此次习奥会有哪些焦点议题？中美元首能否为构筑和平稳定的中美关系寻求新突破？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150914_fooc_abortion" target="bbc-mirror">记者来鸿：10岁遭强暴   堕胎非选择</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_china_academic_espionage" target="bbc-mirror">环时评华裔学者郗小星获撤控：美国需反思</a>
 </h2>
