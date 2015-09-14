@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
+</h2>
+<p>鉴于大批难民快速涌入，德国、奥地利和捷克纷纷宣布加紧边境孔径。联合国难民署则对欧洲各国采取不同的边界控制表示担忧。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_nintendo_mario_birthday" target="bbc-mirror">而立之年 超级马里奥生日快乐！</a>
 </h2>
 <p>日本游戏开发商任天堂在东京为旗下最为著名的游戏主人公之一马里奥庆祝30岁生日。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_california_fire" target="bbc-mirror">山火凶猛 美国加州宣布进入紧急状态</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_mecca_chinese" target="bbc-mirror">麦加吊车倒塌：三名中国公民受伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_mecca_king_" target="bbc-mirror">麦加吊车倒塌：沙特国王承诺调查</a>
 </h2>
 <p>沙特国王萨尔曼周六（9月12日）到访前一天发生吊臂车倒塌意外造成100多人死亡的麦加大清真寺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150912_india_blast" target="bbc-mirror">印度中央邦一餐馆爆炸至少89人死亡</a>
-</h2>
-<p>印度官员说，印度中央邦佩特拉瓦德镇的一个餐馆发生爆炸导致至少89人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
