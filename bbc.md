@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_cn_us_newspaper_" target="bbc-mirror">新闻人物：在美报登广告欢迎习近平的朱大平</a>
+</h2>
+<p>9月7日，美国《纽约时报》刊登了整版彩色广告，标题是《热烈欢迎习近平主席访问美国》，而广告商中国时代出版公司的创办人朱大平一下子成为了媒体关注的新闻人物。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_controversy_basic_law_hong_kong" target="bbc-mirror">香港“行政主导”论继续引发各界争议</a>
 </h2>
 <p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
@@ -47,11 +53,17 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
+</h2>
+<p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
 </h2>
 <p>习近平访美面临空前挑战。此次习奥会有哪些焦点议题？中美元首能否为构筑和平稳定的中美关系寻求新突破？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150914_fooc_abortion" target="bbc-mirror">记者来鸿：10岁遭强暴   堕胎非选择</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_china_academic_espionage" target="bbc-mirror">环时评华裔学者郗小星获撤控：美国需反思</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_thailand_diamond" target="bbc-mirror">中国游客泰国偷钻石 警方出动肠镜追赃物</a>
 </h2>
 <p>泰国警方已经从日前在曼谷珠宝展上涉嫌盗窃的中国女游客大肠内取出被偷的6克拉钻石。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_guide_robbed" target="bbc-mirror">中国导游巴黎附近遭劫被抢走逾两万现金</a>
-</h2>
-<p>法国警方表示，一名中国导游本想出手相助游客，自己最终成为被抢劫对象。背包内的2.5万欧元现金和劳力士表都被劫匪抢走。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_china_nuclear_protest" target="bbc-mirror">广东陆丰村民抗议核电站遭两千警察镇压</a>
-</h2>
-<p>广东陆丰市碣石镇上林村村民连日抗议当地兴建中的核电站强占土地，声称遭到约2000名警察两次镇压，大量村民被打伤，19人被捕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
