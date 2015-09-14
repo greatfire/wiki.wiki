@@ -408,7 +408,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案谜团未解 当局忙删"维吾尔人"字眼</a>
 </h2>
@@ -468,7 +468,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哪些国家的难民最容易在德国获得身份？</a>
 </h2>
