@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_mainland_cold_prospect" target="bbc-mirror">台前官员：蔡英文胜选两岸或&quot;冷战&quot;</a>
+</h2>
+<p>台湾前国安会副秘书长、淡江大学教授何思因周一在华盛顿表示，如果蔡英文成为台湾下届领导人，两岸关系有转向“冷和”，甚至“冷战”的可能性。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_eu_migrant_crisis_austria_troops" target="bbc-mirror">移民危机：奥地利拟调动军队缓解现状</a>
 </h2>
 <p>奥地利政府表示，他们正调动军队来协助应对涌入的移民，并将加强与匈牙利接壤的边境控制。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>你的工作会被未来的机器人取代吗？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150914_taiwan_singer_jody_chiang" target="bbc-mirror">从台语歌后江蕙退休看台湾社会变迁</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_state_firm_reform" target="bbc-mirror">国资委：防国企资产流失要严格追责</a>
-</h2>
-<p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
