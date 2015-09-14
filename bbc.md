@@ -51,13 +51,19 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_uk_shadow_cabinet" target="bbc-mirror">英国工党领袖任命影子内阁成员</a>
+</h2>
+<p>英国主要反对党工党上周六选出的党魁科尔宾，开始组建影子内阁，任命了数名重要成员。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_germany_border_migrant" target="bbc-mirror">移民危机：德国将暂时恢复边境控制</a>
 </h2>
 <p>由于本周末难民快速、大量涌入，德国将加紧边界控制，暂时恢复边境检查，重点为德国和奥地利边境地区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_thailand_diamond" target="bbc-mirror">中国游客泰国偷钻石 警方出动肠镜追赃物</a>
-</h2>
-<p>泰国警方已经从日前在曼谷珠宝展上涉嫌盗窃的中国女游客大肠内取出被偷的6克拉钻石。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
