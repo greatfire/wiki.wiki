@@ -27,7 +27,7 @@
 </h2>
 <p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
 </h2>
