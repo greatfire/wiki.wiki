@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWKx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基民盟对移民法不再说“不”</a>
 </h2>
@@ -102,7 +102,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWKs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌汽车招贤纳士欲大干一场</a>
 </h2>
@@ -119,7 +119,7 @@ rechts
 据法新社报道，未来这种自动驾驶汽车可以允许驾驶者在某些情况下做一些其它的事情，比如在高速公路上读本杂志、看个电影什么的。不过要做到这一点，还有很多法律上的框架条件需要得到澄清。因为到目前为止，从法律角度看，一辆汽车的驾驶者是不能放开对方向盘的控制的。德国也是如此。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">80万还是100万—德国边境检查引效仿</a>
 </h2>
