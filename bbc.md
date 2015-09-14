@@ -39,7 +39,7 @@
 </h2>
 <p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
 </h2>
@@ -58,6 +58,12 @@
 <p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150914_hottest_globe" target="bbc-mirror">气象专家：今后两年地球气温“最高”</a>
+</h2>
+<p>英国气象局专家警告，今后两年全球气温可能会创纪录。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国主要反对党工党上周六选出的党魁科尔宾，开始组建影子内阁，任命了数名重要成员。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共《环球时报》发社评谈论天普大学华裔教授郗小星获撤销间谍指控，称美国该反思為何“又出假中国间谍”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_egypt_shootings" target="bbc-mirror">埃及军警“错误枪杀墨西哥游客等12人”</a>
-</h2>
-<p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

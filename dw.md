@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWKx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">基民盟对移民法不再说“不”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，基民盟（CDU）主席团周一在柏林通过的一份文件称，计划对"现有的规范移民的法规"进行改革，"消除自相矛盾的内容，使之更好地相互衔接，并整合成一部法律"。这也有利于在国外的人们更好地了解德国的有关法律。</p>
+<p>
+上述内容包含在基民盟副主席拉舍特（Armin Laschet）领导的一个委员会起草的一份报告中。该报告将提交给12月举行的基民盟联邦代表大会。据与会人士透露，周一的主席团会议一致通过了这份报告。</p>
+<p>
+有关移民法的讨论在德国已进行了很长时间。而目前举国关注的难民潮无疑突显了这一议题的紧迫性。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18713891/18189354" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18189354_404,00.jpg" alt="Integrationskurs Deutsch in Berlin"></a>
+
+</div>
+<p>与基民盟联合执政的社民党（SPD）希望在本届任期内实现制定移民法的目标。今年一月，基民盟秘书长陶伯（Peter Tauber）也曾提出过类似的建议，但该党主席默克尔当时表示，有关议题"并不紧迫"。</p>
+<p>
+<b>德国是否需要一部移民法？</b></p>
+<p>
+德国没有移民法。涉及外籍人士的入境、居留、就业、入籍等，由《居留法》等不同的法律来规范，主管部门也不同。造成的弊端是法规条文不接轨、相互矛盾、手续复杂、效率低下等。</p>
+<p>
+德国最主要的左派政党社民党和绿党长期以来主张制定移民法。社民党主张降低对专业技术人才的移民门槛，吸引外籍人才到德国就业，同时简化已经在德国生活的申请获得居留许可的难民的审批程序，并允许此类外籍人员就业。 社民党联邦议会党团主席欧波曼(Thomas Oppermann)主张德国在移民政策方面效仿加拿大的移民打分制，对外籍移民的语言水平、专业技能等方面评分，分数高的外籍人员可以相应简单迅速地获准移民。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18713891/18291465" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18291465_404,00.jpg" alt="Thomas Oppermann" title="社民党政治家Thomas Oppermann"></a>
+<p>社民党政治家Thomas Oppermann</p>
+</div> 
+<p>
+基民盟内部较为保守的派别及其巴伐利亚姊妹党基社盟（CSU）则原则上反对制定移民法，也反对"打分制"，认为此举只会带来更多的官僚手续。上述政界人士也对德国是个"移民国家"的说法不予认同。</p>
+<p>
+基民盟内部较为开放的人士则不反对社民党的建议，认为从长远看德国需要一部移民法。而支持者还指出，目前难民潮的背景下，如果简化审批手续，可以减轻政府部门的压力。例如巴尔干国家的移民可尝试合法的就业途径。</p>
+<p>
+今年以来，基民盟内主张制定移民法的人士得以逐步将其设想落实到具体提案，而当主席默克尔的态度也由原来的拒绝转为开放。</p>
+
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GWKs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谷歌汽车招贤纳士欲大干一场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）谷歌聘请了一位资深的汽车行业高管来担当其自动驾驶汽车研发项目的主管。53岁的约翰·克拉夫西克（John Krafcik）早年曾经在福特汽车公司担任工程师，此前担任韩国现代汽车公司美国业务总裁。目前的项目主管克里斯·厄姆森（Chris Urmson）还将继续负责领导该项目技术研发领域的工作。</p>
+<p>
+周一，谷歌公司的一名发言人对《华尔街日报》表示，谷歌并不想自己制造汽车，而是希望与合作伙伴共同研发技术。这一表态也再次强调了该公司过去的一贯立场。尽管如此，任命卡拉夫西克这样一名CEO级别的专业高管还是暗示，谷歌长远来看有意让汽车业务脱离集团成为一家独立的公司。</p>
+<p>
+互联网巨头谷歌公司不久前刚刚公布了一项大刀阔斧的企业改组方案，计划重组为一家名为Alphabet的控股公司，将核心的搜索和广告业务与新业务进行剥离。一些新业务未来将更加独立。一名谷歌公司发言人对《汽车新闻》（Automotive News）表示，自动驾驶汽车业务"很有希望未来某天成为一家Alphabet旗下公司--但不是现在。"</p>
+<p>
+到目前为止，该研发项目还是隶属于Google X实验室的。六年多前，谷歌就已经开始研发无需司机驾驶的自动汽车。在研发早期，谷歌还是选择将自己的技术安装到其它制造商的汽车中。目前谷歌已经在对一款自行研发制造两座汽车进行上路测试了。未来，这种小巧的汽车可以摆脱方向盘和油门以及刹车踏板，完全依靠电脑控制行驶。</p>
+<p>
+据法新社报道，未来这种自动驾驶汽车可以允许驾驶者在某些情况下做一些其它的事情，比如在高速公路上读本杂志、看个电影什么的。不过要做到这一点，还有很多法律上的框架条件需要得到澄清。因为到目前为止，从法律角度看，一辆汽车的驾驶者是不能放开对方向盘的控制的。德国也是如此。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWIw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">80万还是100万—德国边境检查引效仿</a>
 </h2>
 <p>
@@ -74,7 +136,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：难民危机须防患于未然</a>
 </h2>
@@ -188,7 +250,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统要求彻查埃及误杀游客事件</a>
 </h2>
@@ -749,119 +811,6 @@ rechts
 <p>谷歌公司的自动驾驶概念车</p>
 </div>
 <p>文德恩：热烈欢迎谷歌、苹果等企业，对于这些企业而言，我们的核心产品也具备足够的吸引力。我很乐意见到为了实现最佳产品而进行的激烈竞争。我坚信大众集团届时依然是市场领导者。我们公司有着11000多名IT专业人员以及数据分析师，因此大众集团可以说已经成为了德国最大的IT企业。我是工程师出身，因此我并不把行业内的这场科技变革视为威胁，而是德国汽车业的一个重大机遇。大众集团也将全力推动这场变革。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVn9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国今年拘捕2300余名“蛇头”嫌疑人</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%9B%87%E5%A4%B4%E5%8D%B1%E9%99%A9%E7%9A%84%E6%9C%8B%E5%8F%8B-%E6%AE%8B%E9%85%B7%E7%9A%84%E5%89%A5%E5%89%8A%E8%80%85/a-18694289" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蛇头：危险的朋友 残酷的剥削者</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲内外的难民潮让走私人口的蛇头大发不义之财。他们收取高额费用帮助难民偷渡，肆无忌惮地进行走私人口的非法交易。刑事犯罪问题专家强调，对蛇头必须进行更加严厉的打击。
-(06.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E8%B4%A7%E8%BD%A6%E6%83%A8%E6%A1%88%E5%AB%8C%E7%96%91%E4%BA%BA%E8%A2%AB%E7%BE%81%E6%8A%BC%E8%B0%83%E6%9F%A5/a-18681431" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥地利货车惨案嫌疑人被羁押调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>匈牙利警方逮捕了四名涉嫌参与奥地利货车惨案的嫌疑人。据推测，被捕嫌犯可能只是人蛇偷渡链中的小角色。此外，奥地利警方周六查获一辆满载难民的货车，及时救出三名脱水的儿童。 (29.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）据《星期日图片报》报道，今年拘捕的“蛇头”犯罪嫌疑人比2014年明显增加。该报援引德国内政部消息称，截至9月8日，已抓获2336人，比去年同期增加40%。</p>
-<p>
-德国内政部长德迈齐埃(Thomas de Maizière)向《图片报》表示，不久前在奥地利发生的骇人听闻的冷冻车事件再度证实“蛇头”的唯利是图以及草菅人命。在该冷冻车内发现窒息死亡的难民71人。德迈齐埃要求尽全力打击有组织的“蛇头”犯罪。</p>
-<p>
-国际刑警组织（Interpol）和欧洲刑警组织（Europol）也呼吁加强打击“蛇头”犯罪的力度。前者正筹备在法国里昂举行包括难民来源国、途经国和目标国在内的警方高级别峰会。</p>
-<p>
-打击“蛇头”犯罪团伙的难度不断增加。欧洲刑警组织负责人文莱特（Rob Wainwright）表示，这些犯罪团伙也使用社交媒体等新的手段实施犯罪。他呼吁欧洲各国加强信息交流。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVlu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">8月宏观经济数字发布 中国经济继续转冷</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强称中国经济增长在“合理区间”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在大连的夏季达沃斯论坛上，中国总理李克强试图安抚外国投资者对中国经济放缓的忧虑，称增长在“合理区间”。他还表示，北京不希望人民币持续贬值。 (09.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%82%A1%E5%B8%82%E6%9A%B4%E8%B7%8C-%E5%8C%97%E4%BA%AC%E6%89%8B%E9%87%8C%E8%BF%98%E6%9C%89%E7%89%8C/a-18668635" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">股市暴跌 北京手里还有牌？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国股市“黑色星期一”导致全球市场哀鸿遍野，央行降准政策呼之欲出。德国专家指出，尽管8%的跌幅相当令人震撼，但是局势应该还在中国政府的可控范围之内。 (24.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E9%9C%87%E8%8D%A1%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E/a-18575533" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国股市震荡如何影响世界经济？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前几周中国股市的惨跌让北京政府如临大敌，也令世界屏息。这是否会给中国经济带来多米诺骨牌效应？又会给世界经济带来哪些威胁？ (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%E6%8F%90%E9%86%92%E6%B3%A8%E6%84%8F%E4%B8%AD%E5%9B%BD%E6%99%AF%E6%B0%94%E8%B6%8B%E5%86%B7%E5%90%8E%E6%9E%9C/a-18596185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国央行提醒注意中国景气趋冷后果</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦银行对包括中国在内的主要新兴国家增长持续疲软带来的经济后果提出警告。中共十八届五中全会定今年十月召开，“十三五”规划是重点。
-(20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网) 本周日，中国国家统计局公布了8月份规模以上工业增加值数据。扣除了通货膨胀因素后，该指数与去年同期相比上升了6.1%，与今年7月相比则加快了0.1个百分点。</p>
-<p>
-而在此之前，路透社从一些市场分析人士得到的预测数据则略微高于统计局周日发布的数字。与此同时，中国的投资增长也日趋乏力。统计局数据显示，今年前8个月的固定资产投资额与去年同期相比增长10.9%，这也是15年来的最低增幅。分析人士估计，中国经济在今年第三季度的增长率甚至将跌破7%，创下25年来的最低值；而这也将促使北京当局采取进一步刺激经济的措施。</p>
-<p>
-相比之下，国内消费市场的8月份最新数据则好于预期。全国社会消费品零售总额与去年同期相比增长10.4%（扣除通胀因素）。不过，就在五天前，阿里巴巴调低了其销售额预期，令分析人士担心宏观经济转冷也会影响到消费市场。而全国汽车销量也在下滑，中国汽车工业协会的最新数据显示，今年8月全国汽车销量与去年同期相比减少了3%。</p>
-<p>
-<b>硬着陆风险有多大？</b></p>
-<p>
-有分析人士认为，中国经济的总体形势实际上比中国政府所承认的还要更糟糕。作为"克强指数"之一的全国用电量仅比去年同期增长1%。德国商业银行驻新加坡经济学家周浩指出，中国央行可能不得不再次降息，并且放松对银行放贷的管制。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18711718/18709501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709501_404,00.jpg" alt="China Premierminster Li Keqiang" title="克强指数走低，李克强依然认为中国经济不会硬着陆"></a>
-<p>"克强指数"走低，李克强依然认为中国经济不会"硬着陆"</p>
-</div> <p>
-去年11月以来，中国央行已经连续5次降息，并多次调低银行准备金率，希望以此来提振经济。</p>
-<p>
-今年夏天以来，中国股市的剧烈波动以及人民币的贬值都令外界担心，中国经济有可能会"硬着陆"，并且拖累全球经济。而中国总理李克强则在几天前
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%A7%B0%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%9C%A8%E5%90%88%E7%90%86%E5%8C%BA%E9%97%B4/a-18703581">驳斥</a>了外界对于中国"硬着陆"的担心。不少分析人士认为，中国经济比较有可能出现长期而缓慢的降温，突然暴跌的可能性并不大。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
