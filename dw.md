@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中联办主任语出惊人 香港律师界深表遗憾</a>
 </h2>
@@ -502,7 +502,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案谜团未解 当局忙删"维吾尔人"字眼</a>
 </h2>
@@ -562,7 +562,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哪些国家的难民最容易在德国获得身份？</a>
 </h2>
