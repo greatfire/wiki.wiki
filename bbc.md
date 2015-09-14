@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
+</h2>
+<p>澳大利亚自由党9月14日党领袖选举，内阁部长特恩布尔战胜总理阿博特，将出任2013年以来的第四位总理。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_bangkok_bombing_malaysia" target="bbc-mirror">马来西亚逮捕三名曼谷爆炸嫌疑人</a>
 </h2>
 <p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
 </h2>
 <p>鉴于大批难民快速涌入，德国、奥地利和捷克纷纷宣布加紧边境孔径。联合国难民署则对欧洲各国采取不同的边界控制表示担忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_nintendo_mario_birthday" target="bbc-mirror">而立之年 超级马里奥生日快乐！</a>
-</h2>
-<p>日本游戏开发商任天堂在东京为旗下最为著名的游戏主人公之一马里奥庆祝30岁生日。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
