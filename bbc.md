@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_campus_killing" target="bbc-mirror">美国德尔塔州立大学教授被枪击身亡</a>
+</h2>
+<p>一名枪手在位于密西西比州克利夫兰市的德尔塔州立大学校园里，开枪打死了一名教授。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_world_fifa_further_charged" target="bbc-mirror">美国将扩大对国际足联的腐败调查</a>
 </h2>
 <p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_uk_shadow_cabinet" target="bbc-mirror">英国工党领袖任命影子内阁成员</a>
 </h2>
 <p>英国主要反对党工党上周六选出的党魁科尔宾，开始组建影子内阁，任命了数名重要成员。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
-</h2>
-<p>习近平访美面临空前挑战。此次习奥会有哪些焦点议题？中美元首能否为构筑和平稳定的中美关系寻求新突破？</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
