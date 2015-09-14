@@ -27,7 +27,7 @@
 </h2>
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>鉴于大批难民快速涌入，德国、奥地利和捷克纷纷宣布加紧边境孔径。联合国难民署则对欧洲各国采取不同的边界控制表示担忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_nintendo_mario_birthday" target="bbc-mirror">而立之年 超级马里奥生日快乐！</a>
 </h2>
