@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_eu_migrant_crisis_austria_troops" target="bbc-mirror">移民危机：奥地利拟调动军队缓解现状</a>
+</h2>
+<p>奥地利政府表示，他们正调动军队来协助应对涌入的移民，并将加强与匈牙利接壤的边境控制。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150914_vid_new_robot_job" target="bbc-mirror">视频：你的工作会被未来的机器人取代吗？</a>
+</h2>
+<p>你的工作会被未来的机器人取代吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150914_taiwan_singer_jody_chiang" target="bbc-mirror">从台语歌后江蕙退休看台湾社会变迁</a>
 </h2>
 <p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
@@ -93,13 +105,13 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_uk_shadow_cabinet" target="bbc-mirror">英国工党领袖任命影子内阁成员</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
-</h2>
-<p>日本冲绳县知事翁长雄志宣布撤销美军普天间基地转移工程的填海许可，有可能导致地方与东京中央对簿公堂。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_anti_corruption_energy" target="bbc-mirror">中国反腐败：“近亲繁殖”成国企巡视高频词</a>
-</h2>
-<p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
