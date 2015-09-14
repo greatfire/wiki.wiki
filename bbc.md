@@ -63,7 +63,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国外交部发言人洪磊14日在例行新闻发布会上表示，中印边境地区目前不存在“对峙”情况。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_cn_us_newspaper_" target="bbc-mirror">新闻人物：在美报登广告欢迎习近平的朱大平</a>
 </h2>
