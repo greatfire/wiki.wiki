@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国急改通缉令删"维吾尔人"字眼为哪般？</a>
 </h2>
