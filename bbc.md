@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150914_taiwan_singer_jody_chiang" target="bbc-mirror">从台语歌后江蕙退休看台湾社会变迁</a>
+</h2>
+<p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
 </h2>
 <p>在外界批评英国在难民问题上没有作为的压力下，首相卡梅伦首次走访黎巴嫩难民营，与即将前往英国的家庭见面。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>日本冲绳县知事翁长雄志宣布撤销美军普天间基地转移工程的填海许可，有可能导致地方与东京中央对簿公堂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_anti_corruption_energy" target="bbc-mirror">中国反腐败：“近亲繁殖”成国企巡视高频词</a>
 </h2>
 <p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_china_academic_espionage" target="bbc-mirror">环时评华裔学者郗小星获撤控：美国需反思</a>
-</h2>
-<p>中共《环球时报》发社评谈论天普大学华裔教授郗小星获撤销间谍指控，称美国该反思為何“又出假中国间谍”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
