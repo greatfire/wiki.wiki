@@ -123,7 +123,7 @@
 </h2>
 <p>习近平访美面临空前挑战。此次习奥会有哪些焦点议题？中美元首能否为构筑和平稳定的中美关系寻求新突破？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150914_fooc_abortion" target="bbc-mirror">记者来鸿：10岁遭强暴   堕胎非选择</a>
 </h2>
