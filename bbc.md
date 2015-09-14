@@ -69,7 +69,7 @@
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国外交部发言人洪磊14日在例行新闻发布会上表示，中印边境地区目前不存在“对峙”情况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_cn_us_newspaper_" target="bbc-mirror">新闻人物：在美报登广告欢迎习近平的朱大平</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150914_hottest_globe" target="bbc-mirror">气象专家：今后两年地球气温“最高”</a>
 </h2>

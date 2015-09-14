@@ -311,7 +311,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWJJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民潮带来会带来怎样的经济后果？</a>
 </h2>
@@ -338,7 +338,7 @@ rechts
 德国联合执政的基民盟、基社盟和社民党达成一致，决定明年向各联邦州拨款60亿欧元帮助各州应对处理解决人数不断增加的难民问题。博伊森-霍格雷福说，这当中也会有一部分钱重新流回国库。因为难民潮同时也意味着消费者的数量在增加。消费者的支出也会以增值税的形式重新流回国库。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWGe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忧虑中国—汽车业寄希望于法兰克福国际车展</a>
 </h2>
@@ -593,7 +593,7 @@ rechts
 另外，加纳和塞内加尔也被德国联邦联邦移民及难民事务管理局列为"安全国家"。欧盟委员会也在考虑将非洲国家列入欧盟名单中。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国企改革 脱胎换骨谈何容易</a>
 </h2>
