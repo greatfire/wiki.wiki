@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_state_firm_reform" target="bbc-mirror">国资委：防国企资产流失要严格追责</a>
+</h2>
+<p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
+</h2>
+<p>日本冲绳县知事翁长雄志宣布撤销美军普天间基地转移工程的填海许可，有可能导致地方与东京中央对簿公堂。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_anti_corruption_energy" target="bbc-mirror">中国反腐败：“近亲繁殖”成国企巡视高频词</a>
 </h2>
 <p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
 </h2>
 <p>香港律政司司长袁国强对新华社称，“既应该从香港角度来看，也应该从中央角度来看，否则便不可能在‘一国’框架下维护‘两制’的共存”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_venice_film_festival_china" target="bbc-mirror">威尼斯影展：中国影片《老炮儿》获选闭幕片</a>
-</h2>
-<p>中国导演管虎执导，探讨中国社会世代差异的电影《老炮儿》获选为第72届威尼斯影展闭幕片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_viewpoint_artificial_intelligence_and_jobs" target="bbc-mirror">观点：人工智能面前如何保饭碗？</a>
-</h2>
-<p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
