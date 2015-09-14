@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_dalai_interview" target="bbc-mirror">达赖喇嘛：专制政权下的人民不能讲实话</a>
+</h2>
+<p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
+</h2>
+<p>中国外交部发言人洪磊14日在例行新闻发布会上表示，中印边境地区目前不存在“对峙”情况。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_cn_us_newspaper_" target="bbc-mirror">新闻人物：在美报登广告欢迎习近平的朱大平</a>
 </h2>
 <p>9月7日，美国《纽约时报》刊登了整版彩色广告，标题是《热烈欢迎习近平主席访问美国》，而广告商中国时代出版公司的创办人朱大平一下子成为了媒体关注的新闻人物。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150914_press" target="bbc-mirror">英媒：日本救市的失败应是中国的前车之鉴</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_california_fire" target="bbc-mirror">山火凶猛 美国加州宣布进入紧急状态</a>
 </h2>
 <p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
-</h2>
-<p>希腊海岸警卫队说，一艘难民船在爱琴海南部海域翻覆，至少三十人溺毙。其中包括11名孩童，4名婴儿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_germany_border_migrant" target="bbc-mirror">移民危机：德国将暂时恢复边境控制</a>
-</h2>
-<p>由于本周末难民快速、大量涌入，德国将加紧边界控制，暂时恢复边境检查，重点为德国和奥地利边境地区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
