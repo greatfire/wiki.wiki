@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_anti_corruption_energy" target="bbc-mirror">中国反腐败：“近亲繁殖”成国企巡视高频词</a>
+</h2>
+<p>中国密集发布国企专项巡视整改报告，近亲繁殖、关联交易、利益输送等成为描述中国国企腐败的高频词汇。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_china_academic_espionage" target="bbc-mirror">环时评华裔学者郗小星获撤控：美国需反思</a>
 </h2>
 <p>中共《环球时报》发社评谈论天普大学华裔教授郗小星获撤销间谍指控，称美国该反思為何“又出假中国间谍”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150913_viewpoint_artificial_intelligence_and_jobs" target="bbc-mirror">观点：人工智能面前如何保饭碗？</a>
 </h2>
 <p>机器人和数码科技的发展或会令人类工作者感到恐惧，机器人不仅可能摧毁现有的工作方式，未来也可能在所有工作中比人类优胜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_us_china_cyber_security" target="bbc-mirror">习近平出访前美中“坦率”讨论网络安全</a>
-</h2>
-<p>中美公布中共中央政法委书记作为习近平特使访美，与美方“坦率”讨论网络安全问题，并达成“重要共识”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
