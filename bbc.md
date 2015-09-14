@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150914_fooc_abortion" target="bbc-mirror">记者来鸿：10岁遭强暴   堕胎非选择</a>
+</h2>
+<p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_state_firm_reform" target="bbc-mirror">国资委：防国企资产流失要严格追责</a>
 </h2>
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>埃及称其保安部队在西部靠近利比亚边境误将一群人当成恐怖分子开火，至少打死12人，包括墨西哥游客。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_migrant_europe_un" target="bbc-mirror">德奥捷控制边境 联合国难民署表担忧</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_europe_migrants_syria" target="bbc-mirror">欧洲移民危机：伊斯兰国家商讨如何应付叙利亚难民</a>
 </h2>
 <p>包括叙利亚难民在内的各类移民继续涌入欧洲之际，中东伊斯兰国家召开紧急会议商讨对策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150913_hongkong_two_system_yuen" target="bbc-mirror">港律政司长：兼顾中港两个角度维护“两制”</a>
-</h2>
-<p>香港律政司司长袁国强对新华社称，“既应该从香港角度来看，也应该从中央角度来看，否则便不可能在‘一国’框架下维护‘两制’的共存”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
