@@ -46,7 +46,7 @@
 另外，加纳和塞内加尔也被德国联邦联邦移民及难民事务管理局列为"安全国家"。欧盟委员会也在考虑将非洲国家列入欧盟名单中。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国企改革 脱胎换骨谈何容易</a>
 </h2>
