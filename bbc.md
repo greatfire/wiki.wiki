@@ -105,7 +105,7 @@
 </h2>
 <p>日本冲绳县知事翁长雄志宣布撤销美军普天间基地转移工程的填海许可，有可能导致地方与东京中央对簿公堂。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_anti_corruption_energy" target="bbc-mirror">中国反腐败：“近亲繁殖”成国企巡视高频词</a>
 </h2>
