@@ -63,7 +63,7 @@
 </h2>
 <p>中国负责国有企业改革的官员就最新推出的改革方案强调，为防止国有企业资产流失，要加强内外监管和严格追责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_japan_us_okinawa" target="bbc-mirror">冲绳知事宣布对抗日本政府转移美军机场案</a>
 </h2>
