@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_cr_china_us_avoid_cold_war" target="bbc-mirror">点评中国： 中美应如何避免新冷战？</a>
 </h2>

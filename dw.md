@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">曼谷爆炸案谜团未解 当局忙删"维吾尔人"字眼</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"8.17"曼谷四面佛爆炸案发生近一个月以来，泰国警方已抓捕了两名与爆炸案相关的外籍嫌疑人。但调查还未提供令人信服的袭击动机。该起爆炸案造成20人死亡，其中多数为中国游客。</p>
+<p>
+泰国警方此前表示，此次爆炸案可能是一犯罪集团所为，是在贩卖人口网络遭到警方破获之后进行的残忍报复行为。</p>
+<p>
+<b>泰国当局删除"维吾尔人"字眼</b></p>
+<p>
+过去几天，越来越多迹象将维吾尔人、土耳其民族主义极端分子与曼谷爆炸案联系在一起。</p>
+<p>
+东南亚军事安全事务专家阿布扎（Zachary Abuza）告诉法新社记者，如果警方调查进展顺利，"袭击者肯定与维吾尔或土耳其基激进组织有关。"</p>
+<p>
+然而，泰国警方却修改了上周六泰国针对中国籍男子阿布杜萨塔尔（Abudusateer Abudureheman）发出的通缉令。</p>
+<p>
+被警方锁定为策划曼谷爆炸案的主谋--嫌犯阿布杜萨塔尔在泰国警方发出的最新逮捕令上又被称为"伊赞（Ishan）"。</p>
+<p>
+上周六在逮捕令发出几小时后，泰国当局便删除逮捕令中涉及"维吾尔人"的字眼，并要求媒体不在要报道中使用"维吾尔人"一词。</p>
+<p>
+泰国警方此前逮捕的两名嫌犯中，一人名叫米尔艾力·玉苏甫（Yusufu Mieraili），其护照上标识的出生点是新疆。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18713198/18711095" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18711095_401,00.jpg" alt="Thailand Bangkok Bombenanschlag Einkaufszentrum öffentliche Tatortbegehung" title="警方与25岁的嫌犯玉苏甫重建案发状况"></a>
+<p>警方与25岁的嫌犯玉苏甫重建案发状况</p>
+</div> <p>
+几乎所有被调查的嫌犯都有一个土耳其名字，其中包括警方逮捕的另一名嫌犯达武特奥卢（Emrah Davutoglu）。在达武特奥卢住所内发现数十本土耳其伪造护照。</p>
+<p>
+警方透露，这名叫做Emrah Davutoglu的男子曾向泰国银行的账户注入11000美元，用于行动的经费。</p>
+<p>
+警方补充说，也已对武特奥卢的妻子发出了通缉令。目前，武特奥卢的妻子居住在土耳其中部城市开塞利（Kayseri），该地区为大量逃离中国的维吾尔难民提供庇护所。</p>
+<p>
+简氏信息集团的安全问题专家戴维斯（Anthony Davis）认为，如果最终确定爆炸案的罪犯是土耳其人或土耳其裔的维吾尔人，该事起因便是泰国当局遣返维吾尔人的决定。 </p>
+<p>
+<b>"泰国对北京很依赖"</b></p>
+<p>
+有分析人士称，出于经济和外交原因，泰国当局避免使用"维吾尔"字眼。中国游客对泰国旅游业起着关键作用，而北京仍然是被日益孤立的泰国军政府为数不多的国际盟友之一。</p>
+<p>
+泰国政治研究专家巴温(Pavin Chachavalpongpun)告诉法新社记者，"在许多方面，泰国在很大程度上依赖于北京。"</p>
+<p>
+而中国当局现在也不希望看到，由于其国内政策，导致维吾尔激进组织报复中国游客。</p>
+<p>
+上周《环球时报》报道了一名未透露姓名的官员称，曼谷爆炸案的幕后操纵者可能是维吾尔分离主义分子所为的报道很快便被删除。</p>
+<p>
+<b>呼吁泰国警方发布更透明信息</b></p>
+<p>
+澳大利亚格里菲斯大学的新疆问题专家迈克尔·克拉克（Michael Clarke）表示，"目前还并不清楚，爆炸案是否由维吾尔激进组织所为，也有可能是其他'圣战组织'利用了维吾尔问题作为发动袭击的借口。"</p>
+<p>
+世界维吾尔代表大会呼吁泰国警方就爆炸案发布"更透明的信息"。</p>
+<p>
+世界维吾尔大会发言人迪里夏提(Dilxat Raxit)表示，"我现在担心，目前在泰国的维吾尔人会受到负面影响，并希望泰国政府对他们（在泰国的维吾尔人）提供人道主义保护。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GW8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哪些国家的难民最容易在德国获得身份？</a>
 </h2>
 <p>
@@ -46,7 +106,7 @@
 另外，加纳和塞内加尔也被德国联邦联邦移民及难民事务管理局列为"安全国家"。欧盟委员会也在考虑将非洲国家列入欧盟名单中。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国企改革 脱胎换骨谈何容易</a>
 </h2>
@@ -121,7 +181,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW1T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德奥铁路交通部分恢复运营</a>
 </h2>
@@ -169,7 +229,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚逮捕三名涉曼谷爆炸案嫌犯</a>
 </h2>
@@ -820,53 +880,6 @@ rechts
 <p>
 泰国警方此前已经逮捕两名爆炸案嫌疑人。其中一名男子阿德姆·卡拉达格（Adem Karadag）持土耳其伪造护照，25岁的嫌疑人玉苏甫则持有中国护照，护照上标示的出生地位新疆。泰国当局已将玉苏甫的护照交给中方辨别真伪。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVYF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德外长警告莫斯科 基社盟则与普京求合作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）有关俄罗斯加强在叙利亚军事活动的报道引起德国外长施泰因迈尔（Frank-Walter Steinmeier）的极大关注和担忧。他在接受德国媒体采访时表示："我不希望俄罗斯让叙利亚内战继续下去。"施泰因迈尔明确指出："不希望任何人在叙利亚自行其事。"这位德国外长强调，现在
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E8%A5%BF%E6%96%B9%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88/a-18702129">只有共同行动才能给叙利亚带来转折</a>。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18710871/18607914" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18607914_404,00.jpg" alt="Horst Seehofer / CSU / Bayern" title="基社盟主席、巴伐利亚州州长泽霍费尔"></a>
-<p>基社盟主席、巴伐利亚州州长泽霍费尔</p>
-</div> <p>
-<b>基社盟愿加强与普京合作</b></p>
-<p>
-基社盟主席、巴伐利亚州州长泽霍费尔（Horst Seehofer）提出，在叙利亚问题上要加强与俄罗斯的合作。他对德国《明镜周刊》表示，没有普京不可能解决叙利亚危机。</p>
-<p>
-泽霍费尔的这一倡议得到了同属基社盟的德国联邦经合部部长穆勒（Gerd Müller）的支持。"我们需要一个由俄罗斯、美国、欧盟和区域力量共同参与的联合国外交决议"，穆勒说。</p>
-<p>
-<b>联合国的建议</b></p>
-<p>
-施泰因迈尔谈到联合国提出的在叙利亚开始一个政治过渡进程的建议。联合国特使米斯图拉（Staffan de Mistura ）计划分4个工作小组，在一个由包括伊朗在内的最重要国际和地区代表组成的国际联络小组的引领下举行谈判。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18710871/18475789" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18475789_404,00.jpg" alt="Russland Panzer an der Grenze zur Ukraine" title="美国指责俄罗斯向叙利亚提供武器和装甲车辆"></a>
-<p>美国指责俄罗斯向叙利亚提供武器和装甲车辆</p>
-</div>
-<p>美国政府此前宣布已掌握足够的资料证明
-<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058">莫斯科对叙利亚内战直接进行军事干预</a>。美国政府代表说，最近几天，俄罗斯已将装甲运输车和装甲登陆艇运往叙利亚。</p>
-<p>
-
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924">莫斯科否认这些指责</a>。同时俄罗斯外交部表示，俄罗斯在叙利亚内战中的行动是针对恐怖武装组织"伊斯兰国"的国际打击行动的一部分。</p>
-<p>
-<b>澳大利亚战机飞掠叙利亚上空</b></p>
-<p>
-澳大利亚也加入了对叙利亚"伊斯兰国"恐怖分子疑似阵地的联合空袭行动。 澳大利亚国防部表示，周六对叙利亚东部的军事打击行动取得成功。两架战斗机参加了空袭。澳大利亚外长比绍普（Julie Bishop）认为，对叙利亚和伊拉克"伊斯兰国"目标的轰炸有可能切断涌入欧洲的难民潮。澳大利亚派遣了6架战斗机和200名士兵前往伊拉克打击"伊斯兰国"武装分子。</p>
 
 </p>
 <p>
