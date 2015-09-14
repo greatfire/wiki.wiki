@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党重选党魁 阿博特再迎挑战</a>
+</h2>
+<p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150914_fooc_abortion" target="bbc-mirror">记者来鸿：10岁遭强暴   堕胎非选择</a>
 </h2>
 <p>巴拉圭人口只有七百万，去年共有700多名14岁以下少女作妈妈。儿童遭性侵是个大问题，那么，少女被迫继续怀孕呢？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_singapore_election_legality" target="bbc-mirror">观点：新加坡大选与“执政合法性”</a>
 </h2>
 <p>新加坡大选在“9.11”尘埃落定，执政的人民行动党以近70%的得票率横扫新加坡国会90%以上议席。许多笃信国际政治潮流走向自由化的观察家都惊诧莫名。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_europe_migrants_syria" target="bbc-mirror">欧洲移民危机：伊斯兰国家商讨如何应付叙利亚难民</a>
-</h2>
-<p>包括叙利亚难民在内的各类移民继续涌入欧洲之际，中东伊斯兰国家召开紧急会议商讨对策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
