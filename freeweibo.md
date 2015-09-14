@@ -36,7 +36,7 @@
 </h2>
 <p>SPAM [吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊][吃惊] http://t.cn/R77GJA6</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3886969416880399" target="freeweibo-mirror">SPAM //@海龙-7: //@中国大陆准公民A: //@…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>发表文章 http://t.cn/RytAd50</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3886887183496521" target="freeweibo-mirror">SPAM 关于重提共产主义，他们自己也不信，既然自己都不信，…</a>
 </h2>
