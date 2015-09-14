@@ -69,13 +69,13 @@
 </h2>
 <p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党领袖选举 总理阿博特败选下台</a>
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，总理阿博特败给刚刚辞职的通信部长特恩布尔。按规定特恩布尔将接替阿博特出任总理。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_uk_shadow_cabinet" target="bbc-mirror">英国工党领袖任命影子内阁成员</a>
 </h2>
