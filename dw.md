@@ -39,7 +39,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW9m?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国急改通缉令删"维吾尔人"字眼为哪般？</a>
 </h2>
@@ -221,7 +221,7 @@
 位于上海的JK人寿保险公司基金经理吴侃（音）表示，经济数据报告不令人乐观，因此投资者都选择观望。他还指出，国企改革此前受到市场各界的广泛期待，现在公布的方案内容不够具体，因此市场的反应比较有限。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GW3a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国难民政策180度大转弯</a>
 </h2>
@@ -339,7 +339,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GVrg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国暂时恢复边境检查</a>
 </h2>
