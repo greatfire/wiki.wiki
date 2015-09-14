@@ -39,7 +39,7 @@
 </h2>
 <p>美国加州的山火仍然没有得到控制，州长宣布全州进入紧急状态。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_greece_migrant_death" target="bbc-mirror">希腊外海逾30难民溺毙 包括婴儿孩童</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>泰国警方已经从日前在曼谷珠宝展上涉嫌盗窃的中国女游客大肠内取出被偷的6克拉钻石。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150913_chinese_guide_robbed" target="bbc-mirror">中国导游巴黎附近遭劫被抢走逾两万现金</a>
 </h2>
