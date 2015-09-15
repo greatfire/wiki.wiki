@@ -129,7 +129,7 @@
 </h2>
 <p>中共四川省委通报南充市委大规模贿选案，涉案官员杨建华与刘宏建分别被判有期徒刑20年和三年。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_nkorea_restart_reactor" target="bbc-mirror">朝鲜称宁边核设施开始恢复运转</a>
 </h2>
