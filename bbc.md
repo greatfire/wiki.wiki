@@ -63,7 +63,7 @@
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
 </h2>
