@@ -28,11 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150915/cc15wildfire/" target="nyt-mirror">美国加州森林大火持续蔓延（英文）</a>
+</h2>
+<p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
+<p>
+	<small> ============== -0分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150211/c11baird/" target="nyt-mirror">澳大利亚不要保皇派总理</a>
+</h2>
+<p>澳大利亚总理阿博特一贯忠于英国王室，赞成君主立宪政体。但这一次他授予菲利普亲王骑士头衔，遭到了举国嘲笑和本党内部的反对。很久没有出现过亲王推翻总理的事情了。但这一幕可能会在澳大利亚上演。当坚定拥护君主制的总理托尼·阿博特(Tony Abbott)宣布，将授予各种头衔加身、常常出丑的菲利普亲王(Prince Philip)骑士头衔时，整个国家都笑了出来，继而发出了抱怨声。眼下，阿博特这一举动导致的直接后果是，他所在的政党将于周一举行投票，决定是否应该允许该党重新选举领导人。阿博特对王室成员的热情并不令人惊讶。他之前曾是澳大利亚君主立宪制联盟(Australians for Constitutio...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150915/cc15translation-faqs/" target="nyt-mirror">“读者译文”常见问题解答</a>
 </h2>
 <p>关于《纽约时报》中文网“读者译文”栏目的常见问题。1. 谁可以参与“读者译文”专栏的翻译？中文网“读者译文”专栏是面向所有读者的，任何人都可以自愿参与翻译。2. 有哪些文章可供翻译？中文网每天会在首页上发布一到两篇包含时报文章英文全文的文章（标题会注明“英文”）。这些文章都可供选择。3. 读者译文都会发表在中文网吗？中文网开辟了“读者译文”专栏，用于展示读者的译作，供大家学习交流。但我们暂无法做到来稿必登。4. 读者发来的译文，如果发表，会有稿费吗？“读者译文”是一个读者交流平台，没有稿费。5. 谁拥有译文的版权？所有发布在《纽约时报》网站上的内容，版权归属纽约时报公司。6. 参与翻译是否有截...</p>
 <p>
-	<small> ============== -1分钟前</small>
+	<small> ============== 4分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150914/t14retro/" target="nyt-mirror">争议不断的“摇晃婴儿综合征”</a>
 </h2>
@@ -44,13 +56,13 @@
 </h2>
 <p>网名简里里的心理咨询师李真看到一个分裂的中国心理咨询市场——寻求帮助而不得的人和艰难执业的咨询师，为数众多却无法匹配，于是她搭建了一座心理咨询的“淘宝”平台。去年四月，曾投资了Skype、特斯拉(Tesla)、百度的重量级硅谷风险投资人蒂姆·德雷珀(Tim Draper)和新东方创始人、天使投资人徐小平共同投了一家北京的在线心理咨询公司——简单心理(www.jiandanxinli.com)。在这个网络平台上，人们可以根据价格、城市、性别等条件为自己“淘”一位心理咨询师。这家由28岁的前大学心理咨询老师李真成立的互联网公司试图用网络将国内不断增加的对心理咨询的需求与尚不规范的咨询行业对接。媒体...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150915/c15cloudflare/" target="nyt-mirror">百度与美初创公司合作，提高外国网站访问速度</a>
 </h2>
 <p>百度和CloudFlare共享双方服务器，提升中国国内外的网络访问体验。通过使用该服务，一天内中国用户在境内访问国外网站节省的时间为243年。                Jason Henry for The New York Times                约书亚·莫塔（左）、卡门·张和马修·普莱斯在安全服务初创公司CloudFlare的旧金山办公室中。                这是世界上最戒备森严的边界之一，也是最费时间才能越过的一条。然而，在过去的几个月里，一项新协议让人们能数十亿次地快速穿越这条边界。这条边界是那个将中国与世界其他地区隔开的数字鸿沟。它被称为“防火长...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150914/cc14oceans/" target="nyt-mirror">美国消费者集体诉讼拯救海上奴工（英文）</a>
 </h2>
@@ -135,18 +147,6 @@
 <p>23岁的基姆·苏奥齐两年前因癌症去世。根据遗愿，她的大脑被冷冻，希望未来医学能唤醒她的意识。（中文网欢迎读者试译本文。）                Laura Segall for The New York Times                2013年1月，杰克·希斯勒与基姆·苏奥齐在基姆生前的最后几天。                                    Todd Heisler/The New York Times                    储存基姆大脑的储藏间的一部分。8万美元保存费中的三分之一作为了复活的信托基金。               ...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150911/cc11pao/" target="nyt-mirror">性别歧视案鲍康如放弃上诉（英文）</a>
-</h2>
-<p>鲍康如起诉前雇主性别歧视但最终败诉，该案在硅谷曾引发关于女性地位和职场平等的激烈讨论。（中文网欢迎读者试译本文。）摘要：在起诉前雇主凯鹏华盈(Kleiner Perkins Caufield & Byers)性别歧视败诉近半年后，鲍康如(Ellen Pao)决定放弃上诉。她在周四发表一份公开声明，称无力继续承担与KPCB这样的大公司抗争带来的风险和压力。鲍康如案在硅谷曾引发关于女性地位和职场平等的激烈讨论。Ellen Pao, a tech industry executive who brought an unsuccessful discrimination lawsuit against...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150911/c11china/" target="nyt-mirror">伊斯兰国绑架中国公民索要赎金</a>
-</h2>
-<p>伊斯兰国刊登在线广告，称人质“被政府遗弃”，未标明赎金，但交易“限时有效”。这是ISIS首次公开中国人遭绑架，中国应对ISIS的政策面临挑战。香港——在这张广告中，他有一个编号05675，显示在他黄色连体服口袋的上方。他忧郁地凝视远方，左眼肿胀，面目受伤。赎他的价钱没有标明，但是抓他的人说交易“限时有效”。他叫樊京辉，现年50岁，曾经在北京做中学教师，自称“飘着”。现在他在伊斯兰国(Islamic State)手里。伊斯兰国最近在其英文在线杂志《达比克》(Dabiq)上刊登了广告，要求用赎金交换他的自由。48岁的挪威公民奥勒·约翰·格里姆斯高-奥夫斯塔(Ole Johan Grimsgaard...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
