@@ -21,7 +21,7 @@
 </h2>
 <p>据朝中社星期二（9月15日）报道，朝鲜原子力研究院当天表示，宁边所有核设施都已开始正常运转。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_university_ranking_qs_201516" target="bbc-mirror">QS世界大学排名：中国四所大学名列百大</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中共反腐机构中共中央纪律检查委员会（中纪委）宣布中国人力资源和社会保障部失业保险司司长左春文涉嫌严重违纪，目前正在接受组织调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_china_south-china-sea_airstrips" target="bbc-mirror">美国智库：中国在南海争议岛礁修第三条跑道</a>
 </h2>
