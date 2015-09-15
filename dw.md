@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWe5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民在德国：给安排、不能挑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）难民到德国的第一站是哪里？</p>
+<p>
+德国政府会给每个来到德国的
+<a href="http://dw.com/zh/80%E4%B8%87%E8%BF%98%E6%98%AF100%E4%B8%87%E5%BE%B7%E5%9B%BD%E8%BE%B9%E5%A2%83%E6%A3%80%E6%9F%A5%E5%BC%95%E6%95%88%E4%BB%BF/a-18713766">难民安排住宿</a>。因为停留德国时间的长短和居留身份的不同， 他们的住所也会随之变化。初来乍到的难民大多被安置在老旧的学校、废弃的军营或是学校体育馆中。这是难民到达德国的第一个住所--最初安置难民收容所。之后他们会被安排到其它的住处，每个州和各个市县安顿难民的规定都不一样。有的时候难民会被安排集体住宿，多人合住一间屋子，而在另一些地区，难民则被允许住进公寓。来自安全原籍国的难民要在第一收容所呆到申请难民审核程序结束。</p>
+<p>
+一位避难申请者是否能自由选择收容地点？</p>
+<p>
+答案是：不能。来到德国申请庇护的人首先会被送到距近的最初难民收容所，难民要在那里登记。因为每个收容所是按照难民的原国籍归类的，难民也可能会被送到其他收容所。此外，难民被安置在哪里还根据所谓的科尼西施泰恩决议（Königssteiner Schlüssel）来决定，根据规定，申请庇护者会按照配额被分摊到各个州。一个州的人口越多，应该接收的难民也就越多。安排到指定的最初收容所后，难民就可以递交庇护申请了。</p>
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18694753">
+
+<input type="hidden" name="player_id" id="player_id_Video18694753" value="18694753"><input type="hidden" name="player_type" id="player_type_Video18694753" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18694753" value="1"><input type="hidden" name="is_old" id="is_old_Video18694753" value="false"><input type="hidden" name="file_name" id="file_name_Video18694753" value="vdt_zh/2015/bchi150904_001_adam_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18694753" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18694753" value="132"><input type="hidden" name="file_duration" id="file_duration_Video18694753" value="132"><input type="hidden" name="display_date" id="display_date_Video18694753" value=""><input type="hidden" name="media_title" id="media_title_Video18694753" value="难民如何在德国工作"><input type="hidden" name="linked_title" id="linked_title_Video18694753" value=""><input type="hidden" name="preview_image" id="preview_image_Video18694753" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150904_001_adam_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18694753" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>难民如何在德国工作</h2>
+</div>
+</div>
+</div>
+</div>
+</div> <p>
+三到六个月后，难民就会被安排到其它的住处：可能是集体住所或者是一个公寓房间。每个区的规定都不同。达到德国的前六个月，难民需遵守"居住处义务"（Residenzpflicht），不能离开收容所太远。每个区对难民活动范围大小的规定也有不同。有些区规定难民只能在这一个城市活动，有的区，难民活动的范围会更大一些，不过他们一般不会被允许到另外的一个州。6个月后，难民被允许在德国全境内活动，不过他们依然不被允许自行挑选居住地点。</p>
+<p>
+如果庇护申请得到批准，政府允许难民搬家。通常来讲，审核申请的过程要超过一年。</p>
+<p>
+获得了居留许可后，只有在不享受社会救济的情况下，难民才被允许离开所在州。如果只是被允许拘留，便不能搬到其它地方。</p>
+<p>
+来自所谓安全原籍国的难民申请庇护结果没出炉之前不能搬离第一收容所，也不能随意在德国境内流动。他们全程都要遵守"居住处义务"。</p>
+<p>
+难民找住所，谁助一臂之力？</p>
+<p>
+通常来讲，有关部门决定难民的住处所在。不过难民也可以自己寻找住所，之后递交居住申请。处理这方面事宜的政府部门是哪一个，可以找当地的难民组织了解情况。</p>
+<p>
+因为居住时间的不确定性以及语言障碍等因素，难民往往难以通过正常的渠道找到一间公寓。因此，许多城市有一些为难民寻找公寓的私人组织。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：坚持人道主义的道路</a>
 </h2>
 <p>
@@ -774,50 +839,6 @@ rechts
 国企改革计划出台并未给中国股市带来明显的提振作用。据法新社报道，周一上证综指收盘继续微跌。在美联储本周末公布其是否调整基准利率的决定之前，地区投资者都选择谨慎行事。<br><br>
 此前，中国国家统计局公布最新数据，今年8月份规模以上工业增加值同比实际增长6.1%，增速略低于之前的市场预期。<br><br>
 位于上海的JK人寿保险公司基金经理吴侃（音）表示，经济数据报告不令人乐观，因此投资者都选择观望。他还指出，国企改革此前受到市场各界的广泛期待，现在公布的方案内容不够具体，因此市场的反应比较有限。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GW3a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国难民政策180度大转弯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这一决定来得突然。联邦内政部长德迈齐埃在上周日（9月14日）下午突然举行的新闻会上宣布，德国将"暂时"恢复与奥地利接壤地区的过境检查。他称，德国愿提供帮助，但已到了极限。</p>
-<p>
-若以日常语言表达，这一宣布便是承认，数星期来不受限制地给予叙利亚难民以庇护、让他们不受任何阻碍入境的政策已告失败。8月底以来，仅慕尼黑一地就迎来6万多人。不论是对这个城市，还是对联邦德国而言，这一数量都过于庞大，局势急转直下，失去控制。全国范围缺少住宿设施。在慕尼黑，难民们昨夜首次不得不在火车站宿营。</p>
-<p>
-事实上，暂时恢复边境检查的决定也是一种承认：庇护权在理论上虽无限制，但在实践中，不过短短数天便已达到了它的极限。</p>
-<p>
-<b>后果严重</b></p>
-<p>
-这一承认造成的短期后果十分严重。奥地利和匈牙利之间的铁路交通中断12小时；2100名德国警察前往德奥边界执行任务；据通讯社报道，在毗邻捷克边界地区，便衣侦缉再度扩大。换言之，难民也不能转道进入德国。</p>
-<p>
-2100警察！何等庞大的数字！他们要对付的是那些相信了关于庇护权没有上限这一说法的人们。难民们会有受骗上当之感，不少人会试图将这一被取消的许诺转而为自己所用：既然合法途径不存在了，那就用非法手段，偷着越境。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18712814/18428375" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18428375_404,00.jpg" alt="Knipp Kersten Kommentarbild App" title="本文作者"></a>
-<p>本文作者</p>
-</div> <p>
-<b>阿拉伯世界的反应</b></p>
-<p>
-在看到了"欢迎文化"的画面后，这个世界现在看到的将是完全不同的图像。这些图像也会在阿拉伯世界流传。人们只能希望，德国已到了自己的极限这一信息能够为那里的人们所理解、所认可。若不然，德国在众多阿拉伯人的眼里就会从一个广受赞扬的国家迅速变成一个受人嗤笑的国度。</p>
-<p>
-出现这一现象并不让人惊讶，因为，在阿拉伯世界，大概只有少数人才了解德国国内有过怎样的争议。数天来，在德国国内爆发了关于无限庇护权的激烈争议。这一争议在传统媒体中出现不多，但在网络论坛上却十分激烈。大量发言表达出一种严重的忧虑：我们到底有没有能力接收这么多人？必须照顾难民的这个社会福利国家到底有多大能力？文化融入的可能性如何？许多网民写道，政府在做出决定时未倾听选民的声音。</p>
-<p>
-<b>邻国迷惘</b></p>
-<p>
-关于允许叙利亚人不受限制入境德国的决定曾让各邻国，尤其是东欧国家大惑不解。这些国家的政要指出，德方这一许诺会产生难以估量的吸引力。他们援引申根协议指出，只要欧盟外部边界得不到安全把守，就不能、也不允许难民不受控制进入德国。</p>
-<p>
-通过上周日的这一决定，前往德国的吸引力暂时会有所减少。它有可能提供落实亟需的欧盟成员国协调庇护政策的空间。而鉴于逃难路线暂时被切断，名额分摊问题也得以重新讨论。</p>
-<p>
-<b>痛苦的决定</b></p>
-<p>
-联邦政府及州政府的这一决定事实上让数星期以来的难民政策实践整个儿转了向。它设了限。而这个界限到底设在哪里？这个国家已经收容的那些幸福之人和未能入境的倒霉蛋的数量到底有多少，-这个问题现在会引发热议。而这是最痛苦的和伦理上最复杂的问题之一。从今天起，有一点非常清楚：联邦德国必须正视这一问题。</p>
-<p>
-<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
