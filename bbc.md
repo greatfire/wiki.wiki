@@ -29,6 +29,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_north_korea_analysis" target="bbc-mirror">分析：朝鲜核威胁   中国怎么办？</a>
+</h2>
+<p>朝鲜核风云再起，宣布宁边核设施“全面运转”，分析人士认为，中国没有“发挥作用的着力点”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_ai_weiwei_iv" target="bbc-mirror">专访艾未未：“我不会把自由放进保险箱”</a>
+</h2>
+<p>艾未未：我认为一个社会中最重要的是每一个个人有承担责任的意愿，同时用自己的技能和知识让别人知道在发生什么。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
@@ -81,13 +93,13 @@
 </h2>
 <p>英国报纸5月19日中国有关报道主要关注经济前景，高科技市场和本土电影市场等话题……</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
 </h2>
 <p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_sichuan_vote_rigging" target="bbc-mirror">中国反腐败：四川南充市委贿选案两干部获刑</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
-</h2>
-<p>美国指出最近俄罗斯在叙利亚城市拉塔基亚（Latakia）附近的活动表明莫斯科计划建造一个“转运空军基地”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_michael_bates_hiking_china" target="bbc-mirror">来稿：英国勋爵在中国的慈善徒步体验</a>
-</h2>
-<p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
