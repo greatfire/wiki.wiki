@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150915/cc15angier/" target="nyt-mirror">自然界植物杀手（英文）</a>
+</h2>
+<p>捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断。（中文网欢迎读者试译本文。）摘要：捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。既没有大脑也没有肌肉的植物反而战胜行动灵活的动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断过。As a refined Victorian gentleman, Charles Darwin naturally gravitated toward the macabre, and few things fascinated him like those fl...</p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150915/cc15wildfire/" target="nyt-mirror">美国加州森林大火持续蔓延（英文）</a>
 </h2>
 <p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150913/cc13botswana/" target="nyt-mirror">禁猎令下，非洲小村面临经济困境（英文）</a>
 </h2>
 <p>猎狮事件后，人们呼吁在非洲广泛禁猎。但在博茨瓦纳，两年来的狩猎禁令伤害到村民收入。他们需要从外国狩猎者那里挣到的钱维持基本生活。（中文网欢迎读者试译本文。）                Top left, Andy Loveridge/Wildlife Conservation Research Unit, via Associated Press; photographs by Joao Silva/The New York Times                顺时针：在津巴布韦被猎杀的非洲狮塞西尔掀起了人们对在非洲内实行禁捕的呼吁；农民威廉姆斯·莫老西，曾是狩猎向导；博茨瓦纳的非洲...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150913/cc13immortality/" target="nyt-mirror">患癌女子冷冻大脑，望有朝一日意识苏醒（英文）</a>
-</h2>
-<p>23岁的基姆·苏奥齐两年前因癌症去世。根据遗愿，她的大脑被冷冻，希望未来医学能唤醒她的意识。（中文网欢迎读者试译本文。）                Laura Segall for The New York Times                2013年1月，杰克·希斯勒与基姆·苏奥齐在基姆生前的最后几天。                                    Todd Heisler/The New York Times                    储存基姆大脑的储藏间的一部分。8万美元保存费中的三分之一作为了复活的信托基金。               ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
