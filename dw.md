@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利提前关闭铁丝网 难民抵达人数创纪录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）匈牙利警方在其网站发布消息，周一（9月14日）抵达匈牙利的难民人数创下单日最高记录，有9380名难民从塞尔维亚进入匈牙利。他们被拘留并面临司法追究。</p>
+<p>
+匈牙利周二实施新法后，非法入境即刻成为犯罪行为。此举旨在减少入境的难民人数。迄今为止，难民非法入境仅为违章行为。如今，他们可能面临长达三年的监禁。如果造成财产损失，如剪断边境铁丝网，刑期可延长至五年。此外，还有可能被遣返。</p>
+<p>
+匈牙利政府发言人科瓦奇（Zoltan Kovacs）宣布，未在塞尔维亚注册申请避难程序的难民将立刻遣送回匈牙利边界。</p>
+<p>
+<b>关闭边境</b></p>
+<p>
+在塞尔维亚与匈牙利边界新建的175公里长、3.5米高的边境铁丝网周一关闭，比此前宣布的日期提前一天。关闭前，曾留出15米宽的缺口让数百名难民得以不受阻止地进入欧盟。据德新社报道，关闭边界后，周一晚间，边境小镇Röszke鲜有难民抵达。志愿者开始拆除帐篷，警方也减少了警力部署。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/80%E4%B8%87%E8%BF%98%E6%98%AF100%E4%B8%87%E5%BE%B7%E5%9B%BD%E8%BE%B9%E5%A2%83%E6%A3%80%E6%9F%A5%E5%BC%95%E6%95%88%E4%BB%BF/a-18713766" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">80万还是100万—德国边境检查引效仿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国副总理加布里尔表示，德国今年接受的难民估计将达到100万人，超过先前估计。与此同时，他也为暂时引入边境检查作了辩护。继德国之后，奥地利、荷兰等申根国也宣布引入或部分引入边境检查。 (14.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96180%E5%BA%A6%E5%A4%A7%E8%BD%AC%E5%BC%AF/a-18712814" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国难民政策180度大转弯</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着作出在德奥边界恢复检查的决定，联邦德国政府收回了迄今的难民政策。德国之声评论员Kersten Knipp认为，它引发出一个令人痛苦的问题。
+(14.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%A5%A5%E6%94%BF%E7%95%8C%E4%B8%A5%E8%BE%9E%E6%8A%A8%E5%87%BB%E5%8C%88%E7%89%99%E5%88%A9%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-18710446" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德奥政界严辞抨击匈牙利难民政策</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国以及奥地利政界纷纷呼吁欧洲各国接纳更多难民。而匈牙利总理奥尔班继续坚持其在难民问题上的强硬立场。本周六，他在接受德国《图片报》采访时表示，那些并非来自战乱地区的难民应当“从哪里来，就回到哪里去”。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+布达佩斯政府同时对边境地区实施空中管制，以确保军警和医疗人员可使用空域完成与难民危机有关的任务。民用航空不受影响。
+<p>
+<b>更多国家实施边境检查</b></p>
+<p>
+周一（9月14日），奥地利和斯洛伐克效仿德国，恢复边境检查，以应对难民潮。波兰表示考虑采取类似步骤，荷兰表示已加强边境巡逻。德奥间公路和铁路周一实施边境检查后，出现长距离的堵车。</p>
+<p>
+卢森堡外长阿塞尔博恩主持欧盟内政部长会议后表示，未能就如何分配抵达意大利、希腊和匈牙利的12万名难民达成一致。</p>
+<p>
+阿塞尔博恩表示，如果不找到解决方案，混乱将持续。他同时表示，德国在边境部署警力的决定或将引发连锁反应，申根将等同于不复存在。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWWo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英重申司法独立 称批评张晓明者误导</a>
 </h2>
 <p>
@@ -76,7 +139,7 @@
 从去年开始，中国加快了在南中国海域的人工填海造岛工程，引起华盛顿的强烈批评。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWTS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国称曼谷爆炸案主谋人在土耳其</a>
 </h2>
@@ -774,32 +837,6 @@ rechts
 实施边境检查后短短数小时，警方就在巴伐利亚边境弗赖拉辛格（Freilassing）拘捕一名"蛇头"犯罪嫌疑人。这名来自意大利的男子在其面包车中载有8名叙利亚难民。其中包括青少年，3人坐在后备箱内。这些难民被送往初步安置点。</p>
 <p>
 鉴于主要来自叙利亚的难民在匈牙利滞留的人道主义危机，德国总理默克尔9月初决定允许寻求避难者入境德国。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GVws?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚逮捕三名涉曼谷爆炸案嫌犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马来西亚警方称，1名巴基斯坦人和两名马来西亚人是在"数天前"被逮捕的。马来西亚当局是在接到泰国当局通报后逮捕这三人的。</p>
-<p>
-马来西亚警察总长巴卡尔（Khalid Abu Bakar）在接受记者采访时表示，"我们相信，逮捕行动有助于泰国警方的调查。"</p>
-<p>
-巴卡尔补充说，3名嫌疑人中的巴基斯坦嫌犯是男性，另外两名马来西亚嫌犯，其中1人是女性。目前，调查还在进行中，暂没有将这3人移交泰国警方的计划。</p>
-<p>
-8月17日发生在曼谷四面佛的爆炸案导致20人死亡，超过100人受伤。死者中有14名外国人，其中多数是中国游客。</p>
-<p>
-至此没有任何组织宣称对该事件负责。此前泰国警方曾表示，是国际武装分子制造了四面佛爆炸案，但是没有公布这起案件背后的作案动机。</p>
-<p>
-泰国警方稍早的调查指出，嫌疑人可能从泰国南部边界进入马来西亚，并在上周派出人员前往马来西亚搜捕在四面佛附近放置装有爆炸物背包的黄衣男子。</p>
-<p>
-泰国警方已经抓捕了至少两名与爆炸案相关的嫌疑人。其中包括一名持有中国护照的年轻男子米尔艾力·尤素福（Yusufu Mieraili）。</p>
-<p>
-路透社此前报道称，抓捕的另一名嫌疑人Abu Dustar Abdulrahman和尤素福二人都持有中国护照。他们的泰国签证都是在吉隆坡签发的。</p>
-<p>
-巴卡尔表示，现在还无法确定主嫌是不是在马来西亚。</p>
 
 </p>
 <p>
