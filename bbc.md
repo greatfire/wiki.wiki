@@ -51,7 +51,7 @@
 </h2>
 <p>美国指出最近俄罗斯在叙利亚城市拉塔基亚（Latakia）附近的活动表明莫斯科计划建造一个“转运空军基地”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_michael_bates_hiking_china" target="bbc-mirror">来稿：英国勋爵在中国的慈善徒步体验</a>
 </h2>
