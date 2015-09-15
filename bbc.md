@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
+</h2>
+<p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
 </h2>
 <p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
@@ -129,13 +135,7 @@
 </h2>
 <p>英国报纸5月19日中国有关报道主要关注经济前景，高科技市场和本土电影市场等话题……</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
-</h2>
-<p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
-<p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
