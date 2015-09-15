@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWmV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港经济没有想象得那么美好</a>
 </h2>
@@ -151,7 +151,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWgW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“传知行”创始人郭玉闪获保释</a>
 </h2>
@@ -190,7 +190,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWe5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民在德国：给安排、不能挑</a>
 </h2>
@@ -283,7 +283,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利提前关闭铁丝网 难民抵达人数创纪录</a>
 </h2>
