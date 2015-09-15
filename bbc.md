@@ -75,7 +75,7 @@
 </h2>
 <p>印尼北部雾霾持续数周不散，空气质量恶劣，民众抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_south_korea_north_korea" target="bbc-mirror">韩国舆论认为朝鲜可能下月发射长程火箭</a>
 </h2>
