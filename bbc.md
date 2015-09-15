@@ -57,7 +57,7 @@
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
 </h2>
 <p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>最新QS世界大学排名出炉，中国清华大学为亚洲第三，香港科技大学首度超越香港大学，分居为28与30名。台湾大学排名上升至70。但和世界顶尖大学相比，亚洲人文学科仍有发展空间。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
