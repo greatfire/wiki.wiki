@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党新选出的领袖杰雷米·科尔宾说，工党凭“建设更良好社会的理想”能赢得2020年大选，他还谴责保守党首相卡梅伦“否认贫穷”。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>长期以来欧洲为何无法拿出可行方案防范和应对这次难民危机？公共领域一边倒的对难民的人道主义同情背后还隐藏着怎样的政治倾向？接纳难民又会对一个的国内政治造成什么的影响？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_north_korea_analysis" target="bbc-mirror">分析：朝鲜核威胁   中国怎么办？</a>
 </h2>
