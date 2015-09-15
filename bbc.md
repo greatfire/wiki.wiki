@@ -87,7 +87,7 @@
 </h2>
 <p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
 </h2>
