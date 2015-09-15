@@ -78,7 +78,7 @@
 阿塞尔博恩表示，如果不找到解决方案，混乱将持续。他同时表示，德国在边境部署警力的决定或将引发连锁反应，申根将等同于不复存在。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWWo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英重申司法独立 称批评张晓明者误导</a>
 </h2>
@@ -110,7 +110,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWWG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美智库:中国在争议岛礁建第三条飞机跑道</a>
 </h2>
