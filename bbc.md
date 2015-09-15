@@ -51,7 +51,7 @@
 </h2>
 <p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
 </h2>
@@ -111,19 +111,19 @@
 </h2>
 <p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打非法入境者</a>
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150915_coc_police" target="bbc-mirror">大家谈中国：“警察办事索要锦旗”是自找难看</a>
 </h2>
