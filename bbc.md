@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
+</h2>
+<p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
+</h2>
+<p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
@@ -75,7 +87,7 @@
 </h2>
 <p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港行政长官梁振英评论中联办主任张晓明“特首地位超然于三权之上”的说法，指责有人“断章取义”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_zuochunwen_investigated" target="bbc-mirror">中纪委：人社部司长左春文涉“严重违纪”被查</a>
-</h2>
-<p>中共反腐机构中共中央纪律检查委员会（中纪委）宣布中国人力资源和社会保障部失业保险司司长左春文涉嫌严重违纪，目前正在接受组织调查。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_china_south-china-sea_airstrips" target="bbc-mirror">美国智库：中国在南海争议岛礁修第三条跑道</a>
-</h2>
-<p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
