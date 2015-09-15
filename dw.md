@@ -43,7 +43,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利提前关闭铁丝网 难民抵达人数创纪录</a>
 </h2>
@@ -106,7 +106,7 @@
 阿塞尔博恩表示，如果不找到解决方案，混乱将持续。他同时表示，德国在边境部署警力的决定或将引发连锁反应，申根将等同于不复存在。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWWo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英重申司法独立 称批评张晓明者误导</a>
 </h2>
@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWWG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美智库:中国在争议岛礁建第三条飞机跑道</a>
 </h2>
