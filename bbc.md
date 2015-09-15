@@ -51,7 +51,7 @@
 </h2>
 <p>一名枪手在位于密西西比州克利夫兰市的德尔塔州立大学校园里，开枪打死了一名教授。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_world_fifa_further_charged" target="bbc-mirror">美国将扩大对国际足联的腐败调查</a>
 </h2>
