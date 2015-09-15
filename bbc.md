@@ -21,7 +21,7 @@
 </h2>
 <p>美国指出最近俄罗斯在叙利亚城市拉塔基亚（Latakia）附近的活动表明莫斯科计划建造一个“转运空军基地”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_michael_bates_hiking_china" target="bbc-mirror">来稿：英国勋爵在中国的慈善徒步体验</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，内阁部长特恩布尔战胜总理阿博特，将出任2013年以来的第四位总理。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_bangkok_bombing_malaysia" target="bbc-mirror">马来西亚逮捕三名曼谷爆炸嫌疑人</a>
 </h2>
