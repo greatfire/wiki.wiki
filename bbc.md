@@ -33,7 +33,7 @@
 </h2>
 <p>香港行政长官梁振英评论中联办主任张晓明“特首地位超然于三权之上”的说法，指责有人“断章取义”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_zuochunwen_investigated" target="bbc-mirror">中纪委：人社部司长左春文涉“严重违纪”被查</a>
 </h2>
