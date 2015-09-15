@@ -33,7 +33,7 @@
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_campus_killing" target="bbc-mirror">美国德尔塔州立大学教授被枪击身亡</a>
 </h2>
