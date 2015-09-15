@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_south_korea_north_korea" target="bbc-mirror">韩国舆论认为朝鲜可能下月发射长程火箭</a>
+</h2>
+<p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
 </h2>
 <p>澳大利亚自由党9月14日党领袖选举，内阁部长特恩布尔战胜总理阿博特，将出任2013年以来的第四位总理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_bangkok_bombing_malaysia" target="bbc-mirror">马来西亚逮捕三名曼谷爆炸嫌疑人</a>
-</h2>
-<p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
