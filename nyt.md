@@ -50,7 +50,7 @@
 </h2>
 <p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150211/c11baird/" target="nyt-mirror">澳大利亚不要保皇派总理</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>纳粹对犹太人的屠杀建立在宣扬生态恐慌、否认科学的前提下，面临气候变化挑战，今天的我们也面临一样的抉择。“生存空间”论并非遥不可及。                Kadir van Lohuizen/NOOR, for The New York Times                在孟加拉国，因洪灾和海平面不断上升，数以百万计的人已经背井离乡。                                    Lynsey Addario for The New York Times                    苏丹的旱灾带来冲突，很多平民流离失所。            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150914/t14retro/" target="nyt-mirror">争议不断的“摇晃婴儿综合症”</a>
 </h2>
