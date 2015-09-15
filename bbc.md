@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
+</h2>
+<p>尽管越来越多的国家对俄罗斯将介入叙利亚内战表示担忧，俄罗斯总统普京周二（15日）表示将继续为叙利亚的阿萨德政权提供军事援助。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
 </h2>
 <p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>泰国国家警察总监表示，有证据显示曼谷爆炸案是偷渡团伙对遣返维吾尔人的报复。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_indonnesia_haze" target="bbc-mirror">视频：印尼北部雾霾严重 民众抗议</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打非法入境者</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150915_coc_police" target="bbc-mirror">大家谈中国：“警察办事索要锦旗”是自找难看</a>
 </h2>
 <p>这个派出所向失主索要锦旗和举报费，表面上看是达到了目的，但这是在自找难看，给公安机关脸上抹黑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150915_press_film_china_economy" target="bbc-mirror">英媒：别为中国担心   捉妖力挫好莱坞</a>
-</h2>
-<p>英国报纸5月19日中国有关报道主要关注经济前景，高科技市场和本土电影市场等话题……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
