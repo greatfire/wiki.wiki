@@ -50,7 +50,7 @@
 </h2>
 <p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150211/c11baird/" target="nyt-mirror">澳大利亚不要保皇派总理</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>周一，一个墨西哥旅游团在埃及西部沙漠野餐时，遭到埃及空军误袭，十余人丧生。官方称空军误将野餐地认作伊斯兰激进分子营地。官方对事件表述和目击者不一致引发质疑。开罗——目击者周一表示，一个墨西哥旅游团在午间准备在埃及西部沙漠(Western Desert)里野餐时，遭到埃及空军误袭，导致十几人丧生。这个说法让人们对错误的严重性和官方的解释，都产生了新的疑问。旅游车队由四辆运动型多功能车组成，周日中午前后，车队位于开罗西南约3小时车程的地方。这是一趟前往白沙漠(White Desert)的常见的旅游行程。白沙漠位于西部沙漠地区，拥有奇异的白垩岩景观。据一名导游人员、几名目击者和其他了解此事的人说，当...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20150915/cc15startup-therapy/" target="nyt-mirror">硅谷风投试水中国互联网心理咨询</a>
 </h2>
