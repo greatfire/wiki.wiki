@@ -33,7 +33,7 @@
 </h2>
 <p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_sichuan_vote_rigging" target="bbc-mirror">中国反腐败：四川南充市委贿选案两干部获刑</a>
 </h2>
