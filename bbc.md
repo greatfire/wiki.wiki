@@ -75,7 +75,7 @@
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
 </h2>
 <p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
 </h2>
