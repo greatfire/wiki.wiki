@@ -39,7 +39,7 @@
 </h2>
 <p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_mainland_cold_prospect" target="bbc-mirror">台前官员：蔡英文胜选两岸或&quot;冷战&quot;</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>奥地利政府表示，他们正调动军队来协助应对涌入的移民，并将加强与匈牙利接壤的边境控制。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150914_vid_new_robot_job" target="bbc-mirror">视频：你的工作会被未来的机器人取代吗？</a>
 </h2>
