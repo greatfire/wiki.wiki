@@ -63,7 +63,7 @@
 </h2>
 <p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
 </h2>
