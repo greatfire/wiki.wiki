@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_hongkong_two_system" target="bbc-mirror">梁振英：张晓明“香港特首超然”论遭曲解</a>
+</h2>
+<p>香港行政长官梁振英评论中联办主任张晓明“特首地位超然于三权之上”的说法，指责有人“断章取义”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_zuochunwen_investigated" target="bbc-mirror">中纪委：人社部司长左春文涉“严重违纪”被查</a>
 </h2>
 <p>中共反腐机构中共中央纪律检查委员会（中纪委）宣布中国人力资源和社会保障部失业保险司司长左春文涉嫌严重违纪，目前正在接受组织调查。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_mainland_cold_prospect" target="bbc-mirror">台前官员：蔡英文胜选两岸或&quot;冷战&quot;</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
 </h2>
 <p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150914_press" target="bbc-mirror">英媒：日本救市的失败应是中国的前车之鉴</a>
-</h2>
-<p>金融时报专栏作家吉莲•邰蒂说，中国正在研究日本上世纪80年代的疯狂泡沫，以便让政策制定者引以为戒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
