@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_indonnesia_haze" target="bbc-mirror">视频：印尼北部雾霾严重 民众抗议</a>
+</h2>
+<p>印尼北部雾霾持续数周不散，空气质量恶劣，民众抗议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_south_korea_north_korea" target="bbc-mirror">韩国舆论认为朝鲜可能下月发射长程火箭</a>
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
@@ -34,6 +40,12 @@
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150915_coc_police" target="bbc-mirror">大家谈中国：“警察办事索要锦旗”是自找难看</a>
+</h2>
+<p>这个派出所向失主索要锦旗和举报费，表面上看是达到了目的，但这是在自找难看，给公安机关脸上抹黑。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150914_taiwan_singer_jody_chiang" target="bbc-mirror">从台语歌后江蕙退休看台湾社会变迁</a>
 </h2>
 <p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150914_cameron_refugees" target="bbc-mirror">英国首相卡梅伦走访黎巴嫩难民营</a>
-</h2>
-<p>在外界批评英国在难民问题上没有作为的压力下，首相卡梅伦首次走访黎巴嫩难民营，与即将前往英国的家庭见面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_dalai_interview" target="bbc-mirror">达赖喇嘛：专制政权下的人民不能讲实话</a>
-</h2>
-<p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
