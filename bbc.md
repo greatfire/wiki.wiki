@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
+</h2>
+<p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
 <p>中国著名学者郭玉闪的妻子潘海霞表示，郭玉闪被当局11个月后获得保释。与郭玉闪同天取保获释的还有该研究所行政主管何正军。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
 </h2>
 <p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_sichuan_vote_rigging" target="bbc-mirror">中国反腐败：四川南充市委贿选案两干部获刑</a>
-</h2>
-<p>中共四川省委通报南充市委大规模贿选案，涉案官员杨建华与刘宏建分别被判有期徒刑20年和三年。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
