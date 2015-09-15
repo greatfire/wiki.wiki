@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
+</h2>
+<p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
+</h2>
+<p>长期以来欧洲为何无法拿出可行方案防范和应对这次难民危机？公共领域一边倒的对难民的人道主义同情背后还隐藏着怎样的政治倾向？接纳难民又会对一个的国内政治造成什么的影响？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
 </h2>
@@ -39,13 +51,13 @@
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
 </h2>
 <p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>最新QS世界大学排名出炉，中国清华大学为亚洲第三，香港科技大学首度超越香港大学，分居为28与30名。台湾大学排名上升至70。但和世界顶尖大学相比，亚洲人文学科仍有发展空间。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_hongkong_two_system" target="bbc-mirror">梁振英：张晓明“香港特首超然”论遭曲解</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_michael_bates_hiking_china" target="bbc-mirror">来稿：英国勋爵在中国的慈善徒步体验</a>
 </h2>
 <p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_campus_killing" target="bbc-mirror">美国德尔塔州立大学教授被枪击身亡</a>
-</h2>
-<p>一名枪手在位于密西西比州克利夫兰市的德尔塔州立大学校园里，开枪打死了一名教授。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_world_fifa_further_charged" target="bbc-mirror">美国将扩大对国际足联的腐败调查</a>
-</h2>
-<p>美国司法部长林奇表示，将扩大对国际足联的涉嫌腐败的调查，并将指控更多的“个人和实体”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
