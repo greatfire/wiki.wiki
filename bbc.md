@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_sichuan_vote_rigging" target="bbc-mirror">中国反腐败：四川南充市委贿选案两干部获刑</a>
+</h2>
+<p>中共四川省委通报南充市委大规模贿选案，涉案官员杨建华与刘宏建分别被判有期徒刑20年和三年。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_nkorea_restart_reactor" target="bbc-mirror">朝鲜称宁边核设施开始恢复运转</a>
 </h2>
 <p>据朝中社星期二（9月15日）报道，朝鲜原子力研究院当天表示，宁边所有核设施都已开始正常运转。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_bangkok_bombing_malaysia" target="bbc-mirror">马来西亚逮捕三名曼谷爆炸嫌疑人</a>
 </h2>
 <p>马来西亚警方逮捕了两名马来西亚人和一名巴基斯坦人，怀疑他们涉嫌与发生在曼谷的爆炸有关联。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
-</h2>
-<p>中国外交部发言人洪磊14日在例行新闻发布会上表示，中印边境地区目前不存在“对峙”情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
