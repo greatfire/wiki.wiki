@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
     <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>

@@ -33,7 +33,7 @@
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>据朝中社星期二（9月15日）报道，朝鲜原子力研究院当天表示，宁边所有核设施都已开始正常运转。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_university_ranking_qs_201516" target="bbc-mirror">QS世界大学排名：中国四所大学名列百大</a>
 </h2>
