@@ -21,7 +21,7 @@
 </h2>
 <p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_nkorea_restart_reactor" target="bbc-mirror">朝鲜称宁边核设施开始恢复运转</a>
 </h2>
