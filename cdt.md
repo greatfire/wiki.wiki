@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2df2ch5b6l0ce.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d9ogxaq07nxxu.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://d2df2ch5b6l0ce.cloudfront.net">https://d2df2ch5b6l0ce.cloudfront.net</a><br/><a href="https://d9ogxaq07nxxu.cloudfront.net">https://d9ogxaq07nxxu.cloudfront.net</a><br/><a href="https://un3tiqe.azurewebsites.net">https://un3tiqe.azurewebsites.net</a><br/><a href="https://d3kwas5n3aswvh.cloudfront.net">https://d3kwas5n3aswvh.cloudfront.net</a><br/><a href="https://6yvfy5.azurewebsites.net">https://6yvfy5.azurewebsites.net</a><br/></td>    </tr>
+        <td><a href="https://d9ogxaq07nxxu.cloudfront.net">https://d9ogxaq07nxxu.cloudfront.net</a><br/><a href="https://6yvfy5.azurewebsites.net">https://6yvfy5.azurewebsites.net</a><br/><a href="https://d3kwas5n3aswvh.cloudfront.net">https://d3kwas5n3aswvh.cloudfront.net</a><br/><a href="https://un3tiqe.azurewebsites.net">https://un3tiqe.azurewebsites.net</a><br/><a href="https://d2df2ch5b6l0ce.cloudfront.net">https://d2df2ch5b6l0ce.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E9%9B%BE%E6%BB%A1%E6%8B%A6%E6%B1%9F%EF%BC%9A%E8%B0%81%E6%AF%81%E7%81%AD%E4%BA%86%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E7%88%B1%E4%B8%8E%E5%A9%9A%E5%A7%BB%EF%BC%9F/" target="cdt-mirror">雾满拦江：谁毁灭了中国人的爱与婚姻？</a>
@@ -952,7 +952,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BA%E4%BA%BA
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3kwas5n3aswvh.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2df2ch5b6l0ce.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -962,5 +962,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BA%E4%BA%BA
                 <td></td>
                 
         
-        <td><a href="https://d3kwas5n3aswvh.cloudfront.net">https://d3kwas5n3aswvh.cloudfront.net</a><br/><a href="https://d9ogxaq07nxxu.cloudfront.net">https://d9ogxaq07nxxu.cloudfront.net</a><br/><a href="https://un3tiqe.azurewebsites.net">https://un3tiqe.azurewebsites.net</a><br/><a href="https://d2df2ch5b6l0ce.cloudfront.net">https://d2df2ch5b6l0ce.cloudfront.net</a><br/><a href="https://6yvfy5.azurewebsites.net">https://6yvfy5.azurewebsites.net</a><br/></td>    </tr>
+        <td><a href="https://d2df2ch5b6l0ce.cloudfront.net">https://d2df2ch5b6l0ce.cloudfront.net</a><br/><a href="https://d3kwas5n3aswvh.cloudfront.net">https://d3kwas5n3aswvh.cloudfront.net</a><br/><a href="https://d9ogxaq07nxxu.cloudfront.net">https://d9ogxaq07nxxu.cloudfront.net</a><br/><a href="https://6yvfy5.azurewebsites.net">https://6yvfy5.azurewebsites.net</a><br/><a href="https://un3tiqe.azurewebsites.net">https://un3tiqe.azurewebsites.net</a><br/></td>    </tr>
 </table>
