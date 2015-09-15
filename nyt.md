@@ -44,7 +44,7 @@
 </h2>
 <p>捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断。（中文网欢迎读者试译本文。）摘要：捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。既没有大脑也没有肌肉的植物反而战胜行动灵活的动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断过。As a refined Victorian gentleman, Charles Darwin naturally gravitated toward the macabre, and few things fascinated him like those fl...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150915/cc15wildfire/" target="nyt-mirror">美国加州森林大火持续蔓延（英文）</a>
 </h2>
