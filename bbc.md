@@ -63,7 +63,7 @@
 </h2>
 <p>这个派出所向失主索要锦旗和举报费，表面上看是达到了目的，但这是在自找难看，给公安机关脸上抹黑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150915_press_film_china_economy" target="bbc-mirror">英媒：别为中国担心   捉妖力挫好莱坞</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
 </h2>
