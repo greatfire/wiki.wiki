@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党新选出的领袖杰雷米·科尔宾说，工党凭“建设更良好社会的理想”能赢得2020年大选，他还谴责保守党首相卡梅伦“否认贫穷”。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>朝鲜核风云再起，宣布宁边核设施“全面运转”，分析人士认为，中国没有“发挥作用的着力点”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_ai_weiwei_iv" target="bbc-mirror">专访艾未未：“我不会把自由放进保险箱”</a>
 </h2>
 <p>艾未未：我认为一个社会中最重要的是每一个个人有承担责任的意愿，同时用自己的技能和知识让别人知道在发生什么。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>这个派出所向失主索要锦旗和举报费，表面上看是达到了目的，但这是在自找难看，给公安机关脸上抹黑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150915_press_film_china_economy" target="bbc-mirror">英媒：别为中国担心   捉妖力挫好莱坞</a>
 </h2>
