@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://m.wcuckoo.com/search/"
+                <!-- <td><a href="https://g.yh.gs/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,8 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
+    <li><a href="https://guge.in/">https://guge.in/</a></li>
     </ul>
