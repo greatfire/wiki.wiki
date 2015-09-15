@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>最新QS世界大学排名出炉，中国清华大学为亚洲第三，香港科技大学首度超越香港大学，分居为28与30名。台湾大学排名上升至70。但和世界顶尖大学相比，亚洲人文学科仍有发展空间。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_hongkong_two_system" target="bbc-mirror">梁振英：张晓明“香港特首超然”论遭曲解</a>
 </h2>
