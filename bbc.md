@@ -39,7 +39,7 @@
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
 </h2>
