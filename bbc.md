@@ -69,7 +69,7 @@
 </h2>
 <p>中共四川省委通报南充市委大规模贿选案，涉案官员杨建华与刘宏建分别被判有期徒刑20年和三年。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_nkorea_restart_reactor" target="bbc-mirror">朝鲜称宁边核设施开始恢复运转</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港行政长官梁振英评论中联办主任张晓明“特首地位超然于三权之上”的说法，指责有人“断章取义”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_zuochunwen_investigated" target="bbc-mirror">中纪委：人社部司长左春文涉“严重违纪”被查</a>
 </h2>
