@@ -104,7 +104,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWqW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方称爆炸案与遣返维吾尔人有关</a>
 </h2>
@@ -224,7 +224,7 @@ rechts
 欧元疲软为德国出口带来极大优势。今年上半年德国对美国的出口几乎增长了25%，美国也由此替代法国成为德国最大的贸易伙伴。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWgk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白宫称奥巴马将与习近平谈及网络忧虑</a>
 </h2>
