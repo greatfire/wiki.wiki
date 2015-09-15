@@ -33,7 +33,7 @@
 </h2>
 <p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_campus_killing" target="bbc-mirror">美国德尔塔州立大学教授被枪击身亡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>台湾前国安会副秘书长、淡江大学教授何思因周一在华盛顿表示，如果蔡英文成为台湾下届领导人，两岸关系有转向“冷和”，甚至“冷战”的可能性。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_eu_migrant_crisis_austria_troops" target="bbc-mirror">移民危机：奥地利拟调动军队缓解现状</a>
 </h2>
