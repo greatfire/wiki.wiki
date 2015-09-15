@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GWgk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白宫称奥巴马将与习近平谈及网络忧虑</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）白宫发言人厄内斯特（Josh Earnest）表示，在因网络袭击而对中国实施制裁的问题上，他没有关于时间表的信息。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%A8%E6%B4%81%E7%AF%AA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%B8%AD%E7%BE%8E%E5%8F%AF%E5%90%88%E4%BD%9C-%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%BD%A0%E5%88%AB%E7%AE%A1/a-18708394" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杨洁篪：网络安全中美可合作 南海问题你别管</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平本月晚些时候将访问美国。国务委员杨洁篪向官媒表示，中美可以在网络安全领域开展合作，并再次呼吁美国不要插手南中国海争端。 (11.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%86%B7%E6%88%98-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%87%BA%E5%B8%AD%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B/a-18702690" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“科技冷战” 习近平将出席网络论坛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将访美，在首站西雅图将出席北京主办的网络科技论坛，美中网络巨头纷纷受到邀请。有分析认为，北京希望借此展现其对美国网络科技产业的影响力。 (09.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>上周，美国官员与中共政法委书记孟建柱举行会议，讨论有关网络袭击的忧虑。厄内斯特表示，双方相当坦诚地交换了意见。"我认为，我们相当坦率地描述了我们对中国在网络空间行为的忧虑。我们也直率地表达了我们的评估意见，即（上述行为）对我们的经济和国家安全造成显著的后果。"</p>
+<p>
+厄内斯特表示，中国国家主席习近平即将访美前的此次会议显示，中国政府理解美国对网络议题的严正忧虑。</p>
+<p>
+中国外交部发言人洪磊周二在例行记者会上重申，中国反对网络犯罪。他表示，愿同包括美国在内的有关各方共同努力，探讨建立相关国际规则，构建和平、安全、开放、合作的网络空间。</p>
+<p>
+多名美国官员此前表示，奥巴马政府考虑对网络攻击美国商业目标的中国个人和企业实施有针对性的制裁。</p>
+<p>
+中国黑客被认为与美国政府人事部门今年遭大规模黑客袭击有关。申请安全许可（security clearance）的人事资料遭窃，超过2000万联邦雇员个人数据流失。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GWgW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“传知行”创始人郭玉闪获保释</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）被警方从家中带走11个月后，北京传知行社会经济研究所创始人、公共知识分子郭玉闪9月14日获得保释并回到家里。郭玉闪的代理律师李瑾在接受德国之声电话采访时对司法机关的这一决定表示欢迎。她说："具体的我就不多说了，人出来就好。我因为在外地，没有见到他，但听说他精神还不错，只是瘦了很多。"</p>
+<p>
+致力于经济社会问题研究和维权</p>
+<p>
+郭玉闪北大政治经济学硕士毕业，2004年和维权律师许志永、滕彪一同创立"公盟"。2007年郭玉闪离开公盟并创立非政府组织传知行社会经济研究所，致力于调查研究税制改革、教育平权、法制改革以及社会转型中自由与公正、公民参与等问题。同时，他也为《第一财经》担任特约评论员。</p>
+<p>
+在2008年"毒奶粉"事件以及2009年的"邓玉娇刺官"等事件中，郭玉闪都参与了维权活动。2012年4月，郭玉闪和传知行工作人员
+<a href="http://dw.com/zh/%E9%99%88%E5%85%89%E8%AF%9A%E9%80%83%E8%87%B3%E7%BE%8E%E5%9B%BD%E4%BD%BF%E9%A6%86%E5%AE%B6%E4%BA%BA%E5%92%8C%E8%90%A5%E6%95%91%E8%80%85%E8%A2%AB%E6%8D%95/a-15913045">参与营救被长期非法监禁的盲人律师陈光诚</a>，帮助其逃离东师古村并逃进美国驻京使馆。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18715228/16559150" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16559150_404,00.jpg" alt="Chen Guangcheng Preisverleihung Tom Lantos Human Rights Prize" title="传知行在帮助被非法囚禁的陈光诚逃至美国驻华使馆的过程中扮演了重要角色"></a>
+<p>传知行在帮助被非法囚禁的陈光诚逃至美国驻华使馆的过程中扮演了重要角色</p>
+</div> <p>
+取缔、刑拘、批捕</p>
+<p>
+一年后的7月18日，传知行研究所被北京市民政局以"没有在民政部门注册"为由取缔。只有传知行社会经济咨询有限公司得以作为企业继续运行。</p>
+<p>
+2014年10月9日，郭玉闪被北京警方以"涉嫌寻衅滋事"罪名传唤和刑拘，并关押在北京第一看守所。之前他曾公开表态支持香港占中行动。今年1月3日，北京警方以
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E6%B2%A1%E6%9C%89%E7%BB%8F%E8%90%A5%E7%9A%84%E9%9D%9E%E6%B3%95%E7%BB%8F%E8%90%A5%E7%BD%AA/a-18411404">涉嫌非法经营罪</a>将郭玉闪正式逮捕。传知行行政主管何正军同日也被当局以涉嫌非法经营罪逮捕。４月１５日，两人同案被移送海淀检察院审查起诉，并移至海淀公安局关押。8月中旬，郭玉闪、何政军被指涉嫌非法经营罪的案子第二次被检察院退回公安机关补充侦查。</p>
+<p>
+取保候审</p>
+<p>
+郭玉闪的律师李瑾对德国之声说："郭玉闪就是第二次退侦期间被取保候审的。从法律角度取保候审并非终结，而是变更强制措施。"李瑾希望郭玉闪的案子不会再次进入审理程序，而是能够就此告一段落。</p>
+<p>
+据先前披露的的起诉意见书，郭玉闪等人被指成立传知行社会经济咨询有限公司，利用"德国博尔、诺曼、美国CIPE、加拿大PI等境外基金会、非政府组织及美国使馆提供的资金，针对中国税制改革、教育平权、法制改革、社会民生等多个社会领域进行调研，撰写相关领域调研报告及文章，在大学等社会场所开办演讲会，编制演讲稿文集。郭玉闪、何正军负责将调研报告、文集非法印刷成书籍并进行发放。2007年至2014年北京传知行社会经济咨询有限公司印制非法出版物图书1万9千余册（已鉴定）。"传知行公司则指出，这些研究资料均系免费赠阅，从未收取分文。</p>
+<p>
+李瑾律师表示，传知行现已不能正常运转。郭玉闪将在家中休整，陪陪家人，暂时没有更多的打算。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GWe5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民在德国：给安排、不能挑</a>
 </h2>
 <p>
@@ -777,68 +869,6 @@ rechts
 <p>
 世界维吾尔大会发言人迪里夏提(Dilxat Raxit)表示，"我现在担心，目前在泰国的维吾尔人会受到负面影响，并希望泰国政府对他们（在泰国的维吾尔人）提供人道主义保护。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GW8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哪些国家的难民最容易在德国获得身份？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）从叙利亚来的申请者最有可能在德国获得难民身份。德国联邦移民及难民事务管理局（BAMF）使用一种"庇护分配定额"。也就是说，难民申请者所来自的国家都会获得相应的配额。来自这些国家的申请者或者可以获得难民身份，或者出于其它理由可以获得"容忍居留"。叙利亚难民申请者的成功概率差不多是百分之百。那些从位于黎巴嫩等国家难民营逃到德国的难民申请者，无需经过审批程序可以直接获得居留许可。德国这么做是出于人道主义的考虑，但是这种居留许可存在期限限制。</p>
-<p>
-伊拉克人也很容易获得难民身份。据联邦移民及难民事务管理局的统计，差不多90%的申请者可以获得政治避难。另外，厄立特里亚政府采取极端统治，这个国家来的难民申请者大约80%都可以获得庇护。</p>
-<p>
-叙利亚人、厄立特里亚人以及来自伊拉克的基督徒、曼达教徒和雅兹迪教徒理论上不再需要专门举行问话且陈述流亡理由，而只需要进行书面陈述即可，这样也可以让难民身份审批程序加快。</p>
-<p>
-但如果难民申请者的身份"令人存疑，且这种怀疑有理可据"，或者难民申请审批程序由其它国家负责，或者难民性质无法确认，以上几种情况的申请将不会获得批准。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18713148/18104775" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18104775_401,00.jpg" alt="Syrische Flüchtlinge in einem Flüchtlingslager im Libanon"></a>
-
-</div> <p>
-第二类国家难民申请者获得庇护的可能性"持中"。来自这些国家的申请者必须要为自己的难民申请提供证据。即便这些申请者所来自的国家存在政治迫害现象或者局势不稳，那也不是从这样的国家来到德国就可以自然而然地获得难民身份。例如阿富汗就属于这样的国家。阿富汗难民申请者获得庇护的比例为40%左右，巴基斯坦为近12%，尼日利亚为6%。还有一些国家的难民申请者数量较少，所以在统计中看不到。</p>
-<p>
-从巴尔干地区来德国的难民申请者基本没有希望获得难民身份。尽管如此，来自这一地区的申请者人数却是相当惊人。 阿尔巴尼亚、波黑、科索沃、马其顿、黑山和塞尔维亚就属于这一类国家。德国联邦政府刚刚将塞尔维亚、马其顿和波斯尼亚划归"安全国家"。依照德国难民审批法律的规定，就"基本的政治状况来判断，这些地区极不存在政治迫害又不存在非人道或者低级可耻的刑罚"。德国基民盟和基社盟两党要求将科索沃、阿尔巴尼亚和黑山也划归为"安全国家"。但是反对意见认为，罗姆人在这些国家受到迫害，因此不能将这几个国家列为"安全国家"。</p>
-<p>
-欧盟每个成员国都有自己的规定。欧盟委员会现在考虑向欧盟各国建议一份"安全国家"名单。除了考虑加入欧盟的国家、巴尔干6国以外，土耳其也在这份名单上。欧盟委员会主席容克（Jean-Claude Juncker）强调说，但并不能从根本上剥夺来自这些国家申请者的申请权利。也就是说，来自这些国家的难民申请者如果可以提供令人信服的证据，证明自己的确受到迫害，那么也可以获得政治庇护。但是整体来看，来自这些国家的申请者被遣返的可能性要远远大于获得难民身份的可能性。</p>
-<p>
-另外，加纳和塞内加尔也被德国联邦联邦移民及难民事务管理局列为"安全国家"。欧盟委员会也在考虑将非洲国家列入欧盟名单中。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GW5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国企改革 脱胎换骨谈何容易</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国周日公布了有关国有企业改革的一些具体措施，包括部分私有化。最近一段时间来，各种经济统计数据显示，这个全球第二大经济体面临增长冷却的问题。<br><br>
-新华社报道称，这份中共中央和国务院共同拟定的国企改革方案内容上包括对一些国有企业进行淘汰以及重组。但该消息并未作进一步详细说明。<br><br>
-对业绩不佳的国有企业进行改革是中国目前最紧迫的任务之一。但是如果处理不当，这一改革重组可能会引起数以万计的国企员工下岗，增加社会不稳定因素。<br><br>
-新华社报道称，改革方案包括引入“混合所有制”，即引入私人投资。预计改革在2020年之前就应该取得“决定性成果”。<br><br>
-该消息还称，政府不会强迫企业实行“混合所有制”，也不会制定时间表，每家企业需根据各自情况而定，条件成熟了才推进改革。<br><br>
-北京智库中国中国国际经济交流中心的信息部部长徐洪才认为，这项改革有利于增强中国的经济发展动力，使经济增长变得更具有可持续性。他还补充道，部分的私有化有利于在国企建立统筹协调和激励机制。<br><br>
-中国直属国资委管理的国有企业共有111家，地方政府所有和管辖的国有企业总数在大约2万5千家。在国企工作的雇员总人数接近750万。<br><br><strong>国企改革：难啃的一块硬骨头</strong><br><br>
-根据新华社公布的改革方案内容，国家将允许国企引入各类投资者，来帮助实现股权所有制的多元化，并鼓励更多的国企通过重组改革为企业上市扫平道路。<br><br>
-方案还提出，鼓励非国有资本投资主体通过出资入股、收购股权、认购可转债、股权置换等多种方式，参与国有企业改革。<br><br>
-在改革过程中，国有企业将被划分为商业性和公益性两大类。石油天然气、电力、铁路和通信行业被定义为可以有限额地引入非国有资产投资的行业。<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18712928/18574566" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18574566_404,00.jpg" alt="China Börse in Peking" title="近来中国股市的持续走低引起担忧"></a>
-<p>近来中国股市的持续走低引起担忧</p>
-</div>
-<p>不过，要想顺利推行这项改革，北京需要说服地方、省和中央各个层级的既得利益集团来交出一部分控制权，以吸引投资者来入股国企。中国近来经历了一场严重的股市震荡。<br><br>
-美联社还指出，这项改革方案并没有提出要中共淡出对国企的控制，反而强调要加强党对国有企业的领导。<br><br>
-国企改革计划出台并未给中国股市带来明显的提振作用。据法新社报道，周一上证综指收盘继续微跌。在美联储本周末公布其是否调整基准利率的决定之前，地区投资者都选择谨慎行事。<br><br>
-此前，中国国家统计局公布最新数据，今年8月份规模以上工业增加值同比实际增长6.1%，增速略低于之前的市场预期。<br><br>
-位于上海的JK人寿保险公司基金经理吴侃（音）表示，经济数据报告不令人乐观，因此投资者都选择观望。他还指出，国企改革此前受到市场各界的广泛期待，现在公布的方案内容不够具体，因此市场的反应比较有限。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
