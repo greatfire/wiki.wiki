@@ -68,7 +68,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWqW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国警方称爆炸案与遣返维吾尔人有关</a>
 </h2>
@@ -88,7 +88,7 @@ rechts
 <p>
 在泰国政府把维吾尔人遣送回中国一天后，泰国驻伊斯坦布尔使馆遭到袭击。</p></p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWpr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民船在土耳其海滨沉没</a>
 </h2>
@@ -148,7 +148,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWmV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港经济没有想象得那么美好</a>
 </h2>

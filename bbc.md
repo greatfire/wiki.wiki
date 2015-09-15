@@ -21,7 +21,7 @@
 </h2>
 <p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>长期以来欧洲为何无法拿出可行方案防范和应对这次难民危机？公共领域一边倒的对难民的人道主义同情背后还隐藏着怎样的政治倾向？接纳难民又会对一个的国内政治造成什么的影响？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_north_korea_analysis" target="bbc-mirror">分析：朝鲜核威胁   中国怎么办？</a>
 </h2>
