@@ -35,15 +35,27 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
+</h2>
+<p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150915_coc_police" target="bbc-mirror">大家谈中国：“警察办事索要锦旗”是自找难看</a>
 </h2>
 <p>这个派出所向失主索要锦旗和举报费，表面上看是达到了目的，但这是在自找难看，给公安机关脸上抹黑。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150915_press_film_china_economy" target="bbc-mirror">英媒：别为中国担心   捉妖力挫好莱坞</a>
+</h2>
+<p>英国报纸5月19日中国有关报道主要关注经济前景，高科技市场和本土电影市场等话题……</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_eu_migrant_crisis_austria_troops" target="bbc-mirror">移民危机：奥地利拟调动军队缓解现状</a>
 </h2>
 <p>奥地利政府表示，他们正调动军队来协助应对涌入的移民，并将加强与匈牙利接壤的边境控制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150914_vid_new_robot_job" target="bbc-mirror">视频：你的工作会被未来的机器人取代吗？</a>
-</h2>
-<p>你的工作会被未来的机器人取代吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150914_taiwan_singer_jody_chiang" target="bbc-mirror">从台语歌后江蕙退休看台湾社会变迁</a>
-</h2>
-<p>有“台语歌坛天后”之称的台湾歌手江蕙，周日晚间结束最后一场演唱会，宣布告别耕耘44年，缔造百万张台语（闽南语）唱片销售纪录的台湾歌坛。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
