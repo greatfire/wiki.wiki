@@ -33,7 +33,7 @@
 </h2>
 <p>一名枪手在位于密西西比州克利夫兰市的德尔塔州立大学校园里，开枪打死了一名教授。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_world_fifa_further_charged" target="bbc-mirror">美国将扩大对国际足联的腐败调查</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>奥地利政府表示，他们正调动军队来协助应对涌入的移民，并将加强与匈牙利接壤的边境控制。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150914_vid_new_robot_job" target="bbc-mirror">视频：你的工作会被未来的机器人取代吗？</a>
 </h2>
