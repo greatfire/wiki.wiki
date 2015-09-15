@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_nkorea_restart_reactor" target="bbc-mirror">朝鲜称宁边核设施开始恢复运转</a>
+</h2>
+<p>据朝中社星期二（9月15日）报道，朝鲜原子力研究院当天表示，宁边所有核设施都已开始正常运转。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_university_ranking_qs_201516" target="bbc-mirror">QS世界大学排名：中国四所大学名列百大</a>
+</h2>
+<p>最新QS世界大学排名出炉，中国清华大学为亚洲第三，香港科技大学首度超越香港大学，分居为28与30名。台湾大学排名上升至70。但和世界顶尖大学相比，亚洲人文学科仍有发展空间。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_hongkong_two_system" target="bbc-mirror">梁振英：张晓明“香港特首超然”论遭曲解</a>
 </h2>
 <p>香港行政长官梁振英评论中联办主任张晓明“特首地位超然于三权之上”的说法，指责有人“断章取义”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_controversy_basic_law_hong_kong" target="bbc-mirror">香港“行政主导”论继续引发各界争议</a>
 </h2>
 <p>就中联办主任张晓明的“行政主导”论，《环球时报》称，中央政府对香港管治权要通过“行政主导”模式加以体现。香港时事评论员刘锐绍则对BBC表示，“行政主导”论等同于推翻了《基本法》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150914_hottest_globe" target="bbc-mirror">气象专家：今后两年地球气温“最高”</a>
-</h2>
-<p>英国气象局专家警告，今后两年全球气温可能会创纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_taiwan_election_polls" target="bbc-mirror">台湾选举民调显示蔡英文持续遥遥领先</a>
-</h2>
-<p>台湾最新民调显示，民进党总统参选人蔡英文仍遥遥领先其它两名对手。此外，蔡英文本次竞选再度出版一本新书，名为＂英派──点亮台湾的这一哩路＂。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
