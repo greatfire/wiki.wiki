@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
+</h2>
+<p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
 </h2>
 <p>缅甸，新闻更自由，异见人士获释，变性人公开穿了性感装。但采访仍有“陪同”、律师并不看好大选。谜中还有不少中国元素。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_china_india_troops_border" target="bbc-mirror">中国外交部否认中印军队在边境“对峙”</a>
 </h2>
 <p>中国外交部发言人洪磊14日在例行新闻发布会上表示，中印边境地区目前不存在“对峙”情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_cn_us_newspaper_" target="bbc-mirror">新闻人物：在美报登广告欢迎习近平的朱大平</a>
-</h2>
-<p>9月7日，美国《纽约时报》刊登了整版彩色广告，标题是《热烈欢迎习近平主席访问美国》，而广告商中国时代出版公司的创办人朱大平一下子成为了媒体关注的新闻人物。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
