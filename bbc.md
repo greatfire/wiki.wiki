@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
+</h2>
+<p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打击非法入境者</a>
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>据朝中社星期二（9月15日）报道，朝鲜原子力研究院当天表示，宁边所有核设施都已开始正常运转。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_university_ranking_qs_201516" target="bbc-mirror">QS世界大学排名：中国四所大学名列百大</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中共反腐机构中共中央纪律检查委员会（中纪委）宣布中国人力资源和社会保障部失业保险司司长左春文涉嫌严重违纪，目前正在接受组织调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_china_south-china-sea_airstrips" target="bbc-mirror">美国智库：中国在南海争议岛礁修第三条跑道</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150914_dalai_interview" target="bbc-mirror">达赖喇嘛：专制政权下的人民不能讲实话</a>
 </h2>
 <p>西藏流亡精神领袖达赖喇嘛在回答BBC中文网记者提问时表示，西藏是否真的是中国说的那样好，得要人们亲身体验。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_profile_australia_turnbull" target="bbc-mirror">人物：澳大利亚新总理特恩布尔</a>
-</h2>
-<p>澳大利亚自由党9月14日党领袖选举，内阁部长特恩布尔战胜总理阿博特，将出任2013年以来的第四位总理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
