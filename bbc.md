@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_zuochunwen_investigated" target="bbc-mirror">中纪委：人社部司长左春文涉“严重违纪”被查</a>
+</h2>
+<p>中共反腐机构中共中央纪律检查委员会（中纪委）宣布中国人力资源和社会保障部失业保险司司长左春文涉嫌严重违纪，目前正在接受组织调查。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_china_south-china-sea_airstrips" target="bbc-mirror">美国智库：中国在南海争议岛礁修第三条跑道</a>
+</h2>
+<p>美国智库专家引述最新卫星照片说，中国正在南中国海争议岛礁兴建第三条飞机跑道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_russia_syria" target="bbc-mirror">美国指俄在叙利亚建“转运空军基地”</a>
 </h2>
 <p>美国指出最近俄罗斯在叙利亚城市拉塔基亚（Latakia）附近的活动表明莫斯科计划建造一个“转运空军基地”。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>英国上议院议员、内务部国务大臣麦克·贝茨勋爵与其华裔夫人李雪琳女士7月27日从北京天坛公园圜丘出发，计划用64天行至杭州市。他在步行途中的第48天（9月12日）发来了以下这篇日记。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_us_campus_killing" target="bbc-mirror">美国德尔塔州立大学教授被枪击身亡</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150914_press" target="bbc-mirror">英媒：日本救市的失败应是中国的前车之鉴</a>
 </h2>
 <p>金融时报专栏作家吉莲•邰蒂说，中国正在研究日本上世纪80年代的疯狂泡沫，以便让政策制定者引以为戒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150914_zambia_china_mine" target="bbc-mirror">赞比亚警告或撤销中国有色铜矿经营许可</a>
-</h2>
-<p>赞比亚警告中国有色集团说，要是其继续强迫当地铜矿工人休假，当局不排除撤销其采矿许可。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150914_australia_abbott" target="bbc-mirror">澳自由党重选党魁 阿博特再迎挑战</a>
-</h2>
-<p>澳大利亚自由党9月14日投票决定谁将成为党的新领袖，总理阿博特面临来自通信部长特恩布尔的挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
