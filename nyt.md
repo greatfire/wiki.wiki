@@ -32,7 +32,7 @@
 </h2>
 <p>继德国之后，奥地利、斯洛伐克和荷兰也采取边境管制，应对汹涌进入欧洲的难民潮。 德国副总理说进入德国的难民人数恐超预计。                Sergey Ponomarev for The New York Times                本周一，在匈牙利勒斯凯附近的一个营地，警员向难民指示公交车位置。                柏林——周一，奥地利、斯洛伐克、荷兰开始实施边境管制。大批涌入的难民令欧洲疲于应对，德国上周末设立检查站的做法开始在欧盟蔓延开来。匈牙利当局说，周一中午之前，几乎创纪录的5353名难民从塞尔维亚越境进入该国——尽管匈牙利官方正在用铁丝网建设10...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150915/cc15angier/" target="nyt-mirror">自然界植物杀手（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150211/c11baird/" target="nyt-mirror">澳大利亚不要保皇派总理</a>
 </h2>
