@@ -45,7 +45,7 @@
 </h2>
 <p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>英国报纸5月19日中国有关报道主要关注经济前景，高科技市场和本土电影市场等话题……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
