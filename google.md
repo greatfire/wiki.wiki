@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.searcher.top/"
+                <!-- <td><a href="http://gfss.cc.wallpai.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
+<li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
     </ul>

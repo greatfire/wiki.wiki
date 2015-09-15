@@ -32,13 +32,13 @@
 </h2>
 <p>继德国之后，奥地利、斯洛伐克和荷兰也采取边境管制，应对汹涌进入欧洲的难民潮。 德国副总理说进入德国的难民人数恐超预计。                Sergey Ponomarev for The New York Times                本周一，在匈牙利勒斯凯附近的一个营地，警员向难民指示公交车位置。                柏林——周一，奥地利、斯洛伐克、荷兰开始实施边境管制。大批涌入的难民令欧洲疲于应对，德国上周末设立检查站的做法开始在欧盟蔓延开来。匈牙利当局说，周一中午之前，几乎创纪录的5353名难民从塞尔维亚越境进入该国——尽管匈牙利官方正在用铁丝网建设10...</p>
 <p>
-	<small> ============== -1分钟前</small>
+	<small> ============== 4分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150915/cc15angier/" target="nyt-mirror">自然界植物杀手（英文）</a>
 </h2>
 <p>捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断。（中文网欢迎读者试译本文。）摘要：捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。既没有大脑也没有肌肉的植物反而战胜行动灵活的动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断过。As a refined Victorian gentleman, Charles Darwin naturally gravitated toward the macabre, and few things fascinated him like those fl...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150915/cc15wildfire/" target="nyt-mirror">美国加州森林大火持续蔓延（英文）</a>
 </h2>
