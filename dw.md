@@ -272,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWKG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：难民危机须防患于未然</a>
 </h2>
@@ -386,7 +386,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墨西哥总统要求彻查埃及误杀游客事件</a>
 </h2>
