@@ -38,7 +38,7 @@
 欧元疲软为德国出口带来极大优势。今年上半年德国对美国的出口几乎增长了25%，美国也由此替代法国成为德国最大的贸易伙伴。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWgk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白宫称奥巴马将与习近平谈及网络忧虑</a>
 </h2>
