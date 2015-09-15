@@ -21,7 +21,7 @@
 </h2>
 <p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150915_fooc_myanmar_mandalay_the_lady" target="bbc-mirror">记者来鸿：日新月异  缅甸仍然是个谜</a>
 </h2>
