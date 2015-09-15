@@ -108,13 +108,13 @@
 </h2>
 <p>SPAM //@谭人玮: //@文山娃: 或者默克爾… //@李明波Hamas:让奥巴马多见几次大大呗//@文山娃:大概看領導心情。//@黔山鹰：浦律啥时回家？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3887348275967128" target="freeweibo-mirror">[汗]这组合.......</a>
 </h2>
 <p>[汗]这组合.......<br><img src="http://ww2.sinaimg.cn/large/92b81679gw1ew34vwuzvyj20k00b4jrz.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3887344815736399" target="freeweibo-mirror">玉闪还是胖点好看。那么瘦看得心酸[泪] //@阿花的伊萨卡岛…</a>
 </h2>
