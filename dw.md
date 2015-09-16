@@ -63,7 +63,7 @@
 据共同社报道，围绕东海油气田开发问题，日中两国2008年就共同开发达成一致并开始了相关谈判，但2010年发生日中撞船事件后磋商中断。日本政府今年7月称中国单方面开发油气田，并公开了作为证据的油气田设施的航拍照片及地图。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXEn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：一项全球义务</a>
 </h2>
@@ -103,7 +103,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXEo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来到德国不易  留德长居也难</a>
 </h2>
@@ -154,7 +154,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻疆部队学跳民族舞“与民族群众交朋友”</a>
 </h2>
