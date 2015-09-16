@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_obama" target="bbc-mirror">奥巴马：美中在气候及投资问题将获进展</a>
+</h2>
+<p>美国总统奥巴马与当地一批商界领袖会面时说，他预料下周在白宫与中国国家主席习近平举行的会谈，将会在气候及投资问题上取得进展。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_assad" target="bbc-mirror">阿萨德：不会因外界压力辞职</a>
 </h2>
 <p>叙利亚总统阿萨德在接受俄国电视台采访时表示，他不会因为外界施压而辞职；他的去留应由选民决定。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>匈牙利关闭与塞尔维亚的边境后，百余名滞留在塞尔维亚的移民进入克罗地亚，转道北上欧洲。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
-</h2>
-<p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
