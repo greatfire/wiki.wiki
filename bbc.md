@@ -69,7 +69,7 @@
 </h2>
 <p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
 </h2>
