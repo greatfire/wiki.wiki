@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX6r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访美日期已定 两大议题引关注</a>
 </h2>
@@ -677,7 +677,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWRY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中联办主任语出惊人 香港律师界深表遗憾</a>
 </h2>
