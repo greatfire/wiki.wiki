@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
+</h2>
+<p>美国总统奥巴马表示，美国视一个政府直接参与工业间谍活动和盗取贸易机密为侵略行为，必须停止。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_hungary_migrants_conflict" target="bbc-mirror">匈牙利警察以催泪弹水炮阻止移民入境</a>
 </h2>
 <p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_asian_games_hangzhou" target="bbc-mirror">中国杭州获得2022年亚运会主办权</a>
 </h2>
 <p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_huang_jian_kang" target="bbc-mirror">令计划的姐夫被免去山西运城市副市长职务</a>
-</h2>
-<p>据中国媒体报道，前全国政协副主席、前中央统战部部长令计划的姐夫王健康周二被免去山西运城市副市长的职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
