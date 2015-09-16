@@ -42,13 +42,19 @@
 </h2>
 <p>//@章文的文章: //@龚治飞://@关注民生的法学硕士:真心希望这个视频不要被删除，有利于大家对一个领导人最真实的了解。http://t.cn/RvRjqj5<br><br>RE: 这个视频还在[哈哈]http://t.cn/RLrz90A</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3887694545051373" target="freeweibo-mirror">哈哈，总书记主席，也是人啊，也会有人性自然反应的啊! //@…</a>
 </h2>
 <p>哈哈，总书记主席，也是人啊，也会有人性自然反应的啊! //@章文的文章: //@龚治飞://@关注民生的法学硕士:真心希望这个视频不要被删除，有利于大家对一个领导人最真实的了解。http://t.cn/RvRjqj5<br><br>RE: 这个视频还在[哈哈]http://t.cn/RLrz90A</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3887664338383995" target="freeweibo-mirror">这个视频还在[哈哈]http://t.cn/RLrz90A</a>
+</h2>
+<p>这个视频还在[哈哈]http://t.cn/RLrz90A</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3887657941877194" target="freeweibo-mirror">SPAM #人民日报玩艾特#如果说世界上最霸气的言语是“开机…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3887381885175943" target="freeweibo-mirror">妈逼我如果发这个分分钟被举报~//@路人A__: 很可爱呀[…</a>
 </h2>
 <p>妈逼我如果发这个分分钟被举报~//@路人A__: 很可爱呀[微笑]<br><br>RE: 在别人的汤里看到了一堆特别有意思的照片，就想分享出来。多可爱的自拍，看到后一点不觉得色啊情啊的，完全是卡通人物嘛，把自己的老二搞得这么卡哇伊，对人生也是无限乐观的心态吧。我个人最喜欢戴眼镜的那张。<br><img src="http://ww3.sinaimg.cn/large/7579602bjw1ew2ya6x248j20b40etmy7.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3887374281330541" target="freeweibo-mirror">SPAM 朋友圈被一个黄色的蠢萌天团占领，史上最萌的电影角色…</a>
-</h2>
-<p>SPAM 朋友圈被一个黄色的蠢萌天团占领，史上最萌的电影角色小黄人又双叒叕来啦！这次它们不再是配角，从史前的单细胞黄色生物体到格鲁的呆萌仆人，小黄人的小秘密你知道多少？猛戳大图告诉你的电影上看不到的没脖子星人的100个冷知识！Banana！Yum Yum！<br><img src="http://ww1.sinaimg.cn/large/6f86dff2gw1ew37vo6d9tj20c884g1kx.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
