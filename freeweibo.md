@@ -96,7 +96,7 @@
 </h2>
 <p>（南早中文网讯）广东省陆丰市碣石镇上林村村民，因不满当地兴建核电站，连续几天在电站地盘阻碍施工。日前当地警方出动警力清场，19人被捕，... http://t.cn/RyVmsZy</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3887664338383995" target="freeweibo-mirror">这个视频还在[哈哈]http://t.cn/RLrz90A</a>
 </h2>
