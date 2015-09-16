@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
+</h2>
+<p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
 </h2>
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
 </h2>
 <p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
-</h2>
-<p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
