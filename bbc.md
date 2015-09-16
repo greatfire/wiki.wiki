@@ -63,7 +63,7 @@
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
