@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_hungary_migrants_conflict" target="bbc-mirror">匈牙利警察以催泪弹水炮阻止移民入境</a>
+</h2>
+<p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_japan_defence_protest" target="bbc-mirror">日本参院特委会通过安保法引发大规抗议</a>
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_huang_jian_kang" target="bbc-mirror">令计划的姐夫被免去山西运城市副市长职务</a>
 </h2>
 <p>据中国媒体报道，前全国政协副主席、前中央统战部部长令计划的姐夫王健康周二被免去山西运城市副市长的职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
-</h2>
-<p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
