@@ -63,7 +63,7 @@
 </h2>
 <p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
 </h2>
