@@ -21,13 +21,13 @@
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
