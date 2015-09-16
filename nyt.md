@@ -32,13 +32,13 @@
 </h2>
 <p>新的卫星图像显示，中国已经开始在南沙群岛的第三座人工岛开工修建飞机跑道，位于争议海域。西方分析人士认为，这将增强北京在该地区的军事能力。北京——新的卫星图像显示，中国已经开始在南海的第三座人工岛开工修建飞机跑道，这将增强北京在争议海域的军事能力，西方分析人士说。华盛顿的国际战略研究中心(Center for Strategic and International Studies)发布了这些图像，称它们显示中国正在美济礁(Mischief Reef)和渚碧礁(Subi Reef)修建飞机场。美济礁和渚碧礁位于有争议的斯普拉特利群岛（Spratly Islands，中国官方称南沙群岛——译注），原...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150916/cc16bits-facebook/" target="nyt-mirror">Facebook用户不再只能“点赞”了（英文）</a>
 </h2>
 <p>马克·扎克伯格宣布，Facebook将在Like按钮旁边增加一个新按钮，让用户终于可以在点赞之外另有选择。（中文网欢迎读者试译本文。）摘要：Facebook的那个著名的“点赞”按钮，也就是那个竖起的大拇指，今后将不再是用户表达他们态度的唯一选择了。马克·扎克伯格周二说，有的内容，比如中东难民危机，很难让人激起“点赞”的情绪，应该有别的选项。Facebook’s famous “like” button, with its silhouette of a thumbs-up, will soon be accompanied by an alternative: a way to “dislik...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150916/c16cyber/" target="nyt-mirror">中国伊朗网络威胁难解，奥巴马陷两难境地</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>那年，她21岁，刚从爱尔兰来到纽约，在时尚行业做实习生。他43岁，是个演员、纽约客。两人的合租生活从纯粹柏拉图式的关系开始，但从此她再也没有搬出他的公寓。                Damon Winter/The New York Times                格林威治村，凯瑞、约翰和他们的儿子，还有小狗杰西。                                    Damon Winter/The New York Times                    凯瑞和四岁的儿子杰克在格林威治村的家中。墙上挂着的是当时的那则出租广告。            ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20150916/c16up-view/" target="nyt-mirror">斯坦福大学如何吸引经济学泰斗</a>
 </h2>
