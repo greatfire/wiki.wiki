@@ -75,7 +75,7 @@
 </h2>
 <p>匈牙利关闭与塞尔维亚的边境后，百余名滞留在塞尔维亚的移民进入克罗地亚，转道北上欧洲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
 </h2>

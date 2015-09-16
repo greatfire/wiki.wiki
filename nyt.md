@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150917/c17climate/" target="nyt-mirror">中美发布气候领导宣言，开展区域合作</a>
+</h2>
+<p>中美气候峰会在洛杉矶举行，中国谈判代表解振华与北京等城市的领导出席，商讨在减排方面的合作。北京等地的温室气体排放将早于2030年达到峰值。美国总统奥巴马的气候变化谈判首席代表周二在洛杉矶与他的中国同行一起宣布，两国的城市、州或省将采取联合行动，努力减少温室气体的排放。这次气候领导峰会之前，奥巴马和中国国家主席习近平曾于去年11月在北京达成历史性协议，承诺将制定大力减排的政策。奥巴马当时表示，美国将在2025年实现把温室气体二氧化碳的排放量减低28％的目标，习近平则承诺，中国将在2030年左右停止二氧化碳排放量的增长。世界上这两个最大的温室气体排放国的宣布，被看作是打破了几十年来，人们为应对气候...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150916/c16chinasea/" target="nyt-mirror">中国开始在南海美济礁修建飞机跑道</a>
 </h2>
 <p>新的卫星图像显示，中国已经开始在南沙群岛的第三座人工岛开工修建飞机跑道，位于争议海域。西方分析人士认为，这将增强北京在该地区的军事能力。北京——新的卫星图像显示，中国已经开始在南海的第三座人工岛开工修建飞机跑道，这将增强北京在争议海域的军事能力，西方分析人士说。华盛顿的国际战略研究中心(Center for Strategic and International Studies)发布了这些图像，称它们显示中国正在美济礁(Mischief Reef)和渚碧礁(Subi Reef)修建飞机场。美济礁和渚碧礁位于有争议的斯普拉特利群岛（Spratly Islands，中国官方称南沙群岛——译注），原...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150916/cc16eltonjohn/" target="nyt-mirror">普京到底有没有跟艾尔顿·约翰通话？（英文）</a>
 </h2>
 <p>摇滚明星、同性恋权益倡导者艾尔顿·约翰在Instagram宣称普京与他通了电话。消息令人难以置信。克里姆林宫随后予以否认。（中文网欢迎读者试译本文。）摘要：摇滚明星、同性恋权益倡导者艾尔顿·约翰(Elton John)周一在Instagram上发帖，说感谢普京总统当日与他通话。消息一出，人们难以置信。克里姆林宫也予以否认。有人认为约翰是遭遇了恶作剧。LONDON — It was a story that seemed almost too good to be true. Russia’s president, Vladimir V. Putin, celebrated for his ma...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150915/c15iht-edcohen/" target="nyt-mirror">一个好国家何必伟大</a>
-</h2>
-<p>一个国家国力演变的轨迹中，最危险的节点是伟大的巅峰已过，却不愿甘心情愿地接受走下坡路的现实。特朗普的美国便是如此。                    Damon Winter/The New York Times                    罗杰·科恩                    拜唐纳德·特朗普(Donald Trump)所赐，到处是关于让美国恢复伟大荣光的说法，导致我也思考起欧洲的伟大来。其中一个国家——大不列颠——当然名字中就自带了这个字眼，不过这个概念还是显得格格不入。欧洲对伟大已经没兴趣了。他们认为伟大会通向麻烦。欧洲曾经伟大过，却深受其害。1914年到191...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
