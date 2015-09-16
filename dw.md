@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXJ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">600万游客、数万难民 慕尼黑担子重</a>
 </h2>
@@ -81,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议中国继续开发东海油气田</a>
 </h2>
@@ -279,7 +279,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX6r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访美日期已定 两大议题引关注</a>
 </h2>
