@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://163.fm/FNQFnN2"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
