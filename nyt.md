@@ -32,7 +32,7 @@
 </h2>
 <p>新的卫星图像显示，中国已经开始在南沙群岛的第三座人工岛开工修建飞机跑道，位于争议海域。西方分析人士认为，这将增强北京在该地区的军事能力。北京——新的卫星图像显示，中国已经开始在南海的第三座人工岛开工修建飞机跑道，这将增强北京在争议海域的军事能力，西方分析人士说。华盛顿的国际战略研究中心(Center for Strategic and International Studies)发布了这些图像，称它们显示中国正在美济礁(Mischief Reef)和渚碧礁(Subi Reef)修建飞机场。美济礁和渚碧礁位于有争议的斯普拉特利群岛（Spratly Islands，中国官方称南沙群岛——译注），原...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150916/cc16bits-facebook/" target="nyt-mirror">Facebook用户不再只能“点赞”了（英文）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>奥巴马虽然要求回击和制裁来自中国、伊朗等国的网络攻击，但始终没有具体的可操作方案。而在习近平访美前夕，相关举措是否会影响美中对话也令他犹豫不决。                Stephen Crowley/The New York Times                奥巴马总统在马里兰州米德堡军事基地发表讲话。米德堡是美国国家安全局及美国网络战司令部总部所在地。                不久前一天，来自五角大楼新网络作战部门的一名成员的提问，激起奥巴马总统表达出了他对美国似乎没有能力阻止一轮又一轮的网络攻击的沮丧，同时他发誓，要抗击这些越来越咄咄逼人的对手。“进攻动作的速度比防守...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150916/c16cats-reader/" target="nyt-mirror">当心你的猫咪成为野外杀手</a>
 </h2>
