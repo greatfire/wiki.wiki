@@ -105,7 +105,7 @@
 </h2>
 <p>台湾媒体所做的一份针对于台湾前途看法的民调说，过半台湾民众希望两岸间永远维持现状。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_asian_games_hangzhou" target="bbc-mirror">中国杭州获得2022年亚运会主办权</a>
 </h2>
