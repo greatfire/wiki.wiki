@@ -21,19 +21,19 @@
 </h2>
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
 </h2>
 <p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_china_uk_liuyandong" target="bbc-mirror">中国副总理刘延东将率多位部级官员访英</a>
 </h2>
 <p>中国国务院副总理刘延东即将对英国进行访问，随行的还包括了一批中国部级官员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
 </h2>
