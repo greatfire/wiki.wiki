@@ -27,7 +27,7 @@
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国工党新选出的领袖杰雷米·科尔宾说，工党凭“建设更良好社会的理想”能赢得2020年大选，他还谴责保守党首相卡梅伦“否认贫穷”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
 </h2>
