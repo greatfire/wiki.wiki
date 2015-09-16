@@ -21,7 +21,7 @@
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>
