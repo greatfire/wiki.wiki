@@ -51,7 +51,7 @@ Pegida在其脸书主页上上传了集会的照片，并就难民问题喊话�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWso?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“一带一路”面临失败？</a>
 </h2>
@@ -184,7 +184,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWmV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港经济没有想象得那么美好</a>
 </h2>
