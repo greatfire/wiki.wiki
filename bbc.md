@@ -45,7 +45,7 @@
 </h2>
 <p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>

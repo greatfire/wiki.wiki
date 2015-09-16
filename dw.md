@@ -40,7 +40,7 @@
 路透社的报道中写道，许多维吾尔人对中国政府对其文化、语言和宗教的限制不满。中国政府称在新疆提供广泛的自由，但很少有中国官员去学习维吾尔语或其它少数民族语言、或者去了解伊斯兰教。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX6r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访美日期已定 两大议题怎么谈？</a>
 </h2>
@@ -136,7 +136,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWzM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">做好事还被骂？默大妈怒了</a>
 </h2>
