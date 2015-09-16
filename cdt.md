@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://zh1f.azurewebsites.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d4xcag8lz0e9j.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,7 +21,7 @@
                 <td></td>
                 
         
-        <td><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/><a href="https://d4xcag8lz0e9j.cloudfront.net">https://d4xcag8lz0e9j.cloudfront.net</a><br/><a href="https://d602dm86tmtyh.cloudfront.net">https://d602dm86tmtyh.cloudfront.net</a><br/><a href="https://8moskvu7d0.azurewebsites.net">https://8moskvu7d0.azurewebsites.net</a><br/><a href="https://d1e7vkgsjt7az5.cloudfront.net">https://d1e7vkgsjt7az5.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d4xcag8lz0e9j.cloudfront.net">https://d4xcag8lz0e9j.cloudfront.net</a><br/><a href="https://d602dm86tmtyh.cloudfront.net">https://d602dm86tmtyh.cloudfront.net</a><br/><a href="https://d1e7vkgsjt7az5.cloudfront.net">https://d1e7vkgsjt7az5.cloudfront.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/><a href="https://8moskvu7d0.azurewebsites.net">https://8moskvu7d0.azurewebsites.net</a><br/></td>    </tr>
 </table>
 <h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E7%BD%91%E6%98%93%E6%95%B0%E8%AF%BB-%E4%B8%AD%E5%9B%BD%E6%AF%8F%E5%B9%B418%E4%B8%875%E5%B2%81%E4%BB%A5%E4%B8%8B%E5%84%BF%E7%AB%A5%E6%AD%BB%E4%BA%A1-%E5%A4%9A%E6%95%B0%E5%9C%A8%E5%86%9C%E6%9D%91/" target="cdt-mirror">网易数读 | 中国每年18万5岁以下儿童死亡 多数在农村</a>
@@ -871,7 +871,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d4xcag8lz0e9j.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1e7vkgsjt7az5.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -881,5 +881,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
                 <td></td>
                 
         
-        <td><a href="https://d4xcag8lz0e9j.cloudfront.net">https://d4xcag8lz0e9j.cloudfront.net</a><br/><a href="https://8moskvu7d0.azurewebsites.net">https://8moskvu7d0.azurewebsites.net</a><br/><a href="https://d602dm86tmtyh.cloudfront.net">https://d602dm86tmtyh.cloudfront.net</a><br/><a href="https://d1e7vkgsjt7az5.cloudfront.net">https://d1e7vkgsjt7az5.cloudfront.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/></td>    </tr>
+        <td><a href="https://d1e7vkgsjt7az5.cloudfront.net">https://d1e7vkgsjt7az5.cloudfront.net</a><br/><a href="https://8moskvu7d0.azurewebsites.net">https://8moskvu7d0.azurewebsites.net</a><br/><a href="https://d602dm86tmtyh.cloudfront.net">https://d602dm86tmtyh.cloudfront.net</a><br/><a href="https://d4xcag8lz0e9j.cloudfront.net">https://d4xcag8lz0e9j.cloudfront.net</a><br/><a href="https://zh1f.azurewebsites.net">https://zh1f.azurewebsites.net</a><br/></td>    </tr>
 </table>
