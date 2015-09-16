@@ -63,7 +63,7 @@
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>匈牙利关闭与塞尔维亚的边境后，百余名滞留在塞尔维亚的移民进入克罗地亚，转道北上欧洲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>世界自然基金会和伦敦动物学学会的共同研究发现，自1970年以来靠海洋生存的动物数量减少近五成。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
 </h2>
