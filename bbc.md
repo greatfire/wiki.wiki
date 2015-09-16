@@ -45,7 +45,7 @@
 </h2>
 <p>美国总统奥巴马与当地一批商界领袖会面时说，他预料下周在白宫与中国国家主席习近平举行的会谈，将会在气候及投资问题上取得进展。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_assad" target="bbc-mirror">阿萨德：不会因外界压力辞职</a>
 </h2>
