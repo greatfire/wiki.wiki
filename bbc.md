@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_huang_jian_kang" target="bbc-mirror">令计划的姐夫被免去山西运城市副市长职务</a>
+</h2>
+<p>据中国媒体报道，前全国政协副主席、前中央统战部部长令计划的姐夫王健康周二被免去山西运城市副市长的职务。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
 <p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
 </h2>
 <p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
-</h2>
-<p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
