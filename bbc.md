@@ -27,7 +27,7 @@
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国国台办对台湾前总统李登辉做出抨击，指他关于台湾主权与对日关系的言论暴露了他“错乱的历史观”、“可耻的殖民奴化心态”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_election_announcement" target="bbc-mirror">台湾中选会公布总统及立委选举时程</a>
 </h2>
 <p>台湾中央选举委员会决定总统及立法院选举将在明年1月16日同日进行。一些国民党立委据说曾打算用倒阁方式使立法院提前改选，将两项选举时程脱钩错开。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150916_coc_numerous_certifications" target="bbc-mirror">大家谈中国：如何杜绝奇葩证明？</a>
 </h2>
