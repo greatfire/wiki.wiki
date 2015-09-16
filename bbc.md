@@ -33,7 +33,7 @@
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国中纪委网站发布消息称，证监会主席助理张育军涉嫌严重违纪，目前正接受组织调查。中纪委的这则简短消息没有说明张育军“严重违纪”的具体细节。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_migrant_croatia" target="bbc-mirror">匈牙利关门  移民转道克罗地亚北上</a>
 </h2>
