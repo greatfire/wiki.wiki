@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_carter" target="bbc-mirror">美国防长批评中国在南海填海造岛活动</a>
+</h2>
+<p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_assad" target="bbc-mirror">阿萨德：不会因外界压力辞职</a>
+</h2>
+<p>叙利亚总统阿萨德在接受俄国电视台采访时表示，他不会因为外界施压而辞职；他的去留应由选民决定。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150916_press_china_recession_export" target="bbc-mirror">英媒：衰退风险成为中国新的出口项目</a>
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>世界自然基金会和伦敦动物学学会的共同研究发现，自1970年以来靠海洋生存的动物数量减少近五成。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
-</h2>
-<p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
-</h2>
-<p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
