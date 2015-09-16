@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d194hzt4s9hrzc.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2vn1u5i13gkbh.cloudfront.net"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://d194hzt4s9hrzc.cloudfront.net">https://d194hzt4s9hrzc.cloudfront.net</a><br/><a href="https://d2vn1u5i13gkbh.cloudfront.net">https://d2vn1u5i13gkbh.cloudfront.net</a><br/><a href="https://d2n3hnl6wxyrp8.cloudfront.net">https://d2n3hnl6wxyrp8.cloudfront.net</a><br/><a href="https://d35559fkg68bee.cloudfront.net">https://d35559fkg68bee.cloudfront.net</a><br/><a href="https://d14w5elj4jr6et.cloudfront.net">https://d14w5elj4jr6et.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2vn1u5i13gkbh.cloudfront.net">https://d2vn1u5i13gkbh.cloudfront.net</a><br/><a href="https://d14w5elj4jr6et.cloudfront.net">https://d14w5elj4jr6et.cloudfront.net</a><br/><a href="https://d194hzt4s9hrzc.cloudfront.net">https://d194hzt4s9hrzc.cloudfront.net</a><br/><a href="https://d35559fkg68bee.cloudfront.net">https://d35559fkg68bee.cloudfront.net</a><br/><a href="https://d2n3hnl6wxyrp8.cloudfront.net">https://d2n3hnl6wxyrp8.cloudfront.net</a><br/></td>    </tr>
 </table>
