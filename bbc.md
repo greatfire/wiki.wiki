@@ -39,7 +39,7 @@
 </h2>
 <p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_huang_jian_kang" target="bbc-mirror">令计划的姐夫被免去山西运城市副市长职务</a>
 </h2>
