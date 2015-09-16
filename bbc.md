@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_conflict_us_russia_military" target="bbc-mirror">叙利亚冲突：美国促俄澄清在叙军事集结意图</a>
+</h2>
+<p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
@@ -39,19 +45,19 @@
 </h2>
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
 </h2>
 <p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_china_uk_liuyandong" target="bbc-mirror">中国副总理刘延东将率多位部级官员访英</a>
 </h2>
 <p>中国国务院副总理刘延东即将对英国进行访问，随行的还包括了一批中国部级官员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
 </h2>
 <p>泰国国家警察总监表示，有证据显示曼谷爆炸案是偷渡团伙对遣返维吾尔人的报复。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_indonnesia_haze" target="bbc-mirror">视频：印尼北部雾霾严重 民众抗议</a>
-</h2>
-<p>印尼北部雾霾持续数周不散，空气质量恶劣，民众抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
