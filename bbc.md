@@ -69,7 +69,7 @@
 </h2>
 <p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>泰国国家警察总监表示，有证据显示曼谷爆炸案是偷渡团伙对遣返维吾尔人的报复。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_indonnesia_haze" target="bbc-mirror">视频：印尼北部雾霾严重 民众抗议</a>
 </h2>
