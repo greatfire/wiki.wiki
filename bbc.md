@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
+</h2>
+<p>菲律宾选举委员会决定改用台湾制造投票机，担心中国可能借中国制机器破坏明年的菲律宾选举。中国表示此说法毫无根据。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_carter" target="bbc-mirror">美国防长批评中国在南海填海造岛活动</a>
 </h2>
 <p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
 <p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_conflict_us_russia_military" target="bbc-mirror">叙利亚冲突：美国促俄澄清在叙军事集结意图</a>
-</h2>
-<p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
