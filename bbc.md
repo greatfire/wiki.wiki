@@ -45,7 +45,7 @@
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国著名学者郭玉闪的妻子潘海霞表示，郭玉闪被当局11个月后获得保释。与郭玉闪同天取保获释的还有该研究所行政主管何正军。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_corbyn_tuc_speech" target="bbc-mirror">英工党新领袖：工党将赢得2020年大选</a>
 </h2>
