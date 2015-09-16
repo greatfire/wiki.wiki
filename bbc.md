@@ -33,7 +33,7 @@
 </h2>
 <p>尽管越来越多的国家对俄罗斯将介入叙利亚内战表示担忧，俄罗斯总统普京周二（15日）表示将继续为叙利亚的阿萨德政权提供军事援助。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
 </h2>
