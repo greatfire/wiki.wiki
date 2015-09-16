@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GXL1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未作品回顾展即将在伦敦开幕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在展出的作品中，有监控摄像镜头、儿童推车和巨大的草叶，全部用大理石雕刻而成，还有一幅实木铣切出的中国地图，用的木料来自在中国被拆除的寺庙。</p>
+<p>
+另一个展室里挂满了墙纸，反复的图案是一条手臂和手掌，中指从握拳里伸出，作出众所周知的鄙夷怒骂状。</p>
+<p>
+毗邻的另一间展室中的墙纸图案是手铐和社交媒体推特（Twitter）的小鸟标志，周围环绕着中国央视（CCTV）的摄像机，这一切都是金色衬以白色背景。</p>
+<p>
+举办本次艾未未作品回顾展的英国皇家艺术学院（ Royal Academy of Arts）艺术总监马洛（Tim Marlow）周二向媒体记者介绍时表示："我们预计，这次展览会吸引大量参观者。如您所见，艾未未的作品让艺术学院的空间得到了绝好的利用。"</p>
+<p>
+在长达4年的时间里，艾未未因护照被没收而无法自由出境旅行。2011年4月，艾未未在北京首都机场被拘，在被关押81天后才获释，此后又遭监视，形同软禁。</p>
+<p>
+在此期间，艾未未通过互联网和电话，同英国皇家艺术学院的同行进行合作，策展工作人员还曾到他北京的家中做客。</p>
+<p>
+今年6月，当局将护照发还给艾未未。他不久即来到德国柏林，他的伴侣和儿子生活在那里。之后艾未未又来到伦敦，为自己的回顾展作最后的准备工作。</p>
+<p>
+在上周五的一次新闻发布会上，艾未未批评英国政府没有像美国、加拿大、德国、法国、澳大利亚等国家那样，对他的境遇给予声援。他说，这些国家的大使都在北京和他见过面。但是他"从来没有见过一位英国大使"，"他们都避免触碰那些会惹麻烦的议题。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18717739/18717730" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18717730_401,00.jpg" alt="Ai Wei Wei Ausstellung Royal Academy of Arts in London" title="艾未未作品“直”"></a>
+<p>艾未未作品“直”</p>
+</div>
+<p>艾未未在涉及政治敏感话题上从不低调。这次在伦敦的回顾展上，也将展出他的一个名叫"直"的大型装置作品。2008年汶川地震发生后，艾未未工作室将从倒塌建筑中挖出的上百吨变形的钢筋重新拉直、重塑而成这一作品。这次在伦敦展出的是其中的一部份，重量达96吨。展室的墙壁上刻有数千名遇难中小学生的名字。</p>
+<p>
+皇家艺术学院表示，这是英国境内举办的规模最大的艾未未作品回顾展，展品中包括不少人们熟悉的内容，如曾在威尼斯双年展上亮相的作品。</p>
+<p>
+尽管艾未未已经拿回了护照，但马洛并不认为这位艺术家能在自己的故乡举办类似的展览。"我设想如果他的这些作品被运回中国展出，显然没有这样的可能性。"</p>
+<p>
+艾未未在接受BBC广播专访，被问到是否打算在展览结束后回中国时说：" 我没想到他们会把护照还给我。我有了护照，我是一个自由人，就应该能自由的出入境。我愿意行使这个自由，看看它能让我做什么，而不是把自由放进保险箱里。所以回答你的问题，是的，我会回去。"</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GXJ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">600万游客、数万难民 慕尼黑担子重</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）慕尼黑警方为2015啤酒节的到来做好了准备。周二（9月16日），慕尼黑警方在一个新闻发布会上表示，当局决定派出500名警力负责啤酒节举办地的安保秩序。 慕尼黑城市公共活动管理机构负责人布鲁姆-拜尔勒（Wilfried Blume-Beyerle）说，"和历届啤酒节的安保一样，警力都是按正常编制。"</p>
+<p>
+尽管如此，同时抵达慕尼黑火车站的游客和大批难民对慕尼黑城的安全的确会是一个挑战。前两个周末，该城每次都有大约2万难民涌入慕尼黑。据布鲁姆-拜尔勒透露，当局将对难民和游客实行"兵分两路"的政策，分别将两组人从慕尼黑火车站的北出口和南出口疏散。</p>
+<p>
+此外慕尼黑当局认为，德国重新恢复边界管制及将抵达慕尼黑的难民专列转运其他地区安置的措施，将会使过去两周大量难民涌入慕尼黑的画面不再重演。慕尼黑警局副局长维尔纳·费勒（Werner Feiler）表示，"当然如果出现这样的情况，我们也将会做好妥善安排。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18717617/18717594" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18717594_401,00.jpg" alt="Bildergalerie 10 Dinge, an denen Du merkst: Du bist auf dem Oktoberfest" title="大口吃肉、痛快饮酒的慕尼黑啤酒节被蒙上了难民危机的阴影？"></a>
+<p>大口吃肉、痛快饮酒的慕尼黑啤酒节被蒙上了难民危机的阴影？</p>
+</div> <p>
+慕尼黑城市公共活动管理机构负责人布鲁姆-拜尔勒预计，慕尼黑啤酒节本身不会受到任何影响。他认为，难民大批量涌入啤酒节场地的情况是"不现实"的。</p>
+<p>
+第182届慕尼黑啤酒节将于周六（9月19日）开幕，至10月4日结束。预计今年将迎接600万游客。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GXFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议中国继续开发东海油气田</a>
 </h2>
 <p>
@@ -639,97 +705,6 @@ rechts
 <p>
 因为居住时间的不确定性以及语言障碍等因素，难民往往难以通过正常的渠道找到一间公寓。因此，许多城市有一些为难民寻找公寓的私人组织。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWcH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：坚持人道主义的道路</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟国家在一夜之间重新恢复边境检查。德国和奥地利之间的铁路交通一度停止运营。对，这些都是事实，但是人们没必要为这些措施感到羞愧。联邦总理府发言人赛博特（Steffen Seibert）表态说："联邦政府总是会按照具体情况的要求而采取相应的应对措施。"他说的这番话同样也是有道理的。一周前联邦政府允许难民们从匈牙利进入到德国。当时联邦政府获得的赞誉远多于非难和指责。但现在的舆论反应却变了，只是因为人们觉得德国人把边境关闭了。而事实上这种做法只是为了给高压锅放放汽。为了能获得喘息之机，为了给迈出下一步做好准备，这种做法十分必要。</p>
-<p>
-德国还会继续接纳更多的难民，数量一定会比欧洲其它国家接纳难民的总数还要多。德国联邦副总理加布里尔周一（9月14日）表示，今年德国将接受100万难民。有人说，德国已经超过了能够承载负荷的界限，这种看法也是不无道理。当内政部长德迈齐埃（Thomas de Maizière）公布说今年德国可能会迎来80万难民的时候，这个数字已经比年初时的预测高出了一倍。可能政界在公布这些数字的时候格外讲究技巧，当然目的是千万不要让老百姓心生恐惧！</p>
-<p>
-如果政府圈内存在这类看法，那么这类说法会被说成缺少依据。但是德国绝大多数民众的反应和做法却显示出，在对待难民的这个问题上，从任何一个角度来看民间的反应都比政界要快要深。在这个问题上政界指的是德国国内包括执政党、在野党以及联邦州、县、镇在内的各个级别。 </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18714965/17573280" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17573280_404,00.jpg" alt="Kommentarfoto Marcel Fürstenau Hauptstadtstudio" title="Marcel Fürstenau"></a>
-<p>Marcel Fürstenau</p>
-</div> <p>
-那些来到德国的难民中不少人会选择在德国长期居留。如何安置他们对待他们成为了一个全国性的问题。这种情况下，无所谓是战争受害者还是因为其它什么政治原因造成的受害人，他们都应该得到人道主义救助。这样的帮助可以让叙利亚人和其它国家的受害者逃离死亡。在这种背景下，看似缺少协调性、矛盾不一的政策却有着相当大的重要性。那些为性命担忧的难民懂得感激（希望如此）。当然德国本地人的利益也必须获得重视，否则团结的精神必然就会走到尽头，而这却与仇外毫无关系。</p>
-<p>
-即便目前的状况看起来无计可施，但人们还是必须灵活应变。重要的在于人们必须保持真诚和（自我）批评的态度。丑化现状和美化现状同样都是错误的做法。现在其它国开始效仿德国宽怀大度的难民政策，这也要归功于德国政府的功劳。</p>
-<p>
-默克尔政府提出恢复边境检查，此举获得反欧洲精神的匈牙利总理奥尔班的欢呼与掌声。但真正具有欧洲意识的人们应该把这看成是一种推动和刺激，推动人们坚信坚持人性、人道的宗旨和路线。有的时候这条道路是崎岖的，坐标也会发生错误，但是这会让人感到惊奇吗？我们所有人都是历史的见证人。我们正在见证一段人类迁徙的历史，一段充满悲剧、绝望、幸运和感动的历史。尽管遇到挫折和抵抗，德国还是捍卫了自己的价值观。</p>
-<p>
-<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWZk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利提前关闭铁丝网 难民抵达人数创纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）匈牙利警方在其网站发布消息，周一（9月14日）抵达匈牙利的难民人数创下单日最高记录，有9380名难民从塞尔维亚进入匈牙利。他们被拘留并面临司法追究。</p>
-<p>
-匈牙利周二实施新法后，非法入境即刻成为犯罪行为。此举旨在减少入境的难民人数。迄今为止，难民非法入境仅为违章行为。如今，他们可能面临长达三年的监禁。如果造成财产损失，如剪断边境铁丝网，刑期可延长至五年。此外，还有可能被遣返。</p>
-<p>
-匈牙利政府发言人科瓦奇（Zoltan Kovacs）宣布，未在塞尔维亚注册申请避难程序的难民将立刻遣送回匈牙利边界。</p>
-<p>
-<b>关闭边境</b></p>
-<p>
-在塞尔维亚与匈牙利边界新建的175公里长、3.5米高的边境铁丝网周一关闭，比此前宣布的日期提前一天。关闭前，曾留出15米宽的缺口让数百名难民得以不受阻止地进入欧盟。据德新社报道，关闭边界后，周一晚间，边境小镇Röszke鲜有难民抵达。志愿者开始拆除帐篷，警方也减少了警力部署。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/80%E4%B8%87%E8%BF%98%E6%98%AF100%E4%B8%87%E5%BE%B7%E5%9B%BD%E8%BE%B9%E5%A2%83%E6%A3%80%E6%9F%A5%E5%BC%95%E6%95%88%E4%BB%BF/a-18713766" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">80万还是100万—德国边境检查引效仿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国副总理加布里尔表示，德国今年接受的难民估计将达到100万人，超过先前估计。与此同时，他也为暂时引入边境检查作了辩护。继德国之后，奥地利、荷兰等申根国也宣布引入或部分引入边境检查。 (14.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96180%E5%BA%A6%E5%A4%A7%E8%BD%AC%E5%BC%AF/a-18712814" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国难民政策180度大转弯</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着作出在德奥边界恢复检查的决定，联邦德国政府收回了迄今的难民政策。德国之声评论员Kersten Knipp认为，它引发出一个令人痛苦的问题。
-(14.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%A5%A5%E6%94%BF%E7%95%8C%E4%B8%A5%E8%BE%9E%E6%8A%A8%E5%87%BB%E5%8C%88%E7%89%99%E5%88%A9%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-18710446" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德奥政界严辞抨击匈牙利难民政策</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国以及奥地利政界纷纷呼吁欧洲各国接纳更多难民。而匈牙利总理奥尔班继续坚持其在难民问题上的强硬立场。本周六，他在接受德国《图片报》采访时表示，那些并非来自战乱地区的难民应当“从哪里来，就回到哪里去”。 (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-布达佩斯政府同时对边境地区实施空中管制，以确保军警和医疗人员可使用空域完成与难民危机有关的任务。民用航空不受影响。
-<p>
-<b>更多国家实施边境检查</b></p>
-<p>
-周一（9月14日），奥地利和斯洛伐克效仿德国，恢复边境检查，以应对难民潮。波兰表示考虑采取类似步骤，荷兰表示已加强边境巡逻。德奥间公路和铁路周一实施边境检查后，出现长距离的堵车。</p>
-<p>
-卢森堡外长阿塞尔博恩主持欧盟内政部长会议后表示，未能就如何分配抵达意大利、希腊和匈牙利的12万名难民达成一致。</p>
-<p>
-阿塞尔博恩表示，如果不找到解决方案，混乱将持续。他同时表示，德国在边境部署警力的决定或将引发连锁反应，申根将等同于不复存在。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
