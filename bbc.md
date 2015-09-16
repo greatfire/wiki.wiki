@@ -75,7 +75,7 @@
 </h2>
 <p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
 </h2>
