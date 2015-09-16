@@ -57,7 +57,7 @@
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>尽管越来越多的国家对俄罗斯将介入叙利亚内战表示担忧，俄罗斯总统普京周二（15日）表示将继续为叙利亚的阿萨德政权提供军事援助。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
 </h2>
