@@ -99,7 +99,7 @@
 </h2>
 <p>据中国媒体报道，前全国政协副主席、前中央统战部部长令计划的姐夫王健康周二被免去山西运城市副市长的职务。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
 </h2>
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
