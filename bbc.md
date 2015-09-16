@@ -33,7 +33,7 @@
 </h2>
 <p>世界自然基金会和伦敦动物学学会的共同研究发现，自1970年以来靠海洋生存的动物数量减少近五成。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
 </h2>
