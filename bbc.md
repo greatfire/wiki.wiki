@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
+</h2>
+<p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_li_jiacheng_investment" target="bbc-mirror">中国官员回应港商撤资言论 称正扩大开放领域</a>
+</h2>
+<p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
 </h2>
 <p>朝鲜宣布已重启宁边核设施运作后，美国白宫警告平壤不要作出“不负责任的挑衅”。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_oecd_computers_impact" target="bbc-mirror">经合组织：电脑“无法改善”学生成绩</a>
 </h2>
 <p>经济合作与发展组织（简称经合组织）所做的一项全球调查说，学校大力投资购买电脑并没有改善学生的成绩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_north_korea" target="bbc-mirror">日媒：朝鲜对习近平访美做出挑衅姿态</a>
-</h2>
-<p>对于朝鲜暗示发射远程导弹和恢复宁边核设施运转，共同社指出，这是朝鲜对习近平即将访美、与美国总统奥巴马举行峰会做出的挑衅姿态。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_euope_migrants_crisis" target="bbc-mirror">观察：为何欧洲难民危机是一场政治危机？</a>
-</h2>
-<p>长期以来欧洲为何无法拿出可行方案防范和应对这次难民危机？公共领域一边倒的对难民的人道主义同情背后还隐藏着怎样的政治倾向？接纳难民又会对一个的国内政治造成什么的影响？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
