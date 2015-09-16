@@ -56,7 +56,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXL1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未作品回顾展即将在伦敦开幕</a>
 </h2>
@@ -210,7 +210,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXEo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来到德国不易  留德长居也难</a>
 </h2>
@@ -261,7 +261,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻疆部队学跳民族舞“与民族群众交朋友”</a>
 </h2>
