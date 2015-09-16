@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
+</h2>
+<p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
+</h2>
+<p>世界自然基金会和伦敦动物学学会的共同研究发现，自1970年以来靠海洋生存的动物数量减少近五成。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
 </h2>
 <p>中国国台办对台湾前总统李登辉做出抨击，指他关于台湾主权与对日关系的言论暴露了他“错乱的历史观”、“可耻的殖民奴化心态”。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_li_jiacheng_investment" target="bbc-mirror">中国官员回应港商撤资言论 称正扩大开放领域</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>台湾媒体所做的一份针对于台湾前途看法的民调说，过半台湾民众希望两岸间永远维持现状。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_asian_games_hangzhou" target="bbc-mirror">中国杭州获得2022年亚运会主办权</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
 </h2>
 <p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_japan_vietnam_sea" target="bbc-mirror">日越首脑会谈对中国海洋活动“严重关切”</a>
-</h2>
-<p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
-</h2>
-<p>中国著名学者郭玉闪的妻子潘海霞表示，郭玉闪被当局11个月后获得保释。与郭玉闪同天取保获释的还有该研究所行政主管何正军。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
