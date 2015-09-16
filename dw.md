@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GXFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议中国继续开发东海油气田</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国称开发东海中间线附近油气资源“正当合法”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周早些时候，日本发布了防卫白皮书，指责中国在东海争议海域附近采取单边行动，开发油气资源。而中国外交部周五回应称，这些油气开发活动是在无争议的中国管辖海域进行的；并且强调，中国不承认日本提出的“东海中间线”。 (24.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%96%B9%E5%AF%B9%E4%B8%AD%E6%96%B9%E9%AB%98%E5%BA%A6%E5%BF%A7%E8%99%91-%E4%B8%AD%E6%96%B9%E6%8C%87%E6%97%A5%E6%96%B9%E6%81%B6%E6%84%8F%E6%B8%B2%E6%9F%93/a-18596900" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日方对中方“高度忧虑” 中方指日方“恶意渲染”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在最新发布的日本2015年《防卫白皮书》中，中国被视为地区性威胁。安倍晋三内阁正试图立法扩大自卫队的权限，并增加公众对此的认同度。对此，中方指责日本“恶意渲染”。 (21.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）据日本共同社报道，日本官房长官菅义伟周三（9月16日）在记者会上称，9月中旬确认中国在东海日中中间线附近建造的16处油气田钻井平台中，又有2处出现开采天然气时产生的火焰。此前已确认有5处钻井平台出现火焰。</p>
+<p>
+菅义伟表示，在日中边界线尚未划定的情况下，（中国）单方面推进发展，极其令人遗憾。</p>
+<p>
+据德新社报道，日本官员表示，这些钻井平台一旦运作可能会钻取日本专属经济区内的天然气田资源。</p>
+<p>
+据共同社报道，围绕东海油气田开发问题，日中两国2008年就共同开发达成一致并开始了相关谈判，但2010年发生日中撞船事件后磋商中断。日本政府今年7月称中国单方面开发油气田，并公开了作为证据的油气田设施的航拍照片及地图。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GXEn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：一项全球义务</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）难民危机不仅是欧洲的问题。叙利亚危机、推翻卡扎菲或者埃及大规模抗议牵动着所有大国的神经-既包括俄罗斯人，也包括美国人和中国人。各方都有各自的立场。但令人惊讶的是，北京官方现在却基本保持沉默。北京对世界政局发表看法，但却不对难民问题本身表态。北京对美国指指点点，称是美国的政策失败才诱发叙利亚危机，因此美国人应该首先提供帮助，并且提供最多帮助。不过，北京这样的态度却帮不了欧洲人什么忙。</p>
+<p>
+与此同时，中国网络也在讨论难民话题。但人们的观点却大相径庭。许多人当然对寻求避难者表示支持。他们要求：中国政府两周前才在大阅兵上誓言捍卫人类的和平与安全，现在应该兑现承诺。另一些人则非常担心一旦中国现在帮助欧洲，今后也会面临难民潮。他们反对收留难民，因为除此之外，"只要有机会去西欧、北欧，难民们是不会愿意来中国的"。</p>
+<p>
+微薄的对叙援助</p>
+<p>
+除了路途遥远外，还有另外的原因。中国本身不是移民国家。在中国工作了一辈子的外国人，退休后必须离开中国。像美国那样的发放绿卡的情况也非常少。因此，中国人只能从网上了解移民社会的问题。不过，中国本身也存在巨大的流动人口问题。中国虽然在1982年签署了1951年的《关于难民地位的日内瓦公约》以及1967年的《议定书》，但政府却并不视之为己任。在对叙利亚的人道主义援助问题上，中国只排世界第32位。2012年以来，中国向叙利亚提供了1400万美元援助资金，仅相当于全球对叙财政援助的0.1%。</p>
+<p>
+在帮助难民的问题上，中国其实有过积极的历史。二战时期，3万名欧洲各地犹太人到上海逃生，并获得避难。中国愿意帮助受日本侵略者的同盟迫害的人。比如当时驻维也纳总领事何凤山就在未经允许的情况下向犹太人发放了上海签证，让他们能够出境。因其义举，2001年，以色列授予他"国际正义人士"称号。上个世纪70年代越战期间，中国收留了约26.5万来自被西方占领的南越的人，并同意其永久避难。</p>
+<p>
+北京现在可以做得更多</p>
+<p>
+1979年，6万阿富汗人在苏军侵略期间逃到中国。当时正是俄罗斯和中国处交恶时期。80年代，北京向来自印度和斯里兰卡的约2000人提供了帮助。中国南部目前有6万名中国裔缅甸难民被容忍居留。但中方并未计划让其长期居留。北京想尽可能保持中立：与中国裔反叛武装-缅甸东北部果敢族的冲突是缅甸的内部事务。中国不愿加以干涉。中国称和缅甸保持友好关系，尊重其主权和领土完整。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18717353/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="作者Frank Sieren"></a>
+<p>作者Frank Sieren</p>
+</div> 
+<p>
+大部分中国人反对在目前的危机中提供经济援助。他们认为，中国的农村地区自己还很落后，中国应该更多将注意力放到这些地区。但两者并非互相排斥。在这个议题上表现出更多灵活性将对北京有益。仅从"软外交"的角度，如果至少能做到与美国收容的难民等量，中国就会脸上有光。美国现在接受的难民人数为5000人。</p>
+
+
+
+<p>
+<i>作者</i><i>Frank Sieren20</i><i>年来在中国生活</i></p>
+
+<p>
+<em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GXEo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来到德国不易  留德长居也难</a>
 </h2>
 <p>
@@ -36,7 +124,7 @@
 <p>
 得到了合法的难民身份，申请者至少可以在德国居住三年。之后他们会得到永久居留权。</p></p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXBl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杭州申亚成功！是烫手山芋还是香饽饽？</a>
 </h2>
@@ -187,7 +275,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWzM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">做好事还被骂？默大妈怒了</a>
 </h2>
@@ -642,67 +730,6 @@ rechts
 卢森堡外长阿塞尔博恩主持欧盟内政部长会议后表示，未能就如何分配抵达意大利、希腊和匈牙利的12万名难民达成一致。</p>
 <p>
 阿塞尔博恩表示，如果不找到解决方案，混乱将持续。他同时表示，德国在边境部署警力的决定或将引发连锁反应，申根将等同于不复存在。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWWo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英重申司法独立 称批评张晓明者误导</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中共驻香港代表机构中联办主任张晓明在上周六的一个演讲上表示，三权分立的政治体制对于香港特别行政区而言，只有参考和借鉴价值，"行政长官具有超然于行政、立法和司法三个机关之上的特殊法律地位，处于特区权力运行的核心位置，在中央政府之下、特区三权之上起着联结枢纽作用。"</p>
-<p>
-此番言论引发香港各界的争论。香港大律师公会特别强调，香港行政长官的职位、权力和职能都是由香港《基本法》所界定的。香港行政长官行使权力的行为受特别行政区法院的司法制衡，不能被理解为凌驾于香港法律之上。</p>
-<p>
-梁振英周二做出表态，期间多次对媒体强调香港的司法独立。《南华早报》引述梁振英的回应称，"张晓明主任讲的是制度，包括政制和法律，不是指个人…张晓明所讲的我十分认同，即香港的司法独立。他演讲中至少两处提到司法独立，也引述基本法条文。"</p>
-<p>
-梁振英接着说道，"香港一直奉行司法独立，这是香港法制精神和法制传统十分关键的部分。我本人和特区政府一直以来会继续奉行司法独立，用基本法的字眼来说，就是不干涉司法运作。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18714626/17743387" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17743387_404,00.jpg" alt="Protest von Anwälten in Hongkong" title="2014年6月香港法律界发起黑衣游行活动，抗议北京“白皮书”干预香港司法独立"></a>
-<p>2014年6月香港法律界发起黑衣游行活动，抗议北京“白皮书”干预香港司法独立</p>
-</div> <p>
-1997年香港回归中国，奉行"一国两制"，赋予其司法独立权，但北京仍握有对香港的最高管辖权。</p>
-<p>
-法新社报道称，梁振英的表态淡化了对张晓明言论的批评声，并表示这是对张言论的"误解"。</p>
-<p>
-大陆对香港管控程度一直被作为热门话题，尤其是去年针对2017年香港普选问题引发的占领抗议活动以来。北京方面表示，将允许香港人自由投票，但要从已经预先筛选出的候选人中选出香港特首。</p>
-<p>
-外界担心，北京正加大收紧对香港的控制，特别是去年6月，中国国务院公布"香港白皮书"以来。北京在白皮书中毫不客气的提醒香港，中央拥有至高无上的权力。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWWG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美智库:中国在争议岛礁建第三条飞机跑道</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，美国专家周一援引上周拍摄的卫星照片指出，中国显然已经开始在美济礁（Mischief Reef）兴建其在南中国海争议岛礁上的第三条飞机跑道。<br><br>
-这些卫星照片是由华盛顿智库美国国际战略研究中心（CSIS）委托拍摄的。9月8日拍摄的照片上可以看到中国近期填海修建的人工岛礁之一美济礁上的建造工程进度。<br><br>
-“很显然，我们看到的是一条建成后将有3000米长的飞机跑道，我们还看到在类似海港码头设施的地方也正在进行建造工作”，该智库“亚洲海事透明计划”（Asia Maritime Transparency Initiative）主任波林（Greg Poling）指出，图像显示美济礁上有一块3000米长的矩形区域，四周有防护墙，这看起来和之前中国在其它的争议岛礁上进行的飞机跑道工程类似。<br><br>
-今年6月底的卫星图片显示，中国在永暑礁（Fiery Cross Reef）上修建的3000米飞机跑道已经基本完工。美国国际战略研究中心的报告还指出，这样长度的飞机跑道将能够供几乎所有型号的中国军用飞机起降。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18714592/18653102" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18653102_404,00.jpg" alt="China Barack Obama und Xi Jinping Pressekonferenz in Peking" title="习近平与奥巴马即将在华盛顿再碰面"></a>
-<p>习近平与奥巴马即将在华盛顿再碰面</p>
-</div>
-<p>周一，中国外交部发言人洪磊在被记者问到有关美济礁的问题时，再次重申了中国对于南沙群岛（国际上称斯普拉特利群岛，英文Spratly islands）“无可争辩的主权”，以及在那里修建军事设施的权利。<br><br>
-美国方面曝光有关中方争议岛礁建设工程的消息正值中国国家主席习近平即将访美之际。华盛顿对中国在涉及主权争议的问题上态度越来越咄咄逼人表示忧虑，并预计将在两位国家首脑的会谈中提到此事。<br><br>
-美国国防部发言人海军中校厄本（Bill Urban）拒绝对波林的相关判断予以置评，但是他在此强调了美国呼吁中国停止在南中国海填海造岛、建造设施和军事化工程的立场，呼吁“缓解紧张局势，为外交解决途径创造空间余地”。<br><br>
-“中国强调了其建设工程的目的，并且继续推进修建进程，这样的做法不能缓解局势，也不能找到有意义的外交解决途径”，厄本补充道。<br><br>
-亚洲海事透明计划主任波林认为，中国在美济礁上修建的新飞机跑道可能对于菲律宾来说尤其值得担忧。因为该跑道将允许中国在礼乐滩（Reed Bank）附近进行更为固定化的巡逻，而菲律宾一直在礼乐滩一带进行油气资源勘探工作。<br><br>
-他还指出，一旦三条飞机跑道全部建成，中国将有条件对飞越其宣示主权的岛屿附近上空的所有飞机构成威慑，而如果中国要在那里部署高级空中防务力量的话，则更加令人担忧。<br><br>
-菲律宾政府没有立即对这一消息发表评论。<br><br>
-从去年开始，中国加快了在南中国海域的人工填海造岛工程，引起华盛顿的强烈批评。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
