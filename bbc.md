@@ -21,7 +21,7 @@
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
