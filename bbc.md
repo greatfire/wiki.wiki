@@ -57,7 +57,7 @@
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
