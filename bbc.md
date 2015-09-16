@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150916_press_china_recession_export" target="bbc-mirror">英媒：衰退风险成为中国新的出口项目</a>
+</h2>
+<p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
 </h2>
 <p>中国中纪委网站发布消息称，证监会主席助理张育军涉嫌严重违纪，目前正接受组织调查。中纪委的这则简短消息没有说明张育军“严重违纪”的具体细节。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
 </h2>
 <p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_china_uk_liuyandong" target="bbc-mirror">中国副总理刘延东将率多位部级官员访英</a>
-</h2>
-<p>中国国务院副总理刘延东即将对英国进行访问，随行的还包括了一批中国部级官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
