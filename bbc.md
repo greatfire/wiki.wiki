@@ -39,7 +39,7 @@
 </h2>
 <p>菲律宾选举委员会决定改用台湾制造投票机，担心中国可能借中国制机器破坏明年的菲律宾选举。中国表示此说法毫无根据。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_carter" target="bbc-mirror">美国防长批评中国在南海填海造岛活动</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
 </h2>
