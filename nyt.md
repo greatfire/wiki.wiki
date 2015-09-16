@@ -38,7 +38,7 @@
 </h2>
 <p>马克·扎克伯格宣布，Facebook将在Like按钮旁边增加一个新按钮，让用户终于可以在点赞之外另有选择。（中文网欢迎读者试译本文。）摘要：Facebook的那个著名的“点赞”按钮，也就是那个竖起的大拇指，今后将不再是用户表达他们态度的唯一选择了。马克·扎克伯格周二说，有的内容，比如中东难民危机，很难让人激起“点赞”的情绪，应该有别的选项。Facebook’s famous “like” button, with its silhouette of a thumbs-up, will soon be accompanied by an alternative: a way to “dislik...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150916/c16accused/" target="nyt-mirror">华裔水文专家在间谍指控撤消后遭美国政府解雇</a>
 </h2>
