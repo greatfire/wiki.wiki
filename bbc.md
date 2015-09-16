@@ -33,7 +33,7 @@
 </h2>
 <p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_conflict_us_russia_military" target="bbc-mirror">叙利亚冲突：美国促俄澄清在叙军事集结意图</a>
 </h2>
