@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
+</h2>
+<p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>
 <p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_south_korea_north_korea" target="bbc-mirror">韩国舆论认为朝鲜可能下月发射长程火箭</a>
 </h2>
 <p>朝鲜恢复运转核设施之际，韩国舆论认为，朝鲜可能在劳动党建党70周年的10月10日发射长程火箭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_background_north_korea_yongbyon" target="bbc-mirror">新闻背景：朝鲜宁边核设施</a>
-</h2>
-<p>朝中社报道，朝鲜宁边核设施“已恢复全面运转”，正致力于改善核武器的“质量与数量”。BBC中文网整理出宁边核设施多次暂停又重启的过程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
