@@ -63,7 +63,7 @@
 </h2>
 <p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
 </h2>
