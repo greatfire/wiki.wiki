@@ -98,7 +98,7 @@
 </h2>
 <p>那年，她21岁，刚从爱尔兰来到纽约，在时尚行业做实习生。他43岁，是个演员、纽约客。两人的合租生活从纯粹柏拉图式的关系开始，但从此她再也没有搬出他的公寓。                Damon Winter/The New York Times                格林威治村，凯瑞、约翰和他们的儿子，还有小狗杰西。                                    Damon Winter/The New York Times                    凯瑞和四岁的儿子杰克在格林威治村的家中。墙上挂着的是当时的那则出租广告。            ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20150916/c16up-view/" target="nyt-mirror">斯坦福大学如何吸引经济学泰斗</a>
 </h2>
