@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GXR0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：演唱会禁令与“中国病人”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网） "莫非我们错看了这个世界最温柔的硬摇滚歌手？到头来他还真是一名叛逆者？"《南德意志报》9月16日的一篇文章开头这样问道，这里指的是Bon Jovi（邦乔维）在上海和北京的演唱会在被禁一事。文章写道："为什么？来自高层的指示。原因呢？没有。只有推测，而且有很多推测。"</p>
+<p>
+"这是Bon Jovi第一次遭遇这种事。在他30多年的乐队历史中，几乎没有什么真正的丑闻。……他的歌曲周末在每个音乐电台循环播放，估计也包括中国的电台。"</p>
+<p>
+文章写道，随着这个演唱会禁令，Bon Jovo一下子变成了Miley Cyrus（因为演出服装过于露骨在多米尼加共和国被禁）、Kesha（因为含影射性歌词在马来西亚被禁）或者死亡金属乐队Cannibal Corpse （因为美化暴力在澳洲、韩国和俄罗斯被禁）的同道中人。"毕竟演唱会被禁在艺术家生涯中虽然不一定被看作是艺术水平高的象征，然而却代表了一种洒脱的激进。这与这个声称其目标是听众越多越好的Bon Jovi形象很不符。"</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/JVBEXS7LHJ8" frameborder="0" allowfullscreen></iframe></div> <p>
+"中国方面叫停的到底是什么？他们在哪里看到了叛逆呢？第一眼看去，不可能是因为煽风点火。恰恰相反：在亚洲巡演前，Bon Jovi刚刚发布了自己用矫揉的中文演唱的中国著名情歌（《月亮代笔我的心》）。"</p>
+<p>
+"是某首歌曲导致了禁令吗？毕竟中国文化部在一些年前曾经禁了"后街男孩"的那首《I Want It That Way》，似乎从中发现了革命呼声。是否因为Bon Jovi的那首《It's My Life》也是对命运自主的赞颂而惹怒了审查部门呢？没人知道究竟，乐队自己也没有表态。英国《卫报》的猜测是：5年前，Bon Jovi在台湾开演唱会时曾经使用达赖喇嘛的图像。摇滚精神还在。"</p>
+<p>
+<b>德国车商看中国市场</b></p>
+<p>
+《商报》9月16日的一篇题为"中国病人"的文章写道，德国车商因为中国经济景气降温而担忧。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18718110/18716070" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18716070_404,00.jpg" alt="IAA Frankfurt - Porsche 911 und Carrera S"></a>
+
+</div> <p>
+"车展不是展现谦虚的场所。然而公众面前的自信也不能掩饰车商们对于中国方面需求逐渐下降的担忧。在前几年的惊人（销售）增长过后，一些车商的销售量如今甚至不涨反落。德国汽车工业联合会（VDA）也将其增长预期下调至仅3%。在中国实力尤强的大众和宝马也感受到了购买力的抑制。"</p>
+<p>
+"中国市场销售转淡与中国经济增速放缓和股市跳水有关。很多中国人（对经济）的信心下降，放弃了买车计划。"</p>
+<p>
+文章写道，大众总裁文德恩表示，这并非长期趋势。"中国将继续增长，第三季度的报表就会体现出这一点。"他还说，"谁认为中国将发展停滞，谁就错了"。</p>
+<p>
+德国戴姆勒集团的中国业务董事特罗什卡（Hubertus Troska）也表示，中国的发展状况很好，戴姆勒-奔驰凭借其豪华版S系和新版C系来赢得顾客，没有太受到整体趋势影响。</p>
+<p>
+对于未来的市场前景，宝马的财务主管就没有同行们那么乐观。"我们今年不会有太多增长。"他还说，对于未来如何发展持开放态度，但更愿意把希望放在欧洲。</p>
+<p>
+[摘编自其他媒体的内容，不代表德国之声观点]</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GXL1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未作品回顾展即将在伦敦开幕</a>
 </h2>
 <p>
@@ -639,71 +680,6 @@ rechts
 据先前披露的的起诉意见书，郭玉闪等人被指成立传知行社会经济咨询有限公司，利用"德国博尔、诺曼、美国CIPE、加拿大PI等境外基金会、非政府组织及美国使馆提供的资金，针对中国税制改革、教育平权、法制改革、社会民生等多个社会领域进行调研，撰写相关领域调研报告及文章，在大学等社会场所开办演讲会，编制演讲稿文集。郭玉闪、何正军负责将调研报告、文集非法印刷成书籍并进行发放。2007年至2014年北京传知行社会经济咨询有限公司印制非法出版物图书1万9千余册（已鉴定）。"传知行公司则指出，这些研究资料均系免费赠阅，从未收取分文。</p>
 <p>
 李瑾律师表示，传知行现已不能正常运转。郭玉闪将在家中休整，陪陪家人，暂时没有更多的打算。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWe5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民在德国：给安排、不能挑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）难民到德国的第一站是哪里？</p>
-<p>
-德国政府会给每个来到德国的
-<a href="http://dw.com/zh/80%E4%B8%87%E8%BF%98%E6%98%AF100%E4%B8%87%E5%BE%B7%E5%9B%BD%E8%BE%B9%E5%A2%83%E6%A3%80%E6%9F%A5%E5%BC%95%E6%95%88%E4%BB%BF/a-18713766">难民安排住宿</a>。因为停留德国时间的长短和居留身份的不同， 他们的住所也会随之变化。初来乍到的难民大多被安置在老旧的学校、废弃的军营或是学校体育馆中。这是难民到达德国的第一个住所--最初安置难民收容所。之后他们会被安排到其它的住处，每个州和各个市县安顿难民的规定都不一样。有的时候难民会被安排集体住宿，多人合住一间屋子，而在另一些地区，难民则被允许住进公寓。来自安全原籍国的难民要在第一收容所呆到申请难民审核程序结束。</p>
-<p>
-一位避难申请者是否能自由选择收容地点？</p>
-<p>
-答案是：不能。来到德国申请庇护的人首先会被送到距近的最初难民收容所，难民要在那里登记。因为每个收容所是按照难民的原国籍归类的，难民也可能会被送到其他收容所。此外，难民被安置在哪里还根据所谓的科尼西施泰恩决议（Königssteiner Schlüssel）来决定，根据规定，申请庇护者会按照配额被分摊到各个州。一个州的人口越多，应该接收的难民也就越多。安排到指定的最初收容所后，难民就可以递交庇护申请了。</p>
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18694753">
-
-<input type="hidden" name="player_id" id="player_id_Video18694753" value="18694753"><input type="hidden" name="player_type" id="player_type_Video18694753" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18694753" value="1"><input type="hidden" name="is_old" id="is_old_Video18694753" value="false"><input type="hidden" name="file_name" id="file_name_Video18694753" value="vdt_zh/2015/bchi150904_001_adam_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18694753" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18694753" value="132"><input type="hidden" name="file_duration" id="file_duration_Video18694753" value="132"><input type="hidden" name="display_date" id="display_date_Video18694753" value=""><input type="hidden" name="media_title" id="media_title_Video18694753" value="难民如何在德国工作"><input type="hidden" name="linked_title" id="linked_title_Video18694753" value=""><input type="hidden" name="preview_image" id="preview_image_Video18694753" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150904_001_adam_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18694753" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>难民如何在德国工作</h2>
-</div>
-</div>
-</div>
-</div>
-</div> <p>
-三到六个月后，难民就会被安排到其它的住处：可能是集体住所或者是一个公寓房间。每个区的规定都不同。达到德国的前六个月，难民需遵守"居住处义务"（Residenzpflicht），不能离开收容所太远。每个区对难民活动范围大小的规定也有不同。有些区规定难民只能在这一个城市活动，有的区，难民活动的范围会更大一些，不过他们一般不会被允许到另外的一个州。6个月后，难民被允许在德国全境内活动，不过他们依然不被允许自行挑选居住地点。</p>
-<p>
-如果庇护申请得到批准，政府允许难民搬家。通常来讲，审核申请的过程要超过一年。</p>
-<p>
-获得了居留许可后，只有在不享受社会救济的情况下，难民才被允许离开所在州。如果只是被允许拘留，便不能搬到其它地方。</p>
-<p>
-来自所谓安全原籍国的难民申请庇护结果没出炉之前不能搬离第一收容所，也不能随意在德国境内流动。他们全程都要遵守"居住处义务"。</p>
-<p>
-难民找住所，谁助一臂之力？</p>
-<p>
-通常来讲，有关部门决定难民的住处所在。不过难民也可以自己寻找住所，之后递交居住申请。处理这方面事宜的政府部门是哪一个，可以找当地的难民组织了解情况。</p>
-<p>
-因为居住时间的不确定性以及语言障碍等因素，难民往往难以通过正常的渠道找到一间公寓。因此，许多城市有一些为难民寻找公寓的私人组织。</p>
 
 </p>
 <p>
