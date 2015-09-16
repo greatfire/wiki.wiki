@@ -27,7 +27,7 @@
 </h2>
 <p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
 </h2>
