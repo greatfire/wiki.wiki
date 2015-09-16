@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
+</h2>
+<p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_conflict_us_russia_military" target="bbc-mirror">叙利亚冲突：美国促俄澄清在叙军事集结意图</a>
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国著名学者郭玉闪的妻子潘海霞表示，郭玉闪被当局11个月后获得保释。与郭玉闪同天取保获释的还有该研究所行政主管何正军。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_corbyn_tuc_speech" target="bbc-mirror">英工党新领袖：工党将赢得2020年大选</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
 </h2>
 <p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_thai_bombing_uighur_turkish_gang" target="bbc-mirror">曼谷爆炸动机“是报复遣返维吾尔人”</a>
-</h2>
-<p>泰国国家警察总监表示，有证据显示曼谷爆炸案是偷渡团伙对遣返维吾尔人的报复。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
