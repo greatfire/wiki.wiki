@@ -32,7 +32,7 @@
 </h2>
 <p>新的卫星图像显示，中国已经开始在南沙群岛的第三座人工岛开工修建飞机跑道，位于争议海域。西方分析人士认为，这将增强北京在该地区的军事能力。北京——新的卫星图像显示，中国已经开始在南海的第三座人工岛开工修建飞机跑道，这将增强北京在争议海域的军事能力，西方分析人士说。华盛顿的国际战略研究中心(Center for Strategic and International Studies)发布了这些图像，称它们显示中国正在美济礁(Mischief Reef)和渚碧礁(Subi Reef)修建飞机场。美济礁和渚碧礁位于有争议的斯普拉特利群岛（Spratly Islands，中国官方称南沙群岛——译注），原...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150916/cc16bits-facebook/" target="nyt-mirror">Facebook用户不再只能“点赞”了（英文）</a>
 </h2>
