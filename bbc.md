@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
+</h2>
+<p>中国中纪委网站发布消息称，证监会主席助理张育军涉嫌严重违纪，目前正接受组织调查。中纪委的这则简短消息没有说明张育军“严重违纪”的具体细节。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
 </h2>
 <p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_china_uk_liuyandong" target="bbc-mirror">中国副总理刘延东将率多位部级官员访英</a>
 </h2>
 <p>中国国务院副总理刘延东即将对英国进行访问，随行的还包括了一批中国部级官员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
-</h2>
-<p>尽管越来越多的国家对俄罗斯将介入叙利亚内战表示担忧，俄罗斯总统普京周二（15日）表示将继续为叙利亚的阿萨德政权提供军事援助。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
