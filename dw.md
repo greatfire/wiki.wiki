@@ -220,7 +220,7 @@ rechts
 据共同社报道，围绕东海油气田开发问题，日中两国2008年就共同开发达成一致并开始了相关谈判，但2010年发生日中撞船事件后磋商中断。日本政府今年7月称中国单方面开发油气田，并公开了作为证据的油气田设施的航拍照片及地图。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXEn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：一项全球义务</a>
 </h2>
@@ -404,7 +404,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX6V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥地利恢复边检</a>
 </h2>

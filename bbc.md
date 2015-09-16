@@ -81,7 +81,7 @@
 </h2>
 <p>朝鲜宣布已重启宁边核设施运作后，美国白宫警告平壤不要作出“不负责任的挑衅”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_poll_status-quo" target="bbc-mirror">台媒民调称过半民众希望永远维持现状</a>
 </h2>
