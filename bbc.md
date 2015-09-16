@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150916_coc_numerous_certifications" target="bbc-mirror">大家谈中国：如何杜绝奇葩证明？</a>
+</h2>
+<p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
 <p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
 </h2>
 <p>尽管越来越多的国家对俄罗斯将介入叙利亚内战表示担忧，俄罗斯总统普京周二（15日）表示将继续为叙利亚的阿萨德政权提供军事援助。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_cyber_security_sanction_china" target="bbc-mirror">美国不打算在习近平到访前制裁中国</a>
-</h2>
-<p>美国官员透露，在下周中国领导人习近平访美前，美国不打算就网络经济间谍活动对中国机构实施制裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
