@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_poll_status-quo" target="bbc-mirror">台媒民调称过半民众希望永远维持现状</a>
+</h2>
+<p>台湾媒体所做的一份针对于台湾前途看法的民调说，过半台湾民众希望两岸间永远维持现状。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_asian_games_hangzhou" target="bbc-mirror">中国杭州获得2022年亚运会主办权</a>
+</h2>
+<p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
 <p>台湾太阳花运动领袖陈为廷周二（15日）晚间在个人脸书上宣布，遭到清华大学社会学研究所退学，今后将继续在立法委员辅选团队帮忙。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>脸书（Facebook）用户将来可以利用新的“不喜欢”按钮，对其他人贴文表达不满。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_xi_obama_us_visit" target="bbc-mirror">中美敲定习近平访美会晤奥巴马日期</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_north_korea_analysis" target="bbc-mirror">分析：朝鲜核威胁   中国怎么办？</a>
 </h2>
 <p>朝鲜核风云再起，宣布宁边核设施“全面运转”，分析人士认为，中国没有“发挥作用的着力点”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_ai_weiwei_iv" target="bbc-mirror">专访艾未未：“我不会把自由放进保险箱”</a>
-</h2>
-<p>艾未未：我认为一个社会中最重要的是每一个个人有承担责任的意愿，同时用自己的技能和知识让别人知道在发生什么。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
-</h2>
-<p>新加坡国父李光耀于今年三月逝世，不少港人忧虑新加坡政治能否稳定下去。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
