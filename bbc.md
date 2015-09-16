@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>朝鲜核风云再起，宣布宁边核设施“全面运转”，分析人士认为，中国没有“发挥作用的着力点”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_ai_weiwei_iv" target="bbc-mirror">专访艾未未：“我不会把自由放进保险箱”</a>
 </h2>
 <p>艾未未：我认为一个社会中最重要的是每一个个人有承担责任的意愿，同时用自己的技能和知识让别人知道在发生什么。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150915_hkreview_singapore_hongkong" target="bbc-mirror">香港观察：新加坡具凝聚力  香港分化要反省</a>
 </h2>
