@@ -111,7 +111,7 @@
 </h2>
 <p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_huang_jian_kang" target="bbc-mirror">令计划的姐夫被免去山西运城市副市长职务</a>
 </h2>
