@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXR0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：演唱会禁令与“中国病人”</a>
 </h2>
@@ -281,7 +281,7 @@ rechts
 <p>
 得到了合法的难民身份，申请者至少可以在德国居住三年。之后他们会得到永久居留权。</p></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXBl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杭州申亚成功！是烫手山芋还是香饽饽？</a>
 </h2>
@@ -432,7 +432,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GWzM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">做好事还被骂？默大妈怒了</a>
 </h2>
