@@ -292,7 +292,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXEo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来到德国不易  留德长居也难</a>
 </h2>
@@ -343,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXC7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国驻疆部队学跳民族舞“与民族群众交朋友”</a>
 </h2>

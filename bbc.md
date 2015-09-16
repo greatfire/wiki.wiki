@@ -21,7 +21,7 @@
 </h2>
 <p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_japan_defence_protest" target="bbc-mirror">日本参院特委会通过安保法引发大规抗议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_obama" target="bbc-mirror">奥巴马：美中在气候及投资问题将获进展</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
