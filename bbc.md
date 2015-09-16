@@ -33,13 +33,13 @@
 </h2>
 <p>中国国台办对台湾前总统李登辉做出抨击，指他关于台湾主权与对日关系的言论暴露了他“错乱的历史观”、“可耻的殖民奴化心态”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_election_announcement" target="bbc-mirror">台湾中选会公布总统及立委选举时程</a>
 </h2>
 <p>台湾中央选举委员会决定总统及立法院选举将在明年1月16日同日进行。一些国民党立委据说曾打算用倒阁方式使立法院提前改选，将两项选举时程脱钩错开。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国民政部近日称，除办理涉台和9个国家的公证事项外，民政部门不再向任何部门和个人出具（无）婚姻登记记录证明。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_tech_facebook_dislike_button" target="bbc-mirror">扎克伯格：脸书将新增“不喜欢”按钮</a>
 </h2>
