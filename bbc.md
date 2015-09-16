@@ -63,7 +63,7 @@
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
 </h2>
