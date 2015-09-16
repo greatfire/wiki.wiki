@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_election_announcement" target="bbc-mirror">台湾中选会公布总统及立委选举时程</a>
+</h2>
+<p>台湾中央选举委员会决定总统及立法院选举将在明年1月16日同日进行。一些国民党立委据说曾打算用倒阁方式使立法院提前改选，将两项选举时程脱钩错开。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
 </h2>
 <p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>据中国媒体报道，前全国政协副主席、前中央统战部部长令计划的姐夫王健康周二被免去山西运城市副市长的职务。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_student_leader_dropout" target="bbc-mirror">台湾社运领袖陈为廷被清华大学退学</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>北京与华盛顿同步公布中国国家主席习近平下周访美，美国总统奥巴马将于白宫接待。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_china_uk_liuyandong" target="bbc-mirror">中国副总理刘延东将率多位部级官员访英</a>
 </h2>
 <p>中国国务院副总理刘延东即将对英国进行访问，随行的还包括了一批中国部级官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_russia_syria_putin" target="bbc-mirror">普京：俄将继续向叙利亚提供军事援助</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_corbyn_tuc_speech" target="bbc-mirror">英工党新领袖：工党将赢得2020年大选</a>
 </h2>
 <p>英国工党新选出的领袖杰雷米·科尔宾说，工党凭“建设更良好社会的理想”能赢得2020年大选，他还谴责保守党首相卡梅伦“否认贫穷”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150915_av_boss_saito" target="bbc-mirror">视频：“亚洲老板”之日本风创投资人斋藤</a>
-</h2>
-<p>威廉斋藤33岁把自己创办的科技公司卖给微软，之后便致力于通过风创投资扶持初创企业，在日本倡导企业家精神。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
