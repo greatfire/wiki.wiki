@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_obama" target="bbc-mirror">奥巴马：美中在气候及投资问题将获进展</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
 </h2>
