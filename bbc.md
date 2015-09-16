@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
+</h2>
+<p>中国国台办对台湾前总统李登辉做出抨击，指他关于台湾主权与对日关系的言论暴露了他“错乱的历史观”、“可耻的殖民奴化心态”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_election_announcement" target="bbc-mirror">台湾中选会公布总统及立委选举时程</a>
 </h2>
 <p>台湾中央选举委员会决定总统及立法院选举将在明年1月16日同日进行。一些国民党立委据说曾打算用倒阁方式使立法院提前改选，将两项选举时程脱钩错开。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
 <p>中国著名学者郭玉闪的妻子潘海霞表示，郭玉闪被当局11个月后获得保释。与郭玉闪同天取保获释的还有该研究所行政主管何正军。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150915_corbyn_tuc_speech" target="bbc-mirror">英工党新领袖：工党将赢得2020年大选</a>
-</h2>
-<p>英国工党新选出的领袖杰雷米·科尔宾说，工党凭“建设更良好社会的理想”能赢得2020年大选，他还谴责保守党首相卡梅伦“否认贫穷”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
