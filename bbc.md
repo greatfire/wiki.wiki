@@ -99,7 +99,7 @@
 </h2>
 <p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_li_jiacheng_investment" target="bbc-mirror">中国官员回应港商撤资言论 称正扩大开放领域</a>
 </h2>
