@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GXcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥习会前夕，奥巴马对中国放狠话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周三（9月16日）与商界领袖举行圆桌会议时，美国总统奥巴马呼吁建立一个国际框架，防止互联网被当作国家挑衅的工具。奥巴马说，与习近平会面时将谈到网络安全问题。这一问题在过去一段时间给中美关系带来不少摩擦。</p>
+<p>
+"不是我们有一点不高兴而已，这是一件会对双边关系带来重大影响的事，如果此事得不到解决，我们准备采取一些弥补行动"，他说。</p>
+<p>
+奥巴马谈到，习奥峰会将在能源、气候变化以及中国如何对待投资者的问题上取得进展。据路透社报道，这位美国总统说，中国需要探讨环境问题，因为"你在北京已经无法呼吸了"。</p>
+<p>
+此外他还表示，中国在一些方面仍将自己看作是一个没有国际义务的贫穷国家。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18718841/18050776" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18050776_404,00.jpg" alt="APEC Gipfel China 2014"></a>
+
+</div> <p>
+<b>今年可达成</b><b>TPP</b></p>
+<p>
+在《跨太平洋战略经济伙伴关系协定》（TPP）方面，奥巴马的态度乐观，表示有信心将在年底前将其达成。该协定包含美国、日本、越南在内的12个大型和发展中经济体。</p>
+<p>
+"贸易部长们将在未来几周再次会面，以便有机会达成该协议。"奥巴马表示，协议大部分章节目前已经完成，并补充称，该协议"将确保我们在世界发展最快的区域面对商界和美国工人们拥有一个公平赛场"。</p>
+<p>
+在经历8年的准备时间后，TPP将成为一个涵盖40%全球贸易的巨大贸易体，它也是奥巴马在面对一个越来越强势的中国时，所采取的以亚洲为重点的"支点"战略的一部分。中国没有被包含在该TPP协议中。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GXUL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“走也要走到德国”</a>
 </h2>
 <p>
@@ -146,7 +178,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXJ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">600万游客、数万难民 慕尼黑担子重</a>
 </h2>
@@ -172,7 +204,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议中国继续开发东海油气田</a>
 </h2>
@@ -639,59 +671,6 @@ rechts
 <b>欧元疲软有利德国出口</b></p>
 <p>
 欧元疲软为德国出口带来极大优势。今年上半年德国对美国的出口几乎增长了25%，美国也由此替代法国成为德国最大的贸易伙伴。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GWgk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白宫称奥巴马将与习近平谈及网络忧虑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）白宫发言人厄内斯特（Josh Earnest）表示，在因网络袭击而对中国实施制裁的问题上，他没有关于时间表的信息。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%A8%E6%B4%81%E7%AF%AA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%B8%AD%E7%BE%8E%E5%8F%AF%E5%90%88%E4%BD%9C-%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E4%BD%A0%E5%88%AB%E7%AE%A1/a-18708394" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">杨洁篪：网络安全中美可合作 南海问题你别管</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平本月晚些时候将访问美国。国务委员杨洁篪向官媒表示，中美可以在网络安全领域开展合作，并再次呼吁美国不要插手南中国海争端。 (11.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%86%B7%E6%88%98-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%87%BA%E5%B8%AD%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B/a-18702690" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“科技冷战” 习近平将出席网络论坛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将访美，在首站西雅图将出席北京主办的网络科技论坛，美中网络巨头纷纷受到邀请。有分析认为，北京希望借此展现其对美国网络科技产业的影响力。 (09.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>上周，美国官员与中共政法委书记孟建柱举行会议，讨论有关网络袭击的忧虑。厄内斯特表示，双方相当坦诚地交换了意见。"我认为，我们相当坦率地描述了我们对中国在网络空间行为的忧虑。我们也直率地表达了我们的评估意见，即（上述行为）对我们的经济和国家安全造成显著的后果。"</p>
-<p>
-厄内斯特表示，中国国家主席习近平即将访美前的此次会议显示，中国政府理解美国对网络议题的严正忧虑。</p>
-<p>
-中国外交部发言人洪磊周二在例行记者会上重申，中国反对网络犯罪。他表示，愿同包括美国在内的有关各方共同努力，探讨建立相关国际规则，构建和平、安全、开放、合作的网络空间。</p>
-<p>
-多名美国官员此前表示，奥巴马政府考虑对网络攻击美国商业目标的中国个人和企业实施有针对性的制裁。</p>
-<p>
-中国黑客被认为与美国政府人事部门今年遭大规模黑客袭击有关。申请安全许可（security clearance）的人事资料遭窃，超过2000万联邦雇员个人数据流失。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
