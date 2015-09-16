@@ -106,6 +106,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150916/cc16eltonjohn/" target="nyt-mirror">普京到底有没有跟艾尔顿·约翰通话？（英文）</a>
+</h2>
+<p>摇滚明星、同性恋权益倡导者艾尔顿·约翰在Instagram宣称普京与他通了电话。消息令人难以置信。克里姆林宫随后予以否认。（中文网欢迎读者试译本文。）摘要：摇滚明星、同性恋权益倡导者艾尔顿·约翰(Elton John)周一在Instagram上发帖，说感谢普京总统当日与他通话。消息一出，人们难以置信。克里姆林宫也予以否认。有人认为约翰是遭遇了恶作剧。LONDON — It was a story that seemed almost too good to be true. Russia’s president, Vladimir V. Putin, celebrated for his ma...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150915/c15iht-edcohen/" target="nyt-mirror">一个好国家何必伟大</a>
 </h2>
 <p>一个国家国力演变的轨迹中，最危险的节点是伟大的巅峰已过，却不愿甘心情愿地接受走下坡路的现实。特朗普的美国便是如此。                    Damon Winter/The New York Times                    罗杰·科恩                    拜唐纳德·特朗普(Donald Trump)所赐，到处是关于让美国恢复伟大荣光的说法，导致我也思考起欧洲的伟大来。其中一个国家——大不列颠——当然名字中就自带了这个字眼，不过这个概念还是显得格格不入。欧洲对伟大已经没兴趣了。他们认为伟大会通向麻烦。欧洲曾经伟大过，却深受其害。1914年到191...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150915/cc15angier/" target="nyt-mirror">自然界植物杀手（英文）</a>
 </h2>
 <p>捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断。（中文网欢迎读者试译本文。）摘要：捕蝇草借助生物电流触发机制吞噬猎物，一些肉食性植物胃口大到捕食小型哺乳动物。既没有大脑也没有肌肉的植物反而战胜行动灵活的动物。自从达尔文以来，科学家对植物杀手的兴趣从未中断过。As a refined Victorian gentleman, Charles Darwin naturally gravitated toward the macabre, and few things fascinated him like those fl...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150915/cc15wildfire/" target="nyt-mirror">美国加州森林大火持续蔓延（英文）</a>
-</h2>
-<p>加州三场森林大火已烧毁27万英亩森林，几千人流离失所，约1000栋房屋被毁，至少一人丧生。（中文网欢迎读者试译本文。）摘要：据政府官员称，加州三场森林大火已烧毁27万英亩森林，造成几千人流离失所，约1000栋房屋被毁，至少一人丧生。尽管政府已派出8800名消防员进行灭火工作，但目前火势仍未得到控制。CALISTOGA, Calif. — Despite the efforts of 8,800 firefighters, three major blazes whipping through California’s tinder-dry forests and brush had consu...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
