@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_australia_first_airstrikes_syria" target="bbc-mirror">澳洲战机首次空袭叙利亚境内IS目标</a>
+</h2>
+<p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
 </h2>
 <p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>日本首相安倍晋三与越南领导人阮富仲会谈后发表联合声明，对中国在南海开展的大规模填海造岛与军事基地建造行为表示“严重关切”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_guoyushan_release" target="bbc-mirror">习近平访美前 中国维权学者郭玉闪获释</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_singapore_election_easten_political_changes" target="bbc-mirror">观察：新加坡大选与东亚强人政治的变迁</a>
 </h2>
 <p>2015年初李光耀的离去增加了新加坡政治走势的不确定性，很多人担心此后人民行动党会失去更多议席，新加坡政治会变得更为动荡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150915_hungarian_tough_new_law" target="bbc-mirror">移民危机：匈牙利开始严打非法入境者</a>
-</h2>
-<p>面对不断涌入的非法移民，匈牙利开始采取严厉的新法阻止这些人进入该国。警察可以拘捕任何试图偷越匈牙利与塞尔维亚边境铁丝网的人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
