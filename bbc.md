@@ -21,13 +21,19 @@
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
 </h2>
 <p>中国中纪委网站发布消息称，证监会主席助理张育军涉嫌严重违纪，目前正接受组织调查。中纪委的这则简短消息没有说明张育军“严重违纪”的具体细节。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_migrant_croatia" target="bbc-mirror">匈牙利关门  移民转道克罗地亚北上</a>
+</h2>
+<p>匈牙利关闭与塞尔维亚的边境后，百余名滞留在塞尔维亚的移民进入克罗地亚，转道北上欧洲。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国国务卿克里在致电俄罗斯外长拉夫罗夫时，敦促俄罗斯澄清在叙利亚集结军力的意图。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_civil_affairs_certificates" target="bbc-mirror">中国民政部不再开婚姻登记记录引网友热议</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>澳大利亚国防部长安德鲁斯证实，澳洲战机首次对叙利亚境内的“伊斯兰国”（IS）目标进行了空袭。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150915_china_egypt_submarine" target="bbc-mirror">中国拟向埃及出售潜艇 同德国展开竞争</a>
-</h2>
-<p>中国正试图向埃及出售两艘潜艇，中国的潜艇价格低于德国潜艇。中国在传统的亚洲客户市场外寻求扩大军火出口。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
