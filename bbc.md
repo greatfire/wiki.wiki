@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
+</h2>
+<p>台湾导演侯孝贤接受BBC中文网专访，谈新片《刺客聂隐娘》，并对如何保持台湾电影特色、大陆电影审查制度等话题发表看法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
 </h2>
 <p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
 </h2>
 <p>美国总统奥巴马表示，美国视一个政府直接参与工业间谍活动和盗取贸易机密为侵略行为，必须停止。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_hungary_migrants_conflict" target="bbc-mirror">匈牙利警察以催泪弹水炮阻止移民入境</a>
-</h2>
-<p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
