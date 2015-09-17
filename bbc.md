@@ -21,7 +21,7 @@
 </h2>
 <p>数以千计的移民9月17日试图冲破克罗地亚警察防线。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_rates" target="bbc-mirror">美联储暂不加息 关注中国和新兴市场</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC科技记者罗瑞带机器人哈里到BBC广播大厦参观并接受采访。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_un_geneva_taiwan" target="bbc-mirror">联合国：台湾护照被拒是“单一事件”</a>
 </h2>
