@@ -111,7 +111,7 @@
 </h2>
 <p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
