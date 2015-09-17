@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GY5T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：北京要求美国科技公司作出承诺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据《纽约时报》报道，知情人透露，今年夏天，北京向一些美国在华企业分发了一份文件，要求其承诺不损害中国国家安全、在中国境内保存中国用户的数据。</p>
+<p>
+此外，该文件还要求企业承诺产品"安全可控"。行业团体称，这是该领域的一句行话，可以借此迫使企业建立允许第三方访问系统的"后门"，提供加密密钥，甚至交出源代码。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E5%BC%BA%E5%9B%BD%E8%BF%98%E6%98%AF%E7%BD%91%E7%BB%9C%E7%9B%91%E6%8E%A7/a-18480546" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“软件强国”还是网络监控？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国计划推进国产软件的发展和应用，以提高数据安全系数。然而这一政策路线引起西方不满，外国信息技术企业未来在中国的业务将面临更多困难。此外，北京当局利用网络空间安全来压缩言论自由空间的做法也引起担忧。 (28.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E5%AE%9A%E5%8F%8D%E6%81%90%E6%B3%95-%E5%A4%96%E5%9B%BD%E4%BC%81%E4%B8%9A%E6%8B%85%E5%BF%83%E5%95%A5/a-18285420" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制定反恐法 外国企业担心啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国正在着手制定一部内容广泛的反恐法案，其中要求科技企业配合安全部门，在产品中安装“后门”。许多企业认为，今后在世界第二大经济体做生意可能会更加麻烦。 (27.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>下周，北京计划在西雅图举办一场科技论坛。中国国家主席习近平将出席论坛。《纽约时报》报道称，目前还不清楚是否有哪家被邀请参加西雅图科技论坛的公司收到了上述承诺书。</p>
+<p>
+上月，路透社援引消息人士报道，中国已重启今年初暂缓的银行业网络安全新规制定工作。</p>
+<p>
+据报道，这一新规要求中国的银行购买国内厂家的IT设备，西方IT供货商要提交源代码。外国商业游说团体、美国和欧洲政府对此作出强烈抗议。</p>
+<p>
+中方于4月暂停推进制定新规的计划，表示将权衡来自国内银行的反馈。中方暂停的举动被视为奥巴马政府的一项外交胜利，因为这一举动是在美国财长雅各布·卢、商务部长普里茨克访问北京后不久做出的。</p>
+<p>
+7月，中国全国人大通过一部国家安全法，其中规定，所有关键基础设施和重要领域信息系统及数据都必须"安全可控"。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GY0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民局局长辞职</a>
 </h2>
 <p>
@@ -711,27 +765,6 @@ rechts
 <em><b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></em></p>
 
 </p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GXEo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">来到德国不易  留德长居也难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）难民怎样递交庇护申请？</p>
-<p>
-难民们能否长期留在德国要看庇护申请是否得到批准。难民首先要在
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E5%9B%BD%E7%BB%99%E5%AE%89%E6%8E%92%E4%B8%8D%E8%83%BD%E6%8C%91/a-18715077">最初安置难民收容所</a>登记，才能递交庇护申请。每一个人都有寻求庇护的权利。德国联邦移民及难民事务管理局（BAMF）负责处理相关事务。难民可以向该局的工作人员陈述逃出原籍国，不愿或不能回去的原因。陈词会被记录下来。管理局会给不懂德语的难民安排翻译。</p>
-<p>
-难民的庇护申请评估需要多长时间？</p>
-<p>
-来自叙利亚、伊拉克或者是厄立特里亚的难民在递交庇护申请时如再填写一份表格，申请就可以得到加速审批。通常来讲，这种申请的评估时间是2至8个月。普通的审批时间更长，拿阿富汗难民来讲，一份申请的评估可能需要两年甚至更长的时间。每个申请者都有一名专管其事务的工作人员。因此，一个家庭中，可能每个家庭成员申请的审批速度都会有所不同。未成年的申请者可以向有关部门提出优先处理的要求。</p>
-<p>
-谁的庇护申请成功率大？谁的成功率小？</p>
-<p>
-如果能够证明受到了政治、宗教迫害，或者是战争难民，他们申请成功的可能性大。难民的最终身份是根据他们逃亡到德国的方式定义的：在德国之前没有进入过其他欧盟国家的难民，如果坐飞机或者乘船来到德国，可能会是 "合法避难者" （Asylberechtigter），如果取道希腊通过陆路来到德国的，可能会是"得到承认的难民"（ anerkannter Flüchtling），但在很多情况下，如果申请者来到德国之前曾经进入到其他的欧盟国家，德国很可能按照都柏林协议的规定，把申请者送回这个欧盟国家。</p>
-<p>
-得到了合法的难民身份，申请者至少可以在德国居住三年。之后他们会得到永久居留权。</p></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
