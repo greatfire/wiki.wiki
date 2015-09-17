@@ -39,7 +39,7 @@
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
