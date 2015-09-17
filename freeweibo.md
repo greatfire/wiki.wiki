@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM //@骑着毛驴的艺术爱好者: //@虎叔-:[爱你]小清新咯</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3888052168767704" target="freeweibo-mirror">SPAM //@66-李亮: //@立场旁观009: 等着看…</a>
 </h2>
