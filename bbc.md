@@ -117,7 +117,7 @@
 </h2>
 <p>中共天津市纪委查处滨海新区官员张家星和王政山，但两人与8月份爆炸事故有否关联，通报并未说明。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_david_lampton" target="bbc-mirror">专访蓝普顿：中美关系离临界点更近了</a>
 </h2>
