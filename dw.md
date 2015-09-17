@@ -80,7 +80,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 他认为："我们目前只是陷入了一种消极情绪的漩涡中，人们不喜欢中国……所以说阿里巴巴'上市失败'，让情况雪上加霜……实际上它的股票很便宜，非常便宜。"</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY5T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：北京要求美国科技公司作出承诺</a>
 </h2>
@@ -494,7 +494,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 智利总统巴切莱特已宣布受灾最严重的Coquimbo地区为灾区，并表示将于周四（9月17日）前往这一地区视察。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民开始涌向克罗地亚</a>
 </h2>
@@ -554,7 +554,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥习会前夕，奥巴马对中国放狠话</a>
 </h2>
