@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：奥习会"各说各话"？</a>
 </h2>
@@ -344,7 +344,7 @@
 智利总统巴切莱特已宣布受灾最严重的Coquimbo地区为灾区，并表示将于周四（9月17日）前往这一地区视察。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民开始涌向克罗地亚</a>
 </h2>
@@ -404,7 +404,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥习会前夕，奥巴马对中国放狠话</a>
 </h2>
