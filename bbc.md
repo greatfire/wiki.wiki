@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
+</h2>
+<p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
 </h2>
 <p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_chile_earthquake" target="bbc-mirror">智利发生强烈地震　太平洋发海啸警报</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_assad" target="bbc-mirror">阿萨德：不会因外界压力辞职</a>
 </h2>
 <p>叙利亚总统阿萨德在接受俄国电视台采访时表示，他不会因为外界施压而辞职；他的去留应由选民决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150916_press_china_recession_export" target="bbc-mirror">英媒：衰退风险成为中国新的出口项目</a>
-</h2>
-<p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
