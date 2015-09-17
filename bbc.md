@@ -39,7 +39,7 @@
 </h2>
 <p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_jeb_bush_thatcher_dollar" target="bbc-mirror">杰布希望10美元钞票印撒切尔夫人头像</a>
 </h2>
