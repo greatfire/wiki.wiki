@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_un_geneva_taiwan" target="bbc-mirror">联合国：台湾护照被拒是“单一事件”</a>
+</h2>
+<p>在回复BBC中文网的电子邮件中，联合国日内瓦办事处说，有关台湾游客申请参观被拒，应该是“单一事件”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
 </h2>
 <p>诺贝尔和平奖委员会前秘书长亚格兰德表示，当时委员会决定颁奖给美国总统奥巴马是为了鼓励他，但后来并没有达到预定期望。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_china_yacht_suspect" target="bbc-mirror">中国“异议人士”搁浅台湾引“共谍”疑云　</a>
+</h2>
+<p>一艘悬挂中华民国国旗的中国大陆游艇在台湾搁浅，船上五人宣称要到关岛寻求政治庇护，正被当局调查。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>台南市登革热疫情失控，重创台南市观光产业，让民进党未来的接班人台南市长赖清德声望重挫。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
 </h2>
@@ -75,31 +87,31 @@
 </h2>
 <p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院审理安保法爆冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_ana_china_csrc_scandal" target="bbc-mirror">分析：中国股市监管从救市转向整肃“内鬼”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_chile_earthquake" target="bbc-mirror">智利发生强烈地震　太平洋发海啸警报</a>
-</h2>
-<p>智利发生里氏8.3级地震，并引发海啸。首都圣地亚哥建筑物猛烈摇晃，全国100万沿海地区居民撤离。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
-</h2>
-<p>美国总统奥巴马表示，美国视一个政府直接参与工业间谍活动和盗取贸易机密为侵略行为，必须停止。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
