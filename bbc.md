@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_navy" target="bbc-mirror">美军首次证实未进入中国新造岛礁12海里</a>
+</h2>
+<p>美国国防部官员首次证实，美国军舰迄今没有进入中国最近在南中国海主权有争议海域人造岛礁的12海里以内。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150917_cameron_liu_yandong" target="bbc-mirror">卡梅伦见刘延东称英中关系经历可贵一年</a>
 </h2>
 <p>英国首相卡梅伦在唐宁街十号与中国副总理刘延东会晤，刘此行为习近平十月首次英国国是访问做准备。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在回复BBC中文网的电子邮件中，联合国日内瓦办事处说，有关台湾游客申请参观被拒，应该是“单一事件”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>一艘悬挂中华民国国旗的中国大陆游艇在台湾搁浅，船上五人宣称要到关岛寻求政治庇护，正被当局调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
 </h2>
 <p>台湾导演侯孝贤接受BBC中文网专访，谈新片《刺客聂隐娘》，并对如何保持台湾电影特色、大陆电影审查制度等话题发表看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_ana_china_csrc_scandal" target="bbc-mirror">分析：中国股市监管从救市转向整肃“内鬼”</a>
-</h2>
-<p>证监会官员频频落马且职位越来越高。有中国券商“一哥”之称的中信证券也进入风暴眼，先后有11名工作人员被证实接受调查。中国资本市场的监管创新路在何方？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
