@@ -39,7 +39,7 @@
 </h2>
 <p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
 </h2>

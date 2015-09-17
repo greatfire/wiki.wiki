@@ -32,7 +32,7 @@
 </h2>
 <p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150917/c17prexy/" target="nyt-mirror">奥巴马暗示将制裁中国黑客</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>证监会主席助理张育军涉嫌严重违纪，目前正接受调查。他是当前股市动荡中第一个被查的证监会要人。有分析称调查或涉中信证券涉嫌内幕交易一案。中国共产党监察机构中纪委昨日宣布，证监会主席助理张育军涉嫌严重违纪，正接受调查。张育军是近期中国股市动荡中第一个被查的证监会官员。中国政府正在想方设法阻止股市大跌，重振市场信心。据官方的中国新闻网转《京华时报》的分析，张育军被查可能与此前的中信证券调查有关。分析称：“就在张育军遭调查的前一天，中信证券发布公告称，公司总经理程博明、经纪业务发展与管理委员会运营管理部负责人于新利和信息技术中心汪锦岭等人，因涉嫌内幕交易、泄露内幕信息被公安机关依法要求接受调查。“在金...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150917/c17motors/" target="nyt-mirror">通用汽车或被罚近10亿美元，免遭刑事指控</a>
 </h2>
