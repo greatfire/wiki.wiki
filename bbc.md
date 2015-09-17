@@ -81,7 +81,7 @@
 </h2>
 <p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_twletter_dangue_fever" target="bbc-mirror">台湾来鸿：登革热疫情重创赖清德声望</a>
 </h2>
