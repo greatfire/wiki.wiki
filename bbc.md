@@ -33,7 +33,7 @@
 </h2>
 <p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_david_lampton" target="bbc-mirror">专访蓝普顿：中美关系离临界点更近了</a>
 </h2>
