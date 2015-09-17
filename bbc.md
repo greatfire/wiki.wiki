@@ -21,7 +21,7 @@
 </h2>
 <p>BBC科技记者罗瑞带机器人哈里到BBC广播大厦参观并接受采访。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_un_geneva_taiwan" target="bbc-mirror">联合国：台湾护照被拒是“单一事件”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>台南市登革热疫情失控，重创台南市观光产业，让民进党未来的接班人台南市长赖清德声望重挫。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
 </h2>
@@ -93,31 +93,31 @@
 </h2>
 <p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院审理安保法爆冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_ana_china_csrc_scandal" target="bbc-mirror">分析：中国股市监管从救市转向整肃“内鬼”</a>
 </h2>
