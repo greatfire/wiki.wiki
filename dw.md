@@ -32,7 +32,7 @@
 这两名被查处的官员都在一个月前发生严重爆炸事故的天津滨海新区任职。纪委的相关公告并未提及他们与爆炸案之间是否有联系。北京高层已经下令彻底调查爆炸事故的责任人，目前调查工作尚未结束。在爆炸案发生一周后，中国国家安全生产监督管理总局局长、党组书记杨栋梁突然被免职接受组织调查。当时，杨栋梁正担任着"8·12"天津港特大爆炸事故国务院安委会事故调查小组组长。包括天津交通委主任、天津港总裁等七名厅局级官员在内的多名天津官员和国企高官被查。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYGi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟将召开难民问题峰会</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYAn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：维吾尔问题的国际化</a>
 </h2>
@@ -388,7 +388,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“奥习会”各说各话？</a>
 </h2>
@@ -449,7 +449,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXsV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国表示愿同美国合作打击网络犯罪</a>
 </h2>
