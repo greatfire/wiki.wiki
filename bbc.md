@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
+</h2>
+<p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
 </h2>
 <p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_corruption_tianjin" target="bbc-mirror">中共天津纪委查处滨海新区两名官员</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_japan_defence_protest" target="bbc-mirror">日本参院特委会通过安保法引发大规抗议</a>
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
-</h2>
-<p>菲律宾选举委员会决定改用台湾制造投票机，担心中国可能借中国制机器破坏明年的菲律宾选举。中国表示此说法毫无根据。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
