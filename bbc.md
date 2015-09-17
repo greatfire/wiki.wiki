@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦在唐宁街十号与中国副总理刘延东会晤，刘此行为习近平十月首次英国国是访问做准备。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_china_us_seatle_xi" target="bbc-mirror">习近平访美首站西雅图将参观波音和微软</a>
 </h2>
