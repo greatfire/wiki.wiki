@@ -111,25 +111,25 @@
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院审理安保法爆冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_ana_china_csrc_scandal" target="bbc-mirror">分析：中国股市监管从救市转向整肃“内鬼”</a>
 </h2>
