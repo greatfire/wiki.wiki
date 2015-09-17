@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="https://www.ko50.com/">https://www.ko50.com/</a></li>
+<li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     </ul>
