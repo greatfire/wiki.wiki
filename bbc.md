@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
+</h2>
+<p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
 </h2>
 <p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_jeb_bush_thatcher_dollar" target="bbc-mirror">杰布希望10美元钞票印撒切尔夫人头像</a>
 </h2>
 <p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_twletter_dangue_fever" target="bbc-mirror">台湾来鸿：登革热疫情重创赖清德声望</a>
+</h2>
+<p>台南市登革热疫情失控，重创台南市观光产业，让民进党未来的接班人台南市长赖清德声望重挫。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -83,6 +95,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_corruption_tianjin" target="bbc-mirror">中共天津纪委查处滨海新区两名官员</a>
+</h2>
+<p>中共天津市纪委查处滨海新区官员张家星和王政山，但两人与8月份爆炸事故有否关联，通报并未说明。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_david_lampton" target="bbc-mirror">专访蓝普顿：中美关系离临界点更近了</a>
 </h2>
 <p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
@@ -93,7 +111,7 @@
 </h2>
 <p>智利发生里氏8.3级地震，并引发海啸。首都圣地亚哥建筑物猛烈摇晃，全国100万沿海地区居民撤离。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
 <p>菲律宾选举委员会决定改用台湾制造投票机，担心中国可能借中国制机器破坏明年的菲律宾选举。中国表示此说法毫无根据。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_carter" target="bbc-mirror">美国防长批评中国在南海填海造岛活动</a>
-</h2>
-<p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_obama" target="bbc-mirror">奥巴马：美中在气候及投资问题将获进展</a>
-</h2>
-<p>美国总统奥巴马与当地一批商界领袖会面时说，他预料下周在白宫与中国国家主席习近平举行的会谈，将会在气候及投资问题上取得进展。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_syria_assad" target="bbc-mirror">阿萨德：不会因外界压力辞职</a>
-</h2>
-<p>叙利亚总统阿萨德在接受俄国电视台采访时表示，他不会因为外界施压而辞职；他的去留应由选民决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
