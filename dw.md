@@ -52,7 +52,7 @@
 除了实行更严格的避难申请筛选和遣返制度之外，该草案也计划对那些留在德国的难民提供更多的帮助。比如加强对他们的疫苗免疫措施，帮助避难申请者与保险公司就医疗保险达成协议等等。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYEQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林警方击毙一名袭警伊斯兰主义者</a>
 </h2>
@@ -371,7 +371,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“奥习会”各说各话？</a>
 </h2>
@@ -432,7 +432,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXsV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国表示愿同美国合作打击网络犯罪</a>
 </h2>
