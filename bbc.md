@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_vid_croatia_migrants" target="bbc-mirror">视频·：移民冲破克罗地亚警察防线</a>
+</h2>
+<p>数以千计的移民9月17日试图冲破克罗地亚警察防线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_rates" target="bbc-mirror">美联储暂不加息 关注中国和新兴市场</a>
+</h2>
+<p>考虑到全球经济疲弱以及美国持续的低通胀，美联储将联邦基金利率维持在现有水平，暂不加息。担心之一是中国是否有更急速放缓的风险。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_migrants_croatia" target="bbc-mirror">数以千计移民冲破克罗地亚警察防线</a>
+</h2>
+<p>这些人在接近塞尔维亚边界的两个克罗地亚地方 - 托瓦尔尼克和比兹丹在烈日当空下站立多个小时后，冲破警方的防线。记者说他们希望前往德国。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_navy" target="bbc-mirror">美军首次证实未进入中国新造岛礁12海里</a>
 </h2>
 <p>美国国防部官员首次证实，美国军舰迄今没有进入中国最近在南中国海主权有争议海域人造岛礁的12海里以内。</p>
@@ -99,7 +117,7 @@
 </h2>
 <p>台南市登革热疫情失控，重创台南市观光产业，让民进党未来的接班人台南市长赖清德声望重挫。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院审理安保法爆冲突</a>
-</h2>
-<p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
-</h2>
-<p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
-</h2>
-<p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
