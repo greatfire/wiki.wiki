@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GYAn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：维吾尔问题的国际化</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在造成20人死亡、120人受伤的曼谷爆炸案发生近一个月之后，泰国警方本周表示，该恐怖袭击与偷渡维吾尔人非法入境的人贩子网络有关。泰国警察总长颂育（Somyot Poompanmoung）表示，由于泰国警方摧毁了偷渡网络组织，所以这些人愤怒了。然而《法兰克福汇报》（FAZ）周四发表的一篇文章指出，表现上看起来，这种解释的逻辑似乎也说得通，但是泰国当局不情愿承认的一个重要背景，那就是一年前109名维吾尔人被引渡回中国，也许才是该案最值得关注的。</p>
+<p>
+作者写道："对于曼谷当局来说，指出人口贩卖团伙的作案背景肯定不像讨论遣返引渡这样的棘手外交话题那么尴尬。"2014年3月，泰国警方在该国南部一举抓获了数百名非法入境的维吾尔人，泰国对待这些人的方式令人费解。先是让173人如愿以偿地去了"保护国"土耳其，然后却在4月份将109人遣返中国。</p>
+<p>
+文章接着讲述道："人权人士指出，在中国，维吾尔人被普遍置于恐怖主义的嫌疑之下，这些如果被遣返，可能会面临酷刑、虐待甚至死刑的威胁。在这种背景下，泰国方面将这些偷渡的维吾尔人头蒙黑布，双手铐起来送上遣返回中国的飞机，不仅仅引起了国际组织的批评，还直接导致泰国驻伊斯坦布尔大使馆遭到暴力破坏。"</p>
+<p>
+《法兰克福汇报》驻新加坡记者的这篇报道还指出，泰国警方宣扬的"人贩子团伙报复理论"另外的一个漏洞在于，如果只是旨在报复警方破坏了他们的偷渡生意，那为什么袭击偏偏要针对在旅游胜地四面佛观光的中国游客。"生活在曼谷的IHS公司安全问题专家戴维斯（Anthony Davis）因此认为，曼谷爆炸案可能是蛇头团伙和在政治上同情维吾尔人并且与土耳其有联系的某个组织联合谋划的。"</p>
+<p>
+在这种背景下可以看出，维吾尔问题如今已经发展到一种更大的规模。文章强调："对于地区问题专家来说，维吾尔人参与任何（恐怖袭击）案件都是一种令人不安的发展态势。因为这次曼谷爆炸案是近年来首次有维吾尔人参与中国国境以外的恐怖袭击中。……因为在这之前，那些致力于建立一个独立的'东土耳其斯坦'的维吾尔分离主义者们一直都被视为纯中国问题。然而这次是该问题第一次波及到另一个国家以及那里的游客。"文章最后还援引美国加利福尼亚波莫纳学院（Pomona College）的维吾尔问题学者格拉德尼（Dru Gladney）的观点写道，这样一种"令人担忧"的冲突升级局面可能会给中国政府提供继续加强打压维吾尔人的借口。</p>
+<p>
+<b>空气污染"死刑"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18720949/18385477" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18385477_404,00.jpg" alt="Sandsturm in Peking" title="空气污染造成的死亡人数中国最高"></a>
+<p>空气污染造成的死亡人数中国最高</p>
+</div>
+<p>《新苏黎世报》（NZZ）周四发表的一篇报道以非同寻常的叙述方式对空气中的"健康杀手"拉响了警钟。作者将空气中有害物质导致的死亡称作"死刑"。全世界每年有大约330万人死于空气污染造成的后果，这是位于德国美因茨的马普化学研究所（Max-Planck-Institut）研究员领导的一个国际团队得出的科研结果。如果将空气污染导致的死亡比作死刑的话，那么"被执行死刑"人数最高的就是在中国。</p>
+<p>
+文章写道："因空气污染造成的后果而死亡的人数在中国最多（136万），印度次之（65万）。在这两个国家居民生活排放的有害物质扮演着重要角色，比如用于做饭或取暖用的木柴。"</p>
+<p>
+在中国农村，仍然有不少人使用木柴生火做饭，这种生活方式给环境和健康造成的危害比人们想象的更大。《新苏黎世报》的文章指出："这些有害物质有些可能是从室内排出来的，而在那之前它已经（对身处室内的人）造成了更长时间的危害，而在释放到户外的大气中之后，它们还会继续对人口死亡率造成影响。所以，要避免明火炊具产生的烟雾的危害性，仅仅将其排到户外是不够的。"</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GY8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴巴”上市一周年：在转型中迷失？</a>
 </h2>
 <p>
@@ -213,7 +246,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：奥习会"各说各话"？</a>
 </h2>
@@ -366,7 +399,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 三年前习近平在中国掀起大规模的反腐运动。但是在从海外引渡贪官的问题上一直进展不顺。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXpN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美共和党参选人再陷“舌战”</a>
 </h2>
@@ -462,7 +495,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXlA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本国会参议院特别委员会通过安保法案</a>
 </h2>
@@ -479,7 +512,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXiJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智利发生强烈地震 太平洋沿岸拉响海啸警报</a>
 </h2>
@@ -741,54 +774,6 @@ rechts
 <p>
 第182届慕尼黑啤酒节将于周六（9月19日）开幕，至10月4日结束。预计今年将迎接600万游客。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GXFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议中国继续开发东海油气田</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%A7%B0%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E4%B8%AD%E9%97%B4%E7%BA%BF%E9%99%84%E8%BF%91%E6%B2%B9%E6%B0%94%E8%B5%84%E6%BA%90%E6%AD%A3%E5%BD%93%E5%90%88%E6%B3%95/a-18606619" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国称开发东海中间线附近油气资源“正当合法”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周早些时候，日本发布了防卫白皮书，指责中国在东海争议海域附近采取单边行动，开发油气资源。而中国外交部周五回应称，这些油气开发活动是在无争议的中国管辖海域进行的；并且强调，中国不承认日本提出的“东海中间线”。 (24.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%BC%80%E5%8F%91%E4%B8%9C%E6%B5%B7%E6%B0%94%E7%94%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83-%E5%8C%97%E4%BA%AC%E7%A7%B0%E6%97%A5%E6%9C%AC%E5%88%B6%E9%80%A0%E5%AF%B9%E7%AB%8B/a-18602981" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国开发东海气田照片公布 北京称日本制造对立</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本方面公布了一些有关中国在东海海域开发天然气田的照片。中国外交部回应称，“日方的作法是有意制造对立，对管控东海局势、推动两国关系改善不具有任何建设性意义”。 (23.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%96%B9%E5%AF%B9%E4%B8%AD%E6%96%B9%E9%AB%98%E5%BA%A6%E5%BF%A7%E8%99%91-%E4%B8%AD%E6%96%B9%E6%8C%87%E6%97%A5%E6%96%B9%E6%81%B6%E6%84%8F%E6%B8%B2%E6%9F%93/a-18596900" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日方对中方“高度忧虑” 中方指日方“恶意渲染”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在最新发布的日本2015年《防卫白皮书》中，中国被视为地区性威胁。安倍晋三内阁正试图立法扩大自卫队的权限，并增加公众对此的认同度。对此，中方指责日本“恶意渲染”。 (21.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）据日本共同社报道，日本官房长官菅义伟周三（9月16日）在记者会上称，9月中旬确认中国在东海日中中间线附近建造的16处油气田钻井平台中，又有2处出现开采天然气时产生的火焰。此前已确认有5处钻井平台出现火焰。</p>
-<p>
-菅义伟表示，在日中边界线尚未划定的情况下，（中国）单方面推进发展，极其令人遗憾。</p>
-<p>
-据德新社报道，日本官员表示，这些钻井平台一旦运作可能会钻取日本专属经济区内的天然气田资源。</p>
-<p>
-据共同社报道，围绕东海油气田开发问题，日中两国2008年就共同开发达成一致并开始了相关谈判，但2010年发生日中撞船事件后磋商中断。日本政府今年7月称中国单方面开发油气田，并公开了作为证据的油气田设施的航拍照片及地图。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
