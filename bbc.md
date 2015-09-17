@@ -21,13 +21,13 @@
 </h2>
 <p>美国总统奥巴马表示，美国视一个政府直接参与工业间谍活动和盗取贸易机密为侵略行为，必须停止。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_hungary_migrants_conflict" target="bbc-mirror">匈牙利警察以催泪弹水炮阻止移民入境</a>
 </h2>
 <p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_japan_defence_protest" target="bbc-mirror">日本参院特委会通过安保法引发大规抗议</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长阿什·卡特批评中国在南海填海造岛活动，并说中国对引发争议的岛礁实行军事化与国际准则“不合拍”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_us_china_obama" target="bbc-mirror">奥巴马：美中在气候及投资问题将获进展</a>
 </h2>
