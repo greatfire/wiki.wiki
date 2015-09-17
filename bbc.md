@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
+</h2>
+<p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_jeb_bush_thatcher_dollar" target="bbc-mirror">杰布希望10美元钞票印撒切尔夫人头像</a>
+</h2>
+<p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
+</h2>
+<p>西方动物保护活动人士想出新招数：拿钱给韩国狗狗买命！本周，一批刀口余生的幸运儿飞往美国开始新生活！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_malaysia_joint_drill" target="bbc-mirror">中国与马来西亚在马六甲海峡首办联合军演</a>
 </h2>
 <p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150916_press_china_recession_export" target="bbc-mirror">英媒：衰退风险成为中国新的出口项目</a>
 </h2>
 <p>英国《金融时报》16日发表了著名专栏作家马丁沃尔夫的署名文章。他警告说，全球有可能因为中国而触发经济衰退。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_china_zhangyujun" target="bbc-mirror">中国证监会主席助理涉嫌“严重违纪”被调查</a>
-</h2>
-<p>中国中纪委网站发布消息称，证监会主席助理张育军涉嫌严重违纪，目前正接受组织调查。中纪委的这则简短消息没有说明张育军“严重违纪”的具体细节。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_migrant_croatia" target="bbc-mirror">匈牙利关门  移民转道克罗地亚北上</a>
-</h2>
-<p>匈牙利关闭与塞尔维亚的边境后，百余名滞留在塞尔维亚的移民进入克罗地亚，转道北上欧洲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150916_fooc_syria_conflict" target="bbc-mirror">记者来鸿：前线见闻—阿萨德并无倒台迹象</a>
-</h2>
-<p>叙利亚局势动荡难解，记者亲赴大马士革报道，反思战争背后有怎样的大国博弈？西方有否“失算”？外交努力还能否见效？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
