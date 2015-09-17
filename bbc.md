@@ -45,7 +45,7 @@
 </h2>
 <p>诺贝尔和平奖委员会前秘书长亚格兰德表示，当时委员会决定颁奖给美国总统奥巴马是为了鼓励他，但后来并没有达到预定期望。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_china_yacht_suspect" target="bbc-mirror">中国“异议人士”搁浅台湾引“共谍”疑云　</a>
 </h2>
