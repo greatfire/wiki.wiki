@@ -48,7 +48,7 @@
 在中国农村，仍然有不少人使用木柴生火做饭，这种生活方式给环境和健康造成的危害比人们想象的更大。《新苏黎世报》的文章指出："这些有害物质有些可能是从室内排出来的，而在那之前它已经（对身处室内的人）造成了更长时间的危害，而在释放到户外的大气中之后，它们还会继续对人口死亡率造成影响。所以，要避免明火炊具产生的烟雾的危害性，仅仅将其排到户外是不够的。"</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY8Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巴巴”上市一周年：在转型中迷失？</a>
 </h2>
@@ -441,7 +441,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 美国2003年对伊拉克的入侵也是参选人激辩的话题之一。有些人对杰布·布什坚决支持自家兄弟发动战争的做法表示批评。参议员保罗反对美国干涉中东局势，他表态称："如果你想重返伊拉克战场，总会找到像布什或克林顿这样的人物。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXnp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰扩大制裁名单，数名西方记者被禁入境</a>
 </h2>
@@ -564,7 +564,7 @@ rechts
 <a href="http://dw.com/zh/600%E4%B8%87%E6%B8%B8%E5%AE%A2%E6%95%B0%E4%B8%87%E9%9A%BE%E6%B0%91-%E6%85%95%E5%B0%BC%E9%BB%91%E6%8B%85%E5%AD%90%E9%87%8D/a-18717617">德国努力接纳难民</a>的举措。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席助理张育军涉嫌违纪被调查</a>
 </h2>
