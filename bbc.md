@@ -93,7 +93,7 @@
 </h2>
 <p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
 </h2>
