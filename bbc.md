@@ -111,7 +111,7 @@
 </h2>
 <p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_corruption_tianjin" target="bbc-mirror">中共天津纪委查处滨海新区两名官员</a>
 </h2>
