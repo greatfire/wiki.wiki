@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
+</h2>
+<p>BBC科技记者罗瑞带机器人哈里到BBC广播大厦参观并接受采访。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_un_geneva_taiwan" target="bbc-mirror">联合国：台湾护照被拒是“单一事件”</a>
 </h2>
 <p>在回复BBC中文网的电子邮件中，联合国日内瓦办事处说，有关台湾游客申请参观被拒，应该是“单一事件”。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_twletter_dangue_fever" target="bbc-mirror">台湾来鸿：登革热疫情重创赖清德声望</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共天津市纪委查处滨海新区官员张家星和王政山，但两人与8月份爆炸事故有否关联，通报并未说明。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_david_lampton" target="bbc-mirror">专访蓝普顿：中美关系离临界点更近了</a>
-</h2>
-<p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
