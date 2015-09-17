@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥习会前夕，奥巴马对中国放狠话</a>
 </h2>
