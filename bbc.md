@@ -33,7 +33,7 @@
 </h2>
 <p>这些人在接近塞尔维亚边界的两个克罗地亚地方 - 托瓦尔尼克和比兹丹在烈日当空下站立多个小时后，冲破警方的防线。记者说他们希望前往德国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_navy" target="bbc-mirror">美军首次证实未进入中国新造岛礁12海里</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
 </h2>
