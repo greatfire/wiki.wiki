@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
 </h2>
