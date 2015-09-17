@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
+</h2>
+<p>诺贝尔和平奖委员会前秘书长亚格兰德表示，当时委员会决定颁奖给美国总统奥巴马是为了鼓励他，但后来并没有达到预定期望。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
 </h2>
 <p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>台南市登革热疫情失控，重创台南市观光产业，让民进党未来的接班人台南市长赖清德声望重挫。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
 </h2>
@@ -63,31 +69,31 @@
 </h2>
 <p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院审理安保法爆冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_ana_china_csrc_scandal" target="bbc-mirror">分析：中国股市监管从救市转向整肃“内鬼”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_hungary_migrants_conflict" target="bbc-mirror">匈牙利警察以催泪弹水炮阻止移民入境</a>
 </h2>
 <p>大批滞留在塞尔维亚边境的移民，企图闯入匈牙利边境，被防暴警察开水炮及发射催泪瓦斯阻止。 匈牙利说，冲突中有20多名警察受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_japan_defence_protest" target="bbc-mirror">日本参院特委会通过安保法引发大规抗议</a>
-</h2>
-<p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

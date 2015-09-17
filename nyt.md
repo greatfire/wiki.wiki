@@ -134,7 +134,7 @@
 </h2>
 <p>此前被指控从事间谍活动的美国华裔水文专家陈霞芬，在被司法部撤销罪名后，现又因相似理由面临美国国家气象局的解雇。陈霞芬的代理律师认为解雇与种族歧视有关。                Maddie McGarvey for The New York Times                陈霞芬在俄亥俄州威尔明顿的考恩湖。她的律师问道：“这怎么可能不是明显的种族歧视？”                旧金山——美国政府官员表示，他们打算解雇一名美国华裔水文专家，此人曾被控从事间谍活动，但诉讼最终被撤销。在这个劳工节的周末，供职于美国国家气象局(National Weather Service)...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150916/c16uighurs/" target="nyt-mirror">泰国警方：曼谷爆炸系报复遣返维吾尔人</a>
 </h2>
