@@ -57,7 +57,7 @@
 美国2003年对伊拉克的入侵也是参选人激辩的话题之一。有些人对杰布·布什坚决支持自家兄弟发动战争的做法表示批评。参议员保罗反对美国干涉中东局势，他表态称："如果你想重返伊拉克战场，总会找到像布什或克林顿这样的人物。"</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXnp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰扩大制裁名单，数名西方记者被禁入境</a>
 </h2>
@@ -180,7 +180,7 @@ rechts
 <a href="http://dw.com/zh/600%E4%B8%87%E6%B8%B8%E5%AE%A2%E6%95%B0%E4%B8%87%E9%9A%BE%E6%B0%91-%E6%85%95%E5%B0%BC%E9%BB%91%E6%8B%85%E5%AD%90%E9%87%8D/a-18717617">德国努力接纳难民</a>的举措。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席助理张育军涉嫌违纪被调查</a>
 </h2>
