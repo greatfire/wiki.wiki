@@ -32,7 +32,7 @@
 </h2>
 <p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150917/c17prexy/" target="nyt-mirror">奥巴马暗示将制裁中国黑客</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>中美气候峰会在洛杉矶举行，中国谈判代表解振华与北京等城市的领导出席，商讨在减排方面的合作。北京等地的温室气体排放将早于2030年达到峰值。美国总统奥巴马的气候变化谈判首席代表周二在洛杉矶与他的中国同行一起宣布，两国的城市、州或省将采取联合行动，努力减少温室气体的排放。这次气候领导峰会之前，奥巴马和中国国家主席习近平曾于去年11月在北京达成历史性协议，承诺将制定大力减排的政策。奥巴马当时表示，美国将在2025年实现把温室气体二氧化碳的排放量减低28％的目标，习近平则承诺，中国将在2030年左右停止二氧化碳排放量的增长。世界上这两个最大的温室气体排放国的宣布，被看作是打破了几十年来，人们为应对气候...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150916/c16chinasea/" target="nyt-mirror">中国开始在南海美济礁修建飞机跑道</a>
 </h2>
