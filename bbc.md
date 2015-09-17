@@ -33,7 +33,7 @@
 </h2>
 <p>日本国会参议院审议安保法案的特别委员会，由委员长鸿池祥肇动用职权通过了安保法案。 国会外，成千上万的示威人群冒雨集会表示抗议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_china_philippines_voting_machines" target="bbc-mirror">菲指中国或破坏大选 北京称毫无根据</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚总统阿萨德在接受俄国电视台采访时表示，他不会因为外界施压而辞职；他的去留应由选民决定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150916_press_china_recession_export" target="bbc-mirror">英媒：衰退风险成为中国新的出口项目</a>
 </h2>
