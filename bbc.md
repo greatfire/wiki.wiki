@@ -33,7 +33,7 @@
 </h2>
 <p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_chile_earthquake" target="bbc-mirror">智利发生强烈地震　太平洋发海啸警报</a>
 </h2>
