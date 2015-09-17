@@ -75,7 +75,7 @@
 </h2>
 <p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>西方动物保护活动人士想出新招数：拿钱给韩国狗狗买命！本周，一批刀口余生的幸运儿飞往美国开始新生活！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_malaysia_joint_drill" target="bbc-mirror">中国与马来西亚在马六甲海峡首办联合军演</a>
 </h2>
