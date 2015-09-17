@@ -388,7 +388,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“奥习会”各说各话？</a>
 </h2>
@@ -449,7 +449,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXsV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国表示愿同美国合作打击网络犯罪</a>
 </h2>
