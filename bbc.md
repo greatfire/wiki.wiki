@@ -87,7 +87,7 @@
 </h2>
 <p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_jeb_bush_thatcher_dollar" target="bbc-mirror">杰布希望10美元钞票印撒切尔夫人头像</a>
 </h2>
