@@ -32,7 +32,7 @@
 </h2>
 <p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150917/c17prexy/" target="nyt-mirror">奥巴马暗示将制裁中国黑客</a>
 </h2>
