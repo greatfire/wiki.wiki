@@ -67,7 +67,7 @@ rechts
 <a href="http://dw.com/zh/600%E4%B8%87%E6%B8%B8%E5%AE%A2%E6%95%B0%E4%B8%87%E9%9A%BE%E6%B0%91-%E6%85%95%E5%B0%BC%E9%BB%91%E6%8B%85%E5%AD%90%E9%87%8D/a-18717617">德国努力接纳难民</a>的举措。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">证监会主席助理张育军涉嫌违纪被调查</a>
 </h2>
