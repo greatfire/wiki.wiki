@@ -39,13 +39,13 @@
 </h2>
 <p>美国国防部官员首次证实，美国军舰迄今没有进入中国最近在南中国海主权有争议海域人造岛礁的12海里以内。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150917_cameron_liu_yandong" target="bbc-mirror">卡梅伦见刘延东称英中关系经历可贵一年</a>
 </h2>
 <p>英国首相卡梅伦在唐宁街十号与中国副总理刘延东会晤，刘此行为习近平十月首次英国国是访问做准备。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_china_us_seatle_xi" target="bbc-mirror">习近平访美首站西雅图将参观波音和微软</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_twletter_dangue_fever" target="bbc-mirror">台湾来鸿：登革热疫情重创赖清德声望</a>
 </h2>
