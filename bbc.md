@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日参议院审理安保法 议员爆发肢体冲突</a>
+</h2>
+<p>日本参议院审议极具争议性的安保法案，会议期间议员发生争执。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_dangue_fever" target="bbc-mirror">台湾单日增600余人感染登革热再创新高</a>
 </h2>
 <p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>智利发生里氏8.3级地震，并引发海啸。首都圣地亚哥建筑物猛烈摇晃，全国100万沿海地区居民撤离。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150916_coc_numerous_certifications" target="bbc-mirror">大家谈中国：如何杜绝奇葩证明？</a>
 </h2>
 <p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_hongkong_zhang_xiaoming_responses" target="bbc-mirror">香港特首梁振英：特首地位“确实是超然”</a>
-</h2>
-<p>香港中联办主任张晓明周六发表的“特首超然三权论”继续发酵，周三早上行政长官梁振英对传媒表示，行政长官的地位“确实是超然”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
