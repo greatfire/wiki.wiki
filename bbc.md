@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_malaysia_joint_drill" target="bbc-mirror">中国与马来西亚在马六甲海峡首办联合军演</a>
+</h2>
+<p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院委员会通过安保法 议员爆发肢体冲突</a>
 </h2>
 <p>日本国会参议院特别委员会通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150916_marine_animals" target="bbc-mirror">报告：过去45年海洋动物数量减少一半</a>
 </h2>
 <p>世界自然基金会和伦敦动物学学会的共同研究发现，自1970年以来靠海洋生存的动物数量减少近五成。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_china_consensus" target="bbc-mirror">国台办抨击李登辉台湾主权言论</a>
-</h2>
-<p>中国国台办对台湾前总统李登辉做出抨击，指他关于台湾主权与对日关系的言论暴露了他“错乱的历史观”、“可耻的殖民奴化心态”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
