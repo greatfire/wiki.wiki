@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.droider.cn/"
+                <!-- <td><a href="http://google.sidney-aldebaran.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+<li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
     </ul>
