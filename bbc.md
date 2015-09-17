@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_chile_earthquake" target="bbc-mirror">智利发生强烈地震　太平洋发海啸警报</a>
+</h2>
+<p>智利发生里氏8.3级地震，并引发海啸。首都圣地亚哥建筑物猛烈摇晃，全国100万沿海地区居民撤离。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_obama_cybersecurity" target="bbc-mirror">习近平访问在即 奥巴马吁停止网络间谍活动</a>
 </h2>
 <p>美国总统奥巴马表示，美国视一个政府直接参与工业间谍活动和盗取贸易机密为侵略行为，必须停止。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_poll_status-quo" target="bbc-mirror">台媒民调称过半民众希望永远维持现状</a>
 </h2>
 <p>台湾媒体所做的一份针对于台湾前途看法的民调说，过半台湾民众希望两岸间永远维持现状。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_asian_games_hangzhou" target="bbc-mirror">中国杭州获得2022年亚运会主办权</a>
-</h2>
-<p>在土库曼阿什哈巴德举行的亚奥理事会会议上，中国杭州市在没有对手的情况下夺得2022年亚运会的主办权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
