@@ -93,13 +93,13 @@
 </h2>
 <p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
 </h2>
 <p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
 </h2>

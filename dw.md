@@ -388,7 +388,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXvk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“奥习会”各说各话？</a>
 </h2>
@@ -449,7 +449,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXsV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国表示愿同美国合作打击网络犯罪</a>
 </h2>
@@ -522,7 +522,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 美国2003年对伊拉克的入侵也是参选人激辩的话题之一。有些人对杰布·布什坚决支持自家兄弟发动战争的做法表示批评。参议员保罗反对美国干涉中东局势，他表态称："如果你想重返伊拉克战场，总会找到像布什或克林顿这样的人物。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXnp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌克兰扩大制裁名单，数名西方记者被禁入境</a>
 </h2>
