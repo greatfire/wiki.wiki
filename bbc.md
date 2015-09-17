@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_dangue_fever" target="bbc-mirror">台湾单日增600余人感染登革热再创新高</a>
+</h2>
+<p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_david_lampton" target="bbc-mirror">专访蓝普顿：中美关系离临界点更近了</a>
+</h2>
+<p>中国国家主席习近平即将访问美国前夕，美国著名中国问题专家蓝普顿在华盛顿接受BBC中文网独家专访时指出，由于中国经济动荡及网络安全等问题，中美关系离临界点更近了。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_chile_earthquake" target="bbc-mirror">智利发生强烈地震　太平洋发海啸警报</a>
 </h2>
 <p>智利发生里氏8.3级地震，并引发海啸。首都圣地亚哥建筑物猛烈摇晃，全国100万沿海地区居民撤离。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_li_jiacheng_investment" target="bbc-mirror">中国官员回应港商撤资言论 称正扩大开放领域</a>
 </h2>
 <p>中国发展改革委副主任连维良称政府正大幅减少对外商准入的限制。引发巨大争议的网络评论作者罗天昊受到各方批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150916_us_north_korea_nuclear" target="bbc-mirror">朝鲜核计划：美国警告勿“不负责任挑衅”</a>
-</h2>
-<p>朝鲜宣布已重启宁边核设施运作后，美国白宫警告平壤不要作出“不负责任的挑衅”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_poll_status-quo" target="bbc-mirror">台媒民调称过半民众希望永远维持现状</a>
-</h2>
-<p>台湾媒体所做的一份针对于台湾前途看法的民调说，过半台湾民众希望两岸间永远维持现状。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
