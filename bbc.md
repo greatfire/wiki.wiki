@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_japan_house_councillors_scuffle" target="bbc-mirror">日本参议院通过安保法 议员爆发肢体冲突</a>
+</h2>
+<p>日本国会参议院通过极具争议性的安保法案，在大会最后审议期间议员发生肢体冲突。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_dangue_fever" target="bbc-mirror">台湾单日增600余人感染登革热再创新高</a>
 </h2>
 <p>台湾登革热疫情持续蔓延，最新公布单日新增感染人数622人，再创新高，台南继续处于重灾区状态。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150916_taiwan_election_announcement" target="bbc-mirror">台湾中选会公布总统及立委选举时程</a>
 </h2>
 <p>台湾中央选举委员会决定总统及立法院选举将在明年1月16日同日进行。一些国民党立委据说曾打算用倒阁方式使立法院提前改选，将两项选举时程脱钩错开。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150916_coc_numerous_certifications" target="bbc-mirror">大家谈中国：如何杜绝奇葩证明？</a>
-</h2>
-<p>奇葩证明的出现不是开具机关的错，那些要求老百姓出具奇葩证明的机构才是罪魁祸首。要想杜绝奇葩证明，必须堵住奇葩证明的源头。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
