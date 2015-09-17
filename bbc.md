@@ -75,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>西方动物保护活动人士想出新招数：拿钱给韩国狗狗买命！本周，一批刀口余生的幸运儿飞往美国开始新生活！</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_malaysia_joint_drill" target="bbc-mirror">中国与马来西亚在马六甲海峡首办联合军演</a>
 </h2>
