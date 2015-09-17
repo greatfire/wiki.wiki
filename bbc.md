@@ -21,7 +21,7 @@
 </h2>
 <p>诺贝尔和平奖委员会前秘书长亚格兰德表示，当时委员会决定颁奖给美国总统奥巴马是为了鼓励他，但后来并没有达到预定期望。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
 </h2>
