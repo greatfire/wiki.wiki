@@ -69,7 +69,7 @@
 7月，中国全国人大通过一部国家安全法，其中规定，所有关键基础设施和重要领域信息系统及数据都必须"安全可控"。</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民局局长辞职</a>
 </h2>
