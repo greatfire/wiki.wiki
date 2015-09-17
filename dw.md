@@ -52,7 +52,7 @@
 除了实行更严格的避难申请筛选和遣返制度之外，该草案也计划对那些留在德国的难民提供更多的帮助。比如加强对他们的疫苗免疫措施，帮助避难申请者与保险公司就医疗保险达成协议等等。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYEQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林警方击毙一名袭警伊斯兰主义者</a>
 </h2>
@@ -591,7 +591,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 智利总统巴切莱特已宣布受灾最严重的Coquimbo地区为灾区，并表示将于周四（9月17日）前往这一地区视察。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXgq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民开始涌向克罗地亚</a>
 </h2>
@@ -651,7 +651,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXcn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥习会前夕，奥巴马对中国放狠话</a>
 </h2>
