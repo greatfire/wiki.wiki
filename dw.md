@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GYEQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林警方击毙一名袭警伊斯兰主义者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国警方周四上午接获报案称，一名男子持刀在柏林西部斯潘道区（Spandau）的人行道上威胁过往民众，而且行为举止怪异。四辆警车随后赶到现场。该名男子攻击了其中一名女警，警方随即朝持刀者多次开枪射击。目前尚不清楚的是究竟有多少警察开枪。</p>
+<p>
+警方表示，这名袭警男子经抢救无效身亡。遇袭的女警伤势严重，已被直升机送往医院急救。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18721174/18721167" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18721167_404,00.jpg" alt="Berlin-Spandau Messerattacke auf Polizistin ARCHIVBILD Rafik Y." title="41岁的伊拉克人Rafik Y.因袭警遭到击毙"></a>
+<p>41岁的伊拉克人Rafik Y.因袭警遭到击毙</p>
+</div> 
+<p>
+最高检查官弗尔贝格（Dirk Feuerberg ）表示，袭警的男子是41岁的伊拉克人Rafik Y.，居住在柏林。Rafik Y.在2008年时被斯图加特的一家法院以参与恐怖组织的罪名判处有期徒刑。这名男子还曾涉嫌参与策划谋杀伊拉克总理。他在假释出狱后被强制佩戴电子脚环，但周四早晨却自行将脚环拆除。</p>
+<p>
+弗尔贝格称，这名男子"行为极具攻击性"，不久之前曾在庭审时对法官发出威胁。</p>
+<p>
+他还表示，目前推断这起案件是否具有恐怖主义动机或预谋犯案还为时过早。警方将对他的住所进行搜索，调查是否存在恐怖活动计划。</p>
+
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GYAn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：维吾尔问题的国际化</a>
 </h2>
 <p>
@@ -198,7 +225,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GXwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：什么政府咱都满意！</a>
 </h2>
@@ -747,32 +774,6 @@ rechts
 尽管艾未未已经拿回了护照，但马洛并不认为这位艺术家能在自己的故乡举办类似的展览。"我设想如果他的这些作品被运回中国展出，显然没有这样的可能性。"</p>
 <p>
 艾未未在接受BBC广播专访，被问到是否打算在展览结束后回中国时说：" 我没想到他们会把护照还给我。我有了护照，我是一个自由人，就应该能自由的出入境。我愿意行使这个自由，看看它能让我做什么，而不是把自由放进保险箱里。所以回答你的问题，是的，我会回去。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GXJ3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">600万游客、数万难民 慕尼黑担子重</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）慕尼黑警方为2015啤酒节的到来做好了准备。周二（9月16日），慕尼黑警方在一个新闻发布会上表示，当局决定派出500名警力负责啤酒节举办地的安保秩序。 慕尼黑城市公共活动管理机构负责人布鲁姆-拜尔勒（Wilfried Blume-Beyerle）说，"和历届啤酒节的安保一样，警力都是按正常编制。"</p>
-<p>
-尽管如此，同时抵达慕尼黑火车站的游客和大批难民对慕尼黑城的安全的确会是一个挑战。前两个周末，该城每次都有大约2万难民涌入慕尼黑。据布鲁姆-拜尔勒透露，当局将对难民和游客实行"兵分两路"的政策，分别将两组人从慕尼黑火车站的北出口和南出口疏散。</p>
-<p>
-此外慕尼黑当局认为，德国重新恢复边界管制及将抵达慕尼黑的难民专列转运其他地区安置的措施，将会使过去两周大量难民涌入慕尼黑的画面不再重演。慕尼黑警局副局长维尔纳·费勒（Werner Feiler）表示，"当然如果出现这样的情况，我们也将会做好妥善安排。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18717617/18717594" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18717594_401,00.jpg" alt="Bildergalerie 10 Dinge, an denen Du merkst: Du bist auf dem Oktoberfest" title="大口吃肉、痛快饮酒的慕尼黑啤酒节被蒙上了难民危机的阴影？"></a>
-<p>大口吃肉、痛快饮酒的慕尼黑啤酒节被蒙上了难民危机的阴影？</p>
-</div> <p>
-慕尼黑城市公共活动管理机构负责人布鲁姆-拜尔勒预计，慕尼黑啤酒节本身不会受到任何影响。他认为，难民大批量涌入啤酒节场地的情况是"不现实"的。</p>
-<p>
-第182届慕尼黑啤酒节将于周六（9月19日）开幕，至10月4日结束。预计今年将迎接600万游客。</p>
 
 </p>
 <p>
