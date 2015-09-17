@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>一艘悬挂中华民国国旗的中国大陆游艇在台湾搁浅，船上五人宣称要到关岛寻求政治庇护，正被当局调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
 </h2>
 <p>台湾导演侯孝贤接受BBC中文网专访，谈新片《刺客聂隐娘》，并对如何保持台湾电影特色、大陆电影审查制度等话题发表看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
 </h2>
