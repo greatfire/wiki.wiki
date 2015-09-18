@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
+</h2>
+<p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
 </h2>
 <p>作为英中文化交流年的项目之一，上海时装周组委会策划主办的“创意中国•风尚上海”9月本月15日至18日在伦敦市中心举办系列活动。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国股市监管最高机构、中国证监会周五（1日）宣布，近20家公司因“违法操作”而将被处罚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
 <p>中共反腐机构中纪委网站发布消息称，美国已将潜逃美国的贪污贿赂犯罪嫌疑人杨进军强制遣返中国，此举显示华盛顿正配合北京的肃贪行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_cuba_us_ambassador" target="bbc-mirror">古巴资深外交官出任驻华盛顿大使</a>
-</h2>
-<p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
