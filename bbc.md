@@ -93,7 +93,7 @@
 </h2>
 <p>中国领导人习近平将于今年10月对英国进行国事访问。伦敦金融城市长叶雅伦在香港接受BBC采访，期待中英高层访问为伦敦金融城发展人民币“西方枢纽”添加砝码。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_china_japan_918_84_anniversary" target="bbc-mirror">中国各地纪念“九一八事变”84周年</a>
 </h2>
