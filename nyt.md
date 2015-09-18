@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150918/c18sino-scifi/" target="nyt-mirror">《三体》热令科幻走红，禁忌仍在</a>
+</h2>
+<p>尽管刘慈欣等科幻作家受到国家领导人的褒奖，但官方对利用社交媒体发布有关丧尸、外星人等流言的行为，依旧会强行打压。科幻小说在中国日益普及，引起了国家领导人的关注。本周，国家副主席李源潮与刘慈欣等作家会面，呼吁他们激发年轻人对科学的兴趣和对“实现中国梦的信心”，官方新闻社新华社报道。刘慈欣的作品《三体》最近获得了雨果奖最佳小说奖。尽管国家领导人表扬了这些作家，警方还是一直提醒市民不要利用社交媒体展示自己的想象力。打压网上谣言的活动已导致数人因散播传闻受罚，而那些传闻完全可以媲美一些经典的奇幻和科幻小说里的内容。奥逊·威尔斯(Orson Welles)的广播剧《世界大战》(“War of the W...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150918/cc18migrantjobs/" target="nyt-mirror">德国促使难民尽快就业以融入社会（英文）</a>
 </h2>
 <p>德国正大力促使难民尽快就业，让难民更快融入德国社会，为经济发展做出贡献。亦有民众担忧难民会争抢就业机会，降低工资水平。（中文网欢迎读者试译本文。）                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。                    摘要：22岁的内马图拉·贾西尔2011年逃离阿富汗，绕道伊朗、土耳其，辗转来到德国。在这里，他自学德语，并在当地的一家工厂找到了工...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150916/c16chinasea/" target="nyt-mirror">中国开始在南海美济礁修建飞机跑道</a>
 </h2>
 <p>新的卫星图像显示，中国已经开始在南沙群岛的第三座人工岛开工修建飞机跑道，位于争议海域。西方分析人士认为，这将增强北京在该地区的军事能力。北京——新的卫星图像显示，中国已经开始在南海的第三座人工岛开工修建飞机跑道，这将增强北京在争议海域的军事能力，西方分析人士说。华盛顿的国际战略研究中心(Center for Strategic and International Studies)发布了这些图像，称它们显示中国正在美济礁(Mischief Reef)和渚碧礁(Subi Reef)修建飞机场。美济礁和渚碧礁位于有争议的斯普拉特利群岛（Spratly Islands，中国官方称南沙群岛——译注），原...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150916/cc16bits-facebook/" target="nyt-mirror">Facebook用户不再只能“点赞”了（英文）</a>
-</h2>
-<p>马克·扎克伯格宣布，Facebook将在Like按钮旁边增加一个新按钮，让用户终于可以在点赞之外另有选择。（中文网欢迎读者试译本文。）摘要：Facebook的那个著名的“点赞”按钮，也就是那个竖起的大拇指，今后将不再是用户表达他们态度的唯一选择了。马克·扎克伯格周二说，有的内容，比如中东难民危机，很难让人激起“点赞”的情绪，应该有别的选项。Facebook’s famous “like” button, with its silhouette of a thumbs-up, will soon be accompanied by an alternative: a way to “dislik...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
