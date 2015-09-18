@@ -69,7 +69,7 @@
 </h2>
 <p>在回复BBC中文网的电子邮件中，联合国日内瓦办事处说，有关台湾游客申请参观被拒，应该是“单一事件”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
 </h2>
