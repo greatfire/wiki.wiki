@@ -69,7 +69,7 @@
 </h2>
 <p>英媒9月18日有关中国主要报道分析包括习近平访美前瞻，美联储因中国因素暂缓提息等话题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
 </h2>

@@ -144,6 +144,92 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或考虑出兵叙利亚</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里姆林宫发言人佩斯科夫（Dmitry Peskov）周五否认有关俄罗斯部队已经在叙利亚参与作战的传言，但他表示，若大马士革提出支援要求，俄罗斯将会考虑出兵。</p>
+<p>
+佩斯科夫对记者说:"若俄方收到请求，当然会在双边对话的框架下进行讨论并予以考虑。"</p>
+<p>
+叙利亚外长穆阿利姆（Walid al-Moallem）周四在接受叙利亚电视台访问时表示，叙利亚军队还有能力自行作战，目前需要的是更多俄罗斯提供的弹药和更精良的武器。他还透露，俄罗斯已经"加紧步伐"提供上述物资。穆阿利姆否认俄罗斯军队正与叙利亚政府军并肩作战。但他表示，叙利亚政府将会在"必要时"请求俄罗斯出兵。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%BF%90%E8%BE%93%E6%9C%BA%E9%99%8D%E8%90%BD%E5%8F%99%E5%88%A9%E4%BA%9A/a-18710633" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯运输机降落叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国担心俄罗斯会对叙利亚进行军事干涉。与此同时，美俄政府在对待阿萨德政权问题上相互靠拢。俄罗斯运输机周六降落在叙利亚拉塔基亚。连日来有传言指出，俄罗斯正在当地设立据点。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E8%AD%A6%E5%91%8A%E8%8E%AB%E6%96%AF%E7%A7%91-%E5%9F%BA%E7%A4%BE%E7%9B%9F%E5%88%99%E4%B8%8E%E6%99%AE%E4%BA%AC%E6%B1%82%E5%90%88%E4%BD%9C/a-18710871" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长警告莫斯科 基社盟则与普京求合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国外长施泰因迈尔担心，俄罗斯加强对叙利亚的军事干预，将加剧该中东国家的局势不稳。基社盟主席泽霍费尔则表示，愿在叙利亚问题上加强与普京合作。
+(12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯否认扩大叙利亚军事部署</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对之前有关俄罗斯在叙利亚的军事活动日益增加的消息，俄罗斯方面予以反驳。几天来，各方都在猜测俄罗斯会以什么方式扩充在叙利亚的军事部署。如今，俄外长拉夫罗夫称，俄罗斯没有在叙利亚加大军事部署的计划。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄在叙军事活动增加 北约表忧虑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北约秘书长斯托滕贝格对俄罗斯在叙利亚的军事活动表示忧虑。德国对军事干预叙利亚冲突的做法提出整体质疑。英法则考虑实施空袭。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
+(06.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+自叙利亚2009年爆发骚乱并演变为内战以来，俄罗斯始终支持叙利亚总统阿萨德。莫斯科声称，阿萨德及其政府是对抗"伊斯兰国"（IS）的壁垒，应该予以支援。</p>
+<p>
+美国白宫周四表示，美方准备与俄罗斯就在叙利亚的军事行动进行磋商。美国认为俄罗斯正试图在叙利亚拉塔基亚（Latakia)空军基地进行军事部署，并警告俄罗斯，若继续向阿萨德政权提供装备，将会延长叙利亚境内的冲突。</p>
+<p>
+路透社周五援引两名美国官员指出，数架俄罗斯战斗机被目击出现在叙利亚空域。此一情况显示出俄罗斯可能如华盛顿所担心的那般，正在叙利亚扩大军事部署。其中一名不愿具名的美国官员透露，四架俄罗斯战斗机出现在靠近拉塔基亚的叙利亚空域。</p>
+
+<p>
+<b>美国欲了解俄罗斯"企图"</b></p>
+<p>
+在美国国务卿克里表示，白宫希望尽快与俄罗斯进行军事对话后，俄罗斯外交部周五回应称，该国已经作好与美国就叙利亚问题进行会谈的准备。俄外交部发言人萨卡洛娃（Maria Zakharova）表示："我们从未拒绝与美国对话。俄方对所有涉及共同利益的议题持开放态度，包括叙利亚问题。"</p>
+<p>
+美国国务卿克里称，美国愿意进行讨论，但首先希望先了解俄罗斯对叙利亚的意图。正在伦敦出访的克里表示，美国总统奥巴马相信，在美国致力与盟国共同解决不断恶化的叙利亚危机时，同俄罗斯的军事对话是"重要的下一步"。自莫斯科2014年并吞克里米亚半岛以来，美国几乎暂停了所有与俄罗斯的军事对话。</p>
+<p>
+与此同时，俄罗斯联邦安全总局第一副局长斯米尔诺夫（Sergei Smirnov）周五称，约2400名俄罗斯人正与"伊斯兰国"武装分子作战。斯米尔诺夫对俄新社表示，可能约有3000名来自前苏联的中亚人参加战斗。在谈及难民问题时，他还表示，从中东不断涌向欧洲的难民对俄罗斯构成了潜在的"极大威胁"。</p>
+<p>
+"有关莫斯科对叙利亚的局势导致负面效应，尤其是难民潮增加的说法是不真实的。伊斯兰国在该地区的扩张才是真正的原因。"</p>
+<p>
+斯米尔诺夫还说，"有些国家试图回避"打击恐怖主义的国际合作。俄罗斯周四曾呼吁美国及其盟国，作为"伙伴"协助叙利亚政府对抗"伊斯兰国"。</p>
+
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GYnR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：艾未未从沃霍尔那里学了什么？</a>
 </h2>
 <p>
@@ -382,7 +468,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYb0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联秘书长身陷腐败丑闻</a>
 </h2>
@@ -403,7 +489,7 @@ rechts
 瓦尔克一再表示他与腐败丑闻无关，但却无法让众人信服。最新的一次有关国际足联的腐败案调查是美国司法部门调查2010年世界杯主办国南非向中北美洲及加勒比海足球协会汇出的一笔高达1000万美元的汇款。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYSf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军方主张舰机接近南海争议岛礁</a>
 </h2>
@@ -731,39 +817,6 @@ rechts
 他还表示，目前推断这起案件是否具有恐怖主义动机或预谋犯案还为时过早。警方将对他的住所进行搜索，调查是否存在恐怖活动计划。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GYAn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：维吾尔问题的国际化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在造成20人死亡、120人受伤的曼谷爆炸案发生近一个月之后，泰国警方本周表示，该恐怖袭击与偷渡维吾尔人非法入境的人贩子网络有关。泰国警察总长颂育（Somyot Poompanmoung）表示，由于泰国警方摧毁了偷渡网络组织，所以这些人愤怒了。然而《法兰克福汇报》（FAZ）周四发表的一篇文章指出，表现上看起来，这种解释的逻辑似乎也说得通，但是泰国当局不情愿承认的一个重要背景，那就是一年前109名维吾尔人被引渡回中国，也许才是该案最值得关注的。</p>
-<p>
-作者写道："对于曼谷当局来说，指出人口贩卖团伙的作案背景肯定不像讨论遣返引渡这样的棘手外交话题那么尴尬。"2014年3月，泰国警方在该国南部一举抓获了数百名非法入境的维吾尔人，泰国对待这些人的方式令人费解。先是让173人如愿以偿地去了"保护国"土耳其，然后却在4月份将109人遣返中国。</p>
-<p>
-文章接着讲述道："人权人士指出，在中国，维吾尔人被普遍置于恐怖主义的嫌疑之下，这些如果被遣返，可能会面临酷刑、虐待甚至死刑的威胁。在这种背景下，泰国方面将这些偷渡的维吾尔人头蒙黑布，双手铐起来送上遣返回中国的飞机，不仅仅引起了国际组织的批评，还直接导致泰国驻伊斯坦布尔大使馆遭到暴力破坏。"</p>
-<p>
-《法兰克福汇报》驻新加坡记者的这篇报道还指出，泰国警方宣扬的"人贩子团伙报复理论"另外的一个漏洞在于，如果只是旨在报复警方破坏了他们的偷渡生意，那为什么袭击偏偏要针对在旅游胜地四面佛观光的中国游客。"生活在曼谷的IHS公司安全问题专家戴维斯（Anthony Davis）因此认为，曼谷爆炸案可能是蛇头团伙和在政治上同情维吾尔人并且与土耳其有联系的某个组织联合谋划的。"</p>
-<p>
-在这种背景下可以看出，维吾尔问题如今已经发展到一种更大的规模。文章强调："对于地区问题专家来说，维吾尔人参与任何（恐怖袭击）案件都是一种令人不安的发展态势。因为这次曼谷爆炸案是近年来首次有维吾尔人参与中国国境以外的恐怖袭击中。……因为在这之前，那些致力于建立一个独立的'东土耳其斯坦'的维吾尔分离主义者们一直都被视为纯中国问题。然而这次是该问题第一次波及到另一个国家以及那里的游客。"文章最后还援引美国加利福尼亚波莫纳学院（Pomona College）的维吾尔问题学者格拉德尼（Dru Gladney）的观点写道，这样一种"令人担忧"的冲突升级局面可能会给中国政府提供继续加强打压维吾尔人的借口。</p>
-<p>
-<b>空气污染"死刑"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18720949/18385477" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18385477_404,00.jpg" alt="Sandsturm in Peking" title="空气污染造成的死亡人数中国最高"></a>
-<p>空气污染造成的死亡人数中国最高</p>
-</div>
-<p>《新苏黎世报》（NZZ）周四发表的一篇报道以非同寻常的叙述方式对空气中的"健康杀手"拉响了警钟。作者将空气中有害物质导致的死亡称作"死刑"。全世界每年有大约330万人死于空气污染造成的后果，这是位于德国美因茨的马普化学研究所（Max-Planck-Institut）研究员领导的一个国际团队得出的科研结果。如果将空气污染导致的死亡比作死刑的话，那么"被执行死刑"人数最高的就是在中国。</p>
-<p>
-文章写道："因空气污染造成的后果而死亡的人数在中国最多（136万），印度次之（65万）。在这两个国家居民生活排放的有害物质扮演着重要角色，比如用于做饭或取暖用的木柴。"</p>
-<p>
-在中国农村，仍然有不少人使用木柴生火做饭，这种生活方式给环境和健康造成的危害比人们想象的更大。《新苏黎世报》的文章指出："这些有害物质有些可能是从室内排出来的，而在那之前它已经（对身处室内的人）造成了更长时间的危害，而在释放到户外的大气中之后，它们还会继续对人口死亡率造成影响。所以，要避免明火炊具产生的烟雾的危害性，仅仅将其排到户外是不够的。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
