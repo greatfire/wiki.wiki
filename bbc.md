@@ -33,7 +33,7 @@
 </h2>
 <p>中国股市监管最高机构、中国证监会周五（1日）宣布，近20家公司因“违法操作”而将被处罚。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>牙买加。传说中，这种朗姆酒非常烈性，男孩子喝了可能会与父亲动手、对母亲非礼！好奇的记者决定去探个究竟……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150918_britain_focus_rugby_ellis" target="bbc-mirror">漫话英伦：是谁发明了橄榄球运动？</a>
 </h2>
