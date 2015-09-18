@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
+</h2>
+<p>中国股市监管最高机构、中国证监会周五（1日）宣布，近20家公司因“违法操作”而将被处罚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
 </h2>
 <p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_china_us_seatle_xi" target="bbc-mirror">习近平访美首站西雅图将参观波音和微软</a>
 </h2>
 <p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
-</h2>
-<p>BBC科技记者罗瑞带机器人哈里到BBC广播大厦参观并接受采访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
