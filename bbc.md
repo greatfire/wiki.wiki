@@ -27,7 +27,7 @@
 </h2>
 <p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150918_press_xi_rates_burma" target="bbc-mirror">英媒：习访美恐被冷落· 缓调息惧中国因素</a>
 </h2>
