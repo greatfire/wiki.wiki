@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150918_britain_focus_rugby_ellis" target="bbc-mirror">漫话英伦：是谁发明了橄榄球运动？</a>
+</h2>
+<p>一个英国少年踢足球时脑子一热抱起球就跑，橄榄球运动从此诞生。历史事实还是传奇故事？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150918_coc_rubbish_classification" target="bbc-mirror">大家谈中国：垃圾分类也是公民的素质教育</a>
 </h2>
 <p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_china_yacht_suspect" target="bbc-mirror">中国“异议人士”搁浅台湾引“共谍”疑云　</a>
 </h2>
 <p>一艘悬挂中华民国国旗的中国大陆游艇在台湾搁浅，船上五人宣称要到关岛寻求政治庇护，正被当局调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
-</h2>
-<p>台湾导演侯孝贤接受BBC中文网专访，谈新片《刺客聂隐娘》，并对如何保持台湾电影特色、大陆电影审查制度等话题发表看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
