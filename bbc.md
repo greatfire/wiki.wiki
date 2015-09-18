@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
+</h2>
+<p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_vid_japan_security_bill" target="bbc-mirror">视频：日本参议院通过安保法案</a>
 </h2>
 <p>在反对者出计拖延和议员发生争执后，日本参议院通过了行使集体自卫权的安保法案，日本将可以自二战以来于法律依据下派兵海外。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>BBC向读者介绍新任澳大利亚总理特恩布尔为何在中国有个“糖包”昵称。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
 </h2>
 <p>这是中国在美国建设的第一个高速铁路项目，链接美国内华达州拉斯维加斯到加州胜利谷和帕姆代尔，最终到洛杉矶，全长370公里，预计总投资额127亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_fifa_secretary_suspended" target="bbc-mirror">国际足联秘书长被无限期停职</a>
-</h2>
-<p>在一系列贪污受贿的指控之后，国际足联（FIFA）秘书长杰罗姆·瓦尔克（Jerome Valcke）被无限期停职。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
