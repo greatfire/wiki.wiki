@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>BBC向读者介绍新任澳大利亚总理特恩布尔为何在中国有个“糖包”昵称。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国领导人习近平将于今年10月对英国进行国事访问。伦敦金融城市长叶雅伦在香港接受BBC采访，期待中英高层访问为伦敦金融城发展人民币“西方枢纽”添加砝码。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_china_japan_918_84_anniversary" target="bbc-mirror">中国各地纪念“九一八事变”84周年</a>
 </h2>
