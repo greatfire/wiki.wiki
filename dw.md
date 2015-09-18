@@ -82,7 +82,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的政治体制</a>
 </h2>
@@ -129,7 +129,7 @@ rechts
 德国的政治体制是通过让社会团体、工会组织和利益集团的参与来维护其社会利益，所有公民都可以加入这些组织。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟避难申请人数飙升 逾30%在德国</a>
 </h2>
@@ -166,7 +166,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYco?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冷战解密 中情局公开总统简报</a>
 </h2>
@@ -525,7 +525,7 @@ rechts
 <p>截止至周四晚间，仍有数千名难民滞留在奥地利古城萨尔斯堡。他们途径匈牙利来到奥地利，希望继续前往德国。上周末，德国恢复了南部与奥地利接壤地区的边境检查，奥地利随后也效仿了德国的做法。目前，德国联邦警察还在连接捷克和德国的主要交通干线上设立了边境检查。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYHq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津滨海两官员落马被指“疯狂敛财”</a>
 </h2>
