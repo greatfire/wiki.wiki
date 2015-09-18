@@ -63,13 +63,13 @@
 </h2>
 <p>一个英国少年踢足球时脑子一热抱起球就跑，橄榄球运动从此诞生。历史事实还是传奇故事？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150918_coc_rubbish_classification" target="bbc-mirror">大家谈中国：垃圾分类也是公民的素质教育</a>
 </h2>
 <p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_lord-mayor_cityoflondon_hk_rmb_offshorehub" target="bbc-mirror">伦敦金融城市长称期待高层访问注入新活力</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
