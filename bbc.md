@@ -21,13 +21,13 @@
 </h2>
 <p>中共反腐机构中纪委网站发布消息称，美国已将潜逃美国的贪污贿赂犯罪嫌疑人杨进军强制遣返中国，此举显示华盛顿正配合北京的肃贪行动。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_cuba_us_ambassador" target="bbc-mirror">古巴资深外交官出任驻华盛顿大使</a>
 </h2>
 <p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>国际货币基金组织发言人赖斯说，中国继续改进数据质量以反映他们迅速转变的经济机构，这一点很重要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_vid_croatia_migrants" target="bbc-mirror">视频·：移民冲破克罗地亚警察防线</a>
 </h2>
