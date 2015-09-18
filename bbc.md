@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
+</h2>
+<p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
 </h2>
 <p>中国股市监管最高机构、中国证监会周五（1日）宣布，近20家公司因“违法操作”而将被处罚。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150917_cameron_liu_yandong" target="bbc-mirror">卡梅伦见刘延东称英中关系经历可贵一年</a>
 </h2>
 <p>英国首相卡梅伦在唐宁街十号与中国副总理刘延东会晤，刘此行为习近平十月首次英国国是访问做准备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_china_us_seatle_xi" target="bbc-mirror">习近平访美首站西雅图将参观波音和微软</a>
-</h2>
-<p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
