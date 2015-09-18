@@ -21,7 +21,7 @@
 </h2>
 <p>虽然日本在野党派和很多民众的强烈反对，安倍政府在当地时间周六（9月19日）凌晨通过了安保法案。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>

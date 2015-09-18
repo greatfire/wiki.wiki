@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或“考虑出兵叙利亚”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里姆林宫发言人佩斯科夫（Dmitry Peskov）周五否认有关俄罗斯部队已经在叙利亚参与作战的传言，但他表示，若大马士革提出支援要求，俄罗斯将会考虑出兵。</p>
+<p>
+佩斯科夫对记者说:"若俄方收到请求，当然会在双边对话的框架下进行讨论并予以考虑。"</p>
+<p>
+叙利亚外长穆阿利姆（Walid al-Moallem）周四在接受叙利亚电视台访问时表示，叙利亚军队还有能力自行作战，目前需要的是更多俄罗斯提供的弹药和更精良的武器。他还透露，俄罗斯已经"加紧步伐"提供上述物资。穆阿利姆否认俄罗斯军队正与叙利亚政府军并肩作战。但他表示，叙利亚政府将会在"必要时"请求俄罗斯出兵。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%BF%90%E8%BE%93%E6%9C%BA%E9%99%8D%E8%90%BD%E5%8F%99%E5%88%A9%E4%BA%9A/a-18710633" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯运输机降落叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国担心俄罗斯会对叙利亚进行军事干涉。与此同时，美俄政府在对待阿萨德政权问题上相互靠拢。俄罗斯运输机周六降落在叙利亚拉塔基亚。连日来有传言指出，俄罗斯正在当地设立据点。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E8%AD%A6%E5%91%8A%E8%8E%AB%E6%96%AF%E7%A7%91-%E5%9F%BA%E7%A4%BE%E7%9B%9F%E5%88%99%E4%B8%8E%E6%99%AE%E4%BA%AC%E6%B1%82%E5%90%88%E4%BD%9C/a-18710871" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长警告莫斯科 基社盟则与普京求合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国外长施泰因迈尔担心，俄罗斯加强对叙利亚的军事干预，将加剧该中东国家的局势不稳。基社盟主席泽霍费尔则表示，愿在叙利亚问题上加强与普京合作。
+(12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯否认扩大叙利亚军事部署</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对之前有关俄罗斯在叙利亚的军事活动日益增加的消息，俄罗斯方面予以反驳。几天来，各方都在猜测俄罗斯会以什么方式扩充在叙利亚的军事部署。如今，俄外长拉夫罗夫称，俄罗斯没有在叙利亚加大军事部署的计划。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄在叙军事活动增加 北约表忧虑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北约秘书长斯托滕贝格对俄罗斯在叙利亚的军事活动表示忧虑。德国对军事干预叙利亚冲突的做法提出整体质疑。英法则考虑实施空袭。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
+(06.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+自叙利亚2009年爆发骚乱并演变为内战以来，俄罗斯始终支持叙利亚总统阿萨德。莫斯科声称，阿萨德及其政府是对抗"伊斯兰国"（IS）的壁垒，应该予以支援。</p>
+<p>
+美国白宫周四表示，美方准备与俄罗斯就在叙利亚的军事行动进行磋商。美国认为俄罗斯正试图在叙利亚拉塔基亚（Latakia)空军基地进行军事部署，并警告俄罗斯，若继续向阿萨德政权提供装备，将会延长叙利亚境内的冲突。</p>
+<p>
+路透社周五援引两名美国官员指出，数架俄罗斯战斗机被目击出现在叙利亚空域。此一情况显示出俄罗斯可能如华盛顿所担心的那般，正在叙利亚扩大军事部署。其中一名不愿具名的美国官员透露，四架俄罗斯战斗机出现在靠近拉塔基亚的叙利亚空域。</p>
+
+<p>
+<b>美国欲了解俄罗斯"企图"</b></p>
+<p>
+在美国国务卿克里表示，白宫希望尽快与俄罗斯进行军事对话后，俄罗斯外交部周五回应称，该国已经作好与美国就叙利亚问题进行会谈的准备。俄外交部发言人萨卡洛娃（Maria Zakharova）表示："我们从未拒绝与美国对话。俄方对所有涉及共同利益的议题持开放态度，包括叙利亚问题。"</p>
+<p>
+美国国务卿克里称，美国愿意进行讨论，但首先希望先了解俄罗斯对叙利亚的意图。正在伦敦出访的克里表示，美国总统奥巴马相信，在美国致力与盟国共同解决不断恶化的叙利亚危机时，同俄罗斯的军事对话是"重要的下一步"。自莫斯科2014年并吞克里米亚半岛以来，美国几乎暂停了所有与俄罗斯的军事对话。</p>
+<p>
+与此同时，俄罗斯联邦安全总局第一副局长斯米尔诺夫（Sergei Smirnov）周五称，约2400名俄罗斯人正与"伊斯兰国"武装分子作战。斯米尔诺夫对俄新社表示，可能约有3000名来自前苏联的中亚人参加战斗。在谈及难民问题时，他还表示，从中东不断涌向欧洲的难民对俄罗斯构成了潜在的"极大威胁"。</p>
+<p>
+"有关莫斯科对叙利亚的局势导致负面效应，尤其是难民潮增加的说法是不真实的。伊斯兰国在该地区的扩张才是真正的原因。"</p>
+<p>
+斯米尔诺夫还说，"有些国家试图回避"打击恐怖主义的国际合作。俄罗斯周四曾呼吁美国及其盟国，作为"伙伴"协助叙利亚政府对抗"伊斯兰国"。</p>
+
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GYnR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：艾未未从沃霍尔那里学了什么？</a>
 </h2>
 <p>
@@ -702,60 +788,6 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 但对于许多人来说，这个公司的增长历程和企业的成功故事仍具号召力。许多券商的目标价位都高于该公司股票目前的水平。像香港汇丰银行曾弛（Chi Tsang 音）这样的分析师都看好阿里巴巴的股票。</p>
 <p>
 他认为："我们目前只是陷入了一种消极情绪的漩涡中，人们不喜欢中国……所以说阿里巴巴'上市失败'，让情况雪上加霜……实际上它的股票很便宜，非常便宜。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GY5T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：北京要求美国科技公司作出承诺</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据《纽约时报》报道，知情人透露，今年夏天，北京向一些美国在华企业分发了一份文件，要求其承诺不损害中国国家安全、在中国境内保存中国用户的数据。</p>
-<p>
-此外，该文件还要求企业承诺产品"安全可控"。行业团体称，这是该领域的一句行话，可以借此迫使企业建立允许第三方访问系统的"后门"，提供加密密钥，甚至交出源代码。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E5%BC%BA%E5%9B%BD%E8%BF%98%E6%98%AF%E7%BD%91%E7%BB%9C%E7%9B%91%E6%8E%A7/a-18480546" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“软件强国”还是网络监控？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国计划推进国产软件的发展和应用，以提高数据安全系数。然而这一政策路线引起西方不满，外国信息技术企业未来在中国的业务将面临更多困难。此外，北京当局利用网络空间安全来压缩言论自由空间的做法也引起担忧。 (28.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%88%B6%E5%AE%9A%E5%8F%8D%E6%81%90%E6%B3%95-%E5%A4%96%E5%9B%BD%E4%BC%81%E4%B8%9A%E6%8B%85%E5%BF%83%E5%95%A5/a-18285420" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国制定反恐法 外国企业担心啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国正在着手制定一部内容广泛的反恐法案，其中要求科技企业配合安全部门，在产品中安装“后门”。许多企业认为，今后在世界第二大经济体做生意可能会更加麻烦。 (27.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E7%BD%91%E7%BB%9C%E5%B0%81%E9%94%81%E9%98%BB%E7%A2%8D%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E4%B8%9A%E5%8A%A1/a-18251892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟商会：网络封锁阻碍在华欧企业务</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国政府对于互联网的控制不断收紧。数周以来，用于绕过网络封锁的翻墙软件遭到严重干扰。如今欧盟商会也发出了抱怨，表示在华欧洲企业的运营因网络封锁而受到负面影响。 (12.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>下周，北京计划在西雅图举办一场科技论坛。中国国家主席习近平将出席论坛。《纽约时报》报道称，目前还不清楚是否有哪家被邀请参加西雅图科技论坛的公司收到了上述承诺书。</p>
-<p>
-上月，路透社援引消息人士报道，中国已重启今年初暂缓的银行业网络安全新规制定工作。</p>
-<p>
-据报道，这一新规要求中国的银行购买国内厂家的IT设备，西方IT供货商要提交源代码。外国商业游说团体、美国和欧洲政府对此作出强烈抗议。</p>
-<p>
-中方于4月暂停推进制定新规的计划，表示将权衡来自国内银行的反馈。中方暂停的举动被视为奥巴马政府的一项外交胜利，因为这一举动是在美国财长雅各布·卢、商务部长普里茨克访问北京后不久做出的。</p>
-<p>
-7月，中国全国人大通过一部国家安全法，其中规定，所有关键基础设施和重要领域信息系统及数据都必须"安全可控"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
