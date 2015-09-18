@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
+</h2>
+<p>这是中国在美国建设的第一个高速铁路项目，链接美国内华达州拉斯维加斯到加州胜利谷和帕姆代尔，最终到洛杉矶，全长370公里，预计总投资额127亿美元。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_imf_china_data" target="bbc-mirror">IMF呼吁中国继续改革经济数据准确度</a>
 </h2>
 <p>国际货币基金组织发言人赖斯说，中国继续改进数据质量以反映他们迅速转变的经济机构，这一点很重要。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150917_fooc_korea_dogs" target="bbc-mirror">记者来鸿：挽救韩国狗  免成盘中餐</a>
 </h2>
 <p>西方动物保护活动人士想出新招数：拿钱给韩国狗狗买命！本周，一批刀口余生的幸运儿飞往美国开始新生活！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_china_malaysia_joint_drill" target="bbc-mirror">中国与马来西亚在马六甲海峡首办联合军演</a>
-</h2>
-<p>中国与马来西亚联合军演展开。这是中国迄今为止与东盟国家举行的最大规模双边联合军事演习。中国强调不针对第三方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
