@@ -45,7 +45,7 @@
 </h2>
 <p>BBC向读者介绍新任澳大利亚总理特恩布尔为何在中国有个“糖包”昵称。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
 </h2>
