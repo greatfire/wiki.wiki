@@ -45,7 +45,7 @@
 </h2>
 <p>数以千计的移民9月17日试图冲破克罗地亚警察防线。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_rates" target="bbc-mirror">美联储暂不加息 关注中国和新兴市场</a>
 </h2>
