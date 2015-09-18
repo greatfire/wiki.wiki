@@ -69,7 +69,7 @@
 </h2>
 <p>美国国防部官员首次证实，美国军舰迄今没有进入中国最近在南中国海主权有争议海域人造岛礁的12海里以内。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150917_cameron_liu_yandong" target="bbc-mirror">卡梅伦见刘延东称英中关系经历可贵一年</a>
 </h2>
