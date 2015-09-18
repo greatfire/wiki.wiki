@@ -21,7 +21,7 @@
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
