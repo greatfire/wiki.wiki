@@ -27,7 +27,7 @@
 </h2>
 <p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
 </h2>
