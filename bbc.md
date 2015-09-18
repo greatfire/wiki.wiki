@@ -21,7 +21,7 @@
 </h2>
 <p>虽然日本在野党派和很多民众的强烈反对，安倍政府在当地时间周六（9月19日）凌晨通过了安保法案。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150918_press_xi_rates_burma" target="bbc-mirror">英媒：习访美恐被冷落· 缓调息惧中国因素</a>
 </h2>

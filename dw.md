@@ -101,7 +101,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYnR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：艾未未从沃霍尔那里学了什么？</a>
 </h2>
@@ -134,7 +134,7 @@
 况且，也不应过高估计股市对于中国的意义，作者指出："虽然85%的股票都掌握在私人股民的手中，但是股票投资在中国居民家庭财富中所占的平均比例只有10%左右--这一比例在西方国家是30%到40%。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYmR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业将首次在美参与建造高铁</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 <i>德国之声专栏作者泽林已经在北京生活了20年。</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYaB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩飞龙：上海是中国最腐败的城市</a>
 </h2>
