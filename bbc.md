@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_hkfa_fifa_formal_investigation" target="bbc-mirror">香港足总正式接获国际足联纪律调查通知</a>
+</h2>
+<p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
 <p>中共反腐机构中纪委网站发布消息称，美国已将潜逃美国的贪污贿赂犯罪嫌疑人杨进军强制遣返中国，此举显示华盛顿正配合北京的肃贪行动。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>数以千计的移民9月17日试图冲破克罗地亚警察防线。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_rates" target="bbc-mirror">美联储暂不加息 关注中国和新兴市场</a>
 </h2>
 <p>考虑到全球经济疲弱以及美国持续的低通胀，美联储将联邦基金利率维持在现有水平，暂不加息。担心之一是中国是否有更急速放缓的风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_migrants_croatia" target="bbc-mirror">数以千计移民冲破克罗地亚警察防线</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150917_trailer_google_hangout" target="bbc-mirror">视频讨论：习近平访美能缓和中美关系吗？</a>
 </h2>
 <p>中国国家主席习近平将于9月22日至25日对美国进行国事访问。BBC中文网举行一个Google Hangout视频讨论会，邀请多位学者和评论员共同分析习近平此次访美对中美关系可能产生影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
-</h2>
-<p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
