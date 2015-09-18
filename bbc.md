@@ -33,7 +33,7 @@
 </h2>
 <p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国股市监管最高机构、中国证监会周五（1日）宣布，近20家公司因“违法操作”而将被处罚。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
 </h2>

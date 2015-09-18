@@ -435,7 +435,7 @@ rechts
 <i>德国之声专栏作者泽林已经在北京生活了20年。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYaB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩飞龙：上海是中国最腐败的城市</a>
 </h2>
