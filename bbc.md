@@ -51,7 +51,7 @@
 </h2>
 <p>在一系列贪污受贿的指控之后，国际足联（FIFA）秘书长杰罗姆·瓦尔克（Jerome Valcke）被无限期停职。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_imf_china_data" target="bbc-mirror">IMF呼吁中国继续改革经济数据准确度</a>
 </h2>
