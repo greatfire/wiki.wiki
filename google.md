@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
+<li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
     <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
     </ul>
