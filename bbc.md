@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_vid_japan_security_bill" target="bbc-mirror">视频：日本参议院通过安保法案</a>
+</h2>
+<p>在反对者出计拖延和议员发生争执后，日本参议院通过了行使集体自卫权的安保法案，日本将可以自二战以来于法律依据下派兵海外。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_hungary_migrants_new" target="bbc-mirror">匈牙利不满克罗地亚改变主意送走移民</a>
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>一个英国少年踢足球时脑子一热抱起球就跑，橄榄球运动从此诞生。历史事实还是传奇故事？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150918_coc_rubbish_classification" target="bbc-mirror">大家谈中国：垃圾分类也是公民的素质教育</a>
 </h2>
 <p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_lord-mayor_cityoflondon_hk_rmb_offshorehub" target="bbc-mirror">伦敦金融城市长称期待高层访问注入新活力</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_fifa_secretary_suspended" target="bbc-mirror">国际足联秘书长被无限期停职</a>
 </h2>
 <p>在一系列贪污受贿的指控之后，国际足联（FIFA）秘书长杰罗姆·瓦尔克（Jerome Valcke）被无限期停职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_imf_china_data" target="bbc-mirror">IMF呼吁中国继续改革经济数据准确度</a>
-</h2>
-<p>国际货币基金组织发言人赖斯说，中国继续改进数据质量以反映他们迅速转变的经济机构，这一点很重要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
