@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
+</h2>
+<p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
 </h2>
 <p>牙买加。传说中，这种朗姆酒非常烈性，男孩子喝了可能会与父亲动手、对母亲非礼！好奇的记者决定去探个究竟……</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
 </h2>
 <p>诺贝尔和平奖委员会前秘书长亚格兰德表示，当时委员会决定颁奖给美国总统奥巴马是为了鼓励他，但后来并没有达到预定期望。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_taiwan_china_yacht_suspect" target="bbc-mirror">中国“异议人士”搁浅台湾引“共谍”疑云　</a>
-</h2>
-<p>一艘悬挂中华民国国旗的中国大陆游艇在台湾搁浅，船上五人宣称要到关岛寻求政治庇护，正被当局调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
