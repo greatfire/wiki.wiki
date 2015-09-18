@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过安保法允派兵海外</a>
+</h2>
+<p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_imf_china_data" target="bbc-mirror">IMF呼吁中国继续改革经济数据准确度</a>
 </h2>
 <p>国际货币基金组织发言人赖斯说，中国继续改进数据质量以反映他们迅速转变的经济机构，这一点很重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_vid_croatia_migrants" target="bbc-mirror">视频·：移民冲破克罗地亚警察防线</a>
-</h2>
-<p>数以千计的移民9月17日试图冲破克罗地亚警察防线。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
