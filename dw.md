@@ -48,7 +48,7 @@
 况且，也不应过高估计股市对于中国的意义，作者指出："虽然85%的股票都掌握在私人股民的手中，但是股票投资在中国居民家庭财富中所占的平均比例只有10%左右--这一比例在西方国家是30%到40%。"</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYmR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业将首次在美参与建造高铁</a>
 </h2>
@@ -255,7 +255,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYb0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联秘书长身陷腐败丑闻</a>
 </h2>
@@ -276,7 +276,7 @@ rechts
 瓦尔克一再表示他与腐败丑闻无关，但却无法让众人信服。最新的一次有关国际足联的腐败案调查是美国司法部门调查2010年世界杯主办国南非向中北美洲及加勒比海足球协会汇出的一笔高达1000万美元的汇款。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYSf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军方主张舰机接近南海争议岛礁</a>
 </h2>
