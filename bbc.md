@@ -45,7 +45,7 @@
 </h2>
 <p>英媒9月18日有关中国主要报道分析包括习近平访美前瞻，美联储因中国因素暂缓提息等话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>九一八事变84周年，事发地沈阳举办撞钟鸣警仪式，中国各地也举办鸣放警笛等纪念活动。香港保钓人士集会反对安保法，焚烧日本太阳旗图片抗议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_hkfa_fifa_formal_investigation" target="bbc-mirror">香港足总正式接获国际足联纪律调查通知</a>
 </h2>
