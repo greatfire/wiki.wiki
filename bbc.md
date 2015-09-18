@@ -27,19 +27,19 @@
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过安保法允派兵海外</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation" target="bbc-mirror">日本通过允许出兵海外的安保法</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英媒9月18日有关中国主要报道分析包括习近平访美前瞻，美联储因中国因素暂缓提息等话题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
 </h2>
