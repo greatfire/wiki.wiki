@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
+</h2>
+<p>中共反腐机构中纪委网站发布消息称，美国已将潜逃美国的贪污贿赂犯罪嫌疑人杨进军强制遣返中国，此举显示华盛顿正配合北京的肃贪行动。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_cuba_us_ambassador" target="bbc-mirror">古巴资深外交官出任驻华盛顿大使</a>
 </h2>
 <p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>考虑到全球经济疲弱以及美国持续的低通胀，美联储将联邦基金利率维持在现有水平，暂不加息。担心之一是中国是否有更急速放缓的风险。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_migrants_croatia" target="bbc-mirror">数以千计移民冲破克罗地亚警察防线</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150917_us_fed_interest" target="bbc-mirror">美联储可能加息在即  中国称影响有限</a>
 </h2>
 <p>美联储17日将宣布是否决定加息。此前官员表示，若美联储加息会给中国经济带来影响，但影响是有限的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_jeb_bush_thatcher_dollar" target="bbc-mirror">杰布希望10美元钞票印撒切尔夫人头像</a>
-</h2>
-<p>美国共和党总统参选人杰布·布什建议把英国前首相撒切尔夫人选作10美元钞票的头像。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
