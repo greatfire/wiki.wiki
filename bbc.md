@@ -39,7 +39,7 @@
 </h2>
 <p>这些人在接近塞尔维亚边界的两个克罗地亚地方 - 托瓦尔尼克和比兹丹在烈日当空下站立多个小时后，冲破警方的防线。记者说他们希望前往德国。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_navy" target="bbc-mirror">美军首次证实未进入中国新造岛礁12海里</a>
 </h2>
