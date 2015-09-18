@@ -75,7 +75,7 @@
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
 </h2>
