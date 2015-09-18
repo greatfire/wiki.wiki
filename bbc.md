@@ -33,7 +33,7 @@
 </h2>
 <p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>九一八事变84周年，事发地沈阳举办撞钟鸣警仪式，中国各地也举办鸣放警笛等纪念活动。香港保钓人士集会反对安保法，焚烧日本太阳旗图片抗议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_hkfa_fifa_formal_investigation" target="bbc-mirror">香港足总正式接获国际足联纪律调查通知</a>
 </h2>
