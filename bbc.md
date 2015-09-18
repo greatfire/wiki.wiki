@@ -39,7 +39,7 @@
 </h2>
 <p>这是中国在美国建设的第一个高速铁路项目，链接美国内华达州拉斯维加斯到加州胜利谷和帕姆代尔，最终到洛杉矶，全长370公里，预计总投资额127亿美元。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_fifa_secretary_suspended" target="bbc-mirror">国际足联秘书长被无限期停职</a>
 </h2>
