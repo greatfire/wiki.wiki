@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
+</h2>
+<p>牙买加。传说中，这种朗姆酒非常烈性，男孩子喝了可能会与父亲动手、对母亲非礼！好奇的记者决定去探个究竟……</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150918_coc_rubbish_classification" target="bbc-mirror">大家谈中国：垃圾分类也是公民的素质教育</a>
+</h2>
+<p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_lord-mayor_cityoflondon_hk_rmb_offshorehub" target="bbc-mirror">伦敦金融城市长称期待高层访问注入新活力</a>
 </h2>
 <p>中国领导人习近平将于今年10月对英国进行国事访问。伦敦金融城市长叶雅伦在香港接受BBC采访，期待中英高层访问为伦敦金融城发展人民币“西方枢纽”添加砝码。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_iv_hou_hsiaohsien" target="bbc-mirror">对话侯孝贤：《刺客聂隐娘》无意影射两岸</a>
 </h2>
 <p>台湾导演侯孝贤接受BBC中文网专访，谈新片《刺客聂隐娘》，并对如何保持台湾电影特色、大陆电影审查制度等话题发表看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_japan_scruffle" target="bbc-mirror">视频：日本参院特别委员会议员肢体冲突</a>
-</h2>
-<p>日本参院特别委员会就执政党提出的安保法案表决会议上，反对派和执政党议员发生肢体冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150917_uk_press" target="bbc-mirror">英媒：美联储是否升息必须考虑中国经济</a>
-</h2>
-<p>英国主流报章周四（17日）有关中国的新闻是以美国联储局是否升息、习近平访美、中国股市等方面为重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
