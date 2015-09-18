@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150918/cc18migrantjobs/" target="nyt-mirror">德国促使难民尽快就业以融入社会（英文）</a>
+</h2>
+<p>德国正大力促使难民尽快就业，让难民更快融入德国社会，为经济发展做出贡献。亦有民众担忧难民会争抢就业机会，降低工资水平。（中文网欢迎读者试译本文。）                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。                    摘要：22岁的内马图拉·贾西尔2011年逃离阿富汗，绕道伊朗、土耳其，辗转来到德国。在这里，他自学德语，并在当地的一家工厂找到了工...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150917/cc17bits-blablacar/" target="nyt-mirror">法国拼车应用公司估值16亿美元（英文）</a>
 </h2>
 <p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150916/cc16bits-facebook/" target="nyt-mirror">Facebook用户不再只能“点赞”了（英文）</a>
 </h2>
 <p>马克·扎克伯格宣布，Facebook将在Like按钮旁边增加一个新按钮，让用户终于可以在点赞之外另有选择。（中文网欢迎读者试译本文。）摘要：Facebook的那个著名的“点赞”按钮，也就是那个竖起的大拇指，今后将不再是用户表达他们态度的唯一选择了。马克·扎克伯格周二说，有的内容，比如中东难民危机，很难让人激起“点赞”的情绪，应该有别的选项。Facebook’s famous “like” button, with its silhouette of a thumbs-up, will soon be accompanied by an alternative: a way to “dislik...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150916/c16accused/" target="nyt-mirror">无辜涉间谍案美华裔专家遭政府解聘</a>
-</h2>
-<p>此前被指控从事间谍活动的美国华裔水文专家陈霞芬，在被司法部撤销罪名后，现又因相似理由面临美国国家气象局的解雇。陈霞芬的代理律师认为解雇与种族歧视有关。                Maddie McGarvey for The New York Times                陈霞芬在俄亥俄州威尔明顿的考恩湖。她的律师问道：“这怎么可能不是明显的种族歧视？”                旧金山——美国政府官员表示，他们打算解雇一名美国华裔水文专家，此人曾被控从事间谍活动，但诉讼最终被撤销。在这个劳工节的周末，供职于美国国家气象局(National Weather Service)...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
