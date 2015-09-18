@@ -21,7 +21,7 @@
 </h2>
 <p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>国际货币基金组织发言人赖斯说，中国继续改进数据质量以反映他们迅速转变的经济机构，这一点很重要。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_vid_croatia_migrants" target="bbc-mirror">视频·：移民冲破克罗地亚警察防线</a>
 </h2>
