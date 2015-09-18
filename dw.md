@@ -17,6 +17,104 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GYRC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国首次遣返“红通”嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国最高反腐机构--中共中央纪律检查委员会本周五（9月18日）发布消息称，在中央反腐败协调小组国际追逃追赃工作办公室的统筹协调下，中美两国司法执法和外交等部门密切合作，已经将潜逃美国14年的贪污贿赂犯罪嫌疑人杨进军强制遣返回中国。</p>
+<p>
+中纪委表示，这是"天网"行动开展以来职务犯罪国际追逃追赃专项行动取得的又一重要战果，也是美国首次向中国遣返公开曝光的"百名红通人员"。</p>
+<p>
+此次遣返首位"百名红通人员"的时机正值中国国家主席习近平访美开始的几天前。9月25日，习近平及夫人彭丽媛将对美国进行国事访问。香港《南华早报》报道称，有关遣返藏匿在美国的中国腐败官员和商人的事宜是现任中央政法委书记孟建柱本月初访美时的首要议题。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18721966/17038210" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17038210_401,00.jpg" alt="Prozessauftakt in China gegen Bo Xilai 22.08.2013" title="中国政府的“猎狐”和“天网”行动，瞄准的都是逃到海外的腐败官商"></a>
+<p>中国政府的“猎狐”和“天网”行动，瞄准的都是逃到海外的腐败官商</p>
+</div> <p>
+<b>杨进军其人</b></p>
+<p>
+根据中国官方的消息，杨进军为浙江温州人，1958年出生，涉嫌贪污贿赂犯罪，2001年逃往美国，2005年被国际刑警组织红色通缉。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%91%98%E8%AE%BF%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%8E%A8%E5%8A%A8%E5%8F%8D%E8%85%90%E5%90%88%E4%BD%9C/a-18705982" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国官员访国际刑警组织推动反腐合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据中国官方媒体周四报道，中央纪委副书记赵洪祝本周造访了国际刑警组织总部，在中国致力打击腐败的同时，扩大反腐国际合作。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E9%80%83%E5%AE%98%E5%91%98%E6%9D%A8%E7%A7%80%E7%8F%A0%E7%94%B3%E8%AF%B7%E5%9C%A8%E7%BE%8E%E9%81%BF%E9%9A%BE/a-18509838" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外逃官员杨秀珠申请在美避难</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被中国红色通缉令全球追捕的外逃贪官杨秀珠日前正式申请在美国政治避难。就在本周二，正被美国移民局羁押的杨秀珠在纽约的移民事务法庭出庭受审。中国正在尝试将这名外逃12年的涉贪官员引渡回国。 (11.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BE%97%E8%BD%AC12%E8%BD%BD-%E4%B8%AD%E5%9B%BD%E5%B7%A8%E8%B4%AA%E6%9D%A8%E7%A7%80%E7%8F%A0%E5%9C%A8%E7%BE%8E%E5%9B%BD%E8%A2%AB%E6%8D%95/a-18484398" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">辗转12载 中国巨贪杨秀珠在美国被捕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国移民与海关执法局周四发布消息称，被中国反腐机构通缉的杨秀珠正被拘押在美国。移民局一名发言人透露，目前杨秀珠正在等候被引渡。 (29.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E7%BD%91%E8%A1%8C%E5%8A%A8%E9%A6%96%E5%90%8D%E7%BA%A2%E8%89%B2%E9%80%9A%E7%BC%89%E4%BB%A4%E5%AB%8C%E7%8A%AF%E8%90%BD%E7%BD%91/a-18408506" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“天网”行动：首名红色通缉令嫌犯落网</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日前中国当局公布了百名涉嫌犯罪外逃人员的红色通缉令，显示全球追捕决心。周六，一名潜回国内的嫌犯被逮捕，成为通缉令上首名落入“天网”的人。 (25.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E5%8A%A0%E5%BC%BA%E5%90%88%E4%BD%9C%E9%81%A3%E8%BF%94%E5%A4%96%E9%80%83%E4%BA%BA%E5%91%98/a-18378465" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美加强合作遣返外逃人员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国土安全部发表声明称，美中双方同意精简程序遣返贪官等外逃人员。 (13.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%8C%8E%E7%8B%90%E4%B9%8B%E5%A4%96%E8%BF%98%E6%9C%89%E5%A4%A9%E7%BD%91/a-18343151" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“猎狐”之外，还有“天网”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年，中共展开了海外追逃追赃的“猎狐2014”专项行动。日前，中央反腐败协调小组决定启动2015年的反腐败国际追逃追赃行动，将其命名为“天网”。 (26.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>另据包括"腾讯新闻"在内的中国媒体报道称，杨进军案发前身份为温州市明和集团公司法人代表兼总经理，涉嫌罪名贪污。有报道指出杨进军是被称为"中国第一女巨贪"杨秀珠的弟弟。但据"温州网"2015年4月援引"检察系统有关知情人士"的报道，杨进军不是杨秀珠的弟弟。在2003年，鹿城区检察院在处理时任温州铁路房地产开发公司副总经理杨光荣受贿案时，发现了杨秀珠的贪污犯罪线索。而杨光荣才是杨秀珠的弟弟，她的另一个弟弟因受到杨秀珠案件牵连，被单位降级处理。</p>
+<p>
+据中国官媒报道，杨秀珠原职务为浙江省建设厅原副厅长，贪污涉案金额达2.532亿元，于2003年4月外逃美国。她被列为红色通缉令第一名。2015年5月28日，虽然美国移民与海关执法局证实杨秀珠已被拘，但由于中美之间仍未签订引渡条约，所以目前杨秀珠仍未被遣返。</p>
+<p>
+<b>引渡的障碍</b></p>
+<p>
+路透社报道称，中国官方长期以来一直对西方国家拒绝引渡涉案人员的做法不满，声称这种做法阻碍了中国的反腐进程。中国与美国和加拿大都没有签署引渡协定，而这两个国家是中国的经济犯外逃的首要目的地。</p>
+<p>
+出于对中国司法体系的独立性和对待囚犯手段的担忧，许多西方国家就是否和中国签订引渡协议犹豫不决。人权组织表示，中国当局会向囚犯施酷刑，而且腐败官员经常会被判处死刑。</p>
+<p>
+<b>"天网"恢恢</b></p>
+<p>
+尽管如此，中纪委在公布杨进军被强制遣返回中国的消息时表示，"近年来，中美司法执法部门积极落实两国元首达成的政治共识，携手打击跨境腐败犯罪行为。"杨进军被强制遣返，"是中美反腐败执法合作的重要进展，为双方下一步该领域合作打下重要基础。"</p>
+<p>
+2015年4月，中国启动反腐败追逃追赃的"天网"行动。中纪委声称，该行动得到了"国际社会和有关国家大力配合"，目前已经遣返或劝返"百名红通人员"12人。路透社报道称，遣返人员大多来自与北京政府关系密切的国家。中国政府警告在逃境外人员："认清形势，尽快投案自首，争取宽大处理。"《南华早报》报道称，除了杨进军以外，中国尤其希望美国能遣返中共前中央办公厅主任令计划的弟弟令完成，以及与中国国安部前副部长马建重大经济案有关的商人郭文贵。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GYQJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"这决定让人失望"</a>
 </h2>
 <p>
@@ -62,7 +160,7 @@ rechts
 在德国经济研究所所长特莱伊尔看来，具决定性意义的不是利息转折是否以及合时会来，而是对美国央行政策信任感的渐失："对金融市场的最大威胁不是美国央行的加息，而是对美国货币政策的持续性的不确定感。美国央行本周的决定不是减少而是继续提高了对其未来货币政策的不确定感"。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYQd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国新难民法草案备受争议</a>
 </h2>
@@ -713,21 +811,6 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 今年8月底，日本东京十多万人在国会周围举行了声势浩大的抗议活动，反对为日本军队海外作战进行立法。</p>
 <p>
 去年，安倍政府提出重新解读和平宪法的主张。在这一精神指导下，今年7月，该府又推动一系列安保法案得到日本国会下院即众议院的通过。新法案允许日本军队在盟友受到袭击的情况下，在海外对盟友展开军事保卫行动，介入海外冲突。这将是日本二战之后实施和平宪法的根本性转变。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GXiJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智利发生强烈地震 太平洋沿岸拉响海啸警报</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据当地媒体报道，智利地震已造成5人死亡，数十人受伤。该国内政部公布的消息称，近100万居民已被疏散至安全地带。地震发生后，智利当局立即发布海啸警报，据称有些海岸地区遭遇高达4米巨浪的袭击。目前一些地区的警报已解除。</p>
-<p>
-太平洋海啸预警中心称，这次地震"可能引发大范围、有危害性的海啸"。中心已向智利、秘鲁、日本、新西兰等太平洋国家，以及美国夏威夷和加利福尼亚州发出了海啸预警。</p>
-<p>
-此次地震震中位于首都圣地亚哥市以北约280公里的海上，距离沿岸城市Illapel约55公里。震源位于地下16公里深处，强度为里氏8.4级。</p>
-<p>
-智利总统巴切莱特已宣布受灾最严重的Coquimbo地区为灾区，并表示将于周四（9月17日）前往这一地区视察。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
