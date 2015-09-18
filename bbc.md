@@ -27,7 +27,7 @@
 </h2>
 <p>牙买加。传说中，这种朗姆酒非常烈性，男孩子喝了可能会与父亲动手、对母亲非礼！好奇的记者决定去探个究竟……</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150918_britain_focus_rugby_ellis" target="bbc-mirror">漫话英伦：是谁发明了橄榄球运动？</a>
 </h2>
