@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或“考虑出兵叙利亚”</a>
 </h2>
@@ -209,7 +209,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYgz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的政治体制</a>
 </h2>
@@ -256,7 +256,7 @@ rechts
 德国的政治体制是通过让社会团体、工会组织和利益集团的参与来维护其社会利益，所有公民都可以加入这些组织。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟避难申请人数飙升 逾30%在德国</a>
 </h2>
@@ -293,7 +293,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYco?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">冷战解密 中情局公开总统简报</a>
 </h2>
