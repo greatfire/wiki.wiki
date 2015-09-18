@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_cuba_sanctions" target="bbc-mirror">美国局部放宽对古巴旅游商业禁令</a>
+</h2>
+<p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
 <p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_hkfa_fifa_formal_investigation" target="bbc-mirror">香港足总正式接获国际足联纪律调查通知</a>
 </h2>
 <p>香港足球总会（HKFA）正式接到国际足联（FIFA）的通知，就香港足球代表队主场对卡塔尔的世界杯预选赛中球迷的违规行为展开正式调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_us_china_corruption" target="bbc-mirror">美国首次向中国遣返“百名红通”名单疑犯</a>
-</h2>
-<p>中共反腐机构中纪委网站发布消息称，美国已将潜逃美国的贪污贿赂犯罪嫌疑人杨进军强制遣返中国，此举显示华盛顿正配合北京的肃贪行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
