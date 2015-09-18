@@ -27,7 +27,7 @@
 </h2>
 <p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_lord-mayor_cityoflondon_hk_rmb_offshorehub" target="bbc-mirror">伦敦金融城市长称期待高层访问注入新活力</a>
 </h2>
