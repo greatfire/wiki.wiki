@@ -692,7 +692,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYP1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中石化集团原董事王天普被开除党籍</a>
 </h2>
@@ -719,7 +719,7 @@ rechts
 中国今年重点开始加强在国企当中的反腐调查。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYLX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国和斯洛文尼亚对难民喊“停”</a>
 </h2>
