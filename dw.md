@@ -194,7 +194,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 他认为："我们目前只是陷入了一种消极情绪的漩涡中，人们不喜欢中国……所以说阿里巴巴'上市失败'，让情况雪上加霜……实际上它的股票很便宜，非常便宜。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY5T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：北京要求美国科技公司作出承诺</a>
 </h2>
@@ -248,7 +248,7 @@ Ettinger）向路透社表示："他们（阿里巴巴）想同时做许多事�
 7月，中国全国人大通过一部国家安全法，其中规定，所有关键基础设施和重要领域信息系统及数据都必须"安全可控"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY0K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民局局长辞职</a>
 </h2>
