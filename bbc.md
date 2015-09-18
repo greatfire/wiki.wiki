@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
+</h2>
+<p>作为英中文化交流年的项目之一，上海时装周组委会策划主办的“创意中国•风尚上海”9月本月15日至18日在伦敦市中心举办系列活动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
 <p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过安保法允派兵海外</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation" target="bbc-mirror">日本通过允许出兵海外的安保法</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_stock_crackdown" target="bbc-mirror">中国股市监管机构对违规操作加强处罚力度</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_cuba_us_ambassador" target="bbc-mirror">古巴资深外交官出任驻华盛顿大使</a>
 </h2>
 <p>古巴已任命何塞·卡瓦尼亚斯担任该国驻美国大使，这是自1961年来的首次。此举显示古巴与美国的关系进一步解冻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_china_company_high_speed_railway_us" target="bbc-mirror">中国公司将首次在美国参与修建高铁</a>
-</h2>
-<p>这是中国在美国建设的第一个高速铁路项目，链接美国内华达州拉斯维加斯到加州胜利谷和帕姆代尔，最终到洛杉矶，全长370公里，预计总投资额127亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
