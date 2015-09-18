@@ -33,7 +33,7 @@
 </h2>
 <p>考虑到全球经济疲弱以及美国持续的低通胀，美联储将联邦基金利率维持在现有水平，暂不加息。担心之一是中国是否有更急速放缓的风险。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_migrants_croatia" target="bbc-mirror">数以千计移民冲破克罗地亚警察防线</a>
 </h2>
