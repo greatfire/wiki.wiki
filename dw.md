@@ -42,7 +42,7 @@
 <i>德国之声专栏作者泽林已经在北京生活了20年。</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYaB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩飞龙：上海是中国最腐败的城市</a>
 </h2>
@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYb0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联秘书长身陷腐败丑闻</a>
 </h2>
@@ -96,7 +96,7 @@
 瓦尔克一再表示他与腐败丑闻无关，但却无法让众人信服。最新的一次有关国际足联的腐败案调查是美国司法部门调查2010年世界杯主办国南非向中北美洲及加勒比海足球协会汇出的一笔高达1000万美元的汇款。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYSf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军方主张舰机接近南海争议岛礁</a>
 </h2>
