@@ -62,7 +62,7 @@ rechts
 在德国经济研究所所长特莱伊尔看来，具决定性意义的不是利息转折是否以及合时会来，而是对美国央行政策信任感的渐失："对金融市场的最大威胁不是美国央行的加息，而是对美国货币政策的持续性的不确定感。美国央行本周的决定不是减少而是继续提高了对其未来货币政策的不确定感"。</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYQd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国新难民法草案备受争议</a>
 </h2>
@@ -91,7 +91,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYP1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中石化集团原董事王天普被开除党籍</a>
 </h2>
@@ -137,7 +137,7 @@ rechts
 <p>截止至周四晚间，仍有数千名难民滞留在奥地利古城萨尔斯堡。他们途径匈牙利来到奥地利，希望继续前往德国。上周末，德国恢复了南部与奥地利接壤地区的边境检查，奥地利随后也效仿了德国的做法。目前，德国联邦警察还在连接捷克和德国的主要交通干线上设立了边境检查。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYHq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津滨海两官员落马被指“疯狂敛财”</a>
 </h2>
