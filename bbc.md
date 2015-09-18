@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在回复BBC中文网的电子邮件中，联合国日内瓦办事处说，有关台湾游客申请参观被拒，应该是“单一事件”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150917_nobel_secretary_regrets" target="bbc-mirror">诺贝尔和平奖前秘书长：后悔颁给奥巴马</a>
 </h2>
