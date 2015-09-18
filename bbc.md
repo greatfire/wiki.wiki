@@ -21,7 +21,7 @@
 </h2>
 <p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
 </h2>
