@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
+</h2>
+<p>BBC向读者介绍新任澳大利亚总理特恩布尔为何在中国有个“糖包”昵称。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
 </h2>
 <p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_us_china_navy" target="bbc-mirror">美军首次证实未进入中国新造岛礁12海里</a>
 </h2>
 <p>美国国防部官员首次证实，美国军舰迄今没有进入中国最近在南中国海主权有争议海域人造岛礁的12海里以内。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150917_cameron_liu_yandong" target="bbc-mirror">卡梅伦见刘延东称英中关系经历可贵一年</a>
-</h2>
-<p>英国首相卡梅伦在唐宁街十号与中国副总理刘延东会晤，刘此行为习近平十月首次英国国是访问做准备。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
