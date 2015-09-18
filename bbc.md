@@ -33,7 +33,7 @@
 </h2>
 <p>在一系列贪污受贿的指控之后，国际足联（FIFA）秘书长杰罗姆·瓦尔克（Jerome Valcke）被无限期停职。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150917_imf_china_data" target="bbc-mirror">IMF呼吁中国继续改革经济数据准确度</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平下周访美行程的的首站为西雅图，将参观波音和微软。目前看来，这将是他美国之行中，与美各界最广泛接触的一站。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150917_av_harry_robot_bbc" target="bbc-mirror">视频：机器人哈里拜访BBC广播大厦</a>
 </h2>

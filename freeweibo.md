@@ -24,7 +24,7 @@
 </h2>
 <p>[推荐]//@haistone4: [给力][围观][话筒]<br><br>RE: 写了篇批评@吴法天 的文章，新浪微博竟然不让转发了！好奇怪！<br><img src="http://ww2.sinaimg.cn/large/4bdb1fa0jw1ew6emsjm01j20c63ug1kx.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3888373518968590" target="freeweibo-mirror">写了篇批评@吴法天 的文章，新浪微博竟然不让转发了！好奇怪！</a>
 </h2>
@@ -35,6 +35,12 @@
 	<a href="https://freeweibo.com/weibo/3888357043831580" target="freeweibo-mirror">SPAM 盼早日归来</a>
 </h2>
 <p>SPAM 盼早日归来<br><br>RE: 500天了，你是否已适应那种“度日如年、度年如日”的生活？希望你能“把命照看好、把心安顿好”！<br><img src="http://ww3.sinaimg.cn/large/6dc02171jw1ew5ilzvuomj205g08cjrf.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3888347925930452" target="freeweibo-mirror">美国呼吁将其释放 中方：有些人心很大手很长 http://t…</a>
+</h2>
+<p>美国呼吁将其释放 中方：有些人心很大手很长 http://t.cn/RyI9jOr 美国跳出来为他呼吁，不知是为了中国的利益呢？还是为了美国的利益？//@徐昕:习主席访美，不妨先取保<br><br>RE: 500天了，你是否已适应那种“度日如年、度年如日”的生活？希望你能“把命照看好、把心安顿好”！<br><img src="http://ww3.sinaimg.cn/large/6dc02171jw1ew5ilzvuomj205g08cjrf.jpg"></p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3888054047505810" target="freeweibo-mirror">SPAM 自动转发</a>
 </h2>
 <p>SPAM 自动转发</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3888052168767704" target="freeweibo-mirror">SPAM //@66-李亮: //@立场旁观009: 等着看…</a>
-</h2>
-<p>SPAM //@66-李亮: //@立场旁观009: 等着看某人难堪。//@加菲炮1314cat:[哈哈]//@網易大和尚7: //@chen迁迁5: //@惊醒的家奴6:[哈哈]//@十棵草: //@阿拉要砸鍋_: //@白东平0720://@北京老妪:真热闹[偷笑]<br><br>RE: 习总要访美了，不由得想起了胡总2006年4月的访美。小布什陪同胡总白宫西草坪检阅了三军仪仗队后奏国歌，司仪出错，高喊：奏中华民国国歌！[哈哈]小布什致辞后胡总讲话1分19秒时，华人女医生王文怡扯出横幅，高喊：你是个屠夫，布什总统请阻止他杀人！保安将她逐出白宫，然后她举行记者招待会去了。<br><img src="http://ww2.sinaimg.cn/large/0067tN4ijw1ew59ql7sy6j308c0g9q4k.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
