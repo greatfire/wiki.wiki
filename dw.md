@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZ5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京严斥东京改变军事安全路线</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYzl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京呼吁朝核问题各方表现出"负责态度"</a>
 </h2>
