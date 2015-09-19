@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机对帕尔米拉古城发动空袭</a>
+</h2>
+<p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_lord-mayor_cityoflondon_hk_rmb_offshorehub" target="bbc-mirror">伦敦金融城市长称期待高层访问注入新活力</a>
 </h2>
 <p>中国领导人习近平将于今年10月对英国进行国事访问。伦敦金融城市长叶雅伦在香港接受BBC采访，期待中英高层访问为伦敦金融城发展人民币“西方枢纽”添加砝码。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150918_china_japan_918_84_anniversary" target="bbc-mirror">中国各地纪念“九一八事变”84周年</a>
-</h2>
-<p>九一八事变84周年，事发地沈阳举办撞钟鸣警仪式，中国各地也举办鸣放警笛等纪念活动。香港保钓人士集会反对安保法，焚烧日本太阳旗图片抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
