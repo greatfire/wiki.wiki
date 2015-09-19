@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国外交部：日通过安保法为战后“前所未有”</a>
+</h2>
+<p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
@@ -69,19 +75,19 @@
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过安保法允派兵海外</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
 </h2>
 <p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation" target="bbc-mirror">日本通过允许出兵海外的安保法</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150918_britain_focus_rugby_ellis" target="bbc-mirror">漫话英伦：是谁发明了橄榄球运动？</a>
 </h2>
 <p>一个英国少年踢足球时脑子一热抱起球就跑，橄榄球运动从此诞生。历史事实还是传奇故事？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150918_coc_rubbish_classification" target="bbc-mirror">大家谈中国：垃圾分类也是公民的素质教育</a>
-</h2>
-<p>垃圾分类带来的不仅是垃圾的回收利用，个人的良好习惯也得以养成。有些地方公众对垃圾分类“消化不良”，引起公众接受不适，反而阻碍了公众垃圾分类的进程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
