@@ -27,7 +27,7 @@
 </h2>
 <p>涌向德国和北欧的移民潮在巴尔干国家大路遇阻，开始找寻包括徒步走小路的新通路。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150919_china_korea_nuclear_anniversary" target="bbc-mirror">中国再提六方会谈 王毅称“未过时”</a>
 </h2>
