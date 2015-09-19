@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.roolin.com/"
+                <!-- <td><a href="http://suche.web.de/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.in/">https://guge.in/</a></li>
+<li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
-    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
-    <li><a href="https://gs.awei.me/">https://gs.awei.me/</a></li>
+    <li><a href="https://www.guge.click/">https://www.guge.click/</a></li>
+    <li><a href="https://g.eeload.com/">https://g.eeload.com/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
     </ul>
