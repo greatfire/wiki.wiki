@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_trump_obama" target="bbc-mirror">特朗普：“我没必要为奥巴马辩护”</a>
+</h2>
+<p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_migrants" target="bbc-mirror">克罗地亚将“强迫”匈牙利接受移民</a>
+</h2>
+<p>克罗地亚总理表示，该国将继续把大批移民送到匈牙利边境，“强迫”后者接受他们。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150919_uk_concorde_rebirth" target="bbc-mirror">英国飞机迷欲让协和式客机重上蓝天</a>
 </h2>
 <p>一组英国航空迷称，筹足1.2亿英镑巨资让偶像式协和客机2019年重上蓝天。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国外交部：日通过安保法为战后“前所未有”</a>
 </h2>
 <p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国：日本通过安保法战后“前所未有”</a>
-</h2>
-<p>日本参院通过安保法案，解禁集体自卫权，中国外交部形容新法是“前所未有的举动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
-</h2>
-<p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
