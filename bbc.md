@@ -33,7 +33,7 @@
 </h2>
 <p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
 </h2>
