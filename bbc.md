@@ -27,7 +27,7 @@
 </h2>
 <p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在反对者出计拖延和议员发生争执后，日本参议院通过了行使集体自卫权的安保法案，日本将可以自二战以来于法律依据下派兵海外。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_hungary_migrants_new" target="bbc-mirror">匈牙利不满克罗地亚改变主意送走移民</a>
 </h2>
