@@ -57,7 +57,7 @@
 </h2>
 <p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
