@@ -21,7 +21,7 @@
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>尽管美联储未有直接指明中国经济的不稳定因素是使其决定暂缓降息的原因，但是主席耶伦表示人民币贬值反映了中国的经济表现有走下坡的风险。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_skorea_reax" target="bbc-mirror">日本通过安保法引韩国舆论警戒</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
 </h2>
