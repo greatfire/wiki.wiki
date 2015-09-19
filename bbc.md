@@ -75,7 +75,7 @@
 </h2>
 <p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>虽然日本在野党派和很多民众的强烈反对，安倍政府在当地时间周六（9月19日）凌晨通过了安保法案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
 </h2>
