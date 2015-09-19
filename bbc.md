@@ -39,7 +39,7 @@
 </h2>
 <p>到访伦敦的美国国务卿表示，愿与俄伊叙谈判结束战乱，并称阿萨德下台可以商量。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_syria_raid" target="bbc-mirror">大马士革出动俄式精确武器空袭IS</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
 </h2>
