@@ -117,7 +117,7 @@
 <em>摘自其它媒体，不代表德国之声立场</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZ5s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节拉开帷幕</a>
 </h2>
