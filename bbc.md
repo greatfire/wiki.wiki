@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_syria_raid" target="bbc-mirror">大马士革出动俄式精确武器空袭IS</a>
+</h2>
+<p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_migrants_new_routes" target="bbc-mirror">移民潮大路遇阻 徒步小路涌向德国</a>
 </h2>
 <p>涌向德国和北欧的移民潮在巴尔干国家大路遇阻，开始找寻包括徒步走小路的新通路。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
 <p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_vid_japan_security_bill" target="bbc-mirror">视频：日本参议院通过安保法案</a>
-</h2>
-<p>在反对者出计拖延和议员发生争执后，日本参议院通过了行使集体自卫权的安保法案，日本将可以自二战以来于法律依据下派兵海外。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
