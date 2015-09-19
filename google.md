@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
+    <li><a href="http://gfss.wallpai.com/">http://gfss.wallpai.com/</a></li>
     </ul>

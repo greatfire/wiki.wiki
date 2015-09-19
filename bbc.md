@@ -21,13 +21,13 @@
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙政府军战机“对帕尔米拉古城发动空袭”</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_vid_japan_security_bill" target="bbc-mirror">视频：日本参议院通过安保法案</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>虽然日本在野党派和很多民众的强烈反对，安倍政府在当地时间周六（9月19日）凌晨通过了安保法案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
 </h2>
