@@ -39,7 +39,7 @@
 </h2>
 <p>到访伦敦的美国国务卿表示，愿与俄伊叙谈判结束战乱，并称阿萨德下台可以商量。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_syria_raid" target="bbc-mirror">大马士革出动俄式精确武器空袭IS</a>
 </h2>
