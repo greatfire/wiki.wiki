@@ -57,7 +57,7 @@
 </h2>
 <p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
 </h2>
