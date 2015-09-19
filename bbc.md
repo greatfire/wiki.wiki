@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ukraine_russia_wine" target="bbc-mirror">普京老贝私饮老酒 乌克兰欲起诉酒厂厂长</a>
+</h2>
+<p>乌克兰的检察官说，他们正准备起诉一个克里米亚酒厂厂长，因为后者为普京与贝卢斯科尼开了一瓶240年的陈酿老酒。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_trump_obama" target="bbc-mirror">特朗普：“我没必要为奥巴马辩护”</a>
 </h2>
 <p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150919_china_currency" target="bbc-mirror">中国望IMF特别提款权决定有“正面结果”</a>
 </h2>
 <p>中国在国际货币基金组织（IMF）的代表官员指人民币有能力达到列入特别提款权的要求；而美国财政部官员则表示希望人民币汇率更“自由”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国外交部：日通过安保法为战后“前所未有”</a>
-</h2>
-<p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
