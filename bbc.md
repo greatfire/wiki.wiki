@@ -21,7 +21,7 @@
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
 </h2>
