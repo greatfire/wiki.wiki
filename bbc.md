@@ -21,13 +21,13 @@
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙政府军战机“对帕尔米拉古城发动空袭”</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
