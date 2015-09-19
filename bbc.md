@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_skorea_reax" target="bbc-mirror">日本通过安保法引韩国舆论警戒</a>
+</h2>
+<p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
+</h2>
+<p>叙利亚人权活动人士说，叙利亚政府军战机对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机对帕尔米拉古城发动空袭</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
@@ -26,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙政府军战机“对帕尔米拉古城发动空袭”</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150919_china_currency" target="bbc-mirror">中国望IMF特别提款权决定有“正面结果”</a>
+</h2>
+<p>中国在国际货币基金组织（IMF）的代表官员指人民币有能力达到列入特别提款权的要求；而美国财政部官员则表示希望人民币汇率更“自由”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_serbia_border" target="bbc-mirror">难民危机：克罗地亚被迫关闭与塞尔维亚边界</a>
 </h2>
 <p>随着大批难民从塞尔维亚进入克罗地亚，克罗地亚宣布关闭与塞尔维亚的7个边境通道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150918_press_xi_rates_burma" target="bbc-mirror">英媒：习访美恐被冷落· 缓调息惧中国因素</a>
-</h2>
-<p>英媒9月18日有关中国主要报道分析包括习近平访美前瞻，美联储因中国因素暂缓提息等话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150918_fooc_jamaica_drink" target="bbc-mirror">记者来鸿：让你“对父母无礼”的那杯酒</a>
-</h2>
-<p>牙买加。传说中，这种朗姆酒非常烈性，男孩子喝了可能会与父亲动手、对母亲非礼！好奇的记者决定去探个究竟……</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150918_britain_focus_rugby_ellis" target="bbc-mirror">漫话英伦：是谁发明了橄榄球运动？</a>
-</h2>
-<p>一个英国少年踢足球时脑子一热抱起球就跑，橄榄球运动从此诞生。历史事实还是传奇故事？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
