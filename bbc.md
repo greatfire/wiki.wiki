@@ -57,13 +57,13 @@
 </h2>
 <p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队在冲绳“合操”军演</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法内容与影响</a>
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权，在二战后结束70年后首次允许派兵海外。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国经济与美联储暂缓加息决定</a>
 </h2>
