@@ -33,7 +33,7 @@
 </h2>
 <p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_migrants_new_routes" target="bbc-mirror">移民潮大路遇阻 徒步小路涌向德国</a>
 </h2>
