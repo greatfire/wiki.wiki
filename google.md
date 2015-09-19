@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ppx.pw/"
+                <!-- <td><a href="http://www.wesou.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.in/">https://guge.in/</a></li>
+<li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://gfss.wallpai.com/">http://gfss.wallpai.com/</a></li>
     </ul>

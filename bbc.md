@@ -21,13 +21,13 @@
 </h2>
 <p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_migrants" target="bbc-mirror">克罗地亚将“强迫”匈牙利接受移民</a>
 </h2>
 <p>克罗地亚总理表示，该国将继续把大批移民送到匈牙利边境，“强迫”后者接受他们。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150919_uk_concorde_rebirth" target="bbc-mirror">英国飞机迷欲让协和式客机重上蓝天</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法内容与影响</a>
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权，在二战后结束70年后首次允许派兵海外。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国经济与美联储暂缓加息决定</a>
 </h2>
