@@ -57,7 +57,7 @@
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国经济与美联储暂缓加息决定</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
 </h2>
