@@ -122,7 +122,7 @@
 </h2>
 <p>超过七成印度人不上网或没有上网途径，但他们几乎人手一部手机。Facebook为印度穷人推出受限但免费的上网服务。此举却遭到精英阶层的反对，指违反互联网开放精神。新德里——印度总理纳伦德拉·莫迪(Narendra Modi)上一次访问美国时曾和“金刚狼”休·杰克曼(Hugh Jackman)同台，出于某种原因，他说了一句“愿原力与你同在”。本月，当他和Facebook创始人马克·扎克伯格(Mark Zuckerberg)在加州的门洛帕克市见面时，印度民众希望自己的领导人别喊出“不作恶”来。但如果他最后真的在Facebook总部说出这句谷歌(Google)格言，有一部分印度人会比较高兴。因为这正是...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150917/c17ride/" target="nyt-mirror">滴滴快的与美国叫车软件Lyft合作</a>
 </h2>
