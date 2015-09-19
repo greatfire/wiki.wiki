@@ -69,15 +69,21 @@
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法内容与影响</a>
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权，在二战后结束70年后首次允许派兵海外。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国经济与美联储暂缓加息决定</a>
+</h2>
+<p>尽管美联储未有直接指明中国经济的不稳定因素是使其决定暂缓降息的原因，但是主席耶伦表示人民币贬值反映了中国的经济表现有走下坡的风险。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国与美联储暂缓加息决定</a>
 </h2>
 <p>尽管美联储未有直接指明中国经济的不稳定因素是使其决定暂缓降息的原因，但是主席耶伦表示人民币贬值反映了中国的经济表现有走下坡的风险。</p>
 <p>
@@ -117,21 +123,15 @@
 </h2>
 <p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国：日本通过安保法战后“前所未有”</a>
 </h2>
 <p>日本参院通过安保法案，解禁集体自卫权，中国外交部形容新法是“前所未有的举动”。</p>
 <p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
-</h2>
-<p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
-<p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网刊登商业广告</a>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
 <p>
