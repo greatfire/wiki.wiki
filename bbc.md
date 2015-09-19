@@ -21,7 +21,7 @@
 </h2>
 <p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_migrants" target="bbc-mirror">克罗地亚将“强迫”匈牙利接受移民</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_migrants_new_routes" target="bbc-mirror">移民潮大路遇阻 徒步小路涌向德国</a>
 </h2>
