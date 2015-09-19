@@ -27,7 +27,7 @@
 </h2>
 <p>美国驻冲绳太平洋海军陆战队第三远征军将从周日（9月20日）起进行五天的年度军事演习，日本陆上自卫队也将有部队参与。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
 </h2>
@@ -99,13 +99,13 @@
 </h2>
 <p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
 <p>英国央行首席经济学家安迪·霍尔丹说，英格兰银行下一步为了对付低通胀，不仅不会升息还可能降息。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_vid_japan_security_bill" target="bbc-mirror">视频：日本参议院通过安保法案</a>
 </h2>
