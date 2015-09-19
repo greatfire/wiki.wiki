@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150919_uk_concorde_rebirth" target="bbc-mirror">英国飞机迷欲让协和式客机重上蓝天</a>
+</h2>
+<p>一组英国航空迷称，筹足1.2亿英镑巨资让偶像式协和客机2019年重上蓝天。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_us_syria" target="bbc-mirror">克里：愿与俄伊谈判 阿萨德下台不急</a>
 </h2>
 <p>到访伦敦的美国国务卿表示，愿与俄伊叙谈判结束战乱，并称阿萨德下台可以商量。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
-</h2>
-<p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
