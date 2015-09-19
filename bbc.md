@@ -69,7 +69,7 @@
 </h2>
 <p>中国在国际货币基金组织（IMF）的代表官员指人民币有能力达到列入特别提款权的要求；而美国财政部官员则表示希望人民币汇率更“自由”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国外交部：日通过安保法为战后“前所未有”</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150918_uk_economy_interestrate" target="bbc-mirror">英国央行“不仅不升息还可能降息”</a>
 </h2>
