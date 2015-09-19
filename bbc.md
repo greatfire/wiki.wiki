@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
+</h2>
+<p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
 </h2>
 <p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_world_sugar_bun_aussie_pm" target="bbc-mirror">澳洲总理为何被陆媒昵称“糖包”？</a>
 </h2>
 <p>BBC向读者介绍新任澳大利亚总理特恩布尔为何在中国有个“糖包”昵称。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_security_vote_delayed" target="bbc-mirror">日本反对派施计拖延参议院通过安保法</a>
-</h2>
-<p>极具争议性的日本安保法案在日本上议院最后审议期间遭到一系列拖延战术的困扰，投票被拖延。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
