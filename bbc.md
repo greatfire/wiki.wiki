@@ -27,7 +27,7 @@
 </h2>
 <p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_migrants_new_routes" target="bbc-mirror">移民潮大路遇阻 徒步小路涌向德国</a>
 </h2>
@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法内容与影响</a>
+</h2>
+<p>日本参议院周六凌晨通过安保法案，解禁集体自卫权，在二战后结束70年后首次允许派兵海外。安保法的内容是什么？对日本社会有什么影响？</p>
+<p>
+	<small> ============== 8小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ana_us_china_economy_bank_rate" target="bbc-mirror">分析：中国经济与美联储暂缓加息决定</a>
 </h2>
 <p>尽管美联储未有直接指明中国经济的不稳定因素是使其决定暂缓降息的原因，但是主席耶伦表示人民币贬值反映了中国的经济表现有走下坡的风险。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>日本自民党在参议院本会中强行通过安保法，在反日情绪向来鲜明的韩国国内，已引发舆论警戒与批判，这两天报纸皆有大篇幅报道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
 </h2>
 <p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
-</h2>
-<p>作为英中文化交流年的项目之一，上海时装周组委会策划主办的“创意中国•风尚上海”9月本月15日至18日在伦敦市中心举办系列活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
