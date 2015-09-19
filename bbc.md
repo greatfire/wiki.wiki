@@ -51,13 +51,13 @@
 </h2>
 <p>日本参议院周六（9月19日）凌晨通过安保法案，解禁集体自卫权，中国外交部洪磊形容新安保法是“战后日本在军事安全领域采取的前所未有的举动”，中国国防部则表示将“密切关注日方下步动向”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
 </h2>
