@@ -33,7 +33,7 @@
 </h2>
 <p>一组英国航空迷称，筹足1.2亿英镑巨资让偶像式协和客机2019年重上蓝天。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_us_syria" target="bbc-mirror">克里：愿与俄伊谈判 阿萨德下台不急</a>
 </h2>
