@@ -93,7 +93,7 @@
 </h2>
 <p>中国在国际货币基金组织（IMF）的代表官员指人民币有能力达到列入特别提款权的要求；而美国财政部官员则表示希望人民币汇率更“自由”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国外交部：日通过安保法为战后“前所未有”</a>
 </h2>
