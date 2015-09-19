@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150919_china_korea_nuclear_anniversary" target="bbc-mirror">中国再提六方会谈 王毅称“未过时”</a>
+</h2>
+<p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队在冲绳“合操”军演</a>
 </h2>
 <p>美国驻冲绳太平洋海军陆战队第三远征军将从周日（9月20日）起进行五天的年度军事演习，日本陆上自卫队也将有部队参与。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队冲绳“合操”</a>
+</h2>
+<p>美驻冲绳海军陆战队周日（9月20日）进行五天年度军演，日本陆上自卫队也将参与。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -77,6 +89,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_china_reax" target="bbc-mirror">中国：日本通过安保法战后“前所未有”</a>
+</h2>
+<p>日本参院通过安保法案，解禁集体自卫权，中国外交部形容新法是“前所未有的举动”。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网站刊登商业广告</a>
 </h2>
 <p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_croatia_hungary_migrants_new" target="bbc-mirror">匈牙利不满克罗地亚改变主意送走移民</a>
 </h2>
 <p>匈牙利和斯洛维尼亚不满克罗地亚改变主意，把涌入的移民送到匈牙利边境。克罗地亚原本说会接收这些人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过安保法允派兵海外</a>
-</h2>
-<p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation_tongqian" target="bbc-mirror">日本参议院通过令安保法案最终成立</a>
-</h2>
-<p>日本国会参议院大会周六（9月19日）凌晨通过有争议的安保法案，在二战后结束70年后首次允许派兵海外。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_japan_legislation" target="bbc-mirror">日本通过允许出兵海外的安保法</a>
-</h2>
-<p>虽然日本在野党派和很多民众的强烈反对，安倍政府在当地时间周六（9月19日）凌晨通过了安保法案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
