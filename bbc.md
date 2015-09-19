@@ -33,7 +33,7 @@
 </h2>
 <p>作为英中文化交流年的项目之一，上海时装周组委会策划主办的“创意中国•风尚上海”9月本月15日至18日在伦敦市中心举办系列活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_cuba_sanctions" target="bbc-mirror">美国局部放宽对古巴旅游商业禁令</a>
 </h2>
