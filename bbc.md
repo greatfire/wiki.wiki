@@ -27,7 +27,7 @@
 </h2>
 <p>美国驻冲绳太平洋海军陆战队第三远征军将从周日（9月20日）起进行五天的年度军事演习，日本陆上自卫队也将有部队参与。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
 </h2>
