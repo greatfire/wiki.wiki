@@ -27,7 +27,7 @@
 </h2>
 <p>克罗地亚总理表示，该国将继续把大批移民送到匈牙利边境，“强迫”后者接受他们。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150919_uk_concorde_rebirth" target="bbc-mirror">英国飞机迷欲让协和式客机重上蓝天</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队在冲绳“合操”军演</a>
 </h2>
