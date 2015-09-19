@@ -81,19 +81,19 @@
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军战机对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机对帕尔米拉古城发动空袭</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙政府军战机“对帕尔米拉古城发动空袭”</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150919_china_currency" target="bbc-mirror">中国望IMF特别提款权决定有“正面结果”</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_bbcchinese_commercial_advertising" target="bbc-mirror">主编的话：BBC中文网刊登商业广告</a>
+</h2>
+<p>从9月22日开始，BBC中文网在英国以外的读者在我们的网站上会发现有商业广告。这意味着BBC中文网也加入BBC其它语种网站的行列，刊登商业广告了。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_iv_huntsman_leixuan" target="bbc-mirror">洪博培：解决南海问题不易，谁都不想输</a>
 </h2>
 <p>美国智库大西洋理事会主席、前驻华大使洪博培（Jon Huntsman Jr.）周五（9月18日）与BBC中文网记者谈及中国经济放缓和南海问题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150918_picturegallery_shanghailondonfashion" target="bbc-mirror">图辑：上海与伦敦城市的时尚与对话</a>
 </h2>
 <p>作为英中文化交流年的项目之一，上海时装周组委会策划主办的“创意中国•风尚上海”9月本月15日至18日在伦敦市中心举办系列活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150918_us_cuba_sanctions" target="bbc-mirror">美国局部放宽对古巴旅游商业禁令</a>
-</h2>
-<p>美国的公司将获准从古巴进口移动应用程式和聘用古巴公民；在预先获批准下到古巴采访、参与人道宗教活动的美国人，可带至亲同行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
