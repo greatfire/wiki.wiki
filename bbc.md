@@ -51,7 +51,7 @@
 </h2>
 <p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队在冲绳“合操”军演</a>
 </h2>
