@@ -39,7 +39,7 @@
 </h2>
 <p>乌克兰的检察官说，他们正准备起诉一个克里米亚酒厂厂长，因为后者为普京与贝卢斯科尼开了一瓶240年的陈酿老酒。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_trump_obama" target="bbc-mirror">特朗普：“我没必要为奥巴马辩护”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>克罗地亚总理表示，该国将继续把大批移民送到匈牙利边境，“强迫”后者接受他们。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150919_uk_concorde_rebirth" target="bbc-mirror">英国飞机迷欲让协和式客机重上蓝天</a>
 </h2>
