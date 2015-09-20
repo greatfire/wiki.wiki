@@ -309,7 +309,7 @@
 <a href="http://dw.com/zh/%E5%BA%94%E5%AF%B9%E9%BB%91%E5%AE%A2%E7%BE%8E%E5%9B%BD%E8%BF%9B%E5%85%A5%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81/a-18358509">中美网络安全</a>和南中国海问题。但美国基辛格中美关系研究所主任戴博（Robert Daly）不久前接受德国之声采访时表示，中美关系目前处于不确定甚至危险的阶段。届时有可能只声张自己的立场，"各说各话"。在讨论的过程中"很难有真正的交流。"</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZE7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">金立群：20多国在亚投行等待名单上</a>
 </h2>

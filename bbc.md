@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方全国港澳研究会会长陈佐洱批评香港没有“依法实施‘去殖民化’”造成内耗，经济发展被澳门等地超越。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_election" target="bbc-mirror">希腊大选：势均力敌的投票在经济危机中开始</a>
 </h2>
