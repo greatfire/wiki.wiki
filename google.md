@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.socks163.com/?from=techzero"
+                <!-- <td><a href="http://g.yon.hk/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     </ul>
