@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_uk_china_osborne" target="bbc-mirror">英国财相奥斯本访华　推“新时代中英关系”</a>
+</h2>
+<p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_hongkong_china_politics" target="bbc-mirror">中国智库首长陈佐洱：香港无“依法去殖民化”致内耗</a>
+</h2>
+<p>中国官方全国港澳研究会会长陈佐洱批评香港没有“依法实施‘去殖民化’”造成内耗，经济发展被澳门等地超越。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_election" target="bbc-mirror">希腊大选：势均力敌的投票在经济危机中开始</a>
 </h2>
 <p>在激进左翼联盟和新民主党之间进行的选举是希腊六年来的第五次，而无论谁当选，进一步措施强硬的经济改革可能也势在必行。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>罗马天主教教皇方济各首度访问古巴，呼吁古巴“给予教会更多的自由和空间”来执行使命。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_long-march_rocket" target="bbc-mirror">中国首次发射“长征六号”航天火箭</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队冲绳“合操”</a>
 </h2>
 <p>美驻冲绳海军陆战队周日（9月20日）进行五天年度军演，日本陆上自卫队也将参与。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法的内容与影响</a>
-</h2>
-<p>日本参议院周六凌晨通过安保法案，解禁集体自卫权。安保法的内容是什么？对日本社会有什么影响？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_questions" target="bbc-mirror">日本安保法答问：安保法内容与影响</a>
-</h2>
-<p>日本参议院周六凌晨通过安保法案，解禁集体自卫权，在二战后结束70年后首次允许派兵海外。安保法的内容是什么？对日本社会有什么影响？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
