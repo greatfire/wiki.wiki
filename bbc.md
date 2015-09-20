@@ -33,7 +33,7 @@
 </h2>
 <p>中国最新研制的运载火箭首次发射，成功将20枚人造卫星发射升空，这是中国“一箭多星”发射的最新纪录。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
 </h2>
