@@ -39,7 +39,7 @@
 </h2>
 <p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_migrants" target="bbc-mirror">克罗地亚将“强迫”匈牙利接受移民</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>一组英国航空迷称，筹足1.2亿英镑巨资让偶像式协和客机2019年重上蓝天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_us_syria" target="bbc-mirror">克里：愿与俄伊谈判 阿萨德下台不急</a>
 </h2>
