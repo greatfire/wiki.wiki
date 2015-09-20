@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba" target="bbc-mirror">教皇方济各在古巴主持万人弥撒大会</a>
+</h2>
+<p>古巴领导人劳尔·卡斯特罗，虽然并非天主教徒，也参加了在哈瓦那革命广场上的弥撒。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
 </h2>
 <p>土耳其海岸卫队证实，移民乘坐的小艇与一艘渡轮相撞后，包括儿童在内的至少13名移民死亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_uk_us_syria" target="bbc-mirror">克里：愿与俄伊谈判 阿萨德下台不急</a>
 </h2>
 <p>到访伦敦的美国国务卿表示，愿与俄伊叙谈判结束战乱，并称阿萨德下台可以商量。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_syria_raid" target="bbc-mirror">大马士革出动俄式精确武器空袭IS</a>
-</h2>
-<p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
