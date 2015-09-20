@@ -17,6 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GY4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在沙堡里过夜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）沙雕节全世界各地都有，但是只有在荷兰参加沙雕节才有机会在临时砌成的沙房里过夜。这座酒店的墙壁都是用沙子堆砌起来的，但是房间里的设备并不是用沙子做的。房间里有窗户、电器，还有自来水和互联网。床和浴室也是普通材质制成的。工人们花了4个月的时间建造这座临时酒店。建造这座酒店的灵感来源于瑞典和芬兰的冰雪酒店。</p>
+<p>
+在沙屋酒店住宿的价钱是标准间（两人）一晚150欧元，包含早餐。目前在Oss和Sneek两地分别各建起一座沙屋酒店。每家酒店各只有一个房间。Sneek的沙屋酒店是一座高达30米的沙雕。这座沙雕使用了80万吨沙子。</p>
+<p>
+沙雕节直到9月底才结束。结束后，沙屋酒店也会被推倒，但是明年还会重新建起来。未来人们也会在其它国家享受到沙屋酒店的服务，例如英国和德国都表示有兴趣建造沙屋酒店。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GZIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：变出一个“合法性”？</a>
 </h2>
 <p>
@@ -53,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZI7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：“习奥会”或将签署网络安全协议</a>
 </h2>
@@ -735,92 +748,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或“考虑出兵叙利亚”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）克里姆林宫发言人佩斯科夫（Dmitry Peskov）周五否认有关俄罗斯部队已经在叙利亚参与作战的传言，但他表示，若大马士革提出支援要求，俄罗斯将会考虑出兵。</p>
-<p>
-佩斯科夫对记者说:"若俄方收到请求，当然会在双边对话的框架下进行讨论并予以考虑。"</p>
-<p>
-叙利亚外长穆阿利姆（Walid al-Moallem）周四在接受叙利亚电视台访问时表示，叙利亚军队还有能力自行作战，目前需要的是更多俄罗斯提供的弹药和更精良的武器。他还透露，俄罗斯已经"加紧步伐"提供上述物资。穆阿利姆否认俄罗斯军队正与叙利亚政府军并肩作战。但他表示，叙利亚政府将会在"必要时"请求俄罗斯出兵。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%BF%90%E8%BE%93%E6%9C%BA%E9%99%8D%E8%90%BD%E5%8F%99%E5%88%A9%E4%BA%9A/a-18710633" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯运输机降落叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国担心俄罗斯会对叙利亚进行军事干涉。与此同时，美俄政府在对待阿萨德政权问题上相互靠拢。俄罗斯运输机周六降落在叙利亚拉塔基亚。连日来有传言指出，俄罗斯正在当地设立据点。 (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E8%AD%A6%E5%91%8A%E8%8E%AB%E6%96%AF%E7%A7%91-%E5%9F%BA%E7%A4%BE%E7%9B%9F%E5%88%99%E4%B8%8E%E6%99%AE%E4%BA%AC%E6%B1%82%E5%90%88%E4%BD%9C/a-18710871" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长警告莫斯科 基社盟则与普京求合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国外长施泰因迈尔担心，俄罗斯加强对叙利亚的军事干预，将加剧该中东国家的局势不稳。基社盟主席泽霍费尔则表示，愿在叙利亚问题上加强与普京合作。
-(12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯否认扩大叙利亚军事部署</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对之前有关俄罗斯在叙利亚的军事活动日益增加的消息，俄罗斯方面予以反驳。几天来，各方都在猜测俄罗斯会以什么方式扩充在叙利亚的军事部署。如今，俄外长拉夫罗夫称，俄罗斯没有在叙利亚加大军事部署的计划。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄在叙军事活动增加 北约表忧虑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北约秘书长斯托滕贝格对俄罗斯在叙利亚的军事活动表示忧虑。德国对军事干预叙利亚冲突的做法提出整体质疑。英法则考虑实施空袭。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
-(06.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-自叙利亚2009年爆发骚乱并演变为内战以来，俄罗斯始终支持叙利亚总统阿萨德。莫斯科声称，阿萨德及其政府是对抗"伊斯兰国"（IS）的壁垒，应该予以支援。</p>
-<p>
-美国白宫周四表示，美方准备与俄罗斯就在叙利亚的军事行动进行磋商。美国认为俄罗斯正试图在叙利亚拉塔基亚（Latakia)空军基地进行军事部署，并警告俄罗斯，若继续向阿萨德政权提供装备，将会延长叙利亚境内的冲突。</p>
-<p>
-路透社周五援引两名美国官员指出，数架俄罗斯战斗机被目击出现在叙利亚空域。此一情况显示出俄罗斯可能如华盛顿所担心的那般，正在叙利亚扩大军事部署。其中一名不愿具名的美国官员透露，四架俄罗斯战斗机出现在靠近拉塔基亚的叙利亚空域。</p>
-
-<p>
-<b>美国欲了解俄罗斯"企图"</b></p>
-<p>
-在美国国务卿克里表示，白宫希望尽快与俄罗斯进行军事对话后，俄罗斯外交部周五回应称，该国已经作好与美国就叙利亚问题进行会谈的准备。俄外交部发言人萨卡洛娃（Maria Zakharova）表示："我们从未拒绝与美国对话。俄方对所有涉及共同利益的议题持开放态度，包括叙利亚问题。"</p>
-<p>
-美国国务卿克里称，美国愿意进行讨论，但首先希望先了解俄罗斯对叙利亚的意图。正在伦敦出访的克里表示，美国总统奥巴马相信，在美国致力与盟国共同解决不断恶化的叙利亚危机时，同俄罗斯的军事对话是"重要的下一步"。自莫斯科2014年并吞克里米亚半岛以来，美国几乎暂停了所有与俄罗斯的军事对话。</p>
-<p>
-与此同时，俄罗斯联邦安全总局第一副局长斯米尔诺夫（Sergei Smirnov）周五称，约2400名俄罗斯人正与"伊斯兰国"武装分子作战。斯米尔诺夫对俄新社表示，可能约有3000名来自前苏联的中亚人参加战斗。在谈及难民问题时，他还表示，从中东不断涌向欧洲的难民对俄罗斯构成了潜在的"极大威胁"。</p>
-<p>
-"有关莫斯科对叙利亚的局势导致负面效应，尤其是难民潮增加的说法是不真实的。伊斯兰国在该地区的扩张才是真正的原因。"</p>
-<p>
-斯米尔诺夫还说，"有些国家试图回避"打击恐怖主义的国际合作。俄罗斯周四曾呼吁美国及其盟国，作为"伙伴"协助叙利亚政府对抗"伊斯兰国"。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或考虑出兵叙利亚</a>
 </h2>
 <p>
 <p>
