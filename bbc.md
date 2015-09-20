@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其海岸卫队证实，移民乘坐的小艇与一艘渡轮相撞后，包括儿童在内的至少13名移民死亡。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在激进左翼联盟和新民主党之间进行的选举是希腊六年来的第五次，而无论谁当选，进一步措施强硬的经济改革可能也势在必行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba_church_freedom" target="bbc-mirror">教皇访古巴：呼吁当局给予教堂更多自由</a>
 </h2>
