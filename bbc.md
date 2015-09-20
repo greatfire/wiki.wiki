@@ -63,7 +63,7 @@
 </h2>
 <p>乌克兰的检察官说，他们正准备起诉一个克里米亚酒厂厂长，因为后者为普京与贝卢斯科尼开了一瓶240年的陈酿老酒。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_trump_obama" target="bbc-mirror">特朗普：“我没必要为奥巴马辩护”</a>
 </h2>
