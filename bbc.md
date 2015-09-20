@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
+</h2>
+<p>《纽约时报》报道，中美正“紧急磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_austra_migrants" target="bbc-mirror">移民危机：奥地利面临更多移民涌入</a>
 </h2>
 <p>在欧盟各国就如何处理日渐迫切的移民危机之时，又有成千上万的移民周六（9月19日）涌入奥地利。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>罗马天主教教皇方济各抵达了古巴首都哈瓦那，开始为期4天的访问。他受到古巴领导人劳尔·卡斯特罗的迎接。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ukraine_russia_wine" target="bbc-mirror">普京老贝私饮老酒 乌克兰欲起诉酒厂厂长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机“对帕尔米拉发动空袭”</a>
 </h2>
 <p>叙利亚人权活动人士说，叙利亚政府军战机对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_syria_crisis_air-raids_palmyra" target="bbc-mirror">叙利亚政府军战机对帕尔米拉古城发动空袭</a>
-</h2>
-<p>叙利亚人权活动人士说，叙利亚政府军士兵对“伊斯兰国”民兵占据的帕尔米拉古城发动了重大空袭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
