@@ -21,7 +21,7 @@
 </h2>
 <p>新一届希腊大选投票结束，该国保守派的新民主党承认输给了有齐普拉斯领导的执政党激进左翼联盟。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_nepal" target="bbc-mirror">尼泊尔宣布实施新宪法 众多国人庆祝</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">沙滩男孩威尔逊：60年代　我们做出了最好的音乐</a>
 </h2>
