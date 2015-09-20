@@ -21,7 +21,7 @@
 </h2>
 <p>尼泊尔周日正式宣布实施新宪法，在经过了数年的政治斗争，尼泊尔制宪会议于16日晚，以压倒性票数表决通过了新宪法草案。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_eiffel_twoer_security" target="bbc-mirror">可疑男子攀爬  埃菲尔铁塔紧急关闭</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>土耳其海岸卫队证实，移民乘坐的小艇与一艘渡轮相撞后，包括儿童在内的至少13名移民死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国官方全国港澳研究会会长陈佐洱批评香港没有“依法实施‘去殖民化’”造成内耗，经济发展被澳门等地超越。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_election" target="bbc-mirror">希腊大选：势均力敌的投票在经济危机中开始</a>
 </h2>
