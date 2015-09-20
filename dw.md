@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GX2Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界上最会品啤酒的那个人来自意大利</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"啤酒和啤酒可不一样"，38岁的意大利人里瓦（Simonmattia Riva）说 。他迎着光摇了摇手中的啤酒杯，探着鼻子吸了一下酒香，抿了一小口，又清楚地吧嗒了一下嘴后说，"这酒真好！"</p>
+<p>
+里瓦对此有发言权。他是经过专业培训的啤酒品酒师。目前意大利有65名专业啤酒品酒师，全球有约1800名，而里瓦是其中最好的。</p>
+<p>
+今年7月，里瓦刚参加了世界啤酒品酒师大赛。在巴西的里约热内卢，他与来自九个国家的另外53名选手竞争。比赛共分6个项目，其中包括识别啤酒类别、归纳啤酒品牌、选择合适的佐餐啤酒等。最终里瓦战胜了来自传统啤酒王国德国、捷克的竞争对手，取得了大赛冠军。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18716586/18707426" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18707426_404,00.jpg" alt="München Oktoberfest 2014 - Wiesnplaymate Denise Cotte" title="德国又到了一年一度的慕尼黑啤酒节"></a>
+<p>德国又到了一年一度的慕尼黑啤酒节</p>
+</div> 
+<p>
+<b>意大利新兴的啤酒运动</b></p>
+<p>
+这并非偶然。目前在意大利全国，小啤酒坊如同雨后春笋一般发展。据意大利小农联合会统计有8000家，而且呈上升趋势。这些酒坊生产大约6000种啤酒，如此多的种类很快就吸引了众多追随者。</p>
+<p>
+"我们这里有一场新兴的啤酒运动"，里瓦说。他曾经是哲学老师，如今在全身心地投入了啤酒行业，在意大利贝加莫经营一家名为"啤酒车库"的啤酒吧。</p>
+<p>
+如今有越来越多里瓦一样的啤酒品酒师，这不足为奇。世界各地爱喝啤酒的人越来越常选择高档啤酒。除了德国常见的清啤酒、小麦啤酒、专供出口的啤酒外，啤酒种类在过去几年剧增，啤酒坊、啤酒厂也越来越多。美国是最好的例子：该国啤酒厂的数目从1975年的40家上升至如今超过3500家。新啤酒种类层出不穷，比如精酿（craft beer）如今在德国也非常流行。</p>
+<p>
+<b>"不要牛饮，而要享受"</b></p>
+<p>
+里瓦已经来过慕尼黑啤酒好几次了。他觉得啤酒节很棒，但是人们喝得很多。在他"啤酒车库"的品酒环节，他向客人们介绍啤酒的口味、颜色、浓度和酿造方法。他向啤酒商介绍有前景的新口味，他在游走于餐馆之间，向客人们推荐合适的佐餐啤酒。</p>
+<p>
+里瓦将自己看作是啤酒大使，看作是啤酒海洋里的一支莲花。他的格言是："不要牛饮，而要享受。"</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GY4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在沙堡里过夜</a>
 </h2>
 <p>
@@ -28,7 +65,7 @@
 沙雕节直到9月底才结束。结束后，沙屋酒店也会被推倒，但是明年还会重新建起来。未来人们也会在其它国家享受到沙屋酒店的服务，例如英国和德国都表示有兴趣建造沙屋酒店。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：变出一个“合法性”？</a>
 </h2>
@@ -741,92 +778,6 @@ rechts
 本周有超过10万名日本民众走上街头，抗议安倍政府推动的安保法案。今年八月，成千上万的抗议者在日本各地参与示威行动，要求首相安倍晋三维护日本宪法或辞去职务。</p>
 <p>
 2014年7月，安倍内阁通过了决议，批准重新诠释日本宪法第九条，从而扩大日本军队在海外的角色。和平宪法第九条禁止日本使用武力解决国际纠纷。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GYvE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯或“考虑出兵叙利亚”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）克里姆林宫发言人佩斯科夫（Dmitry Peskov）周五否认有关俄罗斯部队已经在叙利亚参与作战的传言，但他表示，若大马士革提出支援要求，俄罗斯将会考虑出兵。</p>
-<p>
-佩斯科夫对记者说:"若俄方收到请求，当然会在双边对话的框架下进行讨论并予以考虑。"</p>
-<p>
-叙利亚外长穆阿利姆（Walid al-Moallem）周四在接受叙利亚电视台访问时表示，叙利亚军队还有能力自行作战，目前需要的是更多俄罗斯提供的弹药和更精良的武器。他还透露，俄罗斯已经"加紧步伐"提供上述物资。穆阿利姆否认俄罗斯军队正与叙利亚政府军并肩作战。但他表示，叙利亚政府将会在"必要时"请求俄罗斯出兵。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%BF%90%E8%BE%93%E6%9C%BA%E9%99%8D%E8%90%BD%E5%8F%99%E5%88%A9%E4%BA%9A/a-18710633" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯运输机降落叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国担心俄罗斯会对叙利亚进行军事干涉。与此同时，美俄政府在对待阿萨德政权问题上相互靠拢。俄罗斯运输机周六降落在叙利亚拉塔基亚。连日来有传言指出，俄罗斯正在当地设立据点。 (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E8%AD%A6%E5%91%8A%E8%8E%AB%E6%96%AF%E7%A7%91-%E5%9F%BA%E7%A4%BE%E7%9B%9F%E5%88%99%E4%B8%8E%E6%99%AE%E4%BA%AC%E6%B1%82%E5%90%88%E4%BD%9C/a-18710871" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长警告莫斯科 基社盟则与普京求合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国外长施泰因迈尔担心，俄罗斯加强对叙利亚的军事干预，将加剧该中东国家的局势不稳。基社盟主席泽霍费尔则表示，愿在叙利亚问题上加强与普京合作。
-(12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯否认扩大叙利亚军事部署</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对之前有关俄罗斯在叙利亚的军事活动日益增加的消息，俄罗斯方面予以反驳。几天来，各方都在猜测俄罗斯会以什么方式扩充在叙利亚的军事部署。如今，俄外长拉夫罗夫称，俄罗斯没有在叙利亚加大军事部署的计划。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄在叙军事活动增加 北约表忧虑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北约秘书长斯托滕贝格对俄罗斯在叙利亚的军事活动表示忧虑。德国对军事干预叙利亚冲突的做法提出整体质疑。英法则考虑实施空袭。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
-(06.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-自叙利亚2009年爆发骚乱并演变为内战以来，俄罗斯始终支持叙利亚总统阿萨德。莫斯科声称，阿萨德及其政府是对抗"伊斯兰国"（IS）的壁垒，应该予以支援。</p>
-<p>
-美国白宫周四表示，美方准备与俄罗斯就在叙利亚的军事行动进行磋商。美国认为俄罗斯正试图在叙利亚拉塔基亚（Latakia)空军基地进行军事部署，并警告俄罗斯，若继续向阿萨德政权提供装备，将会延长叙利亚境内的冲突。</p>
-<p>
-路透社周五援引两名美国官员指出，数架俄罗斯战斗机被目击出现在叙利亚空域。此一情况显示出俄罗斯可能如华盛顿所担心的那般，正在叙利亚扩大军事部署。其中一名不愿具名的美国官员透露，四架俄罗斯战斗机出现在靠近拉塔基亚的叙利亚空域。</p>
-
-<p>
-<b>美国欲了解俄罗斯"企图"</b></p>
-<p>
-在美国国务卿克里表示，白宫希望尽快与俄罗斯进行军事对话后，俄罗斯外交部周五回应称，该国已经作好与美国就叙利亚问题进行会谈的准备。俄外交部发言人萨卡洛娃（Maria Zakharova）表示："我们从未拒绝与美国对话。俄方对所有涉及共同利益的议题持开放态度，包括叙利亚问题。"</p>
-<p>
-美国国务卿克里称，美国愿意进行讨论，但首先希望先了解俄罗斯对叙利亚的意图。正在伦敦出访的克里表示，美国总统奥巴马相信，在美国致力与盟国共同解决不断恶化的叙利亚危机时，同俄罗斯的军事对话是"重要的下一步"。自莫斯科2014年并吞克里米亚半岛以来，美国几乎暂停了所有与俄罗斯的军事对话。</p>
-<p>
-与此同时，俄罗斯联邦安全总局第一副局长斯米尔诺夫（Sergei Smirnov）周五称，约2400名俄罗斯人正与"伊斯兰国"武装分子作战。斯米尔诺夫对俄新社表示，可能约有3000名来自前苏联的中亚人参加战斗。在谈及难民问题时，他还表示，从中东不断涌向欧洲的难民对俄罗斯构成了潜在的"极大威胁"。</p>
-<p>
-"有关莫斯科对叙利亚的局势导致负面效应，尤其是难民潮增加的说法是不真实的。伊斯兰国在该地区的扩张才是真正的原因。"</p>
-<p>
-斯米尔诺夫还说，"有些国家试图回避"打击恐怖主义的国际合作。俄罗斯周四曾呼吁美国及其盟国，作为"伙伴"协助叙利亚政府对抗"伊斯兰国"。</p>
 
 
 </p>
