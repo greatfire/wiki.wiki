@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GY4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在沙堡里过夜</a>
 </h2>
@@ -65,7 +65,7 @@
 沙雕节直到9月底才结束。结束后，沙屋酒店也会被推倒，但是明年还会重新建起来。未来人们也会在其它国家享受到沙屋酒店的服务，例如英国和德国都表示有兴趣建造沙屋酒店。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：变出一个“合法性”？</a>
 </h2>
