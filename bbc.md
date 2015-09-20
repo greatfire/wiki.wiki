@@ -33,7 +33,7 @@
 </h2>
 <p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_gal_beijing_marathon" target="bbc-mirror">图辑：2015年北京国际马拉松</a>
 </h2>
