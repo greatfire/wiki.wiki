@@ -45,7 +45,7 @@
 </h2>
 <p>中国最新研制的运载火箭首次发射，成功将20枚人造卫星发射升空，这是中国“一箭多星”发射的最新纪录。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在欧盟各国就如何处理日渐迫切的移民危机之时，又有成千上万的移民周六（9月19日）涌入奥地利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_pope_cuba" target="bbc-mirror">罗马天主教教皇方济各首次抵达古巴访问</a>
 </h2>
