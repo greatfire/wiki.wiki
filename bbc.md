@@ -39,13 +39,13 @@
 </h2>
 <p>《纽约时报》报道，中美正“紧急磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美赶紧磋商网络军控条约”</a>
 </h2>
 <p>《纽约时报》报道，中美正“赶紧磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_austra_migrants" target="bbc-mirror">移民危机：奥地利面临更多移民涌入</a>
 </h2>
