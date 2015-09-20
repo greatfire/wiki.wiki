@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_ethiopia_tram_china" target="bbc-mirror">中国出资承建的埃塞俄比亚轻轨开通运营</a>
+</h2>
+<p>主要由中国出资、承建的轻轨列车在亚的斯亚贝巴开通运营。记者说，这是中国在非洲不断强化的经济影响力的又一象征。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_nepal" target="bbc-mirror">尼泊尔宣布实施新宪法 众多国人庆祝</a>
 </h2>
 <p>尼泊尔周日正式宣布实施新宪法，在经过了数年的政治斗争，尼泊尔制宪会议于16日晚，以压倒性票数表决通过了新宪法草案。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ukraine_russia_wine" target="bbc-mirror">普京老贝私饮老酒 乌克兰欲起诉酒厂厂长</a>
 </h2>
 <p>乌克兰的检察官说，他们正准备起诉一个克里米亚酒厂厂长，因为后者为普京与贝卢斯科尼开了一瓶240年的陈酿老酒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_trump_obama" target="bbc-mirror">特朗普：“我没必要为奥巴马辩护”</a>
-</h2>
-<p>美国共和党总统竞选人特朗普的支持者说奥巴马是穆斯林，特朗普对此表示，为奥巴马辩护“不是他的工作”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
