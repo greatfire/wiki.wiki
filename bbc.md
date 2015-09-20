@@ -21,7 +21,7 @@
 </h2>
 <p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_hongkong_china_politics" target="bbc-mirror">中国智库首长陈佐洱：香港无“依法去殖民化”致内耗</a>
 </h2>
