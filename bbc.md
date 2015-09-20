@@ -57,7 +57,7 @@
 </h2>
 <p>古巴领导人劳尔·卡斯特罗，虽然并非天主教徒，也参加了在哈瓦那革命广场上的弥撒。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>由法院、检察院、公安部门、国家安全部门、司法行政部门联合制定的规定包括辩护律师应该如何要求会见危害国家安全犯罪、恐怖活动犯罪、特别重大贿赂犯罪案件在押的犯罪嫌疑人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_uk_china_osborne" target="bbc-mirror">英国财相奥斯本访华　推“新时代中英关系”</a>
 </h2>
