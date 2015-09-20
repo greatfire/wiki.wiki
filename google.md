@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.yon.hk/"
+                <!-- <td><a href="http://www.wanzi138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+<li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     </ul>
