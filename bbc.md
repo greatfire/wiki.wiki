@@ -51,13 +51,13 @@
 </h2>
 <p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">阳光男孩威尔逊：60年代　我们做出了最好的音乐</a>
 </h2>
 <p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_hongkong_china_politics" target="bbc-mirror">中国智库首长陈佐洱：香港无“依法去殖民化”致内耗</a>
 </h2>
