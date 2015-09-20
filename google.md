@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.geiso.cn/"
+                <!-- <td><a href="http://www.gufen138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
     </ul>
