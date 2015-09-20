@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
+</h2>
+<p>土耳其海岸卫队证实，移民乘坐的小艇与一艘渡轮相撞后，包括儿童在内的至少13名移民死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
 </h2>
 <p>由法院、检察院、公安部门、国家安全部门、司法行政部门联合制定的规定包括辩护律师应该如何要求会见危害国家安全犯罪、恐怖活动犯罪、特别重大贿赂犯罪案件在押的犯罪嫌疑人。</p>
@@ -34,6 +40,12 @@
 <p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">沙滩男孩威尔逊：60年代　我们做出了最好的音乐</a>
+</h2>
+<p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">阳光男孩威尔逊：60年代　我们做出了最好的音乐</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>罗马天主教教皇方济各首度访问古巴，呼吁古巴“给予教会更多的自由和空间”来执行使命。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_long-march_rocket" target="bbc-mirror">中国首次发射“长征六号”航天火箭</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_syria_raid" target="bbc-mirror">大马士革出动俄式精确武器空袭IS</a>
 </h2>
 <p>继西方对俄国增加对叙利亚政府军援表示关注后，大马士革出动俄式精确武器空袭IS控制区。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_world_migrants_new_routes" target="bbc-mirror">移民潮大路遇阻 徒步小路涌向德国</a>
-</h2>
-<p>涌向德国和北欧的移民潮在巴尔干国家大路遇阻，开始找寻包括徒步走小路的新通路。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150919_china_korea_nuclear_anniversary" target="bbc-mirror">中国再提六方会谈 王毅称“未过时”</a>
-</h2>
-<p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
