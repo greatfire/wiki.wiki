@@ -57,7 +57,7 @@
 </h2>
 <p>罗马天主教教皇方济各首度访问古巴，呼吁古巴“给予教会更多的自由和空间”来执行使命。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_long-march_rocket" target="bbc-mirror">中国首次发射“长征六号”航天火箭</a>
 </h2>
