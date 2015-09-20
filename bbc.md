@@ -33,7 +33,7 @@
 </h2>
 <p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">阳光男孩威尔逊：60年代　我们做出了最好的音乐</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国最新研制的运载火箭首次发射，成功将20枚人造卫星发射升空，这是中国“一箭多星”发射的最新纪录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
 </h2>
