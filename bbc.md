@@ -57,7 +57,7 @@
 </h2>
 <p>罗马天主教教皇方济各抵达了古巴首都哈瓦那，开始为期4天的访问。他受到古巴领导人劳尔·卡斯特罗的迎接。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ukraine_russia_wine" target="bbc-mirror">普京老贝私饮老酒 乌克兰欲起诉酒厂厂长</a>
 </h2>
