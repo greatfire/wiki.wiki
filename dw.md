@@ -17,6 +17,88 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GZKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平式的“欢迎外国媒体来华”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据包括新华社在内的中国官方媒体报道，习近平在日前与默多克的会晤中表态称："中国将继续对外国媒体持开放态度，欢迎外国媒体和记者来华采访报道，向世界介绍中国发展，帮助世界把握中国发展机遇。"</p>
+<p>
+习近平在象征共产党核心所在地的人民大会堂接见了默多克。后者在接受官媒《中国日报》采访时表示，很高兴看到他旗下的报纸以及其他媒体都努力促进中美两国之间的了解。他认为"这不仅仅发生在官方的基础上，也发生在两国人民之间"。《中国日报》在头版位置报道了默多克和习近平的会晤。</p>
+<p>
+默多克与习近平于本周五（9月18日）会晤后还向《人民日报》表示，习近平此次访美"非常重要，我们现在需要听到他稳健沉着的中国声音……我觉得他十分平易近人，我认为美国人民会非常喜欢习主席。"</p>
+<p>
+习近平接见默多克的时机正值他首次对美国进行国事访问前不久。据新华社报道，默多克表示，美国及国际媒体都高度关注习近平主席对美国进行国事访问。新闻集团旗下的《华尔街日报》等媒体将"全面报道"习近平的此次访问。</p>
+<p>
+<b>新闻集团的中国缘</b></p>
+<p>
+默多克新闻集团旗下的《华尔街日报》曾在中国多次被禁。2014年初，中国政府一度解除了对该报网站的封锁。前《华尔街日报》北京分社社长麦健陆（James McGregor）曾表示："作为一个媒体公司，你在中国要么做新闻，要么做生意"。目前，《华尔街日报》中文版的网页在中国大陆地区依然无法访问。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18725412/16879914" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16879914_401,00.jpg" alt="Bildergalerie Schiedung Murdoch und Deng " title="曾有本书叫做《默多克的中国冒险》：他如何失去财富，找到一位老婆（邓文迪）。两人现已离异"></a>
+<p>曾有本书叫做《默多克的中国冒险》：他如何失去财富，找到一位老婆（邓文迪）。两人现已离异</p>
+</div> 
+<p>
+纵观新闻集团在中国的历史，其在华业务取得重大突破发生在2002年3月28日，当时以普通话播出的星空卫视在广东有线网落地播出，这也是中国政府第一次允许境外电视频道通过国内有线网落地播送。当时的默多克认为：这是新闻集团 "在中国发展的里程碑"和"在中国取得更大成功的开端"。他在讲这番话时没有提到的是，新闻集团作为交换条件答应协助中央电视台第九套电视节目在美国和欧洲落地。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E9%80%92%E4%BA%A4%E4%B8%8E%E9%82%93%E6%96%87%E8%BF%AA%E7%A6%BB%E5%A9%9A%E4%B9%A6/a-16879177" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克递交与邓文迪离婚书</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (13.06.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%8E%E5%B0%94%E8%A1%97%E6%97%A5%E6%8A%A5%E4%B9%9F%E9%81%AD%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB/a-16568693" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《华尔街日报》也遭中国黑客攻击 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国黑客似乎将目标瞄准了美国媒体。继《纽约时报》报道其计算机系统连续数月遭到攻击之后，《华尔街日报》亦不能幸免，现在也提出同样的指控。
+(01.02.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E6%94%BE%E5%AE%BD%E7%94%B5%E5%BD%B1%E5%B8%82%E5%9C%BA%E5%87%86%E5%85%A5%E9%99%90%E5%88%B6/a-15149448" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克呼吁中国放宽电影市场准入限制</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (12.06.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E4%B8%AD%E5%9B%BD%E6%81%8B%E6%83%85%E7%BB%93%E6%9D%9F-%E8%BD%AF%E5%AE%9E%E5%8A%9B%E7%9A%84%E8%83%9C%E5%88%A9/a-5894258" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克中国恋情结束 “软实力”的胜利？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国新闻集团于8月9日宣布将旗下三个华语频道的控股权出售给一只由中国政府控制的私人股本基金。《金融时报中文网》称此举表明新闻集团承认，其在中国构建和控制广播业务的雄心勃勃的计划已宣告失败。 (12.08.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>8年后的2010年，默多克将星空卫视普通话频道、星空国际频道、Channel[V]音乐频道以及星空华语电影片库业务全盘出售给华人文化产业投资基金。后者是由中国政府控制的私人股本基金，SMG（上海东方传媒集团）是华人文化产业投资基金的发起人之一。另外两家主要支持机构是中国国家开发银行和中国宽带产业基金。就此有分析人士指出，默多克的新闻集团在中国经营近20年，仍难突破中国在媒体和文化领域内的严格控制，最后选择退让。</p>
+<p>
+目前看上去默多克正打算卷土重来，其娱乐分支机构目前正试图扩展中国市场。有报道称，新闻集团旗下的21世纪福克斯目前正在寻找中方合作伙伴，修建一个与其电影和电视节目内容有关的主题公园。</p>
+<p>
+<b>习近平的意外表态</b></p>
+<p>
+法新社报道称，在中国政府下令屏蔽包括《纽约时报》、彭博新闻社、路透社和默多克自己名下的《华尔街日报》中文网站的背景下，习近平的最新表态让许多观察人士感到意外。</p>
+<p>
+中国政府曾一度拒绝向《纽约时报》和彭博新闻社的驻华记者发放签证，也引来了外界广泛的批评。《纽约时报》和彭博新闻社曾发表了一系列与中国政府最高层官员家族贪污腐败和官场政治斗争的相关报道。部分报道直指前中国总理温家宝和习近平的家族财富。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GZLI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会选举 齐普拉斯最后一搏</a>
 </h2>
 <p>
@@ -717,56 +799,6 @@ rechts
 <p>
 这个说法获得不少难民的认同。例如A先生曾对支持难民组织分享经验称："在保加利亚的生活如同炼狱。整个过程充满折磨、虐待和屈辱。保加利亚官员和人民对难民都不友善。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GYlT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教皇在古巴：哈瓦那上空的天</a>
-</h2>
-<p>
-<p>
-在教宗方济各9月19日踏上古巴的土地前，对他旅程的回顾也令人印象深刻：政府将因为他的到来释放3522名囚犯。这个数字超过了2012年教皇本笃和1998年教皇约翰·保罗二世两次访问的总和。</p>
-<p>
-不过，如此规模的大赦却笼罩在逮捕不同政见者的阴影之下。在9月10日，大约100名持不同政见者在古巴圣地亚哥被捕。他们想在“科夫雷圣母”（El Cobre）的朝圣中心交给教宗一封信。三天后，约有40名人权组织“白衣女士”的成员被捕。</p>
-<p>
-大规模赦免和政治压迫，两种矛盾和对立的情况，在这个共产主义的岛屿上并存。天主教会及其成员也经年累月遭到迫害。恐惧如此之深，以至许多信徒依然避免公开的讨论。</p>
-
-<p>
-<strong>非洲之神的力量</strong></p>
-
-<p>
-“在1961年，政府宣布，天主教会就是头号敌人”，哈瓦那的席尔瓦（Cecilia Silva，名字已改动）说。“教会只是在天主教圣人与非洲-古巴神祗的掺杂中，才得以存活”，这位虔诚的天主教教徒说。</p>
-<p>
-古巴革命后，约有30万天主教徒和3万新教徒离开了这个岛屿。到1961年底，这个国家只剩下250名神父和诗班成员。所有的教会学校和医院都被国有化。基督徒被认为是反革命分子。</p>
-<p>
-但是古巴人依然让他们的孩子悄悄接受洗礼。他们向那些得到允许的圣人祷告。</p>
-<p>
-1992年10月，菲德尔·卡斯特罗（Fidel Castro）修改了宪法，古巴由一个无神论国家向一个世俗国家转变。从那时起，天主教徒可以成为共产党员，同样，共产党员也可以成为天主教徒。2012年，他的弟弟劳尔因为教皇本笃的到访，重新设立耶稣受难日为公众假期。</p>
-<p>
-但是，这种共产主义、天主教和混合信仰之间的默默的联合，可能因着古巴的政治形势的变迁而瓦解。和美国关系的改善、靠近，可能导致天主教会遇到来自基督教会的竞争。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,4662927_4,00.jpg" title="哈瓦那的天主教崇拜"><p>哈瓦那的天主教崇拜</p>
-</div> 
-<p>
-<strong>对天主教徒形成的竞争</strong></p>
-
-<p>
-“静悄悄的日子已经过去，在古巴，可能出现宗教拉美化”，克里斯托弗·安德斯（Christoph Anders）预言，他是福音传教会德国分部（Evangelischen Missionswerke in Deutschland，缩写：EMW）负责人，同时兼任拉美地区负责人。就像在南美洲的其他地区一样，古巴的宗教也有可能面临福音的浪潮。</p>
-<p>
-是否教宗约翰·保罗二世在1998年1月21日抵达古巴，说出那句历史性的句子时，已经预见到了这一切？他说“唯愿古巴向世界敞开，世界向古巴敞开。”</p>
-<p>
-这句话标志着，古巴的共产主义政权和罗马教廷之间“冰河时代”的结束。教宗方济各用他的方式推动了这种反对消费主义和物质主义的无声的结盟，并从根本上扩大了古巴与美国间的和解。</p>
-<p>
-在这两个昔日的宿敌之间恢复外交关系后，对教宗斡旋的奖赏目前也已有了明确迹象：据梵蒂冈宣教事务新闻发言人的说法，古巴当局自1959年以来，首次批准新建教堂，地址在哈瓦那东部。</p>
-<p>
-随着宗教自由的增加，许多古巴人期盼着政治的开放和言论的自由。成立于2008年的电子杂志“Convivencia”，由屡获殊荣的天主教知识分子（Dagoberto Valdés Hernández）巴尔德斯·埃尔南德斯创办，他认为，教会是变革的先驱。</p>
-<p>
-“真正的宗教自由并不局限于举行宗教仪式”，他在“Convivencia”的一篇社论里说。“教会必须联合社交媒体，并且能参与到政治事务中，以实现天主教的社会观。它是我们通往法治国家路上的灯塔和盼望。”。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
