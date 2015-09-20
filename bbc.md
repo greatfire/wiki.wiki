@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_liu_yandong_uk_film" target="bbc-mirror">中国副总理刘延东：看过许多英国电影</a>
+</h2>
+<p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece" target="bbc-mirror">希腊大选：投票结束新民主党认输</a>
 </h2>
 <p>新一届希腊大选投票结束，该国保守派的新民主党承认输给了有齐普拉斯领导的执政党激进左翼联盟。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_pope_cuba" target="bbc-mirror">罗马天主教教皇方济各首次抵达古巴访问</a>
 </h2>
 <p>罗马天主教教皇方济各抵达了古巴首都哈瓦那，开始为期4天的访问。他受到古巴领导人劳尔·卡斯特罗的迎接。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_ukraine_russia_wine" target="bbc-mirror">普京老贝私饮老酒 乌克兰欲起诉酒厂厂长</a>
-</h2>
-<p>乌克兰的检察官说，他们正准备起诉一个克里米亚酒厂厂长，因为后者为普京与贝卢斯科尼开了一瓶240年的陈酿老酒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
