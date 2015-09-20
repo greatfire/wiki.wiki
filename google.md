@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+<li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://guge.in/">https://guge.in/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
     </ul>
