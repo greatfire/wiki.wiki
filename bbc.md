@@ -27,7 +27,7 @@
 </h2>
 <p>在欧盟各国就如何处理日渐迫切的移民危机之时，又有成千上万的移民周六（9月19日）涌入奥地利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_pope_cuba" target="bbc-mirror">罗马天主教教皇方济各首次抵达古巴访问</a>
 </h2>
