@@ -39,7 +39,7 @@
 </h2>
 <p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_hongkong_china_politics" target="bbc-mirror">中国智库首长陈佐洱：香港无“依法去殖民化”致内耗</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国最新研制的运载火箭首次发射，成功将20枚人造卫星发射升空，这是中国“一箭多星”发射的最新纪录。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
 </h2>
