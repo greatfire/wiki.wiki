@@ -36,7 +36,7 @@
 在57个意向创始成员国中，有50个国家已经完成国内审批程序并签署协议，还有7个国家将在年底之前完成协议签署。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZAl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国愿让步 阿萨德下台时间可商量</a>
 </h2>
@@ -117,7 +117,7 @@
 <em>摘自其它媒体，不代表德国之声立场</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZ5s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节拉开帷幕</a>
 </h2>
