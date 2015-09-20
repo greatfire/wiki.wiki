@@ -194,7 +194,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX2Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界上最会品啤酒的那个人来自意大利</a>
 </h2>
@@ -282,7 +282,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZI7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：“习奥会”或将签署网络安全协议</a>
 </h2>
