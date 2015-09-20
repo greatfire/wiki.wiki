@@ -17,11 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
+</h2>
+<p>由法院、检察院、公安部门、国家安全部门、司法行政部门联合制定的规定包括辩护律师应该如何要求会见危害国家安全犯罪、恐怖活动犯罪、特别重大贿赂犯罪案件在押的犯罪嫌疑人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_uk_china_osborne" target="bbc-mirror">英国财相奥斯本访华　推“新时代中英关系”</a>
 </h2>
 <p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_gal_beijing_marathon" target="bbc-mirror">图辑：2015年北京国际马拉松</a>
+</h2>
+<p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">阳光男孩威尔逊：60年代　我们做出了最好的音乐</a>
+</h2>
+<p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_hongkong_china_politics" target="bbc-mirror">中国智库首长陈佐洱：香港无“依法去殖民化”致内耗</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150919_china_korea_nuclear_anniversary" target="bbc-mirror">中国再提六方会谈 王毅称“未过时”</a>
 </h2>
 <p>中国外长王毅在纪念六方会谈声明发表十周年之际，再度呼吁为争取半岛和平重启六方会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_japan_security_bills_taiwan_reax" target="bbc-mirror">日本通过安保法　台湾各方反应不一</a>
-</h2>
-<p>日本通过解禁集体自卫权的安保法案在台湾引起各方不一的反应，在下届总统选举民调遥遥领先的民进党主席蔡英文说，其整体影响尚待观察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队在冲绳“合操”军演</a>
-</h2>
-<p>美国驻冲绳太平洋海军陆战队第三远征军将从周日（9月20日）起进行五天的年度军事演习，日本陆上自卫队也将有部队参与。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_us_japan_mcipac_okinawa_exercise" target="bbc-mirror">美海军陆战队将与日自卫队冲绳“合操”</a>
-</h2>
-<p>美驻冲绳海军陆战队周日（9月20日）进行五天年度军演，日本陆上自卫队也将参与。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
