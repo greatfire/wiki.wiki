@@ -21,7 +21,7 @@
 </h2>
 <p>尼泊尔周日正式宣布实施新宪法，在经过了数年的政治斗争，尼泊尔制宪会议于16日晚，以压倒性票数表决通过了新宪法草案。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_eiffel_twoer_security" target="bbc-mirror">可疑男子攀爬  埃菲尔铁塔紧急关闭</a>
 </h2>
