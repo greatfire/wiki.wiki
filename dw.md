@@ -28,7 +28,7 @@
 沙雕节直到9月底才结束。结束后，沙屋酒店也会被推倒，但是明年还会重新建起来。未来人们也会在其它国家享受到沙屋酒店的服务，例如英国和德国都表示有兴趣建造沙屋酒店。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：变出一个“合法性”？</a>
 </h2>
@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZI7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：“习奥会”或将签署网络安全协议</a>
 </h2>
