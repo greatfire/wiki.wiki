@@ -21,7 +21,7 @@
 </h2>
 <p>在激进左翼联盟和新民主党之间进行的选举是希腊六年来的第五次，而无论谁当选，进一步措施强硬的经济改革可能也势在必行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba_church_freedom" target="bbc-mirror">教皇访古巴：呼吁当局给予教堂更多自由</a>
 </h2>
