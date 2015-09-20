@@ -54,7 +54,7 @@
 奥匈之间的边境目前仍然开放。本周日晨间，有大约2000名被克罗地亚送往匈牙利的难民徒步向奥地利方向前进。同时，面对数百名夜间从斯洛文尼亚前往奥地利的民众，奥地利警方作出了拒绝入境的决定。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平式的“欢迎外国媒体来华”</a>
 </h2>
@@ -164,7 +164,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GX2Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界上最会品啤酒的那个人来自意大利</a>
 </h2>
@@ -252,7 +252,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZI7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：“习奥会”或将签署网络安全协议</a>
 </h2>
