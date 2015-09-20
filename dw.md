@@ -84,7 +84,7 @@
 奥匈之间的边境目前仍然开放。本周日晨间，有大约2000名被克罗地亚送往匈牙利的难民徒步向奥地利方向前进。同时，面对数百名夜间从斯洛文尼亚前往奥地利的民众，奥地利警方作出了拒绝入境的决定。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平式的“欢迎外国媒体来华”</a>
 </h2>
@@ -244,7 +244,7 @@
 沙雕节直到9月底才结束。结束后，沙屋酒店也会被推倒，但是明年还会重新建起来。未来人们也会在其它国家享受到沙屋酒店的服务，例如英国和德国都表示有兴趣建造沙屋酒店。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZIk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：变出一个“合法性”？</a>
 </h2>
