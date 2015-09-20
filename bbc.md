@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_latest" target="bbc-mirror">齐普拉斯称赞希腊大选是“人民的胜利”</a>
+</h2>
+<p>齐普拉斯领导的执政党激进左翼联盟在希腊大选中获胜，但他表示经济复苏要通过艰苦的努力才能获得。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_liu_yandong_uk_film" target="bbc-mirror">中国副总理刘延东：看过许多英国电影</a>
 </h2>
 <p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>新一届希腊大选投票结束，该国保守派的新民主党承认输给了有齐普拉斯领导的执政党激进左翼联盟。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_ethiopia_tram_china" target="bbc-mirror">中国出资承建的埃塞俄比亚轻轨开通运营</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_austra_migrants" target="bbc-mirror">移民危机：奥地利面临更多移民涌入</a>
 </h2>
 <p>在欧盟各国就如何处理日渐迫切的移民危机之时，又有成千上万的移民周六（9月19日）涌入奥地利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_pope_cuba" target="bbc-mirror">罗马天主教教皇方济各首次抵达古巴访问</a>
-</h2>
-<p>罗马天主教教皇方济各抵达了古巴首都哈瓦那，开始为期4天的访问。他受到古巴领导人劳尔·卡斯特罗的迎接。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
