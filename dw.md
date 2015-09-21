@@ -40,7 +40,7 @@ hf/uh (dpa, afpd, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大选：齐普拉斯获胜 保守派承认败选</a>
 </h2>
