@@ -68,7 +68,7 @@
 </h2>
 <p>几乎所有的运动都有助于降低血压。相比集中的大强度运动，平均分配运动时间效果可能更好。（中文网欢迎读者试译本文。）                Alex di Suvero for The New York Times                                摘要：无论是散步、骑自行车还是轻负重训练，甚至哪怕只是站着，几乎所有的运动都有助于降低血压。运动在很大程度上能够改善血管的僵硬度，帮助血液正常流动，从而达到降压的功效。相比集中的大强度运动，将运动时间区隔开来平均分配效果可能更好。Question:What is the best exercise to contro...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150918/c18fed/" target="nyt-mirror">全球经济放缓忧虑致美联储不加息</a>
 </h2>
