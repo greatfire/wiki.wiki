@@ -21,7 +21,7 @@
 </h2>
 <p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>数百名中国投资者今天（21日）在北京中国证监会门外抗议，要求政府彻查云南昆明泛亚有色金属交易“涉嫌诈骗”事件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_quake_drill" target="bbc-mirror">921大地震16周年：全台学校防灾演习</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>相对于上世纪70年代和90年代的两次国企改革，混合所有制成为新一轮中国国企的招牌，党建、反腐等措施则成为推行改革的保障手段。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_osborne_visit_china_art" target="bbc-mirror">英财相访华：带来英国艺术珍品</a>
 </h2>
