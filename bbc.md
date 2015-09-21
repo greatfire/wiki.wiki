@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_fanya_protest" target="bbc-mirror">泛亚交易危机发酵 中国证监会外聚众抗议</a>
+</h2>
+<p>数百名中国投资者今天（21日）在北京中国证监会门外抗议，要求政府彻查云南昆明泛亚有色金属交易“涉嫌诈骗”事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_quake_drill" target="bbc-mirror">921大地震16周年：全台学校防灾演习</a>
 </h2>
 <p>周一（21日）是台湾921大地震16周年，也是台湾的“国家防灾日”，所有的学校举办了防范地震灾害的演习。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150921_fooc_golden_triangle_opium" target="bbc-mirror">记者来鸿：中国毒瘾助势  金三角卷土重来</a>
 </h2>
 <p>罂粟之海重现缅甸金三角，推动力来自中国市场的需求。贫困、腐败、动乱让农民没有其它选择。不过，挣鸦片钱也是有后果的。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>苹果公司（Apple）表示已从其官方Apple Store撤下被恶意软件袭击的应用。而大部分受影响的应用则是中国用户青睐的产品。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_jpmorgan_china_hongkong" target="bbc-mirror">“港交所李小加曾主张摩根大通聘用中国高干子女”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_liu_yandong_uk_film" target="bbc-mirror">中国副总理刘延东：看过许多英国电影</a>
 </h2>
 <p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_murdoch_sina_weibo" target="bbc-mirror">媒体大亨默多克开微博引数万粉丝竞关注</a>
-</h2>
-<p>国际传媒大亨、新闻集团执行董事长默多克开通新浪微博，分享与习近平会面、走访小米科技公司的经过等，引来数万粉丝关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
