@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150921/c21philippines/" target="nyt-mirror">菲律宾或邀请美军重返苏比克湾</a>
+</h2>
+<p>随着中国强行宣示对菲律宾以西一片海域的主权，菲律宾政府正在讨论是否让美军重新在该国苏比克湾驻军。南海问题将是习近平访美的讨论重点。                Jes Aznar for The New York Times                停靠在苏比克湾水域的一艘小渔船上的船员。                                    Jes Aznar for The New York Times                    35岁的渔船船长雷纳托·艾塔克说，经常有中国船只有追逐他的船，试图撞击它。“我都数不清有多少中国船，太多了。”        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150921/c21philippines/" target="nyt-mirror">警惕中国声势，菲律宾或请美军重返苏比克湾</a>
 </h2>
 <p>随着中国强行宣示对菲律宾以西一片海域的主权，菲律宾政府讨论是否让美军重新在该国驻军。南海问题将是习近平访美的讨论重点。                Jes Aznar for The New York Times                停靠在苏比克湾水域的一艘小渔船上的船员。                                    Jes Aznar for The New York Times                    35岁的渔船船长雷纳托·艾塔克说，经常有中国船只有追逐他的船，试图撞击它。“我都数不清有多少中国船，太多了。”              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150918/c18citizen/" target="nyt-mirror">美国鼓励合法移民入籍，总统大选将增数百万选民</a>
 </h2>
 <p>周四，美国白宫宣布将开启一项全国性的宣传活动，以鼓励合法移民入籍成为美国公民。此举或将为明年总统大选增添数百万选民。白宫官员周四宣布开启一项全国性的宣传活动，以鼓励合法移民成为美国公民。此举或可为明年的总统选举及时增添数百万选民。美国目前大约有880万合法居民符合入籍条件。白宫官员表示，准备尽力让他们更容易完成入籍的最后几个步骤。负责归化事宜的联邦部门美国公民及移民服务局(United States Citizenship and Immigration Services)将提供可在手机上进行的公民测验练习，并在多个乡村地区开设备考学习班。移民入籍前必须通过这一测验，但它令许多人望而却步。申请...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150918/c18applecars/" target="nyt-mirror">汽车厂商将成苹果谷歌的代工厂？</a>
-</h2>
-<p>苹果谷歌的电动汽车研发成为法兰克福车展的热议话题。科技公司进军汽车领域，对汽车厂商的威胁在于它们或将成为为苹果谷歌等高科技公司服务的纯粹的硬件制造者。法兰克福——不管苹果公司藏而不露的汽车研发项目未来是否真的会让它生产某款汽车，这家科技公司都已经对汽车行业产生了深远的影响。仅仅是知道苹果有一个几百人的团队在做汽车设计方面的研发，就足以改变人们在本周举行的法兰克福国际车展(Frankfurt International Motor Show )上谈论的话题。苹果，再加上谷歌，让汽车公司的高管们把注意力都放在了新技术带来的挑战上，这些新技术有可能会打破汽车行业的传统实力格局。今年，“连通性”已经取...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
