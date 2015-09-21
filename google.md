@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://cn.5ask.com/"
+                <!-- <td><a href="http://whatsoo.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
     </ul>
