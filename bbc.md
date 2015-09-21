@@ -123,7 +123,7 @@
 </h2>
 <p>从科技文化到能源核电，英国财相奥斯本在北京大揽生意，英国媒体评说中英关系“黄金十年”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
