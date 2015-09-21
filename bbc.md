@@ -81,7 +81,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150921_press" target="bbc-mirror">英媒：007开东风车   中国核电进英国</a>
 </h2>
