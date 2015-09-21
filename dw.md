@@ -164,7 +164,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZsO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港媒：北京马拉松在雾霾中起跑</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZdN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安保法通过后安倍内阁人气下降</a>
 </h2>
