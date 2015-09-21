@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_data_china_migration" target="bbc-mirror">数据图表解读中国的经济变迁</a>
+</h2>
+<p>中国经济发展带来大规模的城市化进程，BBC互动图表呈现中国经济的变迁和所带来的环境变化。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
 <p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_nepal" target="bbc-mirror">尼泊尔宣布实施新宪法 众多国人庆祝</a>
 </h2>
 <p>尼泊尔周日正式宣布实施新宪法，在经过了数年的政治斗争，尼泊尔制宪会议于16日晚，以压倒性票数表决通过了新宪法草案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_eiffel_twoer_security" target="bbc-mirror">可疑男子攀爬  埃菲尔铁塔紧急关闭</a>
-</h2>
-<p>一名行迹可疑的男子引发安全警告，世界上最著名的旅游景点之一、法国首都巴黎的地标埃菲尔铁塔被迫关闭。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
