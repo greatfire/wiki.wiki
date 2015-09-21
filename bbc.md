@@ -21,7 +21,7 @@
 </h2>
 <p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_reality_shows" target="bbc-mirror">分析：中国真人秀改变年轻观众观看习惯？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在访美将在华盛顿接受21响礼炮的国宾欢迎仪式和白宫国宴，但他访美的重头戏似乎要先在西雅图上演。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利呼吁欧洲团结应对</a>
 </h2>
