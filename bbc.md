@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
+</h2>
+<p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>《华尔街日报》称，香港交易所主席李小加曾力主美国投行摩根大通雇用中国高干子女，李小加间接否认。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_pope_cuba_castro" target="bbc-mirror">教皇访古巴：会晤前领导人卡斯特罗</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_gal_beijing_marathon" target="bbc-mirror">图辑：2015年北京国际马拉松</a>
 </h2>
 <p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_brian_wilson" target="bbc-mirror">沙滩男孩威尔逊：60年代　我们做出了最好的音乐</a>
-</h2>
-<p>曾是披头士乐队最有力竞争对手“沙滩男孩”的灵魂人物，73岁的布莱恩·威尔逊向BBC中文网谈论他的音乐、心理疾病和对年轻人的忠告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
