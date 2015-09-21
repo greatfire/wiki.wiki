@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利呼吁欧洲团结应对</a>
+</h2>
+<p>在即将开始为期一周的紧张外交斡旋之际，匈牙利总理维克多-奥班呼吁欧洲在处理移民危机上要有“团结的立场”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
 </h2>
 <p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
@@ -93,13 +99,13 @@
 </h2>
 <p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150921_fooc_golden_triangle_opium" target="bbc-mirror">记者来鸿：中国毒瘾助势  金三角卷土重来</a>
 </h2>
 <p>罂粟之海重现缅甸金三角，推动力来自中国市场的需求。贫困、腐败、动乱让农民没有其它选择。不过，挣鸦片钱也是有后果的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>苹果公司（Apple）表示已从其官方Apple Store撤下被恶意软件袭击的应用。而大部分受影响的应用则是中国用户青睐的产品。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_jpmorgan_china_hongkong" target="bbc-mirror">“港交所李小加曾主张摩根大通聘用中国高干子女”</a>
 </h2>
 <p>《华尔街日报》称，香港交易所主席李小加曾力主美国投行摩根大通雇用中国高干子女，李小加间接否认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_pope_cuba_castro" target="bbc-mirror">教皇访古巴：会晤前领导人卡斯特罗</a>
-</h2>
-<p>首度出访古巴的罗马天主教教皇方济各主持哈瓦那的万人弥撒后，会见古巴前领导人菲德尔·卡斯特罗。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
