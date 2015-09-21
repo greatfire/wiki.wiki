@@ -45,7 +45,7 @@
 </h2>
 <p>周一（21日）是台湾921大地震16周年，也是台湾的“国家防灾日”，所有的学校举办了防范地震灾害的演习。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_data_china_migration" target="bbc-mirror">数据图表解读中国的经济变迁</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
