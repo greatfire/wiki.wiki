@@ -63,7 +63,7 @@
 </h2>
 <p>主要由中国出资、承建的轻轨列车在亚的斯亚贝巴开通运营。记者说，这是中国在非洲不断强化的经济影响力的又一象征。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_nepal" target="bbc-mirror">尼泊尔宣布实施新宪法 众多国人庆祝</a>
 </h2>
