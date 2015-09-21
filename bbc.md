@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
+</h2>
+<p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
 </h2>
 <p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>数百名中国投资者今天（21日）在北京中国证监会门外抗议，要求政府彻查云南昆明泛亚有色金属交易“涉嫌诈骗”事件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_quake_drill" target="bbc-mirror">921大地震16周年：全台学校防灾演习</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>相对于上世纪70年代和90年代的两次国企改革，混合所有制成为新一轮中国国企的招牌，党建、反腐等措施则成为推行改革的保障手段。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_osborne_visit_china_art" target="bbc-mirror">英财相访华：带来英国艺术珍品</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_pope_cuba_castro" target="bbc-mirror">教皇访古巴：会晤前领导人卡斯特罗</a>
 </h2>
 <p>首度出访古巴的罗马天主教教皇方济各主持哈瓦那的万人弥撒后，会见古巴前领导人菲德尔·卡斯特罗。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_uk_china_nuclear" target="bbc-mirror">英国担保中国投资萨默塞核电站20亿英镑</a>
-</h2>
-<p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
