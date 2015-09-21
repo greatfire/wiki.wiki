@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_jpmorgan_china_hongkong" target="bbc-mirror">“港交所李小加曾主张摩根大通聘用中国高干子女”</a>
+</h2>
+<p>《华尔街日报》称，香港交易所主席李小加曾力主美国投行摩根大通雇用中国高干子女，李小加间接否认。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_pope_cuba_castro" target="bbc-mirror">教皇访古巴：会晤前领导人卡斯特罗</a>
+</h2>
+<p>首度出访古巴的罗马天主教教皇方济各主持哈瓦那的万人弥撒后，会见古巴前领导人菲德尔·卡斯特罗。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_uk_china_nuclear" target="bbc-mirror">英国担保中国投资萨默塞核电站20亿英镑</a>
 </h2>
 <p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba_church_freedom" target="bbc-mirror">教皇访古巴：呼吁当局给予教堂更多自由</a>
 </h2>
 <p>罗马天主教教皇方济各首度访问古巴，呼吁古巴“给予教会更多的自由和空间”来执行使命。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_long-march_rocket" target="bbc-mirror">中国首次发射“长征六号”航天火箭</a>
-</h2>
-<p>中国最新研制的运载火箭首次发射，成功将20枚人造卫星发射升空，这是中国“一箭多星”发射的最新纪录。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
-</h2>
-<p>《纽约时报》报道，中美正“紧急磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
