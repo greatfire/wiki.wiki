@@ -51,13 +51,13 @@
 </h2>
 <p>一名行迹可疑的男子引发安全警告，世界上最著名的旅游景点之一、法国首都巴黎的地标埃菲尔铁塔被迫关闭。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba" target="bbc-mirror">教皇方济各在古巴主持万人弥撒大会</a>
 </h2>
 <p>古巴领导人劳尔·卡斯特罗，虽然并非天主教徒，也参加了在哈瓦那革命广场上的弥撒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
 </h2>
