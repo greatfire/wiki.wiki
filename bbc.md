@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
+</h2>
+<p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
 <p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
 </h2>
 <p>由法院、检察院、公安部门、国家安全部门、司法行政部门联合制定的规定包括辩护律师应该如何要求会见危害国家安全犯罪、恐怖活动犯罪、特别重大贿赂犯罪案件在押的犯罪嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_uk_china_osborne" target="bbc-mirror">英国财相奥斯本访华　推“新时代中英关系”</a>
-</h2>
-<p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
