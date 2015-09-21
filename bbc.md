@@ -69,7 +69,7 @@
 </h2>
 <p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_fanya_protest" target="bbc-mirror">泛亚交易危机发酵 中国证监会外聚众抗议</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
