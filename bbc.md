@@ -21,7 +21,7 @@
 </h2>
 <p>英国财相奥斯本访华除了着眼于商业合作外，也带来了莎士比亚戏剧、大卫·霍克尼画作等艺术珍品。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150921_apple_store_attack" target="bbc-mirror">苹果：已将感染XcodeGhost木马的应用撤下</a>
 </h2>
