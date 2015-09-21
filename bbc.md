@@ -81,7 +81,7 @@
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国财相奥斯本访华除了着眼于商业合作外，也带来了莎士比亚戏剧、大卫·霍克尼画作等艺术珍品。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150921_apple_store_attack" target="bbc-mirror">苹果：已将感染XcodeGhost木马的应用撤下</a>
 </h2>
