@@ -60,7 +60,7 @@ rechts
 "北京政府正是通过自己的行动，让日本的周边环境变得非常不安定。而将日本的此次'军事化'与20世纪30年代的日本军国主义浪潮相提并论，这种做法实在卑鄙。日本政府对待历史问题的态度有很多值得批评的地方，但新安保政策却与此无关。如果安倍晋三能够放弃那纠结难解的历史观、而是具体地描述中国的威胁，也许这一切对他自己、对日本民众而言都会变得简单许多。"</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZvX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当蒙古乐遇上交响乐——专访作曲家蒙柯卓兰</a>
 </h2>
@@ -257,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布提高接收难民人数</a>
 </h2>
@@ -309,7 +309,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZfN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华纳兄弟大举进军中国拍电影</a>
 </h2>
