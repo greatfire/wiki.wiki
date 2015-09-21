@@ -60,7 +60,7 @@ rechts
 "北京政府正是通过自己的行动，让日本的周边环境变得非常不安定。而将日本的此次'军事化'与20世纪30年代的日本军国主义浪潮相提并论，这种做法实在卑鄙。日本政府对待历史问题的态度有很多值得批评的地方，但新安保政策却与此无关。如果安倍晋三能够放弃那纠结难解的历史观、而是具体地描述中国的威胁，也许这一切对他自己、对日本民众而言都会变得简单许多。"</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZvX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">当蒙古乐遇上交响乐——专访作曲家蒙柯卓兰</a>
 </h2>
@@ -528,7 +528,7 @@ hf/uh (dpa, afpd, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大选：齐普拉斯获胜 保守派承认败选</a>
 </h2>
