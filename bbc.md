@@ -63,7 +63,7 @@
 </h2>
 <p>一名行迹可疑的男子引发安全警告，世界上最著名的旅游景点之一、法国首都巴黎的地标埃菲尔铁塔被迫关闭。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba" target="bbc-mirror">教皇方济各在古巴主持万人弥撒大会</a>
 </h2>
