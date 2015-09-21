@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ga6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄媒称已有1700名俄军士兵驻扎叙利亚</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)俄罗斯军方目前正在向其驻叙利亚军事基地增兵。据俄罗斯《生意人报》掌握的内部消息，目前在叙利亚地中海沿岸的塔尔图斯军港，已经驻扎有大约1700名俄军士兵。该俄军基地一名不愿具名的军官透露，军方专业人员将扩建这一俄罗斯长期经营的海外基地。</p>
+<p>
+目前，俄罗斯国防部暂未对这一消息置评。国防部一名发言人表示，在塔尔图斯军港的现代化工程"与准备军事干预没有关联"。</p>
+<p>
+此前，俄罗斯当局一直否认计划干预叙利亚局势。不过，就在周末，克里姆林宫发言人佩斯科夫(Dmitrij Peskow)对外界表示，如果叙利亚总统阿萨德发出请求，俄方会考虑动用地面部队。叙利亚外长叙利亚外长穆阿利姆(Walid al-Moualem)则称，叙利亚政府军现在还不需要俄军的帮助，只是需要更多的武器。穆阿利姆还说，如果确有必要，"我们会仔细审视可能性并发出相应的请求。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18728399/18711193" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18711193_401,00.jpg" alt="Syrien Russische Flugzeuge in Latakia gelandet" title="拉塔基亚同样位于地中海沿岸，已有一座军用机场。有消息称，俄军已经进驻并正在扩建该基地。"></a>
+<p>拉塔基亚同样位于地中海沿岸，已有一座军用机场。有消息称，俄军已经进驻并正在扩建该基地。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%84%BF%E8%AE%A9%E6%AD%A5-%E9%98%BF%E8%90%A8%E5%BE%B7%E4%B8%8B%E5%8F%B0%E6%97%B6%E9%97%B4%E5%8F%AF%E5%95%86%E9%87%8F/a-18724791" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国愿让步 阿萨德下台时间可商量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在俄罗斯正扩大在叙利亚的军事部署之际，俄美周五就叙利亚冲突进行军事对话。美国国务卿克里本周表示，各方应展开谈判，说服叙利亚实施政治转型。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E6%88%96%E8%80%83%E8%99%91%E5%87%BA%E5%85%B5%E5%8F%99%E5%88%A9%E4%BA%9A/a-18723828" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯或考虑出兵叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>莫斯科周五表示，若大马士革提出请求，俄罗斯将考虑出兵叙利亚。此外，俄罗斯表示愿意同美国就叙利亚问题进行对话。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%BF%90%E8%BE%93%E6%9C%BA%E9%99%8D%E8%90%BD%E5%8F%99%E5%88%A9%E4%BA%9A/a-18710633" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯运输机降落叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国担心俄罗斯会对叙利亚进行军事干涉。与此同时，美俄政府在对待阿萨德政权问题上相互靠拢。俄罗斯运输机周六降落在叙利亚拉塔基亚。连日来有传言指出，俄罗斯正在当地设立据点。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%90%A6%E8%AE%A4%E6%89%A9%E5%A4%A7%E5%8F%99%E5%88%A9%E4%BA%9A%E5%86%9B%E4%BA%8B%E9%83%A8%E7%BD%B2/a-18707924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯否认扩大叙利亚军事部署</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对之前有关俄罗斯在叙利亚的军事活动日益增加的消息，俄罗斯方面予以反驳。几天来，各方都在猜测俄罗斯会以什么方式扩充在叙利亚的军事部署。如今，俄外长拉夫罗夫称，俄罗斯没有在叙利亚加大军事部署的计划。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>俄方还将出售</b><b>12</b><b>架米格战机</b></p>
+<p>
+近期，美国方面还多次指出，俄罗斯正在塔尔图斯军港以北70公里的拉塔基亚(Latakia)修建军事设施。美国情报部门称，俄军正在修建一个军事基地，并且已经初具规模，拥有导航中心等设施，还部署有T-90坦克、重型火炮等装备；数百名海军陆战队士兵已经入驻。</p>
+<p>
+路透社则援引美国政府圈内人士消息称，美方发现俄军已经在叙利亚动用了无人侦察飞机。不过圈内人士并没有透露具体投入的无人飞机数量。五角大楼官方则对此事不予置评。法新社获得的消息则显示，俄军已经在拉塔基亚部署了28架军用飞机。</p>
+<p>
+长期以来，俄罗斯都是叙利亚阿萨德政权的重要盟友。《生意人报》掌握的最新消息称，2017年前，俄罗斯还将向叙利亚出售12架米格-29M/M2型战斗机，其中9架于2016年即可交付。2013年，由于叙利亚无法及时支付军购款项，俄方冻结了12架米格战机以及36架雅克-130型教练机的军售项目。《生意人报》透露，目前36架教练机也已经处于待交付状态。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ga1G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利政府将可动用军队应付难民</a>
 </h2>
 <p>
@@ -727,34 +798,6 @@ hf/uh (dpa, afpd, rtr)</p>
 法新社报道称，在中国政府下令屏蔽包括《纽约时报》、彭博新闻社、路透社和默多克自己名下的《华尔街日报》中文网站的背景下，习近平的最新表态让许多观察人士感到意外。</p>
 <p>
 中国政府曾一度拒绝向《纽约时报》和彭博新闻社的驻华记者发放签证，也引来了外界广泛的批评。《纽约时报》和彭博新闻社曾发表了一系列与中国政府最高层官员家族贪污腐败和官场政治斗争的相关报道。部分报道直指前中国总理温家宝和习近平的家族财富。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZLI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊议会选举 齐普拉斯最后一搏</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间早上六点，希腊各地的投票站打开大门。本次有权投票的希腊选民有将近1000万。这是希腊今年举行的第二次议会选举。根据此前的问卷调查，已经辞职的前总理齐普拉斯领导的左翼联盟和保守的新民主党的支持率不相上下。共14个党派组成的5个竞选联盟竞争议会席位。</p>
-
-<p>
-最近两次民意调查显示，齐普拉斯的左翼联盟比挑战对手新民主党分别领先0.7%和3%。但此类民调被认为并不具有较高的可信度。上述两个党派获得绝对多数的可能性极低，因此获胜者必须寻找联合执政伙伴。今年8月，左翼联盟内部就希腊与欧盟层面债权方的谈判分歧加剧，齐普拉斯在失去了党内相当一部份成员的支持后宣布辞职，为提前选举铺平道路。</p>
-<p>
-周日在投票站，两位竞争对手都表现出足够的自信。齐普拉斯说："希腊民众今天将选择走向新时代的过渡道路"。新民主党候选人梅伊马拉基斯则表示："我相信，所有希腊人今晚将庆祝一个新的希腊的诞生。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18725444/18722101" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18722101_401,00.jpg" alt="Griechenland Wahlen Wahlplakat mit Alexis Tsipras in Athen" title="竞争双方支持率不相上下"></a>
-<p>竞争双方支持率不相上下</p>
-</div> 
-<p>
-希腊议会由300个席位组成。根据该国法律，得票最多的党派将获得额外50个席位。今年一月，齐普拉斯的左翼联盟以36.3%的得票率与绝对多数失之交臂，不得不与极右翼的"独立希腊人"党联合组阁。</p>
-<p>
-齐普拉斯上任后，与欧元区和国际货币基金组织就援助希腊的第三个救助方案条件展开了长达数月的谈判。在国家破产的威胁之下，齐普拉斯政府才通过了符合出资方要求的改革计划。作为紧缩政策坚决反对者的齐普拉斯期待选民继续支持他的党派。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
