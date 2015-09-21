@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在访美将在华盛顿接受21响礼炮的国宾欢迎仪式和白宫国宴，但他访美的重头戏似乎要先在西雅图上演。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利总理称欧洲边境面临威胁</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150921_press" target="bbc-mirror">英媒：007开东风车   中国核电进英国</a>
 </h2>
