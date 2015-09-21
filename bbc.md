@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_cr_china_state_enterprise_reform" target="bbc-mirror">点评中国：《深化国企改革指导意见》是让国企‘进’还是‘退’？</a>
+</h2>
+<p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
 <p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国财相奥斯本访华除了着眼于商业合作外，也带来了莎士比亚戏剧、大卫·霍克尼画作等艺术珍品。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150921_apple_store_attack" target="bbc-mirror">苹果：已将感染XcodeGhost木马的应用撤下</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_ethiopia_tram_china" target="bbc-mirror">中国出资承建的埃塞俄比亚轻轨开通运营</a>
 </h2>
 <p>主要由中国出资、承建的轻轨列车在亚的斯亚贝巴开通运营。记者说，这是中国在非洲不断强化的经济影响力的又一象征。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_nepal" target="bbc-mirror">尼泊尔宣布实施新宪法 众多国人庆祝</a>
-</h2>
-<p>尼泊尔周日正式宣布实施新宪法，在经过了数年的政治斗争，尼泊尔制宪会议于16日晚，以压倒性票数表决通过了新宪法草案。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
