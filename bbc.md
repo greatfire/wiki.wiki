@@ -123,7 +123,7 @@
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
 </h2>
