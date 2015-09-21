@@ -32,13 +32,13 @@
 </h2>
 <p>周日，希腊选民给了总理齐普拉斯和他领导的左翼政党二次机会，认为其努力为希腊争取了更多利益。（中文网欢迎读者试译本文。）摘要：雅典——周日，希腊选民用选票给了总理亚历克西斯·齐普拉斯(Alexis Tsipras)和他所领导的左翼政党激进左翼联盟(Syriza)第二次领导国家的机会。多数选民认为在与债权人的谈判中，他努力为希腊赢得了更多利益，因此理应再次出任希腊总理，帮助该国走出债务危机。大选前的民调都不认为他可以稳操胜券。ATHENS — Alexis Tsipras, who won election as Greece’s prime minister in January on an a...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150921/c21philippines/" target="nyt-mirror">警惕中国声势，菲律宾或请美军重返苏比克湾</a>
 </h2>
 <p>随着中国强行宣示对菲律宾以西一片海域的主权，菲律宾政府讨论是否让美军重新在该国驻军。南海问题将是习近平访美的讨论重点。                Jes Aznar for The New York Times                停靠在苏比克湾水域的一艘小渔船上的船员。                                    Jes Aznar for The New York Times                    35岁的渔船船长雷纳托·艾塔克说，经常有中国船只有追逐他的船，试图撞击它。“我都数不清有多少中国船，太多了。”              ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150921/c21china/" target="nyt-mirror">美国向中国遣返首名“红色通缉犯”</a>
 </h2>
