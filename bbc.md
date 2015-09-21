@@ -21,7 +21,7 @@
 </h2>
 <p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_reality_shows" target="bbc-mirror">分析：中国真人秀改变年轻观众观看习惯？</a>
 </h2>
@@ -50,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
 </h2>
 <p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁“支持”德国政府调查</a>
+</h2>
+<p>德国大众汽车总裁文德恩表示，他“支持”德国交通部就大众汽车“排放丑闻”所展开的调查。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_gansu_students" target="bbc-mirror">甘肃天水9.18演练事故 重症学生增加</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>从科技文化到能源核电，英国财相奥斯本在北京大揽生意，英国媒体评说中英关系“黄金十年”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
-</h2>
-<p>相对于上世纪70年代和90年代的两次国企改革，混合所有制成为新一轮中国国企的招牌，党建、反腐等措施则成为推行改革的保障手段。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
