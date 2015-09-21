@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南知名博主获释  妹妹：归功于美国</a>
 </h2>
@@ -124,7 +124,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZZB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众承认在美操纵废气排放数据</a>
 </h2>
