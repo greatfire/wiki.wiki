@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ga7N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赖斯：中国应停止支持网络间谍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国家安全顾问赖斯(Susan Rice)周一强调，受到国家支持的网络间谍活动必须制止，并称这是涉及国家安全的重要议题，也是影响美中关系的一个关键因素。</p>
+<p>
+"这不是一个无关痛痒的误解，而是关系到美国经济和国家安全的重要关注点"，赖斯在乔治·华盛顿大学发表讲话时指出，"这给我们两国的双边关系造成极大的紧张，也是决定美中关系未来走向的一个关键因素。"</p>
+<p>
+本周中国国家主席习近平访问美国，普遍认为美国总统奥巴马将同习近平就这一议题展开一番讨论。赖斯表示："以获取个人和企业信息为目的、旨在争夺商业利益的网络间谍活动会损害我们长期的经济合作，因此必须予以制止。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18728425/18653102" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18653102_404,00.jpg" alt="China Barack Obama und Xi Jinping Pressekonferenz in Peking" title="奥巴马和习近平江展开一番讨论"></a>
+<p>奥巴马和习近平江展开一番讨论</p>
+</div> 
+<p>
+《纽约时报》此前一天报道，中国和美国有可能在习近平访美期间就维护互联网安全签署协议。协议的内容可能包括保护诸如发电厂、电话网和医院一类的政府基础设施不受网络黑客侵犯。</p>
+<p>
+赖斯同时表示，美国希望中国进一步推动市场改革，为外国企业创造公平的竞争环境。她认为，中国国民经济规模如此巨大，不能仅依赖出口拉动经济发展。</p>
+<p>
+赖斯还强调，美国将坚守航行自由和商贸自由的原则，包括在存在领海主权争议的南中国海。此外在人权领域，美国将继续向北京施加压力，点名要求中方释放受到不公指控被拘押的人士。赖斯说，奥巴马总统将在与习近平的会谈中开诚布公地谈到上述问题。</p>
+
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Ga6x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄媒称已有1700名俄军士兵驻扎叙利亚</a>
 </h2>
 <p>
@@ -195,7 +224,7 @@ rechts
 <i>蒙柯卓兰自幼学习古典音乐，曾在中央音乐学院附中及大学攻读作曲专业，师从唐建平。后赴法国留学，在巴黎高等师范音乐学院取得高级作曲家文凭。</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯大选胜利 债务减免再上议程</a>
 </h2>
@@ -287,7 +316,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZnq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“最欢迎中国投资的西方国家”</a>
 </h2>
@@ -524,7 +553,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南知名博主获释  妹妹：归功于美国</a>
 </h2>
@@ -600,7 +629,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZZB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众承认在美操纵废气排放数据</a>
 </h2>
@@ -716,88 +745,6 @@ hf/uh (dpa, afpd, rtr)</p>
 在大批难民试图通过海路前往西欧的同时，有大量难民距离他们的目的地越来越近。奥地利警方周日宣称，已经有大约13000名难民于本周末抵达奥地利。另外估计还有7000名难民将于周日当天抵达奥地利和匈牙利的边境地区。</p>
 <p>
 奥匈之间的边境目前仍然开放。本周日晨间，有大约2000名被克罗地亚送往匈牙利的难民徒步向奥地利方向前进。同时，面对数百名夜间从斯洛文尼亚前往奥地利的民众，奥地利警方作出了拒绝入境的决定。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZKm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平式的“欢迎外国媒体来华”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据包括新华社在内的中国官方媒体报道，习近平在日前与默多克的会晤中表态称："中国将继续对外国媒体持开放态度，欢迎外国媒体和记者来华采访报道，向世界介绍中国发展，帮助世界把握中国发展机遇。"</p>
-<p>
-习近平在象征共产党核心所在地的人民大会堂接见了默多克。后者在接受官媒《中国日报》采访时表示，很高兴看到他旗下的报纸以及其他媒体都努力促进中美两国之间的了解。他认为"这不仅仅发生在官方的基础上，也发生在两国人民之间"。《中国日报》在头版位置报道了默多克和习近平的会晤。</p>
-<p>
-默多克与习近平于本周五（9月18日）会晤后还向《人民日报》表示，习近平此次访美"非常重要，我们现在需要听到他稳健沉着的中国声音……我觉得他十分平易近人，我认为美国人民会非常喜欢习主席。"</p>
-<p>
-习近平接见默多克的时机正值他首次对美国进行国事访问前不久。据新华社报道，默多克表示，美国及国际媒体都高度关注习近平主席对美国进行国事访问。新闻集团旗下的《华尔街日报》等媒体将"全面报道"习近平的此次访问。</p>
-<p>
-<b>新闻集团的中国缘</b></p>
-<p>
-默多克新闻集团旗下的《华尔街日报》曾在中国多次被禁。2014年初，中国政府一度解除了对该报网站的封锁。前《华尔街日报》北京分社社长麦健陆（James McGregor）曾表示："作为一个媒体公司，你在中国要么做新闻，要么做生意"。目前，《华尔街日报》中文版的网页在中国大陆地区依然无法访问。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18725412/16879914" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16879914_401,00.jpg" alt="Bildergalerie Schiedung Murdoch und Deng " title="曾有本书叫做《默多克的中国冒险》：他如何失去财富，找到一位老婆（邓文迪）。两人现已离异"></a>
-<p>曾有本书叫做《默多克的中国冒险》：他如何失去财富，找到一位老婆（邓文迪）。两人现已离异</p>
-</div> 
-<p>
-纵观新闻集团在中国的历史，其在华业务取得重大突破发生在2002年3月28日，当时以普通话播出的星空卫视在广东有线网落地播出，这也是中国政府第一次允许境外电视频道通过国内有线网落地播送。当时的默多克认为：这是新闻集团 "在中国发展的里程碑"和"在中国取得更大成功的开端"。他在讲这番话时没有提到的是，新闻集团作为交换条件答应协助中央电视台第九套电视节目在美国和欧洲落地。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E9%80%92%E4%BA%A4%E4%B8%8E%E9%82%93%E6%96%87%E8%BF%AA%E7%A6%BB%E5%A9%9A%E4%B9%A6/a-16879177" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克递交与邓文迪离婚书</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (13.06.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%8E%E5%B0%94%E8%A1%97%E6%97%A5%E6%8A%A5%E4%B9%9F%E9%81%AD%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB/a-16568693" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《华尔街日报》也遭中国黑客攻击 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国黑客似乎将目标瞄准了美国媒体。继《纽约时报》报道其计算机系统连续数月遭到攻击之后，《华尔街日报》亦不能幸免，现在也提出同样的指控。
-(01.02.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E6%94%BE%E5%AE%BD%E7%94%B5%E5%BD%B1%E5%B8%82%E5%9C%BA%E5%87%86%E5%85%A5%E9%99%90%E5%88%B6/a-15149448" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克呼吁中国放宽电影市场准入限制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (12.06.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%A4%9A%E5%85%8B%E4%B8%AD%E5%9B%BD%E6%81%8B%E6%83%85%E7%BB%93%E6%9D%9F-%E8%BD%AF%E5%AE%9E%E5%8A%9B%E7%9A%84%E8%83%9C%E5%88%A9/a-5894258" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默多克中国恋情结束 “软实力”的胜利？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国新闻集团于8月9日宣布将旗下三个华语频道的控股权出售给一只由中国政府控制的私人股本基金。《金融时报中文网》称此举表明新闻集团承认，其在中国构建和控制广播业务的雄心勃勃的计划已宣告失败。 (12.08.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>8年后的2010年，默多克将星空卫视普通话频道、星空国际频道、Channel[V]音乐频道以及星空华语电影片库业务全盘出售给华人文化产业投资基金。后者是由中国政府控制的私人股本基金，SMG（上海东方传媒集团）是华人文化产业投资基金的发起人之一。另外两家主要支持机构是中国国家开发银行和中国宽带产业基金。就此有分析人士指出，默多克的新闻集团在中国经营近20年，仍难突破中国在媒体和文化领域内的严格控制，最后选择退让。</p>
-<p>
-目前看上去默多克正打算卷土重来，其娱乐分支机构目前正试图扩展中国市场。有报道称，新闻集团旗下的21世纪福克斯目前正在寻找中方合作伙伴，修建一个与其电影和电视节目内容有关的主题公园。</p>
-<p>
-<b>习近平的意外表态</b></p>
-<p>
-法新社报道称，在中国政府下令屏蔽包括《纽约时报》、彭博新闻社、路透社和默多克自己名下的《华尔街日报》中文网站的背景下，习近平的最新表态让许多观察人士感到意外。</p>
-<p>
-中国政府曾一度拒绝向《纽约时报》和彭博新闻社的驻华记者发放签证，也引来了外界广泛的批评。《纽约时报》和彭博新闻社曾发表了一系列与中国政府最高层官员家族贪污腐败和官场政治斗争的相关报道。部分报道直指前中国总理温家宝和习近平的家族财富。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
