@@ -21,7 +21,7 @@
 </h2>
 <p>《华尔街日报》称，香港交易所主席李小加曾力主美国投行摩根大通雇用中国高干子女，李小加间接否认。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_pope_cuba_castro" target="bbc-mirror">教皇访古巴：会晤前领导人卡斯特罗</a>
 </h2>
