@@ -17,9 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
+</h2>
+<p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_gansu_students" target="bbc-mirror">甘肃天水9.18演练事故 重症学生增加</a>
+</h2>
+<p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
 <p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_hinckley" target="bbc-mirror">视频：英国担保中国投资英核电站</a>
+</h2>
+<p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_eiffel_twoer_security" target="bbc-mirror">可疑男子攀爬  埃菲尔铁塔紧急关闭</a>
 </h2>
 <p>一名行迹可疑的男子引发安全警告，世界上最著名的旅游景点之一、法国首都巴黎的地标埃菲尔铁塔被迫关闭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_pope_cuba" target="bbc-mirror">教皇方济各在古巴主持万人弥撒大会</a>
-</h2>
-<p>古巴领导人劳尔·卡斯特罗，虽然并非天主教徒，也参加了在哈瓦那革命广场上的弥撒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
-</h2>
-<p>土耳其海岸卫队证实，移民乘坐的小艇与一艘渡轮相撞后，包括儿童在内的至少13名移民死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_china_lawyers_rules" target="bbc-mirror">中国五部门联合出台规定加强管理律师</a>
-</h2>
-<p>由法院、检察院、公安部门、国家安全部门、司法行政部门联合制定的规定包括辩护律师应该如何要求会见危害国家安全犯罪、恐怖活动犯罪、特别重大贿赂犯罪案件在押的犯罪嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
