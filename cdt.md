@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,28 @@
                 <td></td>
                 
         
-        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E6%96%B0%E5%8D%8E%E6%97%B6%E8%AF%84%EF%BC%9A%E7%90%86%E7%9B%B4%E6%B0%94%E5%A3%AE%E5%81%9A%E5%BC%BA%E5%81%9A%E4%BC%98%E5%81%9A%E5%A4%A7%E5%9B%BD%E6%9C%89/" target="cdt-mirror">【真理部】新华时评：理直气壮做强做优做大国有企业</a>
+</h2>
+<p><p>《新华时评：理直气壮做强做优做大国有企业》一文请勿炒作，不准在擅自转载时将其更改为“必须旗帜鲜明反对各种私有化”等耸动视听的标题。</p>
+<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg" alt="" width="550" height="120"></a></p>
+<p>附：新华时评：理直气壮做强做优做大国有企业 </p>
+<p>新华网北京９月１５日电（记者 华晔迪）中共中央、国务院近日印发《关于深化国有企业改革的指导意见》。作为新时期指导和推进国有企业改革的纲领性文件，《指导意见》明确提出要坚持和完善基本经济制度，做强做优做大国有企业，为促进经济社会持续健康发展、实现中华民族伟大复兴中国梦作出积极贡献。</p>
+<p>　　基本经济制度是中国特色社会主义制度的重要支柱，也是社会主义市场经济体制的根基。坚持和完善基本经济制度，发展壮大国有经济，是中央一贯方针，是国家的坚强意志，必须坚决贯彻，不能有丝毫含糊和动摇。习近平总书记多次强调，要坚定不移把国企做强做优做大，不断增强国有经济活力、控制力、影响力、抗风险能力，这既是对国有企业改革发展成绩的充分肯定，又是对进一步搞好国有企业提出的新的更高要求。</p>
+<p>　　国有企业是国有经济的核心载体，是实现国有经济功能的重要支撑。没有国有企业，就没有国有经济，就没有我国现代化建设取得的重大成就，就没有中国特色社会主义制度，就没有人民的共同富裕。对于我们这样一个发展中的大国来讲，没有强大的国有企业，就没有强大的国有经济，推进“四个全面”战略布局、实现“两个一百年”奋斗目标和中华民族伟大复兴中国梦就失去了深厚根基和有力支撑。</p>
+<p>　　因此，改革决不能把国有企业改没了、改垮了，而是要更好体现和坚持公有制主体地位，发挥国有经济的主导作用。当前，必须增强做强做优做大国有企业的思想自觉、行动自觉，必须要把思想和行动高度统一到中央精神和要求上来，旗帜鲜明地反对各种私有化、“去国有企业”等错误观点，坚持和完善基本经济制度，努力做强做优做大国有企业。</p>
+<p>　　把国有企业做强，就是要让国有企业成为市场竞争的强者，集中表现为企业的自主创新能力强、资源配置能力强、市场开拓能力强、风险管控能力强；把国有企业做优，就是要让国有企业成为经营管理的佼佼者，集中表现为企业的公司治理优、内部控制优、品牌形象优、经营业绩优；把国有企业做大，就是要让国有企业成为行业发展的领跑者，集中表现为国有企业在保证必要的规模、体量和比重的同时，要有大战略、大思维，以市场为导向，推进企业并购重组，推进优势资产资源集中集聚，努力实现大市场、大资源、大联合、大配置，努力把国有企业打造成具有国际竞争力、影响力的“国之栋梁”。</p>
+<hr><p><small>© Xiao Qiang for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/09/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E6%96%B0%E5%8D%8E%E6%97%B6%E8%AF%84%EF%BC%9A%E7%90%86%E7%9B%B4%E6%B0%94%E5%A3%AE%E5%81%9A%E5%BC%BA%E5%81%9A%E4%BC%98%E5%81%9A%E5%A4%A7%E5%9B%BD%E6%9C%89/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E6%96%B0%E4%BA%AC%E6%8A%A5-%E4%BB%8A%E5%B9%B4%E5%B7%B2%E6%9C%899%E4%BD%8D%E5%9B%BD%E6%9C%89%E6%8E%A7%E8%82%A1%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%A4%A7%E4%BD%AC%E8%A2%AB%E6%9F%A5/" target="cdt-mirror">新京报 | 今年已有9位国有控股上市公司大佬被查</a>
 </h2>
 <p><p>新京报记者 朱星 北京报道</p>
@@ -535,6 +554,49 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%98%86%E6%98%8E
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%87%A4%E5%87%B0%E7%BD%91%EF%BD%9C%E6%9D%8E%E5%98%89%E8%AF%9A%EF%BC%9A%E6%88%91%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E5%95%86%E4%BA%BA%EF%BC%8C%E6%B2%A1%E6%9C%89%E6%9B%B4%E5%A5%BD%E7%9A%84%E9%80%89/" target="cdt-mirror">凤凰智库｜李嘉诚的自我辩护：我就是一个商人，没有更好的选择</a>
+</h2>
+<p><p>上帝的归上帝，凯撒的归凯撒，商业的归商业，政治的归政治。</p>
+<p>我是一个商人，希望大家不要给我戴上什么帽子，无论高的，还是矮的，我都不想有。因为我不是道德家、教育家、更不是什么阴谋家、政治家，我仅仅就是一个商人而已。了解这一点，你就很容易读懂我的自我辩护。很多时候，我的选择，是因为我没有其他更好的选择，不是因为我想进行这样的艰难选择。</p>
+<p><img src="http://y2.ifengimg.com/a/2015_38/f3147f2f7170c88.jpeg" alt="" width="261" height="353"></p>
+<p>1928年我出生在中国广东潮州，出生时没有什么特殊的异象，预示我以后成为一个伟大的企业家，或者是一名出色的奸商。目前各种关于我的各种传记，绝大多数是基于文学演绎的穿凿附会，你们都不要信。如果我可以选择我的出生，我宁愿出生在富庶和平的国家。</p>
+<p>和多数普通潮汕人一样，父亲安排我祭拜孔子儒学，进入观海寺小学念书，读的是一些传统爱国爱家的思想书籍。我成绩既不优秀，也不很差，我就是一个普通的孩子，放在街头，站在村口，和其他人没有什么异样。</p>
+<p>如果没有战争，或者我就留在潮州，不会来香港，那么我可能度过平庸的一生，也或者过早死于战火，或者过早死于饥荒和疾病。当然，也可能侥幸度过这些劫难，现在潮州的某一个街道或村庄，悠闲地踱着步伐，没有被批判，也没有鲜花和掌声。当然，很可能比现在贫穷很多，但不一定就不如现在幸福。</p>
+<p>因为日本侵华，我逃到了香港。同时因为后来的中国内战，我留在了香港没有返回潮州，我的故事因此开启，人生被彻底改变。请注意这个关键点，这些并不是我想要的，不是我主动选择的，我也被时代的大潮裹挟到了香港，不是荣耀的移民，而是逃离的难民。我到世界其他地方可能是为了经商和学习，但是我回到潮州故里访亲，纯粹是寻找一份家的感觉。</p>
+<p>有一些东西不是我想要的，也不是我主动能选择的，这一点很重要。这就是我的命运，我的人生。但是我在最艰难的被动选择里，选择了相对较好的结果，这是我的成功之处。如果人生可以重来，我宁愿不要这些艰难的选择。我希望我的孩子们、我的同事们、甚至每一个中国人，都能有主动选择的余地，从容安排他们的人生，不像我李嘉诚。</p>
+<p><img src="http://chinadigitaltimes.net/chinese/files/2015/09/8ebccb3f33d6d99.jpg" alt="8ebccb3f33d6d99" width="551" height="367"></p>
+<p>我从普通的学徒、店员、街头推销员一步一步做起来的，直到塑料花厂的总经理。在其中我积累了不少经验，那段时间虽然过得非常辛苦，但是非常充实而快乐。我早早失学，没有读过太多的书，但是社会就是最好的学堂，我一直在学习，没有停止过，直到现在。我充分理解失学的痛苦，所以后来援建了汕头大学。如果我能选择，我愿意坐在汕头大学的课堂，而不是香港的写字楼里。</p>
+<p>我也不是白手起家，我创业的时候得到妻子家族的帮助，这一点我从不讳言。不要把我打扮成白手起家的商业之神，我感谢在我创业之初支持和帮助我的所有人。不过我并不是什么富二代、也没有去吃软饭，我最终靠的是自己的能力，还有天时和运气。网上流传的白手起家和完全靠朋友支持的两个极端，都非事实。</p>
+<p>上个世纪五六十年代，香港的来料加工业兴起，欧美的生产转移到香港，这是我的机会。现在回头看来，我成为所谓的“塑胶花大王”，并不是因为我多厉害，只是顺应了时势而已。即使没有我，也有其他人能够享有此名。事实上，我只是“塑胶花大王之一”，擅自称王，是对其他成功同行的不敬。</p>
+<p>真正困难的第一次抉择，来自1967年香港的左派闹事，导致香港的房地产一落千丈，那时候我的损失也很大。这时候有一些人卖掉了房子和土地，离开了香港。而我认为香港终将度过这些风波，于是买进了不少土地。很多人认为我有眼光、低价收购土地储备。其实没有人关心我暗地里的担忧，私底下的恐慌。如果左派闹事成功，我将一文不名，甚至成为资本家的反面典型，在香港跳楼的名单中，就有我的名字，而不是在福布斯富豪榜上。</p>
+<p>在这个过程中，风险和利益都是巨大的，也是均沾的，我不认为这有什么道德准则和商业原则的错误，它就是一桩生意而已，可能赚，也可能亏，而且是如履薄冰、如临深渊的高风险生意。任何过度的解读都是阴谋论，都是事后诸葛亮。</p>
+<p>其后从我们长江实业的上市，到购入老牌英资商行“和记黄埔”的部分股权，都是地地道道的生意。有钱赚是生意人的根本价值，做生意要遵从双方互惠互利的基本原则，当年购买我们股票的股民们也都有丰厚的利润。虽然因为缘分我心怀感恩，但本质上是合法、合理的，相互都不需介怀什么。</p>
+<p>说得比较远了，我说一下现在网上各种对我的指责，说我忘恩负义，唯我是利，占了便宜之后转移资产到欧洲，面对经济危机不是承担责任而是全面撤资、影响到中国的面子和信心，并高呼“别让李嘉诚跑了”。甚至说香港目前的经济停滞困难，是我们这些“豪族”畸形的经济手法导致的。</p>
+<p>我想写这类文章和赞成这些观点的，也是抱持善意，他们爱国爱民的心我能理解。但是他们不懂起码的商业原则，以及市场经济的运作真相，甚至于，他们不懂真正的人性。</p>
+<p>让我们回到上个世纪70年代末文革结束、90年代初重启改革、97年香港回归之际，香港的社会波诡云谲，各种传言甚嚣尘上，对是否改革开放、是否会回到文革、是否会全面实现市场经济、是否保持一国两制等重大问题，抱有疑虑的非常多。在每一个政治关键的节点，都有大量的动摇者裹足不前，甚至逃之夭夭。每一个人都面对这些艰难的选择。</p>
+<p>我只是一个商人，在每一个关键节点的选择上，我认为风险与利益同在，和很多人判断不同。于是我在大陆遍地投资，港口、地产、金融、科技等领域都有涉及。指责我的文章说我与官方走的很近，利用了权力资源。这是典型的事后判断。</p>
+<p>回到当年，我选择与官方进行合作，官方在政治上同样获得了巨大的回报，这本质上依旧是一门生意，尤其是风险和利益同在且巨大的生意。我感谢当时的官方和政府，我也帮助了他们，带来了急需的资金、技术和人才，让香港乃至全球商界对中国更有信心。在本质上，我们可以相互感恩，但是互不相欠，这就是生意。</p>
+<p>中国经济整体依旧是向好的，这个我肯定。13亿的人口和960万平方公里的土地，机会肯定是无限的。但是经过了这么多年的高速增长，以及信贷过度，已经来到了一个峰值，下一步会怎么样，我也不会贸然下结论，但具有较大的不确定性。商人的首要目标是让资本更安全，其次才是增值更快。我当年大举投资大陆和现在全球布局，时间点不一样，考虑的自然不一样，但都是基于这样的考虑。除此以外，没有其他原因。就是现在，我在大陆依旧还有不少投资。</p>
+<p>如《别让李嘉诚跑了》一文所说，1967年、70年代末、90年代初、97年香港回归这些重要的节点，我的选择正确，因而获得了巨大的利益。但事实上，正常的商业是不需要经过这种政治选择的，而是相对纯粹的经济考量。有正常的政治氛围和良好的商业环境，就不会存在谁跑不跑的问题。存在这个问题，恰恰就是问题的根源所在。</p>
+<p>在职业上，我是一个纯粹的商人，不要用那些空洞的道德来衡量我。如果不能做一个成功的商人，那我的职业是失败的，人生也是残缺的。不赚钱的商人不是好商人，也没有资本利润去做善事。很多人认为，商业赚了钱之后，应该回报社会。这个我是认同的。但是如何回报社会，这个分歧巨大。难道商人应该亏本，去补贴国家和政府吗？这显然是荒谬的。</p>
+<p>我们回报社会，首要条件就是赢利、赚钱，这样才能回报人民。企业没有教导人民的责任和义务，宗教和教育才是。我们通过守法经营以身作则，同时用资本捐助学校来达到教育的目的，通过捐助贫民来达到扶助的目的。如果我们亏钱，那什么都不可能去做。如果我直接去搞教育，一定比专业的大专院校来的差。这就是最好的商业，最好的教育。</p>
+<p>香港需要寻找未来，大陆需要寻找未来，大中华区需要寻找未来，全世界都需要寻找未来，但是我需要寻找的只是利润。地产、金融可以，教育、科技也可以，对我来说，谁是趋势、谁利润更大才是我要考虑的，而不是空洞的政治考量和虚假的道德说教。不要试图让商人去承担国家的政治责任，也不要试图用政治去影响商人的经营理念。上帝的归上帝，凯撒的归凯撒，商业的归商业，政治的归政治。我就是一个商人，会去努力理解政治，但是我绝不僭越政治，那是政治家们的事情。</p>
+<p><img src="http://y1.ifengimg.com/a/2015_38/e67ed231c35050c.jpeg" alt="" width="300" height="379"></p>
+<p>我今年87岁了，已经是古稀之年，安全比利润对我来说更重要。我从来就不是大家说的是什么超人，我可能算是一个成功的商人，但我其实更是一个普通的人，甚至是一个老人。我希望我的人生能画上一个完美的句号，而不想在晚年再横生枝节。我也希望我的家人和我的商业在我故去之后，正常运转，得到良好的继承。</p>
+<p>我最后反复强调一点，我是一个商人，也是一个慈善人士，但绝不是政治家、教育家等。我参与兴建汕头大学、汕头大学附属医院、潮州的安居工程等，前后达到150亿港元，且绝大多数都花在大中华区。这都是纯粹捐献，没有任何利益可图。这是我最引以为骄傲的所在。能为家乡人做事，能为祖国尽一份力量，是我的荣幸。我只是可能用的钱多一点，但是和其他人的捐献一样，同是一份心意而已，不高什么，也不低什么。汕头大学的毕业典礼，我风雨无阻地前去参加，力所能及地以过来人说说一些人生经验，但绝没有任何姿态，那里纯粹是老师们的课堂。</p>
+<p><img src="http://y0.ifengimg.com/a/2015_38/4c54e91703f74da.jpeg" alt="" width="320" height="220"></p>
+<p>我希望大家不要把我神化，也不要把我妖魔化，其实我像你们现在的同事，也像你邻居的老头而已。我和他们一样犯过错误，也和他们一样慈祥友爱。我承担了我的错误，也获得了我的荣耀，我的人生由我自己负责，你们每一个人同样也是。不要给我过多的褒扬，也没有必要泼给我很多脏水，虽然我不在意自己的感受，但是我在意你对你自己心灵的灼伤，以及毒化中国人脆弱的舆论环境。</p>
+<p>我的生意或许部分不在中国，但是我的心一直在这里，根依旧扎在这里。我是潮汕人，也是香港人，还是中国人，也是加拿大籍，最终我们都是地球村的居民。我爱我的家乡，我爱我的故乡，我爱我的祖国，我也爱我们共同居住的地球，我的爱真挚而深沉，和你一样。</p>
+<p>李嘉诚不会跑，也不愿跑，更跑不了。这是我的真心话，也是我的誓言。</p>
+<p>（原文署名作者：胡马胡川徽）</p>
+<hr><p><small>© 你懂的 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%87%A4%E5%87%B0%E7%BD%91%EF%BD%9C%E6%9D%8E%E5%98%89%E8%AF%9A%EF%BC%9A%E6%88%91%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E5%95%86%E4%BA%BA%EF%BC%8C%E6%B2%A1%E6%9C%89%E6%9B%B4%E5%A5%BD%E7%9A%84%E9%80%89/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E5%98%89%E8%AF%9A/?category=18271" rel="tag">李嘉诚</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2天前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%87%A4%E5%87%B0%E7%BD%91%EF%BD%9C%E6%9D%8E%E5%98%89%E8%AF%9A%EF%BC%9A%E6%88%91%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E5%95%86%E4%BA%BA%EF%BC%8C%E6%B2%A1%E6%9C%89%E6%9B%B4%E5%A5%BD%E7%9A%84%E9%80%89/" target="cdt-mirror">凤凰网｜李嘉诚：我就是一个商人，没有更好的选择</a>
 </h2>
 <p><p>上帝的归上帝，凯撒的归凯撒，商业的归商业，政治的归政治。</p>
@@ -729,55 +791,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%97%E6%9C%9D
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%A4%AA%E9%98%B3%E6%8A%A5%EF%BD%9C%E5%8C%96%E5%B7%A5%E5%8E%82%E9%A2%91%E9%A2%91%E7%88%86%E7%82%B8-%E6%83%A8%E7%8A%B6%E5%A0%AA%E6%AF%94%E6%97%A5%E6%9C%AC%E3%80%8C%E4%B8%83%E4%B8%89%E4%B8%80%E3%80%8D/" target="cdt-mirror">太阳报｜化工廠頻頻爆炸老百姓寢食難安</a>
-</h2>
-<p><p><img src="http://chinadigitaltimes.net/chinese/files/2015/09/56a1.jpg" alt="56a" width="550" height="378"><br>
-内地化工厂接连爆炸，对周边民居及环境造成巨大伤害，种种惨状堪比当年日本「七三一」生化部队造成的伤害。当局对危险品管理的漠视，等于是对百姓的犯罪。</p>
-<p>河南平顶山市石龙区中鸿煤化化工厂昨日发生爆炸事故，厂区一条输送合成氨的管道爆裂，逾三百公斤合成氨泄漏。厂区附近村民出现中毒征状，至少有二十人中毒送院抢救。村民指，多名小孩出现晕倒、咳血等征状，村内大量牲畜已经死亡。网上流传的照片显示，该村的狗、麻雀、青蛙等多种动物瘫倒在地上，蔬菜、花卉等植物枯萎。</p>
-<p>天津大爆炸</p>
-<p>自天津大爆炸发生以来，尽管当局严令全国检查，消除隐患，类似危险化学品爆炸事故仍此起彼伏。据不完全统计，今年以来，类似的爆炸已近三十宗，例如「山东化工厂爆炸火光冲天，民称如原子弹」、「江苏化工厂爆炸火焰呈蘑菇云状」等等。</p>
-<p>虽然事故频生，但当局似乎束手无策。以山东东营化工厂爆炸为例，当场炸死十三人，有些人被炸得四分五裂，地方政府却称「家属情绪稳定」。如此粉饰太平，就连官方喉舌都看不下去，撰文狂批。事实上，这些化工厂爆炸，不仅造成大量的人员伤亡，连当地水源与空气均被污染，后患无穷。</p>
-<p>盲目批准 随意放纵</p>
-<p>化工厂接连爆炸，暴露出一系列监管问题。很多化工厂在生产经营的时候，根本不具备任何资格，但因为地方政府为了追求 GDP ，故而盲目批准。有的还存在严重的官商勾结，安全监管部门、环保部门只眼开只眼闭，随意放纵。可以说，正是地方官让这些带毒的 GDP 贻害子孙，令人发指。</p>
-<p>更让人愤怒的是，很多管理不善的化工厂都是靠近民居，甚至就建在住宅区里。按照国家法规，化工厂选址有严格规定，不仅要远离生活区，而且要建在下风向，远离水源地。但数据显示，相当一部分化工项目与城为邻。在排查的全部七千五百多个项目中，布设于城市附近或人口稠密区的近二千五百个，占三分之一。而油气管道、油气库等高危设施毗邻居民小区的情况，在各个城市亦普遍存在。</p>
-<p>这些例子多不胜数。比如南京金陵石化距离最近居民区约二百米；青岛黄岛区丽东化工与最近居民区约六百米；宁波镇海炼化距离一个两万多人口的生活区只有两三百米；深圳蛇口的东角头油气库距离居民楼仅三百米，周边生活了数以十万计的民众，而且毗邻连接深港两地的深圳湾大桥。</p>
-<p>化工项目如同嵌入民居的定时炸弹，一旦发生事故，后果不堪设想。中国政府不时批评日本当年的「七三一」部队何等残忍，但观乎中国每年化工厂爆炸的危害，又何尝不是一次又一次的化学大屠杀？</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
-<hr><p><small>© 翻翻更健康 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E5%A4%AA%E9%98%B3%E6%8A%A5%EF%BD%9C%E5%8C%96%E5%B7%A5%E5%8E%82%E9%A2%91%E9%A2%91%E7%88%86%E7%82%B8-%E6%83%A8%E7%8A%B6%E5%A0%AA%E6%AF%94%E6%97%A5%E6%9C%AC%E3%80%8C%E4%B8%83%E4%B8%89%E4%B8%80%E3%80%8D/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A7%E8%BF%9E%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8/?category=18271" rel="tag">大连化工厂爆炸</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8/?category=18271" rel="tag">天津爆炸</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%97%A5%E7%85%A7%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8/?category=18271" rel="tag">日照化工厂爆炸</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/09/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E7%AE%9D%E5%88%B6%E8%A8%80%E8%AE%BA%E6%83%B9%E4%BA%BA%E5%8E%8C-%E7%BD%91%E7%BB%9C%E6%B2%99%E7%9A%87%E6%98%AF%E9%9D%9E%E5%A4%9A/" target="cdt-mirror">东方日报｜箝制言论惹人厌 网络沙皇是非多</a>
-</h2>
-<p><p><img src="http://chinadigitaltimes.net/chinese/files/2014/10/b5094a1ejw1eltk1utf0fj20cm09gt8s.jpg" alt="鲁炜" width="440" height="329"><br>
-国家网信办将在西雅图举办一场科技论坛，掌管中国互联网的鲁炜与美国互联网公司巨头们会面。这场会面被西方媒体形容为「中共网络沙皇对美国公司的训话」，从中显示鲁炜是何等的权势熏天。</p>
-<p>自从新华社副社长调任国家网信办主任之后，鲁炜就成为「惹火尤物」，他主持的网信办成为箍制网络言论自由的急先锋。比如，在湖北「长江之星」沉没事件及天津港化学仓库大爆炸事件中，网信办全力封锁各方言论，刻意营造和谐气氛，粉饰太平，也正因为此，鲁炜被网民讥为「中国防火墙先生」，遭到口诛笔伐。</p>
-<p>鲁炜对互联网的管控非常「疯狂」，每逢大事要事，其人天天睡在办公室，为了铲除网上不同的声音，连吃饭的时间都用于开会删贴，要求下属务必「干干净净，没有一丝杂音」。更重要的是，鲁炜不仅利用技术手段箝制网络言论，而且还用软硬兼施的办法，让一些意见领袖「闭嘴」，谁要敢「乱说乱动」，必然会受到御用黑客们的光顾，或者是网站被封，或者是电脑被黑，大搞网络版「焚书坑儒」。</p>
-<p>公器私用 打压传媒</p>
-<p>本报业集团属下《太阳报》早前「自由讲」刊登一篇题为《出头鸟招人议》的专栏文章，只是提到鲁炜的一些传言，并没有上纲上线，是一篇持平之作，但不知为何触动了一些人过于敏感的神经，以致派出黑客对本报业集团进行轮番攻击。</p>
-<p>内地官场历来有「靠啥吃啥」的传统，比如负责监管证券市场的中国证监会主席助理张育军，自身就是内幕交易的高手；负责安全生产监管职责的国家安监生产总局局长杨栋梁，居然是放纵非法生产的黑手。而负责互联网监管职责的网信办主任，还不是公器私用，借用网络工具封杀言路，刻意打压敢言传媒，维护自己所谓的光辉形象？</p>
-<div><img src="http://chinadigitaltimes.net/chinese/files/2014/12/001ec949ffca15ef3ad719.jpg" alt="鲁炜考察Facebook " width="551" height="414"><p>鲁炜考察Facebook</p></div>
-
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E7%AE%9D%E5%88%B6%E8%A8%80%E8%AE%BA%E6%83%B9%E4%BA%BA%E5%8E%8C-%E7%BD%91%E7%BB%9C%E6%B2%99%E7%9A%87%E6%98%AF%E9%9D%9E%E5%A4%9A/attachment/406965/"></a>
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E7%AE%9D%E5%88%B6%E8%A8%80%E8%AE%BA%E6%83%B9%E4%BA%BA%E5%8E%8C-%E7%BD%91%E7%BB%9C%E6%B2%99%E7%9A%87%E6%98%AF%E9%9D%9E%E5%A4%9A/attachment/406966/"></a>
-
-<p>鲁炜对外交往时，表面上谈笑风生，好像开明开放，但实际上却是充满了极左思维。首届世界互联网大会去年在中国乌镇举办时，鲁炜作为东道主左右逢源，如鱼得水，但有人形象地指出：该大会前面应当加上两个字才名副其实，这两个字就是「对付」，全称应当是「对付世界互联网大会」。这席话虽然是笑谈，却也是恰如其分。第五代上台之后，设立网信办目的是维护国家的网络安全，保卫国家的网络主权。但在鲁炜操作之下，网信办已成为打压言论自由的工具，甚至沦为私人特权工具，为一己之私服务，在虚拟世界称王称霸，大搞顺我者昌、逆我者亡的一套。不过，防民之口甚于防川，何况在资讯时代，社会民智已开，利用网络封锁民意民声，不过是螳臂当车。</p>
-<p>转自：中国茉莉花革命</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
-<hr><p><small>© 草墙推 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/09/%E4%B8%9C%E6%96%B9%E6%97%A5%E6%8A%A5%EF%BD%9C%E7%AE%9D%E5%88%B6%E8%A8%80%E8%AE%BA%E6%83%B9%E4%BA%BA%E5%8E%8C-%E7%BD%91%E7%BB%9C%E6%B2%99%E7%9A%87%E6%98%AF%E9%9D%9E%E5%A4%9A/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">网络审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E6%B2%99%E7%9A%87/?category=18271" rel="tag">网络沙皇</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%B2%81%E7%82%9C/?category=18271" rel="tag">鲁炜</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -789,7 +802,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -799,5 +812,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C
                 <td></td>
                 
         
-        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
 </table>
