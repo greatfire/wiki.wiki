@@ -111,7 +111,7 @@
 </h2>
 <p>首度出访古巴的罗马天主教教皇方济各主持哈瓦那的万人弥撒后，会见古巴前领导人菲德尔·卡斯特罗。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_uk_china_nuclear" target="bbc-mirror">英国担保中国投资萨默塞核电站20亿英镑</a>
 </h2>
