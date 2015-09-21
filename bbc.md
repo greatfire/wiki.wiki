@@ -45,7 +45,7 @@
 </h2>
 <p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>数百名中国投资者今天（21日）在北京中国证监会门外抗议，要求政府彻查云南昆明泛亚有色金属交易“涉嫌诈骗”事件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_quake_drill" target="bbc-mirror">921大地震16周年：全台学校防灾演习</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150921_fooc_golden_triangle_opium" target="bbc-mirror">记者来鸿：中国毒瘾助势  金三角卷土重来</a>
 </h2>
 <p>罂粟之海重现缅甸金三角，推动力来自中国市场的需求。贫困、腐败、动乱让农民没有其它选择。不过，挣鸦片钱也是有后果的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
