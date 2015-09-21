@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://gfss.wallpai.com/">http://gfss.wallpai.com/</a></li>
     <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     </ul>
