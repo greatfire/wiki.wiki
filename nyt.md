@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150921/c21heng/" target="nyt-mirror">中国经济给习近平访美添堵？</a>
+</h2>
+<p>习近平访美在即，中国正因股灾动荡、人民币贬值和经济放缓备受争议，这一次，中国领导人想要在美国面前展示什么？漫画给出答案。习近平访美，给中国经济打打气？相关文章:纽约时报中文网 国际纵览</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20150921/cc21adviser/" target="nyt-mirror">孩子上大学，父母要找招生顾问吗？（英文）</a>
 </h2>
 <p>一些父母在孩子申请大学时不遗余力：花钱找招生顾问，让顾问帮忙选校选专业。作者曾对此不屑一顾。但最后，她开心地变成了这些父母中的一个。（中文网欢迎读者试译本文。）摘要：作为一个让人省心的孩子的父母，作者和她的丈夫一直认为，他们不会成为所谓的“那些”父母：不遗余力地花钱，找招生顾问，帮孩子选校、面试、递交申请信，经历一系列的繁琐过程。但事实是，最后他们这样做了。招生顾问说服他们的孩子选择了事先未想到过的学校和专业，让本已确定的四年充满了更多可能性。As I watched my friends with teenagers begin the college search process, I q...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150917/cc17bits-blablacar/" target="nyt-mirror">法国拼车应用公司估值16亿美元（英文）</a>
 </h2>
 <p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150917/c17iht-demo-citizens/" target="nyt-mirror">民主制度过时了吗？</a>
-</h2>
-<p>民主失灵的迹象正在全世界发生：民众不再那么信任民主制度，也相对不那么抗拒非民主政体。如果不从内部进行深刻改革，民主的未来并不明朗。民主失灵的迹象无处不在，从雅典到安卡拉，从布鲁塞尔到巴西利亚。在过去的35年里，美国联邦政府停摆过12次。政治学者克里斯托弗·黑尔(Christopher Hare)和基思·T·普尔(Keith T. Poole)称，现今美国两大政党的两极分化程度达到南北战争以来的最高峰。与此同时，盖洛普的一项追踪民调显示，民众对总统和最高法院的信任度达到历史低点——而对国会的信任度急剧下降至个位数。对全球范围内的公众意见进行的新研究得出令人不安的结果——民主国家的一些公民对其体制...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
