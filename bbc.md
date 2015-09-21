@@ -99,7 +99,7 @@
 </h2>
 <p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_gansu_students" target="bbc-mirror">甘肃天水9.18演练事故 重症学生增加</a>
 </h2>
