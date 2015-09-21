@@ -111,7 +111,7 @@
 </h2>
 <p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_hinckley" target="bbc-mirror">视频：英国担保中国投资英核电站</a>
 </h2>
