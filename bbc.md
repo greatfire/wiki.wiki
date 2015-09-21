@@ -27,7 +27,7 @@
 </h2>
 <p>苹果公司（Apple）表示已从其官方Apple Store撤下被恶意软件袭击的应用。而大部分受影响的应用则是中国用户青睐的产品。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_jpmorgan_china_hongkong" target="bbc-mirror">“港交所李小加曾主张摩根大通聘用中国高干子女”</a>
 </h2>
