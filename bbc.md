@@ -39,7 +39,7 @@
 </h2>
 <p>相对于上世纪70年代和90年代的两次国企改革，混合所有制成为新一轮中国国企的招牌，党建、反腐等措施则成为推行改革的保障手段。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_osborne_visit_china_art" target="bbc-mirror">英财相访华：带来英国艺术珍品</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_latest" target="bbc-mirror">齐普拉斯称赞希腊大选是“人民的胜利”</a>
 </h2>
