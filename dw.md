@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ga1G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利政府将可动用军队应付难民</a>
 </h2>
@@ -263,7 +263,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZqV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东欧四国拒绝难民配额制</a>
 </h2>
@@ -324,7 +324,7 @@ rechts
 "我们希望继续发挥作为世界主要金融中心的作用，来帮助人民币的逐步国际化。我希望我们今天可以采取更多的措施，来加强我们两国金融市场之间的合作，"奥斯本表示。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZn5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众停售柴油车 股价暴跌逾20%</a>
 </h2>
@@ -453,7 +453,7 @@ rechts
 这一合资公司计划开发和制作在中国和全球市场发行的电影，充分利用华纳兄弟在电影市场的推广营销网络。首部作品有望在2016年问世。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZfY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗访古巴推动文化对话</a>
 </h2>
