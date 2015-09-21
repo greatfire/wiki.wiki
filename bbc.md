@@ -57,7 +57,7 @@
 </h2>
 <p>古巴领导人劳尔·卡斯特罗，虽然并非天主教徒，也参加了在哈瓦那革命广场上的弥撒。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_migrants_turkey_collision" target="bbc-mirror">土耳其海岸撞船 13名移民丧生</a>
 </h2>
