@@ -62,7 +62,7 @@
 这一合资公司计划开发和制作在中国和全球市场发行的电影，充分利用华纳兄弟在电影市场的推广营销网络。首部作品有望在2016年问世。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZfY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗访古巴推动文化对话</a>
 </h2>
