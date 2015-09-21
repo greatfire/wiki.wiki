@@ -17,6 +17,88 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GZn5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众停售柴油车 股价暴跌逾20%</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大众被指汽车尾气排放作假后，该集团股价暴跌。根据德新社消息，大众汽车周一法兰克福早盘跌幅超过20%。周一股市刚刚开盘大众股价就急速下跌。宝马、戴姆勒等其它德国制造商也受到拖累，股价也明显下降。</p>
+<p>
+周日（9月20日），
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%89%BF%E8%AE%A4%E5%9C%A8%E7%BE%8E%E6%93%8D%E7%BA%B5%E5%BA%9F%E6%B0%94%E6%8E%92%E6%94%BE%E6%95%B0%E6%8D%AE/a-18726305">大众承认在美国操纵废气排放数据</a>。美国国家环境保护局(EPA)对这家公司进行调查并向其发出指控，称德国大众使用了违禁软件，对近50万辆柴油汽车的真实尾气排放量作假，以避开美国有关废气排放的规定。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18727167/18377554" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18377554_404,00.jpg" alt="Deutschland Martin Winterkorn VW CEO " title="大众总裁文德恩（资料图片）"></a>
+<p>大众总裁文德恩（资料图片）</p>
+</div> <p>
+一旦指控成立，这家上市企业将面临最高可达180亿美元的罚款。</p>
+<p>
+大众已经叫停了4缸柴油车在美国的销售。该公司一名发言人周一证实了相关媒体报道。被暂停销售的包括大众和奥迪品牌的多款新车，这些车型的二手车也被暂停销售。</p>
+<p>
+德国杜伊斯堡-埃森大学汽车学院院长费迪南德·杜登霍夫(Ferdinand Dudenhöffer)认为，大众总裁文德恩应该自动请辞。他周一接受《法兰克福评论报》（Frankfurter Rundschau）采访时表示："负责大众研发的文德恩要么知道操纵一事，要么就是毫不知情，不能掌控所负责的领域。无论是哪种情形，我认为文德恩都无力承担领导的责任。"</p>
+<p>
+德国议会环境委员会负责人、 绿党人士霍恩（Bärbel Höhn）表示，这样广泛、大规模地使用软件，大众高层必然知情。</p>
+<p>
+霍恩也要求在德国进行检查，大众是否也在德国境内操控废气排放数据："我们会向联邦议会强烈要求澄清事件，并查明是否有德国政府部门纵容这些非法活动。"</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GZn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布提高接收难民人数</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国计划2017年至少接收来自全世界的10万名难民。美国务卿克里周日在柏林与德国外长施泰因迈尔会晤后作出了上述表态。美国不久前已经接收了7万名难民，在今年10月开始的下一个政府财政年度中，美国计划在2015年的基础上增加接收15000名难民。克里强调，他其实愿意提供更多的帮助，但美国没有足够的人力来完成必须的安全检查。克里表示："我们在短期内做我们可以做的事情。"他感谢德国和总理默克尔所树立的"出色榜样"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%84%BF%E8%AE%A9%E6%AD%A5-%E9%98%BF%E8%90%A8%E5%BE%B7%E4%B8%8B%E5%8F%B0%E6%97%B6%E9%97%B4%E5%8F%AF%E5%95%86%E9%87%8F/a-18724791" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国愿让步 阿萨德下台时间可商量</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在俄罗斯正扩大在叙利亚的军事部署之际，俄美周五就叙利亚冲突进行军事对话。美国国务卿克里本周表示，各方应展开谈判，说服叙利亚实施政治转型。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AE%A3%E5%B8%83%E6%8E%A5%E5%8F%971%E4%B8%87%E5%8F%99%E5%88%A9%E4%BA%9A%E9%9A%BE%E6%B0%91/a-18707932" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国宣布接受1万叙利亚难民</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马宣布至少将接受1万名叙利亚难民。此举可能招致共和党的猛烈抨击。共和党担心恐怖分子也会趁机进入美国。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
+(06.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>从今年10月开始，由10000名来自叙利亚的难民将获准进入美国。谈到危机，克里强调，他的国家想从根本解决问题。但只能从政治上达成解决方案。德国和美国愿意在应对叙利亚危机方面加强合作。施泰因迈尔表示，看到叙利亚内战在5年中造成大量民众死亡，令数百万人沦为难民之后，有一点非常清楚："我们感觉到了在政治和道德上的义务，结束在叙利亚的杀戮。"</p>
+<p>
+<b>通往莫斯科的新路</b></p>
+<p>
+美国和俄罗斯还没有就叙利亚领导人阿萨德的前途命运达成一致。克里在柏林明确表示，相信阿萨德有朝一日能够领导一个和平统一的叙利亚的想法是"异想天开"的。克里对俄罗斯不断向叙利亚当局提供军事援助的做法提出批评，称这会加大寻找解决方案的难度。但他同时也表示，美国愿意在下周召开联合国大会之际继续商议此事。克里说："我们想确保冲突不会进一步僵化"，莫斯科和华盛顿方面最近展开的谈话带来了希望。</p>
+<p>
+施泰因迈尔感谢克里和莫斯科方面取得了联系。他表示，虽然各方无法马上达成一致态度，但"最起码"的信息交流是重要的。这位德国外长指出，除了俄罗斯以外，也必须在叙利亚问题上让沙特阿拉伯和伊朗加入其中。克里在与施泰因迈尔会晤之余也与部分叙利亚难民见面。克里提及了小难民阿兰"让人心碎的照片"。施泰因迈尔表示，联合国饥饿救济组织不久后将得到更多的资金支持。为了改善这一机构资金紧缺的现状，柏林和华盛顿愿意为此做出自己的贡献。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GZfN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华纳兄弟大举进军中国拍电影</a>
 </h2>
 <p>
@@ -234,7 +316,7 @@ hf/uh (dpa, afpd, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大选：齐普拉斯获胜 保守派承认败选</a>
 </h2>
@@ -652,84 +734,6 @@ hf/uh (dpa, afpd, rtr)</p>
 作者同时也指出，尽管增速放慢，目前中国国内生产总值仍然在以7%左右的速度增长。之所以被置于全球舆论的聚光灯之下，主要是因为"问题并不在于中国经济增长率会高0.2个百分点还是反过来，而是在于它是否会给其他新兴市场造成溢出效应，以及市场参与者会出现怎样的心理恐慌作用"。</p>
 <p>
 <em>摘自其它媒体，不代表德国之声立场</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZ5s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑啤酒节拉开帷幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六（9月19日）中午12点，德国慕尼黑市市长莱特（Dieter Reiter）用木槌敲了两下便打开了第一桶啤酒，赶上了他的前任乌德（Christian Ude）的最佳"战绩"。乌德任慕尼黑市长21年，从最初7下才敲开第一桶啤酒到最后一次2下敲开，曾经成为人们津津乐道的话题。市长开启啤酒桶敲得次数多，常会引起人们的哄笑。去年新上任的莱特首次主持啤酒节开幕式，则用了4下才敲开啤酒桶的龙头。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18724488/18724264" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18724264_401,00.jpg" alt="Deutschland Oktoberfest in München 2015" title="慕尼黑啤酒节的大型帐篷"></a>
-<p>慕尼黑啤酒节的大型帐篷</p>
-</div> <p>
-<b>预计访客多达到6百万</b></p>
-<p>
-第182届慕尼黑啤酒节将持续到10月4日结束。预计期间将接待来自世界各地多达6百万的访客。啤酒节正式拉开帷幕之前就已经人群熙攘，首批帐篷因人满为患，在第一桶啤酒开启仪式开始前就不得不将后来者拒之门外。现场的所有大型帐篷前都排起长龙。在帐篷内喝啤酒，一扎超过10欧元。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18724488/18724256" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18724256_401,00.jpg" alt="Deutschland Oktoberfest in München 2015" title="一扎啤酒价格超过10欧元 "></a>
-<p>一扎啤酒价格超过10欧元 </p>
-</div> <p>
-今年的啤酒节正值慕尼黑面临严重的难民危机。啤酒节游客和难民同期抵达慕尼黑火车总站，令警方面临巨大挑战。但是当局认为，将两股潮流分开并不困难。所有人都会以不同的途径离开火车站。最近几天，火车站的紧张局势已经缓解。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZ5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京严斥东京改变军事安全路线</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国有关当局周六（9月19日）对日本在安全政策上转向发出严厉抨击。此前，日本国会参议院表决通过了引起争议的新安保法案。</p>
-<p>
-根据新安保法，未来在发生冲突时，即使自身未遭直接攻击，日本仍可援引"自卫权"，支持盟友，参与战事。这是二战结束以来日本首次修改和平宪法。</p>
-<p>
-日本在战后制定的宪法中曾专章规定，日本反对使用武力解决国际争端，承诺日本永不再战。该宪法遂亦被称为"和平宪法"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18724448/18681985" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18681985_404,00.jpg" alt="Japan Tokio Proteste gegen die Sicherheitspolitik von Premierminsiter Shinzo Abe" title="东京发生反对修改和平宪法民众示威抗议（2015.8.30）"></a>
-<p>东京发生反对修改和平宪法民众示威抗议（2015.8.30）</p>
-</div>
-<p>随着新安保法生效，日本历史性地改变了自己的战后政策。现任首相安倍晋三是这一转变的主要推手。他不顾民众大规模抗议和在野党的顽强抵抗，力促国会通过新安保法案，实现了对宪法的"重新解释"。</p>
-<p>
-中国国防部和外交当天就此指责日本违法了该国和平宪法。</p>
-<p>
-<b>"将密切关注日方下步举动"</b></p>
-<p>
-中国国防部新闻事务局在一份声明中表示，日国会执意通过新安保法案，使日军事安全政策出现了前所未有的变化，突破了日和平宪法限制。声明指责日方"违背和平发展合作的时代潮流，坚持冷战思维，强化军事同盟，图谋加大海外用兵力度"。声明称，中方"敦促日方深刻汲取历史教训，重视亚洲邻国安全关切，坚持和平发展道路，多做有助于促进本地区和平稳定的事"；"中方将密切关注日方下步动向"。</p>
-<p>
-中国外交部一名发言人在回答记者提问时指出，由于历史原因，日本在军事安全领域的政策动向一直受到亚洲邻国和国际社会高度关注，日本国会表决通过新安保法案，"是战后日本在军事安全领域采取的前所未有的举动"。这位发言人强调，"日方近来加紧强化军事力量，大幅调整军事安全政策，与和平、发展、合作的时代潮流格格不入，已经引发国际社会对日本是否要放弃专守防卫政策和战后所走和平发展道路的质疑"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18724448/18672502" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18672502_404,00.jpg" alt="Shinzo Abe Japan Premierminister neutral " title="安倍晋三首相是“新安保法”的主要推手"></a>
-<p>安倍晋三首相是“新安保法”的主要推手</p>
-</div> 
-<p>
-与中国国防部新闻事务局的声明一样，中国外交部的这名发言人也表示，中方"郑重敦促日方切实汲取历史教训，认真倾听日本国内和国际社会的正义呼声，重视亚洲邻国安全关切，坚持和平发展道路，在军事安全领域慎重行事，多做有助于促进本地区和平稳定的事，而不是相反"。</p>
-<p>
-中国曾是日本军事侵略的受害国。日中第二次战争起始于1937年日本军队入侵中国东北地区，结束于1945年。当年9月9日，日本正式向盟军投降。第二次世界大战亦同时结束。70年来，日中之间一再出现分歧和冲突，继续影响着两国当代关系。</p>
-<p>
-政治事务专家认为，随着新安保法实施，日中两国间本已紧张的关系还会继续恶化。</p>
-<p>
-有报道称，驻冲绳美国海军陆战队将于9月20起举行为期5天取名为"持续警戒（Constant Vigilance）"的常规演习。根据美海军陆战队的一份声明，日本陆上自卫队也将派员参加，以"建立（两军）合同能力，加强两方联系和演练合作，共同应对危机"。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
