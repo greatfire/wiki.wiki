@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
+</h2>
+<p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_reality_shows" target="bbc-mirror">分析：中国真人秀改变年轻观众观看习惯？</a>
 </h2>
 <p>主流评论界都说，中国电视屏幕上的真人秀正变得“过度娱乐化”，对观众毫无教育意义可言。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>周一（21日）是台湾921大地震16周年，也是台湾的“国家防灾日”，所有的学校举办了防范地震灾害的演习。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_data_china_migration" target="bbc-mirror">数据图表解读中国的经济变迁</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
 </h2>
 <p>相对于上世纪70年代和90年代的两次国企改革，混合所有制成为新一轮中国国企的招牌，党建、反腐等措施则成为推行改革的保障手段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_osborne_visit_china_art" target="bbc-mirror">英财相访华：带来英国艺术珍品</a>
-</h2>
-<p>英国财相奥斯本访华除了着眼于商业合作外，也带来了莎士比亚戏剧、大卫·霍克尼画作等艺术珍品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
