@@ -39,7 +39,7 @@
 </h2>
 <p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
