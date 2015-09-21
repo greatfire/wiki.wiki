@@ -63,7 +63,7 @@
 </h2>
 <p>齐普拉斯领导的执政党激进左翼联盟在希腊大选中获胜，但他表示经济复苏要通过艰苦的努力才能获得。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_liu_yandong_uk_film" target="bbc-mirror">中国副总理刘延东：看过许多英国电影</a>
 </h2>

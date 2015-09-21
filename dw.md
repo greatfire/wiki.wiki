@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南知名博主获释  妹妹：归功于美国</a>
 </h2>
@@ -80,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZbB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯获第二次机会</a>
 </h2>
