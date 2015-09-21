@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.in/"
+                <!-- <td><a href="http://www.geiso.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+<li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     <li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
     </ul>
