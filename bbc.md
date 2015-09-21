@@ -21,7 +21,7 @@
 </h2>
 <p>主流评论界都说，中国电视屏幕上的真人秀正变得“过度娱乐化”，对观众毫无教育意义可言。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_xi_us_visit" target="bbc-mirror">习近平访美行程有不同侧重媒体评论不一</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150921_press" target="bbc-mirror">英媒：007开东风车   中国核电进英国</a>
 </h2>
