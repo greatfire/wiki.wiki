@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150921_fooc_golden_triangle_opium" target="bbc-mirror">记者来鸿：中国毒瘾助势  金三角卷土重来</a>
+</h2>
+<p>罂粟之海重现缅甸金三角，推动力来自中国市场的需求。贫困、腐败、动乱让农民没有其它选择。不过，挣鸦片钱也是有后果的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_li_ka_shing" target="bbc-mirror">人民日报微信公众号“目送”李嘉诚撤资</a>
 </h2>
 <p>亚洲首富李嘉诚撤资一事继续发酵。中共《人民日报》的微信公众号发表评论文章，称与其挽留不如目送。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_ana_china_soe_reform" target="bbc-mirror">观察：新一轮中国国企改革传递的信号</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国财相奥斯本访华除了着眼于商业合作外，也带来了莎士比亚戏剧、大卫·霍克尼画作等艺术珍品。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150921_apple_store_attack" target="bbc-mirror">苹果：已将感染XcodeGhost木马的应用撤下</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_murdoch_sina_weibo" target="bbc-mirror">媒体大亨默多克开微博引数万粉丝竞关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150920_uk_china_osborne" target="bbc-mirror">英国财相奥斯本访华　推“新时代中英关系”</a>
 </h2>
 <p>英国财政大臣奥斯本开始为期一周的访华行程。他在抵达北京时说，英国必须成为中国“在西方最好的贸易伙伴”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_gal_beijing_marathon" target="bbc-mirror">图辑：2015年北京国际马拉松</a>
-</h2>
-<p>第35届北京马拉松于9月20日从北京天安门广场起跑，共有约3万名世界各地的选手参加；肯尼亚人基普春巴和埃塞俄比亚选手切伦内特分别夺得男女子组第一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
