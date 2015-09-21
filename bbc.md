@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
+</h2>
+<p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
 </h2>
 <p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_gansu_students" target="bbc-mirror">甘肃天水9.18演练事故 重症学生增加</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>从科技文化到能源核电，英国财相奥斯本在北京大揽生意，英国媒体评说中英关系“黄金十年”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_latest" target="bbc-mirror">齐普拉斯称赞希腊大选是“人民的胜利”</a>
-</h2>
-<p>齐普拉斯领导的执政党激进左翼联盟在希腊大选中获胜，但他表示经济复苏要通过艰苦的努力才能获得。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
