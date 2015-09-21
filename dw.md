@@ -53,7 +53,7 @@
 <i>蒙柯卓兰自幼学习古典音乐，曾在中央音乐学院附中及大学攻读作曲专业，师从唐建平。后赴法国留学，在巴黎高等师范音乐学院取得高级作曲家文凭。</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯大选胜利 债务减免再上议程</a>
 </h2>
@@ -212,7 +212,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布提高接收难民人数</a>
 </h2>
@@ -264,7 +264,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZfN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华纳兄弟大举进军中国拍电影</a>
 </h2>

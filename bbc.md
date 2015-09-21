@@ -33,7 +33,7 @@
 </h2>
 <p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_fanya_protest" target="bbc-mirror">泛亚交易危机发酵 中国证监会外聚众抗议</a>
 </h2>
