@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150921/c21germany-reader/" target="nyt-mirror">德国促使难民尽快就业以融入社会</a>
+</h2>
+<p>德国正大力促使外来移民尽快就业，让他们更快融入德国社会，为经济发展做出贡献。亦有民众担忧移民会争抢就业机会，降低工资水平。                Laetitia Vancon for The New York Times                                                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。           ...</p>
+<p>
+	<small> ============== 12小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150921/c21heng/" target="nyt-mirror">中国经济给习近平访美添堵？</a>
 </h2>
 <p>习近平访美在即，中国正因股灾动荡、人民币贬值和经济放缓备受争议，这一次，中国领导人想要在美国面前展示什么？漫画给出答案。习近平访美，给中国经济打打气？相关文章:纽约时报中文网 国际纵览</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150918/cc18migrantjobs/" target="nyt-mirror">德国促使难民尽快就业以融入社会（英文）</a>
 </h2>
 <p>德国正大力促使难民尽快就业，让难民更快融入德国社会，为经济发展做出贡献。亦有民众担忧难民会争抢就业机会，降低工资水平。（中文网欢迎读者试译本文。）                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。                    摘要：22岁的内马图拉·贾西尔2011年逃离阿富汗，绕道伊朗、土耳其，辗转来到德国。在这里，他自学德语，并在当地的一家工厂找到了工...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150917/cc17bits-blablacar/" target="nyt-mirror">法国拼车应用公司估值16亿美元（英文）</a>
-</h2>
-<p>提供拼车服务的BlaBlaCar融资2亿美元，市值达16亿美元。这家法国初创企业已有用户2000万。（欢迎读者试译本文。）摘要：试水共享型经济的科技企业中，又多了一家估值过10亿的。法国的拼车服务公司BlaBlaCar周三宣布已经融资2亿美元，公司估值达到了16亿美元。现有2000万用户的BlaBlaCar提供汽车远途旅行共享服务。The on-demand economy just got another $1 billion company.BlaBlaCar, the French ride-hailing start-up, announced on Wednesday that it...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
