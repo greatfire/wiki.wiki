@@ -53,7 +53,7 @@
 <i>蒙柯卓兰自幼学习古典音乐，曾在中央音乐学院附中及大学攻读作曲专业，师从唐建平。后赴法国留学，在巴黎高等师范音乐学院取得高级作曲家文凭。</i></p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯大选胜利 债务减免再上议程</a>
 </h2>
@@ -483,7 +483,7 @@ hf/uh (dpa, afpd, rtr)</p>
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大选：齐普拉斯获胜 保守派承认败选</a>
 </h2>
