@@ -39,13 +39,13 @@
 </h2>
 <p>匈牙利总理维克多-奥班称，欧洲边境正在面临来自移民的威胁。他说：“移民的数量正超过我们的承受力。”</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利呼吁欧洲团结应对</a>
 </h2>
 <p>在即将开始为期一周的紧张外交斡旋之际，匈牙利总理维克多-奥班呼吁欧洲在处理移民危机上要有“团结的立场”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁“支持”德国政府调查</a>
 </h2>
 <p>德国大众汽车总裁文德恩表示，他“支持”德国交通部就大众汽车“排放丑闻”所展开的调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
