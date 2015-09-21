@@ -39,7 +39,7 @@
 </h2>
 <p>苹果公司（Apple）表示已从其官方Apple Store撤下被恶意软件袭击的应用。而大部分受影响的应用则是中国用户青睐的产品。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_jpmorgan_china_hongkong" target="bbc-mirror">“港交所李小加曾主张摩根大通聘用中国高干子女”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>国际传媒大亨、新闻集团执行董事长默多克开通新浪微博，分享与习近平会面、走访小米科技公司的经过等，引来数万粉丝关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece" target="bbc-mirror">希腊大选：投票结束新民主党认输</a>
 </h2>
