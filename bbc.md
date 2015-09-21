@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_uk_china_nuclear" target="bbc-mirror">英国担保中国投资萨默塞核电站20亿英镑</a>
+</h2>
+<p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_latest" target="bbc-mirror">齐普拉斯称赞希腊大选是“人民的胜利”</a>
 </h2>
 <p>齐普拉斯领导的执政党激进左翼联盟在希腊大选中获胜，但他表示经济复苏要通过艰苦的努力才能获得。</p>
@@ -29,11 +35,17 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_murdoch_sina_weibo" target="bbc-mirror">媒体大亨默多克开微博引数万粉丝竞关注</a>
+</h2>
+<p>国际传媒大亨、新闻集团执行董事长默多克开通新浪微博，分享与习近平会面、走访小米科技公司的经过等，引来数万粉丝关注。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece" target="bbc-mirror">希腊大选：投票结束新民主党认输</a>
 </h2>
 <p>新一届希腊大选投票结束，该国保守派的新民主党承认输给了有齐普拉斯领导的执政党激进左翼联盟。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_ethiopia_tram_china" target="bbc-mirror">中国出资承建的埃塞俄比亚轻轨开通运营</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美紧急磋商网络军控条约”</a>
 </h2>
 <p>《纽约时报》报道，中美正“紧急磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_us_china_cyber_security" target="bbc-mirror">习近平访美前“中美赶紧磋商网络军控条约”</a>
-</h2>
-<p>《纽约时报》报道，中美正“赶紧磋商”史上首部网络军控条约，期望能在中国国家主席习近平访美时公布详情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150919_eu_austra_migrants" target="bbc-mirror">移民危机：奥地利面临更多移民涌入</a>
-</h2>
-<p>在欧盟各国就如何处理日渐迫切的移民危机之时，又有成千上万的移民周六（9月19日）涌入奥地利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
