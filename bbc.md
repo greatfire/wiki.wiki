@@ -21,7 +21,7 @@
 </h2>
 <p>中国经济发展带来大规模的城市化进程，BBC互动图表呈现中国经济的变迁和所带来的环境变化。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
 </h2>
