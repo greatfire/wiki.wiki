@@ -21,7 +21,7 @@
 </h2>
 <p>主流评论界都说，中国电视屏幕上的真人秀正变得“过度娱乐化”，对观众毫无教育意义可言。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_xi_us_visit" target="bbc-mirror">习近平访美行程有不同侧重媒体评论不一</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国经济发展带来大规模的城市化进程，BBC互动图表呈现中国经济的变迁和所带来的环境变化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_cr_china_state_enterprise_reform" target="bbc-mirror">点评中国：《深化国企改革指导意见》是让国企‘进’还是‘退’？</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_hinckley" target="bbc-mirror">视频：英国担保中国投资英核电站</a>
 </h2>
