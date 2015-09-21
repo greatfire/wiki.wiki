@@ -27,7 +27,7 @@
 </h2>
 <p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece" target="bbc-mirror">希腊大选：投票结束新民主党认输</a>
 </h2>
