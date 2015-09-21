@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZqV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东欧四国拒绝难民配额制</a>
 </h2>
@@ -271,7 +271,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZdN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安保法通过后安倍内阁人气下降</a>
 </h2>
