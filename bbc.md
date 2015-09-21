@@ -27,13 +27,13 @@
 </h2>
 <p>首度出访古巴的罗马天主教教皇方济各主持哈瓦那的万人弥撒后，会见古巴前领导人菲德尔·卡斯特罗。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150921_uk_china_nuclear" target="bbc-mirror">英国担保中国投资萨默塞核电站20亿英镑</a>
 </h2>
 <p>正在访华的英国财相奥斯本宣布，伦敦将为中国企业参与建设的萨默塞郡核电项目担保投资20亿英镑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece_latest" target="bbc-mirror">齐普拉斯称赞希腊大选是“人民的胜利”</a>
 </h2>
@@ -45,19 +45,19 @@
 </h2>
 <p>刘延东在伦敦出席“中国优秀影视剧英国展播季”活动开幕式时还透露，她的一对双胞胎孙子非常喜爱英国制作的动画片。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_murdoch_sina_weibo" target="bbc-mirror">媒体大亨默多克开微博引数万粉丝竞关注</a>
 </h2>
 <p>国际传媒大亨、新闻集团执行董事长默多克开通新浪微博，分享与习近平会面、走访小米科技公司的经过等，引来数万粉丝关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150920_greece" target="bbc-mirror">希腊大选：投票结束新民主党认输</a>
 </h2>
 <p>新一届希腊大选投票结束，该国保守派的新民主党承认输给了有齐普拉斯领导的执政党激进左翼联盟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150920_ethiopia_tram_china" target="bbc-mirror">中国出资承建的埃塞俄比亚轻轨开通运营</a>
 </h2>
