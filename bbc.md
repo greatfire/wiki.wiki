@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
 </h2>
