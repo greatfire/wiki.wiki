@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaFo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林新机场又捅新娄子</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）柏林新首都机场的这个大问题还是偶然发现的。监管机构马上就踩下了急刹车。理由是担心机场主楼可能会出现承重过大的问题。当地政府宣称，只有在通过了专业工程师的检查后，才能再度开工。新机场的一位发言人证实了停工的消息，但没有透露停工是否会影响新机场预计2017年年底开始营运的进程。有柏林和勃兰登堡地区的议员对新机场是否能于2017年投入使用表示怀疑。</p>
+<p>
+<b>停滞不前</b></p>
+<p>
+当地政府透露，基层的监管机构在和一名技术主管商议后，立即叫停了柏林新机场主楼屋顶下所有面积的施工工作。一家静力学评估公司发现，机场建筑主体的承重严重超标。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18728948/18271713" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18271713_401,00.jpg" alt="Karsten Mühlenfeld " title="柏林新机场总裁穆伦菲尔德（Karsten Mühlenfeld）"></a>
+<p>柏林新机场总裁穆伦菲尔德（Karsten Mühlenfeld）</p>
+</div> <p>
+机场运营方表示，将递交建筑稳定性的证明。但不知道这一过程需要多长时间。如此一来，工地上许多重要的施工项目都必须暂停。建筑监管机构声称，在机场运营方能够证明不受承重超负荷影响的地区是安全的情况下，可以允许只在机场主楼一定的范围内停工。</p>
+<p>
+机场运营方已经于上周五预防性的封锁了机场主楼工地的部分地区。人们之前发现，20个楼顶部分的3块天花板上装载了过重的排烟风扇。而这一切发生在机场2012年无法按原计划投入运行之前。在准备继续安装一系列排烟设施的时候，人们才发现了这个问题。</p>
+<p>
+<b>严重的建设规划漏洞</b></p>
+<p>
+由于在防火设施上发现了严重的建设规划漏洞，柏林新机场无法按原计划于2012年6月投入使用。负责人在此一周前曾尝试加快最后一部分的施工进度。后来人们发现，赶进度的过程中出现了许多混乱，比如在铺设管线方面。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18728948/17676797" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17676797_401,00.jpg" alt="Deutschland Hauptstadtflughafen BER Startbahnen" title="从天空鸟瞰修不完的柏林新机场"></a>
+<p>从天空鸟瞰修不完的柏林新机场</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E6%9C%BA%E5%9C%BA%E8%B1%86%E8%85%90%E6%B8%A3%E5%B7%A5%E7%A8%8B%E8%AE%A9%E4%BA%BA%E6%97%A0%E8%AF%AD%E7%9A%84%E7%BB%86%E8%8A%82/a-17740309" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新机场“豆腐渣工程”让人无语的细节</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柏林-勃兰登堡国际机场原本是柏林的面子工程，却因施工质量不过关，耗资不断增多，交工多次推延等成了“丢面子”工程。 (28.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E5%B8%82%E9%95%BF%E8%AE%BF%E5%8D%8E%E9%9A%BE%E9%80%83%E6%96%B0%E6%9C%BA%E5%9C%BA%E5%99%A9%E6%A2%A6/a-17672706" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林市长访华难逃新机场噩梦</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柏林市长沃维莱特（Klaus Wowereit）本周出访中国。目的是为柏林做宣传，吸引中方投资，为双方企业牵线搭桥。但是，就算在中国，这位市长也摆脱不了柏林新机场的噩梦。 (30.05.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E9%80%A0%E4%BB%B7%E5%B0%86%E8%B6%85%E5%87%BA%E9%A2%84%E6%9C%9F/a-17402526" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新首都机场造价将超出预期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (01.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E6%9C%89%E6%95%B0%E5%8D%83%E5%A4%84%E7%BC%BA%E9%99%B7/a-16605354" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新首都机场有数千处缺陷</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (17.02.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>本周五，机场运营方监理委员会将开会商讨新出现的问题。柏林新机场开业已经被推迟过四次。机场总裁穆伦菲尔德（Karsten Mühlenfeld）不久前承认，机场于2016年3月也无法完工。原因是名为Imtech的一大承建方宣布破产。</p>
+<p>
+柏林绿党议会党团主席珀普（Ramona Pop）表示，机场目前也无法按计划于2017年年底前投入使用。监管机构叫停施工表明机场"里面的漏洞还有许多"。</p>
+<p>
+基民盟党议员艾佛斯（Stefan Evers）更是指责称，机场总裁穆伦菲尔德领导的团队在交流上有严重的问题。艾佛斯表示："不能让监理委员会的人从报纸上才知道机场又遇到了这么严重的问题。"</p>
+<p>
+面对去年12月份海盗党议员德里乌斯（Martin Delius）提出的疑问，柏林市长和机场监理委员会主席穆勒（Michael Müller）当时还表示没有发现机场主楼顶部承重过大的情况。领导柏林机场调查委员会的德里乌斯表示："还好，至少达梅-施普利瓦尔德（Dahme-Spreewald）地区的建筑监管机构没有失职。"</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GaEj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：大众丑闻—文德恩必须走人</a>
 </h2>
 <p>
@@ -43,7 +129,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“大众”亦被美国司法部盯上</a>
 </h2>
@@ -786,38 +872,6 @@ rechts
 然而，安保法案的不受欢迎也并没有给日本主要的反对党带来更高的支持率。《日经产业新闻》调查可以看到，日本民众支持民主党的涨幅只有3%，略好于上月，达到了12％。</p>
 <p>
 安保法案的通过是安倍努力推动放松宪法对军队限制的一个里程碑。这是1954 日本设立自卫队以来日本国防政策最大的改变。安倍晋三曾表示，面对中国崛起等挑战，这是一个必要举措。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南知名博主获释  妹妹：归功于美国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）越南前警察、知名博主戴风坦（Ta Phong Tan）获释后已前往美国。美国驻越南大使馆的发言人特瑞·怀特(Terry White)周一（9月21日）表示："我们欢迎越南当局释放戴风坦的决定。"他补充说："她从监狱被释放后决定前往美国。"</p>
-<p>
-今年47岁的戴风坦于2012年被判处长达10年的监禁，罪名是反国家宣传罪。她在自己的博客上发表文章揭露该国警察机关和司法系统内贪腐和侵犯人权的行为。</p>
-<p>
-越南的腐败问题严重，许多越南人常常会抱怨要贿赂政界和商界人士。戴风坦的妹妹戴明图（Ta Minh Tu）透露，戴风坦将因为关节炎和高血压在美国求医就诊。戴明图向法新社表示："她被释放要归功于美国施加的巨大压力。"</p>
-<p>
-法新社写道，越南共产党1975年统一南北以来，一直对有关其政权的公开批评较为敏感。因为其在言论自由和人权领域执行的铁腕政策，这一一党制国家不断受到西方政府和人权组织的谴责。越南禁止一切私人媒体，所有报纸和电视台都归国有。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18726594/16257102" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16257102_404,00.jpg" alt="Urteil Blogger Vietnam" title="戴风坦于2012年被判处长达10年的监禁"></a>
-<p>戴风坦于2012年被判处长达10年的监禁</p>
-</div>
-<p>"记者无疆界"的网页上介绍，越南的博客作者们提供了官方媒体之外的替代性选择，是独立新闻和信息的来源。他们写作报道的主题包括腐败、环境问题和本国政治发展。该组织还称，近年来，越南已经发生了好几波针对博客作者、网民和记者的逮捕浪潮。越南当局由于惧怕"阿拉伯之春"在越南发生，对持不同政见者的镇压更加严厉，维稳不遗余力。</p>
-<p>
-美国驻越大使馆的发言人怀特表示，华盛顿呼吁河内"允许所有越南人表达他们的政治观点，不用担心受罚。"</p>
-<p>
-"人权观察"对戴风坦获释表示欢迎。但是该组织亚洲副总裁菲罗·伯森（ Phil Robertson ）批评河内说，河内的措施颇为讽刺：被释放的异议人士被迫流亡，为获得自由要付出的代价就是立即离开越南。许多被捕的博主都是因为发表了有关贪腐、侵犯人权和越南与中国紧密关系的文章。</p>
-<p>
-一批知名的博客依旧被押候审。"记者无疆界"称越南目前有至少34名博主身陷囹圄。</p>
 
 </p>
 <p>
