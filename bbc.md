@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
+</h2>
+<p>中国国家主席习近平即将抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
+</h2>
+<p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
 </h2>
 <p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150922_blog_china_us_new_model" target="bbc-mirror">BBC记者博客：北京寻求中美关系“新模式”</a>
 </h2>
 <p>中国国家主席习近平首次对美国进行国事访问之际，BBC中国总编辑凯瑞指出，当前的中美关系越来越难以经营。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_australia_pm_china_south-china-sea" target="bbc-mirror">澳洲新总理：中国在南海“扩展势力范围”</a>
-</h2>
-<p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
-</h2>
-<p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
