@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150922/c22monarchy/" target="nyt-mirror">王权继承问题让泰国君主制来到十字路口</a>
+</h2>
+<p>登基近70年的泰国国王病势沉重，国家面临由谁继承王位的问题之余，也不得不思考君主制的未来。长期以来，泰国君主被奉若神明，军政府强力打击反君主制力量。                Adam Ferguson for The New York Times                曼谷一座商店外的国王肖像。                                    Adam Ferguson for The New York Times                    舒拉·西瓦拉克沙曾因直言不讳地表达涉及国王的言论，而被起诉或逮捕过五次。他说，“你把王室塑造得越神圣，它就...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150922/c22assault/" target="nyt-mirror">调查显示逾四分之一美国本科女生曾遭性侵</a>
 </h2>
 <p>共有27所高校的15万人参加了这项调查，为同类研究中规模最大的一次。结果显示，校园性侵问题可能比以往掌握的信息更为严重，在耶鲁、哈佛等名校尤其突出。本周一公布的一项研究显示，在多所知名高校中，超过四分之一的本科女生称，自己在大学四年中曾在受迫或无力反抗的情况下遭到性侵。这是此类研究中规模最大的一次。美国大学协会(American Association of Universities)的调查显示，27.2%的大四女生表示，自进入大学以来，她们在酒精或药物导致的无力反抗的情况下，或者在受迫的情况下，经历了某种非自愿的性接触——从触碰到强奸都有。她们中将近一半的人，即13.5%，曾在性侵中经历插入...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150921/c21germany-reader/" target="nyt-mirror">德国促使难民尽快就业以融入社会</a>
 </h2>
 <p>德国正大力促使外来移民尽快就业，让他们更快融入德国社会，为经济发展做出贡献。亦有民众担忧移民会争抢就业机会，降低工资水平。                Laetitia Vancon for The New York Times                                                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。           ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150921/c21heng/" target="nyt-mirror">中国经济给习近平访美添堵？</a>
-</h2>
-<p>习近平访美在即，中国正因股灾动荡、人民币贬值和经济放缓备受争议，这一次，中国领导人想要在美国面前展示什么？漫画给出答案。习近平访美，给中国经济打打气？相关文章:纽约时报中文网 国际纵览</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
