@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_australia_pm_china_south-china-sea" target="bbc-mirror">澳洲新总理：中国在南海“扩展势力范围”</a>
+</h2>
+<p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
 </h2>
 <p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
 </h2>
 <p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150921_fooc_golden_triangle_opium" target="bbc-mirror">记者来鸿：中国毒瘾助势  金三角卷土重来</a>
-</h2>
-<p>罂粟之海重现缅甸金三角，推动力来自中国市场的需求。贫困、腐败、动乱让农民没有其它选择。不过，挣鸦片钱也是有后果的。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
