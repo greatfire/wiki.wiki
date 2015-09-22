@@ -51,7 +51,7 @@
 </h2>
 <p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
 </h2>
