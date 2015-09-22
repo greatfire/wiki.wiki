@@ -134,7 +134,7 @@
 </h2>
 <p>德国正大力促使外来移民尽快就业，让他们更快融入德国社会，为经济发展做出贡献。亦有民众担忧移民会争抢就业机会，降低工资水平。                Laetitia Vancon for The New York Times                                                    Vancon Laetitia for The New York Times                    22岁的阿富汗难民尼内马图拉·贾西尔在结束制作机械及电子零件的学徒期后，就可以在德国得到一份固定工作。他此前在短期内学习了德语。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150921/c21heng/" target="nyt-mirror">中国经济给习近平访美添堵？</a>
 </h2>
