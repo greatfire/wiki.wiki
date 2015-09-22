@@ -42,7 +42,7 @@
 </h2>
 <p>[哈哈]分裂症。//@演员孙海英: 不管他说什么，反正股民可以受益几天。<br><br>RE: 因领导人访美，央视腔调为之一变，这几天多个栏目都在谈美国，谈中美关系。把美国夸的跟花一样，把中美关系说的比穿一条裤子还嫌肥般亲密。与过往凡事都指责美国、把中国的种种不幸都推到美国黑手上的说法，有着天壤之别。这种用人朝前不用人朝后的市侩、功利主义做法，让人作呕，露出官媒猥琐的嘴脸。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3889771644303171" target="freeweibo-mirror">术语：新闻宣传。//@楚地鄂人:一而贯之，1949年前，我党…</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>我的每一个字都来自中国官方媒体报道，建议您去把他们都自行抓起来</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3889663074644029" target="freeweibo-mirror">SPAM [笑cry]山东人民。。。</a>
 </h2>
@@ -84,13 +84,13 @@
 </h2>
 <p>SPAM 发表了一篇转载博文《[转载]“資本主義”是一個僞命題》http://t.cn/RyJTzAD<br><img src="http://ww1.sinaimg.cn/large/5408ee85jw1ewad48m89ej20j60j6769.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3889613623770480" target="freeweibo-mirror">SPAM 发表了一篇转载博文《[转载]落差如此之大》http…</a>
 </h2>
 <p>SPAM 发表了一篇转载博文《[转载]落差如此之大》http://t.cn/RyJYFJr<br><img src="http://ww2.sinaimg.cn/large/5408ee85jw1ewad2d2k60j20gu0hq0vp.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3889575007253872" target="freeweibo-mirror">//@价值投资快客: //@思饭辙: //@深夜走过长安街0…</a>
 </h2>
