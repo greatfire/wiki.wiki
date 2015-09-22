@@ -27,7 +27,7 @@
 </h2>
 <p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>教皇方济各出访古巴最后一站，是周一（21日）于距离首都哈瓦那约500公里的东部城市奥尔金举行千人弥撒。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150922_blog_china_us_new_model" target="bbc-mirror">BBC记者博客：北京寻求中美关系“新模式”</a>
 </h2>
