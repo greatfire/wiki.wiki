@@ -51,7 +51,7 @@
 </h2>
 <p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
