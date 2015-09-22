@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
+<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
     </ul>

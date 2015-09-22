@@ -69,7 +69,7 @@
 </h2>
 <p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_fanya_protest" target="bbc-mirror">泛亚交易危机发酵 中国证监会外聚众抗议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>周一（21日）是台湾921大地震16周年，也是台湾的“国家防灾日”，所有的学校举办了防范地震灾害的演习。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_data_china_migration" target="bbc-mirror">数据图表解读中国的经济变迁</a>
 </h2>
