@@ -51,19 +51,19 @@
 </h2>
 <p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
 </h2>
 <p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁“支持”德国政府调查</a>
 </h2>
 <p>德国大众汽车总裁文德恩表示，他“支持”德国交通部就大众汽车“排放丑闻”所展开的调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
 </h2>
