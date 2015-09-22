@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在访美将在华盛顿接受21响礼炮的国宾欢迎仪式和白宫国宴，但他访美的重头戏似乎要先在西雅图上演。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利总理称欧洲边境面临威胁</a>
 </h2>
