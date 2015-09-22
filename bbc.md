@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平抵达西雅图，受到华人团体欢迎，也面对一些法轮功成员的抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>罗马教皇方济各在结束古巴四天访问前的弥撒上，呼吁古巴人进行“柔和革命”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_uk_refugees_syrians_arriving" target="bbc-mirror">英国接收第一批叙利亚难民已经抵达</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>“中国优秀影视剧英国展播季”活动中，两个影视业的合作项目计划引起注意：英中经典影片俱乐部和中英影视基金。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
 </h2>
