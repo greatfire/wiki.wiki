@@ -34,7 +34,7 @@
 总部位于威斯巴登的联邦统计局每季度统计一次薪资数据，数据采集对象是制造业和服务业的40500家企业的薪资水平。今年第一季度，德国国内薪资实际增加2.5%。这一升幅当时就被确定为是2008年以来的最高纪录。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宪法保护局：严防难民受蛊惑 走上极端主义道路</a>
 </h2>
@@ -66,7 +66,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">经合组织预计今年欧洲难民数创纪录</a>
 </h2>
@@ -126,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaR7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：无人机市场战</a>
 </h2>
@@ -158,7 +158,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2018实施市场准入负面清单制度</a>
 </h2>
@@ -444,7 +444,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaEV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国呼吁缅甸维护边境稳定</a>
 </h2>
