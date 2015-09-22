@@ -42,7 +42,7 @@
 捷孚凯全球金融服务部主任亚历山大·策（Alexander Zeh）解释道："在那些由国家资助养老保险体系的国家，比如很多欧洲国家都是如此，人们事实上对于退休之后的生活水平的乐观程度不如其它没有政府资助养老保险的国家，比如美国。此外，德国人也渐渐意识到，随着人口的老龄化，国家补贴的养老金长期来看不足以维持人们所期望的生活水平。相反，由于美国人从年轻的时候就深知，等到年老之时无法指望国家提供财政支持，所以他们很早就开始为养老存钱。"</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国实际薪资创7年来最高涨幅</a>
 </h2>
@@ -290,7 +290,7 @@ rechts
 西方外交人士猜测，因为乌克兰危机而深受西方世界孤立的普京，可能在试图通过这一系列举动将国际关注焦点转移到叙利亚问题上。9月28日，普京将在联合国大会上发表演讲。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaFo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林新机场又捅新娄子</a>
 </h2>
@@ -404,7 +404,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“大众”亦被美国司法部盯上</a>
 </h2>
