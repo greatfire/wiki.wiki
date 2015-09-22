@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
+</h2>
+<p>罗马教皇方济抵达华盛顿，开始访美行程。奥巴马等最高领导人亲往机场迎接。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_tenderness" target="bbc-mirror">罗马教皇吁古巴人“柔和革命”</a>
+</h2>
+<p>罗马教皇方济各在结束古巴四天访问前的弥撒上，呼吁古巴人进行“柔和革命”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_uk_refugees_syrians_arriving" target="bbc-mirror">英国接收第一批叙利亚难民已经抵达</a>
+</h2>
+<p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
 </h2>
 <p>中国国家主席习近平即将抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
@@ -63,7 +81,7 @@
 </h2>
 <p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
 </h2>
@@ -93,7 +111,7 @@
 </h2>
 <p>“限奶令”关闭了“购物天堂”的大门，成为香港史上最愚蠢的行政干预。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150922_fooc_japan_robot" target="bbc-mirror">记者来鸿：亲密接触超仿真日本美女</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_xi_start_us_visit" target="bbc-mirror">习近平今天启程访美 杨洁篪撰文谈中美合作</a>
 </h2>
 <p>中国国家主席习近平今天启程赴美。中国国务委员杨洁篪、外长王毅以不同形式为习近平访美预热。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架西方游客和当地妇女</a>
-</h2>
-<p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
-</h2>
-<p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
-</h2>
-<p>教皇方济各出访古巴最后一站，是周一（21日）于距离首都哈瓦那约500公里的东部城市奥尔金举行千人弥撒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
