@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Galj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京不想火上浇油</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士<b>《新苏黎世报》</b>关注了习近平周二晚间开始的访美行程。这篇以"突然变成微笑之国"为题的文章指出，中美两国之间有着很多分歧，中国宣传机构也时常炒作这些分歧，但这次习近平访美前，中方的调门缓和了许多。</p>
+<p>
+"中国国家主席对美国的国事访问往往是笼罩在某些不利事件的阴影之下。1997年，作为天安门血腥镇压事件之后首次访美的中国领导人，江泽民可谓背负着沉重的负担。2006年，胡锦涛访美时，白宫则没有按照外交礼仪安排国宴。2011年，胡锦涛再度访美时，横亘在他与奥巴马之间的是一系列棘手的问题：朝鲜半岛危机又上升到了一个新高度，南海争端也已经初现端倪，人权问题也在困扰中美关系。美国还指责中国操纵汇率，以损害美国企业利益的方式来扶持中国出口行业。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E7%A9%B6%E7%AB%9F%E8%A6%81%E8%B0%88%E4%BA%9B%E5%95%A5/a-18730471" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵美 "习奥会"究竟要谈些啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二晚间，中国国家主席习近平抵达美国西雅图，开始了为期两天的国事访问。中国方面希望能和美方发展“新型大国关系”，但美方对这一概念并不感冒。美国则想和中国重点谈谈网络安全以及南海问题，也令中国倍感不爽。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E6%96%B9%E4%B8%BB%E5%BC%A0%E8%88%B0%E6%9C%BA%E6%8E%A5%E8%BF%91%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81/a-18722057" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军方主张舰机接近南海争议岛礁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将访美之际，美军太平洋司令部司令哈里斯及参议院领袖麦凯恩均表示，美国应对中国在南中国海填海造岛的举动做出更明确的反应。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%88%AB%E4%BA%86%E5%B9%BF%E5%9C%BA%E8%88%9E%E7%9A%84%E4%BB%BB%E6%80%A7%E5%B9%B4%E4%BB%A3/a-18343472" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">别了，广场舞的任性年代？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>广场舞虽然风靡各地，但也因为制造噪音遭到批评，有着“扰民舞”的“别名”，而今，中国政府“出手”，推出了12套“广场健身操舞”，引发网民和大妈们的强烈关注。 (29.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BA%A7%E9%98%B6%E7%BA%A7%E5%A4%A7%E6%88%98%E5%B9%BF%E5%9C%BA%E8%88%9E%E5%A4%A7%E5%A6%88%E5%92%8C%E6%A5%BC%E5%B8%82%E5%8F%88%E7%83%AD/a-17890492" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中产阶级“大战”广场舞大妈和楼市又热</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国广场舞大妈终于也“跳”进了德语媒体的视野，《法兰克福汇报》认为，她们被驱逐和中产阶级日益增加的自信息息相关。另外，该报还分析了中国放松限购为何是在“用汽油灭火”。 (30.08.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"如今，习近平首次对美国进行国事访问，两国首脑也同样有许多争议话题要谈。不过，这一回，中国媒体以及中国政府都十分谨慎地避免火上浇油。"</p>
+<p>
+作者指出，中国官方正在强调中美关系的互利共赢，"但外长王毅也并不讳言南海。他在讲话中再次强调南沙群岛属于中国，不过也同时许诺，只要遵守相关法律，这一重要的贸易航道将向所有国家开放。"</p>
+<p>
+"这一表态是否能让美国安心，很成疑问。一直有消息称，奥巴马总统将向该地区派遣军舰，以测试北京的反应。……尽管习近平一再强调中国不会推行扩张政策，但是在亚洲地区，大家依然密切注意着习近平毫不隐晦的外交政策。针对北京的指控还包括中国试图将美国排挤出这一地区，从而建立起自己的霸主地位。"</p>
+<p>
+文章最后写道："在中国，不断能够听到这样一种观点：华盛顿很不情愿与崛起的中国平起平坐。面对那么多难以化解的分歧，中国人因此选择了这样一条策略：在习近平访美前夕，中国突然变成了微笑之国。"</p>
+<p>
+<b>《柏林报》</b>则将视线转向了中国的广场舞大妈。</p>
+<p>
+"中国的代际冲突如今越发体现在广场舞大妈身上。她们是出生于上世纪40、50年代的文革一代，年轻的时候成为了一场巨大社会试验的参与者以及牺牲品。大权独揽的毛泽东煽动当时的年轻人打倒他们的父母、老师，随后再让这些城市青年上山下乡。数以百万计的人，他们的人生都出现了空白。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18730927/18701768" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18701768_404,00.jpg" alt="China Square Dancing in Luoyang"></a>
+
+</div> <p>
+"如今，这一代人已经成为了爷爷奶奶，他们显得特别地渴望生活、好奇新事物，有时也非常急躁。这一代人经历了意识形态、社会规则、生活方式的多次剧变。一会是彻底的共产化，一会又突然变成了市场经济。几十年前鲜见电话，如今这些大妈们却人手一部智能手机。中国就这样突然从发展中国家一跃成为现代化的世界大国。"</p>
+<p>
+"大妈们对此欣然接受，现在，她们想要跳舞。在喧闹的音乐中聚众跳舞既便宜、又快活。从青海戈壁边的城镇，到高楼林立的上海，在中国各地，只要竖起耳朵，必然能够在公众广场上找到这些退休大妈。"</p>
+<p>
+(摘编自其他媒体的内容，不代表德国之声的观点)</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GaeN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵美 "习奥会"究竟要谈些啥？</a>
 </h2>
 <p>
@@ -395,7 +472,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">经合组织预计今年欧洲难民数创纪录</a>
 </h2>
@@ -455,7 +532,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaR7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：无人机市场战</a>
 </h2>
@@ -1011,32 +1088,6 @@ rechts
 路透社则援引美国政府圈内人士消息称，美方发现俄军已经在叙利亚动用了无人侦察飞机。不过圈内人士并没有透露具体投入的无人飞机数量。五角大楼官方则对此事不予置评。法新社获得的消息则显示，俄军已经在拉塔基亚部署了28架军用飞机。</p>
 <p>
 长期以来，俄罗斯都是叙利亚阿萨德政权的重要盟友。《生意人报》掌握的最新消息称，2017年前，俄罗斯还将向叙利亚出售12架米格-29M/M2型战斗机，其中9架于2016年即可交付。2013年，由于叙利亚无法及时支付军购款项，俄方冻结了12架米格战机以及36架雅克-130型教练机的军售项目。《生意人报》透露，目前36架教练机也已经处于待交付状态。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ga1G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">匈牙利政府将可动用军队应付难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，匈牙利议会周一（9月21日）通过一项法案，授权政府动用军队，以应对难民危机。根据议会官方网页上发布的信息，该法律允许政府调动军队，以及使用橡皮子弹、烟火装置、催泪弹以及捕获网枪（net gun）等非致命武器。</p>
-<p>
-匈牙利的激进民族主义党派尤比克（Jobbik）曾要求出台更严厉的法律。在议会表决中，该党支持总理奥尔班领导的中右翼的青年民主主义联盟（ Fidesz）提出的新法案。议会最终以151票赞成，12票反对通过该法案。27名议员投了弃权票。匈牙利议会共有199个议席。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18728046/15681005" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15681005_404,00.jpg" alt=" Symbolbild EU besteht auf Gesetzesänderungen in Ungarn" title="匈牙利总理奥尔班"></a>
-<p>匈牙利总理奥尔班</p>
-</div> 
-<p>
-另据德新社报道，匈牙利还用报纸广告的形式，警告叙利亚难民不要非法跨越匈牙利边境。在黎巴嫩出版的日报«An-Nahar»周一刊登了一则广告，称"匈牙利人是热情好客的。但对那些试图非法进入匈牙利国境的人，将采取最严厉的措施。"这则用英语和阿拉伯语刊出的广告还写道："非法跨越匈牙利边境是犯罪行为，违法者将受到拘禁处罚。"</p>
-<p>
-自难民危机爆发以来，匈牙利一直试图用强硬手段阻止难民进入该国。据联合国难民署的统计，自2011年叙利亚内战爆发以来，已有110万叙利亚难民逃往黎巴嫩。</p>
-<p>
-位于地中海沿岸的黎巴嫩国土狭小，且该国官方不允许设置难民营，因此难民在黎巴嫩处境艰难。本月初，丹麦政府也曾在黎巴嫩报纸刊登广告，试图劝戒难民不要踏上前往丹麦的逃亡之旅。</p>
 
 </p>
 <p>
