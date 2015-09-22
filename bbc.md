@@ -21,19 +21,19 @@
 </h2>
 <p>中国国家主席习近平即将抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
 </h2>
 <p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
 </h2>
 <p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150922_ukchina_film_forum" target="bbc-mirror">英中影视业合作：抽象背后的现实和琐细</a>
 </h2>
