@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
+</h2>
+<p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_data_china_migration" target="bbc-mirror">数据图表解读中国的经济变迁</a>
 </h2>
 <p>中国经济发展带来大规模的城市化进程，BBC互动图表呈现中国经济的变迁和所带来的环境变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_cr_china_state_enterprise_reform" target="bbc-mirror">点评中国：《深化国企改革指导意见》是让国企‘进’还是‘退’？</a>
-</h2>
-<p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
