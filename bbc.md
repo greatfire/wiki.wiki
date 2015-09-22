@@ -99,13 +99,13 @@
 </h2>
 <p>这位美女爱说爱笑爱逗人，很可人意，可惜……记者在日本走访革命弄潮儿，展望人和机器人共存的未来世界。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_wsj_interview_cybersecurity" target="bbc-mirror">习近平否认中国存在政府资助的黑客</a>
 </h2>
