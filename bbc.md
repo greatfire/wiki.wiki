@@ -57,7 +57,7 @@
 </h2>
 <p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
