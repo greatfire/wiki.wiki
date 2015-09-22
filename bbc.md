@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
+</h2>
+<p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_wsj_interview_cybersecurity" target="bbc-mirror">习近平否认中国存在政府资助的黑客</a>
+</h2>
+<p>习近平回应了此前备受关注的网络黑客攻击问题。他重申人民币汇率不存在持续贬值的基础，中国外汇储备依然充裕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_xi_start_us_visit" target="bbc-mirror">习近平今天启程访美 杨洁篪撰文谈中美合作</a>
 </h2>
 <p>中国国家主席习近平今天启程赴美。中国国务委员杨洁篪、外长王毅以不同形式为习近平访美预热。</p>
@@ -24,6 +36,12 @@
 	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架西方游客和当地妇女</a>
+</h2>
+<p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_cr_china_state_enterprise_reform" target="bbc-mirror">点评中国：《深化国企改革指导意见》是让国企‘进’还是‘退’？</a>
 </h2>
 <p>国企改革实质是，让‘私有制’经营‘公有制’，让民企有更多的机会吸纳更加开放的国有投资资本，通过民企做大国有资本。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150921_coc_chinese_culture_moyan_nobel" target="bbc-mirror">大家谈中国：从诺贝尔文学奖的异味想起</a>
-</h2>
-<p>毛泽东的延安暴力文化，文艺和我们人类文明的，中国传统的文化生硬地混合在一起，必然会产生一种让人受不了怪异感觉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_gansu_students" target="bbc-mirror">甘肃天水9.18演练事故 重症学生增加</a>
-</h2>
-<p>甘肃天水9.18防空防灾疏散演练造成150多名学生中毒后，目前重症学生人数增加到10人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
-</h2>
-<p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
