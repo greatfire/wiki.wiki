@@ -57,7 +57,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaH9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">避免在叙擦枪走火 以色列总理急访莫斯科</a>
 </h2>
@@ -400,7 +400,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZnq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行将在伦敦发行短期人民币债券</a>
 </h2>
