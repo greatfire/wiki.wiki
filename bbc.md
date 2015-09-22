@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
+</h2>
+<p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
+</h2>
+<p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
 <p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
 </h2>
@@ -93,13 +105,13 @@
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
 </h2>
 <p>美国国家安全顾问苏珊•赖斯周一（9月21日）在华盛顿发表关于中美关系的演讲。她表示，现实是，中美之间面对着艰难的挑战，但是美国从来不羞于表达顾虑。而“如今很多挑战，只有在中美两国和谐共事时才能解决。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_reality_shows" target="bbc-mirror">分析：中国真人秀改变年轻观众观看习惯？</a>
-</h2>
-<p>主流评论界都说，中国电视屏幕上的真人秀正变得“过度娱乐化”，对观众毫无教育意义可言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_xi_us_visit" target="bbc-mirror">习近平访美行程有不同侧重媒体评论不一</a>
-</h2>
-<p>中国国家主席习近平在访美将在华盛顿接受21响礼炮的国宾欢迎仪式和白宫国宴，但他访美的重头戏似乎要先在西雅图上演。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
