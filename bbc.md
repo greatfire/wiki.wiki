@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
+</h2>
+<p>英国财相奥斯本来到中国股灾“震中”上海振臂一呼，将与中国“紧密团结”，英国媒体各有解读。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
 </h2>
 <p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
 </h2>
 <p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁为废气排放测试作假道歉</a>
-</h2>
-<p>德国的VW汽车（大众汽车、福斯汽车）总裁文德恩为该公司生产的汽车在美国进行废气排放检测时作假道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
