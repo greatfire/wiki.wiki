@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_xi_start_us_visit" target="bbc-mirror">习近平今天启程访美 杨洁篪撰文谈中美合作</a>
+</h2>
+<p>中国国家主席习近平今天启程赴美。中国国务委员杨洁篪、外长王毅以不同形式为习近平访美预热。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架西方游客和当地妇女</a>
+</h2>
+<p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
+</h2>
+<p>教皇方济各出访古巴最后一站，是周一（21日）于距离首都哈瓦那约500公里的东部城市奥尔金举行千人弥撒。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_australia_pm_china_south-china-sea" target="bbc-mirror">澳洲新总理：中国在南海“扩展势力范围”</a>
 </h2>
 <p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_china_card" target="bbc-mirror">新版卡式台胞证在台湾不满声中正式上路</a>
 </h2>
 <p>台湾行政院院长毛治国以及陆委会对中国当局今天（21日）正式使用新式的台胞证表达了严重的不满。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_hinckley" target="bbc-mirror">视频：英国担保中国投资英核电站</a>
-</h2>
-<p>英国内阁财政大臣奥斯本宣布，伦敦政府将为中国企业参与建设的英格兰萨默塞特郡欣克利角核电项目提供投资担保20亿英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150921_press" target="bbc-mirror">英媒：007开东风车   中国核电进英国</a>
-</h2>
-<p>从科技文化到能源核电，英国财相奥斯本在北京大揽生意，英国媒体评说中英关系“黄金十年”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_emmy_awards_67" target="bbc-mirror">美国艾美奖：《权力的游戏》成最大赢家</a>
-</h2>
-<p>史诗剧集《权力的游戏》是今年美国电视界的奥斯卡奖──艾美奖最大赢家，喜剧类奖项则由《副人之仁》大丰收。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
