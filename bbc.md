@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
+</h2>
+<p>美国国务卿克里呼吁俄国帮助结束叙利亚内战，并称俄近来增兵目的是保卫现有基地。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_seattle_welcome_protest" target="bbc-mirror">习近平在西雅图面对欢迎与抗议</a>
 </h2>
 <p>中国国家主席习近平抵达西雅图，受到华人团体欢迎，也面对一些法轮功成员的抗议。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_wsj_interview_cybersecurity" target="bbc-mirror">习近平否认中国存在政府资助的黑客</a>
-</h2>
-<p>习近平回应了此前备受关注的网络黑客攻击问题。他重申人民币汇率不存在持续贬值的基础，中国外汇储备依然充裕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
