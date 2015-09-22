@@ -51,7 +51,7 @@
 </h2>
 <p>主流评论界都说，中国电视屏幕上的真人秀正变得“过度娱乐化”，对观众毫无教育意义可言。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_xi_us_visit" target="bbc-mirror">习近平访美行程有不同侧重媒体评论不一</a>
 </h2>
