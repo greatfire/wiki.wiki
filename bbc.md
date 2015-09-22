@@ -21,13 +21,13 @@
 </h2>
 <p>中国国家主席习近平今天启程赴美。中国国务委员杨洁篪、外长王毅以不同形式为习近平访美预热。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架西方游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
