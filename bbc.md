@@ -21,7 +21,7 @@
 </h2>
 <p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150922_ukchina_film_forum" target="bbc-mirror">英中影视业合作：抽象背后的现实和琐细</a>
 </h2>
