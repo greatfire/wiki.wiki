@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平抵达西雅图，受到华人团体欢迎，也面对一些法轮功成员的抗议。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
 </h2>
