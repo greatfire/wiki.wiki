@@ -42,7 +42,7 @@
 捷孚凯全球金融服务部主任亚历山大·策（Alexander Zeh）解释道："在那些由国家资助养老保险体系的国家，比如很多欧洲国家都是如此，人们事实上对于退休之后的生活水平的乐观程度不如其它没有政府资助养老保险的国家，比如美国。此外，德国人也渐渐意识到，随着人口的老龄化，国家补贴的养老金长期来看不足以维持人们所期望的生活水平。相反，由于美国人从年轻的时候就深知，等到年老之时无法指望国家提供财政支持，所以他们很早就开始为养老存钱。"</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国实际薪资创7年来最高涨幅</a>
 </h2>
@@ -376,7 +376,7 @@ rechts
 面对去年12月份海盗党议员德里乌斯（Martin Delius）提出的疑问，柏林市长和机场监理委员会主席穆勒（Michael Müller）当时还表示没有发现机场主楼顶部承重过大的情况。领导柏林机场调查委员会的德里乌斯表示："还好，至少达梅-施普利瓦尔德（Dahme-Spreewald）地区的建筑监管机构没有失职。"</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaEj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：大众丑闻—文德恩必须走人</a>
 </h2>
