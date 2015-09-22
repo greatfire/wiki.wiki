@@ -27,7 +27,7 @@
 </h2>
 <p>罗马教皇方济抵达华盛顿，开始访美行程。奥巴马等最高领导人亲往机场迎接。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_tenderness" target="bbc-mirror">罗马教皇吁古巴人“柔和革命”</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
 </h2>
 <p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
 </h2>
