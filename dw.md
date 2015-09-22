@@ -17,6 +17,114 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaeN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平抵美 "习奥会"究竟要谈些啥？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 习近平2012年底掌权以来，已经多次访问美国，而正式国事访问却是第一次。按照行程安排，习近平抵达西雅图后，与科技产业界的代表进行会晤；而在华盛顿，他还将和总统奥巴马、国务卿克里等人进行会谈。</p>
+<p>
+当前的中美关系受到许多问题的困扰。"其中既有老问题，也有新问题。"郭宪纲是中国国际问题研究院副院长，长年研究美国的外交政策。他在接受德国之声采访时指出，除了已经谈了多年的巨额贸易差额这一老问题，近年来，网络安全、南海争议等问题也越来越频繁地影响中美关系。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%8A%E6%97%A5%E8%B5%B4%E7%BE%8E%E8%AE%BF%E9%97%AE-%E5%8C%97%E4%BA%AC%E5%85%88%E9%81%87%E8%A5%BF%E9%9B%85%E5%9B%BE/a-18728636" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平今日赴美访问 北京先遇西雅图 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平本周二启程前往美国进行国事访问。据多家媒体报道，他首先会在西雅图及附近城市会见微软创始人比尔·盖茨等商界领袖和中国社区代表。奥巴马表示他将会与习近平就网络完全问题进行讨论。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%96%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%8D%8F%E8%AE%AE/a-18725247" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美媒：“习奥会”或将签署网络安全协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将上演的“习奥会”在许多观察人士的眼中将是一次“各说各话”的会晤。但就在正式会晤举行之前，《纽约时报》报道称，中美双方领导人此次至少有希望在网络安全保护方面向前迈出一大步。 (20.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E6%84%BF%E5%90%8C%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA/a-18719815" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国表示愿同美国合作打击网络犯罪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平访美在即，包括网络安全、司法合作等在内的话题届时将成为两国领导人会晤时的重点。 (17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E6%97%A5%E6%9C%9F%E5%B7%B2%E5%AE%9A-%E4%B8%A4%E5%A4%A7%E8%AE%AE%E9%A2%98%E6%80%8E%E4%B9%88%E8%B0%88/a-18716861" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访美日期已定 两大议题怎么谈？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中美两国政府正式宣布中国国家主席习近平确切的访美行程。白宫方面表示，美国总统奥巴马将于9月25日举行国宴欢迎习近平及夫人彭丽媛对美国进行国事访问。 (16.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>网络安全争端</b> <b>有望达成共识？</b></p>
+<p>
+白宫方面对这一话题非常关切。就在9月初，美国政府发言人厄内斯特(Josh Earnest)表示，总统奥巴马将在习近平访美期间向后者亲自表达其对网络安全问题的担忧；美方也有意将网络安全作为习近平国事访问期间的核心议题。</p>
+<p>
+去年以来，美方已经多次指责中国黑客入侵美国政府以及企业的计算机网络系统。今年4月，更是有消息称，中国黑客曾窃取超过2000万份美国政府人事档案。不过，北京方面却一直否认这些指控，并且强调中方其实也是黑客袭击的受害者。</p>
+<p>
+不过，郭宪纲认为，中方强调自己是受害者，便意味着中美两国在这个话题上依然有深入探讨的空间。郭宪纲还特别提到了前不久，主管安全事务的中共中央委员孟建柱先行前往美国，与美国国家安全顾问赖斯就网络安全展开了磋商。新华社随后报道称，孟建柱访美期间两国"达成了重要一致"。</p>
+<p>
+而据《纽约时报》周末的报道，美中两国目前正在力争就网络安全达成一份协议，互相允诺在和平时期不攻击对方的重要基础设施。该报还透露，这份协议可能并不涵盖针对企业或者个人的网络袭击。</p>
+<p>
+基辛格美中关系研究所所长戴博(Robert Daly)也在接受德国之声采访时表示，短期内，美中两国难以解决网络安全争端。"这毕竟是一个艰难的话题。不过在中期内，我对此则相对乐观一些。"</p>
+<p>
+<b>新型大国关系</b> <b>美方不愿买账</b></p>
+<p>
+这一概念，早在习近平出任中共总书记之前就已经提出。而近期，随着习近平访美日程临近，中国媒体更是反复炒作中美两国间的"新型大国关系"。但是，戴博认为，奥巴马兴许会出于礼貌，在习近平访问期间谈及一次"新型大国关系"，以便"不让中方感到受侮辱"。戴博指出，这一概念包含着这样的含义，即美中两国不能成为敌人，因此双方应当以新的方式相处。"所以我们理解习近平提出这一概念的动机是积极的。但这太中国化了，美国不这样做事。"</p>
+<p>
+戴博认为，中国人喜欢"提法"、"方案"，先是很模糊的，然后再慢慢填进内容。"美国不习惯这样的行事方式。"</p>
+<p>
+不过，在中国国际政治学者郭宪纲眼中，美方不欢迎"新型大国关系"可不仅仅是文化差异的问题，而是因为"美国人还不习惯中方也逐渐开始拥有话语权"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18570509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国将“九段线”内视作历史水域、“自古以来的领土”。"></a>
+<p>中国将“九段线”内视作历史水域、“自古以来的领土”。</p>
+</div> <p>
+<b>事关核心利益</b> <b>谁也不肯让步</b></p>
+<p>
+郭宪纲指出，新型大国关系的要素就是"相互尊重、合作共赢"，因此，美方是否能接受这一概念并不重要，"关键是今后中美两国能够切实地在相互尊重、合作共赢的条件下发展双边关系。"</p>
+<p>
+然而，理论和现实总是有差距。大国之间有合作共赢，也有双方都不愿意让步的核心利益。比如在南海岛礁争议上，中国方面就毫不隐晦地将南海九段线内视作"自古以来的领土"，而其在南海岛礁上大兴土木的行为也招致了东南亚邻国以及美国的强烈批评。</p>
+<p>
+郭宪纲对德国之声表示，南海问题本不应当成为中美两国之间的话题，而是应当由中国与邻国自行协商。"美国现在想要介入这场争端，就是出于地缘战略的考虑。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18389799" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18389799_404,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="在永暑礁修建的机场跑道已经接近完工。"></a>
+<p>在永暑礁修建的机场跑道已经接近完工。</p>
+</div> <p>
+而基辛格研究所的戴博则认为，南海问题其实牵涉到了两国各自的核心利益，"而这核心利益在这里互不兼容。"他指出，对于中国而言，"九段线"内事关中国主权，而对美方而言，确保南海的航行自由也同样是绝对的核心利益。</p>
+<p>
+面对这些"新型大国关系"中的"核心利益"分歧，郭宪纲认为，如何管控这些分歧、避免摩擦升级，将是今后一段时间内，中美关系面临的最大挑战。这位国际政治学者呼吁，中美两国亟需建立一套有效的分歧管控机制，"否则冲突升级成擦枪走火都有可能。"</p>
+<p>
+<em>王凡、叶宣对本文亦有贡献</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GajT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟内政部长通过难民再分配方案</a>
 </h2>
 <p>
@@ -152,7 +260,7 @@
 <em>王凡、叶宣对本文亦有贡献</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gacl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：李嘉诚，贼船易上不易下</a>
 </h2>
@@ -930,51 +1038,6 @@ rechts
 <p>
 位于地中海沿岸的黎巴嫩国土狭小，且该国官方不允许设置难民营，因此难民在黎巴嫩处境艰难。本月初，丹麦政府也曾在黎巴嫩报纸刊登广告，试图劝戒难民不要踏上前往丹麦的逃亡之旅。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZxg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国经济的长远发展</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 德国<b>《日报》</b>以"变革中的经济伙伴"为题，刊发评论指出，大家不必对
-<a href="http://dw.com/zh/8%E6%9C%88%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E6%95%B0%E5%AD%97%E5%8F%91%E5%B8%83-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%BB%A7%E7%BB%AD%E8%BD%AC%E5%86%B7/a-18711718">中国经济减速</a>大呼小叫，而应该以长远的眼光来看待中国的经济发展。</p>
-<p>
-"眼下的困难说明，中国要取得长期的成功，必须要建立起一个真正的国内市场。这可不仅仅是扩大内需，还需要有相应的制度保障。中国需要独立于国家运作的私营经济，其运作以投资安全为导向，能够按照明确的法规在平等、透明的行政、司法、财政环境中经营。"</p>
-<p>
-作者接着指出，固然中国在这方面还有很多问题，"但这些问题并非不可解决的。中共领导层在过去已经证明，在经济领域它能够非常务实地进行必要的
-<a href="http://dw.com/zh/%E5%9B%BD%E4%BC%81%E6%94%B9%E9%9D%A9-%E8%84%B1%E8%83%8E%E6%8D%A2%E9%AA%A8%E8%B0%88%E4%BD%95%E5%AE%B9%E6%98%93/a-18712928">改革</a>。"</p>
-<p>
-"因此，针对国内市场的改革措施很可能会取得成功，而中国经济也将实现触底反弹。如果中国能够在继续拓展海外市场的同时，再大力发展、巩固国内市场，就将意味着，在我们西方的基于自由与法治的经济体系之外，又有了一种基于国家政治经济权威的其他选项。"</p>
-<p>
-文章最后指出，西方必须在政治上、社会上以及经济上面对这一挑战，而目前相关的讨论还很不足，"但时间却很紧迫。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18727824/18535376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18535376_404,00.jpg" alt="Symbolfoto Handelsbeziehungen zwischen USA und China" title="中美两国有望就网络安全签署协议。"></a>
-<p>中美两国有望就网络安全签署协议。</p>
-</div> <p>
-德国<b>《商报》</b>则将目光投向了中美两国间的网络安全问题。根据《纽约时报》的报道，中美两国
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%96%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%8D%8F%E8%AE%AE/a-18725247">有望在近期达成共识</a>，互相保证不在和平时期攻击对方的重要网络基础设施。</p>
-<p>
-"这一互不攻击协议说明，网络袭击的威力已经至少可以与炸弹或者巡航导弹相提并论。日常生活日渐与网络紧密相连，而社会也变得愈发脆弱。针对航空、供电、供水领域的计算机系统发起袭击，已经能够造成非常严重的后果。"</p>
-<p>
-文章接着指出，这份协议一开始可能不会涵盖针对经济界的网络袭击。"这一话题政治上太敏感。中国安全部门的黑客是否偷取了美国企业的机密数据、用于帮助中国企业，对此，华盛顿还需要更多证据。此外，美国人还怀疑中国偷取了美国政府部门的人事档案，而中国方面则对此予以否认。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18727824/18723854" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18723854_404,00.jpg" alt="Japan Tokio Änderung Sicherheitspolitik Shinzo Abe" title="日本近日通过了新安保法案"></a>
-<p>日本近日通过了新安保法案</p>
-</div> <p>
-<b>《法兰克福汇报》</b>注意到了日本国会周末通过的
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%AE%89%E4%BF%9D%E6%B3%95-%E6%94%BE%E5%AE%BD%E5%AF%B9%E5%86%9B%E9%98%9F%E9%99%90%E5%88%B6/a-18723879">新安保法案</a>。该报以"告别舒适"为题，刊发评论指出，日本躲在美国盟友身后、无需过多操心军事的舒适年代已经过去了。</p>
-<p>
-"北京政府正是通过自己的行动，让日本的周边环境变得非常不安定。而将日本的此次'军事化'与20世纪30年代的日本军国主义浪潮相提并论，这种做法实在卑鄙。日本政府对待历史问题的态度有很多值得批评的地方，但新安保政策却与此无关。如果安倍晋三能够放弃那纠结难解的历史观、而是具体地描述中国的威胁，也许这一切对他自己、对日本民众而言都会变得简单许多。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150922_hkreview_milk" target="bbc-mirror">香港观察：“限奶令”关闭了“购物天堂”的大门</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>习近平回应了此前备受关注的网络黑客攻击问题。他重申人民币汇率不存在持续贬值的基础，中国外汇储备依然充裕。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_xi_start_us_visit" target="bbc-mirror">习近平今天启程访美 杨洁篪撰文谈中美合作</a>
 </h2>
