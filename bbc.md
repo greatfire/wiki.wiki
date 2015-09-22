@@ -27,7 +27,7 @@
 </h2>
 <p>习近平回应了此前备受关注的网络黑客攻击问题。他重申人民币汇率不存在持续贬值的基础，中国外汇储备依然充裕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_xi_start_us_visit" target="bbc-mirror">习近平今天启程访美 杨洁篪撰文谈中美合作</a>
 </h2>
