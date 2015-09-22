@@ -376,7 +376,7 @@ rechts
 面对去年12月份海盗党议员德里乌斯（Martin Delius）提出的疑问，柏林市长和机场监理委员会主席穆勒（Michael Müller）当时还表示没有发现机场主楼顶部承重过大的情况。领导柏林机场调查委员会的德里乌斯表示："还好，至少达梅-施普利瓦尔德（Dahme-Spreewald）地区的建筑监管机构没有失职。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaEj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：大众丑闻—文德恩必须走人</a>
 </h2>
