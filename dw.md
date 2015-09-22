@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2018实施市场准入负面清单制度</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官方媒体新华网报道称，中国政府日前通过了《关于实施市场准入负面清单制度的意见》，未来将实行市场准入负面清单制度。所谓的负面清单制度是指中国国务院以清单方式明列出在中国境内禁止和限制投资经营的行业、领域、业务等，而负面清单以外的行业、领域、业务等，各类市场主体皆可依法平等进入。德新社指出，中国的这一新举措将吸引更多欧洲投资者进入中国市场。</p>
+<p>
+新华社报道称，负面清单最早是作为外资管理的方式，而此次提出的市场准入则是全面引入负面清单制度，意味着从外资领域扩大到包括国内投资在内的所有投资，各类市场主体均执行此项准入制度。</p>
+<p>
+目前对外国资方开放的只有在投资目录中明确列出的领域。新华社介绍称，中国政府将采取逐步推动的方式，从2015年至2017年在部分地区试行市场准入负面清单制度，逐步完善以形成全国统一的市场准入负面清单以及相应的体制机制，从2018年起正式施行全国统一的市场准入负面清单制度。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18729508/17909793" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17909793_404,00.jpg" alt="Joerg Wuttke Europa Handelskammer in China 9.9.14" title="中国欧盟商会会长伍德克"></a>
+<p>中国欧盟商会会长伍德克</p>
+</div> <p>
+此前试行的清单由于内容过于广泛，阻碍投资，遭受到许多批评。但中国欧盟商会会长伍德克（Joerg Wuttke）对最新公布的负面清单制度表示欢迎。</p>
+<p>
+他表示："中国欧盟商会长期以来呼吁废除投资目录，以简洁的全国统一负面清单取而代之。"</p>
+<p>
+<strong>中国承诺放宽对外资限制</strong></p>
+<p>
+中国政府尚未公布负面清单的细节，但2014年在上海自贸区引入的外商投资准入特别管理措施负面清单却受到抨击。该份清单起初将金融服务、农业加工和汽车等重要制造业都囊括在内。美中贸易全国委员会批评，即使经过调整，该负面清单也只是"在中国广泛的经济改革中前进了一小步，但对外国企业用处不大"。</p>
+<p>
+中国是在上周召开中央全面深化改革领导小组第十六次会议后通过了负面清单制度。中国国务院总理李克强还承诺，放松在金融市场上对外资的限制。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18729508/18709501" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709501_404,00.jpg" alt="China Premierminster Li Keqiang" title="李克强强调中国经济不会硬着陆"></a>
+<p>李克强强调中国经济不会硬着陆</p>
+</div> <p>
+李克强9月10日在大连出席夏季达沃斯世界经济论坛致词时表示，中国会加快推进结构性改革。他承认近几年经济下行压力较大，经济放缓，但仍在控制范围内。李克强强调，中国经济不会出现"硬着陆"。</p>
+<p>
+分析家表示，在投资增速减缓以及出口下滑的情况下，中国正全力挣扎以达到2015年经济增长7%的目标，而这一数字已是中国近几年来最低的经济增速。2014年，中国的全年经济增幅为7.4%，降至24年来最低。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GaH9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">避免在叙擦枪走火 以色列总理急访莫斯科</a>
 </h2>
 <p>
@@ -78,7 +120,7 @@ rechts
 西方外交人士猜测，因为乌克兰危机而深受西方世界孤立的普京，可能在试图通过这一系列举动将国际关注焦点转移到叙利亚问题上。9月28日，普京将在联合国大会上发表演讲。</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaFo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林新机场又捅新娄子</a>
 </h2>
@@ -192,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaE9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“大众”亦被美国司法部盯上</a>
 </h2>
@@ -865,44 +907,6 @@ rechts
 这一新成立的旗舰影业公司将由华纳兄弟持股49%，华人文化产业投资基金持股51%。其中，香港TVB电视台作为华人文化财团旗下公司，将持有10%的股份。</p>
 <p>
 这一合资公司计划开发和制作在中国和全球市场发行的电影，充分利用华纳兄弟在电影市场的推广营销网络。首部作品有望在2016年问世。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZfY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">教宗访古巴推动文化对话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）教宗方济各本周一将在离哈瓦那700公里的奥尔金主持弥撒，之后将在奥尔金以南的十字山为该市赐福。当地时间周一下午，他还将前往古巴之行最后一站-古巴圣地亚哥。在那里，他将与该国各主教见面并参观古巴最著名的朝圣地-埃尔科布雷圣女教堂。</p>
-<p>
-<strong>与两位卡斯特罗会面</strong></p>
-<p>
-在刚刚过去的周日，方济各在哈瓦那和古巴总统劳尔·卡斯特罗以及前革命领袖菲德尔·卡斯特罗举行了会晤。古巴电视台播出了方济各访问总统府革命宫的画面。梵蒂冈表示，与89岁高龄的菲德尔·卡斯特罗的会面是在亲切和无拘无束的气氛中进行的。菲德尔·卡斯特罗的夫人以及其他亲属也参加了会面。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18726700/18726154" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18726154_401,00.jpg" alt="Kuba Havanna Papst Franziskus und Fidel Castro" title="教宗方济各9月20日与菲德尔·卡斯特罗会面"></a>
-<p>教宗方济各9月20日与菲德尔·卡斯特罗会面</p>
-</div> <p>
-<b>异议人士被捕</b></p>
-<p>
-大约10万人参加了周日晨在哈瓦那"革命广场"举行的弥撒。教宗方济各对裙带经济予以抨击并对基督的价值观被政治意识形态利用发出警告。观察家评价教宗的这些话是对古巴共产党提出批评。</p>
-<p>
-据媒体报道，在庆祝教宗访问的同时，一些异议人士被逮捕。据反对党的消息，著名的政府批评人士贝尔塔·索勒（Berta Soler）和马耳塔·洛克（Martha Beatriz Roque）试图在哈瓦那与教宗见面，但却遭到逮捕。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18726700/18725825" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18725825_401,00.jpg" alt="Kuba Havanna Papst Franziskus Messe am Platz der Revolution" title="教宗在革命广场上主持弥撒"></a>
-<p>教宗在革命广场上主持弥撒</p>
-</div> <p>
-周日晚，教宗还与青少年举行了会面并呼吁文化间的对话。他说，只有共同努力才能推动改变。在之前与神职人员和修会神甫的会面中，他还再次重点谈到对社会最贫穷阶层的担忧，并呼吁不要将关注的焦点放在经济成就上，而是要放在慈爱和关怀上。</p>
-<p>
-本周二，方济各将离开古巴前往华盛顿。他将作为首位教宗在美国国会发表演讲，之后他将在纽约联大会议上讲话。这是教宗上任后最长，政治上最重要的一次出访。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
