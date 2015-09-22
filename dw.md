@@ -17,6 +17,114 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaeN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"究竟要谈些啥？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 习近平2012年底掌权以来，已经多次访问美国，而正式国事访问却是第一次。按照行程安排，周二晚间，习近平首先抵达西雅图，与科技产业界的代表进行会晤；而在华盛顿，他还将和总统奥巴马、国务卿克里等人进行会谈。</p>
+<p>
+当前的中美关系受到许多问题的困扰。"其中既有老问题，也有新问题。"郭宪纲是中国国际问题研究院副院长，长年研究美国的外交政策。他在接受德国之声采访时指出，除了已经谈了多年的巨额贸易差额这一老问题，近年来，网络安全、南海争议等问题也越来越频繁地影响中美关系。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%8A%E6%97%A5%E8%B5%B4%E7%BE%8E%E8%AE%BF%E9%97%AE-%E5%8C%97%E4%BA%AC%E5%85%88%E9%81%87%E8%A5%BF%E9%9B%85%E5%9B%BE/a-18728636" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平今日赴美访问 北京先遇西雅图 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平本周二启程前往美国进行国事访问。据多家媒体报道，他首先会在西雅图及附近城市会见微软创始人比尔·盖茨等商界领袖和中国社区代表。奥巴马表示他将会与习近平就网络完全问题进行讨论。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%96%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%8D%8F%E8%AE%AE/a-18725247" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美媒：“习奥会”或将签署网络安全协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将上演的“习奥会”在许多观察人士的眼中将是一次“各说各话”的会晤。但就在正式会晤举行之前，《纽约时报》报道称，中美双方领导人此次至少有希望在网络安全保护方面向前迈出一大步。 (20.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E6%84%BF%E5%90%8C%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA/a-18719815" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国表示愿同美国合作打击网络犯罪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平访美在即，包括网络安全、司法合作等在内的话题届时将成为两国领导人会晤时的重点。 (17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E6%97%A5%E6%9C%9F%E5%B7%B2%E5%AE%9A-%E4%B8%A4%E5%A4%A7%E8%AE%AE%E9%A2%98%E6%80%8E%E4%B9%88%E8%B0%88/a-18716861" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访美日期已定 两大议题怎么谈？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中美两国政府正式宣布中国国家主席习近平确切的访美行程。白宫方面表示，美国总统奥巴马将于9月25日举行国宴欢迎习近平及夫人彭丽媛对美国进行国事访问。 (16.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>网络安全争端</b> <b>有望达成共识？</b></p>
+<p>
+白宫方面对这一话题非常关切。就在9月初，美国政府发言人厄内斯特(Josh Earnest)表示，总统奥巴马将在习近平访美期间向后者亲自表达其对网络安全问题的担忧；美方也有意将网络安全作为习近平国事访问期间的核心议题。</p>
+<p>
+去年以来，美方已经多次指责中国黑客入侵美国政府以及企业的计算机网络系统。今年4月，更是有消息称，中国黑客曾窃取超过2000万份美国政府人事档案。不过，北京方面却一直否认这些指控，并且强调中方其实也是黑客袭击的受害者。</p>
+<p>
+不过，郭宪纲认为，中方强调自己是受害者，便意味着中美两国在这个话题上依然有深入探讨的空间。郭宪纲还特别提到了前不久，主管安全事务的中共中央委员孟建柱先行前往美国，与美国国家安全顾问赖斯就网络安全展开了磋商。新华社随后报道称，孟建柱访美期间两国"达成了重要一致"。</p>
+<p>
+而据《纽约时报》周末的报道，美中两国目前正在力争就网络安全达成一份协议，互相允诺在和平时期不攻击对方的重要基础设施。该报还透露，这份协议可能并不涵盖针对企业或者个人的网络袭击。</p>
+<p>
+基辛格美中关系研究所所长戴博(Robert Daly)也在接受德国之声采访时表示，短期内，美中两国难以解决网络安全争端。"这毕竟是一个艰难的话题。不过在中期内，我对此则相对乐观一些。"</p>
+<p>
+<b>新型大国关系</b> <b>美方不愿买账</b></p>
+<p>
+这一概念，早在习近平出任中共总书记之前就已经提出。而近期，随着习近平访美日程临近，中国媒体更是反复炒作中美两国间的"新型大国关系"。但是，戴博认为，奥巴马兴许会出于礼貌，在习近平访问期间谈及一次"新型大国关系"，以便"不让中方感到受侮辱"。戴博指出，这一概念包含着这样的含义，即美中两国不能成为敌人，因此双方应当以新的方式相处。"所以我们理解习近平提出这一概念的动机是积极的。但这太中国化了，美国不这样做事。"</p>
+<p>
+戴博认为，中国人喜欢"提法"、"方案"，先是很模糊的，然后再慢慢填进内容。"美国不习惯这样的行事方式。"</p>
+<p>
+不过，在中国国际政治学者郭宪纲眼中，美方不欢迎"新型大国关系"可不仅仅是文化差异的问题，而是因为"美国人还不习惯中方也逐渐开始拥有话语权"。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18570509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国将“九段线”内视作历史水域、“自古以来的领土”。"></a>
+<p>中国将“九段线”内视作历史水域、“自古以来的领土”。</p>
+</div> <p>
+<b>事关核心利益</b> <b>谁也不肯让步</b></p>
+<p>
+郭宪纲指出，新型大国关系的要素就是"相互尊重、合作共赢"，因此，美方是否能接受这一概念并不重要，"关键是今后中美两国能够切实地在相互尊重、合作共赢的条件下发展双边关系。"</p>
+<p>
+然而，理论和现实总是有差距。大国之间有合作共赢，也有双方都不愿意让步的核心利益。比如在南海岛礁争议上，中国方面就毫不隐晦地将南海九段线内视作"自古以来的领土"，而其在南海岛礁上大兴土木的行为也招致了东南亚邻国以及美国的强烈批评。</p>
+<p>
+郭宪纲对德国之声表示，南海问题本不应当成为中美两国之间的话题，而是应当由中国与邻国自行协商。"美国现在想要介入这场争端，就是出于地缘战略的考虑。" </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18389799" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18389799_404,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="在永暑礁修建的机场跑道已经接近完工。"></a>
+<p>在永暑礁修建的机场跑道已经接近完工。</p>
+</div> <p>
+而基辛格研究所的戴博则认为，南海问题其实牵涉到了两国各自的核心利益，"而这核心利益在这里互不兼容。"他指出，对于中国而言，"九段线"内事关中国主权，而对美方而言，确保南海的航行自由也同样是绝对的核心利益。</p>
+<p>
+面对这些"新型大国关系"中的"核心利益"分歧，郭宪纲认为，如何管控这些分歧、避免摩擦升级，将是今后一段时间内，中美关系面临的最大挑战。这位国际政治学者呼吁，中美两国亟需建立一套有效的分歧管控机制，"否则冲突升级成擦枪走火都有可能。"</p>
+<p>
+<em>王凡、叶宣对本文亦有贡献</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gacl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：李嘉诚，贼船易上不易下</a>
 </h2>
 <p>
@@ -99,7 +207,7 @@
 捷孚凯全球金融服务部主任亚历山大·策（Alexander Zeh）解释道："在那些由国家资助养老保险体系的国家，比如很多欧洲国家都是如此，人们事实上对于退休之后的生活水平的乐观程度不如其它没有政府资助养老保险的国家，比如美国。此外，德国人也渐渐意识到，随着人口的老龄化，国家补贴的养老金长期来看不足以维持人们所期望的生活水平。相反，由于美国人从年轻的时候就深知，等到年老之时无法指望国家提供财政支持，所以他们很早就开始为养老存钱。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国实际薪资创7年来最高涨幅</a>
 </h2>
@@ -284,7 +392,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaH9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">避免在叙擦枪走火 以色列总理急访莫斯科</a>
 </h2>
@@ -627,7 +735,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZnq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行将在伦敦发行短期人民币债券</a>
 </h2>
@@ -876,46 +984,6 @@ rechts
 蒙柯卓兰：Amila是我儿子的名字，是"在火中重生"的意思。蒙古族的萨满教和佛教都会用到这个词，有开光和给予生命的意思。我觉得，这次受德国之声委约创作和我们合作的大胆尝试用这个名字比较贴切，因为它就好像产生了一个新的生命体。</p>
 <p>
 <i>蒙柯卓兰自幼学习古典音乐，曾在中央音乐学院附中及大学攻读作曲专业，师从唐建平。后赴法国留学，在巴黎高等师范音乐学院取得高级作曲家文凭。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZwB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">齐普拉斯大选胜利 债务减免再上议程</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在周日举行的希腊议会选举中，前总理、激进左翼联盟（Syriza）主席齐普拉斯
-<a href="http://dw.com/zh/%E5%B8%8C%E8%85%8A%E5%A4%A7%E9%80%89%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E8%8E%B7%E8%83%9C-%E4%BF%9D%E5%AE%88%E6%B4%BE%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89/a-18726184">惊人地以明显的优势取胜</a>，将再度与右翼民粹主义者组成执政联盟。</p>
-<p>
-
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%80%89%E6%B0%91%E4%BA%8C%E5%BA%A6%E6%8E%88%E6%9D%83/a-18726871">在齐普拉斯成功重新当选后</a>，他再次将债务减免定为首要政治议程。"我们将继续与债权方的谈判，债务问题将是第一战也是最重要的一战"，齐普拉斯所在的Syriza政党的一名代表说。</p>
-<p>
-在选战中，齐普拉斯许诺要争取一个"更温和"的紧缩方案，该方案的细节还需要协商讨论。"希腊人民明确地委任我们，在国内和国外为了我们民众的自豪、自尊而斗争"，齐普拉斯在大选当晚说。"对于欧洲和希腊而言，如今希腊人民是反抗和尊严的同义词。"</p>
-<p>
-<b>德国和欧委会的表态</b></p>
-<p>
-相比这位左翼总理的慷慨激昂，德国联邦政府则明确表示，希望新当选的希腊政府落实此前约定好的改革。</p>
-<p>
-德国政府发言人塞伯特（Steffen Seibert）在柏林说，"我们当然会设想，一位参与谈判并且代表该国签了字的总理……将在该国负责（改革项目）像计划中的一样得到落实"。他同时也保证，与新雅典政府在克服债务危机和面临难民问题挑战上合作，他表示，针对雅典的第三份援助计划的协议是克服债务危机的明确基础。</p>
-<p>
-欧委会也催促雅典落实此前约定好的改革。欧委会主席容克的一名发言人称，雅典政府目前的任务是落实改革。"有很多工作需要完成，刻不容缓"。这位发言人说，因为新政府正是今年夏天与欧元集团伙伴签署援助协议的那一个，因此欧委会希望"我们能很快取得进展"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18727731/18726176" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18726176_404,00.jpg" alt="Griechenland Athen Wahlen Alexis Tsipras und Panos Kammenos" title="激进左翼联盟（Syriza）将再度与右翼民粹主义者组成执政联盟"></a>
-<p>激进左翼联盟（Syriza）将再度与右翼民粹主义者组成执政联盟</p>
-</div> <p>
-<b>"改革路线的重大委任"</b></p>
-<p>
-欧元集团主席迪塞尔布洛姆（Jeroen Dijsselbloem）在推特上写道，希望可以引导希腊开展雄心勃勃的改革计划。这次选举结果是就继续该国改革路线的一个"重大委任"。</p>
-<p>
-欧洲议会议长舒尔茨（Martin Schulz）将Syriza的再次当选称为一个"令人刮目相看的成绩"，但他表示不理解该党为何再次与右翼联盟。他不希望看到援助项目再次成为议题。</p>
-<p>
-欧洲理事会主席图斯克（Donald Tusk）在发给齐普拉斯的贺函中说，希望雅典"政治稳定"，特别是考虑到很多希腊所面临的巨大挑战也都涉及到欧盟--例如创造增长和就业，以及东南部欧盟边境的难民危机。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
