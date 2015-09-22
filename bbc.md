@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平抵达西雅图 开始访美行程</a>
+</h2>
+<p>中国国家主席习近平抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
 </h2>
 <p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>这位美女爱说爱笑爱逗人，很可人意，可惜……记者在日本走访革命弄潮儿，展望人和机器人共存的未来世界。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
 <p>教皇方济各出访古巴最后一站，是周一（21日）于距离首都哈瓦那约500公里的东部城市奥尔金举行千人弥撒。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150922_blog_china_us_new_model" target="bbc-mirror">BBC记者博客：北京寻求中美关系“新模式”</a>
-</h2>
-<p>中国国家主席习近平首次对美国进行国事访问之际，BBC中国总编辑凯瑞指出，当前的中美关系越来越难以经营。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
