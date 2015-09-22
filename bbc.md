@@ -45,13 +45,13 @@
 </h2>
 <p>匈牙利总理维克多-奥班称，欧洲边境正在面临来自移民的威胁。他说：“移民的数量正超过我们的承受力。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利呼吁欧洲团结应对</a>
 </h2>
 <p>在即将开始为期一周的紧张外交斡旋之际，匈牙利总理维克多-奥班呼吁欧洲在处理移民危机上要有“团结的立场”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
 </h2>
