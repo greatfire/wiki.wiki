@@ -17,6 +17,117 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国实际薪资创7年来最高涨幅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国实际薪资今年第二季度增长之快为至少7年来所仅见。据联邦统计局周二（9月22日）通报，从4月至6月，工资水平同比实际增加2.7%；名义工资涨幅更达3.2%，生活费用仅增加0.5%。</p>
+<p>
+统计数字显示，尤其在那些最近超常增薪的行业，消费者购买力明显增加。例如，在旅馆业，名义工资增长4.5%，在公共服务业，增长4.1%，加工业，上升3.8%。</p>
+<p>
+<b>低薪者收入大幅上升</b></p>
+<p>
+低薪从业者实际收入增加5%，增幅最为明显。全时或部分工时从业人员薪资分别增加3.2%和3.3%。这一现象可能与从2015年年初开始生效的8.5欧元的法定最低工资制有关。</p>
+<p>
+根据联邦统计局的这一统计数字，最低工资制首先使非熟练工获益。不过，联邦统计局同时强调，最低工资制对一般工资指数的影响尚无法精确计算。</p>
+<p>
+总部位于威斯巴登的联邦统计局每季度统计一次薪资数据，数据采集对象是制造业和服务业的40500家企业的薪资水平。今年第一季度，德国国内薪资实际增加2.5%。这一升幅当时就被确定为是2008年以来的最高纪录。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GaVY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宪法保护局：严防难民受蛊惑 走上极端主义道路</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"我们很担忧，在德国的伊斯兰分子会披着人道救援的外衣，为其自身利益利用难民当前的处境，试图劝诱申请避难者，将其收归旗下"，德国宪法保护局局长马森（Hans-Georg Maaßen）周二（9月22日）在柏林说。</p>
+<p>
+马森表示，他担忧这可能埋下严重的极端主义安全隐患，而德国情报机构正在严密关注这一情况。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18729924/18521422" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18521422_404,00.jpg" alt="Potsdamer Sicherheitskonferenz zur Cybersicherheit Hans-Georg Maaßen" title="德国宪法保护局局长马森"></a>
+<p>德国宪法保护局局长马森</p>
+</div> <p>
+"我们特别密切地注视着那些年轻的、没有监护者的难民，他们很容易落入伊斯兰分子的圈套"，马森说。</p>
+<p>
+不过，宪法保护局目前并没有发现袭击者随难民潮混入德国的确凿证据。"迄今为止，我们没有得到确凿信息，提示圣战团体有目标地利用难民潮来让袭击者或者袭击团体进入德国"，马森说。然而他同时表示，反复出现需要宪法保护局和警方立刻全面调查的相关迹象。</p>
+<p>
+<b>在德伊斯兰分子人数上升</b></p>
+<p>
+德国宪法保护局表示，叙利亚内战一直对于德国的伊斯兰分子具有吸引力。</p>
+<p>
+马森说，在过去3个月，在德国生活的萨拉菲分子人数明显上升，从6月份的7500人上升至如今的7900人。另外，740名伊斯兰分子离开了德国，前往叙利亚、伊拉克的战区，其中妇女约占20%。大约250名之前离境的伊斯兰分子如今又返回了德国，其中超过70人被发现曾参加作战。大约120名离境的伊斯兰分子已在叙利亚、伊拉克丧生。</p>
+<p>
+此外，难民问题也要求联邦宪法保护局增加对德国右翼极端势力的关注。马森称，有暴力倾向的右翼极端分子、足球流氓和愤怒民众所组成的混合群体的抗议活动，非常可能会造成紧张升级。此外，左翼极端分子方面抗议的影响也不容忽视。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GaUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">经合组织预计今年欧洲难民数创纪录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）经合组织（OECD）周二（9月22日）发布的一份调查显示， 15岁以上的尼日利亚人中，有44%的人希望长期移居国外。这个比例在阿尔巴尼亚是39%、塞内加尔37%、 叙利亚为31％。几乎在所有的这些国家，希望移民到国外的人首选的前三个移民目的地至少有一个是欧盟国家。</p>
+<p>
+另外，这份研究也指出，目前还有许多等待前往最终目的地的难民。比如停滞在土耳其的许多难民。目前土耳其生活着大约200万叙利亚难民。另外还有大约30万来自阿富汗、伊拉克和巴基斯坦的难民，他们等待着进入欧盟的机会。另有超过110万叙利亚人逃到时局愈发不稳的黎巴嫩。</p>
+<p>
+经合组织的移民问题专家利比希（Thomas Liebig）表示："2015年，德国将迎来创纪录的避难者，这种说法也适合整个欧洲。"他指出，今年将有大约100万难民在欧洲递交庇护申请，其中大约有40万至45万人的申请会得到批准。</p>
+<p>
+涌进德国的难民数字大约会在80万左右。</p>
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18722361">
+
+<input type="hidden" name="player_id" id="player_id_Video18722361" value="18722361"><input type="hidden" name="player_type" id="player_type_Video18722361" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18722361" value="1"><input type="hidden" name="is_old" id="is_old_Video18722361" value="false"><input type="hidden" name="file_name" id="file_name_Video18722361" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18722361" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18722361" value="127"><input type="hidden" name="file_duration" id="file_duration_Video18722361" value="127"><input type="hidden" name="display_date" id="display_date_Video18722361" value=""><input type="hidden" name="media_title" id="media_title_Video18722361" value="冒险穿越边境"><input type="hidden" name="linked_title" id="linked_title_Video18722361" value=""><input type="hidden" name="preview_image" id="preview_image_Video18722361" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18722361" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>冒险穿越边境</h2>
+</div>
+</div>
+</div>
+</div>
+</div> <p>
+根据以往的经验，通常来讲，欧洲国家能够在5至6年内为大部分难民
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%B0%B1%E4%B8%9A%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E6%9C%BA%E4%BC%9A/a-18723118">安排工作</a>
+。这项工作的进展速度与劳工市场的情况以及国家的融合政策相关。他说："难民儿童能够早日上学，成年人尽快找到工作，都能对难民的长期融合起到积极的作用。"</p>
+<p>
+经合组织秘书长古里亚(Angel Gurría)在巴黎公布这项2015年移民报告时表示："欧洲有过这方面的经验并且拥有应对能力。……难民的数字是巨大的，但是他们会抵达欧洲，因此，融合问题异常重要。"</p>
+<p>
+德国《明镜在线》（Spiegel-Online）本周二的一篇文章总结了这份报告的几个重要调查结果，文章指出，难民的逃亡路线前所未有的长。越来越多的人经由地中海东部抵达欧洲。他们的主要目的地是德国。去年有2.4万无人陪伴的未成年人在欧盟境内递交了庇护申请，占去年递交庇护申请人数的约4%。</p>
+<p>
+该文章还指出，为了能让难民尽快融入社会，接收难民的国家须给难民提供语言课程和技能培训课程。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GaR7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：无人机市场战</a>
 </h2>
 <p>
@@ -47,7 +158,7 @@
 <strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2018实施市场准入负面清单制度</a>
 </h2>
@@ -407,7 +518,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平今日赴美访问  北京先遇西雅图</a>
 </h2>
@@ -772,125 +883,6 @@ rechts
 波兰外长谢蒂纳（Grzegorz Schetyna）则要求，在收容难民的问题上，不能有一种"自动主义"。他指出，维谢格拉德国家寻求一种公式，既能表现出团结精神，又切合各国的承受能力。他强调，此外，还"须着眼于前来欧洲的下一批难民"，严守欧盟南部边界。波兰政府担心，若现在从别的欧盟成员国那里接过难民，将来就会比照现有的分配标准"自动"获得新难民。</p>
 <p>
 本周二，欧盟成员国内政部长会议将就如何在盟内分配难民的问题作出决定。欧委会已提出实行具约束效力的配额制的建议。实行配额机制首先是为减轻希腊和意大利的负担。这两个国家是大量避难申请人首先抵达的欧盟国家。本周三，欧盟成员国元首或政府首脑将举行难民危机峰会。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZnq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“最欢迎中国投资的西方国家”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，英国财政大臣奥斯本（George Osborne）周一表示，英国愿意继续在人民币的逐步国际化发展进程中提供帮助，并且欢迎中国未来在核领域进行更多的大型项目投资。</p>
-<p>
-奥斯本在年度经济财金对话开幕式上发表讲话，指出也许西方世界当中没有其它国家对中国投资的开放程度能够赶上英国。</p>
-<p>
-他补充道，英国还将拿出20亿英镑（约折合31亿美元）的资金，作为对中方参与的英格兰西南部欣克利角（Hinkley Point）核电站项目的初期支持。</p>
-<p>
-这一许诺将给承建该工程的法国电力集团（EDF）以及中国广核集团有限公司和中国核工业集团公司这两个资金伙伴铺平道路，以保证这一160亿英镑的项目今年晚些时候可以顺利推进。</p>
-<p>
-据德新社报道，法国电力集团此前曾宣布，该项目将被推迟。欣克利角核电站项目被德国环保人士视为眼中钉，因为英国政府向运营商保证为该核电站并入电网提供较高的补贴。这将会对生态电能的供应商造成不利的竞争条件。多家德国城市公共供电公司、环保机构以及一家奥地利供电商因此还联合将该项目告上了欧盟法庭。</p>
-<p>
-<b>为中国投资敞开大门</b></p>
-<p>
-"我们不仅非常欢迎中国在该项目投资，也欢迎广大潜在的中国投资者参与到英国未来的核电项目中去"，奥斯本说。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18727214/18727313" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18727313_401,00.jpg" alt="George Osborne Exchequer Bisuness Wirtschaft Großbritannien China Peking " title="奥斯本此行不仅会见了包括总理李克强在内的中国政要，还去参观了故宫"></a>
-<p>奥斯本此行不仅会见了包括总理李克强在内的中国政要，还去参观了故宫</p>
-</div> <p>
-他还补充道："目前对于中国投资者来说还有另一个巨大的机会，那就是英格兰北部的高速铁路项目。"不过他没有透露更多的具体信息。</p>
-<p>
-尽管在人权议题上有诸多分歧，以及前英国殖民地香港存在的问题，中国相当重视英国对自由贸易准则的坚持，以及中资在英国投资的不受障碍。中国国家主席习近平将于下个月访问英国。</p>
-<p>
-伦敦一直致力于吸引中国银行到英国开展业务，并鼓励人民币离岸交易，以增强这座英国首都城市作为世界主要外汇交易中心的地位。</p>
-<p>
-"我们希望继续发挥作为世界主要金融中心的作用，来帮助人民币的逐步国际化。我希望我们今天可以采取更多的措施，来加强我们两国金融市场之间的合作，"奥斯本表示。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZn5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众停售柴油车 股价暴跌逾20%</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大众被指汽车尾气排放作假后，该集团股价暴跌。根据德新社消息，大众汽车周一法兰克福早盘跌幅超过20%。周一股市刚刚开盘大众股价就急速下跌。宝马、戴姆勒等其它德国制造商也受到拖累，股价也明显下降。</p>
-<p>
-周日（9月20日），
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%89%BF%E8%AE%A4%E5%9C%A8%E7%BE%8E%E6%93%8D%E7%BA%B5%E5%BA%9F%E6%B0%94%E6%8E%92%E6%94%BE%E6%95%B0%E6%8D%AE/a-18726305">大众承认在美国操纵废气排放数据</a>。美国国家环境保护局(EPA)对这家公司进行调查并向其发出指控，称德国大众使用了违禁软件，对近50万辆柴油汽车的真实尾气排放量作假，以避开美国有关废气排放的规定。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18727167/18377554" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18377554_404,00.jpg" alt="Deutschland Martin Winterkorn VW CEO " title="大众总裁文德恩（资料图片）"></a>
-<p>大众总裁文德恩（资料图片）</p>
-</div> <p>
-一旦指控成立，这家上市企业将面临最高可达180亿美元的罚款。</p>
-<p>
-大众已经叫停了4缸柴油车在美国的销售。该公司一名发言人周一证实了相关媒体报道。被暂停销售的包括大众和奥迪品牌的多款新车，这些车型的二手车也被暂停销售。</p>
-<p>
-德国杜伊斯堡-埃森大学汽车学院院长费迪南德·杜登霍夫(Ferdinand Dudenhöffer)认为，大众总裁文德恩应该自动请辞。他周一接受《法兰克福评论报》（Frankfurter Rundschau）采访时表示："负责大众研发的文德恩要么知道操纵一事，要么就是毫不知情，不能掌控所负责的领域。无论是哪种情形，我认为文德恩都无力承担领导的责任。"</p>
-<p>
-德国议会环境委员会负责人、 绿党人士霍恩（Bärbel Höhn）表示，这样广泛、大规模地使用软件，大众高层必然知情。</p>
-<p>
-霍恩也要求在德国进行检查，大众是否也在德国境内操控废气排放数据："我们会向联邦议会强烈要求澄清事件，并查明是否有德国政府部门纵容这些非法活动。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZn1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国宣布提高接收难民人数</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国计划2017年至少接收来自全世界的10万名难民。美国务卿克里周日在柏林与德国外长施泰因迈尔会晤后作出了上述表态。美国不久前已经接收了7万名难民，在今年10月开始的下一个政府财政年度中，美国计划在2015年的基础上增加接收15000名难民。克里强调，他其实愿意提供更多的帮助，但美国没有足够的人力来完成必须的安全检查。克里表示："我们在短期内做我们可以做的事情。"他感谢德国和总理默克尔所树立的"出色榜样"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%84%BF%E8%AE%A9%E6%AD%A5-%E9%98%BF%E8%90%A8%E5%BE%B7%E4%B8%8B%E5%8F%B0%E6%97%B6%E9%97%B4%E5%8F%AF%E5%95%86%E9%87%8F/a-18724791" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国愿让步 阿萨德下台时间可商量</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在俄罗斯正扩大在叙利亚的军事部署之际，俄美周五就叙利亚冲突进行军事对话。美国国务卿克里本周表示，各方应展开谈判，说服叙利亚实施政治转型。 (19.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AE%A3%E5%B8%83%E6%8E%A5%E5%8F%971%E4%B8%87%E5%8F%99%E5%88%A9%E4%BA%9A%E9%9A%BE%E6%B0%91/a-18707932" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国宣布接受1万叙利亚难民</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马宣布至少将接受1万名叙利亚难民。此举可能招致共和党的猛烈抨击。共和党担心恐怖分子也会趁机进入美国。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%91%8A%E8%AF%AB%E4%BF%84%E5%8B%BF%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%8F%99%E5%88%A9%E4%BA%9A/a-18696514" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国告诫俄勿军事干预叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关俄罗斯将为叙利亚当权者阿萨德提供更多军事支持的报道引起美国警觉。美国国务卿克里表示，莫斯科派兵会导致局势进一步激化。
-(06.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>从今年10月开始，由10000名来自叙利亚的难民将获准进入美国。谈到危机，克里强调，他的国家想从根本解决问题。但只能从政治上达成解决方案。德国和美国愿意在应对叙利亚危机方面加强合作。施泰因迈尔表示，看到叙利亚内战在5年中造成大量民众死亡，令数百万人沦为难民之后，有一点非常清楚："我们感觉到了在政治和道德上的义务，结束在叙利亚的杀戮。"</p>
-<p>
-<b>通往莫斯科的新路</b></p>
-<p>
-美国和俄罗斯还没有就叙利亚领导人阿萨德的前途命运达成一致。克里在柏林明确表示，相信阿萨德有朝一日能够领导一个和平统一的叙利亚的想法是"异想天开"的。克里对俄罗斯不断向叙利亚当局提供军事援助的做法提出批评，称这会加大寻找解决方案的难度。但他同时也表示，美国愿意在下周召开联合国大会之际继续商议此事。克里说："我们想确保冲突不会进一步僵化"，莫斯科和华盛顿方面最近展开的谈话带来了希望。</p>
-<p>
-施泰因迈尔感谢克里和莫斯科方面取得了联系。他表示，虽然各方无法马上达成一致态度，但"最起码"的信息交流是重要的。这位德国外长指出，除了俄罗斯以外，也必须在叙利亚问题上让沙特阿拉伯和伊朗加入其中。克里在与施泰因迈尔会晤之余也与部分叙利亚难民见面。克里提及了小难民阿兰"让人心碎的照片"。施泰因迈尔表示，联合国饥饿救济组织不久后将得到更多的资金支持。为了改善这一机构资金紧缺的现状，柏林和华盛顿愿意为此做出自己的贡献。</p>
 
 </p>
 <p>

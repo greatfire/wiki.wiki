@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
+</h2>
+<p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150922_ukchina_film_forum" target="bbc-mirror">英中影视业合作：抽象背后的现实和琐细</a>
+</h2>
+<p>“中国优秀影视剧英国展播季”活动中，两个影视业的合作项目计划引起注意：英中经典影片俱乐部和中英影视基金。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
 </h2>
 <p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利总理称欧洲边境面临威胁</a>
 </h2>
 <p>匈牙利总理维克多-奥班称，欧洲边境正在面临来自移民的威胁。他说：“移民的数量正超过我们的承受力。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利呼吁欧洲团结应对</a>
-</h2>
-<p>在即将开始为期一周的紧张外交斡旋之际，匈牙利总理维克多-奥班呼吁欧洲在处理移民危机上要有“团结的立场”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150921_innovation" target="bbc-mirror">视频：全球领先国家的创新秘笈</a>
-</h2>
-<p>为什么瑞士、英国、瑞典、荷兰、美国在创新方面世界领先？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
