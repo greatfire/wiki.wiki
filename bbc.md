@@ -45,7 +45,7 @@
 </h2>
 <p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
