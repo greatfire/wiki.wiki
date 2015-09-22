@@ -116,7 +116,7 @@
 </h2>
 <p>美国国务卿克里称计划大幅增加未来接纳全球难民的名额，将人数从目前的7万增至10万。克里说希望保持美国作为希望灯塔的传统。                Sergey Ponomarev for The New York Times                移民在克罗地亚与斯洛文尼亚的边界附近。斯洛文尼亚当局周日阻止移民自由穿越该国南部与克罗地亚的边界线，改为分批放行。                                    Sergey Ponomarev for The New York Times                    在克罗地亚布雷加纳，叙利亚难民暂住...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150922/cc22cohen/" target="nyt-mirror">向中国遣返逃犯的法律与道德困境</a>
 </h2>
