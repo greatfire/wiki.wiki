@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平抵达西雅图，受到华人团体欢迎，也面对一些法轮功成员的抗议。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
