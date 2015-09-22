@@ -39,7 +39,7 @@
 </h2>
 <p>“中国优秀影视剧英国展播季”活动中，两个影视业的合作项目计划引起注意：英中经典影片俱乐部和中英影视基金。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国财相奥斯本来到中国股灾“震中”上海振臂一呼，将与中国“紧密团结”，英国媒体各有解读。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_wsj_interview_cybersecurity" target="bbc-mirror">习近平否认中国存在政府资助的黑客</a>
 </h2>
