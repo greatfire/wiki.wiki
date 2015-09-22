@@ -72,7 +72,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：三分之一德国人担心养老金不够花</a>
 </h2>
@@ -602,7 +602,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平今日赴美访问  北京先遇西雅图</a>
 </h2>
