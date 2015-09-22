@@ -21,7 +21,7 @@
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_wsj_interview_cybersecurity" target="bbc-mirror">习近平否认中国存在政府资助的黑客</a>
 </h2>
