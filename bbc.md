@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
+</h2>
+<p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
 </h2>
 <p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
@@ -99,19 +105,19 @@
 </h2>
 <p>教皇方济各出访古巴最后一站，是周一（21日）于距离首都哈瓦那约500公里的东部城市奥尔金举行千人弥撒。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150922_blog_china_us_new_model" target="bbc-mirror">BBC记者博客：北京寻求中美关系“新模式”</a>
 </h2>
 <p>中国国家主席习近平首次对美国进行国事访问之际，BBC中国总编辑凯瑞指出，当前的中美关系越来越难以经营。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_australia_pm_china_south-china-sea" target="bbc-mirror">澳洲新总理：中国在南海“扩展势力范围”</a>
 </h2>
 <p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_china_xi_us_visit" target="bbc-mirror">习近平访美行程有不同侧重媒体评论不一</a>
 </h2>
 <p>中国国家主席习近平在访美将在华盛顿接受21响礼炮的国宾欢迎仪式和白宫国宴，但他访美的重头戏似乎要先在西雅图上演。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_eu_migrants_hungary_calls" target="bbc-mirror">移民危机：匈牙利总理称欧洲边境面临威胁</a>
-</h2>
-<p>匈牙利总理维克多-奥班称，欧洲边境正在面临来自移民的威胁。他说：“移民的数量正超过我们的承受力。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
