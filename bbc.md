@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
+</h2>
+<p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
 </h2>
 <p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150921_vw_scandal" target="bbc-mirror">VW汽车总裁“支持”德国政府调查</a>
 </h2>
 <p>德国大众汽车总裁文德恩表示，他“支持”德国交通部就大众汽车“排放丑闻”所展开的调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
-</h2>
-<p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
