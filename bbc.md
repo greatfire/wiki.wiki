@@ -105,7 +105,7 @@
 </h2>
 <p>英国财相奥斯本来到中国股灾“震中”上海振臂一呼，将与中国“紧密团结”，英国媒体各有解读。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
 </h2>
