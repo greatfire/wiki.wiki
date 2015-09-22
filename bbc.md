@@ -45,13 +45,13 @@
 </h2>
 <p>中国国家主席习近平即将抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平抵达西雅图 开始访美行程</a>
 </h2>
 <p>中国国家主席习近平抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
 </h2>
