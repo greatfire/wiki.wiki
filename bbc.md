@@ -117,7 +117,7 @@
 </h2>
 <p>“限奶令”关闭了“购物天堂”的大门，成为香港史上最愚蠢的行政干预。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150922_fooc_japan_robot" target="bbc-mirror">记者来鸿：亲密接触超仿真日本美女</a>
 </h2>
