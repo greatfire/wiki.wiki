@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150922_hkreview_milk" target="bbc-mirror">香港观察：“限奶令”关闭了“购物天堂”的大门</a>
+</h2>
+<p>“限奶令”关闭了“购物天堂”的大门，成为香港史上最愚蠢的行政干预。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150922_fooc_japan_robot" target="bbc-mirror">记者来鸿：亲密接触超仿真日本美女</a>
+</h2>
+<p>这位美女爱说爱笑爱逗人，很可人意，可惜……记者在日本走访革命弄潮儿，展望人和机器人共存的未来世界。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
 </h2>
 <p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架游客和当地妇女</a>
 </h2>
 <p>菲律宾军方说，两名加拿大人、一名挪威人和一名当地妇女在该国南部一个旅游胜地遭到绑架。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_visit" target="bbc-mirror">教皇访古巴最后一站：奥尔金弥撒</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_jp_security_bills_dispute" target="bbc-mirror">日本民调: 大多数受访者反对安保法</a>
 </h2>
 <p>日本主流媒体公布的最新民调结果显示，大多数受访者不赞成安保法。结果还显示，首相安倍晋三的支持率也在下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_fanya_protest" target="bbc-mirror">泛亚交易危机发酵 中国证监会外聚众抗议</a>
-</h2>
-<p>数百名中国投资者今天（21日）在北京中国证监会门外抗议，要求政府彻查云南昆明泛亚有色金属交易“涉嫌诈骗”事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150921_taiwan_quake_drill" target="bbc-mirror">921大地震16周年：全台学校防灾演习</a>
-</h2>
-<p>周一（21日）是台湾921大地震16周年，也是台湾的“国家防灾日”，所有的学校举办了防范地震灾害的演习。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
