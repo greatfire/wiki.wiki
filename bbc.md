@@ -27,7 +27,7 @@
 </h2>
 <p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国国家主席习近平首次对美国进行国事访问之际，BBC中国总编辑凯瑞指出，当前的中美关系越来越难以经营。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_australia_pm_china_south-china-sea" target="bbc-mirror">澳洲新总理：中国在南海“扩展势力范围”</a>
 </h2>
 <p>澳大利亚新任总理特恩布尔就中国的南海战略提出质疑。特恩布尔在接受澳洲广播公司专访时形容说，中国正“扩展在南中国海的势力范围”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_us_rice_china_us" target="bbc-mirror">赖斯在习近平访美前演讲为习奥会定基调</a>
 </h2>
