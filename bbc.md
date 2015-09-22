@@ -45,7 +45,7 @@
 </h2>
 <p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>“限奶令”关闭了“购物天堂”的大门，成为香港史上最愚蠢的行政干预。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150922_fooc_japan_robot" target="bbc-mirror">记者来鸿：亲密接触超仿真日本美女</a>
 </h2>
