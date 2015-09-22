@@ -14,6 +14,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//yongguandangan/20150922/15199.html" target="rmjd-mirror">上海市金山区副区长陆瑾接受调查  </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="375" src="http://www.rmjdw.com/uploads/allimg/150922/161A01540-0.jpg" width="500"></span></p>
+<p class="picIntro">
+	<span style="font-size:18px;">    据上海市纪委消息：上海市金山区副区长陆瑾涉嫌严重违纪违法，目前正接受组织调查。（上海市纪委）</span></p>
+<p>
+	<span style="font-size:18px;"><strong style="list-style: none; margin: 0px; padding: 0px;">    陆瑾简历</strong></span></p>
+<p>
+	<span style="font-size:18px;">    陆瑾，女，1969年3月生，汉族，上海市人，中央党校大学，工学硕士，经济师，1988年8月参加工作，1994年6月加入中国共产党。</span></p>
+<p>
+	<span style="font-size:18px;">    历任：青浦县环城镇党委委员，青浦县（区）环城镇副镇长，青浦区青浦镇副镇长，青浦区妇联副主席，青浦区外事办公室副主任，青浦区赵巷镇党委副书记、镇长，青浦区赵巷镇党委书记，金山区副区长、区政府党组成员。（简历来源：中国经济网）</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150918/15187.html" target="rmjd-mirror">不肯被拆就成被告 政府法院合作强拆 </a>
 </h2>
 <p>
@@ -1557,61 +1576,6 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       </p>
 <p>
 	<small> ============== 39天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//guanzhuzhongguo/20150813/15147.html" target="rmjd-mirror">山东寺庙住持被举报与女士同居致流产 </a>
-</h2>
-<p>
-	  <p>
-	<span style="font-size:18px;">    山东烟台栖霞市佛教信徒8月12日向澎湃新闻称，当地有160余名居士、信徒实名举报栖霞市草庵寺住持释淳吉违反戒律，与寺内女居士发生关系致其怀孕流产且借寺敛财。</span></p>
-<p>
-	<span style="font-size:18px;">    8月12日，释淳吉回应澎湃新闻（www.thepaper.cn）称，举报是“扯犊子，胡说八道”，系有人为了个人目的诋毁他。烟台市民宗局以及烟台市佛协负责人向澎湃新闻表示，正对举报内容进行了解。</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="600" src="http://www.rmjdw.com/uploads/allimg/150813/12493KQ6-0.jpg" width="446"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">联名举报书。 举报人供图</span></p>
-<p>
-	<span style="font-size:18px;"><strong>    举报：住持违反戒律与“女居士”同居</strong></span></p>
-<p>
-	<span style="font-size:18px;">    栖霞市佛教信徒释尼（化名）向澎湃新闻反映，自2014年起，烟台市以及栖霞市共160余名居士及信徒多次实名举报位于栖霞市牙山国家森林公园内的草庵寺住持释淳吉违反戒律，与常住于寺庙中的一名王姓女子有不正当关系，并致其怀孕流产。</span></p>
-<p>
-	<span style="font-size:18px;">    作为举报人的释尼向澎湃新闻发来的举报材料（多人实名且按有红手印）显示，草庵寺住持释淳吉与常住寺院的王姓女子经常开车到烟台“鬼混”并被烟台的居士发现，曾有寺内僧人看到释淳吉与王姓女子在寺庙同居，并听到王姓女子称释淳吉曾致其怀孕、流产。</span></p>
-<p>
-	<span style="font-size:18px;">    不过，释尼所称多次举报释淳吉的160余名居士及信徒，澎湃新闻尚无法一一核实。</span></p>
-<p>
-	<span style="font-size:18px;">    另一名举报者、自称曾在草庵寺做过僧人于半年前离开的释严（化名）告诉澎湃新闻，王姓女子与释淳吉早就相识，当时释淳吉是另一座寺庙的“当家”，王姓女子则在该寺庙中担任要职，随后两人出双入对；王姓女子随后以居士身份长居草庵寺。</span></p>
-<p>
-	<span style="font-size:18px;">    举报材料还称，释淳吉和王姓女子在草庵寺期间，将众居士为寺庙修建佛像所捐款项据为己有，并私自支配寺庙功德箱中钱财。同时释淳吉还委任王姓女子掌管寺庙所有财务，导致寺内账目混乱。</span></p>
-<p>
-	<span style="font-size:18px;">    释严称，草庵寺的财务目前都是释淳吉经手，功德箱、火供等寺庙事务的收入具体金额其他人一概不知。</span></p>
-<p>
-	<span style="font-size:18px;">    释尼称，草庵寺如今已经成了释淳吉的“家庙”：释不仅留王姓女子常住寺庙，其父亲以及王姓女子的母亲现在也居于寺庙中。</span></p>
-<p class="detailPic" style="text-align: center;">
-	<span style="font-size:18px;"><img alt="" height="600" src="http://www.rmjdw.com/uploads/allimg/150813/12493JP1-1.jpg" width="446"></span></p>
-<p class="picIntro" style="text-align: center;">
-	<span style="font-size:18px;">举报人之一的证词。 举报人供图</span></p>
-<p>
-	<span style="font-size:18px;"><strong>    回应：是“诋毁”，“曾有僧人想将草庵寺据为己有”</strong></span></p>
-<p>
-	<span style="font-size:18px;">    “是扯犊子，胡说八道。”被举报与“女居士”发生关系以及借寺敛财等问题后，释淳吉12日回应澎湃新闻称，这是“有人为了个人目的诋毁自己”。</span></p>
-<p>
-	<span style="font-size:18px;">    释淳吉称，目前寺庙里有二三名僧人。对于寺庙中是否常住“王姓女子（居士）”，其以“这是寺庙的事”拒绝回应，并表示相关事务“自有宗教和佛教的人管”。</span></p>
-<p>
-	<span style="font-size:18px;">    栖霞牙山国家森林公园负责人告诉澎湃新闻，草庵寺位于牙山林场旁，隶属于公园景区。其介绍，景区与烟台市佛教协会签订了协议，草庵寺场所由后者无偿使用，释淳吉由烟台市佛协委派做寺庙住持。</span></p>
-<p>
-	<span style="font-size:18px;">    对于举报涉及的具体内容，上述负责人称，寺庙事务由佛协管理，景区不好“对人家指指点点”，也未接到过游客反映住持与女子“出双入对”的投诉；至于寺庙内部的经营和财务问题，不属于景区的管理范围，不便过问。</span></p>
-<p>
-	<span style="font-size:18px;">    烟台市民族宗教事务局（民宗局）相关工作人员向澎湃新闻表示，举报涉及的内容系寺庙内部事务，属于教务问题，他们已根据属地管理原则向栖霞市民宗务局进行了了解。</span></p>
-<p>
-	<span style="font-size:18px;">    烟台市佛教协会负责人向澎湃新闻证实，释淳吉系被佛协认定的住持僧人。目前栖霞市民宗局已进行调查了解。</span></p>
-<p>
-	<span style="font-size:18px;">    澎湃新闻多次致电栖霞市民宗局，座机无人接听。</span></p>
-<p>
-	<span style="font-size:18px;">    “因为一些内部矛盾，去年曾有僧人想将草庵寺据为己有，所以变着法儿想赶走释淳吉。”栖霞牙山国家森林公园负责人称，自去年举报后，佛协等宗教部门入寺进行了调查了解，但没有查出什么问题。</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 40天前</small>
 </p>
 <table>
     <tr>
