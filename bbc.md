@@ -87,7 +87,7 @@
 </h2>
 <p>“中国优秀影视剧英国展播季”活动中，两个影视业的合作项目计划引起注意：英中经典影片俱乐部和中英影视基金。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
 </h2>
