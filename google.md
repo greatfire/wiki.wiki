@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://google.xface.me/"
+                <!-- <td><a href="https://www.ko50.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
-    <li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+<li><a href="http://soxiakan.com/">http://soxiakan.com/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
     </ul>
