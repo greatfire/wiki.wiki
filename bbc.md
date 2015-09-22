@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平今天启程赴美。中国国务委员杨洁篪、外长王毅以不同形式为习近平访美预热。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150921_philippines_gunmen_kidnap_tourists" target="bbc-mirror">菲律宾枪手绑架西方游客和当地妇女</a>
 </h2>
