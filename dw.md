@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GaEV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国呼吁缅甸维护边境稳定</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）缅甸将于今年11月举行历史性选举。军方支持的执政党将迎战昂山素季领导的缅甸最大反对派全国民主联盟。这是缅甸25年来首次举行公开自由选举。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E9%80%89%E6%88%98%E5%BC%80%E6%89%93-%E5%8F%8D%E5%AF%B9%E5%85%9A%E5%8A%9B%E4%BA%89%E6%B0%91%E4%B8%BB%E5%8F%98%E9%9D%A9/a-18701520" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸选战开打 反对党力争民主变革</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>缅甸反对派领导人昂山素季正式展开竞选活动。她周二呼吁国际社会，帮助该国确保11月的大选能带来“真正的政治和政府变革”。
+(08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%98%82%E5%B1%B1%E7%B4%A0%E5%AD%A3%E5%AE%9E%E7%8E%B0%E7%9C%9F%E5%81%9C%E7%81%AB%E4%B8%8D%E5%AE%B9%E8%8D%89%E7%8E%87/a-18696882" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">昂山素季：实现真停火不容草率</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>缅甸历史性的大选已经进入倒计时。该国反对派领袖昂山素季日前呼吁少数民族反叛武装，不要急于和政府军达成停火协议。 (06.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E6%89%A7%E6%94%BF%E5%85%9A%E6%9D%83%E6%96%97-%E4%B8%BB%E5%B8%AD%E6%98%93%E4%BA%BA/a-18646530" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸执政党权斗 主席易人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>将于今年11月初举行大选的缅甸，执政党内部显然出现权力斗争的激化。周三夜间军警占领了执政党总部，该党领导人瑞曼被控制。有消息称他已被解除权力。
+
+(13.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BE%B9%E5%A2%83%E9%BB%91%E5%BC%B9%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BC%85%E7%94%B8%E7%A9%BA%E5%86%9B%E5%8F%82%E8%B0%8B%E9%95%BF%E6%8D%A2%E4%BA%BA/a-18549814" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">边境“黑弹”事件后缅甸空军参谋长换人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>缅甸官员周一表示，该国空军高层发生了人事变动，此举被看作是对3个月前中缅边境流弹事件的回应。 (29.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E6%9E%9C%E6%95%A2%E6%AD%A6%E8%A3%85%E5%8F%9B%E5%86%9B%E5%8D%95%E6%96%B9%E9%9D%A2%E5%AE%A3%E5%B8%83%E5%81%9C%E7%81%AB/a-18512003" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸果敢武装叛军单方面宣布停火</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中缅边界与政府军交火的果敢同盟军周四宣布单方面停火，但保留自卫权。缅甸政府没有立即就是否同意停火作出回应。 (11.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>自2011年执政以来，缅甸改革派政府企图减少前军政府时期对中国的强烈依赖性。在美国放松对缅甸的部分制裁并与该国文职政府打交道的同时，中国正紧张地观望情势。与此同时，中方也希望与全国民主联盟等其他党派接触。</p>
+<p>
+本周一，中国防长常万全会见赴华进行中缅两军第二次战略安全磋商的缅甸国防军副总司令兼陆军司令梭温。常万全在会晤期间表示，中缅应该"共同维护边境地区稳定"。</p>
+<p>
+今年年初以来，缅甸政府军与"果敢民族民主同盟军"在边境地区的交战不断牵动中缅关系。缅甸边境冲突爆发后，数次发生炸弹落入中方一侧造成中国民众死亡的情况，引起北京政府的强烈不满。</p>
+<p>
+中国官方媒体中新网引述常万全称："中方支持缅甸推进国内政治与民族和解的进程，如期顺利举行大选，实现长期稳定发展。"</p>
+<p>
+路透社指出，中国担忧缅甸政府的任何改变都可能影响中国在缅投资，特别是油气管道和水力发电项目。因此中国将密切关注缅甸大选。</p>
+<p>
+今年六月，中国国家主席习近平在北京对昂山素季表示，无论缅甸国内形势如何发展，中方都希望并且相信，缅方在中缅关系问题上的立场也将是一贯的，都将积极致力于推动中缅友好关系发展。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GaAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平今日赴美访问  北京先遇西雅图</a>
 </h2>
 <p>
@@ -40,7 +114,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZnq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国央行将在伦敦发行短期人民币债券</a>
 </h2>
@@ -718,30 +792,6 @@ rechts
 <p>
 <br>
 hf/uh (dpa, afpd, rtr)</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZXE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希腊大选：齐普拉斯获胜 保守派承认败选</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）希腊人显然愿意再给齐普拉斯一次机会。后者领导的左翼联盟（Syriza）在周日大选中获得约35%的选民支持，压倒得票率为28％的保守派新民主党（Nea Dimokratia）。排在第三位的是右翼激进派的金色曙光党，其得票率为7.2%。新民主党主席梅伊马拉基斯（Evangelos Meimarakis）承认败选。"我祝贺齐普拉斯先生，并呼吁他组建政府"，他通过电视做出以上表示。</p>
-<p>
-本次大选投票率为54.4%，明显低于今年1月举行的上次大选。当时的投票率达到63.6%，最终胜者也是齐普拉斯。来自左翼联盟内部的消息称，齐普拉斯希望在三天内完成组阁工作。他将选择此前的执政伙伴－右翼的"独立希腊人"党联合组阁。</p>
-<p>
-<b>没有绝对多数</b></p>
-<p>
-希腊议会由300个席位组成。根据该国法律，得票最多的党派将获得额外50个席位。因此任何政党若想单独执政，必须获得至少38％的选票。齐普拉斯在今年1月的大选中距离此一目标仅差2%。</p>
-<p>
-在执政伙伴方面，除"独立希腊人"之外，齐普拉斯也可能需要得到亲欧洲的"大河党" （To Potami)或社民派"泛希腊社会主义运动"（Pasok）的支持。至于与新民主党组成大联合政府的选项，齐普拉斯在选战中已经排除此种可能性，理由是双方立场分歧太大。 而新民主党则表示并不排斥与左翼联盟联合执政，但前提条件是左翼联盟的执政代表不能是齐普拉斯。</p>
-<p>
-<b>组阁工作迫在眉睫</b></p>
-<p>
-如果未能成功组阁，已经备受债务危机和难民问题困扰的希腊人将可能不得不在几周后再次投票。而如果出现这一局面，第三期援助方案实施时间表将更加难以落实。媒体报道称，由于本次大选干扰，针对希腊改革义务的审核工作已经延宕至少两周。德国《商报》报道称，第一份审核报告很可能将无法按时在10月5日的欧元区财长会议上提交。</p>
-<p>
-周日进行的本次大选是希腊今年内的第二次议会选举。在1月举行的上次选举中，誓言终止紧缩政策的左翼联盟成为议会第一大党。但今年7月， 在希腊全民公投否决的情况下，齐普拉斯依然与国际出资方达成协议，以便获得860亿欧元的财政援助。8月，由于"极左派"引发左翼联盟内部纷争，齐普拉斯宣布辞职。</p>
 
 </p>
 <p>
