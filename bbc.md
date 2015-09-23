@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150923_press_osborne" target="bbc-mirror">英媒：奥斯本不顾一切向北京“送秋波”</a>
+</h2>
+<p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_caixin_pmi" target="bbc-mirror">财新中国制造业PMI创新低引发全球担忧</a>
+</h2>
+<p>中国《财新》周三（23日）公布中国9月份PMI制造业采购经理指数初值报47，创2009年3月以来的最低值。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150923_coc_china_car-free-day" target="bbc-mirror">大家谈中国：“无车日”的丰满理想与骨感现实</a>
 </h2>
 <p>“无车日”当天，很多在限行范围的车辆依然“招摇过市”，有些地方还发生挤不上公交车现象，“无车日”的收效甚微。</p>
@@ -93,7 +105,7 @@
 </h2>
 <p>抵达美国西雅图访问的中国国家主席习近平说，中国坚决捍卫网络安全；中美一旦陷入冲突，将引发全球灾难。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_us_china_briefing" target="bbc-mirror">华盛顿强调网络安全迎接习近平到访</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_tenderness" target="bbc-mirror">罗马教皇吁古巴人“柔和革命”</a>
 </h2>
 <p>罗马教皇方济各在结束古巴四天访问前的弥撒上，呼吁古巴人进行“柔和革命”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_uk_refugees_syrians_arriving" target="bbc-mirror">英国接收第一批叙利亚难民已经抵达</a>
-</h2>
-<p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
-</h2>
-<p>中国国家主席习近平即将抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
