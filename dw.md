@@ -46,7 +46,7 @@
 即便峰会难以克服分歧、达成一致，至少要保障资金到位。联合国难民署和粮农组织在今后３个月里急需10亿欧元，以保证为土耳其、黎巴嫩和约旦境内的难民提供生活必需品。由于资金短缺，一些难民营已经降低了食品配给标准，这也是促使许多叙利亚难民踏上前往欧洲之路的原因。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gbwh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丢"帅"保车 德国大众总裁文德恩辞职</a>
 </h2>
@@ -325,7 +325,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb3n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长野健：歌剧很重要</a>
 </h2>
@@ -374,7 +374,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb9u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民峰会召开在即 欧委会剑指19欧盟国</a>
 </h2>
