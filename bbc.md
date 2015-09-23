@@ -21,13 +21,19 @@
 </h2>
 <p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>
 <p>美国西部城市西雅图成为习近平访美第一站。习近平受到了当地团体的欢迎，也有法轮功和西藏流亡组织团体进行抗议。第一天的访问结束后，中美签下第一份大单，美国波音公司将向中国出售300架飞机。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_us_boeing" target="bbc-mirror">习近平访美：波音签订单　中国建完工中心</a>
+</h2>
+<p>中国与美国签下习近平国事访问期间的首份大单，波音公司将向中国出售300架飞机，并在中国建设“完工中心”。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
 </h2>
 <p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
-</h2>
-<p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
