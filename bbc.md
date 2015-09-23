@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
+</h2>
+<p>人权组织国际特赦的一位负责人说，英国政府为了和中国做生意，不仅不顾人权，而且还要显示自己多么地不顾人权。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150923_press_osborne" target="bbc-mirror">英媒：奥斯本不顾一切向北京“送秋波”</a>
 </h2>
 <p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
 </h2>
 <p>罗马教皇方济抵达华盛顿，开始访美行程。奥巴马等最高领导人亲往机场迎接。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_tenderness" target="bbc-mirror">罗马教皇吁古巴人“柔和革命”</a>
-</h2>
-<p>罗马教皇方济各在结束古巴四天访问前的弥撒上，呼吁古巴人进行“柔和革命”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
