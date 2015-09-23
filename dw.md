@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gats?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">WADA联手中国打击禁药</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）很长时间以来，世界反兴奋剂机构（WADA）一直将中国看作是兴奋剂（PED）在世界上最主要的生产地和出口地。一些中国网站公开出售这些禁药，并常常通过普通邮寄将其发往世界各地。</p>
+<p>
+世界反兴奋剂机构在一份声明中说，该机构和世界刑警组织将与中国执法机构进行交流、交换消息，以便打击禁药生产商，帮助各国抓出运动员中的服药者。</p>
+<p>
+声明还表示，该项目组将包含来自中国警方、海关、食品药品监督管理总局、中国反兴奋剂中心的人员。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18731432/16130532" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16130532_404,00.jpg" alt="Symbolbild Doping"></a>
+
+</div> <p>
+"在一个正在面对非法销售和出口禁药问题的国家，与那些有力量减少和消除非法制造、供应兴奋剂及相关原材料的机构分享信息、调查兴奋剂贩卖，这有着很大的潜力，"WADA总干事豪曼（David Howman）说。</p>
+<p>
+据中国官媒报道，WADA9月18日与中国国家体育总局、海关等10个政府部门举行了会谈，其后签署了谅解备忘录。报道援引中国体育总局官员称，这体现了中国"反兴奋剂的坚定态度"和"负责任的大国形象"。</p>
+<p>
+本月初，美国缉毒局逮捕了90余人，在美国多州缉获了数百公斤固醇粉和几千升液体合成药物。缉毒局称，"绝大部分"违禁品是由中国地下工坊制造、贩卖的。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GatJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访美首笔大单 购300架波音飞机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国媒体周三报道称，美国航空制造业巨头波音与中国政府有关部门和企业签署有关全面战略合作、建立完工中心、大部件生产和购机等协议。</p>
+<p>
+据中国新闻网报道，中国商用飞机有限责任公司与波音签署了在中国设立波音737飞机完工中心的合作文件，双方将共同出资建立合资公司。中航工业与波音公司签署了747-8飞机结构件工作包的合作文件。此外，中国航空器材集团公司、中银租赁和国银租赁与波音签署了订购300架波音飞机的协议。</p>
+<p>
+英文版新华网发自西雅图的报道并未列出中方购买的飞机型号或售价。但法新社指出，这很可能是中国近期内最大一笔订单。</p>
+<p>
+正在美国访问的中国国家主席习近平周三前往华盛顿参观波音的主要飞机生产厂。稍后他将造访华盛顿哥伦比亚特区，与美国总统奥巴马在白宫会晤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18731397/18730965" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18730965_404,00.jpg" alt="Xi Jinping Peng Liyuan USA Seattle Besuch " title="中国国家主席习近平携夫人彭丽媛访美"></a>
+<p>中国国家主席习近平携夫人彭丽媛访美</p>
+</div> <p>
+《华尔街日报》周二曾引述知情人士报道，新的完工中心只负责中国客户预订的737单通道飞机的最后几道完工步骤，如安装座椅、机上娱乐系统、部分厨房和厕所，以及为各航空公司定制的喷漆服务。完工中心的设立地点还未确定。</p>
+<p>
+报道还指出，波音公司正极力安抚其员工对于在中国设立完工中心的担忧。《华尔街日报》此前阅读了波音公司的内部备忘录，波音商用飞机部门首席执行长康纳（Ray Conner）向其员工保证，与中国签署的协议将不会导致裁员或减少在华盛顿波音737飞机项目的人力。</p>
+<p>
+波音公司上月在发表针对中国市场的年度《当前市场展望》报告时预测，中国到2034年需要6330架新飞机，总价值为9500亿美元，以增加其商用机队规模。</p>
+<p>
+《上海证券报》周二发表的报道指出，在浙江省设立波音工厂的计划案已经被提交给中央政府审理。波音公司拒绝对相关报道做出评论。</p>
+<p>
+法新社指出，在中国设立完工中心意味着波音正在将其战略重心转移至其重要市场。波音的欧洲竞争对手空客已经在天津设立了中程A320客机的总装线，并且计划开设A330客机的完工和交付中心。</p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GapU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国财新PMI初值降至6年半最低</a>
 </h2>
 <p>
@@ -966,105 +1026,6 @@ rechts
 大众造假丑闻在国际上引起广泛反响。韩国环保部已要求大众驻该国代表本周三前往环保部，说明情况。据美联社报道，韩国环保部一名发言人通报说，也已邀请工程技术人员参加。他并宣布，最晚从下月起，环保部将核查，大众是否在韩国市场销售的车辆上也有造假行为，并将于11月公布调查结果。</p>
 <p>
 法国财政部长萨潘（Michel Sapin）今天要求在"全欧范围"对大众柴油车进行检查。萨潘财长在法国电台上表示，为对消费者负责，检查欧洲其它汽车制造商的车辆看来是"必要的"。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaEV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国呼吁缅甸维护边境稳定</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）缅甸将于今年11月举行历史性选举。军方支持的执政党将迎战昂山素季领导的缅甸最大反对派全国民主联盟。这是缅甸25年来首次举行公开自由选举。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E9%80%89%E6%88%98%E5%BC%80%E6%89%93-%E5%8F%8D%E5%AF%B9%E5%85%9A%E5%8A%9B%E4%BA%89%E6%B0%91%E4%B8%BB%E5%8F%98%E9%9D%A9/a-18701520" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸选战开打 反对党力争民主变革</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>缅甸反对派领导人昂山素季正式展开竞选活动。她周二呼吁国际社会，帮助该国确保11月的大选能带来“真正的政治和政府变革”。
-(08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%98%82%E5%B1%B1%E7%B4%A0%E5%AD%A3%E5%AE%9E%E7%8E%B0%E7%9C%9F%E5%81%9C%E7%81%AB%E4%B8%8D%E5%AE%B9%E8%8D%89%E7%8E%87/a-18696882" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">昂山素季：实现真停火不容草率</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>缅甸历史性的大选已经进入倒计时。该国反对派领袖昂山素季日前呼吁少数民族反叛武装，不要急于和政府军达成停火协议。 (06.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E6%89%A7%E6%94%BF%E5%85%9A%E6%9D%83%E6%96%97-%E4%B8%BB%E5%B8%AD%E6%98%93%E4%BA%BA/a-18646530" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸执政党权斗 主席易人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>将于今年11月初举行大选的缅甸，执政党内部显然出现权力斗争的激化。周三夜间军警占领了执政党总部，该党领导人瑞曼被控制。有消息称他已被解除权力。
-
-(13.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BE%B9%E5%A2%83%E9%BB%91%E5%BC%B9%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BC%85%E7%94%B8%E7%A9%BA%E5%86%9B%E5%8F%82%E8%B0%8B%E9%95%BF%E6%8D%A2%E4%BA%BA/a-18549814" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">边境“黑弹”事件后缅甸空军参谋长换人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>缅甸官员周一表示，该国空军高层发生了人事变动，此举被看作是对3个月前中缅边境流弹事件的回应。 (29.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BC%85%E7%94%B8%E6%9E%9C%E6%95%A2%E6%AD%A6%E8%A3%85%E5%8F%9B%E5%86%9B%E5%8D%95%E6%96%B9%E9%9D%A2%E5%AE%A3%E5%B8%83%E5%81%9C%E7%81%AB/a-18512003" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">缅甸果敢武装叛军单方面宣布停火</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中缅边界与政府军交火的果敢同盟军周四宣布单方面停火，但保留自卫权。缅甸政府没有立即就是否同意停火作出回应。 (11.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>自2011年执政以来，缅甸改革派政府企图减少前军政府时期对中国的强烈依赖性。在美国放松对缅甸的部分制裁并与该国文职政府打交道的同时，中国正紧张地观望情势。与此同时，中方也希望与全国民主联盟等其他党派接触。</p>
-<p>
-本周一，中国防长常万全会见赴华进行中缅两军第二次战略安全磋商的缅甸国防军副总司令兼陆军司令梭温。常万全在会晤期间表示，中缅应该"共同维护边境地区稳定"。</p>
-<p>
-今年年初以来，缅甸政府军与"果敢民族民主同盟军"在边境地区的交战不断牵动中缅关系。缅甸边境冲突爆发后，数次发生炸弹落入中方一侧造成中国民众死亡的情况，引起北京政府的强烈不满。</p>
-<p>
-中国官方媒体中新网引述常万全称："中方支持缅甸推进国内政治与民族和解的进程，如期顺利举行大选，实现长期稳定发展。"</p>
-<p>
-路透社指出，中国担忧缅甸政府的任何改变都可能影响中国在缅投资，特别是油气管道和水力发电项目。因此中国将密切关注缅甸大选。</p>
-<p>
-今年六月，中国国家主席习近平在北京对昂山素季表示，无论缅甸国内形势如何发展，中方都希望并且相信，缅方在中缅关系问题上的立场也将是一贯的，都将积极致力于推动中缅友好关系发展。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaAm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平今日赴美访问  北京先遇西雅图</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平访美第一站并非美国首都华盛顿，而是美国西海岸城市西雅图。9月22日至24日，他将在西雅图及附近城市会见商界人士以及中国社区代表。</p>
-<p>
-德新社指出，从他的行程安排可以看到中国与美国西海岸城市的紧密关系。《纽约时报》指出，西雅图所在的华盛顿州与中国有着强大的商业和文化联系。该州对华出口额居首位。</p>
-<p>
-根据多家媒体报道，习近平会见的商界代表也包括微软创始人比尔·盖茨。</p>
-<p>
-据悉，习近平将在9月23日将在西雅图出席北京主办的一场科技论坛。虽然组织者并未证实宾客名单，但据《纽约时报》报道，中国网信办主任鲁炜将在论坛上扮演重要角色。受到邀请的中国IT巨头包括百度总裁李彦宏和阿里巴巴创始人马云，受到邀请的美国公司则包括苹果、Facebook、IBM、谷歌和Uber。</p>
-<p>
-普遍认为，美国总统奥巴马与习近平会面时，将会就
-<a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E4%B8%AD%E5%9B%BD%E5%BA%94%E5%81%9C%E6%AD%A2%E6%94%AF%E6%8C%81%E7%BD%91%E7%BB%9C%E9%97%B4%E8%B0%8D/a-18728425">网络间谍议题</a>展开一番讨论。</p>
-<p>
-华盛顿大学国际关系学院教授薄克敏（David Bachman）接受德新社采访时表示，习近平与奥巴马在白宫举行会议或会出现紧张气氛，在双方会晤之前，习近平可能利用到访西雅图的举动凸显中国在美国高科技和商界的影响力，并且也借此举安抚投资者对中国股市和经济增长放缓的担忧。</p>
-<p>
-习近平访美前夕，非政府组织"人权观察"发表了一份写给将与习近平在西雅图见面的科技高层的公开信，敦促他们向习近平要求取缔网络管制。</p>
-<p>
-薄克敏表示，对那些将与习近平见面的企业领导者来说，这的确是一个敦促中方仔细考虑所言所行的机会，并且，他们也可以向对方提出如何稳定双方关系的建议。</p>
 
 </p>
 <p>
