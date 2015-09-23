@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
+</h2>
+<p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
+</h2>
+<p>美国西部城市西雅图成为习近平访美第一站。习近平受到了当地团体的欢迎，也有法轮功和西藏流亡组织团体进行抗议。第一天的访问结束后，中美签下第一份大单，美国波音公司将向中国出售300架飞机。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
 </h2>
 <p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_china_tech_temple" target="bbc-mirror">视频：中国创业者凭创意抵抗经济不景气</a>
 </h2>
 <p>尽管股市剧烈波动，中国每天仍有1万家新企业注册成立。BBC记者走访北京一家“创业者神庙”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150922_ukchina_film_forum" target="bbc-mirror">英中影视业合作：抽象背后的现实和琐细</a>
-</h2>
-<p>“中国优秀影视剧英国展播季”活动中，两个影视业的合作项目计划引起注意：英中经典影片俱乐部和中英影视基金。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
-</h2>
-<p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

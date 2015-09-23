@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gugebiao.com/"
+                <!-- <td><a href="http://www.gufen138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="https://gg.wen.lu/">https://gg.wen.lu/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="https://guge.in/">https://guge.in/</a></li>
     </ul>
