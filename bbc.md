@@ -51,7 +51,7 @@
 </h2>
 <p>北京当局对进入大陆的台湾民众实施新式卡式台胞证，而台行政院长宣称看报才知道此事，这件事引起台湾民众抗议。台联党青年军前往总统官邸抗议，被在场众多的警察与安全人员逮捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
 </h2>
