@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
+</h2>
+<p>美国官方说，中国的战斗机曾经以“不安全”的方式，在山东外海拦截一架美军侦察机，不过事件尚未定性。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
 </h2>
 <p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_ai_weiwei_london_exhibition" target="bbc-mirror">特写：艾未未伦敦展“为了忘却的纪念”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_bi_chongjiang_dismiss" target="bbc-mirror">季建业案审判长“涉嫌违纪”被免职</a>
 </h2>
 <p>中国官方消息称，曾在原南京市长季建业受贿案审讯中担任审判长的毕崇江被所属的市级纪委免职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
-</h2>
-<p>世界货币基金组织（IMF）总裁拉加德周二（9月22日）把中国经济放缓列为全球经济正面临的三大风险之一。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
