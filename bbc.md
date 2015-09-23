@@ -45,7 +45,7 @@
 </h2>
 <p>艾未未伦敦个展9月19日在皇家艺术学院揭幕，这次展出了艾未未从1993年至今不同时期的各种作品。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_tw_china_card_protests" target="bbc-mirror">卡式台胞证上路在台引起抗议</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国与美国签下习近平国事访问期间的首份大单，波音公司将向中国出售300架飞机，并在中国建设“完工中心”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
 </h2>
