@@ -51,7 +51,7 @@
 周三的晚些时候，习近平还将造访位于西雅图的微软总部。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gc9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民问题峰会 欧盟各国分歧严重</a>
 </h2>
@@ -237,7 +237,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GboR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“美国服务器不能保障数据安全”</a>
 </h2>
@@ -616,7 +616,7 @@ rechts
 法新社指出，在中国设立完工中心意味着波音正在将其战略重心转移至其重要市场。波音的欧洲竞争对手空客已经在天津设立了中程A320客机的总装线，并且计划开设A330客机的完工和交付中心。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GapU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国财新PMI初值降至6年半最低</a>
 </h2>
