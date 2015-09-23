@@ -74,7 +74,7 @@ rechts
 习近平还强调，中国经济目前正在快速发展的道路上继续前进，北京将致力于推进金融改革，进一步开放中国经济。他在第三届中美省州长论坛上表示，在开放经济的进程中，中国不会走回头路。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gam0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总裁出面道歉 否认辞职</a>
 </h2>
@@ -103,7 +103,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Galj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京不想火上浇油</a>
 </h2>

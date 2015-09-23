@@ -116,7 +116,7 @@
 </h2>
 <p>连环爆炸系由极端组织博科哈拉姆策划，是数月来尼日利亚发生的伤亡情况最严重的袭击。当局曾表示该组织的力量已被削弱。（中文网欢迎读者试译本文。）摘要：周日晚间，尼日利亚北部在短时间内发生连环爆炸，致超过100人死亡。爆炸系由伊斯兰极端主义组织博科哈拉姆策划，是数月来在尼日利亚发生的死伤状况最严重的袭击。尼日利亚政府此前表示，博科哈拉姆的力量已被大幅削弱。总统穆罕默杜·布哈里(Muhammadu Buhari)在最近三个月内曾做出承诺，将铲除该组织最后的成员。ABUJA, Nigeria — More than 100 people were killed Sunday evening in nor...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/music/20141013/c13japanmusic/" target="nyt-mirror">逆数字音乐大潮，日本钟情CD</a>
 </h2>
