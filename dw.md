@@ -229,7 +229,7 @@
 <em>王凡、叶宣对本文亦有贡献</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GajT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟内政部长通过难民再分配方案</a>
 </h2>
@@ -258,7 +258,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaeN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"究竟要谈些啥？</a>
 </h2>

@@ -78,7 +78,7 @@
 </h2>
 <p>//@LifeTime:基本定调：天津爆炸事件与国务院无关。[doge] //@宋晓阳:转发微博</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890048891808534" target="freeweibo-mirror">才知道啊，习惯了！</a>
 </h2>
