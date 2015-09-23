@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_ai_weiwei_london_exhibition" target="bbc-mirror">特写：艾未未伦敦展“为了忘却的纪念”</a>
 </h2>
