@@ -51,7 +51,7 @@
 </h2>
 <p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
 </h2>
