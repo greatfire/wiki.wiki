@@ -45,7 +45,7 @@
 </h2>
 <p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
 </h2>
