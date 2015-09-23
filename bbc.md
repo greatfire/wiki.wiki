@@ -63,13 +63,13 @@
 </h2>
 <p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
 </h2>
 <p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
 </h2>
