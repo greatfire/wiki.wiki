@@ -17,6 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gbca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“两熊相争”，瑞士莲胜诉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，瑞士莲巧克力（Lindt）在卡尔斯鲁厄打赢了一场官司。周三，联邦法院做出裁决，瑞士莲生产的金箔纸包装"泰迪熊"巧克力没有侵犯哈里波（Haribo）标志性产品"金熊"软糖的商标权。</p>
+<p>
+这一判决的意义远远超出该诉讼案本身。从2011年起，瑞士莲公司就开始推出这种泰迪熊巧克力。哈里波公司认为该产品侵犯了其标志性小金熊软糖的专利，希望能够将这种长相类似的巧克力熊赶下甜品货架。原因是，这家总部位于波恩的橡皮软糖生产商从上世纪60年代就开始出产小熊糖，后来又为"金熊"（Goldbären）注册了专利保护。而在产品包装上，则印有脖子上系一根红丝带的小熊图案。</p>
+<p>
+不知是巧合还是刻意为之，瑞士莲公司每到圣诞季都会推出一款金箔纸包装的泰迪熊巧克力，熊的脖子上也系着一根红丝带。这场关于专利权的官司已经打了很多年，在争到联邦法院这一最高级别之前，更低的地方级别法院有的会判橡皮糖熊赢，有的会判巧克力熊赢。此前，科隆州立高级法院驳回了哈里波的诉讼，认为瑞士莲没有侵犯其商标权。哈里波不服判决，继续告到联邦法院，如今这桩官司终于告一段落。</p>
+<p>
+联邦法院认为，哈里波方面提出的瑞士莲"误导消费者"，利用小熊糖的知名度为自己的产品做广告的说法不能成立。毕竟巧克力熊和水果软糖熊之间的区别还是蛮大的，消费者不至于把两者弄混淆。因此，瑞士莲公司可以继续销售这种包着金箔纸的巧克力熊。</p>
+<p>
+汉堡的商标法专家阿尔布莱希特（Carsten Albrecht）对"商报"在线版（Handelsblatt.de）表示，联邦法院作出了一个"理性的判决"。因为哈里波显然是试图将之前注册的商标名称专利权扩大到产品形态上--并且没有在事前作出任何商标法方面的行为去保障其形态方面的专利。法院的判决有利于防止未来有更多拥有商标专利权的公司以产品的形态为工具去搞市场垄断。</p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GbDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众造假丑闻 总裁文德恩可能被重罚</a>
 </h2>
 <p>
@@ -327,7 +344,7 @@ rechts
 法新社指出，在中国设立完工中心意味着波音正在将其战略重心转移至其重要市场。波音的欧洲竞争对手空客已经在天津设立了中程A320客机的总装线，并且计划开设A330客机的完工和交付中心。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GapU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国财新PMI初值降至6年半最低</a>
 </h2>
@@ -900,66 +917,6 @@ rechts
 马森说，在过去3个月，在德国生活的萨拉菲分子人数明显上升，从6月份的7500人上升至如今的7900人。另外，740名伊斯兰分子离开了德国，前往叙利亚、伊拉克的战区，其中妇女约占20%。大约250名之前离境的伊斯兰分子如今又返回了德国，其中超过70人被发现曾参加作战。大约120名离境的伊斯兰分子已在叙利亚、伊拉克丧生。</p>
 <p>
 此外，难民问题也要求联邦宪法保护局增加对德国右翼极端势力的关注。马森称，有暴力倾向的右翼极端分子、足球流氓和愤怒民众所组成的混合群体的抗议活动，非常可能会造成紧张升级。此外，左翼极端分子方面抗议的影响也不容忽视。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">经合组织预计今年欧洲难民数创纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）经合组织（OECD）周二（9月22日）发布的一份调查显示， 15岁以上的尼日利亚人中，有44%的人希望长期移居国外。这个比例在阿尔巴尼亚是39%、塞内加尔37%、 叙利亚为31％。几乎在所有的这些国家，希望移民到国外的人首选的前三个移民目的地至少有一个是欧盟国家。</p>
-<p>
-另外，这份研究也指出，目前还有许多等待前往最终目的地的难民。比如停滞在土耳其的许多难民。目前土耳其生活着大约200万叙利亚难民。另外还有大约30万来自阿富汗、伊拉克和巴基斯坦的难民，他们等待着进入欧盟的机会。另有超过110万叙利亚人逃到时局愈发不稳的黎巴嫩。</p>
-<p>
-经合组织的移民问题专家利比希（Thomas Liebig）表示："2015年，德国将迎来创纪录的避难者，这种说法也适合整个欧洲。"他指出，今年将有大约100万难民在欧洲递交庇护申请，其中大约有40万至45万人的申请会得到批准。</p>
-<p>
-涌进德国的难民数字大约会在80万左右。</p>
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18722361">
-
-<input type="hidden" name="player_id" id="player_id_Video18722361" value="18722361"><input type="hidden" name="player_type" id="player_type_Video18722361" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18722361" value="1"><input type="hidden" name="is_old" id="is_old_Video18722361" value="false"><input type="hidden" name="file_name" id="file_name_Video18722361" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18722361" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18722361" value="127"><input type="hidden" name="file_duration" id="file_duration_Video18722361" value="127"><input type="hidden" name="display_date" id="display_date_Video18722361" value=""><input type="hidden" name="media_title" id="media_title_Video18722361" value="冒险穿越边境"><input type="hidden" name="linked_title" id="linked_title_Video18722361" value=""><input type="hidden" name="preview_image" id="preview_image_Video18722361" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18722361" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>冒险穿越边境</h2>
-</div>
-</div>
-</div>
-</div>
-</div> <p>
-根据以往的经验，通常来讲，欧洲国家能够在5至6年内为大部分难民
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%B0%B1%E4%B8%9A%E5%B8%82%E5%9C%BA%E4%B8%8A%E7%9A%84%E6%9C%BA%E4%BC%9A/a-18723118">安排工作</a>
-。这项工作的进展速度与劳工市场的情况以及国家的融合政策相关。他说："难民儿童能够早日上学，成年人尽快找到工作，都能对难民的长期融合起到积极的作用。"</p>
-<p>
-经合组织秘书长古里亚(Angel Gurría)在巴黎公布这项2015年移民报告时表示："欧洲有过这方面的经验并且拥有应对能力。……难民的数字是巨大的，但是他们会抵达欧洲，因此，融合问题异常重要。"</p>
-<p>
-德国《明镜在线》（Spiegel-Online）本周二的一篇文章总结了这份报告的几个重要调查结果，文章指出，难民的逃亡路线前所未有的长。越来越多的人经由地中海东部抵达欧洲。他们的主要目的地是德国。去年有2.4万无人陪伴的未成年人在欧盟境内递交了庇护申请，占去年递交庇护申请人数的约4%。</p>
-<p>
-该文章还指出，为了能让难民尽快融入社会，接收难民的国家须给难民提供语言课程和技能培训课程。</p>
 
 </p>
 <p>
