@@ -84,19 +84,19 @@
 </h2>
 <p>SPAM 这种平衡也是对的//@腾龙布雨://@朱孝顶律师: //@徐昕: //@陈业文新大都: 岂能同日而语。这么比较不科学。//@李不白的店:[衰]<br><br>RE: 天佑：习和教皇同天抵达美国。一个到达时地方官员在机场迎候，一个在机场受到总统全家和副总统夫妇迎接。<br><img src="http://ww3.sinaimg.cn/large/4c808cbdgw1ewc3vvjfsnj20hs0bsdh3.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890175698388695" target="freeweibo-mirror">善麻将之术，喜推倒重来，成王败寇，愿赌服输，永无进步。</a>
 </h2>
 <p>善麻将之术，喜推倒重来，成王败寇，愿赌服输，永无进步。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890174767019039" target="freeweibo-mirror">回复@陈业文新大都:呵呵，业文兄，博主的这一帖，黑得确实欠水…</a>
 </h2>
 <p>回复@陈业文新大都:呵呵，业文兄，博主的这一帖，黑得确实欠水准[哈哈] //@陈业文新大都:回复@中殷:即使同时抵达一个城市，总统必须礼遇教皇。美国80%以上人口是基督徒吧？ //@陈业文新大都:岂能同日而语。这么比较不科学。 //@李不白的店:[衰]<br><br>RE: 天佑：习和教皇同天抵达美国。一个到达时地方官员在机场迎候，一个在机场受到总统全家和副总统夫妇迎接。<br><img src="http://ww3.sinaimg.cn/large/4c808cbdgw1ewc3vvjfsnj20hs0bsdh3.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890173060002869" target="freeweibo-mirror">每次我遇到重庆人都会问现在与以前的对比，街道上的治安岗没了，…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>天佑：习和教皇同天抵达美国。一个到达时地方官员在机场迎候，一个在机场受到总统全家和副总统夫妇迎接。<br><img src="http://ww3.sinaimg.cn/large/4c808cbdgw1ewc3vvjfsnj20hs0bsdh3.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890154433760677" target="freeweibo-mirror">SPAM  //@安普若-外号安校长:回复@水城孔府:奇帆说…</a>
 </h2>
