@@ -99,7 +99,7 @@
 </h2>
 <p>“无车日”当天，很多在限行范围的车辆依然“招摇过市”，有些地方还发生挤不上公交车现象，“无车日”的收效甚微。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
 </h2>
