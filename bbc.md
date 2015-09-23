@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
+</h2>
+<p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
 </h2>
 <p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_speech" target="bbc-mirror">习近平：中美冲突对抗将引发全球灾难</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
 </h2>
 <p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
-</h2>
-<p>德国VW大众汽车公司说，大众汽车“排放丑闻”涉及世界各地1千100万辆VW汽车。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
