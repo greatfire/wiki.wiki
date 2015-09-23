@@ -46,7 +46,7 @@
 即便峰会难以克服分歧、达成一致，至少要保障资金到位。联合国难民署和粮农组织在今后３个月里急需10亿欧元，以保证为土耳其、黎巴嫩和约旦境内的难民提供生活必需品。由于资金短缺，一些难民营已经降低了食品配给标准，这也是促使许多叙利亚难民踏上前往欧洲之路的原因。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gbwh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丢"帅"保车 德国大众总裁文德恩辞职</a>
 </h2>
@@ -251,7 +251,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gbca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“两熊相争”，瑞士莲胜诉</a>
 </h2>
@@ -410,7 +410,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼称中方飞机做出“不安全”动作</a>
 </h2>
@@ -452,7 +452,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gazo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙古与西方融合与碰撞 音乐魔术师创造新殿堂</a>
 </h2>
