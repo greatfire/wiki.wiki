@@ -81,7 +81,7 @@
 </h2>
 <p>抵达美国西雅图访问的中国国家主席习近平说，中国坚决捍卫网络安全；中美一旦陷入冲突，将引发全球灾难。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_us_china_briefing" target="bbc-mirror">华盛顿强调网络安全迎接习近平到访</a>
 </h2>
