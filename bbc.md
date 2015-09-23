@@ -21,7 +21,7 @@
 </h2>
 <p>正在中国访问的英国财政大臣奥斯本对BBC说，英国欢迎更多的中国学生到英国来，并且计划让更多的英国学生学习中文。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_house_of_cards_china" target="bbc-mirror">习近平美国谈《纸牌屋》引发中国网友热议</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>北京当局对进入大陆的台湾民众实施新式卡式台胞证，而台行政院长宣称看报才知道此事，这件事引起台湾民众抗议。台联党青年军前往总统官邸抗议，被在场众多的警察与安全人员逮捕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
 </h2>
@@ -68,6 +68,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
 </h2>
 <p>德国VW大众汽车公司的高级主管今天（23日）召开紧急会议，讨论如果对应大众汽车“排放丑闻”造成的震荡。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">VW大众汽车公司总裁文德恩宣布辞职</a>
+</h2>
+<p>德国VW大众汽车公司“排放丑闻”越闹越大之际，公司总裁文德恩星期三（9月23日）宣布辞职。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_visit" target="bbc-mirror">习近平“顶着经济逆风”在西雅图“软着陆”</a>
 </h2>
 <p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_speech" target="bbc-mirror">习近平：中美冲突对抗将引发全球灾难</a>
-</h2>
-<p>抵达美国西雅图访问的中国国家主席习近平说，中国坚决捍卫网络安全；中美一旦陷入冲突，将引发全球灾难。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
