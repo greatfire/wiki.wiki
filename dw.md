@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gbca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“两熊相争”，瑞士莲胜诉</a>
 </h2>
@@ -224,7 +224,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼称中方飞机做出“不安全”动作</a>
 </h2>
@@ -266,7 +266,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gazo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙古与西方融合与碰撞 音乐魔术师创造新殿堂</a>
 </h2>

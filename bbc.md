@@ -93,7 +93,7 @@
 </h2>
 <p>自1979年邓小平访美起，历届中国领导人在中美关系正常化后曾多次出访美国，习近平访美是这幅历史图册的最新一页。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>
