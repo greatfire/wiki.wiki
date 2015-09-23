@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gool.wang/"
+                <!-- <td><a href="http://www.geiso.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
+<li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
     <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
     </ul>
