@@ -45,7 +45,7 @@
 </h2>
 <p>美国官方说，中国的战斗机曾经以“不安全”的方式，在山东外海拦截一架美军侦察机，不过事件尚未定性。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
 </h2>
