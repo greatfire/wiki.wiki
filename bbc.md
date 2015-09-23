@@ -45,7 +45,7 @@
 </h2>
 <p>北京当局对进入大陆的台湾民众实施新式卡式台胞证，而台行政院长宣称看报才知道此事，这件事引起台湾民众抗议。台联党青年军前往总统官邸抗议，被在场众多的警察与安全人员逮捕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
 </h2>

@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.dodosou.com/"
+                <!-- <td><a href="http://www.geiso.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+<li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
     <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     </ul>
