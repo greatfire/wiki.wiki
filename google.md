@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://gg.wen.lu/"
+                <!-- <td><a href="https://g.searcher.top/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+<li><a href="https://guge.in/">https://guge.in/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
-    <li><a href="https://gs.awei.me/">https://gs.awei.me/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
+    <li><a href="https://gg.wen.lu/">https://gg.wen.lu/</a></li>
+    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
     </ul>
