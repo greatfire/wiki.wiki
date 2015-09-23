@@ -57,7 +57,7 @@
 </h2>
 <p>美国国务卿克里呼吁俄国帮助结束叙利亚内战，并称俄近来增兵目的是保卫现有基地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_seattle_welcome_protest" target="bbc-mirror">习近平在西雅图面对欢迎与抗议</a>
 </h2>
