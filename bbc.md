@@ -33,7 +33,7 @@
 </h2>
 <p>罗马教皇方济抵达华盛顿，开始访美行程。奥巴马等最高领导人亲往机场迎接。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_pope_cuba_tenderness" target="bbc-mirror">罗马教皇吁古巴人“柔和革命”</a>
 </h2>
