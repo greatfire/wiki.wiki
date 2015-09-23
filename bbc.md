@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_visit" target="bbc-mirror">习近平“顶着经济逆风”在西雅图“软着陆”</a>
+</h2>
+<p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_speech" target="bbc-mirror">习近平：中美冲突对抗将引发全球灾难</a>
+</h2>
+<p>抵达美国西雅图访问的中国国家主席习近平说，中国坚决捍卫网络安全；中美一旦陷入冲突，将引发全球灾难。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_us_china_briefing" target="bbc-mirror">华盛顿强调网络安全迎接习近平到访</a>
+</h2>
+<p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
 <p>美国国务卿克里呼吁俄国帮助结束叙利亚内战，并称俄近来增兵目的是保卫现有基地。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
 </h2>
 <p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150922_hkreview_milk" target="bbc-mirror">香港观察：“限奶令”关闭了“购物天堂”的大门</a>
-</h2>
-<p>“限奶令”关闭了“购物天堂”的大门，成为香港史上最愚蠢的行政干预。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150922_fooc_japan_robot" target="bbc-mirror">记者来鸿：亲密接触超仿真日本美女</a>
-</h2>
-<p>这位美女爱说爱笑爱逗人，很可人意，可惜……记者在日本走访革命弄潮儿，展望人和机器人共存的未来世界。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_uk_osborne_china_speech" target="bbc-mirror">英财相上海演说：“英中携手打造黄金十年”</a>
-</h2>
-<p>英国内阁财政大臣奥斯本周二（22日）下午在上海证券交易所发表讲话，提到“英国与中国携手打造黄金十年”以及英国在未来如何成为中国“在西方最好的贸易伙伴”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
