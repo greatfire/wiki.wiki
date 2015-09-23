@@ -75,7 +75,7 @@
 </h2>
 <p>罗马教皇方济各在结束古巴四天访问前的弥撒上，呼吁古巴人进行“柔和革命”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_uk_refugees_syrians_arriving" target="bbc-mirror">英国接收第一批叙利亚难民已经抵达</a>
 </h2>
