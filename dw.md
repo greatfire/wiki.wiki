@@ -46,7 +46,7 @@
 但这并不能成为犯错误的借口，大众必须尽快解释清楚。因为汽车工业在未来的十到二十年间将会经历一场惊人的科技变革，也许甚至是一场技术革命。德国汽车制造商肯定希望在创新的行列中继续扮演领头羊角色。<br><br><strong> </strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gats?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">WADA联手中国打击禁药</a>
 </h2>
@@ -196,7 +196,7 @@ rechts
 习近平还强调，中国经济目前正在快速发展的道路上继续前进，北京将致力于推进金融改革，进一步开放中国经济。他在第三届中美省州长论坛上表示，在开放经济的进程中，中国不会走回头路。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gam0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总裁出面道歉 否认辞职</a>
 </h2>
