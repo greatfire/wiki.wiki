@@ -229,7 +229,7 @@
 <em>王凡、叶宣对本文亦有贡献</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GajT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟内政部长通过难民再分配方案</a>
 </h2>
@@ -450,7 +450,7 @@
 捷孚凯全球金融服务部主任亚历山大·策（Alexander Zeh）解释道："在那些由国家资助养老保险体系的国家，比如很多欧洲国家都是如此，人们事实上对于退休之后的生活水平的乐观程度不如其它没有政府资助养老保险的国家，比如美国。此外，德国人也渐渐意识到，随着人口的老龄化，国家补贴的养老金长期来看不足以维持人们所期望的生活水平。相反，由于美国人从年轻的时候就深知，等到年老之时无法指望国家提供财政支持，所以他们很早就开始为养老存钱。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GaW2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国实际薪资创7年来最高涨幅</a>
 </h2>
