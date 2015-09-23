@@ -39,7 +39,7 @@
 </h2>
 <p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_osborne_china_student" target="bbc-mirror">视频：英国政府表示欢迎更多的中国学生</a>
 </h2>
@@ -93,25 +93,25 @@
 </h2>
 <p>中国《财新》周三（23日）公布中国9月份PMI制造业采购经理指数初值报47，创2009年3月以来的最低值。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150923_coc_china_car-free-day" target="bbc-mirror">大家谈中国：“无车日”的丰满理想与骨感现实</a>
 </h2>
 <p>“无车日”当天，很多在限行范围的车辆依然“招摇过市”，有些地方还发生挤不上公交车现象，“无车日”的收效甚微。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
 </h2>
 <p>德国VW大众汽车公司的高级主管今天（23日）召开紧急会议，讨论如果对应大众汽车“排放丑闻”造成的震荡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">VW大众汽车公司总裁文德恩宣布辞职</a>
 </h2>
 <p>德国VW大众汽车公司“排放丑闻”越闹越大之际，公司总裁文德恩星期三（9月23日）宣布辞职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
 </h2>
