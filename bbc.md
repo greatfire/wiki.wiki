@@ -35,11 +35,17 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_gal_china_usa_visit_history" target="bbc-mirror">图辑：牛仔帽、吉他与历届中国领导人访美</a>
+</h2>
+<p>自1979年邓小平访美起，历届中国领导人在中美关系正常化后曾多次出访美国，习近平访美是这幅历史图册的最新一页。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>
 <p>美国西部城市西雅图成为习近平访美第一站。习近平受到了当地团体的欢迎，也有法轮功和西藏流亡组织团体进行抗议。第一天的访问结束后，中美签下第一份大单，美国波音公司将向中国出售300架飞机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_us_boeing" target="bbc-mirror">习近平访美：波音签订单　中国建完工中心</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平抵达西雅图 开始访美行程</a>
 </h2>
 <p>中国国家主席习近平抵达西雅图，开始访美行程。黑客、南海和经济将为领袖峰会重点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
-</h2>
-<p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
