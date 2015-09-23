@@ -122,7 +122,7 @@
 </h2>
 <p>热衷尝鲜新科技的日本，仍痴迷CD。保护主义商业环境使日本对数字业务存疑，乐迷也不改对收藏品的钟爱。但在全球唱片业大缩水的形势下，日本音乐行业或将面临重创。                    Hiroyuki Ito for The New York Times                    东京，工程师鲤沼公明拿着他在Tower Records买的CD。“我一个月买3张CD左右，”他说。                    东京——音乐市场在世界各地普遍都转向下载和流媒体播放。但在日本，CD却仍然大行其道。在下着毛毛雨的一个周日下午，淘儿唱片(Tower Records)的旗舰店...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150921/cc21greece/" target="nyt-mirror">希腊总理齐普拉斯赢得连任（英文）</a>
 </h2>
