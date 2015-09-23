@@ -27,7 +27,7 @@
 </h2>
 <p>美国官方说，中国的战斗机曾经以“不安全”的方式，在山东外海拦截一架美军侦察机，不过事件尚未定性。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
 </h2>
