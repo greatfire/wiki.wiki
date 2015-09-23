@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
+</h2>
+<p>BBC中文网记者蒙克在西雅图当地观察习近平访问西雅图时人们的反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_letter_liuxiaobo" target="bbc-mirror">12名诺贝尔和平奖得主呼吁释放刘晓波</a>
+</h2>
+<p>包括南非的图图大主教、流亡西藏精神领袖达赖喇嘛在内的12名诺贝尔和平奖得主联署公开信，要求释放刘晓波。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_russia_tsar_investigation" target="bbc-mirror">俄国重开调查沙皇一家被谋杀案</a>
 </h2>
 <p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_ai_weiwei_london_exhibition" target="bbc-mirror">特写：艾未未伦敦展“为了忘却的纪念”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
 </h2>
 <p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_gal_china_usa_visit_history" target="bbc-mirror">图辑：牛仔帽、吉他与历届中国领导人访美</a>
-</h2>
-<p>自1979年邓小平访美起，历届中国领导人在中美关系正常化后曾多次出访美国，习近平访美是这幅历史图册的最新一页。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
-</h2>
-<p>美国西部城市西雅图成为习近平访美第一站。习近平受到了当地团体的欢迎，也有法轮功和西藏流亡组织团体进行抗议。第一天的访问结束后，中美签下第一份大单，美国波音公司将向中国出售300架飞机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
