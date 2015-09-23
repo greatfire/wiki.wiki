@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
+</h2>
+<p>德国VW大众汽车公司的高级主管今天（23日）召开紧急会议，讨论如果对应大众汽车“排放丑闻”造成的震荡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
 </h2>
 <p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>香港民主党创党主席李柱铭及学民思潮召集人黄之锋现正身处美国出席活动，但他们未获白宫官员会面，或与中国国家主席习近平访美之行有关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_bi_chongjiang_dismiss" target="bbc-mirror">季建业案审判长“涉嫌违纪”被免职</a>
 </h2>
 <p>中国官方消息称，曾在原南京市长季建业受贿案审讯中担任审判长的毕崇江被所属的市级纪委免职。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_eu_migrants_relocation" target="bbc-mirror">欧盟通过重新安置12万移民计划</a>
 </h2>
 <p>欧盟各国内政部长以多数决方式通过一项在欧洲各国分配12万名中东移民的协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150922_vid_obama_fake" target="bbc-mirror">视频：讲假英语的假奥巴马</a>
-</h2>
-<p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
