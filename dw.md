@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gbwh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丢"帅"保车 德国大众总裁文德恩辞职</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 周三(9月23日)傍晚，现年68岁的文德恩(Martin Winterkorn)对媒体表示：“对于这些天发生的事情，我感到非常震惊。大众集团发生如此严重的错误，令我无言以对。”<br><br>
+文德恩还说，作为总裁，他愿意承担这起尾气数据造假事件的责任。也因此，他请求大众集团监事会终止其总裁职务。文德恩还强调，“尽管我认为我没有犯错，但为了企业的利益，我做出(辞职)这一步骤。”他指出，大众集团“需要一个崭新的开始，其中也包括人事方面的变化，而我的辞职则为此铺平了道路。”</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%80%A0%E5%81%87%E4%B8%91%E9%97%BB-%E6%80%BB%E8%A3%81%E6%96%87%E5%BE%B7%E6%81%A9%E5%8F%AF%E8%83%BD%E8%A2%AB%E9%87%8D%E7%BD%9A/a-18732677" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众造假丑闻 总裁文德恩可能被重罚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国大众汽车公司因尾气排放值作假吃上官司。不仅大众汽车公司，而且公司总裁文德恩可能也须承担法律后果。美国司法机构最近颁布新法规，对违法公司的负责人严厉追究刑事责任。
+(23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%80%BB%E8%A3%81%E5%87%BA%E9%9D%A2%E9%81%93%E6%AD%89-%E5%90%A6%E8%AE%A4%E8%BE%9E%E8%81%8C/a-18730944" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众总裁出面道歉 否认辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众汽车因尾气排放值作假丑闻面临巨大压力。总裁文德恩周二通过视频向公众道歉，但否认他要辞职的消息。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%81%9C%E5%94%AE%E6%9F%B4%E6%B2%B9%E8%BD%A6-%E8%82%A1%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%80%BE20/a-18727167" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众停售柴油车 股价暴跌逾20%</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被指操纵汽车废气排放数据的大众集团已叫停多种型号柴油汽车在美国的销售。受"作弊门"影响，本周一，这家德国汽车制造商股票暴跌，该集团总裁也面临着下课的呼声。 (21.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%89%BF%E8%AE%A4%E5%9C%A8%E7%BE%8E%E6%93%8D%E7%BA%B5%E5%BA%9F%E6%B0%94%E6%8E%92%E6%94%BE%E6%95%B0%E6%8D%AE/a-18726305" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众承认在美操纵废气排放数据</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众面临上百亿美元的罚款以及难以估量的形象损失。大众总裁文德恩宣布，将对美国环保局有关大众对汽车尾气排放作假的指控进行全面调查。 (21.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E6%96%87%E5%BE%B7%E6%81%A9%E5%BF%85%E9%A1%BB%E8%B5%B0%E4%BA%BA/a-18728881" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：大众丑闻—文德恩必须走人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在美操纵尾气排放数据的丑闻被曝光后，外界对大众的不满日益高涨。批评的靶心是大众总裁文德恩。德国之声评论员Thomas Neufeld认为他引咎辞职是不可避免的事情。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国的金牌产业不容有失</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众丑闻不应该让整个汽车行业的形象蒙受损失。德国之声评论员认为，对于很多国家来说，汽车制造业都具有举足轻重的地位，但对于德国来说又格外重要。 (23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>谁来接班？</strong><br><br>
+几天来，大众集团的股价一路下挫。而文德恩的辞职，可谓这场风波的一个高潮。但这并不能为此事画上一个句号。大众集团监事会周五将在总部沃尔夫斯堡召开会议，宣布继任者提名人选。而如果没有这场造假丑闻，周五的会议上，文德恩的合同延长本来是板上钉钉的事。<br><br>
+现在，外界围绕继任者人选的猜测已然甚嚣尘上。奥迪总裁施塔德勒(Rupert Stadler)、大众品牌总监迪斯(Herbert Diess)、大众卡车业务主管兰施勒(Andreas Renschler)都有可能。内部人事还透露，保时捷总裁穆勒(Matthias Müller)也有望出任大众总裁。在不久前的大众权力内斗中，曾经的集团“教父”皮耶希(Ferdinand Piëch)一度希望用穆勒来取代文德恩。</p>
+<p>
+<strong>一年之内 两场危机</strong><br><br>
+就在一天前，大众集团还曾辟谣称文德恩不会辞职。不过，据德新社获得的内部消息，文德恩在监事会会议上确实斗争到了最后一刻。但正如监事会临时主席胡伯尔(Berthold Huber)所说，大众集团需要一个“值得信赖的新起点”。胡伯尔同时也表示，“我们坚信，文德恩博士对尾气数据造假一事不知情。”内部人士则透露说，文德恩作为研发部门的最高主管，本不可能不知道数据造假一事的。<br><br>
+五个月前的大众权力内斗中，文德恩尚且得到了一些公众人物的表态支持。而这一次面对大众集团有史以来最严重的危机，几乎没有人再力挺文德恩。不过，与几个月前皮耶希被扫地出门时的冷酷不同，此次文德恩辞职，监事会对他作出了许多赞扬。胡伯尔说：“我们非常赞赏文德恩在这个艰难时刻勇于担当责任、从而向外界释出了一个清晰的信号。”下萨克森州政府也拥有大众集团的大量股份。监事会成员、州长魏尔(Stephan Weil)表示，在文德恩的带领下，德国大众成为了一个世界级企业。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18735451/18729576" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18729576_404,00.jpg" alt="Deutschland Volkswagen Abgasuntersuchung" title="大众集团承认，在1100万辆柴油车上，安装了作弊软件，从而在尾气排放数据上造假。"></a>
+<p>大众集团承认，在1100万辆柴油车上，安装了作弊软件，从而在尾气排放数据上造假。</p>
+</div> <p>
+<strong>困难重重</strong><br><br>
+周二晚间，文德恩曾经通过一段视频向公众道歉。在视频中，文德恩看起来非常地孤单无助。他说：“希望大家能够继续信任我们。”德新社报道指出，可以发现文德恩当时的肢体语言已经显示出他丧失了信心。<br><br>
+一星期前，文德恩在法兰克福车展开幕式上，还信心满满地宣布要“重新发明”大众汽车。而现在，集团内部已经传出风声，认为即便文德恩辞职，企业也会在这场危机中面临许多困难。毕竟大众集团的权力结构非常复杂。<br><br>
+集团领导层现在则作出了强硬的姿态。魏尔表示，大众集团将起诉造假事件的相关负责人。可以说，这是一种象征性的表态——不论是美国还是德国，司法机关早已启动了调查程序。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gc8F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国媒体看习近平访美</a>
 </h2>
 <p>
@@ -792,114 +880,6 @@ rechts
 周三，欧盟成员国政府首脑将在布鲁塞尔召开特别峰会。按照欧盟理事会主席图斯克的计划，峰会讨论的焦点将是如何针对贫困、战争等造成难民潮的根源采取措施，以及如何更好地维护欧盟外部边界。</p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaeN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"究竟要谈些啥？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 习近平2012年底掌权以来，已经多次访问美国，而正式国事访问却是第一次。按照行程安排，周二晚间，习近平首先抵达西雅图，与科技产业界的代表进行会晤；而在华盛顿，他还将和总统奥巴马、国务卿克里等人进行会谈。</p>
-<p>
-当前的中美关系受到许多问题的困扰。"其中既有老问题，也有新问题。"郭宪纲是中国国际问题研究院副院长，长年研究美国的外交政策。他在接受德国之声采访时指出，除了已经谈了多年的巨额贸易差额这一老问题，近年来，网络安全、南海争议等问题也越来越频繁地影响中美关系。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BB%8A%E6%97%A5%E8%B5%B4%E7%BE%8E%E8%AE%BF%E9%97%AE-%E5%8C%97%E4%BA%AC%E5%85%88%E9%81%87%E8%A5%BF%E9%9B%85%E5%9B%BE/a-18728636" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平今日赴美访问 北京先遇西雅图 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平本周二启程前往美国进行国事访问。据多家媒体报道，他首先会在西雅图及附近城市会见微软创始人比尔·盖茨等商界领袖和中国社区代表。奥巴马表示他将会与习近平就网络完全问题进行讨论。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%96%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%8D%8F%E8%AE%AE/a-18725247" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美媒：“习奥会”或将签署网络安全协议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>即将上演的“习奥会”在许多观察人士的眼中将是一次“各说各话”的会晤。但就在正式会晤举行之前，《纽约时报》报道称，中美双方领导人此次至少有希望在网络安全保护方面向前迈出一大步。 (20.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B0%86%E9%A6%96%E6%AC%A1%E5%9C%A8%E7%BE%8E%E5%8F%82%E4%B8%8E%E5%BB%BA%E9%80%A0%E9%AB%98%E9%93%81/a-18723283" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业将首次在美参与建造高铁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以中国中车为首的一个企业联合体计划在美国参与修建拉斯维加斯和洛杉矶之间的高速铁路。这是中国企业在美国承建的首个高铁项目。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E6%84%BF%E5%90%8C%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA/a-18719815" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国表示愿同美国合作打击网络犯罪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平访美在即，包括网络安全、司法合作等在内的话题届时将成为两国领导人会晤时的重点。 (17.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E7%BE%8E%E6%97%A5%E6%9C%9F%E5%B7%B2%E5%AE%9A-%E4%B8%A4%E5%A4%A7%E8%AE%AE%E9%A2%98%E6%80%8E%E4%B9%88%E8%B0%88/a-18716861" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平访美日期已定 两大议题怎么谈？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中美两国政府正式宣布中国国家主席习近平确切的访美行程。白宫方面表示，美国总统奥巴马将于9月25日举行国宴欢迎习近平及夫人彭丽媛对美国进行国事访问。 (16.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>网络安全争端</b> <b>有望达成共识？</b></p>
-<p>
-白宫方面对这一话题非常关切。就在9月初，美国政府发言人厄内斯特(Josh Earnest)表示，总统奥巴马将在习近平访美期间向后者亲自表达其对网络安全问题的担忧；美方也有意将网络安全作为习近平国事访问期间的核心议题。</p>
-<p>
-去年以来，美方已经多次指责中国黑客入侵美国政府以及企业的计算机网络系统。今年4月，更是有消息称，中国黑客曾窃取超过2000万份美国政府人事档案。不过，北京方面却一直否认这些指控，并且强调中方其实也是黑客袭击的受害者。</p>
-<p>
-不过，郭宪纲认为，中方强调自己是受害者，便意味着中美两国在这个话题上依然有深入探讨的空间。郭宪纲还特别提到了前不久，主管安全事务的中共中央委员孟建柱先行前往美国，与美国国家安全顾问赖斯就网络安全展开了磋商。新华社随后报道称，孟建柱访美期间两国"达成了重要一致"。</p>
-<p>
-而据《纽约时报》周末的报道，美中两国目前正在力争就网络安全达成一份协议，互相允诺在和平时期不攻击对方的重要基础设施。该报还透露，这份协议可能并不涵盖针对企业或者个人的网络袭击。</p>
-<p>
-基辛格美中关系研究所所长戴博(Robert Daly)也在接受德国之声采访时表示，短期内，美中两国难以解决网络安全争端。"这毕竟是一个艰难的话题。不过在中期内，我对此则相对乐观一些。"</p>
-<p>
-<b>新型大国关系</b> <b>美方不愿买账</b></p>
-<p>
-这一概念，早在习近平出任中共总书记之前就已经提出。而近期，随着习近平访美日程临近，中国媒体更是反复炒作中美两国间的"新型大国关系"。但是，戴博认为，奥巴马兴许会出于礼貌，在习近平访问期间谈及一次"新型大国关系"，以便"不让中方感到受侮辱"。戴博指出，这一概念包含着这样的含义，即美中两国不能成为敌人，因此双方应当以新的方式相处。"所以我们理解习近平提出这一概念的动机是积极的。但这太中国化了，美国不这样做事。"</p>
-<p>
-戴博认为，中国人喜欢"提法"、"方案"，先是很模糊的，然后再慢慢填进内容。"美国不习惯这样的行事方式。"</p>
-<p>
-不过，在中国国际政治学者郭宪纲眼中，美方不欢迎"新型大国关系"可不仅仅是文化差异的问题，而是因为"美国人还不习惯中方也逐渐开始拥有话语权"。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18570509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国将“九段线”内视作历史水域、“自古以来的领土”。"></a>
-<p>中国将“九段线”内视作历史水域、“自古以来的领土”。</p>
-</div> <p>
-<b>事关核心利益</b> <b>谁也不肯让步</b></p>
-<p>
-郭宪纲指出，新型大国关系的要素就是"相互尊重、合作共赢"，因此，美方是否能接受这一概念并不重要，"关键是今后中美两国能够切实地在相互尊重、合作共赢的条件下发展双边关系。"</p>
-<p>
-然而，理论和现实总是有差距。大国之间有合作共赢，也有双方都不愿意让步的核心利益。比如在南海岛礁争议上，中国方面就毫不隐晦地将南海九段线内视作"自古以来的领土"，而其在南海岛礁上大兴土木的行为也招致了东南亚邻国以及美国的强烈批评。</p>
-<p>
-郭宪纲对德国之声表示，南海问题本不应当成为中美两国之间的话题，而是应当由中国与邻国自行协商。"美国现在想要介入这场争端，就是出于地缘战略的考虑。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730471/18389799" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18389799_404,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="在永暑礁修建的机场跑道已经接近完工。"></a>
-<p>在永暑礁修建的机场跑道已经接近完工。</p>
-</div> <p>
-而基辛格研究所的戴博则认为，南海问题其实牵涉到了两国各自的核心利益，"而这核心利益在这里互不兼容。"他指出，对于中国而言，"九段线"内事关中国主权，而对美方而言，确保南海的航行自由也同样是绝对的核心利益。</p>
-<p>
-面对这些"新型大国关系"中的"核心利益"分歧，郭宪纲认为，如何管控这些分歧、避免摩擦升级，将是今后一段时间内，中美关系面临的最大挑战。这位国际政治学者呼吁，中美两国亟需建立一套有效的分歧管控机制，"否则冲突升级成擦枪走火都有可能。"</p>
-<p>
-<em>王凡、叶宣对本文亦有贡献</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
