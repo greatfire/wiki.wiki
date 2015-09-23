@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_russia_tsar_investigation" target="bbc-mirror">俄国重开调查沙皇一家被谋杀案</a>
+</h2>
+<p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
 <p>保持了很长时间沉默的中国维权律师高智晟说，在被当局拘押期间，他曾经受到酷刑虐待而且被关在单人牢房中。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150923_fifa_esquivel" target="bbc-mirror">国际足联腐败调查：瑞士将引渡一高官</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>
 <p>美国西部城市西雅图成为习近平访美第一站。习近平受到了当地团体的欢迎，也有法轮功和西藏流亡组织团体进行抗议。第一天的访问结束后，中美签下第一份大单，美国波音公司将向中国出售300架飞机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_us_boeing" target="bbc-mirror">习近平访美：波音签订单　中国建完工中心</a>
-</h2>
-<p>中国与美国签下习近平国事访问期间的首份大单，波音公司将向中国出售300架飞机，并在中国建设“完工中心”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
