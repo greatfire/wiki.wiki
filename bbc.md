@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_tw_china_card_protests" target="bbc-mirror">卡式台胞证上路在台引起抗议</a>
+</h2>
+<p>北京当局对进入大陆的台湾民众实施新式卡式台胞证，而台行政院长宣称看报才知道此事，这件事引起台湾民众抗议。台联党青年军前往总统官邸抗议，被在场众多的警察与安全人员逮捕。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
 </h2>
 <p>人权组织国际特赦的一位负责人说，英国政府为了和中国做生意，不仅不顾人权，而且还要显示自己多么地不顾人权。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_xi_seattle_welcome_protest" target="bbc-mirror">习近平在西雅图面对欢迎与抗议</a>
 </h2>
 <p>中国国家主席习近平抵达西雅图，受到华人团体欢迎，也面对一些法轮功成员的抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_pope_us_arrival" target="bbc-mirror">罗马教皇方济各展开一周访美行程</a>
-</h2>
-<p>罗马教皇方济抵达华盛顿，开始访美行程。奥巴马等最高领导人亲往机场迎接。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
