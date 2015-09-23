@@ -39,7 +39,7 @@
 </h2>
 <p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_speech" target="bbc-mirror">习近平：中美冲突对抗将引发全球灾难</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国内政部表示，政府承诺接纳的2万名叙利亚难民中的第一批已经入境。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_china_us_xi_arrival" target="bbc-mirror">习近平即将抵达西雅图开始访美行程</a>
 </h2>
