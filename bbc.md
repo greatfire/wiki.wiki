@@ -57,7 +57,7 @@
 </h2>
 <p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
