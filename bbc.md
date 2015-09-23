@@ -87,7 +87,7 @@
 </h2>
 <p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_caixin_pmi" target="bbc-mirror">财新中国制造业PMI创新低引发全球担忧</a>
 </h2>
