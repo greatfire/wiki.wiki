@@ -63,7 +63,7 @@
 </h2>
 <p>自1979年邓小平访美起，历届中国领导人在中美关系正常化后曾多次出访美国，习近平访美是这幅历史图册的最新一页。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>香港民主党创党主席李柱铭及学民思潮召集人黄之锋现正身处美国出席活动，但他们未获白宫官员会面，或与中国国家主席习近平访美之行有关。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_bi_chongjiang_dismiss" target="bbc-mirror">季建业案审判长“涉嫌违纪”被免职</a>
 </h2>
 <p>中国官方消息称，曾在原南京市长季建业受贿案审讯中担任审判长的毕崇江被所属的市级纪委免职。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>抵达美国西雅图访问的中国国家主席习近平说，中国坚决捍卫网络安全；中美一旦陷入冲突，将引发全球灾难。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_us_china_briefing" target="bbc-mirror">华盛顿强调网络安全迎接习近平到访</a>
 </h2>
