@@ -99,7 +99,7 @@
 </h2>
 <p>中国官方消息称，曾在原南京市长季建业受贿案审讯中担任审判长的毕崇江被所属的市级纪委免职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
 </h2>
