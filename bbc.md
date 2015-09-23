@@ -21,7 +21,7 @@
 </h2>
 <p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
 </h2>
