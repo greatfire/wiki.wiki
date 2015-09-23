@@ -75,7 +75,7 @@
 </h2>
 <p>人权组织国际特赦的一位负责人说，英国政府为了和中国做生意，不仅不顾人权，而且还要显示自己多么地不顾人权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150923_press_osborne" target="bbc-mirror">英媒：奥斯本不顾一切向北京“送秋波”</a>
 </h2>
