@@ -51,7 +51,7 @@
 </h2>
 <p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_caixin_pmi" target="bbc-mirror">财新中国制造业PMI创新低引发全球担忧</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国与美国签下习近平国事访问期间的首份大单，波音公司将向中国出售300架飞机，并在中国建设“完工中心”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
 </h2>
