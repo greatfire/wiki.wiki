@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.guge.link/"
+                <!-- <td><a href="http://go.hibenben.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
     <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
     </ul>

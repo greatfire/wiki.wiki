@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
+</h2>
+<p>香港民主党创党主席李柱铭及学民思潮召集人黄之锋现正身处美国出席活动，但他们未获白宫官员会面，或与中国国家主席习近平访美之行有关。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_bi_chongjiang_dismiss" target="bbc-mirror">季建业案审判长“涉嫌违纪”被免职</a>
+</h2>
+<p>中国官方消息称，曾在原南京市长季建业受贿案审讯中担任审判长的毕崇江被所属的市级纪委免职。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
 </h2>
 <p>世界货币基金组织（IMF）总裁拉加德周二（9月22日）把中国经济放缓列为全球经济正面临的三大风险之一。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
 </h2>
 <p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_taiwan_zhengjie_apologise" target="bbc-mirror">台捷运杀人犯郑捷首度在法庭上道歉</a>
-</h2>
-<p>在台北捷运随机杀人的郑捷在司法二审法庭上首度对被他杀害者家属道歉，他此前在一审已被判处四个死刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
-</h2>
-<p>英国财相奥斯本来到中国股灾“震中”上海振臂一呼，将与中国“紧密团结”，英国媒体各有解读。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
