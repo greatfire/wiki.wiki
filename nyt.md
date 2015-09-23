@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150924/c24nocera/" target="nyt-mirror">经商赔本的政客不是好总统</a>
+</h2>
+<p>在近期的党内候选人辩论中，菲奥里纳和特朗普相互抨击对方的商业表现，又不断抵赖。他们将失败硬说成胜利的品质并不适合做总统。                    Fred R. Conrad/The New York Times                    乔·诺切拉                    我可是个商业迷。上周的共和党总统候选人辩论里，我最喜欢的时刻是，卡莉·菲奥里纳(Carly Fiorina)和唐纳德·特朗普(Donald Trump)争执起他们两人中，究竟谁的经商纪录更差劲的那一段。谈到菲奥里纳在1999年到2005年间执掌的赫赫有名的科技公司惠普(Hewlett...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150924/c24policy/" target="nyt-mirror">这一次，奥巴马怎样对付习近平？</a>
 </h2>
 <p>习近平远比很多白宫官员预想得更强硬，更敢冒险。奥巴马应该针锋相对，摆明立场，还是强调合作，淡化冲突？两种策略他都尝试过，效果都不尽理想。                Ruth Fremson/The New York Times                中国国家主席习近平。美国前国务卿亨利·基辛格在西雅图的接待会上对习近平进行了介绍。                                    Ruth Fremson/The New York Times                    中国国家主席习近平和夫人彭丽媛周二抵达西雅图。                  ...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150923/c23xijinping/" target="nyt-mirror">习近平承诺与美国共同打击网络犯罪</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150922/c22uknuclear/" target="nyt-mirror">英国兴建核电站，欢迎中国公司投资</a>
 </h2>
 <p>英国财政大臣周一访华时宣布，政府将为英格兰一座核电站项目投资20亿英镑。该项目由法国企业主持，也有可能获得中国广核集团和中国核工业集团的支持。伦敦——英国政府周一宣布，将为一座核电站提供20亿英镑（约合198亿元人民币）的国家资助。该核电站计划建在位于英格兰西南的欣克利角(Hinkley Point)。提供财政支持的决定是由正在中国访问的英国财政大臣乔治·奥斯本(George Osborne)宣布的。这似乎是一种建立信心的手段，意在敲定一项酝酿多年的交易，建造英国自1990年代中期以来的第一座核电站。“他们在缓慢推动交易的达成，但这已经花了太长时间了，”安东尼·弗罗加(Antony Frogg...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150922/c22monarchy/" target="nyt-mirror">王权继承问题让泰国君主制来到十字路口</a>
-</h2>
-<p>登基近70年的泰国国王病势沉重，国家面临由谁继承王位的问题之余，也不得不思考君主制的未来。长期以来，泰国君主被奉若神明，军政府强力打击反君主制力量。                Adam Ferguson for The New York Times                曼谷一座商店外的国王肖像。                                    Adam Ferguson for The New York Times                    舒拉·西瓦拉克沙曾因直言不讳地表达涉及国王的言论，而被起诉或逮捕过五次。他说，“你把王室塑造得越神圣，它就...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
