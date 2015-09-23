@@ -63,7 +63,7 @@
 </h2>
 <p>世界货币基金组织（IMF）总裁拉加德周二（9月22日）把中国经济放缓列为全球经济正面临的三大风险之一。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_visit" target="bbc-mirror">习近平“顶着经济逆风”在西雅图“软着陆”</a>
 </h2>
