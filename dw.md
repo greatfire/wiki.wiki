@@ -204,7 +204,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gby2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：曾经共同御敌 如今相互竞争</a>
 </h2>
@@ -269,7 +269,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gbj4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯紧盯美国是否在德部署新型核弹</a>
 </h2>
@@ -304,7 +304,7 @@
 汉堡的商标法专家阿尔布莱希特（Carsten Albrecht）对"商报"在线版（Handelsblatt.de）表示，联邦法院作出了一个"理性的判决"。因为哈里波显然是试图将之前注册的商标名称专利权扩大到产品形态上--并且没有在事前作出任何商标法方面的行为去保障其形态方面的专利。法院的判决有利于防止未来有更多拥有商标专利权的公司以产品的形态为工具去搞市场垄断。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GbDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众造假丑闻 总裁文德恩可能被重罚</a>
 </h2>
@@ -361,7 +361,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb3n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长野健：歌剧很重要</a>
 </h2>
@@ -410,7 +410,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gb9u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民峰会召开在即 欧委会剑指19欧盟国</a>
 </h2>

@@ -32,13 +32,13 @@
 </h2>
 <p>在近期的党内候选人辩论中，菲奥里纳和特朗普相互抨击对方的商业表现，又不断抵赖。他们将失败硬说成胜利的品质并不适合做总统。                    Fred R. Conrad/The New York Times                    乔·诺切拉                    我可是个商业迷。上周的共和党总统候选人辩论里，我最喜欢的时刻是，卡莉·菲奥里纳(Carly Fiorina)和唐纳德·特朗普(Donald Trump)争执起他们两人中，究竟谁的经商纪录更差劲的那一段。谈到菲奥里纳在1999年到2005年间执掌的赫赫有名的科技公司惠普(Hewlett...</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150924/c24policy/" target="nyt-mirror">这一次，奥巴马怎样对付习近平？</a>
 </h2>
 <p>习近平远比很多白宫官员预想得更强硬，更敢冒险。奥巴马应该针锋相对，摆明立场，还是强调合作，淡化冲突？两种策略他都尝试过，效果都不尽理想。                Ruth Fremson/The New York Times                中国国家主席习近平。美国前国务卿亨利·基辛格在西雅图的接待会上对习近平进行了介绍。                                    Ruth Fremson/The New York Times                    中国国家主席习近平和夫人彭丽媛周二抵达西雅图。                  ...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150923/c23xijinping/" target="nyt-mirror">习近平承诺与美国共同打击网络犯罪</a>
 </h2>

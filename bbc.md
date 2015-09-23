@@ -69,7 +69,7 @@
 </h2>
 <p>正在中国访问的英国财政大臣奥斯本对BBC说，英国欢迎更多的中国学生到英国来，并且计划让更多的英国学生学习中文。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_house_of_cards_china" target="bbc-mirror">习近平美国谈《纸牌屋》引发中国网友热议</a>
 </h2>
