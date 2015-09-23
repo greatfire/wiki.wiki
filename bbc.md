@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
+</h2>
+<p>保持了很长时间沉默的中国维权律师高智晟说，在被当局拘押期间，他曾经受到酷刑虐待而且被关在单人牢房中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150923_fifa_esquivel" target="bbc-mirror">国际足联腐败调查：瑞士将引渡一高官</a>
 </h2>
 <p>瑞士司法当局已批准将前委内瑞拉足协主席拉斐尔·埃斯基维尔引渡到美国受审。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>正在中国访问的英国财政大臣奥斯本对BBC说，英国欢迎更多的中国学生到英国来，并且计划让更多的英国学生学习中文。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_house_of_cards_china" target="bbc-mirror">习近平美国谈《纸牌屋》引发中国网友热议</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_us_boeing" target="bbc-mirror">习近平访美：波音签订单　中国建完工中心</a>
 </h2>
 <p>中国与美国签下习近平国事访问期间的首份大单，波音公司将向中国出售300架飞机，并在中国建设“完工中心”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
-</h2>
-<p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
