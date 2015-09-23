@@ -51,7 +51,7 @@
 </h2>
 <p>德国VW大众汽车公司的高级主管今天（23日）召开紧急会议，讨论如果对应大众汽车“排放丑闻”造成的震荡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
 </h2>
