@@ -69,7 +69,7 @@
 </h2>
 <p>肖基国说，他的英语不行，但是他能在表演时讲谁也听不懂的假英语。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150922_vw_emissions_scandal" target="bbc-mirror">大众汽车排放丑闻涉及车辆达1千100万辆</a>
 </h2>
