@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
+</h2>
+<p>世界货币基金组织（IMF）总裁拉加德周二（9月22日）把中国经济放缓列为全球经济正面临的三大风险之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_visit" target="bbc-mirror">习近平“顶着经济逆风”在西雅图“软着陆”</a>
 </h2>
 <p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150922_press" target="bbc-mirror">奥斯本：“英国与中国将紧密团结在一起”</a>
 </h2>
 <p>英国财相奥斯本来到中国股灾“震中”上海振臂一呼，将与中国“紧密团结”，英国媒体各有解读。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_japan_china_us" target="bbc-mirror">习近平访美：日本关注中美新接触</a>
-</h2>
-<p>中国国家主席习近平访美，与美国总统奥巴马会谈将包括哪些内容、中美两个大国新一轮外交会有多少成果，日本已断断续续关注和议论了几周。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
