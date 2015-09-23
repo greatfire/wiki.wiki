@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150923_fifa_esquivel" target="bbc-mirror">国际足联腐败调查：瑞士将引渡一高官</a>
+</h2>
+<p>瑞士司法当局已批准将前委内瑞拉足协主席拉斐尔·埃斯基维尔引渡到美国受审。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_panda_charge" target="bbc-mirror">云南检察院将起诉猎杀大熊猫的三名男子</a>
 </h2>
 <p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_osborne_china_student" target="bbc-mirror">视频：英国政府表示欢迎更多的中国学生</a>
 </h2>
@@ -75,13 +81,13 @@
 </h2>
 <p>中国《财新》周三（23日）公布中国9月份PMI制造业采购经理指数初值报47，创2009年3月以来的最低值。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150923_coc_china_car-free-day" target="bbc-mirror">大家谈中国：“无车日”的丰满理想与骨感现实</a>
 </h2>
 <p>“无车日”当天，很多在限行范围的车辆依然“招摇过市”，有些地方还发生挤不上公交车现象，“无车日”的收效甚微。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
 </h2>
 <p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
-</h2>
-<p>香港民主党创党主席李柱铭及学民思潮召集人黄之锋现正身处美国出席活动，但他们未获白宫官员会面，或与中国国家主席习近平访美之行有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
