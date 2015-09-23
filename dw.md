@@ -17,6 +17,190 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GbDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众造假丑闻 总裁文德恩可能被重罚</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）几天前，美国亚特兰大地方法院判处美国花生酱公司（Peanutbutter Corporation of America）前总裁帕内尔（Stewart Parnell）28年有期徒刑。这是一个令德国大众汽车公司
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%80%BB%E8%A3%81%E5%87%BA%E9%9D%A2%E9%81%93%E6%AD%89-%E5%90%A6%E8%AE%A4%E8%BE%9E%E8%81%8C/a-18730944">总裁文德恩</a>
+（ Martin Winterkorn）和其他高管引以为戒的判决。帕内尔因其公司在2006年和2007年生产的花生酱感染沙门氏菌导致数百人生病，9人死亡被定罪玩忽职守，锒铛入狱。</p>
+<p>
+<b>"</b><b>这确实是一种犯罪行为"</b></p>
+<p>
+美国卡内基国际和平基金会的黛博拉·戈登（ Deborah Gordon）认为，大众的丑闻虽然没有造成人员死亡 ，但是对尾气值作假即属于欺诈行为。大众不仅故意违反美国法律，而且也扭曲竞争。这位华盛顿智囊团的工业专家接着指出："其他的汽车制造商受到损害"。与大众不同的是，其他制造商为使汽车尾气值符合法定标准，要为其汽车进行投资。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18732677/18729576" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18729576_404,00.jpg" alt="Deutschland Volkswagen Abgasuntersuchung" title="大众汽车尾气值作假丑闻轰动全球"></a>
+<p>大众汽车尾气值作假丑闻轰动全球</p>
+</div> <p>
+<b>国际足联丑闻的处理案例</b></p>
+<p>
+美国司法部已就
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470">大众的行为</a>
+是否涉及刑事犯罪着手调查。文德恩和其他大众高层管理人员肯定已经知道现在美国有了新的法规。就在不久前，美国司法部长洛雷塔·林奇（ Loretta Lynch）及其司法部官员刚刚要求瑞士引渡受到腐败指控的几名国际足联高级官员。</p>
+<p>
+9月初，美国司法部颁布新的规定，将严惩企业的违法犯罪行为。新的法规首次将对公司负责人的个人刑事调查凌驾于对公司的调查之上。美国司法部副部长莎莉·Q.耶茨（Sally Q. Yates）说:"公司犯罪是人一手造成的。"</p>
+<p>
+<b>文德恩担心的是什么？</b></p>
+<p>
+美国司法部现在颁布的新规是对持续的批评声做出的回应。长期以来，人们一直抱怨企业丑闻曝光时，往往是只由公司承担责任，而很少像现在的花生酱公司食品卫生一案，直接将公司负责人绳之以法。例如美国通用汽车公司支付9亿美元，了结了对其汽车点火开关缺陷的刑事调查，却没有一位负责人被追究责任，尽管这一技术故障造成至少12人丧生。</p>
+<p>
+美国现在开始对肇事公司主要负责人严加问责，文德恩个人将需要承担哪些刑事责任呢？由于美国的新法规刚刚实施2周，华盛顿范·内斯·菲尔德曼（Van Ness Feldman）律师事务所的佩纳（ Richard A. Penna）对这个问题还难以给出最后答案。他说："这有可能是他们按照新规处理的首批案例之一。""司法部将怎么处理很难说。但是如果我们仔细阅读新规，我相信，（对负责人）严加问责是完全可能的。"</p>
+<p>
+<b>被法院传唤可以想象</b></p>
+<p>
+法律专家佩纳说：指控"文德恩本人对
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%81%9C%E5%94%AE%E6%9F%B4%E6%B2%B9%E8%BD%A6-%E8%82%A1%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%80%BE20/a-18727167">操控尾气值</a>
+知情"，需要有"确凿的证据"。现在将开始对全部过程进行详细调查。"之后将根据所了解的全部情况鉴别哪些人员涉案以及是否追究刑事责任。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18732677/18730376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18730376_404,00.jpg" alt="Deutschland Volkswagen Auspuff Abgase Martin Winterkorn" title="大众总裁文德恩查看汽车底部"></a>
+<p>大众总裁文德恩查看汽车底部</p>
+</div>
+<p>之后，文德恩或者其他大众负责人很有可能会被美国司法部传唤到华盛顿举行听证会。佩纳律师建议，一旦出现这种情况，当事人应该前往。他说，在这个阶段文德恩无须担心被逮捕。对他来说"没有直接的威胁"。</p>
+<p>
+<b>公司、个人可能均被罚款</b></p>
+<p>
+此外，文德恩有可能被美国司法部门课以罚款。卡内基国际和平基金会的黛博拉·戈登认为，不仅大众公司，而且其董事会主席也可能被罚款。她说："我猜想可能会进行个人罚款，甚至被罚全部的附加津贴。"毕竟文德恩通过作假欺骗捞取了经济上的好处。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gb3n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长野健：歌剧很重要</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在担任巴伐利亚国家歌剧院音乐总监7年之后，美籍日裔指挥家长野健（Kent Nagano）从澳大利亚女指挥家西蒙娜·杨（ Simone Young）那里接过了汉堡国家歌剧院的指挥棒。西蒙娜·杨领导担任汉堡国家歌剧院乐队总指挥和歌剧院经理长达10年时间。如今，长野健在执掌汉堡国立歌剧院的同时，也担任汉堡爱乐乐团总指挥。在接受德国之声记者采访时，长野健谈到了新演出季的剧目。</p>
+<p>
+<i>德国之声：长野健先生，从慕尼黑来到汉堡，您现在感觉如何？</i></p>
+<p>
+长野健：身为美国人，我对自己从一个有着深厚音乐文化底蕴的地方到另一个这样的地方感到非常荣幸。慕尼黑的歌剧传统可以追溯到1600年左右。人们说，慕尼黑是音乐圣人汇聚之地：奥兰多·迪·拉索、莫扎特、瓦格纳、斯特劳斯……这些都是音乐发展史上的重要人物。汉堡也毫不逊色-布克斯特胡德、舒兹、泰勒曼、卡尔·菲利普·埃马努埃尔·巴赫、门德尔松家族，还有现在的勃拉姆斯和马勒：这里和慕尼黑很不相同，但却有着同样悠久的传统。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18732047/18570399" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570399_401,00.jpg" alt="Hafen Hamburg" title="迷人的汉堡港有着悠久的音乐传统"></a>
+<p>迷人的汉堡港有着悠久的音乐传统</p>
+</div> <p>
+因此，我是从伟大欧洲的中心到了一个德国北部的海港城市。作为海港城市，汉堡是接受海外影响的门户，也是将德国文化和思想传到世界各地的地方。我对港口城市有着特殊的感情。我来自旧金山，曾在伦敦生活、工作。我的妻子来自神户。呼吸着汉堡略带盐分的空气，对我来说有着特殊的意义。</p>
+<p>
+<i>德国之声：汉堡港也坐落着易北河爱乐音乐厅。德国人对这个名字都听厌了。它造价高昂，开放日期一拖再拖，现在还带上了消极的意味。您的任务是开创新的局面。这座新的音乐厅有何重要性？</i></p>
+<p>
+长野健：是的，易北河爱乐音乐厅富有争议，但这将取决于它对社区社区的功能。音响当然是一个重要的特征。但音乐厅也是社区集体认同形成的地方。这座音乐厅现在就是一个引人注目的、充满活力的符号，一个有声有色的建筑作品。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18732047/17574806" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17574806_401,00.jpg" alt="Elbphilharmonie" title="长野健：易北河爱乐音乐厅是一个有声有色的建筑作品"></a>
+<p>长野健：易北河爱乐音乐厅是一个有声有色的建筑作品</p>
+</div> <p>
+<i>德国之声：您希望提醒我们注意汉堡国家歌剧院及附属乐团的哪些剧目？</i></p>
+<p>
+长野健：我们努力去让人们感到歌剧对我们的生活非常重要，因此我们为演出季的开幕选择了埃克托·柏辽兹（Hector Berlioz）的《特洛伊人》。联系到汉堡，我们选择了一个和港口有关的剧目。去年我们选择这个剧时，占据头条的新闻包括乌克兰冲突以及阿富汗危机。冲突、残暴、压迫、战争和避难是《特洛伊人》的主题。我们没有想到这些主题-尤其是人群迁移在今天的新闻中会变得如此重要。</p>
+<p>
+演出季的其它剧目也选择了现实的话题，比如罗西尼的《威廉·泰尔》。这是一部关于兄弟情谊、自由、人权和个人身份的歌剧。这也是21世纪的主题。本演出季的最后一部歌剧是马太受难曲-约翰·塞巴斯蒂安·巴赫永远重要。</p>
+<p>
+2016年，我们将举行细川俊夫（Toshio Hosokawa）的歌剧《宁静的大海》的全球首映。这是对日本福岛核灾难的艺术表现，讲述的是人与自然的对立，人类的漫不经心以及人对自然的影响力被低估的问题。随着新闻里充斥着全球各地的气候危机，人们的选择变得更为重要。福岛现在使用机器人去清理核辐射留下的损害，平田织佐（Oriza Hirata)导演的剧就在舞台上展示了机器人。</p>
+<p>
+<i>德国之声：您试图通过这些剧目的选择促进转变吗？您和您的同事是否正在为争取新的观众做出具体努力？</i></p>
+<p>
+长野健：歌剧是一种艺术形式，也是合作、伙伴、人与社区。就我们而言，我们必须让社区的每个组成部分，尤其是年轻一代感到歌剧院是属于他们的。我们都能接近剧目中这些伟大的作品。但是，我们也知道，对许多年轻一代，比如对处于青少年期的我女儿的同学来说，歌剧一点都不重要。对他们来说，歌剧简直就不存在。我们必须让他们意识到，歌剧也是为他们服务的。这是一个全球的挑战。</p>
+<p>
+我必须说的是，在开幕式之夜上演《特洛伊人》时，我们看到观众席里有许多年轻人。那天，歌剧院的外墙在灯光的照耀下中熠熠生辉，数千人观看了实况直播。这非常令人鼓舞。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gb9u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民峰会召开在即 欧委会剑指19欧盟国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟即将于本周三召开特别峰会磋商难民危机。据媒体报道，就在峰会召开在即之际，欧盟委员会将以违反欧盟难民政策法规为由，针对德国和18个欧盟成员国提出40项违反条约诉讼。德国《世界报》引述欧盟高层人员称，欧委会指控上述国家迄今未充分执行欧洲难民法规。</p>
+<p>
+受到指控的国家包括德国、法国、意大利、奥地利、西班牙和匈牙利。《世界报》指出，由于丹麦、爱尔兰和英国未参与欧盟难民法，因此不在此列。</p>
+<p>
+<b>责任与团结</b></p>
+<p>
+报道称，欧委会指责上述欧盟成员国，未在国家法律中按照现有的欧洲法规承认难民，以最低标准执行避难申请程序。</p>
+<p>
+《世界报》引述欧盟人士表示："在现行法律未被充分落实的情况下，召开峰会磋商新移民政策规则毫无助益。"在难民政策上，欧洲各国必须肩负起责任同时团结一致。</p>
+<p>
+报道指出，欧盟委员会首先会向各国发出警告信。被指控的国家有两个月的时间做出回应。若欧盟各成员国在时限结束前仍未能合乎规章行事，将可能被控上欧洲法院。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18732426/18714478" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18714478_401,00.jpg" alt="Thomas de Maiziere / Bernard Cazeneuve / Innenminister / Brüssel" title="欧盟内政部长周二在特别会议上讨论难民再分配方案"></a>
+<p>欧盟内政部长周二在特别会议上讨论难民再分配方案</p>
+</div> <p>
+<b>危机峰会</b></p>
+<p>
+欧洲正面临二战结束以来最严重的难民危机。本周三，欧盟各国领导人和政府首脑将召开峰会。依照欧洲理事会主席图斯克（Donald Tusk）的计划，峰会将重点讨论如何应对造成难民潮的原因，以及更有效地防御欧盟边界。本周二，欧盟内政部长就涌入意大利和希腊的12万难民进行分配，并投票通过了新难民方案。</p>
+<p>
+欧盟外交事务专员莫格里尼（Federica Mogherini）警告，若不妥善应对难民危机可能损害欧洲声誉。 "我们必须讲求信用，在欧盟境内竭尽所能，帮助境外地区。" 她对《南德意志报》表示："我们努力在世界的其它地区传达价值观。但如果我们在自己的境内都无法表现出对少数群体如穆斯林的尊重，这样的努力就不会成功。"</p>
+<p>
+欧盟目前应对难民危机的方式已经对外交政策造成损害。莫格里尼对《南德意志报》表示，全球都见证了欧盟内部的纠纷，"这将严重破坏我们对外的诚信"。她认为若欧盟无法共同承担责任，势必将失去许多影响力。此外，相互推诿也会带来负面效应。 "如今各国所说过的话语以及高筑的篱笆，都会停留在人们的记忆中。"</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gb3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">五角大楼称中方飞机做出“不安全”动作</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国防部（"五角大楼"）发言人库克（Peter Cook）说，这次拦截发生在9月15日黄海上方距离山东半岛东部约130公里处，遭拦截的是一架美国RC-135侦察机。</p>
+<p>
+"侦察机飞行员报告称，他感到……飞机以一种不安全的方式在他鼻子前擦过"，库克这里指的是一架中方飞机。但他同时表示，没有迹象显示两架飞机接近碰撞，称美国防部正在审查该事件的报告。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18732021/17262673" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17262673_404,00.jpg" alt="China Identifikationszone zur Luftverteitigung Adiz US Navy"></a>
+
+</div> <p>
+中国外交部发言人洪磊表示对于此事并不知情，强调中国致力于海事和航空安全。</p>
+<p>
+库克称，上周的拦截与2014年8月的事件并不类似，当时一架中国军机飞至距离一架美国海军巡逻机20至30英尺（7至10米）处，并滚桶式绕飞美军巡逻机。</p>
+<p>
+<b>共和党方面的指责</b></p>
+<p>
+尽管如此，此次事件仍被看作是中国不断扩大其军事触角的表现。本月在奥巴马在美国各州巡访时，五艘中国海军船舰出现在靠近阿拉斯加的白令海。</p>
+<p>
+美国共和党议员麦凯恩（John McCain）在本周二的一份声明中说，上周的拦截是中国"在亚太地区咄咄逼人行为模式"的一部分。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18732021/18313264" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18313264_404,00.jpg" alt="USA McCain Senator republikaner Außenpolitik " title="美国共和党议员麦凯恩"></a>
+<p>美国共和党议员麦凯恩</p>
+</div> <p>
+"这次飞行（拦截）发生在针对空中（飞机）相遇规则的商议中以及中国国家主席习近平访美一周前，这更让人质疑中方的意图和奥巴马政府迄今的反应"，声明说。</p>
+<p>
+习近平此次访美正值两国关系因为南中国海、网络安全问题和中国经济政策而遭遇紧张之际，习近平除了与奥巴马会面、应邀参加白宫晚宴外，也与商界精英会面，并访问联合国总部。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gazo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒙古与西方融合与碰撞 音乐魔术师创造新殿堂</a>
 </h2>
 <p>
@@ -52,7 +236,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GauU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：德国的金牌产业不容有失</a>
 </h2>
@@ -233,7 +417,7 @@ rechts
 习近平还强调，中国经济目前正在快速发展的道路上继续前进，北京将致力于推进金融改革，进一步开放中国经济。他在第三届中美省州长论坛上表示，在开放经济的进程中，中国不会走回头路。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gam0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总裁出面道歉 否认辞职</a>
 </h2>
@@ -777,229 +961,6 @@ rechts
 <p>
 该文章还指出，为了能让难民尽快融入社会，接收难民的国家须给难民提供语言课程和技能培训课程。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaR7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：无人机市场战</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在中国对外出口商品单上，未来将受到限制的产品中，新近也包括了无人机。中国商务部在解释这一决定时称，这是为了国家安全。商务部是在推特上出现一架在尼日利亚东北边境省份博尔诺（Borno）坠落的无人机画面后宣布这一决定的。该机是中国国有企业中国航天科技集团公司（CASC）研制的CH-3型无人机，它所配备的不只是一架照相机，而且还有中制AR-1火箭炮。虽然业内人士以前就知道，2014年，尼日利亚向中方购置了5架这样的无人机，用于对付极端组织"博科圣地"　，但推特上的画面成了这些无人机投入了战斗的首份证明。</p>
-<p>
-商务部的决定只是在头一眼看来是正确的一步。涉及武器出口，尽管北京政府十分隐蔽，但人们可以从国家媒体的报道中大致做出判断：至少有9个国家从北京购买了军用无人机。CASC研制的CH-3型无人机是其中的热销品。巴基斯坦也运用这一技术。14天前，巴军方宣布成功试飞了其自制的新型无人机"飞马"（Burraq）。军事专家们看出，该无人机与中国的CH-3型无人机非常相似。约旦则可能是另一个购买国。中国今年年中曾表示愿向该国出售可配置武器的军用无人机。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18729649/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者"></a>
-<p>本文作者</p>
-</div> <p>
-<b>中国无人机有隙可乘</b></p>
-<p>
-北京盯上了一个市场空缺：那些不与华盛顿合作的国家。美方对出口无人机控制极严，迄今只有英国才能正式拥有美国的武装无人机。美国人更愿意受雇，自己使用无人机。例如，在尼日利亚，美国人使用无人机侦测博科圣地在地区的军事基地，搜集到的敏感信息线经由美国使馆传至国内军方，之后，才给尼日利亚政府提供一份相关分析结果。对巴基斯坦和约旦，也是这样。对这些国家的政府来说，该做法过于繁琐。</p>
-<p>
-虽然中国无人机在技术上还落后，但主顾们毕竟可以自行决定，如何、以及何时动用无人机。对成本的考虑当然也扮演着重要角色。中国航空工业集团公司（Avic）生产的"翼龙"无人机售价100万美元。与美国产品相比，实在便宜。美国的类似产品-"收割者（Reaper）"要价3000万。中航工业集团意欲依靠这一价格优势，至2023年成为全球最大的军用无人机生产商。在出口方面的限制措施也不会给这一计划的实现带来多大影响。即使是在西方专家看来，中国无人机在技术上与美国和以色列一争长短也只是时间问题。</p>
-<p>
-<b>管制合作？</b></p>
-<p>
-一项法律今年８月起生效。根据该项法律，超过一定大小和功率的无人机必须获得官方的许可才能出口。尽管如此，北京的出口限制迄今落空。其实，出口限制的主要目的是要防止无人机落到博科圣地或伊斯兰国这样的极端组织手中。若发生中国无人机击落美制无人机这样的事件，那可就是政治大灾难了。然而，中国军方可也非常愿意继续投资金于无人机的开发。</p>
-<p>
-据五角大楼估计，从2014至2023年，中国将拿出100多亿美元用以生产41800多架水、陆无人机。这一估计当然也是为了说服华盛顿的政治家们，认识到，美国生产商也该被允许出口。政界早晚会让步。中国的相关法律难以阻止无人机终被大量出口。如果美中两国能坐到一起，共同阻止无人机落入不法分子之手，那才是最有意义的事情。相互之间的透明性是先决条件。不过，这个现在的世界一强和那个正在上升的世界一强距此还相差十万八千里。</p>
-<p>
-<strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></strong></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国2018实施市场准入负面清单制度</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官方媒体新华网报道称，中国政府日前通过了《关于实施市场准入负面清单制度的意见》，未来将实行市场准入负面清单制度。所谓的负面清单制度是指中国国务院以清单方式明列出在中国境内禁止和限制投资经营的行业、领域、业务等，而负面清单以外的行业、领域、业务等，各类市场主体皆可依法平等进入。德新社指出，中国的这一新举措将吸引更多欧洲投资者进入中国市场。</p>
-<p>
-新华社报道称，负面清单最早是作为外资管理的方式，而此次提出的市场准入则是全面引入负面清单制度，意味着从外资领域扩大到包括国内投资在内的所有投资，各类市场主体均执行此项准入制度。</p>
-<p>
-目前对外国资方开放的只有在投资目录中明确列出的领域。新华社介绍称，中国政府将采取逐步推动的方式，从2015年至2017年在部分地区试行市场准入负面清单制度，逐步完善以形成全国统一的市场准入负面清单以及相应的体制机制，从2018年起正式施行全国统一的市场准入负面清单制度。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18729508/17909793" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17909793_404,00.jpg" alt="Joerg Wuttke Europa Handelskammer in China 9.9.14" title="中国欧盟商会会长伍德克"></a>
-<p>中国欧盟商会会长伍德克</p>
-</div> <p>
-此前试行的清单由于内容过于广泛，阻碍投资，遭受到许多批评。但中国欧盟商会会长伍德克（Joerg Wuttke）对最新公布的负面清单制度表示欢迎。</p>
-<p>
-他表示："中国欧盟商会长期以来呼吁废除投资目录，以简洁的全国统一负面清单取而代之。"</p>
-<p>
-<strong>中国承诺放宽对外资限制</strong></p>
-<p>
-中国政府尚未公布负面清单的细节，但2014年在上海自贸区引入的外商投资准入特别管理措施负面清单却受到抨击。该份清单起初将金融服务、农业加工和汽车等重要制造业都囊括在内。美中贸易全国委员会批评，即使经过调整，该负面清单也只是"在中国广泛的经济改革中前进了一小步，但对外国企业用处不大"。</p>
-<p>
-中国是在上周召开中央全面深化改革领导小组第十六次会议后通过了负面清单制度。中国国务院总理李克强还承诺，放松在金融市场上对外资的限制。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18729508/18709501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18709501_404,00.jpg" alt="China Premierminster Li Keqiang" title="李克强强调中国经济不会硬着陆"></a>
-<p>李克强强调中国经济不会硬着陆</p>
-</div> <p>
-李克强9月10日在大连出席夏季达沃斯世界经济论坛致词时表示，中国会加快推进结构性改革。他承认近几年经济下行压力较大，经济放缓，但仍在控制范围内。李克强强调，中国经济不会出现"硬着陆"。</p>
-<p>
-分析家表示，在投资增速减缓以及出口下滑的情况下，中国正全力挣扎以达到2015年经济增长7%的目标，而这一数字已是中国近几年来最低的经济增速。2014年，中国的全年经济增幅为7.4%，降至24年来最低。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaH9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">避免在叙擦枪走火 以色列总理急访莫斯科</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，以色列和俄罗斯周一（9月21日）达成共识，将在对叙利亚采取的军事行动中进行协调，以防止双方军队意外出现擦枪走火。以色列总理内塔尼亚胡在莫斯科访问期间宣布了这一决定。</p>
-<p>
-近来，俄罗斯对叙利亚总统阿萨德增加了武力支援，根据当地一些消息来源称，所支援的装备包括战斗机和防空武器。这令以色列感到忧虑，因为该国的军机有时也会对邻国叙利亚实施空袭，为的是防止有武器从叙利亚输送到阿萨德在黎巴嫩的盟友真主党民兵。内塔尼亚胡指责阿萨德军队和伊朗试图开启第二条战线，针对的是以色列。</p>
-<p>
-<b>以色列最大关切：不能让真主党借机坐大</b></p>
-<p>
-内塔尼亚胡在会见俄罗斯总统普京之后接受以色列记者采访时表示，他这次赴俄访问的目的，就是为了"防止以色列国防军和俄罗斯军队之间在叙利亚发生误会"。</p>
-<p>
-内塔尼亚胡还补充道，普京总统同意两国"建立一个避免误解发生的机制"。不过他没有进一步透露具体细节。克里姆林宫方面尚未对此作出评论。</p>
-<p>
-此前，在莫斯科郊外的总统官邸接待内塔尼亚胡时，普京表示，俄罗斯在中东地区采取的军事行动在过去、现在和将来都是"富有责任感"的。</p>
-<p>
-"我们了解并且深知叙利亚军队和整个叙利亚国家目前的状态，不会开启第二条战线--叙利亚当局目前的主要目标是维护国家稳定"，普京在俄罗斯电视台播出的新闻中表示。</p>
-<p>
-在此次为期一天的短暂访问中，内塔尼亚胡的军队总指挥和情报机构负责军官也在随行人员之列，显示此行的重要意义。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18729031/18717877" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18717877_404,00.jpg" alt="Syrien Damaskus Luftangriffe" title="叙利亚内战数年，生灵涂炭，大批难民开始涌入欧洲"></a>
-<p>叙利亚内战数年，生灵涂炭，大批难民开始涌入欧洲</p>
-</div>
-<p>普京表示，俄罗斯和西方国家一样，都对"伊斯兰国"势力的扩张感到十分担忧，因此他呼吁对阿萨德政权提供更多的军事支持，并且坚持俄罗斯对叙提供的帮助都是符合国际法的。而美国及其西方盟友则一直在叙利亚对"伊斯兰国"武装实施空袭，此前也与俄罗斯进行过类似的以避免双方军队擦枪走火为目标的谈判。</p>
-<p>
-<b>及时知会白宫</b></p>
-<p>
-内塔尼亚胡告诉以色列媒体，他已经向美国方面通报了有关他此次莫斯科之行的"所有细节内容"，并且补充道："各方都希望在叙利亚避免任何不必要的摩擦发生"。</p>
-<p>
-以色列虽然反对阿萨德政权，但是它也担心自己被卷入邻国叙利亚的内战冲突中去，更担心伊朗加大对黎巴嫩真主党的支持。</p>
-<p>
-内塔尼亚胡将在11月赴美国会见总统奥巴马，他们会谈的内容将包括伊朗问题。</p>
-<p>
-一位美国官员告诉路透社记者，美国和以色列军方的协调配合机制可以允许这两个盟友之间共享在叙利亚上空对俄罗斯军机实行识别定位的技术信息。</p>
-<p>
-另有消息称，俄罗斯已经开始动用无人机在叙利亚执行侦查巡逻任务。不过透露这一信息的匿名美国官员没有提及这些执行任务的无人机的架次数量。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18729031/18717883" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18717883_404,00.jpg" alt="Syrien Präsident Bashar al-Assad" title="谁能想到，阿萨德竟然撑了这么多年"></a>
-<p>谁能想到，阿萨德竟然撑了这么多年</p>
-</div>
-<p>内塔尼亚胡的一位前顾问曾经表示，以色列非常担心俄罗斯对阿萨德军队的支援会导致莫斯科、德黑兰和真主党之间形成一个准轴心。作为以色列的宿敌，伊朗也是阿萨德政权的支持者，同时也是真主党的庇护者。以色列最大的担忧就是俄军在叙利亚使用过的武器装备最后会落入真主党的兵器库。</p>
-<p>
-<b>普京的外交"烟雾弹"？</b></p>
-<p>
-这位要求保持匿名的以色列前安全顾问对路透社表示，内塔尼亚胡和普京之间达成的共识应该包括"两国军队同意将各自的军事行动限制在一定的范围内，或者甚至是他们白天行动，我们夜间行动这样处理。"</p>
-<p>
-法新社分析指出，莫斯科方面正在通过外交途径施加压力，要求美国领导的西方盟军及其在中东地区的盟友将其负责打击"伊斯兰国"的军队力量和阿萨德军队联合起来，共同对付极端伊斯兰主义武装。</p>
-<p>
-西方外交人士猜测，因为乌克兰危机而深受西方世界孤立的普京，可能在试图通过这一系列举动将国际关注焦点转移到叙利亚问题上。9月28日，普京将在联合国大会上发表演讲。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GaFo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林新机场又捅新娄子</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）柏林新首都机场的这个大问题还是偶然发现的。监管机构马上就踩下了急刹车。理由是担心机场主楼可能会出现承重过大的问题。当地政府宣称，只有在通过了专业工程师的检查后，才能再度开工。新机场的一位发言人证实了停工的消息，但没有透露停工是否会影响新机场预计2017年年底开始营运的进程。有柏林和勃兰登堡地区的议员对新机场是否能于2017年投入使用表示怀疑。</p>
-<p>
-<b>停滞不前</b></p>
-<p>
-当地政府透露，基层的监管机构在和一名技术主管商议后，立即叫停了柏林新机场主楼屋顶下所有面积的施工工作。一家静力学评估公司发现，机场建筑主体的承重严重超标。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18728948/18271713" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18271713_401,00.jpg" alt="Karsten Mühlenfeld " title="柏林新机场总裁穆伦菲尔德（Karsten Mühlenfeld）"></a>
-<p>柏林新机场总裁穆伦菲尔德（Karsten Mühlenfeld）</p>
-</div> <p>
-机场运营方表示，将递交建筑稳定性的证明。但不知道这一过程需要多长时间。如此一来，工地上许多重要的施工项目都必须暂停。建筑监管机构声称，在机场运营方能够证明不受承重超负荷影响的地区是安全的情况下，可以允许只在机场主楼一定的范围内停工。</p>
-<p>
-机场运营方已经于上周五预防性的封锁了机场主楼工地的部分地区。人们之前发现，20个楼顶部分的3块天花板上装载了过重的排烟风扇。而这一切发生在机场2012年无法按原计划投入运行之前。在准备继续安装一系列排烟设施的时候，人们才发现了这个问题。</p>
-<p>
-<b>严重的建设规划漏洞</b></p>
-<p>
-由于在防火设施上发现了严重的建设规划漏洞，柏林新机场无法按原计划于2012年6月投入使用。负责人在此一周前曾尝试加快最后一部分的施工进度。后来人们发现，赶进度的过程中出现了许多混乱，比如在铺设管线方面。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18728948/17676797" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17676797_401,00.jpg" alt="Deutschland Hauptstadtflughafen BER Startbahnen" title="从天空鸟瞰修不完的柏林新机场"></a>
-<p>从天空鸟瞰修不完的柏林新机场</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E6%9C%BA%E5%9C%BA%E8%B1%86%E8%85%90%E6%B8%A3%E5%B7%A5%E7%A8%8B%E8%AE%A9%E4%BA%BA%E6%97%A0%E8%AF%AD%E7%9A%84%E7%BB%86%E8%8A%82/a-17740309" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新机场“豆腐渣工程”让人无语的细节</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>柏林-勃兰登堡国际机场原本是柏林的面子工程，却因施工质量不过关，耗资不断增多，交工多次推延等成了“丢面子”工程。 (28.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E5%B8%82%E9%95%BF%E8%AE%BF%E5%8D%8E%E9%9A%BE%E9%80%83%E6%96%B0%E6%9C%BA%E5%9C%BA%E5%99%A9%E6%A2%A6/a-17672706" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林市长访华难逃新机场噩梦</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>柏林市长沃维莱特（Klaus Wowereit）本周出访中国。目的是为柏林做宣传，吸引中方投资，为双方企业牵线搭桥。但是，就算在中国，这位市长也摆脱不了柏林新机场的噩梦。 (30.05.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E9%80%A0%E4%BB%B7%E5%B0%86%E8%B6%85%E5%87%BA%E9%A2%84%E6%9C%9F/a-17402526" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新首都机场造价将超出预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (01.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E6%96%B0%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E6%9C%89%E6%95%B0%E5%8D%83%E5%A4%84%E7%BC%BA%E9%99%B7/a-16605354" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林新首都机场有数千处缺陷</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (17.02.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>本周五，机场运营方监理委员会将开会商讨新出现的问题。柏林新机场开业已经被推迟过四次。机场总裁穆伦菲尔德（Karsten Mühlenfeld）不久前承认，机场于2016年3月也无法完工。原因是名为Imtech的一大承建方宣布破产。</p>
-<p>
-柏林绿党议会党团主席珀普（Ramona Pop）表示，机场目前也无法按计划于2017年年底前投入使用。监管机构叫停施工表明机场"里面的漏洞还有许多"。</p>
-<p>
-基民盟党议员艾佛斯（Stefan Evers）更是指责称，机场总裁穆伦菲尔德领导的团队在交流上有严重的问题。艾佛斯表示："不能让监理委员会的人从报纸上才知道机场又遇到了这么严重的问题。"</p>
-<p>
-面对去年12月份海盗党议员德里乌斯（Martin Delius）提出的疑问，柏林市长和机场监理委员会主席穆勒（Michael Müller）当时还表示没有发现机场主楼顶部承重过大的情况。领导柏林机场调查委员会的德里乌斯表示："还好，至少达梅-施普利瓦尔德（Dahme-Spreewald）地区的建筑监管机构没有失职。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
