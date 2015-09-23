@@ -32,7 +32,7 @@
 汉堡的商标法专家阿尔布莱希特（Carsten Albrecht）对"商报"在线版（Handelsblatt.de）表示，联邦法院作出了一个"理性的判决"。因为哈里波显然是试图将之前注册的商标名称专利权扩大到产品形态上--并且没有在事前作出任何商标法方面的行为去保障其形态方面的专利。法院的判决有利于防止未来有更多拥有商标专利权的公司以产品的形态为工具去搞市场垄断。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GbDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众造假丑闻 总裁文德恩可能被重罚</a>
 </h2>
