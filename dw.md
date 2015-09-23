@@ -556,7 +556,7 @@ rechts
 但这并不能成为犯错误的借口，大众必须尽快解释清楚。因为汽车工业在未来的十到二十年间将会经历一场惊人的科技变革，也许甚至是一场技术革命。德国汽车制造商肯定希望在创新的行列中继续扮演领头羊角色。<br><br><strong> </strong><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gats?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">WADA联手中国打击禁药</a>
 </h2>
