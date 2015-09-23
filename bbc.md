@@ -27,7 +27,7 @@
 </h2>
 <p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
 </h2>
