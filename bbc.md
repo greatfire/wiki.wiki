@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
+</h2>
+<p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_osborne_china_student" target="bbc-mirror">视频：英国政府表示欢迎更多的中国学生</a>
 </h2>
 <p>正在中国访问的英国财政大臣奥斯本对BBC说，英国欢迎更多的中国学生到英国来，并且计划让更多的英国学生学习中文。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_ai_weiwei_london_exhibition" target="bbc-mirror">特写：艾未未伦敦展“为了忘却的纪念”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_china_economy_lagarde" target="bbc-mirror">拉加德：中国经济放缓是全球经济面临的重大风险</a>
 </h2>
 <p>世界货币基金组织（IMF）总裁拉加德周二（9月22日）把中国经济放缓列为全球经济正面临的三大风险之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_us_xi_visit" target="bbc-mirror">习近平“顶着经济逆风”在西雅图“软着陆”</a>
-</h2>
-<p>罗马天主教皇方济各星期二（9月22日）同中国国家主席习近平同一天先后到达美国，但在纽约的电视和报纸报道中，教皇访问占据了绝大部分篇幅。除了《纽约时报》和《华尔街日报》这样有世界影响的报纸，其他报纸很少提及习近平访美的话题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
