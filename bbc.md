@@ -33,7 +33,7 @@
 </h2>
 <p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_gal_china_xi_us_visit_seattle" target="bbc-mirror">图辑：习近平访美第一站西雅图</a>
 </h2>

@@ -32,13 +32,19 @@
 </h2>
 <p>中国国家主席习近平周二抵达西雅图，晚间面对中美两国商界领袖发表讲话，称愿与美国就打击网络犯罪建立对话机制。措辞被认为旨在安抚不满的商界人士。                Ruth Fremson/The New York Times                中国国家主席习近平。美国前国务卿亨利·基辛格在西雅图的接待会上对习近平进行了介绍。                西雅图——周二晚间，中国国家主席习近平在西雅图发表讲话，称将与美国一起打击网络犯罪，并表示中国政府是网络安全的坚定维护者。“中国政府不会以任何形式鼓励从事窃取商业秘密行为。不论是网络商业窃密，还是对政府网络发起黑客攻击，...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/sports/20150923/cc23senior/" target="nyt-mirror">百岁老人驰骋运动会赛场，破五项世界纪录（英文）</a>
 </h2>
 <p>年过百岁的丹·佩尔曼在圣地亚哥老年奥运会上打破五项同年龄组世界纪录，包括在100米跑中突破27秒。他出色的身体状况令医护人员震撼。（中文网欢迎读者试译本文。）                Sandy Huffaker for The New York Times                                                    Sandy Huffaker for The New York Times                    丹·佩尔曼九年来一直试图打破赛会撑杆跳记录，成为逾越约0.97米标杆的年龄最大的运动员。比赛中，他三次撞杆，当天剩下的...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150923/c23db-zurich/" target="nyt-mirror">天津大爆炸殃及苏黎世保险集团</a>
+</h2>
+<p>苏黎世保险集团称，天津大爆炸的索赔将给公司带来2.75亿美元的损失。鉴于业绩恶化，公司还放弃了对一家英国保险公司的收购计划。伦敦——苏黎世保险集团(Zurich Insurance Group)周一宣布，将放弃收购RSA保险集团(RSA Insurance Group)，后者是一个规模较小的英国竞争对手。苏黎世的此次声明发生在其业绩出现下滑之后，业绩下滑尤以普通保险业务最为显著。苏黎世还透露，该公司正在对那些普通保险业务的经营状况进行深入的审核。今年8月，一系列爆炸冲击了中国港口城市天津，苏黎世预计与此相关的保险索赔会给公司带来2.75亿美元的损失。苏黎世是欧洲最大的保险公司之一，它于今年7月...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150923/c23db-blankfein/" target="nyt-mirror">高盛CEO患淋巴癌，继任者问题引外界猜测</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150922/c22vwchina/" target="nyt-mirror">大众陷柴油车丑闻，在华业务毫发未伤</a>
 </h2>
 <p>出于环保因素，在每年销往中国的300万辆大众汽车中，只有不到1000辆是柴油车。大众因此躲过了丑闻对其最大市场的损伤。香港——中国是大众汽车(Volkswagen)的最大市场，此外它还在和通用汽车(General Motors)争夺该国最大汽车制造商的地位。但它的柴油丑闻可能不会在这里产生太大影响。这是因为大众在中国销售的车型中几乎没有柴油车——公司每年在中国销售300万辆车，其中不到1000辆是柴油动力；汽油动力汽车是在中国占据绝对优势。这并不是因为大众没有尝试过销售柴油车。为了把作为柴油动力领先者的成功复制到中国来，大众在北京游说了好几年，希望能在中国生产柴油动力车。但在中国，一半以上的石...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150922/cc22apple/" target="nyt-mirror">苹果证实恶意程序入侵App Store（英文）</a>
-</h2>
-<p>苹果公司周日证实，其软件开发人员的工具遭到黑客修改。目前有超过300个App Store的应用程序被感染，包括滴滴快的和微信。（中文网欢迎读者试译本文。）摘要：苹果公司周日证实，该公司软件开发人员使用的工具遭到黑客复制并修改，App Store中有多个应用受到入侵。中国网络安全公司奇虎称，目前已发现超过300个应用程序受到感染，包括中国的打车软件滴滴快的及拥有五亿用户的微信。SAN FRANCISCO — Hackers have found their way into Apple’s App Store.Apple confirmed on Sunday that a tool used ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
