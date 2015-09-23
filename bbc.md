@@ -39,7 +39,7 @@
 </h2>
 <p>艾未未伦敦个展9月19日在皇家艺术学院揭幕，这次展出了艾未未从1993年至今不同时期的各种作品。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_tw_china_card_protests" target="bbc-mirror">卡式台胞证上路在台引起抗议</a>
 </h2>
