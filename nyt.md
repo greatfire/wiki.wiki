@@ -110,7 +110,7 @@
 </h2>
 <p>苹果公司周日证实，其软件开发人员的工具遭到黑客修改。目前有超过300个App Store的应用程序被感染，包括滴滴快的和微信。（中文网欢迎读者试译本文。）摘要：苹果公司周日证实，该公司软件开发人员使用的工具遭到黑客复制并修改，App Store中有多个应用受到入侵。中国网络安全公司奇虎称，目前已发现超过300个应用程序受到感染，包括中国的打车软件滴滴快的及拥有五亿用户的微信。SAN FRANCISCO — Hackers have found their way into Apple’s App Store.Apple confirmed on Sunday that a tool used ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150922/cc22nigeria/" target="nyt-mirror">尼日利亚北部爆炸至少100人死亡（英文）</a>
 </h2>
