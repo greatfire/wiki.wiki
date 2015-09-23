@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_china_osborne_xinjiang" target="bbc-mirror">英国财相奥斯本在争议中首访“中国丝路”</a>
+</h2>
+<p>奥斯本周三抵达位于中国新疆，成为首位访问新疆的英国内阁大臣。他表示将在2025年之前力争使中国成为英国第二大贸易伙伴。人权组织敦促他对新疆维族人的境遇提出关注。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_hongkong_democracy_activists" target="bbc-mirror">李柱铭黄之锋在美未获白宫官员会面</a>
 </h2>
 <p>香港民主党创党主席李柱铭及学民思潮召集人黄之锋现正身处美国出席活动，但他们未获白宫官员会面，或与中国国家主席习近平访美之行有关。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国政府资深官员在习近平到访之际再度高调谈论网络安全问题，为了奥习会吹风。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150922_world_us_russia_syria" target="bbc-mirror">克里：俄增兵叙利亚旨在自我保护</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_us_china_spying" target="bbc-mirror">中国以盗窃国家机密罪名拘押一美国妇女</a>
 </h2>
 <p>越南裔美国公民桑迪·潘-吉利斯是休斯顿深圳姊妹城市协会主席，今年3月份在珠海出境时遭到中国当局拘押。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150922_hongkong_epl_letv" target="bbc-mirror">乐视宣布获得香港地区英超独家版权</a>
-</h2>
-<p>中国互联网公司乐视正式宣布获得未来三个赛季英超联赛在香港地区的独家版权，目前的香港地区持权商Now TV则表示已有协议继续转播该赛事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
