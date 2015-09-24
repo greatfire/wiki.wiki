@@ -68,6 +68,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3890649893521096" target="freeweibo-mirror">奥巴马：Yahoo! 习主席：管上，SOHU。 奥巴马：se…</a>
+</h2>
+<p>奥巴马：Yahoo! 习主席：管上，SOHU。 奥巴马：segway! 习主席：收了，納恩博。 奥巴马：Amazon! 习主席：压死，阿里巴巴。 奥巴马：Uber! 习主席：别动，滴滴！ 奥巴马：该你出了… 习主席：搜狗输入法！ 奥巴马：要不起。 习主席：[阴险]</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3890628959899730" target="freeweibo-mirror">GFW 开始影响普通用户，转自微信朋友圈。</a>
 </h2>
 <p>GFW 开始影响普通用户，转自微信朋友圈。<br><img src="http://ww1.sinaimg.cn/large/72d174dbgw1ewdlnib4gbj20hs4fx7wh.jpg"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3890608801859414" target="freeweibo-mirror">//@1丫头蒙蒙: [哈哈][哈哈] //@吴学谦的微博:[…</a>
 </h2>
 <p>//@1丫头蒙蒙: [哈哈][哈哈] //@吴学谦的微博:[哈哈]//@枫叶aaa红了3: [哈哈] //@诗想佳:[哈哈][哈哈]佩服佩服[笑cry][笑cry]//@Mr-cake-TX: [哆啦A梦微笑] //@法治路由器:转发微博<br><br>RE: 国家主席习近平在美国会见了404 not found网站负责人。网友评：主席说:“小伙子，不简单，网站都打不开还能上市，真能忽悠啊，学习学习！ ”小伙谦虚地说:“贵国财产都不用公开，就实现了反腐，佩服佩服！”<br><img src="http://ww2.sinaimg.cn/large/422323bfjw1ewdfsp5qpej20m80jj0vf.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3890608185551753" target="freeweibo-mirror">//@韩青草2012:[哈哈]</a>
-</h2>
-<p>//@韩青草2012:[哈哈]<br><br>RE: 国家主席习近平在美国会见了404 not found网站负责人。网友评：主席说:“小伙子，不简单，网站都打不开还能上市，真能忽悠啊，学习学习！ ”小伙谦虚地说:“贵国财产都不用公开，就实现了反腐，佩服佩服！”<br><img src="http://ww2.sinaimg.cn/large/422323bfjw1ewdfsp5qpej20m80jj0vf.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>

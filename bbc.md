@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
+</h2>
+<p>日本首相安倍晋三正式获连任自民党总裁后发表三年执政目标， 推出了"安倍经济学"新的"三箭"：产生希望的强大经济、实现梦想的育儿支援、通向安心的社会保障。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_police_arrest_triad_members" target="bbc-mirror">警方在香港澳门一带逮捕近两万黑帮成员</a>
+</h2>
+<p>中国国家媒体报道，警方在香港、澳门和广东一带逮捕了19000名涉嫌有组织犯罪的黑社会成员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150924_press_iran_china" target="bbc-mirror">英媒：对伊解除制裁将削弱伊中经贸关系</a>
 </h2>
 <p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
@@ -33,19 +45,19 @@
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生人挤人践踏事件，至少717人丧生，另有805人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150924_fooc_refugees" target="bbc-mirror">记者来鸿：“难民天堂”还能坚持多久？</a>
 </h2>
 <p>瑞典一向很大方，欢迎难民，政府投资鼓励融入。但是，这样的开门政策能持续下去吗？瑞典是不是也该“挑挑拣拣”呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_letter_liuxiaobo" target="bbc-mirror">12名诺贝尔和平奖得主呼吁释放刘晓波</a>
 </h2>
 <p>包括南非的图图大主教、流亡西藏精神领袖达赖喇嘛在内的12名诺贝尔和平奖得主联署公开信，要求释放刘晓波。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_russia_tsar_investigation" target="bbc-mirror">俄国重开调查沙皇一家被谋杀案</a>
-</h2>
-<p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
-</h2>
-<p>保持了很长时间沉默的中国维权律师高智晟说，在被当局拘押期间，他曾经受到酷刑虐待而且被关在单人牢房中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
