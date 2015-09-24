@@ -21,7 +21,7 @@
 </h2>
 <p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
 </h2>
