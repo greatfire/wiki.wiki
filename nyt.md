@@ -62,7 +62,7 @@
 </h2>
 <p>在近期的党内候选人辩论中，菲奥里纳和特朗普相互抨击对方的商业表现，又不断抵赖。他们将失败硬说成胜利的品质并不适合做总统。                    Fred R. Conrad/The New York Times                    乔·诺切拉                    我可是个商业迷。上周的共和党总统候选人辩论里，我最喜欢的时刻是，卡莉·菲奥里纳(Carly Fiorina)和唐纳德·特朗普(Donald Trump)争执起他们两人中，究竟谁的经商纪录更差劲的那一段。谈到菲奥里纳在1999年到2005年间执掌的赫赫有名的科技公司惠普(Hewlett...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150924/c24policy/" target="nyt-mirror">这一次，奥巴马怎样对付习近平？</a>
 </h2>
