@@ -81,7 +81,7 @@
 </h2>
 <p>中共新疆维族官员在评论当地宗教工作与反恐情势时称，女性蒙面罩袍（Burka）是极端服饰，象征落后。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_hongkong_lui_che_woo" target="bbc-mirror">专访：香港富豪吕志和设立“吕志和奬”</a>
 </h2>
