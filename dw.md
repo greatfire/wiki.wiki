@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GdGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马教宗美国国会演讲 重点提及难民问题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）面对美国国会议员，教宗努力寻找着共同语言。他说，在美国，大家都是外来移民，所以不会惧怕外来者。这位来自阿根廷的教宗也强调，他自己就是一个移民的儿子。他由此呼吁美国国会以"人道、公正、博爱 "的姿态来应对眼下的难民危机。</p>
+<p>
+他说："我们不应当被巨大的数字吓倒。我们应该将他们看作一个又一个人，看着他们的眼睛。"方济各指出，这场二战以来最大的难民危机给全世界都构成了巨大的挑战；而在美洲，同样也有数以千计的人在往北方迁徙，追寻更好的生活。</p>
+<p>
+目前，移民问题已经成为了美国大选的热门话题。奥巴马总统希望能够避免将数百万非法移民遣送出境，而以特朗普为代表的共和党保守派则坚持应将非法移民驱逐回原籍。</p>
+<p>
+教宗方济各还呼吁美国能够加大力度抗击世界上的贫穷与饥饿，并努力遏制环境破坏。此外，他还就死刑问题向美国喊话："每一个生命都不可侵犯。"美国50个州中，有31个州依然保留了死刑。教宗对议员们说，公正、必要的刑罚绝对不能排除希望与教化。"毕竟，那些洗心革面的人也能够有益于社会。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18740525/18739986" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18739986_401,00.jpg" alt="Washington Capitol Hill Papstbesuch Menschenmenge"></a>
+
+</div> <p>
+教宗在国会发表演讲时，上万观众也在国会山前的露天场地上通过大屏幕收看了转播。</p>
+<p>
+天主教宗出访时，并不经常前往该国议会发表演讲。在此之前，教宗约翰·保罗二世曾经分别在1999年前往波兰议会以及2002年在意大利议会发表讲话。本笃十六世则在2011年于德国议会发表演讲。现任教宗方济各则曾经在2014年于欧洲议会发表讲话。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18740525/18735579" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18735579_404,00.jpg" alt="USA Washington Besuch Papst Franziskus mit Obama"></a>
+
+</div> <p>
+此次教宗访问美国，共为期五天。周三(9月23日)，他已经与奥巴马总统进行了会晤。教宗同奥巴马谈及了移民以及气候保护话题。同一天，教宗还在华盛顿主持弥撒，册封18世纪的西班牙传教士塞拉(Junipero Serra)为圣徒。目前在美国的天主教徒中，约有1/3为西班牙语裔。按照行程计划，罗马教宗周五还将前往纽约，出席联合国大会。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GdG8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习奥会” 人权议题排不上</a>
 </h2>
 <p>
@@ -325,7 +361,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZqF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忽必烈诞辰800年 蒙族人的共同骄傲</a>
 </h2>
@@ -631,7 +667,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcJq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“谁是习大大？”</a>
 </h2>
@@ -844,94 +880,6 @@ rechts
 许多国家政府首脑呼吁更好地控制欧盟的外部边界，以降低非法入境的人数，并保障展开有序的庇护申请程序。欧盟理事会主席图斯克说："没有有效的边境管理，讨论共同的避难政策就是毫无意义的。"</p>
 <p>
 即便峰会难以克服分歧、达成一致，至少要保障资金到位。联合国难民署和粮农组织在今后３个月里急需10亿欧元，以保证为土耳其、黎巴嫩和约旦境内的难民提供生活必需品。由于资金短缺，一些难民营已经降低了食品配给标准，这也是促使许多叙利亚难民踏上前往欧洲之路的原因。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gbwh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丢"帅"保车 德国大众总裁文德恩辞职</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 周三(9月23日)傍晚，现年68岁的文德恩(Martin Winterkorn)对媒体表示：“对于这些天发生的事情，我感到非常震惊。大众集团发生如此严重的错误，令我无言以对。”<br><br>
-文德恩还说，作为总裁，他愿意承担这起尾气数据造假事件的责任。也因此，他请求大众集团监事会终止其总裁职务。文德恩还强调，“尽管我认为我没有犯错，但为了企业的利益，我做出(辞职)这一步骤。”他指出，大众集团“需要一个崭新的开始，其中也包括人事方面的变化，而我的辞职则为此铺平了道路。”</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E9%80%A0%E5%81%87%E4%B8%91%E9%97%BB-%E6%80%BB%E8%A3%81%E6%96%87%E5%BE%B7%E6%81%A9%E5%8F%AF%E8%83%BD%E8%A2%AB%E9%87%8D%E7%BD%9A/a-18732677" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众造假丑闻 总裁文德恩可能被重罚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国大众汽车公司因尾气排放值作假吃上官司。不仅大众汽车公司，而且公司总裁文德恩可能也须承担法律后果。美国司法机构最近颁布新法规，对违法公司的负责人严厉追究刑事责任。
-(23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%80%BB%E8%A3%81%E5%87%BA%E9%9D%A2%E9%81%93%E6%AD%89-%E5%90%A6%E8%AE%A4%E8%BE%9E%E8%81%8C/a-18730944" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众总裁出面道歉 否认辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众汽车因尾气排放值作假丑闻面临巨大压力。总裁文德恩周二通过视频向公众道歉，但否认他要辞职的消息。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%81%9C%E5%94%AE%E6%9F%B4%E6%B2%B9%E8%BD%A6-%E8%82%A1%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%80%BE20/a-18727167" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众停售柴油车 股价暴跌逾20%</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被指操纵汽车废气排放数据的大众集团已叫停多种型号柴油汽车在美国的销售。受"作弊门"影响，本周一，这家德国汽车制造商股票暴跌，该集团总裁也面临着下课的呼声。 (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%89%BF%E8%AE%A4%E5%9C%A8%E7%BE%8E%E6%93%8D%E7%BA%B5%E5%BA%9F%E6%B0%94%E6%8E%92%E6%94%BE%E6%95%B0%E6%8D%AE/a-18726305" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众承认在美操纵废气排放数据</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众面临上百亿美元的罚款以及难以估量的形象损失。大众总裁文德恩宣布，将对美国环保局有关大众对汽车尾气排放作假的指控进行全面调查。 (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E6%96%87%E5%BE%B7%E6%81%A9%E5%BF%85%E9%A1%BB%E8%B5%B0%E4%BA%BA/a-18728881" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：大众丑闻—文德恩必须走人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在美操纵尾气排放数据的丑闻被曝光后，外界对大众的不满日益高涨。批评的靶心是大众总裁文德恩。德国之声评论员Thomas Neufeld认为他引咎辞职是不可避免的事情。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国的金牌产业不容有失</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众丑闻不应该让整个汽车行业的形象蒙受损失。德国之声评论员认为，对于很多国家来说，汽车制造业都具有举足轻重的地位，但对于德国来说又格外重要。 (23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>谁来接班？</strong><br><br>
-几天来，大众集团的股价一路下挫。而文德恩的辞职，可谓这场风波的一个高潮。但这并不能为此事画上一个句号。大众集团监事会周五将在总部沃尔夫斯堡召开会议，宣布继任者提名人选。而如果没有这场造假丑闻，周五的会议上，文德恩的合同延长本来是板上钉钉的事。<br><br>
-现在，外界围绕继任者人选的猜测已然甚嚣尘上。奥迪总裁施塔德勒(Rupert Stadler)、大众品牌总监迪斯(Herbert Diess)、大众卡车业务主管兰施勒(Andreas Renschler)都有可能。内部人事还透露，保时捷总裁穆勒(Matthias Müller)也有望出任大众总裁。在不久前的大众权力内斗中，曾经的集团“教父”皮耶希(Ferdinand Piëch)一度希望用穆勒来取代文德恩。</p>
-<p>
-<strong>一年之内 两场危机</strong><br><br>
-就在一天前，大众集团还曾辟谣称文德恩不会辞职。不过，据德新社获得的内部消息，文德恩在监事会会议上确实斗争到了最后一刻。但正如监事会临时主席胡伯尔(Berthold Huber)所说，大众集团需要一个“值得信赖的新起点”。胡伯尔同时也表示，“我们坚信，文德恩博士对尾气数据造假一事不知情。”内部人士则透露说，文德恩作为研发部门的最高主管，本不可能不知道数据造假一事的。<br><br>
-五个月前的大众权力内斗中，文德恩尚且得到了一些公众人物的表态支持。而这一次面对大众集团有史以来最严重的危机，几乎没有人再力挺文德恩。不过，与几个月前皮耶希被扫地出门时的冷酷不同，此次文德恩辞职，监事会对他作出了许多赞扬。胡伯尔说：“我们非常赞赏文德恩在这个艰难时刻勇于担当责任、从而向外界释出了一个清晰的信号。”下萨克森州政府也拥有大众集团的大量股份。监事会成员、州长魏尔(Stephan Weil)表示，在文德恩的带领下，德国大众成为了一个世界级企业。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18735451/18729576" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18729576_404,00.jpg" alt="Deutschland Volkswagen Abgasuntersuchung" title="大众集团承认，在1100万辆柴油车上，安装了作弊软件，从而在尾气排放数据上造假。"></a>
-<p>大众集团承认，在1100万辆柴油车上，安装了作弊软件，从而在尾气排放数据上造假。</p>
-</div> <p>
-<strong>困难重重</strong><br><br>
-周二晚间，文德恩曾经通过一段视频向公众道歉。在视频中，文德恩看起来非常地孤单无助。他说：“希望大家能够继续信任我们。”德新社报道指出，可以发现文德恩当时的肢体语言已经显示出他丧失了信心。<br><br>
-一星期前，文德恩在法兰克福车展开幕式上，还信心满满地宣布要“重新发明”大众汽车。而现在，集团内部已经传出风声，认为即便文德恩辞职，企业也会在这场危机中面临许多困难。毕竟大众集团的权力结构非常复杂。<br><br>
-集团领导层现在则作出了强硬的姿态。魏尔表示，大众集团将起诉造假事件的相关负责人。可以说，这是一种象征性的表态——不论是美国还是德国，司法机关早已启动了调查程序。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
