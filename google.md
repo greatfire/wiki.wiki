@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gufen138.com/"
+                <!-- <td><a href="http://www.wanzi138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -19,7 +19,7 @@
 <ul>
 <li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
     <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     </ul>
