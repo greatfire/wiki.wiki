@@ -56,13 +56,13 @@
 </h2>
 <p>周三习近平在西雅图会见了30名经过精心挑选的中美商界高管，包括库克、贝佐斯、巴菲特、马云、杨元庆等，并访问微软和波音。周三上午，习近平在西雅图其下榻的酒店会见了经过精心挑选的30位中美商界高管。这场由保尔森基金会组织的圆桌会议气氛显得十分亲密。美方与会者堪称明星CEO阵容：通用汽车的玛丽·博拉(Mary T. Barra)、亚马逊的杰夫·贝佐斯(Jeff Bezos)、伯克希尔·哈撒韦的沃伦·巴菲特(Warren Buffett)、苹果的蒂姆·库克(Timothy D. Cook)、沃尔特·迪士尼的罗伯特·艾格(Robert A. Iger)、百事可乐公司的英德拉·努伊(Indra K. No...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150924/c24nocera/" target="nyt-mirror">经商赔本的政客不是好总统</a>
 </h2>
 <p>在近期的党内候选人辩论中，菲奥里纳和特朗普相互抨击对方的商业表现，又不断抵赖。他们将失败硬说成胜利的品质并不适合做总统。                    Fred R. Conrad/The New York Times                    乔·诺切拉                    我可是个商业迷。上周的共和党总统候选人辩论里，我最喜欢的时刻是，卡莉·菲奥里纳(Carly Fiorina)和唐纳德·特朗普(Donald Trump)争执起他们两人中，究竟谁的经商纪录更差劲的那一段。谈到菲奥里纳在1999年到2005年间执掌的赫赫有名的科技公司惠普(Hewlett...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150924/c24policy/" target="nyt-mirror">这一次，奥巴马怎样对付习近平？</a>
 </h2>
