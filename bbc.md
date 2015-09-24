@@ -33,7 +33,7 @@
 </h2>
 <p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
 </h2>
