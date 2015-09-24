@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
+</h2>
+<p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
 <p>这一高铁项目连接伦敦、伯明翰和英格兰北部地区。当天公布的7个招标合同投资总额达到118亿英镑。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在中国国家主席习近平访美之际，“释放中国人权捍卫者”、“新公民的中国梦”等中文标语挂上了华盛顿新闻博物馆（Newseum）正门。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_cbbc_sme" target="bbc-mirror">英中贸易协会举办第三届中小企业论坛</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150923_coc_china_car-free-day" target="bbc-mirror">大家谈中国：“无车日”的丰满理想与骨感现实</a>
 </h2>
 <p>“无车日”当天，很多在限行范围的车辆依然“招摇过市”，有些地方还发生挤不上公交车现象，“无车日”的收效甚微。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">大众汽车公司高管开会讨论排放丑闻危机</a>
-</h2>
-<p>德国VW大众汽车公司的高级主管今天（23日）召开紧急会议，讨论如果对应大众汽车“排放丑闻”造成的震荡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
