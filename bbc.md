@@ -23,17 +23,29 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_hongkong_lui_che_woo" target="bbc-mirror">专访：香港富豪吕志和设立“吕志和奬”</a>
+</h2>
+<p>香港富豪吕志和接受BBC中文网专访，谈及他成立的“吕志和奬──世界文明奬”、中国及澳门的经济前景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平访美：会见科技公司领袖</a>
 </h2>
 <p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_ana_china_us_cyber-suspicion" target="bbc-mirror">分析：黑客攻击疑云束缚中美关系发展</a>
+</h2>
+<p>曾经晦涩模糊的网络安全，如今成为了中美关系当中的核心议题，两国领导人会面时，需要思考如何避免网络军备竞赛。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
 </h2>
 <p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_tw_china_card_protests" target="bbc-mirror">卡式台胞证上路在台引起抗议</a>
 </h2>
 <p>北京当局对进入大陆的台湾民众实施新式卡式台胞证，而台行政院长宣称看报才知道此事，这件事引起台湾民众抗议。台联党青年军前往总统官邸抗议，被在场众多的警察与安全人员逮捕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_xinjiang_osborne" target="bbc-mirror">视频：人权组织批评英国财相访问新疆</a>
-</h2>
-<p>人权组织国际特赦的一位负责人说，英国政府为了和中国做生意，不仅不顾人权，而且还要显示自己多么地不顾人权。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150923_press_osborne" target="bbc-mirror">英媒：奥斯本不顾一切向北京“送秋波”</a>
-</h2>
-<p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
