@@ -51,7 +51,7 @@
 周三的晚些时候，习近平还将造访位于西雅图的微软总部。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gc9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民问题峰会 欧盟各国分歧严重</a>
 </h2>
@@ -237,7 +237,7 @@
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GboR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“美国服务器不能保障数据安全”</a>
 </h2>
