@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_merkel_migrants" target="bbc-mirror">移民危机：默克尔警告可行性方案任重道远</a>
+</h2>
+<p>德国总理默克尔警告说，找到解决目前移民危机的长久方案任重道远，如何管理这些移民也将会影响欧洲的未来。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_panda_charge" target="bbc-mirror">云南检察院将起诉猎杀大熊猫的三名男子</a>
 </h2>
 <p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
-</h2>
-<p>美国官方说，中国的战斗机曾经以“不安全”的方式，在山东外海拦截一架美军侦察机，不过事件尚未定性。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
