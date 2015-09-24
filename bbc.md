@@ -33,7 +33,7 @@
 </h2>
 <p>这一高铁项目连接伦敦、伯明翰和英格兰北部地区。当天公布的7个招标合同投资总额达到118亿英镑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_newseum_washington_china" target="bbc-mirror">美国新闻博物馆挂中文标语呼吁新闻自由</a>
 </h2>
