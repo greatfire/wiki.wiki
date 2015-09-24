@@ -194,7 +194,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众在欧洲同样作假 VW丢帅后屏住呼吸</a>
 </h2>
@@ -236,7 +236,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业寻求开拓美国市场</a>
 </h2>
