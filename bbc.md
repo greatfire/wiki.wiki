@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
 </h2>
