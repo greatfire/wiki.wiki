@@ -21,7 +21,7 @@
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本首相安倍晋三正式获连任自民党总裁后发表三年执政目标， 推出了"安倍经济学"新的"三箭"：产生希望的强大经济、实现梦想的育儿支援、通向安心的社会保障。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_police_arrest_triad_members" target="bbc-mirror">警方在香港澳门一带逮捕近两万黑帮成员</a>
 </h2>
