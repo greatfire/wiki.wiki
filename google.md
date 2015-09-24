@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.eeload.com/"
+                <!-- <td><a href="http://soxiakan.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
-    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+<li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
+    <li><a href="https://g.eeload.com/">https://g.eeload.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
     </ul>

@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_newseum_washington_china" target="bbc-mirror">美国新闻博物馆挂中文标语呼吁新闻自由</a>
+</h2>
+<p>在中国国家主席习近平访美之际，“释放中国人权捍卫者”、“新公民的中国梦”等中文标语挂上了华盛顿新闻博物馆（Newseum）正门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_cbbc_sme" target="bbc-mirror">英中贸易协会举办第三届中小企业论坛</a>
 </h2>
 <p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150923_vw_borad_meeting" target="bbc-mirror">VW大众汽车公司总裁文德恩宣布辞职</a>
 </h2>
 <p>德国VW大众汽车公司“排放丑闻”越闹越大之际，公司总裁文德恩星期三（9月23日）宣布辞职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
-</h2>
-<p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
