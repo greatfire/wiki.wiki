@@ -39,7 +39,7 @@
 </h2>
 <p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_merkel_migrants" target="bbc-mirror">移民危机：默克尔警告可行性方案任重道远</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_xinjiang_burka" target="bbc-mirror">中共新疆维族官员：蒙面罩袍是极端服饰</a>
 </h2>
