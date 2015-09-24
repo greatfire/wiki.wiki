@@ -105,7 +105,7 @@
 </h2>
 <p>在中国国家主席习近平访美之际，“释放中国人权捍卫者”、“新公民的中国梦”等中文标语挂上了华盛顿新闻博物馆（Newseum）正门。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_cbbc_sme" target="bbc-mirror">英中贸易协会举办第三届中小企业论坛</a>
 </h2>
