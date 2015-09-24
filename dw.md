@@ -89,7 +89,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcJq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“谁是习大大？”</a>
 </h2>
@@ -137,7 +137,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcDd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺和平奖得主"上书"  奥巴马“压力山大”</a>
 </h2>
