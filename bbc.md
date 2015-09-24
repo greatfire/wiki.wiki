@@ -51,7 +51,7 @@
 </h2>
 <p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_osborne_china_student" target="bbc-mirror">视频：英国政府表示欢迎更多的中国学生</a>
 </h2>
