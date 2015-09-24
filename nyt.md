@@ -134,7 +134,7 @@
 </h2>
 <p>年过百岁的丹·佩尔曼在圣地亚哥老年奥运会上打破五项同年龄组世界纪录，包括在100米跑中突破27秒。他出色的身体状况令医护人员震撼。（中文网欢迎读者试译本文。）                Sandy Huffaker for The New York Times                                                    Sandy Huffaker for The New York Times                    丹·佩尔曼九年来一直试图打破赛会撑杆跳记录，成为逾越约0.97米标杆的年龄最大的运动员。比赛中，他三次撞杆，当天剩下的...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20150923/c23military/" target="nyt-mirror">前中情局局长敦促在叙利亚采取更强硬军事行动</a>
 </h2>
