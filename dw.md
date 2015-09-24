@@ -456,7 +456,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">麦加严重踩踏事故 已致数百人丧生</a>
 </h2>
@@ -488,7 +488,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcOE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：场面盛大，实质寥寥</a>
 </h2>
