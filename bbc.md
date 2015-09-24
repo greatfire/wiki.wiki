@@ -57,7 +57,7 @@
 </h2>
 <p>德国总理默克尔警告说，找到解决目前移民危机的长久方案任重道远，如何管理这些移民也将会影响欧洲的未来。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少717人丧生</a>
 </h2>
