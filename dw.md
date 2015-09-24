@@ -89,7 +89,7 @@
 [摘编自其他媒体的内容，不代表德国之声的观点]</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcYJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孔杰荣：我担心他被人遗忘</a>
 </h2>
@@ -169,7 +169,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津：爆炸阴影仍笼罩 遇难者家属要真相</a>
 </h2>
