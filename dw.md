@@ -305,7 +305,7 @@ rechts
 在谈到输给拜仁的比赛时，阿洛夫斯表示，在球场上，一切充满变数。在大众集团陷入危机风暴之际，或许对主要赞助商的资金也是如此。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcUJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文德恩辞职 大众将如何对待沃尔夫斯堡？</a>
 </h2>
@@ -339,7 +339,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">麦加严重踩踏事故 已致七百余人丧生</a>
 </h2>
