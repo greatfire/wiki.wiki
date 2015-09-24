@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
+</h2>
+<p>‪习近平访美‬第一站到达西雅图，参观了波音总部的生产线，并签下300架飞机的单。而后去了微软和林肯高中参观。后出席中美互联网论坛，中国国内和国际互联网行业耳熟能详的名字都是座上宾。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_xiaotian_corruption" target="bbc-mirror">中国体育总局副局长肖天因“违法违纪”被双开</a>
 </h2>
 <p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
@@ -75,13 +81,13 @@
 </h2>
 <p>BBC中文网记者蒙克在西雅图当地观察习近平访问西雅图时人们的反应。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_letter_liuxiaobo" target="bbc-mirror">12名诺贝尔和平奖得主呼吁释放刘晓波</a>
 </h2>
 <p>包括南非的图图大主教、流亡西藏精神领袖达赖喇嘛在内的12名诺贝尔和平奖得主联署公开信，要求释放刘晓波。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_russia_tsar_investigation" target="bbc-mirror">俄国重开调查沙皇一家被谋杀案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_house_of_cards_china" target="bbc-mirror">习近平美国谈《纸牌屋》引发中国网友热议</a>
 </h2>
 <p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_ai_weiwei_london_exhibition" target="bbc-mirror">特写：艾未未伦敦展“为了忘却的纪念”</a>
-</h2>
-<p>艾未未伦敦个展9月19日在皇家艺术学院揭幕，这次展出了艾未未从1993年至今不同时期的各种作品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
