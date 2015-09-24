@@ -57,19 +57,19 @@
 </h2>
 <p>香港富豪吕志和接受BBC中文网专访，谈及他成立的“吕志和奬──世界文明奬”、中国及澳门的经济前景。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平访美：会见科技公司领袖</a>
 </h2>
 <p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平会见中美科技领袖：“没有开放就不会有进步”</a>
 </h2>
 <p>中国国家主席习近平在西雅图举行“圆桌会议”会见中美科技公司领袖。会议中习近平承诺将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_ana_china_us_cyber-suspicion" target="bbc-mirror">分析：黑客攻击疑云束缚中美关系发展</a>
 </h2>
