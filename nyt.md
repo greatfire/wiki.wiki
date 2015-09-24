@@ -68,7 +68,7 @@
 </h2>
 <p>习近平远比很多白宫官员预想得更强硬，更敢冒险。奥巴马应该针锋相对，摆明立场，还是强调合作，淡化冲突？两种策略他都尝试过，效果都不尽理想。                Ruth Fremson/The New York Times                中国国家主席习近平。美国前国务卿亨利·基辛格在西雅图的接待会上对习近平进行了介绍。                                    Ruth Fremson/The New York Times                    中国国家主席习近平和夫人彭丽媛周二抵达西雅图。                  ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150924/c24bits-uber/" target="nyt-mirror">优步推拼车服务争夺中国市场</a>
 </h2>
