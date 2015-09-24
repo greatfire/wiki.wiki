@@ -30,7 +30,7 @@
 </h2>
 <p>三百架波音飞机的订单，波音可乐坏了。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890668717984118" target="freeweibo-mirror">回复@细雨倒骑驴:最近共青团官微偏极端，不够理性，上纲上线、…</a>
 </h2>
@@ -77,6 +77,12 @@
 	<a href="https://freeweibo.com/weibo/3890623322921133" target="freeweibo-mirror">枯老连骨髓都是粉红的了 //@枯墨子:...</a>
 </h2>
 <p>枯老连骨髓都是粉红的了 //@枯墨子:...<br><br>RE: 【独家直击：盖茨夫妇陪彭丽媛参观科研机构】今天凌晨，彭丽媛参观了一家以癌症、艾滋病疫苗著称的研究机构。新浪国际在现场看到了不少国旗、欢迎横幅和热情的民众，彭丽媛参观结束后，面带微笑的向人们挥手致意。现场直击详见：http://t.cn/RyX2LMi 视频：http://t.cn/RyX2i1A（新浪）<br><img src="http://ww2.sinaimg.cn/large/70e11e0fjw1ewdah7f4byj20c80g1ta3.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3890620353422666" target="freeweibo-mirror">胡说习就一初中生水平[嘻嘻]</a>
+</h2>
+<p>胡说习就一初中生水平[嘻嘻]<br><img src="http://ww1.sinaimg.cn/large/005zqoqigw1ewdko0qxc8j30ci0m8q4l.jpg"></p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -133,12 +139,6 @@
 <p>习大大访美前夕，米歇儿在白宫拿出彭丽媛赠送的 “厚德载物” 题词给丈夫奥巴马温习刚学会的汉语中文读给奥巴马听：好多债务。奥巴马听后忙说：No！No！No！中国文字是从右往左读的。于是，奥巴马用不标准的中文读：无债多好……[偷笑]<br><img src="http://ww3.sinaimg.cn/large/71353b70gw1ewdj1rm9z4j20l40a3jsn.jpg"></p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3890602997776751" target="freeweibo-mirror">[哈哈]//@邵明波: 转发微博</a>
-</h2>
-<p>[哈哈]//@邵明波: 转发微博<br><br>RE: 国家主席习近平在美国会见了404 not found网站负责人。网友评：主席说:“小伙子，不简单，网站都打不开还能上市，真能忽悠啊，学习学习！ ”小伙谦虚地说:“贵国财产都不用公开，就实现了反腐，佩服佩服！”<br><img src="http://ww2.sinaimg.cn/large/422323bfjw1ewdfsp5qpej20m80jj0vf.jpg"></p>
-<p>
-	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
