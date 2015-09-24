@@ -27,7 +27,7 @@
 </h2>
 <p>美国的人权组织说，刚刚打破沉默接受外界采访，并透露拘押期间受到酷刑虐待的高智晟又一次下落不明。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_soe_reform" target="bbc-mirror">中国将允许外国投资者参与国企改造</a>
 </h2>

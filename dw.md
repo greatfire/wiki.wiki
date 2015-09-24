@@ -361,7 +361,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GZqF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忽必烈诞辰800年 蒙族人的共同骄傲</a>
 </h2>
@@ -667,7 +667,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcJq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“谁是习大大？”</a>
 </h2>
