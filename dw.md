@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GdCw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互指责太多 相互沟通太少</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<b>《法兰克福汇报》</b>注意到了习近平在西雅图与互联网业界人士的会面。文章指出，美国的互联网业原本对习近平的到访有着诸多期待，但是到头来留给扎克伯格等人的，不过是一张合影而已。</p>
+<p>
+"习近平也是掌控着中国互联网市场的最高管理机构的领导。只要他的一句话，在中国被封锁的谷歌、脸书就立即能够进入这一全球最大的市场。"</p>
+<p>
+"习近平在参观西雅图市郊的微软总部时，脸书创始人扎克伯格(Mark Zuckerberg)也在场。后者还特意换下了T恤衫、穿上了黑西装、系了红领带，用中文向习近平问好--他的妻子祖籍中国，扎克伯格从妻子那里多少学了一点汉语。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18740302/18737097" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18737097_404,00.jpg" alt="USA Xi Jinping CEO Runder Tisch Seattle " title="习近平在与中美企业家座谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上"></a>
+<p>习近平在与中美企业家座谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上</p>
+</div> <p>
+"如果习近平决定向脸书开放中国市场，一定能够极其迅猛地提高脸书的市场业绩。不过，扎克伯格与习近平的谈话只进行了不到1分钟。习近平此前在与中美企业家会谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上。对于扎克伯格而言，1分钟时间太短，无法弄清习近平此话的真正用意。"</p>
+<p>
+"在微软，习近平专门和互联网企业的老总们进行了沟通。然而和此前的期望相比，这实在是太少了。微软公司一名发言人事后透露，习近平面对互联网企业代表，一共进行了6分钟的讲话。而听他讲话的美国企业主们，也未曾有机会回应习近平的发言。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%AF%BB%E6%B1%82%E5%BC%80%E6%8B%93%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA/a-18738040" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业寻求开拓美国市场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中美经济紧密相关。中国国家主席习近平访美之际，两国希望开创双边关系的新纪元。中国希望告别廉价工厂的形象。 (24.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE%E5%8A%9B%E5%BA%A6%E5%B0%86%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%A7/a-18737045" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平：中国对外开放力度将越来越大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平周三与美国企业高管会晤，强调中国的开放就像阿里巴巴“芝麻开门”一样，开了就关不上。脸书的扎克伯格在陪同习近平参观微软园区时则大秀中文。 (24.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%A0%E8%AE%BF%E6%B3%A2%E9%9F%B3%E6%80%BB%E9%83%A8-%E8%B4%AD300%E6%9E%B6%E6%B3%A2%E9%9F%B3%E9%A3%9E%E6%9C%BA/a-18731397" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平造访波音总部 购300架波音飞机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平访美期间，中国企业与波音签订购置300架飞机的巨额订单。此外，波音还将在中国设立完工交付中心。 (23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E7%A9%B6%E7%AB%9F%E8%A6%81%E8%B0%88%E4%BA%9B%E5%95%A5/a-18730471" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵美 "习奥会"究竟要谈些啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二晚间，中国国家主席习近平抵达美国西雅图，开始了为期两天的国事访问。中国方面希望能和美方发展“新型大国关系”，但美方对这一概念并不感冒。美国则想和中国重点谈谈网络安全以及南海问题，也令中国倍感不爽。 (22.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>瑞士《新苏黎世报》</b>则重点关注了中美关系的经贸方面。该报以"中国让美国夜不能寐"为题，指出美中两国相互指责得太多、相互沟通得太少；而习近平到访华盛顿，将是改变这一状况的良机。</p>
+<p>
+"虽然两国都在拿着放大镜找对方的缺点，但是经贸数字却显现了另一幅画面。不论他们是否愿意，事实是中国与美国紧密相连、相互依存。两国的贸易往来就能够说明这一点。80年代初期、中国经济刚刚开始起飞时，其经济模式主要依赖两个支柱：大规模的投资、无限多的廉价劳动力；而这有赖于中国央行对外汇市场的干预，即令人民币贬值的策略。这引来了美国政府的批评，他们认为随着生产基地迁往中国，许多美国人失去了就业岗位。人为压低人民币汇率的做法，就好像美国人眼里的一根刺，此话题屡屡引起美中两国的争执。"</p>
+<p>
+"不过，两国间的贸易形式现在已经发生了根本的转变，人民币现在也被认为处于一个'公正'的汇率。今年3月底，中国政府共持有约1.3万亿美元的美国国债，美国也必须接受这一事实。中国现在已经是美国最大的海外债主。"</p>
+<p>
+<br>
+[摘编自其他媒体的内容，不代表德国之声的观点]</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GcYJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孔杰荣：我担心他被人遗忘</a>
 </h2>
 <p>
@@ -437,7 +511,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平：中国对外开放力度将越来越大</a>
 </h2>
@@ -846,39 +920,6 @@ rechts
 <p>
 文章提到，习近平在西雅图到访波音、星巴克等国际企业。并指出："习近平在西雅图不会品尝星巴克的产品。……而是会到20年前当他还是共产党（基层）官员时访问过的一个高中作一次怀旧之旅。这样的访问会给这次行程带来温馨的画面：习近平以一个平易近人的父辈形象出现，而不是一个带民族主义色彩的国家主席。"</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gby2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：曾经共同御敌 如今相互竞争</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《南德意志报》</b>关注了习近平访问美国。该报以"中国梦"为题刊文指出，崛起的中国现在与老牌霸主美国正面相遇，但是北京所企盼的平起平坐的对话暂时还不会发生；这是因为近期两国间存在太多的紧张因素。</p>
-<p>
-"中美之间近期的紧张程度有所上升。来自中国的黑客入侵美国企业以及政府机构的网络系统，而在南海岛礁上，中国也在大兴土木。在这些话题上，没有人指望此次国事访问能够取得突破。也许在重压之下的习近平，反而更加不愿意合作。"</p>
-<p>
-"外交上，习近平在过去两年间采取了全新的策略。他大谈'中国梦'、'中华民族的伟大复兴'。习近平摒弃了前任的韬光养晦政策，在东海、南海领土争端中大肆采用对抗性的策略。"</p>
-<p>
-"习近平觉得美国在阻挠中国。北京认为，华盛顿想要遏制中国的崛起。《人民日报》的网站标题称，美国遏制中国策略永远不会得逞。现在，中美双方都不太愿意妥协。美国又进入了选战时期，反华言论向来在此受欢迎。共和党参选人再一次大举妖魔化中国。中国是美国的第三大出口市场，但共和党人却将中国描绘成夺走美国人生意以及工作岗位的国家。参选人特朗普(Donald Trump)甚至向奥巴马喊话，呼吁他取消国宴，而只是请习近平吃一个麦当劳汉堡。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18735534/18724796" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18724796_404,00.jpg" alt="USA Präsidentschaftswahl Kanditat der Republikaner Donald Trump" title="特朗普：取消国宴、快餐伺候"></a>
-<p>特朗普：取消国宴、快餐伺候</p>
-</div> <p>
-<b>《柏林报》</b>则以"冤家碰头"为题，认为习近平正以自信的姿态前往美国会见奥巴马。</p>
-<p>
-"在折算了购买力平价之后，国际货币基金组织认为中国经济的规模已经超过了美国。而中国也正将其新财富转化为影响力。中国商务部预计今年对外投资额将超过1万亿美元。2014年，中国对美投资已经超过1000亿美元。而此次习近平访美，也有一个庞大的经济代表团随行，因此有可能将签署许多协议。而且，中国还是美国最大的债权国。所以，习近平会见奥巴马可不是乞求者的姿态。他压根就是美国的部分财主。"</p>
-<p>
-"中美两国的军事差距也在缩小。本月初，中国的阅兵式上就已经出现了能够打击美国境内的远程导弹，以及能够在近岸地区抵御美国攻击的防御性武器。这清楚地表明，美军最好不要和中国作对。"</p>
-<p>
-文章最后则指出，"中国的报刊评论这些天将习近平的访美比作邓小平1979年对美国历史性的访问。邓小平是访问美国的第一个中国领导人。当时，中美两国都将苏联作为共同的敌人。但今天，两国之间却互为竞争对手。"</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
