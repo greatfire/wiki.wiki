@@ -346,7 +346,7 @@ rechts
 朝仑道尔吉说，不可能的政治统一并不能排除文化联系，他在这里提到了祖先成吉思汗。"成吉思汗是唯一的通道，因为所有海外蒙古人都以成吉思汗为骄傲，他们都想说自己是成吉思汗的子孙。"</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcUJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文德恩辞职 "狼堡"失去大金主？</a>
 </h2>
@@ -661,7 +661,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcDd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺和平奖得主"上书" 奥巴马“压力山大”</a>
 </h2>
@@ -689,7 +689,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一场豪言壮志的峰会</a>
 </h2>
@@ -733,7 +733,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GatJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平造访波音总部 购300架波音飞机</a>
 </h2>
