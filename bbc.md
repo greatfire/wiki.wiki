@@ -75,7 +75,7 @@
 </h2>
 <p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_intercept" target="bbc-mirror">“中国军机以不安全方式拦截美军飞机”</a>
 </h2>
