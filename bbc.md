@@ -51,7 +51,7 @@
 </h2>
 <p>保持了很长时间沉默的中国维权律师高智晟说，在被当局拘押期间，他曾经受到酷刑虐待而且被关在单人牢房中。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150923_fifa_esquivel" target="bbc-mirror">国际足联腐败调查：瑞士将引渡一高官</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国官方说，中国的战斗机曾经以“不安全”的方式，在山东外海拦截一架美军侦察机，不过事件尚未定性。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
 </h2>
