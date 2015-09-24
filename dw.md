@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GcYJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孔杰荣：我担心他被人遗忘</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美联社写道，在这次采访以及在一本高智晟的著作中，51岁的他再次描述了酷刑以及3年的单间监禁，并表示，之所以能够活下来要感谢对神灵的信仰以及对中国始终不渝的希望。他还阐述了自己不离开中国的决定，即便这个决定意味着同目前生活在美国的妻子和儿女的长年分离。</p>
+<p>
+他表示，"我也想过放弃，有更多时间同家庭生活在一起。但这是神交给我的使命"-留在中国。</p>
+<p>
+高智晟的妻子耿和本周一在美国加利福尼亚接受的一次采访中说，她不明白丈夫此前被监禁以及之后持续遭到软禁的原因："他不过是一名律师，他的法律专业要求他帮助别人。为什么他遭到这样的对待？……他不过为获得更多自由而发声。"她说希望习近平主席和奥巴马总统在华盛顿会晤时谈及她丈夫的案子。 </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%BA%E5%92%8C%E5%B9%B3%E5%A5%96%E5%BE%97%E4%B8%BB%E4%B8%8A%E4%B9%A6-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7/a-18736501" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">诺和平奖得主"上书" 奥巴马“压力山大”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离奥巴马在白宫宴请中国国家主席习近平并举行会面还有不到两天，12名诺贝尔和平奖得主周三发表联名公开信，促请奥巴马呼吁中国政府释放仍在狱中的中国异议人士刘晓波。 (24.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E9%BB%91%E5%A4%B4%E5%A5%97%E5%85%9A%E6%B2%BB%E7%90%86%E4%B8%AD%E5%9B%BD/a-18576230" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“黑头套党”治理中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>7月10日成为中国人权律师的“黑色星期五”。时评人长平认为，黑社会化的公权力必将自我膨胀，祸及全球。 (10.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%9E%E9%A1%BE%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B02006%E5%B9%B4%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%B3%BB%E5%88%97%E9%87%87%E8%AE%BF/a-18300562" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">回顾：德国之声2006年维权律师系列采访</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国之声中文部在2006年曾制作系列报道，采访了包括浦志强、高智晟、莫少平在内的维权律师代表人物。回顾当年的采访录音，对照其中许多人物的如今处境，让人们对于中国维权律师们的生存困境会有更深的理解。 (06.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BB%96%E5%BF%85%E9%A1%BB%E5%B0%86%E7%89%A2%E5%BA%95%E5%9D%90%E7%A9%BF%E5%86%99%E5%9C%A8%E5%88%98%E6%99%93%E6%B3%A2%E8%A2%AB%E5%88%A4%E5%88%91%E4%BA%94%E5%91%A8%E5%B9%B4/a-18149851" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">他必须将“牢底坐穿”？—写在刘晓波被判刑五周年</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>现任独立中文笔会会长贝岭认为，诺贝尔和平奖获得者刘晓波是现代中国无尽的政治受难者中的一位。五年前，刘晓波因为推动《零八宪章》而被中国政府以“煽动颠覆国家政权罪”判处十一年监禁。而今中国异议人士所面临的局面比当年更加严峻。 (24.12.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+周二（2015.09.22），耿和在推特上发表了高智晟的一封信，该信要求她不要在中美首脑峰会前前往华盛顿会晤副国务卿。据耿和的表述，高智晟在信中说，美国政客同中共领导人并肩合作，此时会晤副国务卿没有意义。</p>
+<p>
+高智晟在其一部还有待发表的著作中预言，中共的统治将在2017年结束，这是他从上帝那里得到了启示。此外，他还在书中描述了建立民主制的现代化中国的蓝图。另一本书是写给儿子的，讲述家庭故事。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18737783/17911713" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17911713_404,00.jpg" alt="USA China Menschenrechte Geng He " title="耿和（左）在一次记者会上（2014年9月）"></a>
+<p>耿和（左）在一次记者会上（2014年9月）</p>
+</div> 
+<p>
+美国纽约大学法学教授、中国问题专家孔杰荣（Jerome Cohen）说，高智晟已成为中国迫害人权律师的标志性人物，因此有必要听一听他采访中的发言。他说，"我担心他被人遗忘。他曾是中国最重要的人权律师。他坚定勇敢，不隐瞒自己的观点，因此他们摧毁了他，以一种残酷的方式摧毁了他。"</p>
+<p>
+高智晟说，他于2006年以颠覆国家政权罪被判3年监禁，后被保释出狱，但其间有时被抓走并受刑。2009年1月，耿和同孩子们逃离中国，之后高智晟又被秘密带走，2010年4月获释并接受美联社采访，采访中他说曾被蒙面并遭毒打。第二天，高智晟再度失踪。本次采访中以及他的书稿中，高智晟透露当时他再次遭到拘禁。他在采访中说，经过这些年的监禁，他已在头脑中建立了一种应对皮肉疼痛的反抗机制，"这是我拥有的特殊本领，让我在艰难的时刻活下去。"</p>
+<p>
+他还说，2011年12月他被秘密审判，北京政府这时宣布高智晟被移送监狱，这是政府第一次承认高智晟被捕。他说，他被蒙上头，带到外面，21个月里"第一次听到狗叫，呼吸道新鲜空气。"</p>
+<p>
+他被带到新疆一个监狱，不再受到肉体的酷刑，但被关进一个8平方米的小屋，没有窗户，也没有其他通风设施，这样过了3年。他说，获释后对比较大的空间已变得无所适从。</p>
+<p>
+他还说，在新疆的3年期间，监狱管理层曾在他的单间牢房里安装了一个喇叭，播放社会主义价值观，一播就是68个星期。</p>
+<p>
+2014年8月高智晟出狱之后便进入软禁状态，但可以每天同他在美国生活的妻儿通话，他说，他希望同家庭团圆，但他感到，必须要留在国内。"我的妻子在忍受着痛苦，但我却帮不上忙。""我理解那些受到迫害并离开了中国的人，我为他们高兴，但我不能成为他们中的一员。我不能走。"</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GccQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津：爆炸阴影仍笼罩 遇难者家属要真相</a>
 </h2>
 <p>
@@ -357,7 +437,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcMP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平：中国对外开放力度将越来越大</a>
 </h2>
@@ -799,38 +879,6 @@ rechts
 文章最后则指出，"中国的报刊评论这些天将习近平的访美比作邓小平1979年对美国历史性的访问。邓小平是访问美国的第一个中国领导人。当时，中美两国都将苏联作为共同的敌人。但今天，两国之间却互为竞争对手。"</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场与观点]</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GboR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“美国服务器不能保障数据安全”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥地利数据保护活动家施雷姆斯（Maximilian Schrems ）与Facebook的司法纠纷取得了重要的阶段性胜利。根据设在卢森堡的欧洲法院法律专家伊夫·博特（Yves Bot）的评估，对于欧盟公民的个人数据来说，美国服务器并非
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E4%B8%AD%E5%9B%BD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E7%BE%8E%E5%9B%BD%E4%BA%BA%E4%BA%8B%E6%95%B0%E6%8D%AE%E5%BA%93/a-17771834">"安全港</a>
-"。因此，与美国公司自动交换信息协议在欧盟最高法院面临被宣布无效的危险，因为大多数法官支持这一观点。</p>
-<p>
-博特认为，欧盟委员会关于像美国这样的第三国可以对个人数据提供足够保护的决定应该宣布无效，而且应最迟在美国国家安全局前雇员爱德华·斯诺登揭秘之后就予以取消。博特在提交欧盟最高法院的申请中指出，提交这一申请的原因是，如果个人数据被Facebook 或者谷歌等公司大规模收集，欧盟公民在美国得不到足够的司法保护。</p>
-<p>
-2013年
-<a href="http://dw.com/zh/%E6%96%AF%E8%AF%BA%E7%99%BB%E4%BA%8B%E4%BB%B6%E5%BE%B7%E5%9B%BD%E6%9C%9D%E9%87%8E%E5%8F%88%E7%88%86%E6%96%B0%E4%BA%89%E8%AE%AE/a-17610486">斯诺登揭秘</a>
-美国国安局监控互联网一事之后，奥地利大学生施雷姆斯因Facebook收集其个人数据将其告上法庭。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18734939/18556470" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18556470_401,00.jpg" alt="Symbolbild Urteil Weservertiefung Europäischer Gerichtshof" title="欧盟法院法律评估：美国服务器不能保障数据安全"></a>
-<p>欧盟法院法律评估：美国服务器不能保障数据安全</p>
-</div> 
-<p>
-博特认为，美国互联网公司与国安局之间的数据交换是对公民个人生活和私人
-<a href="http://dw.com/zh/%E8%BD%AF%E4%BB%B6%E5%BC%BA%E5%9B%BD%E8%BF%98%E6%98%AF%E7%BD%91%E7%BB%9C%E7%9B%91%E6%8E%A7/a-18480546">数据保护</a>
-的侵犯。他还认为欧盟委员会的决定有利于所谓的"安全港"协议，但并不意味着欧盟成员国家监督机构的权限被取消。</p>
-<p>
-欧盟委员会则认为欧盟法院的司法鉴定报告来得不合时宜，因为2年前它同美国就"安全港"协议重新进行了谈判。据路透社获得的一份文件透露，所有工作已经接近尾声。双方达成协议的基础是美国和欧盟保持同等的数据保护水平。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
