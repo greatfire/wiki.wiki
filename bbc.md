@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_xiaotian_corruption" target="bbc-mirror">中国体育总局副局长肖天因“违法违纪”被双开</a>
+</h2>
+<p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平访美：会见科技公司领袖</a>
 </h2>
 <p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150923_press_osborne" target="bbc-mirror">英媒：奥斯本不顾一切向北京“送秋波”</a>
 </h2>
 <p>英国主要报章对财相奥斯本访华的言行表示各种不满、批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_caixin_pmi" target="bbc-mirror">财新中国制造业PMI创新低引发全球担忧</a>
-</h2>
-<p>中国《财新》周三（23日）公布中国9月份PMI制造业采购经理指数初值报47，创2009年3月以来的最低值。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
