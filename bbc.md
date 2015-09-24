@@ -21,7 +21,7 @@
 </h2>
 <p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家媒体报道，警方在香港、澳门和广东一带逮捕了19000名涉嫌有组织犯罪的黑社会成员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150924_press_iran_china" target="bbc-mirror">英媒：对伊解除制裁将削弱伊中经贸关系</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
