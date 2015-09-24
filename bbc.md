@@ -45,7 +45,7 @@
 </h2>
 <p>瑞士司法当局已批准将前委内瑞拉足协主席拉斐尔·埃斯基维尔引渡到美国受审。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_panda_charge" target="bbc-mirror">云南检察院将起诉猎杀大熊猫的三名男子</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>艾未未伦敦个展9月19日在皇家艺术学院揭幕，这次展出了艾未未从1993年至今不同时期的各种作品。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_tw_china_card_protests" target="bbc-mirror">卡式台胞证上路在台引起抗议</a>
 </h2>
