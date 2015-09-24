@@ -81,7 +81,7 @@
 </h2>
 <p>中共新疆维族官员在评论当地宗教工作与反恐情势时称，女性蒙面罩袍（Burka）是极端服饰，象征落后。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_hongkong_lui_che_woo" target="bbc-mirror">专访：香港富豪吕志和设立“吕志和奬”</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平会见中美科技领袖：“没有开放就不会有进步”</a>
 </h2>
 <p>中国国家主席习近平在西雅图举行“圆桌会议”会见中美科技公司领袖。会议中习近平承诺将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_ana_china_us_cyber-suspicion" target="bbc-mirror">分析：黑客攻击疑云束缚中美关系发展</a>
 </h2>
