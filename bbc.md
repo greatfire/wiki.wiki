@@ -21,7 +21,7 @@
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
 </h2>
