@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdCw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互指责太多 相互沟通太少</a>
 </h2>
@@ -215,7 +215,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津：爆炸阴影仍笼罩 遇难者家属要真相</a>
 </h2>
