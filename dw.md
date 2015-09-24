@@ -17,6 +17,116 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GccQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">天津：爆炸阴影仍笼罩 遇难者家属要真相</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据官方数据显示，截至目前共有173人在爆炸事故中丧生。天津大爆炸带来的阴影仍笼罩在这个城市：遇难者家属要求政府对事故原因作出澄清。受损房屋业主对政府赔偿方案存有争议。同时，事故区居民对爆炸带来的长期生态污染仍心存恐惧。</p>
+<p>
+在大爆炸发生25天后，一名遇难消防员贾那元（音译）的家属按照家乡传统举行了民间祭奠仪式。家人们在对贾那元的照片鞠躬，并燃烧纸钱，祈求其灵魂升天。</p>
+<p>
+贾那元是天津大爆炸173名遇难者之一。家住天津郊区的贾那元的父亲对德广联记者这样说，"没有办法，太年轻了。只有18岁正是最好的年纪，爆炸不可能无缘无故发生。这么多无辜的消防战士牺牲，谁来为此负责？这是谁的责任呢？是消防战士自己吗？不是吧，他们的义务就是救火。"</p>
+<p>
+自从8月12日发生爆炸以后，贾那元的父母只能依靠药物入睡。他们经营着一家为农民工开设的小旅店。儿子去世后，他们从当局获得了一个蓝色信封，其中装着两本证书：一本是工作证、一本是死亡证。此外还从当局领取了230万元的抚恤金。</p>
+<p>
+另一名遇难消防员宋玉庆（音译）的母亲对德广联记者哭着说道，"我和孩子他爸的看法一样，儿子都没有了，要钱还有什么用。钱也不能找回儿子的命。我们想要回儿子应有的尊严，但是至今我们没有得到。我们是头一个给儿子下葬的，别人还没这么做。"</p>
+<p>
+宋玉庆的父母同意为儿子进行火化后，从当局获得了抚恤金。但他们却没有因此获得安宁。</p>
+<p>
+104名遇难消防员中，24人属于公安消防兵，另外80名遇难消防员被当局"区别对待"，被认为属于天津港消防队。18岁的贾那元就是其中之一，属于天津港消防队，他至今没有获得应有的烈士称号。</p>
+<p>
+截至目前，天津当局一直未澄清引发大爆炸的原因和如何发生的爆炸。此外，天津大爆炸引发的灾难也显示，中国化工领域对化工安全措施掉以轻心。</p>
+
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GccB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众在欧洲同样作假 VW丢帅后屏住呼吸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦交通部长多布林特（Alexander Dobrindt）周四（9月24日）表示，大众承认在欧洲同样操纵了汽车尾气排放值。"我们得到消息，欧洲的1.6升/2.0升排量柴油车同样存在目前谈论的操纵问题。"他表示，已经发现事件发生的具体情况，并将在未来几天澄清受波及的汽车数量。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18738023/18532352" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18532352_404,00.jpg" alt="Volkswagen Touareg VW-Autostadt in Wolfsburg" title="大众集团总部所在地沃尔夫斯堡"></a>
+<p>大众集团总部所在地沃尔夫斯堡</p>
+</div> <p>
+多布林特同时宣布，计划中的尾气重检将不仅涉及大众车，也包含宝马等其他品牌的汽车。</p>
+<p>
+据"明镜在线"援引汽车杂志《汽车图片》（AUTO BILD）报道，一辆宝马X3型车在路试时发现尾气中氮氧化物含量超标。不过宝马否认对尾气数值进行操纵，另外戴姆勒也表示没有在尾气排放值方面作假。</p>
+<p>
+<b>汽车城屏住呼吸</b></p>
+<p>
+对于汽车城沃尔夫斯堡（大众集团总部所在地）而言，过去几天格外灰暗：股价暴跌，总裁下课，面临巨额罚款和声誉严重受损。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18738023/18735349" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18735349_404,00.jpg" alt="Deutschland - Volkswagen Martin Winterkorn"></a>
+
+</div> <p>
+大众方面承认，对全球1100万辆柴油车的尾气排放数据进行了操控。
+<a href="http://dw.com/zh/%E4%B8%A2%E5%B8%85%E4%BF%9D%E8%BD%A6-%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BC%97%E6%80%BB%E8%A3%81%E6%96%87%E5%BE%B7%E6%81%A9%E8%BE%9E%E8%81%8C/a-18735451">现年68岁、掌舵大众8年的总裁文德恩（Martin Winterkorn）在周三宣布辞职</a>
+，以便为大众的"一个崭新的开始铺平道路"。</p>
+<p>
+很多在这个汽车城工作的人开始为未来担忧，这其中不仅涉及7万名大众固定员工，也包括大量非在编的劳务工。其中一名劳务工说，"要知道，沃尔夫斯堡就是大众，大众就是沃尔夫斯堡"。他说，估计他们劳务工将是第一批丢饭碗的。</p>
+<p>
+究竟谁将成为文德恩的继任，目前尚不明朗。传闻称，保时捷的总裁穆勒（Matthias Müller）是候选人之一。然而对于一些大众员工而言，最重要的不是穆勒能否接任老板，而是如何保住自己的饭碗。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GccS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业寻求开拓美国市场</a>
+</h2>
+<p>
+
+
+<div class="col2">
+<div class="group">
+<div class="standaloneWrap">
+<div class="imgTeaserM video" data-media-id="18738027">
+
+<input type="hidden" name="player_id" id="player_id_Video18738027" value="18738027"><input type="hidden" name="player_type" id="player_type_Video18738027" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18738027" value="1"><input type="hidden" name="is_old" id="is_old_Video18738027" value="false"><input type="hidden" name="file_name" id="file_name_Video18738027" value="vdt_zh/2015/bchi150924_002_chinausa_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18738027" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18738027" value="123"><input type="hidden" name="file_duration" id="file_duration_Video18738027" value="123"><input type="hidden" name="display_date" id="display_date_Video18738027" value=""><input type="hidden" name="media_title" id="media_title_Video18738027" value="中国企业寻求开拓美国市场"><input type="hidden" name="linked_title" id="linked_title_Video18738027" value=""><input type="hidden" name="preview_image" id="preview_image_Video18738027" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150924_002_chinausa_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" id="videoContainer_Video18738027" rel="dynamic videoData for javascript"></div>
+</a>
+</div>
+
+<!-- tcw vc -->
+<div class="teaserContentWrap vc" style="display: none;">
+<div class="vcContainer">
+<div class="volume">
+<div class="level"></div>
+</div>
+<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
+<div class="gauge" style="cursor: pointer;">
+<div class="run" style="cursor: auto;">
+<div class="timer">
+<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
+</div>
+</div>
+</div>
+<a class="function info" title="更多信息" href=""></a>
+</div>
+</div>	<div class="teaserContentWrap">
+<h2>中国企业寻求开拓美国市场</h2>
+</div>
+</div>
+</div>
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GZqF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忽必烈诞辰800年 蒙族人的共同骄傲</a>
 </h2>
 <p>
@@ -369,7 +479,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcDd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺和平奖得主"上书"  奥巴马“压力山大”</a>
 </h2>
@@ -720,98 +830,6 @@ rechts
 的侵犯。他还认为欧盟委员会的决定有利于所谓的"安全港"协议，但并不意味着欧盟成员国家监督机构的权限被取消。</p>
 <p>
 欧盟委员会则认为欧盟法院的司法鉴定报告来得不合时宜，因为2年前它同美国就"安全港"协议重新进行了谈判。据路透社获得的一份文件透露，所有工作已经接近尾声。双方达成协议的基础是美国和欧盟保持同等的数据保护水平。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gbj4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯紧盯美国是否在德部署新型核弹</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯媒体指出，若美国依照计划升级在德国一军事基地的核武器，俄罗斯将采取相应措施，不会无动于衷。</p>
-<p>
-此前德国电视二台报道称，美国正准备在位于德国莱法州的布切尔空军基地配置近期完成升级的B61-12核弹，取代冷战时期存放的核武器。该电视台指出，这份报道是以美国联邦预算报告作为依据。</p>
-<p>
-克里姆林宫发言人佩斯科夫（Dmitry Peskov）周三针对报道做出回应称："此举将改变欧洲的军力平衡。俄罗斯毫无疑问必须采取必要应对措施，重建战略平衡。" 佩斯科夫并未具体说明俄罗斯将采取哪些措施。</p>
-<p>
-俄罗斯文传社周三则引述军方人士称，俄罗斯很可能在波兰和立陶宛之间的外飞地加里宁格勒州部署伊斯坎德尔弹道导弹。该名消息人士指出，在针对潜在威胁进行详细分析后，俄罗斯将做出最终决定。</p>
-<p>
-德国电视二台的报道指出，莱法州的布切尔空军基地最近几日正准备部署新型的美制核弹。根据报道所引用的美国预算案，自2015年第三季度起，美国空军的预算包含了对新型核弹系统B61-12与德国龙卷风战斗轰炸机的整合。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gbca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“两熊相争”，瑞士莲胜诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，瑞士莲巧克力（Lindt）在卡尔斯鲁厄打赢了一场官司。周三，联邦法院做出裁决，瑞士莲生产的金箔纸包装"泰迪熊"巧克力没有侵犯哈里波（Haribo）标志性产品"金熊"软糖的商标权。</p>
-<p>
-这一判决的意义远远超出该诉讼案本身。从2011年起，瑞士莲公司就开始推出这种泰迪熊巧克力。哈里波公司认为该产品侵犯了其标志性小金熊软糖的专利，希望能够将这种长相类似的巧克力熊赶下甜品货架。原因是，这家总部位于波恩的橡皮软糖生产商从上世纪60年代就开始出产小熊糖，后来又为"金熊"（Goldbären）注册了专利保护。而在产品包装上，则印有脖子上系一根红丝带的小熊图案。</p>
-<p>
-不知是巧合还是刻意为之，瑞士莲公司每到圣诞季都会推出一款金箔纸包装的泰迪熊巧克力，熊的脖子上也系着一根红丝带。这场关于专利权的官司已经打了很多年，在争到联邦法院这一最高级别之前，更低的地方级别法院有的会判橡皮糖熊赢，有的会判巧克力熊赢。此前，科隆州立高级法院驳回了哈里波的诉讼，认为瑞士莲没有侵犯其商标权。哈里波不服判决，继续告到联邦法院，如今这桩官司终于告一段落。</p>
-<p>
-联邦法院认为，哈里波方面提出的瑞士莲"误导消费者"，利用小熊糖的知名度为自己的产品做广告的说法不能成立。毕竟巧克力熊和水果软糖熊之间的区别还是蛮大的，消费者不至于把两者弄混淆。因此，瑞士莲公司可以继续销售这种包着金箔纸的巧克力熊。</p>
-<p>
-汉堡的商标法专家阿尔布莱希特（Carsten Albrecht）对"商报"在线版（Handelsblatt.de）表示，联邦法院作出了一个"理性的判决"。因为哈里波显然是试图将之前注册的商标名称专利权扩大到产品形态上--并且没有在事前作出任何商标法方面的行为去保障其形态方面的专利。法院的判决有利于防止未来有更多拥有商标专利权的公司以产品的形态为工具去搞市场垄断。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GbDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众造假丑闻 总裁文德恩可能被重罚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）几天前，美国亚特兰大地方法院判处美国花生酱公司（Peanutbutter Corporation of America）前总裁帕内尔（Stewart Parnell）28年有期徒刑。这是一个令德国大众汽车公司
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%80%BB%E8%A3%81%E5%87%BA%E9%9D%A2%E9%81%93%E6%AD%89-%E5%90%A6%E8%AE%A4%E8%BE%9E%E8%81%8C/a-18730944">总裁文德恩</a>
-（ Martin Winterkorn）和其他高管引以为戒的判决。帕内尔因其公司在2006年和2007年生产的花生酱感染沙门氏菌导致数百人生病，9人死亡被定罪玩忽职守，锒铛入狱。</p>
-<p>
-<b>"</b><b>这确实是一种犯罪行为"</b></p>
-<p>
-美国卡内基国际和平基金会的黛博拉·戈登（ Deborah Gordon）认为，大众的丑闻虽然没有造成人员死亡 ，但是对尾气值作假即属于欺诈行为。大众不仅故意违反美国法律，而且也扭曲竞争。这位华盛顿智囊团的工业专家接着指出："其他的汽车制造商受到损害"。与大众不同的是，其他制造商为使汽车尾气值符合法定标准，要为其汽车进行投资。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18732677/18729576" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18729576_404,00.jpg" alt="Deutschland Volkswagen Abgasuntersuchung" title="大众汽车尾气值作假丑闻轰动全球"></a>
-<p>大众汽车尾气值作假丑闻轰动全球</p>
-</div> <p>
-<b>国际足联丑闻的处理案例</b></p>
-<p>
-美国司法部已就
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470">大众的行为</a>
-是否涉及刑事犯罪着手调查。文德恩和其他大众高层管理人员肯定已经知道现在美国有了新的法规。就在不久前，美国司法部长洛雷塔·林奇（ Loretta Lynch）及其司法部官员刚刚要求瑞士引渡受到腐败指控的几名国际足联高级官员。</p>
-<p>
-9月初，美国司法部颁布新的规定，将严惩企业的违法犯罪行为。新的法规首次将对公司负责人的个人刑事调查凌驾于对公司的调查之上。美国司法部副部长莎莉·Q.耶茨（Sally Q. Yates）说:"公司犯罪是人一手造成的。"</p>
-<p>
-<b>文德恩担心的是什么？</b></p>
-<p>
-美国司法部现在颁布的新规是对持续的批评声做出的回应。长期以来，人们一直抱怨企业丑闻曝光时，往往是只由公司承担责任，而很少像现在的花生酱公司食品卫生一案，直接将公司负责人绳之以法。例如美国通用汽车公司支付9亿美元，了结了对其汽车点火开关缺陷的刑事调查，却没有一位负责人被追究责任，尽管这一技术故障造成至少12人丧生。</p>
-<p>
-美国现在开始对肇事公司主要负责人严加问责，文德恩个人将需要承担哪些刑事责任呢？由于美国的新法规刚刚实施2周，华盛顿范·内斯·菲尔德曼（Van Ness Feldman）律师事务所的佩纳（ Richard A. Penna）对这个问题还难以给出最后答案。他说："这有可能是他们按照新规处理的首批案例之一。""司法部将怎么处理很难说。但是如果我们仔细阅读新规，我相信，（对负责人）严加问责是完全可能的。"</p>
-<p>
-<b>被法院传唤可以想象</b></p>
-<p>
-法律专家佩纳说：指控"文德恩本人对
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%81%9C%E5%94%AE%E6%9F%B4%E6%B2%B9%E8%BD%A6-%E8%82%A1%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%80%BE20/a-18727167">操控尾气值</a>
-知情"，需要有"确凿的证据"。现在将开始对全部过程进行详细调查。"之后将根据所了解的全部情况鉴别哪些人员涉案以及是否追究刑事责任。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18732677/18730376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18730376_404,00.jpg" alt="Deutschland Volkswagen Auspuff Abgase Martin Winterkorn" title="大众总裁文德恩查看汽车底部"></a>
-<p>大众总裁文德恩查看汽车底部</p>
-</div>
-<p>之后，文德恩或者其他大众负责人很有可能会被美国司法部传唤到华盛顿举行听证会。佩纳律师建议，一旦出现这种情况，当事人应该前往。他说，在这个阶段文德恩无须担心被逮捕。对他来说"没有直接的威胁"。</p>
-<p>
-<b>公司、个人可能均被罚款</b></p>
-<p>
-此外，文德恩有可能被美国司法部门课以罚款。卡内基国际和平基金会的黛博拉·戈登认为，不仅大众公司，而且其董事会主席也可能被罚款。她说："我猜想可能会进行个人罚款，甚至被罚全部的附加津贴。"毕竟文德恩通过作假欺骗捞取了经济上的好处。</p>
 
 </p>
 <p>
