@@ -21,13 +21,13 @@
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150924_fooc_refugees" target="bbc-mirror">记者来鸿：“难民天堂”还能坚持多久？</a>
 </h2>
 <p>瑞典一向很大方，欢迎难民，政府投资鼓励融入。但是，这样的开门政策能持续下去吗？瑞典是不是也该“挑挑拣拣”呢？</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
 </h2>
