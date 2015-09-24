@@ -32,7 +32,7 @@
 </h2>
 <p>曾有预言说，电子书会在2015年前取代纸质书。但美国今年头五个月的电子书销量下滑了10%。看衰纸质书的预言似乎发生了情节转变。（中文网欢迎读者试译本文。）                A J Mast for The New York Times                去年，企鹅兰登书屋将位于印第安纳州克劳福兹维尔的出版中心扩充一倍，从而增加图书的出版量。                                    Ilana Panich-Linsman for The New York Times                    德克萨斯奥斯汀一家书店的所有者史蒂...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24hack/" target="nyt-mirror">560万美国雇员指纹遭中国窃取</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>习近平远比很多白宫官员预想得更强硬，更敢冒险。奥巴马应该针锋相对，摆明立场，还是强调合作，淡化冲突？两种策略他都尝试过，效果都不尽理想。                Ruth Fremson/The New York Times                中国国家主席习近平。美国前国务卿亨利·基辛格在西雅图的接待会上对习近平进行了介绍。                                    Ruth Fremson/The New York Times                    中国国家主席习近平和夫人彭丽媛周二抵达西雅图。                  ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150923/c23xijinping/" target="nyt-mirror">习近平承诺与美国共同打击网络犯罪</a>
 </h2>
