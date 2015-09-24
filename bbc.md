@@ -105,7 +105,7 @@
 </h2>
 <p>曾经晦涩模糊的网络安全，如今成为了中美关系当中的核心议题，两国领导人会面时，需要思考如何避免网络军备竞赛。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
 </h2>
