@@ -30,7 +30,7 @@
 </h2>
 <p>好奇，联邦党人文集和常识，现在究竟属不属于七不讲的范畴……</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890385463859936" target="freeweibo-mirror">SPAM 朋友很好的微 店！一直穿她家的鞋子，质量很好！主要…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM 一个钱包还两个人掐着，就知道是购物去了……<br><img src="http://ww3.sinaimg.cn/large/4ce32014jw1ewcntkfv31j20jq0p3wit.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3890332410008798" target="freeweibo-mirror">这……</a>
 </h2>
