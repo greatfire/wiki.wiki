@@ -33,7 +33,7 @@
 </h2>
 <p>这一高铁项目连接伦敦、伯明翰和英格兰北部地区。当天公布的7个招标合同投资总额达到118亿英镑。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_newseum_washington_china" target="bbc-mirror">美国新闻博物馆挂中文标语呼吁新闻自由</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>瑞士司法当局已批准将前委内瑞拉足协主席拉斐尔·埃斯基维尔引渡到美国受审。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_panda_charge" target="bbc-mirror">云南检察院将起诉猎杀大熊猫的三名男子</a>
 </h2>
