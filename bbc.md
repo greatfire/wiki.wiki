@@ -105,7 +105,7 @@
 </h2>
 <p>中国《财新》周三（23日）公布中国9月份PMI制造业采购经理指数初值报47，创2009年3月以来的最低值。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150923_coc_china_car-free-day" target="bbc-mirror">大家谈中国：“无车日”的丰满理想与骨感现实</a>
 </h2>
