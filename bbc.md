@@ -21,7 +21,7 @@
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_merkel_migrants" target="bbc-mirror">移民危机：默克尔警告可行性方案任重道远</a>
 </h2>
