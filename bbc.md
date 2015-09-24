@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150924_press_iran_china" target="bbc-mirror">英媒：对伊解除制裁将削弱伊中经贸关系</a>
+</h2>
+<p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_merkel_migrants" target="bbc-mirror">移民危机：默克尔警告可行性方案任重道远</a>
 </h2>
 <p>德国总理默克尔警告说，找到解决目前移民危机的长久方案任重道远，如何管理这些移民也将会影响欧洲的未来。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少717人丧生</a>
+</h2>
+<p>沙特官员说，麦加附近举行的朝圣活动发生人挤人践踏事件，至少717人丧生，另有805人受伤。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
 <p>保持了很长时间沉默的中国维权律师高智晟说，在被当局拘押期间，他曾经受到酷刑虐待而且被关在单人牢房中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150923_fifa_esquivel" target="bbc-mirror">国际足联腐败调查：瑞士将引渡一高官</a>
-</h2>
-<p>瑞士司法当局已批准将前委内瑞拉足协主席拉斐尔·埃斯基维尔引渡到美国受审。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_panda_charge" target="bbc-mirror">云南检察院将起诉猎杀大熊猫的三名男子</a>
-</h2>
-<p>中国云南省人民检察院说，将涉嫌猎杀大熊猫并买卖大熊猫皮毛以及肉的三名男子移送审查起诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
