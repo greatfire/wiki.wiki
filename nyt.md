@@ -38,7 +38,7 @@
 </h2>
 <p>就在习近平抵达华盛顿前一天，美国联邦人事管理办公室称，中国黑客不仅窃取了2200万政府雇员个人信息，还掌握了部分指纹。                Ruth Fremson/The New York Times                中国国家主席习近平周二在西雅图的欢迎晚宴上发表演讲。他和奥巴马总统将于周四在白宫会晤，探讨网络安全问题。                华盛顿——中国国家主席习近平将于周四前来与奥巴马总统会面，而双方会把大量注意力放在限制网络间谍活动上。就在会晤的前一天，美国联邦人事管理办公室(Office of Personnel Management)宣布，从该机构...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-xijinping/" target="nyt-mirror">习近平：中国政治不是《纸牌屋》</a>
 </h2>
