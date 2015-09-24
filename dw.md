@@ -428,7 +428,7 @@ rechts
 朝仑道尔吉说，不可能的政治统一并不能排除文化联系，他在这里提到了祖先成吉思汗。"成吉思汗是唯一的通道，因为所有海外蒙古人都以成吉思汗为骄傲，他们都想说自己是成吉思汗的子孙。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcUJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">文德恩辞职 "狼堡"失去大金主？</a>
 </h2>
