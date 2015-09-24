@@ -170,7 +170,7 @@
 集团领导层现在则作出了强硬的姿态。魏尔表示，大众集团将起诉造假事件的相关负责人。可以说，这是一种象征性的表态——不论是美国还是德国，司法机关早已启动了调查程序。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gc8F?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国媒体看习近平访美</a>
 </h2>
