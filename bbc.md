@@ -75,7 +75,7 @@
 </h2>
 <p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_xinjiang_burka" target="bbc-mirror">中共新疆维族官员：蒙面罩袍是极端服饰</a>
 </h2>
