@@ -32,13 +32,13 @@
 </h2>
 <p>曾有预言说，电子书会在2015年前取代纸质书。但美国今年头五个月的电子书销量下滑了10%。看衰纸质书的预言似乎发生了情节转变。（中文网欢迎读者试译本文。）                A J Mast for The New York Times                去年，企鹅兰登书屋将位于印第安纳州克劳福兹维尔的出版中心扩充一倍，从而增加图书的出版量。                                    Ilana Panich-Linsman for The New York Times                    德克萨斯奥斯汀一家书店的所有者史蒂...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24hack/" target="nyt-mirror">560万美国雇员指纹遭中国窃取</a>
 </h2>
 <p>就在习近平抵达华盛顿前一天，美国联邦人事管理办公室称，中国黑客不仅窃取了2200万政府雇员个人信息，还掌握了部分指纹。                Ruth Fremson/The New York Times                中国国家主席习近平周二在西雅图的欢迎晚宴上发表演讲。他和奥巴马总统将于周四在白宫会晤，探讨网络安全问题。                华盛顿——中国国家主席习近平将于周四前来与奥巴马总统会面，而双方会把大量注意力放在限制网络间谍活动上。就在会晤的前一天，美国联邦人事管理办公室(Office of Personnel Management)宣布，从该机构...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-xijinping/" target="nyt-mirror">习近平：中国政治不是《纸牌屋》</a>
 </h2>
