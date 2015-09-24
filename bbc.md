@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
+</h2>
+<p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150924_fooc_refugees" target="bbc-mirror">记者来鸿：“难民天堂”还能坚持多久？</a>
+</h2>
+<p>瑞典一向很大方，欢迎难民，政府投资鼓励融入。但是，这样的开门政策能持续下去吗？瑞典是不是也该“挑挑拣拣”呢？</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
 </h2>
 <p>‪习近平访美‬第一站到达西雅图，参观了波音总部的生产线，并签下300架飞机的单。而后去了微软和林肯高中参观。后出席中美互联网论坛，中国国内和国际互联网行业耳熟能详的名字都是座上宾。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_pope_us_climate" target="bbc-mirror">教皇方济各访美敦促对气候变化采取行动</a>
 </h2>
 <p>罗马天主教教皇方济各在即位后首次访问美国的首日呼吁说，需要采取进一步行动应对气候变化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150923_vid_osborne_china_student" target="bbc-mirror">视频：英国政府表示欢迎更多的中国学生</a>
-</h2>
-<p>正在中国访问的英国财政大臣奥斯本对BBC说，英国欢迎更多的中国学生到英国来，并且计划让更多的英国学生学习中文。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_house_of_cards_china" target="bbc-mirror">习近平美国谈《纸牌屋》引发中国网友热议</a>
-</h2>
-<p>中国国家主席习近平在西雅图发表演讲时形容，中国进行反腐，没有什么“纸牌屋”，引发不少中国网友的评论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
