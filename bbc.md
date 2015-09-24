@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_cbbc_sme" target="bbc-mirror">英中贸易协会举办第三届中小企业论坛</a>
+</h2>
+<p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
 </h2>
 <p>BBC中文网记者蒙克在西雅图当地观察习近平访问西雅图时人们的反应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150923_fooc_syrian_love_story" target="bbc-mirror">记者来鸿：一段凄惋的爱情故事</a>
 </h2>
 <p>从革命伴侣到天涯路人。一部获奖纪录片，讲述动荡、内战中一对叙利亚夫妇荡气回肠的爱情故事，成为目前这场全球性危机的缩影。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_rebuilding_ccp_legitimacy" target="bbc-mirror">观点：中共需要重建合法性</a>
-</h2>
-<p>中共打天下坐天下的逻辑在党内或其控制的官场也许可以自圆其说，却与当代政治常识与社会逻辑相悖反。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
