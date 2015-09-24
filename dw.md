@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GcDd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺和平奖得主"上书" 奥巴马“压力山大”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）9月25日，习近平将于奥巴马举行会面，除网络安全、南中国海议题，人权议题也将是奥巴马与习近平会谈的重要看点之一。</p>
+<p>
+周三（9月23日）法新社看到的致奥巴马公开信中的联名签署人包括，南非大主教图图及西藏流亡精神领袖达赖喇嘛等在内的12名诺贝尔和平奖得主。他们促请奥巴马呼吁中国政府释放仍在狱中的中国异议人士刘晓波。</p>
+<p>
+公开信的内容称，作家、诺贝尔和平奖得主刘晓波于2009年被中国当局以"煽动颠覆"罪名判处11年有期徒刑。</p>
+<p>
+美国人权组织"Freedom Now（自由现在）"公布这封信的内容称，"所有试图透过私人外交途径，让刘晓波夫妇重获自由的努力局均以失败告终。我们相信除非您（奥巴马）这样的领袖采取必要措施，不管是公开或是私下，否则中国将继续以为他们可以为所欲为，而且不必为自己的行为负责。"</p>
+<p>
+截至目前，刘晓波已被中国当局监禁长达8年。据多家媒体综合消息，上个月间隔13个月后，其家人才再次获准探视。刘晓波的哥哥刘晓光及两个弟弟于上月到辽宁锦州监狱探望刘晓波，但一下车就被当地公安录像。</p>
+<p>
+信中同时提到了刘晓波的妻子刘霞。刘霞一直被中国当局采取监视居住措施，行动与外界来往受到限制。信中促请奥巴马，"敦促中国政府允许刘霞前往国外就医"。</p>
+<p>
+2009年美国总统奥巴马被授予诺贝尔和平奖，此次与习近平会面公开讨论人权问题也是其面临的压力之一。</p>
+<p>
+习近平抵美前夕，美国国家安全顾问苏珊·赖斯曾公开点名要求北京当局释放刘晓波、资深记者高瑜、维权律师浦志强等。</p>
+<p>
+另据《苹果日报》消息，美国国务卿克里周三与在美的中国异议人士见面，讨论人权问题。报道认为，此举有意向中国表态。而这一安排被一些持不同政见者批评，举动太刻意。</p>
+<p>
+正被中国当局软禁家中的维权律师高智晟劝阻身在美国的妻子取消此次会面，他认为，习奥会面在解决人权议题上意义不大。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GcDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一场豪言壮志的峰会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟政府首脑周三晚就难民危机举行了长达7个小时的磋商，但却没有能够消除东欧和西欧国家间就难民分配问题存在的原则性分歧。会议最终绕开了难民在欧洲如何分配的话题。但德国总理默克尔强调说，"气氛具有建设性"，各方一致认为，只有共同努力才能战胜挑战。</p>
+<p>
+提供大笔资金援助</p>
+<p>
+在财政方面，本次峰会取得了具体成果。欧盟国家决定将拿出20亿欧元改善生活在邻国的以叙利亚难民为主的难民的供给。其中一半款项将支付给数月来面临财政窘境的联合国粮食计划署和联合国难民署。另一半主要提供给土耳其。黎巴嫩和约旦也将获得数百上千万欧元。在这些叙利亚邻国，400万难民生活在靠近边界的难民营里。</p>
+<p>
+德国总理默克尔说，难民营的状况必须得到改善，这样难民才不会踏上奔赴欧洲之路。她说，在保障欧盟外部边界的问题上，土耳其是一个重要的伙伴。</p>
+<p>
+十月初，欧盟将和土耳其总理在布鲁塞尔举行磋商。欧盟领导人可能将试图说服土耳其针对经该国逃往欧洲的大规模难民潮采取行动。</p>
+<p>
+尽管欧盟各国都发出保卫外部边界的呼吁，但如何采取具体行动却尚未找到答案。欧委会将于今年底就此提出建议。这是一个非常棘手的问题，因为这涉及到意大利、希腊的主权问题。这两个国家已经无力胜任保卫海上边界的重任，而向地中海大规模派出军队也并非解决的方案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18736505/18736348" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18736348_404,00.jpg" alt="Flüchtlinge / EU-Gipfel / Brüssel / Merkel"></a>
+
+</div> 
+<p>
+欧盟政府首脑在峰会中则推出了一个已讨论数年之久的方案：在南欧国家建立集散中心，即所谓的"热点"，在那里迅速区分难民符合避难要求还是涉嫌经济移民。经济移民必须立即返回。德国总理默克尔强调，这些集散地将从11月开始运作。但目前的情况是，意大利只有西西里的卡塔里亚（Catania)有边境保护局的咨询处，在希腊首都的比雷埃夫斯港还只有一块待建的空地。</p>
+
+<p>
+<b>欧盟希望在中东创造和平</b></p>
+<p>
+"如果我们不从难民逃亡的原因着手，这些人就会离开"，默克尔在峰会有关外交政策的讨论中这样总结说。她表示，欧盟必须促进利比亚建立一个团结政府，而在叙利亚问题上，欧盟也提出了新的和平倡议。默克尔表示，必须和伊朗、沙特、阿萨德、普京以及其它地区力量举行磋商。但对阿萨德在和平进程中可能扮演的角色，法国总统奥朗德持更多怀疑态度。</p>
+
+<p>
+默克尔在峰会最后强调，这次会议只是解决危机的一个步伐。在数周的争执后，此次峰会至少气氛上有所改善。</p>
+
+<p>
+<b>澳大利亚考虑新的难民政策</b></p>
+<p>
+澳大利亚新总理特恩布尔周三在一次采访中表示将改变对偷渡难民采取威慑性强硬措施的政策。</p>
+
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GatJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平造访波音总部 购300架波音飞机</a>
 </h2>
 <p>
@@ -704,112 +776,6 @@ rechts
 面对另一个引起两国摩擦的话题--黑客袭击，习近平周二在西雅图强调，中国也是数字攻击的受害者。"中国政府不会以任何的形式去参与经济间谍行为，或者去鼓励或支持任何人的这种企图。"</p>
 <p>
 习近平还强调，中国经济目前正在快速发展的道路上继续前进，北京将致力于推进金融改革，进一步开放中国经济。他在第三届中美省州长论坛上表示，在开放经济的进程中，中国不会走回头路。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gam0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总裁出面道歉 否认辞职</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 大众因在其柴油车型的废气排放数据上做手脚而受到美国当局的调查，公司总裁文德恩（Martin Winterkorn）面对巨大压力。周二，德国《每日镜报》援引大众监视会圈内人士消息称，文德恩本周将辞去大众总裁一职，由保时捷总裁穆勒（Matthias Müller）接替。 大众公司发言人立即辟谣，称有关说法是荒唐的。</p>
-<p>
-随后，大众官网发布文德恩的一段视频表态。他向顾客、政府有关部门和公众表示歉意，并承诺调查澄清事实。他同时表示，不应"因为少数人的错误而让大众60万职工辛勤和诚实的劳动受到怀疑"。</p>
-<p>
-大众公司于此前承认，这一丑闻涉及全球范围的共1100万辆机动车。为弥补损失及应对处罚，大众不得不准备预留出巨额资金。公司制定的2015年盈利目标被认为无法实现。据悉，仅今年第三季度，大众就要预留出65亿欧元的资金。继周一之后，周二大众股价继续下滑。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18730944/18727853" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18727853_401,00.jpg" alt="Deutschland VW Logo Symbolbild zum Abgasen-Skandal " title="丑闻让大众品牌形象一落千丈"></a>
-<p>丑闻让大众品牌形象一落千丈</p>
-</div> 
-<p>
-德国联邦交通部长多布林特（Alexander Dobrindt）已宣布成立一个调查委员，于本周前往大众总部所在地沃尔夫斯堡。德国总理默克尔也要求大众集团尽快调查尾气排放作假事件。"我希望，所有事实应尽快摆到桌面上"，默克尔周二在柏林表示。</p>
-
-<p>
-德新社报道，大众集团监事会主席团周二晚间召开了特别会议。据悉大众集团的重要高管也出席了会议。与会人士没有对外透露会议的内容，会议将在周三继续进行。</p>
-<p>
-仅在美国，大众就可能被处以最高达180亿美元的罚金。但造假丑闻不仅让大众的品牌声誉蒙受巨大损失，此外还有刑事处罚、产品召回及顾客和股东索赔的费用。大众已经停止所涉及的品牌、型号在美国市场的销售。在世界其他地区的市场，对大众汽车的疑虑也在增加。韩国已宣布将于10月份对大众和奥迪汽车进行特别测试。澳大利亚也敦促大众澄清所涉及产品是否也在澳销售。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Galj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京不想火上浇油</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)瑞士<b>《新苏黎世报》</b>关注了习近平周二晚间开始的访美行程。这篇以"突然变成微笑之国"为题的文章指出，中美两国之间有着很多分歧，中国宣传机构也时常炒作这些分歧，但这次习近平访美前，中方的调门缓和了许多。</p>
-<p>
-"中国国家主席对美国的国事访问往往是笼罩在某些不利事件的阴影之下。1997年，作为天安门血腥镇压事件之后首次访美的中国领导人，江泽民可谓背负着沉重的负担。2006年，胡锦涛访美时，白宫则没有按照外交礼仪安排国宴。2011年，胡锦涛再度访美时，横亘在他与奥巴马之间的是一系列棘手的问题：朝鲜半岛危机又上升到了一个新高度，南海争端也已经初现端倪，人权问题也在困扰中美关系。美国还指责中国操纵汇率，以损害美国企业利益的方式来扶持中国出口行业。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E7%A9%B6%E7%AB%9F%E8%A6%81%E8%B0%88%E4%BA%9B%E5%95%A5/a-18730471" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵美 "习奥会"究竟要谈些啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二晚间，中国国家主席习近平抵达美国西雅图，开始了为期两天的国事访问。中国方面希望能和美方发展“新型大国关系”，但美方对这一概念并不感冒。美国则想和中国重点谈谈网络安全以及南海问题，也令中国倍感不爽。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E6%96%B9%E4%B8%BB%E5%BC%A0%E8%88%B0%E6%9C%BA%E6%8E%A5%E8%BF%91%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81/a-18722057" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军方主张舰机接近南海争议岛礁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将访美之际，美军太平洋司令部司令哈里斯及参议院领袖麦凯恩均表示，美国应对中国在南中国海填海造岛的举动做出更明确的反应。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%88%AB%E4%BA%86%E5%B9%BF%E5%9C%BA%E8%88%9E%E7%9A%84%E4%BB%BB%E6%80%A7%E5%B9%B4%E4%BB%A3/a-18343472" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">别了，广场舞的任性年代？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>广场舞虽然风靡各地，但也因为制造噪音遭到批评，有着“扰民舞”的“别名”，而今，中国政府“出手”，推出了12套“广场健身操舞”，引发网民和大妈们的强烈关注。 (29.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BA%A7%E9%98%B6%E7%BA%A7%E5%A4%A7%E6%88%98%E5%B9%BF%E5%9C%BA%E8%88%9E%E5%A4%A7%E5%A6%88%E5%92%8C%E6%A5%BC%E5%B8%82%E5%8F%88%E7%83%AD/a-17890492" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中产阶级“大战”广场舞大妈和楼市又热</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国广场舞大妈终于也“跳”进了德语媒体的视野，《法兰克福汇报》认为，她们被驱逐和中产阶级日益增加的自信息息相关。另外，该报还分析了中国放松限购为何是在“用汽油灭火”。 (30.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"如今，习近平首次对美国进行国事访问，两国首脑也同样有许多争议话题要谈。不过，这一回，中国媒体以及中国政府都十分谨慎地避免火上浇油。"</p>
-<p>
-作者指出，中国官方正在强调中美关系的互利共赢，"但外长王毅也并不讳言南海。他在讲话中再次强调南沙群岛属于中国，不过也同时许诺，只要遵守相关法律，这一重要的贸易航道将向所有国家开放。"</p>
-<p>
-"这一表态是否能让美国安心，很成疑问。一直有消息称，奥巴马总统将向该地区派遣军舰，以测试北京的反应。……尽管习近平一再强调中国不会推行扩张政策，但是在亚洲地区，大家依然密切注意着习近平毫不隐晦的外交政策。针对北京的指控还包括中国试图将美国排挤出这一地区，从而建立起自己的霸主地位。"</p>
-<p>
-文章最后写道："在中国，不断能够听到这样一种观点：华盛顿很不情愿与崛起的中国平起平坐。面对那么多难以化解的分歧，中国人因此选择了这样一条策略：在习近平访美前夕，中国突然变成了微笑之国。"</p>
-<p>
-<b>《柏林报》</b>则将视线转向了中国的广场舞大妈。</p>
-<p>
-"中国的代际冲突如今越发体现在广场舞大妈身上。她们是出生于上世纪40、50年代的文革一代，年轻的时候成为了一场巨大社会试验的参与者以及牺牲品。大权独揽的毛泽东煽动当时的年轻人打倒他们的父母、老师，随后再让这些城市青年上山下乡。数以百万计的人，他们的人生都出现了空白。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18730927/18701768" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18701768_404,00.jpg" alt="China Square Dancing in Luoyang"></a>
-
-</div> <p>
-"如今，这一代人已经成为了爷爷奶奶，他们显得特别地渴望生活、好奇新事物，有时也非常急躁。这一代人经历了意识形态、社会规则、生活方式的多次剧变。一会是彻底的共产化，一会又突然变成了市场经济。几十年前鲜见电话，如今这些大妈们却人手一部智能手机。中国就这样突然从发展中国家一跃成为现代化的世界大国。"</p>
-<p>
-"大妈们对此欣然接受，现在，她们想要跳舞。在喧闹的音乐中聚众跳舞既便宜、又快活。从青海戈壁边的城镇，到高楼林立的上海，在中国各地，只要竖起耳朵，必然能够在公众广场上找到这些退休大妈。"</p>
-<p>
-(摘编自其他媒体的内容，不代表德国之声的观点)</p>
 </p>
 <p>
 	<small> ============== 1天前</small>

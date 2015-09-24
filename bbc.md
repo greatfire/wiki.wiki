@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
 </h2>
