@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
+</h2>
+<p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
+</h2>
+<p>美国的人权组织说，刚刚打破沉默接受外界采访，并透露拘押期间受到酷刑虐待的高智晟又一次下落不明。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_soe_reform" target="bbc-mirror">中国将允许外国投资者参与国企改造</a>
 </h2>
 <p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>‪习近平访美‬第一站到达西雅图，参观了波音总部的生产线，并签下300架飞机的单。而后去了微软和林肯高中参观。后出席中美互联网论坛，中国国内和国际互联网行业耳熟能详的名字都是座上宾。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_xiaotian_corruption" target="bbc-mirror">中国体育总局副局长肖天因“违法违纪”被双开</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_newseum_washington_china" target="bbc-mirror">美国新闻博物馆挂中文标语呼吁新闻自由</a>
 </h2>
 <p>在中国国家主席习近平访美之际，“释放中国人权捍卫者”、“新公民的中国梦”等中文标语挂上了华盛顿新闻博物馆（Newseum）正门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150923_uk_cbbc_sme" target="bbc-mirror">英中贸易协会举办第三届中小企业论坛</a>
-</h2>
-<p>正当英国财政大臣奥斯本访华推动两国战略性经贸关系之际，英中贸易协会周二（9月22日）在英国诺丁汉主办了第三届中小企业中国商业论坛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_us_china_temsel" target="bbc-mirror">西雅图中美商界圆桌会 谁主沉浮？</a>
-</h2>
-<p>BBC中文网记者蒙克在西雅图当地观察习近平访问西雅图时人们的反应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
