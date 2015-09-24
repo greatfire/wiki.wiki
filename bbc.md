@@ -27,7 +27,7 @@
 </h2>
 <p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_hongkong_lui_che_woo" target="bbc-mirror">专访：香港富豪吕志和设立“吕志和奬”</a>
 </h2>
