@@ -51,7 +51,7 @@
 此次教宗访问美国，共为期五天。周三(9月23日)，他已经与奥巴马总统进行了会晤。教宗同奥巴马谈及了移民以及气候保护话题。同一天，教宗还在华盛顿主持弥撒，册封18世纪的西班牙传教士塞拉(Junipero Serra)为圣徒。目前在美国的天主教徒中，约有1/3为西班牙语裔。按照行程计划，罗马教宗周五还将前往纽约，出席联合国大会。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdG8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习奥会” 人权议题排不上</a>
 </h2>
@@ -276,7 +276,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众在欧洲同样作假 VW丢帅后屏住呼吸</a>
 </h2>
@@ -318,7 +318,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GccS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业寻求开拓美国市场</a>
 </h2>
