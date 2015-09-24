@@ -45,7 +45,7 @@
 </h2>
 <p>德国总理默克尔警告说，找到解决目前移民危机的长久方案任重道远，如何管理这些移民也将会影响欧洲的未来。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少717人丧生</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>曾经晦涩模糊的网络安全，如今成为了中美关系当中的核心议题，两国领导人会面时，需要思考如何避免网络军备竞赛。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
 </h2>
