@@ -39,19 +39,19 @@
 </h2>
 <p>BBC中文网记者蒙克在西雅图当地观察习近平访问西雅图时人们的反应。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_letter_liuxiaobo" target="bbc-mirror">12名诺贝尔和平奖得主呼吁释放刘晓波</a>
 </h2>
 <p>包括南非的图图大主教、流亡西藏精神领袖达赖喇嘛在内的12名诺贝尔和平奖得主联署公开信，要求释放刘晓波。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150923_russia_tsar_investigation" target="bbc-mirror">俄国重开调查沙皇一家被谋杀案</a>
 </h2>
 <p>俄罗斯调查人员已经重新开始调查1918年俄国沙皇罗曼诺夫家族被谋杀的案件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150923_china_gao_interview" target="bbc-mirror">高智晟打破沉默指拘押期间曾受到刑求</a>
 </h2>
