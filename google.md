@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ggooo.net/"
+                <!-- <td><a href="http://sogg.sinaapp.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+<li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
     </ul>
