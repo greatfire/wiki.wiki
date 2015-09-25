@@ -33,7 +33,7 @@
 </h2>
 <p>被发现废气排放测试中作弊的大众汽车将宣布新总裁及高层的任命。投资者说该公司需要尽快恢复信誉。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>
