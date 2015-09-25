@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_hajj_saudi_king" target="bbc-mirror">朝圣踩踏事件：沙特国王下令作安全评估</a>
 </h2>
