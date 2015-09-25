@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150925_coc_postgraduate_resign" target="bbc-mirror">大家谈中国：乐见年薪20万硕士卖凉皮“犯二”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>被发现废气排放测试中作弊的大众汽车将宣布新总裁及高层的任命。投资者说该公司需要尽快恢复信誉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>
