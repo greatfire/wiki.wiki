@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
+</h2>
+<p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>在乔治·华盛顿纪念大桥上相撞的其中一辆车上载的是参加开学培训的留学生，有多人重伤，情况危殆。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_ana_china_xi_us" target="bbc-mirror">分析：习近平访美经贸之旅及政治挑战</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
 </h2>
 <p>日本首相安倍晋三正式获连任自民党总裁后发表三年执政目标， 推出了"安倍经济学"新的"三箭"：产生希望的强大经济、实现梦想的育儿支援、通向安心的社会保障。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_police_arrest_triad_members" target="bbc-mirror">警方在香港澳门一带逮捕近两万黑帮成员</a>
-</h2>
-<p>中国国家媒体报道，警方在香港、澳门和广东一带逮捕了19000名涉嫌有组织犯罪的黑社会成员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
