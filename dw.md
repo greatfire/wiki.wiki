@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdiv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：奥巴马最艰难峰会之"习奥会"</a>
 </h2>
@@ -97,7 +97,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdfX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔赞成阿萨德参与和平谈判？</a>
 </h2>
@@ -502,7 +502,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马教宗美国国会演讲 重点提及难民问题</a>
 </h2>

@@ -87,7 +87,7 @@
 </h2>
 <p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_new_management" target="bbc-mirror">大众汽车高层换血 新总裁任命在即</a>
 </h2>
