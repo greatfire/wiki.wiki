@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_un_sustainable_development_summit" target="bbc-mirror">联合国可持续发展特别峰会设定多项目标</a>
+</h2>
+<p>这次峰会迎来大量重量级嘉宾，包括美国总统、中国国家主席。天主教教皇方济各将在峰会上发表演讲，</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_seattle_tour_bus_crash" target="bbc-mirror">西雅图旅游巴与留学生专车相撞至少4人死</a>
+</h2>
+<p>在乔治·华盛顿纪念大桥上相撞的其中一辆车上载的是参加开学培训的留学生，有多人重伤，情况危殆。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_ana_china_xi_us" target="bbc-mirror">分析：习近平访美经贸之旅及政治挑战</a>
 </h2>
 <p>中国媒体在习近平访美期间一直强调中美双边经贸关系的重要性，把经贸关系比作中美关系的“压舱石”。还有观点认为中国在对美关系中走经济路线，以图通过发展经贸达到稳定政治的目的。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_hongkong_lui_che_woo" target="bbc-mirror">专访：香港富豪吕志和设立“吕志和奬”</a>
 </h2>
 <p>香港富豪吕志和接受BBC中文网专访，谈及他成立的“吕志和奬──世界文明奬”、中国及澳门的经济前景。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平访美：会见科技公司领袖</a>
-</h2>
-<p>中国国家主席习近平在与美国科技领袖的会议上承诺，将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_china_xi_visit_tech" target="bbc-mirror">习近平会见中美科技领袖：“没有开放就不会有进步”</a>
-</h2>
-<p>中国国家主席习近平在西雅图举行“圆桌会议”会见中美科技公司领袖。会议中习近平承诺将强化对智慧财产权的保护，以及清除赴中国投资的障碍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
