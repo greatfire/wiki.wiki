@@ -21,7 +21,7 @@
 </h2>
 <p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>
