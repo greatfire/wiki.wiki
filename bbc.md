@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平在当地时间周四（9月24日）下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_climate_pledge" target="bbc-mirror">习近平访美：中国或将作出气候政策承诺</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国媒体在习近平访美期间一直强调中美双边经贸关系的重要性，把经贸关系比作中美关系的“压舱石”。还有观点认为中国在对美关系中走经济路线，以图通过发展经贸达到稳定政治的目的。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_xi_washington_arrival" target="bbc-mirror">习近平抵达华盛顿 拜登亲自迎接</a>
 </h2>
