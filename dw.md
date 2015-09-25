@@ -17,6 +17,144 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GdMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：腐败、污染和贫富差距让中国人操碎心</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总部位于美国的皮尤研究中心(Pew Research Center)周四（9月24日）晚公布最新调查表示，在3649受访的中国成年人中，约84%认为官员腐败是"较大或者极大的"问题。</p>
+<p>
+德新社指出，2008年的调查中这一比例仅有39%。2012年，中国政府掀起"老虎苍蝇一起打"的反腐运动，但是许多中国人仍然感觉腐败普遍存在。</p>
+<p>
+就同样一份报告，英国《金融时报》从另一个角度报道称，44%的受访者称官员腐败是"非常大的问题"，这一比例与去年的54%相比已大幅下降。"另一个对执政的共产党比较积极的迹象是，63%的受访者表示，他们认为官员腐败问题在未来5年将有所好转。"</p>
+<p>
+<b>网民不乐观</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18740920/18690949" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690949_404,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="习近平上台后高调反腐"></a>
+<p>习近平上台后高调反腐</p>
+</div>
+<p>不少网民对此说法表示质疑。有人问道："受访者都是公务员吧？"还有人直言："是更隐蔽了，体制造成的贪婪怎么可能好转？"</p>
+<p>
+微博用户"mavd909"更是肯定的表示："体制在腐败不可能好转，只是将腐败变换成另一种形式。"</p>
+<p>
+网民"杏林守望者Alex"预测说："恐怕未来五年出现报复性反弹。"</p>
+<p>
+也有网民表现出些许乐观的态度，如"罚十元"写道："至少现在官老爷没有以前那么明火执仗的了。"</p>
+<p>
+<b>环境污染、食品安全和贫富差距</b></p>
+<p>
+皮尤研究中心的这份报告还称，受访者同样也担心中国快速而持续的经济发展对环境造成的影响。35%的接受调查者认为空气污染是一个"非常严重的"问题。34%对水污染也抱有同样的担心。与2008年相比，被访问者对食品安全的忧虑增加了两倍。</p>
+<p>
+人们对中国的快速经济发展感受复杂。大多数人表示他们喜欢现代化生活的节奏，但是10个受访者中有3个认为，贫富差距是他们最担心的问题之一。</p>
+<p>
+虽然目前正值中国股市大跌之际，但是仍有超过四分之三的中国人认为他们的家庭经济状况比五年前要好。</p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GdLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：妇女权利，中国梦的饰品？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）习近平访美最后一出重头戏，是登上纽约联合国总部讲坛，主持全球妇女峰会。作为近年来中国最具父权家长气质的领导人，他这一举动无疑给全球性别平等运动带来挑战。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%9D%83%E4%BA%BA%E5%A3%AB%E4%B8%BE%E5%8A%9E%E5%90%8C%E6%80%A7%E5%A9%9A%E7%A4%BC%E6%8E%A8%E5%8A%A8%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E5%90%88%E6%B3%95%E5%8C%96/a-18557612" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国女权人士举办同性婚礼推动同性婚姻合法化</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%B3%E6%9D%83%E7%BB%84%E7%BB%87%E6%9D%AD%E5%B7%9E%E8%94%9A%E4%B9%8B%E9%B8%A3%E8%A2%AB%E8%BF%AB%E5%85%B3%E9%97%AD/a-18498438" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">女权组织“杭州蔚之鸣”被迫关闭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年初，五名中国女权人士被拘禁，引起国际关注。与这五名女权人士有关的一家女权组织因受到持续增加的压力，而于周五被迫关闭。 (05.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AD%A6%E5%B5%98%E5%B5%98%E6%88%91%E7%9A%84%E7%B2%BE%E7%A5%9E%E6%8E%A5%E8%BF%91%E5%B4%A9%E6%BA%83/a-18407866" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">武嵘嵘：我的精神接近崩溃</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>之前以“寻衅滋事”罪名被捕后获得取保候审的“女权五女”之一武嵘嵘发文称，自己在杭州一家酒店房间里受到了警方长时间审讯和言语侮辱。 (25.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8E%B7%E9%87%8A%E5%A5%B3%E6%9D%83%E4%BA%BA%E5%A3%AB%E7%AB%8B%E5%BF%97%E5%81%9A%E9%A6%96%E4%BD%8D%E5%A5%B3%E5%90%8C%E5%BE%8B%E5%B8%88/a-18405743" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">获释女权人士立志做首位女同律师</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被释放的"女权五女"之一李婷婷在发给《华盛顿邮报》的一份声明中披露了诸多看守所中的细节，另外，她还表示要成为大陆首个出柜的女同性恋律师。 (24.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BA%94%E5%A7%90%E5%A6%B9%E4%BA%8B%E4%BB%B6%E6%94%B9%E5%86%99%E4%BA%86%E5%8E%86%E5%8F%B2/a-18388098" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察："五姐妹"事件改写了历史</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国"女权五姐妹"在全球抗议声中被释放回家。时评人长平认为，妇女运动理论倡导的全球妇女的团结，给中国政府施加了空前的压力。 (16.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>习近平就妇女发展最著名的论述是"要注重发挥妇女在弘扬中华民族家庭美德、树立良好家风方面的独特作用"。相比较于胡锦涛等前任照本宣科地重复"不断开创妇女工作和妇女事业新局面"等政治正确的废话，他这些讲话更具有实际意义，也是他的"中国梦"蓝图中的一部分。正因为如此，妇女发展的前景令人担忧。</p>
+<p>
+"中国梦"的官方定义，是要"实现中华民族伟大复兴"。中共在将颠覆传统发展成毁灭社会的"文革"、改革开放迎来"八九"民主运动之后，视经济高速发展作为领导权的合法性根本。习近平上台以来，经济大幅下滑，面临衰退"新常态"，便将自上世纪九十年代开始挥舞的传统文化大旗高高祭起。从妇女权利的立场，看不出这种"伟大复兴"的希望何在。</p>
+<p>
+在"复兴儒学"的名义下，一些早已经被抛弃的贬损妇女的主张沉渣泛起，登上主流媒体。它们和消费主义相结合，在中国政治言论被打压、娱乐八卦唱主角的舆论环境中，成为妇女发展的严重障碍。</p>
+<p>
+<b>女性人权活动家遭受迫害</b></p>
+<p>
+习近平在将前"政法沙皇"周永康作为"大老虎"代表扔进监牢之后，非但没有放弃、反而强化了周永康参与创设的维稳体制，令中国社会的言论自由度大幅下降，NGO和社会运动遭受重创。今年3月，倡导反对公共场合性骚扰的"女权五姐妹"被拘捕，引发全球妇女的抗议。她们被释放之后，至今仍面临威胁和骚扰。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18740846/17504026" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17504026_404,00.jpg" alt="Menschenrechtsaktivistin Pablo Diez" title="女性人权活动家曹顺利死于狱中（资料图片）"></a>
+<p>女性人权活动家曹顺利死于狱中（资料图片）</p>
+</div> 中国有很多优秀的女性人权活动家，应该由她们代替习近平主持全球妇女峰会，比如曾获马丁•恩纳尔斯人权奖的曹顺利女士。然而，曹女士于2013年9月因计划前往参加联合国人权会议而被中国警方拘捕，并于次年2月被折磨致死。<br><br>
+曾独立竞选人大代表、参与多项权利运动的人权活动家刘萍，因主张官员财产公开而被判处有期徒刑6年零6个月。获得包括联合国教科文组织颁发的吉耶尔莫•卡诺新闻自由奖在内的多项国际新闻奖的独立记者高瑜，二十多年来三次获刑，今年4月被判处有期徒刑7年，在狱中患病未得治疗。为底层妇女及儿童权利抗争的苏昌兰，已被未经审判地关押了11个月，健康状况恶化，被拒绝和家属见面。
+<p>
+遭受政治迫害的中国妇女名单还很长很长。如果习近平主持联合国妇女峰会时能把她们的名字念一遍，必将用完所有的时间。</p>
+<p>
+<b>联合国的人民大会堂？</b></p>
+<p>
+乐观人士认为，无论如何，习近平主持这样的会议，将会使得联合国性别平等及妇女发展的主张，以正面的形象出现在中国主流媒体。中国国务院新闻办公室也于本周发表了《中国性别平等与妇女发展》白皮书，尽管内容空洞，回避问题，但是聊胜于无。曾经感慨苏共"竟无一人是男儿"的习近平，在西雅图致辞时提到美国作家海明威，也避免了使用"男子汉气概"等评语，而是表示对狂风和暴雨、巨浪和小船、老人和鲨鱼的描写留下了深刻印象。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18740846/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="德国之声专栏作者长平"></a>
+<p>德国之声专栏作者长平</p>
+</div> 早已习惯了领导讲话大话连篇的中国主流媒体，不会在意习近平讲了什么，而是他主导联合国讲坛的形象。那一刻，纽约联合国总部大楼将幻化为北京的人民大会堂，全球妇女权利运动成为"中国梦"大厦上一个美丽的饰品。
+<p>
+<b>长平是中国资深媒体人、时事评论作家，现居德国。</b></p>
+<p>
+<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GdJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民峰会获突破性进展</a>
 </h2>
 <p>
@@ -814,78 +952,6 @@ rechts
 另据《苹果日报》消息，美国国务卿克里周三与在美的中国异议人士见面，讨论人权问题。报道认为，此举有意向中国表态。而这一安排被一些持不同政见者批评，举动太刻意。</p>
 <p>
 正被中国当局软禁家中的维权律师高智晟劝阻身在美国的妻子取消此次会面，他认为，习奥会面在解决人权议题上意义不大。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GcDd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺和平奖得主"上书" 奥巴马“压力山大”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）9月25日，习近平将于奥巴马举行会面，除网络安全、南中国海议题，人权议题也将是奥巴马与习近平会谈的重要看点之一。</p>
-<p>
-周三（9月23日）法新社看到的致奥巴马公开信中的联名签署人包括，南非大主教图图及西藏流亡精神领袖达赖喇嘛等在内的12名诺贝尔和平奖得主。他们促请奥巴马呼吁中国政府释放仍在狱中的中国异议人士刘晓波。</p>
-<p>
-公开信的内容称，作家、诺贝尔和平奖得主刘晓波于2009年被中国当局以"煽动颠覆"罪名判处11年有期徒刑。</p>
-<p>
-美国人权组织"Freedom Now（自由现在）"公布这封信的内容称，"所有试图透过私人外交途径，让刘晓波夫妇重获自由的努力局均以失败告终。我们相信除非您（奥巴马）这样的领袖采取必要措施，不管是公开或是私下，否则中国将继续以为他们可以为所欲为，而且不必为自己的行为负责。"</p>
-<p>
-截至目前，刘晓波已被中国当局监禁长达8年。据多家媒体综合消息，上个月间隔13个月后，其家人才再次获准探视。刘晓波的哥哥刘晓光及两个弟弟于上月到辽宁锦州监狱探望刘晓波，但一下车就被当地公安录像。</p>
-<p>
-信中同时提到了刘晓波的妻子刘霞。刘霞一直被中国当局采取监视居住措施，行动与外界来往受到限制。信中促请奥巴马，"敦促中国政府允许刘霞前往国外就医"。</p>
-<p>
-2009年美国总统奥巴马被授予诺贝尔和平奖，此次与习近平会面公开讨论人权问题也是其面临的压力之一。</p>
-<p>
-习近平抵美前夕，美国国家安全顾问苏珊·赖斯曾公开点名要求北京当局释放刘晓波、资深记者高瑜、维权律师浦志强等。</p>
-<p>
-另据《苹果日报》消息，美国国务卿克里周三与在美的中国异议人士见面，讨论人权问题。报道认为，此举有意向中国表态。而这一安排被一些持不同政见者批评，举动太刻意。</p>
-<p>
-正被中国当局软禁家中的维权律师高智晟劝阻身在美国的妻子取消此次会面，他认为，习奥会面在解决人权议题上意义不大。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GcDh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一场豪言壮志的峰会</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟政府首脑周三晚就难民危机举行了长达7个小时的磋商，但却没有能够消除东欧和西欧国家间就难民分配问题存在的原则性分歧。会议最终绕开了难民在欧洲如何分配的话题。但德国总理默克尔强调说，"气氛具有建设性"，各方一致认为，只有共同努力才能战胜挑战。</p>
-<p>
-提供大笔资金援助</p>
-<p>
-在财政方面，本次峰会取得了具体成果。欧盟国家决定将拿出20亿欧元改善生活在邻国的以叙利亚难民为主的难民的供给。其中一半款项将支付给数月来面临财政窘境的联合国粮食计划署和联合国难民署。另一半主要提供给土耳其。黎巴嫩和约旦也将获得数百上千万欧元。在这些叙利亚邻国，400万难民生活在靠近边界的难民营里。</p>
-<p>
-德国总理默克尔说，难民营的状况必须得到改善，这样难民才不会踏上奔赴欧洲之路。她说，在保障欧盟外部边界的问题上，土耳其是一个重要的伙伴。</p>
-<p>
-十月初，欧盟将和土耳其总理在布鲁塞尔举行磋商。欧盟领导人可能将试图说服土耳其针对经该国逃往欧洲的大规模难民潮采取行动。</p>
-<p>
-尽管欧盟各国都发出保卫外部边界的呼吁，但如何采取具体行动却尚未找到答案。欧委会将于今年底就此提出建议。这是一个非常棘手的问题，因为这涉及到意大利、希腊的主权问题。这两个国家已经无力胜任保卫海上边界的重任，而向地中海大规模派出军队也并非解决的方案。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18736505/18736348" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18736348_404,00.jpg" alt="Flüchtlinge / EU-Gipfel / Brüssel / Merkel"></a>
-
-</div> 
-<p>
-欧盟政府首脑在峰会中则推出了一个已讨论数年之久的方案：在南欧国家建立集散中心，即所谓的"热点"，在那里迅速区分难民符合避难要求还是涉嫌经济移民。经济移民必须立即返回。德国总理默克尔强调，这些集散地将从11月开始运作。但目前的情况是，意大利只有西西里的卡塔里亚（Catania)有边境保护局的咨询处，在希腊首都的比雷埃夫斯港还只有一块待建的空地。</p>
-
-<p>
-<b>欧盟希望在中东创造和平</b></p>
-<p>
-"如果我们不从难民逃亡的原因着手，这些人就会离开"，默克尔在峰会有关外交政策的讨论中这样总结说。她表示，欧盟必须促进利比亚建立一个团结政府，而在叙利亚问题上，欧盟也提出了新的和平倡议。默克尔表示，必须和伊朗、沙特、阿萨德、普京以及其它地区力量举行磋商。但对阿萨德在和平进程中可能扮演的角色，法国总统奥朗德持更多怀疑态度。</p>
-
-<p>
-默克尔在峰会最后强调，这次会议只是解决危机的一个步伐。在数周的争执后，此次峰会至少气氛上有所改善。</p>
-
-<p>
-<b>澳大利亚考虑新的难民政策</b></p>
-<p>
-澳大利亚新总理特恩布尔周三在一次采访中表示将改变对偷渡难民采取威慑性强硬措施的政策。</p>
-
 
 </p>
 <p>
