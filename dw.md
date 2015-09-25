@@ -44,7 +44,7 @@
 美国国家环境保护局亦准备采取下步行动。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone新机开售 深圳山寨苹果店"崛起"</a>
 </h2>
@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：妇女权利，中国梦的饰品？</a>
 </h2>
@@ -252,7 +252,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民峰会获突破性进展</a>
 </h2>
