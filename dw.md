@@ -43,7 +43,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：“面面俱谈”，分歧仍在</a>
 </h2>
@@ -268,7 +268,7 @@
 美国国家环境保护局亦准备采取下步行动。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdPE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丑闻愈演愈烈  加州欲严惩大众</a>
 </h2>
@@ -297,7 +297,7 @@
 美国国家环境保护局亦准备采取下步行动。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone新机开售 深圳山寨苹果店"崛起"</a>
 </h2>
