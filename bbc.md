@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150925_coc_postgraduate_resign" target="bbc-mirror">大家谈中国：乐见年薪20万硕士卖凉皮“犯二”</a>
 </h2>
