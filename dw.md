@@ -135,7 +135,7 @@
 总的来说，政府周四试图淡化默克尔之前一晚提到的“包括和阿萨德”。但是政府内部消息称，“必须与叙利亚总统会谈”并非新闻。关键问题在于，对和平谈判起到关键作用的各方力量能共同谈判。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：将坦率交谈分歧话题</a>
 </h2>
