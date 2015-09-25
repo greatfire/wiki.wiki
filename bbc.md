@@ -129,13 +129,13 @@
 </h2>
 <p>美国网络安全分析专家加兰特(Laura Galante) 表示，美中两国领袖必须就网络商业间谍活动讨论遵守哪些国际规范。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_gal_xi_visits_washington" target="bbc-mirror">图辑：习近平访美 奥巴马私宴国宴齐上阵</a>
 </h2>
 <p>中国国家主席习近平在当地时间周四（9月24日）下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
