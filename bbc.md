@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
+</h2>
+<p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>
 <p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
@@ -29,17 +35,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
+</h2>
+<p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
 </h2>
 <p>中国经济在强烈波动中谋求转型，各界希望“习奥会”能推进中美双边投资协定BIT。这一双边协定被很多媒体视为中国下一步对外开放的战略，和当年加入WTO同等重要。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_nanjing_pengyu_case_effect" target="bbc-mirror">观点：淮南女生扶人(撞人)案的法律探讨</a>
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
-</h2>
-<p>美国的人权组织说，刚刚打破沉默接受外界采访，并透露拘押期间受到酷刑虐待的高智晟又一次下落不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_soe_reform" target="bbc-mirror">中国将允许外国投资者参与国企改造</a>
-</h2>
-<p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
