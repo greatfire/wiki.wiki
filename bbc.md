@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_xi_washington_diplomacy_summit" target="bbc-mirror">习奥私人晚宴外　迎接习近平的三位旗手</a>
+</h2>
+<p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安住在家”</a>
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在当地时间9月24日下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_xi_banquest_leixuan" target="bbc-mirror">习近平访美：习奥会国宴细节曝光</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
 </h2>
 <p>‪习近平访美‬第一站到达西雅图，参观了波音总部的生产线，并签下300架飞机的单。而后去了微软和林肯高中参观。后出席中美互联网论坛，中国国内和国际互联网行业耳熟能详的名字都是座上宾。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_xiaotian_corruption" target="bbc-mirror">中国体育总局副局长肖天因“违法违纪”被双开</a>
-</h2>
-<p>肖天是中共十八大后体育部门首位落马的省部级官员，也是1949年以来中国因违法违纪被处理的最高级别体育官员。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
