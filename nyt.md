@@ -74,7 +74,7 @@
 </h2>
 <p>欧洲和美国的尾气检测一向被视为全球标准，但大众汽车在柴油车检测中的作弊丑闻让人对欧美行业操守产生了质疑。中国的准入机制反倒无意中让大众避免了更大的麻烦。                    Tom M. Johnson for The New York Times                    一辆2014款Jeep柴油车在西弗吉尼亚大学的代用燃料发动机和排放中心接受测试。                    在美国，汽车制造商自己进行排放测试，然后把结果提交给政府。在欧洲，汽车制造商挑选由谁在哪里进行测试。这两种监管机制被视为全球最佳标准。在大众汽车(Volkswagen)爆出柴...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150925/c25well-readers/" target="nyt-mirror">什么运动最有利于降血压</a>
 </h2>
