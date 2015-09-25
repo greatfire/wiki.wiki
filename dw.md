@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gdlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国大会开幕 难民问题受关注</a>
+</h2>
+<p>
+<div>
+<p>
+（德国之声中文网）罗马教宗方济各在联合国大会上发表了讲话，他说人们有"环境权"。他说："环境遭到的任何破坏都是危害人类的行为。" 尤其是贫穷国家是垃圾污染的受害者。</p>
+<p>
+这是他第一次在联合国大会上发表讲话。他之前已经发出呼吁，希望人们能够采取更强的保护措施
+<a href="http://dw.com/zh/15%E5%B9%B4%E5%AE%8C%E6%88%9017%E9%A1%B9%E7%9B%AE%E6%A0%87-%E8%81%94%E5%90%88%E5%9B%BD%E7%9C%BC%E9%AB%98%E6%89%8B%E4%BD%8E/a-18741691">对抗气候变化</a>
+。他在讲话中同时强调了社会公平的重要性。</p>
+<p>
+罗马教宗方济各几日前抵达美国，他已在气候变化、移民等话题作出了表态，多次发出了质疑的声音。在联合国大会上他提到了难民危机，表示人们应该以"人道、公正和兄弟般友好"的态度面对难民。此外，他对美国出口武器提出了批评，并再次发出了取消死刑的呼吁。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18742460/18742302" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742302_401,00.jpg" alt="Papst Franziskus UN Rede " title="罗马教宗方济各首次在联合国大会上发表了讲话"></a>
+<p>罗马教宗方济各首次在联合国大会上发表了讲话</p>
+</div>
+<p>随着罗马教宗讲话的结束，联大70年以来史上最大规模的峰会就此来拉开帷幕。本届会议有一个雄伟的目标：大约160位国家元首和政府首脑将在峰会上就至2030年的可持续发展目标达成共识。</p>
+<p>
+正在美国访问的中国国家主席习近平也将出席本次峰会。另外，印度总理莫迪、德国总理默克尔等国家元首也出席本次联大。默克尔讲话时也提到了难民危机，她说，只有一个办法能够缓解局面——向战争和暴力宣战。她在联大发表讲话时说：“（在难民问题上）取得积极进展的重要先决条件是和平。”因为暴力、战争和缺乏前景，上百万人被迫选择逃亡。面对持续不断的难民潮，这位德国总理强调：“那些看到了众多背井离乡，到别处寻求保护和希望难民的人们，对接受难民国家面临的严峻挑战有所了解的人们，他们知道，只有一个解决问题的办法：我们必须直击逃亡和驱逐的源头。”</p>
+</div>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：“面面俱谈”，分歧仍在</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）正如同奥巴马在白宫南草坪设仪仗队欢迎习近平时所"预告"的那样，两位大国国家元首要"坦率"地对存在分歧的领域进行交谈。在周五长达数小时的会谈中，美中两国之间近来比较棘手的热门话题基本上都谈到了，至于谁能说服谁，或者是否取得共识，就是另一个问题了。</p>
+<p>
+在会谈后，奥巴马和习近平在白宫玫瑰花园共同出席新闻发布会。奥巴马总结道，两位国家元首进行了一场"极其具有建设性的会谈"，并且指出双方对存在分歧领域的坦诚交谈"促使我们更好地了解对方"。</p>
+<p>
+<b>数字安全</b></p>
+<p>
+据美联社报道，美国总统奥巴马表示，美中两国达成协议，双方都不会指挥或在知情的情况下支持窃取国家机密或者是竞争领域经济数据的数字间谍行动。在两国元首共同出席的新闻发布会上，奥巴马宣布了上述决定。</p>
+<p>
+奥巴马透露，他在会谈中对习近平表达了对与日俱增的数字威胁的"严重担忧"，他告诉对方"这一切必须停止"。</p>
+<p>
+习近平则指出，对峙与摩擦对于两国来说都不是正确的选择。</p>
+<p>
+奥巴马认为，双方达成的这一协议是一大进步，但是"我们的工作还没有完成"。他强调，美方将会密切关注局势发展，对该领域是否有所改观做出评估。如果中方没有兑现承诺，美方将会采取制裁措施、法律诉讼等其它措施来惩治数字犯罪。</p>
+<p>
+<b>人权</b></p>
+<p>
+据法新社报道，奥巴马在周五的会谈中对中国的人权纪录进行了强烈的批评。</p>
+<p>
+他在新闻发布会上说："我以直率的方式表达了我们的观点，那就是阻止记者、律师、非政府组织和公民社会团体进行自由的运作，或者关闭教会和拒绝平等对待少数民族群体，这些在我们看来都是存在的问题。而且这些问题事实上会阻碍中国及其人民释放出自己的全部发展潜力。"</p>
+<p>
+习近平则表示，中国关注人权，但是改革需要按照其既定的时间表来进行。"民主和人权是人类的共同追求，……但同时，我们必须承认，不同国家之间的历史发展和现实情况不同，我们也要尊重世界各国人民自主选择其发展道路的权利。"</p>
+<p>
+<b>南海</b></p>
+<p>
+据路透社报道，习近平周五表示，中国许诺以和平方式解决南中国海的任何争端，并将保护海上航行和飞行自由，中国在相关海域的建设工程不针对任何国家。"对立和摩擦并非明智之选"，他强调。</p>
+<p>
+习近平在与奥巴马共同会见记者时表示，南中国海的相关岛屿自古以来就是中国的固有领土，中国有权维护自己的领土主权以及合法的海上权益。</p>
+<p>
+<b>经济增长</b></p>
+<p>
+习近平周五指出，中国经济未来将保持"健康"发展，尽管最近一段时间以来，整个世界对于这个全球第二大经济体的增速减缓都充满了忧虑。</p>
+<p>
+习近平表示，中国已经从"以速度为基础的增长"转变为"以质量为基础的增长"，从出口导向型经济转为通过扩大消费和内需来拉动的经济。这将是中国经济发展的"新常态"。</p>
+<p>
+<b>气候保护</b></p>
+<p>
+周五的奥习会谈的另一个重要议题就是气候保护。中方许诺拿出31亿美元帮助发展中国家实现减排，建设低排放社会。此前美国曾经许诺为联合国投资30亿美元帮助发展中国家降低碳排放。</p>
+<p>
+在会谈之后双方发表的共同声明中，中方还承诺建立一个全国性的系统来限制温室气体排放，敦促工业企业加入排污交易，有望在2017年取得成效。</p>
+<p>
+两国还一致同意，在今年12月召开的巴黎世界气候大会上有关气候保护条约的谈判中协调行动，采取共同立场。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gdiu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众新“掌门”人选正式确定</a>
 </h2>
 <p>
@@ -803,116 +880,6 @@ rechts
 <p>
 究竟谁将成为文德恩的继任，目前尚不明朗。传闻称，保时捷的总裁穆勒（Matthias Müller）是候选人之一。然而对于一些大众员工而言，最重要的不是穆勒能否接任老板，而是如何保住自己的饭碗。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GccS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国企业寻求开拓美国市场</a>
-</h2>
-<p>
-
-
-<div class="col2">
-<div class="group">
-<div class="standaloneWrap">
-<div class="imgTeaserM video" data-media-id="18738027">
-
-<input type="hidden" name="player_id" id="player_id_Video18738027" value="18738027"><input type="hidden" name="player_type" id="player_type_Video18738027" value="video"><input type="hidden" name="stream_file" id="stream_file_Video18738027" value="1"><input type="hidden" name="is_old" id="is_old_Video18738027" value="false"><input type="hidden" name="file_name" id="file_name_Video18738027" value="vdt_zh/2015/bchi150924_002_chinausa_01v_sd"><input type="hidden" name="file_start" id="file_start_Video18738027" value="0"><input type="hidden" name="file_stop" id="file_stop_Video18738027" value="123"><input type="hidden" name="file_duration" id="file_duration_Video18738027" value="123"><input type="hidden" name="display_date" id="display_date_Video18738027" value=""><input type="hidden" name="media_title" id="media_title_Video18738027" value="中国企业寻求开拓美国市场"><input type="hidden" name="linked_title" id="linked_title_Video18738027" value=""><input type="hidden" name="preview_image" id="preview_image_Video18738027" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150924_002_chinausa_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" id="videoContainer_Video18738027" rel="dynamic videoData for javascript"></div>
-</a>
-</div>
-
-<!-- tcw vc -->
-<div class="teaserContentWrap vc" style="display: none;">
-<div class="vcContainer">
-<div class="volume">
-<div class="level"></div>
-</div>
-<a class="function playpause" title="播放/暂停" href="javascript:void(0);"></a>
-<div class="gauge" style="cursor: pointer;">
-<div class="run" style="cursor: auto;">
-<div class="timer">
-<span class="current">0:00:00</span><span class="bar">|</span><span class="timeLeft">0:00:00</span>
-</div>
-</div>
-</div>
-<a class="function info" title="更多信息" href=""></a>
-</div>
-</div>	<div class="teaserContentWrap">
-<h2>中国企业寻求开拓美国市场</h2>
-</div>
-</div>
-</div>
-</div>
-</div> 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GZqF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">忽必烈诞辰800年 蒙族人的共同骄傲</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在800年前（1215年9月23日），元世祖忽必烈降生了。他是一代天骄成吉思汗的孙子，1271年将国号从"大蒙古国"改为"大元"。"大蒙古国"从东欧延伸至朝鲜半岛，是人类历史上连续性版图最辽阔的国家。</p>
-<p>
-从1271年至1368年朱元璋在应天称帝建立明朝，"大元"延续的时间不足100年。而在20世纪地缘政治领域的诸多大地震下--例如清朝灭亡、苏联兴起，蒙古从中国版图中分离出来，成为独立国家，并很快受到莫斯科操控、支配。</p>
-<p>
-<b>一个历史讽刺</b></p>
-<p>
-"作为一个蒙古人，忽必烈在统治中国时想必遇到很大困难，因此他让自己成为一个中国皇帝，建立了元朝"，蒙古史学家、曾撰写多部蒙古历史主题著作的约翰·曼（John Man）对法新社说。</p>
-<p>
-"这算是世界上最大的一个历史讽刺：当代中国是凭借一个来自北方的蛮夷之人，凭借的不是汉人而是蒙古人忽必烈，划下了今天刨除蒙古之外的大部分边境线。"</p>
-<p>
-不过，中国将自己称为世界最古老文明之一，习惯于"拿来主义"--将一些成功的外来侵略者称为中国人。</p>
-<p>
-<b>敏感的政治话题</b></p>
-<p>
-当今的蒙古仅有300万人口，大部分都是蒙族，而生活在中国的蒙族有将近600万。</p>
-<p>
-在人类历史上，一些分裂的国家重新统一，例如东西德，一些蒙古的民族主义者也抱此幻想。然而乌兰巴托国际问题研究所的旭日夫（D. Shurkhuu）称，该国在地缘政治上的弱势和经济上对中国的依赖让一个单独的蒙古国变得不可能。</p>
-<p>
-"特别是对于蒙古政界而言，这是一个政治上非常敏感的话题"，他对法新社说。</p>
-<p>
-蒙古在周三（9月23日）举行了庆祝忽必烈诞辰800周年纪念活动，而很多生活在中国内蒙古的蒙族人也对当年的蒙古领袖怀着深厚感情。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18727363/18593034" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18593034_404,00.jpg" alt="China Mausoleum von Dschingis Khan in Erdos" title="鄂尔多斯的成吉思汗纪念堂"></a>
-<p>鄂尔多斯的成吉思汗纪念堂</p>
-</div> <p>
-无论是在内蒙还是外蒙，蒙族人都为他们共同的辉煌历史而自豪 。蒙族导游白戈丽（Baigali）在内蒙古的成吉思汗纪念堂前说，生活在中国和蒙古的蒙古族其实本质上是一样的，虽然中国的蒙族使用的是传统蒙文，而蒙古使用的是在俄文字母基础上改制而成的新蒙文。</p>
-<p>
-"他们自认为高我们一等，因为他们是纯粹的蒙古人，而我们被汉化了"，白戈丽补充说。</p>
-<p>
-乌兰巴托同样也有成吉思汗纪念堂，事实上，这位一代天骄的墓穴一直没被发现，仍然是历史上的一个未解之谜。</p>
-<p>
-<b>蒙族异议人士的声音</b></p>
-<p>
-蒙古族异议人士哈达此前在中国度过了近20年铁窗生涯，他在去年12月被释放，称蒙族被中共当局边缘化，"被贬低为……一个少数民族"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18727363/18129792" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18129792_404,00.jpg" alt="China mongolischer Aktivist Hada ARCHIV 2010" title="哈达和妻子于2010年短暂相聚"></a>
-<p>哈达和妻子于2010年短暂相聚</p>
-</div> <p>
-"这是一个无可否认的事实，他们（蒙古族人）是一个伟大民族的原住民"，他在总部位于美国的南蒙古人权信息中心发布的一篇文章上说。"贬低蒙古民族、削弱民族自信心、让他们放弃任何自决的愿望是为了中国的政治议程服务。"</p>
-<p>
-北京否认其打压少数群体的指控，并表示其保障了当地的经济发展，提高了民众的生活水平。</p>
-<p>
-中国的蒙族牧民不时地抗议，反对开发商和矿商占用其资源丰富的草场，
-<a href="http://dw.com/zh/%E5%86%85%E8%92%99%E5%8F%A4%E7%89%A7%E6%B0%91%E4%B8%8A%E8%AE%BF%E6%9C%AA%E6%9E%9C%E6%94%BF%E5%BA%9C%E9%97%A8%E5%A4%96%E4%B8%8A%E5%90%8A%E8%BA%AB%E4%BA%A1/a-18216648">其中牧民特木尔（Tumur）在今年早些时候的抗议中自杀</a>
-，这引起关注和蒙古一些活动人士的声援。</p>
-<p>
-"内蒙古还有很多特木尔，还有很多想保护自己土地不被中国政府拿走的牧民"，乌兰巴托的活动人士朝仑道尔吉（Munkhbayar Chuluundorj ）说，他举着一张写着"我是特木尔"（Je Suis Tumur）的牌子--这是模仿巴黎《查理周刊》事件中"我是查理"（Je Suis Charlie）的口号。</p>
-<p>
-朝仑道尔吉说，不可能的政治统一并不能排除文化联系，他在这里提到了祖先成吉思汗。"成吉思汗是唯一的通道，因为所有海外蒙古人都以成吉思汗为骄傲，他们都想说自己是成吉思汗的子孙。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
