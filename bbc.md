@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_xi_washington_arrival" target="bbc-mirror">习近平抵达华盛顿 拜登亲自迎接</a>
+</h2>
+<p>中国国家主席习近平在当地时间9月24日下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_xi_banquest_leixuan" target="bbc-mirror">习近平访美：习奥会国宴细节曝光</a>
+</h2>
+<p>美国总统奥巴马周五将在白宫东厅设国宴招待中国国家主席习近平。白宫饮食主管向BBC中文网记者透露菜谱。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
 </h2>
 <p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_ana_china_us_cyber-suspicion" target="bbc-mirror">分析：黑客攻击疑云束缚中美关系发展</a>
 </h2>
 <p>曾经晦涩模糊的网络安全，如今成为了中美关系当中的核心议题，两国领导人会面时，需要思考如何避免网络军备竞赛。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_us_china_dissidents" target="bbc-mirror">美国务卿晤中国异议人士　《环时》：“上访”</a>
-</h2>
-<p>美国国务卿克里在习近平访美之际会晤中国异议人士和家属，《环球时报》则批评美国搞“小气”的“上访”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
-</h2>
-<p>这一高铁项目连接伦敦、伯明翰和英格兰北部地区。当天公布的7个招标合同投资总额达到118亿英镑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
