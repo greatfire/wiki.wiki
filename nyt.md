@@ -44,7 +44,7 @@
 </h2>
 <p>圣保罗和里约热内卢将分别于下周二前和下月初就禁用优步进行表决。优步面临的监管麻烦持续增加。（中文网欢迎读者试译本文。）摘要：巴西圣保罗和里约热内卢的市议会近日通过了禁用优步(Uber)服务的提案。两所城市的市长将分别于下周二之前和下个月初期进行表决。继法国和比利时禁用优步旗下的低价叫车应用UperPop，优步面临的监管麻烦不断增加。尽管优步公司承诺，将在2016年10月前提供3万个工作岗位，其在巴西的前景仍难称乐观。SÃO PAULO, Brazil — Brazil’s two largest cities may be on the verge of banning Uber’s serv...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-propaganda/" target="nyt-mirror">党报宣传片中，外国人赞美“习大大”</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>就在习近平抵达华盛顿前一天，美国联邦人事管理办公室称，中国黑客不仅窃取了2200万政府雇员个人信息，还掌握了部分指纹。                Ruth Fremson/The New York Times                中国国家主席习近平周二在西雅图的欢迎晚宴上发表演讲。他和奥巴马总统将于周四在白宫会晤，探讨网络安全问题。                华盛顿——中国国家主席习近平将于周四前来与奥巴马总统会面，而双方会把大量注意力放在限制网络间谍活动上。就在会晤的前一天，美国联邦人事管理办公室(Office of Personnel Management)宣布，从该机构...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-xijinping/" target="nyt-mirror">习近平：中国政治不是《纸牌屋》</a>
 </h2>
