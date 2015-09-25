@@ -32,7 +32,7 @@
 </h2>
 <p>圣保罗和里约热内卢将分别于下周二前和下月初就禁用优步进行表决。优步面临的监管麻烦持续增加。（中文网欢迎读者试译本文。）摘要：巴西圣保罗和里约热内卢的市议会近日通过了禁用优步(Uber)服务的提案。两所城市的市长将分别于下周二之前和下个月初期进行表决。继法国和比利时禁用优步旗下的低价叫车应用UperPop，优步面临的监管麻烦不断增加。尽管优步公司承诺，将在2016年10月前提供3万个工作岗位，其在巴西的前景仍难称乐观。SÃO PAULO, Brazil — Brazil’s two largest cities may be on the verge of banning Uber’s serv...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-propaganda/" target="nyt-mirror">党报宣传片中，外国人赞美“习大大”</a>
 </h2>
