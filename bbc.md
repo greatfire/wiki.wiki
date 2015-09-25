@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
+</h2>
+<p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
 </h2>
 <p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_new_management" target="bbc-mirror">大众汽车高层换血 新总裁任命在即</a>
+</h2>
+<p>被发现废气排放测试中作弊的大众汽车将宣布新总裁及高层的任命。投资者说该公司需要尽快恢复信誉。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_hajj_saudi_king" target="bbc-mirror">朝圣踩踏事件：沙特国王下令作安全评估</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>这次峰会迎来大量重量级嘉宾，包括美国总统、中国国家主席。天主教教皇方济各将在峰会上发表演讲，</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_seattle_tour_bus_crash" target="bbc-mirror">西雅图旅游巴与留学生专车相撞至少4人死</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国国家主席习近平在当地时间9月24日下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_xi_banquest_leixuan" target="bbc-mirror">习近平访美：习奥会国宴细节曝光</a>
-</h2>
-<p>美国总统奥巴马周五将在白宫东厅设国宴招待中国国家主席习近平。白宫饮食主管向BBC中文网记者透露菜谱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
-</h2>
-<p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
