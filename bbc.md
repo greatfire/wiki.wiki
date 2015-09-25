@@ -45,7 +45,7 @@
 </h2>
 <p>喀布尔暴力不断，闺蜜相约，咖啡馆儿说悄悄话应该很难吧？真聚在一起聊些什么呢？政局、治安？还是男人、爱情、婚姻与向往…</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在乔治·华盛顿纪念大桥上相撞的其中一辆车上载的是参加开学培训的留学生，有多人重伤，情况危殆。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_ana_china_xi_us" target="bbc-mirror">分析：习近平访美经贸之旅及政治挑战</a>
 </h2>
