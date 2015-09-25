@@ -69,7 +69,7 @@
 </h2>
 <p>文章说，美国一直指责来自中国的网络攻击，盗取美国的商业机密，威胁美国的国家安全等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
 </h2>
