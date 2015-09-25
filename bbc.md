@@ -45,7 +45,7 @@
 </h2>
 <p>文章说，美国一直指责来自中国的网络攻击，盗取美国的商业机密，威胁美国的国家安全等。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>中国经济在强烈波动中谋求转型，各界希望“习奥会”能推进中美双边投资协定BIT。这一双边协定被很多媒体视为中国下一步对外开放的战略，和当年加入WTO同等重要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_nanjing_pengyu_case_effect" target="bbc-mirror">观点：淮南女生扶人(撞人)案的法律探讨</a>
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
