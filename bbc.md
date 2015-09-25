@@ -69,7 +69,7 @@
 </h2>
 <p>喀布尔暴力不断，闺蜜相约，咖啡馆儿说悄悄话应该很难吧？真聚在一起聊些什么呢？政局、治安？还是男人、爱情、婚姻与向往…</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
