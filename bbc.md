@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在当地时间9月24日下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_xi_banquest_leixuan" target="bbc-mirror">习近平访美：习奥会国宴细节曝光</a>
 </h2>
