@@ -57,7 +57,7 @@
 </h2>
 <p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150925_press_review" target="bbc-mirror">英媒：习奥会“网络攻击”是重头戏</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>近年来，高材生从事“低脑力”劳动的事儿，逐渐增多。前有北大硕士卖牛肉粉，现有西安交大硕士卖凉皮，引起社会反响。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
 </h2>
