@@ -32,13 +32,13 @@
 </h2>
 <p>习近平将于周四抵达华盛顿，与奥巴马举行重要会谈。双方可能就一些重要问题表达分歧甚至愤怒，但也可能在私下谈话中取得突破。                Ruth Fremson/The New York Times                周三，即在华盛顿与奥巴马总统会面的前一天，习近平参观华盛顿州塔科马的一所高中。                华盛顿——中国国家主席习近平将于周四抵达华盛顿，与奥巴马总统举行重要会谈。会谈将突显两人深厚的关系，以及让这种关系趋于紧张的一些日渐激烈的争端。此次峰会将让奥巴马和习近平有机会展示在气候变化应对上的合作，并向全世界发出两国依然有意保持合作关系的信...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150925/cc25uberbrazil/" target="nyt-mirror">圣保罗和里约热内卢拟叫停优步（英文）</a>
 </h2>
 <p>圣保罗和里约热内卢将分别于下周二前和下月初就禁用优步进行表决。优步面临的监管麻烦持续增加。（中文网欢迎读者试译本文。）摘要：巴西圣保罗和里约热内卢的市议会近日通过了禁用优步(Uber)服务的提案。两所城市的市长将分别于下周二之前和下个月初期进行表决。继法国和比利时禁用优步旗下的低价叫车应用UperPop，优步面临的监管麻烦不断增加。尽管优步公司承诺，将在2016年10月前提供3万个工作岗位，其在巴西的前景仍难称乐观。SÃO PAULO, Brazil — Brazil’s two largest cities may be on the verge of banning Uber’s serv...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-propaganda/" target="nyt-mirror">党报宣传片中，外国人赞美“习大大”</a>
 </h2>
