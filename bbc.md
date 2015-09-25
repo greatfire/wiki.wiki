@@ -39,7 +39,7 @@
 </h2>
 <p>麦加附近的朝觐活动踩踏事件已经造成逾700人死亡，沙特阿拉伯国王萨勒曼表示有必要改进朝圣活动的组织管理。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安住在家”</a>
 </h2>
