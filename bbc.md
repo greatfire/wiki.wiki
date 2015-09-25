@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150925_fooc_afghan_kabul_dating" target="bbc-mirror">记者来鸿：喀布尔闺蜜的心里话</a>
+</h2>
+<p>喀布尔暴力不断，闺蜜相约，咖啡馆儿说悄悄话应该很难吧？真聚在一起聊些什么呢？政局、治安？还是男人、爱情、婚姻与向往…</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
 </h2>
 <p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
-</h2>
-<p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
