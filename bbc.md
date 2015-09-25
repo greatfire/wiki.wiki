@@ -81,7 +81,7 @@
 </h2>
 <p>联合国警告说，每天大约8千名难民从叙利亚和伊拉克抵达欧洲的势头很可能会持续。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150925_fooc_afghan_kabul_dating" target="bbc-mirror">记者来鸿：喀布尔闺蜜的心里话</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
 </h2>
