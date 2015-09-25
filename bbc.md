@@ -39,7 +39,7 @@
 </h2>
 <p>这次峰会迎来大量重量级嘉宾，包括美国总统、中国国家主席。天主教教皇方济各将在峰会上发表演讲，</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_seattle_tour_bus_crash" target="bbc-mirror">西雅图旅游巴与留学生专车相撞至少4人死</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
 </h2>
