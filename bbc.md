@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150925_singapore_anger_haze" target="bbc-mirror">新加坡受印尼烟雾影响污染指数创新高</a>
+</h2>
+<p>新加坡的学校由于雾霾严重而不得不关闭，来自邻国印度尼西亚的烟雾今年达到最高水平，使新加坡人感到气愤。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
+</h2>
+<p>美国加州大学科学家借助电脑的力量使一位半身不遂的男子恢复了部分行走功能。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_whitehouse_xi" target="bbc-mirror">习近平奥巴马白宫举行会谈</a>
 </h2>
 <p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150925_coc_postgraduate_resign" target="bbc-mirror">大家谈中国：乐见年薪20万硕士卖凉皮“犯二”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国国家主席抵达华盛顿之际，白宫官员表示中国将会就气候变化和气体排放问题作出里程碑式的承诺。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_xi_washington_diplomacy_summit" target="bbc-mirror">习奥私人晚宴外　迎接习近平的三位旗手</a>
-</h2>
-<p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_hajj_saudi_king" target="bbc-mirror">朝圣踩踏事件：沙特国王下令作安全评估</a>
-</h2>
-<p>麦加附近的朝觐活动踩踏事件已经造成逾700人死亡，沙特阿拉伯国王萨勒曼表示有必要改进朝圣活动的组织管理。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
