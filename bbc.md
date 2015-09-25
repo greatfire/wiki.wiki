@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_pope_nyc_un" target="bbc-mirror">教皇联大发表演讲呼吁尊重人类环境权利</a>
+</h2>
+<p>在美国访问的罗马天主教教皇方济各在联合国大会上呼吁各国尊重人类在环境上的权利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_boehner_us_resign" target="bbc-mirror">美国众院议长疑因党内压力突然宣布辞职</a>
 </h2>
 <p>美国国会众议院议长博纳发出声明说，他将在下个月（10月）辞去议长和议员的职务。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平和美国总统奥巴马在白宫举行会谈后举行记者会，同意就有争议的网络安全问题采取新的步骤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_mueller" target="bbc-mirror">丑闻之后大众汽车任命穆勒为新总裁</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">专访：美国需要改变对华策略吗？</a>
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_eu_refugee_un" target="bbc-mirror">联合国：每天有8千名难民抵达欧洲</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
-</h2>
-<p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
