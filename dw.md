@@ -58,7 +58,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdJp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会备受关注 私人晚宴"实战交流"</a>
 </h2>
@@ -89,7 +89,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马教宗美国国会演讲 重点提及难民问题</a>
 </h2>
