@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安住在家”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_china_gao_disappeared" target="bbc-mirror">据传维权人士高智晟打破沉默后再度失踪</a>
 </h2>

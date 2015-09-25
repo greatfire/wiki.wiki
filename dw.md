@@ -89,7 +89,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdGX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马教宗美国国会演讲 重点提及难民问题</a>
 </h2>
