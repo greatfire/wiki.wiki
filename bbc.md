@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统奥巴马周五将在白宫东厅设国宴招待中国国家主席习近平。白宫饮食主管向BBC中文网记者透露菜谱。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
 </h2>
