@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://163.fm/FNQFnN2"
+                <!-- <td><a href="https://g.yh.gs/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
-    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+<li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
     <li><a href="http://guge.pro/">http://guge.pro/</a></li>
     </ul>

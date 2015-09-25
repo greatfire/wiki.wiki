@@ -51,7 +51,7 @@
 </h2>
 <p>新加坡的学校由于雾霾严重而不得不关闭，来自邻国印度尼西亚的烟雾今年达到最高水平，使新加坡人感到气愤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
 </h2>
