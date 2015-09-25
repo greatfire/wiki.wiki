@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150925_press_review" target="bbc-mirror">英媒：习奥会“网络攻击”是重头戏</a>
+</h2>
+<p>文章说，美国一直指责来自中国的网络攻击，盗取美国的商业机密，威胁美国的国家安全等。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
+</h2>
+<p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150925_coc_postgraduate_resign" target="bbc-mirror">大家谈中国：乐见年薪20万硕士卖凉皮“犯二”</a>
+</h2>
+<p>近年来，高材生从事“低脑力”劳动的事儿，逐渐增多。前有北大硕士卖牛肉粉，现有西安交大硕士卖凉皮，引起社会反响。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
 </h2>
 <p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
@@ -27,7 +45,7 @@
 </h2>
 <p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_new_management" target="bbc-mirror">大众汽车高层换血 新总裁任命在即</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>这次峰会迎来大量重量级嘉宾，包括美国总统、中国国家主席。天主教教皇方济各将在峰会上发表演讲，</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_seattle_tour_bus_crash" target="bbc-mirror">西雅图旅游巴与留学生专车相撞至少4人死</a>
-</h2>
-<p>在乔治·华盛顿纪念大桥上相撞的其中一辆车上载的是参加开学培训的留学生，有多人重伤，情况危殆。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_ana_china_xi_us" target="bbc-mirror">分析：习近平访美经贸之旅及政治挑战</a>
-</h2>
-<p>中国媒体在习近平访美期间一直强调中美双边经贸关系的重要性，把经贸关系比作中美关系的“压舱石”。还有观点认为中国在对美关系中走经济路线，以图通过发展经贸达到稳定政治的目的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_xi_washington_arrival" target="bbc-mirror">习近平抵达华盛顿 拜登亲自迎接</a>
-</h2>
-<p>中国国家主席习近平在当地时间9月24日下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
