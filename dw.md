@@ -44,7 +44,7 @@
 美国国家环境保护局亦准备采取下步行动。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdX6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">iPhone新机开售 深圳山寨苹果店"崛起"</a>
 </h2>
