@@ -45,7 +45,7 @@
 </h2>
 <p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150925_singapore_anger_haze" target="bbc-mirror">新加坡受印尼烟雾影响污染指数创新高</a>
 </h2>
