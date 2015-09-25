@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_gal_xi_visits_washington" target="bbc-mirror">图辑：习近平访美 奥巴马私宴国宴齐上阵</a>
+</h2>
+<p>中国国家主席习近平在当地时间周四（9月24日）下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_climate_pledge" target="bbc-mirror">习近平访美：中国或将作出气候政策承诺</a>
 </h2>
 <p>中国国家主席抵达华盛顿之际，白宫官员表示中国将会就气候变化和气体排放问题作出里程碑式的承诺。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>麦加附近的朝觐活动踩踏事件已经造成逾700人死亡，沙特阿拉伯国王萨勒曼表示有必要改进朝圣活动的组织管理。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安住在家”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少717人丧生</a>
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生人挤人践踏事件，至少717人丧生，另有805人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
-</h2>
-<p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
