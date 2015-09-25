@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
+</h2>
+<p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
 </h2>
 <p>中国经济在强烈波动中谋求转型，各界希望“习奥会”能推进中美双边投资协定BIT。这一双边协定被很多媒体视为中国下一步对外开放的战略，和当年加入WTO同等重要。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国国家主席抵达华盛顿之际，白宫官员表示中国将会就气候变化和气体排放问题作出里程碑式的承诺。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_xi_washington_diplomacy_summit" target="bbc-mirror">习奥私人晚宴外　迎接习近平的三位旗手</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安在家”</a>
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_un_sustainable_development_summit" target="bbc-mirror">联合国可持续发展特别峰会设定多项目标</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_police_arrest_triad_members" target="bbc-mirror">警方在香港澳门一带逮捕近两万黑帮成员</a>
 </h2>
 <p>中国国家媒体报道，警方在香港、澳门和广东一带逮捕了19000名涉嫌有组织犯罪的黑社会成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150924_press_iran_china" target="bbc-mirror">英媒：对伊解除制裁将削弱伊中经贸关系</a>
-</h2>
-<p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
