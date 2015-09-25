@@ -21,11 +21,17 @@
 </h2>
 <p>文章说，美国一直指责来自中国的网络攻击，盗取美国的商业机密，威胁美国的国家安全等。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
+</h2>
+<p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_hajj_saudi_king" target="bbc-mirror">朝圣踩踏事件：沙特国王下令作安全评估</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安在家”</a>
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_un_sustainable_development_summit" target="bbc-mirror">联合国可持续发展特别峰会设定多项目标</a>
-</h2>
-<p>这次峰会迎来大量重量级嘉宾，包括美国总统、中国国家主席。天主教教皇方济各将在峰会上发表演讲，</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
