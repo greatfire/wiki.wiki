@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
+</h2>
+<p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
 </h2>
 <p>美国和俄国的官员证实，两国元首下周一将在联合国本届大会期间在纽约举行一年来首次的会谈。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150924_hs2_bidding_osborne_china" target="bbc-mirror">奥斯本向中国投资人推荐巨额高铁项目</a>
 </h2>
 <p>这一高铁项目连接伦敦、伯明翰和英格兰北部地区。当天公布的7个招标合同投资总额达到118亿英镑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_newseum_washington_china" target="bbc-mirror">美国新闻博物馆挂中文标语呼吁新闻自由</a>
-</h2>
-<p>在中国国家主席习近平访美之际，“释放中国人权捍卫者”、“新公民的中国梦”等中文标语挂上了华盛顿新闻博物馆（Newseum）正门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
