@@ -57,7 +57,7 @@
 </h2>
 <p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
 </h2>
