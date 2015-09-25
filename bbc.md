@@ -81,7 +81,7 @@
 </h2>
 <p>联合国警告说，每天大约8千名难民从叙利亚和伊拉克抵达欧洲的势头很可能会持续。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
 </h2>
