@@ -39,7 +39,7 @@
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
 </h2>
