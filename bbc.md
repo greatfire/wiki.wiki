@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_boehner_us_resign" target="bbc-mirror">美国众院议长疑因党内压力突然宣布辞职</a>
+</h2>
+<p>美国国会众议院议长博纳发出声明说，他将在下个月（10月）辞去议长和议员的职务。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_china_xiobama_cyber" target="bbc-mirror">习奥会：中美就加强网络安全取得共识</a>
 </h2>
 <p>中国国家主席习近平和美国总统奥巴马在白宫举行会谈后举行记者会，同意就有争议的网络安全问题采取新的步骤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
 </h2>
 <p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
-</h2>
-<p>中国经济在强烈波动中谋求转型，各界希望“习奥会”能推进中美双边投资协定BIT。这一双边协定被很多媒体视为中国下一步对外开放的战略，和当年加入WTO同等重要。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
