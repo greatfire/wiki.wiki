@@ -45,7 +45,7 @@
 </h2>
 <p>在乔治·华盛顿纪念大桥上相撞的其中一辆车上载的是参加开学培训的留学生，有多人重伤，情况危殆。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_ana_china_xi_us" target="bbc-mirror">分析：习近平访美经贸之旅及政治挑战</a>
 </h2>
