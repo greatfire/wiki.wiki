@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_eu_refugee_un" target="bbc-mirror">联合国：每天有8千名难民抵达欧洲</a>
+</h2>
+<p>联合国警告说，每天大约8千名难民从叙利亚和伊拉克抵达欧洲的势头很可能会持续。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
 </h2>
 <p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安在家”</a>
-</h2>
-<p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
-<p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
