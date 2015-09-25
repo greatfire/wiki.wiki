@@ -17,23 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_climate_pledge" target="bbc-mirror">习近平访美：中国或将作出气候政策承诺</a>
+</h2>
+<p>中国国家主席抵达华盛顿之际，白宫官员表示中国将会就气候变化和气体排放问题作出里程碑式的承诺。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_xi_washington_diplomacy_summit" target="bbc-mirror">习奥私人晚宴外　迎接习近平的三位旗手</a>
 </h2>
 <p>中国国家主席习近平24日下午华盛顿后，回酒店稍作修整后，前往白宫附近的布莱尔宫，出席美国总统奥巴马为他准备的私人晚宴。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_hajj_saudi_king" target="bbc-mirror">朝圣踩踏事件：沙特国王下令作安全评估</a>
+</h2>
+<p>麦加附近的朝觐活动踩踏事件已经造成逾700人死亡，沙特阿拉伯国王萨勒曼表示有必要改进朝圣活动的组织管理。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安住在家”</a>
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_gaozhisheng_bob-fu" target="bbc-mirror">“对华援助协会”：高智晟目前“平安在家”</a>
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_un_sustainable_development_summit" target="bbc-mirror">联合国可持续发展特别峰会设定多项目标</a>
 </h2>
@@ -63,13 +75,13 @@
 </h2>
 <p>美国总统奥巴马周五将在白宫东厅设国宴招待中国国家主席习近平。白宫饮食主管向BBC中文网记者透露菜谱。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
 </h2>
 <p>在少见的美国参众两院联合会议上发表讲话时，天主教教皇方济各说美国要把移民看作是人、而不是数字。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_us_russia_meeting" target="bbc-mirror">奥巴马将与普京在联合国大会期间会晤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少220人丧生</a>
 </h2>
 <p>沙特官员说，麦加附近举行的朝圣活动发生践踏事件，至少220人丧生，另有450人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150924_fooc_refugees" target="bbc-mirror">记者来鸿：“难民天堂”还能坚持多久？</a>
-</h2>
-<p>瑞典一向很大方，欢迎难民，政府投资鼓励融入。但是，这样的开门政策能持续下去吗？瑞典是不是也该“挑挑拣拣”呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150924_gal_xi_visits_usa" target="bbc-mirror">图辑：习近平夫妇访美 西雅图不眠夜</a>
-</h2>
-<p>‪习近平访美‬第一站到达西雅图，参观了波音总部的生产线，并签下300架飞机的单。而后去了微软和林肯高中参观。后出席中美互联网论坛，中国国内和国际互联网行业耳熟能详的名字都是座上宾。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
