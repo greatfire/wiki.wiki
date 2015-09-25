@@ -51,7 +51,7 @@
 重新被人看得起。同时，大众还必须勒紧裤腰带。因为仅在美国，它就面临数以十亿计的罚金和赔款。好在大众还有些家底，财务状况还不错。但是当前的风险也是巨大的。因为，客户对大众尾气造假的丑闻究竟会怎样反应，还完全不清楚。穆勒必须给世界第一大车商一个新的未来。用认真、可信的态度，而且动作要快。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：腐败、污染和贫富差距让中国人操碎心</a>
 </h2>
@@ -91,7 +91,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：妇女权利，中国梦的饰品？</a>
 </h2>
@@ -189,7 +189,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdJv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民峰会获突破性进展</a>
 </h2>
