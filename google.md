@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wesou.org/"
+                <!-- <td><a href="http://www.gufen138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     </ul>

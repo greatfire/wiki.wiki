@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
+</h2>
+<p>中国经济在强烈波动中谋求转型，各界希望“习奥会”能推进中美双边投资协定BIT。这一双边协定被很多媒体视为中国下一步对外开放的战略，和当年加入WTO同等重要。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
+</h2>
+<p>美国网络安全分析专家加兰特(Laura Galante) 表示，美中两国领袖必须就网络商业间谍活动讨论遵守哪些国际规范。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_gal_xi_visits_washington" target="bbc-mirror">图辑：习近平访美 奥巴马私宴国宴齐上阵</a>
 </h2>
 <p>中国国家主席习近平在当地时间周四（9月24日）下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150924_press_iran_china" target="bbc-mirror">英媒：对伊解除制裁将削弱伊中经贸关系</a>
 </h2>
 <p>英国《金融时报》星期四（9月24日）报道说，在伊朗公司等待西方国家解除制裁之际，德黑兰和北京之间的经贸关系正在冷却。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_merkel_migrants" target="bbc-mirror">移民危机：默克尔警告可行性方案任重道远</a>
-</h2>
-<p>德国总理默克尔警告说，找到解决目前移民危机的长久方案任重道远，如何管理这些移民也将会影响欧洲的未来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_mecca_stampede" target="bbc-mirror">沙特朝圣发生践踏事件   至少717人丧生</a>
-</h2>
-<p>沙特官员说，麦加附近举行的朝圣活动发生人挤人践踏事件，至少717人丧生，另有805人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
