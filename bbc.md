@@ -21,7 +21,7 @@
 </h2>
 <p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
@@ -35,17 +35,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_nanjing_pengyu_case_effect" target="bbc-mirror">观点：淮南女生扶人(撞人)案的法律探讨</a>
+</h2>
+<p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
 </h2>
 <p>美国网络安全分析专家加兰特(Laura Galante) 表示，美中两国领袖必须就网络商业间谍活动讨论遵守哪些国际规范。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_gal_xi_visits_washington" target="bbc-mirror">图辑：习近平访美 奥巴马私宴国宴齐上阵</a>
 </h2>
 <p>中国国家主席习近平在当地时间周四（9月24日）下午5点16分抵达美国首都华盛顿附近的安德鲁斯军用机场，开始访美行程第二站。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_climate_pledge" target="bbc-mirror">习近平访美：中国或将作出气候政策承诺</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>中国媒体在习近平访美期间一直强调中美双边经贸关系的重要性，把经贸关系比作中美关系的“压舱石”。还有观点认为中国在对美关系中走经济路线，以图通过发展经贸达到稳定政治的目的。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_xi_washington_arrival" target="bbc-mirror">习近平抵达华盛顿 拜登亲自迎接</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150924_soe_reform" target="bbc-mirror">中国将允许外国投资者参与国企改造</a>
 </h2>
 <p>中国国务院周四（24日）说，作为重整国企改革努力的一部分，中国将允许海外投资人参与中国国企的改造。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_abe_policy" target="bbc-mirror">安倍连任自民党总裁谈未来三年执政目标</a>
-</h2>
-<p>日本首相安倍晋三正式获连任自民党总裁后发表三年执政目标， 推出了"安倍经济学"新的"三箭"：产生希望的强大经济、实现梦想的育儿支援、通向安心的社会保障。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
