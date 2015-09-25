@@ -45,13 +45,13 @@
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">专访：美国需要改变对华策略吗？</a>
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_eu_refugee_un" target="bbc-mirror">联合国：每天有8千名难民抵达欧洲</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>被发现废气排放测试中作弊的大众汽车将宣布新总裁及高层的任命。投资者说该公司需要尽快恢复信誉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>

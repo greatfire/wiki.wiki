@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdfX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔赞成阿萨德参与和平谈判？</a>
 </h2>
@@ -125,7 +125,7 @@
 周五，奥巴马和习近平在进行几个小时的正式会谈后，将在当地时间中午共同会见媒体记者。据外界猜测，在周五的会谈中，中方将会提出一个内容广泛的气候保护倡议。周五晚，奥巴马将设国宴款待习近平。 这是习近平第一次对美国进行正式的国事访问。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdPE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"尾气门"愈演愈烈  加州欲严惩大众</a>
 </h2>
