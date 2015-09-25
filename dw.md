@@ -43,7 +43,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：“面面俱谈”，分歧仍在</a>
 </h2>
@@ -92,7 +92,7 @@
 两国还一致同意，在今年12月召开的巴黎世界气候大会上有关气候保护条约的谈判中协调行动，采取共同立场。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdiu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众新“掌门”人选正式确定</a>
 </h2>
@@ -212,7 +212,7 @@
 总的来说，政府周四试图淡化默克尔之前一晚提到的“包括和阿萨德”。但是政府内部消息称，“必须与叙利亚总统会谈”并非新闻。关键问题在于，对和平谈判起到关键作用的各方力量能共同谈判。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdf3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马：将坦率交谈分歧话题</a>
 </h2>
