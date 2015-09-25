@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.77jiasu.com/?from=techzero"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
     </ul>
