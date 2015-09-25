@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_mueller" target="bbc-mirror">丑闻之后大众汽车任命穆勒为新总裁</a>
+</h2>
+<p>在柴油车排放测试作弊丑闻曝光后，大众汽车重新任命了马提亚斯·穆勒为新任总裁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_swiss_blatter_investigate" target="bbc-mirror">瑞士当局对国际足联主席展开刑事调查</a>
 </h2>
 <p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150925_press_review" target="bbc-mirror">英媒：习奥会“网络攻击”是重头戏</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>近年来，高材生从事“低脑力”劳动的事儿，逐渐增多。前有北大硕士卖牛肉粉，现有西安交大硕士卖凉皮，引起社会反响。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_nanjing_pengyu_case_effect" target="bbc-mirror">观点：淮南女生扶人(撞人)案的法律探讨</a>
 </h2>
 <p>淮南师范学院的大三女生小袁，因扶人(撞人)一案，受到社会广泛关注。同时引发人们联想起若干年前南京小伙彭宇扶人(撞人)案件。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_us_mandiant_china" target="bbc-mirror">视频：美国专家谈中国与网络商业间谍活动</a>
-</h2>
-<p>美国网络安全分析专家加兰特(Laura Galante) 表示，美中两国领袖必须就网络商业间谍活动讨论遵守哪些国际规范。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
