@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>过去一年中，伦敦每一起交通事故都发生在哪里？死人了没有？英国道路交通事故数量为何又呈上升势头？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_taiwan_cai_japan_china_anger" target="bbc-mirror">蔡英文宣布访日 北京表示坚决反对</a>
 </h2>
