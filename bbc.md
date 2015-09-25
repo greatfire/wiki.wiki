@@ -21,7 +21,7 @@
 </h2>
 <p>在美国的人权组织“对华援助协会”创始人傅希秋牧师表示，中国维权律师高智晟目前“仍平安住在家”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_un_sustainable_development_summit" target="bbc-mirror">联合国可持续发展特别峰会设定多项目标</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国总统奥巴马周五将在白宫东厅设国宴招待中国国家主席习近平。白宫饮食主管向BBC中文网记者透露菜谱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150924_pope_us_speech" target="bbc-mirror">教皇方济各美国国会讲话吁注意移民问题</a>
 </h2>
