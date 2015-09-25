@@ -21,7 +21,7 @@
 </h2>
 <p>新加坡的学校由于雾霾严重而不得不关闭，来自邻国印度尼西亚的烟雾今年达到最高水平，使新加坡人感到气愤。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>喀布尔暴力不断，闺蜜相约，咖啡馆儿说悄悄话应该很难吧？真聚在一起聊些什么呢？政局、治安？还是男人、爱情、婚姻与向往…</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_britain_focus_collision_map" target="bbc-mirror">漫话英伦：伦敦哪条街交通事故最多？</a>
 </h2>
