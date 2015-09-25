@@ -57,7 +57,7 @@
 </h2>
 <p>台湾民进党宣布党魁蔡英文10月初将访问日本。 中国对日本政府允许蔡英文访问的决定表示严重关切和坚决反对。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_xi_visit_bit" target="bbc-mirror">观察：“习奥会”与中美投资负面清单</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国媒体在习近平访美期间一直强调中美双边经贸关系的重要性，把经贸关系比作中美关系的“压舱石”。还有观点认为中国在对美关系中走经济路线，以图通过发展经贸达到稳定政治的目的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_china_xi_washington_arrival" target="bbc-mirror">习近平抵达华盛顿 拜登亲自迎接</a>
 </h2>
