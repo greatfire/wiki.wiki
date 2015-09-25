@@ -49,7 +49,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdOE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：他能行！</a>
 </h2>
@@ -85,7 +85,7 @@ rechts
 重新被人看得起。同时，大众还必须勒紧裤腰带。因为仅在美国，它就面临数以十亿计的罚金和赔款。好在大众还有些家底，财务状况还不错。但是当前的风险也是巨大的。因为，客户对大众尾气造假的丑闻究竟会怎样反应，还完全不清楚。穆勒必须给世界第一大车商一个新的未来。用认真、可信的态度，而且动作要快。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdMu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：腐败、污染和贫富差距让中国人操碎心</a>
 </h2>
