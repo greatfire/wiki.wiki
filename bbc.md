@@ -33,7 +33,7 @@
 </h2>
 <p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_vw_sale_halted_switzerland" target="bbc-mirror">瑞士逾10万辆大众汽车销售叫停</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_us_first_ladies_panda" target="bbc-mirror">彭丽媛米歇尔华盛顿动物园命名新生大熊猫</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在美国访问的罗马天主教教皇方济各在联合国大会上呼吁各国尊重人类在环境上的权利。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_boehner_us_resign" target="bbc-mirror">美国众院议长疑因党内压力突然宣布辞职</a>
 </h2>
