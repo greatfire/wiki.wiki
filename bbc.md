@@ -39,7 +39,7 @@
 </h2>
 <p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_martin_shkreli_enemy" target="bbc-mirror">国际纵横：美国网络“头号公敌”施克莱里</a>
 </h2>
