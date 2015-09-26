@@ -24,13 +24,13 @@
 </h2>
 <p>SPAM 西装不错嘛。 //@李文的智蹼:[礼物]<br><br>RE: 中秋节，好多人在想念他！<br><img src="http://ww3.sinaimg.cn/large/41693645gw1ewg8i179a7j20dq0kq757.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891457989240383" target="freeweibo-mirror">SPAM [礼物]</a>
 </h2>
 <p>SPAM [礼物]<br><br>RE: 中秋节，好多人在想念他！<br><img src="http://ww3.sinaimg.cn/large/41693645gw1ewg8i179a7j20dq0kq757.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891411709442625" target="freeweibo-mirror">SPAM //@偃月刀之舞://@青岛记: //@摩托车爱旅…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>在美国可以没有限制上新华网，为何在大陆不能自由上美国之音？其实，我们内心仍然弱小自卑，内心的强大才是真正的强大。 http://t.cn/Ryocjcn</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891346689732965" target="freeweibo-mirror">越洋上访为哪般？</a>
 </h2>
