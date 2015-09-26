@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
+</h2>
+<p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
 </h2>
 <p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>在大众汽车丑闻危机爆发后，瑞士暂停了该品牌部分车型的销售，多个国家也对本土的大众汽车展开了独立调查。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150925_coc_postgraduate_resign" target="bbc-mirror">大家谈中国：乐见年薪20万硕士卖凉皮“犯二”</a>
 </h2>
 <p>近年来，高材生从事“低脑力”劳动的事儿，逐渐增多。前有北大硕士卖牛肉粉，现有西安交大硕士卖凉皮，引起社会反响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
-</h2>
-<p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
