@@ -33,7 +33,7 @@
 </h2>
 <p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>基辅政府已表明将会禁止俄罗斯各大航空公司的航班进入乌克兰境内，莫斯科声称将会采取有力回应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
 </h2>
