@@ -39,7 +39,7 @@
 </h2>
 <p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_ukraine_bans_russian_airlines" target="bbc-mirror">乌克兰危机：基辅禁止俄罗斯航班进入国境</a>
 </h2>
