@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
+</h2>
+<p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_us_first_ladies_panda" target="bbc-mirror">彭丽媛米歇尔华盛顿动物园命名新生大熊猫</a>
+</h2>
+<p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
 </h2>
 <p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_new_management" target="bbc-mirror">大众汽车高层换血 新总裁任命在即</a>
-</h2>
-<p>被发现废气排放测试中作弊的大众汽车将宣布新总裁及高层的任命。投资者说该公司需要尽快恢复信誉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
-</h2>
-<p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
