@@ -39,7 +39,7 @@
 </h2>
 <p>美国国会众议院议长博纳发出声明说，他将在下个月（10月）辞去议长和议员的职务。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_china_xiobama_cyber" target="bbc-mirror">习奥会：中美就加强网络安全取得共识</a>
 </h2>
