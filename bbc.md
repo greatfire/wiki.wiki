@@ -21,7 +21,7 @@
 </h2>
 <p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
 </h2>
