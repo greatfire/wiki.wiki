@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_un_xijinping" target="bbc-mirror">习近平：中国设首期20亿美元南南基金</a>
+</h2>
+<p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_estonia_spies" target="bbc-mirror">俄罗斯和爱沙尼亚互相交换被囚间谍</a>
+</h2>
+<p>俄罗斯和爱沙尼亚在一座边界桥梁上互相交换两名被对方定罪入狱的间谍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_japan_climber_everest" target="bbc-mirror">独指日本登山者临近登顶珠峰</a>
 </h2>
 <p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_martin_shkreli_enemy" target="bbc-mirror">国际纵横：美国网络“头号公敌”施克莱里</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_swiss_blatter_investigate" target="bbc-mirror">瑞士当局对国际足联主席展开刑事调查</a>
 </h2>
 <p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150925_singapore_anger_haze" target="bbc-mirror">新加坡受印尼烟雾影响污染指数创新高</a>
-</h2>
-<p>新加坡的学校由于雾霾严重而不得不关闭，来自邻国印度尼西亚的烟雾今年达到最高水平，使新加坡人感到气愤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
-</h2>
-<p>美国加州大学科学家借助电脑的力量使一位半身不遂的男子恢复了部分行走功能。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
