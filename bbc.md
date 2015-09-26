@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_japan_climber_everest" target="bbc-mirror">独指日本登山者临近登顶珠峰</a>
+</h2>
+<p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
 <p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
 </h2>
 <p>美国加州大学科学家借助电脑的力量使一位半身不遂的男子恢复了部分行走功能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_whitehouse_xi" target="bbc-mirror">习近平奥巴马白宫举行会谈</a>
-</h2>
-<p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
