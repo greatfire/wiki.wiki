@@ -21,7 +21,7 @@
 </h2>
 <p>结束了对美国的国事访问的中国国家主席习近平离开华盛顿来到纽约参加2015联合国可持续发展特别峰会。28日习近平将在联合国大会发表演讲。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_iran_hajj_stampede" target="bbc-mirror">伊朗总统鲁哈尼要求调查麦加朝圣踩踏事件</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
