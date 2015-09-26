@@ -63,7 +63,7 @@
 </h2>
 <p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150925_press_review" target="bbc-mirror">英媒：习奥会“网络攻击”是重头戏</a>
 </h2>
