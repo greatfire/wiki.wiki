@@ -21,7 +21,7 @@
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_estonia_spies" target="bbc-mirror">俄罗斯和爱沙尼亚互相交换被囚间谍</a>
 </h2>
