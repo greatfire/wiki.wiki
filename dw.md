@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gdux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“中国风”国宴落幕 习奥会成果亮相</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E9%9D%A2%E4%BF%B1%E8%B0%88%E5%88%86%E6%AD%A7%E4%BB%8D%E5%9C%A8/a-18742716">中国国家主席习近平和美国总统奥巴马周五举行峰会</a>
+后，中国外交部周六（9月25日）发表声明表示，双方决定继续以中美执法合作联合联络小组（JLG）为主渠道，进一步落实好两国领导人达成的有关共识，采取切实措施，推进双方共同确定的重大腐败案件的办理。</p>
+<p>
+声明还指出，双方同意加强在预防腐败、查找腐败犯罪资产、交换证据、打击跨国贿赂、遣返逃犯和非法移民、禁毒和反恐等领域的务实合作。"在追赃领域，双方同意商谈相互承认与执行没收判决事宜。" 声明中没有提及具体案件。</p>
+<p>
+习近平访美前不久，美国先后将贪污贿赂犯罪嫌疑人杨进军和邝婉芳遣返回中国。两人均已在美国潜逃14年。今年4月，中国发布红色通缉令缉拿百名外逃人员名单。杨进军是美国首次向中国遣返的一位受"红色通缉"的人员。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18743031/18742722" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18742722_404,00.jpg" alt="Xi Jinping und Barack Obama in Washington" title="会谈后，奥巴马和习近平在白宫玫瑰花园共同出席新闻发布会"></a>
+<p>会谈后，奥巴马和习近平在白宫玫瑰花园共同出席新闻发布会</p>
+</div>
+<p>中国外交部发言人洪磊在9月24日的例行记者会上就邝婉芳被遣返回应说，这是继美方强制遣返杨进军后，中美反腐败司法执法合作的又一重要行动。他同时指出，中方愿同国际社会积极开展反腐追逃合作，希望在这方面进一步得到美国的支持和配合，让腐败分子在海外永无容身之所，希望双方进一步加强互动，开拓各种有效的新途径，把潜逃至美国的中国贪污贿赂犯罪嫌疑人遣返回中国。</p>
+<p>
+中国与美国和加拿大之间尚未签署引渡协议，而这两个国家是中国经济犯罪嫌疑人外逃的首选目的地。路透社指出，西方国家对是否和中国签订引渡协议犹豫不决，部分是出于对中国司法体系独立性和其处理囚犯方式的担忧。人权组织指出，中国当局会向囚犯使用酷刑，而且涉贪人员经常会被判处死刑。</p>
+<p>
+<b>国宴：不乏中国风味</b> <b>汇聚精英名流</b></p>
+<p>
+习奥会结束后，周五晚上，习近平携夫人彭丽媛与美国总统奥巴马夫妇一同出席在华盛顿白宫举办的国宴。浓郁的亚洲元素贯穿整个国宴菜单，包括甜点中的荔枝冰沙。华裔厨师罗慕娟（Anita Lo）被邀请当作客座主厨。</p>
+<p>
+与习近平和奥巴马同坐一席的贵宾包括苹果公司首席执行官蒂姆·库克（Tim Cook）、Facebook创始人马克·扎克伯格（Mark Zuckerberg）、微软首席执行官萨蒂亚·纳德拉(Satya Nadella)和云计算领军企业Salesforce的创始人兼首席执行官马克·贝尼奥夫（Marc Benioff）。</p>
+<p>
+其他受邀的嘉宾还包括美国甲骨文公司的联合创始人拉里·埃里森（Larry Ellison）、领英的创始人雷德·霍夫曼(Reid Hoffman)，以及美国前国务卿马德琳∙奥尔布赖特（Madeleine Albright）和亨利·基辛格（Henry Kessinger）。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">First lady Michelle Obama <a href="https://twitter.com/FLOTUS">@FLOTUS</a> wears <a href="https://twitter.com/VeraWangGang">@VeraWangGang</a> at a state dinner for Chinese President Xi Jinping in DC <a href="http://t.co/1kHBYOBeie">pic.twitter.com/1kHBYOBeie</a></p>— AP Entertainment (@APEntertainment) <a href="https://twitter.com/APEntertainment/status/647566925673967616">September 26, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+另外，媒体和金融行业均有名人代表出席。米歇尔·奥巴马在国宴上以一席华裔美籍设计师王薇薇（Vera Wang）设计的黑色晚礼服示人。习近平和彭丽媛则身穿中式礼服亮相。</p>
+<p>
+总统奥巴马和客人们一起举杯祝酒时表示，尽管两国之间存在不可避免的分歧，他仍然希望两国人民在"友爱与和平的事业中情同手足"。</p>
+<p>
+习近平则称此次访美是一次"难忘的旅程"，从西岸到东岸他一路感受到当地人民的友好，为此他表示感谢。</p>
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GduY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联主席或“晚节难保”</a>
 </h2>
 <p>
@@ -129,7 +179,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcfQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑市发难民财 伪造叙利亚护照生意火</a>
 </h2>
@@ -859,52 +909,6 @@ rechts
 
 </div> <p>
 此次教宗访问美国，共为期五天。周三(9月23日)，他已经与奥巴马总统进行了会晤。教宗同奥巴马谈及了移民以及气候保护话题。同一天，教宗还在华盛顿主持弥撒，册封18世纪的西班牙传教士塞拉(Junipero Serra)为圣徒。目前在美国的天主教徒中，约有1/3为西班牙语裔。按照行程计划，罗马教宗周五还将前往纽约，出席联合国大会。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GdG8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“习奥会” 人权议题排不上</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当习近平抵达访美行程的第一站西雅图时，他们早已等待在那里了。数百名示威者打出标语，抗议中国的西藏政策和对人权的侵犯。在华盛顿，抗议也引起了人们的注意。位于白宫和国会山之间的新闻博物馆在外墙挂出"释放中国人权捍卫者"等醒目的口号。</p>
-<p>
-据人权组织大赦国际报道，今年7月初以来，中国有一百多位维权律师被当局拘捕或约谈，其中30人至今仍被拘押或失联。此外中国政府计划出台更严密监控在华外国非政府组织的新法律。人权活动人士遭到压制力度空前。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18740500/18731346" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18731346_401,00.jpg" alt="USA Newseum in Washington Protestbanner Pressefreiheit China" title="华盛顿新闻博物馆前的标语"></a>
-<p>华盛顿新闻博物馆前的标语</p>
-</div> 
-<p>
-"其实现在不仅可以讨论一下美国的贸易逆差问题，还有中国的人权、法律保障等问题。"，著名流亡异议人士魏京生对德国之声表示。自1997年以来生活在美国的魏京生对"习奥会"上将谈到中国的人权状况表示怀疑。"他（奥巴马）不谈这些，因为他怕得罪企业界。"经贸、网络安全和南海的领土争议将是会谈的焦点议程。不过白宫国家安全顾问赖斯（Susan Rice）曾表示，奥巴马当然也会谈到其他有争议的话题。</p>
-<p>
-在共和党议员、国会人权委员会主席史密斯（Chris Smith）看来，这不过是一句空话。"奥巴马没有为中国人权的改善作任何事。他很少提及这个话题。"史密斯对德国之声指出，这一情况在习近平的前任胡锦涛访问美国时就已很明显。"奥巴马获得过诺贝尔和平奖，当他会见要为另一位和平奖得主身陷囹圄负责的人时，却连刘晓波的名字都没有提。"</p>
-<p>
-<b>知识界名人联名致信</b></p>
-<p>
-在习近平启程前往美国前，40多位美国知识界人士联名签署一封致习近平的公开信。联署者中包括保罗·奥斯特（Paul Auster）、杰弗里·尤金尼德斯（Jeffrey Eugenides）、乔纳森·弗兰岑（Jonathan Franzen）等知名作家。公开信呼吁中国释放"因为表达了他们的观点而被判罪入狱的作者"。信中提到了刘晓波、刘霞夫妇以及维族学者伊力哈木（Ilham Tohti）和记者高瑜。</p>
-<p>
-信中写道："关押作家和记者有损中国在海外的形象，与中国成为一个强大和受尊重的国际伙伴的目标背道而驰。"公开信呼吁习近平尽快采取措施，保障中国公民的言论和信息自由。</p>
-<p>
-<b>"很不情愿的声援"</b></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18740500/18737119" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18737119_404,00.jpg" alt="Wei Jingsheng" title="魏京生：奥巴马怕得罪企业界"></a>
-<p>魏京生：奥巴马怕得罪企业界</p>
-</div> 
-<p>
-律师和作家被关押、西藏和新疆的民族冲突、教会受到压制，监控非政府组织的法律，中国人权领域"可圈可点"的地方很多，人权观察中国分部的负责人理查森（Sophie Richardson）指出。尽管美国曾在一些场合对中国高层官员就人权状况表达过忧虑，但白宫对中国"令人警惕的人权瓦解"并没有作出应有的反应。理查森写道：美国政府"只是很不情愿地对中国受压制的人权活动人士作出声援"。2014年会见达赖喇嘛和2010年祝贺刘晓波获诺贝尔奖是仅有的例外。</p>
-<p>
-魏京生也指出，随着中国经济的强大 ，其他国家政府对中国的态度也变得谨慎起来，而这个趋势已经持续了十多年。他认为："现在中国的经济困境，包括政治困境都是因为中国没有民主自由的制度，没有法律的保障。"</p>
-<p>
-几周前，中共中央政法委书记孟建柱作为习近平特使赴华盛顿，为习近平访问"打前站"。中方提出的要求之一是，美国安全人员应保证习近平看不到、听不到抗议示威活动。因此白宫前的拉法叶特广场被关闭。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
