@@ -63,7 +63,7 @@
 </h2>
 <p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_vw_sale_halted_switzerland" target="bbc-mirror">瑞士逾10万辆大众汽车销售叫停</a>
 </h2>
