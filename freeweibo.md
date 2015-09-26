@@ -90,7 +90,7 @@
 </h2>
 <p>傻逼太多，骗子不够用！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891107253931413" target="freeweibo-mirror">我我我</a>
 </h2>

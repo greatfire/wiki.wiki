@@ -63,13 +63,13 @@
 </h2>
 <p>在柴油车排放测试作弊丑闻曝光后，大众汽车重新任命了马提亚斯·穆勒为新任总裁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_swiss_blatter_investigate" target="bbc-mirror">瑞士当局对国际足联主席展开刑事调查</a>
 </h2>
 <p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150925_singapore_anger_haze" target="bbc-mirror">新加坡受印尼烟雾影响污染指数创新高</a>
 </h2>
