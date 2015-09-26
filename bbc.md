@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马与夫人米歇尔在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，苹果和Facebook的企业领袖受邀入座主贵宾桌。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_pope_nyc_un" target="bbc-mirror">教皇联大发表演讲呼吁尊重人类环境权利</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>新加坡的学校由于雾霾严重而不得不关闭，来自邻国印度尼西亚的烟雾今年达到最高水平，使新加坡人感到气愤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_paralegic" target="bbc-mirror">视频：电脑辅助半身不遂男子重新行走</a>
 </h2>
