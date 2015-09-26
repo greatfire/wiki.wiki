@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GduG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"声明，符合台湾预期</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"习奥会"在华盛顿时间25日登场，针对台湾议题，美国总统奥巴马会后主动重申立场，美国信守基于"美中三公报"及《台湾关系法》的"一个中国"政策。随后发言的中国国家主席习近平则只字未提过去对台湾的一贯立场。</p>
+<p>
+台湾外交部26日表示，这是继去年11月奥巴马总统于北京公开提及《台湾关系法》，并鼓励两岸关系应在"尊严"（dignity）及"尊重"（respect）的基础上，建立双方互信后，再次强调此一台美关系的基石，显示美国信守对台湾的安全承诺。</p>
+<p>
+<b>中美领导人原则性的过场</b></p>
+<p>
+习近平访美前，中国国务院台湾事务办公室主任张志军已先行探路。张志军当时表示，台湾议题始终是中美关系中最重要最敏感的问题，希望美方切实恪守"一中原则"、"美中三公报"，为两岸关系和平发展和台海和平稳定作出建设性努力。有媒体分析，张志军谈话意在敦促美方就两岸关系做出新的表态，甚或让美方承认"九二共识"，并将之列入"第四公报"中。</p>
+<p>
+不过，美国对两岸问题的立场，都在台湾的预期之中。台湾外交部长林永乐日前即强调，已组成项目小组，与美方保持沟通，对于可能的会谈内容，也有一定的分析与掌握。台湾学者也认为，"习奥会"若触及两岸议题，应只是"领导人原则性的过场"，因为美国有自己考虑，北京当局也会担忧美方对台湾议题的表述，恐影响台湾总统选情，造成大陆不乐见发展。</p>
+<p>
+<b>台湾新任总统一大挑战</b></p>
+<p>
+虽然在台湾议题上，美国一再保证对台湾的一贯立场不会改变。但是，台湾明年产生的新任总统，如何面对美中两大强权，求取平衡点，仍是一大挑战。台湾执政的国民党总统参选人洪秀柱表示，美国对于两岸关系始终没有改变立场，而两岸关系若在"九二共识"的立场上有些模糊或游移，将面临严峻的情势。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18742988/18517627" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18517627_404,00.jpg" alt="Taiwan Hung Hsiu-Chu Präsidentschaftskandidatin" title="洪秀柱"></a>
+<p>洪秀柱</p>
+</div> <p>
+在"习奥会"之前，美国国安会亚太事务资深主任康达（Daniel Kritenbrink）曾表示，美方会信守"一个中国"的政策底线。对此，民调支持度领先的民进党总统参选人蔡英文指出，她确信美国宣称的是他们自己的一中政策，这与中国大陆所讲的"一个中国"原则不同。蔡英文强调，她相信美国对于维持台湾自由民主的承诺很坚定，也希望各方能了解维持现状是符合各方最好的利益。</p>
+<p>
+亲民党总统参选人宋楚瑜则表示，美国国家安全顾问赖思（Susan Rice）日前抛出许久未提的"反对两岸片面改变现状"，并重申"美中三公报"，强调美国的基本立场，显示两岸之间要来往，美国跟中国大陆也要来往。而美国与中国建交时订下的"美国版一中原则"，这残酷的现实台湾必须要了解，也必须务实地找到生存之道。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GcfQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑市发难民财 伪造叙利亚护照生意火</a>
 </h2>
 <p>
@@ -78,7 +111,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国大会开幕 难民问题受关注</a>
 </h2>
@@ -865,86 +898,6 @@ rechts
 <p>
 <br>
 [摘编自其他媒体的内容，不代表德国之声的观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GcYJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孔杰荣：我担心他被人遗忘</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美联社写道，在这次采访以及在一本高智晟的著作中，51岁的他再次描述了酷刑以及3年的单间监禁，并表示，之所以能够活下来要感谢对神灵的信仰以及对中国始终不渝的希望。他还阐述了自己不离开中国的决定，即便这个决定意味着同目前生活在美国的妻子和儿女的长年分离。</p>
-<p>
-他表示，"我也想过放弃，有更多时间同家庭生活在一起。但这是神交给我的使命"-留在中国。</p>
-<p>
-高智晟的妻子耿和本周一在美国加利福尼亚接受的一次采访中说，她不明白丈夫此前被监禁以及之后持续遭到软禁的原因："他不过是一名律师，他的法律专业要求他帮助别人。为什么他遭到这样的对待？……他不过为获得更多自由而发声。"她说希望习近平主席和奥巴马总统在华盛顿会晤时谈及她丈夫的案子。 </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%BA%E5%92%8C%E5%B9%B3%E5%A5%96%E5%BE%97%E4%B8%BB%E4%B8%8A%E4%B9%A6-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7/a-18736501" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">诺和平奖得主"上书" 奥巴马“压力山大”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距离奥巴马在白宫宴请中国国家主席习近平并举行会面还有不到两天，12名诺贝尔和平奖得主周三发表联名公开信，促请奥巴马呼吁中国政府释放仍在狱中的中国异议人士刘晓波。 (24.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E9%BB%91%E5%A4%B4%E5%A5%97%E5%85%9A%E6%B2%BB%E7%90%86%E4%B8%AD%E5%9B%BD/a-18576230" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：“黑头套党”治理中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>7月10日成为中国人权律师的“黑色星期五”。时评人长平认为，黑社会化的公权力必将自我膨胀，祸及全球。 (10.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%9E%E9%A1%BE%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B02006%E5%B9%B4%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%B3%BB%E5%88%97%E9%87%87%E8%AE%BF/a-18300562" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">回顾：德国之声2006年维权律师系列采访</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国之声中文部在2006年曾制作系列报道，采访了包括浦志强、高智晟、莫少平在内的维权律师代表人物。回顾当年的采访录音，对照其中许多人物的如今处境，让人们对于中国维权律师们的生存困境会有更深的理解。 (06.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BB%96%E5%BF%85%E9%A1%BB%E5%B0%86%E7%89%A2%E5%BA%95%E5%9D%90%E7%A9%BF%E5%86%99%E5%9C%A8%E5%88%98%E6%99%93%E6%B3%A2%E8%A2%AB%E5%88%A4%E5%88%91%E4%BA%94%E5%91%A8%E5%B9%B4/a-18149851" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">他必须将“牢底坐穿”？—写在刘晓波被判刑五周年</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>现任独立中文笔会会长贝岭认为，诺贝尔和平奖获得者刘晓波是现代中国无尽的政治受难者中的一位。五年前，刘晓波因为推动《零八宪章》而被中国政府以“煽动颠覆国家政权罪”判处十一年监禁。而今中国异议人士所面临的局面比当年更加严峻。 (24.12.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-周二（2015.09.22），耿和在推特上发表了高智晟的一封信，该信要求她不要在中美首脑峰会前前往华盛顿会晤副国务卿。据耿和的表述，高智晟在信中说，美国政客同中共领导人并肩合作，此时会晤副国务卿没有意义。</p>
-<p>
-高智晟在其一部还有待发表的著作中预言，中共的统治将在2017年结束，这是他从上帝那里得到了启示。此外，他还在书中描述了建立民主制的现代化中国的蓝图。另一本书是写给儿子的，讲述家庭故事。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18737783/17911713" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17911713_404,00.jpg" alt="USA China Menschenrechte Geng He " title="耿和（左）在一次记者会上（2014年9月）"></a>
-<p>耿和（左）在一次记者会上（2014年9月）</p>
-</div> 
-<p>
-美国纽约大学法学教授、中国问题专家孔杰荣（Jerome Cohen）说，高智晟已成为中国迫害人权律师的标志性人物，因此有必要听一听他采访中的发言。他说，"我担心他被人遗忘。他曾是中国最重要的人权律师。他坚定勇敢，不隐瞒自己的观点，因此他们摧毁了他，以一种残酷的方式摧毁了他。"</p>
-<p>
-高智晟说，他于2006年以颠覆国家政权罪被判3年监禁，后被保释出狱，但其间有时被抓走并受刑。2009年1月，耿和同孩子们逃离中国，之后高智晟又被秘密带走，2010年4月获释并接受美联社采访，采访中他说曾被蒙面并遭毒打。第二天，高智晟再度失踪。本次采访中以及他的书稿中，高智晟透露当时他再次遭到拘禁。他在采访中说，经过这些年的监禁，他已在头脑中建立了一种应对皮肉疼痛的反抗机制，"这是我拥有的特殊本领，让我在艰难的时刻活下去。"</p>
-<p>
-他还说，2011年12月他被秘密审判，北京政府这时宣布高智晟被移送监狱，这是政府第一次承认高智晟被捕。他说，他被蒙上头，带到外面，21个月里"第一次听到狗叫，呼吸道新鲜空气。"</p>
-<p>
-他被带到新疆一个监狱，不再受到肉体的酷刑，但被关进一个8平方米的小屋，没有窗户，也没有其他通风设施，这样过了3年。他说，获释后对比较大的空间已变得无所适从。</p>
-<p>
-他还说，在新疆的3年期间，监狱管理层曾在他的单间牢房里安装了一个喇叭，播放社会主义价值观，一播就是68个星期。</p>
-<p>
-2014年8月高智晟出狱之后便进入软禁状态，但可以每天同他在美国生活的妻儿通话，他说，他希望同家庭团圆，但他感到，必须要留在国内。"我的妻子在忍受着痛苦，但我却帮不上忙。""我理解那些受到迫害并离开了中国的人，我为他们高兴，但我不能成为他们中的一员。我不能走。"</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
