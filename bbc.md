@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
+</h2>
+<p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_balance_carrie_gracie" target="bbc-mirror">注定对抗？令美国不安的中国崛起</a>
+</h2>
+<p>BBC中国事务编辑凯瑞从习访美讲话中提到修昔底德陷阱起，分析强权合作与对抗并存的大局。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
 </h2>
 <p>泰国改变口径，宣称此前逮捕的一名男子就是8·17曼谷四面佛爆炸案主嫌。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>年仅32岁的图灵医药公司老板施克莱里被网民冠以“道德败坏”、“卑鄙小人”等称号，成为网络公敌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_whitehouse_xi" target="bbc-mirror">习近平奥巴马白宫举行会谈</a>
 </h2>
 <p>美国白宫南草坪举行过欢迎仪式后，中国国家主席习近平和美国总统奥巴马举行会谈。白宫将设晚宴款待习近平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150925_press_review" target="bbc-mirror">英媒：习奥会“网络攻击”是重头戏</a>
-</h2>
-<p>文章说，美国一直指责来自中国的网络攻击，盗取美国的商业机密，威胁美国的国家安全等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
-</h2>
-<p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
