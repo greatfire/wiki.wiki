@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GcfQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑市发难民财 伪造叙利亚护照生意火</a>
 </h2>
@@ -139,7 +139,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：面面俱谈，分歧仍在</a>
 </h2>
