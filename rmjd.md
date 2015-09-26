@@ -43,7 +43,7 @@
       
       </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//yongguandangan/20150922/15199.html" target="rmjd-mirror">上海市金山区副区长陆瑾接受调查  </a>
 </h2>
@@ -1376,7 +1376,7 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       
       </p>
 <p>
-	<small> ============== 39天前</small>
+	<small> ============== 40天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150817/15150.html" target="rmjd-mirror">探访天津爆炸氰化钠源头公司 </a>
 </h2>
