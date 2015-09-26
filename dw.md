@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GduY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联主席或“晚节难保”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（9月25日）晚间，瑞士司法机关宣布开始对现任国际足联主席布拉特（Joseph S. Blatter）展开刑事调查。同时，欧洲足联主席普拉蒂尼（Michel Platini ）也因一笔有疑问的款项接受听审。瑞士联邦监察机构周五公布了这一消息。据称，布拉特已经接受审讯，他的办公室也被搜查。</p>
+<p>
+如此一来，今年79岁的瑞士人布拉特也首次亲自需要为自己领导的组织中的犯罪活动承担后果。司法机关的指控为渎职，已经于本周四展开刑事调查。周五，瑞士司法部门完美的找准时机将此事在国际足联执行领导层开会结束后公布于众。</p>
+<p>
+<b>晚节难保 </b></p>
+<p>
+也就是说，布拉特按原计划继续担任国际足联主席至2016年2月26日的安排如今不再可行。对于今年60岁的普拉蒂尼来说，他已经被当作"提供信息者"参与听证，目前还不知道所有这些对他接替布拉特的位置有怎样的影响。</p>
+<p>
+调查人员怀疑，法国人普拉蒂尼2011年从布拉特那里获得了一笔200万瑞士法郎的"违规操作的款项"。但普拉蒂尼却矢口否认与任何不光彩的行为有关。他于本周五表示："这笔酬金是根据我与国际足联的合同而发放的，我很高兴已经与当局澄清了这一切。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18743006/18611896" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18611896_401,00.jpg" alt="Michel Platini UEFA Präsident" title="欧洲足联主席普拉蒂尼（Michel Platini ）被认为是布拉特的继任者"></a>
+<p>欧洲足联主席普拉蒂尼（Michel Platini ）被认为是布拉特的继任者</p>
+</div> <p>
+瑞士联邦监察机构罗列了一系列针对布拉特的指控，包括涉嫌侵占资金和渎职。调查人员怀疑，布拉特2005年9月和加勒比足联签署了一份对国际足联不利的合同。而且在执行合同条款时有渎职行为，"违背了国际足联的利益"。并通过其他理由将相关款项支付给普拉蒂尼。</p>
+<p>
+布拉特的律师反驳了这一指责，他向《纽约时报》表示："我们相信瑞士调查机关会得出相关合同是按照规定起草的结果……毫无疑问，这其中绝对没有失职行为。"</p>
+<p>
+<b>60万美金转播两届世界杯</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E7%A7%98%E4%B9%A6%E9%95%BF%E8%BA%AB%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB/a-18722574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联秘书长身陷腐败丑闻</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联秘书长瓦尔克涉嫌在世界杯球赛门票销售过程中中饱私囊而被无限期停职。 (18.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E6%96%B0%E4%B8%BB%E5%B8%AD2%E6%9C%88%E9%80%89%E8%80%81%E4%B8%BB%E5%B8%AD%E8%A2%AB%E6%89%94%E9%92%B1/a-18596486" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联——新主席2月选，老主席被扔钱</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联决定2016年2月26日举行新主席选举，欧足联主席普拉蒂尼被看作是热门人选。与此同时，上月宣布辞职的布拉特在新闻发布会上遭到嘲讽、被扔钞票。 (20.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%BB%E5%8A%9E%E6%8E%88%E6%9D%83%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%9C%89%E6%B4%97%E9%92%B1%E8%A1%8C%E4%B8%BA/a-18522663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界杯主办授权过程中有洗钱行为</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于瑞士检察院，围绕俄罗斯和卡塔尔分获2018年和2022年世界杯主办权过程中可能的腐败行为的调查将旷日持久。众多迹象显示，发生过大量洗钱行为。
+(17.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/fifa%E9%BA%BB%E7%83%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%A7/a-18501210" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FIFA麻烦越来越大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据BBC调查，前FIFA副主席杰克·沃纳（Jack Warner）利用国际足联款项中饱私囊。目前，美国司法当局已将调查瞄准整个国际足联。 (07.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>瑞士电视台SRF今年9月曾曝光了一份有布拉特和前中北美及加勒比海足联（CONCACAF）主席华纳（Jack Warner）签名的合同。内容包括以总价60万美金的价格向加勒比足联出售2010年非洲（25万美金）以及2014年巴西世界杯（35万美金）的决赛转播权。这一价格显然远低于市场价格。</p>
+<p>
+瑞士检察机关已经在该国联邦刑警的协助下对苏黎世的国际足联总部进行了搜查。在此过程中也搜查了主席布拉特的办公室，并获取了许多数据资料。国际足联周五在一份简短的声明中表示将全力配合调查，并反对进一步下结论。</p>
+<p>
+之前，国际足联在没有给出理由的情况下取消了有布拉特出席的新闻发布会。这原本是国际足联秘书长瓦尔克（Jerome Valcke）因涉嫌在门票销售过程中为己谋利被停职之后，国际足联主席布拉特两个月以来的第一次公开表态。国际足联之前还确认了新闻发布会的召开时间。</p>
+<p>
+对此，德国足协主席尼斯巴赫（Wolfgang Niersbach）表示："这个消息让我不知所措"。他之前也参加了国际足联执行领导层的会议。他说："在会议上，没有提到与此有关的一个字。我离开国际足联大楼的时候还认为，布拉特会在新闻发布会上就国际足联的现状表态。"但这一切都没有发生，公众等来的是布拉特接受刑事调查的消息。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GduG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"声明，符合台湾预期</a>
 </h2>
 <p>
@@ -824,80 +905,6 @@ rechts
 <p>
 几周前，中共中央政法委书记孟建柱作为习近平特使赴华盛顿，为习近平访问"打前站"。中方提出的要求之一是，美国安全人员应保证习近平看不到、听不到抗议示威活动。因此白宫前的拉法叶特广场被关闭。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GdCw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：相互指责太多 相互沟通太少</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<b>《法兰克福汇报》</b>注意到了习近平在西雅图与互联网业界人士的会面。文章指出，美国的互联网业原本对习近平的到访有着诸多期待，但是到头来留给扎克伯格等人的，不过是一张合影而已。</p>
-<p>
-"习近平也是掌控着中国互联网市场的最高管理机构的领导。只要他的一句话，在中国被封锁的谷歌、脸书就立即能够进入这一全球最大的市场。"</p>
-<p>
-"习近平在参观西雅图市郊的微软总部时，脸书创始人扎克伯格(Mark Zuckerberg)也在场。后者还特意换下了T恤衫、穿上了黑西装、系了红领带，用中文向习近平问好--他的妻子祖籍中国，扎克伯格从妻子那里多少学了一点汉语。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18740302/18737097" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18737097_404,00.jpg" alt="USA Xi Jinping CEO Runder Tisch Seattle " title="习近平在与中美企业家座谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上"></a>
-<p>习近平在与中美企业家座谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上</p>
-</div> <p>
-"如果习近平决定向脸书开放中国市场，一定能够极其迅猛地提高脸书的市场业绩。不过，扎克伯格与习近平的谈话只进行了不到1分钟。习近平此前在与中美企业家会谈时说，中国的开放就像阿里巴巴芝麻开门一样，开了就关不上。对于扎克伯格而言，1分钟时间太短，无法弄清习近平此话的真正用意。"</p>
-<p>
-"在微软，习近平专门和互联网企业的老总们进行了沟通。然而和此前的期望相比，这实在是太少了。微软公司一名发言人事后透露，习近平面对互联网企业代表，一共进行了6分钟的讲话。而听他讲话的美国企业主们，也未曾有机会回应习近平的发言。" </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%AF%BB%E6%B1%82%E5%BC%80%E6%8B%93%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA/a-18738040" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国企业寻求开拓美国市场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中美经济紧密相关。中国国家主席习近平访美之际，两国希望开创双边关系的新纪元。中国希望告别廉价工厂的形象。 (24.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE%E5%8A%9B%E5%BA%A6%E5%B0%86%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%A7/a-18737045" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平：中国对外开放力度将越来越大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平周三与美国企业高管会晤，强调中国的开放就像阿里巴巴“芝麻开门”一样，开了就关不上。脸书的扎克伯格在陪同习近平参观微软园区时则大秀中文。 (24.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%A0%E8%AE%BF%E6%B3%A2%E9%9F%B3%E6%80%BB%E9%83%A8-%E8%B4%AD300%E6%9E%B6%E6%B3%A2%E9%9F%B3%E9%A3%9E%E6%9C%BA/a-18731397" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平造访波音总部 购300架波音飞机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平访美期间，中国企业与波音签订购置300架飞机的巨额订单。此外，波音还将在中国设立完工交付中心。 (23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E7%A9%B6%E7%AB%9F%E8%A6%81%E8%B0%88%E4%BA%9B%E5%95%A5/a-18730471" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平抵美 "习奥会"究竟要谈些啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二晚间，中国国家主席习近平抵达美国西雅图，开始了为期两天的国事访问。中国方面希望能和美方发展“新型大国关系”，但美方对这一概念并不感冒。美国则想和中国重点谈谈网络安全以及南海问题，也令中国倍感不爽。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>瑞士《新苏黎世报》</b>则重点关注了中美关系的经贸方面。该报以"中国让美国夜不能寐"为题，指出美中两国相互指责得太多、相互沟通得太少；而习近平到访华盛顿，将是改变这一状况的良机。</p>
-<p>
-"虽然两国都在拿着放大镜找对方的缺点，但是经贸数字却显现了另一幅画面。不论他们是否愿意，事实是中国与美国紧密相连、相互依存。两国的贸易往来就能够说明这一点。80年代初期、中国经济刚刚开始起飞时，其经济模式主要依赖两个支柱：大规模的投资、无限多的廉价劳动力；而这有赖于中国央行对外汇市场的干预，即令人民币贬值的策略。这引来了美国政府的批评，他们认为随着生产基地迁往中国，许多美国人失去了就业岗位。人为压低人民币汇率的做法，就好像美国人眼里的一根刺，此话题屡屡引起美中两国的争执。"</p>
-<p>
-"不过，两国间的贸易形式现在已经发生了根本的转变，人民币现在也被认为处于一个'公正'的汇率。今年3月底，中国政府共持有约1.3万亿美元的美国国债，美国也必须接受这一事实。中国现在已经是美国最大的海外债主。"</p>
-<p>
-<br>
-[摘编自其他媒体的内容，不代表德国之声的观点]</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
