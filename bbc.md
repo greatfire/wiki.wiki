@@ -27,7 +27,7 @@
 </h2>
 <p>基辅政府已表明将会禁止俄罗斯各大航空公司的航班进入乌克兰境内，莫斯科声称将会采取有力回应。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
