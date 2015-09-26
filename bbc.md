@@ -39,7 +39,7 @@
 </h2>
 <p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
