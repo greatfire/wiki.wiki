@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
+</h2>
+<p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
 <p>美国总统奥巴马与夫人米歇尔在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，苹果和Facebook的企业领袖受邀入座主贵宾桌。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_av_beckham_modesty" target="bbc-mirror">视频：贝克汉姆承认自己并非世界级球员</a>
 </h2>
 <p>曼联主帅弗格森的新书《领导力》问世，其中提到自己执教过四名世界级球员，不包括贝克汉姆。小贝表示同意。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150925_fooc_afghan_kabul_dating" target="bbc-mirror">记者来鸿：喀布尔闺蜜的心里话</a>
-</h2>
-<p>喀布尔暴力不断，闺蜜相约，咖啡馆儿说悄悄话应该很难吧？真聚在一起聊些什么呢？政局、治安？还是男人、爱情、婚姻与向往…</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
