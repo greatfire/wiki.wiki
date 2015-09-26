@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.weme.so/"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
+<li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
     </ul>
