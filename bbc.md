@@ -21,7 +21,7 @@
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_estonia_spies" target="bbc-mirror">俄罗斯和爱沙尼亚互相交换被囚间谍</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>泰国改变口径，宣称此前逮捕的一名男子就是8·17曼谷四面佛爆炸案主嫌。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_syria_alqaeda" target="bbc-mirror">叙反对派将美援武器交给基地组织</a>
 </h2>
