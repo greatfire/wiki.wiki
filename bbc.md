@@ -39,7 +39,7 @@
 </h2>
 <p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国国会众议院议长博纳发出声明说，他将在下个月（10月）辞去议长和议员的职务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_china_xiobama_cyber" target="bbc-mirror">习奥会：中美就加强网络安全取得共识</a>
 </h2>
