@@ -39,7 +39,7 @@
 </h2>
 <p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_martin_shkreli_enemy" target="bbc-mirror">国际纵横：美国网络“头号公敌”施克莱里</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_vw_sale_halted_switzerland" target="bbc-mirror">瑞士逾10万辆大众汽车销售叫停</a>
 </h2>
