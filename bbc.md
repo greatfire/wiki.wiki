@@ -33,7 +33,7 @@
 </h2>
 <p>年仅32岁的图灵医药公司老板施克莱里被网民冠以“道德败坏”、“卑鄙小人”等称号，成为网络公敌。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
 </h2>
