@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://g.eeload.com/"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
-    <li><a href="https://g.eeload.com/">https://g.eeload.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+    <li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
     </ul>
