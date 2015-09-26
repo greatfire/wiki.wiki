@@ -63,13 +63,13 @@
 </h2>
 <p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_balance_carrie_gracie" target="bbc-mirror">注定对抗？令美国不安的中国崛起</a>
 </h2>
 <p>BBC中国事务编辑凯瑞从习访美讲话中提到修昔底德陷阱起，分析强权合作与对抗并存的大局。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
 </h2>
