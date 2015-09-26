@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国大会开幕 难民问题受关注</a>
 </h2>
@@ -106,7 +106,7 @@
 </div>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：面面俱谈，分歧仍在</a>
 </h2>
