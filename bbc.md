@@ -33,7 +33,7 @@
 </h2>
 <p>BBC中国事务编辑凯瑞从习访美讲话中提到修昔底德陷阱起，分析强权合作与对抗并存的大局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_ukraine_bans_russian_airlines" target="bbc-mirror">乌克兰危机：基辅禁止俄罗斯航班进入国境</a>
 </h2>
