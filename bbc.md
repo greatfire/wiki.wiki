@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
+</h2>
+<p>结束了对美国的国事访问的中国国家主席习近平离开华盛顿来到纽约参加2015联合国可持续发展特别峰会。28日习近平将在联合国大会发表演讲。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_iran_hajj_stampede" target="bbc-mirror">伊朗总统鲁哈尼要求调查麦加朝圣踩踏事件</a>
+</h2>
+<p>伊朗总统鲁哈尼在联合国发表讲话时要求对周四（9月24日）造成700余人丧生的麦加朝圣踩踏事件展开调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家绍丹尼</a>
 </h2>
 <p>英国长笛演奏家绍丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_balance_carrie_gracie" target="bbc-mirror">注定对抗？令美国不安的中国崛起</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_pope_nyc_un" target="bbc-mirror">教皇联大发表演讲呼吁尊重人类环境权利</a>
 </h2>
 <p>在美国访问的罗马天主教教皇方济各在联合国大会上呼吁各国尊重人类在环境上的权利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_boehner_us_resign" target="bbc-mirror">美国众院议长疑因党内压力突然宣布辞职</a>
-</h2>
-<p>美国国会众议院议长博纳发出声明说，他将在下个月（10月）辞去议长和议员的职务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_china_xiobama_cyber" target="bbc-mirror">习奥会：中美就加强网络安全取得共识</a>
-</h2>
-<p>中国国家主席习近平和美国总统奥巴马在白宫举行会谈后举行记者会，同意就有争议的网络安全问题采取新的步骤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
