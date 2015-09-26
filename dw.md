@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ge35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：叙利亚难民没有“绿色通道”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联邦政府否认了媒体关于叙利亚难民未来将可以免于履行常规避难申请，在德国直接获得三年居留许可的报道。一位政府发言人表示，这样的说法是不正确的。但是她没有对此予以进一步说明，只是强调在这个问题上，政府没有计划要出台新的规定。</p>
+<p>
+此前德国《明镜周刊》（Der Spiegel）援引执政的黑红联盟内部人士报道称，叙利亚人可以直接获得在德居留许可，只是不能从叙利亚再接亲属过来团聚。这样做是为了减轻德国移民和难民管理局（BAMF）的工作压力，让他们可以集中精力处理那些获准希望比较小的避难申请，比如来自巴尔干国家的移民，以尽快把不符合条件的申请处理掉。</p>
+<p>
+图林根州州长拉莫洛夫（Bodo Ramelow）此前也曾提出类似的要求。他在接受中部德意志电台MDR采访时说，不明白为什么叙利亚人还要接受繁琐的审核程序。"我们完全可以直接赋予他们战争难民的身份，这样我们也终于可以摆脱避难申请的繁琐手续。"这样，难民局将会腾出时间来尽快处理堆积如山的其它避难申请。</p>
+<p>
+<b>"此难民非彼难民"</b></p>
+<p>
+据德新社报道，联邦内政部估计，有大量难民系"伪叙利亚难民"。内政部长德迈齐埃此前通报称，在所有自称来自叙利亚的避难申请者中，应该有三成事实上是来自其它国家的。</p>
+<p>
+自从2011年叙利亚冲突爆发以来，已经有将近11万叙利亚人在德国提交了避难申请。他们几乎百分之百都被认定为战争难民。德国难民局从2014年底开始，已经对叙利亚人采取了加速审批程序：只要申请者提交的身份证明没有疑点，叙利亚人无需亲自接受难民局官员的 "面试"，而只要递交一份书面文件说明自己逃亡的理由即可。</p>
+<p>
+此外，从8月底以来，有关机构也不再对避难申请是否符合所谓"都柏林协议"内容进行审核。通常情况下，难民局必须要首先审查，申请者第一个入境欧盟的国家是不是德国。如果不是，那么申请将会被退回。而在叙利亚难民身上，这一程序已经取消。</p>
+<p>
+<b>难民潮高峰已过</b></p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18743535/18728569" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18728569_401,00.jpg" alt="Deutschland Flüchtlingszug erreicht Flughafen Köln/Bonn" title="德铁三个星期来已经运送了十几万难民"></a>
+<p>德铁三个星期来已经运送了十几万难民</p>
+</div> <p>
+另据法新社报道，德国铁路公司（Deutsche Bahn）表示，在过去的三个星期里，已经加开了上百班次的专列，运送了大约13万名难民。前总理府部长、现任德铁董事波法拉（Ronald Pofalla）对周六一期的《莱茵邮报》（Rheinischen Post）表示，上周末联邦政府许诺该公司，将会为其报销运送难民的开支费用。他估计，这笔资金应该在100万欧元以上。</p>
+<p>
+据德国铁路透露，这些难民专列平均每班车至多向莱比锡、杜塞尔多夫、多特蒙德和柏林等目的地各运送800名难民。在目前的情况下，德铁常常需要在几个小时之内迅速接纳数千名到达德国的难民，并且为其安排继续出发的专列。火车司机常常需要临时加班发车。</p>
+<p>
+波法拉对《莱茵邮报》表示，难民潮高峰期应该已经暂时过去。"我们的专家预计，由于天气的转寒，到11月份难民人数会有所回落"，他说，"不过到明年春天这股难民潮又会重新高涨起来。"</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gdwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方称被捕者承认是爆炸主犯  律师表示不相信</a>
 </h2>
 <p>
@@ -797,104 +834,6 @@ rechts
 <p>
 虽然目前正值中国股市大跌之际，但是仍有超过四分之三的中国人认为他们的家庭经济状况比五年前要好。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GdLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：妇女权利，中国梦的饰品？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）习近平访美最后一出重头戏，是登上纽约联合国总部讲坛，主持全球妇女峰会。作为近年来中国最具父权家长气质的领导人，他这一举动无疑给全球性别平等运动带来挑战。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%9D%83%E4%BA%BA%E5%A3%AB%E4%B8%BE%E5%8A%9E%E5%90%8C%E6%80%A7%E5%A9%9A%E7%A4%BC%E6%8E%A8%E5%8A%A8%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E5%90%88%E6%B3%95%E5%8C%96/a-18557612" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国女权人士举办同性婚礼推动同性婚姻合法化</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%B3%E6%9D%83%E7%BB%84%E7%BB%87%E6%9D%AD%E5%B7%9E%E8%94%9A%E4%B9%8B%E9%B8%A3%E8%A2%AB%E8%BF%AB%E5%85%B3%E9%97%AD/a-18498438" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">女权组织“杭州蔚之鸣”被迫关闭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年初，五名中国女权人士被拘禁，引起国际关注。与这五名女权人士有关的一家女权组织因受到持续增加的压力，而于周五被迫关闭。 (05.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AD%A6%E5%B5%98%E5%B5%98%E6%88%91%E7%9A%84%E7%B2%BE%E7%A5%9E%E6%8E%A5%E8%BF%91%E5%B4%A9%E6%BA%83/a-18407866" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">武嵘嵘：我的精神接近崩溃</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>之前以“寻衅滋事”罪名被捕后获得取保候审的“女权五女”之一武嵘嵘发文称，自己在杭州一家酒店房间里受到了警方长时间审讯和言语侮辱。 (25.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8E%B7%E9%87%8A%E5%A5%B3%E6%9D%83%E4%BA%BA%E5%A3%AB%E7%AB%8B%E5%BF%97%E5%81%9A%E9%A6%96%E4%BD%8D%E5%A5%B3%E5%90%8C%E5%BE%8B%E5%B8%88/a-18405743" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">获释女权人士立志做首位女同律师</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被释放的"女权五女"之一李婷婷在发给《华盛顿邮报》的一份声明中披露了诸多看守所中的细节，另外，她还表示要成为大陆首个出柜的女同性恋律师。 (24.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%BA%94%E5%A7%90%E5%A6%B9%E4%BA%8B%E4%BB%B6%E6%94%B9%E5%86%99%E4%BA%86%E5%8E%86%E5%8F%B2/a-18388098" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察："五姐妹"事件改写了历史</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国"女权五姐妹"在全球抗议声中被释放回家。时评人长平认为，妇女运动理论倡导的全球妇女的团结，给中国政府施加了空前的压力。 (16.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>习近平就妇女发展最著名的论述是"要注重发挥妇女在弘扬中华民族家庭美德、树立良好家风方面的独特作用"。相比较于胡锦涛等前任照本宣科地重复"不断开创妇女工作和妇女事业新局面"等政治正确的废话，他这些讲话更具有实际意义，也是他的"中国梦"蓝图中的一部分。正因为如此，妇女发展的前景令人担忧。</p>
-<p>
-"中国梦"的官方定义，是要"实现中华民族伟大复兴"。中共在将颠覆传统发展成毁灭社会的"文革"、改革开放迎来"八九"民主运动之后，视经济高速发展作为领导权的合法性根本。习近平上台以来，经济大幅下滑，面临衰退"新常态"，便将自上世纪九十年代开始挥舞的传统文化大旗高高祭起。从妇女权利的立场，看不出这种"伟大复兴"的希望何在。</p>
-<p>
-在"复兴儒学"的名义下，一些早已经被抛弃的贬损妇女的主张沉渣泛起，登上主流媒体。它们和消费主义相结合，在中国政治言论被打压、娱乐八卦唱主角的舆论环境中，成为妇女发展的严重障碍。</p>
-<p>
-<b>女性人权活动家遭受迫害</b></p>
-<p>
-习近平在将前"政法沙皇"周永康作为"大老虎"代表扔进监牢之后，非但没有放弃、反而强化了周永康参与创设的维稳体制，令中国社会的言论自由度大幅下降，NGO和社会运动遭受重创。今年3月，倡导反对公共场合性骚扰的"女权五姐妹"被拘捕，引发全球妇女的抗议。她们被释放之后，至今仍面临威胁和骚扰。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18740846/17504026" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17504026_404,00.jpg" alt="Menschenrechtsaktivistin Pablo Diez" title="女性人权活动家曹顺利死于狱中（资料图片）"></a>
-<p>女性人权活动家曹顺利死于狱中（资料图片）</p>
-</div> 中国有很多优秀的女性人权活动家，应该由她们代替习近平主持全球妇女峰会，比如曾获马丁•恩纳尔斯人权奖的曹顺利女士。然而，曹女士于2013年9月因计划前往参加联合国人权会议而被中国警方拘捕，并于次年2月被折磨致死。<br><br>
-曾独立竞选人大代表、参与多项权利运动的人权活动家刘萍，因主张官员财产公开而被判处有期徒刑6年零6个月。获得包括联合国教科文组织颁发的吉耶尔莫•卡诺新闻自由奖在内的多项国际新闻奖的独立记者高瑜，二十多年来三次获刑，今年4月被判处有期徒刑7年，在狱中患病未得治疗。为底层妇女及儿童权利抗争的苏昌兰，已被未经审判地关押了11个月，健康状况恶化，被拒绝和家属见面。
-<p>
-遭受政治迫害的中国妇女名单还很长很长。如果习近平主持联合国妇女峰会时能把她们的名字念一遍，必将用完所有的时间。</p>
-<p>
-<b>联合国的人民大会堂？</b></p>
-<p>
-乐观人士认为，无论如何，习近平主持这样的会议，将会使得联合国性别平等及妇女发展的主张，以正面的形象出现在中国主流媒体。中国国务院新闻办公室也于本周发表了《中国性别平等与妇女发展》白皮书，尽管内容空洞，回避问题，但是聊胜于无。曾经感慨苏共"竟无一人是男儿"的习近平，在西雅图致辞时提到美国作家海明威，也避免了使用"男子汉气概"等评语，而是表示对狂风和暴雨、巨浪和小船、老人和鲨鱼的描写留下了深刻印象。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18740846/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="德国之声专栏作者长平"></a>
-<p>德国之声专栏作者长平</p>
-</div> 早已习惯了领导讲话大话连篇的中国主流媒体，不会在意习近平讲了什么，而是他主导联合国讲坛的形象。那一刻，纽约联合国总部大楼将幻化为北京的人民大会堂，全球妇女权利运动成为"中国梦"大厦上一个美丽的饰品。
-<p>
-<b>长平是中国资深媒体人、时事评论作家，现居德国。</b></p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
