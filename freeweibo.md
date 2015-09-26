@@ -114,7 +114,7 @@
 </h2>
 <p>在美国可以没有限制上新华网，为何在大陆不能自由上美国之音？其实，我们内心仍然弱小自卑，内心的强大才是真正的强大。 http://t.cn/Ryocjcn</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891346689732965" target="freeweibo-mirror">越洋上访为哪般？</a>
 </h2>
