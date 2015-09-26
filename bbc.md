@@ -75,7 +75,7 @@
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_us_first_ladies_panda" target="bbc-mirror">彭丽媛米歇尔华盛顿动物园命名新生大熊猫</a>
 </h2>
