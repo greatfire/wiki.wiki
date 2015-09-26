@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平和美国总统奥巴马在白宫举行会谈后举行记者会，同意就有争议的网络安全问题采取新的步骤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_mueller" target="bbc-mirror">丑闻之后大众汽车任命穆勒为新总裁</a>
 </h2>
