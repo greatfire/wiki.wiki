@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯和爱沙尼亚在一座边界桥梁上互相交换两名被对方定罪入狱的间谍。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_japan_climber_everest" target="bbc-mirror">独指日本登山者临近登顶珠峰</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>BBC中国事务编辑凯瑞从习访美讲话中提到修昔底德陷阱起，分析强权合作与对抗并存的大局。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
 </h2>
