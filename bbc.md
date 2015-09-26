@@ -33,7 +33,7 @@
 </h2>
 <p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
