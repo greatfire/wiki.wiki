@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150925_singapore_anger_haze" target="bbc-mirror">新加坡受印尼烟雾影响污染指数创新高</a>
 </h2>
