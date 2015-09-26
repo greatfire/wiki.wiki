@@ -57,7 +57,7 @@
 </h2>
 <p>在大众汽车丑闻危机爆发后，瑞士暂停了该品牌部分车型的销售，多个国家也对本土的大众汽车展开了独立调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
