@@ -21,7 +21,7 @@
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在美国访问的罗马天主教教皇方济各在联合国大会上呼吁各国尊重人类在环境上的权利。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_boehner_us_resign" target="bbc-mirror">美国众院议长疑因党内压力突然宣布辞职</a>
 </h2>
