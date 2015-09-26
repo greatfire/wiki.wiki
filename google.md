@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://163.fm/FNQFnN2"
+                <!-- <td><a href="http://www.ppx.pw/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
+    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
     <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
     </ul>
