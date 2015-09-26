@@ -21,7 +21,7 @@
 </h2>
 <p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_balance_carrie_gracie" target="bbc-mirror">注定对抗？令美国不安的中国崛起</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>年仅32岁的图灵医药公司老板施克莱里被网民冠以“道德败坏”、“卑鄙小人”等称号，成为网络公敌。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
 </h2>
