@@ -21,7 +21,7 @@
 </h2>
 <p>泰国改变口径，宣称此前逮捕的一名男子就是8·17曼谷四面佛爆炸案主嫌。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_syria_alqaeda" target="bbc-mirror">叙反对派将美援武器交给基地组织</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马与夫人米歇尔在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，苹果和Facebook的企业领袖受邀入座主贵宾桌。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_pope_nyc_un" target="bbc-mirror">教皇联大发表演讲呼吁尊重人类环境权利</a>
 </h2>
