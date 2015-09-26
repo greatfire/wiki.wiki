@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家绍丹尼</a>
+</h2>
+<p>英国长笛演奏家绍丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_poland_in_spate" target="bbc-mirror">波兰俄罗斯为二战历史原因发生争吵</a>
+</h2>
+<p>波兰外交部召见俄罗斯大使，要求后者解释有关他所说波兰应该为第二次世界大战的爆发承担部分责任的言论。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_un_xijinping" target="bbc-mirror">习近平：中国设首期20亿美元南南基金</a>
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>因冻伤失去9根手指的日本登山者延和栗木进入登上珠穆朗玛峰的最后阶段。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_china_xiobama_cyber" target="bbc-mirror">习奥会：中美就加强网络安全取得共识</a>
 </h2>
 <p>中国国家主席习近平和美国总统奥巴马在白宫举行会谈后举行记者会，同意就有争议的网络安全问题采取新的步骤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_vw_mueller" target="bbc-mirror">丑闻之后大众汽车任命穆勒为新总裁</a>
-</h2>
-<p>在柴油车排放测试作弊丑闻曝光后，大众汽车重新任命了马提亚斯·穆勒为新任总裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_swiss_blatter_investigate" target="bbc-mirror">瑞士当局对国际足联主席展开刑事调查</a>
-</h2>
-<p>瑞士的检察官以刑事罪名立案调查预定明年2月离职的国际足联主席布拉特。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
