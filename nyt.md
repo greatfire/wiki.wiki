@@ -38,7 +38,7 @@
 </h2>
 <p>奥巴马与夫人在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，出席的嘉宾还有谁？菜单包括什么？奥巴马与习近平分别说了什么？时报为您梳理国宴上7个不容错过的细节。                Zach Gibson/The New York Times                周五，奥巴马及夫人米歇尔在白宫迎接习近平及彭丽媛。                1. 这是奥巴马第二次以国宴招待中国领导人，中国是唯一一个获此殊荣的国家。2. 谁坐在了主桌？Facebook的扎克伯格、苹果的库克、微软的纳德拉与习近平一同坐在主桌。3. 奥巴马和习近平说了什么？奥巴马在祝酒词中说：“就像你们中国所说...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150926/c26xi-notebook-biden/" target="nyt-mirror">记者手记：午餐会拜登打趣习近平</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>圣保罗和里约热内卢将分别于下周二前和下月初就禁用优步进行表决。优步面临的监管麻烦持续增加。（中文网欢迎读者试译本文。）摘要：巴西圣保罗和里约热内卢的市议会近日通过了禁用优步(Uber)服务的提案。两所城市的市长将分别于下周二之前和下个月初期进行表决。继法国和比利时禁用优步旗下的低价叫车应用UperPop，优步面临的监管麻烦不断增加。尽管优步公司承诺，将在2016年10月前提供3万个工作岗位，其在巴西的前景仍难称乐观。SÃO PAULO, Brazil — Brazil’s two largest cities may be on the verge of banning Uber’s serv...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150924/c24sino-propaganda/" target="nyt-mirror">党报宣传片中，外国人赞美“习大大”</a>
 </h2>
