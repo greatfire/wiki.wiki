@@ -55,7 +55,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ge35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：叙利亚难民没有“绿色通道”</a>
 </h2>
@@ -92,7 +92,7 @@ rechts
 波法拉对《莱茵邮报》表示，难民潮高峰期应该已经暂时过去。"我们的专家预计，由于天气的转寒，到11月份难民人数会有所回落"，他说，"不过到明年春天这股难民潮又会重新高涨起来。"</p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方称被捕者承认是爆炸主犯  律师表示不相信</a>
 </h2>
@@ -390,7 +390,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国大会开幕 难民问题受关注</a>
 </h2>
