@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_vw_sale_halted_switzerland" target="bbc-mirror">瑞士逾10万辆大众汽车销售叫停</a>
+</h2>
+<p>在大众汽车丑闻危机爆发后，瑞士暂停了该品牌部分车型的销售，多个国家也对本土的大众汽车展开了独立调查。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150925_vid_xi_dinner" target="bbc-mirror">视频：美国为习主席准备的国宴什么样？</a>
 </h2>
 <p>中国国家主席对美国做国事访问，东道主设国宴招待，可没少费心思和精力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150925_osborne_praised" target="bbc-mirror">奥斯本在新疆避谈人权备受中国官媒赞赏</a>
-</h2>
-<p>英国财相踏上“丝绸之路”避开人权问题，中国官方媒体赞扬他致力于中英贸易交流，为西方政客树立榜样。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
