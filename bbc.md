@@ -57,7 +57,7 @@
 </h2>
 <p>美国加州大学科学家借助电脑的力量使一位半身不遂的男子恢复了部分行走功能。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_us_whitehouse_xi" target="bbc-mirror">习近平奥巴马白宫举行会谈</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>联合国警告说，每天大约8千名难民从叙利亚和伊拉克抵达欧洲的势头很可能会持续。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
 </h2>
