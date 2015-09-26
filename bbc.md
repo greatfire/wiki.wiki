@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
+</h2>
+<p>泰国改变口径，宣称此前逮捕的一名男子就是8·17曼谷四面佛爆炸案主嫌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_syria_alqaeda" target="bbc-mirror">叙反对派将美援武器交给基地组织</a>
+</h2>
+<p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_martin_shkreli_enemy" target="bbc-mirror">国际纵横：美国网络“头号公敌”施克莱里</a>
+</h2>
+<p>年仅32岁的图灵医药公司老板施克莱里被网民冠以“道德败坏”、“卑鄙小人”等称号，成为网络公敌。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
 </h2>
 <p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>在大众汽车丑闻危机爆发后，瑞士暂停了该品牌部分车型的销售，多个国家也对本土的大众汽车展开了独立调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">前白宫官员专访（上）：美国需要改变对华策略吗？</a>
 </h2>
 <p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_interview_haenle_xi_visit" target="bbc-mirror">专访：美国需要改变对华策略吗？</a>
-</h2>
-<p>前美国白宫国家安全委员会中国事务主任韩磊（Paul Haenle）认为，美国现今的对华框架是合适的，可能具体如何去实施还需要做一些调整。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_eu_refugee_un" target="bbc-mirror">联合国：每天有8千名难民抵达欧洲</a>
-</h2>
-<p>联合国警告说，每天大约8千名难民从叙利亚和伊拉克抵达欧洲的势头很可能会持续。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150925_china_economy_statistics" target="bbc-mirror">中国国家统计局：百分之七增长可信</a>
-</h2>
-<p>中国国家统计局发言人为官方统计数据准去腥作出辩护，并称股市对经济冲击有限。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
