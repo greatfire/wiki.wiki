@@ -567,7 +567,7 @@ rechts
 两国还一致同意，在今年12月召开的巴黎世界气候大会上有关气候保护条约的谈判中协调行动，采取共同立场。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdps?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习奥会：“面面俱谈”，分歧仍在</a>
 </h2>
@@ -616,7 +616,7 @@ rechts
 两国还一致同意，在今年12月召开的巴黎世界气候大会上有关气候保护条约的谈判中协调行动，采取共同立场。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdiu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众新“掌门”人选正式确定</a>
 </h2>
