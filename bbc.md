@@ -57,7 +57,7 @@
 </h2>
 <p>33岁的栗城史多2012年即在攻顶过程中冻伤而失去9个手指。他是今年登山季唯一尝试攻顶的登山者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_us_china_sea_fleet" target="bbc-mirror">南海紧张 美国第三舰队或巡逻西太平洋</a>
 </h2>
