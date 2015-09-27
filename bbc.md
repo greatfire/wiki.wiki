@@ -27,13 +27,13 @@
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持全球妇女峰会成媒体关注焦点</a>
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益，成为各个媒体关注的焦点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_amnesty_hk_china_activist" target="bbc-mirror">国际特赦呼吁中国释放支持香港民运活动人士</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国太平洋舰队司令斯威夫特上将希望，第三舰队从美国圣迭戈的总部朝着西太平洋扩大军事行动，与驻防日本的第七舰队更加紧密地合作。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_un_china_women_rights" target="bbc-mirror">美国和人权组织谴责中国打压女权活动人士</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共统战官员主管网站称，曾任西藏流亡政府高官的第三世安曲活佛返回四川阿坝定居，并获四川高官接见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
