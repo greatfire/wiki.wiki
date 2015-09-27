@@ -51,7 +51,7 @@
 </h2>
 <p>墨西哥格雷罗州43名师范学生失踪一周年，亲属们在首都墨西哥城游行要求国际独立调查，据报有8000人参与。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_malaysia_china_diplomacy" target="bbc-mirror">“中国大使言论干涉内政　大马将传召”</a>
 </h2>
