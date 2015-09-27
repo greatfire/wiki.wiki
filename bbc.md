@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_china_tibet_achok_rinpoche" target="bbc-mirror">“西藏流亡政府前高官获准返中国定居”</a>
+</h2>
+<p>中共统战官员主管网站称，曾任西藏流亡政府高官的第三世安曲活佛返回四川阿坝定居，并获四川高官接见。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
 <p>墨西哥格雷罗州43名师范学生失踪一周年，亲属们在首都墨西哥城游行要求国际独立调查，据报有8000人参与。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>据报道，马来西亚政府认为中国大使黄惠康在吉隆坡华埠茨厂街的一番言论被干涉该国内政，将传召大使解释。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_ukraine_bans_russian_airlines" target="bbc-mirror">乌克兰危机：基辅禁止俄罗斯航班进入国境</a>
 </h2>
 <p>基辅政府已表明将会禁止俄罗斯各大航空公司的航班进入乌克兰境内，莫斯科声称将会采取有力回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
-</h2>
-<p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
