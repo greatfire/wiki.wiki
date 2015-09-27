@@ -21,7 +21,7 @@
 </h2>
 <p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在“占中”爆发一周年之际，国际特赦发表声明，呼吁中国当局立即释放八名因支持香港“雨伞运动”而被关押的大陆活动人士。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
 </h2>
