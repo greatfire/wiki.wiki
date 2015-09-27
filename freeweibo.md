@@ -84,7 +84,7 @@
 </h2>
 <p>也是事实。 //@光远看经济:这话实在太尖锐，对推动中国进步其实无益。//@胡说金融:太尖锐啦[吃惊]</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891845089814006" target="freeweibo-mirror">太尖锐啦[吃惊]</a>
 </h2>
