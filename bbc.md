@@ -33,7 +33,7 @@
 </h2>
 <p>联合国妇女峰会在即，美国和国际人权组织谴责中国当局打压女权活动人士。中国国家主席习近平将与联合国妇女署联合主持会议并发言。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_france_syria_air_strikes" target="bbc-mirror">法国对叙境内“伊斯兰国”实施首次空袭</a>
 </h2>
