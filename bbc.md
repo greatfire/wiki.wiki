@@ -45,7 +45,7 @@
 </h2>
 <p>中共统战官员主管网站称，曾任西藏流亡政府高官的第三世安曲活佛返回四川阿坝定居，并获四川高官接见。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
