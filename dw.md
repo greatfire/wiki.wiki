@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ge8d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平宣布投资免债 默克尔吁安理会改革</a>
 </h2>
@@ -95,7 +95,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ge37?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国式买房与中国式职装</a>
 </h2>
@@ -172,7 +172,7 @@ rechts
 波法拉对《莱茵邮报》表示，难民潮高峰期应该已经暂时过去。"我们的专家预计，由于天气的转寒，到11月份难民人数会有所回落"，他说，"不过到明年春天这股难民潮又会重新高涨起来。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gdwc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰警方称被捕者承认是爆炸主犯  律师表示不相信</a>
 </h2>
