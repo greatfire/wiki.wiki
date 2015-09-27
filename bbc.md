@@ -27,7 +27,7 @@
 </h2>
 <p>据报道，马来西亚政府认为中国大使黄惠康在吉隆坡华埠茨厂街的一番言论被干涉该国内政，将传召大使解释。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
 </h2>
