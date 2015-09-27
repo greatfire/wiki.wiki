@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
+</h2>
+<p>墨西哥格雷罗州43名师范学生失踪一周年，亲属们在首都墨西哥城游行要求国际独立调查，据报有8000人参与。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_malaysia_china_diplomacy" target="bbc-mirror">“中国大使言论干涉内政　大马将传召”</a>
 </h2>
 <p>据报道，马来西亚政府认为中国大使黄惠康在吉隆坡华埠茨厂街的一番言论被干涉该国内政，将传召大使解释。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_us_first_ladies_panda" target="bbc-mirror">彭丽媛米歇尔华盛顿动物园命名新生大熊猫</a>
 </h2>
 <p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
-</h2>
-<p>美国总统奥巴马与夫人米歇尔在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，苹果和Facebook的企业领袖受邀入座主贵宾桌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
