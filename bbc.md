@@ -33,7 +33,7 @@
 </h2>
 <p>伊朗总统鲁哈尼在联合国发表讲话时要求对周四（9月24日）造成700余人丧生的麦加朝圣踩踏事件展开调查。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家绍丹尼</a>
 </h2>
