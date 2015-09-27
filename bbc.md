@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_amnesty_hk_china_activist" target="bbc-mirror">国际特赦呼吁中国释放支持香港民运活动人士</a>
+</h2>
+<p>在“占中”爆发一周年之际，国际特赦发表声明，呼吁中国当局立即释放八名因支持香港“雨伞运动”而被关押的大陆活动人士。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
 </h2>
 <p>33岁的栗城史多2012年即在攻顶过程中冻伤而失去9个手指。他是今年登山季唯一尝试攻顶的登山者。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_bangkok_main_suspect" target="bbc-mirror">泰国：曼谷四面佛爆炸主嫌已被捕</a>
 </h2>
 <p>泰国改变口径，宣称此前逮捕的一名男子就是8·17曼谷四面佛爆炸案主嫌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_syria_alqaeda" target="bbc-mirror">叙反对派将美援武器交给基地组织</a>
-</h2>
-<p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
