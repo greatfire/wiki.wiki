@@ -21,7 +21,7 @@
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
 </h2>
