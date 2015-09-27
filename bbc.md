@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_un_china_women_rights" target="bbc-mirror">美国和人权组织谴责中国打压女权活动人士</a>
+</h2>
+<p>联合国妇女峰会在即，美国和国际人权组织谴责中国当局打压女权活动人士。中国国家主席习近平将与联合国妇女署联合主持会议并发言。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_france_syria_air_strikes" target="bbc-mirror">法国对叙境内“伊斯兰国”实施首次空袭</a>
+</h2>
+<p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
 <p>墨西哥格雷罗州43名师范学生失踪一周年，亲属们在首都墨西哥城游行要求国际独立调查，据报有8000人参与。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_china_dalailama_tibet_us" target="bbc-mirror">达赖喇嘛“遵医嘱”取消十月访美行程</a>
 </h2>
 <p>在中国国家主席习近平对华盛顿展开国事访问之际，西藏流亡精神领袖达赖喇嘛宣布因健康原因取消原定10月份所有的访美行程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_vw_sale_halted_switzerland" target="bbc-mirror">瑞士逾10万辆大众汽车销售叫停</a>
-</h2>
-<p>在大众汽车丑闻危机爆发后，瑞士暂停了该品牌部分车型的销售，多个国家也对本土的大众汽车展开了独立调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
-</h2>
-<p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
