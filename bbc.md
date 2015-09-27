@@ -27,7 +27,7 @@
 </h2>
 <p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
