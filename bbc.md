@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_malaysia_china_diplomacy" target="bbc-mirror">“中国大使言论干涉内政　大马将传召”</a>
+</h2>
+<p>据报道，马来西亚政府认为中国大使黄惠康在吉隆坡华埠茨厂街的一番言论被干涉该国内政，将传召大使解释。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
 </h2>
 <p>结束了对美国的国事访问的中国国家主席习近平离开华盛顿来到纽约参加2015联合国可持续发展特别峰会。28日习近平将在联合国大会发表演讲。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_iran_hajj_stampede" target="bbc-mirror">伊朗总统鲁哈尼要求调查麦加朝圣踩踏事件</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_obama_xi_state_dinner" target="bbc-mirror">习近平彭丽媛出席华盛顿白宫国宴</a>
 </h2>
 <p>美国总统奥巴马与夫人米歇尔在白宫以国宴招待中国国家主席习近平和夫人彭丽媛，苹果和Facebook的企业领袖受邀入座主贵宾桌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150925_pope_nyc_un" target="bbc-mirror">教皇联大发表演讲呼吁尊重人类环境权利</a>
-</h2>
-<p>在美国访问的罗马天主教教皇方济各在联合国大会上呼吁各国尊重人类在环境上的权利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
