@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家邵丹尼</a>
+</h2>
+<p>英国长笛演奏家邵丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_poland_in_spate" target="bbc-mirror">波兰俄罗斯为二战历史原因发生争吵</a>
 </h2>
 <p>波兰外交部召见俄罗斯大使，要求后者解释有关他所说波兰应该为第二次世界大战的爆发承担部分责任的言论。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150926_vid_chinese_demonstrators_xi_visit" target="bbc-mirror">视频：在美华人华侨谈习奥会</a>
 </h2>
 <p>BBC记者采访了一些华人华侨，请他们谈谈对习近平访美的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150926_us_first_ladies_panda" target="bbc-mirror">彭丽媛米歇尔华盛顿动物园命名新生大熊猫</a>
-</h2>
-<p>中美“第一夫人”周五到华盛顿国家动物园，出席新生大熊猫的命名仪式。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
