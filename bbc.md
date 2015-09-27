@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_us_china_sea_fleet" target="bbc-mirror">南海紧张 美国第三舰队或巡逻西太平洋</a>
+</h2>
+<p>美国太平洋舰队司令斯威夫特上将希望，第三舰队从美国圣迭戈的总部朝着西太平洋扩大军事行动，与驻防日本的第七舰队更加紧密地合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_un_china_women_rights" target="bbc-mirror">美国和人权组织谴责中国打压女权活动人士</a>
 </h2>
 <p>联合国妇女峰会在即，美国和国际人权组织谴责中国当局打压女权活动人士。中国国家主席习近平将与联合国妇女署联合主持会议并发言。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_uk_surveillance_aircraft_iraq_syria" target="bbc-mirror">英国将扩大在伊拉克叙利亚空中侦察</a>
 </h2>
 <p>英国国防部宣布，英国将扩大在伊拉克和叙利亚的空中侦察活动，直到明年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_ukraine_bans_russian_airlines" target="bbc-mirror">乌克兰危机：基辅禁止俄罗斯航班进入国境</a>
-</h2>
-<p>基辅政府已表明将会禁止俄罗斯各大航空公司的航班进入乌克兰境内，莫斯科声称将会采取有力回应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
