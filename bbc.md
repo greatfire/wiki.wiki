@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_pope_us_sex_abuse" target="bbc-mirror">教皇：儿童遭性侵  上帝也“哭泣”</a>
+</h2>
+<p>罗马天主教皇方济各在美国宾夕法尼亚会晤儿童性侵受害者，并与他们一起祈祷。教皇说，上帝为他们的痛苦而“哭泣”。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_hajj_mufti" target="bbc-mirror">沙特教领：踩踏死亡“非人力可控”</a>
 </h2>
 <p>沙特阿拉伯最高伊斯兰教长大穆夫提说，造成700余人丧生的麦加踩踏事件是人力无法控制的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_balance_carrie_gracie" target="bbc-mirror">注定对抗？令美国不安的中国崛起</a>
-</h2>
-<p>BBC中国事务编辑凯瑞从习访美讲话中提到修昔底德陷阱起，分析强权合作与对抗并存的大局。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
