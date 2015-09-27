@@ -174,7 +174,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ge8d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">投资又免债 习近平在联大赢得喝彩</a>
 </h2>
