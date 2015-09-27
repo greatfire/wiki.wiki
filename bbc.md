@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
+</h2>
+<p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
 </h2>
 <p>33岁的栗城史多2012年即在攻顶过程中冻伤而失去9个手指。他是今年登山季唯一尝试攻顶的登山者。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_syria_alqaeda" target="bbc-mirror">叙反对派将美援武器交给基地组织</a>
 </h2>
 <p>美国军方承认，一些受到美国培训的叙利亚反对派武装将美援武器转交给了基地组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_world_martin_shkreli_enemy" target="bbc-mirror">国际纵横：美国网络“头号公敌”施克莱里</a>
-</h2>
-<p>年仅32岁的图灵医药公司老板施克莱里被网民冠以“道德败坏”、“卑鄙小人”等称号，成为网络公敌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
