@@ -39,7 +39,7 @@
 </h2>
 <p>英国长笛演奏家绍丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_poland_in_spate" target="bbc-mirror">波兰俄罗斯为二战历史原因发生争吵</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_estonia_spies" target="bbc-mirror">俄罗斯和爱沙尼亚互相交换被囚间谍</a>
 </h2>
