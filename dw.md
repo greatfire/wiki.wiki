@@ -135,7 +135,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ge35?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林：叙利亚难民没有“绿色通道”</a>
 </h2>
@@ -723,7 +723,7 @@ rechts
 在同一时期，来自美国的访客数目增加了13%。受经济疲软的影响，日本拜访欧盟的游客数目下降了11%。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GdfX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔赞成阿萨德参与和平谈判？</a>
 </h2>
