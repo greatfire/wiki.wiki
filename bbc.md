@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯和爱沙尼亚在一座边界桥梁上互相交换两名被对方定罪入狱的间谍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_japan_climber_everest" target="bbc-mirror">独指日本登山者临近登顶珠峰</a>
 </h2>
