@@ -39,7 +39,7 @@
 </h2>
 <p>波兰外交部召见俄罗斯大使，要求后者解释有关他所说波兰应该为第二次世界大战的爆发承担部分责任的言论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_un_xijinping" target="bbc-mirror">习近平：中国设首期20亿美元南南基金</a>
 </h2>
