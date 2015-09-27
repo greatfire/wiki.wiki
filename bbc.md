@@ -21,7 +21,7 @@
 </h2>
 <p>罗马天主教皇方济各在美国宾夕法尼亚会晤儿童性侵受害者，并与他们一起祈祷。教皇说，上帝为他们的痛苦而“哭泣”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_china_tibet_achok_rinpoche" target="bbc-mirror">“西藏流亡政府前高官获准返中国定居”</a>
 </h2>
