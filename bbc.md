@@ -45,7 +45,7 @@
 </h2>
 <p>33岁的栗城史多2012年即在攻顶过程中冻伤而失去9个手指。他是今年登山季唯一尝试攻顶的登山者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_us_china_sea_fleet" target="bbc-mirror">南海紧张 美国第三舰队或巡逻西太平洋</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_china_tibet_achok_rinpoche" target="bbc-mirror">“西藏流亡政府前高官获准返中国定居”</a>
 </h2>
