@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://guge.droider.cn/"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
+    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
     </ul>
