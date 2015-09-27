@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wesou.org/"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://guge.droider.cn/">https://guge.droider.cn/</a></li>
-    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+<li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+    <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
+    <li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://gg.cytbj.com/scholar">http://gg.cytbj.com/scholar</a></li>
     </ul>
