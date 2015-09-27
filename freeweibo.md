@@ -24,13 +24,13 @@
 </h2>
 <p>反正不是和养猪有关的会议。 //@四川养猪人_96901:现在毕业典礼都拿到人民大会堂开了？俺在想像博主这种身份到大会堂参加的应该是啥会？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891744406094249" target="freeweibo-mirror">//@兔子老愚: 轉發微博</a>
 </h2>
 <p>//@兔子老愚: 轉發微博<br><br>RE: 今天香港人的抗争，或许几十年后才能让更多的大陆人看到他们的价值所在。在这点上，一部分香港人比大多数大陆人有见识、有骨气！香港是中国的香港，但不应是专制之下伪民主的香港，更不应该是政治承诺被出尔反尔的香港。今天，香港社会和大陆之间林林总总的矛盾冲突，正是强压民主政治的恶果。@didee<br><img src="http://ww4.sinaimg.cn/large/4006922cjw1ewgxd9vjjtj20ez0qote3.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891742296124452" target="freeweibo-mirror">啊？是吗？[晕] //@宇宙村支书:看了视频，3'07"画面…</a>
 </h2>
@@ -132,13 +132,13 @@
 </h2>
 <p>前央视主持人蒋梅向境外转移资产超1000亿 。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891683210974994" target="freeweibo-mirror">SPAM 不明白，这样的内部文件怎么会传到网络上热议，谁干滴…</a>
 </h2>
 <p>SPAM 不明白，这样的内部文件怎么会传到网络上热议，谁干滴，想必一定是内部人所为吧？<br><img src="http://ww1.sinaimg.cn/large/6309fc78gw1ewgyqj21sxj20gy0gvn04.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p>
 <table>
     <tr>
