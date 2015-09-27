@@ -51,7 +51,7 @@
 </h2>
 <p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_china_tibet_achok_rinpoche" target="bbc-mirror">“西藏流亡政府前高官获准返中国定居”</a>
 </h2>
