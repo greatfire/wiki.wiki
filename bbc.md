@@ -69,7 +69,7 @@
 </h2>
 <p>中国非政府组织（NGO）益仁平在今年初就被中国当局勒令关闭。目前生活在纽约的该组织前负责人陆军在接受BBC采访时谈了对习近平拜访联合国的感受。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
 </h2>
