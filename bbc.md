@@ -21,7 +21,7 @@
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
 </h2>
