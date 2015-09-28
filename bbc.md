@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_us_china_clinton_feminist" target="bbc-mirror">习近平访联合国之际希拉里批评抓捕女权人士</a>
+</h2>
+<p>针对中国抓捕女权活动人士， 美国民主党总统参选人希拉里·克林顿形容让习近平主持联合国妇女峰会“可耻”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀廷周永康评估下一步</a>
+</h2>
+<p>一年前香港“占领中环”抗议领导人戴耀廷、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀庭周永康评估下一步</a>
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
 </h2>
 <p>结束了对美国的国事访问的中国国家主席习近平离开华盛顿来到纽约参加2015联合国可持续发展特别峰会。28日习近平将在联合国大会发表演讲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_iran_hajj_stampede" target="bbc-mirror">伊朗总统鲁哈尼要求调查麦加朝圣踩踏事件</a>
-</h2>
-<p>伊朗总统鲁哈尼在联合国发表讲话时要求对周四（9月24日）造成700余人丧生的麦加朝圣踩踏事件展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家绍丹尼</a>
-</h2>
-<p>英国长笛演奏家绍丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

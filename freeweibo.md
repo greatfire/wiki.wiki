@@ -24,7 +24,7 @@
 </h2>
 <p>//@哀斯寂寞://@秋日往事:凯子，打肿脸充胖子！//@一品九醉: //@独语邪栏10: //@chen迁迁5:[哈哈]吃便便的都在大呼过隐！ //@北京朝阳群众办事处主任:奶牛大便拉在国内，牛奶输出国外！[哈哈]//@贪官多11世: //@大气PANGBO://@小李孑有话说: [嘻嘻] //@医生朱峻永:唉[挖鼻<br><br>RE: 新封号，世界奶牛！[哈哈][赞]<br><img src="http://ww4.sinaimg.cn/large/006dGKwngw1ewhyi2s5z0j30hs0owgng.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892044642876956" target="freeweibo-mirror">SPAM //@新生报记者: 冤屈者跟随去访美[吃惊][伤心…</a>
 </h2>
@@ -53,6 +53,12 @@
 	<a href="https://freeweibo.com/weibo/3892027941205715" target="freeweibo-mirror">SPAM //@果州橘子哥: 在美国不会[ok]不是在天朝/…</a>
 </h2>
 <p>SPAM //@果州橘子哥: 在美国不会[ok]不是在天朝//@WB-lion:万一被击毙了</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3892026581863015" target="freeweibo-mirror">车里的人肯定看到了http://t.cn/RyKDjdD</a>
+</h2>
+<p>车里的人肯定看到了http://t.cn/RyKDjdD</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -110,6 +116,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3891994604690069" target="freeweibo-mirror">新封号，世界奶牛！[哈哈][赞]</a>
+</h2>
+<p>新封号，世界奶牛！[哈哈][赞]<br><img src="http://ww4.sinaimg.cn/large/006dGKwngw1ewhyi2s5z0j30hs0owgng.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3891987218654316" target="freeweibo-mirror">SPAM 超有礼貌的//@捉刀人:回复@郑州市人民之一的俺在…</a>
 </h2>
 <p>SPAM 超有礼貌的//@捉刀人:回复@郑州市人民之一的俺在线-诉寒ing:但你会拦住人问“爹，XX路怎么走”么？//@郑州市人民之一的俺在线-诉寒ing:你大概是不懂“哥麻烦问下路，那个XX怎么走？朝东吗”里的“哥”真是你父亲和你母亲比你早一点产下的爱情结晶吗<br><br>RE: #鉴定傻逼宝典#第三波：一提庆丰夫妇必称大大麻麻的，必定是傻逼。这种傻逼五行缺爹迎风跪舔，中国盛产这种傻逼，看看朋友圈各种舔菊文就知道，我党可以再战500年。<br><img src="http://ww4.sinaimg.cn/large/631692f3jw1ewhwynr031j20he0didgr.jpg"></p>
@@ -127,18 +139,6 @@
 <p>扯淡，政府对大凉山的援助多了，随便一检索，国家在2010年至2013年间，仅在当地10个扶贫项目中就投入83.65亿人民币。教育投入连年递增，2011年至2013年，分别达到49.5213亿元、66.0375亿元和70.8406亿元。凉山州政府2012年的报告显示，当地在2007年至2012年5年来，累积投入276.5亿元改善民生---------</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3891969560116599" target="freeweibo-mirror">SPAM 转：有人问为什么几内亚很穷，大凉山人民也很穷，政府…</a>
-</h2>
-<p>SPAM 转：有人问为什么几内亚很穷，大凉山人民也很穷，政府宁愿援助几内亚也不扶持大凉山?其实很简单，几内亚虽小，但在联合国却有席位，关键时候还能替政府说两句话，大凉山人民连个国内投票权都没有，又何谈替政府在国际上分忧呢?</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3891943232606709" target="freeweibo-mirror">SPAM 呵呵。杀你父母，夺你土地房产，还可以再卖给你70年…</a>
-</h2>
-<p>SPAM 呵呵。杀你父母，夺你土地房产，还可以再卖给你70年产权呢。要理解。 //@徐付群:访问也许是学习的开始。//@陈业文新大都:转发微博</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
