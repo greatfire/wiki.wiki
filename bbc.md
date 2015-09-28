@@ -45,7 +45,7 @@
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>奥迪汽车公司表示，全球有210万辆奥迪车安装了所谓的能够骗过尾气排放测试的作弊装置，其中车型包括A3、A4等。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
 <p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
 </h2>
