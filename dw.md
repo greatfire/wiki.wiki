@@ -120,7 +120,7 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 <em>[摘编自其他媒体的内容，不代表德国之声的观点]</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geq3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老男人执政的中国和学习欧洲好榜样</a>
 </h2>
@@ -157,7 +157,7 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 <em>[摘编自其他媒体的内容，不代表德国之声的观点]</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：北京还嫌香港不够热闹？</a>
 </h2>
