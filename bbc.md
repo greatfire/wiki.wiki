@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
+</h2>
+<p>9月28日是香港“占中”抗议行动一周年，当地多个团体在金钟政府总部外举行纪念集会，而大批警员也在场戒备。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_gal_supermoon_with_eclipse" target="bbc-mirror">图辑：“超级月亮”偶遇中秋圆月 下次再等18年</a>
+</h2>
+<p>美国航空航天局（NASA）表示，上一次月全食与“超级月亮”巧遇发生在1982年。如果今年错过了这一超级大明月，再等约18年才有机会再见同样的美景。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_tourist_japan" target="bbc-mirror">中国夫妇在日本殴伤店员被捕引网民热议</a>
+</h2>
+<p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_rail" target="bbc-mirror">中车集团正式成立 中国南北车完成合并</a>
 </h2>
 <p>南北车合并采取了“对等合并”方式，先合并股份公司、后合并集团。两个实力业绩相当、且均在上海和香港上市的公司的对等合并，在中国尚无先例。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_us_china_sea_fleet" target="bbc-mirror">南海紧张 美国第三舰队或巡逻西太平洋</a>
 </h2>
 <p>美国太平洋舰队司令斯威夫特上将希望，第三舰队从美国圣迭戈的总部朝着西太平洋扩大军事行动，与驻防日本的第七舰队更加紧密地合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_un_china_women_rights" target="bbc-mirror">美国和人权组织谴责中国打压女权活动人士</a>
-</h2>
-<p>联合国妇女峰会在即，美国和国际人权组织谴责中国当局打压女权活动人士。中国国家主席习近平将与联合国妇女署联合主持会议并发言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_france_syria_air_strikes" target="bbc-mirror">法国对叙境内“伊斯兰国”实施首次空袭</a>
-</h2>
-<p>法国发表声明称，法国在过去两周对叙利亚境内的IS武装实施侦察，确立了目标。声明指出，这一行动是为了配合区域合作伙伴的打击活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_china_tibet_achok_rinpoche" target="bbc-mirror">“西藏流亡政府前高官获准返中国定居”</a>
-</h2>
-<p>中共统战官员主管网站称，曾任西藏流亡政府高官的第三世安曲活佛返回四川阿坝定居，并获四川高官接见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
