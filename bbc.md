@@ -51,7 +51,7 @@
 </h2>
 <p>美国航空航天局（NASA）表示，上一次月全食与“超级月亮”巧遇发生在1982年。如果今年错过了这一超级大明月，再等约18年才有机会再见同样的美景。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_interview_haenle_interview_2" target="bbc-mirror">专访：奥巴马政府“没有运作好重返亚太战略”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港“占领中环”抗议爆发一周年，“占中三子”之一戴耀廷对BBC中文网说，香港民主化可能对北京政府有利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_chow" target="bbc-mirror">视频：香港学联周永康回望“占中”一周年</a>
 </h2>
