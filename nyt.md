@@ -32,7 +32,7 @@
 </h2>
 <p>美国已有400多家企业自愿在内部实行碳排放税，主动应对未来环境政策。微软是这方面的佼佼者。（中文网欢迎读者试译本文。）摘要: 因美国逐渐收紧的碳排放法规及经济等层面的考虑，微软、迪士尼、壳牌等公司开始在各自公司内部征收碳税，并将这笔钱投资在绿色能源项目上。When Microsoft business unit managers calculate their profits or losses each quarter, they consider more than just sales and expenses. They also factor in the price of carb...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150926/c26prexy/" target="nyt-mirror">习奥会成果未达预期，分歧难消</a>
 </h2>
@@ -80,7 +80,7 @@
 </h2>
 <p>法国《查理周报》周二获得由美国笔会中心颁发的“言论自由勇气奖”。由于对言论自由认识不同，美国文学圈掀起激烈论战。逾两百人签署联名信，表示颁发此奖是越界之举。通常，在那种门票1250美元的曼哈顿筹款宴会上，来宾需要即刻拿的主意，往往不过是喝“红酒还是白酒”这样的问题。但周二参加美国笔会中心(PEN American Center)“文学之夜”的约八百名与会者，面对法国讽刺刊物《查理周报》(Charlie Hebdo)的代表被授予“言论自由勇气奖”(freedom of expression courage)时，需要拿的主意则更为复杂：是起身鼓掌、抽身离席、还是模棱两可？过去一周里，包括彼得·凯里...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150926/cc26statedinner/" target="nyt-mirror">吃月饼喝黄酒，习奥会国宴你应该知道的7个细节</a>
 </h2>

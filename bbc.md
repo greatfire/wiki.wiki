@@ -63,7 +63,7 @@
 </h2>
 <p>俄罗斯总统普京表示，他将尽努力建立一个协调框架来打击在叙利亚和伊拉克境内的“伊斯兰国”（IS）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_pope_us_sex_abuse" target="bbc-mirror">教皇：儿童遭性侵  上帝也“哭泣”</a>
 </h2>
