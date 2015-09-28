@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平在联合国宣布最新免债计划，中共《人民日报》报系集中撰文回应国内的批评和抱怨。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_spaincatalonia" target="bbc-mirror">西班牙加泰罗尼亚选举独立派获胜</a>
 </h2>
