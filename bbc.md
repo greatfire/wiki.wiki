@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
+</h2>
+<p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150928_press_aiib_hk" target="bbc-mirror">英媒：香港示威一周年和上海自贸区两周年</a>
+</h2>
+<p>英国《卫报》回顾了一年前发生在香港的“雨伞运动”，并且分析了这次运动的持续性影响。《金融时报》报道说，中国上海自贸区正在迎来两周年纪念日，但目前不存在什么值得庆祝的事情。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_vw_germany_investigation" target="bbc-mirror">德国检察官对VW前执行长展开刑事调查</a>
 </h2>
 <p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国国家主席习近平在联合国宣布最新免债计划，中共《人民日报》报系集中撰文回应国内的批评和抱怨。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_spaincatalonia" target="bbc-mirror">西班牙加泰罗尼亚选举独立派获胜</a>
-</h2>
-<p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_is_afghan_attacks" target="bbc-mirror">IS向阿富汗政府军发起协同攻击</a>
-</h2>
-<p>阿富汗东部地区，至少300名极端组织“伊斯兰国”的民兵向多处检查站点发起罕见的协同性攻击。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
