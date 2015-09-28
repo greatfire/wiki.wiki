@@ -317,7 +317,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geiq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警方要求按宗教派别安置难民</a>
 </h2>
@@ -365,7 +365,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GejK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班攻下昆都士</a>
 </h2>
