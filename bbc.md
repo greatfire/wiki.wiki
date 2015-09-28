@@ -21,7 +21,7 @@
 </h2>
 <p>南北车合并采取了“对等合并”方式，先合并股份公司、后合并集团。两个实力业绩相当、且均在上海和香港上市的公司的对等合并，在中国尚无先例。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_tai" target="bbc-mirror">视频：香港“占中”一周年戴耀廷展望时局</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀廷、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀庭周永康评估下一步</a>
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_taiwan_typhoon_dujuan" target="bbc-mirror">强台风“杜鹃”袭台湾中秋连假交通大乱</a>
 </h2>
