@@ -27,13 +27,13 @@
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀廷、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀庭周永康评估下一步</a>
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_taiwan_typhoon_dujuan" target="bbc-mirror">强台风“杜鹃”袭台湾中秋连假交通大乱</a>
 </h2>
