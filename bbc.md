@@ -39,7 +39,7 @@
 </h2>
 <p>英国工党目前正在布莱顿召开年会。影子财政大臣麦克唐内尔阐述财政政策，表示会向富人和大公司加大征税。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
