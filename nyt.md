@@ -32,7 +32,7 @@
 </h2>
 <p>美国已有400多家企业自愿在内部实行碳排放税，主动应对未来环境政策。微软是这方面的佼佼者。（中文网欢迎读者试译本文。）摘要: 因美国逐渐收紧的碳排放法规及经济等层面的考虑，微软、迪士尼、壳牌等公司开始在各自公司内部征收碳税，并将这笔钱投资在绿色能源项目上。When Microsoft business unit managers calculate their profits or losses each quarter, they consider more than just sales and expenses. They also factor in the price of carb...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150926/c26prexy/" target="nyt-mirror">习奥会成果未达预期，分歧难消</a>
 </h2>
