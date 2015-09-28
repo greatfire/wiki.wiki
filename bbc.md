@@ -21,7 +21,7 @@
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国国家主席习近平在联合国宣布最新免债计划，中共《人民日报》报系集中撰文回应国内的批评和抱怨。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_spaincatalonia" target="bbc-mirror">西班牙加泰罗尼亚选举独立派获胜</a>
 </h2>
