@@ -27,7 +27,7 @@
 </h2>
 <p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
