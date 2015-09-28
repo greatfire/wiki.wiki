@@ -57,7 +57,7 @@
 </h2>
 <p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
 </h2>
