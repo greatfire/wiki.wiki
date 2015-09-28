@@ -117,13 +117,13 @@
 </h2>
 <p>美国航空航天局（NASA）表示，上一次月全食与“超级月亮”巧遇发生在1982年。如果今年错过了这一超级大明月，再等约18年才有机会再见同样的美景。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_interview_haenle_interview_2" target="bbc-mirror">专访：奥巴马政府“没有运作好重返亚太战略”</a>
 </h2>
 <p>曾在布什政府从事亚太事务的韩磊（Paul Haenle）表示，美国应该把亚太地区放到更重要的位置上来，考虑到这一地区所拥有的东西，经济的发展和繁荣。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150928_fooc_australia_refugee" target="bbc-mirror">记者来鸿：澳大利亚五千万澳元买个笑话？</a>
 </h2>
