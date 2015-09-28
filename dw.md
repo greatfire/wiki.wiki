@@ -126,7 +126,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geiq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警察工会要求按宗教派别安置难民</a>
 </h2>
@@ -282,7 +282,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeYg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主持妇女峰会 习近平是否尴尬</a>
 </h2>

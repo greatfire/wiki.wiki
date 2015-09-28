@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hk_occupy_one_year" target="bbc-mirror">香港“占中”一周年纪念集会平静中结束</a>
+</h2>
+<p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
 </h2>
 <p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_taiwan_typhoon_dujuan" target="bbc-mirror">强台风“杜鹃”袭台湾中秋连假交通大乱</a>
 </h2>
 <p>强台风“杜鹃”直扑台湾影响中秋节连假，海陆空交通停摆。气象部门警告“超级大潮”或导致低洼地区淹水。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_debt_release_china_comments" target="bbc-mirror">人民日报报系评中国减免外债：不是冤大头穷大方</a>
-</h2>
-<p>中国国家主席习近平在联合国宣布最新免债计划，中共《人民日报》报系集中撰文回应国内的批评和抱怨。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
