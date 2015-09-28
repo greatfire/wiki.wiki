@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛再爆论文剽窃丑闻</a>
 </h2>
@@ -521,7 +521,7 @@ rechts
 据世界银行统计，在中国全国人大代表中，女性占大约23%的比例，与美国国会19%的比例相比已经算高的。而美国国会至今仍然没有批准已经签署的《消除对妇女一切形式歧视公约》，部分是由于保守派议员的反对，他们认为这一公约束缚了女性的生育权利。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：德总统与默克尔保持距离</a>
 </h2>
