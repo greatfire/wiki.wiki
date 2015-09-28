@@ -102,7 +102,7 @@
 </h2>
 <p>#鉴定傻逼宝典#第三波：一提庆丰夫妇必称大大麻麻的，必定是傻逼。这种傻逼五行缺爹迎风跪舔，中国盛产这种傻逼，看看朋友圈各种舔菊文就知道，我党可以再战500年。<br><img src="http://ww4.sinaimg.cn/large/631692f3jw1ewhwynr031j20he0didgr.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3891973955607352" target="freeweibo-mirror">扯淡，政府对大凉山的援助多了，随便一检索，国家在2010年至…</a>
 </h2>
