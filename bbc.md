@@ -39,7 +39,7 @@
 </h2>
 <p>罗马天主教皇方济各在美国宾夕法尼亚会晤儿童性侵受害者，并与他们一起祈祷。教皇说，上帝为他们的痛苦而“哭泣”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
 </h2>
