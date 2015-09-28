@@ -21,7 +21,7 @@
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150928_cr_school_bullying" target="bbc-mirror">点评中国：中国校园欺凌问题需要新方案</a>
 </h2>
