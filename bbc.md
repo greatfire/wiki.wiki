@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀庭周永康评估下一步</a>
+</h2>
+<p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_debt_release_china_comments" target="bbc-mirror">人民日报报系评中国减免外债：不是冤大头穷大方</a>
+</h2>
+<p>中国国家主席习近平在联合国宣布最新免债计划，中共《人民日报》报系集中撰文回应国内的批评和抱怨。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_spaincatalonia" target="bbc-mirror">西班牙加泰罗尼亚选举独立派获胜</a>
 </h2>
 <p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
@@ -124,18 +136,6 @@
 <p>英国长笛演奏家邵丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_poland_in_spate" target="bbc-mirror">波兰俄罗斯为二战历史原因发生争吵</a>
-</h2>
-<p>波兰外交部召见俄罗斯大使，要求后者解释有关他所说波兰应该为第二次世界大战的爆发承担部分责任的言论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_un_xijinping" target="bbc-mirror">习近平：中国设首期20亿美元南南基金</a>
-</h2>
-<p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
