@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_audi_vw" target="bbc-mirror">奥迪承认两百万辆车有尾气“作弊”装置</a>
+</h2>
+<p>奥迪汽车公司表示，全球有210万辆奥迪车安装了所谓的能够骗过尾气排放测试的作弊装置，其中车型包括A3、A4等。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
 <p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>9月28日是香港“占中”抗议行动一周年，当地多个团体在金钟政府总部外举行纪念集会，而大批警员也在场戒备。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_gal_supermoon_with_eclipse" target="bbc-mirror">图辑：“超级月亮”偶遇中秋圆月 下次再等18年</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>强台风“杜鹃”直扑台湾影响中秋节连假，海陆空交通停摆。气象部门警告“超级大潮”或导致低洼地区淹水。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_debt_release_china_comments" target="bbc-mirror">人民日报报系评中国减免外债：不是冤大头穷大方</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
 </h2>
 <p>俄罗斯总统普京表示，他将尽努力建立一个协调框架来打击在叙利亚和伊拉克境内的“伊斯兰国”（IS）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_pope_us_sex_abuse" target="bbc-mirror">教皇：儿童遭性侵  上帝也“哭泣”</a>
-</h2>
-<p>罗马天主教皇方济各在美国宾夕法尼亚会晤儿童性侵受害者，并与他们一起祈祷。教皇说，上帝为他们的痛苦而“哭泣”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -63,7 +63,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GejK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班攻下昆都士</a>
 </h2>
@@ -81,7 +81,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛再爆论文剽窃丑闻</a>
 </h2>
@@ -235,7 +235,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买了新手机，不忘旧手机</a>
 </h2>
