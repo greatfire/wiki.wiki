@@ -51,7 +51,7 @@
 </h2>
 <p>中国非政府组织（NGO）益仁平在今年初就被中国当局勒令关闭。目前生活在纽约的该组织前负责人陆军在接受BBC采访时谈了对习近平拜访联合国的感受。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>南北车合并采取了“对等合并”方式，先合并股份公司、后合并集团。两个实力业绩相当、且均在上海和香港上市的公司的对等合并，在中国尚无先例。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_tai" target="bbc-mirror">视频：香港“占中”一周年戴耀廷展望时局</a>
 </h2>
