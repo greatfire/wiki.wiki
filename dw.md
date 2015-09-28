@@ -17,6 +17,117 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GeoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：北京还嫌香港不够热闹？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港"占中"运动一周年，其成败及影响成为舆论焦点。很多人看到，运动落幕之后，社会更加分裂。泛民派与建制派互为水火，而泛民派内部也割袍断席。可怕之处并不在意见分歧，而是不同意见者缺乏政治合作的机制。从香港的前景看，目前比任何时候都更需要真普选。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E4%B8%80%E5%B9%B4%E5%90%8E-%E9%9B%86%E4%BC%9A%E8%80%85%E9%87%8D%E8%BF%94%E6%97%A7%E5%9C%B0/a-18745085" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"占中"一年后 集会者重返旧地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据多家香港媒体报道，"占中"运动一周年之际，多个泛民以及伞后组织在本周一举行纪念活动。警方这两日的戒备亦明显增强，立法会、政府总部等地均有警员驻守。 (28.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%B2%E5%A7%90%E5%A6%B9%E6%9B%BE%E5%9B%A0%E5%8D%A0%E4%B8%AD%E5%8F%8D%E7%9B%AE-%E4%B8%80%E5%B9%B4%E5%90%8E%E5%BF%83%E7%BB%93%E4%BB%8D%E6%9C%AA%E8%A7%A3%E5%BC%80/a-18744190" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亲姐妹曾因占中反目, 一年后心结仍未解开</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>占中期间, 王然走得很前。她十分同情学生, 七十天多都在占领区内留守, 帮助及支持学生们。她的心里火热, 然而一回到家, 火苗却不断被反对佔中的姐姐大拨冷水。 (27.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9B%A8%E4%BC%9E%E8%BF%90%E5%8A%A8%E4%B8%80%E5%91%A8%E5%B9%B4-%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%80%8E%E4%B9%88%E7%9C%8B/a-18742426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雨伞运动一周年 香港人怎么看？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>去年的雨伞运动给当今的香港社会打上了深深的烙印。乐观的人看到了这个城市新一代民主精神的觉醒；更多人则为运动偃旗息鼓以及社会的断裂分化而落寞、扼腕。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8E%86%E5%8F%B2%E5%8C%85%E8%A2%B1%E4%B8%8E%E5%8E%86%E5%8F%B2%E6%9C%BA%E9%81%87/a-18744240" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：历史包袱与历史机遇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“去殖”、“外来政权”与“三权分立”在香港成为焦点话题，台湾《自由时报》社论认为，台湾将迎来新的历史机遇。 (27.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港大副校长任命再起波澜 多方要求捍卫学术自由</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港大学学生日前警告称，香港的学术自由正在受侵蚀。学生们认为，校委会拖延任命陈文敏为副校长是出于政治动机。陈文敏曾多次抨击港府破坏法治基础，并在占中运动期间为“公民提名”的法理基础正名。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E5%B0%B1%E9%A6%99%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%AD%8C%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18707319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联就香港球迷嘘中国国歌展开调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最近部分香港球迷在奏国歌期间吹哨起哄的行为有可能让香港足球总会承受严厉的惩罚。国际足联表示，已经就此展开调查。如果球迷的行为是政治示威，香港足球受罚就在所难免。 (10.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+遗憾的是，港人利益乃至香港社会秩序，并不是北京政权关心的重点。很多香港人想不明白，北京明明承诺了"一国两制"，为什么要蛮横地阻止"那一制"的发展？其实，只要换位思考一下就能理解：北京为什么要信守承诺？因为道义吗？如果道义那么重要，中共早已经不存在了。问题在除了道义之外的理由是什么？不允许真普选，北京的代价有多大？或者说，跟压制香港民主相比，那一种选择更有利于它的统治？</p>
+<p>
+<b>"一国两制"如何去殖？</b></p>
+<p>
+"六四"镇压之后，直到今天，相关话题高度敏感，中共官员及宣传系统总是避而不谈，恨不得历史失忆，只有自认为掌握了新的阐释理论的《环球时报》敢于尝试。"占中"运动的待遇很不一样，中共官员及学者似乎还嫌不够热闹，一再挑衅。周年纪念前夕，中联办主任张晓明抛出"三权不分立"论，前官员陈佐洱及"北京来的学者"强世功则声称香港"去殖民化"不够，均引发舆论反弹。</p>
+<p>
+"一国两制"是邓小平的创见，被中共视为政治智慧一再赞颂。这个设计本身就意味着不会完全"去殖民化" ，而是要保留殖民者英国留下的制度。那个承诺保留、被称为"资本主义"的制度落实到政治上是什么呢？就是权力分设，互相制衡，而不是在黑幕之后养育成群结队的"大老虎"，权斗需要时挑几只来打打的"这一制"。</p>
+<p>
+正如有学者指出，强世功关于英国殖民的论述前后矛盾，一会儿称"行政吸纳政治"掩盖了殖民真相，一会儿又称英国一开始就无意于殖民，其着重于行政管理的做法值得借鉴。之所以这样颠三倒四，是因为他早就知道，越来越多的香港人认为：中共也是一种殖民政权，而且"新不如旧"。</p>
+<p>
+这些来自北京的声音用意原本不在学理，而是刺激舆论。为什么不是尽量回避呢？因为"占中"虽然让北京难堪，却并没有让它感到多痛。而且它了解事态，不会再来一次；即便再来一次，那又如何？再说，香港风平浪静并非它所欲求，纷争乱相正中其下怀。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18746477/18616011" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18616011_404,00.jpg" alt="Hongkong Universität - Johannes Chan Man-mun" title="陈文敏教授是否能被任命为香港大学副校长？持续了数月的风波仍未平。"></a>
+<p>陈文敏教授是否能被任命为香港大学副校长？持续了数月的风波仍未平。</p>
+</div> <p>
+<b>为什么北京无动于衷？</b></p>
+<p>
+去年运动进行期间，人们在讨论驻港部队动向时，我就指出，中共不会派军镇压，不是香港人和平理性让它克制，而是没有必要。香港人餐风露宿，付出了极大的代价，而北京泰然若素，毫无影响，它为什么要浪费军力和子弹？反倒是几个在网络上声援"占中"的内地人，让当局如临大敌，迅速抓捕，有的关押至今。并不是抓捕他们更方便，而是对政权稳定来说更有必要。</p>
+<p>
+我并不是在否定"占中"运动的成就。面对独裁强权，站出来勇敢说不，本身就一种收获。"占中"之后，"中国式选举"未能在香港推行，
+<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907">港大副校长任命风波</a>
+难平，甚至
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E5%B0%B1%E9%A6%99%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%AD%8C%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18707319">一场球赛之后舆论狂欢</a>
+，都能看到这场运动的影响。</p>
+<p>
+"占中"运动最主要的成绩，是让更多人看清中共实质，与它共建民主是黄粱美梦，"一国两制"是一个美丽的谎言--就算它曾经真心实意，那也不能指望靠专制者的良心，而是要检讨到底有什么机制来兑现承诺。</p>
+<p>
+运动的直接后果，是很多香港人离内地越来越远。距离最远的是那些言辞激烈的本土派，他们展开"香港城邦"论或者"香港民族"论。不过，即便这些论述成立，对于中共来说，也不过是在五十多个少数民族中再添加一个而已。除非提出独立的具体主张，否则这些论述仍然是在乞望兑现"一国两制"承诺的框架之内。跟台湾不同的是，香港"主权回归"是政治现实，未有宏图大略，独立谈何容易？因此，"港独"成了北京当局乐意使用的一顶帽子。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18746477/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div> <p>
+另一条道路就是继续在现有权力结构中贴身肉搏。仅仅是在港内立法会抗争还不够，还要在能够影响北京政权的地方下功夫，包括特首选举、港区人大代表选举以及支持内地人权抗争等等。否则，仅仅划分界限，远距离说不，驱赶内地游客，更像是一种回避冲突的选择。</p>
+<p>
+<i>[德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。]</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Geiq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德警察工会要求按宗教派别安置难民</a>
 </h2>
 <p>
@@ -284,7 +395,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买了新手机，不忘旧手机</a>
 </h2>
@@ -794,46 +905,6 @@ rechts
 萨拉姆表示，叙利亚内战和难民是黎巴嫩所面对的"最大发展挑战之一"。这个地中海沿岸国家目前已经接纳了超过120万叙利亚难民--相当于其本国国民人口的三分之一。</p>
 <p>
 据统计，自从2011年叙利亚内战爆发以来，已经有超过400万叙利亚人逃到约旦、黎巴嫩、土耳其、伊拉克和埃及。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ge37?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国式买房与中国式职装</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在海外置房也是许多中国富人的一种投资方式。除了澳大利亚、加拿大等几个传统移民国家之外，一些中国人也把目光投向德国。"虽然越来越多的中国客户对柏林和汉堡的房产感兴趣，不过大多中国人都选择在德国的金融中心法兰克福安家落户。"柏林房地产集团Zabel Property AG的负责人扎贝尔（Thomas Zabel）接受《法兰克福汇报》采访的时候这样介绍中国人在德国的购房情况。这篇标题为"对许多人来说，法兰克福才是德国首都" <b>（</b><b>"Für viele ist Frankfurt deutsche Hauptstadt"</b><b>）</b>的文章介绍，2014年，中国人在法兰克福购买了超过500户房屋，比中国人在柏林购房的数字逾一半之多。扎贝尔表示："中国客户产生在德国购房的想法基于心理原因，在中国，房产证仅有70年的权限。其性质与德国的永佃权制度(Erbpacht)十分相似。中国人认为，在德国可以成为真正的房屋所有者。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18743537/18561712" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561712_404,00.jpg" alt="China Börse in Fuyang" title="面对股市下跌，许多中国人选择将资金投入到海外房地产市场"></a>
-<p>面对股市下跌，许多中国人选择将资金投入到海外房地产市场</p>
-</div>
-<p>说到中国客户的情况，他表示买房子的人大多来自中上阶层。许多人为后代购房，给孩子提供在德国留学的更好条件："许多中国人现在发现，德国大学收取的学费很少。拿伦敦来比，在那里上交的学费堪比这里的一所公寓价格。……将来还会有更多的中国人到这里来投资。许多中国人在股市上损失惨重。面临着各种压力，一些人更加倾向将资金转移到安全性高的平台。"</p>
-<p>
-说到中国客户与德国客户的最大不同，有着多年房地产经验的扎贝尔表示，中国人爱买新盖的房子，老房子、即便是重新翻修过的老房子，他们也全无兴趣。另外，中国人十分讲究风水："如果房间的门对着阳台的门，便会因为泄了财气而难以积聚财富。这样结构的房屋他们当然也不予考虑。"</p>
-<p>
-说到中国客户为何对法兰克福情有独钟，扎贝尔表示，飞往德国的大部分中国航空公司首站都是法兰克福，中国银行在德国开设分行或办事处的首个地点都是法兰克福。甚至许多中国人一直认为，法兰克福才是德国的首都。</p>
-<p>
-《新苏黎世报》则注意到动荡中国股市中的"一枝独秀"--体育服装生产商耐克公司。该媒体本周六（9月26日）发表的一篇文章表示："在许多观察者对中国的发展蹙眉担忧之时，体育用品生产商在中国的业绩正在蒸蒸日上。"耐克公布了漂亮的第一财季业绩单后，这家全球最大体育用品生产商的股价出现上涨。</p>
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,15049723_4,00.jpg" alt="Logo Nike" title="曾在中国遭遇订单滑坡的耐克如今成绩出色"><p>曾在中国遭遇订单滑坡的耐克如今成绩出色</p>
-</div>
-<p>文章指出，耐克第一季度耐克全球利润增长了23%，达到约12亿美元，这很大一部分因为中国市场的强劲增长："增长营业额的近一半都源于在中国的销售。……中国地区息税前利润（EBIT）劲增51%。"</p>
-<p>
-中国式职装？</p>
-<p>
-这篇题目为"耐克在中国业绩优秀"（Nike macht in China gute Geschäfte）的文章指出，耐克在中国市场获得成功的消息也推动了该公司的股价：耐克周五午盘大涨约9%，该股报125美元。文章分析了这家公司在中国获得成功的背后原因："耐克的成功主要源于运动装的新用途：人们在休闲时候穿体育服饰的现象增多，甚至有人上班都穿运动服。耐克利用了这种趋势。"</p>
-<p>
-作者最后指出，在中国蹒跚前行几年后，耐克的前景看似明朗，中国或许将继续成为提高该品牌销量的一大主力市场。</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的观点]</p>
 
 </p>
 <p>
