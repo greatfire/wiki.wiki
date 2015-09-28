@@ -51,7 +51,7 @@
 </h2>
 <p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_is_afghan_attacks" target="bbc-mirror">IS向阿富汗政府军发起协同攻击</a>
 </h2>
