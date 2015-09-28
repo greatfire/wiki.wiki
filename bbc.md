@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
+</h2>
+<p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150928_fooc_australia_refugee" target="bbc-mirror">记者来鸿：澳大利亚五千万澳元买个笑话？</a>
 </h2>
 <p>眼不见心不烦？富裕的澳大利亚想把难民“外包”给贫困的柬埔寨。五千万澳元砸下去，柬埔寨已经接纳了……四名难民！</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_tourist_japan" target="bbc-mirror">中国夫妇在日本殴伤店员被捕引网民热议</a>
-</h2>
-<p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
