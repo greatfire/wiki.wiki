@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
+</h2>
+<p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>奥迪汽车公司表示，全球有210万辆奥迪车安装了所谓的能够骗过尾气排放测试的作弊装置，其中车型包括A3、A4等。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
 <p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>“我的几个孩子念书的时候都被别人欺负，其中一个儿子还被人家打破了头，但是长大了，他们都很有出息。”说这话的是中国老一辈著名的儿童心理学家曹子芳教授。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_rail" target="bbc-mirror">中车集团正式成立 中国南北车完成合并</a>
 </h2>
 <p>南北车合并采取了“对等合并”方式，先合并股份公司、后合并集团。两个实力业绩相当、且均在上海和香港上市的公司的对等合并，在中国尚无先例。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_tai" target="bbc-mirror">视频：香港“占中”一周年戴耀廷展望时局</a>
-</h2>
-<p>香港“占领中环”抗议爆发一周年，“占中三子”之一戴耀廷对BBC中文网说，香港民主化可能对北京政府有利。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
