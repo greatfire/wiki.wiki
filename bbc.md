@@ -21,7 +21,7 @@
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>9月28日是香港“占中”抗议行动一周年，当地多个团体在金钟政府总部外举行纪念集会，而大批警员也在场戒备。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_gal_supermoon_with_eclipse" target="bbc-mirror">图辑：“超级月亮”偶遇中秋圆月 下次再等18年</a>
 </h2>

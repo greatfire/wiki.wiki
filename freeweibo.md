@@ -66,7 +66,7 @@
 </h2>
 <p>SPAM 【布丁脸书】习大大这次访美，还转门在facebook上了开了主页，虽然大陆根本上不去，但是还是有54万人给大大点了赞。。。那什么。。用得顺手的话，不如解禁了吧→_→<br><img src="http://ww4.sinaimg.cn/large/7dfb7830jw1ewhxwfrt22j20cd05sgmn.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892135294409951" target="freeweibo-mirror">//@陈有西:下面引述具名是“环球网”，应该是该报的网站。/…</a>
 </h2>
@@ -108,7 +108,7 @@
 </h2>
 <p>公安局门口发生如此惨剧竟然无人立即处置[吃惊][吃惊][吃惊][怒][怒][怒]<br><br>RE: http://t.cn/Ry90hEY据网友了解：今天上午9点多，发生在安徽省天长市公安局门口发生的一幕，这是什么人？直接开车撞人[怒]</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892058396210649" target="freeweibo-mirror">泯灭人性。</a>
 </h2>
