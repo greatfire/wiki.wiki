@@ -574,7 +574,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买了新手机，不忘旧手机</a>
 </h2>
