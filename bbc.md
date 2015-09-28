@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_labour_conferenece" target="bbc-mirror">英工党年会 影子财相演讲反对财政紧缩</a>
+</h2>
+<p>英国工党目前正在布莱顿召开年会。影子财政大臣麦克唐内尔阐述财政政策，表示会向富人和大公司加大征税。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
@@ -99,7 +105,7 @@
 </h2>
 <p>9月28日是香港“占中”抗议行动一周年，当地多个团体在金钟政府总部外举行纪念集会，而大批警员也在场戒备。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_gal_supermoon_with_eclipse" target="bbc-mirror">图辑：“超级月亮”偶遇中秋圆月 下次再等18年</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>“我的几个孩子念书的时候都被别人欺负，其中一个儿子还被人家打破了头，但是长大了，他们都很有出息。”说这话的是中国老一辈著名的儿童心理学家曹子芳教授。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_rail" target="bbc-mirror">中车集团正式成立 中国南北车完成合并</a>
-</h2>
-<p>南北车合并采取了“对等合并”方式，先合并股份公司、后合并集团。两个实力业绩相当、且均在上海和香港上市的公司的对等合并，在中国尚无先例。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
