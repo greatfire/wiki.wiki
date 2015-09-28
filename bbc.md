@@ -75,7 +75,7 @@
 </h2>
 <p>阿富汗东部地区，至少300名极端组织“伊斯兰国”的民兵向多处检查站点发起罕见的协同性攻击。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
 </h2>
