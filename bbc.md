@@ -29,11 +29,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150928_fooc_australia_refugee" target="bbc-mirror">记者来鸿：澳大利亚五千万澳元买个笑话？</a>
+</h2>
+<p>眼不见心不烦？富裕的澳大利亚想把难民“外包”给贫困的柬埔寨。五千万澳元砸下去，柬埔寨已经接纳了……四名难民！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_tourist_japan" target="bbc-mirror">中国夫妇在日本殴伤店员被捕引网民热议</a>
 </h2>
 <p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150928_cr_school_bullying" target="bbc-mirror">点评中国：中国校园欺凌问题需要新方案</a>
+</h2>
+<p>“我的几个孩子念书的时候都被别人欺负，其中一个儿子还被人家打破了头，但是长大了，他们都很有出息。”说这话的是中国老一辈著名的儿童心理学家曹子芳教授。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_rail" target="bbc-mirror">中车集团正式成立 中国南北车完成合并</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_amnesty_hk_china_activist" target="bbc-mirror">国际特赦呼吁中国释放支持香港民运活动人士</a>
 </h2>
 <p>在“占中”爆发一周年之际，国际特赦发表声明，呼吁中国当局立即释放八名因支持香港“雨伞运动”而被关押的大陆活动人士。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
-</h2>
-<p>33岁的栗城史多2012年即在攻顶过程中冻伤而失去9个手指。他是今年登山季唯一尝试攻顶的登山者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_us_china_sea_fleet" target="bbc-mirror">南海紧张 美国第三舰队或巡逻西太平洋</a>
-</h2>
-<p>美国太平洋舰队司令斯威夫特上将希望，第三舰队从美国圣迭戈的总部朝着西太平洋扩大军事行动，与驻防日本的第七舰队更加紧密地合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
