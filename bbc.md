@@ -21,7 +21,13 @@
 </h2>
 <p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_is_afghan_attacks" target="bbc-mirror">IS向阿富汗政府军发起协同攻击</a>
+</h2>
+<p>阿富汗东部地区，至少300名极端组织“伊斯兰国”的民兵向多处检查站点发起罕见的协同性攻击。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>在“占中”爆发一周年之际，国际特赦发表声明，呼吁中国当局立即释放八名因支持香港“雨伞运动”而被关押的大陆活动人士。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_japan_climber_return" target="bbc-mirror">珠峰太险恶 日本独指登山者放弃攻顶</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_un_xijinping" target="bbc-mirror">习近平：中国设首期20亿美元南南基金</a>
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_russia_estonia_spies" target="bbc-mirror">俄罗斯和爱沙尼亚互相交换被囚间谍</a>
-</h2>
-<p>俄罗斯和爱沙尼亚在一座边界桥梁上互相交换两名被对方定罪入狱的间谍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
