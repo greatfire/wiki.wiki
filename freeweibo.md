@@ -54,7 +54,7 @@
 </h2>
 <p>怎么没被撞死？！//@通讯社微博:美国人故意安排的吧？ //@新生报记者:冤屈者跟随去访美[吃惊][伤心]@奉命归国微博 点评</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892040620141924" target="freeweibo-mirror">//@秋日往事:凯子，打肿脸充胖子！//@一品九醉: //@…</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>SPAM //@果州橘子哥: 在美国不会[ok]不是在天朝//@WB-lion:万一被击毙了</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892026581863015" target="freeweibo-mirror">车里的人肯定看到了http://t.cn/RyKDjdD</a>
 </h2>
