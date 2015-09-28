@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
+</h2>
+<p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
 </h2>
 <p>9月28日是香港“占中”抗议行动一周年，当地多个团体在金钟政府总部外举行纪念集会，而大批警员也在场戒备。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_gal_supermoon_with_eclipse" target="bbc-mirror">图辑：“超级月亮”偶遇中秋圆月 下次再等18年</a>
 </h2>
 <p>美国航空航天局（NASA）表示，上一次月全食与“超级月亮”巧遇发生在1982年。如果今年错过了这一超级大明月，再等约18年才有机会再见同样的美景。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_interview_haenle_interview_2" target="bbc-mirror">专访：奥巴马政府“没有运作好重返亚太战略”</a>
+</h2>
+<p>曾在布什政府从事亚太事务的韩磊（Paul Haenle）表示，美国应该把亚太地区放到更重要的位置上来，考虑到这一地区所拥有的东西，经济的发展和繁荣。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持全球妇女峰会成媒体关注焦点</a>
-</h2>
-<p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益，成为各个媒体关注的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_amnesty_hk_china_activist" target="bbc-mirror">国际特赦呼吁中国释放支持香港民运活动人士</a>
-</h2>
-<p>在“占中”爆发一周年之际，国际特赦发表声明，呼吁中国当局立即释放八名因支持香港“雨伞运动”而被关押的大陆活动人士。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
