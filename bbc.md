@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_audi_vw" target="bbc-mirror">奥迪承认两百万辆车有尾气“作弊”装置</a>
 </h2>
