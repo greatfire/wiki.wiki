@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯总统普京表示，他将尽努力建立一个协调框架来打击在叙利亚和伊拉克境内的“伊斯兰国”（IS）。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_pope_us_sex_abuse" target="bbc-mirror">教皇：儿童遭性侵  上帝也“哭泣”</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持全球妇女峰会成媒体关注焦点</a>
 </h2>
 <p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益，成为各个媒体关注的焦点。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_amnesty_hk_china_activist" target="bbc-mirror">国际特赦呼吁中国释放支持香港民运活动人士</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>出席联合国可持续发展峰会的中国国家主席习近平宣布，为南南合作基金首期提供20亿美元，免除最不发达国家等2015年到期债务。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
