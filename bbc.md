@@ -27,7 +27,7 @@
 </h2>
 <p>香港“占领中环”抗议爆发一周年，“占中三子”之一戴耀廷对BBC中文网说，香港民主化可能对北京政府有利。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_chow" target="bbc-mirror">视频：香港学联周永康回望“占中”一周年</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>阿富汗东部地区，至少300名极端组织“伊斯兰国”的民兵向多处检查站点发起罕见的协同性攻击。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
 </h2>
