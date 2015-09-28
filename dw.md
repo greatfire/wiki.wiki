@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国轰炸叙利亚境内IS据点</a>
 </h2>
@@ -811,7 +811,7 @@ rechts
 </div>
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
