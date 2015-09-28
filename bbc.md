@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
+</h2>
+<p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
 <p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>针对中国抓捕女权活动人士， 美国民主党总统参选人希拉里·克林顿形容让习近平主持联合国妇女峰会“可耻”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_leaders" target="bbc-mirror">香港占中一周年　戴耀廷周永康评估下一步</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_pope_us_sex_abuse" target="bbc-mirror">教皇：儿童遭性侵  上帝也“哭泣”</a>
 </h2>
 <p>罗马天主教皇方济各在美国宾夕法尼亚会晤儿童性侵受害者，并与他们一起祈祷。教皇说，上帝为他们的痛苦而“哭泣”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150927_xi_un_women" target="bbc-mirror">习近平主持国际妇女峰会 面临质疑与批评</a>
-</h2>
-<p>习近平9月27日主持全球妇女峰会，敦促全世界能够做出更多努力改善妇女权益。不过中国的一些女权活动人士在今年早些时候被抓却为此蒙上了阴影。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
