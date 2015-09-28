@@ -39,7 +39,7 @@
 </h2>
 <p>今年的农历8月15，人们可以观测到几十年一遇的超级月亮，观赏超级月亮的最佳地点是在北美、南美、西非、中东和西欧。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hk_occupy_one_year" target="bbc-mirror">香港“占中”一周年纪念集会平静中结束</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150928_press_aiib_hk" target="bbc-mirror">英媒：香港示威一周年和上海自贸区两周年</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>眼不见心不烦？富裕的澳大利亚想把难民“外包”给贫困的柬埔寨。五千万澳元砸下去，柬埔寨已经接纳了……四名难民！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_tourist_japan" target="bbc-mirror">中国夫妇在日本殴伤店员被捕引网民热议</a>
 </h2>
