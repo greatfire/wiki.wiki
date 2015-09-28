@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
+</h2>
+<p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
+</h2>
+<p>美国总统奥巴马在70届联合国大会辩论中发言首先赞扬联合国在过去70年来的工作和成就，避免了第三次世界大战发生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">美中俄领袖在联合国大会上发表讲话</a>
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
@@ -105,7 +117,7 @@
 </h2>
 <p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150928_cr_school_bullying" target="bbc-mirror">点评中国：中国校园欺凌问题需要新方案</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港“占领中环”抗议爆发一周年，“占中三子”之一戴耀廷对BBC中文网说，香港民主化可能对北京政府有利。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_chow" target="bbc-mirror">视频：香港学联周永康回望“占中”一周年</a>
-</h2>
-<p>香港“占领中环”抗议爆发一周年，学生领袖周永康接受BBC中文网采访谈谈过去一年的感受，及学联“退联潮”对学生运动的影响。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_us_china_clinton_feminist" target="bbc-mirror">习近平访联合国之际希拉里批评抓捕女权人士</a>
-</h2>
-<p>针对中国抓捕女权活动人士， 美国民主党总统参选人希拉里·克林顿形容让习近平主持联合国妇女峰会“可耻”。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
