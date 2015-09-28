@@ -315,7 +315,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛再爆论文剽窃丑闻</a>
 </h2>
@@ -416,7 +416,7 @@ rechts
 据世界银行统计，在中国全国人大代表中，女性占大约23%的比例，与美国国会19%的比例相比已经算高的。而美国国会至今仍然没有批准已经签署的《消除对妇女一切形式歧视公约》，部分是由于保守派议员的反对，他们认为这一公约束缚了女性的生育权利。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：德总统与默克尔保持距离</a>
 </h2>
@@ -514,7 +514,7 @@ rechts
 所有智能手机上的个人隐私信息，比如电话簿、社交网络上的个人信息、网银登陆信息以及视频和图片都应该小心删除。手机上也有这个功能，叫做："抹掉所有内容并恢复出厂设置"。还需重视的是，要移除外置储存卡或者用特殊的软件把里面的内容删掉。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国8月工业企业利润同比大跌8.8%</a>
 </h2>
