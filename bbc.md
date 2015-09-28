@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>日本警方逮捕一对涉嫌殴打便利店店员的中国夫妇。中国游客在海外的不文明行为再次成为网民关注和评论的话题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150928_cr_school_bullying" target="bbc-mirror">点评中国：中国校园欺凌问题需要新方案</a>
 </h2>
