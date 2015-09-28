@@ -17,6 +17,119 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GeYg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主持妇女峰会 习近平是否尴尬</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平周日主持召开了全球妇女峰会，呼吁全世界行动起来改善妇女权益保护。然而在中国，女权运动者的被捕却使这样的呼吁听起来苍白无力。</p>
+<p>
+据法新社报道，习近平在对联合国总部的首次访问中，邀请了各国领导人参加这次特别峰会，以纪念20年前世界妇女大会在北京召开。习近平宣布，中国向联合国妇女署捐款1000万美元，并在未来五年中在发展中国家援助实施100个"妇幼健康工程"，派遣医疗专家小组开展巡医活动；实施100个"快乐校园工程"，向贫困女童提供就学资助，提高女童入学率。 </p>
+<p>
+习近平还许诺，中国将更加积极贯彻男女平等基本国策，发挥妇女"半边天"作用。"各国各地区妇女发展水平仍然不平衡，男女权利、机会、资源分配仍然不平等，社会对妇女潜能、才干、贡献的认识仍然不充分"，他说。</p>
+<p>
+1995年在北京召开的世界妇女大会发表声明，妇女权益是基本人权，呼吁各国为妇女提供充分平等的接受教育和从政机会。</p>
+<p>
+<b>女权运动在中国受阻</b></p>
+<p>
+今年春天，"女权五姐妹"在"三八妇女节"前夜被警方拘捕，引起了各界关注。这些女权活动人士原本计划在公众场所分发传单，呼吁抵制在公共交通工具上的性骚扰现象。然而中国政府将一切异议声音视为眼中钉，这些女权主义者也不例外。</p>
+<p>
+美国总统奥巴马没有出席习近平主持的这一妇女峰会，而是发表声明许诺，将"不遗余力地努力"构建一个"让每位妇女和女童都能享受其与生俱来的权利和自由"的世界。</p>
+<p>
+正在争取民主党下届总统大选候选人地位的希拉里·克林顿对习近平提出了谴责，并且公开对呼吁全球20名被捕的女权运动者获得释放的#FreeThe20倡议行动表示支持。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">Xi hosting a meeting on women's rights at the UN while persecuting feminists? Shameless. <a href="https://twitter.com/hashtag/Freethe20?src=hash">#Freethe20</a> <a href="http://t.co/hRkaaAnMMp">http://t.co/hRkaaAnMMp</a> -H</p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/648099640714391552">September 27, 2015</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+她在推特上写道："习一边在联合国主持妇女峰会，一边还在国内打压女权主义者？真是可耻。"</p>
+<p>
+在1995年的世界妇女大会上，作为美国第一夫人的希拉里·克林顿发表了一番当时被认为颇具影响力的演讲，将女性在社会中扮演的角色提升到普世层次上的基本人权。但是在担任奥巴马政府的国务卿期间，克林顿也主张与中国发展友好合作，并因此受到一些人权活动人士的批评。</p>
+<p>
+习近平此次联合国访问之行致力于强调中国日益提高的全球地位。周六在联大发表演讲时，他宣布了建立南南合作基金初期投资20亿美元的消息。此前在白宫与奥巴马会谈时，他还许诺中国将和美国一道，在气候保护方面做出更多贡献。</p>
+<p>
+<b>"铁娘子"默克尔呼吁在战乱地区保护妇女</b></p>
+<p>
+在此次妇女峰会上，除了习近平之外，包括德国总理默克尔、巴西总统罗塞夫（Dilma Rousseff）、孟加拉国总理哈西娜（Sheikh Hasina）和利比里亚总统瑟利夫（Ellen Johnson Sirleaf）在内的女性国家和政府领导人都发表了有关妇女权益的讲话。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18745494/18745584" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18745584_401,00.jpg" alt="USA Bundeskanzlerin Angela Merkel in New York" title="默克尔在峰会上呼吁保护战乱地区妇女"></a>
+<p>默克尔在峰会上呼吁保护战乱地区妇女</p>
+</div>
+<p>不久前决定在本国接纳大批难民引起争议的默克尔表示，在叙利亚、伊拉克、尼日利亚等冲突国家，保护妇女不受强奸、奴役和其他虐待是当务之急。"妇女的权利也是人权。我们今天还要强调这一点，这本身就是人道主义的耻辱"，这位德国总理说，"但事实上--妇女的确需要更多的保护，尤其在战乱和危机地区。"</p>
+<p>
+此前被中国当局拘捕的"女权五姐妹"在一封致联合国秘书长的公开信中表示，中国政府正在加强对公民社会的压制。潘基文也参加了周日召开的妇女峰会。</p>
+<p>
+信中写道，在世界妇女大会在北京召开后20年的今天，这（指对五名女权运动者的抓捕，编者注）是一个意料之外的可耻的倒退，也是一个历史性错误。</p>
+<p>
+不过，法新社的报道也指出，中国在妇女权益方面的纪录在全球来看并不算最差，因为执政党共产党将妇女平等视为一个重要政治原则。</p>
+<p>
+据世界银行统计，在中国全国人大代表中，女性占大约23%的比例，与美国国会19%的比例相比已经算高的。而美国国会至今仍然没有批准已经签署的《消除对妇女一切形式歧视公约》，部分是由于保守派议员的反对，他们认为这一公约束缚了女性的生育权利。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GeYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：德总统与默克尔保持距离</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）前东德维权人士、联邦德国总统高克昨晚（9月27日）在美因茨举行的"智性周（Intellektuelle Woche）"问世40周年集会上所致的开幕词中表示，"我们愿意帮助。我们心胸宽大。不过，我们的能力有限。"</p>
+<p>
+<b>"心有余，力不足"</b></p>
+<p>
+根据宪法，德国总统并无实权，主要承担国家的代表职责，但其言论仍具道德权威，因而，受到广泛重视。</p>
+<p>
+高克总统的这一表态明显有别于德国政府总理默克尔迄今的相关表态。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18745465/18744813" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18744813_404,00.jpg" alt="Mainz Dom Festakt 40. Interkulturelle Woche Gauck Dreyer" title="高克总统出席“智性周”40周年庆祝活动（2015.9.27）"></a>
+<p>高克总统出席“智性周”40周年庆祝活动（2015.9.27）</p>
+</div> 
+<p>
+默克尔上月曾在启动紧急处理滞留匈牙利难民流程序时表态说，对庇护申请而言，德国不设上限。此言在德国国内外均引发激烈讨论和争议。根据柏林当局提供的预测数字，本年内，将至少有80万人进入德国申请庇护。默克尔总理的态度是，德国可以胜任。她的话"Wir schaffen es（我们办得到）"不胫而走，一时成为名言，难民深受鼓舞，但也引起国内政界、国民及欧盟众多伙伴国的疑虑。</p>
+<p>
+执政伙伴之一的基社盟主席、德国各州中首当其冲面临难民潮的巴伐利亚州州长泽霍费尔便破天荒第一次公开批评默克尔这位基民盟主席是"犯了错误"。</p>
+<p>
+第40届"智性周"昨天以"外籍血统共同公民日"启幕。无党籍人士高克发言表示，庇护权虽不以数字衡量，"而且也还没能确定，上限何在，但我们收容人数的能力是有限的"。他指出，因此，必须要有分析，要展开广泛的社会讨论，确定未来如何也能确保实施一种人道的收容政策。</p>
+<p>
+高克同时警告说，在难民潮中也可能混入极端分子，这些人有可能将其在本国的冲突带入德国。高克表示，他要明确告诉这些人，"我们不愿在这个国家有宗教极端主义。真主的战士们必须知道：法治国家不容忍暴力"。</p>
+<p>
+观察家注意到，主要来自中东和非洲大陆的难民中间近期以来也出现冲突。就在高克讲话的当天，在西部城市卡塞尔（Kassel）的一个难民收容中心发生两派之间的冲突，导致至少14人受伤。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18745465/18706186" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18706186_404,00.jpg" alt="Deutschland Flüchtling macht Selfie mit Merkel in Berlin-Spandau" title="默克尔总理与难民亲切合影"></a>
+<p>默克尔总理与难民亲切合影</p>
+</div>
+<p>两周前，在黑森州一个难民收容站爆发冲突，导致约60人受伤，其中多名儿童，在东部地区的萨克森州也发生过庇护申请者之间的暴力冲突。上周四，在莱比锡博览会大厅内发生难民群殴事件。</p>
+<p>
+德国警方一名代表建议，未来应根据难民不同的宗教信仰分别安排住处，以减少冲突风险。</p>
+<p>
+<b>媒体反应</b></p>
+<p>
+民意调查结果显示，因其在处理难民危机上的表现，默克尔总理的选民支持率近来大幅下跌。柏林政府上周同意明年向16个州政府提供总共40亿欧元，用于应对难民潮。</p>
+<p>
+高克总统的相关表态引起媒体高度关注。德国各大媒体今天纷纷在显著位置刊登了高克的讲话或有关报道。杜塞尔多夫出版的《莱茵邮报》便这样评道："他（高克总统）明确指出，心胸再宽广，我们的能力也是有限的。这样，他悄然中与默克尔保持了距离。默克尔迄今不愿为收容战争难民提出上限。我们应重视高克的这一表态"。</p>
+
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GeWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买了新手机，不忘旧手机</a>
 </h2>
 <p>
@@ -723,120 +836,6 @@ rechts
 总统奥巴马和客人们一起举杯祝酒时表示，尽管两国之间存在不可避免的分歧，他仍然希望两国人民在"友爱与和平的事业中情同手足"。</p>
 <p>
 习近平则称此次访美是一次"难忘的旅程"，从西岸到东岸他一路感受到当地人民的友好，为此他表示感谢。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GduY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际足联主席或“晚节难保”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五（9月25日）晚间，瑞士司法机关宣布开始对现任国际足联主席布拉特（Joseph S. Blatter）展开刑事调查。同时，欧洲足联主席普拉蒂尼（Michel Platini ）也因一笔有疑问的款项接受听审。瑞士联邦监察机构周五公布了这一消息。据称，布拉特已经接受审讯，他的办公室也被搜查。</p>
-<p>
-如此一来，今年79岁的瑞士人布拉特也首次亲自需要为自己领导的组织中的犯罪活动承担后果。司法机关的指控为渎职，已经于本周四展开刑事调查。周五，瑞士司法部门完美的找准时机将此事在国际足联执行领导层开会结束后公布于众。</p>
-<p>
-<b>晚节难保 </b></p>
-<p>
-也就是说，布拉特按原计划继续担任国际足联主席至2016年2月26日的安排如今不再可行。对于今年60岁的普拉蒂尼来说，他已经被当作"提供信息者"参与听证，目前还不知道所有这些对他接替布拉特的位置有怎样的影响。</p>
-<p>
-调查人员怀疑，法国人普拉蒂尼2011年从布拉特那里获得了一笔200万瑞士法郎的"违规操作的款项"。但普拉蒂尼却矢口否认与任何不光彩的行为有关。他于本周五表示："这笔酬金是根据我与国际足联的合同而发放的，我很高兴已经与当局澄清了这一切。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18743006/18611896" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18611896_401,00.jpg" alt="Michel Platini UEFA Präsident" title="欧洲足联主席普拉蒂尼（Michel Platini ）被认为是布拉特的继任者"></a>
-<p>欧洲足联主席普拉蒂尼（Michel Platini ）被认为是布拉特的继任者</p>
-</div> <p>
-瑞士联邦监察机构罗列了一系列针对布拉特的指控，包括涉嫌侵占资金和渎职。调查人员怀疑，布拉特2005年9月和加勒比足联签署了一份对国际足联不利的合同。而且在执行合同条款时有渎职行为，"违背了国际足联的利益"。并通过其他理由将相关款项支付给普拉蒂尼。</p>
-<p>
-布拉特的律师反驳了这一指责，他向《纽约时报》表示："我们相信瑞士调查机关会得出相关合同是按照规定起草的结果……毫无疑问，这其中绝对没有失职行为。"</p>
-<p>
-<b>60万美金转播两届世界杯</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E7%A7%98%E4%B9%A6%E9%95%BF%E8%BA%AB%E9%99%B7%E8%85%90%E8%B4%A5%E4%B8%91%E9%97%BB/a-18722574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联秘书长身陷腐败丑闻</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联秘书长瓦尔克涉嫌在世界杯球赛门票销售过程中中饱私囊而被无限期停职。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E6%96%B0%E4%B8%BB%E5%B8%AD2%E6%9C%88%E9%80%89%E8%80%81%E4%B8%BB%E5%B8%AD%E8%A2%AB%E6%89%94%E9%92%B1/a-18596486" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联——新主席2月选，老主席被扔钱</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联决定2016年2月26日举行新主席选举，欧足联主席普拉蒂尼被看作是热门人选。与此同时，上月宣布辞职的布拉特在新闻发布会上遭到嘲讽、被扔钞票。 (20.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%BB%E5%8A%9E%E6%8E%88%E6%9D%83%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%9C%89%E6%B4%97%E9%92%B1%E8%A1%8C%E4%B8%BA/a-18522663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">世界杯主办授权过程中有洗钱行为</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于瑞士检察院，围绕俄罗斯和卡塔尔分获2018年和2022年世界杯主办权过程中可能的腐败行为的调查将旷日持久。众多迹象显示，发生过大量洗钱行为。
-(17.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/fifa%E9%BA%BB%E7%83%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%A7/a-18501210" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FIFA麻烦越来越大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据BBC调查，前FIFA副主席杰克·沃纳（Jack Warner）利用国际足联款项中饱私囊。目前，美国司法当局已将调查瞄准整个国际足联。 (07.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>瑞士电视台SRF今年9月曾曝光了一份有布拉特和前中北美及加勒比海足联（CONCACAF）主席华纳（Jack Warner）签名的合同。内容包括以总价60万美金的价格向加勒比足联出售2010年非洲（25万美金）以及2014年巴西世界杯（35万美金）的决赛转播权。这一价格显然远低于市场价格。</p>
-<p>
-瑞士检察机关已经在该国联邦刑警的协助下对苏黎世的国际足联总部进行了搜查。在此过程中也搜查了主席布拉特的办公室，并获取了许多数据资料。国际足联周五在一份简短的声明中表示将全力配合调查，并反对进一步下结论。</p>
-<p>
-之前，国际足联在没有给出理由的情况下取消了有布拉特出席的新闻发布会。这原本是国际足联秘书长瓦尔克（Jerome Valcke）因涉嫌在门票销售过程中为己谋利被停职之后，国际足联主席布拉特两个月以来的第一次公开表态。国际足联之前还确认了新闻发布会的召开时间。</p>
-<p>
-对此，德国足协主席尼斯巴赫（Wolfgang Niersbach）表示："这个消息让我不知所措"。他之前也参加了国际足联执行领导层的会议。他说："在会议上，没有提到与此有关的一个字。我离开国际足联大楼的时候还认为，布拉特会在新闻发布会上就国际足联的现状表态。"但这一切都没有发生，公众等来的是布拉特接受刑事调查的消息。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GduG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"习奥会"声明，符合台湾预期</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"习奥会"在华盛顿时间25日登场，针对台湾议题，美国总统奥巴马会后主动重申立场，美国信守基于"美中三公报"及《台湾关系法》的"一个中国"政策。随后发言的中国国家主席习近平则只字未提过去对台湾的一贯立场。</p>
-<p>
-台湾外交部26日表示，这是继去年11月奥巴马总统于北京公开提及《台湾关系法》，并鼓励两岸关系应在"尊严"（dignity）及"尊重"（respect）的基础上，建立双方互信后，再次强调此一台美关系的基石，显示美国信守对台湾的安全承诺。</p>
-<p>
-<b>中美领导人原则性的过场</b></p>
-<p>
-习近平访美前，中国国务院台湾事务办公室主任张志军已先行探路。张志军当时表示，台湾议题始终是中美关系中最重要最敏感的问题，希望美方切实恪守"一中原则"、"美中三公报"，为两岸关系和平发展和台海和平稳定作出建设性努力。有媒体分析，张志军谈话意在敦促美方就两岸关系做出新的表态，甚或让美方承认"九二共识"，并将之列入"第四公报"中。</p>
-<p>
-不过，美国对两岸问题的立场，都在台湾的预期之中。台湾外交部长林永乐日前即强调，已组成项目小组，与美方保持沟通，对于可能的会谈内容，也有一定的分析与掌握。台湾学者也认为，"习奥会"若触及两岸议题，应只是"领导人原则性的过场"，因为美国有自己考虑，北京当局也会担忧美方对台湾议题的表述，恐影响台湾总统选情，造成大陆不乐见发展。</p>
-<p>
-<b>台湾新任总统一大挑战</b></p>
-<p>
-虽然在台湾议题上，美国一再保证对台湾的一贯立场不会改变。但是，台湾明年产生的新任总统，如何面对美中两大强权，求取平衡点，仍是一大挑战。台湾执政的国民党总统参选人洪秀柱表示，美国对于两岸关系始终没有改变立场，而两岸关系若在"九二共识"的立场上有些模糊或游移，将面临严峻的情势。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18742988/18517627" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18517627_404,00.jpg" alt="Taiwan Hung Hsiu-Chu Präsidentschaftskandidatin" title="洪秀柱"></a>
-<p>洪秀柱</p>
-</div> <p>
-在"习奥会"之前，美国国安会亚太事务资深主任康达（Daniel Kritenbrink）曾表示，美方会信守"一个中国"的政策底线。对此，民调支持度领先的民进党总统参选人蔡英文指出，她确信美国宣称的是他们自己的一中政策，这与中国大陆所讲的"一个中国"原则不同。蔡英文强调，她相信美国对于维持台湾自由民主的承诺很坚定，也希望各方能了解维持现状是符合各方最好的利益。</p>
-<p>
-亲民党总统参选人宋楚瑜则表示，美国国家安全顾问赖思（Susan Rice）日前抛出许久未提的"反对两岸片面改变现状"，并重申"美中三公报"，强调美国的基本立场，显示两岸之间要来往，美国跟中国大陆也要来往。而美国与中国建交时订下的"美国版一中原则"，这残酷的现实台湾必须要了解，也必须务实地找到生存之道。</p>
 
 </p>
 <p>
