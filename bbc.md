@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
+</h2>
+<p>中国非政府组织（NGO）益仁平在今年初就被中国当局勒令关闭。目前生活在纽约的该组织前负责人陆军在接受BBC采访时谈了对习近平拜访联合国的感受。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
 </h2>
 <p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>奥迪汽车公司表示，全球有210万辆奥迪车安装了所谓的能够骗过尾气排放测试的作弊装置，其中车型包括A3、A4等。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
 </h2>
 <p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hongkong_occupy_one_year_events" target="bbc-mirror">香港“占中”一周年 多个团体举行纪念活动</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>“我的几个孩子念书的时候都被别人欺负，其中一个儿子还被人家打破了头，但是长大了，他们都很有出息。”说这话的是中国老一辈著名的儿童心理学家曹子芳教授。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_rail" target="bbc-mirror">中车集团正式成立 中国南北车完成合并</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_taiwan_typhoon_dujuan" target="bbc-mirror">强台风“杜鹃”袭台湾中秋连假交通大乱</a>
-</h2>
-<p>强台风“杜鹃”直扑台湾影响中秋节连假，海陆空交通停摆。气象部门警告“超级大潮”或导致低洼地区淹水。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
