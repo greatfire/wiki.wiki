@@ -17,6 +17,81 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GeV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国8月工业企业利润同比大跌8.8%</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国统计术语中所谓"规模以上企业"指年盈利超过2000万元人民币的工业企业。中国官方通讯社新华社引述统计局数字称，今年8月，该类型企业总利润为4480亿元，同比下跌8.8%，而7月的相应数据仅为2.9%。</p>
+<p>
+《华尔街日报》中文网页引述彭博社数据称，这是中国政府自2011年10月开始发布月度数据以来的最大降幅。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财新PMI初值降至6年半最低</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据《财新》本周三（9月23日）公布的预估，中国9月份制造业采购经理指数初值报47，低于市场先前预测的47.5。这也是2009年3月以来的最低值。 (23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E8%A1%A8%E7%8E%B0%E6%8E%92%E8%A1%8C%E6%A6%9C-%E6%88%90%E9%83%BD%E5%A5%BD%E8%BF%87%E5%8C%97%E4%B8%8A%E5%B9%BF/a-18718782" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">经济表现排行榜 成都好过北上广</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国一智库的最新研究表明，中国经济表现最佳的不是北上广，而是天府之国—成都。报告还指出，所有表现出色的城市都有共通之处。网民中有人为家乡入选而高兴，也有人提出质疑。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E5%B7%B4%E4%B8%8A%E5%B8%82%E4%B8%80%E5%91%A8%E5%B9%B4%E5%9C%A8%E8%BD%AC%E5%9E%8B%E4%B8%AD%E8%BF%B7%E5%A4%B1/a-18720802" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴巴”上市一周年：在转型中迷失？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>阿里巴巴创纪录的上市行动已经过去一年。在这段时间里，这家以电商业务起家的公司努力转型，大力将触角伸及各个领域，但投资收益却表现平平。如今，公司股票跌入低谷，投资者对公司未来的期待不一。 (17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/8%E6%9C%88%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E6%95%B0%E5%AD%97%E5%8F%91%E5%B8%83-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%BB%A7%E7%BB%AD%E8%BD%AC%E5%86%B7/a-18711718" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">8月宏观经济数字发布 中国经济继续转冷</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>7%是中国政府为今年制订的经济增长目标。而国家统计局周日公布的一系列宏观经济数字显示，中国经济在继续转冷。分析人士担心，今年第三季度的经济增长率可能会跌破7%，进一步加剧了外界对中国经济硬着陆的担心。 (13.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93%E6%98%AF%E5%8D%B0%E5%BA%A6%E7%9A%84%E6%9C%BA%E9%81%87/a-18710561" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济放缓是印度的机遇？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国经济近来下滑致使人们重新评估全球经济的增长态势。有分析人士指出印度可因中国经济放缓而受益。但印度能成为全球下一个增长引擎吗？ (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>利润下降行业中，降幅最大的是采矿业。该行业今年8月实现利润总额1901.5亿元，同比下降高达57.3%。其中，煤炭开采和洗选业下降64.9%，石油和天然气开采业下降67.3%，非金属矿物制品业下降8%，黑色金属冶炼和压延加工业下降51.6%，</p>
+<p>
+<b>股市和汇率打压企业利润</b></p>
+<p>
+中国国家统计局工业司何平博士在该局官方网站上<a href="http://www.stats.gov.cn/tjsj/sjjd/201509/t20150928_1250504.html">发表文章</a>，对 8月份中国工业企业利润降幅扩大的主要原因作出解读。按照他的分析，造成这一现象的主要原因包括成本上升幅度快于销售以及价格降幅扩大。此外，股市下跌，造成投资收益对盈利的拉动作用明显减弱;而人民币汇率波动也对中国工业企业利润造成了负面影响。最后，何平也指出，石油、汽车和化工等行业利润下滑明显。</p>
+<p>
+而上周三（9月23日），中国"财新传媒"公布"财新中国制造业采购经理人指数(PMI)预览"，
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160">9月PMI初值数据降至47</a>
+，为2009年3月以来最低位，当时为44.8。该指数已连续七个月处于荣枯线下方。上月终值为47.3。</p>
+<p>
+一般认为，该指数50以上显示采购经理对前景积极看好，而50以下则被视为对市场走向持有负面预期。</p>
+<p>
+分析人士认为，由于投资增长低迷、出口萎缩，要实现2015年经济增长率达到7%的目标，中国政府面临严峻考验。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GeS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"一年后       集会者重返旧地</a>
 </h2>
 <p>
@@ -784,34 +859,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gdlk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国大会开幕 难民问题受关注</a>
-</h2>
-<p>
-<div>
-<p>
-（德国之声中文网）罗马教宗方济各在联合国大会上发表了讲话，他说人们有"环境权"。他说："环境遭到的任何破坏都是危害人类的行为。" 尤其是贫穷国家是垃圾污染的受害者。</p>
-<p>
-这是他第一次在联合国大会上发表讲话。他之前已经发出呼吁，希望人们能够采取更强的保护措施
-<a href="http://dw.com/zh/15%E5%B9%B4%E5%AE%8C%E6%88%9017%E9%A1%B9%E7%9B%AE%E6%A0%87-%E8%81%94%E5%90%88%E5%9B%BD%E7%9C%BC%E9%AB%98%E6%89%8B%E4%BD%8E/a-18741691">对抗气候变化</a>
-。他在讲话中同时强调了社会公平的重要性。</p>
-<p>
-罗马教宗方济各几日前抵达美国，他已在气候变化、移民等话题作出了表态，多次发出了质疑的声音。在联合国大会上他提到了难民危机，表示人们应该以"人道、公正和兄弟般友好"的态度面对难民。此外，他对美国出口武器提出了批评，并再次发出了取消死刑的呼吁。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18742460/18742302" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742302_401,00.jpg" alt="Papst Franziskus UN Rede " title="罗马教宗方济各首次在联合国大会上发表了讲话"></a>
-<p>罗马教宗方济各首次在联合国大会上发表了讲话</p>
-</div>
-<p>随着罗马教宗讲话的结束，联大70年以来史上最大规模的峰会就此来拉开帷幕。本届会议有一个雄伟的目标：大约160位国家元首和政府首脑将在峰会上就至2030年的可持续发展目标达成共识。</p>
-<p>
-正在美国访问的中国国家主席习近平也将出席本次峰会。另外，印度总理莫迪、德国总理默克尔等国家元首也出席本次联大。默克尔讲话时也提到了难民危机，她说，只有一个办法能够缓解局面——向战争和暴力宣战。她在联大发表讲话时说：“（在难民问题上）取得积极进展的重要先决条件是和平。”因为暴力、战争和缺乏前景，上百万人被迫选择逃亡。面对持续不断的难民潮，这位德国总理强调：“那些看到了众多背井离乡，到别处寻求保护和希望难民的人们，对接受难民国家面临的严峻挑战有所了解的人们，他们知道，只有一个解决问题的办法：我们必须直击逃亡和驱逐的源头。”</p>
-</div>
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
