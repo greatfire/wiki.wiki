@@ -21,7 +21,7 @@
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>针对中国抓捕女权活动人士， 美国民主党总统参选人希拉里·克林顿形容让习近平主持联合国妇女峰会“可耻”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
