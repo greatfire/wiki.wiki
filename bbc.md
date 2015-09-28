@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_vw_germany_investigation" target="bbc-mirror">德国检察官对VW前执行长展开刑事调查</a>
+</h2>
+<p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_is_afghan_attacks" target="bbc-mirror">IS向阿富汗政府军发起协同攻击</a>
 </h2>
 <p>阿富汗东部地区，至少300名极端组织“伊斯兰国”的民兵向多处检查站点发起罕见的协同性攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_russia_syria" target="bbc-mirror">叙利亚危机：普京阐述俄方策略</a>
-</h2>
-<p>俄罗斯总统普京表示，他将尽努力建立一个协调框架来打击在叙利亚和伊拉克境内的“伊斯兰国”（IS）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
