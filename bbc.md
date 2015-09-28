@@ -63,7 +63,7 @@
 </h2>
 <p>美国太平洋舰队司令斯威夫特上将希望，第三舰队从美国圣迭戈的总部朝着西太平洋扩大军事行动，与驻防日本的第七舰队更加紧密地合作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_un_china_women_rights" target="bbc-mirror">美国和人权组织谴责中国打压女权活动人士</a>
 </h2>
