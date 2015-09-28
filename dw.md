@@ -289,7 +289,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"一年后       集会者重返旧地</a>
 </h2>
@@ -309,7 +309,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国轰炸叙利亚境内IS据点</a>
 </h2>
