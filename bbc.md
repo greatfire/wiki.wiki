@@ -51,13 +51,13 @@
 </h2>
 <p>美国总统奥巴马在70届联合国大会辩论中发言首先赞扬联合国在过去70年来的工作和成就，避免了第三次世界大战发生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">美中俄领袖在联合国大会上发表讲话</a>
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_london_fashion_chinese_designer" target="bbc-mirror">特写：伦敦设计展上的中国面孔</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>美国航空航天局（NASA）表示，上一次月全食与“超级月亮”巧遇发生在1982年。如果今年错过了这一超级大明月，再等约18年才有机会再见同样的美景。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_interview_haenle_interview_2" target="bbc-mirror">专访：奥巴马政府“没有运作好重返亚太战略”</a>
 </h2>
 <p>曾在布什政府从事亚太事务的韩磊（Paul Haenle）表示，美国应该把亚太地区放到更重要的位置上来，考虑到这一地区所拥有的东西，经济的发展和繁荣。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
