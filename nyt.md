@@ -32,7 +32,7 @@
 </h2>
 <p>美国已有400多家企业自愿在内部实行碳排放税，主动应对未来环境政策。微软是这方面的佼佼者。（中文网欢迎读者试译本文。）摘要: 因美国逐渐收紧的碳排放法规及经济等层面的考虑，微软、迪士尼、壳牌等公司开始在各自公司内部征收碳税，并将这笔钱投资在绿色能源项目上。When Microsoft business unit managers calculate their profits or losses each quarter, they consider more than just sales and expenses. They also factor in the price of carb...</p>
 <p>
-	<small> ============== 0分钟前</small>
+	<small> ============== 5分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150926/c26prexy/" target="nyt-mirror">习奥会成果未达预期，分歧难消</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>在联合国纪念世界妇女大会20周年的活动中，习近平发表讲话，“重申”中国对促进女性权益的承诺。但北京因打压女权活动者，正在承受压力。联合国——北京关押女权活动人士一事，令习近平承受了压力。周日的时候，联合国秘书长潘基文婉转地提醒各国领导人保护“人权捍卫者”，习近平则表示要“重申我们对性别平等和女性发展的承诺”。这番话是在一次全球领导人会议上发表的。该会议旨在纪念20年前在北京举办的一次具有里程碑意义的联合国峰会。各国领导人当时承诺要进行法律和实践上的变革，以促进性别平等。作为1995年那次峰会的东道主，中国联合主办了周日的会议。分析人士表示，这让习近平得以在世界舞台上突显中国的地位。然而，会议也...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150928/c28edheng/" target="nyt-mirror">美国欢迎尊贵的客人</a>
 </h2>
