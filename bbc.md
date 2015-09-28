@@ -51,7 +51,7 @@
 </h2>
 <p>眼不见心不烦？富裕的澳大利亚想把难民“外包”给贫困的柬埔寨。五千万澳元砸下去，柬埔寨已经接纳了……四名难民！</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_china_tourist_japan" target="bbc-mirror">中国夫妇在日本殴伤店员被捕引网民热议</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港“占领中环”抗议爆发一周年，学生领袖周永康接受BBC中文网采访谈谈过去一年的感受，及学联“退联潮”对学生运动的影响。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_us_china_clinton_feminist" target="bbc-mirror">习近平访联合国之际希拉里批评抓捕女权人士</a>
 </h2>
