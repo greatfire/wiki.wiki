@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_tai" target="bbc-mirror">视频：香港“占中”一周年戴耀廷展望时局</a>
+</h2>
+<p>香港“占领中环”抗议爆发一周年，“占中三子”之一戴耀廷对BBC中文网说，香港民主化可能对北京政府有利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_hongkong_occupy_chow" target="bbc-mirror">视频：香港学联周永康回望“占中”一周年</a>
+</h2>
+<p>香港“占领中环”抗议爆发一周年，学生领袖周永康接受BBC中文网采访谈谈过去一年的感受，及学联“退联潮”对学生运动的影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_us_china_clinton_feminist" target="bbc-mirror">习近平访联合国之际希拉里批评抓捕女权人士</a>
 </h2>
 <p>针对中国抓捕女权活动人士， 美国民主党总统参选人希拉里·克林顿形容让习近平主持联合国妇女峰会“可耻”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_mexico_students" target="bbc-mirror">墨西哥千人游行纪念43学生失踪一周年</a>
 </h2>
 <p>墨西哥格雷罗州43名师范学生失踪一周年，亲属们在首都墨西哥城游行要求国际独立调查，据报有8000人参与。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_malaysia_china_diplomacy" target="bbc-mirror">“中国大使言论干涉内政　大马将传召”</a>
-</h2>
-<p>据报道，马来西亚政府认为中国大使黄惠康在吉隆坡华埠茨厂街的一番言论被干涉该国内政，将传召大使解释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150926_us_china_un_xi_temsel" target="bbc-mirror">习近平结束访美到纽约参加联合国峰会</a>
-</h2>
-<p>结束了对美国的国事访问的中国国家主席习近平离开华盛顿来到纽约参加2015联合国可持续发展特别峰会。28日习近平将在联合国大会发表演讲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
