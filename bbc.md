@@ -57,7 +57,7 @@
 </h2>
 <p>强台风“杜鹃”直扑台湾影响中秋节连假，海陆空交通停摆。气象部门警告“超级大潮”或导致低洼地区淹水。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_debt_release_china_comments" target="bbc-mirror">人民日报报系评中国减免外债：不是冤大头穷大方</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在西班牙加泰罗尼亚议会选举中，独立派联盟赢得了绝对多数的议席。该联盟早前表示，如果以绝对多数胜出，将在18个月内宣布独立。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150927_is_afghan_attacks" target="bbc-mirror">IS向阿富汗政府军发起协同攻击</a>
 </h2>

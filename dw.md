@@ -75,7 +75,7 @@
 据世界银行统计，在中国全国人大代表中，女性占大约23%的比例，与美国国会19%的比例相比已经算高的。而美国国会至今仍然没有批准已经签署的《消除对妇女一切形式歧视公约》，部分是由于保守派议员的反对，他们认为这一公约束缚了女性的生育权利。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeYD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：德总统与默克尔保持距离</a>
 </h2>
@@ -128,7 +128,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeWR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买了新手机，不忘旧手机</a>
 </h2>
