@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联主席布拉特重申自己从未有过任何违法或者不当的行为，他将继续留在国际足联主席的位置上直至明年2月选出新主席。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>2015年伦敦室内设计及家居展在奥林匹亚展览中心落幕。在“中国制造”向“中国设计”转型的阶段，让我们一起去认识一下本次展会上的中国设计师们。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_audi_vw" target="bbc-mirror">奥迪承认两百万辆车有尾气“作弊”装置</a>
 </h2>
