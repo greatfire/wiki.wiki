@@ -21,7 +21,13 @@
 </h2>
 <p>一年前香港“占领中环”抗议领导人戴耀庭、周永康对BBC中文网说，非暴力抗争在香港还没有走到尽头。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_taiwan_typhoon_dujuan" target="bbc-mirror">强台风“杜鹃”袭台湾中秋连假交通大乱</a>
+</h2>
+<p>强台风“杜鹃”直扑台湾影响中秋节连假，海陆空交通停摆。气象部门警告“超级大潮”或导致低洼地区淹水。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_debt_release_china_comments" target="bbc-mirror">人民日报报系评中国减免外债：不是冤大头穷大方</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家绍丹尼</a>
 </h2>
 <p>英国长笛演奏家绍丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk_study/2015/09/150926_iv_daniel_shao" target="bbc-mirror">独家专访：中英混血青年长笛演奏家邵丹尼</a>
-</h2>
-<p>英国长笛演奏家邵丹尼介绍自身经验、谈对华人音乐家在英发展的看法、并向有意来英国学音乐的华人学生提出建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
