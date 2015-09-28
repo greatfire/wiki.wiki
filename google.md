@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wanzi138.com/"
+                <!-- <td><a href="http://www.google52.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
