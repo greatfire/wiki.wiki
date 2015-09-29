@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfE8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人财来承建 埃塞轻轨初体验</a>
 </h2>
@@ -174,7 +174,7 @@
 习近平还重申了中国作为"第三世界代言人"的角色，许诺中国将继续同广大发展中国家站在一起，坚定支持增加发展中国家特别是非洲国家在国际治理体系中的代表性和发言权。"中国在联合国的一票永远属于发展中国家"，他说。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
 </h2>
