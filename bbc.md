@@ -17,41 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
+</h2>
+<p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_xi_uk_visit" target="bbc-mirror">习近平10月20日起对英国进行国事访问</a>
+</h2>
+<p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>
 <p>古巴国务委员会主席劳尔·卡斯特罗在联合国大会发表讲话说，如果美国采取一系列措施，包括取消贸易禁运措施，古巴与美国的关系才可以正常化。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_syria_conflict_russia_is_air-strikes" target="bbc-mirror">叙利亚冲突：俄罗斯考虑对IS目标实施空袭</a>
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯正考虑是否效仿美国和盟国，对“伊斯兰国”（IS）目标实施空袭。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_un_obama_putin" target="bbc-mirror">联合国大会：叙利亚问题凸显美俄分歧</a>
 </h2>
 <p>美国总统奥巴马和俄罗斯总统普京在联合国大会上短暂握手，但两国领导人在叙利亚总统阿萨德是否应该下台的问题上有明显分歧。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_fifa_blatter_stay" target="bbc-mirror">国际足联主席布拉特坚称无罪继续留任</a>
 </h2>
 <p>国际足联主席布拉特重申自己从未有过任何违法或者不当的行为，他将继续留在国际足联主席的位置上直至明年2月选出新主席。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
 </h2>
 <p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_labour_conferenece" target="bbc-mirror">英工党年会 影子财相演讲反对财政紧缩</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
 <p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_audi_vw" target="bbc-mirror">奥迪承认两百万辆车有尾气“作弊”装置</a>
-</h2>
-<p>奥迪汽车公司表示，全球有210万辆奥迪车安装了所谓的能够骗过尾气排放测试的作弊装置，其中车型包括A3、A4等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_royal_cannabis" target="bbc-mirror">日本明治天皇玄外孙因持有大麻被判刑</a>
-</h2>
-<p>今年7月在东京六本木马路上被查获持有大麻而被警方逮捕起诉的明治天皇玄外孙被判刑6个月，缓期执行3年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

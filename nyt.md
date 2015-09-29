@@ -28,17 +28,47 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29xitroops/" target="nyt-mirror">记者手记：习近平意外宣布增加海外维和投入</a>
+</h2>
+<p>习近平在联合国发表讲话时宣布，中国将建立8000人联合国常驻维和部队，并为非洲联盟捐资1亿美元以建立应急机构。                Michael Appleton for The New York Times                周一，中国国家主席习近平在联合国大会上发表演讲。                本周一，习近平在联合国大会发表讲话时宣布，中国将为联合国的维和行动提供更多的资金和人员支持。这是他访美期间较为出人意料的一项表态。习近平说，中国计划建立一支8000人的联合国维和常备部队，并为非洲联盟(African Union)提供1亿美元资金，以建立危机应对快速反...</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150805/c05db-wang/" target="nyt-mirror">华裔金融家看好中国公司赴澳上市</a>
+</h2>
+<p>曾是一名中国留学生的澳洲亚太证券交易所老板王人庆对未来充满信心。他认为中国股市在低迷中仍有商机，希望吸引中国公司。                David Maurice Smith for The New York Times                AIMS宝泽金融集团董事长王人庆认为,相对于中国股市的波动,亚太证券交易所可能会让普通投资者感到振奋。                位于悉尼的亚太证券交易所(Asia Pacific Stock Exchange)只有两家上市公司，并且需要依靠其在澳大利亚最大的竞争对手来进行交易的清算和结算。但这并未削弱宝泽金融集团(AIMS Fin...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150824/24unicorns/" target="nyt-mirror">哪些初创企业将入“独角兽俱乐部”</a>
+</h2>
+<p>市场上已有超过100家达到十亿美元级的初创企业，分析公司CB Insights列出了下一批可能加入“独角兽俱乐部”的公司名单，包括多家来自中国和印度的企业。                Jason Henry for The New York Times                戴着变形金刚头盔的基尔特·麦克马斯特和史蒂夫·康迪克（右）来自软件制造商Cyanogen公司。这家公司被列入10亿美元企业的行列。                                    Jason Henry for The New York Times                    软...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本空房率攀升，频现“鬼屋”</a>
+</h2>
+<p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。                Kentaro Takahashi for The New York Times                横须贺地区，遭废弃房屋的门前杂草丛生。                                    Kentaro Takahashi for The New York Times                    防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                               ...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150820/c20defector/" target="nyt-mirror">脱北者的自白：饿死也要回朝鲜</a>
+</h2>
+<p>金莲姬一到韩国就后悔了，为了回到朝鲜，她伪造护照，甚至帮朝鲜做间谍，只求被遣返。她说不想要自由和物质享受，只想回家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。                                      ...</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150929/cc29google/" target="nyt-mirror">谷歌虚拟现实技术让学习如临其境（英文）</a>
 </h2>
 <p>谷歌将向校园免费推出虚拟现实软件Expeditions，学生们在课堂内可体验各地的立体景观。（中文网欢迎读者试译本文。）摘要：周一，谷歌计划将面向校园推出免费的户外仿真软件系统Expeditions。这款由谷歌纸板模具和智能手机组成的系统，可以让学生们在课堂内便能体验世界各地的立体景观。As part of a class last year on “Romeo and Juliet,” Jennie Choi, an English teacher at Mariano Azuela Elementary School in Chicago, took her sixth-grade stu...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29response/" target="nyt-mirror">记者手记：20年后，希拉里再次激怒中国</a>
 </h2>
 <p>希拉里·克林顿在Twitter上指责中国迫害女权人士，引起中国尖锐回应。外交部官员说中国妇女事业只有中国妇女最有发言权。20年前，希拉里的女权讲话也曾激怒中国。当希拉里·罗德姆·克林顿(Hillary Rodham Clinton)因为中国国家主席习近平在周日举行的联合国妇女峰会上扮演突出角色而对其提出批评时，中国人准备好了予以政治反击。克林顿在Twitter发帖称：“习近平一边迫害女权人士，一边主持联合国女性权益大会？无耻。”这篇Twitter帖子引起了特别的共鸣，因为20年前还是第一夫人的时候，克林顿在北京举办的联合国妇女峰会上发言，提出女性权利即为人权。当时，她的直白激怒了中国政府。习近...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150929/c29apple/" target="nyt-mirror">iPhone 6s首周末销量破纪录，中国贡献大</a>
 </h2>
@@ -50,13 +80,13 @@
 </h2>
 <p>中国第一夫人彭丽媛参观纽约茱莉亚学院，校方宣布，学院已初步获得批准，将在天津与中国合作创办学校，教授音乐，并开设研究生学位的课程。茱莉亚学院(Juilliard School)周一宣布，准备推进在中国的扩张计划。学院已“初步获得批准”，与中国的几家合作伙伴一起，在天津兴建一所可以提供硕士学位课程的学校。这个消息，是中国第一夫人彭丽媛在林肯中心参观茱莉亚学院时，由该校校长约瑟夫·W·波利西(Joseph W. Polisi)宣布的。彭丽媛是一位著名的歌唱家。好几年来，茱莉亚学院一直希望在中国开办一所学校。该校周一表示，天津茱莉亚学院预计在2018年开校，校舍由Diller Scofidio+ R...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150928/c28sino-doc/" target="nyt-mirror">香港雨伞运动一周年，纪录片探究无自由的民主</a>
 </h2>
 <p>《狼的自由》纪录了一年前香港街头争取民主权利的“雨伞运动”，同时探讨全球兴起的“非自由民主”和民众的反抗。一年前，香港警察向要求民主的示威人群施放催泪瓦斯，引发大规模的静坐抗议运动，占据市中心相当一部分地方长达两个多月。这场运动在世界各地受到了媒体的广泛关注，也震动了北京的中共领导人。因抗议者使用雨伞抵御催泪瓦斯和胡椒喷雾而得名的“雨伞运动”，如今已经载入史册，它的意义与历史地位，将留由学者和电影人慢慢去领会。定于明年上映的纪录片《狼的自由》(Freedom for the Wolf)将学术研究和电影摄制合为一体。片中将香港的抗议活动，呈现为全球反对“非自由之民主”(illiberal dem...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29china/" target="nyt-mirror">中国年轻人崇尚美式文化，却怀有政治敌意</a>
 </h2>
@@ -115,36 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150928/c28waldorf/" target="nyt-mirror">记者手记：防中国间谍，奥巴马放弃常住酒店</a>
 </h2>
 <p>在习近平入住纽约华尔道夫酒店后，为防止中国的间谍活动，奥巴马放弃了这家他通常下榻的酒店。该酒店在去年被中国企业收购。                Credit Chang W. Lee/The New York Times                中国国家主席习近平下榻纽约华尔道夫酒店。                上周五晚，习近平入住纽约华尔道夫-阿斯托里亚酒店(Waldorf Astoria)。眼下，这座装饰艺术风格的47层大楼可以称作是他在美国的家。与中国政府关系密切的安邦保险集团去年斥资19.5亿美元，从希尔顿全球酒店集团(Hilton Worldwide)手中收购了这家酒店...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150928/c28sino-doc/" target="nyt-mirror">香港雨伞运动一周年，新纪录片探究民主逆流</a>
-</h2>
-<p>《狼的自由》纪录了一年前香港街头争取民主权利的“雨伞运动”，同时探讨全球兴起的“非自由民主”逆流和民众如何反抗该趋势。一年前，香港警察向要求民主的示威人群施放催泪瓦斯，引发大规模的静坐抗议运动，占据市中心相当一部分地方长达两个多月。这场运动在世界各地受到了媒体的广泛关注，也震动了北京的中共领导人。因抗议者使用雨伞抵御催泪瓦斯和胡椒喷雾而得名的“雨伞运动”，如今已经载入史册，它的意义与历史地位，将留由学者和电影人慢慢去领会。定于明年上映的纪录片《狼的自由》(Freedom for the Wolf)将学术研究和电影摄制合为一体。片中将香港的抗议活动，呈现为全球反对“非自由之民主”(illiber...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20150928/c28db-bitcoin-readers/" target="nyt-mirror">华尔街为什么看上比特币</a>
-</h2>
-<p>华尔街银行和金融公司开始用比特币背后的区块链技术，用来提高效率降低成本，而不是作为虚拟货币。分析人士认为比特币将对任何资产类型都有广泛影响。                Sasha Maslov for The New York Times                弗雷德里克·沃斯正在领导纳斯达克使用比特币技术，交易将因此更快捷，费用也会降低。                大多数人仍觉得比特币不过是一种虚拟货币，被毒贩及黑客们所利用，以期避开银行机构。但人们正在意识到，这种把比特币变成最受欢迎的虚拟货币的创新方法，在多个领域有着潜在的巨大颠覆力。这些领域包括会计业、音乐及新闻业。然而...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150928/c28panda/" target="nyt-mirror">中美第一夫人共同为大熊猫命名</a>
-</h2>
-<p>米歇尔·奥巴马和彭丽媛宣布，美国国家动物园一只一个月大的大熊猫幼崽被正式命名为“贝贝”。这个愉快的事件被认为显示了中美环境合作的努力。华盛顿——中国国家主席和美国总统举行闭门会谈时，两国的第一夫人处理了另一桩国际事务：宣布国家动物园一个月大的大熊猫幼崽名为“贝贝”。第一夫人彭丽媛和米歇尔·奥巴马(Michelle Obama)从中国卧龙国家级自然保护区及华盛顿国家动物园的官员提交的候选名单中选择了这个名字。贝贝在中文中意为珍宝。在命名仪式上，两位第一夫人打开了写有熊猫幼崽名字的卷轴，目睹了兽医对它进行体检的过程，并通过国家动物园园长丹尼斯·凯利(Dennis Kelly)和中国保护大熊猫研究中...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150928/c28freethe20/" target="nyt-mirror">记者手记：习近平女权讲话和被拘禁的中国女性</a>
-</h2>
-<p>就在习近平联合国讲话承诺促进女性权利的同时，美国呼吁各国释放女性政治犯的活动也在进行。20名失去自由的女性中有三人来自中国，她们是高瑜、刘霞和王宇。中国记者高瑜的特写照片呈现着她那留着一头短发，面色忧郁，神情坚定的脸庞。美国驻联合国代表团大楼的玻璃大厅中，挂着她跟其他19名女性类似入案照片的图像：她们因为持有异议而正在或一直遭到监禁。周日上午，在街对面的联合国总部中，中国国家主席习近平主持了一个有世界各国领导人出席的峰会，旨在纪念20年前在北京举办的女性权利会议。中国政府为习近平设计了这个突出角色，以彰显他致力于赋予中国女性权利。美国驻联合国大使萨曼莎·鲍尔(Samantha Power)却并...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150928/c28advisers/" target="nyt-mirror">习近平和他的核心集团</a>
-</h2>
-<p>习近平政府似乎是中共60多年来最难以揣测的。习本人大权独揽，各部官僚只能辅助而已。他只有少数几个心腹，他们从意识形态和经济各方面施加影响。                Ruth Fremson/The New York Times                周三，习近平在华盛顿州埃弗雷特的波音工厂出席活动，他的两位主要幕僚王沪宁（右三）和栗战书（右四）一同出席。                北京——中国国家主席的政策顾问王沪宁曾于1988年在美国作了一次六个月的旅行，他为一部400页的回忆录带回来不少笔记。“美国人在乎实力，”他在美国海军学院观看了一场橄榄球赛后写道。“橄榄球虽然有战术...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

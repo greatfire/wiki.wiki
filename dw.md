@@ -52,7 +52,7 @@ rechts
 习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GejK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班攻占昆都士 释放500囚犯</a>
 </h2>
@@ -86,7 +86,7 @@ rechts
 过去几年里，阿富汗的暴力事件重新上升。自北约2014年12月结束在阿富汗的战斗行动后，驻扎在阿富汗的外国士兵明显减少，其任务是培训阿富汗安全力量并提供咨询。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gev3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">发起人：去年占中是“1.0” 香港人会再出来</a>
 </h2>
@@ -120,7 +120,7 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geq3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老男人执政的中国和以欧洲为榜样</a>
 </h2>
@@ -771,7 +771,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeM1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民船爱琴海倾覆 17人丧生</a>
 </h2>
