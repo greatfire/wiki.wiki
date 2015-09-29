@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
+</h2>
+<p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">美中俄领袖在联合国大会上发表讲话</a>
 </h2>
 <p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_london_fashion_chinese_designer" target="bbc-mirror">特写：伦敦设计展上的中国面孔</a>
-</h2>
-<p>2015年伦敦室内设计及家居展在奥林匹亚展览中心落幕。在“中国制造”向“中国设计”转型的阶段，让我们一起去认识一下本次展会上的中国设计师们。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
