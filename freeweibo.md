@@ -66,7 +66,7 @@
 </h2>
 <p>匕首原来在这里：农业部决定——转基因产业化，立即全面铺开，包括转基因大豆的自主产业化，从此一条道走到黑！真他妈的不过了！同志们，不想被温水煮死的中国人，一起反了吧！再不反，后悔的机会都没得了！@人民网@人民日报@光明网</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892522391158594" target="freeweibo-mirror">韩影《화려한 외출 》剧情介绍可以看图！戳开图以前请确保身边…</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM 昨天，最美的新娘！[玫瑰][玫瑰]<br><img src="http://ww3.sinaimg.cn/large/00644QS0jw1ewjjdqfcymj30qm0qogpp.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892468351372325" target="freeweibo-mirror">SPAM 我正在申请微博认证，认证信息为“缇诺卡奇店长”。请…</a>
 </h2>
