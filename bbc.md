@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
+</h2>
+<p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
 </h2>
 <p>美国总统奥巴马在70届联合国大会辩论中发言首先赞扬联合国在过去70年来的工作和成就，避免了第三次世界大战发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">美中俄领袖在联合国大会上发表讲话</a>
-</h2>
-<p>今天开始的70届联合国大会是此次联大会议的重头戏，在联合国秘书长潘基文作年度报告后，美国总统奥巴马首先发表讲话。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
