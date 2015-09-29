@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平在美的行程正式落下帷幕，应该怎样评价此间习近平访美的收获与得失呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_mine_murder" target="bbc-mirror">中国法庭判处三名杀害矿工诈保罪犯死刑</a>
 </h2>
