@@ -17,6 +17,107 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GfY9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：天堂里的“六四”悲歌</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）假如真的有天堂，蒋培坤和儿子蒋捷连见面了，他们会说些什么呢？也许蒋培坤会说："儿子，你妈妈和我已经尽力了，但是这个政权太邪恶。刚开始还有点盼头，但是希望越来越渺茫，我只能抱憾而来……"</p>
+<p>
+"天安门母亲"运动发起人之一蒋培坤，9月27日在家乡无锡因病去世，享年82岁。他的妻子丁子霖，是该团体的代表人物。他们的儿子蒋捷连，于1989年"六四"镇压中在木樨地丧生，时年17岁。</p>
+<p>
+"天安门母亲"团体共有160余人，大多是1989年6月中共镇压"六四"民主运动受害者的母亲或者妻子。她/他们向中共当局提出"真相、赔偿、问责"等诉求，坚持26年有余，当局的回应则是监控、绑架和拘押。</p>
+<p>
+该团体中已有至少38人辞世。蒋培坤的病逝，再一次让人感到悲凉：公正未能在人世间眷顾她/他们，对学生和平民开枪的政权依然高高在上，人类如何面对自己的良知和文明？</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18749305/16858446" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16858446_404,00.jpg" alt="China Friedensnobelpreis Ding Zilin Mütter von Tiananmen" title="蒋培坤的妻子丁子霖是天安门母亲的代表人物"></a>
+<p>蒋培坤的妻子丁子霖是天安门母亲的代表人物</p>
+</div> <p>
+<b>"陷入了失望与绝望之中"</b></p>
+<p>
+从1995年开始，"天安门母亲"在每年的"两会"前夕，都会致信"两会"代表委员及中共领导人，强调天安门血案不是政府行为的失当，而是政府对人民的犯罪，呼吁他们承当历史责任，公开、公正地解决"六四"问题。信函从来没有得到官方回应。</p>
+<p>
+2013年习近平上台之后的第一个"六四"祭日前夕，"天安门母亲"发表《"希望"已渐渐消失，"绝望"正渐渐逼近 》，谴责习近平的所作所为，称"这使得原先对他抱有政治改革期待的人们，顿时陷入了失望与绝望之中"。</p>
+<p>
+2014年，她/他们发表了最后一封全国"两会"期间的公开信，信中表示"'六四'越走越远，已经望不到影儿了"，谴责中共"你说你经济发展到世界第二，再过几年就世界第一， 但你剩下的仍然只是懦弱、愚蠢"。不过，信中仍然殷殷寄语"两会"代表委员："能不能作出决定并不要紧，大家议论纷纷就是一个 进步"。2015年，她/他们停止了坚持20年的"两会"公开信。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AE%B8%E5%8A%9B%E5%B9%B3%E6%88%91%E4%B8%8D%E6%84%BF%E8%A2%AB%E7%A7%B0%E4%BD%9C%E5%A4%A9%E5%AE%89%E9%97%A8%E9%81%97%E5%AD%80/a-18495623" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">许力平：“我不愿被称作天安门遗孀”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>许力平的丈夫在1989年6月4日凌晨的北京街头被子弹击中，伤重不治身亡。她的名字，也出现在“天安门母亲”这一群体之中。出乎意料的是，她对记者说，她不喜欢这个说法。 (04.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E8%AE%A9%E6%AF%8D%E4%BA%B2%E8%B5%B0%E4%B8%8A%E5%B9%BF%E5%9C%BA/a-18493517" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：让母亲走上广场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>听了“五月广场母亲”成员的演讲之后，时评人长平认为，让“天安门母亲”走上广场，中国才有未来。 (03.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E7%9B%91%E6%8E%A7%E5%B7%B2%E6%88%90%E6%96%B0%E5%B8%B8%E6%80%81/a-18491797" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“天安门母亲”：监控已成“新常态”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>由六四事件难属组成的“天安门母亲”表示，去年以来遭到当局强力监控和压制，已成“新常态”。他们在六四前夕再度发表公开信，对当局的做法进行谴责。 (02.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%8B%BF%E9%87%87%E7%94%A8%E5%8F%8C%E9%87%8D%E6%A0%87%E5%87%86/a-18490567" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天安门母亲呼吁中国领导人勿采用双重标准</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>六四26周年前夕，“天安门母亲”如往年一样，再次受到当局的严密监控。而她们的诉求，也同往年一样：“真相、赔偿、问责”。 (01.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E4%BB%AC%E6%B0%B8%E4%B8%8D%E7%96%B2%E5%80%A6%E7%9A%84%E6%8A%97%E4%BA%89/a-17677019" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天安门母亲们永不疲倦的抗争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>25年前，天安门母亲们失去了他们生命中最珍贵的：他们的孩子。从那时开始，她们就走上了一条寻觅公平的道路。如今她们是唯一敢公开提及1989六四血案的人。 (03.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>"整个文明人类的耻辱！"</b></p>
+<p>
+今年5月，我在巴西圣保罗第十四届国际人权论坛上，听到阿根廷"五月广场母亲"（Madres de Plaza de Mayo）成员、87岁的维拉曆抢眨?Vera Jarach）的演讲。作为一个历经艰难，但最终胜利的抗争团体的成员，亚拉赫言辞幽默自信，令人鼓舞。相比之下，更显出中国政治的幽深黑暗。</p>
+<p>
+和"天安门母亲"一样，"五月广场母亲"开始的诉求也很简单："我们的孩子在哪里？让他们活着回来！"但是，随即她们意识到，杀害她们的孩子的，不只是便衣警察，更是独裁者和他维持的制度，也是全世界对专制统治的麻木不仁，因此她们提出了全球性的人权主张。</p>
+<p>
+今年6月1日，蒋培坤最后一次，和丁子霖共同执笔，代表"天安门母亲"写下"六四"屠杀26周年祭日公开信。信中指出，"六四"事件是中共统治中国后接二连三发生人道灾难的延续，从"土改、镇反"、 "大跃进"（实则为"大饥荒"）、 "十年文革"到 "六四"惨案，数千万人死于非命。信中认为，"六四"惨案的真相至今仍未大白于天下，"这是整个中华民族的耻辱！也是整个文明人类的耻辱！"</p>
+<p>
+这个世界上有以和平正义为己任的联合国，还有无数追求公正的的国际机构，但是很多时候，他们都选择对包括"六四"屠杀在内的中共罪行的忽视。我曾当面询问一个调查阿布格莱布监狱美军虐囚事件的国际组织，为什么不去调查中国马三家女子劳教所里更严重的酷刑，回答竟然是那会有很多的麻烦。联合国会派专家调查一个非洲小国的人权问题，但是对于公然将坦克开上和平示威的广场杀人的中共政权，连谴责一声都显得胆战心惊。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18749305/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
+<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
+</div> <p>
+也许，在天堂里，蒋培坤会对儿子蒋捷连承认："我们得到了全世界很多人的支持，但是希望越来越渺茫。"一个又一个"天安门母亲"成员，将悲愤带进大地深埋，带到天堂吁告。只要还有一天，世界不能直面"六四"，整个人类谈论公平正义都显得虚伪。</p>
+<p>
+<em>[德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。]</em></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GfQj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内阁通过难民法修改方案</a>
 </h2>
 <p>
@@ -88,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfE8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人财来承建 埃塞轻轨初体验</a>
 </h2>
@@ -821,66 +922,6 @@ rechts
 </div>
 <p>绿党教育政策发言人凯·格林（Kai Gehring）要求汉诺威大学对队冯德莱恩的论文进行迅速和认真的审核。他表示：冯德莱恩是联邦国防军大学的最高领导，"因此责任尤其重大"。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GeYg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">主持妇女峰会 习近平是否尴尬</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平周日主持召开了全球妇女峰会，呼吁全世界行动起来改善妇女权益保护。然而在中国，女权运动者的被捕却使这样的呼吁听起来苍白无力。</p>
-<p>
-据法新社报道，习近平在对联合国总部的首次访问中，邀请了各国领导人参加这次特别峰会，以纪念20年前世界妇女大会在北京召开。习近平宣布，中国向联合国妇女署捐款1000万美元，并在未来五年中在发展中国家援助实施100个"妇幼健康工程"，派遣医疗专家小组开展巡医活动；实施100个"快乐校园工程"，向贫困女童提供就学资助，提高女童入学率。 </p>
-<p>
-习近平还许诺，中国将更加积极贯彻男女平等基本国策，发挥妇女"半边天"作用。"各国各地区妇女发展水平仍然不平衡，男女权利、机会、资源分配仍然不平等，社会对妇女潜能、才干、贡献的认识仍然不充分"，他说。</p>
-<p>
-1995年在北京召开的世界妇女大会发表声明，妇女权益是基本人权，呼吁各国为妇女提供充分平等的接受教育和从政机会。</p>
-<p>
-<b>女权运动在中国受阻</b></p>
-<p>
-今年春天，"女权五姐妹"在"三八妇女节"前夜被警方拘捕，引起了各界关注。这些女权活动人士原本计划在公众场所分发传单，呼吁抵制在公共交通工具上的性骚扰现象。然而中国政府将一切异议声音视为眼中钉，这些女权主义者也不例外。</p>
-<p>
-美国总统奥巴马没有出席习近平主持的这一妇女峰会，而是发表声明许诺，将"不遗余力地努力"构建一个"让每位妇女和女童都能享受其与生俱来的权利和自由"的世界。</p>
-<p>
-正在争取民主党下届总统大选候选人地位的希拉里·克林顿对习近平提出了谴责，并且公开对呼吁全球20名被捕的女权运动者获得释放的#FreeThe20倡议行动表示支持。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">Xi hosting a meeting on women's rights at the UN while persecuting feminists? Shameless. <a href="https://twitter.com/hashtag/Freethe20?src=hash">#Freethe20</a> <a href="http://t.co/hRkaaAnMMp">http://t.co/hRkaaAnMMp</a> -H</p>— Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/648099640714391552">September 27, 2015</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-她在推特上写道："习一边在联合国主持妇女峰会，一边还在国内打压女权主义者？真是可耻。"</p>
-<p>
-在1995年的世界妇女大会上，作为美国第一夫人的希拉里·克林顿发表了一番当时被认为颇具影响力的演讲，将女性在社会中扮演的角色提升到普世层次上的基本人权。但是在担任奥巴马政府的国务卿期间，克林顿也主张与中国发展友好合作，并因此受到一些人权活动人士的批评。</p>
-<p>
-习近平此次联合国访问之行致力于强调中国日益提高的全球地位。周六在联大发表演讲时，他宣布了建立南南合作基金初期投资20亿美元的消息。此前在白宫与奥巴马会谈时，他还许诺中国将和美国一道，在气候保护方面做出更多贡献。</p>
-<p>
-<b>"铁娘子"默克尔呼吁在战乱地区保护妇女</b></p>
-<p>
-在此次妇女峰会上，除了习近平之外，包括德国总理默克尔、巴西总统罗塞夫（Dilma Rousseff）、孟加拉国总理哈西娜（Sheikh Hasina）和利比里亚总统瑟利夫（Ellen Johnson Sirleaf）在内的女性国家和政府领导人都发表了有关妇女权益的讲话。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18745494/18745584" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18745584_401,00.jpg" alt="USA Bundeskanzlerin Angela Merkel in New York" title="默克尔在峰会上呼吁保护战乱地区妇女"></a>
-<p>默克尔在峰会上呼吁保护战乱地区妇女</p>
-</div>
-<p>不久前决定在本国接纳大批难民引起争议的默克尔表示，在叙利亚、伊拉克、尼日利亚等冲突国家，保护妇女不受强奸、奴役和其他虐待是当务之急。"妇女的权利也是人权。我们今天还要强调这一点，这本身就是人道主义的耻辱"，这位德国总理说，"但事实上--妇女的确需要更多的保护，尤其在战乱和危机地区。"</p>
-<p>
-此前被中国当局拘捕的"女权五姐妹"在一封致联合国秘书长的公开信中表示，中国政府正在加强对公民社会的压制。潘基文也参加了周日召开的妇女峰会。</p>
-<p>
-信中写道，在世界妇女大会在北京召开后20年的今天，这（指对五名女权运动者的抓捕，编者注）是一个意料之外的可耻的倒退，也是一个历史性错误。</p>
-<p>
-不过，法新社的报道也指出，中国在妇女权益方面的纪录在全球来看并不算最差，因为执政党共产党将妇女平等视为一个重要政治原则。</p>
-<p>
-据世界银行统计，在中国全国人大代表中，女性占大约23%的比例，与美国国会19%的比例相比已经算高的。而美国国会至今仍然没有批准已经签署的《消除对妇女一切形式歧视公约》，部分是由于保守派议员的反对，他们认为这一公约束缚了女性的生育权利。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
