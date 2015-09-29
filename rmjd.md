@@ -62,7 +62,7 @@
       
       </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//zhengyizhijian/20150926/15203.html" target="rmjd-mirror">美国众议院议长博纳宣布辞职 </a>
 </h2>
@@ -1426,7 +1426,7 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       
       </p>
 <p>
-	<small> ============== 42天前</small>
+	<small> ============== 43天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//shehuijilu/20150817/15150.html" target="rmjd-mirror">探访天津爆炸氰化钠源头公司 </a>
 </h2>
