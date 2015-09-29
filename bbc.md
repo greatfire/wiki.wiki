@@ -21,7 +21,7 @@
 </h2>
 <p>越南国家主席张晋创指责中国在南沙填海造陆违反国际法，中国外交部发言人表示，中方在南沙驻守岛礁建设“合情、合理、合法”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150929_brazil_coach" target="bbc-mirror">巴西一足球裁判场上不亮红牌亮手枪</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>来自香港的华裔国际名厨李国纬谈饮食业成功的方法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_mars_water" target="bbc-mirror">视频：美国航天局宣布“火星有水”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
 </h2>
