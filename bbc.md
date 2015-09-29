@@ -99,7 +99,7 @@
 </h2>
 <p>只有加大对不作为领导干部的问责力度，才能遏制为官不为的歪风蔓延。惩治干部不作为要下“猛药”，让“太平官”不能再太平。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
