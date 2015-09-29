@@ -51,7 +51,7 @@
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯正考虑是否效仿美国和盟国，对“伊斯兰国”（IS）目标实施空袭。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_un_obama_putin" target="bbc-mirror">联合国大会：叙利亚问题凸显美俄分歧</a>
 </h2>
