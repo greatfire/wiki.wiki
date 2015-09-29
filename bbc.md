@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
+</h2>
+<p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国航天局宣布，火星随季节隐现的深色条纹是液态水。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_typhoon_dujuan" target="bbc-mirror">强台风杜鹃袭台：北部连续两日停课停工</a>
 </h2>
 <p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
-</h2>
-<p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
