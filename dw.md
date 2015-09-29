@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfij?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼铁路竞标 日本败北 中国胜出</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfY9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：天堂里的“六四”悲歌</a>
 </h2>
@@ -259,7 +259,7 @@ rechts
 所达成的协议的一部分。德国联邦议院很快将就新的法规进行讨论。德国政府希望修改后的难民法在联邦议院和州议院得到通过并于11月生效。在联邦参议院，联盟党和社民党必须依靠绿党的支持。至少两个由绿党执政的州投赞成票，该法案才能在联邦参议院通过。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfJy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：默克尔还"有救"吗？</a>
 </h2>
@@ -418,7 +418,7 @@ rechts
 习近平还重申了中国作为"第三世界代言人"的角色，许诺中国将继续同广大发展中国家站在一起，坚定支持增加发展中国家特别是非洲国家在国际治理体系中的代表性和发言权。"中国在联合国的一票永远属于发展中国家"，他说。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
 </h2>
