@@ -21,7 +21,7 @@
 </h2>
 <p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国总统奥巴马和俄罗斯总统普京在联合国大会上短暂握手，但两国领导人在叙利亚总统阿萨德是否应该下台的问题上有明显分歧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_fifa_blatter_stay" target="bbc-mirror">国际足联主席布拉特坚称无罪继续留任</a>
 </h2>
