@@ -794,7 +794,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">脸书将针对种族言论采取措施</a>
 </h2>
