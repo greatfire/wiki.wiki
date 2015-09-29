@@ -129,7 +129,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150929_fooc_pop_francis_usa" target="bbc-mirror">记者来鸿：大人物小轿车—教皇人见人爱？</a>
 </h2>
