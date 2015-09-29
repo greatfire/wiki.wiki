@@ -32,13 +32,13 @@
 </h2>
 <p>谷歌将向校园免费推出虚拟现实软件Expeditions，学生们在课堂内可体验各地的立体景观。（中文网欢迎读者试译本文。）摘要：周一，谷歌计划将面向校园推出免费的户外仿真软件系统Expeditions。这款由谷歌纸板模具和智能手机组成的系统，可以让学生们在课堂内便能体验世界各地的立体景观。As part of a class last year on “Romeo and Juliet,” Jennie Choi, an English teacher at Mariano Azuela Elementary School in Chicago, took her sixth-grade stu...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29response/" target="nyt-mirror">记者手记：20年后，希拉里再次激怒中国</a>
 </h2>
 <p>希拉里·克林顿在Twitter上指责中国迫害女权人士，引起中国尖锐回应。外交部官员说中国妇女事业只有中国妇女最有发言权。20年前，希拉里的女权讲话也曾激怒中国。当希拉里·罗德姆·克林顿(Hillary Rodham Clinton)因为中国国家主席习近平在周日举行的联合国妇女峰会上扮演突出角色而对其提出批评时，中国人准备好了予以政治反击。克林顿在Twitter发帖称：“习近平一边迫害女权人士，一边主持联合国女性权益大会？无耻。”这篇Twitter帖子引起了特别的共鸣，因为20年前还是第一夫人的时候，克林顿在北京举办的联合国妇女峰会上发言，提出女性权利即为人权。当时，她的直白激怒了中国政府。习近...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150929/c29apple/" target="nyt-mirror">iPhone 6s首周末销量破纪录，中国贡献大</a>
 </h2>
