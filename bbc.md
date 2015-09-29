@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
+</h2>
+<p>来自香港的华裔国际名厨李国纬谈饮食业成功的方法。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_mars_water" target="bbc-mirror">视频：美国航天局宣布“火星有水”</a>
+</h2>
+<p>美国航天局宣布，火星随季节隐现的深色条纹是液态水。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
+</h2>
+<p>德国大众VW集团部分车辆安装尾气排放测试作假软件丑闻仍在发酵，西班牙子公司西雅特也承认卷入其中。此文概要回顾大众78年历史中一些重要里程碑。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_xi_us_visit_wrapup" target="bbc-mirror">综述：盘点习近平对美国的访问</a>
+</h2>
+<p>中国国家主席习近平在美的行程正式落下帷幕，应该怎样评价此间习近平访美的收获与得失呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_mine_murder" target="bbc-mirror">中国法庭判处三名杀害矿工诈保罪犯死刑</a>
 </h2>
 <p>中国媒体表示，这些杀人案件同一部获得柏林国际电影节金熊奖的名叫《盲井》的电影情节极为相似。</p>
@@ -27,7 +51,7 @@
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
@@ -57,7 +81,7 @@
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
 </h2>
@@ -110,30 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>
 <p>古巴国务委员会主席劳尔·卡斯特罗在联合国大会发表讲话说，如果美国采取一系列措施，包括取消贸易禁运措施，古巴与美国的关系才可以正常化。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_syria_conflict_russia_is_air-strikes" target="bbc-mirror">叙利亚冲突：俄罗斯考虑对IS目标实施空袭</a>
-</h2>
-<p>俄罗斯总统普京表示，俄罗斯正考虑是否效仿美国和盟国，对“伊斯兰国”（IS）目标实施空袭。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_un_obama_putin" target="bbc-mirror">联合国大会：叙利亚问题凸显美俄分歧</a>
-</h2>
-<p>美国总统奥巴马和俄罗斯总统普京在联合国大会上短暂握手，但两国领导人在叙利亚总统阿萨德是否应该下台的问题上有明显分歧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_fifa_blatter_stay" target="bbc-mirror">国际足联主席布拉特坚称无罪继续留任</a>
-</h2>
-<p>国际足联主席布拉特重申自己从未有过任何违法或者不当的行为，他将继续留在国际足联主席的位置上直至明年2月选出新主席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
-</h2>
-<p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
