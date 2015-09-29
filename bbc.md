@@ -33,7 +33,7 @@
 </h2>
 <p>德国大众VW集团部分车辆安装尾气排放测试作假软件丑闻仍在发酵，西班牙子公司西雅特也承认卷入其中。此文概要回顾大众78年历史中一些重要里程碑。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_xi_us_visit_wrapup" target="bbc-mirror">综述：盘点习近平对美国的访问</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>
