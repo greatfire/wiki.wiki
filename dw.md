@@ -228,7 +228,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfQj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内阁通过难民法修改方案</a>
 </h2>
@@ -418,7 +418,7 @@ rechts
 习近平还重申了中国作为"第三世界代言人"的角色，许诺中国将继续同广大发展中国家站在一起，坚定支持增加发展中国家特别是非洲国家在国际治理体系中的代表性和发言权。"中国在联合国的一票永远属于发展中国家"，他说。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
 </h2>
