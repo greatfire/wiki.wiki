@@ -21,7 +21,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>
