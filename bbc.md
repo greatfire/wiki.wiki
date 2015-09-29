@@ -81,7 +81,7 @@
 </h2>
 <p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
 </h2>
