@@ -32,7 +32,7 @@
 </h2>
 <p>新款iPhone面世的首个周末卖出1300多万台，超过iPhone 6和iPhone 6 Plus的表现。中国这次成为首发市场，推动了销售。苹果(Apple)惊人的iPhone销售没有呈现放缓迹象——至少从首个周末的销量来看是这样。本周一，苹果公司表示，新的iPhone 6s和6s Plus从上周五开始发售以来共卖出了逾1300万部，创下了首个周末的销售记录。去年iPhone 6和6 Plus的首个周末销量为1000万部。新iPhone销量增长的重要原因，可能是其首发市场的变化。iPhone今年的首发市场包括十几个国家和地区，其中就有苹果最大的市场之一中国。去年，中国不在iPhone的首发地区...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20150929/c29artsbeat-juilliards/" target="nyt-mirror">美国艺术学院宣布推进中国分校计划</a>
 </h2>
