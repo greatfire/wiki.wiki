@@ -33,7 +33,7 @@
 </h2>
 <p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
 </h2>
