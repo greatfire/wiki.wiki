@@ -38,7 +38,7 @@
 </h2>
 <p>曾是一名中国留学生的澳洲亚太证券交易所老板王人庆对未来充满信心。他认为中国股市在低迷中仍有商机，希望吸引中国公司。                David Maurice Smith for The New York Times                AIMS宝泽金融集团董事长王人庆认为,相对于中国股市的波动,亚太证券交易所可能会让普通投资者感到振奋。                位于悉尼的亚太证券交易所(Asia Pacific Stock Exchange)只有两家上市公司，并且需要依靠其在澳大利亚最大的竞争对手来进行交易的清算和结算。但这并未削弱宝泽金融集团(AIMS Fin...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150824/24unicorns/" target="nyt-mirror">哪些初创企业将入“独角兽俱乐部”</a>
 </h2>
