@@ -69,7 +69,7 @@
 </h2>
 <p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中秋刚过，为了过只有短短两天的假期，香港人消耗了多少月饼？又制造了多少垃圾？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_typhoon_dujuan" target="bbc-mirror">强台风杜鹃袭台：北部连续两日停课停工</a>
 </h2>
