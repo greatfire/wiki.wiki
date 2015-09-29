@@ -42,13 +42,13 @@
 </h2>
 <p>意识形态斗争，其实就是词汇和词汇的斗争，比如社会主义和资本主义，公有制和私有制，看起来针锋相对，但在实际运用中，两者意思往往相反，社会主义成了权贵资本的护身符，而私有制通过各种形式转化为社会所有制。所以，马克思从来就认为，意识形态是个坏词汇，它的功能就是对现实作歪曲和虚幻的表达。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892283336004046" target="freeweibo-mirror">SPAM 看了半宿剧，早餐了！</a>
 </h2>
 <p>SPAM 看了半宿剧，早餐了！<br><img src="http://ww4.sinaimg.cn/large/495710e0jw1ewivnsn0r6j20xc18gk6v.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892204495601770" target="freeweibo-mirror">这是肯定，牠们是用对人民的恶去换取外界的漠视//@louis…</a>
 </h2>
