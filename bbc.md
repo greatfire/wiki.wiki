@@ -81,7 +81,7 @@
 </h2>
 <p>中国媒体表示，这些杀人案件同一部获得柏林国际电影节金熊奖的名叫《盲井》的电影情节极为相似。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_saudi_stampede_death_toll" target="bbc-mirror">沙特踩踏事件：外国官员质疑死亡人数</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
 </h2>
