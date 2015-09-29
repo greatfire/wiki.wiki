@@ -44,13 +44,13 @@
 </h2>
 <p>市场上已有超过100家达到十亿美元级的初创企业，分析公司CB Insights列出了下一批可能加入“独角兽俱乐部”的公司名单，包括多家来自中国和印度的企业。                Jason Henry for The New York Times                戴着变形金刚头盔的基尔特·麦克马斯特和史蒂夫·康迪克（右）来自软件制造商Cyanogen公司。这家公司被列入10亿美元企业的行列。                                    Jason Henry for The New York Times                    软...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本空房率攀升，频现“鬼屋”</a>
 </h2>
 <p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。                Kentaro Takahashi for The New York Times                横须贺地区，遭废弃房屋的门前杂草丛生。                                    Kentaro Takahashi for The New York Times                    防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                               ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150820/c20defector/" target="nyt-mirror">脱北者的自白：饿死也要回朝鲜</a>
 </h2>

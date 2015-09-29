@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 我正在申请微博认证，认证信息为“缇诺卡奇店长”。请@陈清雯stream @张诗晨ivy @小狼不孤单 @电商轩轩 @涅磐璇玑 @摩羯象象 转发此条微博帮我确认身份，多谢！！ http://t.cn/R718twx</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892463519727187" target="freeweibo-mirror">SPAM [笑cry]看名字也要马</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>//@清华郭28于华: //@老豆不炒熟22: //@伟荣V实说: //@惊醒的家奴6: [话筒]//@新树老枝2015: //@松间明月28: [话筒]//@5的代言: //@山寨检控官在福建://@冷眼看天下2830478733: 转发微博<br><br>RE: 非常佩服这样的教师！西安某高校女教师无眠给了罗援将军一闷棍。 现被停课。 http://t.cn/R2W6iAD<br><img src="http://ww3.sinaimg.cn/large/97e3520dgw1ewj4jo1guyj20hs0l8jtt.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892391725275340" target="freeweibo-mirror">SPAM *影*帝*赴中学，教授表演学！[哈哈][哈哈][哈…</a>
 </h2>
