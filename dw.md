@@ -52,7 +52,7 @@ rechts
 习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GejK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班攻占昆都士 释放500囚犯</a>
 </h2>
@@ -420,7 +420,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeeT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政坛再爆论文剽窃丑闻</a>
 </h2>
@@ -848,7 +848,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GeFA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”：供应商早已提醒违法</a>
 </h2>
