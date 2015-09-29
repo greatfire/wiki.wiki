@@ -99,7 +99,7 @@
 </h2>
 <p>华盛顿，通常钱最有发言权。但是教皇怎么成了最抢手的大人物？他的话为什么还掷地有声？那辆小小菲亚特又说明什么问题？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
 </h2>
