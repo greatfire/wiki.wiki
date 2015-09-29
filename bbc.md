@@ -27,7 +27,7 @@
 </h2>
 <p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国《卫报》回顾了一年前发生在香港的“雨伞运动”，并且分析了这次运动的持续性影响。《金融时报》报道说，中国上海自贸区正在迎来两周年纪念日，但目前不存在什么值得庆祝的事情。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_vw_germany_investigation" target="bbc-mirror">德国检察官对VW前执行长展开刑事调查</a>
 </h2>
