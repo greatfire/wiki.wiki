@@ -51,7 +51,7 @@
 </h2>
 <p>国际足联主席布拉特重申自己从未有过任何违法或者不当的行为，他将继续留在国际足联主席的位置上直至明年2月选出新主席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
 </h2>
