@@ -21,7 +21,7 @@
 </h2>
 <p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>华盛顿，通常钱最有发言权。但是教皇怎么成了最抢手的大人物？他的话为什么还掷地有声？那辆小小菲亚特又说明什么问题？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
 </h2>
