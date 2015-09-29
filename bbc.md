@@ -27,7 +27,7 @@
 </h2>
 <p>来自香港的华裔国际名厨李国纬谈饮食业成功的方法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_mars_water" target="bbc-mirror">视频：美国航天局宣布“火星有水”</a>
 </h2>
@@ -83,6 +83,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150929_coc_china_officers_new_policy" target="bbc-mirror">大家谈中国：让“太平官”不再太平</a>
+</h2>
+<p>只有加大对不作为领导干部的问责力度，才能遏制为官不为的歪风蔓延。惩治干部不作为要下“猛药”，让“太平官”不能再太平。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_corruption_xi_xiaoming" target="bbc-mirror">中国原最高法副院长奚晓明被开除党籍</a>
 </h2>
 <p>中纪委监察部于周二（9月29日）宣布中国最高人民法院原副院长、党组成员奚晓明严重违纪正式立案审查；他曾在最高法院任职33年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_xi_uk_visit" target="bbc-mirror">习近平10月20日起对英国进行国事访问</a>
-</h2>
-<p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
