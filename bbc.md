@@ -21,7 +21,7 @@
 </h2>
 <p>上周末，在巴西东南部的一场业余足球比赛中，裁判加布里埃尔·穆尔塔面对一方队员的威胁拔出手枪。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_afghan_kunduz" target="bbc-mirror">阿富汗军队反攻塔利班 试图夺回昆都士</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>德国大众VW集团部分车辆安装尾气排放测试作假软件丑闻仍在发酵，西班牙子公司西雅特也承认卷入其中。此文概要回顾大众78年历史中一些重要里程碑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_xi_us_visit_wrapup" target="bbc-mirror">综述：盘点习近平对美国的访问</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150929_fooc_pop_francis_usa" target="bbc-mirror">记者来鸿：大人物小轿车—教皇人见人爱？</a>
 </h2>
