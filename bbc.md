@@ -33,7 +33,7 @@
 </h2>
 <p>美国航天局宣布，火星随季节隐现的深色条纹是液态水。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
 </h2>
