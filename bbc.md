@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
+</h2>
+<p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
+</h2>
+<p>中秋刚过，为了过只有短短两天的假期，香港人消耗了多少月饼？又制造了多少垃圾？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_typhoon_dujuan" target="bbc-mirror">强台风杜鹃袭台：北部连续两日停课停工</a>
 </h2>
 <p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
 </h2>
 <p>中国非政府组织（NGO）益仁平在今年初就被中国当局勒令关闭。目前生活在纽约的该组织前负责人陆军在接受BBC采访时谈了对习近平拜访联合国的感受。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_japan_china_territorial_claims" target="bbc-mirror">日本学者称清朝《皇舆全览图》不含钓岛</a>
-</h2>
-<p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150928_press_aiib_hk" target="bbc-mirror">英媒：香港示威一周年和上海自贸区两周年</a>
-</h2>
-<p>英国《卫报》回顾了一年前发生在香港的“雨伞运动”，并且分析了这次运动的持续性影响。《金融时报》报道说，中国上海自贸区正在迎来两周年纪念日，但目前不存在什么值得庆祝的事情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
