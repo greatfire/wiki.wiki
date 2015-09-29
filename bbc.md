@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
+</h2>
+<p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
 <p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150929_fooc_pop_francis_usa" target="bbc-mirror">记者来鸿：大人物小轿车—教皇人见人爱？</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_susan_tung" target="bbc-mirror">英国台商会会长董淑贞“亲中”停权一年</a>
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
-</h2>
-<p>美国总统奥巴马在70届联合国大会辩论中发言首先赞扬联合国在过去70年来的工作和成就，避免了第三次世界大战发生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
