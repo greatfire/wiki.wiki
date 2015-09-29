@@ -21,7 +21,7 @@
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>华盛顿，通常钱最有发言权。但是教皇怎么成了最抢手的大人物？他的话为什么还掷地有声？那辆小小菲亚特又说明什么问题？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
 </h2>
