@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平在美的行程正式落下帷幕，应该怎样评价此间习近平访美的收获与得失呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_mine_murder" target="bbc-mirror">中国法庭判处三名杀害矿工诈保罪犯死刑</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>华盛顿，通常钱最有发言权。但是教皇怎么成了最抢手的大人物？他的话为什么还掷地有声？那辆小小菲亚特又说明什么问题？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
