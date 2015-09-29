@@ -81,7 +81,7 @@
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
 </h2>
