@@ -56,7 +56,7 @@
 </h2>
 <p>金莲姬一到韩国就后悔了，为了回到朝鲜，她伪造护照，甚至帮朝鲜做间谍，只求被遣返。她说不想要自由和物质享受，只想回家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。                                      ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150929/cc29google/" target="nyt-mirror">谷歌虚拟现实技术让学习如临其境（英文）</a>
 </h2>
