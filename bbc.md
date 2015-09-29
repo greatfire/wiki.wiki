@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_typhoon_dujuan" target="bbc-mirror">强台风杜鹃袭台：北部连续两日停课停工</a>
+</h2>
+<p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
 </h2>
 <p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_corruption_xi_xiaoming" target="bbc-mirror">中国原最高法副院长奚晓明被开除党籍</a>
+</h2>
+<p>中纪委监察部于周二（9月29日）宣布中国最高人民法院原副院长、党组成员奚晓明严重违纪正式立案审查；他曾在最高法院任职33年。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯正考虑是否效仿美国和盟国，对“伊斯兰国”（IS）目标实施空袭。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_un_obama_putin" target="bbc-mirror">联合国大会：叙利亚问题凸显美俄分歧</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150928_press_aiib_hk" target="bbc-mirror">英媒：香港示威一周年和上海自贸区两周年</a>
 </h2>
 <p>英国《卫报》回顾了一年前发生在香港的“雨伞运动”，并且分析了这次运动的持续性影响。《金融时报》报道说，中国上海自贸区正在迎来两周年纪念日，但目前不存在什么值得庆祝的事情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_vw_germany_investigation" target="bbc-mirror">德国检察官对VW前执行长展开刑事调查</a>
-</h2>
-<p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
-</h2>
-<p>中国驻马来西亚大使黄惠康9月28日应邀会见马来西亚代外长韩沙再努丁，就其较早前访问吉隆坡唐人街时发表的谈话作出解释。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
