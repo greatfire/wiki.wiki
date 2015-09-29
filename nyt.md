@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/c30sino-adviser/" target="nyt-mirror">中共智囊王沪宁的集权政治见解</a>
+</h2>
+<p>上世纪80年代，身为学者的王沪宁就发表文章，主张中共搞权力集中，防止在现代化过程中出现重大不稳定和社会分化。他因此被高层发现，进入权力中心。                Ruth Fremson/The New York Times                上周，习近平访美期间出席在波音公司埃弗雷特工厂举办的一项活动时，王沪宁（右三）陪同在侧。王是习近平的重要幕僚之一。                20世纪80年代末的中国正处于变革时代。邓小平已经拉开了经济改革的帷幕，把中国的大门向世界敞开。党的领导层中，穿双排纽扣西服的新官员也已开始取代穿中山装的红军指挥员。虽然邓小平指定的继承人...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29xitroops/" target="nyt-mirror">记者手记：习近平意外宣布增加海外维和投入</a>
 </h2>
 <p>习近平在联合国发表讲话时宣布，中国将建立8000人联合国常驻维和部队，并为非洲联盟捐资1亿美元以建立应急机构。                Michael Appleton for The New York Times                周一，中国国家主席习近平在联合国大会上发表演讲。                本周一，习近平在联合国大会发表讲话时宣布，中国将为联合国的维和行动提供更多的资金和人员支持。这是他访美期间较为出人意料的一项表态。习近平说，中国计划建立一支8000人的联合国维和常备部队，并为非洲联盟(African Union)提供1亿美元资金，以建立危机应对快速反...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150928/cc28revalued/" target="nyt-mirror">微软的碳排放策略（英文）</a>
 </h2>
 <p>美国已有400多家企业自愿在内部实行碳排放税，主动应对未来环境政策。微软是这方面的佼佼者。（中文网欢迎读者试译本文。）摘要: 因美国逐渐收紧的碳排放法规及经济等层面的考虑，微软、迪士尼、壳牌等公司开始在各自公司内部征收碳税，并将这笔钱投资在绿色能源项目上。When Microsoft business unit managers calculate their profits or losses each quarter, they consider more than just sales and expenses. They also factor in the price of carb...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150926/c26prexy/" target="nyt-mirror">习奥会成果未达预期，分歧难消</a>
-</h2>
-<p>中美达成一致，将对网络攻击采取新举措，但奥巴马警告说仍可能制裁中国黑客。在南海、人权等其他议题上习近平均态度强硬。                Doug Mills/The New York Times                周五，在白宫的欢迎仪式上，奥巴马总统和习近平主席向孩子们致意。两位领导人随后进行了两个小时的会谈。                华盛顿——美国总统奥巴马和中国国家主席习近平，周五为遏制这两个世界最大经济体之间，日益加剧的网络攻击威胁，采取了第一步切实的努力，宣称两国政府将进行克制，不为了商业利益而利用电脑窃取知识产权。不过奥巴马仍然提出，如果中国猖獗的黑客行为...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
