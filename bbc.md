@@ -45,7 +45,7 @@
 </h2>
 <p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国航天局宣布，火星随季节隐现的深色条纹是液态水。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150929_coc_china_officers_new_policy" target="bbc-mirror">大家谈中国：让“太平官”不再太平</a>
 </h2>
