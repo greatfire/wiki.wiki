@@ -21,7 +21,7 @@
 </h2>
 <p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_xi_uk_visit" target="bbc-mirror">习近平10月20日起对英国进行国事访问</a>
 </h2>
