@@ -57,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马和俄罗斯总统普京在联合国大会上短暂握手，但两国领导人在叙利亚总统阿萨德是否应该下台的问题上有明显分歧。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_fifa_blatter_stay" target="bbc-mirror">国际足联主席布拉特坚称无罪继续留任</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国宇航局宣布，在火星表面发现了有液态水活动的“强有力”证据，而液态水是生命存在的必要条件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_china_xi_speech" target="bbc-mirror">习近平联大讲话宣布中国联合国和平发展基金</a>
 </h2>
