@@ -75,7 +75,7 @@
 </h2>
 <p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>日本拓殖大学教授下条正男调查中国清朝制作的《皇舆全览图》后，发表康熙年间清朝制作的这一《皇舆全览图》中，不含尖阁诸岛（中国称钓鱼岛）的论证。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150928_press_aiib_hk" target="bbc-mirror">英媒：香港示威一周年和上海自贸区两周年</a>
 </h2>
