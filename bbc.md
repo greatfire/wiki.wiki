@@ -21,7 +21,7 @@
 </h2>
 <p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国际足联主席布拉特重申自己从未有过任何违法或者不当的行为，他将继续留在国际足联主席的位置上直至明年2月选出新主席。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150928_sci_mars_liquid_water" target="bbc-mirror">美国宇航局：火星地表存在液态水</a>
 </h2>
