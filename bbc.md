@@ -21,7 +21,7 @@
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>古巴国务委员会主席劳尔·卡斯特罗在联合国大会发表讲话说，如果美国采取一系列措施，包括取消贸易禁运措施，古巴与美国的关系才可以正常化。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_syria_conflict_russia_is_air-strikes" target="bbc-mirror">叙利亚冲突：俄罗斯考虑对IS目标实施空袭</a>
 </h2>
