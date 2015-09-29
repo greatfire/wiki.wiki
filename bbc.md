@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
+</h2>
+<p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150929_fooc_pop_francis_usa" target="bbc-mirror">记者来鸿：大人物小轿车—教皇人见人爱？</a>
+</h2>
+<p>华盛顿，通常钱最有发言权。但是教皇怎么成了最抢手的大人物？他的话为什么还掷地有声？那辆小小菲亚特又说明什么问题？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马和俄罗斯总统普京在联合国大会上短暂握手，但两国领导人在叙利亚总统阿萨德是否应该下台的问题上有明显分歧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_fifa_blatter_stay" target="bbc-mirror">国际足联主席布拉特坚称无罪继续留任</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
 </h2>
 <p>今年的农历8月15，人们可以观测到几十年一遇的超级月亮，观赏超级月亮的最佳地点是在北美、南美、西非、中东和西欧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hk_occupy_one_year" target="bbc-mirror">香港“占中”一周年纪念集会平静中结束</a>
-</h2>
-<p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
-</h2>
-<p>中国非政府组织（NGO）益仁平在今年初就被中国当局勒令关闭。目前生活在纽约的该组织前负责人陆军在接受BBC采访时谈了对习近平拜访联合国的感受。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
