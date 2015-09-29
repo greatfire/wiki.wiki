@@ -21,7 +21,7 @@
 </h2>
 <p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>强烈台风“杜鹃”侵袭台湾，截至目前共造成2人死亡，324人受伤，近58万户电力受损。全台18县市周二停课停工。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
 </h2>
