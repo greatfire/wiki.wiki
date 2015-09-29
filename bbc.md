@@ -45,7 +45,7 @@
 </h2>
 <p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
 </h2>
