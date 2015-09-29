@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gf96?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平：中国将加大海外维和投入</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国国家主席习近平周一在联合国大会上宣布，中国将组建8000人的维和待命部队，参加联合国维和待命机制。</p>
+<p>
+这一消息的宣布正值中国努力显示负责任的大国形象之时，尽管在亚太地区，中国军事实力的增强以及在领土主权争议中咄咄逼人的姿态已经引起邻国担忧。</p>
+<p>
+上周五，在对华盛顿进行国事访问期间，习近平与美国总统奥巴马达成一致，两国将增加对维和使命的贡献。</p>
+<p>
+<b>中国将加强对联合国维和使命的参与</b></p>
+<p>
+在周一由奥巴马主持的一个联合国峰会上，包括习奥在内的大约50名国际首脑政要--其中超过三分之一来自欧洲--都许诺各自提供数千名军队和警察力量，安全装备以及培训力量参与联合国的维和使命。</p>
+<p>
+习近平还宣布，中国将在未来五年里为非盟提供1亿美元的军事援助，帮助其建立非洲常备军和快速反应部队。不过他没有透露更多的细节信息。</p>
+<p>
+在联合国总额为82亿美元的维和预算当中，美国支付的资金所占份额在28%以上。不过北京表示，中国为维和使命提供的人力超过安理会其它四个常任理事国（美、俄、英、法）。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747752/17915443" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17915443_404,00.jpg" alt="Symbolbild UN Mission Soldat" title="未来将有更多配戴蓝盔的中国军人出现在冲突危机地区"></a>
+<p>未来将有更多配戴蓝盔的中国军人出现在冲突危机地区</p>
+</div>
+<p>根据联合国八月份公布的数据，在联合国目前总人数超过10万6千人（包括士兵、警察和安全顾问）的维和部队中，中国派出的维和力量大概在3千人左右，在各国所占人数比例当中排名第九。</p>
+<p>
+中国平均派遣维和力量最多的地区是南苏丹，在那里中国扮演着越来越重要的外交角色，并且已经成为这个产油国的主要投资者之一。</p>
+<p>
+专家注意到，中国在过去几年中增派维和人员的行动，与其增强在海外执行军事使命能力的过程相并行。对联合国维和使命的参与可以给中国军队提供宝贵的后勤物流和实战操作经验。</p>
+<p>
+<b>中国要继续作发展中国家代言人</b></p>
+<p>
+不过，习近平仍然努力打消国际上对中国影响力日益增长的担忧。"中国将始终做世界和平的建设者，坚定走和平发展道路，无论国际形势如何变化，无论自身如何发展，中国永不称霸、永不扩张、永不谋求势力范围"，他在联合国大会的发言中强调。</p>
+<p>
+另据德新社报道，习近平还在讲话中呼吁建立更为公平的国际格局，赋予每个国家平等的发言权，不论贫富强弱："世界的前途命运必须由各国共同掌握。世界各国一律平等，不能以大压小、以强凌弱、以富欺贫。"作为安理会常任理事国，中国长期以来一直呼吁建立多边化的国际秩序。习近平也呼吁"奉行双赢、多赢、共赢的新理念，扔掉我赢你输、赢者通吃的旧思维"。</p>
+<p>
+不过，在谈到安全问题时，习近平虽指出"没有一个国家能凭一己之力谋求自身绝对安全，也没有一个国家可以从别国的动荡中收获稳定"，但他没有对目前存在的地区冲突如叙利亚问题直接发表评论。</p>
+<p>
+习近平还重申了中国作为"第三世界代言人"的角色，许诺中国将继续同广大发展中国家站在一起，坚定支持增加发展中国家特别是非洲国家在国际治理体系中的代表性和发言权。"中国在联合国的一票永远属于发展中国家"，他说。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
 </h2>
 <p>
@@ -78,7 +123,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gf52?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国最高人民法院原副院长被双开</a>
 </h2>
@@ -105,7 +150,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geze?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德去留与否 美俄总统观点分歧</a>
 </h2>
@@ -887,63 +932,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GeDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国轰炸叙利亚境内IS据点</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）自叙利亚内战爆发以来，法国战斗机首次对极端武装组织"伊斯兰国"（IS）在叙利亚的据点进行轰炸。法国总统府给出的理由是，当国家安全遭遇威胁时，法国就会出击。正在纽约出席联合国会议的法国总统奥朗德对记者表示，法国不排除在未来数周内再次进行空袭。</p>
-<p>
-与此同时，为打击"伊斯兰国"，伊拉克称将与叙利亚、俄罗斯和伊朗合作。伊拉克军方周六发表声明指出，鉴于莫斯科政府对俄罗斯极端分子参与伊斯兰国犯罪行动的担忧加剧，上述各国协议在情报和安全层面上采取联合行动。俄罗斯文传社引述莫斯科军方外交消息人士称，四国将在巴格达成立协调中心，并由各国官员轮流负责指挥工作。该名消息人士还表示，四国还可能在巴格达成立一组委员会，筹划军事行动并控制打击伊斯兰国的武装战斗。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%B5%9E%E6%88%90%E9%98%BF%E8%90%A8%E5%BE%B7%E5%8F%82%E4%B8%8E%E5%92%8C%E5%B9%B3%E8%B0%88%E5%88%A4/a-18742075" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔赞成阿萨德参与和平谈判？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联邦政府支持进行一个有阿萨德参与的“叙利亚内部的对话”。这听起来像是德国对叙利亚政策出现180度大转弯。然而，其他地区力量也必须加入这一进程。 (25.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%81%BF%E5%85%8D%E5%9C%A8%E5%8F%99%E6%93%A6%E6%9E%AA%E8%B5%B0%E7%81%AB-%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E6%80%A5%E8%AE%BF%E8%8E%AB%E6%96%AF%E7%A7%91/a-18729031" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">避免在叙擦枪走火 以色列总理急访莫斯科</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯不断加大在叙利亚军事存在的同时，内塔尼亚胡赶赴莫斯科会见普京，就避免双方军队发生意外摩擦达成共识。 (22.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E5%AA%92%E7%A7%B0%E5%B7%B2%E6%9C%891700%E5%90%8D%E4%BF%84%E5%86%9B%E5%A3%AB%E5%85%B5%E9%A9%BB%E6%89%8E%E5%8F%99%E5%88%A9%E4%BA%9A/a-18728399" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄媒称已有1700名俄军士兵驻扎叙利亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>绵延了四年之久的叙利亚内战仍在持续。而俄罗斯现在则开始增强其驻叙军事基地的兵力。有消息称，俄罗斯还将在今后两年内向叙利亚政府军出售12架战斗机。 (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-近几周来，俄罗斯加大了在叙利亚的军事部署，并在叙利亚塔尔图斯港（Tartus）设置物资技术支援战。塔尔图斯港距离叙利亚中部城市霍姆斯96公里，俄罗斯在当地设有该国在地中海唯一的海军基地。</p>
-<p>
-俄罗斯是叙利亚总统阿萨德的亲密盟友。俄罗斯总统普京周一将在纽约的联合国大会的一般性辩论上发表演说，届时普京很可能呼吁各国联合打击IS。俄罗斯至今不排除派遣军队前往叙利亚。据西方消息人士表示，俄罗斯已经在叙利亚西部设立了据点。西方国家对于俄罗斯的做法持怀疑态度，并批评莫斯科向阿萨德提供军事支援。</p>
-<p>
-俄罗斯外交部表示，俄罗斯也愿意加入美国领军的打击IS联盟，前提是叙利亚政府也被允许参与行动。根据联合国规定，任何在叙利亚的国际军事行动都必须获得联合国委任。</p>
-<p>
-伊拉克军队已从美国获得超过200亿美元的援助和训练资金，但迄今无法阻止伊斯兰国在其境内不断推进。</p>
-<p>
-通过与巴格达结盟，俄罗斯将在中东拥有更强大的影响力，进一步加剧华盛顿的担忧。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

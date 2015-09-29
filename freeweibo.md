@@ -54,7 +54,7 @@
 </h2>
 <p>//@清华郭28于华: //@老豆不炒熟22: //@伟荣V实说: //@惊醒的家奴6: [话筒]//@新树老枝2015: //@松间明月28: [话筒]//@5的代言: //@山寨检控官在福建://@冷眼看天下2830478733: 转发微博<br><br>RE: 非常佩服这样的教师！西安某高校女教师无眠给了罗援将军一闷棍。 现被停课。 http://t.cn/R2W6iAD<br><img src="http://ww3.sinaimg.cn/large/97e3520dgw1ewj4jo1guyj20hs0l8jtt.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892391725275340" target="freeweibo-mirror">SPAM *影*帝*赴中学，教授表演学！[哈哈][哈哈][哈…</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>SPAM 看样子这文章是真的打到公知的痛处了，他们必须群起进攻，不然傻逼粉丝们就会清醒了。//@薛定谔的Viviani:这不是机密，是人之常情。所谓天下攘攘为利而来，天下熙熙为利而动。[挖鼻]<br><br>RE: 环球时报泄露国家机密：中国外交靠金钱在混<br><img src="http://ww1.sinaimg.cn/large/b686ce1fgw1ewimedyetvj20c80kj0vh.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892343582835529" target="freeweibo-mirror">意识形态斗争，其实就是词汇和词汇的斗争，比如社会主义和资本主…</a>
 </h2>
