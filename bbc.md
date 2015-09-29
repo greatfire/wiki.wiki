@@ -69,13 +69,13 @@
 </h2>
 <p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_corruption_xi_xiaoming" target="bbc-mirror">中国原最高法副院长奚晓明被开除党籍</a>
 </h2>
 <p>中纪委监察部于周二（9月29日）宣布中国最高人民法院原副院长、党组成员奚晓明严重违纪正式立案审查；他曾在最高法院任职33年。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_xi_uk_visit" target="bbc-mirror">习近平10月20日起对英国进行国事访问</a>
 </h2>
