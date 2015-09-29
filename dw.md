@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟委员会周一宣布，作为首个非欧洲国家，中国将以汇入资金的形式参加欧盟不久前启动的促进投资项目。目前，一个由欧委会副主席卡泰宁（Jyrki Katainen）率领的欧盟代表团正在中国参加中欧高层经贸对话。卡泰宁表示："在欧洲投资目前是绝好的机会"。不过，他没有透露北京计划中的投资数额。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E5%8D%8E%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E8%AF%9F%E7%97%85%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E7%8E%AF%E5%A2%83/a-18700518" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在华欧盟商会诟病中国商务环境</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>增速放缓、改革延宕、贸易壁垒重重：对在华欧洲企业来说，麻烦日积。在华欧盟商会本年度报告显示，欧洲企业相信，往后局面会更严峻。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%8B%BF%E5%87%BA5%E4%BA%BF%E6%AC%A7%E5%85%83%E7%BB%99%E5%86%9C%E6%B0%91%E6%95%91%E6%80%A5/a-18699663" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟拿出5亿欧元给农民救急</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>农民们开着拖拉机到布鲁塞尔抗议看来是有效的：欧盟农业部长理事会决定提供5亿欧元的紧急救助资金，进一步开发海外市场，以改善农产品供过于求的局面。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E5%B3%B0%E4%BC%9A%E6%81%B0%E9%80%A2%E5%B8%8C%E8%85%8A%E5%8D%B1%E6%9C%BA/a-18550349" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中峰会恰逢希腊危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因希腊债务危机，欧中峰会的日程安排不得不作出调整，欧委会主席容克向来访的中国总理李克强致歉。李克强表示，愿与欧盟在大型基础设施项目上合作。 (29.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E8%AE%A1%E5%88%92%E4%BD%A0%E6%9C%8910%E4%BA%BF%E6%AC%A7%E5%85%83%E6%8A%95%E8%B5%84%E5%90%97/a-18291815" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“容克计划”：你有10亿欧元投资吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧委会主席容克想要将欧洲从“投资谷底”捞出来，然而他的此举要依仗的不是巨额税收，而是私人投资者的钱。这是一个颇具风险的计划。 (07.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+欧盟促进投资项目是一个以基金形式推出的计划，目标是在2017年前实现欧盟境内公共和私人领域总额为3150亿欧元的投资。欧盟希望借助这一大型工程推动经济发展，降低失业压力。今年年初，欧委会主席容克推出了欧洲经济增长方案，而促进投资项目则是容克方案的核心内容。按照容克的设想，促进投资基金的资金应该大部分来自私人领域。基金的投资方向可以是交通、能源、建设高速互联网网络、科研以及为中小企业投资。</p>
+<p>
+<b>中欧共同开发5</b><b>G</b><b>网络技术</b></p>
+<p>
+欧盟代表团在北京还同中方就开发第5代高速互联网移动网络的合作事宜达成共识。相关的合作备忘录要求签署合同双方承担义务，在开发5G技术移动网络的过程中信息公开，保证相互间的市场准入以及允许各自加入对方的5G联合会。欧盟委员会在"地平线2020"项目中计划向5G技术的研发投资7亿欧元。</p>
+<p>
+欧盟负责数字经济与社会的德国籍委员厄廷格（Günther Oettinger）代表欧盟签署了欧中开发5G技术的合作协定。他表示此举是5G成功的关键一步。代表中方签署协定的是中信部部长苗圩。</p>
+<p>
+欧盟在其网页上公布以上消息时写道，"今天达成的协议至关重要，因为中国很有可能成为5G技术的主要开发国之一，也是今后5G技术、产品和服务潜在的最大市场。中国还计划在为5G规定全球标准的过程中扮演主要角色。"</p>
+<p>
+不久前，欧盟同韩国和日本也分别签署了类似的协议。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gf52?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国最高人民法院原副院长被双开</a>
 </h2>
 <p>
@@ -876,29 +939,6 @@ rechts
 伊拉克军队已从美国获得超过200亿美元的援助和训练资金，但迄今无法阻止伊斯兰国在其境内不断推进。</p>
 <p>
 通过与巴格达结盟，俄罗斯将在中东拥有更强大的影响力，进一步加剧华盛顿的担忧。</p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GeM1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民船爱琴海倾覆 17人丧生</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据土耳其阿纳多卢通讯社本周日报道，一艘载有37人的木船在离开土耳其博德鲁姆半岛(Bodrum)不久倾覆。包括5名儿童在内的17名叙利亚人溺水身亡，另有20人被土耳其海岸警卫队救起。</p>
-<p>
-土耳其博德鲁姆半岛距离希腊科斯岛（Kos)只有4公里，许多逃离中东以及非洲的难民选择该路径前往欧洲。</p>
-<p>
-土耳其穆拉省省长奇切克表示，当局将对该事件的原因进行调查。</p>
-<p>
-据国际移民组织的统计，今年有超过35万移民和难民经土耳其抵达希腊，其中包括许多叙利亚人。</p>
-<p>
-穿越地中海</p>
-<p>
-意大利海岸警卫队周日报告，大约500名试图穿越地中海的移民获得营救。一名发言人表示，周日出现几次营救行动，参与营救的包括一艘医生无疆界组织的船只，一艘意大利海军舰艇，一只欧盟船只以及两支意大利海岸警卫队。</p>
-<p>
-今年已有50万移民试图穿越地中海，超过2800人途中丧生。</p>
 
 
 </p>
