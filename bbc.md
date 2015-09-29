@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_us_china_cyber" target="bbc-mirror">美情报总监：对中美网络协议前景不乐观</a>
+</h2>
+<p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_china_gdp_2015_second_half" target="bbc-mirror">中国社科院预测中国下半年经济增速跌至6.9%</a>
 </h2>
 <p>中国社科院财经战略研究院最新研究报告认为，三季度中国GDP预计增长6.9%左右，四季度中国经济有从“主动调整”变为“惯性下滑”的风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_corruption_xi_xiaoming" target="bbc-mirror">中国原最高法副院长奚晓明被开除党籍</a>
-</h2>
-<p>中纪委监察部于周二（9月29日）宣布中国最高人民法院原副院长、党组成员奚晓明严重违纪正式立案审查；他曾在最高法院任职33年。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
