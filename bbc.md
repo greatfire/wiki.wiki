@@ -21,7 +21,7 @@
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150929_fooc_pop_francis_usa" target="bbc-mirror">记者来鸿：大人物小轿车—教皇人见人爱？</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>这是时隔十年中国国家元首对英国进行的国事访问。今年是中英全面战略伙伴关系的第二个十年开始，英国首相卡梅伦称之为中英关系发展的“黄金年”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_raul-castro_us_trade_embargo" target="bbc-mirror">劳尔·卡斯特罗呼吁美国取消贸易禁运</a>
 </h2>

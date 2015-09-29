@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GfE8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人财来承建 埃塞轻轨初体验</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在埃塞尔比亚首都亚的斯亚贝巴一处售票处，人们排着长龙耐性地等待。他们都想亲身体验一下轻轨。37岁的男子塔雅（Taye Worku ）接受采访时表示："我刚刚买了一辆汽车，但是我一定得做一次轻轨。"站台的人们雀跃而期待。他补充表示"每个人都想试着乘坐一次。"</p>
+<p>
+该轻轨项目是中国资助和承建的，它是地铁和现代有轨电车的综合体，贯穿这个大约400万人口城市的南北。这是撒哈拉以南地区近50个国家中首次出现这种形式的全电动轻轨。路线总程17公里，一共有22站。坐车的人很多，塔雅说，这是埃塞俄比亚发展进程的一座"里程碑"。</p>
+<p>
+对于当地居民来说，这是替代常用中巴的一个价格优廉的选择。单程票价合0,25欧元，这只是公交车价的约三分之一。一位接受采访的乘客表示："我们也可以乘坐中巴，但是我们都想体验一下轻轨。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18748064/18748119" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18748119_401,00.jpg" alt="Addis Abeba Äthiopien Bahn Straßenbahn Haltestelle " title="亚的斯亚贝巴轻轨贯穿城市南北"></a>
+<p>亚的斯亚贝巴轻轨贯穿城市南北</p>
+</div>
+<p>埃塞俄比亚曾长久以来被认为是世界上的贫穷国家。上个世纪80年代的一场饥荒夺去了数以十万计的生命。而今，这个东非国家希望打造经济中心的的形象。三年内，中国完成了造价约4.75亿美元的有轨电车项目。85%的资金由中国进出口银行提供。这只是中国出资建设的项目之一。轻轨司机都来自中国，5年后中方才会完全将项目交付给埃塞俄比亚。</p>
+<p>
+咨询公司Verisk Maplecroft的非洲分析专家戈登（Emma Gordon）认为，选择中国这个合作伙伴符合埃塞俄比亚政府的思维逻辑："中国对埃塞俄比亚国家主导的经济并不提出质疑，并且中国人以完成工程速度快而著称。"她还补充表示，不过，这种做法也会让埃塞俄比亚面临着国债上升的危险，另外，急需实行的经济改革可能也会因为这些大型项目而被忽视。她还指出："中国人习惯自带建材人工，这样做，当地的劳工市场不能获益，当地的工业也没有得到扶持。"</p>
+<p>
+埃塞俄比亚政府承诺，这条轻轨车线可以改善当地人的生活质量且缓解首都的交通拥堵。此外政府还计划再建轻轨，希望能贯穿城市的东西地区。不过这个计划的实施缺少足够的电力。轻轨交通项目负责人巴海路（Behailu Sintayehua）表示："给轻轨提供足够的电力是一个巨大的挑战，因为这个难题，通车时间延后了数个月。"</p>
+<p>
+埃塞俄比亚要修建大坝以解决这个问题。该国与苏丹边境的青尼罗河上目前正在修建"复兴大坝"，他是非洲最大规模的大坝。</p>
+<p>
+不过埃塞民众目前还是常常要面临临时停电的现象。不过当局保证，轻轨不会遭遇断电，就算全市停电，电车还会保证正常运行。它与国家网络相连，并且储备了电能。</p>
+<p>
+埃塞现政府自1991年执掌政权至今。没有实际上的反对党。有人权人士批评表示，该国的异议人士遭到迫害，并且缺少言论自由。不过至少国家主导的经济出现增长，国际货币基金组织（IWF）估计今年该国的经济增长率约为8%。</p>
+<p>
+中国将继续帮助埃塞扩大基础设施建设，包括建设高速公路和铁路项目。尽管计划雄伟，不过尤其是农村地区依然贫困。联合国警告指出，仅今年，大约450万埃塞人需要粮食援助。联合国的人类发展指数（Human Development Index)中，埃塞俄比亚在一共187个国家中排名十分靠后，排在第173位。</p>
+<p>
+埃塞人民对轻轨的建成表示高兴，并认为这是进步的一个标志。体验了轻轨的塔雅表示，他以后不会常开车了，他说："几年前，人们还完全不能想象埃塞俄比亚能够出现这样的一个项目。"</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GfAQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗军队向昆都士展开反攻</a>
 </h2>
 <p>
@@ -869,81 +906,6 @@ rechts
 <b>旧手机里的信息该怎么处理？</b></p>
 <p>
 所有智能手机上的个人隐私信息，比如电话簿、社交网络上的个人信息、网银登陆信息以及视频和图片都应该小心删除。手机上也有这个功能，叫做："抹掉所有内容并恢复出厂设置"。还需重视的是，要移除外置储存卡或者用特殊的软件把里面的内容删掉。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GeV1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国8月工业企业利润同比大跌8.8%</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国统计术语中所谓"规模以上企业"指年盈利超过2000万元人民币的工业企业。中国官方通讯社新华社引述统计局数字称，今年8月，该类型企业总利润为4480亿元，同比下跌8.8%，而7月的相应数据仅为2.9%。</p>
-<p>
-《华尔街日报》中文网页引述彭博社数据称，这是中国政府自2011年10月开始发布月度数据以来的最大降幅。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国财新PMI初值降至6年半最低</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据《财新》本周三（9月23日）公布的预估，中国9月份制造业采购经理指数初值报47，低于市场先前预测的47.5。这也是2009年3月以来的最低值。 (23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E8%A1%A8%E7%8E%B0%E6%8E%92%E8%A1%8C%E6%A6%9C-%E6%88%90%E9%83%BD%E5%A5%BD%E8%BF%87%E5%8C%97%E4%B8%8A%E5%B9%BF/a-18718782" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">经济表现排行榜 成都好过北上广</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国一智库的最新研究表明，中国经济表现最佳的不是北上广，而是天府之国—成都。报告还指出，所有表现出色的城市都有共通之处。网民中有人为家乡入选而高兴，也有人提出质疑。 (19.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E5%B7%B4%E4%B8%8A%E5%B8%82%E4%B8%80%E5%91%A8%E5%B9%B4%E5%9C%A8%E8%BD%AC%E5%9E%8B%E4%B8%AD%E8%BF%B7%E5%A4%B1/a-18720802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“巴巴”上市一周年：在转型中迷失？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>阿里巴巴创纪录的上市行动已经过去一年。在这段时间里，这家以电商业务起家的公司努力转型，大力将触角伸及各个领域，但投资收益却表现平平。如今，公司股票跌入低谷，投资者对公司未来的期待不一。 (17.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/8%E6%9C%88%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E6%95%B0%E5%AD%97%E5%8F%91%E5%B8%83-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%BB%A7%E7%BB%AD%E8%BD%AC%E5%86%B7/a-18711718" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">8月宏观经济数字发布 中国经济继续转冷</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>7%是中国政府为今年制订的经济增长目标。而国家统计局周日公布的一系列宏观经济数字显示，中国经济在继续转冷。分析人士担心，今年第三季度的经济增长率可能会跌破7%，进一步加剧了外界对中国经济硬着陆的担心。 (13.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93%E6%98%AF%E5%8D%B0%E5%BA%A6%E7%9A%84%E6%9C%BA%E9%81%87/a-18710561" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济放缓是印度的机遇？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国经济近来下滑致使人们重新评估全球经济的增长态势。有分析人士指出印度可因中国经济放缓而受益。但印度能成为全球下一个增长引擎吗？ (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>利润下降行业中，降幅最大的是采矿业。该行业今年8月实现利润总额1901.5亿元，同比下降高达57.3%。其中，煤炭开采和洗选业下降64.9%，石油和天然气开采业下降67.3%，非金属矿物制品业下降8%，黑色金属冶炼和压延加工业下降51.6%，</p>
-<p>
-<b>股市和汇率打压企业利润</b></p>
-<p>
-中国国家统计局工业司何平博士在该局官方网站上<a href="http://www.stats.gov.cn/tjsj/sjjd/201509/t20150928_1250504.html">发表文章</a>，对 8月份中国工业企业利润降幅扩大的主要原因作出解读。按照他的分析，造成这一现象的主要原因包括成本上升幅度快于销售以及价格降幅扩大。此外，股市下跌，造成投资收益对盈利的拉动作用明显减弱;而人民币汇率波动也对中国工业企业利润造成了负面影响。最后，何平也指出，石油、汽车和化工等行业利润下滑明显。</p>
-<p>
-而上周三（9月23日），中国"财新传媒"公布"财新中国制造业采购经理人指数(PMI)预览"，
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%B4%A2%E6%96%B0pmi%E5%88%9D%E5%80%BC%E9%99%8D%E8%87%B36%E5%B9%B4%E5%8D%8A%E6%9C%80%E4%BD%8E/a-18731160">9月PMI初值数据降至47</a>
-，为2009年3月以来最低位，当时为44.8。该指数已连续七个月处于荣枯线下方。上月终值为47.3。</p>
-<p>
-一般认为，该指数50以上显示采购经理对前景积极看好，而50以下则被视为对市场走向持有负面预期。</p>
-<p>
-分析人士认为，由于投资增长低迷、出口萎缩，要实现2015年经济增长率达到7%的目标，中国政府面临严峻考验。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
