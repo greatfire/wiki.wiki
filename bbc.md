@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
+</h2>
+<p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_li_ka_shing_responess" target="bbc-mirror">李嘉诚罕见回应中国官媒“撤资”批评</a>
 </h2>
 <p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_london_fashion_chinese_designer" target="bbc-mirror">特写：伦敦设计展上的中国面孔</a>
 </h2>
 <p>2015年伦敦室内设计及家居展在奥林匹亚展览中心落幕。在“中国制造”向“中国设计”转型的阶段，让我们一起去认识一下本次展会上的中国设计师们。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_super_moon" target="bbc-mirror">视频：几十年一遇的超级月亮</a>
-</h2>
-<p>今年的农历8月15，人们可以观测到几十年一遇的超级月亮，观赏超级月亮的最佳地点是在北美、南美、西非、中东和西欧。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
