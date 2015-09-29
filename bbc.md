@@ -21,7 +21,7 @@
 </h2>
 <p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>古巴国务委员会主席劳尔·卡斯特罗在联合国大会发表讲话说，如果美国采取一系列措施，包括取消贸易禁运措施，古巴与美国的关系才可以正常化。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_syria_conflict_russia_is_air-strikes" target="bbc-mirror">叙利亚冲突：俄罗斯考虑对IS目标实施空袭</a>
 </h2>
