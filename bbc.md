@@ -99,7 +99,7 @@
 </h2>
 <p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
 </h2>
