@@ -21,7 +21,7 @@
 </h2>
 <p>华人首富李嘉诚9月29日罕见地发表声明，不点名回应日前中国官媒的发文批评，表示，“文章的文理扭曲，语调令人不寒而栗，深感遗憾。”</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_taiwan_typhoon" target="bbc-mirror">视频：台湾遭受强台风“杜鹃”侵袭</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中秋刚过，为了过只有短短两天的假期，香港人消耗了多少月饼？又制造了多少垃圾？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_typhoon_dujuan" target="bbc-mirror">强台风杜鹃袭台：北部连续两日停课停工</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>俄罗斯总统普京表示，俄罗斯正考虑是否效仿美国和盟国，对“伊斯兰国”（IS）目标实施空袭。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_un_obama_putin" target="bbc-mirror">联合国大会：叙利亚问题凸显美俄分歧</a>
 </h2>

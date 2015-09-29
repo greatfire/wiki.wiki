@@ -44,13 +44,13 @@
 </h2>
 <p>市场上已有超过100家达到十亿美元级的初创企业，分析公司CB Insights列出了下一批可能加入“独角兽俱乐部”的公司名单，包括多家来自中国和印度的企业。                Jason Henry for The New York Times                戴着变形金刚头盔的基尔特·麦克马斯特和史蒂夫·康迪克（右）来自软件制造商Cyanogen公司。这家公司被列入10亿美元企业的行列。                                    Jason Henry for The New York Times                    软...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本空房率攀升，频现“鬼屋”</a>
 </h2>
 <p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。                Kentaro Takahashi for The New York Times                横须贺地区，遭废弃房屋的门前杂草丛生。                                    Kentaro Takahashi for The New York Times                    防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                               ...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150820/c20defector/" target="nyt-mirror">脱北者的自白：饿死也要回朝鲜</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>谷歌将向校园免费推出虚拟现实软件Expeditions，学生们在课堂内可体验各地的立体景观。（中文网欢迎读者试译本文。）摘要：周一，谷歌计划将面向校园推出免费的户外仿真软件系统Expeditions。这款由谷歌纸板模具和智能手机组成的系统，可以让学生们在课堂内便能体验世界各地的立体景观。As part of a class last year on “Romeo and Juliet,” Jennie Choi, an English teacher at Mariano Azuela Elementary School in Chicago, took her sixth-grade stu...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29response/" target="nyt-mirror">记者手记：20年后，希拉里再次激怒中国</a>
 </h2>
@@ -87,6 +87,12 @@
 <p>《狼的自由》纪录了一年前香港街头争取民主权利的“雨伞运动”，同时探讨全球兴起的“非自由民主”和民众的反抗。一年前，香港警察向要求民主的示威人群施放催泪瓦斯，引发大规模的静坐抗议运动，占据市中心相当一部分地方长达两个多月。这场运动在世界各地受到了媒体的广泛关注，也震动了北京的中共领导人。因抗议者使用雨伞抵御催泪瓦斯和胡椒喷雾而得名的“雨伞运动”，如今已经载入史册，它的意义与历史地位，将留由学者和电影人慢慢去领会。定于明年上映的纪录片《狼的自由》(Freedom for the Wolf)将学术研究和电影摄制合为一体。片中将香港的抗议活动，呈现为全球反对“非自由之民主”(illiberal dem...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29sino-umbrella/" target="nyt-mirror">“雨伞运动”一周年：香港何去何从？</a>
+</h2>
+<p>抗议者争取真普选和要求梁振英下台的诉求均未实现；经济增长和商业环境未受过多负面影响；多名学生领袖遭指控；民主前途未明。                    Adam Ferguson for The New York Times                    2014年10月1日，一名抗议者举着印有香港行政长官梁振英照片的横幅。抗议者的要求之一就是让梁振英下台。                                        Lam Yik Fei for The New York Times                    2015年3月，雨伞运动开始六个月、抗...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150929/c29china/" target="nyt-mirror">中国年轻人崇尚美式文化，却怀有政治敌意</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150928/c28edheng/" target="nyt-mirror">美国欢迎尊贵的客人</a>
 </h2>
 <p>山姆大叔热情地欢迎贵客——美国迎来两位重量级人物：中国国家主席习近平和教皇方济各访美时间重叠。究竟谁抢了谁的风头？山姆大叔热情地欢迎贵客。相关文章:中国经济给习近平访美添堵？中国经济往下走？纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150928/c28xi/" target="nyt-mirror">习近平联合国大会讲话谈什么？</a>
-</h2>
-<p>习近平定于周一在联合国讲话，对他而言，最重要的是赢得尊重。他希望外界尊重中国是全球第二大经济体，而且正在赶超美国。中国国家主席习近平定于本周一在联合国大会上发言。他想向各国领导人传达怎样的讯息，他们又会如何看待这些讯息？《纽约时报》驻北京记者裴若思(Jane Perlez)对此进行了探讨。对习近平而言，最重要的就是赢得人们对中国的尊重，这比其他任何事情都重要。他希望外界尊重中国是全球第二大经济体，而且正在赶超美国。有些国家的领导人将会很乐于看到他。另一些人则不然。中国为联合国维和部队贡献了最多的人力，有些人会认为它是国际社会负责任的成员。另一些人则会感到愤慨，认为中国没有为国际人道主义事业做出...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
