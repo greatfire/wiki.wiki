@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_labour_conferenece" target="bbc-mirror">英工党年会 影子财相演讲反对财政紧缩</a>
 </h2>
