@@ -45,7 +45,7 @@
 </h2>
 <p>世界台商联合总会纪律委员会作出裁决，将现任英国台商会会长董淑贞停权一年，并要求口头道歉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_un_speech" target="bbc-mirror">奥巴马联大辩论指责俄罗斯兼并克里米亚</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>英国《卫报》回顾了一年前发生在香港的“雨伞运动”，并且分析了这次运动的持续性影响。《金融时报》报道说，中国上海自贸区正在迎来两周年纪念日，但目前不存在什么值得庆祝的事情。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_vw_germany_investigation" target="bbc-mirror">德国检察官对VW前执行长展开刑事调查</a>
 </h2>
 <p>德国VW集团（大众汽车、福斯汽车）总部附近的检察官说，收到了报案，并已经对该集团前执行长展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150928_china_malaysia_meeting" target="bbc-mirror">马来西亚代外长约见中国大使逾两小时</a>
 </h2>
