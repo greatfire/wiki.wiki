@@ -45,7 +45,7 @@
 </h2>
 <p>古巴国务委员会主席劳尔·卡斯特罗在联合国大会发表讲话说，如果美国采取一系列措施，包括取消贸易禁运措施，古巴与美国的关系才可以正常化。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_syria_conflict_russia_is_air-strikes" target="bbc-mirror">叙利亚冲突：俄罗斯考虑对IS目标实施空袭</a>
 </h2>
