@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平在联大讲话中强调战后成立联合国的和平贡献，并宣布中国将出资10亿美元支持联合国的和平发展基金。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150928_labour_conferenece" target="bbc-mirror">英工党年会 影子财相演讲反对财政紧缩</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>今年的农历8月15，人们可以观测到几十年一遇的超级月亮，观赏超级月亮的最佳地点是在北美、南美、西非、中东和西欧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150928_hk_occupy_one_year" target="bbc-mirror">香港“占中”一周年纪念集会平静中结束</a>
 </h2>
 <p>香港“占中”一周年纪念集会已经在香港当地时间晚上7点左右结束，参与者并没有与在场戒备的警方发生任何冲突。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150928_vid_china_un_xi_ngo" target="bbc-mirror">视频：“NGO人员更具被无端抓捕风险”</a>
 </h2>

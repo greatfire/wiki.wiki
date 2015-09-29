@@ -66,7 +66,7 @@
 </h2>
 <p>SPAM 开始表演了<br><img src="http://ww1.sinaimg.cn/large/7240da40jw1ewiiqudlvmj20hs0vk0wb.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892150091479131" target="freeweibo-mirror">//@98年记: 这次说实话了。//@柔骨冰心: 真是丢人现…</a>
 </h2>
