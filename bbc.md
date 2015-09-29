@@ -21,7 +21,7 @@
 </h2>
 <p>强台风“杜鹃”侵袭台湾，造成严重伤亡。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/09/150929_hkreview_hk_mooncakes" target="bbc-mirror">香港观察：可怕的节日废物</a>
 </h2>
