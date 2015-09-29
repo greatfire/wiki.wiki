@@ -33,7 +33,7 @@
 </h2>
 <p>阿富汗军队在塔利班武装占领昆都士市的一天后发动反攻。警方说，已打死80多个武装分子，但消息无法得到独立方面的证实。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_us_china_cyber" target="bbc-mirror">美情报总监：对中美网络协议前景不乐观</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>只有加大对不作为领导干部的问责力度，才能遏制为官不为的歪风蔓延。惩治干部不作为要下“猛药”，让“太平官”不能再太平。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
 </h2>
