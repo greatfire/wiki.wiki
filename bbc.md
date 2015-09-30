@@ -111,7 +111,7 @@
 </h2>
 <p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150930_china_watch_un_roles" target="bbc-mirror">透视中国：中国在联合国内部施加影响力</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150930_viewpoint_china_us" target="bbc-mirror">观点：国外瞎忙，不如回家补网</a>
 </h2>
