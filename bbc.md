@@ -51,7 +51,7 @@
 </h2>
 <p>日本多个主流传媒周三（9月30日）报道，两名日本人在中国涉嫌间谍行为被中国当局以《反间谍法》等刑法逮捕。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_skorea_nkorea_park-geun-hye" target="bbc-mirror">韩国总统朴槿惠在联大演说引朝鲜不满</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>越南国家主席张晋创指责中国在南沙填海造陆违反国际法，中国外交部发言人表示，中方在南沙驻守岛礁建设“合情、合理、合法”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150929_brazil_coach" target="bbc-mirror">巴西一足球裁判场上不亮红牌亮手枪</a>
 </h2>

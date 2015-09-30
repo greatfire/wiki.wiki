@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gfqy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江异议人士涉嫌“颠覆国家政权”案庭审结束</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）遭禁的中国民主党成员、异议人士陈树庆和吕耿松被控"颠覆国家政权罪"案当地时间本周二（9月29日）在浙江省会杭州市中级法院开庭审理结束，择日宣判。</p>
+<p>
+陈树庆的辩护律师付永刚在庭审结束后表示，根据中国刑法，被告面临最高无期徒刑。</p>
+<p>
+庭审中，陈树庆和吕耿松均申辩无罪。付永刚指出，对两人的指控均基于他们的中国民主党成员身份。受到禁止的中国民主党呼吁政治改革。</p>
+<p>
+这位辩护律师对法新社表示，检方的证据不足以证明被告违反了法律。他指出，两名被告只是想为改善普通人的生活和国家而努力。</p>
+<p>
+据"中国人权"网站报道，参加了旁听的两名被告的家属表示，律师和两名被告本人在庭审中都作了有力的无罪辩护。律师着重于法律和证据，指出，从二者看，都不构成犯罪；陈树庆强调，宣扬民主无罪，自己的所有言行均在宪法保障之内，其中包括公民的思想、言论、结社的自由。吕耿松辩护有力，但在辩护书读到约四分之三时，被法官截断。</p>
+<p>
+据"自由亚洲电台"报道，数十名被告的支持者受到阻碍，无法进入法院旁听，而只能在警察组成的纠察线外聚集。</p>
+<p>
+近年来，中共政权强化了对持不同政见的知识分子、律师和维权人士的打压，逮捕并拘押了数十人。</p>
+<p>
+陈树庆现年51岁，是中国民主党浙江筹委会成员。曾参加"八九"民运。从1998年起，多次遭当局拘押，并于2007年以"煽动颠覆国家政权罪"获刑4年。出狱后，继续受到当局监控，尤其在"两会"期间，他都会遭到当局的24小时监视。去年9月，他又一次被"国保"带走，去年10月，被正式批捕。</p>
+<p>
+现年58岁的吕耿松也是中国民主党浙江筹委会成员。因支持民主运动，他于1993年被开除公职；1998年，因参与组建中国民主党一度被捕；2008年，因在网上发表批评当局的文章，以"煽动颠覆国家政权罪"被判刑4年。去年7月，他被"国保"从家中带走，去年8月，被正式批捕。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gfn4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李嘉诚回应抨击：文理扭曲，语调令人不寒而栗</a>
 </h2>
 <p>
@@ -802,117 +828,6 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 文章在结尾处写道："中国也会面临同样的问题，该国未来全国碳排放交易体系中的企业是否会遵守规定，违规是否会受到惩罚。中国普遍存在的腐败现象不禁让人对此持怀疑态度。当然，从市场经济的角度出发减少温室气体排放确实是迈向正确方向的一步。这一点也不应该被各种消极的评价淹没。"</p>
 <p>
 <em>[摘编自其他媒体的内容，不代表德国之声的观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GeoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：北京还嫌香港不够热闹？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港"占中"运动一周年，其成败及影响成为舆论焦点。很多人看到，运动落幕之后，社会更加分裂。泛民派与建制派互为水火，而泛民派内部也割袍断席。可怕之处并不在意见分歧，而是不同意见者缺乏政治合作的机制。从香港的前景看，目前比任何时候都更需要真普选。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E4%B8%80%E5%B9%B4%E5%90%8E-%E9%9B%86%E4%BC%9A%E8%80%85%E9%87%8D%E8%BF%94%E6%97%A7%E5%9C%B0/a-18745085" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"占中"一年后 集会者重返旧地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据多家香港媒体报道，"占中"运动一周年之际，多个泛民以及伞后组织在本周一举行纪念活动。警方这两日的戒备亦明显增强，立法会、政府总部等地均有警员驻守。 (28.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%B2%E5%A7%90%E5%A6%B9%E6%9B%BE%E5%9B%A0%E5%8D%A0%E4%B8%AD%E5%8F%8D%E7%9B%AE-%E4%B8%80%E5%B9%B4%E5%90%8E%E5%BF%83%E7%BB%93%E4%BB%8D%E6%9C%AA%E8%A7%A3%E5%BC%80/a-18744190" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亲姐妹曾因占中反目, 一年后心结仍未解开</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>占中期间, 王然走得很前。她十分同情学生, 七十天多都在占领区内留守, 帮助及支持学生们。她的心里火热, 然而一回到家, 火苗却不断被反对佔中的姐姐大拨冷水。 (27.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9B%A8%E4%BC%9E%E8%BF%90%E5%8A%A8%E4%B8%80%E5%91%A8%E5%B9%B4-%E9%A6%99%E6%B8%AF%E4%BA%BA%E6%80%8E%E4%B9%88%E7%9C%8B/a-18742426" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">雨伞运动一周年 香港人怎么看？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年的雨伞运动给当今的香港社会打上了深深的烙印。乐观的人看到了这个城市新一代民主精神的觉醒；更多人则为运动偃旗息鼓以及社会的断裂分化而落寞、扼腕。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8E%86%E5%8F%B2%E5%8C%85%E8%A2%B1%E4%B8%8E%E5%8E%86%E5%8F%B2%E6%9C%BA%E9%81%87/a-18744240" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：历史包袱与历史机遇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“去殖”、“外来政权”与“三权分立”在香港成为焦点话题，台湾《自由时报》社论认为，台湾将迎来新的历史机遇。 (27.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港大副校长任命再起波澜 多方要求捍卫学术自由</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港大学学生日前警告称，香港的学术自由正在受侵蚀。学生们认为，校委会拖延任命陈文敏为副校长是出于政治动机。陈文敏曾多次抨击港府破坏法治基础，并在占中运动期间为“公民提名”的法理基础正名。 (29.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E5%B0%B1%E9%A6%99%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%AD%8C%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18707319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联就香港球迷嘘中国国歌展开调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最近部分香港球迷在奏国歌期间吹哨起哄的行为有可能让香港足球总会承受严厉的惩罚。国际足联表示，已经就此展开调查。如果球迷的行为是政治示威，香港足球受罚就在所难免。 (10.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-遗憾的是，港人利益乃至香港社会秩序，并不是北京政权关心的重点。很多香港人想不明白，北京明明承诺了"一国两制"，为什么要蛮横地阻止"那一制"的发展？其实，只要换位思考一下就能理解：北京为什么要信守承诺？因为道义吗？如果道义那么重要，中共早已经不存在了。问题在除了道义之外的理由是什么？不允许真普选，北京的代价有多大？或者说，跟压制香港民主相比，那一种选择更有利于它的统治？</p>
-<p>
-<b>"一国两制"如何去殖？</b></p>
-<p>
-"六四"镇压之后，直到今天，相关话题高度敏感，中共官员及宣传系统总是避而不谈，恨不得历史失忆，只有自认为掌握了新的阐释理论的《环球时报》敢于尝试。"占中"运动的待遇很不一样，中共官员及学者似乎还嫌不够热闹，一再挑衅。周年纪念前夕，中联办主任张晓明抛出"三权不分立"论，前官员陈佐洱及"北京来的学者"强世功则声称香港"去殖民化"不够，均引发舆论反弹。</p>
-<p>
-"一国两制"是邓小平的创见，被中共视为政治智慧一再赞颂。这个设计本身就意味着不会完全"去殖民化" ，而是要保留殖民者英国留下的制度。那个承诺保留、被称为"资本主义"的制度落实到政治上是什么呢？就是权力分设，互相制衡，而不是在黑幕之后养育成群结队的"大老虎"，权斗需要时挑几只来打打的"这一制"。</p>
-<p>
-正如有学者指出，强世功关于英国殖民的论述前后矛盾，一会儿称"行政吸纳政治"掩盖了殖民真相，一会儿又称英国一开始就无意于殖民，其着重于行政管理的做法值得借鉴。之所以这样颠三倒四，是因为他早就知道，越来越多的香港人认为：中共也是一种殖民政权，而且"新不如旧"。</p>
-<p>
-这些来自北京的声音用意原本不在学理，而是刺激舆论。为什么不是尽量回避呢？因为"占中"虽然让北京难堪，却并没有让它感到多痛。而且它了解事态，不会再来一次；即便再来一次，那又如何？再说，香港风平浪静并非它所欲求，纷争乱相正中其下怀。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18746477/18616011" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18616011_404,00.jpg" alt="Hongkong Universität - Johannes Chan Man-mun" title="陈文敏教授是否能被任命为香港大学副校长？持续了数月的风波仍未平。"></a>
-<p>陈文敏教授是否能被任命为香港大学副校长？持续了数月的风波仍未平。</p>
-</div> <p>
-<b>为什么北京无动于衷？</b></p>
-<p>
-去年运动进行期间，人们在讨论驻港部队动向时，我就指出，中共不会派军镇压，不是香港人和平理性让它克制，而是没有必要。香港人餐风露宿，付出了极大的代价，而北京泰然若素，毫无影响，它为什么要浪费军力和子弹？反倒是几个在网络上声援"占中"的内地人，让当局如临大敌，迅速抓捕，有的关押至今。并不是抓捕他们更方便，而是对政权稳定来说更有必要。</p>
-<p>
-我并不是在否定"占中"运动的成就。面对独裁强权，站出来勇敢说不，本身就一种收获。"占中"之后，"中国式选举"未能在香港推行，
-<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907">港大副校长任命风波</a>
-难平，甚至
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E5%B0%B1%E9%A6%99%E6%B8%AF%E7%90%83%E8%BF%B7%E5%98%98%E4%B8%AD%E5%9B%BD%E5%9B%BD%E6%AD%8C%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18707319">一场球赛之后舆论狂欢</a>
-，都能看到这场运动的影响。</p>
-<p>
-"占中"运动最主要的成绩，是让更多人看清中共实质，与它共建民主是黄粱美梦，"一国两制"是一个美丽的谎言--就算它曾经真心实意，那也不能指望靠专制者的良心，而是要检讨到底有什么机制来兑现承诺。</p>
-<p>
-运动的直接后果，是很多香港人离内地越来越远。距离最远的是那些言辞激烈的本土派，他们展开"香港城邦"论或者"香港民族"论。不过，即便这些论述成立，对于中共来说，也不过是在五十多个少数民族中再添加一个而已。除非提出独立的具体主张，否则这些论述仍然是在乞望兑现"一国两制"承诺的框架之内。跟台湾不同的是，香港"主权回归"是政治现实，未有宏图大略，独立谈何容易？因此，"港独"成了北京当局乐意使用的一顶帽子。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18746477/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div> <p>
-另一条道路就是继续在现有权力结构中贴身肉搏。仅仅是在港内立法会抗争还不够，还要在能够影响北京政权的地方下功夫，包括特首选举、港区人大代表选举以及支持内地人权抗争等等。否则，仅仅划分界限，远距离说不，驱赶内地游客，更像是一种回避冲突的选择。</p>
-<p>
-<i>[德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。]</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
