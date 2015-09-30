@@ -27,7 +27,7 @@
 </h2>
 <p>中国有关当局指中国中车（CRRC）与加拿大庞巴迪公司在未得到许可的情况下即启动了合作项目，违反了中国反垄断法。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_macau_estate_developer_arrest" target="bbc-mirror">澳门地产商吴立胜助理在美国保释被撤回</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>阿富汗军队在塔利班武装占领昆都士市的一天后发动反攻。警方说，已打死80多个武装分子，但消息无法得到独立方面的证实。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_us_china_cyber" target="bbc-mirror">美情报总监：对中美网络协议前景不乐观</a>
 </h2>
