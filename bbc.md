@@ -21,7 +21,7 @@
 </h2>
 <p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_bombardier_joint_fine" target="bbc-mirror">中国中车与庞巴迪合作项目被罚款15万</a>
 </h2>
