@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
 </h2>
