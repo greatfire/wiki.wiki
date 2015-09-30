@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_elsie_leung" target="bbc-mirror">香港基本法委员会官员称香港三权“配合制衡”</a>
+</h2>
+<p>香港基本法委员会副主任梁爱诗在接受香港媒体访问时表示，香港“没有绝对的三权分立”，而中央政府与泛民主派人士的沟通大门一直打开。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
 </h2>
 <p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150929_uk_labour_conference" target="bbc-mirror">英国工党新领袖主张推行“更仁慈的政治”</a>
 </h2>
 <p>根据按惯例向外界透露的讲话内容，工党新领袖科尔宾将在工党年会讲话中努力消除人们对他的疑虑，强调自己的理念同绝大多数英国人是一致的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150929_coc_china_officers_new_policy" target="bbc-mirror">大家谈中国：让“太平官”不再太平</a>
-</h2>
-<p>只有加大对不作为领导干部的问责力度，才能遏制为官不为的歪风蔓延。惩治干部不作为要下“猛药”，让“太平官”不能再太平。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
