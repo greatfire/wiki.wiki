@@ -81,7 +81,7 @@
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
 </h2>
