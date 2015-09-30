@@ -21,7 +21,7 @@
 </h2>
 <p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国财相奥斯本新疆之旅惹争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
