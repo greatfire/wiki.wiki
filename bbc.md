@@ -21,7 +21,7 @@
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_bombardier_joint_fine" target="bbc-mirror">中国中车与庞巴迪合作项目被罚款15万</a>
 </h2>
