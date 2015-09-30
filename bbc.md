@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_google_hangout_trailer" target="bbc-mirror">视频直播讨论：爱国主义与“中国梦”</a>
 </h2>
 <p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150930_china_watch_un_roles" target="bbc-mirror">透视中国：中国在联合国内部施加影响力</a>
+</h2>
+<p>从中国近年来参与联合国的行动来看，中国正试图通过联合国内部体系施加影响力，而非另起炉灶并远离既有规则。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>日本多个主流传媒周三（9月30日）报道，两名日本人在中国涉嫌间谍行为被中国当局以《反间谍法》等刑法逮捕。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_skorea_nkorea_park-geun-hye" target="bbc-mirror">韩国总统朴槿惠在联大演说引朝鲜不满</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
-</h2>
-<p>来自香港的华裔国际名厨李国纬谈饮食业成功的方法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gfr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯上院批准普京向国外派兵</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据俄罗斯政府周三（9月30日）通报，普京总统向该国议会上院即俄罗斯联邦委员会提出在国外实施军事打击的请求，通报称，请求派遣“俄罗斯军队的一部份到该国领土以外的地方作战”。克里姆林宫的行政长伊万诺夫（Sergej Iwanow）官称，周三当天，该请求获得了议院的一致批准。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%BF%84%E6%80%BB%E7%BB%9F%E5%9B%9B%E7%9C%BC%E4%BC%9A%E8%B0%88%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18747166" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美俄总统四眼会谈叙利亚危机 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周一的联大会上，美国总统奥巴马以及俄罗斯总统普京就叙利亚问题争执不下。前者认为，阿萨德必须下台；后者则要求建立一个反伊斯兰国同盟，其中也应当包括阿萨德。会后两人又进行了四眼会谈。 (28.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%99%AE%E4%BA%AC%E8%81%94%E5%A4%A7%E9%A6%96%E6%97%A5%E6%BC%94%E8%AE%B2%E5%BC%95%E5%85%B3%E6%B3%A8/a-18745643" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马普京联大首日演讲引关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界各国首脑出席纽约联合国大会，几乎从不会做出什么决定，也很难有统一的话题。尽管如此，本届联合国大会是否能够触及当前一些紧迫的问题呢？ (28.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><br><br>
+伊万诺夫还说，此项决议只涉及在叙利亚对恐怖组织“伊斯兰国”实施空袭，并不包括派遣地面作战部队的内容。<br><br>
+前不久，俄罗斯方面称，叙利亚政府向莫斯科提出军事求援，此后，俄罗斯加强了对其的军援并宣布，不排除出动地面战斗力量的可能性。此外，俄罗斯还同伊朗、伊拉克以及阿萨德政府就交换安全情报达成了协议。<br><br>
+上一次普京总统提出类似请求是在2014年，关于在克里米亚半岛出兵的事宜。后来克林姆林宫曾作出表述，普京总统没有使用这一俄罗斯议院赋予的权力。<br></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gfqy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江异议人士涉嫌“颠覆国家政权”案庭审结束</a>
 </h2>
 <p>
@@ -759,43 +797,6 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geq3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老男人执政的中国和以欧洲为榜样</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》周一（9月28日）在其政治版发表署名文章指出："中国一直由老男人执政，这一点至今未变。1949年中共掌权以来给中国女性带来新自由一说受到争议：强迫婚姻和童养媳制度遭到禁止，妇女缠足得以废除。女性被允许，不，应该说是必须参加社会主义国家建设。如今中国的女性受到比以往任何时候都要好的教育，而且掌握了前所未有的财富。然而，中国国家主席习近平的某个顾问应该在其耳边提醒一下：他如果现在主持一个宣扬和推进妇女权益的联合国峰会，公关方面一定会出岔子。"</p>
-<p>
-<b>梦想丰腴</b> <b>现实骨感</b></p>
-<p>
-作者继续写道："计划原本天衣无缝：联合国妇女署携手中国周日合办'北京＋20'活动，这本来可以成为中国人展现软实力的大好机会。这场联合国妇女峰会旨在纪念20年前在北京召开的世界妇女大会。实际的结果却是：中国政府的这一活动成为众矢之的，党领导人习近平还要被大赦国际称作'伪君子'，（计划与现实相差甚远的）原因是：今年中共拘捕了一批女权人士。"</p>
-<p>
-文章随后以"三八妇女节"前夜被警方拘捕的"女权五姐妹"为例介绍习近平上台后采取的镇压政策，并在最后写道：</p>
-<p>
-"中国的女性可能比之前生活得更好了，但是在过去的二十年里她们同男性的距离一直在拉大。男女之间的收入差距在不断增加，相比以前，她们受到更加频繁和更加赤裸的歧视。不仅工作面试时候如此、高考的时候也不例外：不少大学针对女生设定的分数线要高于男生，理由是：女生太优秀，若不区别对待，男生根本没有机会。作为一国的国家主席和一场女性峰会的主持人想要表现出色，还有一个行为显然也并非明智之举：习近平带来的另一位、唯一演讲者是阿里巴巴的老板马云--又是一名男性，虽然是一名中年男子。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18746571/18742722" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742722_401,00.jpg" alt="Xi Jinping und Barack Obama in Washington" title="中美两国在气候保护议题上达成共识"></a>
-<p>中美两国在气候保护议题上达成共识</p>
-</div> <p>
-<b>借鉴欧洲</b> </p>
-<p>
-《新苏黎世报》同一天也关注了习近平的美国之行，不过其重点是中美两国在气候保护议题上达成的共识。题为"中国为保护环境设下雄心勃勃的目标"的文章在引言中写道："中国人和美国人并没有坠入爱河。这一点在华盛顿的奥习会上显而易见。保护环境的共识却引起外界的注意。"</p>
-<p>
-作者认为，众所周知，气候变化问题上中美两国绝对脱不了干系。文章随后例举了中国的雄心大志：到2030年单位国内生产总值二氧化碳排放将比2005年下降60%－65%，森林蓄积量比2005年增加45亿立方米左右；到2020年城镇新建建筑中绿色建筑占比达到50%。</p>
-<p>
-此外，中国还计划于2017年启动全国碳排放交易体系，将覆盖钢铁、电力、化工、建材、造纸和有色金属等重点工业行业。《新苏黎世报》的作者指出，这一体系借鉴了欧洲碳排放交易体系，体系中的企业先会获得一定数量的排放许可权。"允许排放的数量将逐年递减，由此减少温室气体的排放。企业将面临的问题是：额外购买排放许可权、投资低碳技术和生产方式，哪个更划算？这个体系在欧洲受到争议，因为排放一吨二氧化碳只需支付区区8欧，目前对企业而言，额外购买排放许可权的成本更低。"</p>
-<p>
-文章在结尾处写道："中国也会面临同样的问题，该国未来全国碳排放交易体系中的企业是否会遵守规定，违规是否会受到惩罚。中国普遍存在的腐败现象不禁让人对此持怀疑态度。当然，从市场经济的角度出发减少温室气体排放确实是迈向正确方向的一步。这一点也不应该被各种消极的评价淹没。"</p>
-<p>
-<em>[摘编自其他媒体的内容，不代表德国之声的观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Geq3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老男人执政的中国和学习欧洲好榜样</a>
 </h2>
 <p>
 <p>
