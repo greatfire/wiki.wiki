@@ -69,7 +69,7 @@
 </h2>
 <p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
 </h2>
