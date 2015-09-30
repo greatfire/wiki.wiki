@@ -37,7 +37,7 @@
 一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
 </h2>
