@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
+</h2>
+<p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_is" target="bbc-mirror">俄罗斯议会投票批准在叙利亚部署军队</a>
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
+</h2>
+<p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
 </h2>
 <p>越南国家主席张晋创指责中国在南沙填海造陆违反国际法，中国外交部发言人表示，中方在南沙驻守岛礁建设“合情、合理、合法”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150929_brazil_coach" target="bbc-mirror">巴西一足球裁判场上不亮红牌亮手枪</a>
-</h2>
-<p>上周末，在巴西东南部的一场业余足球比赛中，裁判加布里埃尔·穆尔塔面对一方队员的威胁拔出手枪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_afghan_kunduz" target="bbc-mirror">阿富汗军队反攻塔利班 试图夺回昆都士</a>
-</h2>
-<p>阿富汗军队在塔利班武装占领昆都士市的一天后发动反攻。警方说，已打死80多个武装分子，但消息无法得到独立方面的证实。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
