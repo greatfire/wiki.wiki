@@ -57,7 +57,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆和平进程”</a>
 </h2>
@@ -99,7 +99,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯在叙利亚展开空袭</a>
 </h2>
@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgG3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”殃及员工</a>
 </h2>
@@ -575,7 +575,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfn4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李嘉诚回应抨击：文理扭曲，语调令人不寒而栗</a>
 </h2>
