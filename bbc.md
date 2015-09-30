@@ -21,7 +21,7 @@
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国财相奥斯本新疆之旅惹争议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
