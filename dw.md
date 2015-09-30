@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳城县发生连环爆炸，至少7人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网），当地时间周三下午（2015.0930）4时左右，广西省柳城县发生连环爆炸。爆炸地点包括车站、街道以及医院等共17处。最新报道称，至少已有7人遇难，50多人受伤。有网友说，有玻璃震碎，甚至房屋炸坏。通讯社发出的照片也证实了网上的说法。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18750951/18751365" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18751365_401,00.jpg" alt="Explosion in Liuzhou, China"></a>
+
+</div> <p>
+中国国内媒体称，该案初步判断为刑事案件。柳城公安局一工作人员对《新京报》记者说，初步确定为包裹炸弹。腾讯新闻报道，警方已初步锁定嫌犯为一名柳城县大埔镇人，现年33岁。中国公安部已派出刑侦小组赶赴现场参与破案。</p>
+<p>
+从柳城县官方网站发出的通告人们得知， 当地时间周三下午13点50分，柳城县开始陆续发生爆炸案件17起。</p>
+<p>
+一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
 </h2>
 <p>
@@ -838,33 +860,6 @@ rechts
 欧盟在其网页上公布以上消息时写道，"今天达成的协议至关重要，因为中国很有可能成为5G技术的主要开发国之一，也是今后5G技术、产品和服务潜在的最大市场。中国还计划在为5G规定全球标准的过程中扮演主要角色。"</p>
 <p>
 不久前，欧盟同韩国和日本也分别签署了类似的协议。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gf52?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国最高人民法院原副院长被双开</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）61岁的奚晓明在最高人民法院七名副院长中排名第四，在职期间主要负责经济方面的案件。</p>
-<p>
-今年7月奚晓明涉嫌"严重违纪和违法"遭到调查，在中国，这种说法通常等同于涉嫌腐败。</p>
-<p>
-根据中新网相关消息，中纪委经查，奚晓明利用职务上的便利为亲属经营活动谋取利益，为他人谋取利益，收受财物；泄露审判工作秘密。其中，利用职务便利为他人谋取利益、收受财物问题涉嫌犯罪。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747500/18512158" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18512158_404,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef "></a>
-
-</div>
-<p>他的案件已被移送司法当局，这意味着奚晓明将面临起诉。新华社报道称，最高人民检察院决定，对奚晓明以涉嫌受贿罪立案侦查并采取强制措施。案件侦查工作正在进行中。</p>
-<p>
-习近平上台以来积极推动反腐运动，誓言"老虎、苍蝇一起打"，他曾指出，中共党内的腐败问题已经严重到事关"党的存亡问题"。至今已有大量官员落马。
-<a href="http://dw.com/zh/%E5%91%A8%E6%B0%B8%E5%BA%B7%E5%90%8E%E4%BC%9A%E6%97%A0%E6%9C%9F/a-18512165">前中共政治局常委周永康</a>
-今年6月因贪污腐败等罪名，被判处无期徒刑 ，他也成为了中国反腐历史上落马前级别最高的"大老虎"。</p>
 
 </p>
 <p>
