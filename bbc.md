@@ -93,7 +93,7 @@
 </h2>
 <p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
 </h2>
