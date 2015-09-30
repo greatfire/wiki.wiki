@@ -21,7 +21,7 @@
 </h2>
 <p>越南国家主席张晋创指责中国在南沙填海造陆违反国际法，中国外交部发言人表示，中方在南沙驻守岛礁建设“合情、合理、合法”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/09/150929_brazil_coach" target="bbc-mirror">巴西一足球裁判场上不亮红牌亮手枪</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150929_vid_chef_susur_lee" target="bbc-mirror">视频：华裔国际名厨谈成功之道</a>
 </h2>
