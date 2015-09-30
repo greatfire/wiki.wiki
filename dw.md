@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯上院批准普京向国外派兵</a>
 </h2>
@@ -135,7 +135,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfn4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李嘉诚回应抨击：文理扭曲，语调令人不寒而栗</a>
 </h2>
