@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150930_fooc_french_city" target="bbc-mirror">记者来鸿：法国小城发起静悄悄革命？</a>
+</h2>
+<p>横幅标牌纷杂，时刻大呼小叫向路人施加压力。拉开大革命序幕的法国城市再次率先起义：取缔街头广告。这把革命之火能否燎原？</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_google_hangout_trailer" target="bbc-mirror">视频直播讨论：爱国主义与“中国梦”</a>
 </h2>
 <p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
 </h2>
 <p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
-</h2>
-<p>台湾总统马英九通过视讯与在布鲁塞尔的欧洲议会友台议员进行了大约一个小时的对话，并回答了数位议员的提问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
