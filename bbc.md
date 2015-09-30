@@ -27,7 +27,7 @@
 </h2>
 <p>上周末，在巴西东南部的一场业余足球比赛中，裁判加布里埃尔·穆尔塔面对一方队员的威胁拔出手枪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_afghan_kunduz" target="bbc-mirror">阿富汗军队反攻塔利班 试图夺回昆都士</a>
 </h2>
