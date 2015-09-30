@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_strikes" target="bbc-mirror">俄罗斯对叙利亚境内反政府目标发动空袭</a>
+</h2>
+<p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
 </h2>
 <p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
@@ -29,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
+</h2>
+<p>英国财相奥斯本新疆之旅惹争议。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
 </h2>
@@ -50,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生17起爆炸</a>
+</h2>
+<p>中国广西柳城县及周边星期三（9月30日）连续发生17起爆炸事件。目前已知有6人死亡，13人受伤。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -87,7 +105,7 @@
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>韩国总统朴槿惠28日于联合国发表演说，提及朝鲜造成东亚与世界情势不稳定，并敦促当局早日实行改革开放，朝鲜则采批判攻势，甚至表示朴的发言“可能让离散家属会面告吹”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_elsie_leung" target="bbc-mirror">香港基本法委员会官员称香港三权“配合制衡”</a>
-</h2>
-<p>香港基本法委员会副主任梁爱诗在接受香港媒体访问时表示，香港“没有绝对的三权分立”，而中央政府与泛民主派人士的沟通大门一直打开。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
-</h2>
-<p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
-</h2>
-<p>越南国家主席张晋创指责中国在南沙填海造陆违反国际法，中国外交部发言人表示，中方在南沙驻守岛礁建设“合情、合理、合法”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
