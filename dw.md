@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfY9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：天堂里的“六四”悲歌</a>
 </h2>
@@ -259,7 +259,7 @@ rechts
 所达成的协议的一部分。德国联邦议院很快将就新的法规进行讨论。德国政府希望修改后的难民法在联邦议院和州议院得到通过并于11月生效。在联邦参议院，联盟党和社民党必须依靠绿党的支持。至少两个由绿党执政的州投赞成票，该法案才能在联邦参议院通过。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfJy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：默克尔还"有救"吗？</a>
 </h2>
