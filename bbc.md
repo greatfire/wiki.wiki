@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_china_japan_espionage" target="bbc-mirror">两名日本人在中国涉嫌间谍活动被捕</a>
+</h2>
+<p>日本多个主流传媒周三（9月30日）报道，两名日本人在中国涉嫌间谍行为被中国当局以《反间谍法》等刑法逮捕。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_skorea_nkorea_park-geun-hye" target="bbc-mirror">韩国总统朴槿惠在联大演说引朝鲜不满</a>
 </h2>
 <p>韩国总统朴槿惠28日于联合国发表演说，提及朝鲜造成东亚与世界情势不稳定，并敦促当局早日实行改革开放，朝鲜则采批判攻势，甚至表示朴的发言“可能让离散家属会面告吹”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150929_coc_china_officers_new_policy" target="bbc-mirror">大家谈中国：让“太平官”不再太平</a>
 </h2>
 <p>只有加大对不作为领导干部的问责力度，才能遏制为官不为的歪风蔓延。惩治干部不作为要下“猛药”，让“太平官”不能再太平。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150929_press_review" target="bbc-mirror">英媒：从一次撞车意外看中国未来</a>
-</h2>
-<p>《泰晤士报》刊登英国天空新闻Sky News经济事务编辑埃德·康韦（Ed Conway）文章：中国道路管理类似丛林法则：在食物链上位置越高，你就越能随心所欲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
