@@ -81,7 +81,7 @@
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
 </h2>
