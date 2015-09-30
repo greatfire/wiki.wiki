@@ -56,7 +56,7 @@
 据德国《经理人杂志》报道，多名参与或者早就了解该操控软件研发和使用的大众员工已经被勒令，在调查结束前强制休假。其中包括德国和美国的高层经理和高层研发人员。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“大步后退”和来自中国的好消息</a>
 </h2>
@@ -104,7 +104,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳城县发生连环爆炸，至少7人死亡</a>
 </h2>
