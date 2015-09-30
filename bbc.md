@@ -81,13 +81,13 @@
 </h2>
 <p>中国媒体表示，这些杀人案件同一部获得柏林国际电影节金熊奖的名叫《盲井》的电影情节极为相似。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_saudi_stampede_death_toll" target="bbc-mirror">沙特踩踏事件：外国官员质疑死亡人数</a>
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
