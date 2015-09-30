@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/c30shell/" target="nyt-mirror">石油市场走弱，壳牌放弃北极钻井</a>
+</h2>
+<p>因全球油价持续走低、设备事故频出，壳牌放弃继续在阿拉斯加勘探石油。环保人士对此表示欢迎。壳牌为该项目耗资超70亿美元。随着今年石油价格持续走低，一口口油井接连被关闭，导致美国丧失成千上万的工作机会。但大型石油生产商一直不愿停止它们最有野心的项目，这些价值数十亿美元的投资项目，支撑了石油企业的运营。但这种情况现在结束了。周一，荷兰皇家壳牌(Royal Dutch Shell)放弃了在阿拉斯加勘探石油的努力，这一耗资高昂的项目历时九年但一无所获——壳牌投资70亿美元。这表明在油价暴跌后，整个行业都在收敛其野心。壳牌的声明受到了环保人士的热烈欢迎，他们曾和这一项目抗争多年。但因为行业内外都存在增加国...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/c30eudiesel/" target="nyt-mirror">违规丑闻后，柴油车爱好者难对大众说再见</a>
 </h2>
 <p>大众曝出作弊丑闻后，部分欧洲柴油车车主并不急于放弃大众。更经济的价格和更强的性能让消费者忽略污染问题，依旧青睐柴油车。                Andrew Testa for The New York Times                简·凯利和她的大众柴油车                伦敦——作为大众(Volkswagen)多年的忠实车主，简·凯利(Jane Kelley)说，最近得知这家德国公司被曝曾在美国的排放检测中作弊，令她感到“震惊”。在凯利位于伦敦北部的家中，车库里最近停放的是一辆配有2升柴油发动机的2013年款帕萨特。大众表示，该公司有多达1100万辆车——包...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150824/24unicorns/" target="nyt-mirror">哪些初创企业将入“独角兽俱乐部”</a>
 </h2>
 <p>市场上已有超过100家达到十亿美元级的初创企业，分析公司CB Insights列出了下一批可能加入“独角兽俱乐部”的公司名单，包括多家来自中国和印度的企业。                Jason Henry for The New York Times                戴着变形金刚头盔的基尔特·麦克马斯特和史蒂夫·康迪克（右）来自软件制造商Cyanogen公司。这家公司被列入10亿美元企业的行列。                                    Jason Henry for The New York Times                    软...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本空房率攀升，频现“鬼屋”</a>
-</h2>
-<p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。                Kentaro Takahashi for The New York Times                横须贺地区，遭废弃房屋的门前杂草丛生。                                    Kentaro Takahashi for The New York Times                    防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

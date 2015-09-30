@@ -204,6 +204,24 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳县城发生连环爆炸，死伤多人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国中央电视台的消息，当地时间下午4时左右，广西省柳城县发生连环爆炸。爆炸地点包括车站、街道以及医院等共17处。最新报道称，至少已有7人遇难，50多人受伤。有网友说，有玻璃震碎，甚至房屋炸坏。通讯社发出的照片也证实了网上的说法。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18750951/18751365" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18751365_401,00.jpg" alt="Explosion in Liuzhou, China"></a>
+
+</div> <p>
+中国国内媒体称，该案初步判断为刑事案件。柳城公安局一工作人员对《新京报》记者说，初步确定为包裹炸弹，但具体发生多少起尚未确定。一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GfuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼始终拒绝反省的反共大屠杀历史</a>
 </h2>
 <p>
@@ -296,7 +314,7 @@ rechts
 上一次普京总统提出类似请求是在2014年，关于在克里米亚半岛出兵的事宜。后来克林姆林宫曾作出表述，普京总统没有使用这一俄罗斯议院赋予的权力。<br></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfqy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江异议人士涉嫌“颠覆国家政权”案庭审结束</a>
 </h2>
@@ -851,43 +869,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Geze?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德去留与否 美俄总统观点分歧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这是近十年来普京首次在联合国大会上发表演讲。他认为，不与阿萨德合作"是一个重大错误"。普京说："我们应该认识到，除了阿萨德的部队，没有人能真正和'伊斯兰国'做抗争。"他表示，俄罗斯将在安理会准备一份协议草案，动员协调各方力量抗击"伊斯兰国"。最近数周，俄罗斯已经大幅增加了驻叙利亚军事基地的兵力。</p>
-<p>
-奥巴马则在讲话中将阿萨德政权称为"暴政"，认为后者应当为叙利亚内战承担责任。奥巴马指出，阿萨德血腥镇压了和平示威，从而为如今的冲突提供了土壤。他还强调，叙利亚民众遭到了阿萨德政权的狂轰滥炸、甚至是化学武器的威胁，因此阿萨德无法和大多数民众实现和解。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18746605" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18746605_404,00.jpg" alt="New York UN Gipfel Rede Obama " title="奥巴马：要合作，必须让阿萨德先下台"></a>
-<p>奥巴马：要合作，必须让阿萨德先下台</p>
-</div> <p>
-不过，奥巴马同时也表示，在叙利亚问题上可以与俄罗斯、伊朗等国进行合作。他认为，在阿萨德被逐步解除权力后，有可能达成妥协。奥巴马呼吁"有序地解除阿萨德的权力"，从而过渡到一个新政权。但他没有明确具体的时间表。</p>
-<p>
-在对待"伊斯兰国"问题上，美俄两国则立场相近。目前，美国主导的多国部队正对"伊斯兰国"武装分子进行空袭。奥巴马在讲话中强调，不能给这种"邪教分子"留有空间。</p>
-<p>
-在本届联大上，叙利亚内战、"伊斯兰国"、难民潮是核心议题。在致辞中，联合国秘书长潘基文再次强调了欧洲在难民援助中的历史性责任。他说："我要求欧洲付出更多的努力。第二次世界大战之后，欧洲人寻求全世界的帮助。"潘基文虽然没有直接提到匈牙利在边境修建铁丝网的行为，但他指出："我们在21世纪不应该再修建铁丝网和围墙。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18745591" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18745591_404,00.jpg" alt="USA Xi Jinping in New York" title="习近平：要实现共同发展"></a>
-<p>习近平：要实现共同发展</p>
-</div> <p>
-<b>习近平宣布设立</b><b>中国联合国和平与发展基金</b></p>
-<p>
-就世界和平问题，中国国家主席习近平当天在联大上指出，中国将继续维护以《联合国宪章》宗旨和原则为核心的国际秩序和国际体系，坚持走和平发展道路，并欢迎各国搭乘中国发展的"顺风车"，一起来实现共同发展。</p>
-<p>
-习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
