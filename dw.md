@@ -71,7 +71,7 @@
 目前，日本是印尼的第二大投资国，中国则排名第十。而中国则是印尼最大的贸易伙伴，紧随其后的则是日本。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfXz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：断章取义和试金石</a>
 </h2>
