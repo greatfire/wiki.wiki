@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gg36?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美最高情报间谍：对美中网络协议并不乐观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周二（9月29日）美国参议院军事委员会的一次听证会期间，美国国家情报总监克拉珀（James Clapper）表示，美中之间达成的网络安全协议旨在减缓对美国企业网络袭击的密度，但是否奏效还需要检验。他本人对此存疑。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E5%A4%87%E5%8F%97%E5%85%B3%E6%B3%A8-%E7%A7%81%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%AE%9E%E6%88%98%E4%BA%A4%E6%B5%81/a-18740729" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会备受关注 私人晚宴"实战交流"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当地时间9月24日下午，中国国家主席习近平抵达华盛顿不久后，将同奥巴马利用"私人时间"共进晚餐之际，在中美两国存在分歧的多个议题上进行"实战交流"。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A3%8E%E5%9B%BD%E5%AE%B4%E8%90%BD%E5%B9%95-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%90%E6%9E%9C%E4%BA%AE%E7%9B%B8/a-18743031" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国风”国宴落幕 习奥会成果亮相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的习奥会结束后，两位领导人携夫人参加晚宴。次日，中国外交部发布习近平访美成果清单，其中双方同意推进“共同确定的重大腐败案件的办理”、 “打击遣返逃犯”受到关注。
+(26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E9%9D%A2%E4%BF%B1%E8%B0%88%E5%88%86%E6%AD%A7%E4%BB%8D%E5%9C%A8/a-18742716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会：面面俱谈，分歧仍在</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>从人权到经济，从数字安全到南海争议，还有气候保护，奥巴马和习近平周五的在白宫椭圆办公室的会谈对美中两国存在的主要分歧都进行了交流。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+他说，协议本身不包含惩罚机制，但如果必要的话，联邦政府可以动用经济制裁等措施加以应对。在他看来，协议是"很好的第一步"，但目前还不清楚是否有效。</p>
+<p>
+上周五，奥巴马总统称，他同中国国家主席习近平达成共识，双方都不会指挥或在知情的情况下支持窃取企业秘密或商业信息。在这一背景下，听证会上有人发言问克拉珀对杜绝来自中国的网络袭击是否持乐观态度，克拉珀简洁的回答是"不乐观"。</p>
+<p>
+他说，他之所以不乐观，是因为中方网络间谍的目标聚焦于美国的知识产权，而且袭击非常密集，所以不得不提问中国政府是否给予了配合。这位美国国家情报总监表示，美国不仅要信任，而且更要核实。</p>
+<p>
+美国军方高层和克拉珀都表示，网络威胁在发生的频率、范围、专业程度以及有害程度等方面还在不断加大，因此，美国在网络领域应掌握同核武器领域相同的打击能力。</p>
+<p>
+"在我们拥有并展示出打击国家支持下的网络袭击的能力之前，大规模的电子盗窃行为还会继续。"不过讨论者都承认，同确认导弹由谁而发射相比，对网络袭击的确认要复杂得多。</p>
+<p>
+参加听证会的美国国防部副部长沃克（Robert Work）表示，如果再次发生类似美国政府人事管理办公室(Office of Personnel Management)2100万份个人数据被窃的事件，美方将做出强烈回应。据信，该次数据流失同中国有关。</p>
+<p>
+沃克说，五角大楼制定网络战争政策的工作已进入最后收尾阶段。他还透露，美国的回击将包括很多手段，比如经济制裁、刑法诉讼，以及今后也会使用进攻性网络武器。</p>
+<p>
+尽管美国政府官员一直声称人事管理办公室的数据泄露同中国有关，但没有人明确说，其确信中国政府应对此负责。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gg0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业7国和海湾国家增加难民援助</a>
 </h2>
 <p>
@@ -815,40 +875,6 @@ rechts
 就世界和平问题，中国国家主席习近平当天在联大上指出，中国将继续维护以《联合国宪章》宗旨和原则为核心的国际秩序和国际体系，坚持走和平发展道路，并欢迎各国搭乘中国发展的"顺风车"，一起来实现共同发展。</p>
 <p>
 习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GejK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班攻占昆都士 释放500囚犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）昆都士副省长达内什(Hamdullah Daneschi)对媒体表示，本周一(9月28日)，塔利班武装已经在省会昆都士市中心升起了自己的旗帜。当天，塔利班已经将战线推进到了距离严密防守的省长官邸外数百米处。</p>
-<p>
-2001年，阿富汗塔利班政权被推翻。而在此后，塔利班武装与政府军以及多国驻阿部队屡有激战，但还从未再次占领过一个省会城市。</p>
-<p>
-昆都士警方发言人胡赛因尼(Sajed Sarwar Hussaini)则对媒体强调，阿富汗政府的安全力量依然在和塔利班作战，“但全市的五个警区，已经有四个被塔利班武装攻占。”他还透露，塔利班攻占了昆都士市的监狱，并释放了500名嫌犯，其中就包括被关押的塔利班战士。</p>
-<p>
-目击者称，副省长达内什已经和多人一同从省长官邸转移到了机场。而省长本人则早在塔利班发起攻势前就到了国外。</p>
-<p>
-一名国际援助组织的职员对德新社表示，外国公民现在也在机场聚集。阿富汗政府军在昆都士机场有一个军事基地。当地媒体报道称，联合国已经在周一撤离了其工作人员，而联合国在昆都士的房屋则遭到了塔利班武装人员的洗劫与破坏。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18746154/18745454" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18745454_404,00.jpg" alt="Afghanistan Taliban Offensive bei Kundus"></a>
-
-</div> <p>
-<strong>攻势迅猛 道路被切断</strong><br><br>
-塔利班武装是在周一早晨发起对昆都士市的攻势的。警方发言人胡赛因尼说，昆都士市受到了多个方向的夹击。政府军和塔利班在通往该市的要道上展开激烈交火。据路透社报道，市中心可以听到重型机枪声。塔利班占领了重要的检查站、省议会大楼以及公立医院。塔利班还呼吁平民在战斗结束前留在自己家中。</p>
-<p>
-塔利班发言人先前在推特上宣布，塔利班在被占医院寻找"受伤的敌兵"。此外，塔利班还俘获多名警察，缴获了车辆和武器。</p>
-<p>
-德新社一名通讯员则报道，塔利班目前已经切断了通往昆都士的道路。一名不愿具名的昆都士市政府职员说：“城内现在到处都是持有武器的塔利班人员。”<br><br><strong>14年来首次攻占省会城市</strong><br><br>
-今年六月，阿富汗军队曾击退了塔利班对昆都士的一次进攻。对塔利班来说，攻占下一个省会城市是其近14年武装反抗中的一个重要节点。</p>
-<p>
-过去几年里，阿富汗的暴力事件重新上升。自北约2014年12月结束在阿富汗的战斗行动后，驻扎在阿富汗的外国士兵明显减少，其任务是培训阿富汗安全力量并提供咨询。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
