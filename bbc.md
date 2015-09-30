@@ -21,7 +21,7 @@
 </h2>
 <p>越南外交部一名离职员工何辉煌（Ha Huy Hoang）被控是中国间谍，被越南法院判处6年徒刑。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_strikes" target="bbc-mirror">俄罗斯对叙利亚境内反政府目标发动空袭</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国有关当局指中国中车（CRRC）与加拿大庞巴迪公司在未得到许可的情况下即启动了合作项目，违反了中国反垄断法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_macau_estate_developer_arrest" target="bbc-mirror">澳门地产商吴立胜助理在美国保释被撤回</a>
 </h2>
