@@ -33,7 +33,7 @@
 </h2>
 <p>香港基本法委员会副主任梁爱诗在接受香港媒体访问时表示，香港“没有绝对的三权分立”，而中央政府与泛民主派人士的沟通大门一直打开。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
