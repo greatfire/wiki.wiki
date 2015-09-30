@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wesou.org/"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
     <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
     </ul>
