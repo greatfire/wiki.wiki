@@ -695,7 +695,7 @@ now新闻台也报道了多个反占中的团体发起的活动，称其中约20
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geq3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老男人执政的中国和以欧洲为榜样</a>
 </h2>
