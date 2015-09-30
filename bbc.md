@@ -51,7 +51,7 @@
 </h2>
 <p>香港基本法委员会副主任梁爱诗在接受香港媒体访问时表示，香港“没有绝对的三权分立”，而中央政府与泛民主派人士的沟通大门一直打开。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
 </h2>
