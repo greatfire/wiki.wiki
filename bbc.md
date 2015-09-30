@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
+</h2>
+<p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
+</h2>
+<p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_global_times_li_kashing" target="bbc-mirror">中国官媒：李嘉诚有必要适应新舆论局面</a>
 </h2>
 <p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
 </h2>
 <p>德国大众VW集团部分车辆安装尾气排放测试作假软件丑闻仍在发酵，西班牙子公司西雅特也承认卷入其中。此文概要回顾大众78年历史中一些重要里程碑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_xi_us_visit_wrapup" target="bbc-mirror">综述：盘点习近平对美国的访问</a>
-</h2>
-<p>中国国家主席习近平在美的行程正式落下帷幕，应该怎样评价此间习近平访美的收获与得失呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_mine_murder" target="bbc-mirror">中国法庭判处三名杀害矿工诈保罪犯死刑</a>
-</h2>
-<p>中国媒体表示，这些杀人案件同一部获得柏林国际电影节金熊奖的名叫《盲井》的电影情节极为相似。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
