@@ -129,7 +129,7 @@
 </h2>
 <p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150930_china_watch_un_roles" target="bbc-mirror">透视中国：中国在联合国内部施加影响力</a>
 </h2>
