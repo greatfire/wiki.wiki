@@ -39,13 +39,13 @@
 </h2>
 <p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_global_times_li_kashing" target="bbc-mirror">中国官媒：李嘉诚有必要适应新舆论局面</a>
 </h2>
 <p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150930_viewpoint_china_us" target="bbc-mirror">观点：国外瞎忙，不如回家补网</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港基本法委员会副主任梁爱诗在接受香港媒体访问时表示，香港“没有绝对的三权分立”，而中央政府与泛民主派人士的沟通大门一直打开。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
 </h2>
