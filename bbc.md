@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统朴槿惠28日于联合国发表演说，提及朝鲜造成东亚与世界情势不稳定，并敦促当局早日实行改革开放，朝鲜则采批判攻势，甚至表示朴的发言“可能让离散家属会面告吹”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_germany_asylumlaw" target="bbc-mirror">移民危机：德国收紧巴尔干难民法律</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>上周末，在巴西东南部的一场业余足球比赛中，裁判加布里埃尔·穆尔塔面对一方队员的威胁拔出手枪。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_afghan_kunduz" target="bbc-mirror">阿富汗军队反攻塔利班 试图夺回昆都士</a>
 </h2>
