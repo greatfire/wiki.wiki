@@ -21,7 +21,7 @@
 </h2>
 <p>从空气中获得免费能源？英国企业家、英政府前科学事务国务大臣德雷森勋爵在伦敦的英国皇家科学院公布了他的发现。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_japan_china_spying" target="bbc-mirror">“间谍”被捕案或导致中日关系紧张</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>从中国近年来参与联合国的行动来看，中国正试图通过联合国内部体系施加影响力，而非另起炉灶并远离既有规则。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
