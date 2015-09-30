@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_is" target="bbc-mirror">俄罗斯议会投票批准在叙利亚部署军队</a>
+</h2>
+<p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
 </h2>
 <p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_us_china_cyber" target="bbc-mirror">美情报总监：对中美网络协议前景不乐观</a>
 </h2>
 <p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
-</h2>
-<p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
