@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_japan_china_spying" target="bbc-mirror">“间谍”被捕案或导致中日关系紧张</a>
+</h2>
+<p>中国证实有两名日本人因涉嫌从事间谍活动被逮捕。此事有可能成为影响目前相对稳定的日中关系的新导火索。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_china_cia" target="bbc-mirror">美公务员资料泄密 中情局驻京特工撤离</a>
+</h2>
+<p>美国媒体透露说，因为美国政府雇员资料数据库两度被网络电脑黑客攻入，中情局从美国驻华大使馆撤回一批人员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
 </h2>
 <p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
 </h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>英国财相奥斯本新疆之旅惹争议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150930_viewpoint_china_us" target="bbc-mirror">观点：国外瞎忙，不如回家补网</a>
-</h2>
-<p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
-</h2>
-<p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
