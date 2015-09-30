@@ -342,7 +342,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg36?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美最高情报间谍：对美中网络协议并不乐观</a>
 </h2>
@@ -402,7 +402,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业7国和海湾国家增加难民援助</a>
 </h2>
@@ -511,7 +511,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯上院批准普京向国外派兵</a>
 </h2>
