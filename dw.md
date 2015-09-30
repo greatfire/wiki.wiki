@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GgEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“大步后退”和来自中国的好消息</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《经济周刊》指出，若中国共产党无法扭转经济劣势，其执政合法性可能面临庞大挑战。</p>
+<p>
+文章写道："回顾历史发展有助于了解目前正面临泡沫化威胁的'中国经济奇迹'。毛泽东时代进入尾声时，在政治和经济上几乎被完全孤立的中华人民共和国逐渐无法掌控局势。由邓小平所领导的中国共产党自1979年开始，一步步主导起供给主义的结构改革，带动中国经济快速增长。"</p>
+<p>
+作者指出，中国共产党的执政合法性越来越仰赖其经济成就。"这也意味着，与其他国家相比，中国政治稳定更倚仗人民--特别是不断增加的中产阶级--对北京经济政策成功的认可。"</p>
+<p>
+作者写道，在邓小平"让一部分人先富起来"的理念下，中国人民银行在1994年让人民币贬值60%。"中国央行借此推动了出口的蓬勃发展，这也很快发展成为经济动力。管理咨询公司麦肯锡估计，中国的债务总额自此之后从5000亿美元增加到近28万亿美元。2008年金融危机后，债务总额更是向上攀升。中国强势干预创造出新债务，以对抗通缩危机。"</p>
+<p>
+"但情势却不断升级。按经济表现来看，中国是全球债务总额最高的国家。各家银行如今更加小心翼翼-中国的货币供应增速创下15年来最低。这些通缩趋势以及高债务水平正威胁着中国的货币制度。"</p>
+<p>
+文章分析通缩压力来自多个方面，如大量不良贷款的流通。"在对持续性增长的过度兴奋中，缺乏仔细核查便向效率低下和过度浪费的投资提供贷款。这些坏帐必须在短期或长期内核销。贷款的很大一部分是直接或间接涉及房地产投资，因此存在高度集中的信用风险。"</p>
+<p>
+作者接着指出："中国大陆的证券交易所很大程度上是靠中国私人投资者融资后的初始投资所带动。在泡沫化后，许多贷款只能被一笔勾销。"</p>
+<p>
+此外，国有银行系统衍生出庞大的影子银行体系。"这些银行虽然向无法从国有银行获得足够资金的行业提供融资机会，并且提供具有吸引力的利润，但却缺乏透明度。"而结构问题如人口结构变迁、工业和住宅建设产能过剩、生产力下滑以及出口萎缩都指向长期的低增长率。</p>
+<p>
+作者总结道，无论中国政府会出台哪些措施应对，只有一件事情是可以肯定的："若共产党无法防止经济严重衰退，其执政合法性将面临重大危机，甚至导致全球经济崩溃。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18751922/18670235" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18670235_401,00.jpg" alt="China Börsen rutschen weiter ab" title="中国股市过去几个月来起伏动荡"></a>
+<p>中国股市过去几个月来起伏动荡</p>
+</div> <p>
+<b>"别慌！在华德国企业稳步增长"</b></p>
+<p>
+德国《焦点杂志》则以更乐观的态度看待中国的经济增长放缓及股市下跌。"中国经济是否正在崩溃？"《焦点杂志》在经济栏目中提出了这个疑问。不过作者马上给读者吃了定心丸称，德国企业在中国仍不断超前。</p>
+<p>
+文章开头写道:"来自中国的消息看上去令人心惊：股市动荡、增长放缓、经济前景堪虑。尽管出现种种悲观的预言，但达克斯Dax上市公司们在中国依旧走在增长的道路上。"</p>
+<p>
+"若人们细看每个Dax上市公司上半年的营业表现，肯定无法相信自己的眼睛。阿迪达斯的销售增长了46.2%；戴姆勒成长13.1%，第二季度甚至增加17.8%。西门子从2014年9月至2015年6月业绩成长近12%，英飞凌从2014年9月开始便稳步增长……"作者指出，在公布上半年营业表现的Dax企业中，只有大众汽车的成长放缓。</p>
+<p>
+作者接着问道，为何德国人会听到如此多有关中国的负面消息呢？他给出的答案是："德国人所得知的消息并不符合当地的现实状况。来自中国的坏消息有人爱听，好消息却不尽然。2014年时也出现这个现象。30大德国公众型企业2014年增长近10%，在中国的员工人数甚至出现两位数的增加，达到约15万人。这样的营业额及雇员人数成长是德国企业在其它国家甚至在本土市场都望尘莫及的。"</p>
+<p>
+"对许多企业而言，2014年的中国依旧是重要的增长引擎，并未陷入衰退。虽然德国所得知的有关中国的情况不同，但这个全球第二大经济体今年以及之后依旧会是许多Dax企业的主要增长市场。中国的潜力远远未用尽。我们发现，许多在中国经商的企业对于未来的发展走向虽然态度谨慎，但是毫不感到紧张。对多数的企业来说，如今疑虑重重地放缓在中国的步伐才是于发展不利的做法。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳城县发生连环爆炸，至少7人死亡</a>
 </h2>
 <p>
@@ -298,7 +346,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯上院批准普京向国外派兵</a>
 </h2>
@@ -397,7 +445,7 @@ rechts
 李嘉诚曾连续多年是亚洲首富，目前排名第二。福布斯富豪排行估计其个人净资产有243亿美元。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfiw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大动作制裁“IS”领袖和帮凶</a>
 </h2>
@@ -798,69 +846,6 @@ rechts
 不过，在谈到安全问题时，习近平虽指出"没有一个国家能凭一己之力谋求自身绝对安全，也没有一个国家可以从别国的动荡中收获稳定"，但他没有对目前存在的地区冲突如叙利亚问题直接发表评论。</p>
 <p>
 习近平还重申了中国作为"第三世界代言人"的角色，许诺中国将继续同广大发展中国家站在一起，坚定支持增加发展中国家特别是非洲国家在国际治理体系中的代表性和发言权。"中国在联合国的一票永远属于发展中国家"，他说。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gf7c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国参与欧盟促进投资计划</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟委员会周一宣布，作为首个非欧洲国家，中国将以汇入资金的形式参加欧盟不久前启动的促进投资项目。目前，一个由欧委会副主席卡泰宁（Jyrki Katainen）率领的欧盟代表团正在中国参加中欧高层经贸对话。卡泰宁表示："在欧洲投资目前是绝好的机会"。不过，他没有透露北京计划中的投资数额。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%8D%8E%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E8%AF%9F%E7%97%85%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E7%8E%AF%E5%A2%83/a-18700518" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在华欧盟商会诟病中国商务环境</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>增速放缓、改革延宕、贸易壁垒重重：对在华欧洲企业来说，麻烦日积。在华欧盟商会本年度报告显示，欧洲企业相信，往后局面会更严峻。 (08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%8B%BF%E5%87%BA5%E4%BA%BF%E6%AC%A7%E5%85%83%E7%BB%99%E5%86%9C%E6%B0%91%E6%95%91%E6%80%A5/a-18699663" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟拿出5亿欧元给农民救急</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>农民们开着拖拉机到布鲁塞尔抗议看来是有效的：欧盟农业部长理事会决定提供5亿欧元的紧急救助资金，进一步开发海外市场，以改善农产品供过于求的局面。 (08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E5%B3%B0%E4%BC%9A%E6%81%B0%E9%80%A2%E5%B8%8C%E8%85%8A%E5%8D%B1%E6%9C%BA/a-18550349" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧中峰会恰逢希腊危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因希腊债务危机，欧中峰会的日程安排不得不作出调整，欧委会主席容克向来访的中国总理李克强致歉。李克强表示，愿与欧盟在大型基础设施项目上合作。 (29.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E8%AE%A1%E5%88%92%E4%BD%A0%E6%9C%8910%E4%BA%BF%E6%AC%A7%E5%85%83%E6%8A%95%E8%B5%84%E5%90%97/a-18291815" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“容克计划”：你有10亿欧元投资吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧委会主席容克想要将欧洲从“投资谷底”捞出来，然而他的此举要依仗的不是巨额税收，而是私人投资者的钱。这是一个颇具风险的计划。 (07.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-欧盟促进投资项目是一个以基金形式推出的计划，目标是在2017年前实现欧盟境内公共和私人领域总额为3150亿欧元的投资。欧盟希望借助这一大型工程推动经济发展，降低失业压力。今年年初，欧委会主席容克推出了欧洲经济增长方案，而促进投资项目则是容克方案的核心内容。按照容克的设想，促进投资基金的资金应该大部分来自私人领域。基金的投资方向可以是交通、能源、建设高速互联网网络、科研以及为中小企业投资。</p>
-<p>
-<b>中欧共同开发5</b><b>G</b><b>网络技术</b></p>
-<p>
-欧盟代表团在北京还同中方就开发第5代高速互联网移动网络的合作事宜达成共识。相关的合作备忘录要求签署合同双方承担义务，在开发5G技术移动网络的过程中信息公开，保证相互间的市场准入以及允许各自加入对方的5G联合会。欧盟委员会在"地平线2020"项目中计划向5G技术的研发投资7亿欧元。</p>
-<p>
-欧盟负责数字经济与社会的德国籍委员厄廷格（Günther Oettinger）代表欧盟签署了欧中开发5G技术的合作协定。他表示此举是5G成功的关键一步。代表中方签署协定的是中信部部长苗圩。</p>
-<p>
-欧盟在其网页上公布以上消息时写道，"今天达成的协议至关重要，因为中国很有可能成为5G技术的主要开发国之一，也是今后5G技术、产品和服务潜在的最大市场。中国还计划在为5G规定全球标准的过程中扮演主要角色。"</p>
-<p>
-不久前，欧盟同韩国和日本也分别签署了类似的协议。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
