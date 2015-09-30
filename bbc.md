@@ -45,7 +45,7 @@
 </h2>
 <p>秘鲁南部农民为抗议当地一座中资铜矿开采作业，与警方冲突，警方开枪打死3人，17人受伤，其中包括8名警察。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_taiwan_ma_eu_video" target="bbc-mirror">现场报道：马英九首次与欧洲议员视讯对话</a>
 </h2>
