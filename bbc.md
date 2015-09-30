@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150930_uk_science_freevolt" target="bbc-mirror">英国科技新发明：空气中获取免费能源</a>
+</h2>
+<p>从空气中获得免费能源？英国企业家、英政府前科学事务国务大臣德雷森勋爵在伦敦的英国皇家科学院公布了他的发现。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_japan_china_spying" target="bbc-mirror">“间谍”被捕案或导致中日关系紧张</a>
 </h2>
 <p>中国证实有两名日本人因涉嫌从事间谍活动被逮捕。此事有可能成为影响目前相对稳定的日中关系的新导火索。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国媒体透露说，因为美国政府雇员资料数据库两度被网络电脑黑客攻入，中情局从美国驻华大使馆撤回一批人员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>从中国近年来参与联合国的行动来看，中国正试图通过联合国内部体系施加影响力，而非另起炉灶并远离既有规则。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_global_times_li_kashing" target="bbc-mirror">中国官媒：李嘉诚有必要适应新舆论局面</a>
-</h2>
-<p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
