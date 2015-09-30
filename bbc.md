@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150930_viewpoint_china_us" target="bbc-mirror">观点：国外瞎忙，不如回家补网</a>
+</h2>
+<p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
 <p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_china_japan_espionage" target="bbc-mirror">两名日本人在中国涉嫌间谍活动被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_saudi_stampede_death_toll" target="bbc-mirror">沙特踩踏事件：外国官员质疑死亡人数</a>
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
-</h2>
-<p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
