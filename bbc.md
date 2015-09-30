@@ -63,7 +63,7 @@
 </h2>
 <p>美国航天局宣布，火星随季节隐现的深色条纹是液态水。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_vw_history" target="bbc-mirror">资料：德国大众VW集团78年历史回顾</a>
 </h2>
