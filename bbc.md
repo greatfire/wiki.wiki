@@ -51,7 +51,7 @@
 </h2>
 <p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_is" target="bbc-mirror">俄罗斯议会投票批准在叙利亚部署军队</a>
 </h2>
