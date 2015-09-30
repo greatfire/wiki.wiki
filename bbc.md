@@ -51,7 +51,7 @@
 </h2>
 <p>日本多个主流传媒周三（9月30日）报道，两名日本人在中国涉嫌间谍行为被中国当局以《反间谍法》等刑法逮捕。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_skorea_nkorea_park-geun-hye" target="bbc-mirror">韩国总统朴槿惠在联大演说引朝鲜不满</a>
 </h2>
