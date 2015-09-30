@@ -72,7 +72,7 @@
 </h2>
 <p>监狱、镇政府、汽车站......广西柳城连续发生爆炸......<br><img src="http://ww4.sinaimg.cn/large/6a3d7f8cjw1ewkq7xdl6mj20k00zkdv2.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3892858341533160" target="freeweibo-mirror">看到爆炸死人，任推墙很鸡冻。[弱] //@赵宇辰V:信口开河…</a>
 </h2>
