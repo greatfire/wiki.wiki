@@ -17,6 +17,98 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）只要多少还撑得下去，没有人会愿意背井离乡。然而，当今世界，成百万难民别无选择，不得不浪迹天涯，去他乡寻求庇护。他们中间的大多数人，生活难以为继，以致有生命之虞。不少人希望到德国来，因为，这里经济繁荣；因为，尽管发生难民营被纵火事件，这里依然有着给人留下深刻印象的对新移民们的支持；因为，需要帮助的人们在这里有朋友和亲戚。一言以蔽之：到德国来，有很多理由和诱惑。</p>
+<p>
+批评者认为，从她暂时对所有人开放边境的那一刻起，默克尔总理便提供了一种错误的诱惑。其实，这一指责过于轻率。因为，没有人知道，如果不做出这一决定，局面本会有怎样的发展。在很多难民眼里，默克尔是圣人，因为她采取了人道和慷慨的举动。这一印象至少会在来自叙利亚、伊拉克或阿富汗这些国家的难民那里保持久远，而且，完全有道理。</p>
+<p>
+<b>联邦国防军在安全来源国执行任务</b></p>
+<p>
+来自阿尔巴尼亚、科索沃和黑山共和国的庇护申请人将来会对这位德国政府领导人做出不同评价--同样也有道理。因为，根据临时更改的评定标准，他们来自所谓的"安全来源国"。由保守阵营和社民党人士组成的联合政府确定了这样的标准。联合政府采取这一步骤，并非出于信念，而是迫于政治强硬派和舆论的压力。然而，不论是在种族问题上，还是从经济上看，巴尔干地区的形势依旧极端紧张。联邦国防军官兵们还继续在那里尽力维护着敌对族群之间的和平及秩序。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18751184/17573280" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17573280_404,00.jpg" alt="Kommentarfoto Marcel Fürstenau Hauptstadtstudio" title="本文作者"></a>
+<p>本文作者</p>
+</div> <p>
+如果德国政府认为，必须正视"错误诱惑"，那么，它的目标就是那些虽来自欧洲，但不是来自欧盟国家的难民。正如在内阁关于难民政策的决议中所指出的那样，的确，他们当中几乎无人有"居留前景"，他们的难民身份被认可比例多年来几乎为零。基于这样的背景，从法律角度看，内阁的法律草案在这一点上无懈可击。尽管如此，计划中的修改颇显得像是对自己先前的失误所作出的一种战战兢兢的反应。因为，多年来在履行和落实避难法方面广为人知的那些失误一下子受到了重视-要加速审理避难申请，加快在申请遭否决后的驱逐。</p>
+<p>
+<b>泽霍费尔和奥尔班可以拍手称快了</b></p>
+<p>
+糟糕的是，民粹主义者们会感到自己得到了证实。他们的英雄叫做泽霍费尔（Horst Seehofer）和奥尔班（Viktor Orbán）。巴伐利亚州长泽霍费尔数天前刚示威性地热情接待了那位右翼人士、匈牙利政府总理，与之称兄道弟。两人借机有针对性地制造了反难民和反默克尔情绪。这是德国联合执政伙伴内及欧洲国家共同体内的一次严重事件。谁如果容忍了这一情况，也就不能不接受这样的指责，即：出于对右翼极端政党选举成功的害怕，收紧避难法。自信的民主人士该有不同的行为。</p>
+<p>
+由此看来，尽管有着某些好的地方，这一尚需经由联邦议院表决通过的新避难法案还很不完善。这既同相关情况有关，也同时间紧张有关。这里仅举一个例子：先给难民实物而非现金，这本来并非不可思议，也绝非自动地就是有损于人的尊严。但问题是，赞同者们为何现在才想到这个主意？它同财政无关，因为，实物也是拿钱买的。抛开此点不论，为此所需的行政消耗最终可能还会导致更大开支。</p>
+<p>
+<br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gg36?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美最高情报长官：对美中网络协议并不乐观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周二（9月29日）美国参议院军事委员会的一次听证会期间，美国国家情报总监克拉珀（James Clapper）表示，美中之间达成的网络安全协议旨在减缓对美国企业网络袭击的密度，但是否奏效还需要检验。他本人对此存疑。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E5%A4%87%E5%8F%97%E5%85%B3%E6%B3%A8-%E7%A7%81%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%AE%9E%E6%88%98%E4%BA%A4%E6%B5%81/a-18740729" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会备受关注 私人晚宴"实战交流"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>当地时间9月24日下午，中国国家主席习近平抵达华盛顿不久后，将同奥巴马利用"私人时间"共进晚餐之际，在中美两国存在分歧的多个议题上进行"实战交流"。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%A3%8E%E5%9B%BD%E5%AE%B4%E8%90%BD%E5%B9%95-%E4%B9%A0%E5%A5%A5%E4%BC%9A%E6%88%90%E6%9E%9C%E4%BA%AE%E7%9B%B8/a-18743031" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国风”国宴落幕 习奥会成果亮相</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的习奥会结束后，两位领导人携夫人参加晚宴。次日，中国外交部发布习近平访美成果清单，其中双方同意推进“共同确定的重大腐败案件的办理”、 “打击遣返逃犯”受到关注。
+(26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E9%9D%A2%E4%BF%B1%E8%B0%88%E5%88%86%E6%AD%A7%E4%BB%8D%E5%9C%A8/a-18742716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会：面面俱谈，分歧仍在</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>从人权到经济，从数字安全到南海争议，还有气候保护，奥巴马和习近平周五的在白宫椭圆办公室的会谈对美中两国存在的主要分歧都进行了交流。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+他说，协议本身不包含惩罚机制，但如果必要的话，联邦政府可以动用经济制裁等措施加以应对。在他看来，协议是"很好的第一步"，但目前还不清楚是否有效。</p>
+<p>
+上周五，奥巴马总统称，他同中国国家主席习近平达成共识，双方都不会指挥或在知情的情况下支持窃取企业秘密或商业信息。在这一背景下，听证会上有人发言问克拉珀对杜绝来自中国的网络袭击是否持乐观态度，克拉珀简洁的回答是"不乐观"。</p>
+<p>
+他说，他之所以不乐观，是因为中方网络间谍的目标聚焦于美国的知识产权，而且袭击非常密集，所以不得不提问中国政府是否给予了配合。这位美国国家情报总监表示，美国不仅要信任，而且更要核实。</p>
+<p>
+美国军方高层和克拉珀都表示，网络威胁在发生的频率、范围、专业程度以及有害程度等方面还在不断加大，因此，美国在网络领域应掌握同核武器领域相同的打击能力。</p>
+<p>
+"在我们拥有并展示出打击国家支持下的网络袭击的能力之前，大规模的电子盗窃行为还会继续。"不过讨论者都承认，同确认导弹由谁而发射相比，对网络袭击的确认要复杂得多。</p>
+<p>
+参加听证会的美国国防部副部长沃克（Robert Work）表示，如果再次发生类似美国政府人事管理办公室(Office of Personnel Management)2100万份个人数据被窃的事件，美方将做出强烈回应。据信，该次数据流失同中国有关。</p>
+<p>
+沃克说，五角大楼制定网络战争政策的工作已进入最后收尾阶段。他还透露，美国的回击将包括很多手段，比如经济制裁、刑法诉讼，以及今后也会使用进攻性网络武器。</p>
+<p>
+尽管美国政府官员一直声称人事管理办公室的数据泄露同中国有关，但没有人明确说，其确信中国政府应对此负责。</p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gg36?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美最高情报间谍：对美中网络协议并不乐观</a>
 </h2>
 <p>
@@ -75,7 +167,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业7国和海湾国家增加难民援助</a>
 </h2>
@@ -761,88 +853,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Geze?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德去留与否 美俄总统观点分歧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这是近十年来普京首次在联合国大会上发表演讲。他认为，不与阿萨德合作"是一个重大错误"。普京说："我们应该认识到，除了阿萨德的部队，没有人能真正和'伊斯兰国'做抗争。"他表示，俄罗斯将在安理会准备一份协议草案，动员协调各方力量抗击"伊斯兰国"。最近数周，俄罗斯已经大幅增加了驻叙利亚军事基地的兵力。</p>
-<p>
-奥巴马则在讲话中将阿萨德政权称为"暴政"，认为后者应当为叙利亚内战承担责任。奥巴马指出，阿萨德血腥镇压了和平示威，从而为如今的冲突提供了土壤。他还强调，叙利亚民众遭到了阿萨德政权的狂轰滥炸、甚至是化学武器的威胁，因此阿萨德无法和大多数民众实现和解。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18746605" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18746605_404,00.jpg" alt="New York UN Gipfel Rede Obama " title="奥巴马：要合作，必须让阿萨德先下台"></a>
-<p>奥巴马：要合作，必须让阿萨德先下台</p>
-</div> <p>
-不过，奥巴马同时也表示，在叙利亚问题上可以与俄罗斯、伊朗等国进行合作。他认为，在阿萨德被逐步解除权力后，有可能达成妥协。奥巴马呼吁"有序地解除阿萨德的权力"，从而过渡到一个新政权。但他没有明确具体的时间表。</p>
-<p>
-在对待"伊斯兰国"问题上，美俄两国则立场相近。目前，美国主导的多国部队正对"伊斯兰国"武装分子进行空袭。奥巴马在讲话中强调，不能给这种"邪教分子"留有空间。</p>
-<p>
-在本届联大上，叙利亚内战、"伊斯兰国"、难民潮是核心议题。在致辞中，联合国秘书长潘基文再次强调了欧洲在难民援助中的历史性责任。他说："我要求欧洲付出更多的努力。第二次世界大战之后，欧洲人寻求全世界的帮助。"潘基文虽然没有直接提到匈牙利在边境修建铁丝网的行为，但他指出："我们在21世纪不应该再修建铁丝网和围墙。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18745591" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18745591_404,00.jpg" alt="USA Xi Jinping in New York" title="习近平：要实现共同发展"></a>
-<p>习近平：要实现共同发展</p>
-</div> <p>
-<b>习近平宣布设立</b><b>中国联合国和平与发展基金</b></p>
-<p>
-就世界和平问题，中国国家主席习近平当天在联大上指出，中国将继续维护以《联合国宪章》宗旨和原则为核心的国际秩序和国际体系，坚持走和平发展道路，并欢迎各国搭乘中国发展的"顺风车"，一起来实现共同发展。</p>
-<p>
-习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Geze?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美俄总统四眼会谈叙利亚危机</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)奥巴马与普京纽约时间28日在联大会议期间的单独会谈，是两人一年多以来首次进行直接双边正式会谈。会谈的最核心话题是叙利亚总统阿萨德的去留。</p>
-<p>
-普京在其之前的联大演讲中已经明确表示，他认为，不与阿萨德合作"是一个重大错误"。普京说："我们应该认识到，除了阿萨德的部队，没有人能真正和'伊斯兰国'做抗争。"他表示，俄罗斯将在安理会准备一份协议草案，动员协调各方力量抗击"伊斯兰国"。最近数周，俄罗斯已经大幅增加了驻叙利亚军事基地的兵力。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18746913" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18746913_404,00.jpg" alt="New York UN Gipfel Rede Wladimir Putin" title="普京：反恐需要与阿萨德合作"></a>
-<p>普京：反恐需要与阿萨德合作</p>
-</div> <p>
-奥巴马则在联大会上发表的讲话中将阿萨德政权称为"暴政"，认为后者应当为叙利亚内战承担责任。奥巴马指出，阿萨德血腥镇压了和平示威，从而为如今的冲突提供了土壤。他还强调，叙利亚民众遭到了阿萨德政权的狂轰滥炸、甚至是化学武器的威胁，因此阿萨德无法和大多数民众实现和解。</p>
-<p>
-不过，奥巴马同时也表示，在叙利亚问题上可以与俄罗斯、伊朗等国进行合作。他认为，在阿萨德被逐步解除权力后，有可能达成妥协。奥巴马呼吁"有序地解除阿萨德的权力"，从而过渡到一个新政权。但他没有明确具体的时间表。</p>
-<p>
-在对待"伊斯兰国"问题上，美俄两国则立场相近。目前，美国主导的多国部队正对"伊斯兰国"武装分子进行空袭。奥巴马在讲话中强调，不能给这种"邪教分子"留有空间。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18746605" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18746605_404,00.jpg" alt="New York UN Gipfel Rede Obama " title="奥巴马：要合作，必须让阿萨德先下台"></a>
-<p>奥巴马：要合作，必须让阿萨德先下台</p>
-</div> <p>
-<b>习近平宣布设立</b><b>中国联合国和平与发展基金</b></p>
-<p>
-就世界和平问题，中国国家主席习近平当天在联大上指出，中国将继续维护以《联合国宪章》宗旨和原则为核心的国际秩序和国际体系，坚持走和平发展道路，并欢迎各国搭乘中国发展的"顺风车"，一起来实现共同发展。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18747166/18745591" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18745591_404,00.jpg" alt="USA Xi Jinping in New York" title="习近平：要实现共同发展"></a>
-<p>习近平：要实现共同发展</p>
-</div> <p>
-习近平还宣布，中国决定设立为期十年、总额十亿美元的中国联合国和平与发展基金，支持联合国工作，促进多边合作事业，为世界和平与发展做出新贡献。同时，中国将加入新的联合国维和能力待命机制，决定为此率先组建常备成建制维和警队，并建设8000人规模的维和待命部队。此外，中国决定在未来五年内向非盟提供 总额为1亿美元的无偿军事援助，以支持非洲常备军和危机应对快速反应部队建设。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Geze?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德去留与否 美俄总统联大激辩</a>
 </h2>
 <p>
 <p>
