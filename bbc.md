@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_russia_syria" target="bbc-mirror">美防长：俄军或没有打击“伊斯兰国”据点</a>
+</h2>
+<p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
+</h2>
+<p>一个环境咨询机构说，耗资500亿美元的尼加拉瓜大运河项目不仅“充满风险”，还可能是破坏大于建设。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150930_uk_science_freevolt" target="bbc-mirror">英国科技新发明：空气中获取免费能源</a>
 </h2>
 <p>从空气中获得免费能源？英国企业家、英政府前科学事务国务大臣德雷森勋爵在伦敦的英国皇家科学院公布了他的发现。</p>
@@ -69,7 +81,7 @@
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150930_fooc_french_city" target="bbc-mirror">记者来鸿：法国小城发起静悄悄革命？</a>
 </h2>
 <p>横幅标牌纷杂，时刻大呼小叫向路人施加压力。拉开大革命序幕的法国城市再次率先起义：取缔街头广告。这把革命之火能否燎原？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_google_hangout_trailer" target="bbc-mirror">视频直播讨论：爱国主义与“中国梦”</a>
-</h2>
-<p>21世纪的今日中国，“爱国主义”的含义究竟是什么？爱国主义与民族主义、党与国、“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/09/150930_china_watch_un_roles" target="bbc-mirror">透视中国：中国在联合国内部施加影响力</a>
-</h2>
-<p>从中国近年来参与联合国的行动来看，中国正试图通过联合国内部体系施加影响力，而非另起炉灶并远离既有规则。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
