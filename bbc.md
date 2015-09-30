@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
+</h2>
+<p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_bombardier_joint_fine" target="bbc-mirror">中国中车与庞巴迪合作项目被罚款15万</a>
+</h2>
+<p>中国有关当局指中国中车（CRRC）与加拿大庞巴迪公司在未得到许可的情况下即启动了合作项目，违反了中国反垄断法。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_macau_estate_developer_arrest" target="bbc-mirror">澳门地产商吴立胜助理在美国保释被撤回</a>
 </h2>
 <p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
 <p>香港大学校务委员会9月29日傍晚开会决定，否决该校物色委员会有关前法律学院院长陈文敏教授出任副校长的建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_japan_indonesia_rail" target="bbc-mirror">印尼决定委托中国承建第一条高铁项目</a>
-</h2>
-<p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
-</h2>
-<p>2015年已是金融危机以来市场波动最剧烈的一年。但各国央行的应对能力似乎受到很大约束。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
