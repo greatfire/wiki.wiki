@@ -57,7 +57,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯在叙利亚展开空袭</a>
 </h2>
@@ -208,7 +208,7 @@
 一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
 </h2>
