@@ -75,7 +75,7 @@
 </h2>
 <p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
