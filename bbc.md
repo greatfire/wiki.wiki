@@ -33,7 +33,7 @@
 </h2>
 <p>中国有关当局指中国中车（CRRC）与加拿大庞巴迪公司在未得到许可的情况下即启动了合作项目，违反了中国反垄断法。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_macau_estate_developer_arrest" target="bbc-mirror">澳门地产商吴立胜助理在美国保释被撤回</a>
 </h2>
