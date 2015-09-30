@@ -57,7 +57,7 @@
 </h2>
 <p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
 </h2>
