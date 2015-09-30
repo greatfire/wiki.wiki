@@ -87,7 +87,7 @@
 </h2>
 <p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_hk_university_veto_chenwenmin_vice-chancellor" target="bbc-mirror">港大校委会否决陈文敏副校长任命建议</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>日本驻雅加达大使馆官员在透露上述消息时引述了印尼政府官员对日本内阁官房长官发表的谈话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_market_volatility" target="bbc-mirror">市场继续剧烈波动 各国央行难招架？</a>
 </h2>
