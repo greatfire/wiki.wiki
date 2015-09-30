@@ -21,7 +21,7 @@
 </h2>
 <p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_china_japan_espionage" target="bbc-mirror">两名日本人在中国涉嫌间谍活动被捕</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
 </h2>
