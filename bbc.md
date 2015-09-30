@@ -39,7 +39,7 @@
 </h2>
 <p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
 </h2>
