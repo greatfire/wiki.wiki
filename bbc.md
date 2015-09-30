@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
+</h2>
+<p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
 <p>越南外交部一名离职员工何辉煌（Ha Huy Hoang）被控是中国间谍，被越南法院判处6年徒刑。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
 </h2>
@@ -74,6 +80,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连环爆炸7死51伤2失联</a>
+</h2>
+<p>中国广西柳城县及周边周三连续发生17起爆炸事件。造成至少7人死亡，51人受伤，2人失联，。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -123,19 +135,7 @@
 </h2>
 <p>香港大学学生会会长冯敬恩披露校委会成员否决陈文敏作为副校长（学术人事及资源）的任命原因，港大校委会主席梁智鸿谴责冯敬恩对外披露校委会会议内容，并指他违反保密协议。　</p>
 <p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_bombardier_joint_fine" target="bbc-mirror">中国中车与庞巴迪合作项目被罚款15万</a>
-</h2>
-<p>中国有关当局指中国中车（CRRC）与加拿大庞巴迪公司在未得到许可的情况下即启动了合作项目，违反了中国反垄断法。</p>
-<p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_macau_estate_developer_arrest" target="bbc-mirror">澳门地产商吴立胜助理在美国保释被撤回</a>
-</h2>
-<p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
