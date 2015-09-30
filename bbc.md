@@ -21,7 +21,7 @@
 </h2>
 <p>中国证实有两名日本人因涉嫌从事间谍活动被逮捕。此事有可能成为影响目前相对稳定的日中关系的新导火索。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_china_cia" target="bbc-mirror">美公务员资料泄密 中情局驻京特工撤离</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>从中国近年来参与联合国的行动来看，中国正试图通过联合国内部体系施加影响力，而非另起炉灶并远离既有规则。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_global_times_li_kashing" target="bbc-mirror">中国官媒：李嘉诚有必要适应新舆论局面</a>
 </h2>
