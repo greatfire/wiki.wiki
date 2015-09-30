@@ -63,7 +63,7 @@
 </h2>
 <p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_is" target="bbc-mirror">俄罗斯议会投票批准在叙利亚部署军队</a>
 </h2>
@@ -99,31 +99,31 @@
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连环爆炸7死51伤2失联</a>
 </h2>
 <p>中国广西柳城县及周边周三连续发生17起爆炸事件。造成至少7人死亡，51人受伤，2人失联，。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生17起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生17起爆炸事件。目前已知有6人死亡，13人受伤。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生13起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150930_fooc_french_city" target="bbc-mirror">记者来鸿：法国小城发起静悄悄革命？</a>
 </h2>
 <p>横幅标牌纷杂，时刻大呼小叫向路人施加压力。拉开大革命序幕的法国城市再次率先起义：取缔街头广告。这把革命之火能否燎原？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_google_hangout_trailer" target="bbc-mirror">视频直播讨论：爱国主义与“中国梦”</a>
 </h2>
