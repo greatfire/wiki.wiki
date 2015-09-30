@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/c30eudiesel/" target="nyt-mirror">违规丑闻后，柴油车爱好者难对大众说再见</a>
+</h2>
+<p>大众曝出作弊丑闻后，部分欧洲柴油车车主并不急于放弃大众。更经济的价格和更强的性能让消费者忽略污染问题，依旧青睐柴油车。                Andrew Testa for The New York Times                简·凯利和她的大众柴油车                伦敦——作为大众(Volkswagen)多年的忠实车主，简·凯利(Jane Kelley)说，最近得知这家德国公司被曝曾在美国的排放检测中作弊，令她感到“震惊”。在凯利位于伦敦北部的家中，车库里最近停放的是一辆配有2升柴油发动机的2013年款帕萨特。大众表示，该公司有多达1100万辆车——包...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20150930/c30lauren/" target="nyt-mirror">拉尔夫·劳伦创始人辞任公司CEO</a>
 </h2>
 <p>劳伦的继任者将是H&M前高管、Gap的下线品牌Old Navy前总裁拉尔森。任命“快时尚”红人令人猜测该品牌是否会改变此前增强奢侈品牌形象的路线，以提振营收。                Chad Batka for The New York Times                拉尔夫·劳伦和斯蒂芬·拉尔森在劳伦位于纽约的办公室。                                    Corina Lecca for The New York Times                    拉尔夫·劳伦的2001年春季秀                    拉尔夫·...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150827/c27yokosuka/" target="nyt-mirror">日本空房率攀升，频现“鬼屋”</a>
 </h2>
 <p>由于出生率下降、人口老龄化加剧，日本社会持续萎缩。据统计，日本各地约有八百万套住房无人居住，房屋空置率远超欧美。                Kentaro Takahashi for The New York Times                横须贺地区，遭废弃房屋的门前杂草丛生。                                    Kentaro Takahashi for The New York Times                    防水布遮盖住了横须贺市一所于今年被拆毁的房屋（左）。                               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150820/c20defector/" target="nyt-mirror">脱北者的自白：饿死也要回朝鲜</a>
-</h2>
-<p>金莲姬一到韩国就后悔了，为了回到朝鲜，她伪造护照，甚至帮朝鲜做间谍，只求被遣返。她说不想要自由和物质享受，只想回家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。                                      ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
