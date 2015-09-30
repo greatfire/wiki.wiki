@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
+</h2>
+<p>美国佐治亚州司法当局对因谋划杀夫被判死刑的女囚吉森戴纳行刑。此前为她求情者里包括罗马天主教皇。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
 </h2>
 <p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
@@ -130,12 +136,6 @@
 <p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_china_japan_espionage" target="bbc-mirror">两名日本人在中国涉嫌间谍活动被捕</a>
-</h2>
-<p>日本多个主流传媒周三（9月30日）报道，两名日本人在中国涉嫌间谍行为被中国当局以《反间谍法》等刑法逮捕。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
