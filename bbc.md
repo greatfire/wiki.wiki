@@ -57,7 +57,7 @@
 </h2>
 <p>阿富汗军队在塔利班武装占领昆都士市的一天后发动反攻。警方说，已打死80多个武装分子，但消息无法得到独立方面的证实。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_us_china_cyber" target="bbc-mirror">美情报总监：对中美网络协议前景不乐观</a>
 </h2>
