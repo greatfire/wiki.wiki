@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_global_times_li_kashing" target="bbc-mirror">中国官媒：李嘉诚有必要适应新舆论局面</a>
+</h2>
+<p>在香港商界巨子李嘉诚发表声明回应网络文章后，《人民日报》社旗下的《环报时报》即发表社论，指内地舆论对他并无“敌视”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/09/150930_viewpoint_china_us" target="bbc-mirror">观点：国外瞎忙，不如回家补网</a>
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>美国法院撤回澳门地产商、前政协委员吴立胜助理Jeff Yin的保释。两人在本月19日因涉嫌多次非法携带巨额现金入境美国被捕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_china_japan_espionage" target="bbc-mirror">两名日本人在中国涉嫌间谍活动被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_mine_murder" target="bbc-mirror">中国法庭判处三名杀害矿工诈保罪犯死刑</a>
 </h2>
 <p>中国媒体表示，这些杀人案件同一部获得柏林国际电影节金熊奖的名叫《盲井》的电影情节极为相似。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150929_saudi_stampede_death_toll" target="bbc-mirror">沙特踩踏事件：外国官员质疑死亡人数</a>
-</h2>
-<p>沙特官方证实的上周踩踏事件死亡人数为769人，但一些外国官员认为应该超过一千人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
