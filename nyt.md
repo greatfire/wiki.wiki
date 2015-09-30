@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20150930/c30lauren/" target="nyt-mirror">拉尔夫·劳伦创始人辞任公司CEO</a>
+</h2>
+<p>劳伦的继任者将是H&M前高管、Gap的下线品牌Old Navy前总裁拉尔森。任命“快时尚”红人令人猜测该品牌是否会改变此前增强奢侈品牌形象的路线，以提振营收。                Chad Batka for The New York Times                拉尔夫·劳伦和斯蒂芬·拉尔森在劳伦位于纽约的办公室。                                    Corina Lecca for The New York Times                    拉尔夫·劳伦的2001年春季秀                    拉尔夫·...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/cc30explosion/" target="nyt-mirror">广西柳城县连环爆炸，已致3死13伤</a>
 </h2>
 <p>广西柳州柳城县县城及周边今日发生13起连环爆炸，目前已造成3人死亡，13人不同程度受伤。警方称系包裹炸弹，初步判断为刑事案件。据中国官方媒体新华社报道，广西柳城县县城及周边30日连续发生多起爆炸事件。目前为止已知有三人死亡，13人受伤。另据中国国家电视台中央电视台报道，柳州市公安局局长周长青介绍，爆炸由多个装在快递包裹中的爆炸装置引发，初步判断为刑事案件，作案人员和动机正在调查中。相关文章:新疆轮台发生多起爆炸致2人死亡乌鲁木齐市中心爆炸已致31人死亡山西省委门口连环爆炸被殴致残的上访者在北京机场引爆炸弹纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20150820/c20defector/" target="nyt-mirror">脱北者的自白：饿死也要回朝鲜</a>
 </h2>
 <p>金莲姬一到韩国就后悔了，为了回到朝鲜，她伪造护照，甚至帮朝鲜做间谍，只求被遣返。她说不想要自由和物质享受，只想回家。                Jean Chung for The New York Times                四年前逃离朝鲜的金莲姬（音）称自己的逃亡是个错误。                                    Jean Chung for The New York Times                    韩国永川，金莲姬（音，右）和她的室友在工厂宿舍里。                                      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150929/cc29google/" target="nyt-mirror">谷歌虚拟现实技术让学习如临其境（英文）</a>
-</h2>
-<p>谷歌将向校园免费推出虚拟现实软件Expeditions，学生们在课堂内可体验各地的立体景观。（中文网欢迎读者试译本文。）摘要：周一，谷歌计划将面向校园推出免费的户外仿真软件系统Expeditions。这款由谷歌纸板模具和智能手机组成的系统，可以让学生们在课堂内便能体验世界各地的立体景观。As part of a class last year on “Romeo and Juliet,” Jennie Choi, an English teacher at Mariano Azuela Elementary School in Chicago, took her sixth-grade stu...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
