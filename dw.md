@@ -427,7 +427,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯上院批准普京向国外派兵</a>
 </h2>
@@ -526,7 +526,7 @@ rechts
 李嘉诚曾连续多年是亚洲首富，目前排名第二。福布斯富豪排行估计其个人净资产有243亿美元。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfiw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国大动作制裁“IS”领袖和帮凶</a>
 </h2>
