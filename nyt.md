@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150930/c30chappatte/" target="nyt-mirror">普京抢了奥巴马的席位</a>
+</h2>
+<p>美国总统奥巴马和俄罗斯总统普京在联合国大会上唇枪舌剑，各不相让。国际关系错综复杂，谁才是当今世界的盟主？在联合国大会上，普京占据了“世界盟主”的席位。他对奥巴马说：“这个位子刚才没人。”相关文章:中国股市大劫难中国忙着扑灭网络大火美国欢迎尊贵的客人纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/c30sino-adviser/" target="nyt-mirror">中共智囊王沪宁的集权政治见解</a>
 </h2>
 <p>上世纪80年代，身为学者的王沪宁就发表文章，主张中共搞权力集中，防止在现代化过程中出现重大不稳定和社会分化。他因此被高层发现，进入权力中心。                Ruth Fremson/The New York Times                上周，习近平访美期间出席在波音公司埃弗雷特工厂举办的一项活动时，王沪宁（右三）陪同在侧。王是习近平的重要幕僚之一。                20世纪80年代末的中国正处于变革时代。邓小平已经拉开了经济改革的帷幕，把中国的大门向世界敞开。党的领导层中，穿双排纽扣西服的新官员也已开始取代穿中山装的红军指挥员。虽然邓小平指定的继承人...</p>
@@ -141,12 +147,6 @@
 <p>世界上至今仍有超过半数的人无法接入互联网，无法享有互联网带来的好处。科技行业应付出更多努力，以更快地实现互联网的全球化。                    Kay Nietfeld/European Pressphoto Agency, left; Peter DaSilva for The New York Times                    波诺（左）和马克·扎克伯格                    70年前，联合国的建立表明，人类做出了一个简单的选择：合作而非战争。全人类应该团结起来，应对冲突、贫穷和疾病。世界上所有人的声音都应被听到。至少，那时是这样计划的。我们...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20150928/cc28revalued/" target="nyt-mirror">微软的碳排放策略（英文）</a>
-</h2>
-<p>美国已有400多家企业自愿在内部实行碳排放税，主动应对未来环境政策。微软是这方面的佼佼者。（中文网欢迎读者试译本文。）摘要: 因美国逐渐收紧的碳排放法规及经济等层面的考虑，微软、迪士尼、壳牌等公司开始在各自公司内部征收碳税，并将这笔钱投资在绿色能源项目上。When Microsoft business unit managers calculate their profits or losses each quarter, they consider more than just sales and expenses. They also factor in the price of carb...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
