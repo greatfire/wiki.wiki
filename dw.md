@@ -57,7 +57,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆和平进程”</a>
 </h2>
@@ -99,7 +99,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯在叙利亚展开空袭</a>
 </h2>
@@ -549,7 +549,7 @@ rechts
 上一次普京总统提出类似请求是在2014年，关于在克里米亚半岛出兵的事宜。后来克林姆林宫曾作出表述，普京总统没有使用这一俄罗斯议院赋予的权力。<br></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfqy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浙江异议人士涉嫌“颠覆国家政权”案庭审结束</a>
 </h2>
