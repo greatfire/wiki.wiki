@@ -37,7 +37,7 @@
 一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
 </h2>
@@ -129,7 +129,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg36?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美最高情报间谍：对美中网络协议并不乐观</a>
 </h2>
@@ -189,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gg0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工业7国和海湾国家增加难民援助</a>
 </h2>
