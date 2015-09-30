@@ -27,7 +27,7 @@
 </h2>
 <p>上帝在七天之内创造了一个世界。在同样长的时间里，中国国家主席习近平造访美国和联合国，从北美大陆最西头飞到最东头......</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_hongkong_pro_vice_chancellor" target="bbc-mirror">港大学生会长披露校委会否决陈文敏任命原因</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
 </h2>
