@@ -242,7 +242,7 @@
 中国国内媒体称，该案初步判断为刑事案件。柳城公安局一工作人员对《新京报》记者说，初步确定为包裹炸弹，但具体发生多少起尚未确定。一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GfuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼始终拒绝反省的反共大屠杀历史</a>
 </h2>
