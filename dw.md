@@ -661,7 +661,7 @@ rechts
 过去几年里，阿富汗的暴力事件重新上升。自北约2014年12月结束在阿富汗的战斗行动后，驻扎在阿富汗的外国士兵明显减少，其任务是培训阿富汗安全力量并提供咨询。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gev3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">发起人：去年占中是“1.0” 香港人会再出来</a>
 </h2>
