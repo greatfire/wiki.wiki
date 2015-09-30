@@ -39,7 +39,7 @@
 </h2>
 <p>德国内阁批准了一项新的避难法案，旨在减少来自巴尔干半岛到德国的移民人数。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150929_china_vietnam_sea" target="bbc-mirror">越主席指填海违法 中国称“合理合法”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国国家情报总监克拉帕等官员表示，中美首脑会晤后达成的互不进行和支持网络经济间谍活动的协议的效果尚有待观察。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/09/150929_peru_china_mine_protest" target="bbc-mirror">秘鲁中资铜矿冲突3死 当局宣布紧急状态</a>
 </h2>
