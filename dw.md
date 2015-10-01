@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GhSN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国俄勒冈州发生校园枪击案</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）美国俄勒冈州乌姆普夸社区大学（Umpqua community college）周四发生枪击案。</p>
+<p>
+美国CNN电视台报道，位于罗斯堡的乌姆普夸社区大学当地时间上午10时40份左右发生枪击事件，至少10人死亡，20余人受伤。路透社则报道称，枪击事件已经造成15人丧生。</p>
+<p>
+<strong><a href="https://twitter.com/FoxNews/status/649659491076702208"></a></strong></p>	<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">EMS is on the scene at Umpqua Community College | <a href="https://t.co/aaWAOgGUhA">https://t.co/aaWAOgGUhA</a> (Photo credit: NR Today) <a href="https://t.co/1kySVqfVk6">pic.twitter.com/1kySVqfVk6</a></p>— Fox News (@FoxNews) <a href="https://twitter.com/FoxNews/status/649659491076702208">October 1, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p></p>
+<p>
+当地消防局在推特上表示，伤者已被送医救治。CNN报道称，警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
+<p>
+乌姆普夸社区大学共有超过3000名全日制学生，16000名在职学生。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GhQ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯称IS非唯一空袭目标</a>
 </h2>
 <p>
@@ -190,7 +215,7 @@ rechts
 <em>[</em><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ggjj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民分摊并非一帆风顺</a>
 </h2>
@@ -349,7 +374,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgMM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿政府称已收复昆都士</a>
 </h2>
@@ -807,24 +832,6 @@ rechts
 <a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%8F%99%E5%88%A9%E4%BA%9A%E6%88%98%E7%95%A5%E7%9D%80%E7%9C%BC%E9%95%BF%E6%9C%9F%E6%8F%B4%E5%8A%A9/a-18138402">联合国援助</a>
 组织估计，今年叙利亚需要援助资金74亿美元。但是迄今承诺或者已经到位的资金仅占所需数额的37%。逃到邻国的叙利亚人总共需要财政援助45亿美元，但是目前只有41%的资金到位。联合国粮食署不得不因此取消或者大幅度减少对该地区150万叙利亚难民的食品援助。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳县城发生连环爆炸，死伤多人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国中央电视台的消息，当地时间下午4时左右，广西省柳城县发生连环爆炸。爆炸地点包括车站、街道以及医院等共17处。最新报道称，至少已有7人遇难，50多人受伤。有网友说，有玻璃震碎，甚至房屋炸坏。通讯社发出的照片也证实了网上的说法。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18750951/18751365" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18751365_401,00.jpg" alt="Explosion in Liuzhou, China"></a>
-
-</div> <p>
-中国国内媒体称，该案初步判断为刑事案件。柳城公安局一工作人员对《新京报》记者说，初步确定为包裹炸弹，但具体发生多少起尚未确定。一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
