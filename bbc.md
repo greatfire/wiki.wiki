@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_taliban_explainer" target="bbc-mirror">视频：阿富汗塔利班是如何重整旗鼓的</a>
+</h2>
+<p>阿富汗塔利班是如何重整旗鼓的</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_liucheng_explosion_suspect" target="bbc-mirror">柳城爆炸嫌犯去向不明  微博控制信息</a>
 </h2>
 <p>广西柳城县在过去24小时内发生了18起爆炸案后，有关嫌犯的去向至今仍不明朗。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
 <p>越南外交部一名离职员工何辉煌（Ha Huy Hoang）被控是中国间谍，被越南法院判处6年徒刑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_strikes" target="bbc-mirror">俄罗斯对叙利亚境内反政府目标发动空袭</a>
-</h2>
-<p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
