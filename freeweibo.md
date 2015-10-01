@@ -42,13 +42,13 @@
 </h2>
 <p>//@十年砍柴: 这当然不是恐怖活动，是＂反社会泄愤型无特定对象的高危害性刑事犯罪＂，就像不能把＂下岗＂说成＂失业＂。<br><br>RE: #广西柳城爆炸#【广西柳城今早再爆炸 特警抵达现场】广西柳州柳城县今早爆炸现场已拉起警戒线，现场可看到特警车辆，武警和消防员均已抵达。http://t.cn/Ry0yUvD<br><img src="http://ww4.sinaimg.cn/large/60718250jw1ewlc5os98fj20c8096my9.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893066903260086" target="freeweibo-mirror">回复@可可资讯:早就看穿了这副嘴脸！//@可可资讯:用计算器…</a>
 </h2>
 <p>回复@可可资讯:早就看穿了这副嘴脸！//@可可资讯:用计算器摁了一下，中国平均每个三口之家为习此次出行援外付款240元人民币。<br><br>RE: 美聯社指:【中國式的支票簿外交】<br><img src="http://ww3.sinaimg.cn/large/006ett1ajw1ewkvpd8rcyj30m80enq4j.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893065939176684" target="freeweibo-mirror">昨天说人都抓获了，今天又爆炸，是昨天的炸弹快递没拆完吗？</a>
 </h2>
