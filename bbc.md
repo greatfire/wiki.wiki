@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
+</h2>
+<p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_huangan_social_media" target="bbc-mirror">歌手黄安与“台独女”社交媒体隔空交战</a>
+</h2>
+<p>台湾歌手黄安在微博上批评一名在脸书上自称在寻找到中国赚「支那人的钱来为台独努力的合作伙伴」的台湾女子。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_fb_asia" target="bbc-mirror">视频：Facebook“继续了解中国”</a>
+</h2>
+<p>Facebook亚太区副总裁尼尔利（Dan Neary）表示，在习近平与扎克伯格最近在美国见面后，他们继续了解中国市场。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151001_twlwtter_strange_tw_kmt_election" target="bbc-mirror">台湾来鸿：奇特的国民党2016大选</a>
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
@@ -33,7 +51,7 @@
 </h2>
 <p>台湾总统马英九在十月一日接受路透社采访谈两岸关系，说大陆的经济和社会确实比三十年前自由多，但还不是谈统一的时候。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_64_hongkong_tiananmen_mothers" target="bbc-mirror">六四“天安门母亲”国庆日在香港悼念蒋培坤</a>
 </h2>
@@ -45,7 +63,7 @@
 </h2>
 <p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_taliban_explainer" target="bbc-mirror">视频：阿富汗塔利班是如何重整旗鼓的</a>
 </h2>
@@ -57,7 +75,7 @@
 </h2>
 <p>广西柳城县在过去24小时内发生了18起爆炸案后，有关嫌犯的去向至今仍不明朗。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151001_fooc_india_highway_danger" target="bbc-mirror">记者来鸿：国道旁的寡妇村</a>
 </h2>
@@ -93,7 +111,7 @@
 </h2>
 <p>香港一群"占领人士组织“雨伞运动视觉库存”，拯救、保留及储存各种“雨伞运动”期间创造的物件。趁着一周年，组织亦举行展览，向公众重新展示“雨伞运动”的艺术品。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_syria-crisis_russia_us_military_talks" target="bbc-mirror">叙利亚危机：俄美军方将就空袭举行会谈</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_times_higher_education_ranking" target="bbc-mirror">泰晤士高等教育排名公布 英国“表现出众”</a>
 </h2>
 <p>在最新公布的排名中，大部分英国学府的位置有所上升，而美国大学的统治地位则有所削弱。亚洲学府当中，日韩的排名有所下降，中国则基本保持稳定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
-</h2>
-<p>中国国家主席习近平访美结束后，澳大利亚悉尼大学中国问题专家凯瑞·布朗评论说，从习近平此次访美中可以看出，中国人对公共外交的把握不好。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_russia_syria" target="bbc-mirror">美防长：俄军或没有打击“伊斯兰国”据点</a>
-</h2>
-<p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
-</h2>
-<p>一个环境咨询机构说，耗资500亿美元的尼加拉瓜大运河项目不仅“充满风险”，还可能是破坏大于建设。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
