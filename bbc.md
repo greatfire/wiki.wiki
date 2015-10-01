@@ -129,7 +129,7 @@
 </h2>
 <p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_umbrella_art" target="bbc-mirror">图辑：“雨伞运动”艺术品一周年重现</a>
 </h2>
