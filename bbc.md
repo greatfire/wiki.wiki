@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>一个环境咨询机构说，耗资500亿美元的尼加拉瓜大运河项目不仅“充满风险”，还可能是破坏大于建设。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150930_uk_science_freevolt" target="bbc-mirror">英国科技新发明：空气中获取免费能源</a>
 </h2>
