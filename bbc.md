@@ -57,7 +57,7 @@
 </h2>
 <p>“六四”受难者支持团体周四国庆日当天，于香港中联办前悼念在中秋节辞世的“天安门母亲”发起人丁子霖的丈夫蒋培坤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_us_aircraft_carrier" target="bbc-mirror">美国“里根号”航母抵达日本横须贺基地</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城再有爆炸 部分快递服务暂停</a>
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_times_higher_education_ranking" target="bbc-mirror">泰晤士高等教育排名公布 英国“表现出众”</a>
 </h2>
