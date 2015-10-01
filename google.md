@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.jiuminghu.com/"
+                <!-- <td><a href="http://www.ggooo.net/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -19,7 +19,7 @@
 <ul>
 <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
     <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
     <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
     </ul>
