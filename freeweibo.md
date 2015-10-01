@@ -36,7 +36,7 @@
 </h2>
 <p>//@徐昕:[思考] //@ahdw200105:孙中山，老毛，爱国么？他们推翻了当时的旧政权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893158679408581" target="freeweibo-mirror">祖国永在。改朝换代60年而已。那些说祖国66诞辰的人是被舆论…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM //@徐xiaopang0531: //@王颖--不折不扣: 部分民意的表达。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893116169462069" target="freeweibo-mirror">这帮今天宣称“这国不是1949年10月1日才有的”的家伙，等…</a>
 </h2>
