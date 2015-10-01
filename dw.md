@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GgPY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逃亡德国的110岁阿富汗老人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）阿卜杜勒·阿齐兹（Abdul Quader Azizi ）的名字足可以被载入史册。这位来自阿富汗的110岁老人是全球年纪最大的难民。据德国联邦边防警察局公布的消息说，周一（9月28日），拄着拐杖的阿齐兹与家庭中的另外8名成员一起
+<a href="http://dw.com/zh/%E6%9D%A5%E5%88%B0%E5%BE%B7%E5%9B%BD%E4%B8%8D%E6%98%93-%E7%95%99%E5%BE%B7%E9%95%BF%E5%B1%85%E4%B9%9F%E9%9A%BE/a-18717354">抵达德国</a>
+的帕骚市。阿齐兹60岁的女儿萨尔费玛（Salfema）说，她双眼失明、双耳失聪的老父亲出生于1905年1月1日。</p>
+<p>
+<b>老人健康状况良好</b></p>
+<p>
+对这位阿富汗老人的真实年龄难以审核。阿富汗人将1月1日申报为出生日期的现象很普遍。作为难民，他们没有携带任何可以作为凭证的资料。联邦边防警察局的一位发言人说:"即使他只有90多岁-而且他肯定已经年过九旬-，完成这样的逃亡路程也是惊人之举。 "据这位警方发言人说，阿齐兹的身体状况良好，不需要医疗照顾。</p>
+<p>
+<b>5500公里逃亡之路</b></p>
+<p>
+阿齐兹的女儿说，她的父亲和家人一起长途跋涉大约5500公里，其中绝大部分路程是靠步行。大多数情况下是家里人背着父亲徒步跋涉。一家人四代同堂，有三男二女和4个孩子。她说，
+<a href="http://dw.com/zh/%E9%80%83%E7%A6%BB%E9%98%BF%E5%AF%8C%E6%B1%97%E7%B2%BE%E8%8B%B1%E5%8E%BB%E6%AC%A7%E7%BE%8E-%E5%89%A9%E4%B8%8B%E7%9A%84%E5%8E%BB%E9%82%BB%E5%9B%BD/a-18410491">全家逃亡</a>
+的原因是激进伊斯兰组织塔利班杀害了她的3个兄弟，她的家乡巴格兰越来越不安全。翻译认为阿齐兹女儿所说的情况具有可信度。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18752616/18671119" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18671119_401,00.jpg" alt="Deutschland De Maiziere besucht Flüchtlingslager in Friedland" title="德国弗里兰德的一个难民收容所超负荷"></a>
+<p>德国弗里兰德的一个难民收容所超负荷</p>
+</div> <p>
+按照德国的难民分配程序，这位阿富汗百岁老人及其全家被分配到黑森州基森市的一所难民营。他们在下巴伐利亚德根多夫的难民收容所度过一个夜晚之后，次日乘坐火车前往基森难民营。这位据说是已经110岁的阿富汗老人也必须接受整个
+<a href="http://dw.com/zh/%E5%93%AA%E4%BA%9B%E5%9B%BD%E5%AE%B6%E7%9A%84%E9%9A%BE%E6%B0%91%E6%9C%80%E5%AE%B9%E6%98%93%E5%9C%A8%E5%BE%B7%E5%9B%BD%E8%8E%B7%E5%BE%97%E8%BA%AB%E4%BB%BD/a-18713148">申请庇护程序的审核</a>
+。位于纽伦堡的德国联邦移民和难民局的一位发言人表示:"原则上来说德国没有针对特定年龄的难民制定的特殊规定。"</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GgMM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿政府称已收复昆都士</a>
 </h2>
 <p>
@@ -757,107 +790,6 @@ rechts
 作者随后提到，中国为抗衡美国在世界银行的主导地位而发起亚投行，亚投行同时旨在为许多国家的建设项目提供贷款援助，"同时中国公司在其他国家建设和购买发电站、铁道以及港口，以取得对当地的控制。巴基斯坦瓜达尔（Gwadar）深海港已于两年前转交给一家中国公司运营。有人怀疑那里仅装运进出口中国的货物，北京现在必须消除人们的这一怀疑，这样做也是为了赢得其他过境国的信任。"</p>
 <p>
 文章在最后总结道："北京担心分离主义，但是'一带一路'的策略却涉及到非洲、中亚、南亚和东南亚的一批伊斯兰国家。与巴基斯坦的经济走廊的发展由此将是一场对中国人和大部分伊斯兰国家关系的测试。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GfY9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：天堂里的“六四”悲歌</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）假如真的有天堂，蒋培坤和儿子蒋捷连见面了，他们会说些什么呢？也许蒋培坤会说："儿子，你妈妈和我已经尽力了，但是这个政权太邪恶。刚开始还有点盼头，但是希望越来越渺茫，我只能抱憾而来……"</p>
-<p>
-"天安门母亲"运动发起人之一蒋培坤，9月27日在家乡无锡因病去世，享年82岁。他的妻子丁子霖，是该团体的代表人物。他们的儿子蒋捷连，于1989年"六四"镇压中在木樨地丧生，时年17岁。</p>
-<p>
-"天安门母亲"团体共有160余人，大多是1989年6月中共镇压"六四"民主运动受害者的母亲或者妻子。她/他们向中共当局提出"真相、赔偿、问责"等诉求，坚持26年有余，当局的回应则是监控、绑架和拘押。</p>
-<p>
-该团体中已有至少38人辞世。蒋培坤的病逝，再一次让人感到悲凉：公正未能在人世间眷顾她/他们，对学生和平民开枪的政权依然高高在上，人类如何面对自己的良知和文明？</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18749305/16858446" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16858446_404,00.jpg" alt="China Friedensnobelpreis Ding Zilin Mütter von Tiananmen" title="蒋培坤的妻子丁子霖是天安门母亲的代表人物"></a>
-<p>蒋培坤的妻子丁子霖是天安门母亲的代表人物</p>
-</div> <p>
-<b>"陷入了失望与绝望之中"</b></p>
-<p>
-从1995年开始，"天安门母亲"在每年的"两会"前夕，都会致信"两会"代表委员及中共领导人，强调天安门血案不是政府行为的失当，而是政府对人民的犯罪，呼吁他们承当历史责任，公开、公正地解决"六四"问题。信函从来没有得到官方回应。</p>
-<p>
-2013年习近平上台之后的第一个"六四"祭日前夕，"天安门母亲"发表《"希望"已渐渐消失，"绝望"正渐渐逼近 》，谴责习近平的所作所为，称"这使得原先对他抱有政治改革期待的人们，顿时陷入了失望与绝望之中"。</p>
-<p>
-2014年，她/他们发表了最后一封全国"两会"期间的公开信，信中表示"'六四'越走越远，已经望不到影儿了"，谴责中共"你说你经济发展到世界第二，再过几年就世界第一， 但你剩下的仍然只是懦弱、愚蠢"。不过，信中仍然殷殷寄语"两会"代表委员："能不能作出决定并不要紧，大家议论纷纷就是一个 进步"。2015年，她/他们停止了坚持20年的"两会"公开信。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AE%B8%E5%8A%9B%E5%B9%B3%E6%88%91%E4%B8%8D%E6%84%BF%E8%A2%AB%E7%A7%B0%E4%BD%9C%E5%A4%A9%E5%AE%89%E9%97%A8%E9%81%97%E5%AD%80/a-18495623" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">许力平：“我不愿被称作天安门遗孀”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>许力平的丈夫在1989年6月4日凌晨的北京街头被子弹击中，伤重不治身亡。她的名字，也出现在“天安门母亲”这一群体之中。出乎意料的是，她对记者说，她不喜欢这个说法。 (04.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E8%AE%A9%E6%AF%8D%E4%BA%B2%E8%B5%B0%E4%B8%8A%E5%B9%BF%E5%9C%BA/a-18493517" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：让母亲走上广场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>听了“五月广场母亲”成员的演讲之后，时评人长平认为，让“天安门母亲”走上广场，中国才有未来。 (03.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E7%9B%91%E6%8E%A7%E5%B7%B2%E6%88%90%E6%96%B0%E5%B8%B8%E6%80%81/a-18491797" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“天安门母亲”：监控已成“新常态”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>由六四事件难属组成的“天安门母亲”表示，去年以来遭到当局强力监控和压制，已成“新常态”。他们在六四前夕再度发表公开信，对当局的做法进行谴责。 (02.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%8B%BF%E9%87%87%E7%94%A8%E5%8F%8C%E9%87%8D%E6%A0%87%E5%87%86/a-18490567" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天安门母亲呼吁中国领导人勿采用双重标准</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>六四26周年前夕，“天安门母亲”如往年一样，再次受到当局的严密监控。而她们的诉求，也同往年一样：“真相、赔偿、问责”。 (01.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AF%8D%E4%BA%B2%E4%BB%AC%E6%B0%B8%E4%B8%8D%E7%96%B2%E5%80%A6%E7%9A%84%E6%8A%97%E4%BA%89/a-17677019" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">天安门母亲们永不疲倦的抗争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>25年前，天安门母亲们失去了他们生命中最珍贵的：他们的孩子。从那时开始，她们就走上了一条寻觅公平的道路。如今她们是唯一敢公开提及1989六四血案的人。 (03.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>"整个文明人类的耻辱！"</b></p>
-<p>
-今年5月，我在巴西圣保罗第十四届国际人权论坛上，听到阿根廷"五月广场母亲"（Madres de Plaza de Mayo）成员、87岁的维拉曆抢眨?Vera Jarach）的演讲。作为一个历经艰难，但最终胜利的抗争团体的成员，亚拉赫言辞幽默自信，令人鼓舞。相比之下，更显出中国政治的幽深黑暗。</p>
-<p>
-和"天安门母亲"一样，"五月广场母亲"开始的诉求也很简单："我们的孩子在哪里？让他们活着回来！"但是，随即她们意识到，杀害她们的孩子的，不只是便衣警察，更是独裁者和他维持的制度，也是全世界对专制统治的麻木不仁，因此她们提出了全球性的人权主张。</p>
-<p>
-今年6月1日，蒋培坤最后一次，和丁子霖共同执笔，代表"天安门母亲"写下"六四"屠杀26周年祭日公开信。信中指出，"六四"事件是中共统治中国后接二连三发生人道灾难的延续，从"土改、镇反"、 "大跃进"（实则为"大饥荒"）、 "十年文革"到 "六四"惨案，数千万人死于非命。信中认为，"六四"惨案的真相至今仍未大白于天下，"这是整个中华民族的耻辱！也是整个文明人类的耻辱！"</p>
-<p>
-这个世界上有以和平正义为己任的联合国，还有无数追求公正的的国际机构，但是很多时候，他们都选择对包括"六四"屠杀在内的中共罪行的忽视。我曾当面询问一个调查阿布格莱布监狱美军虐囚事件的国际组织，为什么不去调查中国马三家女子劳教所里更严重的酷刑，回答竟然是那会有很多的麻烦。联合国会派专家调查一个非洲小国的人权问题，但是对于公然将坦克开上和平示威的广场杀人的中共政权，连谴责一声都显得胆战心惊。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18749305/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div> <p>
-也许，在天堂里，蒋培坤会对儿子蒋捷连承认："我们得到了全世界很多人的支持，但是希望越来越渺茫。"一个又一个"天安门母亲"成员，将悲愤带进大地深埋，带到天堂吁告。只要还有一天，世界不能直面"六四"，整个人类谈论公平正义都显得虚伪。</p>
-<p>
-<em>[德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。]</em></p>
 
 </p>
 <p>
