@@ -63,7 +63,7 @@
 </h2>
 <p>中国证实有两名日本人因涉嫌从事间谍活动被逮捕。此事有可能成为影响目前相对稳定的日中关系的新导火索。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_china_cia" target="bbc-mirror">美公务员资料泄密 中情局驻京特工撤离</a>
 </h2>
