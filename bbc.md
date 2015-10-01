@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城爆炸：当地部分快递服务暂停</a>
+</h2>
+<p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
 </h2>
 <p>中国国家主席习近平访美结束后，澳大利亚悉尼大学中国问题专家凯瑞·布朗评论说，从习近平此次访美中可以看出，中国人对公共外交的把握不好。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生17起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生17起爆炸事件。目前已知有6人死亡，13人受伤。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生13起爆炸</a>
-</h2>
-<p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
