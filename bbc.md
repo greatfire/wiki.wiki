@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
+</h2>
+<p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151001_press_review" target="bbc-mirror">英媒：世贸因中国下调全球增长预期</a>
 </h2>
 <p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_taiwan_view" target="bbc-mirror">台湾学运领袖陈为廷谈“占中”一周年：“香港太难了”</a>
 </h2>
 <p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_umbrella_art" target="bbc-mirror">图辑：“雨伞运动”艺术品一周年重现</a>
-</h2>
-<p>香港一群"占领人士组织“雨伞运动视觉库存”，拯救、保留及储存各种“雨伞运动”期间创造的物件。趁着一周年，组织亦举行展览，向公众重新展示“雨伞运动”的艺术品。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
