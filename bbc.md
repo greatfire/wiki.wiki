@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案13死20伤</a>
+</h2>
+<p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少13人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案10死20伤</a>
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少10人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>阿富汗塔利班是如何重整旗鼓的</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_liucheng_explosion_suspect" target="bbc-mirror">柳城爆炸嫌犯去向不明  微博控制信息</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>印度，每四分钟就有一人魂断公路。44号国道更有致命口碑：路旁一个小村成年男人仅剩一个！无依无助，许多村妇卖淫谋生。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151001_china_pmi_sept" target="bbc-mirror">中国九月份制造业PMI指数仍然低迷</a>
-</h2>
-<p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
