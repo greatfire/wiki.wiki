@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgQF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：新疆一煤矿两周前遭暴袭50人死亡</a>
 </h2>
@@ -174,7 +174,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆协议”</a>
 </h2>
