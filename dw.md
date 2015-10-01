@@ -228,7 +228,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ggbs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：习近平信誓旦旦</a>
 </h2>
@@ -387,7 +387,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆协议”</a>
 </h2>
