@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151001_fooc_india_highway_danger" target="bbc-mirror">记者来鸿：国道旁的寡妇村</a>
+</h2>
+<p>印度，每四分钟就有一人魂断公路。44号国道更有致命口碑：路旁一个小村成年男人仅剩一个！无依无助，许多村妇卖淫谋生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151001_china_pmi_sept" target="bbc-mirror">中国九月份制造业PMI指数仍然低迷</a>
 </h2>
 <p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_umbrella_art" target="bbc-mirror">图辑：“雨伞运动”艺术品一周年重现</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
 </h2>
 <p>美国佐治亚州司法当局对因谋划杀夫被判死刑的女囚吉森戴纳行刑。此前为她求情者里包括罗马天主教皇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
-</h2>
-<p>《经济学人》和《金融时报》都就习近平主席刚结束的美国之行从不同角度发表言论。《每日电讯报》更关注股市和机遇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
