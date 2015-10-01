@@ -38,6 +38,18 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3893162685089188" target="freeweibo-mirror">四个国家有三个都知道了，那第四个其他国家是谁呢？前三个可是邪…</a>
+</h2>
+<p>四个国家有三个都知道了，那第四个其他国家是谁呢？前三个可是邪恶国家啊！</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3893159400914009" target="freeweibo-mirror">贺教授嘴上确实有骨气，只是还差点儿上首阳山不食周粟的志气//…</a>
+</h2>
+<p>贺教授嘴上确实有骨气，只是还差点儿上首阳山不食周粟的志气//@菁瓜: 齐国当年是东夷[挖鼻]//@色色又空空: //@Lionel-Luthor:很难说原博是吃错药了还是没吃药啊……//@南城巷陌:当时尚有周天子，何事纷纷说魏齐？//@谢明弦:祖上是外来人的话，人说不定姓高或者是刘哪 //@夜語菲://@Substantia:</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3893158679408581" target="freeweibo-mirror">祖国永在。改朝换代60年而已。那些说祖国66诞辰的人是被舆论…</a>
 </h2>
 <p>祖国永在。改朝换代60年而已。那些说祖国66诞辰的人是被舆论呼吁的没转过弯来。</p>
@@ -90,7 +102,7 @@
 </h2>
 <p>【国】我的祖国可能是齐国，也许祖上本身就是外来人。无论如何，既然说祖国历史悠久，文明灿烂，那就绝对不是这个刚刚六十多年的国。事实不符，逻辑难通。古人知道朝廷如流水，故国河长在，但若用“本朝”的传统说法，又仿佛至今仍是个帝国。诚是大难！<br><img src="http://ww2.sinaimg.cn/large/48866320jw1ewllnhu5bzj20fx0m8tbf.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893126298908582" target="freeweibo-mirror">China有可以译成“其它”吗？[馋嘴]</a>
 </h2>
@@ -125,18 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3893122670591867" target="freeweibo-mirror">SPAM //@袁裕来律师:痛心呢。//@徐昕:关键是养条白…</a>
 </h2>
 <p>SPAM //@袁裕来律师:痛心呢。//@徐昕:关键是养条白眼狼还咬你 //@佬_牛: 关键在于这么多钱扔出去了，还不告诉主人纳税人。//@钱中华: 宁与友邦，不与家奴<br><br>RE: 【两条新闻放一起，说明了什么？】<br><img src="http://ww1.sinaimg.cn/large/41693645gw1ewlelfpusej20xb18g47e.jpg"></p>
-<p>
-	<small> ============== 4小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893117482847859" target="freeweibo-mirror">SPAM //@徐xiaopang0531: //@王颖--…</a>
-</h2>
-<p>SPAM //@徐xiaopang0531: //@王颖--不折不扣: 部分民意的表达。</p>
-<p>
-	<small> ============== 5小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893116169462069" target="freeweibo-mirror">这帮今天宣称“这国不是1949年10月1日才有的”的家伙，等…</a>
-</h2>
-<p>这帮今天宣称“这国不是1949年10月1日才有的”的家伙，等到10月10日又会跳出来喊“10月10日才是国庆日”的、@滨海闲人01@国旗-水方人思周816 //@风中的蒲公英云: //@滨海闲人01:可见当年反右没有一点错</p>
 <p>
 	<small> ============== 5小时前</small>
 </p>
