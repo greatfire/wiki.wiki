@@ -81,7 +81,7 @@
 </h2>
 <p>Facebook亚太区副总裁尼尔利（Dan Neary）表示，在习近平与扎克伯格最近在美国见面后，他们继续了解中国市场。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151001_twlwtter_strange_tw_kmt_election" target="bbc-mirror">台湾来鸿：奇特的国民党2016大选</a>
 </h2>
