@@ -20,11 +20,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3893065939176684" target="freeweibo-mirror">昨天说人都抓获了，今天又爆炸，是昨天的炸弹快递没拆完吗？</a>
+</h2>
+<p>昨天说人都抓获了，今天又爆炸，是昨天的炸弹快递没拆完吗？<br><br>RE: #广西柳城爆炸#【广西柳城今早再爆炸 特警抵达现场】广西柳州柳城县今早爆炸现场已拉起警戒线，现场可看到特警车辆，武警和消防员均已抵达。http://t.cn/Ry0yUvD<br><img src="http://ww4.sinaimg.cn/large/60718250jw1ewlc5os98fj20c8096my9.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3893053872299344" target="freeweibo-mirror">SPAM //@春风_70545: 环球时报说的，中国外交不…</a>
+</h2>
+<p>SPAM //@春风_70545: 环球时报说的，中国外交不撒钱，就无法在世界上混！是最好的解释！ //@邓树林律师://@三教布衣AAA: [弱]//@律师姬来松:不散钱就无法在国家上混<br><br>RE: 美聯社指:【中國式的支票簿外交】<br><img src="http://ww3.sinaimg.cn/large/006ett1ajw1ewkvpd8rcyj30m80enq4j.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3893024700060958" target="freeweibo-mirror">//@布谷鸟咕咕叫:转发微博</a>
 </h2>
 <p>//@布谷鸟咕咕叫:转发微博<br><br>RE: 我在哪，哪里就是中国。为什么要到某一块土地上才叫中国？那土地上反而没有中国——余英时。我生本无乡，心安是归处——白居易<br><img src="http://ww4.sinaimg.cn/large/006ett1agw1ewkh8jh5mmj30gn0bbgov.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893020800104698" target="freeweibo-mirror">SPAM 法X功表演的不错啊 //@演员孙海英:[怒]卑鄙！…</a>
 </h2>
@@ -125,18 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3892851626740036" target="freeweibo-mirror">[吃惊][围观] //@任志强:爆动了？ //@王冉:转发微…</a>
 </h2>
 <p>[吃惊][围观] //@任志强:爆动了？ //@王冉:转发微博<br><br>RE: #广西柳城爆炸#【监狱、镇政府、汽车站......13处爆炸都包括哪里？】柳城县公安局通报称，柳城县范围内连续发生爆炸，目前，指挥中心接到报警13起，包括商贸城5栋、柳城监狱、大埔镇政府、世纪联华、柳城汽车站、柳城县中医院、畜牧局宿舍、疾控中心等13处公共场所。http://t.cn/Rypp2XG<br><img src="http://ww1.sinaimg.cn/large/60718250jw1ewkohqpw1jj20c80kgab7.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3892851588604253" target="freeweibo-mirror">。。。 //@小眼昏花:我靠</a>
-</h2>
-<p>。。。 //@小眼昏花:我靠<br><br>RE: #广西柳城爆炸#【监狱、镇政府、汽车站......13处爆炸都包括哪里？】柳城县公安局通报称，柳城县范围内连续发生爆炸，目前，指挥中心接到报警13起，包括商贸城5栋、柳城监狱、大埔镇政府、世纪联华、柳城汽车站、柳城县中医院、畜牧局宿舍、疾控中心等13处公共场所。http://t.cn/Rypp2XG<br><img src="http://ww1.sinaimg.cn/large/60718250jw1ewkohqpw1jj20c80kgab7.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3892851370730867" target="freeweibo-mirror">我靠</a>
-</h2>
-<p>我靠<br><br>RE: #广西柳城爆炸#【监狱、镇政府、汽车站......13处爆炸都包括哪里？】柳城县公安局通报称，柳城县范围内连续发生爆炸，目前，指挥中心接到报警13起，包括商贸城5栋、柳城监狱、大埔镇政府、世纪联华、柳城汽车站、柳城县中医院、畜牧局宿舍、疾控中心等13处公共场所。http://t.cn/Rypp2XG<br><img src="http://ww1.sinaimg.cn/large/60718250jw1ewkohqpw1jj20c80kgab7.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
