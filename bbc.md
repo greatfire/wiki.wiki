@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151001_china_pmi_sept" target="bbc-mirror">中国九月份制造业PMI指数仍然低迷</a>
+</h2>
+<p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
 </h2>
 <p>这是基于今年6月日本国会成立的《改订防卫省设置法》，防卫省把原来省内的研究开发部门与旗下负责自卫队装备、驻军设施等的"装备设施本部"合并的统筹新机构。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_is" target="bbc-mirror">俄罗斯议会投票批准在叙利亚部署军队</a>
 </h2>
 <p>克里姆林宫高级官员伊万诺夫说，在这次投票表决之前，叙利亚政府向俄罗斯发出了军事援助请求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
-</h2>
-<p>英国财相奥斯本新疆之旅惹争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
