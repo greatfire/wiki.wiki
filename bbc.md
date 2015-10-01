@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
+</h2>
+<p>中国国家主席习近平访美结束后，澳大利亚悉尼大学中国问题专家凯瑞·布朗评论说，从习近平此次访美中可以看出，中国人对公共外交的把握不好。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_russia_syria" target="bbc-mirror">美防长：俄军或没有打击“伊斯兰国”据点</a>
 </h2>
 <p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生13起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/09/150930_fooc_french_city" target="bbc-mirror">记者来鸿：法国小城发起静悄悄革命？</a>
-</h2>
-<p>横幅标牌纷杂，时刻大呼小叫向路人施加压力。拉开大革命序幕的法国城市再次率先起义：取缔街头广告。这把革命之火能否燎原？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
