@@ -40,7 +40,7 @@
 乌姆普夸社区大学共有超过3000名全日制学生，16000名在职学生。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhQ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯称IS非唯一空袭目标</a>
 </h2>
@@ -314,7 +314,7 @@ rechts
 据悉，在国庆假日期间，新疆地区安全防卫措施明显加强，岗哨明显增多。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgQF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：新疆一煤矿两周前曾遭暴袭50人死亡</a>
 </h2>
@@ -341,7 +341,7 @@ rechts
 据悉，在国庆假日期间，新疆地区安全防卫措施明显加强，岗哨明显增多。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgPY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逃亡德国的110岁阿富汗老人</a>
 </h2>

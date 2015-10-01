@@ -39,7 +39,7 @@
 </h2>
 <p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
