@@ -89,7 +89,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgkN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“艺术是什么，党说了算”</a>
 </h2>
@@ -127,7 +127,7 @@ rechts
 <em>[</em><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ggjj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民分摊并非一帆风顺</a>
 </h2>
@@ -286,7 +286,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgMM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿政府称已收复昆都士</a>
 </h2>
