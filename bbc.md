@@ -39,7 +39,7 @@
 </h2>
 <p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_taiwan_view" target="bbc-mirror">台湾学运领袖陈为廷谈“占中”一周年：“香港太难了”</a>
 </h2>

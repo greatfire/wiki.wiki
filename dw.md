@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgkJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官方失业率数字有多可靠？</a>
 </h2>
@@ -289,7 +289,7 @@ rechts
 据悉，在国庆假日期间，新疆地区安全防卫措施明显加强，岗哨明显增多。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgQF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：新疆一煤矿两周前曾遭暴袭50人死亡</a>
 </h2>
@@ -316,7 +316,7 @@ rechts
 据悉，在国庆假日期间，新疆地区安全防卫措施明显加强，岗哨明显增多。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgPY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逃亡德国的110岁阿富汗老人</a>
 </h2>
