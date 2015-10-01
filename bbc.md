@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国佐治亚州司法当局对因谋划杀夫被判死刑的女囚吉森戴纳行刑。此前为她求情者里包括罗马天主教皇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/09/150930_press_india_china" target="bbc-mirror">英媒：莫迪和习近平在美比试“软实力”</a>
 </h2>
