@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_afghan_us_c130_crash" target="bbc-mirror">驻阿富汗美军一架C130运输机坠毁</a>
+</h2>
+<p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_syria_strikes" target="bbc-mirror">拉夫罗夫为俄国空袭叙利亚境内目标辩护</a>
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
@@ -130,12 +136,6 @@
 <p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_taliban_explainer" target="bbc-mirror">视频：阿富汗塔利班是如何重整旗鼓的</a>
-</h2>
-<p>阿富汗塔利班是如何重整旗鼓的</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
