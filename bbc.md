@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州发生校园枪击案10人丧生</a>
+</h2>
+<p>美国俄勒冈州乌姆普夸社区大学周四发生枪击案，至少10人死亡，20余人受伤。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_philippines_drill" target="bbc-mirror">菲律宾若遭侵犯 美将领承诺将迅速反应</a>
+</h2>
+<p>美菲两栖登陆演习登场，1名美军将领在马尼拉承诺，如果菲律宾主权受到侵犯，将在“数小时之内”派先遣部队增援协防。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
 </h2>
 <p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
 </h2>
@@ -111,29 +123,17 @@
 </h2>
 <p>印度，每四分钟就有一人魂断公路。44号国道更有致命口碑：路旁一个小村成年男人仅剩一个！无依无助，许多村妇卖淫谋生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151001_china_pmi_sept" target="bbc-mirror">中国九月份制造业PMI指数仍然低迷</a>
 </h2>
 <p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
 </h2>
 <p>这是基于今年6月日本国会成立的《改订防卫省设置法》，防卫省把原来省内的研究开发部门与旗下负责自卫队装备、驻军设施等的"装备设施本部"合并的统筹新机构。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_china_us_diplomacy_albright" target="bbc-mirror">美前国务卿指中国参与国际体系大有改观</a>
-</h2>
-<p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_taiwan_view" target="bbc-mirror">台湾学运领袖陈为廷谈“占中”一周年：“香港太难了”</a>
-</h2>
-<p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
