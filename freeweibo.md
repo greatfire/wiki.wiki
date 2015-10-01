@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM //@徐xiaopang0531: //@王颖--不折不扣: 部分民意的表达。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893116169462069" target="freeweibo-mirror">这帮今天宣称“这国不是1949年10月1日才有的”的家伙，等…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>SPAM 明天上午和下午会在场馆不同的地方哦~大家看好签售时间和地点啦~~[爱你]</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893081717608836" target="freeweibo-mirror">说是国庆节，庆祝什么呢？庆祝国家两岸分离了？庆祝“枪杆子出政…</a>
 </h2>
