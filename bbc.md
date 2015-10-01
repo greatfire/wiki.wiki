@@ -21,19 +21,19 @@
 </h2>
 <p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_tw_ch_meeting" target="bbc-mirror">台陆委会称本月将于广州进行＂夏张二会＂</a>
 </h2>
 <p>台湾陆委会表示已同中国国务院台湾事务办公室达成共识，将由陆委会主委夏立言与国台办主任张志军本月在广州进行会谈。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
 </h2>
 <p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
@@ -60,6 +60,12 @@
 	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
+</h2>
+<p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新一轮空袭</a>
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
 <p>
@@ -117,7 +123,7 @@
 </h2>
 <p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_taiwan_view" target="bbc-mirror">台湾学运领袖陈为廷谈“占中”一周年：“香港太难了”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>香港一群"占领人士组织“雨伞运动视觉库存”，拯救、保留及储存各种“雨伞运动”期间创造的物件。趁着一周年，组织亦举行展览，向公众重新展示“雨伞运动”的艺术品。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_syria-crisis_russia_us_military_talks" target="bbc-mirror">叙利亚危机：俄美军方将就空袭举行会谈</a>
-</h2>
-<p>美国和俄罗斯外交官表示，美俄军方将“尽快”就如何避免在叙利亚发生冲突举行会谈。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
