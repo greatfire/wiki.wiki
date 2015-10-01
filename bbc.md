@@ -57,7 +57,7 @@
 </h2>
 <p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
 </h2>
