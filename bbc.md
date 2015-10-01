@@ -17,13 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_china_us_diplomacy_albright" target="bbc-mirror">美前国务卿指中国参与国际体系大有改观</a>
+</h2>
+<p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_syria-crisis_russia_us_military_talks" target="bbc-mirror">叙利亚危机：俄美军方将就空袭举行会谈</a>
 </h2>
 <p>美国和俄罗斯外交官表示，美俄军方将“尽快”就如何避免在叙利亚发生冲突举行会谈。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城爆炸：当地部分快递服务暂停</a>
+</h2>
+<p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城再有爆炸 部分快递服务暂停</a>
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
 <p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
 </h2>
 <p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/09/150930_uk_corbyn_nuclear" target="bbc-mirror">科尔宾称他若出任首相将不会使用核武器</a>
-</h2>
-<p>英国工党新领袖科尔宾在星期三（9月30日）接受BBC采访时再次重申了英国不应该更新自己的三叉戟战略核武器系统的立场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
-</h2>
-<p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
