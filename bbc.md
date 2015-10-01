@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_times_higher_education_ranking" target="bbc-mirror">泰晤士高等教育排名公布 英国“表现出众”</a>
+</h2>
+<p>在最新公布的排名中，大部分英国学府的位置有所上升，而美国大学的统治地位则有所削弱。亚洲学府当中，日韩的排名有所下降，中国则基本保持稳定。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
 </h2>
 <p>中国国家主席习近平访美结束后，澳大利亚悉尼大学中国问题专家凯瑞·布朗评论说，从习近平此次访美中可以看出，中国人对公共外交的把握不好。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生多起爆炸</a>
 </h2>
 <p>中国广西柳城县及周边星期三（9月30日）连续发生多起爆炸事件。最新报道称，到目前为止已知有三人死亡，13人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连环爆炸7死51伤2失联</a>
-</h2>
-<p>中国广西柳城县及周边周三连续发生17起爆炸事件。造成至少7人死亡，51人受伤，2人失联，。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
