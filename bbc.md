@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_syria-crisis_russia_us_military_talks" target="bbc-mirror">叙利亚危机：俄美军方将就空袭举行会谈</a>
+</h2>
+<p>美国和俄罗斯外交官表示，美俄军方将“尽快”就如何避免在叙利亚发生冲突举行会谈。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城爆炸：当地部分快递服务暂停</a>
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>从空气中获得免费能源？英国企业家、英政府前科学事务国务大臣德雷森勋爵在伦敦的英国皇家科学院公布了他的发现。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_japan_china_spying" target="bbc-mirror">“间谍”被捕案或导致中日关系紧张</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连环爆炸7死51伤2失联</a>
 </h2>
 <p>中国广西柳城县及周边周三连续发生17起爆炸事件。造成至少7人死亡，51人受伤，2人失联，。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_explosions" target="bbc-mirror">广西柳城县连续发生17起爆炸</a>
-</h2>
-<p>中国广西柳城县及周边星期三（9月30日）连续发生17起爆炸事件。目前已知有6人死亡，13人受伤。官方媒体报道，警方已初步确定一名犯罪嫌疑人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
