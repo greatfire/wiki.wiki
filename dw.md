@@ -190,7 +190,7 @@ rechts
 <em>[</em><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ggjj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民分摊并非一帆风顺</a>
 </h2>
@@ -349,7 +349,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgMM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿政府称已收复昆都士</a>
 </h2>
