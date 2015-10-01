@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151001_twlwtter_strange_tw_kmt_election" target="bbc-mirror">台湾来鸿：奇特的国民党2016大选</a>
+</h2>
+<p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
 </h2>
 <p>一个环境咨询机构说，耗资500亿美元的尼加拉瓜大运河项目不仅“充满风险”，还可能是破坏大于建设。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/09/150930_uk_science_freevolt" target="bbc-mirror">英国科技新发明：空气中获取免费能源</a>
-</h2>
-<p>从空气中获得免费能源？英国企业家、英政府前科学事务国务大臣德雷森勋爵在伦敦的英国皇家科学院公布了他的发现。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
