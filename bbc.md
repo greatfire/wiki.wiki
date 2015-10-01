@@ -39,13 +39,13 @@
 </h2>
 <p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_huangan_social_media" target="bbc-mirror">歌手黄安与“台独女”社交媒体隔空交战</a>
 </h2>
 <p>台湾歌手黄安在微博上批评一名在脸书上自称在寻找到中国赚「支那人的钱来为台独努力的合作伙伴」的台湾女子。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_fb_asia" target="bbc-mirror">视频：Facebook“继续了解中国”</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统马英九在十月一日接受路透社采访谈两岸关系，说大陆的经济和社会确实比三十年前自由多，但还不是谈统一的时候。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_64_hongkong_tiananmen_mothers" target="bbc-mirror">六四“天安门母亲”国庆日在香港悼念蒋培坤</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_taliban_explainer" target="bbc-mirror">视频：阿富汗塔利班是如何重整旗鼓的</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>广西柳城县在过去24小时内发生了18起爆炸案后，有关嫌犯的去向至今仍不明朗。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151001_fooc_india_highway_danger" target="bbc-mirror">记者来鸿：国道旁的寡妇村</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>香港一群"占领人士组织“雨伞运动视觉库存”，拯救、保留及储存各种“雨伞运动”期间创造的物件。趁着一周年，组织亦举行展览，向公众重新展示“雨伞运动”的艺术品。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
