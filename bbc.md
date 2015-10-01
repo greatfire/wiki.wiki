@@ -111,7 +111,7 @@
 </h2>
 <p>在最新公布的排名中，大部分英国学府的位置有所上升，而美国大学的统治地位则有所削弱。亚洲学府当中，日韩的排名有所下降，中国则基本保持稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
 </h2>
