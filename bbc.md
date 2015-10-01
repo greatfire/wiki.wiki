@@ -21,7 +21,7 @@
 </h2>
 <p>美国和俄罗斯外交官表示，美俄军方将“尽快”就如何避免在叙利亚发生冲突举行会谈。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城爆炸：当地部分快递服务暂停</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国媒体透露说，因为美国政府雇员资料数据库两度被网络电脑黑客攻入，中情局从美国驻华大使馆撤回一批人员。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
 </h2>
