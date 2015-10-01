@@ -69,7 +69,7 @@
 </h2>
 <p>美国媒体透露说，因为美国政府雇员资料数据库两度被网络电脑黑客攻入，中情局从美国驻华大使馆撤回一批人员。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
 </h2>
