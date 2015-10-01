@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3893126298908582" target="freeweibo-mirror">China有可以译成“其它”吗？[馋嘴]</a>
+</h2>
+<p>China有可以译成“其它”吗？[馋嘴]</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3893124776510886" target="freeweibo-mirror">太坏了。 //@邓相超:转发微博</a>
 </h2>
 <p>太坏了。 //@邓相超:转发微博<br><br>RE: 大跃进时期，社员小张捉到一只王八，高兴回到家里对老婆说：“我们有炸王八吃了！”“没有油。”“那就煮！”“锅都拿去炼铁了。”“烤王八！”“柴也一起拿去了。”小张气死了，走到河边把王八扔了回去。那王八得以活命，龟头伸出水面，激动地高呼：“毛主席万岁！” [哈哈]  祝假期玩得愉快！[嘻嘻]</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3893071835681840" target="freeweibo-mirror">[转发]//@苏州朱永健: //@玉风: 警方居然用刑事案件…</a>
 </h2>
 <p>[转发]//@苏州朱永健: //@玉风: 警方居然用刑事案件替代暴恐犯罪？！[疑问][围观]//@苏州朱永健://@罗亚蒙: #亚蒙看法#【广西柳城今早再爆炸[吃惊] 特警抵达现场】恐怖分子太猖狂了！！ http://t.cn/Ry0U4Fk</p>
-<p>
-	<small> ============== 5小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893071781117521" target="freeweibo-mirror">SPAM 专业洗脑66年，66年前没祖国？</a>
-</h2>
-<p>SPAM 专业洗脑66年，66年前没祖国？<br><br>RE: 今天又到了考验智商的时刻。提醒一下，祖国不只66岁。<br><img src="http://ww1.sinaimg.cn/large/4d21190fjw1ewlbnihijaj20p018gn7y.jpg"></p>
 <p>
 	<small> ============== 5小时前</small>
 </p>
