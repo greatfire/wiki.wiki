@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151001_press_review" target="bbc-mirror">英媒：世贸因中国下调全球增长预期</a>
+</h2>
+<p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_tw_ch_meeting" target="bbc-mirror">台陆委会称本月将于广州进行＂夏张二会＂</a>
+</h2>
+<p>台湾陆委会表示已同中国国务院台湾事务办公室达成共识，将由陆委会主委夏立言与国台办主任张志军本月在广州进行会谈。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
+</h2>
+<p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
 <p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
@@ -118,24 +136,6 @@
 <p>美国和俄罗斯外交官表示，美俄军方将“尽快”就如何避免在叙利亚发生冲突举行会谈。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城爆炸：当地部分快递服务暂停</a>
-</h2>
-<p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_china_mail_bomb_liucheng" target="bbc-mirror">广西柳城再有爆炸 部分快递服务暂停</a>
-</h2>
-<p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_times_higher_education_ranking" target="bbc-mirror">泰晤士高等教育排名公布 英国“表现出众”</a>
-</h2>
-<p>在最新公布的排名中，大部分英国学府的位置有所上升，而美国大学的统治地位则有所削弱。亚洲学府当中，日韩的排名有所下降，中国则基本保持稳定。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
