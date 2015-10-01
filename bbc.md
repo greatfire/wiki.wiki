@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
+</h2>
+<p>这是基于今年6月日本国会成立的《改订防卫省设置法》，防卫省把原来省内的研究开发部门与旗下负责自卫队装备、驻军设施等的"装备设施本部"合并的统筹新机构。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_china_us_diplomacy_albright" target="bbc-mirror">美前国务卿指中国参与国际体系大有改观</a>
 </h2>
 <p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
 </h2>
 <p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/09/150930_coc_shiyongxin_dna" target="bbc-mirror">大家谈中国：释永信到底该不该做亲子鉴定？</a>
-</h2>
-<p>释永信到底该不该做亲子鉴定，来澄清事实呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
