@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_liucheng_explosion_suspect" target="bbc-mirror">柳城爆炸嫌犯去向不明  微博控制信息</a>
+</h2>
+<p>广西柳城县在过去24小时内发生了18起爆炸案后，有关嫌犯的去向至今仍不明朗。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151001_fooc_india_highway_danger" target="bbc-mirror">记者来鸿：国道旁的寡妇村</a>
 </h2>
 <p>印度，每四分钟就有一人魂断公路。44号国道更有致命口碑：路旁一个小村成年男人仅剩一个！无依无助，许多村妇卖淫谋生。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_russia_syria_strikes" target="bbc-mirror">俄罗斯对叙利亚境内反政府目标发动空袭</a>
 </h2>
 <p>在俄罗斯对叙利亚境内目标发动空袭之前，俄罗斯议会上院联邦委员会投票批准了普京总统向叙利亚部署军队的决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_georgia_death" target="bbc-mirror">美国佐治亚州行刑处死女囚吉森戴纳</a>
-</h2>
-<p>美国佐治亚州司法当局对因谋划杀夫被判死刑的女囚吉森戴纳行刑。此前为她求情者里包括罗马天主教皇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
