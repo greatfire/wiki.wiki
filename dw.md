@@ -57,7 +57,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆和平进程”</a>
 </h2>
@@ -99,7 +99,7 @@
 联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgGm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯在叙利亚展开空袭</a>
 </h2>
@@ -180,7 +180,7 @@
 据德国《经理人杂志》报道，多名参与或者早就了解该操控软件研发和使用的大众员工已经被勒令，在调查结束前强制休假。其中包括德国和美国的高层经理和高层研发人员。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgEM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“大步后退”和来自中国的好消息</a>
 </h2>
