@@ -27,7 +27,7 @@
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_times_higher_education_ranking" target="bbc-mirror">泰晤士高等教育排名公布 英国“表现出众”</a>
 </h2>
