@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案10死20伤</a>
+</h2>
+<p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少10人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州发生校园枪击案10人丧生</a>
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学周四发生枪击案，至少10人死亡，20余人受伤。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_philippines_drill" target="bbc-mirror">菲律宾若遭侵犯 美将领承诺将迅速反应</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
-</h2>
-<p>这是基于今年6月日本国会成立的《改订防卫省设置法》，防卫省把原来省内的研究开发部门与旗下负责自卫队装备、驻军设施等的"装备设施本部"合并的统筹新机构。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
