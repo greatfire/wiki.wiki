@@ -96,7 +96,7 @@
 </h2>
 <p>【广西柳城17起爆炸已致7人遇难】“这一案件已排除暴恐案件的可能性”？！-----这还不算暴恐案件？请问，什么才算暴恐案件？！暴恐案件究竟是如何界定的？ http://t.cn/RLNkCZi http://t.cn/RypeOtq</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893024700060958" target="freeweibo-mirror">//@布谷鸟咕咕叫:转发微博</a>
 </h2>
