@@ -63,19 +63,19 @@
 </h2>
 <p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151001_press_review" target="bbc-mirror">英媒：世贸因中国下调全球增长预期</a>
 </h2>
 <p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_tw_ch_meeting" target="bbc-mirror">台陆委会称本月将于广州进行＂夏张二会＂</a>
 </h2>
 <p>台湾陆委会表示已同中国国务院台湾事务办公室达成共识，将由陆委会主委夏立言与国台办主任张志军本月在广州进行会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>“六四”受难者支持团体周四国庆日当天，于香港中联办前悼念在中秋节辞世的“天安门母亲”发起人丁子霖的丈夫蒋培坤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_us_aircraft_carrier" target="bbc-mirror">美国“里根号”航母抵达日本横须贺基地</a>
 </h2>
