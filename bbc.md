@@ -21,13 +21,13 @@
 </h2>
 <p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_tw_ch_meeting" target="bbc-mirror">台陆委会称本月将于广州进行＂夏张二会＂</a>
 </h2>
 <p>台湾陆委会表示已同中国国务院台湾事务办公室达成共识，将由陆委会主委夏立言与国台办主任张志军本月在广州进行会谈。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
 </h2>
