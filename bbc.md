@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
 </h2>
