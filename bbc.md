@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_64_hongkong_tiananmen_mothers" target="bbc-mirror">六四“天安门母亲”国庆日在香港悼念蒋培坤</a>
+</h2>
+<p>“六四”受难者支持团体周四国庆日当天，于香港中联办前悼念在中秋节辞世的“天安门母亲”发起人丁子霖的丈夫蒋培坤。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_us_aircraft_carrier" target="bbc-mirror">美国“里根号”航母抵达日本横须贺基地</a>
 </h2>
 <p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_umbrella_art" target="bbc-mirror">图辑：“雨伞运动”艺术品一周年重现</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_china_cia" target="bbc-mirror">美公务员资料泄密 中情局驻京特工撤离</a>
 </h2>
 <p>美国媒体透露说，因为美国政府雇员资料数据库两度被网络电脑黑客攻入，中情局从美国驻华大使馆撤回一批人员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
-</h2>
-<p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
