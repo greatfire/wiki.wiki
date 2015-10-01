@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_us_aircraft_carrier" target="bbc-mirror">美国“里根号”航母抵达日本横须贺基地</a>
+</h2>
+<p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_taliban_explainer" target="bbc-mirror">视频：阿富汗塔利班是如何重整旗鼓的</a>
 </h2>
 <p>阿富汗塔利班是如何重整旗鼓的</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_umbrella_art" target="bbc-mirror">图辑：“雨伞运动”艺术品一周年重现</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/09/150930_china_car" target="bbc-mirror">中国将效仿其它国家对小排量车减税</a>
 </h2>
 <p>中国决定对购买1.6升及以下排量乘用车实施减半征收车辆购置税的优惠政策。这意味着相关驾车人士可节省大量开支。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_vietnam_spy" target="bbc-mirror">越南外交部一名离职员工被控是中国间谍</a>
-</h2>
-<p>越南外交部一名离职员工何辉煌（Ha Huy Hoang）被控是中国间谍，被越南法院判处6年徒刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
