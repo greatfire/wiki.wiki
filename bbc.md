@@ -21,13 +21,13 @@
 </h2>
 <p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_tw_ch_meeting" target="bbc-mirror">台陆委会称本月将于广州进行＂夏张二会＂</a>
 </h2>
 <p>台湾陆委会表示已同中国国务院台湾事务办公室达成共识，将由陆委会主委夏立言与国台办主任张志军本月在广州进行会谈。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>印度，每四分钟就有一人魂断公路。44号国道更有致命口碑：路旁一个小村成年男人仅剩一个！无依无助，许多村妇卖淫谋生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151001_china_pmi_sept" target="bbc-mirror">中国九月份制造业PMI指数仍然低迷</a>
 </h2>
 <p>中国国家统计局称，9月中国官方制造业PMI指数为49.8，比8月的49.7稍有回升，仍然低于警戒线。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_military_weapons" target="bbc-mirror">日本成立防卫装备厅加速出口武器</a>
 </h2>
