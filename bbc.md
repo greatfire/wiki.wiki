@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_syria_strikes" target="bbc-mirror">拉夫罗夫为俄国空袭叙利亚境内目标辩护</a>
+</h2>
+<p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
 </h2>
 <p>BBC记者马克·马戴尔说，英国财政大臣奥斯本在访华期间希望向中国表明，他只想赚钱，不想找麻烦。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>阿富汗塔利班是如何重整旗鼓的</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_liucheng_explosion_suspect" target="bbc-mirror">柳城爆炸嫌犯去向不明  微博控制信息</a>
-</h2>
-<p>广西柳城县在过去24小时内发生了18起爆炸案后，有关嫌犯的去向至今仍不明朗。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

@@ -40,7 +40,7 @@
 乌姆普夸社区大学共有超过3000名全日制学生，16000名在职学生。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhQ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯称IS非唯一空袭目标</a>
 </h2>
