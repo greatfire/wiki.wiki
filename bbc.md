@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席习近平访美结束后，澳大利亚悉尼大学中国问题专家凯瑞·布朗评论说，从习近平此次访美中可以看出，中国人对公共外交的把握不好。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_us_russia_syria" target="bbc-mirror">美防长：俄军或没有打击“伊斯兰国”据点</a>
 </h2>
