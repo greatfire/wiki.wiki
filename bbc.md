@@ -21,13 +21,19 @@
 </h2>
 <p>这是基于今年6月日本国会成立的《改订防卫省设置法》，防卫省把原来省内的研究开发部门与旗下负责自卫队装备、驻军设施等的"装备设施本部"合并的统筹新机构。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_china_us_diplomacy_albright" target="bbc-mirror">美前国务卿指中国参与国际体系大有改观</a>
 </h2>
 <p>美国前国务卿奥尔布赖特周三（9月30日）说，中国国家主席习近平这次访问美国及联合国，显示中国更加参与到国际体系中。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_hk_occupy_anniversary_taiwan_view" target="bbc-mirror">台湾学运领袖陈为廷谈“占中”一周年：“香港太难了”</a>
+</h2>
+<p>“香港的题目比我们的难太多。”台湾太阳花运动领袖陈为廷接受BBC中文网记者专访时说。他认为香港现在“卡在一个动弹不得的局面里面，不知道下一步要怎么做。”</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_syria-crisis_russia_us_military_talks" target="bbc-mirror">叙利亚危机：俄美军方将就空袭举行会谈</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>俄罗斯首次在叙利亚发动空袭，采取行动前大约1小时通知美国。五角大楼称，俄军的行动有违其打击“伊斯兰国”的承诺。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_nicaragua_china_canal" target="bbc-mirror">中资尼加拉瓜运河项目“充满风险和不确定”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/09/150930_vid_osbourne_xinjiang" target="bbc-mirror">视频: 英国财相奥斯本新疆之旅惹争议</a>
 </h2>
 <p>英国财相奥斯本新疆之旅惹争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/09/150930_preview_china_uk_summit" target="bbc-mirror">中英首脑会前瞻：英国学会与日渐强硬的中国交往？</a>
-</h2>
-<p>在白金汉宫宣布习近平对英国进行国事访问的具体时间之前，两国高级官员完成了互访。面对日渐强大同时也更加强硬的世界第二大经济体中国，英国准备好了吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
