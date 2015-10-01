@@ -27,7 +27,7 @@
 </h2>
 <p>柳州邮政部门宣布在10月3日前暂停派件。中国国内一家民营快递公司建议客户过一段时间再向爆炸发生地寄送邮包。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_ana_china_us_diplomacy" target="bbc-mirror">美国专家：习近平访美是否成功及其象征意义</a>
 </h2>
