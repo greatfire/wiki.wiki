@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
+</h2>
+<p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主会与中国梦</a>
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主义与中国梦</a>
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151002_cancer_links_height" target="bbc-mirror">研究显示高个子更容易罹患某些癌症</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
 </h2>
 <p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_gal_china_n-day_tourism" target="bbc-mirror">图辑：中国国庆“黄金周”公众限流出行</a>
-</h2>
-<p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

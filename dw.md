@@ -117,7 +117,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhqI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯在叙利亚空袭引“严重关切”</a>
 </h2>
@@ -471,7 +471,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhSN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国俄勒冈州发生校园枪击案</a>
 </h2>
