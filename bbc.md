@@ -81,7 +81,7 @@
 </h2>
 <p>香港“占领中环”踏入一周年，亲北京阵营认为“占中”满布“颜色革命”的影子，政治人物利用纯洁学生，挑战中央政府。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>12个来自环太平洋国家的贸易代表周四决定将当天的TPP（Trans-Pacific Partnership）谈判延长一天至周五。分歧的焦点领域是汽车零部件、奶制品以及药品专利。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_afghan_us_c130_crash" target="bbc-mirror">驻阿富汗美军一架C130运输机坠毁</a>
 </h2>
