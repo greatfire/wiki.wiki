@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
+</h2>
+<p>德国民意调查显示，德国民众不满进入德国的难民人数太多，已经影响到总理默克尔的受欢迎度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_liucheng_suspect_wei_yinyong" target="bbc-mirror">中国警方称柳城爆炸案嫌犯已被炸死</a>
 </h2>
 <p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>陌生人替我找回不慎丢失的传家宝，不要感谢、不要报酬。大千世界、茫茫人海，原来仍有好人与真心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_china_japan_espionage_nkorea" target="bbc-mirror">在中国被捕的日本人或含“脱北者”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_philippines_drill" target="bbc-mirror">菲律宾若遭侵犯 美将领承诺将迅速反应</a>
 </h2>
 <p>美菲两栖登陆演习登场，1名美军将领在马尼拉承诺，如果菲律宾主权受到侵犯，将在“数小时之内”派先遣部队增援协防。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
-</h2>
-<p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
