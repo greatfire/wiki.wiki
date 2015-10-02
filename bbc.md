@@ -87,7 +87,7 @@
 </h2>
 <p>英国首相回避牙买加奴隶贸易的赔款要求，但同意拨款为牙买加盖新监狱，为什么？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151002_fooc_stranger_and_ring" target="bbc-mirror">记者来鸿：陌生人和金戒指</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
 </h2>
