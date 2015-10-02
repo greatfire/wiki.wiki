@@ -36,7 +36,7 @@
 </h2>
 <p>“等到哪一天我变得疯狂，请记得我单纯时曾被你们当傻子一样耍。”“我杀人的时间快到了，是当地政府让我走这条死路。”据网民“心飞翔之六六大顺”在腾讯微博发出截图，以上是广西刚发生爆炸嫌犯韦某于2013年用网名“无奈的眼神”在腾讯发出的微博。“求证。[话筒][围观]</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893484949462035" target="freeweibo-mirror">【豆腐渣奖】//@走马微天下: [给力]//@田成之01:镣…</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM http://t.cn/Ry0fozR<br><br>RE: 韦银勇:我杀人的时间快到了，是当地政府逼我这样做的。当我疯狂时，请记住当初你们是怎样把我当傻子耍的<br><img src="http://ww4.sinaimg.cn/large/0063wKyPjw1ewlx38y3guj30c80gc3z3.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893459159506662" target="freeweibo-mirror">SPAM  //@欧豹马-yang://@荣剑2001: 是…</a>
 </h2>
