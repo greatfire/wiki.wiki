@@ -6,10 +6,10 @@
                 
         
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://</html>"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://<head><title>400 The plain HTTP request was sent to HTTPS port</title></head>"
         target="lantern-mirror">免翻墙网页版</a></td> -->
     </tr>
     
         
-        <td><a href="https://</html>">https://</html></a><br/><a href="https://<html>">https://<html></a><br/><a href="https://<hr><center>nginx/1.4.6 (Ubuntu)</center>">https://<hr><center>nginx/1.4.6 (Ubuntu)</center></a><br/><a href="https://<center>The plain HTTP request was sent to HTTPS port</center>">https://<center>The plain HTTP request was sent to HTTPS port</center></a><br/><a href="https://<body bgcolor="white">">https://<body bgcolor="white"></a><br/></td>    </tr>
+        <td><a href="https://<head><title>400 The plain HTTP request was sent to HTTPS port</title></head>">https://<head><title>400 The plain HTTP request was sent to HTTPS port</title></head></a><br/><a href="https://</body>">https://</body></a><br/><a href="https://<html>">https://<html></a><br/><a href="https://<hr><center>nginx/1.4.6 (Ubuntu)</center>">https://<hr><center>nginx/1.4.6 (Ubuntu)</center></a><br/><a href="https://<body bgcolor="white">">https://<body bgcolor="white"></a><br/></td>    </tr>
 </table>
