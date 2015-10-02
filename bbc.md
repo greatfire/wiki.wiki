@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_liucheng_suspect_wei_yinyong" target="bbc-mirror">中国警方称柳城爆炸案嫌犯已被炸死</a>
+</h2>
+<p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
 </h2>
 <p>英国首相回避牙买加奴隶贸易的赔款要求，但同意拨款为牙买加盖新监狱，为什么？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151002_fooc_stranger_and_ring" target="bbc-mirror">记者来鸿：陌生人和金戒指</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151002_tpp_atlanta_extension" target="bbc-mirror">“跨太平洋伙伴关系协议”谈判因争议延长一天议程</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
 </h2>
 <p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151001_press_review" target="bbc-mirror">英媒：世贸因中国下调全球增长预期</a>
-</h2>
-<p>英国媒体关注世界贸易组织因为中国等新兴市场经济放缓情况超过预期，将2015年的世界贸易增长预期下调至2.8%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
