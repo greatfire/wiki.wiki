@@ -99,7 +99,7 @@
 </h2>
 <p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_gal_china_n-day_tourism" target="bbc-mirror">图辑：中国国庆“黄金周”公众限流出行</a>
 </h2>
