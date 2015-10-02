@@ -33,7 +33,7 @@
 </h2>
 <p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主会与中国梦</a>
 </h2>
