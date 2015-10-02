@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ghag?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TPP谈判延长 争论炙热</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国贸易代表处发言人表示，鉴于部分分歧尚未最终解决，原定周四（10月1日）晚的新闻发布会取消，第二天将继续谈判。</p>
+<p>
+存在分歧的议题包括，美国如何向外国汽车零部件--特别是日本产品开放本国市场，以及加拿大向澳大利亚和新西兰奶制品--如奶酪开放本国市场的程度。</p>
+<p>
+此外，美国还要求延长对生物医药专利保护的期限。但多个谈判国家拒绝这一要求。共12个国家参加谈判：澳大利亚、文莱、加拿大、智利、日本、马来西亚、墨西哥、新西兰、秘鲁、新加坡、美国和越南。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E4%B9%A0%E4%BC%9A%E5%89%8D%E5%A4%95%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%AF%B9%E4%B8%AD%E5%9B%BD%E6%94%BE%E7%8B%A0%E8%AF%9D/a-18718841" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥习会前夕，奥巴马对中国放狠话</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国党和国家领导人习近平访美前夕，奥巴马周三与商界领袖会面时，就网络间谍问题对中国提出警告。与此同时，他也宣布TPP协议有望在年底前达成。 (16.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%B4%E5%A0%B5%E4%B8%AD%E5%9B%BD%E5%A5%A5%E5%B7%B4%E9%A9%AC%E9%AB%98%E8%A7%84%E6%A0%BC%E6%8E%A5%E5%BE%85%E8%B6%8A%E5%85%B1%E6%80%BB%E4%B9%A6%E8%AE%B0/a-18569947" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">围堵中国？奥巴马高规格接待越共总书记</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥巴马周二会见越共总书记阮富仲。他表示，曾经敌对的美越重新恢复接触20年之际，双方展开“坦诚”对话。而“中国”则是双方共同关心，但并不愿意直接提及的对话内容。 (08.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8E%86%E5%8F%B2%E4%B8%BB%E6%9D%83%E5%8F%AF%E4%BA%89%E6%A0%B8%E5%BF%83%E5%88%A9%E7%9B%8A%E5%9C%A8%E5%8F%98/a-18562691" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：历史主权可争，核心利益在变</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>政改方案撕裂香港，亚投行羞辱台湾，南海争端混淆历史？中国“核心利益”边界正在扩大。 (05.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%AC%E5%91%A8%E6%9C%AB%E8%AE%BF%E5%8D%8E/a-18445132" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里本周末访华</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正值亚洲邻国和华盛顿关注中国海上活动增加、朝鲜局势引人忧虑之时，美国国务卿克里本周末在北京会晤中方领导人。
+(12.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E5%92%8C%E8%BF%88%E5%90%91%E5%B8%8C%E6%9C%9B%E7%9A%84%E5%90%8C%E7%9B%9F/a-18425223" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍晋三和“迈向希望的同盟”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三在美国之行的结尾来到了高科技企业聚集的加利福尼亚。在那里，他再次强调，日美之间要进一步加强经济与政治联系。 (02.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>此次谈判能否找到解决分歧的方法，令人忧虑。两个月前在夏威夷举行的谈判未能达成一致。</p>
+<p>
+周四是为期两天的部长级会晤的第二日。此前，各国代表团已进行了四天的争论。</p>
+<p>
+此前有分析认为，距离夏威夷谈判不久，即举行此次部长级会晤，或意味着达成协议胜利在望。</p>
+<p>
+自2008年启动谈判以来，美国希望确立自由贸易与知识产权保护的规定，促使贸易大国中国最终严肃对待相关问题。</p>
+<p>
+参与跨太平洋伙伴协议（TPP）谈判的12国占全球经济的约四成，达成的协议将具有广泛的标准性意义。</p>
+<p>
+不过，中国也开始尝试建立自己的亚洲贸易协定。分析人士担心，如果TPP谈判失败，亚洲贸易协定或将取得切实进展。</p>
+<p>
+周四，一些加拿大地方官员在亚特兰大要求该国谈判代表不得让步，不得向澳大利亚和新西兰奶制品扩大开放本国市场。</p>
+<p>
+魁北克农业部长帕拉迪斯（Pierre Paradis）表示，如果加拿大同意增加进口17000吨外国奶酪，魁北克省将有约400个家庭农场生计无存。</p>
+<p>
+但澳大利亚游说团体表示，只有允许其奶制品更多进入加拿大市场，以及糖进一步进入美国市场，他们才会接受协议。</p>
+<p>
+澳大利亚奶制品工业集团（Dairy Australia industry group）的派提特（Robert Pettit）表示："我们是一个没有补贴的工业，我们是自由贸易者。"</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GhYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗加入叙利亚地面战争</a>
 </h2>
 <p>
@@ -726,38 +810,6 @@ rechts
 从柳城县官方网站发出的通告人们得知， 当地时间周三下午13点50分，柳城县开始陆续发生爆炸案件17起。</p>
 <p>
 一名医院的救护人员告诉澎湃新闻，医院目前已接收了50多位伤者。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gg2S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：情急“生智”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）只要多少还撑得下去，没有人会愿意背井离乡。然而，当今世界，成百万难民别无选择，不得不浪迹天涯，去他乡寻求庇护。他们中间的大多数人，生活难以为继，以致有生命之虞。不少人希望到德国来，因为，这里经济繁荣；因为，尽管发生难民营被纵火事件，这里依然有着给人留下深刻印象的对新移民们的支持；因为，需要帮助的人们在这里有朋友和亲戚。一言以蔽之：到德国来，有很多理由和诱惑。</p>
-<p>
-批评者认为，从她暂时对所有人开放边境的那一刻起，默克尔总理便提供了一种错误的诱惑。其实，这一指责过于轻率。因为，没有人知道，如果不做出这一决定，局面本会有怎样的发展。在很多难民眼里，默克尔是圣人，因为她采取了人道和慷慨的举动。这一印象至少会在来自叙利亚、伊拉克或阿富汗这些国家的难民那里保持久远，而且，完全有道理。</p>
-<p>
-<b>联邦国防军在安全来源国执行任务</b></p>
-<p>
-来自阿尔巴尼亚、科索沃和黑山共和国的庇护申请人将来会对这位德国政府领导人做出不同评价--同样也有道理。因为，根据临时更改的评定标准，他们来自所谓的"安全来源国"。由保守阵营和社民党人士组成的联合政府确定了这样的标准。联合政府采取这一步骤，并非出于信念，而是迫于政治强硬派和舆论的压力。然而，不论是在种族问题上，还是从经济上看，巴尔干地区的形势依旧极端紧张。联邦国防军官兵们还继续在那里尽力维护着敌对族群之间的和平及秩序。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18751184/17573280" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17573280_404,00.jpg" alt="Kommentarfoto Marcel Fürstenau Hauptstadtstudio" title="本文作者"></a>
-<p>本文作者</p>
-</div> <p>
-如果德国政府认为，必须正视"错误诱惑"，那么，它的目标就是那些虽来自欧洲，但不是来自欧盟国家的难民。正如在内阁关于难民政策的决议中所指出的那样，的确，他们当中几乎无人有"居留前景"，他们的难民身份被认可比例多年来几乎为零。基于这样的背景，从法律角度看，内阁的法律草案在这一点上无懈可击。尽管如此，计划中的修改颇显得像是对自己先前的失误所作出的一种战战兢兢的反应。因为，多年来在履行和落实避难法方面广为人知的那些失误一下子受到了重视-要加速审理避难申请，加快在申请遭否决后的驱逐。</p>
-<p>
-<b>泽霍费尔和奥尔班可以拍手称快了</b></p>
-<p>
-糟糕的是，民粹主义者们会感到自己得到了证实。他们的英雄叫做泽霍费尔（Horst Seehofer）和奥尔班（Viktor Orbán）。巴伐利亚州长泽霍费尔数天前刚示威性地热情接待了那位右翼人士、匈牙利政府总理，与之称兄道弟。两人借机有针对性地制造了反难民和反默克尔情绪。这是德国联合执政伙伴内及欧洲国家共同体内的一次严重事件。谁如果容忍了这一情况，也就不能不接受这样的指责，即：出于对右翼极端政党选举成功的害怕，收紧避难法。自信的民主人士该有不同的行为。</p>
-<p>
-由此看来，尽管有着某些好的地方，这一尚需经由联邦议院表决通过的新避难法案还很不完善。这既同相关情况有关，也同时间紧张有关。这里仅举一个例子：先给难民实物而非现金，这本来并非不可思议，也绝非自动地就是有损于人的尊严。但问题是，赞同者们为何现在才想到这个主意？它同财政无关，因为，实物也是拿钱买的。抛开此点不论，为此所需的行政消耗最终可能还会导致更大开支。</p>
-<p>
-<br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
