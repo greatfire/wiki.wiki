@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GhuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气氛转向？更多德国人因难民问题而担忧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）鉴于来德难民人数上升，德国民众的担忧也越来越多。德广联（ARD）"德国趋势"民意调查显示，超过半数的德国人（51%）表示，如此多的难民来德让他们害怕，这较9月增加了13%。</p>
+<p>
+这种不安在德国东部表现地尤为明显，那里59%的受访者称，庞大的难民人数令他们害怕，而该数字在西部则为48%。调查同时显示，学历越低，不安心理越严重。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18757679" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18757679_401,00.png" alt="Infografik Angst wegen Flüchtlinge Umfrage Englisch"></a>
+
+</div> <p>
+此外，德国人针对移民议题的怀疑明显增加。只有35%的受访者称，移民带来的利大于弊，这较上月少了10%。而44%的受访者认为，移民带来的弊大于利，较上月增加11%。在这个问题上，同样是学历越低，对于移民的看法越消极。</p>
+<p>
+<b>默克尔受欢迎度受影响</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18705951" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18705951_404,00.jpg" alt="Angela Merkel in Berlin Besuch Flüchtlingsunterkunft Registrierungszentrum Selfie mit Flüchtlingen Deutschland"></a>
+
+</div> <p>
+难民危机似乎也影响了这位多年来民众支持率高居不下的德国女总理的受欢迎度。对于默克尔的政绩，民众满意度为54%，这较上月下降了9%，跌至该调查2011年12月以来最低。</p>
+<p>
+自8月底来，默克尔对难民持欢迎姿态，允许他们不停留在第一个欧盟抵达国而前往德国申请避难。批评人士称，该政策导致前往欧洲寻求庇护的人数增加，同时鼓励移民们从其他国家横跨欧洲前往德国。</p>
+<p>
+对于默克尔难民政策公开持批评态度的基社盟主席泽霍费尔（Horst Seehofer）在民意调查中的受欢迎度从上月的28%上升至39%。</p>
+<p>
+<b>呼吁开诚布公的讨论</b></p>
+<p>
+与此同时，德国副总理加布里尔（Sigmar Gabriel）呼吁鉴于一些德国民众的恐惧心态，对来德难民问题进行开诚布公的讨论。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18669177" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18669177_404,00.jpg" alt="Deutschland Sigmar Gabriel besucht Heidenau"></a>
+
+</div> <p>
+"不能形成这样一种气氛，只要一个人心存担忧，就被看作是仇外主义者或者右翼极端分子"，加布里尔说。</p>
+<p>
+他表示，极端分子在寻求契机，利用人们的恐惧心理。"只要我们公开地谈论这些问题，他们（这些极端分子）就不会得逞。"</p>
+<p>
+不过这位德国副总理也承认，德国在接受难民时有"实际局限"，并表示德国很多地方已"人满为患"。他在接受《明镜周刊》采访时说，"我们正在以惊人的速度达到能力极限"。</p>
+<p>
+在邻国奥地利，鉴于民众对于移民潮的恐惧，右翼自由党最近在地方选举中支持率大增。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GhqC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国女权将抬头</a>
 </h2>
 <p>
@@ -332,7 +390,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗加入叙利亚地面战争</a>
 </h2>
@@ -811,48 +869,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GgHT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿巴斯爆炸性表态 解除巴以“奥斯陆协议”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）很多人对这段历史仍然记忆犹新：1993年8月20日，拉宾和阿拉法特在奥斯陆达成和平协议。不久后的9月13日，双方于美国白宫草坪签署了相关的宣言，那张拉宾、阿拉法特与时任美国总统克林顿的历史性合影传遍了世界，让人们对巴以和平燃起了希望。</p>
-<p>
-然而两年后，以色列总理拉宾的遇刺让这个希望成为了幻影。在过去20年，巴以双方交火不断，中东和平进程遥遥无期。那份曾经被看作中东和平里程碑的奥斯陆协议也早就被认为是失败了。</p>
-<p>
-尽管如此，巴勒斯坦总统和民族权力机构主席阿巴斯的最新表态仍然具有爆炸性，他在此行前就表示，将在联合国抛出爆炸性消息。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18752115/18751924" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18751924_401,00.jpg" alt="New York UN Gipfel Palästinensischer Präsident Mahmoud Abbas"></a>
-
-</div> <p>
-阿巴斯称，以色列方面没有遵守巴以达成的协议，以色列没有停止在被占领的巴勒斯坦土地上建立定居点，也没有释放巴方囚犯。</p>
-<p>
-这位巴勒斯坦总统在联合国大会上表示，该国除了解除奥斯陆和平进程之外，别无选择。</p>
-<p>
-以色列立刻对巴方表态做出反应。以色列总理内坦尼亚胡谴责阿巴斯在联合国大会的发言是"捏造的"，具有煽动性，将煽动中东局势不稳。</p>
-
-<div class="picBox	
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18752115/18752076" rel="nofollow" style="cursor: pointer;">
-<img width="220" height="293" border="0" src="http://dw.com/image/0,,18752076_404,00.jpg" alt="New York UN Gipfel Palästina Flagge vor Hauptquartier Vereinete Nationen"></a>
-
-</div> <p>
-<b>具有象征意义的升旗</b></p>
-<p>
-在阿巴斯的联合国讲话后不久，联合国总部升起了巴勒斯坦旗帜。对于巴方而言，这一升旗仪式在对于巴勒斯坦的主权国家地位获得国际承认方面，具有特别的象征意义。</p>
-<p>
-巴勒斯坦至今不是联合国成员国，但是自2012年开始享有联合国观察员国家地位，这在当时被看作是巴方寻求主权自主的一个具有重要象征意义的胜利。</p>
-<p>
-联合国全体成员大会在本月初的表决中决定，未来巴勒斯坦旗帜也将飘扬在联合国上空。对于该决定，以色列进行了严厉的抨击。在表决中，德国等45国投了弃权票；美国和以色列等8国投出反对票；包括中国在内的119国投出赞成票。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
