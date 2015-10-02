@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新一轮空袭</a>
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_tw_president_ma_china" target="bbc-mirror">视频：马英九称未到时机与大陆谈统一</a>
 </h2>
