@@ -140,7 +140,7 @@
 </h2>
 <p>披露大批美国国安局机密的斯诺登周二开设了自己的Twitter认证账号，关注者立即突破16万。他只关注了一个账号，前东家NSA。本周二，国家安全局(National Security Agency)前承包商雇员爱德华·J·斯诺登(Edward J. Snowden)在Twitter上开设账户，并开了个玩笑：“现在你能听到我吗？”这条引爆Twitter的简短帖子调侃了国家安全局监听电话的行动。斯诺登用认证帐户发出的第一句话，借用了威瑞森(Verizon)以前的一则电视广告的台词。在那个广告中，一名演员扮成技术人员，对公司的无线网络覆盖范围进行了测试。斯诺登在2013年泄露了大批机密文件，曝光了国家...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150930/c30dotearth/" target="nyt-mirror">为什么关注月亮胜过关心地球？</a>
 </h2>
