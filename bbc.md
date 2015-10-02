@@ -57,7 +57,7 @@
 </h2>
 <p>中国新修订的《食品安全法》从10月1日开始实行。BBC记者杉丽雅在北京街头了解民众的反应。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
 </h2>
