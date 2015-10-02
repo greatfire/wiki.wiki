@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Ghxl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺贝尔和平奖距离默克尔还有多远？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国发行量第一的《图片报》周五（10月2日）称，默克尔可能会获得诺贝尔和平奖。文章标题直接问："给默克尔诺贝尔和平奖？"就在一天前，这位德国女总理刚被一名重量级分析人士看好。</p>
+<p>
+《图片报》称，默克尔获得诺贝尔和平奖的机会不小，其原因是她在乌克兰危机和难民政策中的表现。</p>
+<p>
+诺贝尔和平奖官方的候选人名单仍然是一个谜团，无论是宣布获奖者之前还是之后，挪威的诺奖委员会都不公开提名名单。</p>
+<p>
+因此，挪威和平研究所所长、独立分析师哈普维肯（Kristian Berg Harpviken）看好默克尔的表态，让很多人极为兴奋。</p>
+<p>
+哈普维肯本人并非诺贝尔和平奖评审团成员，他周四在奥斯陆对媒体说，默克尔的执政具有道德责任感，"她完全扭转了欧洲对于难民议题的讨论方向"。</p>
+<p>
+"我想，从将道德领导与处理真正的难题同时结合起来这一点来看，她获得该奖当之无愧"，哈普维肯说。</p>
+<p>
+<b>其他热门人选</b></p>
+<p>
+不过，
+<a href="http://nobeliana.com/english/" rel="nofollow" target="external" class="icon external">每年预测诺贝尔和平奖得主的挪威网站Nobeliana.com</a>
+并没有将默克尔看作是本年的获奖热门。该网站预测，联合国难民组织（UNHCR）和为厄立特里亚难民伸张权利的厄立特里亚牧师穆西·泽莱（Mussie Zerai ）最有望共同获得该奖。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18758581/18699877" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18699877_404,00.png" alt="Startbild Video Raif Badawi" title="巴达维也是德国之声Bobs新媒体大赛“言论自由奖”的得主"></a>
+<p>巴达维也是德国之声Bobs新媒体大赛“言论自由奖”的得主</p>
+</div> <p>
+该网站评出的第二大得奖热门是对普京持批评态度、坚持进行独立报导的俄罗斯《新报》（Novaya Gazeta）；伊朗外长扎里夫（Javad Zarif）和美国国务卿克里（John Kerry）则因为在伊朗核谈判中的表现被视为第三大得奖热门。</p>
+<p>
+Nobeliana网站给出的名单上还包括目前身陷囹圄、致力于维护人权和言论自由的博客作家巴达维（Raif Badawi），以及教宗方济各等。</p>
+<p>
+另外，博彩网站Unibet也没有将默克尔列入今年诺贝尔和平奖的最大热门。该网站最看好的是救助了大量强奸受害者的刚果妇科医生穆克瓦格（Denis Mukwege）。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GhuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气氛转向？更多德国人因难民问题而担忧</a>
 </h2>
 <p>
@@ -831,44 +871,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GgMM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿政府称已收复昆都士</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）阿富汗内政部发言人塞迪基（Sedik Sedikki）通过推特宣布，"特殊部队现在已控制昆都士这座城市"，塔利班"损失惨重"，昆都士"现在将清理恐怖分子"。</p>
-
-<p>
-多名昆都士居民对法新社表示，昨天（9月30日）夜里，发生炮击。在这个北部城市，现已可看到阿富汗政府军士兵身影，街上横七竖八躺着塔利班武装分子的尸体，政府军士兵在市中心升起了阿富汗国旗，取代了此前一度在那里飘扬的塔利班旗帜。</p>
-<p>
-不过，塔利班一名发言人否认了官方的说法，并称，塔利班战士仍在市中心同政府军交火，并继续控制着市中心以外的大部城区。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18752418/18751132" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18751132_404,00.jpg" alt="Afghanistan Kämpfe um Kundus"></a>
-
-</div> 
-<p>
-一些目击者也报告说，在昆都士一些城区依然继续发生战斗。</p>
-<p>
-塔利班突如其来的袭击</p>
-<p>
-德国联邦国防军部队撤离两年后，极端伊斯兰组织塔利班约2000武装分子本周一突然对昆都士发动攻击，并一度占领了该市大部地区。袭击过程中，武装分子几乎未遭遇任何抵抗。昆都士由此成为塔利班政权2001年垮台以来被这一极端组织重新夺回的第一个省会。</p>
-<p>
-本周二，阿富汗政府军即发动反攻。本周三，政府军获得北约的支援。北约这一西方军事联盟称，特别部队进入了昆都士，对阿富汗政府军提供咨询。与此同时，阿富汗政府军自己的支援部队迟迟未能抵达昆都士。</p>
-<p>
-联合国驻阿富汗使命-联合国阿富汗援助团（Unama）通报说，在围绕昆都士的交战中，约有100多名平民死伤，6000平民逃离战火。</p>
-<p>
-<strong>行动能力受</strong><strong>质疑</strong></p>
-<p>
-塔利班此次在昆都士以及在其它邻省的军事成功凸显了伊斯兰极端武装在地区的强势，并强化了人们对阿富汗政府军和警察部队是否有能力保障国家安全的怀疑。美国政府有关至明年从阿富汗撤出几乎所有剩余部队的计划亦再度受到质疑。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
