@@ -37,7 +37,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhXV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国运输机在阿富汗坠毁，11人死亡</a>
 </h2>
