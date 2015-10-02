@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
+</h2>
+<p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
 </h2>
 <p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151001_twlwtter_strange_tw_kmt_election" target="bbc-mirror">台湾来鸿：奇特的国民党2016大选</a>
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
-</h2>
-<p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
