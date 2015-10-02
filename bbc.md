@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151002_tpp_atlanta_extension" target="bbc-mirror">“跨太平洋伙伴关系协议”谈判因争议延长一天议程</a>
+</h2>
+<p>12个来自环太平洋国家的贸易代表周四决定将当天的TPP（Trans-Pacific Partnership）谈判延长一天至周五。分歧的焦点领域是汽车零部件、奶制品以及药品专利。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_afghan_us_c130_crash" target="bbc-mirror">驻阿富汗美军一架C130运输机坠毁</a>
 </h2>
 <p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_tw_president_ma_china" target="bbc-mirror">视频：马英九称未到时机与大陆谈统一</a>
 </h2>
 <p>台湾总统马英九在十月一日接受路透社采访谈两岸关系，说大陆的经济和社会确实比三十年前自由多，但还不是谈统一的时候。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_64_hongkong_tiananmen_mothers" target="bbc-mirror">六四“天安门母亲”国庆日在香港悼念蒋培坤</a>
-</h2>
-<p>“六四”受难者支持团体周四国庆日当天，于香港中联办前悼念在中秋节辞世的“天安门母亲”发起人丁子霖的丈夫蒋培坤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
