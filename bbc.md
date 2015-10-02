@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151002_press_review" target="bbc-mirror">英媒：中国拥抱联合国·大连打造新航母</a>
+</h2>
+<p>最新一期《经济学人》的文章说，中国一转过去几十年漠视联合国的态度，开始拥抱联合国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_paris" target="bbc-mirror">叙利亚危机：俄空袭或“助燃极端主义”</a>
+</h2>
+<p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
 </h2>
 <p>德国民意调查显示，德国民众不满进入德国的难民人数太多，已经影响到总理默克尔的受欢迎度。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>英国首相回避牙买加奴隶贸易的赔款要求，但同意拨款为牙买加盖新监狱，为什么？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151002_fooc_stranger_and_ring" target="bbc-mirror">记者来鸿：陌生人和金戒指</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151002_tpp_atlanta_extension" target="bbc-mirror">“跨太平洋伙伴关系协议”谈判因争议延长一天议程</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案10死20伤</a>
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少10人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州发生校园枪击案10人丧生</a>
-</h2>
-<p>美国俄勒冈州乌姆普夸社区大学周四发生枪击案，至少10人死亡，20余人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_philippines_drill" target="bbc-mirror">菲律宾若遭侵犯 美将领承诺将迅速反应</a>
-</h2>
-<p>美菲两栖登陆演习登场，1名美军将领在马尼拉承诺，如果菲律宾主权受到侵犯，将在“数小时之内”派先遣部队增援协防。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
