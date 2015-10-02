@@ -21,7 +21,7 @@
 </h2>
 <p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_syria_strikes" target="bbc-mirror">拉夫罗夫为俄国空袭叙利亚境内目标辩护</a>
 </h2>
