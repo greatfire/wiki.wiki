@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
+</h2>
+<p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_amsterdam_brothel_ruling" target="bbc-mirror">欧洲法院要求荷兰妓院老板能讲妓女母语</a>
+</h2>
+<p>欧洲法院发表声明说，要求妓院老板能够同他所雇用的妓女用同样的语言交流，这样能够避免针对性工作者的虐待和犯罪行为的发生。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
 </h2>
 <p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
 </h2>
 <p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hongkong_occupy_central_stanley_ng" target="bbc-mirror">香港“占中”一周年专访：“反占中”大联盟吴秋北</a>
-</h2>
-<p>香港“占领中环”踏入一周年，亲北京阵营认为“占中”满布“颜色革命”的影子，政治人物利用纯洁学生，挑战中央政府。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
-</h2>
-<p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
