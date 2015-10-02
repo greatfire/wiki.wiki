@@ -48,7 +48,7 @@
 </h2>
 <p>SPAM 404<br><br>RE: 一个社会如果只能靠删除不同看法去维护统一思想的宣传，那就证明这个思想宣传已经到了弱不经风的程度了。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893598250170242" target="freeweibo-mirror">一个社会如果只能靠删除不同看法去维护统一思想的宣传，那就证明…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM  //@欧豹马-yang://@荣剑2001: 是这个人吗？//@何兵: //@看天下时报:[吃惊]<br><br>RE: 韦银勇:我杀人的时间快到了，是当地政府逼我这样做的。当我疯狂时，请记住当初你们是怎样把我当傻子耍的<br><img src="http://ww4.sinaimg.cn/large/0063wKyPjw1ewlx38y3guj30c80gc3z3.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893456479318569" target="freeweibo-mirror">//@李思磐: //@雾锁China:据资料韦银勇是天津商业…</a>
 </h2>
