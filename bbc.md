@@ -99,7 +99,7 @@
 </h2>
 <p>陌生人替我找回不慎丢失的传家宝，不要感谢、不要报酬。大千世界、茫茫人海，原来仍有好人与真心。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_china_japan_espionage_nkorea" target="bbc-mirror">在中国被捕的日本人或含“脱北者”</a>
 </h2>
