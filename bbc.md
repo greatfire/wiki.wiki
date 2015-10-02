@@ -21,7 +21,13 @@
 </h2>
 <p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
+</h2>
+<p>任志强提出疑问：1949年10月1日向全世界宣告的是一个新的国家出现了，还是一个代表着原来国家的新政权成立了？</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151002_tpp_atlanta_extension" target="bbc-mirror">“跨太平洋伙伴关系协议”谈判因争议延长一天议程</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
 <p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_huangan_social_media" target="bbc-mirror">歌手黄安与“台独女”社交媒体隔空交战</a>
-</h2>
-<p>台湾歌手黄安在微博上批评一名在脸书上自称在寻找到中国赚「支那人的钱来为台独努力的合作伙伴」的台湾女子。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
