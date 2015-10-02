@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hongkong_occupy_central_stanley_ng" target="bbc-mirror">香港“占中”一周年专访：“反占中”大联盟吴秋北</a>
+</h2>
+<p>香港“占领中环”踏入一周年，亲北京阵营认为“占中”满布“颜色革命”的影子，政治人物利用纯洁学生，挑战中央政府。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
 </h2>
 <p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>BBC记者马克·马戴尔说，英国财政大臣奥斯本在访华期间希望向中国表明，他只想赚钱，不想找麻烦。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案13死20伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_fb_asia" target="bbc-mirror">视频：Facebook“继续了解中国”</a>
 </h2>
 <p>Facebook亚太区副总裁尼尔利（Dan Neary）表示，在习近平与扎克伯格最近在美国见面后，他们继续了解中国市场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151001_twlwtter_strange_tw_kmt_election" target="bbc-mirror">台湾来鸿：奇特的国民党2016大选</a>
-</h2>
-<p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
