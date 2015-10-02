@@ -21,7 +21,7 @@
 </h2>
 <p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
 </h2>
