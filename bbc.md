@@ -75,7 +75,7 @@
 </h2>
 <p>台湾总统马英九在接受路透社专访时表示，两岸要谈统一的问题，“时机并没有成熟”，因此应该“先急后缓、先易后难、先经后政”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151001_press_review" target="bbc-mirror">英媒：世贸因中国下调全球增长预期</a>
 </h2>
