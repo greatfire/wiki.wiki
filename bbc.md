@@ -21,7 +21,13 @@
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主义与中国梦</a>
+</h2>
+<p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
+<p>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151002_cancer_links_height" target="bbc-mirror">研究显示高个子更容易罹患某些癌症</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_oregon_shooter_profile" target="bbc-mirror">俄勒冈枪手：英国出生　“崇尚暴力”</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooting_obama" target="bbc-mirror">俄勒冈州枪击案：奥巴马再促加强枪支管控</a>
-</h2>
-<p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
