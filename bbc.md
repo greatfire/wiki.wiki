@@ -45,7 +45,7 @@
 </h2>
 <p>中国新修订的《食品安全法》从10月1日开始实行。BBC记者杉丽雅在北京街头了解民众的反应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hongkong_occupy_central_stanley_ng" target="bbc-mirror">香港“占中”一周年专访：“反占中”大联盟吴秋北</a>
 </h2>
