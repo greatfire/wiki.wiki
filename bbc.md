@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hku_pro-vice-chancellor_reax" target="bbc-mirror">香港专业团体遣责港大否决任命陈文敏</a>
+</h2>
+<p>在一份联合发表的声明中，18个专业团体对香港大学校委会否决任命人权律师陈文敏为副校长的决定表示遣责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
 </h2>
 <p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_trump_syrian_refugees" target="bbc-mirror">特朗普：如果当选我将遣返叙利亚难民</a>
 </h2>
 <p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
-</h2>
-<p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
