@@ -99,7 +99,7 @@
 </h2>
 <p>最新一期《经济学人》的文章说，中国一转过去几十年漠视联合国的态度，开始拥抱联合国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_paris" target="bbc-mirror">叙利亚危机：俄空袭或“助燃极端主义”</a>
 </h2>
