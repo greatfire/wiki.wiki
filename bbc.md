@@ -33,7 +33,13 @@
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_oregon_shooter_profile" target="bbc-mirror">俄勒冈枪手：英国出生　“崇尚暴力”</a>
+</h2>
+<p>美国俄勒冈一所社区大学校园周四枪击案中的凶手据悉出生在英国，在网上发表过支持北爱共和军的内容。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_ana_taiwan_china_goldenhorse" target="bbc-mirror">另眼看两岸：金马奖有中国却没了台湾？</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>12个来自环太平洋国家的贸易代表周四决定将当天的TPP（Trans-Pacific Partnership）谈判延长一天至周五。分歧的焦点领域是汽车零部件、奶制品以及药品专利。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_afghan_us_c130_crash" target="bbc-mirror">驻阿富汗美军一架C130运输机坠毁</a>
-</h2>
-<p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
