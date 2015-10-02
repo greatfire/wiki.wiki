@@ -21,7 +21,7 @@
 </h2>
 <p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>这份研究调查了500万人，发现身材高的人更容易患乳腺癌和皮肤癌。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_vid_china_foodsecurity" target="bbc-mirror">视频：中国民众对新《食品安全法》的反应</a>
 </h2>
