@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_hamburg_property_migrants" target="bbc-mirror">德国汉堡决定收缴空置商业房产安置移民</a>
+</h2>
+<p>汉堡的新法律被形容为是临时性的应急措施，空置商业房产的房主将得到赔偿。此外，有关法律也不涉及居民住宅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
 <p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
 </h2>
 <p>任志强提出疑问：1949年10月1日向全世界宣告的是一个新的国家出现了，还是一个代表着原来国家的新政权成立了？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hku_pro-vice-chancellor_reax" target="bbc-mirror">香港专业团体遣责港大否决任命陈文敏</a>
-</h2>
-<p>在一份联合发表的声明中，18个专业团体对香港大学校委会否决任命人权律师陈文敏为副校长的决定表示遣责。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
