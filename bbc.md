@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_fifa_sponsors_quit" target="bbc-mirror">布拉特无视可口可乐麦当劳辞职呼吁</a>
+</h2>
+<p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
 </h2>
 <p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_amsterdam_brothel_ruling" target="bbc-mirror">欧洲法院要求荷兰妓院老板能讲妓女母语</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主义与中国梦</a>
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151002_cancer_links_height" target="bbc-mirror">研究显示高个子更容易罹患某些癌症</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_china_japan_espionage_nkorea" target="bbc-mirror">在中国被捕的日本人或含“脱北者”</a>
 </h2>
 <p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_renzhiqiang_weibo_reax" target="bbc-mirror">任志强“十一”撰文：这是国家还是政权的生日</a>
-</h2>
-<p>任志强提出疑问：1949年10月1日向全世界宣告的是一个新的国家出现了，还是一个代表着原来国家的新政权成立了？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
