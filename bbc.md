@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
+</h2>
+<p>中国大陆“十一黄金周”多处旅游景点出现拥堵和限流情况。10月1日入境香港的大陆游客数量约为18万，比去年增长1.6%。而到香港的大陆旅游团则减少15%。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_gal_china_n-day_tourism" target="bbc-mirror">图辑：中国国庆“黄金周”公众限流出行</a>
 </h2>
 <p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>BBC记者马克·马戴尔说，英国财政大臣奥斯本在访华期间希望向中国表明，他只想赚钱，不想找麻烦。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案13死20伤</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
-</h2>
-<p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新一轮空袭</a>
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
 <p>
