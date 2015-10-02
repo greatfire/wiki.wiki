@@ -57,7 +57,7 @@
 </h2>
 <p>美菲两栖登陆演习登场，1名美军将领在马尼拉承诺，如果菲律宾主权受到侵犯，将在“数小时之内”派先遣部队增援协防。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>美国共和党总统竞选人提名之一特朗普表示，如果他当选美国总统他将会遣返所有叙利亚的难民。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151001_coc_china_national_day" target="bbc-mirror">大家谈中国：咱给十一出游几句“嘱咐”</a>
 </h2>
 <p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_huangan_social_media" target="bbc-mirror">歌手黄安与“台独女”社交媒体隔空交战</a>
 </h2>
 <p>台湾歌手黄安在微博上批评一名在脸书上自称在寻找到中国赚「支那人的钱来为台独努力的合作伙伴」的台湾女子。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_fb_asia" target="bbc-mirror">视频：Facebook“继续了解中国”</a>
 </h2>
