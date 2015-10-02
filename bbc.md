@@ -21,13 +21,13 @@
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_ana_taiwan_china_goldenhorse" target="bbc-mirror">另眼看两岸：金马奖有中国却没了台湾？</a>
 </h2>
 <p>台湾的华语电影金马奖公布了今年的入围名单，从入围的奖项来看，有不少来自中国的电影人和电影。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151002_press_review" target="bbc-mirror">英媒：中国拥抱联合国·大连打造新航母</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hongkong_occupy_central_stanley_ng" target="bbc-mirror">香港“占中”一周年专访：“反占中”大联盟吴秋北</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooting_obama" target="bbc-mirror">俄勒冈州枪击案：奥巴马再促加强枪支管控</a>
 </h2>
