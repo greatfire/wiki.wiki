@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhSN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国俄勒冈州发生校园枪击案</a>
 </h2>
@@ -575,7 +575,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GgG3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”殃及员工</a>
 </h2>
