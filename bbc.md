@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_gal_china_n-day_tourism" target="bbc-mirror">图辑：中国国庆“黄金周”公众限流出行</a>
+</h2>
+<p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooting_obama" target="bbc-mirror">俄勒冈州枪击案：奥巴马再促加强枪支管控</a>
 </h2>
 <p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新一轮空袭</a>
 </h2>
 <p>俄国国防部说，他们的战机摧毁了伊斯兰国的一个弹药库以及控制中心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_tw_president_ma_china" target="bbc-mirror">视频：马英九称未到时机与大陆谈统一</a>
-</h2>
-<p>台湾总统马英九在十月一日接受路透社采访谈两岸关系，说大陆的经济和社会确实比三十年前自由多，但还不是谈统一的时候。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
