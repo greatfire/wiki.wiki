@@ -87,13 +87,13 @@
 </h2>
 <p>十一黄金周不是折腾“车轮大战”、“交通大战”、“挤爆大战”、“安全大战”，而是有选择性、针对性、目的性、安全性、收获性的出游。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_huangan_social_media" target="bbc-mirror">歌手黄安与“台独女”社交媒体隔空交战</a>
 </h2>
 <p>台湾歌手黄安在微博上批评一名在脸书上自称在寻找到中国赚「支那人的钱来为台独努力的合作伙伴」的台湾女子。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151001_vid_fb_asia" target="bbc-mirror">视频：Facebook“继续了解中国”</a>
 </h2>
