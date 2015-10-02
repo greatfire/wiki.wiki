@@ -51,19 +51,19 @@
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少13人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案10死20伤</a>
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少10人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州发生校园枪击案10人丧生</a>
 </h2>
 <p>美国俄勒冈州乌姆普夸社区大学周四发生枪击案，至少10人死亡，20余人受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_philippines_drill" target="bbc-mirror">菲律宾若遭侵犯 美将领承诺将迅速反应</a>
 </h2>
