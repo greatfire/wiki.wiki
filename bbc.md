@@ -123,7 +123,7 @@
 </h2>
 <p>香港“占领中环”踏入一周年，亲北京阵营认为“占中”满布“颜色革命”的影子，政治人物利用纯洁学生，挑战中央政府。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_china_tourists_numbers_hk_decrease" target="bbc-mirror">中国“黄金周”：到港陆团减少　总人数持平</a>
 </h2>
