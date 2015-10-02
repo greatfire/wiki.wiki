@@ -625,7 +625,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gfyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">广西柳城县发生连环爆炸，至少7人死亡</a>
 </h2>
