@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
+</h2>
+<p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_ana_taiwan_china_goldenhorse" target="bbc-mirror">另眼看两岸：金马奖有中国却没了台湾？</a>
+</h2>
+<p>台湾的华语电影金马奖公布了今年的入围名单，从入围的奖项来看，有不少来自中国的电影人和电影。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151002_press_review" target="bbc-mirror">英媒：中国拥抱联合国·大连打造新航母</a>
 </h2>
 <p>最新一期《经济学人》的文章说，中国一转过去几十年漠视联合国的态度，开始拥抱联合国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_paris" target="bbc-mirror">叙利亚危机：俄空袭或“助燃极端主义”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
 </h2>
 <p>BBC记者马克·马戴尔说，英国财政大臣奥斯本在访华期间希望向中国表明，他只想赚钱，不想找麻烦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案13死20伤</a>
-</h2>
-<p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少13人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_us_shooting" target="bbc-mirror">美国俄勒冈州校园枪击案10死20伤</a>
-</h2>
-<p>美国俄勒冈州乌姆普夸社区大学发生枪击案，至少10人死亡，20余人受伤。 警方逮捕了一名枪手并封锁现场，枪手身份及犯案动机暂时不明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
