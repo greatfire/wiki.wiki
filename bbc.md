@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooting_obama" target="bbc-mirror">俄勒冈州枪击案：奥巴马再促加强枪支管控</a>
+</h2>
+<p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_afghan_us_c130_crash" target="bbc-mirror">驻阿富汗美军一架C130运输机坠毁</a>
 </h2>
 <p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_64_hongkong_tiananmen_mothers" target="bbc-mirror">六四“天安门母亲”国庆日在香港悼念蒋培坤</a>
 </h2>
 <p>“六四”受难者支持团体周四国庆日当天，于香港中联办前悼念在中秋节辞世的“天安门母亲”发起人丁子霖的丈夫蒋培坤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_japan_us_aircraft_carrier" target="bbc-mirror">美国“里根号”航母抵达日本横须贺基地</a>
-</h2>
-<p>美国核动力航母“里根号”星期四（10月1日）停靠在日本的新家横须贺海军基地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
