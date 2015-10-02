@@ -24,7 +24,13 @@
 </h2>
 <p>【豆腐渣奖】//@走马微天下: [给力]//@田成之01:镣铐锁住了一个真正共产党人的身体，但锁不住他傲然正气，锁不住他共富思想，锁不住他人民情怀！从中，我们也能看到当下控局制冤者，是何等的猥琐、卑鄙、阴毒、智残和无耻无能。历史必将会证明一切！[泪]</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3893474870952924" target="freeweibo-mirror">SPAM 在饭店上演活春宫[吃惊] 这，，，，，，[笑cry…</a>
+</h2>
+<p>SPAM 在饭店上演活春宫[吃惊] 这，，，，，，[笑cry]#http://t.cn/RyXSwE2</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893462090920296" target="freeweibo-mirror">SPAM http://t.cn/Ry0fozR</a>
 </h2>
@@ -54,13 +60,13 @@
 </h2>
 <p>右边也是……//@梦晨伤: ……2013年啊……很明显政府将大多数维稳力量都放在了新浪微博上……从而忽视了腾讯微博上这种只言片语……唉[蜡烛]为百姓，为明天[蜡烛]唔，自求多福。//@喷嚏网铂程: //@十年砍柴:当时警方以为他在吹牛吧？<br><br>RE: 韦银勇:我杀人的时间快到了，是当地政府逼我这样做的。当我疯狂时，请记住当初你们是怎样把我当傻子耍的<br><img src="http://ww4.sinaimg.cn/large/0063wKyPjw1ewlx38y3guj30c80gc3z3.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893453929081790" target="freeweibo-mirror">SPAM //@荣剑2001:是这个人吗？//@何兵: //…</a>
 </h2>
 <p>SPAM //@荣剑2001:是这个人吗？//@何兵: //@看天下时报:[吃惊]<br><br>RE: 韦银勇:我杀人的时间快到了，是当地政府逼我这样做的。当我疯狂时，请记住当初你们是怎样把我当傻子耍的<br><img src="http://ww4.sinaimg.cn/large/0063wKyPjw1ewlx38y3guj30c80gc3z3.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893451084743373" target="freeweibo-mirror">实时监控社交媒体 detect极端情绪应该是公共安全国家安全…</a>
 </h2>
@@ -84,7 +90,7 @@
 </h2>
 <p>//@陕西上官云清://@阿依土豪公主: //@学缠悟缠: //@落雪视点:冤有头，债有主，谁害你你找谁去，伤害无辜平民，你就不是人了。<br><br>RE: 【柳州爆炸</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893392993705272" target="freeweibo-mirror">[围观]//@五行剑侠:笑翻了，阿拉伯哪个国家是中国领土了？…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3893384127466698" target="freeweibo-mirror">实实在在搞共和制，中国就不会分裂至今。</a>
 </h2>
 <p>实实在在搞共和制，中国就不会分裂至今。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893380180663639" target="freeweibo-mirror">不用扣字眼。是新中国。新政权。 //@董洁林://@老芋头:…</a>
-</h2>
-<p>不用扣字眼。是新中国。新政权。 //@董洁林://@老芋头: 转发微博</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
