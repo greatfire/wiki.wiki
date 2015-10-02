@@ -239,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhVR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“自由女神”国又发生校园枪击血案</a>
 </h2>
