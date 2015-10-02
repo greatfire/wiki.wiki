@@ -45,7 +45,7 @@
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_oregon_shooter_profile" target="bbc-mirror">俄勒冈枪手：英国出生　“崇尚暴力”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
 </h2>
