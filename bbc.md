@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_vid_china_foodsecurity" target="bbc-mirror">视频：中国民众对新《食品安全法》的反应</a>
+</h2>
+<p>中国新修订的《食品安全法》从10月1日开始实行。BBC记者杉丽雅在北京街头了解民众的反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hongkong_occupy_central_stanley_ng" target="bbc-mirror">香港“占中”一周年专访：“反占中”大联盟吴秋北</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>在连续数年中国公共长假出现旅游景点人数拥堵之后，中国多个城市在2015年的国庆假期采取限制人流量措施。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooting_obama" target="bbc-mirror">俄勒冈州枪击案：奥巴马再促加强枪支管控</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_syria_strikes" target="bbc-mirror">拉夫罗夫为俄国空袭叙利亚境内目标辩护</a>
 </h2>
 <p>俄罗斯外交部长拉夫罗夫在纽约联合国发表讲话说，俄罗斯空袭了美国领导的联盟所空袭的同样的“恐怖主义”组织目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_uk_china_osborne" target="bbc-mirror">分析：奥斯本访华——外交政策就是生意</a>
-</h2>
-<p>BBC记者马克·马戴尔说，英国财政大臣奥斯本在访华期间希望向中国表明，他只想赚钱，不想找麻烦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
