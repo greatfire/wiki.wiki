@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
+</h2>
+<p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
 <p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>陌生人替我找回不慎丢失的传家宝，不要感谢、不要报酬。大千世界、茫茫人海，原来仍有好人与真心。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_china_japan_espionage_nkorea" target="bbc-mirror">在中国被捕的日本人或含“脱北者”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hku_pro-vice-chancellor_reax" target="bbc-mirror">香港专业团体遣责港大否决任命陈文敏</a>
 </h2>
 <p>在一份联合发表的声明中，18个专业团体对香港大学校委会否决任命人权律师陈文敏为副校长的决定表示遣责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
-</h2>
-<p>中国国家主席习近平刚刚结束了对美国的国事访问。刚刚结束的这次访问是习近平任中国国家主席以来第一次对美国进行的国事访问，也将是奥巴马在任上接待的第一次和最后一次习主席的国事访问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
