@@ -51,7 +51,7 @@
 </h2>
 <p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主会与中国梦</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>德国民意调查显示，德国民众不满进入德国的难民人数太多，已经影响到总理默克尔的受欢迎度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_liucheng_suspect_wei_yinyong" target="bbc-mirror">中国警方称柳城爆炸案嫌犯已被炸死</a>
 </h2>
