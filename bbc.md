@@ -21,7 +21,7 @@
 </h2>
 <p>美国总统奥巴马对俄勒冈州校园发生枪击案表示愤慨和悲伤，并再次呼吁加强枪支管控。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151002_tpp_atlanta_extension" target="bbc-mirror">“跨太平洋伙伴关系协议”谈判因争议延长一天议程</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美菲两栖登陆演习登场，1名美军将领在马尼拉承诺，如果菲律宾主权受到侵犯，将在“数小时之内”派先遣部队增援协防。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151001_taiwan_china_ma" target="bbc-mirror">马英九：两岸政治体系仍不同  不宜谈统一</a>
 </h2>
