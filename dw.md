@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghag?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TPP谈判延长 争论炙热</a>
 </h2>
@@ -170,7 +170,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhXV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国运输机在阿富汗坠毁，11人死亡</a>
 </h2>
