@@ -111,13 +111,13 @@
 </h2>
 <p>任志强提出疑问：1949年10月1日向全世界宣告的是一个新的国家出现了，还是一个代表着原来国家的新政权成立了？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_hku_pro-vice-chancellor_reax" target="bbc-mirror">香港专业团体遣责港大否决任命陈文敏</a>
 </h2>
 <p>在一份联合发表的声明中，18个专业团体对香港大学校委会否决任命人权律师陈文敏为副校长的决定表示遣责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_viewpoint_china_us_xi_relations" target="bbc-mirror">观点： 习近平主席访美与中美新型关系　　</a>
 </h2>
