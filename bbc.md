@@ -21,7 +21,7 @@
 </h2>
 <p>美国国防部官员表示，美军一架C-130运输机当地时间周四午夜在阿富汗贾拉拉巴德机场坠毁。目前还不清楚机上乘客和机组人员状况。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_syria_strikes" target="bbc-mirror">拉夫罗夫为俄国空袭叙利亚境内目标辩护</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>台湾大选离投票日只剩下三个多月，这场选举目前为止国民党的许多奇特现象在台湾民主化以来前所未见。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151001_russia_strike_syria" target="bbc-mirror">叙利亚冲突：俄罗斯发起新的空袭打击</a>
 </h2>
