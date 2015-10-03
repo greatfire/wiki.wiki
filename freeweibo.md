@@ -80,6 +80,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3893990066096136" target="freeweibo-mirror">这样的新闻，在黑谁呢？我想对李总理说，不怕狼一样的对手，就怕…</a>
+</h2>
+<p>这样的新闻，在黑谁呢？我想对李总理说，不怕狼一样的对手，就怕猪在给你打下手。<br><img src="http://ww4.sinaimg.cn/large/6cfd6289gw1ewobm66n98j20f00qo41f.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3893987288822320" target="freeweibo-mirror">SPAM ? //@凌高ZXJ:[哈哈][哈哈][哈哈] /…</a>
 </h2>
 <p>SPAM ? //@凌高ZXJ:[哈哈][哈哈][哈哈] //@ark的关注:大大居然也深谙买粉之道？<br><br>RE: 404 不存在網的大大粉絲在東南亞買的僵粉[doge][挖鼻] @好火药<br><img src="http://ww4.sinaimg.cn/large/ca69b570jw1ewo4n9ilkej20hs0ds771.jpg"></p>
@@ -90,7 +96,7 @@
 </h2>
 <p>【大河有水小河满？】我们注意到这次访美演讲中又引用了“大河有水小河满“这句中国”谚语“。这句话原本是1956年全国“合作化”以后，在当时的环境下产生的。对于这句话，稍微有点常识就可以明白，应该是“小河有水大河满”！你可以看看祖国大地上的任何一条大河，哪一条不是小河的水流进了大河里？<br><img src="http://ww3.sinaimg.cn/large/562f4083jw1ewoaon1frlj20sg0fmjtg.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893959288039955" target="freeweibo-mirror">//@深南-大盗:但知道是从哪里没的。</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>康有为的墓被掘、颅骨被放在一个翻斗车里游街示众；孔子墓被炸药炸开，骨骇示众后被焚毁；张之洞墓被掘，尚未腐烂的尸体被弃，任由顽童踢弄拨耍；被掘墓的还有舜帝、炎帝、岳飞、包拯、张居正、霍去病、王羲之、蒲松龄、丁汝昌.......我不知道中国人的道德是从哪来的、但知道是从哪里没的。——袁腾飞<br><img src="http://ww2.sinaimg.cn/large/47dc414bjw1ewo4032qs3j20bo09c74m.jpg"></p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893905566777858" target="freeweibo-mirror">//@徐昕:很想去给习主席点赞 //@早睡早起的老头://@…</a>
-</h2>
-<p>//@徐昕:很想去给习主席点赞 //@早睡早起的老头://@瓦良格号归来:[汗]//@彭园v:[哈哈]//@斯韦爵:[哈哈] //@纪昀:[哈哈]//@杜芝富:[哈哈] //@陆伟民律师:[哈哈] //@纯真wb:[哈哈] //@仍然-即管笑:[哈哈]//@地瓜報社:[哈哈]<br><br>RE: 报告政府！抓到一群违法翻墙去Facebook点赞的[抓狂]证据确凿，还敢抵赖？<br><img src="http://ww1.sinaimg.cn/large/763fb12bjw1ewnrgh1ukfj20oz18gtgb.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
