@@ -33,13 +33,13 @@
 </h2>
 <p>俄克拉何马州监狱官员在星期三准备对死刑犯格洛希普（Richard Glossip）执行死刑时发现得到的药物有误，决定推迟执行死刑。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_fifa_sponsors_quit" target="bbc-mirror">布拉特无视可口可乐麦当劳辞职呼吁</a>
 </h2>
 <p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主义与中国梦</a>
 </h2>
 <p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151002_cancer_links_height" target="bbc-mirror">研究显示高个子更容易罹患某些癌症</a>
 </h2>
