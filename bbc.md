@@ -51,7 +51,7 @@
 </h2>
 <p>汉堡的新法律被形容为是临时性的应急措施，空置商业房产的房主将得到赔偿。此外，有关法律也不涉及居民住宅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
