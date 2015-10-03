@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
+</h2>
+<p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
 </h2>
 <p>危地马拉首都不远处一个村庄发生山泥倾泻，导致数百人失踪，救援人员正争分夺秒地在山泥废墟中搜寻幸存者。危地马拉当局警告说，失踪人数可能高达600多人。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_paris" target="bbc-mirror">叙利亚危机：俄空袭或“助燃极端主义”</a>
 </h2>
 <p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
-</h2>
-<p>德国民意调查显示，德国民众不满进入德国的难民人数太多，已经影响到总理默克尔的受欢迎度。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
