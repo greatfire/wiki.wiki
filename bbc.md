@@ -51,7 +51,7 @@
 </h2>
 <p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
 </h2>
