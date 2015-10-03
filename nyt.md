@@ -116,7 +116,7 @@
 </h2>
 <p>公厕清洁员“嘘嘘女士”一直是巴黎生活圈的标志之一。但随着政府委托商业公司将免费公厕改造为奢华的付费厕所，要求清洁人员有“接待阿曼的苏丹”的能力，她们遭到解雇。                Pierre Terdjman for The New York Times                在巴黎卢浮宫附近一座全新翻修后的厕所。这里出售厕纸，一次用量售价1.5欧元。                                    Pierre Terdjman for The New York Times                    人们站在巴黎香榭丽舍大道上的Point...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/cc30chinastocks-collection/" target="nyt-mirror">中国股市危机回顾</a>
 </h2>
