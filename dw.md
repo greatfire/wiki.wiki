@@ -176,7 +176,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gi39?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国庆祝统一"奇迹"</a>
 </h2>
