@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
+</h2>
+<p>据日本共同社引述日本政府消息人士说，针对中国政府逮捕涉嫌从事间谍活动的日本男子一事，两人可能已向中国有关部门暗示受日本公安调查厅委托。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_oregon_gunman_weapon" target="bbc-mirror">俄勒冈州枪击案：枪手私藏有13支枪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151002_press_review" target="bbc-mirror">英媒：中国拥抱联合国·大连打造新航母</a>
 </h2>
 <p>最新一期《经济学人》的文章说，中国一转过去几十年漠视联合国的态度，开始拥抱联合国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_paris" target="bbc-mirror">叙利亚危机：俄空袭或“助燃极端主义”</a>
-</h2>
-<p>俄国总统普京赴巴黎参加乌克兰和平进程峰会之际，美国牵头的国际打击“伊斯兰国”联盟发表声明呼吁俄国集中力量打击IS。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
