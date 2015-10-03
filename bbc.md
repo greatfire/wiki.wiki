@@ -21,7 +21,7 @@
 </h2>
 <p>英国体育事务部长克劳奇10月3日说，布拉特辞职越早，国际足联展开广泛改革的时间就越早。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_bangladesh_japan_kill" target="bbc-mirror">日本男子孟加拉遇害 IS声明负责</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
