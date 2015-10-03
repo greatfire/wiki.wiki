@@ -73,7 +73,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiAh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两德统一25年 总统高克呼吁社会一体化</a>
 </h2>
@@ -123,7 +123,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiAj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中国增长新动力”和“复制汉诺威”</a>
 </h2>
