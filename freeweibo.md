@@ -24,7 +24,7 @@
 </h2>
 <p>确实奇怪。[疑问]<br><br>RE: 才注意到:两天前被抓获，现在是被炸死。到底是抓了还是炸死了？<br><img src="http://ww2.sinaimg.cn/large/7cc9aaf1gw1ewn9v9h7z8j20c80idtab.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893769789097225" target="freeweibo-mirror">习近平童鞋在facebook上开了主页，为何不在中国的微博与…</a>
 </h2>
@@ -42,13 +42,13 @@
 </h2>
 <p>SPAM @惠多超划算</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893624162981661" target="freeweibo-mirror">我这种帅且靠脸吃饭的，对丑人不太有兴趣。//@王来扶:鄙人曾…</a>
 </h2>
 <p>我这种帅且靠脸吃饭的，对丑人不太有兴趣。//@王来扶:鄙人曾跟柴春芽合过影，不怎么上相。//@王小山: 鄙人曾跟柴春芽共事过，酒量不行。<br><br>RE: “在你被警察带走的那一刻，我突然间变成了文盲。我不得不开始‘睁眼看世界’，为自己‘扫盲’。”在给丈夫的一封信中，她这样写到。躲在丈夫身后、不问世事的孟群，就这样开始和国家机器周旋。|  江雪：《一个妻子的这一年》。补充一句：鄙人曾与江雪同事过，跟优秀之人同事，乃人生履历上的荣耀。<br><img src="http://ww1.sinaimg.cn/large/9de5d34bjw1ewmvo29t54j20k00zk0tz.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893623487571378" target="freeweibo-mirror">[赞]//@中国经营报:转发微博</a>
 </h2>
@@ -60,7 +60,7 @@
 </h2>
 <p>[给力]//@大藏布: 转发微博<br><br>RE: 一个社会如果只能靠删除不同看法去维护统一思想的宣传，那就证明这个思想宣传已经到了弱不经风的程度了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893609230968910" target="freeweibo-mirror">【美国记者的疑惑】据说，有个美国记者在中国看完“雷锋事迹图片…</a>
 </h2>
