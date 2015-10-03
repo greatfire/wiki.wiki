@@ -33,7 +33,7 @@
 </h2>
 <p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_oregon_gunman_weapon" target="bbc-mirror">俄勒冈州枪击案：枪手私藏有13支枪</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>欧洲法院发表声明说，要求妓院老板能够同他所雇用的妓女用同样的语言交流，这样能够避免针对性工作者的虐待和犯罪行为的发生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
 </h2>
