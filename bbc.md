@@ -39,7 +39,7 @@
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸死</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>危地马拉首都不远处一个村庄发生山泥倾泻，导致数百人失踪，救援人员正争分夺秒地在山泥废墟中搜寻幸存者。危地马拉当局警告说，失踪人数可能高达600多人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_syria_crisis_russian_air-strikes_is" target="bbc-mirror">叙利亚危机：奥巴马称俄国空袭“强化IS”势力</a>
 </h2>
