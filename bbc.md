@@ -51,13 +51,13 @@
 </h2>
 <p>俄克拉何马州监狱官员在星期三准备对死刑犯格洛希普（Richard Glossip）执行死刑时发现得到的药物有误，决定推迟执行死刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_fifa_sponsors_quit" target="bbc-mirror">布拉特无视可口可乐麦当劳辞职呼吁</a>
 </h2>
 <p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
 </h2>
