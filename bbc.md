@@ -63,7 +63,7 @@
 </h2>
 <p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_amsterdam_brothel_ruling" target="bbc-mirror">欧洲法院要求荷兰妓院老板能讲妓女母语</a>
 </h2>
