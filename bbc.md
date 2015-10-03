@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸死</a>
+</h2>
+<p>位于阿富汗北部城市昆都士的一个“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
 </h2>
 <p>据日本共同社引述日本政府消息人士说，针对中国政府逮捕涉嫌从事间谍活动的日本男子一事，两人可能已向中国有关部门暗示受日本公安调查厅委托。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国联邦调查部门透露，在俄勒冈枪击案中射杀9人的凶手所私藏的大量武器均属于合法购得。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oklahoma_execution_delay" target="bbc-mirror">美俄克拉何马州无限期推迟执行三个死刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_ana_taiwan_china_goldenhorse" target="bbc-mirror">另眼看两岸：金马奖有中国却没了台湾？</a>
 </h2>
 <p>台湾的华语电影金马奖公布了今年的入围名单，从入围的奖项来看，有不少来自中国的电影人和电影。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151002_press_review" target="bbc-mirror">英媒：中国拥抱联合国·大连打造新航母</a>
-</h2>
-<p>最新一期《经济学人》的文章说，中国一转过去几十年漠视联合国的态度，开始拥抱联合国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
