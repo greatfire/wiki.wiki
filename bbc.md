@@ -45,7 +45,7 @@
 </h2>
 <p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_hamburg_property_migrants" target="bbc-mirror">德国汉堡决定收缴空置商业房产安置移民</a>
 </h2>
