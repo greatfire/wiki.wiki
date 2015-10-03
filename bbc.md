@@ -27,7 +27,7 @@
 </h2>
 <p>一个以色列家庭在耶路撒冷受到巴勒斯坦男子袭击，两死两伤；这是近日第二起以色列人受袭事件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_uk_blatter" target="bbc-mirror">英国敦促国际足联主席布拉特辞职</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>“无国界医生”在阿富汗昆都士的援助机构创伤中心遭空袭九人死亡，该组织对空袭行动提出“措辞最强烈”的谴责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_shooting_victim" target="bbc-mirror">悉尼警察局枪击案死者为香港移民</a>
 </h2>
