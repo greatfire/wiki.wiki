@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚悉尼警察局门外发生枪击案，一名文职雇员被枪手击毙，媒体报道遇害死者为香港移民。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/10/151003_world_outlook_russia_syria" target="bbc-mirror">国际纵横：俄罗斯空袭叙利亚目的何在？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_oregon_gunman_weapon" target="bbc-mirror">俄勒冈州枪击案：枪手私藏有13支枪</a>
 </h2>
