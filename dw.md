@@ -24,7 +24,7 @@
 （德国之声中文网）本周六（10月3日），法兰克福老歌剧院的庆祝活动将把德国统一25周年官方庆典推向高潮。这场活动邀请了大约1500名嘉宾，其中包括许多重量级的政治人物。德国总统高克、总理默克尔、联邦议院议长拉默特（Norbert Lammert）以及大部分联邦州政府领导人都将应邀出席。另外，德国前外长根舍（Hans-Dietrich Genscher），欧盟委员会主席容克（Jean-Claude Juncker）以及韩国统一部部长洪容杓（Hong Yong-Pyo）也将出席活动。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gi3C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“无国界医生”员工身亡或因美军空袭误炸</a>
 </h2>
