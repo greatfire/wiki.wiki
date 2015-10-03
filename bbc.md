@@ -39,7 +39,7 @@
 </h2>
 <p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
 </h2>
