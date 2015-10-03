@@ -63,7 +63,7 @@
 </h2>
 <p>美国联邦调查部门透露，在俄勒冈枪击案中射杀9人的凶手所私藏的大量武器均属于合法购得。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oklahoma_execution_delay" target="bbc-mirror">美俄克拉何马州无限期推迟执行三个死刑</a>
 </h2>
