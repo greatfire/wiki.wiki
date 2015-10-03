@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.g363.com/"
+                <!-- <td><a href="http://hk.kuaiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+<li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>
