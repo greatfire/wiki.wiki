@@ -154,7 +154,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghxl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺贝尔和平奖距离默克尔还有多远？</a>
 </h2>
