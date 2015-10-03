@@ -33,7 +33,7 @@
 </h2>
 <p>习近平要通过这次国际合法性的获得，增强其内政的合法性及个人威权建设。但不幸的是，习近平的美国之行遭受多重敲打。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_euro_tunnel" target="bbc-mirror">欧洲海底隧道服务遭移民闯入后现已逐步恢复</a>
 </h2>
