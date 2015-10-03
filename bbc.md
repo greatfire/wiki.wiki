@@ -63,7 +63,7 @@
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
