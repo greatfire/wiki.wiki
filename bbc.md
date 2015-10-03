@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
+</h2>
+<p>危地马拉首都不远处一个村庄发生山泥倾泻，导致数百人失踪，救援人员正争分夺秒地在山泥废墟中搜寻幸存者。危地马拉当局警告说，失踪人数可能高达600多人。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_syria_crisis_russian_air-strikes_is" target="bbc-mirror">叙利亚危机：奥巴马称俄国空袭“强化IS”势力</a>
 </h2>
 <p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>欧洲法院发表声明说，要求妓院老板能够同他所雇用的妓女用同样的语言交流，这样能够避免针对性工作者的虐待和犯罪行为的发生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_merkel_refugees" target="bbc-mirror">德国民调：民众不满对难民“开门”政策</a>
 </h2>
 <p>德国民意调查显示，德国民众不满进入德国的难民人数太多，已经影响到总理默克尔的受欢迎度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_liucheng_suspect_wei_yinyong" target="bbc-mirror">中国警方称柳城爆炸案嫌犯已被炸死</a>
-</h2>
-<p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
