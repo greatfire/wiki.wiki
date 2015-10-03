@@ -69,7 +69,7 @@
 </h2>
 <p>这份研究调查了500万人，发现身材高的人更容易患乳腺癌和皮肤癌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_vid_china_foodsecurity" target="bbc-mirror">视频：中国民众对新《食品安全法》的反应</a>
 </h2>
