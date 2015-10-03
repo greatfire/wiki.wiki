@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
     </ul>
