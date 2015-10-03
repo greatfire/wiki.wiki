@@ -21,7 +21,7 @@
 </h2>
 <p>澳大利亚悉尼警察局门外发生枪击案，一名文职雇员被枪手击毙，媒体报道遇害死者为香港移民。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/10/151003_world_outlook_russia_syria" target="bbc-mirror">国际纵横：俄罗斯空袭叙利亚目的何在？</a>
 </h2>
