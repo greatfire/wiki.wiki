@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
+</h2>
+<p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
+</h2>
+<p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
 </h2>
 <p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>中国全国政协常委唐英年在社交网站新浪微博上发表文章，当中指近日媒体对香港商人李嘉诚的指责是伤害了中国人的爱国心。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
 <p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_amsterdam_brothel_ruling" target="bbc-mirror">欧洲法院要求荷兰妓院老板能讲妓女母语</a>
-</h2>
-<p>欧洲法院发表声明说，要求妓院老板能够同他所雇用的妓女用同样的语言交流，这样能够避免针对性工作者的虐待和犯罪行为的发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
-</h2>
-<p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
