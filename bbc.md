@@ -51,7 +51,7 @@
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>据日本共同社引述日本政府消息人士说，针对中国政府逮捕涉嫌从事间谍活动的日本男子一事，两人可能已向中国有关部门暗示受日本公安调查厅委托。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
 </h2>
