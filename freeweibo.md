@@ -84,7 +84,7 @@
 </h2>
 <p>SPAM 好像没贴预售链接。。一个天猫的：http://t.cn/RyWE8VD 一个亚马逊的：http://t.cn/RySMFNk</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893861862487927" target="freeweibo-mirror">SPAM 大家好 请支持第一位 好听到耳朵怀孕 //@慕寒m…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>有浪了还要什么脸[挖鼻]<br><br>RE: 我以前称他习大大，之后称他贵党习主席。现在，包总为嘛不来新浪开微博?<br><img src="http://ww2.sinaimg.cn/large/991f23b1gw1ewnrmbm744j20c80lqacl.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893815335425620" target="freeweibo-mirror">我以前称他习大大，之后称他贵党习主席。现在，包总为嘛不来新浪…</a>
 </h2>
