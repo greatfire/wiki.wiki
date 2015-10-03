@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_bangladesh_japan_kill" target="bbc-mirror">日本男子孟加拉遇害 IS声明负责</a>
+</h2>
+<p>日本男子在孟加拉北部遭遇枪击身亡，成为近日第二名遇害的外国人；IS声称对事件负责。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
 </h2>
 <p>乌克兰政府军和叛军武装依照达成的协议，同意从前线撤出口径在100毫米以下轻武器。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_fifa_sponsors_quit" target="bbc-mirror">布拉特无视可口可乐麦当劳辞职呼吁</a>
 </h2>
 <p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
-</h2>
-<p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
