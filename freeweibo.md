@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3893942401983206" target="freeweibo-mirror">[太开心]//@祁祁麟: 一群连衣食住行，拉屎放屁都要监督规…</a>
+</h2>
+<p>[太开心]//@祁祁麟: 一群连衣食住行，拉屎放屁都要监督规范的货，居然是10亿人的主宰，笑话还是悲剧？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3893901444058516" target="freeweibo-mirror">//@小桥流水li://@爱死911://@殷泽君: 转发微…</a>
 </h2>
 <p>//@小桥流水li://@爱死911://@殷泽君: 转发微博<br><br>RE: 发表了一篇转载博文《[转载]平反薄熙来，才能解乱局》http://t.cn/RyW3iwT</p>
@@ -66,7 +72,7 @@
 </h2>
 <p>SPAM 大家好 请支持第一位 好听到耳朵怀孕 //@慕寒mio:[去旅行]</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893826340834236" target="freeweibo-mirror">只许官家放火，不许百姓点灯。//@盛氏可以: 啥时候老百姓也…</a>
 </h2>
@@ -96,13 +102,13 @@
 </h2>
 <p>他是怎么翻墙的？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893786348262761" target="freeweibo-mirror">赶紧掰了吧，这头猪杀吃得了 //@琢儿他爹:哦，那用鲜血和生…</a>
 </h2>
 <p>赶紧掰了吧，这头猪杀吃得了 //@琢儿他爹:哦，那用鲜血和生命凝结的牢不可破的友谊呢？<br><br>RE: 兄弟闹别扭——韩联社：朝鲜已邀部分非洲和南美国家领导人参加10月10日平壤庆党建70周年大阅兵，被视为朝鲜“亲密盟友”的中国却不在受邀名单之列。金正恩已指示要把10月的阅兵式办得比北京的规模还要大。早前有韩媒披露，金正恩曾提参加北京阅兵仪式上坐在习近平身边的“最高待遇”条件，被拒。[哈哈]</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3893784057813184" target="freeweibo-mirror">[吃惊]求谣言</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3893776051467936" target="freeweibo-mirror">//@微笑类星体: 抓获以后，把他炸死了。[嘻嘻]//@淮安…</a>
 </h2>
 <p>//@微笑类星体: 抓获以后，把他炸死了。[嘻嘻]//@淮安王志龙: //@南通市陈二://@旺旺1658:？//@亲心港湾:转发微博<br><br>RE: 才注意到:两天前被抓获，现在是被炸死。到底是抓了还是炸死了？<br><img src="http://ww2.sinaimg.cn/large/7cc9aaf1gw1ewn9v9h7z8j20c80idtab.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3893775653193208" target="freeweibo-mirror">确实奇怪。[疑问]</a>
-</h2>
-<p>确实奇怪。[疑问]<br><br>RE: 才注意到:两天前被抓获，现在是被炸死。到底是抓了还是炸死了？<br><img src="http://ww2.sinaimg.cn/large/7cc9aaf1gw1ewn9v9h7z8j20c80idtab.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
