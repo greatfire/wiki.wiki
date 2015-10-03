@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151003_henry_tang_li_ka-shing" target="bbc-mirror">政协常委唐英年：对李嘉诚的指责“不公道”</a>
+</h2>
+<p>中国全国政协常委唐英年在社交网站新浪微博上发表文章，当中指近日媒体对香港商人李嘉诚的指责是伤害了中国人的爱国心。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
 </h2>
 <p>据日本共同社引述日本政府消息人士说，针对中国政府逮捕涉嫌从事间谍活动的日本男子一事，两人可能已向中国有关部门暗示受日本公安调查厅委托。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
 </h2>
 <p>荷兰一个慈善组织，帮助你实现临终前的最后一个愿望，打动人心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_oregon_shooter_profile" target="bbc-mirror">俄勒冈枪手：英国出生　“崇尚暴力”</a>
-</h2>
-<p>美国俄勒冈一所社区大学校园周四枪击案中的凶手据悉出生在英国，在网上发表过支持北爱共和军的内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
