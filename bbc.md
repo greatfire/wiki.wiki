@@ -27,7 +27,7 @@
 </h2>
 <p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_hamburg_property_migrants" target="bbc-mirror">德国汉堡决定收缴空置商业房产安置移民</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国新修订的《食品安全法》从10月1日开始实行。BBC记者杉丽雅在北京街头了解民众的反应。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_video_last_wishes_come_true" target="bbc-mirror">视频：“他帮我实现了临终宿愿”</a>
 </h2>
