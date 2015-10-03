@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiAa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：当上访信换成邮包炸弹</a>
 </h2>
@@ -220,7 +220,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gi39?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国庆祝统一"奇迹"</a>
 </h2>
