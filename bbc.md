@@ -63,7 +63,7 @@
 </h2>
 <p>据日本共同社引述日本政府消息人士说，针对中国政府逮捕涉嫌从事间谍活动的日本男子一事，两人可能已向中国有关部门暗示受日本公安调查厅委托。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
 </h2>
