@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
+</h2>
+<p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_msf" target="bbc-mirror">“无国界医生”谴责阿富汗昆都士空袭</a>
 </h2>
 <p>“无国界医生”在阿富汗昆都士的援助机构创伤中心遭空袭九人死亡，该组织对空袭行动提出“措辞最强烈”的谴责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
 </h2>
 <p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主会与中国梦</a>
-</h2>
-<p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
