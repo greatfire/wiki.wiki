@@ -69,7 +69,7 @@
 </h2>
 <p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_msf" target="bbc-mirror">“无国界医生”谴责阿富汗昆都士空袭</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>习近平要通过这次国际合法性的获得，增强其内政的合法性及个人威权建设。但不幸的是，习近平的美国之行遭受多重敲打。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_euro_tunnel" target="bbc-mirror">欧洲海底隧道服务遭移民闯入后现已逐步恢复</a>
 </h2>
