@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
+</h2>
+<p>乌克兰政府军和叛军武装依照达成的协议，同意从前线撤出口径在100毫米以下轻武器。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_un_msf_denounce" target="bbc-mirror">联合国谴责无国界医师被炸事件</a>
+</h2>
+<p>联合国谴责无国界医师在阿富汗遭遇空袭的事件；北约承认困难出现误炸医院的事件。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
 </h2>
 <p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
 </h2>
 <p>曾任美国国家安全顾问的著名国际关系学家布热津斯基表示，中美两国应该小心不要做不必要的事情刺激对方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_hamburg_property_migrants" target="bbc-mirror">德国汉堡决定收缴空置商业房产安置移民</a>
-</h2>
-<p>汉堡的新法律被形容为是临时性的应急措施，空置商业房产的房主将得到赔偿。此外，有关法律也不涉及居民住宅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
-</h2>
-<p>莫斯科方面说，俄国战机星期四（10月1日）以来，针对“叙利亚境内的伊斯兰国恐怖主义的12处目标，发动了18次空中打击”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
