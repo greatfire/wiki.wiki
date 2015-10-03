@@ -27,7 +27,7 @@
 </h2>
 <p>日本男子在孟加拉北部遭遇枪击身亡，成为近日第二名遇害的外国人；IS声称对事件负责。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
