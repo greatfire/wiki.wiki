@@ -47,17 +47,11 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸死</a>
-</h2>
-<p>位于阿富汗北部城市昆都士的一个“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
 <p>位于阿富汗北部城市昆都士的“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151003_henry_tang_li_ka-shing" target="bbc-mirror">政协常委唐英年：对李嘉诚的指责“不公道”</a>
 </h2>
@@ -75,7 +69,7 @@
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
 </h2>
@@ -134,6 +128,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oregon_shooter_christian" target="bbc-mirror">俄勒冈枪击案“目标是基督徒”</a>
 </h2>
 <p>美国俄勒冈校园枪击案凶手据称曾逼问受害者信奉哪种宗教，并对基督徒行凶。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151002_patriotism_china_dream" target="bbc-mirror">视频讨论：爱国主会与中国梦</a>
+</h2>
+<p>21世纪的今日中国，爱国主义与民族主义、党与国有什么关系？“爱国”与“爱党”是什么关系？习近平的“中国梦”梦想什么？BBC中文网邀请嘉宾讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
