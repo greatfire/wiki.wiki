@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://sogg.sinaapp.com/"
+                <!-- <td><a href="https://google.xface.me/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
-    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
     </ul>
