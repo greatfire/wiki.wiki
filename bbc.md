@@ -27,7 +27,7 @@
 </h2>
 <p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国全国政协常委唐英年在社交网站新浪微博上发表文章，当中指近日媒体对香港商人李嘉诚的指责是伤害了中国人的爱国心。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
 </h2>
