@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_oregon_gunman_weapon" target="bbc-mirror">俄勒冈州枪击案：枪手私藏有13支枪</a>
+</h2>
+<p>美国联邦调查部门透露，在俄勒冈枪击案中射杀9人的凶手所私藏的大量武器均属于合法购得。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oklahoma_execution_delay" target="bbc-mirror">美俄克拉何马州无限期推迟执行三个死刑</a>
 </h2>
 <p>俄克拉何马州监狱官员在星期三准备对死刑犯格洛希普（Richard Glossip）执行死刑时发现得到的药物有误，决定推迟执行死刑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_liucheng_suspect_wei_yinyong" target="bbc-mirror">中国警方称柳城爆炸案嫌犯已被炸死</a>
 </h2>
 <p>中国官方新华社引述广西柳州公安机关报道，广西柳城县爆炸案已成功侦破，嫌疑人案发现场被炸身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
-</h2>
-<p>英国首相回避牙买加奴隶贸易的赔款要求，但同意拨款为牙买加盖新监狱，为什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
