@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://163.fm/FNQFnN2"
+                <!-- <td><a href="http://guge.pro/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+<li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     </ul>
