@@ -21,7 +21,13 @@
 </h2>
 <p>位于阿富汗北部城市昆都士的一个“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
+</h2>
+<p>位于阿富汗北部城市昆都士的“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_china_japan_espionage" target="bbc-mirror">日媒：在华被捕日本人或受日本公安厅委托</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>汉堡的新法律被形容为是临时性的应急措施，空置商业房产的房主将得到赔偿。此外，有关法律也不涉及居民住宅。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_syria_russia_more_strikes" target="bbc-mirror">俄罗斯不顾反对加大空袭叙利亚力度</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_oregon_shooter_profile" target="bbc-mirror">俄勒冈枪手：英国出生　“崇尚暴力”</a>
 </h2>
 <p>美国俄勒冈一所社区大学校园周四枪击案中的凶手据悉出生在英国，在网上发表过支持北爱共和军的内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_ana_taiwan_china_goldenhorse" target="bbc-mirror">另眼看两岸：金马奖有中国却没了台湾？</a>
-</h2>
-<p>台湾的华语电影金马奖公布了今年的入围名单，从入围的奖项来看，有不少来自中国的电影人和电影。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
