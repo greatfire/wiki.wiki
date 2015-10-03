@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_syria_crisis_russian_air-strikes_is" target="bbc-mirror">叙利亚危机：奥巴马称俄国空袭“强化IS”势力</a>
+</h2>
+<p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oklahoma_execution_delay" target="bbc-mirror">美俄克拉何马州无限期推迟执行三个死刑</a>
+</h2>
+<p>俄克拉何马州监狱官员在星期三准备对死刑犯格洛希普（Richard Glossip）执行死刑时发现得到的药物有误，决定推迟执行死刑。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_fifa_sponsors_quit" target="bbc-mirror">布拉特无视可口可乐麦当劳辞职呼吁</a>
 </h2>
 <p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151002_britain_focus_jamaica_prison" target="bbc-mirror">漫话英伦：回牙买加蹲监狱去</a>
 </h2>
 <p>英国首相回避牙买加奴隶贸易的赔款要求，但同意拨款为牙买加盖新监狱，为什么？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151002_fooc_stranger_and_ring" target="bbc-mirror">记者来鸿：陌生人和金戒指</a>
-</h2>
-<p>陌生人替我找回不慎丢失的传家宝，不要感谢、不要报酬。大千世界、茫茫人海，原来仍有好人与真心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_china_japan_espionage_nkorea" target="bbc-mirror">在中国被捕的日本人或含“脱北者”</a>
-</h2>
-<p>中国政府逮捕涉嫌间谍活动的日本人引发日本传媒、舆论的关注持续，各种相关消息连日不断。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
