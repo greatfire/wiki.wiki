@@ -21,7 +21,7 @@
 </h2>
 <p>丑闻缠身的国际足联主席布拉特拒绝接受国际足联赞助商可口可乐和麦当劳要他立即辞职的呼吁。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151002_us_china_brzezinski" target="bbc-mirror">布热津斯基：中美应避免刺激对方</a>
 </h2>
