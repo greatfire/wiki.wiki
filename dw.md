@@ -386,7 +386,7 @@ rechts
 不过，他同时强调，汽车生产商们必须每天都为获得消费者的信任而努力。他指出，这种信任感并不能一蹴而就，因此，汽车生产商们现在的使命就是，重建信任，其中就包括："我们必须不折不扣遵守政策要求"。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhfT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："美国人让暴力枪手有机可乘"</a>
 </h2>
