@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_us_oregon_shooting" target="bbc-mirror">美国警方称俄勒冈枪手系自杀身亡</a>
+</h2>
+<p>10月1日发生的俄勒冈校园枪击案凶手莫瑟尔共打死八名学生和一名教师。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_israel_knife_attack" target="bbc-mirror">以色列家庭耶路撒冷遇袭两死两伤</a>
+</h2>
+<p>一个以色列家庭在耶路撒冷受到巴勒斯坦男子袭击，两死两伤；这是近日第二起以色列人受袭事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_uk_blatter" target="bbc-mirror">英国敦促国际足联主席布拉特辞职</a>
 </h2>
 <p>英国体育事务部长克劳奇10月3日说，布拉特辞职越早，国际足联展开广泛改革的时间就越早。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_syria_crisis_russian_air-strikes_is" target="bbc-mirror">叙利亚危机：奥巴马称俄国空袭“强化IS”势力</a>
 </h2>
 <p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_oregon_gunman_weapon" target="bbc-mirror">俄勒冈州枪击案：枪手私藏有13支枪</a>
-</h2>
-<p>美国联邦调查部门透露，在俄勒冈枪击案中射杀9人的凶手所私藏的大量武器均属于合法购得。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151002_us_oklahoma_execution_delay" target="bbc-mirror">美俄克拉何马州无限期推迟执行三个死刑</a>
-</h2>
-<p>俄克拉何马州监狱官员在星期三准备对死刑犯格洛希普（Richard Glossip）执行死刑时发现得到的药物有误，决定推迟执行死刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
