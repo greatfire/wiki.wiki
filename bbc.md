@@ -51,7 +51,7 @@
 </h2>
 <p>过去一周来，俄罗斯先后多次向叙利亚境内的目标发动空袭，这也是该国自从冷战结束以来首次在海外进行的军事行动。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_viewpoint_china_xi_us" target="bbc-mirror">观点：习近平访美与国际合法性问题</a>
 </h2>
