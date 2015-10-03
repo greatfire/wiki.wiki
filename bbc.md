@@ -21,7 +21,7 @@
 </h2>
 <p>“无国界医生”在阿富汗昆都士的援助机构创伤中心遭空袭九人死亡，该组织对空袭行动提出“措辞最强烈”的谴责。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_shooting_victim" target="bbc-mirror">悉尼警察局枪击案死者为香港移民</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>习近平要通过这次国际合法性的获得，增强其内政的合法性及个人威权建设。但不幸的是，习近平的美国之行遭受多重敲打。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_euro_tunnel" target="bbc-mirror">欧洲海底隧道服务遭移民闯入后现已逐步恢复</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
 </h2>
