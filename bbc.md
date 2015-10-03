@@ -21,13 +21,13 @@
 </h2>
 <p>位于阿富汗北部城市昆都士的一个“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
 </h2>
 <p>位于阿富汗北部城市昆都士的“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151003_henry_tang_li_ka-shing" target="bbc-mirror">政协常委唐英年：对李嘉诚的指责“不公道”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
 </h2>
