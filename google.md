@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://google.kainidi.cn/"
+                <!-- <td><a href="https://g.eeload.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
-    <li><a href="https://gs.awei.me/">https://gs.awei.me/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+<li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
+    <li><a href="https://g.eeload.com/">https://g.eeload.com/</a></li>
+    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+    <li><a href="https://www.guge119.com/">https://www.guge119.com/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     </ul>
