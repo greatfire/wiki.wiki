@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ose.cc/"
+                <!-- <td><a href="http://www.guge.link/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
-    <li><a href="https://g.weme.so/">https://g.weme.so/</a></li>
-    <li><a href="https://www.guge119.com/">https://www.guge119.com/</a></li>
-    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
-    <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
+<li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="https://gs.awei.me/">https://gs.awei.me/</a></li>
     </ul>
