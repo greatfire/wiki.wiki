@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google52.com/scholar.html"
+                <!-- <td><a href="http://www.sdeng.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
-    <li><a href="https://gg.wen.lu/">https://gg.wen.lu/</a></li>
-    <li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
-    <li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+<li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
+    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
     </ul>
