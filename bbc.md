@@ -69,7 +69,7 @@
 </h2>
 <p>中国宣布，政治局常委刘云山将率代表团前往朝鲜出席朝鲜劳动党成立70周年庆祝活动并对朝鲜进行正式友好访问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
 </h2>
