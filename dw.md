@@ -17,6 +17,146 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GhRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访哈贝马斯：“避难权属于人权”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国哲学家、社会学家哈贝马斯（Jürgen Habermas）与加拿大哲学家泰勒（Charles Taylor）于今年9月29日在华盛顿被授予"克鲁格人文与社会科学终身成就奖"--该奖项被看作是哲学领域最重要的奖项。在美国国会图书馆，哈贝马斯接受了德国之声的专访。</p>
+<p>
+<strong>德国之声：哈贝马斯教授，现代社会变革从不间断，也因此总面临着新的挑战。以目前从近东地区、非洲部分地区以及西巴尔干地区涌向欧洲的移民潮为例，从哲学角度来看应该如何对此做出回应？</strong></p>
+<p>
+哈贝马斯：避难权也是一种人权，任何申请政治避难的人都应该得到公平的对待，并在可能的情况下得到全盘接收。这是一个原则性的回应，然而这个回答在当前的形势下并不很讨喜。</p>
+<p>
+<strong>德国之声：欧盟在难民问题上罕见地分化。您也认为，欧盟正面临在价值和信念上受到侵蚀？</strong></p>
+<p>
+哈贝马斯：事实上，英国以及一些东欧国家与货币同盟的核心国家疏离。这一冲突是可以预见的，它与入盟时间有关。那些来自（欧洲）东部新入盟的国家，除了仍然（与其它盟国）存在巨大的经济差距外，也没有得到足够的时间，在政治和精神上完成一个适应过程。对于这样一个过程，德国得到了足够长的时间--从1949年至1989年四十年。</p>
+<p>
+德国和法国早应更积极地推行有远见的欧洲政策，如今两国应该利用这个倡议发展欧洲政策。在该政策的框架下，我们要也能在难民问题上实现合作。我还必须补充一点：对于我们的政府，我很多年没有像从今年9月底以来这么满意。默克尔女士的这句话"如果我们现在要因为向那些需要我们帮助的人露出友好的一面而道歉，那么这（德国）就不再是我的国家"，既让我吃惊，也让我感到值得敬佩。</p>
+<p>
+<strong>德国之声：当几十万人涌入一个国家，很多人具有不同的宗教观、文化观，下一步涉及的就是社会一体化问题。对于成功的一体化在哲学方面有没有秘诀呢？</strong></p>
+<p>
+哈贝马斯：实现社会一体化需要一个共同的根基，这就是宪法。有一些原则不应该一成不变，而应该在广泛的民主辩论中得到商议。我想，这一点会在我们这里再次得到体现。我们一定期待，每一名被我们接受的人都遵守我们的法律、学习我们的语言。我们至少会期待，我们政治文化的基本原则会普遍地深入（移民的）第二代中。</p>
+<p>
+<strong>德国之声：您1999年为北约颇具争议的科索沃行动辩护。如果北约再次进行军事干预--打击叙利亚阿萨德政权或者打击"伊斯兰国"，您是否还会持相同立场？</strong></p>
+<p>
+哈贝马斯：这是一个很难的问题，我不能简单地用"是"或者"否"来作答。我从伊拉克战争开始就对其进行批评，伊拉克战争、阿富汗（行动）、马里（行动）和利比亚（行动）让我们明白，干预势力没有做好肩负进一步责任的准备，在这些国家进行长达数十年的国家结构重建。因此我们汲取了这样的经验，干预往往导致相关国家情况的恶化，而非好转。我在1999年支持那次（科索沃）行动时提出了很多前提和限制条件，然而这些在岁月长河里被人遗忘。现在回过头看，我是否会改变当初的做法，需要更长时间的考虑。</p>
+<p>
+<strong>德国之声：彼得·绍拉图（Peter Scholl-Latour ，已故媒体人、著名阿拉伯专家）曾经预言，在2011年的9·11袭击后，未来的大型冲突将具有宗教色彩。历史似乎证实了他是对的--特别是当人们想到极端伊斯兰潮流时。人们应该如何应对这个问题？</strong></p>
+<p>
+哈贝马斯：这在实质上并非宗教冲突，而是带有宗教性质的政治冲突。宗教原教旨主义是对当代才归纳出来的、基于殖民主义和后殖民主义政策的断根现象的回应。因此，将称其宗教冲突有点幼稚。</p>
+<p>
+<strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Ghic?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们处在一个再民族化阶段”</a>
+</h2>
+<p>
+<p>
+德国之声中文网）西班牙加泰罗尼亚的分离主义者在地区选举中
+<a href="http://dw.com/zh/%E5%88%86%E7%A6%BB%E6%B4%BE%E8%B5%A2%E5%BE%97%E5%8A%A0%E6%B3%B0%E7%BD%97%E5%B0%BC%E4%BA%9A%E9%80%89%E4%B8%BE/a-18745078">大获全胜</a>
+（，苏格兰去年就举行是否脱离英国的独立公投。柏林科学与政治基金会的凯-奥拉夫·朗（Kai-Olaf Lang）认为，在欧洲一些地区，民族自决的渴望正在觉醒中。"有些地区目标是自治，另一些则想建立独立的主权国家，完全脱离本土。"</p>
+<p>
+<b>纸老虎-地区委员会</b></p>
+<p>
+分离主义运动的核心往往是在一个拥有共同语言和文化渊源的地区重建政治架构的愿望。</p>
+<p>
+为了让欧盟各地区都有发声的权利，欧盟1994年成立了"地区委员会"（AdR)，成员包括350个地区，其中21个来自德国。该委员会成立的目的是给予地区和地方代表表达自己声音的权利。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18757642/18744923" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18744923_404,00.jpg" alt="Katalonien Barcelona Regionalwahl Unabhängigkeitsflagge " title="分离主义者在加泰罗尼亚9月27日的地方选举中获胜"></a>
+<p>分离主义者在加泰罗尼亚9月27日的地方选举中获胜</p>
+</div> <p>
+但是，凯-奥拉夫·朗认为，这个地区委员会如今已经成了纸老虎，无法做出重要决定。他说："我们处在一个再民族化阶段。首都越来越重要，成员国越来越越来越重要。"随之而来的是共同机构，比如欧委会的削弱。凯-奥拉夫·朗引用加泰罗尼亚一位学者的话说，对地区而言，欧盟业已消亡。因为如果某地区希望在欧盟达到某个目标，就必须有自己的国家。</p>
+<p>
+"快速吸收"是紧急解决办法吗？</p>
+<p>
+而让这样一个国家重新组合到欧盟中却存在一系列的问题。如果某个地区真正成为独立国家，那么它便不再是欧盟的一部分，也就是说，它必须和其它国家一样，按照里斯本条约第４９条申请成为欧盟新成员。</p>
+<p>
+不过，凯-奥拉夫·朗也认为，这些新国家加入欧盟的程序会和塞尔维亚或黑山不同，因为这些国家现在就完全实行欧盟法规。因此，如果人们愿意，可以很快找到解决办法，比如可以考虑"快速吸收"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18757642/17515674" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17515674_404,00.jpg" alt="Kai-Olaf Lang SWP" title="柏林科学与政治基金会学者凯-奥拉夫·朗（Kai-Olaf Lang）"></a>
+<p>柏林科学与政治基金会学者凯-奥拉夫·朗（Kai-Olaf Lang）</p>
+</div> <p>
+但是，欧盟官僚体制却对此构成严重障碍，尤其是欧盟的"一致性原则"。</p>
+<p>
+比如，即便苏格兰公投决定独立并且伦敦也表示同意，西班牙政府也会出于对骨牌效应的担心表示反对。因此，拥有主权国家地位的苏格兰加入欧盟从一开始就就是不可能的。</p>
+<p>
+担心骨牌效应</p>
+<p>
+不仅如此，布鲁塞尔方面迄今没有回答这么一个问题：欧元区如何能将这样一个新国家纳入拯救机制？</p>
+<p>
+欧盟各国政府担心，一旦开了先例，欧洲其他地区的独立运动将更加高涨。如果加利西亚独立，巴斯克地区独立，加泰罗尼亚独立，那么西班牙就等于就解体了。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18757642/17933606" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17933606_404,00.jpg" alt="Schottland Referendum 18.09.2014 Schottische und britische Flagge" title="苏格兰去年9月18日举行独立公投"></a>
+<p>苏格兰去年9月18日举行独立公投</p>
+</div> <p>
+凯－奥拉夫·朗认为，欧盟其实是世界上最能够有效应对分离主义运动的地区。他说："如果把新的国家团结起来，让它成为内部市场、申根协议和欧元区的一部分，那么国家边界就不能持久存在。"</p>
+<p>
+加泰罗吉亚政府总理阿尔图·马斯（Artur Mas)宣布，他将本次选举结果视为得到了与马德里谈判的任务。他表示，最晚在一年半内，他将签署加泰罗尼亚独立宣言。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gi9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访印前瞻： 审视过去 规划未来</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）即将到来的印德峰会名为"政府间磋商会议"，但这不应让人低估这场会晤的重要性。伴随德国总理默克尔出访印度的不仅有经济部长加布里尔（Sigmar Gabriel）和科技部长万卡（Johanna Wanka）等一些重要的内阁部长，一个大型商业领袖代表团也将随行。</p>
+<p>
+长久以来，德国和印度的关系因为优先考虑事项的不同而受损，两国现在的目标是修复双边关系。为期三天的访问（10月4日--6日）让双方领导人有机会重新审视德印关系，并在优先考虑事项上做出调整。</p>
+<p>
+德国与印度的年贸易额约为160亿欧元。这方面无疑还有拓展的空间。印度总理莫迪努力创造更多的就业机会，并提出以"来印度制造" （"Make in India"）为口号的产业振兴政策，吸引制造业企业来印发展，他也提出打造多个智慧城市的计划。转看德国，默克尔这次访印，行李里还装着一份含有工业4.0计划的数字化议程。德国商界要强调，在打造智慧工业上，也能做出一份贡献。</p>
+<p>
+在这些方面的努力上，两个国家互补性很强。德国需要IT技能，印度需要技术。因此，默克尔此行的重点将会是制造业和研究与开发。德国弗劳恩霍夫协会印度代表艾耶尔（Anandi Iyer）表示："我们工作的重点是如何努力促进双方在科学和技术领域的合作。" 毫无疑问，刚刚对美国硅谷进行访问的莫迪在那里做了一番宣传造势后，他将尽地主之谊，带默克尔到班加罗尔参观印度硅谷。</p>
+<p>
+印度可以提供德国之需。印度经济增长快速，增长率已飙升至每年7%，该国需要大量的外国投资。另外一方面，德国是一个经济发达的国家，需要熟练的技术工人，以推动本国经济发展，德国也需要像印度这样的新兴市场。另外，中国和巴西等新兴经济体都出现了
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93%E6%98%AF%E5%8D%B0%E5%BA%A6%E7%9A%84%E6%9C%BA%E9%81%87/a-18710561">经济增长放缓</a>
+的迹象，俄罗斯则受到西方制裁的束缚。不过，印度和德国之间的贸易数字经过几年的稳步增长后也出现了下降趋势。</p>
+<p>
+德国中央合作银行印度代表查图维迪（Anupam Chaturvedi）认为，出现这种现象，一方面是受到全球金融危机的影响，不过也有其他的原因："主要是因为印度与欧盟之间的自由贸易协议还没有得到签署。"这份协议会给投资者带来安全感。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18759296/18377507" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18377507_401,00.jpg" alt="Deutschland Narendra Modi und Angela Merkel auf der Hannover Messe" title="默克尔与莫迪在205年在汉诺威工业展"></a>
+<p>默克尔与莫迪在205年在汉诺威工业展</p>
+</div>
+<p>印度和沃达丰之间因为转让定价的问题出现了价值约4.5亿欧元的税款纠纷，这也是一个障碍，因为它影响到每个在印度公司入股的企业。人们已经发现，这是一种投资屏障。</p>
+<p>
+默克尔上次与莫迪见面时提到了自由贸易区谈判问题，这次的访问可能会重启陷入僵局的自贸谈判。印度和欧盟自2007年6月起就开放市场协议开始进行谈判，但双方在知识产权和环境与社会问题上的分歧阻碍了谈判的进展。</p>
+<p>
+印度总理莫迪希望印度的经济规模能从7万亿欧元增长到18万亿欧元。德国的支持十分重要。全球外国直接投资（FDI）普遍下降的情况下，印度的FDI上升了40%，莫迪应该为此感到欣慰。印度希望能够吸引德国更大规模的投资。在过去十年的时间里，德国企业在印度投资超过50亿欧元。另外一方面印度公司也向德国投资40亿欧元。尽管如此，印度还没有看到总理莫迪成功打造"来印度制造"需要的那种投资。</p>
+<p>
+印度也需要推动技能的发展，培养学徒和学员的就业能力。有1亿名印度青年需要培训课程，各个地区之间存在竞争。银行家查图维迪表示："马哈拉施特拉邦（Maharashtra）首席部长已经向一些德国公司发出在该邦建立技能发展中心的请求。一些中心已已经建成，还有一些已经开始运行。".</p>
+<p>
+除了发展技能和联合研究项目之外，德印双方还计划讨论基础设施建设、清洁能源项目和清洁恒河项目。德国的投资重点将会是基础设施、化工和医药行业，德国在这个领域具有核心竞争力。</p>
+<p>
+印度总理莫迪已许下要改善营商环境的承诺，为此，印度政府已经推出了许多相关改革措施。默克尔这次访问印度也可以让德国方面检验印度是否履行了莫迪在
+<a href="http://dw.com/zh/%E8%8E%AB%E8%BF%AA%E6%9D%A5%E4%BA%86/a-18376660">2015年汉诺威工业博览会</a>
+期间做出的保证。</p>
+<p>
+这将是一个坦诚的、具有前瞻性的峰会，这场会晤可能会使两国之间的对话持续多年。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GiDv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯将加大空袭叙利亚力度</a>
 </h2>
 <p>
@@ -766,161 +906,6 @@ rechts
 <em>精神病学教授乔纳森·曼兹是范德堡大学医学、健康与社会中心负责人。</em></p>
 <p>
 <strong><span style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 19px; line-height: 25px; font-family: 'MS Song', 'MS Hei';">德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</span></strong></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GhfT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"美国人让暴力枪手有机可乘"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）两年多之前，美国
-<a href="http://dw.com/zh/%E7%BE%8E%E6%AD%A5%E6%9E%AA%E5%8D%8F%E4%BC%9A%E5%BB%BA%E8%AE%AE%E5%B0%8F%E5%AD%A6%E9%85%8D%E6%8C%81%E6%9E%AA%E8%AD%A6%E5%AF%9F/a-16474964">康涅狄格州一所小学发生枪击案</a>
-：一名持枪男子打死了20名儿童和6名成人，震惊美国。总统奥巴马试图推动严格枪支法案的出台。但是反对派强大的游说集团使他的努力落空。在美国，宪法规定公民有权拥有武器。</p>
-<p>
-根据控枪组织"每个城镇都要枪支安全"（Everytown for Gun Safety）的统计，自康涅狄格州血案发生后，至少已经发生141起校园枪击案。这意味着，几乎平均每个星期都有一间学校遭到攻击。</p>
-<p>
-本周四，血案再次发生。美国俄勒冈州乌姆普夸社区大学遭到枪袭。地方当局表示，至少有13人死亡，超过20人受伤。</p>
-<p>
-美国田纳西州范德比尔特大学（Vanderbilt University）的精神医学与枪械暴力专家乔纳森·曼兹(Jonathan Metzl) 接受了德国之声的专访。</p>
-<p>
-<i>德国之声：美国学校和大学中发生枪击案是否愈发频繁？</i></p>
-<p>
-乔纳森·曼兹：校园枪击案变得越来越频繁，并且也越来越可怖。为什么事情会发生，没有任何答案。人们难以遏止那些心意已决的人，因为各个州管理枪支的法律都不同。我认为，美国应该在这个问题上举行全民共投。</p>
-<p>
-总体来看，学校，特别是曾经发生过枪击事件案的高校如今是美国最为安全的地方。特别对于就读学生是一个安全的所在，我们都知道，他们既是发动枪袭，也是遭遇枪击风险最高的群体。</p>
-<p>
-校园发生枪击案的机率少于十万分之一。在公共场所发生枪击案的机率在十万分之六至七之间。我们看到，许多大学校园划出无枪区，十分有效的防止枪支暴力。大学校园是尤为安全的空间。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18757447/18756821" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18756821_404,00.jpg" alt="USA Vanderbilt University Jonathan Metzl" title="枪械暴力专家曼兹"></a>
-<p>枪械暴力专家曼兹</p>
-</div> <p>
-<i>德国之声：为什么一再在所谓的安全地区发生枪击案呢</i><i>?</i></p>
-<p>
-乔纳森·曼兹：大学校园越来越多的成为社会的缩影。那些心存不满的人使用枪支来解决一些列问题，这种现象也越发频繁地发生。枪支成为解决冲突的一种方式。人际问题、成绩问题、对社会关系的不满等等都可能引起枪击案。前几个星期，密西西比一家大学的一名教授开枪射向另外一名教授。问题的一部分原因是，枪支更为常见和普遍。</p>
-<p>
-<i>德国之声：康涅狄格州小学枪击案发生之后，呼吁出台国家层面的严格枪支法的努力失败了。这次发生的屠杀事件是否能在出台更严格枪支法案上起到推动作用？</i></p>
-<p>
-乔纳森·曼兹：血案的发生让人们愈发恐惧和不安。人们难以预见或者阻止大规模枪击案的发生，不过人们很容易就能够减少偶发枪击案的发生。我们希望能够全面普查持枪人的背景，筛选出有过暴力倾向的那些人。应该出台类似考驾照那样的持枪执照测试体制。这些举措可能不会杜绝枪击的发生，但是能够减少暴力。每年美国有3.2万人死于枪击事件。</p>
-<p>
-有一个强大的持枪游说集团和经济利益体反对这些举措得到实施。这是民众与强大游说团体及企业的一场较量。</p>
-<p>
-<i>德国之声：俄勒冈州枪击案发生后，美国总统奥巴马表示："这是我们做出的政治抉择，这种选择让美国每几个月就发生一次这样的事件"。您是否赞同这种说法？</i></p>
-<p>
-乔纳森·曼兹：按照现在的规定，人们轻易可以获取枪支，美国人让枪击暴力的发生变得更为容易。从这个角度上来看，这种说法是正确的。那些实施符合常理的枪支法案的联邦州可以遏制枪击事件的发生，这正是我们需要做的。</p>
-<p>
-精神病学教授乔纳森·曼兹是范德堡大学医学、健康与社会中心负责人。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Ghag?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">TPP谈判延长 争论炙热</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国贸易代表处发言人表示，鉴于部分分歧尚未最终解决，原定周四（10月1日）晚的新闻发布会取消，第二天将继续谈判。</p>
-<p>
-存在分歧的议题包括，美国如何向外国汽车零部件--特别是日本产品开放本国市场，以及加拿大向澳大利亚和新西兰奶制品--如奶酪开放本国市场的程度。</p>
-<p>
-此外，美国还要求延长对生物医药专利保护的期限。但多个谈判国家拒绝这一要求。共12个国家参加谈判：澳大利亚、文莱、加拿大、智利、日本、马来西亚、墨西哥、新西兰、秘鲁、新加坡、美国和越南。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E4%B9%A0%E4%BC%9A%E5%89%8D%E5%A4%95%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%AF%B9%E4%B8%AD%E5%9B%BD%E6%94%BE%E7%8B%A0%E8%AF%9D/a-18718841" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥习会前夕，奥巴马对中国放狠话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国党和国家领导人习近平访美前夕，奥巴马周三与商界领袖会面时，就网络间谍问题对中国提出警告。与此同时，他也宣布TPP协议有望在年底前达成。 (16.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%B4%E5%A0%B5%E4%B8%AD%E5%9B%BD%E5%A5%A5%E5%B7%B4%E9%A9%AC%E9%AB%98%E8%A7%84%E6%A0%BC%E6%8E%A5%E5%BE%85%E8%B6%8A%E5%85%B1%E6%80%BB%E4%B9%A6%E8%AE%B0/a-18569947" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">围堵中国？奥巴马高规格接待越共总书记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥巴马周二会见越共总书记阮富仲。他表示，曾经敌对的美越重新恢复接触20年之际，双方展开“坦诚”对话。而“中国”则是双方共同关心，但并不愿意直接提及的对话内容。 (08.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%99%E5%A4%96%E6%96%87%E6%91%98%E5%8E%86%E5%8F%B2%E4%B8%BB%E6%9D%83%E5%8F%AF%E4%BA%89%E6%A0%B8%E5%BF%83%E5%88%A9%E7%9B%8A%E5%9C%A8%E5%8F%98/a-18562691" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">墙外文摘：历史主权可争，核心利益在变</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>政改方案撕裂香港，亚投行羞辱台湾，南海争端混淆历史？中国“核心利益”边界正在扩大。 (05.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%8B%E9%87%8C%E6%9C%AC%E5%91%A8%E6%9C%AB%E8%AE%BF%E5%8D%8E/a-18445132" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克里本周末访华</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正值亚洲邻国和华盛顿关注中国海上活动增加、朝鲜局势引人忧虑之时，美国国务卿克里本周末在北京会晤中方领导人。
-(12.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E5%92%8C%E8%BF%88%E5%90%91%E5%B8%8C%E6%9C%9B%E7%9A%84%E5%90%8C%E7%9B%9F/a-18425223" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍晋三和“迈向希望的同盟”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三在美国之行的结尾来到了高科技企业聚集的加利福尼亚。在那里，他再次强调，日美之间要进一步加强经济与政治联系。 (02.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>此次谈判能否找到解决分歧的方法，令人忧虑。两个月前在夏威夷举行的谈判未能达成一致。</p>
-<p>
-周四是为期两天的部长级会晤的第二日。此前，各国代表团已进行了四天的争论。</p>
-<p>
-此前有分析认为，距离夏威夷谈判不久，即举行此次部长级会晤，或意味着达成协议胜利在望。</p>
-<p>
-自2008年启动谈判以来，美国希望确立自由贸易与知识产权保护的规定，促使贸易大国中国最终严肃对待相关问题。</p>
-<p>
-参与跨太平洋伙伴协议（TPP）谈判的12国占全球经济的约四成，达成的协议将具有广泛的标准性意义。</p>
-<p>
-不过，中国也开始尝试建立自己的亚洲贸易协定。分析人士担心，如果TPP谈判失败，亚洲贸易协定或将取得切实进展。</p>
-<p>
-周四，一些加拿大地方官员在亚特兰大要求该国谈判代表不得让步，不得向澳大利亚和新西兰奶制品扩大开放本国市场。</p>
-<p>
-魁北克农业部长帕拉迪斯（Pierre Paradis）表示，如果加拿大同意增加进口17000吨外国奶酪，魁北克省将有约400个家庭农场生计无存。</p>
-<p>
-但澳大利亚游说团体表示，只有允许其奶制品更多进入加拿大市场，以及糖进一步进入美国市场，他们才会接受协议。</p>
-<p>
-澳大利亚奶制品工业集团（Dairy Australia industry group）的派提特（Robert Pettit）表示："我们是一个没有补贴的工业，我们是自由贸易者。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GhYM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗加入叙利亚地面战争</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据两名黎巴嫩人向路透社透露的消息，数百名伊朗士兵已在过去10天抵达叙利亚并加入了一次主要地面攻势。</p>
-<p>
-来自黎巴嫩的消息来源还称，"抵达叙利亚的伊朗先头部队，包括数百名士兵和军官参加了这次战斗。他们不是顾问，而是携带了装备和武器。以后还会来更多士兵。"</p>
-<p>
-在此之前，伊朗对叙利亚总统阿萨德提供的军事支持主要是以军事顾问的形式。此外，伊朗也动员了一些包括伊拉克和阿富汗人在内的什叶派武装和阿萨德政府军并肩作战。</p>
-<p>
-在此期间，俄罗斯战机展开了第二天空袭，袭击目标之一是叙利亚的一个叛军营地。有报道称，该叛军部队曾受到美国中情局的训练。</p>
-<p>
-哈桑·哈吉·阿里（Hassan Haj Ali）是这个叙利亚自由军下属的军事组织的头领。他向路透社表示，其在伊德利布省的一个营地受到空袭。</p>
-<p>
-据五角大楼的消息，本周四，美国和俄罗斯高级官员通过加密视频进行了一个多小时的讨论，重点是保证在叙利亚展开空袭行动的双方空军人员的安全，避免误伤。</p>
-<p>
-五角大楼发言人彼得·库克（Peter Cook)说，"我们清楚地表明，至少必须保证在叙利亚执行任务的空军的安全。"</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
