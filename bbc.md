@@ -21,7 +21,7 @@
 </h2>
 <p>台湾统计“十一”当天自由行中国游客1.6万人，创下单日新高。预计十一期间中国大陆整体赴台游客将上看9万人。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_hospital_attack" target="bbc-mirror">美国对阿富汗医院空袭展开“全面调查”</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国体育事务部长克劳奇10月3日说，布拉特辞职越早，国际足联展开广泛改革的时间就越早。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_bangladesh_japan_kill" target="bbc-mirror">日本男子孟加拉遇害 IS声明负责</a>
 </h2>
 <p>日本男子在孟加拉北部遭遇枪击身亡，成为近日第二名遇害的外国人；IS声称对事件负责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
 </h2>
