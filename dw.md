@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访哈贝马斯：“避难权属于人权”</a>
 </h2>
@@ -84,7 +84,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghic?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们处在一个再民族化阶段”</a>
 </h2>
@@ -145,7 +145,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gi9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访印前瞻： 审视过去 规划未来</a>
 </h2>
@@ -190,7 +190,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiDv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯将加大空袭叙利亚力度</a>
 </h2>
