@@ -69,7 +69,7 @@
 </h2>
 <p>台湾统计“十一”当天自由行中国游客1.6万人，创下单日新高。预计十一期间中国大陆整体赴台游客将上看9万人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_portugal_election_macau" target="bbc-mirror">澳门土生葡人参加葡萄牙大选引效忠争议</a>
 </h2>
