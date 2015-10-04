@@ -52,7 +52,7 @@
 与此同时，默克尔还重申自己不会放弃："现在就躲避问题，并且因此争论不休，这不是我的行事风格。"此前，在联盟党内部都发出了质疑的声音，怀疑默克尔在2017年的联邦议会选举中是否还能继续获胜。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：怕中共与中共的怕</a>
 </h2>
@@ -262,7 +262,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gi9I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访印前瞻： 审视过去 规划未来</a>
 </h2>
@@ -307,7 +307,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiDv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯将加大空袭叙利亚力度</a>
 </h2>
