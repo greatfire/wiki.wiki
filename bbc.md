@@ -21,7 +21,7 @@
 </h2>
 <p>10月1日发生的俄勒冈校园枪击案凶手莫瑟尔共打死八名学生和一名教师。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_israel_knife_attack" target="bbc-mirror">以色列家庭耶路撒冷遇袭两死两伤</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
 </h2>
