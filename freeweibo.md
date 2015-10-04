@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 泥人雕塑？还挺像。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3894131480439165" target="freeweibo-mirror">为了转移本国人民对现政权的极度、并已至爆发临界点的不满，就必…</a>
 </h2>
