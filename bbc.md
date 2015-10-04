@@ -69,13 +69,13 @@
 </h2>
 <p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_msf" target="bbc-mirror">“无国界医生”谴责阿富汗昆都士空袭</a>
 </h2>
 <p>“无国界医生”在阿富汗昆都士的援助机构创伤中心遭空袭九人死亡，该组织对空袭行动提出“措辞最强烈”的谴责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_shooting_victim" target="bbc-mirror">悉尼警察局枪击案死者为香港移民</a>
 </h2>
