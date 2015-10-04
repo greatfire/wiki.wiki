@@ -17,6 +17,93 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GiTo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众工程师：操纵软件是情势所迫</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在有关大众尾气丑闻的内部调查中，显然已经有第一批人承认了操纵程序的存在。不过，目前仍然不能确定的是，究竟是谁下令进行数据操纵。</p>
+<p>
+据《周日图片报》（Bild am Sonntag）的报道，大众汽车公司有多名工程师在接受询问时表示，在2008年参与安装了尾气数据操纵软件。在这个时期，大众2005年研发的EA189型号柴油发动机正在等待批量生产上市。</p>
+<p>
+根据这篇报道，在当时的情形下，如果既要达到尾气排放标准，又要不超出发动机的成本预算的话，没有别的选择。因此，当时公司做出决定，使用数据操纵软件。接受讯问的工作人员还指出，如果不这样做，这个对于整个集团来说都至关重要的发动机项目就要中止。这款安装了操纵软件的柴油机安装在大众公司在全球销售的柴油汽车里，其中仅仅在德国这就涉及到280万辆车。</p>
+<p>
+<b>是谁下的令？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18760568/16521463" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16521463_404,00.jpg" alt="Detroit Auto Show VW" title="哈肯贝格在2013年的底特律汽车展上"></a>
+<p>哈肯贝格在2013年的底特律汽车展上</p>
+</div>
+<p>《周日图片报》表示目前仍无法澄清，究竟是谁下指令要求工作人员安装这款软件。在询问过程中，有多名工程师对当时的研发总监哈肯贝格（Ulrich Hackenberg）提出了指责，并指出他至少是对欺诈事件知情的。然而，至于指令是否来自于这位已经停职的主管，存在相互矛盾的说法。哈肯贝格从2013年开始执掌奥迪的研发工作，同时也是公司董事会成员。一周前，他被暂停职务。到目前为止，他本人还没有对媒体就其在大众丑闻中所扮演的角色发表过任何评论。</p>
+<p>
+在前总裁文德恩辞职后，即将于11月接任大众集团监事会主席的珀奇（Hans Dieter Pötsch），认为公司目前显然处在一个非常危险的境地。据《周日世界报》（Welt am Sonntag）报道，珀奇在沃尔夫斯堡总部举行的一次内部会议上表示，公司目前面临着一场"威胁生存的危机"。与此同时，他还表示，如果大家齐心合力的话，目前的问题是可以解决的。根据该报的报道，该集团原本计划到2018年投入的一笔1000亿欧元的投资预算目前面临重新的考量。不过对此大众公司方面拒绝予以评论。</p>
+<p>
+<b>"德国的经济区位优势不会动摇"</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E6%AE%83%E5%8F%8A%E5%91%98%E5%B7%A5/a-18752027" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”殃及员工</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众汽车尾气排放作假丑闻的影响已经波及至员工。在德国一些地区，大众放缓生产速度、停止招聘新员工。在掌握着大众利润和未来命运的中国市场，员工们也开始担心人事变动和年终奖的缩水。 (30.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A3%80%E6%96%B9%E5%B0%86%E5%AF%B9%E5%A4%A7%E4%BC%97%E5%89%8D%E6%80%BB%E8%A3%81%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18745857" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">检方将对大众前总裁展开调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据德新社的报道，不伦瑞克市检察院本周一表示将会对大众前总裁文德恩启动调查。德新社援引知情人士表示，文德恩宣布辞职后，有大众高官遭到停职。
+(28.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E4%BE%9B%E5%BA%94%E5%95%86%E6%97%A9%E5%B7%B2%E6%8F%90%E9%86%92%E8%BF%9D%E6%B3%95/a-18744284" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”：供应商早已提醒违法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众多年前已经被供应商及内部技术人员警告使用软件操纵尾气值违法。德国政府对大众做出严厉批评，但仍对引入新欧盟尾气测试模式踩下刹车。 (27.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%E5%B0%9A%E6%9C%AA%E6%8C%82%E4%BD%8E%E6%A1%A3/a-18757557" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众在美国市场尚未"挂低档"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年9月，美国车市迎来金秋：本国各大品牌销量明显增长，日、德品牌亦不落其后。尽管发生废气丑闻，大众居然也得以继续在市场上巩固自家地盘。
+(02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国的金牌产业不容有失</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>大众丑闻不应该让整个汽车行业的形象蒙受损失。德国之声评论员认为，对于很多国家来说，汽车制造业都具有举足轻重的地位，但对于德国来说又格外重要。 (23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>政界对于大众欺诈行为的失望情绪仍在蔓延。欧盟议会议长舒尔茨（Martin Schulz）对该汽车制造商予以严厉谴责。他要求尽快引入新的监测程序，加强对生产过程的监督。德国总理默克尔也要求大众尽快重塑透明度，解决当下的危机。不过，她也强调，这一"影响重大的事件"不会对德国经济在海外的声誉构成威胁。"人们对于德国作为优秀的生产基地的信任没有动摇"，她在接受德意志广播电台（DLF）采访时说。</p>
+<p>
+<b>大众展开危机公关</b></p>
+<p>
+另据"明镜在线"报道，大众汽车公司也借德国统一纪念日的契机，通过公关工作尽可能地弥补损失。刚刚过去的10月3日星期六是德国"国庆节"，在多份报纸的周日版，大众公司打出了整版的广告，白纸黑字，小小的大众汽车标志仅在版面下方不起眼位置出现。文字写道："原本我们想在这里表达对德国重新统一的喜悦之情，……原本我们希望在这里对所有顾客赋予我们的汽车的信任表示感谢，……但是现在我们只能说一句话：我们将会尽一切努力，重新赢得您的信任。"最后一句话印成了粗体字。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GiPg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国撑不住了？默克尔难民政策不动摇</a>
 </h2>
 <p>
@@ -89,7 +176,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">误炸致19人死亡 美军许诺调查真相</a>
 </h2>
@@ -815,64 +902,6 @@ rechts
 Nobeliana网站给出的名单上还包括目前身陷囹圄、致力于维护人权和言论自由的博客作家巴达维（Raif Badawi），以及教宗方济各等。</p>
 <p>
 另外，博彩网站Unibet也没有将默克尔列入今年诺贝尔和平奖的最大热门。该网站最看好的是救助了大量强奸受害者的刚果妇科医生穆克瓦格（Denis Mukwege）。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GhuB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">气氛转向？更多德国人因难民问题而担忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）鉴于来德难民人数上升，德国民众的担忧也越来越多。德广联（ARD）"德国趋势"民意调查显示，超过半数的德国人（51%）表示，如此多的难民来德让他们害怕，这较9月增加了13%。</p>
-<p>
-这种不安在德国东部表现地尤为明显，那里59%的受访者称，庞大的难民人数令他们害怕，而该数字在西部则为48%。调查同时显示，学历越低，不安心理越严重。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18757679" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18757679_401,00.png" alt="Infografik Angst wegen Flüchtlinge Umfrage Englisch"></a>
-
-</div> <p>
-此外，德国人针对移民议题的怀疑明显增加。只有35%的受访者称，移民带来的利大于弊，这较上月少了10%。而44%的受访者认为，移民带来的弊大于利，较上月增加11%。在这个问题上，同样是学历越低，对于移民的看法越消极。</p>
-<p>
-<b>默克尔受欢迎度受影响</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18705951" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18705951_404,00.jpg" alt="Angela Merkel in Berlin Besuch Flüchtlingsunterkunft Registrierungszentrum Selfie mit Flüchtlingen Deutschland"></a>
-
-</div> <p>
-难民危机似乎也影响了这位多年来民众支持率高居不下的德国女总理的受欢迎度。对于默克尔的政绩，民众满意度为54%，这较上月下降了9%，跌至该调查2011年12月以来最低。</p>
-<p>
-自8月底来，默克尔对难民持欢迎姿态，允许他们不停留在第一个欧盟抵达国而前往德国申请避难。批评人士称，该政策导致前往欧洲寻求庇护的人数增加，同时鼓励移民们从其他国家横跨欧洲前往德国。</p>
-<p>
-对于默克尔难民政策公开持批评态度的基社盟主席泽霍费尔（Horst Seehofer）在民意调查中的受欢迎度从上月的28%上升至39%。</p>
-<p>
-<b>呼吁开诚布公的讨论</b></p>
-<p>
-与此同时，德国副总理加布里尔（Sigmar Gabriel）呼吁鉴于一些德国民众的恐惧心态，对来德难民问题进行开诚布公的讨论。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18758359/18669177" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18669177_404,00.jpg" alt="Deutschland Sigmar Gabriel besucht Heidenau"></a>
-
-</div> <p>
-"不能形成这样一种气氛，只要一个人心存担忧，就被看作是仇外主义者或者右翼极端分子"，加布里尔说。</p>
-<p>
-他表示，极端分子在寻求契机，利用人们的恐惧心理。"只要我们公开地谈论这些问题，他们（这些极端分子）就不会得逞。"</p>
-<p>
-不过这位德国副总理也承认，德国在接受难民时有"实际局限"，并表示德国很多地方已"人满为患"。他在接受《明镜周刊》采访时说，"我们正在以惊人的速度达到能力极限"。</p>
-<p>
-在邻国奥地利，鉴于民众对于移民潮的恐惧，右翼自由党最近在地方选举中支持率大增。</p>
 
 </p>
 <p>
