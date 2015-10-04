@@ -69,7 +69,7 @@
 </h2>
 <p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_bomb_liucheng_official" target="bbc-mirror">广西柳城爆炸案：警方辟谣网民不服</a>
 </h2>
