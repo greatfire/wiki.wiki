@@ -75,7 +75,7 @@
 </h2>
 <p>葡萄牙举行国会选举，澳门立法会议员高天赐竞逐议席，引起对葡国和中国“双重效忠”的争议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_hospital_attack" target="bbc-mirror">美国对阿富汗医院空袭展开“全面调查”</a>
 </h2>
