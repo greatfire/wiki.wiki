@@ -63,7 +63,7 @@
 </h2>
 <p>马来西亚多个地区空气污染指数严重，当地教育部宣布，部分地区连续停课两天。原定周日举行的马拉松比赛被迫取消。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_nkorea" target="bbc-mirror">中朝关系微妙 刘云山将率团访朝引关注</a>
 </h2>
