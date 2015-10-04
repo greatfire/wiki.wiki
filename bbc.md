@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_typhoon" target="bbc-mirror">台风彩虹吹袭广东造成严重破坏</a>
+</h2>
+<p>台风彩虹周日(10月4日）下午在广东湛江市登陆，已知造成4人死亡，十几人失踪。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_msf" target="bbc-mirror">无国界医生：已撤离阿富汗遭空袭医院</a>
 </h2>
 <p>国际慈善组织无国界医生表示，其工作人员已经撤离阿富汗遭到空袭的医院，该组织声称，空袭是由国际联军实施的。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
 </h2>
 <p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
-</h2>
-<p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
