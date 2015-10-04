@@ -51,7 +51,7 @@
 </h2>
 <p>马来西亚多个地区空气污染指数严重，当地教育部宣布，部分地区连续停课两天。原定周日举行的马拉松比赛被迫取消。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_nkorea" target="bbc-mirror">中朝关系微妙 刘云山将率团访朝引关注</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_bomb_liucheng_official" target="bbc-mirror">广西柳城爆炸案：警方辟谣网民不服</a>
 </h2>
