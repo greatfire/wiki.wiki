@@ -21,7 +21,7 @@
 </h2>
 <p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
 </h2>
