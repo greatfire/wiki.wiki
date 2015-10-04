@@ -45,13 +45,13 @@
 </h2>
 <p>乌克兰政府军和叛军武装依照达成的协议，同意从前线撤出口径在100毫米以下轻武器。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_un_msf_denounce" target="bbc-mirror">联合国谴责无国界医师被炸事件</a>
 </h2>
 <p>联合国谴责无国界医师在阿富汗遭遇空袭的事件；北约承认困难出现误炸医院的事件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_merkel_immgration" target="bbc-mirror">两德统一25周年 默克尔吁团结应对移民危机</a>
 </h2>
