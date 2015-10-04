@@ -52,7 +52,7 @@
 与此同时，默克尔还重申自己不会放弃："现在就躲避问题，并且因此争论不休，这不是我的行事风格。"此前，在联盟党内部都发出了质疑的声音，怀疑默克尔在2017年的联邦议会选举中是否还能继续获胜。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：怕中共与中共的怕</a>
 </h2>
@@ -132,7 +132,7 @@
 "无国界医生"发表了一些照片，显示诊所起火燃烧的场景，以及轰炸给建筑物造成的严重损毁。"炸弹落了进来，然后我们就听到了飞机盘旋的声音"，该组织阿富汗援助使命负责人纳加拉特南（Heman Nagarathnam）在一份声明中描述了当时的场景，"随后轰炸停了一小会儿，然后又有炸弹落下来。就这样不断重复。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghfv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">脸书在欧洲的好日子到头了？</a>
 </h2>
