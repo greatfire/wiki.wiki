@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
+</h2>
+<p>在英国保守党召开年会之际，财政大臣奥斯本宣布，有工作的祖父母可以与自己的子女分享带薪产假来照顾孙子孙女。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_uk_cameron_drones_is" target="bbc-mirror">卡梅伦：英将购20架无人机打击伊斯兰国</a>
 </h2>
 <p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>柳州公安在官方微博上发布辟谣文章，为广西柳城爆炸案四个质疑“逐条解惑”，但仍有网民认为信息不够公开透明。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_hongkong_university_row" target="bbc-mirror">香港大学任命争议：梁智鸿冯敬恩表态不退职</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>15岁少年在澳大利亚悉尼市警局门外枪杀一名工作人员之前曾前往当地一座清真寺，清真寺强调与枪击行为无关。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/10/151003_world_outlook_russia_syria" target="bbc-mirror">国际纵横：俄罗斯空袭叙利亚目的何在？</a>
 </h2>
 <p>过去一周来，俄罗斯先后多次向叙利亚境内的目标发动空袭，这也是该国自从冷战结束以来首次在海外进行的军事行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_viewpoint_china_xi_us" target="bbc-mirror">观点：习近平访美与国际合法性问题</a>
-</h2>
-<p>习近平要通过这次国际合法性的获得，增强其内政的合法性及个人威权建设。但不幸的是，习近平的美国之行遭受多重敲打。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
