@@ -21,7 +21,7 @@
 </h2>
 <p>10月1日发生的俄勒冈校园枪击案凶手莫瑟尔共打死八名学生和一名教师。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_israel_knife_attack" target="bbc-mirror">以色列家庭耶路撒冷遇袭两死两伤</a>
 </h2>
