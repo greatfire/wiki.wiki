@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_uk_cameron_drones_is" target="bbc-mirror">卡梅伦：英将购20架无人机打击伊斯兰国</a>
+</h2>
+<p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_bomb_liucheng_official" target="bbc-mirror">广西柳城爆炸案：警方辟谣网民不服</a>
 </h2>
 <p>柳州公安在官方微博上发布辟谣文章，为广西柳城爆炸案四个质疑“逐条解惑”，但仍有网民认为信息不够公开透明。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_euro_tunnel" target="bbc-mirror">欧洲海底隧道服务遭移民闯入后现已逐步恢复</a>
 </h2>
 <p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_bombing_kunduz_msf" target="bbc-mirror">阿富汗空袭：“无国界医生”三名员工被炸身亡</a>
-</h2>
-<p>位于阿富汗北部城市昆都士的“无国界医生”援助机构创伤中心在周六（10月3日）凌晨2时10分的持续轰炸中被数次击中，该援助机构三名员工证实死亡，另外超过30人下落不明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
