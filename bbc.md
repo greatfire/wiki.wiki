@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
+</h2>
+<p>台湾统计“十一”当天自由行中国游客1.6万人，创下单日新高。预计十一期间中国大陆整体赴台游客将上看9万人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_hospital_attack" target="bbc-mirror">美国对阿富汗医院空袭展开“全面调查”</a>
+</h2>
+<p>美国总统奥巴马称已开始“全面调查”造成至少19人死亡的阿富汗昆都士医院空袭事件，联合国官员认为可能涉及“犯罪”。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_us_oregon_shooting" target="bbc-mirror">美国警方称俄勒冈枪手系自杀身亡</a>
 </h2>
 <p>10月1日发生的俄勒冈校园枪击案凶手莫瑟尔共打死八名学生和一名教师。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_sydney_shooting" target="bbc-mirror">澳洲警局人员被枪杀 当局指是“恐怖主义”</a>
 </h2>
 <p>一名中东背景的15岁少年在悉尼警局门外枪杀一名工作人员，当局相信是与“恐怖主义”有关的行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_guatemala_mudslide" target="bbc-mirror">危地马拉山泥倾泻导致数百人失踪</a>
-</h2>
-<p>危地马拉首都不远处一个村庄发生山泥倾泻，导致数百人失踪，救援人员正争分夺秒地在山泥废墟中搜寻幸存者。危地马拉当局警告说，失踪人数可能高达600多人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_syria_crisis_russian_air-strikes_is" target="bbc-mirror">叙利亚危机：奥巴马称俄国空袭“强化IS”势力</a>
-</h2>
-<p>美国总统奥巴马表示，俄罗斯支持叙利亚总统阿萨德并在该国展开空袭的作法，正迫使叙利亚温和派转入地下，此举“只会强化‘伊斯兰国’（IS）”势力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
