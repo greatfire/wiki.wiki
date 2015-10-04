@@ -102,7 +102,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiPg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国撑不住了？默克尔难民政策不动摇</a>
 </h2>
@@ -254,7 +254,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GhRX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访哈贝马斯：“避难权属于人权”</a>
 </h2>
@@ -288,7 +288,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghic?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“我们处在一个再民族化阶段”</a>
 </h2>
