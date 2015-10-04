@@ -39,7 +39,7 @@
 </h2>
 <p>台风彩虹周日(10月4日）下午在广东湛江市登陆，已知造成4人死亡，十几人失踪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_msf" target="bbc-mirror">无国界医生：已撤离阿富汗遭空袭医院</a>
 </h2>
