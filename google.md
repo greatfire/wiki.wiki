@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://g.yon.hk/"
+                <!-- <td><a href="http://163.fm/FNQFnN2"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
-    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
     <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>
