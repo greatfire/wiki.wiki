@@ -27,7 +27,7 @@
 </h2>
 <p>中国宣布，政治局常委刘云山将率代表团前往朝鲜出席朝鲜劳动党成立70周年庆祝活动并对朝鲜进行正式友好访问。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>柳州公安在官方微博上发布辟谣文章，为广西柳城爆炸案四个质疑“逐条解惑”，但仍有网民认为信息不够公开透明。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_hongkong_university_row" target="bbc-mirror">香港大学任命争议：梁智鸿冯敬恩表态不退职</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>15岁少年在澳大利亚悉尼市警局门外枪杀一名工作人员之前曾前往当地一座清真寺，清真寺强调与枪击行为无关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
 </h2>
