@@ -39,7 +39,7 @@
 </h2>
 <p>日本男子在孟加拉北部遭遇枪击身亡，成为近日第二名遇害的外国人；IS声称对事件负责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
 </h2>
