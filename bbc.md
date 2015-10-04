@@ -33,7 +33,7 @@
 </h2>
 <p>英国体育事务部长克劳奇10月3日说，布拉特辞职越早，国际足联展开广泛改革的时间就越早。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_bangladesh_japan_kill" target="bbc-mirror">日本男子孟加拉遇害 IS声明负责</a>
 </h2>
