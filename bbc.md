@@ -45,13 +45,13 @@
 </h2>
 <p>乌克兰政府军和叛军武装依照达成的协议，同意从前线撤出口径在100毫米以下轻武器。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_un_msf_denounce" target="bbc-mirror">联合国谴责无国界医师被炸事件</a>
 </h2>
 <p>联合国谴责无国界医师在阿富汗遭遇空袭的事件；北约承认困难出现误炸医院的事件。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
 </h2>
