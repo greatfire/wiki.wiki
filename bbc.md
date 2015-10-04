@@ -69,7 +69,7 @@
 </h2>
 <p>德国总理默克尔在西德东德统一25周年纪念仪式之际呼吁团结应对欧洲当前移民危机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_msf" target="bbc-mirror">“无国界医生”谴责阿富汗昆都士空袭</a>
 </h2>
