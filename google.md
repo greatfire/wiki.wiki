@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://google-hk.wewell.net/"
+                <!-- <td><a href="http://sogg.sinaapp.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="https://www.guge.date/">https://www.guge.date/</a></li>
-    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+<li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="https://gs.awei.me/">https://gs.awei.me/</a></li>
+    <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
+    <li><a href="https://gg.wen.lu/">https://gg.wen.lu/</a></li>
+    <li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
     </ul>
