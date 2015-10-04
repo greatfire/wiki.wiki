@@ -33,7 +33,7 @@
 </h2>
 <p>国际慈善组织无国界医生表示，其工作人员已经撤离阿富汗遭到空袭的医院，该组织声称，空袭是由国际联军实施的。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151004_malaysia_indonesia_haze" target="bbc-mirror">烟雾污染严重 马来西亚宣布停课两天</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在英国保守党召开年会之际，财政大臣奥斯本宣布，有工作的祖父母可以与自己的子女分享带薪产假来照顾孙子孙女。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_uk_cameron_drones_is" target="bbc-mirror">卡梅伦：英将购20架无人机打击伊斯兰国</a>
 </h2>
