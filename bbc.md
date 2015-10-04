@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_syria_assad_middleeast" target="bbc-mirror">叙利亚总统阿萨德：中东面临“毁灭”危险</a>
+</h2>
+<p>叙利亚总统阿萨德说，叙利亚、俄罗斯、伊朗和伊拉克同盟只能成功，否则，中东“整个地区将面临毁灭”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_typhoon" target="bbc-mirror">台风彩虹吹袭广东造成严重破坏</a>
 </h2>
 <p>台风彩虹周日(10月4日）下午在广东湛江市登陆，已知造成4人死亡，十几人失踪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
 </h2>
 <p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_world_chelsea_clinton_profile" target="bbc-mirror">切尔西·克林顿避谈政治塑独立形象</a>
-</h2>
-<p>在母亲全国竞选，父亲全力助选同时，出身政坛世家的切尔西·克林顿却专注于儿童健康公益活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
