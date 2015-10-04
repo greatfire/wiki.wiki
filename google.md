@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://google-hk.wewell.net/"
+                <!-- <td><a href="http://g.yon.hk/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
+<li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
+    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>
