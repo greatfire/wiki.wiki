@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_hongkong_university_row" target="bbc-mirror">香港大学任命争议：梁智鸿冯敬恩表态不退职</a>
+</h2>
+<p>香港大学否决陈文敏副校长任命争议持续，受批评的校委会主席梁智鸿与学生会会长冯敬恩均表态不退出校委会。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_australia_sydney_shooting_mosque" target="bbc-mirror">悉尼警局枪击案：澳洲警方搜查清真寺</a>
 </h2>
 <p>15岁少年在澳大利亚悉尼市警局门外枪杀一名工作人员之前曾前往当地一座清真寺，清真寺强调与枪击行为无关。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_viewpoint_china_xi_us" target="bbc-mirror">观点：习近平访美与国际合法性问题</a>
 </h2>
 <p>习近平要通过这次国际合法性的获得，增强其内政的合法性及个人威权建设。但不幸的是，习近平的美国之行遭受多重敲打。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_euro_tunnel" target="bbc-mirror">欧洲海底隧道服务遭移民闯入后现已逐步恢复</a>
-</h2>
-<p>100多名非法移民彻夜冲击法国加莱英法海底隧道终点站导致客运货运中断，目前海底隧道客运已经暂时恢复运行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
