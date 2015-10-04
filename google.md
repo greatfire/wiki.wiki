@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.gool.wang/"
+                <!-- <td><a href="http://www.258369.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
-    <li><a href="http://www.guge.link/">http://www.guge.link/</a></li>
+<li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
     </ul>
