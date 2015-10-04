@@ -75,7 +75,7 @@
 </h2>
 <p>15岁少年在澳大利亚悉尼市警局门外枪杀一名工作人员之前曾前往当地一座清真寺，清真寺强调与枪击行为无关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
 </h2>
