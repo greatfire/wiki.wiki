@@ -27,7 +27,7 @@
 </h2>
 <p>一个以色列家庭在耶路撒冷受到巴勒斯坦男子袭击，两死两伤；这是近日第二起以色列人受袭事件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_uk_blatter" target="bbc-mirror">英国敦促国际足联主席布拉特辞职</a>
 </h2>
