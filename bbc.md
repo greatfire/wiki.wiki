@@ -57,7 +57,7 @@
 </h2>
 <p>香港大学否决陈文敏副校长任命争议持续，受批评的校委会主席梁智鸿与学生会会长冯敬恩均表态不退出校委会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_australia_sydney_shooting_mosque" target="bbc-mirror">悉尼警局枪击案：澳洲警方搜查清真寺</a>
 </h2>
