@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.g363.com/"
+                <!-- <td><a href="http://hisbig.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://gg.cytbj.com/">http://gg.cytbj.com/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+<li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="https://gg.wen.lu/">https://gg.wen.lu/</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
     </ul>
