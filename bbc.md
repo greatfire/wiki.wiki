@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151004_malaysia_indonesia_haze" target="bbc-mirror">烟雾污染严重 马来西亚宣布停课两天</a>
+</h2>
+<p>马来西亚多个地区空气污染指数严重，当地教育部宣布，部分地区连续停课两天。原定周日举行的马拉松比赛被迫取消。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_nkorea" target="bbc-mirror">中朝关系微妙 刘云山将率团访朝引关注</a>
+</h2>
+<p>中国宣布，政治局常委刘云山将率代表团前往朝鲜出席朝鲜劳动党成立70周年庆祝活动并对朝鲜进行正式友好访问。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
 </h2>
 <p>在英国保守党召开年会之际，财政大臣奥斯本宣布，有工作的祖父母可以与自己的子女分享带薪产假来照顾孙子孙女。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_afghan_msf" target="bbc-mirror">“无国界医生”谴责阿富汗昆都士空袭</a>
 </h2>
 <p>“无国界医生”在阿富汗昆都士的援助机构创伤中心遭空袭九人死亡，该组织对空袭行动提出“措辞最强烈”的谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_australia_shooting_victim" target="bbc-mirror">悉尼警察局枪击案死者为香港移民</a>
-</h2>
-<p>澳大利亚悉尼警察局门外发生枪击案，一名文职雇员被枪手击毙，媒体报道遇害死者为香港移民。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world_outlook/2015/10/151003_world_outlook_russia_syria" target="bbc-mirror">国际纵横：俄罗斯空袭叙利亚目的何在？</a>
-</h2>
-<p>过去一周来，俄罗斯先后多次向叙利亚境内的目标发动空袭，这也是该国自从冷战结束以来首次在海外进行的军事行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
