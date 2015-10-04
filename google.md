@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.ose.cc/"
+                <!-- <td><a href="http://www.googfen.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="https://g.weme.so/">https://g.weme.so/</a></li>
-    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
+    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
     </ul>
