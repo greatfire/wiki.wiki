@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
+</h2>
+<p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
+</h2>
+<p>国际非政府组织无国界医生要求由国际机构对阿富汗昆都士医院遭遇空袭展开独立调查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_syria_assad_middleeast" target="bbc-mirror">叙利亚总统阿萨德：中东面临“毁灭”危险</a>
 </h2>
 <p>叙利亚总统阿萨德说，叙利亚、俄罗斯、伊朗和伊拉克同盟只能成功，否则，中东“整个地区将面临毁灭”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_ukraine_weapons_withdrawal" target="bbc-mirror">乌克兰政府军和叛军开始从前线撤出武器</a>
 </h2>
 <p>乌克兰政府军和叛军武装依照达成的协议，同意从前线撤出口径在100毫米以下轻武器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_un_msf_denounce" target="bbc-mirror">联合国谴责无国界医师被炸事件</a>
-</h2>
-<p>联合国谴责无国界医师在阿富汗遭遇空袭的事件；北约承认困难出现误炸医院的事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_russia_vows_intensify" target="bbc-mirror">俄国发誓加紧叙利亚空袭攻势</a>
-</h2>
-<p>俄国表示，“打击恐怖主义”的空袭已经开始取得成果，将进一步加紧攻势以求扩大战果。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
