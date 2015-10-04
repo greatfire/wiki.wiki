@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马称已开始“全面调查”造成至少19人死亡的阿富汗昆都士医院空袭事件，联合国官员认为可能涉及“犯罪”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_us_oregon_shooting" target="bbc-mirror">美国警方称俄勒冈枪手系自杀身亡</a>
 </h2>
