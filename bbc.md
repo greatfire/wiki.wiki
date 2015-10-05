@@ -21,7 +21,7 @@
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
 </h2>
