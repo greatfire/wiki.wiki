@@ -87,7 +87,7 @@
 </h2>
 <p>英国主流报纸周一有关中国的报道聚焦在香港前特首曾荫权被起诉还有中国艺术家艾未未北京工作室发现窃听装置。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_bank_poverty" target="bbc-mirror">世界银行：世界赤贫人口“将降到10%以下”</a>
 </h2>
