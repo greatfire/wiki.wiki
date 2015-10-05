@@ -75,7 +75,7 @@
 </h2>
 <p>受到强烈台风“彩虹”外围螺旋云带影响，中国广东佛山市、广州市等地出现龙卷风，导致大规模停水停电，多人伤亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_kyrgyzstan_election" target="bbc-mirror">吉尔吉斯斯坦议会选举　亲俄政党获胜</a>
 </h2>
