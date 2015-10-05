@@ -45,7 +45,7 @@
 </h2>
 <p>叙利亚总统阿萨德说，叙利亚、俄罗斯、伊朗和伊拉克同盟只能成功，否则，中东“整个地区将面临毁灭”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_typhoon" target="bbc-mirror">台风彩虹吹袭广东造成严重破坏</a>
 </h2>
