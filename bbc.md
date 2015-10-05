@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tpp" target="bbc-mirror">12个国家达成跨太平洋伙伴关系协定</a>
+</h2>
+<p>跨太平洋伙伴关系协定（TPP）12个谈判国在美国佐治亚州亚特兰大举行的部长会议上达成基本协议，同意进行自由贸易。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
 </h2>
 <p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_france_floods_toll" target="bbc-mirror">法国蔚蓝海岸暴雨洪灾至少16人丧生</a>
 </h2>
 <p>法国东南部地区著名海滨度假胜地降下大暴雨引发洪灾，造成至少16人丧生，3人失踪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
-</h2>
-<p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
