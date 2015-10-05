@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_hk_officer_misconduct" target="bbc-mirror">新闻焦点：香港的公职人员行为失当罪</a>
+</h2>
+<p>香港前特首曾荫权被廉政公署指控两项“公职人员行为失当”罪名。BBC中文网为您介绍这项控罪的背景资料。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_msf" target="bbc-mirror">无国界医生：已撤离阿富汗遭空袭医院</a>
 </h2>
 <p>国际慈善组织无国界医生表示，其工作人员已经撤离阿富汗遭到空袭的医院，该组织声称，空袭是由国际联军实施的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151004_malaysia_indonesia_haze" target="bbc-mirror">烟雾污染严重 马来西亚宣布停课两天</a>
-</h2>
-<p>马来西亚多个地区空气污染指数严重，当地教育部宣布，部分地区连续停课两天。原定周日举行的马拉松比赛被迫取消。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
