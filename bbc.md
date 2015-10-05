@@ -45,7 +45,7 @@
 </h2>
 <p>法国东南部地区著名海滨度假胜地降下大暴雨引发洪灾，造成至少16人丧生，3人失踪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
 </h2>
