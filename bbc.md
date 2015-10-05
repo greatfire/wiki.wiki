@@ -45,7 +45,7 @@
 </h2>
 <p>跨太平洋伙伴关系协定（TPP）12个谈判国在美国佐治亚州亚特兰大举行的部长会议上达成基本协议，同意进行自由贸易。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
 </h2>
