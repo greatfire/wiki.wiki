@@ -92,7 +92,7 @@
 </h2>
 <p>劳伦的继任者将是H&M前高管、Gap的下线品牌Old Navy前总裁拉尔森。任命“快时尚”红人令人猜测该品牌是否会改变此前增强奢侈品牌形象的路线，以提振营收。                Chad Batka for The New York Times                拉尔夫·劳伦和斯蒂芬·拉尔森在劳伦位于纽约的办公室。                                    Corina Lecca for The New York Times                    拉尔夫·劳伦的2001年春季秀                    拉尔夫·...</p>
 <p>
-	<small> ============== 5天前</small>
+	<small> ============== 6天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/cc30explosion/" target="nyt-mirror">广西柳城县连环爆炸，已致3死13伤</a>
 </h2>
