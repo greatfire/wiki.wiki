@@ -105,7 +105,7 @@
 </h2>
 <p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
 </h2>
