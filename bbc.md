@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
+</h2>
+<p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
-</h2>
-<p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
