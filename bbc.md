@@ -27,7 +27,7 @@
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_hk_officer_misconduct" target="bbc-mirror">新闻焦点：香港的公职人员行为失当罪</a>
 </h2>
