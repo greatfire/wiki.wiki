@@ -49,7 +49,7 @@
 自由亚洲报道称，艾未未此次回京是看望生病的母亲。高瑛表示，艾未未之后会离开，她说，艾未未现在德国一所大学教课，他还要回去继续上课。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gigd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界银行：中国经济不会硬着陆</a>
 </h2>
@@ -137,7 +137,7 @@ rechts
 现届德国内政部长会议主席、梅克伦堡-前波莫瑞内政部长洛伦茨（Lorenz Caffier/基民盟籍）上周末也表示，他预期年内会有120万至150万难民进入德国。联邦内政部长德迈齐埃（Thomas de Maizière/基民盟籍）新近承认，目前难以提供准确数字。他指出，存在着大量不确定性，例如，"很大部分"难民避开登记，或是尽管登记，当事人却转移到了其它地方。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gic7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：德国愿成为印度发展经济的合作伙伴</a>
 </h2>
@@ -187,7 +187,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiTo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众工程师：操纵软件是情势所迫</a>
 </h2>
