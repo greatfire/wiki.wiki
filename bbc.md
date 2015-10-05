@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
+</h2>
+<p>受到强烈台风“彩虹”外围螺旋云带影响，中国广东佛山市、广州市等地出现龙卷风，导致大规模停水停电，多人伤亡。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_kyrgyzstan_election" target="bbc-mirror">吉尔吉斯斯坦议会选举　亲俄政党获胜</a>
+</h2>
+<p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
 </h2>
 <p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>法国东南部地区著名海滨度假胜地降下大暴雨引发洪灾，造成至少16人丧生，3人失踪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_hospital_attack" target="bbc-mirror">美国对阿富汗医院空袭展开“全面调查”</a>
 </h2>
 <p>美国总统奥巴马称已开始“全面调查”造成至少19人死亡的阿富汗昆都士医院空袭事件，联合国官员认为可能涉及“犯罪”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_us_oregon_shooting" target="bbc-mirror">美国警方称俄勒冈枪手系自杀身亡</a>
-</h2>
-<p>10月1日发生的俄勒冈校园枪击案凶手莫瑟尔共打死八名学生和一名教师。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_israel_knife_attack" target="bbc-mirror">以色列家庭耶路撒冷遇袭两死两伤</a>
-</h2>
-<p>一个以色列家庭在耶路撒冷受到巴勒斯坦男子袭击，两死两伤；这是近日第二起以色列人受袭事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
