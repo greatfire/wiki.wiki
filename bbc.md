@@ -21,7 +21,7 @@
 </h2>
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
