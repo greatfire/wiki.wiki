@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
+</h2>
+<p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151005_uk_press" target="bbc-mirror">英媒：曾荫权被起诉·艾未未发现窃听器</a>
+</h2>
+<p>英国主流报纸周一有关中国的报道聚焦在香港前特首曾荫权被起诉还有中国艺术家艾未未北京工作室发现窃听装置。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_bank_poverty" target="bbc-mirror">世界银行：世界赤贫人口“将降到10%以下”</a>
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
@@ -39,13 +51,13 @@
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
 </h2>
 <p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
 </h2>
 <p>国际非政府组织无国界医生要求由国际机构对阿富汗昆都士医院遭遇空袭展开独立调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_syria_assad_middleeast" target="bbc-mirror">叙利亚总统阿萨德：中东面临“毁灭”危险</a>
-</h2>
-<p>叙利亚总统阿萨德说，叙利亚、俄罗斯、伊朗和伊拉克同盟只能成功，否则，中东“整个地区将面临毁灭”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_typhoon" target="bbc-mirror">台风彩虹吹袭广东造成严重破坏</a>
-</h2>
-<p>台风彩虹周日(10月4日）下午在广东湛江市登陆，已知造成4人死亡，十几人失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
