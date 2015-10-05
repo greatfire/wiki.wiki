@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Giz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球最大自贸区登场：12国签署TPP协议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国政府的一位代表表示：本周一，TPP12个国家的谈判代表在美国亚特兰大市签署了正式协议。该协议的签署国包括澳大利亚、文莱、加拿大、智利、日本、马来西亚、墨西哥、新西兰、秘鲁、新加坡、越南和美国。协议的签署意味着将建成全球规模最大的自由贸易区。</p>
+<p>
+这些国家的经济实力占全球经济总量的40%。全球第二大经济体-中国不包括其中。美国总统奥巴马对TPP协议的签署表示欢迎，并宣称："我们不能让像中国这样的国家制定全球经济的规则。"</p>
+<p>
+奥巴马表示，签署的协议能够"反映美国的价值观"，并"首先顾及美国的工人"。他表示，这能够让"更多印有'美国制造'的产品出口到全世界"。法新社评论称，这一协议的签署对于奥巴马来说是一种政治上的胜利。他曾表示，促使TPP协议签署是其第二任期内的头等要事。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18762503/18761003" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18761003_401,00.jpg" alt="TPP Trade Pact / Demonstration / Atlanta / Melinda St. Louis" title="在美国亚特兰大TPP谈判场外抗议反对的示威人群"></a>
+<p>在美国亚特兰大TPP谈判场外抗议反对的示威人群</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/tpp%E8%B0%88%E5%88%A4%E5%BB%B6%E9%95%BF-%E4%BA%89%E8%AE%BA%E7%82%99%E7%83%AD/a-18757150" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">TPP谈判延长 争论炙热</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为建立世界最大自贸区，太平洋沿岸12国贸易代表周五延长谈判。 (02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/tpp%E8%B0%88%E5%88%A4%E5%A4%84%E4%BA%8E%E5%81%9C%E9%A1%BF%E7%8A%B6%E6%80%81/a-18053333" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">TPP谈判处于停顿状态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统利用参加APEC的契机，在驻北京使馆向TPP协定国家的商业领袖通报谈判的进展。因美国在农产品市场上的分歧，目前的谈判处于停顿状态。 (10.11.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E8%90%A5%E4%BA%9A%E6%B4%B2%E5%90%8E%E9%99%A2-%E6%84%8F%E5%9C%A8%E6%8A%97%E8%A1%A1%E7%BE%8E%E5%9B%BD/a-17759241" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经营亚洲后院 意在抗衡美国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周，“丝绸之路经济带媒体合作论坛”在北京举行。而此前，中国还表露出投资500亿美元建立一个亚洲基建投资银行，从而与美日主导的亚洲开发银行竞争。分析人士认为，中国正在亚洲后院布局，以制衡美国。 (05.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>跨太平洋伙伴协议的谈判从2008年开始。最新一轮在亚特兰大举行的谈判原定于上周四（10月1日）晚间举行新闻发布会，但后来被取消。各方存在分歧的议题包括美国如何向外国汽车零部件--特别是日本产品开放本国市场，以及加拿大向澳大利亚和新西兰奶制品--如奶酪开放本国市场的程度。此外，美国还要求延长对生物医药专利保护的期限。但多个谈判国家拒绝这一要求。周一协定签署后，美国贸易代表弗罗曼（Michael Froman）表示TPP将至少为生物医药专利提供为期五年的保护。</p>
+<p>
+同时，美国和欧洲也正在就达成跨大西洋贸易与投资伙伴协定（TTIP）进行谈判。该协定在欧盟备受争议。TTIP的谈判如果成功，将催生拥有8亿人口的自由贸易区。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Giw3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国拖垮世界？中印明友暗敌？</a>
 </h2>
 <p>
@@ -852,56 +910,6 @@ rechts
 长平是中国资深媒体人、时事评论作家，现居德国。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GiAh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两德统一25年 总统高克呼吁社会一体化</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"就像1990年时一样，我们所面临的是一个需要几代人迎接的挑战。然而与当时（勃兰特所说的"本来属于一体的，就会共同成长")不同的是，现在是本来不属于一体的，也要共同成长"，德国总统高克在法兰克福这样告诉到场的1500名宾客，宾客中包括当年的德国外长根舍（Hans-Dietrich-Genscher）以及曾经民主德国的人权斗士。此外鉴于当下的难民问题，黑森州政府在庆祝德国统一25周年之际，还特别邀请了30名难民参加庆典。</p>
-<p>
-高克表示，难民融入社会是一个比德国统一更大的任务，需要跨越的沟壑远比拥有共同历史、文化背景的东西德要大。因此，这位联邦总统呼吁大家要耐心。"新老公民在一个他们都感觉属于自己的国家中共同承担责任，这需要时间。"高克同时强调，只有写入宪法的价值理念能是社会一体化的根基。他高声呼吁难民，从自己方面为融入社会做出努力。"我们的价值不是摆设……，我们在这里不会宽容他人的不宽容行为。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18759383/18758943" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18758943_404,00.jpg" alt="Tag der Deutschen Einheit Peter Feldmann Joachim Gauck Angela Merkel Ursula Bouffier Volker Bouffier "></a>
-
-</div> <p>
-<b>法兰克福的主要庆典</b></p>
-<p>
-总统高克和总理默克尔的这一天（10月3日）从法兰克福的保罗教堂开始。在那里，德国国家首脑们在该市的金书上签名留言--保罗教堂被看作是德国议会民主制度的摇篮。随后在法兰克福大教堂，开始普世的宗教礼拜仪式，揭开了庆祝活动序幕。在"爱将超越边界 "的口号下，1100人聚集在此，其中也包括默克尔、高克、黑森州州长以及其他政界和社会高层。</p>
-<p>
-黑森州州长布菲耶（Volker Bouffier）在主要庆典开始时说，"我们要通过庆祝活动搭建桥梁、超越边界"。根据传统，德国统一日的主要庆典由联邦参议院院长所在的联邦州首府承办，在今年是黑森州首府法兰克福。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18759383/18758744" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18758744_404,00.jpg" alt="Einheitsfeier / Frankfurt / Deutsche Einheit" title="周五晚法兰克福的庆祝活动"></a>
-<p>周五晚法兰克福的庆祝活动</p>
-</div> <p>
-早在周五，法兰克福就开始了"市民节"庆祝活动。截至周日，预计有超过百万人参加。人们可以参加300余场活动供，也可以逛逛美茵河畔联邦州的活动展台，体验德国16个联邦州的风情文化与特色美食。</p>
-<p>
-<b>首都柏林的庆祝活动</b></p>
-<p>
-在首都柏林，庆祝统一25周年活动于周六（10月3日）上午围绕着勃兰登堡门展开。一个大型舞台搭建在该柏林地标建筑旁，德国摇滚乐队Revolverheld和女歌手Lena登台献艺。周六晚，总理默克尔和联邦议院议长拉默特（Norbert Lammert ）将在德国国会大厦广场上发表讲话，此外还有国庆焰火秀。</p>
-<p>
-其他国家首脑也表达了祝贺，美国国务卿克里表示："如今统一的德国在民主、人权和发展经济方面的努力给全球各地的人们带来启发。</p>
-<p>
-<b>批评声音</b></p>
-<p>
-不过，针对统一也有批评的声音。联邦政府东部事务专员格莱克(Iris Gleicke)就表示，1990年两德统一后，德国东部地区的发展并非只有积极的一面。她说："成功和增长并非持续不断"，东部地区出现了"灾难性的大规模失业"和严重的判断失误。如今，东西德之间的生活水平均衡问题虽然沿着积极的轨道向前发展，但是："多年以来，东部追赶西部的脚步依旧十分缓慢。"</p>
-<p>
-也有数百名示威者毫无庆祝之意，他们周五在法兰克福举行了抗议游行。这些示威者提出的口号是"取消边界--超越德国"，这个口号针对的是这次统一庆典的官方主题"超越边界"。</p>
-<p>
-特别是鉴于计划中更为严格的难民法案 ，示威者批评道："你们庆祝的是：排斥、贫穷和隔离。"</p>
 
 </p>
 <p>
