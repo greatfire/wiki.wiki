@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gibj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前港首曾荫权被正式起诉</a>
 </h2>
@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiTo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众工程师：操纵软件是情势所迫</a>
 </h2>
