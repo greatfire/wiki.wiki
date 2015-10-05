@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151005_fooc_plice_in_ukraine" target="bbc-mirror">记者来鸿：俊男美女新警察肩负改革重任</a>
+</h2>
+<p>征召颜值极高的新警察，扭转老警察暴力、贪腐形象初见成效。但是老警察能善罢甘休吗？乌克兰百废待兴，改革任重道远。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_hongkong_politburo" target="bbc-mirror">“占中”过后首位　中共政治局委员孙春兰访问香港</a>
 </h2>
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>受到强烈台风“彩虹”外围螺旋云带影响，中国广东佛山市、广州市等地出现龙卷风，导致大规模停水停电，多人伤亡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_kyrgyzstan_election" target="bbc-mirror">吉尔吉斯斯坦议会选举　亲俄政党获胜</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_australia_sydney_shooting_mosque" target="bbc-mirror">悉尼警局枪击案：澳洲警方搜查清真寺</a>
 </h2>
 <p>15岁少年在澳大利亚悉尼市警局门外枪杀一名工作人员之前曾前往当地一座清真寺，清真寺强调与枪击行为无关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
-</h2>
-<p>台湾统计“十一”当天自由行中国游客1.6万人，创下单日新高。预计十一期间中国大陆整体赴台游客将上看9万人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
