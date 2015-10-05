@@ -45,7 +45,7 @@
 </h2>
 <p>中共政治局常委刘云山本月将访问平壤参加朝鲜执政党劳动党成立70周年纪念活动。专家认为刘云山此行是为了促进中朝两国两党关系正常化，也是为了劝说朝鲜弃核。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ai_weiwei_bug" target="bbc-mirror">艾未未在北京创作室中发现窃听装置</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_hk_officer_misconduct" target="bbc-mirror">新闻焦点：香港的公职人员行为失当罪</a>
 </h2>
