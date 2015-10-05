@@ -45,7 +45,7 @@
 </h2>
 <p>国际非政府组织无国界医生要求由国际机构对阿富汗昆都士医院遭遇空袭展开独立调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_syria_assad_middleeast" target="bbc-mirror">叙利亚总统阿萨德：中东面临“毁灭”危险</a>
 </h2>
