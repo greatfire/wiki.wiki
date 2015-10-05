@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
+</h2>
+<p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_profile_donald_tsang" target="bbc-mirror">新闻人物：香港前特首曾荫权</a>
+</h2>
+<p>香港前特首曾荫权，2015年10月5日被香港廉政公署起诉，成为香港历史上被刑事起诉的最高级别官员，更是第一位被起诉的特首。BBC中文网整理曾荫权48年来的政治历程。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151005_fooc_plice_in_ukraine" target="bbc-mirror">记者来鸿：俊男美女新警察肩负改革重任</a>
 </h2>
 <p>征召颜值极高的新警察，扭转老警察暴力、贪腐形象初见成效。但是老警察能善罢甘休吗？乌克兰百废待兴，改革任重道远。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_uk_cameron_drones_is" target="bbc-mirror">卡梅伦：英将购20架无人机打击伊斯兰国</a>
 </h2>
 <p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_china_bomb_liucheng_official" target="bbc-mirror">广西柳城爆炸案：警方辟谣网民不服</a>
-</h2>
-<p>柳州公安在官方微博上发布辟谣文章，为广西柳城爆炸案四个质疑“逐条解惑”，但仍有网民认为信息不够公开透明。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_hongkong_university_row" target="bbc-mirror">香港大学任命争议：梁智鸿冯敬恩表态不退职</a>
-</h2>
-<p>香港大学否决陈文敏副校长任命争议持续，受批评的校委会主席梁智鸿与学生会会长冯敬恩均表态不退出校委会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
