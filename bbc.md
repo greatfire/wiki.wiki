@@ -21,7 +21,7 @@
 </h2>
 <p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
 </h2>
