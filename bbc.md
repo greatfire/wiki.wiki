@@ -21,7 +21,7 @@
 </h2>
 <p>伊拉克宣布，首都戒备森严的“绿区”12年来首次向公众开放。总理阿巴迪说，这是他向伊拉克人承诺的改革举措的一部分。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_france_floods_toll" target="bbc-mirror">法国蔚蓝海岸暴雨洪灾至少16人丧生</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国宣布，政治局常委刘云山将率代表团前往朝鲜出席朝鲜劳动党成立70周年庆祝活动并对朝鲜进行正式友好访问。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
 </h2>
