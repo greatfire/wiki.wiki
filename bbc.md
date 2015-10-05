@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_hongkong_politburo" target="bbc-mirror">“占中”过后首位　中共政治局委员孙春兰访问香港</a>
+</h2>
+<p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
 </h2>
 <p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_taiwan_china_tourists" target="bbc-mirror">中国“十一假期”赴台湾旅游人数创新高</a>
 </h2>
 <p>台湾统计“十一”当天自由行中国游客1.6万人，创下单日新高。预计十一期间中国大陆整体赴台游客将上看9万人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_portugal_election_macau" target="bbc-mirror">澳门土生葡人参加葡萄牙大选引效忠争议</a>
-</h2>
-<p>葡萄牙举行国会选举，澳门立法会议员高天赐竞逐议席，引起对葡国和中国“双重效忠”的争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
