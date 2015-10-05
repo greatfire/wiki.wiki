@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
+</h2>
+<p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
 </h2>
 <p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国异见艺术家艾未未在他北京的创作室里发现多个暗藏的窃听装置。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tpp" target="bbc-mirror">12个国家达成跨太平洋伙伴关系协定</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_kyrgyzstan_election" target="bbc-mirror">吉尔吉斯斯坦议会选举　亲俄政党获胜</a>
 </h2>
 <p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
-</h2>
-<p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
