@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://hisbig.com/"
+                <!-- <td><a href="https://g.eeload.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
-    <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+<li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
+    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
+    <li><a href="https://g.eeload.com/">https://g.eeload.com/</a></li>
     </ul>
