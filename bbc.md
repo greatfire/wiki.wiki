@@ -21,7 +21,7 @@
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
