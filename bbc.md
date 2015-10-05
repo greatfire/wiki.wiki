@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
+</h2>
+<p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
 </h2>
 <p>受到强烈台风“彩虹”外围螺旋云带影响，中国广东佛山市、广州市等地出现龙卷风，导致大规模停水停电，多人伤亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_portugal_election_macau" target="bbc-mirror">澳门土生葡人参加葡萄牙大选引效忠争议</a>
 </h2>
 <p>葡萄牙举行国会选举，澳门立法会议员高天赐竞逐议席，引起对葡国和中国“双重效忠”的争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_hospital_attack" target="bbc-mirror">美国对阿富汗医院空袭展开“全面调查”</a>
-</h2>
-<p>美国总统奥巴马称已开始“全面调查”造成至少19人死亡的阿富汗昆都士医院空袭事件，联合国官员认为可能涉及“犯罪”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

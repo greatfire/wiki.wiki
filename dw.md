@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiTo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众工程师：操纵软件是情势所迫</a>
 </h2>
@@ -882,7 +882,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
