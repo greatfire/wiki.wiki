@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
 </h2>
