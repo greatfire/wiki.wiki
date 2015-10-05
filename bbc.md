@@ -21,7 +21,7 @@
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
 </h2>
