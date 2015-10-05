@@ -33,7 +33,7 @@
 </h2>
 <p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_korea_liu_yunshan" target="bbc-mirror">专家解读：中共政治局常委访问朝鲜用意何在</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港前特首曾荫权被廉政公署指控两项“公职人员行为失当”罪名。BBC中文网为您介绍这项控罪的背景资料。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>征召颜值极高的新警察，扭转老警察暴力、贪腐形象初见成效。但是老警察能善罢甘休吗？乌克兰百废待兴，改革任重道远。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_hongkong_politburo" target="bbc-mirror">“占中”过后首位　中共政治局委员孙春兰访问香港</a>
 </h2>
