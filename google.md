@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google52.com/scholar.html"
+                <!-- <td><a href="https://scholar.jiuminghu.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
