@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
     <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
     <li><a href="https://guge.in/">https://guge.in/</a></li>
-    <li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
     </ul>
