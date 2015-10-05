@@ -51,7 +51,7 @@
 </h2>
 <p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151005_uk_press" target="bbc-mirror">英媒：曾荫权被起诉·艾未未发现窃听器</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
 </h2>
 <p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
 </h2>
