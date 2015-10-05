@@ -27,13 +27,13 @@
 </h2>
 <p>法国东南部地区著名海滨度假胜地降下大暴雨引发洪灾，造成至少16人丧生，3人失踪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
 </h2>
 <p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台风彩虹周日(10月4日）下午在广东湛江市登陆，已知造成4人死亡，十几人失踪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_afghan_msf" target="bbc-mirror">无国界医生：已撤离阿富汗遭空袭医院</a>
 </h2>
