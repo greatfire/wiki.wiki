@@ -134,7 +134,7 @@ rechts
 "当企业和行业苦于负债的显著集中时，压力将会增加"，世界银行表示，特别是印尼、马来西亚、泰国和越南在面临该风险问题上令人担忧。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GieV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不是80万，而是150万！</a>
 </h2>
