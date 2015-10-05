@@ -69,7 +69,7 @@
 </h2>
 <p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
 </h2>
