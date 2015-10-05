@@ -21,13 +21,13 @@
 </h2>
 <p>美国奥巴马政府表示，最终裁定英国石油公司2010年原油泄漏事故罚款为208亿美元，使此次事件创下美国历史上因污染环境罚款的最高记录。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
 <p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_tw_china_hk_dissidents" target="bbc-mirror">港支联会吁马英九停止遣返大陆异议人士</a>
 </h2>
