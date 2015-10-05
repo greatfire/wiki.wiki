@@ -57,7 +57,7 @@
 </h2>
 <p>国际慈善组织无国界医生表示，其工作人员已经撤离阿富汗遭到空袭的医院，该组织声称，空袭是由国际联军实施的。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151004_malaysia_indonesia_haze" target="bbc-mirror">烟雾污染严重 马来西亚宣布停课两天</a>
 </h2>
