@@ -27,7 +27,7 @@
 </h2>
 <p>已经与外界失去联络50多天的少林寺方丈释永信举报人释延鲁声称自己在北京协查，並称释永信仍被当局调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>伊拉克宣布，首都戒备森严的“绿区”12年来首次向公众开放。总理阿巴迪说，这是他向伊拉克人承诺的改革举措的一部分。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_france_floods_toll" target="bbc-mirror">法国蔚蓝海岸暴雨洪灾至少16人丧生</a>
 </h2>
