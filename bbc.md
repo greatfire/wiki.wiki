@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
+</h2>
+<p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_korea_liu_yunshan" target="bbc-mirror">专家解读：中共政治局常委访问朝鲜用意何在</a>
 </h2>
 <p>中共政治局常委刘云山本月将访问平壤参加朝鲜执政党劳动党成立70周年纪念活动。专家认为刘云山此行是为了促进中朝两国两党关系正常化，也是为了劝说朝鲜弃核。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151005_uk_press" target="bbc-mirror">英媒：曾荫权被起诉·艾未未发现窃听器</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
 </h2>
 <p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
 <p>伊拉克宣布，首都戒备森严的“绿区”12年来首次向公众开放。总理阿巴迪说，这是他向伊拉克人承诺的改革举措的一部分。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_france_floods_toll" target="bbc-mirror">法国蔚蓝海岸暴雨洪灾至少16人丧生</a>
-</h2>
-<p>法国东南部地区著名海滨度假胜地降下大暴雨引发洪灾，造成至少16人丧生，3人失踪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
