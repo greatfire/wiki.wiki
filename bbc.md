@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
+</h2>
+<p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
+</h2>
+<p>北约要求俄罗斯停止空袭叙利亚反对派和平民，批评这样只会使无辜平民伤亡。土耳其指责俄军战机闯入领空，北约警告此举可能使冲突扩大。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>香港前特首曾荫权，2015年10月5日被香港廉政公署起诉，成为香港历史上被刑事起诉的最高级别官员，更是第一位被起诉的特首。BBC中文网整理曾荫权48年来的政治历程。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151005_fooc_plice_in_ukraine" target="bbc-mirror">记者来鸿：俊男美女新警察肩负改革重任</a>
-</h2>
-<p>征召颜值极高的新警察，扭转老警察暴力、贪腐形象初见成效。但是老警察能善罢甘休吗？乌克兰百废待兴，改革任重道远。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_hongkong_politburo" target="bbc-mirror">“占中”过后首位　中共政治局委员孙春兰访问香港</a>
-</h2>
-<p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
