@@ -21,7 +21,7 @@
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_tw_china_hk_dissidents" target="bbc-mirror">港支联会吁马英九停止遣返大陆异议人士</a>
 </h2>
