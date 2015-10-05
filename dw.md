@@ -632,7 +632,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美许诺调查昆都士事件 “无国界医生”撤离</a>
 </h2>
