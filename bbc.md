@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
+</h2>
+<p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
 </h2>
 <p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
+</h2>
+<p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
-</h2>
-<p>去年持续了79天的雨伞运动，是香港自1997年回归中国以来，最重要的民主抗争运动。一年下来，我们看到的香港政治局面有什么变化呢？</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_profile_donald_tsang" target="bbc-mirror">新闻人物：香港前特首曾荫权</a>
-</h2>
-<p>香港前特首曾荫权，2015年10月5日被香港廉政公署起诉，成为香港历史上被刑事起诉的最高级别官员，更是第一位被起诉的特首。BBC中文网整理曾荫权48年来的政治历程。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
