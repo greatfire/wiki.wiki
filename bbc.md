@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
+</h2>
+<p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
 </h2>
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
+</h2>
+<p>去年持续了79天的雨伞运动，是香港自1997年回归中国以来，最重要的民主抗争运动。一年下来，我们看到的香港政治局面有什么变化呢？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151004_malaysia_indonesia_haze" target="bbc-mirror">烟雾污染严重 马来西亚宣布停课两天</a>
 </h2>
 <p>马来西亚多个地区空气污染指数严重，当地教育部宣布，部分地区连续停课两天。原定周日举行的马拉松比赛被迫取消。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151004_nkorea" target="bbc-mirror">中朝关系微妙 刘云山将率团访朝引关注</a>
-</h2>
-<p>中国宣布，政治局常委刘云山将率代表团前往朝鲜出席朝鲜劳动党成立70周年庆祝活动并对朝鲜进行正式友好访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
-</h2>
-<p>在英国保守党召开年会之际，财政大臣奥斯本宣布，有工作的祖父母可以与自己的子女分享带薪产假来照顾孙子孙女。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
