@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
+</h2>
+<p>美国奥巴马政府表示，最终裁定英国石油公司2010年原油泄漏事故罚款为208亿美元，使此次事件创下美国历史上因污染环境罚款的最高记录。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
 <p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>世界银行说，到2015年年底，世界最贫困人口的总数将首次降到10%以下。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
 </h2>
 <p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_turkish_jet_russia" target="bbc-mirror">叙利亚危机：土耳其战机“拦截俄国战机”</a>
-</h2>
-<p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
