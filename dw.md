@@ -73,7 +73,7 @@
 同时，美国和欧洲也正在就达成跨大西洋贸易与投资伙伴协定（TTIP）进行谈判。该协定在欧盟备受争议。TTIP的谈判如果成功，将催生拥有8亿人口的自由贸易区。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Giw3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国拖垮世界？中印明友暗敌？</a>
 </h2>
