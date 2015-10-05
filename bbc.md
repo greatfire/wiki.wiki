@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
+</h2>
+<p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
 <p>伊拉克宣布，首都戒备森严的“绿区”12年来首次向公众开放。总理阿巴迪说，这是他向伊拉克人承诺的改革举措的一部分。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151003_israel_knife_attack" target="bbc-mirror">以色列家庭耶路撒冷遇袭两死两伤</a>
 </h2>
 <p>一个以色列家庭在耶路撒冷受到巴勒斯坦男子袭击，两死两伤；这是近日第二起以色列人受袭事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151003_uk_blatter" target="bbc-mirror">英国敦促国际足联主席布拉特辞职</a>
-</h2>
-<p>英国体育事务部长克劳奇10月3日说，布拉特辞职越早，国际足联展开广泛改革的时间就越早。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
