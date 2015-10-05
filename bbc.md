@@ -21,7 +21,7 @@
 </h2>
 <p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>香港支联会主席何俊仁致函总统马英九，希望台湾政府尊重国际惯例，以人道主义对待滞留台湾的五名大陆异议人士。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>土耳其外交部说，俄国战机周六（3日）侵犯土耳其领空后，土耳其紧急起飞F-16战机实施拦截。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/focus_on_china/2015/10/151005_cr_hk_occupy_one_year" target="bbc-mirror">点评中国：雨伞运动一周年看香港政局</a>
 </h2>
