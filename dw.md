@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gj4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟有求于土耳其 埃尔多安嘲笑之余提建议</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Giz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球最大自贸区登场：12国签署TPP协议</a>
 </h2>
@@ -157,7 +157,7 @@
 同时，美国和欧洲也正在就达成跨大西洋贸易与投资伙伴协定（TTIP）进行谈判。该协定在欧盟备受争议。TTIP的谈判如果成功，将催生拥有8亿人口的自由贸易区。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Giw3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国拖垮世界？中印明友暗敌？</a>
 </h2>
@@ -201,7 +201,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GirY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">客座评论：欧洲人应作出更多努力</a>
 </h2>
@@ -677,7 +677,7 @@ rechts
 该组织工作人员已撤离昆都士。急需医疗救护的患者将被安排到其它地方的医院。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GiLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">误炸致19人死亡 美军许诺调查真相</a>
 </h2>
@@ -720,7 +720,7 @@ rechts
 "无国界医生"发表了一些照片，显示诊所起火燃烧的场景，以及轰炸给建筑物造成的严重损毁。"炸弹落了进来，然后我们就听到了飞机盘旋的声音"，该组织阿富汗援助使命负责人纳加拉特南（Heman Nagarathnam）在一份声明中描述了当时的场景，"随后轰炸停了一小会儿，然后又有炸弹落下来。就这样不断重复。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Ghfv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">脸书在欧洲的好日子到头了？</a>
 </h2>
