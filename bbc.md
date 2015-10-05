@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
+</h2>
+<p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
 </h2>
 <p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中共政治局常委刘云山本月将访问平壤参加朝鲜执政党劳动党成立70周年纪念活动。专家认为刘云山此行是为了促进中朝两国两党关系正常化，也是为了劝说朝鲜弃核。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ai_weiwei_bug" target="bbc-mirror">艾未未在北京创作室中发现窃听装置</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_hk_officer_misconduct" target="bbc-mirror">新闻焦点：香港的公职人员行为失当罪</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_typhoon_tornado" target="bbc-mirror">强台风“彩虹”带来龙卷风造成广东伤亡</a>
 </h2>
 <p>受到强烈台风“彩虹”外围螺旋云带影响，中国广东佛山市、广州市等地出现龙卷风，导致大规模停水停电，多人伤亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_kyrgyzstan_election" target="bbc-mirror">吉尔吉斯斯坦议会选举　亲俄政党获胜</a>
-</h2>
-<p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
