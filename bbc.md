@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_korea_liu_yunshan" target="bbc-mirror">专家解读：中共政治局常委访问朝鲜用意何在</a>
+</h2>
+<p>中共政治局常委刘云山本月将访问平壤参加朝鲜执政党劳动党成立70周年纪念活动。专家认为刘云山此行是为了促进中朝两国两党关系正常化，也是为了劝说朝鲜弃核。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
 </h2>
 <p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中共统战部长孙春兰到访香港，是“占领中环”抗议发生以来首位到访的中共政治局委员。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_corruption_shaolin_abbot" target="bbc-mirror">释延鲁：少林寺方丈释永信仍在接受调查</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>香港廉政公署宣布起诉前行政长官曾荫权“公职人员行为失当罪”，是香港历来被起诉腐败罪行的最高级官员。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_iraq_green_zone" target="bbc-mirror">伊拉克巴格达戒备森严绿区向公众开放</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_merkel_vw_scandal" target="bbc-mirror">默克尔：大众丑闻不会破坏德国声誉</a>
 </h2>
 <p>德国总理默克尔说，大众尾气排放丑闻是“震撼性事件”，但不会给德国声誉带来长久的破坏。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_msf_inquiry" target="bbc-mirror">无国界医生要求调查阿富汗医院遭遇空袭</a>
-</h2>
-<p>国际非政府组织无国界医生要求由国际机构对阿富汗昆都士医院遭遇空袭展开独立调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
