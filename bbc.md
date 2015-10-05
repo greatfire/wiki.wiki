@@ -57,7 +57,7 @@
 </h2>
 <p>去年持续了79天的雨伞运动，是香港自1997年回归中国以来，最重要的民主抗争运动。一年下来，我们看到的香港政治局面有什么变化呢？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_profile_donald_tsang" target="bbc-mirror">新闻人物：香港前特首曾荫权</a>
 </h2>
