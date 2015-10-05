@@ -39,7 +39,7 @@
 </h2>
 <p>跨太平洋伙伴关系协定（TPP）12个谈判国在美国佐治亚州亚特兰大举行的部长会议上达成基本协议，同意进行自由贸易。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>总统阿坦巴耶夫领导的社会民主党赢得了27%选票成为议会第一大党，另外5个亲俄政党也赢得了议会席位。吉尔吉斯斯坦将组成一个亲俄的联合政府。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_hongkong_corruption_tsang" target="bbc-mirror">香港廉政公署起诉前特首曾荫权行为失当</a>
 </h2>
