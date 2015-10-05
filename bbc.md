@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
+</h2>
+<p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
 </h2>
 <p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>征召颜值极高的新警察，扭转老警察暴力、贪腐形象初见成效。但是老警察能善罢甘休吗？乌克兰百废待兴，改革任重道远。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_hongkong_politburo" target="bbc-mirror">“占中”过后首位　中共政治局委员孙春兰访问香港</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151004_grandparents" target="bbc-mirror">英保守党：祖父母照顾孙辈可享带薪产假</a>
 </h2>
 <p>在英国保守党召开年会之际，财政大臣奥斯本宣布，有工作的祖父母可以与自己的子女分享带薪产假来照顾孙子孙女。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151004_uk_cameron_drones_is" target="bbc-mirror">卡梅伦：英将购20架无人机打击伊斯兰国</a>
-</h2>
-<p>英国首相卡梅伦承诺将增强英军打击“伊斯兰国”的力度，其中包括将皇家空军无人机数量增加一倍。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
