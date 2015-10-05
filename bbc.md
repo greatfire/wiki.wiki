@@ -63,7 +63,7 @@
 </h2>
 <p>香港前特首曾荫权，2015年10月5日被香港廉政公署起诉，成为香港历史上被刑事起诉的最高级别官员，更是第一位被起诉的特首。BBC中文网整理曾荫权48年来的政治历程。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151005_fooc_plice_in_ukraine" target="bbc-mirror">记者来鸿：俊男美女新警察肩负改革重任</a>
 </h2>
