@@ -63,7 +63,7 @@
 </h2>
 <p>香港支联会主席何俊仁致函总统马英九，希望台湾政府尊重国际惯例，以人道主义对待滞留台湾的五名大陆异议人士。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
 </h2>
