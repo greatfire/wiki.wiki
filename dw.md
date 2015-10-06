@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GjZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反腐股灾经济缓 奔驰依然很好卖</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在中国经济发展趋缓、股市动荡的背景下，德国车商戴姆勒-奔驰逆流而上，在中国市场创下新的销售记录。该公司于本周二（10月6日）发布消息称，今年9月，戴姆勒在中国市场销售了38663辆汽车，比去年同期增长了53%，创下该公司在中国的月销售额记录。</p>
+<p>
+得益于向市场推出大量新车型，戴姆勒-奔驰今年8月在中国市场也创下了类似的增长率。同时，市场竞争者奥迪和宝马最近在中国市场的销量均有所下降。</p>
+<p>
+中国作为世界上最大的汽车销售市场，在经济放缓、政府大力反腐、股市巨幅震荡的情况下，需求量有所减少。市场中的德国车商近几个月来一直担心销量会大幅下降。大众汽车"尾气门"的曝光，更是让德国汽车制造业雪上加霜。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18764744/18230013" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18230013_401,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China" title="在许多中国消费者眼中，奔驰依然是德国豪车的代表"></a>
+<p>在许多中国消费者眼中，奔驰依然是德国豪车的代表</p>
+</div> <p>
+<b>危机？哪来的危机？</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A5%BF%E6%96%B9%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%95%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%90%E7%82%B9/a-18561201" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西方汽车厂商的中国拐点</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>对于西方汽车厂商而言，中国市场十多年来一直是流淌着蜜与奶的商业乐土。然而，现在他们却面临着幻灭，销售数据不再增长，甚至还出现了下滑趋势。 (05.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%94%E9%A9%B0%E8%AF%9A%E6%81%B3%E6%8E%A5%E5%A4%A9%E4%BB%B7%E7%BD%9A%E5%8D%95/a-18402659" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奔驰“诚恳”接天价罚单</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国监管机构周四（4月23日）宣布，豪华车制造商梅赛德斯-奔驰（Mercedes-Benz ）因在华实施价格垄断被处3.5亿元罚款。 (23.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%94%E9%A9%B0%E5%AE%9D%E9%A9%AC%E7%8B%99%E5%87%BB%E4%B8%AD%E5%9B%BD%E7%81%B0%E8%BD%A6%E4%BA%A4%E6%98%93/a-18360517" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奔驰宝马狙击中国“灰车”交易</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国市场找到“世纪金矿”，已经赚的盆满钵满的德国车商看来并不满足。宝马、奔驰如今将目光瞄向了自贸区内的“灰色”汽车交易。 (04.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%88%B4%E5%A7%86%E5%8B%92%E5%AE%A3%E5%B8%83%E5%9C%A8%E5%8D%8E%E9%9B%84%E5%BF%83%E5%8B%83%E5%8B%83%E7%9B%AE%E6%A0%87/a-18246989" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">戴姆勒宣布在华雄心勃勃目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>著名德国汽车生产商梅赛德斯—奔驰的母公司戴姆勒对其在华竞争对手发动攻势。以在当地生产的车型及增加经营点，戴姆勒决意在中国赢得更多顾客。与此同时，戴姆勒之于中国的依赖性也迅速增加。
+(10.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>但从目前的情况看来，德国老牌豪华车商奔驰所受影响还非常有限。公司最新公布的数据显示，今年9月，奔驰在全球市场出售了总共188444辆汽车，增长幅度为16%。在今年的9个月内，奔驰已经销售了包括从A系小型车到迈巴赫超豪华车在内的137.6万辆汽车。</p>
+<p>
+奔驰表示，除了小型车以外，该公司最近推出的一系列包括GLC、GLE在内的SUV新车型也很受市场欢迎。今年九月，该公司的SUV及越野车型销售量为5万辆，比去年同期增长33%。增长速度最慢的是奔驰家乡的德国市场，这里今年1月至9月的销售量与去年同期相比只增加了5%。</p>
+<p>
+今年8月，中国汽车市场已经连续三个月呈现萎缩。但德新社报道称，由于奔驰晚于其它竞争者进入中国市场，所以目前该公司正处于一种特殊的上升时期。戴姆勒公司首席执行官迪特暡坛海―ieter Zetsche）在刚刚结束的法兰克福国际车展上表示，他对公司明年在中国市场的表现持乐观态度。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GjXS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“让太阳升起的习近平”</a>
 </h2>
 <p>
@@ -823,37 +894,6 @@ rechts
 <p>《图片报》报道说，德国当局还看到了获得承认的难民申请人的家属将随后跟进这一问题。该报援引官方的秘密预估报告报道说，根据中东地区国家的家庭结构，每一个在德国获得庇护权的难民可能平均会带来4至8名家属。</p>
 <p>
 现届德国内政部长会议主席、梅克伦堡-前波莫瑞内政部长洛伦茨（Lorenz Caffier/基民盟籍）上周末也表示，他预期年内会有120万至150万难民进入德国。联邦内政部长德迈齐埃（Thomas de Maizière/基民盟籍）新近承认，目前难以提供准确数字。他指出，存在着大量不确定性，例如，"很大部分"难民避开登记，或是尽管登记，当事人却转移到了其它地方。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gic7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：德国愿成为印度发展经济的合作伙伴</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）抵达印度首都新德里的默克尔受到了印度方面的军礼欢迎。印度总统慕克吉（Pranab Mukherjee）以及印度总理莫迪在印度总统府接待了这位德国总理。</p>
-<p>
-德印之间将举行"政府间磋商会议"。默克尔表示，德国希望帮助印度发展经济。她还表示，印度总理莫迪提出了一个"雄心勃勃"的计划。她说："德国希望成为一个好的、重要的伙伴。"两国政府希望在农业、经济、发展策略、安全、国防和金融等方面共同合作。两国也会共同为诸如今年12月份巴黎气候大会这样的国际性的会议做准备。</p>
-<p>
-印度方面鸣放21响礼炮欢迎默克尔到访。两国领导人将举行第三次"政府间磋商会议"。两国的外交官员均透露，双方会晤的主要议题包括促进贸易和投资，恢复停滞不前的欧盟与印度之间的
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%B0%E5%89%8D%E7%9E%BB-%E5%AE%A1%E8%A7%86%E8%BF%87%E5%8E%BB-%E8%A7%84%E5%88%92%E6%9C%AA%E6%9D%A5/a-18759296">自贸协定谈判</a>
-。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18761083/18761023" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18761023_404,00.jpg" alt="Indien Angela Merkel und Narendra Modi in Neu-Delhi" title="默克尔与莫迪（摄于2015年10月5日）"></a>
-<p>默克尔与莫迪（摄于2015年10月5日）</p>
-</div>
-<p>法新社指出，德国已是印度在欧洲最重要的贸易伙伴。双方领导人都表示将继续促双向贸易关系。</p>
-<p>
-不过德国外长施泰因迈尔（Frank-Walter Steinmeier）表示，德国企业担忧进入印度市场会遇到"手续过于繁琐、基础设施问题、腐败、缺乏熟练劳动力和税务纠纷。"等问题。接受《印度斯坦时报》(Hindustan Times)采访时他说，德国公司在印度需要可靠的法律和行政框架。</p>
-<p>
-除了外交部长之外，此次随同默克尔访问印度的还包括德国农业部、科技部，经济合作及发展部的部长。</p>
-<p>
-本周二，默克尔与莫迪将与商业领袖们举行会晤。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
