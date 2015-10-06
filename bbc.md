@@ -21,7 +21,7 @@
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
 </h2>
