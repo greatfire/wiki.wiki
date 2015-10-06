@@ -33,7 +33,7 @@
 </h2>
 <p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_fifa_soccer_fan_fine" target="bbc-mirror">国际足联因嘘国歌事件处罚香港足总</a>
 </h2>
