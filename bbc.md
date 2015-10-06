@@ -39,7 +39,7 @@
 </h2>
 <p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
 </h2>
