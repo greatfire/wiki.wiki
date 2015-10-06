@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_china_reax" target="bbc-mirror">中国回应TPP谈判结束：亚太重要自贸协议之一</a>
+</h2>
+<p>中国商务部周二称，对符合世界贸易组织规则、有助促进亚太经济一体化的制度建设持开放态度，希望TPP与本地区其他自由贸易安排相互促进，共同为亚太的贸易投资和经济发展作出贡献。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_nobel_medicine_tu-youyou" target="bbc-mirror">屠呦呦：青蒿素是传统中医药给世界的礼物</a>
+</h2>
+<p>中国中医科学院药学家屠呦呦在获得2015年诺贝尔生理学暨医学奖后表示，青蒿素是“传统中医药给世界的礼物”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>北约要求俄罗斯停止空袭叙利亚反对派和平民，批评这样只会使无辜平民伤亡。土耳其指责俄军战机闯入领空，北约警告此举可能使冲突扩大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151005_chinese_tu_youyou_nobel_prize_medicine" target="bbc-mirror">新闻人物：中国首位诺贝尔医学奖获得者屠呦呦</a>
 </h2>
 <p>今年84岁的中国著名女药学家屠呦呦成为2015年诺贝尔医学奖的得主之一，她也是有史以来获得诺贝尔医学奖的第12位女性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_hk_officer_misconduct" target="bbc-mirror">新闻焦点：香港的公职人员行为失当罪</a>
-</h2>
-<p>香港前特首曾荫权被廉政公署指控两项“公职人员行为失当”罪名。BBC中文网为您介绍这项控罪的背景资料。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
-</h2>
-<p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
