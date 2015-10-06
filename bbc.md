@@ -99,7 +99,7 @@
 </h2>
 <p>英格兰从星期一（10月5日）开始实施新的法律，规定所有超市和大型商店对每个一次性购物塑料袋收取5便士的费用。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
 </h2>
