@@ -21,7 +21,7 @@
 </h2>
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
 </h2>
