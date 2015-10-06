@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM  //@王祖哲:我看了。。//@李永强CN: @王祖哲</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3894883686901121" target="freeweibo-mirror">//@彭城金氏--1022: //@调侃几句儿: 太有才了 …</a>
 </h2>
@@ -90,7 +90,7 @@
 </h2>
 <p>//@杨月琴YQ: 谁编的，太有才了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3894878121272761" target="freeweibo-mirror">领导领导你真坏，背着老婆谈恋爱；三妻四妾旧时代，如今不敢胡乱…</a>
 </h2>
