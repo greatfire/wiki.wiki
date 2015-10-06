@@ -33,7 +33,7 @@
 </h2>
 <p>香港“占中”一周年之际，中国大陆学者认为，“占中”本身是对抗性思维的集中爆发，也是一种 “街头运动”。但引起社会深层次的问题并未结束。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_china_reax" target="bbc-mirror">中国回应TPP谈判结束：亚太重要自贸协议之一</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
