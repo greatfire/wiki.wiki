@@ -51,7 +51,7 @@
 </h2>
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>美国奥巴马政府表示，最终裁定英国石油公司2010年原油泄漏事故罚款为208亿美元，使此次事件创下美国历史上因污染环境罚款的最高记录。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
