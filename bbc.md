@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
+</h2>
+<p>《跨太平洋伙伴关系协定》（TPP）部长级谈判10月5日在美国亚特兰大结束。那么，什么是TPP？ 它有多重要？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
 </h2>
 <p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
-</h2>
-<p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
