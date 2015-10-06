@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动朝野</a>
+</h2>
+<p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_taiwan_tsai-ing-wen_japan_visit" target="bbc-mirror">台湾民进党主席蔡英文访日活动受瞩</a>
 </h2>
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
@@ -51,13 +57,13 @@
 </h2>
 <p>中国中医科学院药学家屠呦呦在获得2015年诺贝尔生理学暨医学奖后表示，青蒿素是“传统中医药给世界的礼物”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ai_weiwei_bug" target="bbc-mirror">艾未未在北京创作室中发现窃听装置</a>
 </h2>
 <p>中国异见艺术家艾未未在他北京的创作室里发现多个暗藏的窃听装置。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tpp" target="bbc-mirror">12个国家达成跨太平洋伙伴关系协定</a>
-</h2>
-<p>跨太平洋伙伴关系协定（TPP）12个谈判国在美国佐治亚州亚特兰大举行的部长会议上达成基本协议，同意进行自由贸易。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
