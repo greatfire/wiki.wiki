@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_neilpeng_trail" target="bbc-mirror">台湾作家网上言论被控诽谤案二审被判赔百万</a>
+</h2>
+<p>针对台湾作家冯光远批评总统府资政金溥聪和总统马英九的言论被控诽谤而挨告的案件，台湾高等法院二审裁决，判冯光远赔偿金溥聪100万元新台币，并在四大报头版登报道歉一天。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
 </h2>
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
@@ -63,13 +69,13 @@
 </h2>
 <p>中国中医科学院药学家屠呦呦在获得2015年诺贝尔生理学暨医学奖后表示，青蒿素是“传统中医药给世界的礼物”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
 </h2>
 <p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_korea_liu_yunshan" target="bbc-mirror">专家解读：中共政治局常委访问朝鲜用意何在</a>
-</h2>
-<p>中共政治局常委刘云山本月将访问平壤参加朝鲜执政党劳动党成立70周年纪念活动。专家认为刘云山此行是为了促进中朝两国两党关系正常化，也是为了劝说朝鲜弃核。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
