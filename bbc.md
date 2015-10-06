@@ -21,7 +21,7 @@
 </h2>
 <p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获得诺贝尔物理学奖</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港“占中”一周年之际，中国大陆学者认为，“占中”本身是对抗性思维的集中爆发，也是一种 “街头运动”。但引起社会深层次的问题并未结束。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_china_reax" target="bbc-mirror">中国回应TPP谈判结束：亚太重要自贸协议之一</a>
 </h2>
