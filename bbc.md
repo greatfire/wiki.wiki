@@ -21,7 +21,7 @@
 </h2>
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
