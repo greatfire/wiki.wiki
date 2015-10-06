@@ -86,7 +86,7 @@
 今年8月，中国汽车市场已经连续三个月呈现萎缩。但德新社报道称，由于奔驰晚于其它竞争者进入中国市场，所以目前该公司正处于一种特殊的上升时期。戴姆勒公司首席执行官迪特暡坛海―ieter Zetsche）在刚刚结束的法兰克福国际车展上表示，他对公司明年在中国市场的表现持乐观态度。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjXS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“让太阳升起的习近平”</a>
 </h2>
