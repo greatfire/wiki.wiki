@@ -21,7 +21,7 @@
 </h2>
 <p>中国商务部周二称，对符合世界贸易组织规则、有助促进亚太经济一体化的制度建设持开放态度，希望TPP与本地区其他自由贸易安排相互促进，共同为亚太的贸易投资和经济发展作出贡献。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_nobel_medicine_tu-youyou" target="bbc-mirror">屠呦呦：青蒿素是传统中医药给世界的礼物</a>
 </h2>
