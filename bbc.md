@@ -51,7 +51,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英国人向中国人学习，多多努力工作、而不是享受福利。他的言论一石激起千层浪。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
 </h2>
