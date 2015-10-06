@@ -65,7 +65,7 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港大近两千师生游行 要求学术自由</a>
 </h2>
@@ -305,7 +305,7 @@ TPP的谈判从2008年开始。最新一轮在亚特兰大举行的谈判原定�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gj4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟有求于土耳其 埃尔多安嘲笑之余提条件</a>
 </h2>
