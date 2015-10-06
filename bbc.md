@@ -81,7 +81,7 @@
 </h2>
 <p>澳大利亚近年的中国游客人数大幅上升，是什么吸引这些豪客呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>村里的人梦想着闯欧洲、发大财。但是，偷渡路险水深、冤魂难以计数。记者前往开罗北部小村，听失踪少年的父母怎么说……</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_russia_turkey_nato" target="bbc-mirror">北约：俄罗斯侵犯土耳其领空“不像意外”</a>
 </h2>
