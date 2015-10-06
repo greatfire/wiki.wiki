@@ -39,7 +39,7 @@
 </h2>
 <p>香港“占中”一周年之际，中国大陆学者认为，“占中”本身是对抗性思维的集中爆发，也是一种 “街头运动”。但引起社会深层次的问题并未结束。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_china_reax" target="bbc-mirror">中国回应TPP谈判结束：亚太重要自贸协议之一</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
