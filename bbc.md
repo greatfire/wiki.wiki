@@ -23,17 +23,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_england_shopping_bags4" target="bbc-mirror">视频：英格兰超市停止提供免费购物袋</a>
+</h2>
+<p>英格兰从星期一（10月5日）开始实施新的法律，规定所有超市和大型商店对每个一次性购物塑料袋收取5便士的费用。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
 </h2>
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动朝野</a>
 </h2>
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_taiwan_tsai-ing-wen_japan_visit" target="bbc-mirror">台湾民进党主席蔡英文访日活动受瞩</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
 </h2>
 <p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
-</h2>
-<p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
