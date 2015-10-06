@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
+</h2>
+<p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
 </h2>
 <p>在曾经发生核泄漏的切尔诺贝利核电站附近划出的隔离区已经成为很多野生动物的栖息地。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>英格兰从星期一（10月5日）开始实施新的法律，规定所有超市和大型商店对每个一次性购物塑料袋收取5便士的费用。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
-</h2>
-<p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
