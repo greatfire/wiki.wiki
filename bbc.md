@@ -75,7 +75,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英国人向中国人学习，多多努力工作、而不是享受福利。他的言论一石激起千层浪。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
 </h2>
