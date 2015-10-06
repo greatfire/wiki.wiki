@@ -21,7 +21,13 @@
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151006_fooc_egyptian_village" target="bbc-mirror">记者来鸿：“偷渡村” 魂系意大利</a>
+</h2>
+<p>村里的人梦想着闯欧洲、发大财。但是，偷渡路险水深、冤魂难以计数。记者前往开罗北部小村，听失踪少年的父母怎么说……</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_russia_turkey_nato" target="bbc-mirror">北约：俄罗斯侵犯土耳其领空“不像意外”</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_fifa_soccer_fan_fine" target="bbc-mirror">国际足联因嘘国歌事件处罚香港足总</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
 <p>北约要求俄罗斯停止空袭叙利亚反对派和平民，批评这样只会使无辜平民伤亡。土耳其指责俄军战机闯入领空，北约警告此举可能使冲突扩大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
-</h2>
-<p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
