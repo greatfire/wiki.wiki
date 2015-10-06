@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
+</h2>
+<p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_university_protest" target="bbc-mirror">港大委任副校长争议 教授发动静默游行</a>
 </h2>
 <p>香港大学委任副校长一事近期引发争议，校内多名教授发起在校内静默游行，约有2000人参加，抗议学术自主“受到威胁”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_un_corruption_china" target="bbc-mirror">美反腐起诉澳门商人吴立胜和前联大主席</a>
+</h2>
+<p>美国以违反税法和行受贿等罪名起诉一前任联合国大会主席和澳门全国政协委员吴立胜等多人。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>《跨太平洋伙伴关系协定》（TPP）部长级谈判10月5日在美国亚特兰大结束。那么，什么是TPP？ 它有多重要？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151006_fooc_egyptian_village" target="bbc-mirror">记者来鸿：“偷渡村” 魂系意大利</a>
 </h2>
 <p>村里的人梦想着闯欧洲、发大财。但是，偷渡路险水深、冤魂难以计数。记者前往开罗北部小村，听失踪少年的父母怎么说……</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_russia_turkey_nato" target="bbc-mirror">北约：俄罗斯侵犯土耳其领空“不像意外”</a>
-</h2>
-<p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
-</h2>
-<p>香港土地珍贵，能找到一处安身之所，并不容易。港人在生要为口奔驰，为了改善生活环境，炒股炒楼，细屋搬大屋，劳心劳力。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
