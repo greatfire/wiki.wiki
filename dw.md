@@ -73,7 +73,7 @@ SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是�
 作为世界第二大经济体的中国，也希望能够加速人民币的国际化进程。法新社援引分析人士预测称，有朝一日，人民币将挑战美元这一全球最重要的储备货币。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gjbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前联大主席被指收受中国地产大亨贿赂</a>
 </h2>
@@ -218,7 +218,7 @@ rechts
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjXj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">虽陷“柴油门”　德国大众暂不裁员</a>
 </h2>
@@ -388,7 +388,7 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjID?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党要“换柱” “小辣椒”不答应</a>
 </h2>
@@ -441,7 +441,7 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjDT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军高官：海域自由不能横加限制</a>
 </h2>
@@ -453,7 +453,7 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 <p>
 斯威夫特今年7月曾乘坐巡逻机，参加了在南中国海上空进行的一次为时七小时的空中巡视。他当月在马尼拉表示，美国不承认任何任何国家在南中国海海域的领土要求，这种立场不会改变。</p></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjE7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">右翼Pegida声势壮大 一名难民火中遇难</a>
 </h2>
