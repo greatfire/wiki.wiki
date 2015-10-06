@@ -69,7 +69,7 @@
 </h2>
 <p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tu_nobel_prize_chinese_medicine" target="bbc-mirror">屠呦呦获奖 诺贝尔奖如何对待中医药？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国异见艺术家艾未未在他北京的创作室里发现多个暗藏的窃听装置。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tpp" target="bbc-mirror">12个国家达成跨太平洋伙伴关系协定</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151005_uk_press" target="bbc-mirror">英媒：曾荫权被起诉·艾未未发现窃听器</a>
 </h2>
