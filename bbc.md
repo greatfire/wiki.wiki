@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
+</h2>
+<p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_xi_uk_visit_protocol" target="bbc-mirror">习近平访英：礼宾安排繁琐细节忙上加忙</a>
 </h2>
 <p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>香港“雨伞运动”踏入一週年，政治低气压、无力感笼罩公民社会。不过，对一些人来说，“雨伞运动”不是失败的经验，反而是一个令他们重新认识香港的机会。他们纷纷组织起来，成立团体继续关注社会，延续他们眼中的“雨伞精神”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_england_shopping_bags4" target="bbc-mirror">视频：英格兰超市停止提供免费购物袋</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
-</h2>
-<p>香港“占中”一周年之际，中国大陆学者认为，“占中”本身是对抗性思维的集中爆发，也是一种 “街头运动”。但引起社会深层次的问题并未结束。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
