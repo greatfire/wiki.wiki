@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
+</h2>
+<p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获得诺贝尔物理学奖</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
@@ -57,13 +63,13 @@
 </h2>
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动朝野</a>
 </h2>
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_taiwan_tsai-ing-wen_japan_visit" target="bbc-mirror">台湾民进党主席蔡英文访日活动受瞩</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
 </h2>
 <p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
-</h2>
-<p>北约要求俄罗斯停止空袭叙利亚反对派和平民，批评这样只会使无辜平民伤亡。土耳其指责俄军战机闯入领空，北约警告此举可能使冲突扩大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
