@@ -45,7 +45,7 @@
 </h2>
 <p>美国以违反税法和行受贿等罪名起诉一前任联合国大会主席和澳门全国政协委员吴立胜等多人。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
 </h2>
 <p>在曾经发生核泄漏的切尔诺贝利核电站附近划出的隔离区已经成为很多野生动物的栖息地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_jeremy_hunt_learn_chinese_tax_credits" target="bbc-mirror">英国卫生大臣呼吁“向中国人学习”后……</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>1969年，当时年届39岁的屠呦呦被中国领导人毛泽东赋予一项重要的使命，找到治疗疟疾的药方。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics_2015" target="bbc-mirror">新闻人物：2015年诺贝尔物理学奖两名获奖者</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。BBC中文网为您介绍这两位获奖者背景。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_pic_robbbb_china" target="bbc-mirror">图辑：拆迁、废墟、艺术</a>
 </h2>
