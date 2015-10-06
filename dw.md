@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjDT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军高官：海域自由不能横加限制</a>
 </h2>
@@ -48,7 +48,7 @@
 <p>
 斯威夫特今年7月曾乘坐巡逻机，参加了在南中国海上空进行的一次为时七小时的空中巡视。他当月在马尼拉表示，美国不承认任何任何国家在南中国海海域的领土要求，这种立场不会改变。</p></p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjE7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">右翼Pegida声势壮大 一名难民火中遇难</a>
 </h2>
@@ -100,7 +100,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjCT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民批TPP意在抗衡中国</a>
 </h2>
