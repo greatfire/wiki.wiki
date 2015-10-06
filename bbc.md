@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获诺贝尔物理学奖</a>
+</h2>
+<p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获得诺贝尔物理学奖</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
@@ -40,6 +46,12 @@
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
+</h2>
+<p>香港土地珍贵，能找到一处安身之所，并不容易。港人在生要为口奔驰，为了改善生活环境，炒股炒楼，细屋搬大屋，劳心劳力。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_neilpeng_trail" target="bbc-mirror">台湾作家网上言论被控诽谤案二审被判赔百万</a>
 </h2>
@@ -105,13 +117,13 @@
 </h2>
 <p>中国中医科学院药学家屠呦呦在获得2015年诺贝尔生理学暨医学奖后表示，青蒿素是“传统中医药给世界的礼物”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
 <p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
-</h2>
-<p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
-</h2>
-<p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

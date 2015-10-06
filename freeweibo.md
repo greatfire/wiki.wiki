@@ -42,7 +42,7 @@
 </h2>
 <p>//@创造性的: //@泪洒博坛://@阳光赶走黑暗://@泪洒博坛: //@沈向东大连://@杨宁远v:转发微博<br><br>RE: 中共官员的财产一旦公开，官员们就得原形毕露。中国就成为人类有史以来，世界上第一个“罪犯领导良民”的特色国家！【结语】中国特色就是一帮“罪犯领导良民，良民服从罪犯”的国家！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3894904767815579" target="freeweibo-mirror">SPAM 中国也可以发起另一个TPP[doge]</a>
 </h2>
@@ -110,6 +110,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3894732088742546" target="freeweibo-mirror">去年莫言获得诺贝尔文学奖，舆论和民间纷纷跟风吹捧。今年屠呦呦…</a>
+</h2>
+<p>去年莫言获得诺贝尔文学奖，舆论和民间纷纷跟风吹捧。今年屠呦呦获得医学奖，势必会火一段时间。可是别忘了，我们的和平奖获得者还在狱中！<br><img src="http://ww4.sinaimg.cn/large/005Qz0hYgw1ewqowvgh48j30b40dk0tc.jpg"></p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3894728527687287" target="freeweibo-mirror">艾未未说：他在家里发现窃听器了。扯淡呢吧，丫有什么好窃听的？…</a>
 </h2>
 <p>艾未未说：他在家里发现窃听器了。扯淡呢吧，丫有什么好窃听的？还有照片呢，专家看看这是窃听器吗？http://t.cn/RyYcEBV</p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3894718804895474" target="freeweibo-mirror">邪教共党！//@广州区伯:只许州官杀人放火，不准百姓宰鸡点灯…</a>
 </h2>
 <p>邪教共党！//@广州区伯:只许州官杀人放火，不准百姓宰鸡点灯。特色！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3894718729323148" target="freeweibo-mirror">世界在权贵眼中算个屌！</a>
-</h2>
-<p>世界在权贵眼中算个屌！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
