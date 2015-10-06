@@ -45,7 +45,7 @@
 </h2>
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
 </h2>
