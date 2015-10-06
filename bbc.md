@@ -75,7 +75,7 @@
 </h2>
 <p>在获奖名单揭晓后的诺贝尔奖新闻发布会上，屠呦呦和她的中医药研究背景成为记者们关注的焦点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_korea_liu_yunshan" target="bbc-mirror">专家解读：中共政治局常委访问朝鲜用意何在</a>
 </h2>
