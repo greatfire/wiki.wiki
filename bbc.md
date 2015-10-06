@@ -87,7 +87,7 @@
 </h2>
 <p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_xi_uk_visit_protocol" target="bbc-mirror">习近平访英：礼宾安排繁琐细节忙上加忙</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获诺贝尔物理学奖</a>
 </h2>
