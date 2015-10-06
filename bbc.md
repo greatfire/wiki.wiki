@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_university_protest" target="bbc-mirror">港大委任副校长争议 教授发动静默游行</a>
+</h2>
+<p>香港大学委任副校长一事近期引发争议，校内多名教授发起在校内静默游行，约有2000人参加，抗议学术自主“受到威胁”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
 <p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>香港土地珍贵，能找到一处安身之所，并不容易。港人在生要为口奔驰，为了改善生活环境，炒股炒楼，细屋搬大屋，劳心劳力。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_neilpeng_trail" target="bbc-mirror">台湾作家网上言论被控诽谤案二审被判赔百万</a>
-</h2>
-<p>针对台湾作家冯光远批评总统府资政金溥聪和总统马英九的言论被控诽谤而挨告的案件，台湾高等法院二审裁决，判冯光远赔偿金溥聪100万元新台币，并在四大报头版登报道歉一天。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
