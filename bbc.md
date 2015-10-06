@@ -21,13 +21,13 @@
 </h2>
 <p>香港大学委任副校长一事近期引发争议，校内多名教授发起在校内静默游行，约有2000人参加，抗议学术自主“受到威胁”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
 <p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_flipping_neutrino" target="bbc-mirror">中微子研究历来多受到诺贝尔奖青睐</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
 </h2>
