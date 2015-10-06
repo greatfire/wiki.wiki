@@ -17,6 +17,26 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GjXj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">虽陷“柴油门”　德国大众暂不裁员</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)大约有2万名员工出席了这次特别大会。监事会成员、经营委员会主席奥斯特洛(Bernd Osterloh)表示，丑闻事件暂时对工作岗位没有影响，"不论是正式员工还是劳务合约工。"奥斯特洛还强调，大众集团将尽全力保证工作岗位。目前，大众集团在全球共有60万员工。不过，奥斯特洛在员工大会上宣布，受丑闻影响，员工的奖金可能会下调。</p>
+<p>
+自从两周前，大众集团承认在柴油车尾气排放数据上造假之后，公司股价一路下滑。全球共有1100万辆大众柴油汽车安装了作弊软件，其中800万辆在欧盟境内销售。大众集团在今后很可能在全球多个国家遭遇集体诉讼。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18764655/18763708" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18763708_404,00.jpg" alt="Volkswagen Bernd Osterloh Betriebsratsvorsitzender " title="大众监事会成员奥斯特洛：暂不裁员"></a>
+<p>大众监事会成员奥斯特洛：暂不裁员</p>
+</div> <p>
+在奥斯特洛之后，新上任的大众总裁穆勒(Matthias Müller)也发表了讲话，强调公司将加大节约力度。他说，尾气数据造假丑闻对业务的影响程度尚难估计，因此企业必须尽快作出反应。"我们将重新审视所有计划中的投资项目。一切非必要的投资项目都将被削减或延后。"穆勒说，这将是一个痛苦的过程，但是"大众集团不会因此丢失其业内领先地位。"</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GjX2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔印度行：“雄狮”效仿“中国龙”？</a>
 </h2>
 <p>
@@ -55,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjMg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“TPP对中国贸易冲击有限”</a>
 </h2>
@@ -802,93 +822,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GiTo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众工程师：操纵软件是情势所迫</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在有关大众尾气丑闻的内部调查中，显然已经有第一批人承认了操纵程序的存在。不过，目前仍然不能确定的是，究竟是谁下令进行数据操纵。</p>
-<p>
-据《周日图片报》（Bild am Sonntag）的报道，大众汽车公司有多名工程师在接受询问时表示，在2008年参与安装了尾气数据操纵软件。在这个时期，大众2005年研发的EA189型号柴油发动机正在等待批量生产上市。</p>
-<p>
-根据这篇报道，在当时的情形下，如果既要达到尾气排放标准，又要不超出发动机的成本预算的话，没有别的选择。因此，当时公司做出决定，使用数据操纵软件。接受讯问的工作人员还指出，如果不这样做，这个对于整个集团来说都至关重要的发动机项目就要中止。这款安装了操纵软件的柴油机安装在大众公司在全球销售的柴油汽车里，其中仅仅在德国这就涉及到280万辆车。</p>
-<p>
-<b>是谁下的令？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18760568/16521463" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16521463_404,00.jpg" alt="Detroit Auto Show VW" title="哈肯贝格在2013年的底特律汽车展上"></a>
-<p>哈肯贝格在2013年的底特律汽车展上</p>
-</div>
-<p>《周日图片报》表示目前仍无法澄清，究竟是谁下指令要求工作人员安装这款软件。在询问过程中，有多名工程师对当时的研发总监哈肯贝格（Ulrich Hackenberg）提出了指责，并指出他至少是对欺诈事件知情的。然而，至于指令是否来自于这位已经停职的主管，存在相互矛盾的说法。哈肯贝格从2013年开始执掌奥迪的研发工作，同时也是公司董事会成员。一周前，他被暂停职务。到目前为止，他本人还没有对媒体就其在大众丑闻中所扮演的角色发表过任何评论。</p>
-<p>
-在前总裁文德恩辞职后，即将于11月接任大众集团监事会主席的珀奇（Hans Dieter Pötsch），认为公司目前显然处在一个非常危险的境地。据《周日世界报》（Welt am Sonntag）报道，珀奇在沃尔夫斯堡总部举行的一次内部会议上表示，公司目前面临着一场"威胁生存的危机"。与此同时，他还表示，如果大家齐心合力的话，目前的问题是可以解决的。根据该报的报道，该集团原本计划到2018年投入的一笔1000亿欧元的投资预算目前面临重新的考量。不过对此大众公司方面拒绝予以评论。</p>
-<p>
-<b>"德国的经济区位优势不会动摇"</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E6%AE%83%E5%8F%8A%E5%91%98%E5%B7%A5/a-18752027" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”殃及员工</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众汽车尾气排放作假丑闻的影响已经波及至员工。在德国一些地区，大众放缓生产速度、停止招聘新员工。在掌握着大众利润和未来命运的中国市场，员工们也开始担心人事变动和年终奖的缩水。 (30.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A3%80%E6%96%B9%E5%B0%86%E5%AF%B9%E5%A4%A7%E4%BC%97%E5%89%8D%E6%80%BB%E8%A3%81%E5%B1%95%E5%BC%80%E8%B0%83%E6%9F%A5/a-18745857" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">检方将对大众前总裁展开调查</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据德新社的报道，不伦瑞克市检察院本周一表示将会对大众前总裁文德恩启动调查。德新社援引知情人士表示，文德恩宣布辞职后，有大众高官遭到停职。
-(28.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E4%BE%9B%E5%BA%94%E5%95%86%E6%97%A9%E5%B7%B2%E6%8F%90%E9%86%92%E8%BF%9D%E6%B3%95/a-18744284" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众“尾气门”：供应商早已提醒违法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众多年前已经被供应商及内部技术人员警告使用软件操纵尾气值违法。德国政府对大众做出严厉批评，但仍对引入新欧盟尾气测试模式踩下刹车。 (27.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%E5%B0%9A%E6%9C%AA%E6%8C%82%E4%BD%8E%E6%A1%A3/a-18757557" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众在美国市场尚未"挂低档"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>今年9月，美国车市迎来金秋：本国各大品牌销量明显增长，日、德品牌亦不落其后。尽管发生废气丑闻，大众居然也得以继续在市场上巩固自家地盘。
-(02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%87%91%E7%89%8C%E4%BA%A7%E4%B8%9A%E4%B8%8D%E5%AE%B9%E6%9C%89%E5%A4%B1/a-18731470" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：德国的金牌产业不容有失</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>大众丑闻不应该让整个汽车行业的形象蒙受损失。德国之声评论员认为，对于很多国家来说，汽车制造业都具有举足轻重的地位，但对于德国来说又格外重要。 (23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>政界对于大众欺诈行为的失望情绪仍在蔓延。欧盟议会议长舒尔茨（Martin Schulz）对该汽车制造商予以严厉谴责。他要求尽快引入新的监测程序，加强对生产过程的监督。德国总理默克尔也要求大众尽快重塑透明度，解决当下的危机。不过，她也强调，这一"影响重大的事件"不会对德国经济在海外的声誉构成威胁。"人们对于德国作为优秀的生产基地的信任没有动摇"，她在接受德意志广播电台（DLF）采访时说。</p>
-<p>
-<b>大众展开危机公关</b></p>
-<p>
-另据"明镜在线"报道，大众汽车公司也借德国统一纪念日的契机，通过公关工作尽可能地弥补损失。刚刚过去的10月3日星期六是德国"国庆节"，在多份报纸的周日版，大众公司打出了整版的广告，白纸黑字，小小的大众汽车标志仅在版面下方不起眼位置出现。文字写道："原本我们想在这里表达对德国重新统一的喜悦之情，……原本我们希望在这里对所有顾客赋予我们的汽车的信任表示感谢，……但是现在我们只能说一句话：我们将会尽一切努力，重新赢得您的信任。"最后一句话印成了粗体字。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
