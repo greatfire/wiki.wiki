@@ -57,7 +57,7 @@
 </h2>
 <p>几十年来，诺贝尔物理学奖已经多次颁发给从事中微子有关课题研究的各国科学家。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
 </h2>
