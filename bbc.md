@@ -21,7 +21,7 @@
 </h2>
 <p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_fifa_soccer_fan_fine" target="bbc-mirror">国际足联因嘘国歌事件处罚香港足总</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>一名美国航空的飞行员在执飞从凤凰城到波士顿的航班途中突发急症后猝死。副机长随后将飞机转飞往纽约州锡拉丘兹，并安全着陆。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_air_france_managers" target="bbc-mirror">法航裁员引发冲突 高管衬衫险被扒光</a>
 </h2>
