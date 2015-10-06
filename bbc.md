@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_migrants_eu_turkey_money" target="bbc-mirror">欧盟提议经援土耳其以解移民潮之急</a>
+</h2>
+<p>欧盟向土耳其提议通过大规模经援等办法以助缓解移民潮涌向欧洲各国之急。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
 </h2>
 <p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获得诺贝尔物理学奖</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151006_fooc_egyptian_village" target="bbc-mirror">记者来鸿：“偷渡村” 魂系意大利</a>
-</h2>
-<p>村里的人梦想着闯欧洲、发大财。但是，偷渡路险水深、冤魂难以计数。记者前往开罗北部小村，听失踪少年的父母怎么说……</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
