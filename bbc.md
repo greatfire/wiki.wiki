@@ -69,7 +69,7 @@
 </h2>
 <p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
 </h2>
