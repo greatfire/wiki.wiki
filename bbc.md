@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获得诺贝尔物理学奖</a>
+</h2>
+<p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_russia_turkey_nato" target="bbc-mirror">北约：俄罗斯侵犯土耳其领空“不像意外”</a>
 </h2>
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>香港“雨伞运动”踏入一週年，政治低气压、无力感笼罩公民社会。不过，对一些人来说，“雨伞运动”不是失败的经验，反而是一个令他们重新认识香港的机会。他们纷纷组织起来，成立团体继续关注社会，延续他们眼中的“雨伞精神”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_england_shopping_bags4" target="bbc-mirror">视频：英格兰超市停止提供免费购物袋</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
-</h2>
-<p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
