@@ -21,7 +21,7 @@
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151006_fooc_egyptian_village" target="bbc-mirror">记者来鸿：“偷渡村” 魂系意大利</a>
 </h2>
