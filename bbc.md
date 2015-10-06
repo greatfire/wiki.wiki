@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_jeremy_hunt_learn_chinese_tax_credits" target="bbc-mirror">英国卫生大臣呼吁“向中国人学习”后……</a>
+</h2>
+<p>英国卫生大臣亨特呼吁英国人向中国人学习，多多努力工作、而不是享受福利。他的言论一石激起千层浪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
 </h2>
 <p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>英格兰从星期一（10月5日）开始实施新的法律，规定所有超市和大型商店对每个一次性购物塑料袋收取5便士的费用。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>经过三年多的调查，香港前行政长官曾荫权周一被廉政公署起诉两项违反普通法的公职人员行为失当罪，震惊朝野，亦有分析指北京借曾荫权事件向公务员发出警告。</p>
 <p>
 	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_taiwan_tsai-ing-wen_japan_visit" target="bbc-mirror">台湾民进党主席蔡英文访日活动受瞩</a>
-</h2>
-<p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
-<p>
-	<small> ============== 8小时前</small>
 </p>
 <table>
     <tr>
