@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_taiwan_tsai-ing-wen_japan_visit" target="bbc-mirror">台湾民进党主席蔡英文访日活动受瞩</a>
+</h2>
+<p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
 <p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>北约要求俄罗斯停止空袭叙利亚反对派和平民，批评这样只会使无辜平民伤亡。土耳其指责俄军战机闯入领空，北约警告此举可能使冲突扩大。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_safrica_pistorius_jail" target="bbc-mirror">“刀锋战士”皮斯托瑞斯必须继续服刑</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_tpp" target="bbc-mirror">12个国家达成跨太平洋伙伴关系协定</a>
 </h2>
 <p>跨太平洋伙伴关系协定（TPP）12个谈判国在美国佐治亚州亚特兰大举行的部长会议上达成基本协议，同意进行自由贸易。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_sunchunlan_meet_li_zhekai" target="bbc-mirror">李嘉诚长子见孙春兰后披露在华巨额投资</a>
-</h2>
-<p>香港首富李嘉诚的长子李泽鉅与到访香港的中共中央统战部部长孙春兰见面后表示，与孙春兰的会面气氛良好。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
