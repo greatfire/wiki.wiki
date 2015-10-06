@@ -86,7 +86,7 @@
 </h2>
 <p>大众曝出作弊丑闻后，部分欧洲柴油车车主并不急于放弃大众。更经济的价格和更强的性能让消费者忽略污染问题，依旧青睐柴油车。                Andrew Testa for The New York Times                简·凯利和她的大众柴油车                伦敦——作为大众(Volkswagen)多年的忠实车主，简·凯利(Jane Kelley)说，最近得知这家德国公司被曝曾在美国的排放检测中作弊，令她感到“震惊”。在凯利位于伦敦北部的家中，车库里最近停放的是一辆配有2升柴油发动机的2013年款帕萨特。大众表示，该公司有多达1100万辆车——包...</p>
 <p>
-	<small> ============== 6天前</small>
+	<small> ============== 7天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/fashion/20150930/c30lauren/" target="nyt-mirror">拉尔夫·劳伦创始人辞任公司CEO</a>
 </h2>
