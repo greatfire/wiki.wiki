@@ -21,7 +21,7 @@
 </h2>
 <p>针对台湾作家冯光远批评总统府资政金溥聪和总统马英九的言论被控诽谤而挨告的案件，台湾高等法院二审裁决，判冯光远赔偿金溥聪100万元新台币，并在四大报头版登报道歉一天。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hongkong_donald_tsang_misconduct" target="bbc-mirror">香港前特首曾荫权被起诉哄动香江</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国商务部周二称，对符合世界贸易组织规则、有助促进亚太经济一体化的制度建设持开放态度，希望TPP与本地区其他自由贸易安排相互促进，共同为亚太的贸易投资和经济发展作出贡献。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_nobel_medicine_tu-youyou" target="bbc-mirror">屠呦呦：青蒿素是传统中医药给世界的礼物</a>
 </h2>
