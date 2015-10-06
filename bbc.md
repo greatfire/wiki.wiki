@@ -81,7 +81,7 @@
 </h2>
 <p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
 </h2>
