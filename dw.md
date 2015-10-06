@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GjLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港大近两千师生游行 要求学术自由</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）香港《苹果日报》本周二（10月6日）发表题为"港大百年首次学袍游行 2千人默哀抗议校委"的文章。文章写道，港大校委否决港大法学院前院长
+<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907">陈文敏</a>
+出任副校长，但是以保密制为理由未披露否决理据，引起师生强烈不满。港大法学系主任何锦璇等4名教授发起游行，近2千人参与了集会。从该媒体发布的现场视频可以看到，参加游行的有众多师生，有人持有"坚守院校自主！不容黑手介入"的字条。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18763906/18763879" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18763879_404,00.jpg" alt="China Studentenproteste in Hongkong" title="参加集会的人大多身穿黑衣"></a>
+<p>参加集会的人大多身穿黑衣</p>
+</div>
+<p>法新社指出，上个星期，拥有多名亲北京政府人士的港大校委会对陈文敏出任港大副校长的提名做出否决。陈文敏在2002年至2014年间担任香港大学法学院院长，并与该院副教授戴耀廷关系紧密。戴耀廷是旨在争取真普选的
+<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E4%B8%80%E5%B9%B4%E5%90%8E-%E9%9B%86%E4%BC%9A%E8%80%85%E9%87%8D%E8%BF%94%E6%97%A7%E5%9C%B0/a-18745085">"占中运动"</a>
+发起人之一。</p>
+<p>
+《苹果日报》报道，游行队伍从港大百周年校园起步向中山广场方向前行，众多参与者穿学袍或黑衣，料是港大百年首见。发起人之一、人文学院主任Timothy O'Leary表示，过去一段时间，港大的学术自主受到威胁。他还强调，发起静默游行并非因为没有话讲，而是希望让外界看到，如果港大师生保持沉默，將会有何情况出现。他希望可以检讨港大管治架构，而特首亦不应担任任何大学的校监。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18746508">
+<div class="mediaItem" data-media-id="18746508">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150928_005_inthkfinal_01f_sd"><input type="hidden" name="file_duration" value="55"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“占中运动”后的香港社会"><input type="hidden" name="media_id" value="18746508"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150928_005_inthkfinal_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	00:55
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>“占中运动”后的香港社会</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+根据《明报》报道，"占中"发起人之一戴耀廷亦有参与静默游行，接受媒体采访时戴耀廷认为，港大校委会的决定有政治考量。video#《明报》还发布了一段港大学生会长冯敬恩的采访，冯敬恩向媒体表示，教职员受合约等各方面掣肘，仍然以静默游行方式表达意见，这值得学生支持。他还补充说道，学生会将连同校友、专业团体以及教职员工举行晚会，并计划邀请校委会主席梁智鸿出席，请他澄清事件原委。</p>
+<p>
+《泰晤士高等教育》杂志（Times Higher Education）今年推出最新全球最具声望高校排行榜，其中香港地区的大学首次无缘前50名。香港《南华早报》相关报道称，香港大学排名下降可能和去年占中运动"引发国际学界担心言论和学术自由有关"。香港大学从去年的排名第43位跌至51-60名区间，是该大学进入排行以来最差成绩。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GjEg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟最高法院宣布美欧“数据安全港”协议无效</a>
 </h2>
 <p>
@@ -810,51 +870,6 @@ rechts
 文章说，习近平及他的理论班子，正在展开一场“历史乾坤大挪移”，企图将红二代专政的合理性从1949年推翻国民党，往前延伸至中共1921年建党，如此这般的一笔勾销“民国时期”的历史、人物、建树。对今天中国大陆的有识之士而言，这代表了另一场新灾难的开始，其影响不下于蒙古人试图抹煞宋人记忆、满清人抹煞明人记忆。</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GiLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美许诺调查昆都士事件 “无国界医生”撤离</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，在空袭误炸阿富汗北部昆都士一家医院造成至少19人死亡之后，美国方面对此事件展开了调查。"对这一悲剧性意外事故的全面调查正在与阿富汗政府的协调配合下进行"，美国国防部长卡特（Ashton Carter）说。</p>
-<p>
-法新社援引白宫一份声明报道，美国总统奥巴马"代表美国人民的名义"向在这一"悲剧性意外事故"中遇难的医务人员和其他受害者表示深切哀悼。</p>
-<p>
-<b>"无国界医生"强烈谴责</b></p>
-<p>
-这座"无国界医生"（MSF）的医疗援助机构建筑显然是被美军炸弹误击。根据该组织方面通报的消息，至少已经有19人在袭击中死亡。这其中包括12名"无国界医生"的工作人员和7名患者，当中还有3名儿童。另外还有37人受伤。该组织要求对此事件进行独立的调查。</p>
-<p>
-据德新社报道，这座遭到袭击的医疗援助机构是用捐助的资金来维持运营，并且这里可以为任何人提供治疗--不论国籍和宗教信仰。伊斯兰极端组织塔利班的发言人穆贾希德（Sabiullah Mudschahid）表示："在袭击发生时，我们没有任何的武装人员在那里接受治疗。"</p>
-<p>
-在塔利班周一突袭攻占昆都士之后，阿富汗政府军试图在北约的帮助下重新恢复对该城市的全面控制。</p>
-<p>
-"无国界医生"组织对这一误袭事件予以强烈谴责："这是对国际人道主义法律最可耻和最严重的践踏"，该组织主席尼科莱（ Meinie Nicolai）在一份声明中表示，"将这种毁灭生命的可怕事件轻描淡写地说成是'附带损失'的做法令我们无法接受。"目前种种迹象表明，这一轰炸是北约盟军所为。</p>
-<p>
-<b>华盛顿：沉痛哀悼，等待调查结果</b></p>
-<p>
-美国国防部长卡特表示，在轰炸发生时，美军和塔利班武装正在附近进行交火。"在我们仍在努力调查事件真相的同时，我想对所有的受害者表示深切的哀悼，并为他们祈祷"，卡特在一份书面声明上写道。总统奥巴马也对遇难者家属表示慰问，他强调在对这件悲剧事件盖棺定论之前，还需等待国防部的调查结果。</p>
-<p>
-北约阿富汗使命发言人埃斯特雷奥（Sernando Estreooa）表示："10月3日凌晨2点15分，美军在该机构附近实施了空袭，那里有个别武装分子威胁到北约部队的安全。"而驻阿美军发言人特里布斯（Brian Tribus）则承认，在这一空袭行动中，一座附近的医疗机构可能被误击，目前事情发生经过正在调查之中。</p>
-<p>
-联合国秘书长潘基文敦促有关方面进行迅速、全面、客观的调查。北约秘书长斯托尔滕贝格（Jens Stoltenberg）也对此事件表示震惊。</p>
-<p>
-<b>医疗机构何以成为轰炸目标？</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18760033/18759401" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18759401_404,00.jpg" alt="Traumazentrum von Ärzte ohne Grenzen in Kundus zerstört" title="幸存者回忆：“轰炸持续了30分钟以上”"></a>
-<p>幸存者回忆：“轰炸持续了30分钟以上”</p>
-</div>
-<p>在袭击发生时，应该有不到200人身处在这座诊所里。据"无国界医生"方面表示，该组织多次给该地区交战各方提供了其诊所精确的地理位置坐标信息，最后一次提交就在9月29日。在空袭开始后，他们再次联系了美军和阿富汗军队，尽管如此，轰炸还是持续了超过30分钟。</p>
-<p>
-"无国界医生"发表了一些照片，显示诊所起火燃烧的场景，以及轰炸给建筑物造成的严重损毁。"炸弹落了进来，然后我们就听到了飞机盘旋的声音"，该组织阿富汗援助使命负责人纳加拉特南（Heman Nagarathnam）在一份声明中描述了当时的场景，"随后轰炸停了一小会儿，然后又有炸弹落下来。就这样不断重复。"</p>
-<p>
-该组织工作人员已撤离昆都士。急需医疗救护的患者将被安排到其它地方的医院。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>

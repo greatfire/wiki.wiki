@@ -87,7 +87,7 @@
 </h2>
 <p>香港“雨伞运动”踏入一週年，政治低气压、无力感笼罩公民社会。不过，对一些人来说，“雨伞运动”不是失败的经验，反而是一个令他们重新认识香港的机会。他们纷纷组织起来，成立团体继续关注社会，延续他们眼中的“雨伞精神”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_england_shopping_bags4" target="bbc-mirror">视频：英格兰超市停止提供免费购物袋</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>蔡英文有过无数次访日经历，但作为明年1月台湾总统大选的有力候选人，这次访日备受日本内外关注，也遭遇了中国外交部发表“重大悬念、坚决反对”的阻拦。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
