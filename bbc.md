@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
+</h2>
+<p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
 </h2>
 <p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_tpp_reax" target="bbc-mirror">台湾外交部：争取尽快加入TPP</a>
 </h2>
 <p>台湾行政院方面表示，对外贸易为台湾经济命脉，目前已完成国内法规与国际规范的差异盘点，争取尽快加入TPP 第二轮谈判。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_fifa_soccer_fan_fine" target="bbc-mirror">国际足联因嘘国歌事件处罚香港足总</a>
-</h2>
-<p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
