@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
+</h2>
+<p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
 <p>美国奥巴马政府表示，最终裁定英国石油公司2010年原油泄漏事故罚款为208亿美元，使此次事件创下美国历史上因污染环境罚款的最高记录。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
 <p>84岁的中国中医科学院药学家屠呦呦获得2015年诺贝尔生理学暨医学奖后，触发了中国媒体及公众对于中国院士制度的检讨。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_world_pilot_death" target="bbc-mirror">美航机长途中猝死 副机长接手安全着陆</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_tw_china_hk_dissidents" target="bbc-mirror">港支联会吁马英九停止遣返大陆异议人士</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_arch_is" target="bbc-mirror">叙利亚又一古迹凯旋门被IS炸毁</a>
 </h2>
 <p>“伊斯兰国”激进组织炸毁了叙利亚北部有2000年历史的古罗马时代古迹——帕尔米拉凯旋门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nobel_medicine_prize" target="bbc-mirror">中日爱学者共享2015年诺贝尔医学奖</a>
-</h2>
-<p>2015年诺贝尔医学奖得主揭晓，共有三位得奖者，包括中国大陆的屠呦呦、 爱尔兰的坎贝尔（William C. Campbell）、日本的大村智（Satoshi Omura）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
