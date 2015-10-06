@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gjcw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币成为全球第四大支付货币</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据全称环球银行金融电讯协会（SWIFT）最新公布的消息，按照使用量计算，人民币已经超过日元，成为全球第四大支付货币。</p>
+<p>
+近年来，中国政府一直在循序渐进的推动人民币国际化进程。按照SWIFT机构今年8月的统计，人民币在全球货币支付总量中占2.79的比重，超过日元所占的2.76%。日元由此下滑至第五位。</p>
+<p>
+<b>继美元之后的强势货币</b></p>
+<p>
+SWIFT机构指出，在过去的三年中，人民币在排名上超过了7国货币。2012年8月，排名第12位的人民币还只占全球货币支付交易总额的0.84%。SWIFT表示，人民币在贸易金融方面，已经成为继美元之后的强势货币。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E5%8A%BF%E4%B8%8D%E5%8F%AF%E6%8C%A1/a-17884933" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“人民币国际化势不可挡”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国银行周二在法兰克福正式启动人民币清算业务，德语媒体指出，中国正逐渐清除贸易障碍，人民币的国际化指日可待。 (27.08.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BD%BF%E7%94%A8%E4%BA%BA%E6%B0%91%E5%B8%81%E7%9A%84%E5%BE%B7%E4%BC%81%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A/a-17770343" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">使用人民币的德企越来越多</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 根据汇丰银行的一份调研，人民币在国际贸易中使用的比例越来越大，5年后，人民币将取得自由兑换。 (12.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%8D%A2%E6%A3%AE%E5%A0%A1%E5%B0%86%E5%BC%80%E8%AE%BE%E4%BA%BA%E6%B0%91%E5%B8%81%E7%BB%93%E7%AE%97%E4%B8%AD%E5%BF%83/a-17747605" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎、卢森堡将开设人民币结算中心</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央行周日宣布，中国已经与法国、卢森堡签订协议，即将在这两国开设人民币结算业务。中国央行希望借此进一步推动人民币的国际化。 (30.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>路透社报道称，今年8月，有100多个国家使用人民币支付，其中逾90%支付流量集中于10个国家。新加坡占人民币支付处理量的24.4%，其次为英国的21.6%。</p>
+<p>
+同时，有超过1700家金融机构以人民币进行全球支付，较去年同期增加14%。其中约600家机构虽没有在中国或香港设点，仍使用人民币支付。</p>
+<p>
+SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是受到中国央行安排人民币中间价贬值的举动影响。</p>
+<p>
+按照SWIFT今年8月的统计数字，美元目前仍然稳居全球支付货币排行榜之首，占全球总量的44.82%。随后是欧元（27.2%）和英镑（8.45%）。</p>
+<p>
+作为世界第二大经济体的中国，也希望能够加速人民币的国际化进程。法新社援引分析人士预测称，有朝一日，人民币将挑战美元这一全球最重要的储备货币。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gjbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前联大主席被指收受中国地产大亨贿赂</a>
 </h2>
 <p>
@@ -447,7 +505,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjCT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民批TPP意在抗衡中国</a>
 </h2>
@@ -795,40 +853,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GikN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“窃听风云”北京版？艾未未工作室现窃听器</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美联社表示，该通讯社没有联系到艾未未，不过这位中国艺术家在社交网站Instagram上发布了在墙壁插座中发现窃听器的照片，并写到“总是会有惊喜。”</p>
-<p>
-他的帐户还发布了一段视频，画面中有人在发现窃听器的地方放置铁桶，点燃炮仗放入桶内，艾未未也给上传的这段视频配上“听到了么？”几个字。</p>
-<p>
-美联社指出，艾未未曾对执政的中国共产党和中国政府发出大胆的批评性言论，令中国当局相当不满。艾未未2011年被中国当局拘押81天。护照被没收了4年后，今年7月艾未未重新获得护照。</p>
-<p>
-美联社援引“自由亚洲”称，艾未未重新拿到护照后
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%89%BE%E6%9C%AA%E6%9C%AA%E4%BC%9A%E5%92%8C%E5%AD%A6%E7%94%9F%E4%BB%AC%E5%81%9A%E5%85%B7%E4%BD%93%E9%A1%B9%E7%9B%AE/a-18640824">曾经去过德国和英国</a>
-，目前在北京探望母亲高瑛。</p>
-<p>
-高瑛接受“自由亚洲”采访时表示，她认为，这些窃听器是艾未未工作室四年前被抄的时候安装的。她说，这次工作室装修的时候发现被安了窃听器。她向有关部门提出质问，答复是，这可能是四年前打压艾未未时安装的。她说：“现在我认为是不可能，因为他那个房子没人有机会进去的。”</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="zh" dir="ltr">艾未未回到北京，为工作室搞装饰，意外发现了四年前的秘密（图一，司机小胖在查看插座）。<a href="https://twitter.com/aiww">@aiww</a> <a href="http://t.co/wAb4sdwjIb">pic.twitter.com/wAb4sdwjIb</a></p>— 刘晓原律师 (@liu_xiaoyuan) <a href="https://twitter.com/liu_xiaoyuan/status/650514043153747968">October 4, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-律师刘晓原在推特帐户上写到“艾未未回到北京，为工作室搞装饰，意外发现了四年前的秘密”。这位律师在Instagram回复艾未未贴出的照片说：“工作室被人安上了‘奸听器’，有卧底呀？哈哈” 他在网上表示，艾未未装修的时候在一间客厅、一间办公室和一间卧室中都发现了窃听器。</p>
-<p>
-艾未未工作室发现窃听器的消息也引起了许多网民的评论。网名为“波放春风”的网友表示“窃听风暴天朝版。”网民“‏Mdj”则建议艾未未“赶快检查一下身体，有没有植入跟踪仪器”。网民“傻哭”问到“这设备现在还在工作么？”网民“吴玉仁”认为这一事件“表明（中共）执政六十六年其本质还是地下党”。</p>
-<p>
-电影《窃听风暴》（Das Leben der Anderen）是一部有关前东德秘密警察的电影，影片描绘了当时压抑的气氛，在监控无所不在的中国曾引发强烈反响。</p>
-<p>
-自由亚洲报道称，艾未未此次回京是看望生病的母亲。高瑛表示，艾未未之后会离开，她说，艾未未现在德国一所大学教课，他还要回去继续上课。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GikN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“窃听风云”上演北京版？艾未未工作室发现窃听器</a>
 </h2>
 <p>
 <p>
