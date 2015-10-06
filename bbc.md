@@ -27,7 +27,7 @@
 </h2>
 <p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_university_protest" target="bbc-mirror">港大委任副校长争议 教授发动静默游行</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获诺贝尔物理学奖</a>
 </h2>
