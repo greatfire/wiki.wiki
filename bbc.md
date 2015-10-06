@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_russia_turkey_nato" target="bbc-mirror">北约：俄罗斯侵犯土耳其领空“不像意外”</a>
+</h2>
+<p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_neilpeng_trail" target="bbc-mirror">台湾作家网上言论被控诽谤案二审被判赔百万</a>
 </h2>
 <p>针对台湾作家冯光远批评总统府资政金溥聪和总统马英九的言论被控诽谤而挨告的案件，台湾高等法院二审裁决，判冯光远赔偿金溥聪100万元新台币，并在四大报头版登报道歉一天。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_umbrella_movement_professional" target="bbc-mirror">“占中”一周年：争取民主的“后雨伞”新兴专业团体</a>
+</h2>
+<p>香港“雨伞运动”踏入一週年，政治低气压、无力感笼罩公民社会。不过，对一些人来说，“雨伞运动”不是失败的经验，反而是一个令他们重新认识香港的机会。他们纷纷组织起来，成立团体继续关注社会，延续他们眼中的“雨伞精神”。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -57,7 +69,7 @@
 </h2>
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
 <p>包括日本在内的12国达成跨太平洋伙伴关系协定的消息是以临时插入电视节目的“速报”方式传到日本。日本各界对协议作出不同反应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_tw_china_hk_dissidents" target="bbc-mirror">港支联会吁马英九停止遣返大陆异议人士</a>
-</h2>
-<p>香港支联会主席何俊仁致函总统马英九，希望台湾政府尊重国际惯例，以人道主义对待滞留台湾的五名大陆异议人士。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_ana_kmt_change_candidate" target="bbc-mirror">分析：换了洪秀柱国民党总统大选就赢？</a>
-</h2>
-<p>最近这一阵子，有关国民党有意换下该党总统候选人洪秀柱的传言一直不断，但是为何会一直不断呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
