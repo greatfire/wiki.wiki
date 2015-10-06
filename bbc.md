@@ -117,7 +117,7 @@
 </h2>
 <p>澳大利亚近年的中国游客人数大幅上升，是什么吸引这些豪客呢？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
 </h2>
