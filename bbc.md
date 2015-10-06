@@ -81,7 +81,7 @@
 </h2>
 <p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>澳大利亚近年的中国游客人数大幅上升，是什么吸引这些豪客呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
 </h2>
