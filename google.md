@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
+<li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
     <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
     </ul>
