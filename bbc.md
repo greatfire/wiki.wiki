@@ -27,7 +27,7 @@
 </h2>
 <p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_university_protest" target="bbc-mirror">港大委任副校长争议 教授发动静默游行</a>
 </h2>
