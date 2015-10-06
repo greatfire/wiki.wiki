@@ -14,6 +14,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//fayanguancha/20151006/15214.html" target="rmjd-mirror">“21世纪贸易协定”TPP达成协议 </a>
+</h2>
+<p>
+	  <p>
+	<span style="font-size:18px;">    跨太平洋伙伴关系协定(TPP)12个谈判国10月5日上午在美国佐治亚州亚特兰大举行的部长会议上达成协议。</span></p>
+<p>
+	<span style="font-size:18px;">　　此次部长会议于9月30日开始，原定两天。由于谈判在生物药品及乳制品领域遇阻，会议日程被延长。包括美国贸易代表弗罗曼（Michael Froman）在内的12国谈判代表10月5日召开了新闻发布会。多国代表在回答提问时提到，对于达成的协议是“满意”的；是一个“平衡”的协议。</span></p>
+<p>
+	<span style="font-size:18px;">　　对于在一些贸易品的准入方面并未如TPP最初构想的那样完全消除关税，新西兰贸易部长格罗泽（Tim Groser）表示，确实在出口到日本的牛肉和乳制品出口的部分领域，没有完全消除壁垒，但是协定“定下了未来的趋势方向”，会走向更为开放，未实现的目标可以是之后的谈判代表们继续努力的领域。</span></p>
+<p>
+	<span style="font-size:18px;">　　TPP由美国主导，被称为“21世纪贸易协定”的高标准，是美国“亚太再平衡”战略的经济支柱，12个谈判国经济体量占全球经济的40%。因此，TPP谈判达成一致可看作是美国总统奥巴马亚太战略的遗产。奥巴马在10月5日发布的声明中称，“当超过95%的潜在客户生活在我们的国境之外，我们不能让诸如中国的国家制定全球经济的规则。我们应该制定这些规则，在为美国商品打开新市场的同时，设立保护工人和环境的高标准。”</span></p>
+<p>
+	<span style="font-size:18px;">　　TPP包括30个章节，涵盖贸易和与贸易相关的问题，从商品贸易到海关和贸易便利化、卫生和建议措施、贸易的技术壁垒、贸易救济、投资、服务、电子商务、政府采购、知识产权、劳工、环境等。</span></p>
+<p>
+	<span style="font-size:18px;">　　日本TPP担当相甘利明表示，达成的TPP协定不只是关于降低、消除关税，也将便利投资、信息等其他方面的流动。他举例称，成员国对于来自海外的投资将不能强加业绩要求、原产地要求，或要求技术转移。</span></p>
+<p>
+	<span style="font-size:18px;">　　美国白宫当日发布说明书称，TPP将消除其他国家对美国制造商品征收的超过1.8万种关税，将确保美国的农民、牧民、制造商和小企业在全球一些增长最快的市场能够竞争并获胜。</span></p>
+<p>
+	<span style="font-size:18px;">　　奥巴马称，一旦该协议的文本最终确定，“美国国会和民众在我签署前，将有几个月的时间阅读协议的每一个字…….如果我们能把这份协议呈交到我的办公桌，那么我们能帮助我们的企业向全球出售更多美国制造的商品和服务”。</span></p>
+<p>
+	<span style="font-size:18px;">　　对于是否有信心获得国会投票通过，弗罗曼10月5日在部长会议后的新闻发布会上表示，这将是2016年的问题，因为奥巴马政府之前获得的贸易促进授权法案(TPA)授权，最终的协定文本在国会投票前，至少要留出90天在美国国会的评论时间。他表示，当天下午就会回到华盛顿，开始向奥巴马政府、相关方和美国民众解释协定里包含的内容。</span></p>
+<p>
+	<span style="font-size:18px;">　　奥巴马6月29日在白宫签署国会两院一致通过的TPA，该法案允许TPP谈判完成后在国会直接投票表决，而不对内容做任何修改。美国于7月28日至31日在夏威夷毛伊岛主办TPP部长级会议。由于在加拿大和新西兰的奶制品、日本对进口汽车和大米的壁垒、美国制糖业以及对知识产权保护的要求上难以突破，谈判未能如外界所期待在该次会议上结束。</span></p>
+<p>
+	<span style="font-size:18px;">　　目前并不包括中国在内的TPP有时被形容为“经济北约”。关于对位于中国周边的TPP成员国的影响几何，马来西亚谈判代表贾亚西里（J. Jayasiri）在新闻发布会上表示，中国有机会在未来加入TPP，中国与东盟已经有自贸协定，他并不认为马来西亚或越南同时作为区域全面经济伙伴关系（RCEP）和TPP成员国存在冲突。甘利明透露，在12国之外，还有其他多个国家在TPP潜在成员国的等待清单上，这些协定内容对于未来新加入的成员也将适用。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fazhibobao/20150930/15213.html" target="rmjd-mirror">买卖北京车牌成灰色产业 </a>
 </h2>
 <p>
@@ -1454,70 +1485,6 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
 	<span style="font-size:18px;">　　中共第十八届中央委员会委员。</span></p>
 <p align="justify">
 	<span style="font-size:18px;">　　（简历摘自国家安全生产监督管理总局网站）</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 49天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//jiaodianwangtan/20150818/15151.html" target="rmjd-mirror">中国寻找令完成同居女伴的前夫 </a>
-</h2>
-<p>
-	  <p>
-	<span style="font-size:18px;">    （美国之音）美国《华尔街日报》星期一报导说，中美两国特工都在查找落马高官令计划的弟弟令完成的下落，而中国特工曾多次找过令完成在加州的同居女伴Jane Wang的前夫。</span></p>
-<div id="insidearticleBodyAd">
-	<div class="mtop20">
-		<span style="font-size:18px;"><!-- DJYcn_news_article_below_header_F4_336x250 --></span>
-		<div data-cb-ad-id="inside-content-300" style="display: none;">
-			<div style="border: 0pt currentColor; border-image: none;">
-				<span style="font-size:18px;"><iframe frameborder="0" height="250" id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0" marginheight="0" marginwidth="0" name="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0" scrolling="no" style="border: 0px currentcolor; border-image-source: none; vertical-align: bottom;" width="300"></iframe></span>
-</div>
-		</div>
-		<div data-cb-ad-id="inside-content-300" style="display: none;">
-			<div style="border: 0pt currentColor; border-image: none;">
-				 </div>
-		</div>
-		<div data-cb-ad-id="inside-content-300" style="display: none;">
-			<div style="border: 0pt currentColor; border-image: none;">
-				 </div>
-		</div>
-		<div data-cb-ad-id="inside-content-300" style="display: none;">
-			<div id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__container__" style="border: 0pt currentColor; border-image: none;">
-				 </div>
-			<span style="font-size:18px;"><iframe frameborder="0" height="0" id="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__hidden__" marginheight="0" marginwidth="0" name="google_ads_iframe_/5965368/DJYcn_news_article_below_header_F4_336x250_0__hidden__" scrolling="no" style="border: 0px currentcolor; border-image-source: none; vertical-align: bottom; display: none; visibility: hidden;" width="0"></iframe></span>
-</div>
-		<div data-cb-ad-id="inside-content-300" id="div-gpt-ad-1399580982834-0" style="display: none;">
-			 </div>
-	</div>
-</div>
-<p>
-	<span style="font-size:18px;">    现年53岁的汤米•袁（Tommy Yuan）生于中国，上世纪90年代移居美国，现在是德克萨斯州欧文市一家数学补习中心（MTGK）的负责人。他对《华尔街日报》说，今年6月，两名自称是中国政府代表、并操着大陆口音的男子到补习中心找到他，对他说：“如果要保护前妻，就给我们提供消息。”他们说，他们在找一个叫令完成的人。</span></p>
-<p>
-	<span style="font-size:18px;">    汤米•袁前妻现年52岁，中文名叫张丽君（音译），两人于2011年离婚。在加州卢米斯，张丽君更为邻居们熟知的名字是Jane Wang。</span></p>
-<p>
-	<span style="font-size:18px;">    袁先生对《华尔街日报》说，这两名男子对他说，令完成涉嫌以非法手段牟利，并把大量赃款带到美国，而他的前妻张丽君则涉嫌与令完成假结婚。</span></p>
-<p>
-	<span style="font-size:18px;">    汤米•袁表示，他与这两名神秘来客见过三次面，两次在补习中心，一次在达拉斯的一家中餐馆。他给《华尔街日报》记者看了他在7月9号收到的有关约在中餐馆见面的短信。但是这两名男子从未公开他们的身份，只说他们姓温（音译），并表示他们不能在美国久留。</span></p>
-<p>
-	<span style="font-size:18px;">    袁先生还对《华尔街日报》表示，在两名神秘中国人到来不久前，李树海前来找过他，询问他王诚（令完成化名）和张丽君的下落，说有紧急消息要传达给他们。</span></p>
-<p>
-	<span style="font-size:18px;">    据媒体报导，李树海是令完成的生意伙伴，他在加州拥有两处高尔夫球场。袁先生在几年前通过前妻与李树海相识。</span></p>
-<p>
-	<span style="font-size:18px;">    《华尔街日报》报导说，袁先生对李树海说，他可能在今年4、5月的时候在当地一家沃尔玛看到过张丽君，但他当时没有走上去打招呼。</span></p>
-<p>
-	<span style="font-size:18px;">    《华尔街日报》的报导还说，据邻居们说，美国国土安全部的特工今年6月也到张丽君在德州普莱诺（Plano）的家找过她，他们还去过令完成在加州卢米斯的豪宅。</span></p>
-<p>
-	<span style="font-size:18px;">    袁先生对该报记者说，美国国土安全部的特工没有找过他，之后也没有那两名神秘中国人的音信。他说，他不知道他前妻的下落。</span></p>
-<p>
-	<span style="font-size:18px;">    记者试图就《华尔街日报》的报导联系汤米•袁，但是补习中心的工作人员表示，袁先生暂时没有空。</span></p>
-<p>
-	<span style="font-size:18px;">    中国从去年开始启动“猎狐行动”，缉拿藏身海外的贪官。今年4月，美国同意在这方面进行执法合作。</span></p>
-<p>
-	<span style="font-size:18px;">    中国列出了一个40人的名单，但令完成并不在这份名单上。</span></p>
-<p>
-	<span style="font-size:18px;">    《华尔街日报》援引美国国土安全部一名官员的话说，中方有两名警方人员在美国进行详细调查，但他们是要协助美方官员，而不是独自行动。</span><br><br><span style="font-size: 18px;">    《纽约时报》星期一报导说，美国政府对中国提出警告，要求从事“猎狐行动”的中国特工停止在美国进行的施压行动，并要求这些人员立即返回中国。报导说，这些特工可能是利用旅游或商务签证进入美国。</span></p>
-<p>
-	<span style="font-size:18px;">    美国国务院发言人星期一说，外国执法人员在美国境内活动必须事先通知美国司法部长，否则构成刑事犯罪。</span></p>
 
       
       </p>
