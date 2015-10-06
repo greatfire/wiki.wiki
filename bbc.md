@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
+</h2>
+<p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
 </h2>
 <p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_umbrella_movement_professional" target="bbc-mirror">“占中”一周年：争取民主的“后雨伞”新兴专业团体</a>
 </h2>
 <p>香港“雨伞运动”踏入一週年，政治低气压、无力感笼罩公民社会。不过，对一些人来说，“雨伞运动”不是失败的经验，反而是一个令他们重新认识香港的机会。他们纷纷组织起来，成立团体继续关注社会，延续他们眼中的“雨伞精神”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_england_shopping_bags4" target="bbc-mirror">视频：英格兰超市停止提供免费购物袋</a>
-</h2>
-<p>英格兰从星期一（10月5日）开始实施新的法律，规定所有超市和大型商店对每个一次性购物塑料袋收取5便士的费用。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
