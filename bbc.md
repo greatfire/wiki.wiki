@@ -81,13 +81,13 @@
 </h2>
 <p>1969年，当时年届39岁的屠呦呦被中国领导人毛泽东赋予一项重要的使命，找到治疗疟疾的药方。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics_2015" target="bbc-mirror">新闻人物：2015年诺贝尔物理学奖两名获奖者</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。BBC中文网为您介绍这两位获奖者背景。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_pic_robbbb_china" target="bbc-mirror">图辑：拆迁、废墟、艺术</a>
 </h2>
