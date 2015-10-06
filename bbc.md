@@ -27,13 +27,13 @@
 </h2>
 <p>中国中医科学院药学家屠呦呦在获得2015年诺贝尔生理学暨医学奖后表示，青蒿素是“传统中医药给世界的礼物”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_syria_conflict_turkey_russia" target="bbc-mirror">叙利亚冲突：土耳其第二次召见俄国大使</a>
 </h2>
 <p>在俄罗斯战机两天内连续第二次侵犯土耳其领空之后，土耳其政府再次召见俄罗斯大使。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_us_bp_gulf_deal" target="bbc-mirror">英国石油因墨湾漏油事故被罚208亿美元</a>
 </h2>
