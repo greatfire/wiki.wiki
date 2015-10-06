@@ -81,7 +81,7 @@
 </h2>
 <p>美国奥巴马政府表示，最终裁定英国石油公司2010年原油泄漏事故罚款为208亿美元，使此次事件创下美国历史上因污染环境罚款的最高记录。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_tu_youyou" target="bbc-mirror">屠呦呦获奖引发对中国院士制度的反思</a>
 </h2>
