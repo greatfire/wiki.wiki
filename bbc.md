@@ -21,7 +21,7 @@
 </h2>
 <p>中国商务部周二称，对符合世界贸易组织规则、有助促进亚太经济一体化的制度建设持开放态度，希望TPP与本地区其他自由贸易安排相互促进，共同为亚太的贸易投资和经济发展作出贡献。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151005_china_nobel_medicine_tu-youyou" target="bbc-mirror">屠呦呦：青蒿素是传统中医药给世界的礼物</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>法国航空一批工会成员抗议公司大量裁员，冲入总部示威，包围其中两名高管，并扯烂他们的衣服，两人在警察护送下，狼狈离开现场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_nato_russia_turkey" target="bbc-mirror">北约要求俄罗斯停止空袭叙利亚反对派</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>枪杀女友的前南非著名运动员皮斯托瑞斯将继续在监狱服刑，他的假释请求将延期决定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151005_japan_tpp_reactions" target="bbc-mirror">12国达成TPP协定 日本表示欢迎</a>
 </h2>
