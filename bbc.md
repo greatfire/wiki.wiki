@@ -93,7 +93,7 @@
 </h2>
 <p>针对台湾作家冯光远批评总统府资政金溥聪和总统马英九的言论被控诽谤而挨告的案件，台湾高等法院二审裁决，判冯光远赔偿金溥聪100万元新台币，并在四大报头版登报道歉一天。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_umbrella_movement_professional" target="bbc-mirror">“占中”一周年：争取民主的“后雨伞”新兴专业团体</a>
 </h2>
