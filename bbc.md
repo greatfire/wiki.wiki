@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_xi_uk_visit_protocol" target="bbc-mirror">习近平访英：礼宾安排繁琐细节忙上加忙</a>
+</h2>
+<p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
 </h2>
 <p>1969年，当时年届39岁的屠呦呦被中国领导人毛泽东赋予一项重要的使命，找到治疗疟疾的药方。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>北约秘书长对俄罗斯军机周末两次进入土耳其领空表态称，“不像是无心之失”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hkreview_hongkong_land" target="bbc-mirror">香港观察：香港土地不足，死了也漂泊</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>“香港球迷嘘国歌”及“有香港球迷故意向球场内投掷杂物”两种不当行为是处罚原因。国际足联同时警告，如有再犯，将面临更严重的处罚。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_occupy_central_anniversary_zhou" target="bbc-mirror">学者谈“占中”一周年：香港的“对抗性”情绪仍在</a>
 </h2>
 <p>香港“占中”一周年之际，中国大陆学者认为，“占中”本身是对抗性思维的集中爆发，也是一种 “街头运动”。但引起社会深层次的问题并未结束。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_china_reax" target="bbc-mirror">中国回应TPP谈判结束：亚太重要自贸协议之一</a>
-</h2>
-<p>中国商务部周二称，对符合世界贸易组织规则、有助促进亚太经济一体化的制度建设持开放态度，希望TPP与本地区其他自由贸易安排相互促进，共同为亚太的贸易投资和经济发展作出贡献。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
