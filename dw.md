@@ -69,7 +69,7 @@ rechts
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjXj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">虽陷“柴油门”　德国大众暂不裁员</a>
 </h2>
@@ -89,7 +89,7 @@ rechts
 在奥斯特洛之后，新上任的大众总裁穆勒(Matthias Müller)也发表了讲话，强调公司将加大节约力度。他说，尾气数据造假丑闻对业务的影响程度尚难估计，因此企业必须尽快作出反应。"我们将重新审视所有计划中的投资项目。一切非必要的投资项目都将被削减或延后。"穆勒说，这将是一个痛苦的过程，但是"大众集团不会因此丢失其业内领先地位。"</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjX2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔印度行：“雄狮”效仿“中国龙”？</a>
 </h2>
@@ -324,7 +324,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjCT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民批TPP意在抗衡中国</a>
 </h2>
