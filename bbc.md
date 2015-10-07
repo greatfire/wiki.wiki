@@ -27,7 +27,7 @@
 </h2>
 <p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_hongkong_tourists" target="bbc-mirror">视频：到港游客谈“占中”和黄金周</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
