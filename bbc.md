@@ -87,7 +87,7 @@
 </h2>
 <p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_ana_tpp_impact" target="bbc-mirror">观察：TPP讨论越来越政治化</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">台国民党召开中常会商讨“以朱换柱”</a>
 </h2>
