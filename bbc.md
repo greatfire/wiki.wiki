@@ -45,7 +45,7 @@
 </h2>
 <p>美国以违反税法和行受贿等罪名起诉一前任联合国大会主席和澳门全国政协委员吴立胜等多人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
 </h2>
