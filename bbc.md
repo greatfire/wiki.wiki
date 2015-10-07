@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_ana_tpp_impact" target="bbc-mirror">观察：TPP讨论越来越政治化</a>
+</h2>
+<p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
 <p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics_2015" target="bbc-mirror">新闻人物：2015年诺贝尔物理学奖两名获奖者</a>
 </h2>
 <p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。BBC中文网为您介绍这两位获奖者背景。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_pic_robbbb_china" target="bbc-mirror">图辑：拆迁、废墟、艺术</a>
-</h2>
-<p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
