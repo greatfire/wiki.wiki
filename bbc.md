@@ -57,7 +57,7 @@
 </h2>
 <p>香港大学委任副校长一事近期引发争议，校内多名教授发起在校内静默游行，约有2000人参加，抗议学术自主“受到威胁”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_un_corruption_china" target="bbc-mirror">美反腐起诉澳门商人吴立胜和前联大主席</a>
 </h2>
