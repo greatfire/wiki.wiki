@@ -47,6 +47,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">台国民党召开中常会商讨“以朱换柱”</a>
+</h2>
+<p>国民党周三下午召开中常会，商讨多名中常委联署提案要求召开临时全国代表大会，撤销洪秀柱作为国民党候选人的资格。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
 <p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
 </h2>
 <p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
-</h2>
-<p>《跨太平洋伙伴关系协定》（TPP）部长级谈判10月5日在美国亚特兰大结束。那么，什么是TPP？ 它有多重要？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
