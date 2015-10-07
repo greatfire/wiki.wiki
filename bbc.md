@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_pakistan_china" target="bbc-mirror">中国将在巴基斯坦建造四艘潜艇</a>
+</h2>
+<p>巴基斯坦媒体说中国将在本国和卡拉奇同时建造出售给巴基斯坦的八艘潜艇。卡拉奇并将为此建立训练中心。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
 </h2>
 <p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_hongkong_tourists" target="bbc-mirror">视频：到港游客谈“占中”和黄金周</a>
 </h2>
 <p>2015年的中国“十一”黄金周恰逢香港“占中”一周年。2015年十月的第一周，香港旅游和零售业“遇冷”。但依旧有旅客慕香港“购物天堂”之名而来。来听听今年来港旅客的购物体验。BBC中文网记者觅云、邵智杰报道。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
-</h2>
-<p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
