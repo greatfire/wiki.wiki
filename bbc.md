@@ -21,13 +21,13 @@
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>从披萨饼到核电站，中国公司中国钱正在一块块的买下英国。喜者亦喜，忧者亦忧。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“反祖”心态</a>
 </h2>
 <p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：澳门地产大亨吴立胜</a>
 </h2>
