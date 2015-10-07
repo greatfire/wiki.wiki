@@ -27,7 +27,7 @@
 </h2>
 <p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>几十年来，诺贝尔物理学奖已经多次颁发给从事中微子有关课题研究的各国科学家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
 </h2>
