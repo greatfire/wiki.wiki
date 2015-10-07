@@ -21,7 +21,7 @@
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
 </h2>
@@ -111,19 +111,19 @@
 </h2>
 <p>国民党周三下午召开中常会，商讨多名中常委联署提案要求召开临时全国代表大会，撤销洪秀柱作为国民党候选人的资格。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
 <p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_counterfeit_parts_case" target="bbc-mirror">美国男子从中国进口假冒军用配件获刑3年</a>
 </h2>
 <p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
 </h2>
