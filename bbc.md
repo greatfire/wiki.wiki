@@ -51,7 +51,7 @@
 </h2>
 <p>美国以违反税法和行受贿等罪名起诉一前任联合国大会主席和澳门全国政协委员吴立胜等多人。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
