@@ -21,7 +21,7 @@
 </h2>
 <p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
 </h2>
