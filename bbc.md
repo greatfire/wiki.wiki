@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯透露，俄罗斯在里海的军舰发射导弹袭击了1500公里远的极端组织“伊斯兰国”在叙利亚的目标。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国奥斯特大学孔子学院在北爱尔兰融入当地社会，促进英中文化、贸易等多层次交流，受到当地民众的普遍欢迎，在英国的孔子学院中独树一帜。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>欧盟开始了一个名为“索非亚”的行动，在南地中海拦截或者逼退走私人口的船只，希望能够遏制移民危机。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
 </h2>
