@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“反祖”心态</a>
+</h2>
+<p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_kmt_meeting_hung_candidacy" target="bbc-mirror">国民党在洪秀柱支持者包围下举行中常会</a>
 </h2>
 <p>台湾执政的国民党在该党总统提名人洪秀柱支持者包围下举行中常会，此一中常会将讨论有关撤换总统提名人一事。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>国民党周三下午召开中常会，商讨多名中常委联署提案要求召开临时全国代表大会，撤销洪秀柱作为国民党候选人的资格。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
 <p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_counterfeit_parts_case" target="bbc-mirror">美国男子从中国进口假冒军用配件获刑3年</a>
 </h2>
 <p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>《经济学人》信息部公布2015年全球死亡质量指数调查，英国位居全球第一，台湾排名第六，位于亚洲之冠。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_migrants_eu_turkey_money" target="bbc-mirror">欧盟提议经援土耳其以解移民潮之急</a>
 </h2>
@@ -113,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_focusonchina_elephants" target="bbc-mirror">透视中国：中美联手，大象有救</a>
+</h2>
+<p>中国国家主席习近平访美会晤美国总统奥巴马达成的重要成果之一是两国一致停止象牙贸易的决定，这对中国将产生广泛和深远的影响。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
 </h2>
 <p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_flipping_neutrino" target="bbc-mirror">中微子研究历来多受到诺贝尔奖青睐</a>
 </h2>
 <p>几十年来，诺贝尔物理学奖已经多次颁发给从事中微子有关课题研究的各国科学家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
-</h2>
-<p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
-</h2>
-<p>在曾经发生核泄漏的切尔诺贝利核电站附近划出的隔离区已经成为很多野生动物的栖息地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
