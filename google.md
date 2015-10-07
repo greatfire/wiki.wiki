@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.ppx.pw/"
+                <!-- <td><a href="http://g.linkscholar.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -20,6 +20,6 @@
 <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
     <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
     <li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
     </ul>
