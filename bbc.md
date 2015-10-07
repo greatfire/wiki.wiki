@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_counterfeit_parts_case" target="bbc-mirror">美国男子从中国进口假冒军用配件获刑3年</a>
+</h2>
+<p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
 </h2>
 <p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>几十年来，诺贝尔物理学奖已经多次颁发给从事中微子有关课题研究的各国科学家。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_sp_taiwan_kmt_hung" target="bbc-mirror">特稿：国民党“换柱”恐令分裂危机恶化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
 </h2>
 <p>澳大利亚近年的中国游客人数大幅上升，是什么吸引这些豪客呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
-</h2>
-<p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -164,7 +164,7 @@ SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是�
 今年8月，中国汽车市场已经连续三个月呈现萎缩。但德新社报道称，由于奔驰晚于其它竞争者进入中国市场，所以目前该公司正处于一种特殊的上升时期。戴姆勒公司首席执行官迪特暡坛海―ieter Zetsche）在刚刚结束的法兰克福国际车展上表示，他对公司明年在中国市场的表现持乐观态度。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjXS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“让太阳升起的习近平”</a>
 </h2>
@@ -742,7 +742,7 @@ TPP的谈判从2008年开始。最新一轮在亚特兰大举行的谈判原定�
 同时，美国和欧洲也正在就达成跨大西洋贸易与投资伙伴协定（TTIP）进行谈判。该协定在欧盟备受争议。TTIP的谈判如果成功，将催生拥有8亿人口的自由贸易区。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Giw3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国拖垮世界？中印明友暗敌？</a>
 </h2>
