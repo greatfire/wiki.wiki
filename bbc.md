@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
+</h2>
+<p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
+</h2>
+<p>香港当局给邮筒改头换面为什么被文物保护主义者谴责“阉割历史”？中国三四线城市的房地产市场为何让人揪心？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_ana_china_owns_uk" target="bbc-mirror">观察：中国买英国 中国制造到中国拥有</a>
 </h2>
 <p>从披萨饼到核电站，中国公司中国钱正在一块块的买下英国。喜者亦喜，忧者亦忧。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
 <p>《经济学人》信息部公布2015年全球死亡质量指数调查，英国位居全球第一，台湾排名第六，位于亚洲之冠。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_migrants_eu_turkey_money" target="bbc-mirror">欧盟提议经援土耳其以解移民潮之急</a>
-</h2>
-<p>欧盟向土耳其提议通过大规模经援等办法以助缓解移民潮涌向欧洲各国之急。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
-</h2>
-<p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
