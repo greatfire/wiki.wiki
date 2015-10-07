@@ -93,7 +93,7 @@ SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反腐股灾经济缓 奔驰依然很好卖</a>
 </h2>
