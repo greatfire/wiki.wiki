@@ -33,7 +33,7 @@
 </h2>
 <p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：澳门地产大亨吴立胜</a>
 </h2>
