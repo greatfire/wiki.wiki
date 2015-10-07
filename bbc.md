@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_america_gang" target="bbc-mirror">台湾与多国合作打击竹联帮拉美诈骗团伙</a>
+</h2>
+<p>BBC中文网从巴拿马警方获悉，台湾司法当局开展国际合作，查获台湾竹联帮在拉美国家建立越洋诈骗电话网点的案件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>援助组织“无国界医生”正在寻求以前从未启动的机制，以此调查美军空袭阿富汗昆都士医院案件。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“返祖”心态</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“反祖”心态</a>
 </h2>
 <p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：澳门地产大亨吴立胜</a>
-</h2>
-<p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
