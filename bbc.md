@@ -21,7 +21,7 @@
 </h2>
 <p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>台湾执政的国民党在该党总统提名人洪秀柱支持者包围下举行中常会，此一中常会将讨论有关撤换总统提名人一事。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_china_reserve" target="bbc-mirror">中国外汇储备下跌433亿美金</a>
 </h2>
 <p>中国央行周三公布，中国九月外汇储备录得3.514万亿美金，下跌433亿美金。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_fang_zhouzi_artemisinin" target="bbc-mirror">科普作家方舟子称屠呦呦“夸大自己成就”引争议</a>
 </h2>
