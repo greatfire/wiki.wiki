@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_japan_abe_cabinet_reshuffle" target="bbc-mirror">安倍改组内阁“第三次改造内阁”成立</a>
+</h2>
+<p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_ana_tpp_impact" target="bbc-mirror">观察：TPP讨论越来越政治化</a>
 </h2>
 <p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
 </h2>
 <p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_xi_uk_visit_protocol" target="bbc-mirror">习近平访英：礼宾安排繁琐细节忙上加忙</a>
-</h2>
-<p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
