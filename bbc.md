@@ -27,13 +27,13 @@
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_russia_isis_missile" target="bbc-mirror">俄罗斯军舰发射巡航导弹攻击伊斯兰国</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>从披萨饼到核电站，中国公司中国钱正在一块块的买下英国。喜者亦喜，忧者亦忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
 </h2>
