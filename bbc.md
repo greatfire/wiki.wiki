@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
+</h2>
+<p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_eu_sophia" target="bbc-mirror">欧盟南地中海展开打击人口走私海上行动</a>
 </h2>
 <p>欧盟开始了一个名为“索非亚”的行动，在南地中海拦截或者逼退走私人口的船只，希望能够遏制移民危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">台国民党召开中常会商讨“以朱换柱”</a>
 </h2>
 <p>国民党周三下午召开中常会，商讨多名中常委联署提案要求召开临时全国代表大会，撤销洪秀柱作为国民党候选人的资格。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
-</h2>
-<p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
