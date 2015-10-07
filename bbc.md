@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_uk_ni_confucius" target="bbc-mirror">“孔子学院促进北爱和中国各领域交流”</a>
+</h2>
+<p>英国奥斯特大学孔子学院在北爱尔兰融入当地社会，促进英中文化、贸易等多层次交流，受到当地民众的普遍欢迎，在英国的孔子学院中独树一帜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
 <p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
@@ -130,12 +136,6 @@
 <p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_ana_tpp_impact" target="bbc-mirror">观察：TPP讨论越来越政治化</a>
-</h2>
-<p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
