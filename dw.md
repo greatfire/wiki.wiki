@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GjmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两地难民群殴！ 政府粉饰太平？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周二（10月6日）晚间在汉堡的临时收容所，一场阿富汗难民与阿尔巴尼亚难民之间的口角演化为约60人的群体斗殴。据警方援引目击者称，其中一些人手持铁棍，还有一名男子携枪。不过目前警方没有在现场发现枪支刀具。5人在斗殴中受伤。针对此次事件，警方出动了30辆警车，拘留3名男子。</p>
+<p>
+无独有偶，在布伦瑞克，周二晚同样发生大规模群殴事件，总共300-400名难民参与了斗殴。警方表示，冲突双方为阿尔及利亚与叙利亚难民，起因是财物丢失。约60名警员用了1.5小时稳定了局面，没有人在冲突中受伤，1名男子被逮捕，将于周三被带上地方法院。</p>
+<p>
+此外，在汉堡斗殴结束后，一处帐篷着火。警方发言人称，两人因浓烟受伤。这起事件与斗殴是否有关联，目前尚且不详。警方称，浓烟闻起来有毒品的味道。至周二夜间，局势已经平息下来，但警方继续驻守当地。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18765556/18744932" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18744932_404,00.jpg" alt="Mittelmeer EU-Militäreinsatz gegen Schleuser Fregatte Schleswig-Holstein»" title="内卡河畔罗滕堡的难民收容所"></a>
+<p>内卡河畔罗滕堡的难民收容所</p>
+</div> <p>
+<b>政界淡化难民营的负面报导？</b></p>
+<p>
+一名难民对德新社称，这次汉堡斗殴事件的起因是私人恩怨，结果卷入的人数越来越多。此前在阿富汗与阿尔巴尼亚难民间，已经发生过不愉快。</p>
+<p>
+事实上，在德国人满为患的难民营，暴力事件时有发生，例如之前在黑森州卡尔登或者莱比锡的展览中心。</p>
+<p>
+德国警察工会主席文德（Rainer Wendt）批评政界，有意淡化有关难民住所暴力和性侵犯方面的报道。"我的印象是，特别是各联邦州常常在粉饰太平"，文德对路透社说，警方的情况和结果报告鲜明证实了这一点。他批评道，虽然政界试图稳定局势的努力可以理解，"然而这其中存在很多轻描淡写的做法"。</p>
+<p>
+<b>内政部长提醒不要普遍猜疑</b></p>
+<p>
+在种种问题之下，德国内政部长德迈齐埃（Thomas de Maizière）提醒人们，不要对难民群体产生普遍猜疑。他表示，在社交媒体上的相关消息中有"令人难以想象的众多谣言"，地方当局都果断追查，"这些风言风语常常不属实"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18765556/18764808" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18764808_404,00.jpg" alt="Rottenburg Notunterkunft Flüchtlinge Asylbewerber " title="总理府长官阿尔特迈尔担任难民问题总协调员"></a>
+<p>总理府长官阿尔特迈尔担任难民问题总协调员</p>
+</div> <p>
+<b>新难民问题方案出炉</b></p>
+<p>
+与此同时，德国联邦政府计划在周三通过有关难民问题协调的新方案，以度过难民危机。其中总理府长官阿尔特迈尔（Peter Altmaier）将担任总协调员。</p>
+<p>
+此外，据德新社报道，内阁每次会议都会将难民问题作为会议议程。在阿尔特迈尔发给各联邦部长的一封信中称，为应对难民问题，要更好利用各部门的资源。依据新方案，各部将在指导委员会上得到具体的责任分配。其中内政部将主要负责难民的接收、避难申请、分配、可能的遣返、安全以及融入社会的工作。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18765556/18718077" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18718077_404,00.jpg" alt="Peter Altmaier Portrait" title="德国参与索菲亚军事行动的驱逐舰"></a>
+<p>德国参与"索菲亚"军事行动的驱逐舰</p>
+</div> <p>
+<b>欧盟加大力度打击蛇头</b></p>
+<p>
+在欧盟层面上，各国将要通过"索菲亚"（Sophia）军事行动在地中海打击蛇头。从即刻起，将对深海的蛇头船只进行搜索和没收，逮捕犯罪嫌疑人。目前，行动在利比亚以外的海域展开，对于该国海域，该行动还需要利比亚政府或者联合国安理会的授权。而为了这一授权，欧盟已经苦等了数月。</p>
+<p>
+目前，德国联邦国防军的一艘驱逐舰和一艘补给舰参与了自6月以来打击蛇头的军事行动，这两艘船舰也将参与第二阶段的"索菲亚"行动--该行动取名于8月24日在那艘德国驱逐舰上降生的、来自索马里的难民小女孩而索菲亚。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GjlG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍内阁洗牌 重要班底留任要职</a>
 </h2>
 <p>
@@ -794,64 +856,6 @@ TPP的谈判从2008年开始。最新一轮在亚特兰大举行的谈判原定�
 <p>
 另外，埃尔多安当天还在布鲁塞尔宣布，受到美国支持攻打"伊斯兰国"的叙利亚库尔德武装分子属于恐怖组织，他们和违反土耳其法律的库尔德工人党合作。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Giz1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">全球最大自贸区登场：12国签署TPP协议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国政府的一位代表表示：本周一，TPP12个国家的谈判代表在美国亚特兰大市签署了正式协议。该协议的签署国包括澳大利亚、文莱、加拿大、智利、日本、马来西亚、墨西哥、新西兰、秘鲁、新加坡、越南和美国。协议的签署意味着将建成全球规模最大的自由贸易区。</p>
-<p>
-这些国家的经济实力占全球经济总量的40%。全球第二大经济体-中国不包括其中。美国总统奥巴马对TPP协议的签署表示欢迎，并宣称："我们不能让像中国这样的国家制定全球经济的规则。"</p>
-<p>
-奥巴马表示，签署的协议能够"反映美国的价值观"，并"首先顾及美国的工人"。他表示，这能够让"更多印有'美国制造'的产品出口到全世界"。法新社评论称，这一协议的签署对于奥巴马来说是一种政治上的胜利。他曾表示，促使TPP协议签署是其第二任期内的头等要事。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18762503/18761003" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18761003_401,00.jpg" alt="TPP Trade Pact / Demonstration / Atlanta / Melinda St. Louis" title="在美国亚特兰大TPP谈判场外抗议反对的示威人群"></a>
-<p>在美国亚特兰大TPP谈判场外抗议反对的示威人群</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/tpp%E8%B0%88%E5%88%A4%E5%BB%B6%E9%95%BF-%E4%BA%89%E8%AE%BA%E7%82%99%E7%83%AD/a-18757150" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">TPP谈判延长 争论炙热</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为建立世界最大自贸区，太平洋沿岸12国贸易代表周五延长谈判。 (02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/tpp%E8%B0%88%E5%88%A4%E5%A4%84%E4%BA%8E%E5%81%9C%E9%A1%BF%E7%8A%B6%E6%80%81/a-18053333" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">TPP谈判处于停顿状态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统利用参加APEC的契机，在驻北京使馆向TPP协定国家的商业领袖通报谈判的进展。因美国在农产品市场上的分歧，目前的谈判处于停顿状态。 (10.11.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E8%90%A5%E4%BA%9A%E6%B4%B2%E5%90%8E%E9%99%A2-%E6%84%8F%E5%9C%A8%E6%8A%97%E8%A1%A1%E7%BE%8E%E5%9B%BD/a-17759241" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经营亚洲后院 意在抗衡美国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周，“丝绸之路经济带媒体合作论坛”在北京举行。而此前，中国还表露出投资500亿美元建立一个亚洲基建投资银行，从而与美日主导的亚洲开发银行竞争。分析人士认为，中国正在亚洲后院布局，以制衡美国。 (05.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>跨太平洋伙伴协议的谈判从2008年开始。最新一轮在亚特兰大举行的谈判原定于上周四（10月1日）晚间举行新闻发布会，但后来被取消。各方存在分歧的议题包括美国如何向外国汽车零部件--特别是日本产品开放本国市场，以及加拿大向澳大利亚和新西兰奶制品--如奶酪开放本国市场的程度。此外，美国还要求延长对生物医药专利保护的期限。但多个谈判国家拒绝这一要求。周一协定签署后，美国贸易代表弗罗曼（Michael Froman）表示TPP将至少为生物医药专利提供为期五年的保护。</p>
-<p>
-同时，美国和欧洲也正在就达成跨大西洋贸易与投资伙伴协定（TTIP）进行谈判。该协定在欧盟备受争议。TTIP的谈判如果成功，将催生拥有8亿人口的自由贸易区。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
