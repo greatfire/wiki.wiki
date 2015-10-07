@@ -21,7 +21,7 @@
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_hongkong_tourists" target="bbc-mirror">视频：到港游客谈“占中”和黄金周</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
