@@ -21,7 +21,7 @@
 </h2>
 <p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
