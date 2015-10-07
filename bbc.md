@@ -51,7 +51,7 @@
 </h2>
 <p>2015年的中国“十一”黄金周恰逢香港“占中”一周年。2015年十月的第一周，香港旅游和零售业“遇冷”。但依旧有旅客慕香港“购物天堂”之名而来。来听听今年来港旅客的购物体验。BBC中文网记者觅云、邵智杰报道。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
 </h2>
