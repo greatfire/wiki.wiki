@@ -39,13 +39,13 @@
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_uk_ni_confucius" target="bbc-mirror">“孔子学院促进北爱和中国各领域交流”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_eu_sophia" target="bbc-mirror">欧盟南地中海展开打击人口走私海上行动</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>《哈利·波特》系列的全新的彩色插图作者吉姆·凯伊在他的画室里，向BBC新闻网畅谈他的创作过程。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
 </h2>
