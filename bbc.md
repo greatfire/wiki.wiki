@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_kmt_meeting_hung_candidacy" target="bbc-mirror">国民党在洪秀柱支持者包围下举行中常会</a>
+</h2>
+<p>台湾执政的国民党在该党总统提名人洪秀柱支持者包围下举行中常会，此一中常会将讨论有关撤换总统提名人一事。</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_japan_abe_cabinet_reshuffle" target="bbc-mirror">安倍改组内阁“第三次改造内阁”成立</a>
 </h2>
 <p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151006_tpp_qa" target="bbc-mirror">问与答：《跨太平洋伙伴关系协定》</a>
 </h2>
 <p>《跨太平洋伙伴关系协定》（TPP）部长级谈判10月5日在美国亚特兰大结束。那么，什么是TPP？ 它有多重要？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_yang_xiuzhu_trial" target="bbc-mirror">“外逃女贪官”杨秀珠在纽约等待裁决</a>
-</h2>
-<p>被中国“红色通缉令”列为头号通缉犯的前温州市副市长杨秀珠星期一（10月5日）在美国纽约联邦移民法庭出庭，等待是否遭受遣返的裁决。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
