@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_eu_sophia" target="bbc-mirror">欧盟南地中海展开打击人口走私海上行动</a>
+</h2>
+<p>欧盟开始了一个名为“索非亚”的行动，在南地中海拦截或者逼退走私人口的船只，希望能够遏制移民危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
@@ -65,6 +71,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：遭美国起诉的澳门地产大亨吴立胜</a>
+</h2>
+<p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_kmt_meeting_hung_candidacy" target="bbc-mirror">国民党在洪秀柱支持者包围下举行中常会</a>
 </h2>
 <p>台湾执政的国民党在该党总统提名人洪秀柱支持者包围下举行中常会，此一中常会将讨论有关撤换总统提名人一事。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>中国科普作家方舟子在接受中国媒体采访时表示，刚刚获得诺贝尔生理学或医学奖的屠呦呦在发表研究成果时忽略了他人的贡献。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_japan_abe_cabinet_reshuffle" target="bbc-mirror">安倍改组内阁“第三次改造内阁”成立</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
-</h2>
-<p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
-</h2>
-<p>《经济学人》信息部公布2015年全球死亡质量指数调查，英国位居全球第一，台湾排名第六，位于亚洲之冠。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
