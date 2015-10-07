@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
 </h2>
@@ -78,7 +78,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
 </h2>
@@ -405,7 +405,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjlG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍内阁洗牌 重要班底留任要职</a>
 </h2>

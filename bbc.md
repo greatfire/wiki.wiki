@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网从巴拿马警方获悉，台湾司法当局开展国际合作，查获台湾竹联帮在拉美国家建立越洋诈骗电话网点的案件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>援助组织“无国界医生”正在寻求以前从未启动的机制，以此调查美军空袭阿富汗昆都士医院案件。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“返祖”心态</a>
 </h2>
