@@ -99,7 +99,7 @@
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_potter" target="bbc-mirror">视频：全新《哈利波特》系列插画制作过程</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>香港当局给邮筒改头换面为什么被文物保护主义者谴责“阉割历史”？中国三四线城市的房地产市场为何让人揪心？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_ana_china_owns_uk" target="bbc-mirror">观察：中国买英国 中国制造到中国拥有</a>
 </h2>
