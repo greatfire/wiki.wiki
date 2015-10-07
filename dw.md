@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
+<p>
+与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
+<p>成为纪念品的柏林墙墙体部分</p>
+</div> <p>
+会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
 </h2>
 <p>
@@ -454,7 +475,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gjcw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币成为全球第四大支付货币</a>
 </h2>
@@ -879,18 +900,6 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 欧盟最高法院的这项判决，将对Facebook、谷歌以及万事达等美国企业的业务产生重大影响。这些企业可能必须重新部署数据存储方案，将欧洲用户的数据在欧洲本地存储。</p>
 
 </p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjDT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美军高官：海域自由不能横加限制</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在悉尼的一场新闻发布会上美国太平洋舰队司令斯科特·斯威夫特（Scott Swift）表示："我感觉，有些国家把海域自由当作一个可以争夺的东西，将它看作是一个可以通过重新定义国内法律或者另行解释国际法的方式予取予求的东西。"</p>
-<p>
-他还说道："一些国家继续发出多余的警告，在其专属经济区限制海域自由，主张与（《联合国海洋法公约》）不一致的领海权。在有主权争议的海域出现这种发展趋势尤为恶劣。"</p>
-<p>
-斯威夫特今年7月曾乘坐巡逻机，参加了在南中国海上空进行的一次为时七小时的空中巡视。他当月在马尼拉表示，美国不承认任何任何国家在南中国海海域的领土要求，这种立场不会改变。</p></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
