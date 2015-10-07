@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党通过召开全代会 启动“换柱”行动</a>
 </h2>
