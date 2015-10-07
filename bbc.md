@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
+</h2>
+<p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_counterfeit_parts_case" target="bbc-mirror">美国男子从中国进口假冒军用配件获刑3年</a>
 </h2>
 <p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_pic_robbbb_china" target="bbc-mirror">图辑：拆迁、废墟、艺术</a>
 </h2>
 <p>残垣断壁成为中国艺术家ROBBB的作品呈现地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151006_vid_chinese_tourists_australia" target="bbc-mirror">视频：澳大利亚能抓住中国人的旅游热潮吗？</a>
-</h2>
-<p>澳大利亚近年的中国游客人数大幅上升，是什么吸引这些豪客呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
