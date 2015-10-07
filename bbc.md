@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
+</h2>
+<p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
 </h2>
 <p>援助组织“无国界医生”正在寻求以前从未启动的机制，以此调查美军空袭阿富汗昆都士医院案件。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“反祖”心态</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>2015年的中国“十一”黄金周恰逢香港“占中”一周年。2015年十月的第一周，香港旅游和零售业“遇冷”。但依旧有旅客慕香港“购物天堂”之名而来。来听听今年来港旅客的购物体验。BBC中文网记者觅云、邵智杰报道。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_focusonchina_elephants" target="bbc-mirror">透视中国：中美联手，大象有救</a>
 </h2>
 <p>中国国家主席习近平访美会晤美国总统奥巴马达成的重要成果之一是两国一致停止象牙贸易的决定，这对中国将产生广泛和深远的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_bgrounder_nobel_chinese" target="bbc-mirror">新闻资料：已获得诺贝尔奖的12名华人</a>
-</h2>
-<p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
