@@ -36,7 +36,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
 </h2>
@@ -207,7 +207,7 @@
 目前发生战事的区域暂时仍由叙利亚反对派控制，他们既与阿萨德政权为敌，也与"伊斯兰国"为敌。这些反对派中，有受到西方支持的温和派，也有包括基地组织分支在内的极端派。这些反对派本周都对阿萨德政权以及俄罗斯表示了强烈抗议。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk2q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察： 高校如何“去政治化”？</a>
 </h2>
@@ -243,7 +243,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民为何出逃？</a>
 </h2>
@@ -301,7 +301,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两地难民群殴！ 政府粉饰太平？</a>
 </h2>
