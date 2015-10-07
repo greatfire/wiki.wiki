@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟向土耳其提议通过大规模经援等办法以助缓解移民潮涌向欧洲各国之急。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>国民党总统候选人洪秀柱举行记者会，誓言以“丐帮打法”也要参选到底、，强硬回应该党的“换柱”举措。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
 </h2>
