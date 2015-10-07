@@ -33,7 +33,7 @@
 </h2>
 <p>巴基斯坦媒体说中国将在本国和卡拉奇同时建造出售给巴基斯坦的八艘潜艇。卡拉奇并将为此建立训练中心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国科普作家方舟子在接受中国媒体采访时表示，刚刚获得诺贝尔生理学或医学奖的屠呦呦在发表研究成果时忽略了他人的贡献。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_japan_abe_cabinet_reshuffle" target="bbc-mirror">安倍改组内阁“第三次改造内阁”成立</a>
 </h2>
