@@ -21,7 +21,7 @@
 </h2>
 <p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
 </h2>
@@ -34,6 +34,12 @@
 <p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：澳门地产大亨吴立胜</a>
+</h2>
+<p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_kmt_meeting_hung_candidacy" target="bbc-mirror">国民党在洪秀柱支持者包围下举行中常会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_un_corruption_china" target="bbc-mirror">美反腐起诉澳门商人吴立胜和前联大主席</a>
 </h2>
 <p>美国以违反税法和行受贿等罪名起诉一前任联合国大会主席和澳门全国政协委员吴立胜等多人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_focusonchina_elephants" target="bbc-mirror">透视中国：中美联手，大象有救</a>
-</h2>
-<p>中国国家主席习近平访美会晤美国总统奥巴马达成的重要成果之一是两国一致停止象牙贸易的决定，这对中国将产生广泛和深远的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
