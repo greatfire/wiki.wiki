@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_hongkong_tourists" target="bbc-mirror">视频：到港游客谈“占中”和黄金周</a>
+</h2>
+<p>2015年的中国“十一”黄金周恰逢香港“占中”一周年。2015年十月的第一周，香港旅游和零售业“遇冷”。但依旧有旅客慕香港“购物天堂”之名而来。来听听今年来港旅客的购物体验。BBC中文网记者觅云、邵智杰报道。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
 </h2>
 <p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>欧盟向土耳其提议通过大规模经援等办法以助缓解移民潮涌向欧洲各国之急。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_xi_uk_visit_protocol" target="bbc-mirror">习近平访英：礼宾安排繁琐细节忙上加忙</a>
 </h2>
 <p>中国国家主席习近平即将访问英国，对极为重视他到访的英国政府而言，任何的细节都不能有所差池。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
-</h2>
-<p>1969年，当时年届39岁的屠呦呦被中国领导人毛泽东赋予一项重要的使命，找到治疗疟疾的药方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
