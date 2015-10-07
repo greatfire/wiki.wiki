@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
+</h2>
+<p>大众汽车新任首席执行官马蒂亚斯·穆勒表示，该公司将从明年一月开始召回受柴油汽车尾汽排放丑闻影响的汽车。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_uk_end_of_life_care" target="bbc-mirror">“死亡质量”排名英国第一 台湾亚洲之冠</a>
 </h2>
 <p>《经济学人》信息部公布2015年全球死亡质量指数调查，英国位居全球第一，台湾排名第六，位于亚洲之冠。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_taiwan_hongxiuzhu" target="bbc-mirror">国民党＂换柱＂正式浮上水面</a>
 </h2>
 <p>台湾执政的国民党从提名洪秀柱参选总统以来从未停止的＂换柱＂说正式浮上水面，党主席朱立伦首度表明参选总统一事＂必须承担＂，但洪召开记者会表明坚决不退。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics" target="bbc-mirror">日本加拿大两科学家获诺贝尔物理学奖</a>
-</h2>
-<p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
