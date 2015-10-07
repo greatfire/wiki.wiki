@@ -27,7 +27,7 @@
 </h2>
 <p>英国奥斯特大学孔子学院在北爱尔兰融入当地社会，促进英中文化、贸易等多层次交流，受到当地民众的普遍欢迎，在英国的孔子学院中独树一帜。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>欧盟开始了一个名为“索非亚”的行动，在南地中海拦截或者逼退走私人口的船只，希望能够遏制移民危机。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
