@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
+<p>
+与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
+<p>成为纪念品的柏林墙墙体部分</p>
+</div> <p>
+会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
 </h2>
 <p>
@@ -36,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
 </h2>
@@ -265,7 +286,7 @@
 这项调研是在全德国12处难民收容点以及登记站进行的，受访者总数接近900人。调研工作获得了柏林学术中心(WZB)的支持。调研机构称，这是迄今为止第一个针对逃难原因以及难民态度的调研，但此调查并不具备代表性。受访者中，88%为男性，年龄介于16~25岁之间。65%的受访者是2015年从叙利亚出逃的。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjtU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约法院令中银交出造假集团资料</a>
 </h2>
@@ -877,27 +898,6 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 很多Facebook网友在洪秀柱的声明下方留言，对其表示支持。其中一名网友写道："当初要朱立伦出来选，但他算计个人得失，推三阻四……现在看洪秀柱搞出气候了，就想方设法要出来割稻尾！"</p>
 <p>
 据今年6月中旬国民党公布的民调结果，洪秀柱代表国民党参选2016年台湾总统选举，得到超过46%的支持率。国民党在7月19日的党代会上通过了洪秀柱的总统候选人提名。然而，近一段的民调显示，民进党总统侯选人蔡英文远远领先洪秀柱和亲民党的参选人宋楚瑜，而洪秀柱的支持率仅在15%左右。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjEg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟最高法院宣布美欧“数据安全港”协议无效</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)两周前，欧盟最高法院法律专家博特(Yves Bot)作出评估，认为对于欧盟公民的个人数据来说，美国服务器并非 "安全港 "。而周二(10月6日)的这项裁决，也顺应了之前的评估结果。博特此前在评估中批评称，美国情报机构对存储在美国服务器的数据进行了监控。</p>
-<p>
-有关美欧"数据安全港"协议的争端，缘起奥地利数据保护活动人士施雷姆斯(Maximilian Schrems )与Facebook的司法纠纷。施雷姆斯认为，Facebook所存储的个人信息并没有受到恰当的保护、从而免于国家机构的监控。博特在提交欧盟最高法院的申请中也指出，提交这一申请的原因是，如果个人数据被Facebook 或者谷歌等公司大规模收集，欧盟公民在美国得不到足够的司法保护。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18763474/18763082" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18763082_404,00.jpg" alt="Facebook Google+ Datenschutz (Symbolbild)"></a>
-
-</div> <p>
-欧盟最高法院的这项判决，将对Facebook、谷歌以及万事达等美国企业的业务产生重大影响。这些企业可能必须重新部署数据存储方案，将欧洲用户的数据在欧洲本地存储。</p>
 
 </p>
 <p>
