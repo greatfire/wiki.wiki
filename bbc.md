@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_china_reserve" target="bbc-mirror">中国外汇储备下跌433亿美金</a>
+</h2>
+<p>中国央行周三公布，中国九月外汇储备录得3.514万亿美金，下跌433亿美金。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_fang_zhouzi_artemisinin" target="bbc-mirror">科普作家方舟子称屠呦呦“夸大自己成就”引争议</a>
+</h2>
+<p>中国科普作家方舟子在接受中国媒体采访时表示，刚刚获得诺贝尔生理学或医学奖的屠呦呦在发表研究成果时忽略了他人的贡献。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_japan_abe_cabinet_reshuffle" target="bbc-mirror">安倍改组内阁“第三次改造内阁”成立</a>
 </h2>
 <p>日本首相安倍晋三基于他上个月当选连任自民党总裁、继续首相职务，周三（10月7日）先后重新任命自民党领导层和改组内阁，以刷新人事谋求政权新气象。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151006_chernobyl_wildlife" target="bbc-mirror">野生哺乳动物“重返”切尔诺贝利</a>
 </h2>
 <p>在曾经发生核泄漏的切尔诺贝利核电站附近划出的隔离区已经成为很多野生动物的栖息地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_jeremy_hunt_learn_chinese_tax_credits" target="bbc-mirror">英国卫生大臣呼吁“向中国人学习”后……</a>
-</h2>
-<p>英国卫生大臣亨特呼吁英国人向中国人学习，多多努力工作、而不是享受福利。他的言论一石激起千层浪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
-</h2>
-<p>英国内政大臣特里莎·梅警告说，大量移民使得“建立一个有凝聚力的社会不太可能”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
