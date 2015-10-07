@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.imgoogle.cn/"
+                <!-- <td><a href="http://www.socks163.com/?from=techzero"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
+<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+    <li><a href="https://g.meibk.com/">https://g.meibk.com/</a></li>
     </ul>
