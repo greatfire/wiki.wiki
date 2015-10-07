@@ -27,7 +27,7 @@
 </h2>
 <p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
