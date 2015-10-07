@@ -27,7 +27,7 @@
 </h2>
 <p>欧盟向土耳其提议通过大规模经援等办法以助缓解移民潮涌向欧洲各国之急。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_china_sea" target="bbc-mirror">舰队司令：美国致力于保护亚太航行自由</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在曾经发生核泄漏的切尔诺贝利核电站附近划出的隔离区已经成为很多野生动物的栖息地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_jeremy_hunt_learn_chinese_tax_credits" target="bbc-mirror">英国卫生大臣呼吁“向中国人学习”后……</a>
 </h2>
