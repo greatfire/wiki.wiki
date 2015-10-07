@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_russia_isis_missile" target="bbc-mirror">俄罗斯军舰发射巡航导弹攻击伊斯兰国</a>
+</h2>
+<p>俄罗斯透露，俄罗斯在里海的军舰发射导弹袭击了1500公里远的极端组织“伊斯兰国”在叙利亚的目标。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
 <p>中共中纪委官网消息，福建省委副书记、省长苏树林涉嫌严重违纪，目前正接受组织调查。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_potter" target="bbc-mirror">视频：全新《哈利波特》系列插画制作过程</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：澳门地产大亨吴立胜</a>
-</h2>
-<p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_profile_david_ng" target="bbc-mirror">新闻人物：遭美国起诉的澳门地产大亨吴立胜</a>
 </h2>
 <p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
 <p>
