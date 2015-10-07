@@ -111,7 +111,7 @@
 </h2>
 <p>从披萨饼到核电站，中国公司中国钱正在一块块的买下英国。喜者亦喜，忧者亦忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
 </h2>
