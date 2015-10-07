@@ -39,7 +39,7 @@
 </h2>
 <p>香港大学委任副校长一事近期引发争议，校内多名教授发起在校内静默游行，约有2000人参加，抗议学术自主“受到威胁”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_us_un_corruption_china" target="bbc-mirror">美反腐起诉澳门商人吴立胜和前联大主席</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>中国药学家屠呦呦获得2015年度诺贝尔生理学或医学奖，成为有史以来第12位获得诺贝尔奖的华人。BBC中文网为您盘点12位至今已获得诺贝尔奖的华人。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_flipping_neutrino" target="bbc-mirror">中微子研究历来多受到诺贝尔奖青睐</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国卫生大臣亨特呼吁英国人向中国人学习，多多努力工作、而不是享受福利。他的言论一石激起千层浪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151006_may_migration" target="bbc-mirror">英国内政大臣许诺改革难民政策</a>
 </h2>
