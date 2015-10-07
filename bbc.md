@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
+</h2>
+<p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
 </h2>
 <p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>香港当局给邮筒改头换面为什么被文物保护主义者谴责“阉割历史”？中国三四线城市的房地产市场为何让人揪心？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_ana_china_owns_uk" target="bbc-mirror">观察：中国买英国 中国制造到中国拥有</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
 </h2>
 <p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">台国民党召开中常会商讨“以朱换柱”</a>
-</h2>
-<p>国民党周三下午召开中常会，商讨多名中常委联署提案要求召开临时全国代表大会，撤销洪秀柱作为国民党候选人的资格。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
