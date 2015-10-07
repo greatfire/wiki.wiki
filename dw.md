@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"欧洲应该主动的保护它的公民"，这是法国总统奥朗德在斯特拉斯堡的欧洲议会发表讲话时的表态。他在举例时提及了金融危机、高失业率、难民危机和恐怖袭击。这位社会党政治家表示："每一个危机都让人们感到害怕。"</p>
+<p>
+谈到眼前的难民危机，奥朗德承认"欧洲迟迟没有意识到，非洲和中东的悲剧早晚也会对欧洲大陆产生影响"。如果欧洲人想要得到土耳其的帮助，也就必须帮助土耳其。</p>
+<p>
+奥朗德同时也要求深化欧盟建设。"目前的讨论不是说应该有更多或者更少的欧洲。而是是否能让欧洲变得更强，还是让它覆灭。"这位法国总统呼吁应该加深欧元区国家的相互融合。同时，他呼吁应该加强由19个国家组成的欧元区的实力。为此尤其应该加大投资。他举例提及了欧盟委员会主席容克提出的加大投资力度的计划。</p>
+<p>
+<b>向土耳其示好</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%89%E6%B1%82%E4%BA%8E%E5%9C%9F%E8%80%B3%E5%85%B6-%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%98%B2%E7%AC%91%E4%B9%8B%E4%BD%99%E6%8F%90%E6%9D%A1%E4%BB%B6/a-18762863" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟有求于土耳其 埃尔多安嘲笑之余提条件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统埃尔多安在和欧盟官员的会晤中建议在叙利亚边境设立“缓冲区”和“禁飞区”，以从根本上解决难民危机。刚侵犯土耳其上空不久的俄罗斯立即对此作出回应。 (05.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8A%A8%E6%91%87/a-18760312" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国撑不住了？默克尔难民政策不动摇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对源源不断的难民潮，德国执政联盟内部越来越多的声音要求默克尔“踩刹车”。然而这位铁娘子为自己的难民政策做出辩护，强调当下必须直面问题，寻找出路。 (04.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%94%E6%B0%9B%E8%BD%AC%E5%90%91%E6%9B%B4%E5%A4%9A%E5%BE%B7%E5%9B%BD%E4%BA%BA%E5%9B%A0%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E8%80%8C%E6%8B%85%E5%BF%A7/a-18758359" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">气氛转向？更多德国人因难民问题而担忧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>最新民意调查显示，近来德国对于难民问题心存恐惧的人数明显上升，人们对于外来移民对德国是否有利的怀疑也在增加。一直民众支持率高居不下的默克尔，也因该问题而受欢迎度大打折扣。 (02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E5%88%86%E6%AD%A7%E4%B8%A5%E9%87%8D/a-18736265" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民问题峰会 欧盟各国分歧严重</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三晚间在布鲁塞尔召开的欧盟峰会主题是眼下的难民危机。会议不仅关系到难民的命运，也关系到欧盟的未来。在难民问题上欧盟内部的分歧日益加深。
+(23.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%A4%A7%E9%80%89%E8%83%9C%E5%88%A9-%E5%80%BA%E5%8A%A1%E5%87%8F%E5%85%8D%E5%86%8D%E4%B8%8A%E8%AE%AE%E7%A8%8B/a-18727731" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯大选胜利 债务减免再上议程</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>凭借新的选举胜利，齐普拉斯打算重启与国际债权方有关债务减免的谈判。此前延续了数月的谈判拉锯战莫非要卷土重来，欧盟伙伴们对于这位希腊总理的表态又作何反应？ (21.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>德国总理默克尔在欧洲议会上提及叙利亚内战时指出，为了解决冲突，如今必须启动一种"政治进程"。这位德国总理强调，在处理难民危机的问题上，土耳其扮演了一种"关键角色"。土耳其接受了大约200万名来自叙利亚的难民，做出了"卓越"的贡献。</p>
+<p>
+<strong>科尔和密特朗</strong></p>
+<p>
+德法两国领导人到访斯特拉斯堡被视为极具象征意义：上一次两国领导人同时在欧洲议会讲话的时候要追溯到大约26年前。当时德国总理科尔和法国总统密特朗于柏林墙被推倒不到两周后，在欧洲议会阐述了对当时中欧和东欧政治时局发展的观点。</p>
+<p>
+欧洲议会主席舒尔茨（Martin Schulz 德国社民党人士）向德法两国领导人发出了邀请。他指出，在东西德统一25年后不久，两国领导人再次共同出现在欧洲议会上，发出了"强有力的信号"。外界对两国领导人的讲话都抱有很高的期望。因为讲话的时机正值欧盟在内部和外部事物上需要面对一系列巨大挑战。除了难民危机以外，欧盟还必须面对乌克兰和叙利亚的冲突局势，以及欧元债务危机的影响。此外，英国可能退出欧盟以及许多成员国中民粹主义势力愈发强大，也是欧洲目前所要面对的棘手难题。</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gk3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄军撑腰 阿萨德政权发起地面攻势</a>
 </h2>
 <p>
@@ -112,7 +186,7 @@
 目前发生战事的区域暂时仍由叙利亚反对派控制，他们既与阿萨德政权为敌，也与"伊斯兰国"为敌。这些反对派中，有受到西方支持的温和派，也有包括基地组织分支在内的极端派。这些反对派本周都对阿萨德政权以及俄罗斯表示了强烈抗议。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk2q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察： 高校如何“去政治化”？</a>
 </h2>
@@ -148,7 +222,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民为何出逃？</a>
 </h2>
@@ -206,7 +280,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两地难民群殴！ 政府粉饰太平？</a>
 </h2>
@@ -817,58 +891,6 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 他还说道："一些国家继续发出多余的警告，在其专属经济区限制海域自由，主张与（《联合国海洋法公约》）不一致的领海权。在有主权争议的海域出现这种发展趋势尤为恶劣。"</p>
 <p>
 斯威夫特今年7月曾乘坐巡逻机，参加了在南中国海上空进行的一次为时七小时的空中巡视。他当月在马尼拉表示，美国不承认任何任何国家在南中国海海域的领土要求，这种立场不会改变。</p></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjE7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">右翼Pegida声势壮大 一名难民火中遇难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这里的气氛火爆而挑衅：在德累斯顿新市场广场，数千人参与了反伊斯兰的Pegida（"欧洲爱国者反对西方伊斯兰化"）运动，他们挥舞着德国国旗，举着写有反难民口号的牌子--"伊斯兰是奴役，现在就停止入侵！"、"阻止那些申请避难的骗子，多一个都嫌多"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18763439/18762916" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762916_404,00.jpg" alt="Deutschland Dresden Pegida Demonstration" title="德累斯顿新市场广场周一的Pegida集会"></a>
-<p>德累斯顿新市场广场周一的Pegida集会</p>
-</div> <p>
-据德累斯顿工大学生的初步统计，多达9000人参加了周一（10月5日）的这次集会。而在上周，参与Pediga所谓的"晚间散步"的有约7500人。</p>
-<p>
-Pediga运动创始人巴赫曼（Lutz Bachmann）在集会接近尾声时登场。他对广场上的追随者们说，来德国的难民人数不会定格在"150万或200万"，这些人的女人和孩子们也会跟来，而"让这些人融入社会，是一个无法解决的任务"。</p>
-<p>
-<b>巴赫曼被控煽动民众</b></p>
-<p>
-目前，这位Pediga运动创始人被控煽动民众，起因是他曾在去年秋天在Facebook上发表辱骂言论。他当时将外籍公民称为"牲畜"、"废物"、"垃圾"。德累斯顿检方表示，巴赫曼破坏了公共秩序，伤害了难民尊严，通过辱骂难民试图挑起仇外情绪。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18763439/18316444" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18316444_404,00.jpg" alt="Wuppertal Demonstrationen von Salafisten und Pegida Pegida-Mitbegründer Lutz Bachmann" title="Pediga运动创始人巴赫曼"></a>
-<p>Pediga运动创始人巴赫曼</p>
-</div> <p>
-周一，巴赫曼在广场发言时简短地提到了被控一事，称不会允许自己被"噤声"。</p>
-<p>
-与此同时，德国媒体及多个记者协会组织则痛斥了Pegida示威中对于记者的威胁与攻击。在一份联名信中，中德广播电台（MDR）、报纸出版商协会以及萨克森、萨安州、图林根的德国记者联合会提出抗议，在德累斯顿和莱比锡的Pegida、Legida运动中煽动性言论和暴力的延展尤为明显。</p>
-<p>
-<b>一名难民在火中丧生</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18763439/18762989" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762989_404,00.jpg" alt="Toter Asylbewerber in Saalfeld "></a>
-
-</div> <p>
-周一傍晚，图林根州萨尔费尔德的一处申请避难者收容所发生火灾，造成一名男子丧生。警方称，死者可能是一名来自非洲国家厄立特里亚的29岁男子。目前为止，没有发现纵火的迹象，火灾原因也尚未查清。</p>
-<p>
-在过去几周，德国发生了多起对难民营的纵火事件。为保障难民安全，当局面临巨大的压力和挑战：据德国联邦刑事调查局统计，截至9月底，今年共发生了430余起针对难民住所的袭击事件，这是去年全年的一倍还多。</p>
-
-</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
