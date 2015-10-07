@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjmG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两地难民群殴！ 政府粉饰太平？</a>
 </h2>
@@ -247,7 +247,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gjcw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币成为全球第四大支付货币</a>
 </h2>
