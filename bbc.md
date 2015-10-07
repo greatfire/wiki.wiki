@@ -17,17 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
+</h2>
+<p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
 <p>中共中纪委官网消息，福建省委副书记、省长苏树林涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过哪些中国领导人</a>
+</h2>
+<p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
 </h2>
@@ -81,7 +93,7 @@
 </h2>
 <p>香港当局给邮筒改头换面为什么被文物保护主义者谴责“阉割历史”？中国三四线城市的房地产市场为何让人揪心？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_ana_china_owns_uk" target="bbc-mirror">观察：中国买英国 中国制造到中国拥有</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>澳门房地产大亨吴立胜连同前任联合国大会主席约翰·阿什被美国检控方正式起诉。但这位华商戴着一层神秘的面纱。BBC中文网为您整理吴立胜的背景资料。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_kmt_meeting_hung_candidacy" target="bbc-mirror">国民党在洪秀柱支持者包围下举行中常会</a>
-</h2>
-<p>台湾执政的国民党在该党总统提名人洪秀柱支持者包围下举行中常会，此一中常会将讨论有关撤换总统提名人一事。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_china_reserve" target="bbc-mirror">中国外汇储备下跌433亿美金</a>
-</h2>
-<p>中国央行周三公布，中国九月外汇储备录得3.514万亿美金，下跌433亿美金。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
