@@ -105,7 +105,7 @@
 </h2>
 <p>《哈利·波特》系列的全新的彩色插图作者吉姆·凯伊在他的画室里，向BBC新闻网畅谈他的创作过程。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
 </h2>
