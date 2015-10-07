@@ -21,7 +21,7 @@
 </h2>
 <p>《经济学人》信息部公布2015年全球死亡质量指数调查，英国位居全球第一，台湾排名第六，位于亚洲之冠。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_migrants_eu_turkey_money" target="bbc-mirror">欧盟提议经援土耳其以解移民潮之急</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>美国太平洋舰队司令斯威夫特再次警告中国不要威胁南海的稳定，并强调华盛顿仍致力于保护亚太地区的航行自由。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151006_hk_university_protest" target="bbc-mirror">港大委任副校长争议 教授发动静默游行</a>
 </h2>
