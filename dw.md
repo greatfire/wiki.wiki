@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gk3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄军撑腰 阿萨德政权发起地面攻势</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)在俄罗斯的空中支援下，叙利亚政府军在该国西北部向反对派武装发动了大规模地面攻势。叙利亚人权观察组织周三透露，哈玛市(Hama)北郊发生了数月以来最为激烈的战斗，俄军战机空袭了数十处目标。</p>
+<p>
+俄罗斯国防部长绍伊古(Sergej Schoigu)则表示，俄军首次从里海的战舰上发射导弹，袭击了叙利亚境内共11处"伊斯兰国"目标。根据俄国防部的说法，巡航导弹需要飞越伊朗以及伊拉克上空才能进入叙利亚境内。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18766612/18261830" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18261830_404,00.jpg" alt="Syrien Hama Zerstörung " title="古城哈玛毁坏严重"></a>
+<p>古城哈玛毁坏严重</p>
+</div> <p>
+俄罗斯空军则宣布，将就叙利亚境内的空袭事宜与美国加强协调。此前，俄军与美军之间的交流仅限于较低层面，以避免在叙利亚境内发生冲突。</p>
+<p>
+俄罗斯军方还表示，俄军周三正在和土耳其方面进行磋商，避免今后在叙利亚土耳其边境发生冲突。在刚刚过去的周末，
+<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF%E4%BE%B5%E7%8A%AF%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18761621">俄军飞机两次进入土耳其领空</a>
+，并被土耳其空军拦截。土耳其官方已经就此表示了强烈抗议。克里姆林宫发言人佩斯科夫(Dmitri Peskow)则表示，这是一场"令人遗憾的误会"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%89%E6%B1%82%E4%BA%8E%E5%9C%9F%E8%80%B3%E5%85%B6-%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%98%B2%E7%AC%91%E4%B9%8B%E4%BD%99%E6%8F%90%E6%9D%A1%E4%BB%B6/a-18762863" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟有求于土耳其 埃尔多安嘲笑之余提条件</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统埃尔多安在和欧盟官员的会晤中建议在叙利亚边境设立“缓冲区”和“禁飞区”，以从根本上解决难民危机。刚侵犯土耳其上空不久的俄罗斯立即对此作出回应。 (05.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF%E4%BE%B5%E7%8A%AF%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18761621" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约谴责俄罗斯侵犯土耳其领空</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自上周起，俄罗斯开始对叙利亚进行颇具争议的空袭，其打击"反阿萨德阵营"的做法引发土耳其不满。近日，俄罗斯更是侵犯土耳其领空，受到土耳其和北约的抗议与谴责。 (05.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%A9%BA%E8%A2%AD%E5%BC%95%E4%B8%A5%E9%87%8D%E5%85%B3%E5%88%87/a-18758118" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯在叙利亚空袭引“严重关切”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟本周五（10月2日）就俄罗斯对叙利亚的轰炸造成平民伤亡表示关切。英、法、德、卡塔尔、沙特、土耳其和美国7个国家也发表声明，呼吁俄罗斯立即停止对叙利亚反对派和平民的袭击。 (02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%8A%A0%E5%85%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E5%9C%B0%E9%9D%A2%E6%88%98%E4%BA%89/a-18757006" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗加入叙利亚地面战争</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有消息称，伊朗部队已抵达叙利亚并加入黎巴嫩真主党支持阿萨德政权的一次主要地面攻势。俄罗斯已在叙利亚开始空袭反叛武装据点。 (02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%A7%B0is%E9%9D%9E%E5%94%AF%E4%B8%80%E7%A9%BA%E8%A2%AD%E7%9B%AE%E6%A0%87/a-18756494" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯称IS非唯一空袭目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯连续第二日在叙利亚进行空袭。美国共和党议员麦凯恩表示，俄罗斯的袭击目标包括美国所支持的叙利亚反对派武装。 (01.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B1%95%E5%BC%80%E7%A9%BA%E8%A2%AD/a-18752072" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯在叙利亚展开空袭 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在俄罗斯上院批准在国外实施军事打击后，俄罗斯军队在叙利亚霍姆斯附近发动空袭。部分国家质疑，俄罗斯的目标并非极端组织“伊斯兰国”。 (30.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>俄军坚称空袭针对的是极端分子</b></p>
+<p>
+一周前，
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%A9%BA%E8%A2%AD%E5%BC%95%E4%B8%A5%E9%87%8D%E5%85%B3%E5%88%87/a-18758118">俄军开始在叙利亚境内发起空袭</a>
+。俄军称空袭是为了打击极端恐怖组织"伊斯兰国"。不过据德新社报道，大部分空袭实际上却打击了其它反对派所控制的地区。有观察人士认为，俄罗斯此举是为了巩固阿萨德政权。</p>
+<p>
+俄罗斯则否认了这些指控，坚持表示俄军空袭了"伊斯兰国"等极端组织的武装分子。俄国防部长绍伊古强调，目前已经摧毁了恐怖分子的19处指挥所以及12座军火库。</p>
+<p>
+<b>伊朗、黎巴嫩什叶派武装人员入境</b></p>
+<p>
+叙利亚人权观察组织负责人阿卜德拉玛(Abdelrahman)认为，阿萨德的此次攻势只是更大规模攻势的预演。温和反对派武装"自由叙利亚军"(FSA)的军事顾问赛义德(Osama Abu Seid)则认为，此次地面攻势已经正式开始，"没有人会用那么大规模的火力来搞预演。"</p>
+<p>
+阿萨德政权的支持者以及反对者近日都透露，来自伊朗、黎巴嫩的数千名什叶派武装人员已经进入叙利亚，协助阿萨德的军队向反对派武装发起地面攻势。赛义德说，有消息显示伊朗人指挥了这场攻势。</p>
+<p>
+目前发生战事的区域暂时仍由叙利亚反对派控制，他们既与阿萨德政权为敌，也与"伊斯兰国"为敌。这些反对派中，有受到西方支持的温和派，也有包括基地组织分支在内的极端派。这些反对派本周都对阿萨德政权以及俄罗斯表示了强烈抗议。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gk2q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察： 高校如何“去政治化”？</a>
 </h2>
 <p>
@@ -51,7 +148,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民为何出逃？</a>
 </h2>
@@ -171,7 +268,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjlG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍内阁洗牌 重要班底留任要职</a>
 </h2>
@@ -770,32 +867,6 @@ rechts
 周一傍晚，图林根州萨尔费尔德的一处申请避难者收容所发生火灾，造成一名男子丧生。警方称，死者可能是一名来自非洲国家厄立特里亚的29岁男子。目前为止，没有发现纵火的迹象，火灾原因也尚未查清。</p>
 <p>
 在过去几周，德国发生了多起对难民营的纵火事件。为保障难民安全，当局面临巨大的压力和挑战：据德国联邦刑事调查局统计，截至9月底，今年共发生了430余起针对难民住所的袭击事件，这是去年全年的一倍还多。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjCT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国网民批TPP意在抗衡中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国等12个国家的谈判代表周一结束历时5年的《跨太平洋伙伴关系协定》（TPP）谈判，而中国并不在TPP的谈判国行列中。</p>
-<p>
-由于正值中国中秋和国庆长假期间，迄今只有中国商务部针对TPP做出了简短的书面表态。中国商务部表示， TPP是当前亚太地区重要的自贸协定之一。"中方对符合世界贸易组织规则、有助于促进亚太区域经济一体化的制度建设均持开放态度，希望《协定》与本地区其他自由贸易安排相互促进，共同为亚太地区的贸易投资和经济发展作出贡献。"</p>
-<p>
-这是中方截至目前为止的唯一官方表态，缺乏具体内容。中国官方媒体的态度也相当保留。只有部分报道指出，未加入TPP可能使中国未来居于劣势。与此相比，中国社交媒体上出现许多对TPP的热烈讨论及批评声。不少人认为，TPP是针对中国设立的协定，使美国和日本得以压制中国的影响力。许多此类的评论已经遭到审查和删除。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18763337/18762795" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18762795_401,00.jpg" alt="Transpazifische Partnerschaft Freihandelsabkommen TTP" title="美国等12个国家的谈判代表周一结束《跨太平洋伙伴关系协定》谈判"></a>
-<p>美国等12个国家的谈判代表周一结束《跨太平洋伙伴关系协定》谈判</p>
-</div> <p>
-华盛顿和北京正争夺对亚太地区的影响力和支配力。近年来，中国在该地区的政治和经济影响力不断提升。中国不仅通过双边自贸协定与亚洲各国建立经济联系，还计划建立一个由中国主导的亚太自由贸易区。亚洲基础设施投资银行的设立也强化了北京在区域内的地位。</p>
-<p>
-另一方面，美国不愿坐视中国崛起，TPP可以被视为美国和日本抗衡中国的策略。美日成功地将中国在地区内的邻国越南、马来西亚和新加坡都吸收为TPP成员。中国并未加入TPP协定，错过了在自家门前共同制定贸易规则的机会。北京未来是否会加入TPP仍是未知数。若中国有意加入TPP，就必须进一步开放经济市场，例如封闭的金融业，并且缩减国企的影响力。目前看来，时机尚未成熟。</p>
 
 </p>
 <p>
