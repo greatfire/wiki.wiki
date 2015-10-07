@@ -23,17 +23,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_australia_shooting_arrests" target="bbc-mirror">悉尼警局枪击案：警方逮捕四人</a>
+</h2>
+<p>澳大利亚警方在周三突袭数家住所，逮捕四名男子，其中一些住所在去年一次大规模反恐行动中就已经搜查过。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_presidential_race_kmt_candidates" target="bbc-mirror">国民党将表决召开临全会“讨论撤换洪秀柱”</a>
 </h2>
 <p>国民党周三下午将召开中常会。台湾传媒报道，多名中常委联署提案要求召开临时全国代表大会表决“换柱”一事，撤销洪秀柱作为国民党总统候选人的资格，改由党主席朱立伦出战。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_counterfeit_parts_case" target="bbc-mirror">美国男子从中国进口假冒军用配件获刑3年</a>
 </h2>
 <p>美国马萨诸塞州一名男子从中国内地及香港运输假冒军用配件至美国出售，被美国司法部判刑；有关配件原计划用于建造核潜艇。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_vw_recall_start_january" target="bbc-mirror">大众将从明年一月召回受排放丑闻影响汽车</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151006_press_review" target="bbc-mirror">英媒：默默无闻的屠呦呦</a>
 </h2>
 <p>1969年，当时年届39岁的屠呦呦被中国领导人毛泽东赋予一项重要的使命，找到治疗疟疾的药方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151006_nobel_physics_2015" target="bbc-mirror">新闻人物：2015年诺贝尔物理学奖两名获奖者</a>
-</h2>
-<p>2015年的诺贝尔物理学奖授予日本东京大学宇宙射线研究所所长梶田隆章和加拿大科学家阿瑟·麦克唐纳。BBC中文网为您介绍这两位获奖者背景。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
