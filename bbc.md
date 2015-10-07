@@ -75,7 +75,7 @@
 </h2>
 <p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_pakistan_china" target="bbc-mirror">中国将在巴基斯坦建造四艘潜艇</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>欧盟开始了一个名为“索非亚”的行动，在南地中海拦截或者逼退走私人口的船只，希望能够遏制移民危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
 </h2>
