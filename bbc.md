@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
+</h2>
+<p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
 <p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_eu_sophia" target="bbc-mirror">欧盟南地中海展开打击人口走私海上行动</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>《哈利·波特》系列的全新的彩色插图作者吉姆·凯伊在他的画室里，向BBC新闻网畅谈他的创作过程。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151007_ana_tpp_impact" target="bbc-mirror">观察：TPP讨论越来越政治化</a>
 </h2>
 <p>关于TPP未来影响的讨论目前被政治人物和政治观点主导，各方分析和观点中大量充斥了“零和”特征的冷战思维。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_hongkong_tourists" target="bbc-mirror">视频：到港游客谈“占中”和黄金周</a>
-</h2>
-<p>2015年的中国“十一”黄金周恰逢香港“占中”一周年。2015年十月的第一周，香港旅游和零售业“遇冷”。但依旧有旅客慕香港“购物天堂”之名而来。来听听今年来港旅客的购物体验。BBC中文网记者觅云、邵智杰报道。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
