@@ -38,27 +38,6 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
-	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
-<p>
-与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
-<p>成为纪念品的柏林墙墙体部分</p>
-</div> <p>
-会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
-
-</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
 </h2>
 <p>
@@ -78,7 +57,28 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
+<p>
+与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
+<p>成为纪念品的柏林墙墙体部分</p>
+</div> <p>
+会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
+
+</p>
+<p>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
 </h2>
