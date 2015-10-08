@@ -619,7 +619,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkFc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中纪委深夜打虎 福建省长接受调查</a>
 </h2>
