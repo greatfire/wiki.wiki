@@ -21,7 +21,7 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>香港科技大学教授丁学良表示，“青岛大虾”事件却改变了消费者权益难以得到政府保护的局面，“因为很多人现在可以用智能手机把投诉发到社交网络上。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_blinken_tpp" target="bbc-mirror">美国副国务卿：TPP用意并非孤立中国</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>北约成员国防长会议在布鲁塞尔举行时，预料俄罗斯在叙利亚冲突中日益增强的军事干预将是会议的重要议题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
 </h2>
