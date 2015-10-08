@@ -39,13 +39,13 @@
 </h2>
 <p>英国和美国媒体报道说，美国军舰将在两周内驶入南海人工岛12海里的水域，向中国发出强烈信号：美国不承认中国对该区域的领土主张。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_hijab_model" target="bbc-mirror">视频：戴头巾模特期望大众对穆斯林妇女改观</a>
 </h2>
 <p>伊德里西是著名时装店H&M起用的第一位戴头巾的模特，她说穆斯林妇女像其他妇女一样注意仪容。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151008_coc_literary_awards" target="bbc-mirror">大家谈中国：谁把文学奖推向了“泛滥成灾”？</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_twletter_hongxiuzhu" target="bbc-mirror">台湾来鸿：国民党强硬换柱，换得成吗？</a>
 </h2>
