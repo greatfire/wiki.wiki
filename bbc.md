@@ -21,7 +21,7 @@
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>北约成员国防长会议在布鲁塞尔举行时，预料俄罗斯在叙利亚冲突中日益增强的军事干预将是会议的重要议题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
 </h2>
