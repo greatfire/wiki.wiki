@@ -21,7 +21,7 @@
 </h2>
 <p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
 </h2>
