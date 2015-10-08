@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
+</h2>
+<p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_hero_stabbed" target="bbc-mirror">美国反恐英雄遇刺受伤 送院救治</a>
+</h2>
+<p>今年8月在法国列车上成功阻止恐怖袭击发生的3个美国英雄之一的斯通，在加州首府被刺伤，身中数刀，送医后情况稳定。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151008_fallon_british_troops" target="bbc-mirror">英国向波罗的海国家提供军训扼制俄罗斯</a>
 </h2>
 <p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
@@ -124,18 +136,6 @@
 <p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151008_coc_literary_awards" target="bbc-mirror">大家谈中国：谁把文学奖推向了“泛滥成灾”？</a>
-</h2>
-<p>我国当今文学评奖五花八门几乎无门槛，几个名人“头脑一热”，立马会掀起“文学冠名奖”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
-</h2>
-<p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
