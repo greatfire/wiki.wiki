@@ -38,7 +38,7 @@
 </h2>
 <p>两名日本研究员为猩猩放映自编自导自演短片，测试它们的记忆力。实验发现猩猩只看过一遍就能记住影片中的精彩桥段。（中文网欢迎读者试译本文。）摘要：为了测试猩猩的记忆能力，两名日本研究员自编自导自演了两部短片，放映给猩猩观看。实验发现，猩猩们只要看过一遍，就能记住片中的精彩桥段。A career in science has never been easy to pursue. There are all those years of graduate school, postdoctoral research positions that don’t necessarily lead to a f...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08tuyouyou/" target="nyt-mirror">屠呦呦、诺贝尔奖和毛主席的号召</a>
 </h2>
