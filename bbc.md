@@ -21,7 +21,7 @@
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>BBC中文网从巴拿马警方获悉，台湾司法当局开展国际合作，查获台湾竹联帮在拉美国家建立越洋诈骗电话网点的案件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
