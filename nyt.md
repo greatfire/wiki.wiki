@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151008/c08latam/" target="nyt-mirror">中国“铁路外交”在拉丁美洲频繁受挫</a>
+</h2>
+<p>本国经济放缓之际，中国在拉丁美洲推进超级铁路计划寻找新市场。但各国担忧在经济上过分依赖中国，警惕中国借修建铁路谋取资源及插手地区事务的筹码。                Marizilda Cruppe for The New York Times                工人在巴西出口动物蛋白质的BRF食品公司位于贝尔德河畔卢卡斯的工厂里。中国与拉美之间的总体贸易额已从2000年的120亿美元，激增至2014年的2850亿美元。                                    Marizilda Cruppe for The New York Times    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151008/cc08scitake/" target="nyt-mirror">日本科学家自拍短片测猩猩记忆（英文）</a>
 </h2>
 <p>两名日本研究员为猩猩放映自编自导自演短片，测试它们的记忆力。实验发现猩猩只看过一遍就能记住影片中的精彩桥段。（中文网欢迎读者试译本文。）摘要：为了测试猩猩的记忆能力，两名日本研究员自编自导自演了两部短片，放映给猩猩观看。实验发现，猩猩们只要看过一遍，就能记住片中的精彩桥段。A career in science has never been easy to pursue. There are all those years of graduate school, postdoctoral research positions that don’t necessarily lead to a f...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20150930/c30chappatte/" target="nyt-mirror">普京抢了奥巴马的席位</a>
 </h2>
 <p>美国总统奥巴马和俄罗斯总统普京在联合国大会上唇枪舌剑，各不相让。国际关系错综复杂，谁才是当今世界的盟主？在联合国大会上，普京占据了“世界盟主”的席位。他对奥巴马说：“这个位子刚才没人。”相关文章:中国股市大劫难中国忙着扑灭网络大火美国欢迎尊贵的客人纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 9天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/c30shell/" target="nyt-mirror">石油市场走弱，壳牌放弃北极钻井</a>
-</h2>
-<p>因全球油价持续走低、设备事故频出，壳牌放弃继续在阿拉斯加勘探石油。环保人士对此表示欢迎。壳牌为该项目耗资超70亿美元。随着今年石油价格持续走低，一口口油井接连被关闭，导致美国丧失成千上万的工作机会。但大型石油生产商一直不愿停止它们最有野心的项目，这些价值数十亿美元的投资项目，支撑了石油企业的运营。但这种情况现在结束了。周一，荷兰皇家壳牌(Royal Dutch Shell)放弃了在阿拉斯加勘探石油的努力，这一耗资高昂的项目历时九年但一无所获——壳牌投资70亿美元。这表明在油价暴跌后，整个行业都在收敛其野心。壳牌的声明受到了环保人士的热烈欢迎，他们曾和这一项目抗争多年。但因为行业内外都存在增加国...</p>
 <p>
 	<small> ============== 9天前</small>
 </p>
