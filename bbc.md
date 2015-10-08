@@ -21,7 +21,7 @@
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_eu_sophia" target="bbc-mirror">欧盟南地中海展开打击人口走私海上行动</a>
 </h2>
