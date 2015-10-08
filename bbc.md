@@ -21,13 +21,13 @@
 </h2>
 <p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
 </h2>
 <p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151008_coc_literary_awards" target="bbc-mirror">大家谈中国：谁把文学奖推向了“泛滥成灾”？</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_twletter_hongxiuzhu" target="bbc-mirror">台湾来鸿：国民党强硬换柱，换得成吗？</a>
 </h2>
