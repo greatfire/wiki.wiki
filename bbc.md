@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的台湾总统大选</a>
+</h2>
+<p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_nobel_prize_new" target="bbc-mirror">视频：谁是2015诺贝尔和平奖提名人选</a>
 </h2>
 <p>谁是2015诺贝尔和平奖提名人选</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>“雨伞运动”一周年过去，香港的民主路还可以怎样走下去？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
 </h2>
 <p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_twletter_hongxiuzhu" target="bbc-mirror">台湾来鸿：国民党强硬换柱，换得成吗？</a>
-</h2>
-<p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>

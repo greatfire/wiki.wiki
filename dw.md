@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多遣返难民，制造震慑效应</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟各国内政部长周四在卢森堡达成加速遣返被拒难民的协定。这个10页文件包括共同组织遣返难民的飞机航班等具体事宜，而负责操作的是欧盟边境保护机构Frontex，该机构也提供资金配合。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99/a-18770905" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">混乱不堪的难民登记站</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>早上六点钟，柏林难民登记站还没有开门，前来登记的人群就已经拥挤不堪了。警察和私人保安不在现场，翻倒的隔离栏下躺着一个人，正在大口大口地喘着气，场面一片混乱 。 (08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E6%88%91%E4%BB%AC%E8%83%BD%E5%A4%9F%E5%81%9A%E5%88%B0/a-18767377" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔："我们能够做到"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>近来，德国执政联盟内部出现了对默克尔难民政策的批评，面对重重压力，这名德国总理在难民政策上并未动摇。接受媒体采访时，她再次强调了"我们能够做到"的口号。 (08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E6%9C%97%E5%BE%B7%E8%AD%A6%E5%91%8A%E6%AC%A7%E6%B4%B2%E8%A6%86%E7%81%AD/a-18766957" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥朗德警告“欧洲覆灭”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>这是少有的双人秀：德国总理默克尔和法国总统奥朗德首次共同在欧洲议会发表讲话。鉴于欧洲内外危机不断，奥朗德呼吁“欧洲应该采取主动”。 (07.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E9%9A%BE%E6%B0%91%E4%B8%BA%E4%BD%95%E5%87%BA%E9%80%83/a-18766124" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚难民为何出逃？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国一项调研显示，前往德国的叙利亚难民中，大部分都是为了躲避阿萨德政权的狂轰滥炸，而因为躲避“伊斯兰国”出逃的难民则仅占三成。 (07.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此外，周四达成的协定还包括向产生难民的国家发放更多的经济援助，以便它们提高接收返乡难民的能力，也让难民愿意重返家乡。欧盟内政部长一致认为，更多遣返难民是为了制造出震慑效果。</p>
+<p>
+"我们必须保护那些需要国际保护的人们。但那些不需要保护的，必须回到自己的家乡。"卢森堡外长兼移民部长阿塞尔伯恩（ Jean Asselborn）这样说道，这席话也代表了其他与会的欧盟成员国内政部长。</p>
+<p>
+目前，被拒难民中只有40%的比例返回了他们的家乡。</p>
+<p>
+欧盟将从各国召集并组建一支有700名官员参加的机构，分配到难民抵达的欧盟"前沿"国家如意大利和希腊等，以减轻办理难民登记的压力。德国答应将向这个组织派遣50名专家。</p>
+<p>
+不过在哪些国家属于"安全国家"的问题上，欧盟内政部长们没有达成一致，事实上，这是加速难民遣返的关键问题。欧盟委员会建议，安全国家清单上要添加6个巴尔干西部国家：阿尔巴尼亚、波黑、科索沃、黑山、马其顿和塞尔维亚。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlHS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总部及私人住宅被搜查</a>
 </h2>
 <p>
@@ -504,7 +565,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">怕在欧洲被"宰"？这些地方要留神</a>
 </h2>
@@ -558,7 +619,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkFc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中纪委深夜打虎 福建省长接受调查</a>
 </h2>
@@ -992,28 +1053,6 @@ $('.share_whatsapp').show();
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民为何出逃？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)这项调研是由"领养一场革命"组织（Adopt a Revolution）进行的。该组织从境外为叙利亚的民间反对派提供支持。调研中，2/3的受访难民表示，他们出逃的首要原因是阿萨德政权的战争暴行。3/4的受访者更是表示，阿萨德政权才是最大的恐怖威胁，他们担心被阿萨德政权拘捕或者绑架。</p>
-<p>
-认为"伊斯兰国"是促使其出逃首要原因的受访难民约占三成，42%的受访者认为"伊斯兰国"是最主要的恐怖威胁。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18766124/18765610" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18765610_404,00.jpg" alt="Syrien Homs Zerstörung Stadt Krieg " title="阿萨德政权的狂轰滥炸是促使难民出逃的首要原因"></a>
-<p>阿萨德政权的狂轰滥炸是促使难民出逃的首要原因</p>
-</div> <p>
-13%的受访者将物质生活条件窘迫列为逃难的第二大原因。调研还问受访者，叙利亚局势究竟要作出哪些改变，才能促使他们重新回国；对此，68%的受访者表示，一大前提是内战必须结束；51.5%的受访者则要求阿萨德必须下台。只有8%的受访者认为他们的未来在德国，其余92%的人都希望能够重回叙利亚。</p>
-<p>
-这项调研是在全德国12处难民收容点以及登记站进行的，受访者总数接近900人。调研工作获得了柏林学术中心(WZB)的支持。调研机构称，这是迄今为止第一个针对逃难原因以及难民态度的调研，但此调查并不具备代表性。受访者中，88%为男性，年龄介于16~25岁之间。65%的受访者是2015年从叙利亚出逃的。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
