@@ -99,19 +99,19 @@
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往美济岛海域</a>
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
 <p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯女记者和俄语散文作家斯维拉娜·阿列克谢耶维奇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">2015年诺贝尔文学奖揭晓</a>
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_murdoch_obama" target="bbc-mirror">默多克：奥巴马不是真正黑人总统</a>
 </h2>
