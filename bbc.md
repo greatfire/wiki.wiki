@@ -69,13 +69,13 @@
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_uk_ni_confucius" target="bbc-mirror">“孔子学院促进北爱和中国各领域交流”</a>
 </h2>
