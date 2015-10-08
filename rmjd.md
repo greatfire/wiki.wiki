@@ -14,6 +14,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.rmjdw.com//yongguandangan/20151008/15215.html" target="rmjd-mirror">福建省长苏树林被查  </a>
+</h2>
+<p>
+	  <p class="detailPic" style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" height="266" src="http://www.rmjdw.com/uploads/allimg/151008/0U0445540-0.jpg" width="400"></span></p>
+<p class="picIntro" style="text-align: center;">
+	<span style="font-size:18px;">资料图：苏树林</span></p>
+<p>
+	<span style="font-size:18px;">    福建省委副书记、省长<a href="http://renwuku.news.ifeng.com/index/detail/381/sushulin" target="_blank">苏树林</a>涉嫌严重违纪，目前正接受组织调查。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    简历：</strong></span></p>
+<p>
+	<span style="font-size:18px;"><span style="text-indent: 2em;">    苏树林，男，汉族，1962年3月生，山东东阿人。</span><span style="text-indent: 2em;">1985年12月加入中国共产党，1983年7月参加工作，在职研究生学历，管理学硕士，教授级高级工程师。</span></span></p>
+<p>
+	<span style="font-size:18px;">    现任中共福建省委副书记，省政府省长、党组书记。</span></p>
+<p>
+	<span style="font-size:18px;">    1979.09 在大庆石油学院勘探系石油地质专业学习</span></p>
+<p>
+	<span style="font-size:18px;">    1983.07 为大庆石油管理局龙虎泡试验区实习员、地质组组长</span></p>
+<p>
+	<span style="font-size:18px;">    1986.10 任大庆石油管理局采油九厂地质研究所副所长；</span></p>
+<p>
+	<span style="font-size:18px;">    1992.02 任大庆石油管理局采油九厂副总地质师</span></p>
+<p>
+	<span style="font-size:18px;">    1994.05 任大庆石油管理局副总地质师、采油四厂厂长</span></p>
+<p>
+	<span style="font-size:18px;">    1996.03 任大庆石油管理局局长助理</span></p>
+<p>
+	<span style="font-size:18px;">    1997.01 任大庆石油管理局局长助理兼第一油气开发部主任</span></p>
+<p>
+	<span style="font-size:18px;">    1997.11 任大庆石油管理局常务副局长、党委常委</span></p>
+<p>
+	<span style="font-size:18px;">    1999.01 任大庆石油管理局局长、党委副书记（1996.9—1999.3 参加哈尔滨工程大学管理科学与工程专业研究生学习，1999年4月获管理学硕士学位）</span></p>
+<p>
+	<span style="font-size:18px;">    1999.09 任中国石油天然气股份有限公司副总裁兼大庆油田有限责任公司董事长、总经理、党委书记，大庆石油管理局党委副书记</span></p>
+<p>
+	<span style="font-size:18px;">    2000.08 任中国石油天然气集团公司副总经理、党组成员兼中国石油天然气股份有限公司副总裁，大庆油田有限责任公司董事长、总经理、党委书记，大庆石油管理局党委副书记</span></p>
+<p>
+	<span style="font-size:18px;">    2001.03 任中国石油天然气集团公司副总经理、党组成员兼中国石油天然气股份有限公司副总裁，大庆油田有限责任公司董事长、总经理</span></p>
+<p>
+	<span style="font-size:18px;">    2002.12 任中国石油天然气集团公司副总经理、党组成员兼中国石油天然气股份有限公司董事、高级副总裁，大庆油田有限责任公司董事长、总经理</span></p>
+<p>
+	<span style="font-size:18px;">    2003.12 任中国石油天然气集团公司副总经理、党组成员兼中国石油天然气股份有限公司董事、高级副总裁</span></p>
+<p>
+	<span style="font-size:18px;">    2006.09 任辽宁省委常委</span></p>
+<p>
+	<span style="font-size:18px;">    2006.10 任辽宁省委常委、组织部部长</span></p>
+<p>
+	<span style="font-size:18px;">    2007.06 任中国石油化工集团公司总经理、党组书记</span></p>
+<p>
+	<span style="font-size:18px;">    2007.08 任中国石油化工集团公司总经理、党组书记兼中国石油化工股份有限公司董事长</span></p>
+<p>
+	<span style="font-size:18px;">    2011.04.02 任中共福建省委委员、常委、副书记；中共福建省人民政府党组成员、书记</span></p>
+<p>
+	<span style="font-size:18px;">    2011.04.11 福建省十一届人大常委会第二十二次会议上被任命为福建省人民政府副省长，代理福建省人民政府省长职务</span></p>
+<p>
+	<span style="font-size:18px;">    2011.07.21 福建省第十一届人民代表大会第五次会议当选福建省省长</span></p>
+<p>
+	<span style="font-size:18px;">    2011.11.19 中共福建省第九届委员会第一次全体会议上当选福建省委副书记</span></p>
+<p>
+	<span style="font-size:18px;">    2013.02.01 福建省第十二届人民代表大会第一次会议上当选福建省省长</span></p>
+<p>
+	<span style="font-size:18px;">    2015.10.07 涉嫌严重违纪，目前正接受组织调查</span></p>
+<p>
+	<span style="font-size:18px;">    中共第十六届、十七届中央候补委员，十八届中央委员。第十一届全国人大代表，福建省第十一届人大代表。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20151006/15214.html" target="rmjd-mirror">“21世纪贸易协定”TPP达成协议 </a>
 </h2>
 <p>
@@ -1443,53 +1514,6 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
 <br></p>
 <p>
 	<small> ============== 48天前</small>
-</p><h2>
-	<a href="http://www.rmjdw.com//yongguandangan/20150818/15153.html" target="rmjd-mirror">国家安全生产监督总局局长杨栋梁被查  </a>
-</h2>
-<p>
-	  <p align="justify">
-	<span style="font-size:18px;">    国家安全生产监督管理总局局长、党组书记杨栋梁涉嫌严重违纪违法，目前正接受组织调查。</span></p>
-<p align="justify">
-	<span style="font-size:18px;"><strong>　　杨栋梁简历：</strong></span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　杨栋梁，男，汉族，1954年1月生，河北青县人，1973年12月加入中国共产党，1972年10月参加工作。北京石油管理干部学院企业管理系石油管理工程专业大学专科毕业，在职研究生学历，法学博士，高级经济师。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1972年起，先后任华北石油会战指挥部钻井一部32169队钻工、副指导员、指导员，钻井一部一大队副教导员、政治处副主任，钻井一部党委副书记，勘探三部党委副书记、政治处主任。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1983年6月至1987年9月， 任华北石油管理局党委副书记（其间：1985年9月至1987年9月在北京石油管理干部学院管理系管理工程专业学习） 。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1987年9月至1991年7月任中原石油勘探局钻井一公司党委书记、经理。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1991年7月至1994年7月任中原石油化工工程建设指挥部副指挥长。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1994年7月至1996年9月任天津市联合化学有限公司副总经理。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1996年9月至1997年8月任天津市经委副主任。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1997年8月至1998年6月任天津市机电工业总公司党委书记 （其间：1995年9月至1998年1月在中央党校在职研究生班政治经济学专业学习）。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　1998年6月至2001年3月任天津市委工业工委副书记、市经委主任。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2001年3月至2004年6月任天津市副市长。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2004年6月至2005年12月任天津市副市长、市国资委主任。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2005年12月至2007年12月任天津市委常委、副市长，市国资委主任（其间：2004年9月至2007年1月在中国政法大学国际法学专业在职学习，获法学博士学位）。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2007年12月至2009年5月任天津市委常委、副市长兼市国资委主任，分管政府常务工作。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2009年5月至2012年5月任天津市委常委、副市长，分管政府常务工作。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　2012年5月起，任国家安全生产监督管理总局局长、党组书记。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　中共第十八届中央委员会委员。</span></p>
-<p align="justify">
-	<span style="font-size:18px;">　　（简历摘自国家安全生产监督管理总局网站）</span></p>
-
-      
-      </p>
-<p>
-	<small> ============== 51天前</small>
 </p>
 <table>
     <tr>
