@@ -21,13 +21,13 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
 <p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共福建省委连夜开会表态支持中央调查省长</a>
 </h2>
 <p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_tpp_china_stapleton_roy" target="bbc-mirror">美前驻华大使：中美先谈好BIT再谈TPP</a>
 </h2>
