@@ -59,6 +59,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共福建省委连夜开会表态支持中央调查省长</a>
+</h2>
+<p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_tpp_china_stapleton_roy" target="bbc-mirror">美前驻华大使：中美先谈好BIT再谈TPP</a>
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
 <p>身兼台湾民进党主席的总统参选人蔡英文7日到访日本山口县，这里是现任日本首相安倍晋三的故乡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_pakistan_china" target="bbc-mirror">中国将在巴基斯坦建造四艘潜艇</a>
-</h2>
-<p>巴基斯坦媒体说中国将在本国和卡拉奇同时建造出售给巴基斯坦的八艘潜艇。卡拉奇并将为此建立训练中心。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
