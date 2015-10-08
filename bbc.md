@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_suu_kyi_myanmar_election" target="bbc-mirror">缅甸大选：昂山素季声言将领导政府</a>
+</h2>
+<p>尽管目前宪法规定她不能担任总统，但缅甸反对派领袖昂山素季声言如果她的政党在即将到来的大选中获胜，她将领导国家。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_syria_crisis_nato_russian_air-campaign" target="bbc-mirror">叙利亚危机：北约将针对俄罗斯空袭展开磋商</a>
 </h2>
 <p>北约成员国防长会议在布鲁塞尔举行时，预料俄罗斯在叙利亚冲突中日益增强的军事干预将是会议的重要议题。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_potter" target="bbc-mirror">视频：全新《哈利波特》系列插画制作过程</a>
 </h2>
 <p>《哈利·波特》系列的全新的彩色插图作者吉姆·凯伊在他的画室里，向BBC新闻网畅谈他的创作过程。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151007_press_review" target="bbc-mirror">英媒：香港的邮筒 中国三四线城市的房市</a>
-</h2>
-<p>香港当局给邮筒改头换面为什么被文物保护主义者谴责“阉割历史”？中国三四线城市的房地产市场为何让人揪心？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
