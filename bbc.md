@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_tpp_china_stapleton_roy" target="bbc-mirror">美前驻华大使：中美先谈好BIT再谈TPP</a>
+</h2>
+<p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
+</h2>
+<p>德法两国领袖向欧洲议会发表演说，呼吁欧盟团结一致，应对难民危机。这是德、法领袖在25年来首次在欧洲议会联合演说。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_obama_msf_apology" target="bbc-mirror">奥巴马致电无国界医生就误炸医院致歉</a>
 </h2>
 <p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
 </h2>
 <p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_msf_afghan_geneva" target="bbc-mirror">无国界医生:昆都士医院被炸是战争罪行</a>
-</h2>
-<p>援助组织“无国界医生”正在寻求以前从未启动的机制，以此调查美军空袭阿富汗昆都士医院案件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151007_fooc_wales_rugby_fan" target="bbc-mirror">记者来鸿：国家队球迷的“返祖”心态</a>
-</h2>
-<p>是否支持国家队能说明你是否爱国吗？移民该支持谁？记者是威尔士人，无论如何也做不到为英国队喝彩。什么感情作祟？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
