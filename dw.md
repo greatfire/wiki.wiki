@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔："我们能够做到"</a>
 </h2>
@@ -181,7 +181,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkBt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希特勒要来解决难民危机？</a>
 </h2>
@@ -202,7 +202,7 @@ $('.share_whatsapp').show();
 《每日镜报》指出，这纯属是排版技术层面上的失误，并为这种图片和文字"没有品味的"关联感到抱歉。但同时，德国的社交媒体上有许多人不愿意接受这种道歉。德国演员巴瑞克（Elyas M'Barek）在社交网络中问道："怎么样，今天是哪个实习生把排版搞成这样？"德国喜剧演员贝森海茨（Micky Beisenherz）在推特上表示："@每日镜报在最后定版的时候确实需要一个更好的领导"。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
 </h2>
