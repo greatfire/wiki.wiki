@@ -93,7 +93,7 @@
 </h2>
 <p>巴基斯坦媒体说中国将在本国和卡拉奇同时建造出售给巴基斯坦的八艘潜艇。卡拉奇并将为此建立训练中心。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
 </h2>
