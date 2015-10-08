@@ -21,7 +21,7 @@
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
 </h2>
