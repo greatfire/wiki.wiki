@@ -17,6 +17,146 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GkFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔："我们能够做到"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）面对数十万
+<a href="http://dw.com/zh/%E4%B8%A4%E5%9C%B0%E9%9A%BE%E6%B0%91%E7%BE%A4%E6%AE%B4-%E6%94%BF%E5%BA%9C%E7%B2%89%E9%A5%B0%E5%A4%AA%E5%B9%B3/a-18765556">涌向欧洲的难民</a>
+，默克尔表示，她"坚信，这是可行的。"接受采访时她表示，作为德国总理，面对这种历史性的考验，她的任务是"竭尽所能，持乐观态度，抱有问题是能够解决的一种笃定内心去面对。"她就是这样做的。默克尔还表示，"我坚信，我们能够做到"。</p>
+<p>
+这位德国总理还强调表示，"我有一个计划"。具体的规划内容不仅取决于德国，也需要其它欧洲国家共同行动才能完成。她说："有些人推脱责任。"这种情况必须得到改变，在这方面人们需要时间。</p>
+<p>
+她参加了德国公共电视台的一档政治脱口秀"Anne Will"。面对是否必须制止接受难民的问题，她反问道："这怎么行的通？人们不能关闭边境。不能停止接受难民。另外，这种做法没有意义。好像我们这样做就真的能掌握了主导权，能够左右难民数量一样。"</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18722361">
+<div class="mediaItem" data-media-id="18722361">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_duration" value="127"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="冒险穿越边境"><input type="hidden" name="media_id" value="18722361"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:07
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>冒险穿越边境</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/32487/18722361">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83+http%3A%2F%2Fdw.com%2Fp%2F1GYXZ&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%20-%20%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&name=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83&description=%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%7D&title=%7B%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&tags=&blurb=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GYXZ</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>冒险穿越边境</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>近来，默克尔的难民政策招致了来自执政伙伴基社盟和社民党的批评之声，尤其是基社盟政治人物
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8A%A8%E6%91%87/a-18760312">泽霍费尔(Horst Seehofer) </a>
+公开地表示了批评的态度。</p>
+<p>
+默克尔承认，她与泽霍费尔之间存在分歧。她认为，人们现在需要一个"秩序信号"。她说，同等重要的是，人们现在也要关注难民原籍国危机的解决方法。</p>
+<p>
+泽霍费尔本周三发出警告，如果政府不限制难民涌入，他可能会引入"紧急措施" 。</p>
+<p>
+德国政府在周三发布了一些难民数据，统计显示，今年前9个月在德国登记的有57.7万寻求庇护者，其中三分之一的人自称来自叙利亚。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GkBt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希特勒要来解决难民危机？</a>
 </h2>
 <p>
@@ -827,66 +967,6 @@ TPP签订后可能造成供应链位移。TPP区域的12个国家所生产的产
 <i>邱达生是台湾经济研究院经济预测中心副主任、太平洋经济合作理事会中华民国委员会秘书长，专业领域为区域组织、总体经济、组织管理等。</i></p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港大近两千师生游行 要求学术自由</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港《苹果日报》本周二（10月6日）发表题为"港大百年首次学袍游行 2千人默哀抗议校委"的文章。文章写道，港大校委否决港大法学院前院长
-<a href="http://dw.com/zh/%E6%B8%AF%E5%A4%A7%E5%89%AF%E6%A0%A1%E9%95%BF%E4%BB%BB%E5%91%BD%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C-%E5%A4%9A%E6%96%B9%E8%A6%81%E6%B1%82%E6%8D%8D%E5%8D%AB%E5%AD%A6%E6%9C%AF%E8%87%AA%E7%94%B1/a-18615907">陈文敏</a>
-出任副校长，但是以保密制为理由未披露否决理据，引起师生强烈不满。港大法学系主任何锦璇等4名教授发起游行，近2千人参与了集会。从该媒体发布的现场视频可以看到，参加游行的有众多师生，有人持有"坚守院校自主！不容黑手介入"的字条。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18763906/18763879" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18763879_404,00.jpg" alt="China Studentenproteste in Hongkong" title="参加集会的人大多身穿黑衣"></a>
-<p>参加集会的人大多身穿黑衣</p>
-</div>
-<p>法新社指出，上个星期，拥有多名亲北京政府人士的港大校委会对陈文敏出任港大副校长的提名做出否决。陈文敏在2002年至2014年间担任香港大学法学院院长，并与该院副教授戴耀廷关系紧密。戴耀廷是旨在争取真普选的
-<a href="http://dw.com/zh/%E5%8D%A0%E4%B8%AD%E4%B8%80%E5%B9%B4%E5%90%8E-%E9%9B%86%E4%BC%9A%E8%80%85%E9%87%8D%E8%BF%94%E6%97%A7%E5%9C%B0/a-18745085">"占中运动"</a>
-发起人之一。</p>
-<p>
-《苹果日报》报道，游行队伍从港大百周年校园起步向中山广场方向前行，众多参与者穿学袍或黑衣，料是港大百年首见。发起人之一、人文学院主任Timothy O'Leary表示，过去一段时间，港大的学术自主受到威胁。他还强调，发起静默游行并非因为没有话讲，而是希望让外界看到，如果港大师生保持沉默，將会有何情况出现。他希望可以检讨港大管治架构，而特首亦不应担任任何大学的校监。</p>
-
-<div class="col2 right">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18746508">
-<div class="mediaItem" data-media-id="18746508">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150928_005_inthkfinal_01f_sd"><input type="hidden" name="file_duration" value="55"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“占中运动”后的香港社会"><input type="hidden" name="media_id" value="18746508"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150928_005_inthkfinal_01f.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	00:55
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>“占中运动”后的香港社会</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-根据《明报》报道，"占中"发起人之一戴耀廷亦有参与静默游行，接受媒体采访时戴耀廷认为，港大校委会的决定有政治考量。video#《明报》还发布了一段港大学生会长冯敬恩的采访，冯敬恩向媒体表示，教职员受合约等各方面掣肘，仍然以静默游行方式表达意见，这值得学生支持。他还补充说道，学生会将连同校友、专业团体以及教职员工举行晚会，并计划邀请校委会主席梁智鸿出席，请他澄清事件原委。</p>
-<p>
-《泰晤士高等教育》杂志（Times Higher Education）今年推出最新全球最具声望高校排行榜，其中香港地区的大学首次无缘前50名。香港《南华早报》相关报道称，香港大学排名下降可能和去年占中运动"引发国际学界担心言论和学术自由有关"。香港大学从去年的排名第43位跌至51-60名区间，是该大学进入排行以来最差成绩。</p>
 
 </p>
 <p>
