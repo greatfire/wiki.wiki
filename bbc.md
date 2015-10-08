@@ -27,7 +27,7 @@
 </h2>
 <p>尽管目前宪法规定她不能担任总统，但缅甸反对派领袖昂山素季声言如果她的政党在即将到来的大选中获胜，她将领导国家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_syria_crisis_nato_russian_air-campaign" target="bbc-mirror">叙利亚危机：北约将针对俄罗斯空袭展开磋商</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_russia_isis_missile" target="bbc-mirror">俄罗斯军舰发射巡航导弹攻击伊斯兰国</a>
 </h2>
