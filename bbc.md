@@ -27,7 +27,7 @@
 </h2>
 <p>尽管目前宪法规定她不能担任总统，但缅甸反对派领袖昂山素季声言如果她的政党在即将到来的大选中获胜，她将领导国家。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_syria_crisis_nato_russian_air-campaign" target="bbc-mirror">叙利亚危机：北约将针对俄罗斯空袭展开磋商</a>
 </h2>
