@@ -111,7 +111,7 @@
 </h2>
 <p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
 </h2>
