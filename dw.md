@@ -506,7 +506,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 <i>Claudia Schmucker是德国外交政策协会研究全球和世界经济问题的负责人。</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkRG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白俄罗斯女作家获诺贝尔文学奖</a>
 </h2>
@@ -524,7 +524,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：没有北京的贸易</a>
 </h2>
