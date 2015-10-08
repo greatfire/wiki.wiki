@@ -39,7 +39,7 @@
 </h2>
 <p>BBC中文网从巴拿马警方获悉，台湾司法当局开展国际合作，查获台湾竹联帮在拉美国家建立越洋诈骗电话网点的案件。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
