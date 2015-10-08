@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
+</h2>
+<p>香港科技大学教授丁学良表示，“青岛大虾”事件却改变了消费者权益难以得到政府保护的局面，“因为很多人现在可以用智能手机把投诉发到社交网络上。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_blinken_tpp" target="bbc-mirror">美国副国务卿：TPP用意并非孤立中国</a>
 </h2>
 <p>美国副国务卿安东尼•布林肯周三表示TPP（跨太平洋伙伴关系协定）基本协议用意并非孤立中国，假如符合某些条件，美国政府欢迎北京参与。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>北约成员国防长会议在布鲁塞尔举行时，预料俄罗斯在叙利亚冲突中日益增强的军事干预将是会议的重要议题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_america_gang" target="bbc-mirror">台湾与多国合作打击竹联帮拉美诈骗团伙</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_pakistan_china" target="bbc-mirror">中国将在巴基斯坦建造四艘潜艇</a>
 </h2>
 <p>巴基斯坦媒体说中国将在本国和卡拉奇同时建造出售给巴基斯坦的八艘潜艇。卡拉奇并将为此建立训练中心。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_nu_shu_music" target="bbc-mirror">视频：中国女书文化的交响曲</a>
-</h2>
-<p>女书是中国湖南一种正在消失的语言。它是在13世纪由女性发明的专门给女性使用的一种语言。它有着悠远的歌唱传统。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
