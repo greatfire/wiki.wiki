@@ -21,7 +21,7 @@
 </h2>
 <p>中国国庆假期刚刚结束，经过一周迎接中国游客的日本各大都市商业区、景点周四开始整理货架、盘点过去一周的得失。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_suu_kyi_myanmar_election" target="bbc-mirror">缅甸大选：昂山素季声言将领导政府</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中共中纪委官网消息，福建省委副书记、省长苏树林涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
 </h2>
