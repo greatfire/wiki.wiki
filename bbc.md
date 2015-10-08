@@ -45,13 +45,13 @@
 </h2>
 <p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的台湾总统大选</a>
 </h2>
 <p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_nobel_prize_new" target="bbc-mirror">视频：谁是2015诺贝尔和平奖提名人选</a>
 </h2>
@@ -99,19 +99,19 @@
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往美济岛海域</a>
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
 <p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
