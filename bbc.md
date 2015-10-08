@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
+</h2>
+<p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
@@ -130,12 +136,6 @@
 <p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_tpp_china_stapleton_roy" target="bbc-mirror">美前驻华大使：中美先谈好BIT再谈TPP</a>
-</h2>
-<p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
