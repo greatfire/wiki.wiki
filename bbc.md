@@ -21,13 +21,13 @@
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
 </h2>
 <p>德法两国领袖向欧洲议会发表演说，呼吁欧盟团结一致，应对难民危机。这是德、法领袖在25年来首次在欧洲议会联合演说。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_obama_msf_apology" target="bbc-mirror">奥巴马致电无国界医生就误炸医院致歉</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯透露，俄罗斯在里海的军舰发射导弹袭击了1500公里远的极端组织“伊斯兰国”在叙利亚的目标。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>英国奥斯特大学孔子学院在北爱尔兰融入当地社会，促进英中文化、贸易等多层次交流，受到当地民众的普遍欢迎，在英国的孔子学院中独树一帜。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_tsai-ing-wen_visit_shankou" target="bbc-mirror">蔡英文在日参访安倍晋三故乡山口县</a>
 </h2>
