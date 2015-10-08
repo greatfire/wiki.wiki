@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
+</h2>
+<p>中国国庆假期刚刚结束，经过一周迎接中国游客的日本各大都市商业区、景点周四开始整理货架、盘点过去一周的得失。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_suu_kyi_myanmar_election" target="bbc-mirror">缅甸大选：昂山素季声言将领导政府</a>
 </h2>
 <p>尽管目前宪法规定她不能担任总统，但缅甸反对派领袖昂山素季声言如果她的政党在即将到来的大选中获胜，她将领导国家。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_tw_hongxiuzhu_press_conference" target="bbc-mirror">国民党决议召开临全会  洪秀柱表示遗憾</a>
 </h2>
 <p>国民党中常委会议通过决议，将召开临时全国代表大会讨论有关总统候选人的提案。而国民党现任总统候选人洪秀柱随即发表声明作出回应。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151007_vid_potter" target="bbc-mirror">视频：全新《哈利波特》系列插画制作过程</a>
-</h2>
-<p>《哈利·波特》系列的全新的彩色插图作者吉姆·凯伊在他的画室里，向BBC新闻网畅谈他的创作过程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
