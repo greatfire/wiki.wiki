@@ -21,7 +21,7 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151008_coc_literary_awards" target="bbc-mirror">大家谈中国：谁把文学奖推向了“泛滥成灾”？</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_twletter_hongxiuzhu" target="bbc-mirror">台湾来鸿：国民党强硬换柱，换得成吗？</a>
 </h2>
