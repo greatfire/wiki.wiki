@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlHS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总部及私人住宅被搜查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据参与该行动的调查人员说，共有3名检察官以及50名警员介入周四的搜查。除大众汽车总部外，还在哪里进行了搜查行动，检察官对此保持了缄默。警方在搜索尾气排放作弊人员的详细行动线索。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E7%BE%8E%E5%9B%BD%E6%80%BB%E8%A3%81%E6%88%96%E5%8E%BB%E5%B9%B4%E5%B7%B2%E5%AF%B9%E6%8E%92%E6%94%BE%E9%97%AE%E9%A2%98%E7%9F%A5%E6%83%85/a-18768261" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众美国总裁或去年已对排放问题知情</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国国会就大众"柴油门"举行听证会前夕，大众美国总裁霍恩表示，他第一次听到柴油引擎出现问题是在去年年初。然而这种表态与该集团一名发言人的说法并不一致。 (08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%98%8E%E5%B9%B4%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%8F%AC%E5%9B%9E%E5%8F%97%E6%8E%92%E6%94%BE%E9%97%A8%E5%BD%B1%E5%93%8D%E6%B1%BD%E8%BD%A6/a-18765264" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众明年大规模召回受"排放门"影响汽车</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>新任大众汽车总裁向一家德国纸媒透露，该公司将从明年一月开始大规模召回受尾气排放测试丑闻影响的汽车。此外，因"排放门"大众一高管将参加在华盛顿举行的听证会。 (07.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%99%BD%E9%99%B7%E6%9F%B4%E6%B2%B9%E9%97%A8%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BC%97%E6%9A%82%E4%B8%8D%E8%A3%81%E5%91%98/a-18764655" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">虽陷“柴油门”　德国大众暂不裁员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正深受尾气数据造假丑闻困扰的德国大众集团周二召开员工大会。公司高层宣布将加大节约力度，但暂时不会裁员。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+大众公司一名发言人宣布，向调查人员交付了"内容详实的文件总集"，并将"尽全力配合检察院对事件以及负责人员的调查。这有利于迅速全面地澄清真相，并高度符合大众公司的利益。"</p>
+<p>
+检察院发文指，在大众总部以及其它地方同时进行的搜查只有一个目的，那就是不能让有关的重要文件以及文件载体失落。</p>
+<p>
+<b>大众美国总裁在国会接受问讯</b></p>
+<p>
+大众公司美国总裁霍恩（Michael Horn）在周四的国会听证会上宣誓后表示，他在"柴油们"事件曝光的几天前才得知该公司的柴油车安装了作弊软件。他还说，2014年春季人们发现大众车在路面行驶和实验室测试时尾气排放值不一致，专家向他许诺将澄清此事。</p>
+<p>
+霍恩还在美国国会宣布该公司将在美国采取技术补救措施，以让汽车达到当地排放标准，其中包括对大约43万辆作弊柴油车做较大改动，安装新油箱，或者安装净化装置。另外的新型柴油车只需对软件"升级"即可，即删除作弊的部分。</p>
+<p>
+他还说，大众此外还出台了一个在资金方面帮助美国汽车销售商的计划。目前，因为"柴油门"丑闻许多大众车不再被人问津。</p>
+<p>
+大众公司方面自己声称，目前不清楚是否在欧洲范围内也启动了作弊软件。此前德国《南德意志报》、《北德电台》和《西德意志电台》的联合调查记者小组报道，大众不仅在美国、同时也在欧洲系统性使用了作弊软件。</p>
+<p>
+3周前，欧洲规模最大的汽车生产商大众公司公开承认，在其柴油发动机汽车内为测量尾气时作弊安装了电脑软件。</p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlD4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：惩罚香港足总， “向北京示好”</a>
 </h2>
 <p>
@@ -61,7 +120,7 @@ rechts
 <em>[</em><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡奥运将耗资74亿欧元</a>
 </h2>
@@ -183,7 +242,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkSd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三位国际足联高官被停职　</a>
 </h2>
@@ -955,42 +1014,6 @@ $('.share_whatsapp').show();
 13%的受访者将物质生活条件窘迫列为逃难的第二大原因。调研还问受访者，叙利亚局势究竟要作出哪些改变，才能促使他们重新回国；对此，68%的受访者表示，一大前提是内战必须结束；51.5%的受访者则要求阿萨德必须下台。只有8%的受访者认为他们的未来在德国，其余92%的人都希望能够重回叙利亚。</p>
 <p>
 这项调研是在全德国12处难民收容点以及登记站进行的，受访者总数接近900人。调研工作获得了柏林学术中心(WZB)的支持。调研机构称，这是迄今为止第一个针对逃难原因以及难民态度的调研，但此调查并不具备代表性。受访者中，88%为男性，年龄介于16~25岁之间。65%的受访者是2015年从叙利亚出逃的。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjtU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">纽约法院令中银交出造假集团资料</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）该项决定可能对美国法院从中国的银行取得犯罪活动信息的能力产生深远影响。欧美的调查和起诉案例显示，中国各家银行是伪造者和大规模洗钱的安全避风港。</p>
-<p>
-中国各银行则强烈反对美国的做法，认为美方要求其公开客户信息的行为是蔑视中国主权。这起案件引起了美中政界的关注。其中涉及的基本问题是，在美国运营的中资银行究竟该依照何方的规则行事。美联社指出，大型的中国国有银行经常被伪造者用于转移非法所得至西方执法人员鞭长莫及的国家。</p>
-<p>
-由欧美的案例看来，中国的金融体制也被旅居国外的中国人和其他国家的犯罪团体利用于洗钱。但中国的法制系统使得调查人员难以取得详细的银行记录，无法追踪犯罪所得及冻结不法资金。</p>
-<p>
-在Gucci包伪造案中，法官苏利文（Richard Sullivan）判决美国法院对中国银行在美分行拥有司法管辖权，判决结果仍可上诉。中国银行在在美设有四家分行，并声称是电汇美元来往中国的最佳选择。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18766004/18766056" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18766056_404,00.jpg" alt="Thailand Bangkok Fälschungen Handtasche" title="奢侈品牌Gucci指控一造假集团贩卖仿冒的Gucci手袋和钱包"></a>
-<p>奢侈品牌Gucci指控一造假集团贩卖仿冒的Gucci手袋和钱包</p>
-</div> 
-<p>
-苏利文9月29日在判决书中写道："要求Gucci在中国启动相关程序缺乏效率、极度耗费时间，而且可能无果而终。"</p>
-
-<p>
-美国知识产权律师波特（Geoffrey Potter）表示，中国多家银行为中国伪造者转移款项，若能强制要求这些银行透露客户信息，将提高伪造生意的经营难度。</p>
-<p>
-香港知识产权咨询公司Simone IP Services的知识产权律师普雷恩（Dan Plane）认为，美国法院的决定"或对其他想从中资银行获得此类信息的起诉人有所助益"。但他也警告这最后或沦为空洞的判决。中资银行可能会尽可能只透露少量信息。</p>
-<p>
-即使Gucci最终从中国银行取得所需的信息，在主张赔偿时仍旧可能碰壁。此前对中国造假商提起诉讼的奢侈品牌蒂芙尼（Tiffany & Co.）就是一个发人深省的案例。蒂芙尼在近两起诉讼中胜诉，6月和9月法院分别判决蒂芙尼可获得523万美元和265万美元的赔偿金。但蒂芙尼在向被告求尝时却面临了棘手的难题。所有被起诉者皆未出席庭审，据信多数被告身在中国，美国法院无法强制执行赔偿。</p>
-<p>
-蒂芙尼和Gucci拒绝对此事进行评论。中国银行代理律师戴维斯（Andrew Rhys Davies）未对路透社的提问做出回应。</p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
