@@ -21,7 +21,7 @@
 </h2>
 <p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
 </h2>
@@ -39,13 +39,13 @@
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">报道：中国民生投资否认董事长出逃</a>
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
 </h2>
