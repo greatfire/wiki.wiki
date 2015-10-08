@@ -75,13 +75,13 @@
 </h2>
 <p>英国和美国媒体报道说，美国军舰将在两周内驶入南海人工岛12海里的水域，向中国发出强烈信号：美国不承认中国对该区域的领土主张。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_hijab_model" target="bbc-mirror">视频：戴头巾模特期望大众对穆斯林妇女改观</a>
 </h2>
 <p>伊德里西是著名时装店H&M起用的第一位戴头巾的模特，她说穆斯林妇女像其他妇女一样注意仪容。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
 </h2>
