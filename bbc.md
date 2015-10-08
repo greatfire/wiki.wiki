@@ -81,7 +81,7 @@
 </h2>
 <p>俄罗斯透露，俄罗斯在里海的军舰发射导弹袭击了1500公里远的极端组织“伊斯兰国”在叙利亚的目标。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
 </h2>
