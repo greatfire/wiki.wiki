@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_uk_xi_visit_expert_views1" target="bbc-mirror">英国专家看习近平访问：奥斯本主义</a>
+</h2>
+<p>中国国家主席习近平即将对英国进行国事访问。英中两国在彼此眼中的地位和重要性如何？BBC中文网请英国资深专家学者进行深入分析。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
 </h2>
 <p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_murdoch_obama" target="bbc-mirror">默多克：奥巴马不是真正黑人总统</a>
 </h2>
 <p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
-</h2>
-<p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
