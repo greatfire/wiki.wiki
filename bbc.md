@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
+</h2>
+<p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_murdoch_obama" target="bbc-mirror">默多克：奥巴马不是真正黑人总统</a>
 </h2>
 <p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>我国当今文学评奖五花八门几乎无门槛，几个名人“头脑一热”，立马会掀起“文学冠名奖”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
-</h2>
-<p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
