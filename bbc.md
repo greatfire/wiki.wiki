@@ -87,7 +87,7 @@
 </h2>
 <p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_america_gang" target="bbc-mirror">台湾与多国合作打击竹联帮拉美诈骗团伙</a>
 </h2>
