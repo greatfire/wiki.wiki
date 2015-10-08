@@ -27,7 +27,7 @@
 </h2>
 <p>谁是2015诺贝尔和平奖提名人选</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
 </h2>

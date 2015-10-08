@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlE0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">汉堡奥运将耗资74亿欧元</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）汉堡申奥委员会的专家们做了一项预估：2024年的夏季奥运会如果能如愿以偿在这个海港城市举办，为此耗费的资金将达74亿欧元。周四上午（2015.10.08）汉堡市长朔尔茨（Olaf Scholz）将这个小组所做的申奥报告介绍给了公众。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B3%E5%8A%9E2024%E5%B9%B4%E5%A5%A5%E8%BF%90%E6%B1%89%E5%A0%A1%E6%9C%89%E6%9C%9B%E4%BB%A3%E8%A1%A8%E5%BE%B7%E5%9B%BD/a-18319774" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">申办2024年奥运：汉堡有望代表德国！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在柏林与汉堡之间，德国体育界选择了后者。不过距离最终正式申办奥运，汉堡还有相当长一段路要走。
+(16.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B3%E5%8A%9E%E5%A5%A5%E8%BF%90%E4%BC%9A%E8%83%BD%E5%88%BA%E6%BF%80%E6%9F%8F%E6%9E%97%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF/a-18277306" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">申办奥运会能刺激柏林经济增长？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国首都柏林正在考虑申办2024年夏季奥运会。虽然目前还有很多争论，但是柏林的经济界却坚决支持申奥。他们希望，奥运会能够带来新一轮的经济增长。 (01.03.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E8%BF%90%E4%BA%94%E7%8E%AF%E7%9A%84%E9%AD%85%E5%8A%9B/a-18028473" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥运五环的魅力</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>柏林和汉堡想申办2024年奥运会。不过，我们真的想举办这场耗资巨大的盛会吗？德国之声评论员Volker Wagener认为，德国人有能力组织这样的盛会，但若没有人民的支持，申奥就没有价值。 (29.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+朔尔茨对公众表示，他的最高目标是在举行全市公民投票前不再举债。他说，这份报告对奥运会的每个环节都进行了精心的计算，其中包括了近700个项目以及通货膨胀和其它风险因素。他说，真实的耗资数额将在这个预估以下。2012年伦敦夏季奥运会曾耗资约90亿欧元。在汉堡申奥报告的帐面上，出账额为112亿欧元，预计的入账额为38亿欧元。</p>
+<p>
+除汉堡外，申请举办2024年夏季奥运会的城市还有洛杉矶、巴黎、罗马以及布达佩斯。正式申请必须在2016年1月8日前送交国际奥委会，而花落谁家将于2017年9月在秘鲁首都利马宣布。</p>
+<p>
+在此之前汉堡还必须通过该市民众设置的最后一道关卡即公民表决，今年11月29日汉堡市公民投票，一般多数就有效，但投赞同票者必须超过该市公民的20%。汉堡目前有130万公民具有选举权，换言之，必须有26万人投赞同票申奥才能最后成行。 不久前，慕尼黑市申请2022年的冬奥会活动就因为公民表决未能过关而不得不搁浅。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gl9y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泰国拟效仿中国建立“防火墙”？</a>
 </h2>
 <p>
@@ -956,40 +1006,6 @@ rechts
 在欧盟层面上，各国将要通过"索菲亚"（Sophia）军事行动在地中海打击蛇头。从即刻起，将对深海的蛇头船只进行搜索和没收，逮捕犯罪嫌疑人。目前，行动在利比亚以外的海域展开，对于该国海域，该行动还需要利比亚政府或者联合国安理会的授权。而为了这一授权，欧盟已经苦等了数月。</p>
 <p>
 目前，德国联邦国防军的一艘驱逐舰和一艘补给舰参与了自6月以来打击蛇头的军事行动，这两艘船舰也将参与第二阶段的"索菲亚"行动--该行动取名于8月24日在那艘德国驱逐舰上降生的、来自索马里的难民小女孩而索菲亚。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjlG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍内阁洗牌 重要班底留任要职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周三，日本首相安倍晋三宣布第三次改组内阁，19名内阁成员中，包括官房长官菅义伟、财务大臣麻生太郎、经济财政大臣甘利明、防卫大臣中谷元和外务大臣岸田文雄等9人留任原职。</p>
-<p>
-经常批评政府政策的众院议员河野太郎被任命为行政改革大臣，与其在安倍所领导的自民党内担任的职务相似。68岁的前众议院议员林干雄接替宫泽洋一成为经济产业大臣。</p>
-<p>
-前职业摔跤选手驰浩取代下村博文则担任文部科学大臣。下村博文9月底已因2020年东京奥运会主场"新国立竞技场"计划被作废一事提出辞职。</p>
-<p>
-<b>安倍射出"新三支箭"</b></p>
-<p>
-安倍2014年重组内阁时试图以多元的内阁人选提升支持率，包括任命5名女性内阁大臣，但同年9月就有两名女性大臣因丑闻辞职。安倍此次一如外界所预期选择稳定路线，在备受争议的新安保法通过后，重新关注经济议题。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18765494/18765295" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18765295_404,00.jpg" alt="Japan Umweltministerin Tamayo Marukawa Kabinett Politik" title="此次安倍内阁中任命三名女性大臣，包括环境大臣川丸朱代"></a>
-<p>此次安倍内阁中任命三名女性大臣，包括环境大臣川丸朱代</p>
-</div>
-<p>安倍第三次改造内阁还任命内阁官房副长官加藤胜信为新设职位"一亿总活跃担当大臣"兼少子化大臣。安倍幕僚解释称，安倍的新口号"一亿总活跃社会"意思是将所有日本人都纳入经济增长的收益群体中。但部分人认为，这个口号激起人们对战时宣传的记忆。</p>
-<p>
-加藤胜信还将任女性活跃负责大臣，负责推动有助提高生育率的政策，并对日本的社会安全体制进行改革。安倍晋三不断强调，女性是让世界第三大经济体日本实现复兴的关键，并力推由女性担任更多政商界要职。但此次内阁重组，安倍任用的女性大臣人数从5名减少至3名，其中两人是新面孔。</p>
-<p>
-安倍正努力展现出重振萧条经济的决心。他近期重写"安倍经济学"，提出了"新三支箭"，其中涵盖了原本"三支箭"中包含的宽松货币政策、大规模公共投资以及改革。</p>
-<p>
-安倍的新目标是将国内生产总值提高至600万亿日元，相当于5万亿美元，同时提高生育率以及改革超负荷的社会福利制度。</p>
 
 </p>
 <p>
