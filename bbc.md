@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_southchinasea" target="bbc-mirror">美国军舰据报将驶入南海人工岛海域</a>
+</h2>
+<p>英国和美国媒体报道说，美国军舰将在两周内驶入南海人工岛12海里的水域，向中国发出强烈信号：美国不承认中国对该区域的领土主张。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
 <p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
 </h2>
@@ -105,13 +111,13 @@
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">报道：中国民生投资否认董事长出逃</a>
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_syria_crisis_nato_russian_air-campaign" target="bbc-mirror">叙利亚危机：北约将针对俄罗斯空袭展开磋商</a>
 </h2>
 <p>北约成员国防长会议在布鲁塞尔举行时，预料俄罗斯在叙利亚冲突中日益增强的军事干预将是会议的重要议题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
-</h2>
-<p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
