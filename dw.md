@@ -357,7 +357,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔："我们能够做到"</a>
 </h2>

@@ -27,7 +27,13 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往南沙人工岛海域</a>
+</h2>
+<p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>我国当今文学评奖五花八门几乎无门槛，几个名人“头脑一热”，立马会掀起“文学冠名奖”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
-</h2>
-<p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共福建省委连夜开会表态支持中央调查省长</a>
 </h2>
 <p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
 <p>
