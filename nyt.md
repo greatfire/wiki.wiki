@@ -38,13 +38,19 @@
 </h2>
 <p>两名日本研究员为猩猩放映自编自导自演短片，测试它们的记忆力。实验发现猩猩只看过一遍就能记住影片中的精彩桥段。（中文网欢迎读者试译本文。）摘要：为了测试猩猩的记忆能力，两名日本研究员自编自导自演了两部短片，放映给猩猩观看。实验发现，猩猩们只要看过一遍，就能记住片中的精彩桥段。A career in science has never been easy to pursue. There are all those years of graduate school, postdoctoral research positions that don’t necessarily lead to a f...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08tuyouyou/" target="nyt-mirror">屠呦呦、诺贝尔奖和毛主席的号召</a>
 </h2>
 <p>文革初期，中国政府秘密设立科研项目，研究抗疟疾药物。参加该项目的屠呦呦从古代医书获得启发，成功提取出青蒿素。本周，她因此获得诺贝尔医学奖。北京——在1960年代文化大革命动乱期间，中国很多受过西方教育的科学家都遭到了冷落和迫害，而政府面临着一个紧迫的科学问题需要解决。中国的重要盟友北越当时正在与美国作战，因为疟疾逐渐对氯喹药物有了抗药性，他们希望中国帮助减少北越士兵的疟疾死亡率。而且当时疟疾也在中国南方肆虐，夺去了很多人的生命。为了寻找解决方案，毛泽东成立了一个秘密军事项目，称为523项目，这个名字来自于它的启动日期1967年5月23日。但是，就像动乱期间的其他很多中国人一样，疟疾研究领域的顶...</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151008/c08tradepolitics/" target="nyt-mirror">TPP：美国制衡中国的经济航母</a>
+</h2>
+<p>美国牵头的12国跨太平洋伙伴关系协定的签署受到亚洲国家的欢迎。有分析认为，该贸易协定可以对中国的扩张构成制约，标志着美国在亚洲的持久影响力。                    Stephen Crowley/The New York Times                    奥巴马总统在周二表示，该贸易协定为美国商品创造了“一个公平竞争的环境”。                    北京——本周二，“跨太平洋伙伴关系协定”（Trans Pacific Partnership，简称TPP）的签订受到了欢迎，它被视为美国在亚洲地区与中国角力的一场胜利，而美国的盟友也对这个12国贸易协...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151008/cc08well-calcium/" target="nyt-mirror">补钙其实无助于增强骨质（英文）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150930/c30paris/" target="nyt-mirror">巴黎公厕改造，“嘘嘘女士”面临失业群起抗议</a>
 </h2>
 <p>公厕清洁员“嘘嘘女士”一直是巴黎生活圈的标志之一。但随着政府委托商业公司将免费公厕改造为奢华的付费厕所，要求清洁人员有“接待阿曼的苏丹”的能力，她们遭到解雇。                Pierre Terdjman for The New York Times                在巴黎卢浮宫附近一座全新翻修后的厕所。这里出售厕纸，一次用量售价1.5欧元。                                    Pierre Terdjman for The New York Times                    人们站在巴黎香榭丽舍大道上的Point...</p>
-<p>
-	<small> ============== 8天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/cc30chinastocks-collection/" target="nyt-mirror">中国股市危机回顾</a>
-</h2>
-<p>进入7月以来，中国股市震荡下挫。政府托市不遗余力，同时出台打击做空等政策措施。中国股市怎么了？股灾将对习近平政府产生怎样的影响？请看时报深入报道。进入7月以来，中国股市震荡下挫。政府紧急应对，暂停新股发售，向市场注资数亿元护盘，同时出台打击做空等政策措施。中国政府仍有哪些政策工具可用？股灾将对习近平政府产生怎样的影响？请看时报记者的报道。中国制造业疲软引发全球股市大跌 请系好安全带。北京发布的一份报告显示，中国8月份的制造业活动跌至三年来最低水平，当前生产和新订单都不断减少。中国制造业走势疲软，投资者似乎越来越担心全球经济后继乏力。用道家思想炒股 在中国股市的动荡引发全球担忧之际，上海自然道信...</p>
 <p>
 	<small> ============== 8天前</small>
 </p>
