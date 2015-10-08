@@ -21,7 +21,7 @@
 </h2>
 <p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的总统大选</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
 </h2>
