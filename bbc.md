@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151008_fallon_british_troops" target="bbc-mirror">英国向波罗的海国家提供军训扼制俄罗斯</a>
+</h2>
+<p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的总统大选</a>
 </h2>
 <p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
@@ -28,6 +34,12 @@
 <p>谁是2015诺贝尔和平奖提名人选</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_viewpoint_hk_democracy_freedom" target="bbc-mirror">观点：没有民主， 香港怎能在“风雨中抱紧自由”?</a>
+</h2>
+<p>“雨伞运动”一周年过去，香港的民主路还可以怎样走下去？</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
-</h2>
-<p>香港科技大学教授丁学良表示，“青岛大虾”事件却改变了消费者权益难以得到政府保护的局面，“因为很多人现在可以用智能手机把投诉发到社交网络上。”</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_blinken_tpp" target="bbc-mirror">美国副国务卿：TPP用意并非孤立中国</a>
-</h2>
-<p>美国副国务卿安东尼•布林肯周三表示TPP（跨太平洋伙伴关系协定）基本协议用意并非孤立中国，假如符合某些条件，美国政府欢迎北京参与。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
