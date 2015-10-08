@@ -36,7 +36,7 @@
 《每日镜报》指出，这纯属是排版技术层面上的失误，并为这种图片和文字"没有品味的"关联感到抱歉。但同时，德国的社交媒体上有许多人不愿意接受这种道歉。德国演员巴瑞克（Elyas M'Barek）在社交网络中问道："怎么样，今天是哪个实习生把排版搞成这样？"德国喜剧演员贝森海茨（Micky Beisenherz）在推特上表示："@每日镜报在最后定版的时候确实需要一个更好的领导"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
 </h2>
@@ -249,7 +249,7 @@
 目前发生战事的区域暂时仍由叙利亚反对派控制，他们既与阿萨德政权为敌，也与"伊斯兰国"为敌。这些反对派中，有受到西方支持的温和派，也有包括基地组织分支在内的极端派。这些反对派本周都对阿萨德政权以及俄罗斯表示了强烈抗议。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gk2q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察： 高校如何“去政治化”？</a>
 </h2>
@@ -285,7 +285,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GjvQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚难民为何出逃？</a>
 </h2>
