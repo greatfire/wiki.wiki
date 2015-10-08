@@ -38,7 +38,7 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
-	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
+	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
 </h2>
 <p>
 <p>
@@ -59,7 +59,7 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
-	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
+	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
 </h2>
 <p>
 <p>

@@ -47,13 +47,13 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被停职90天</a>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
 <p>
@@ -71,13 +71,13 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过哪些中国领导人</a>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过哪些中国领导人</a>
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
