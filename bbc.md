@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_murdoch_obama" target="bbc-mirror">默多克：奥巴马不是真正黑人总统</a>
+</h2>
+<p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
+</h2>
+<p>阿里巴巴部分拥有的美团网和腾迅支持的大众点评公司合并，创建“史上最大线上线下”公司。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151008_coc_literary_awards" target="bbc-mirror">大家谈中国：谁把文学奖推向了“泛滥成灾”？</a>
+</h2>
+<p>我国当今文学评奖五花八门几乎无门槛，几个名人“头脑一热”，立马会掀起“文学冠名奖”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
 </h2>
 <p>新鲜空气、美食性爱，勇敢换来一命，悠闲享受余生。公牛能获得宽恕，西班牙历史悠久的斗牛传统能躲过剑锋吗？</p>
@@ -27,7 +45,7 @@
 </h2>
 <p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
 </h2>
@@ -45,13 +63,13 @@
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">报道：中国民生投资否认董事长出逃</a>
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151007_fifa_blatter_suspended" target="bbc-mirror">国际足联主席布拉特被暂时停职90天</a>
 </h2>
 <p>深陷贪腐丑闻的国际足联主席布拉特被暂时停职90天。此前，国际足联伦理委员会已对其展开调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_russia_isis_missile" target="bbc-mirror">俄罗斯军舰发射巡航导弹攻击伊斯兰国</a>
-</h2>
-<p>俄罗斯透露，俄罗斯在里海的军舰发射导弹袭击了1500公里远的极端组织“伊斯兰国”在叙利亚的目标。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_china_fujian_corruption" target="bbc-mirror">福建省长苏树林涉严重违纪遭调查</a>
-</h2>
-<p>中共中纪委官网消息，福建省委副书记、省长苏树林涉嫌严重违纪，目前正接受组织调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过那些中国领导人</a>
-</h2>
-<p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
