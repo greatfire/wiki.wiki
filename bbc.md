@@ -51,7 +51,7 @@
 </h2>
 <p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151008_china_business_o2o" target="bbc-mirror">美团和大众点评合并成最大O2O公司</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国副国务卿安东尼•布林肯周三表示TPP（跨太平洋伙伴关系协定）基本协议用意并非孤立中国，假如符合某些条件，美国政府欢迎北京参与。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">中国民生投资公司董事长“出逃”传闻被否认</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>尽管目前宪法规定她不能担任总统，但缅甸反对派领袖昂山素季声言如果她的政党在即将到来的大选中获胜，她将领导国家。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_syria_crisis_nato_russian_air-campaign" target="bbc-mirror">叙利亚危机：北约将针对俄罗斯空袭展开磋商</a>
 </h2>
