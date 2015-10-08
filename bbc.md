@@ -21,7 +21,7 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>我国当今文学评奖五花八门几乎无门槛，几个名人“头脑一热”，立马会掀起“文学冠名奖”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151008_fooc_bullring_retirement" target="bbc-mirror">记者来鸿：剑锋余生颐养天年的公牛</a>
 </h2>
