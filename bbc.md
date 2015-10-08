@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_nobel_prize_new" target="bbc-mirror">视频：谁是2015诺贝尔和平奖提名人选</a>
+</h2>
+<p>谁是2015诺贝尔和平奖提名人选</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
 </h2>
 <p>北约秘书长斯托尔滕贝格表示面对俄国在叙利亚的军事干预“升级”，北约将履行保卫一切盟友的诺言。</p>
@@ -29,11 +35,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_hijab_model" target="bbc-mirror">视频：戴头巾模特期望大众对穆斯林妇女改观</a>
+</h2>
+<p>伊德里西是著名时装店H&M起用的第一位戴头巾的模特，她说穆斯林妇女像其他妇女一样注意仪容。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">报道：中国民生投资否认董事长出逃</a>
-</h2>
-<p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
-</h2>
-<p>中国国庆假期刚刚结束，经过一周迎接中国游客的日本各大都市商业区、景点周四开始整理货架、盘点过去一周的得失。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
