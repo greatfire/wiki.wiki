@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
+</h2>
+<p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
+</h2>
+<p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
@@ -124,18 +136,6 @@
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
-</h2>
-<p>德法两国领袖向欧洲议会发表演说，呼吁欧盟团结一致，应对难民危机。这是德、法领袖在25年来首次在欧洲议会联合演说。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_obama_msf_apology" target="bbc-mirror">奥巴马致电无国界医生就误炸医院致歉</a>
-</h2>
-<p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
