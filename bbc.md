@@ -81,7 +81,7 @@
 </h2>
 <p>德法两国领袖向欧洲议会发表演说，呼吁欧盟团结一致，应对难民危机。这是德、法领袖在25年来首次在欧洲议会联合演说。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_obama_msf_apology" target="bbc-mirror">奥巴马致电无国界医生就误炸医院致歉</a>
 </h2>
