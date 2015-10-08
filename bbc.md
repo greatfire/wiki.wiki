@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_fujian_official_corruption_probe" target="bbc-mirror">中共18大后首位在任省长“落马”：福建连夜开会表态</a>
+</h2>
+<p>10月7日晚上，福建省委连夜召开常委会议，通报对苏树林涉嫌严重违纪进行调查的决定。中共中央纪委网站当天晚上 十一点三十分发布苏树林因涉嫌严重违纪接受调查的消息。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_tpp_china_stapleton_roy" target="bbc-mirror">美前驻华大使：中美先谈好BIT再谈TPP</a>
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_america_gang" target="bbc-mirror">台湾与多国合作打击竹联帮拉美诈骗团伙</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中共中纪委官网消息，福建省委副书记、省长苏树林涉嫌严重违纪，目前正接受组织调查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过哪些中国领导人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_ana_china_owns_uk" target="bbc-mirror">观察：中国买英国 中国制造到中国拥有</a>
 </h2>
 <p>从披萨饼到核电站，中国公司中国钱正在一块块的买下英国。喜者亦喜，忧者亦忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_nobel_chemistry" target="bbc-mirror">2015年诺贝尔化学奖揭晓</a>
-</h2>
-<p>2015年诺贝尔化学奖授予了土耳其科学家阿齐兹·桑贾尔，瑞典医学家托马斯·林达尔以及美国科学家保罗·莫德里奇，表彰他们在NDA修复的细胞机制方面作出杰出贡献。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
