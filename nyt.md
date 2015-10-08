@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151008/cc08well-calcium/" target="nyt-mirror">补钙其实无助于增强骨质（英文）</a>
+</h2>
+<p>发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。（中文网欢迎读者试译本文。）摘要：发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。Calcium, eaten in foods or taken as supplements, has little or no effect on bone density or the risk of fracture in people over 50, according to two large reviews of studies...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150917/c17sino-chinese-lawyers/" target="nyt-mirror">风雨如晦，中国维权律师奋斗不止</a>
 </h2>
 <p>本周，中国维权律师关注组发布成立两周年声明，称将继续致力于中国维护人权和法治的工作，支持被拘押的百余名中国维权律师。“我们正在庆祝我们的两岁生日！”在本周，这句话标志着中国维权律师组织(China Human Rights Lawyers Group)已成立了两周年。这个松散的联盟是由270多名律师联合起来去捍卫权利倡导者——而现在他们发现自己成了目标 。“我们风雨同路，”声明写着。这份声明由276名律师签署，声援的是自7月9日开始遭受一系列羁押和审讯的维权律师，迄今已有上百人被拘捕。这些律师来自中国各地包括在中国南部的贵州省，西北部的山西省和上海。律师们说，他们将继续为中国的合法权益努力。他...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20150930/cc30chinastocks-collection/" target="nyt-mirror">中国股市危机回顾</a>
 </h2>
 <p>进入7月以来，中国股市震荡下挫。政府托市不遗余力，同时出台打击做空等政策措施。中国股市怎么了？股灾将对习近平政府产生怎样的影响？请看时报深入报道。进入7月以来，中国股市震荡下挫。政府紧急应对，暂停新股发售，向市场注资数亿元护盘，同时出台打击做空等政策措施。中国政府仍有哪些政策工具可用？股灾将对习近平政府产生怎样的影响？请看时报记者的报道。中国制造业疲软引发全球股市大跌 请系好安全带。北京发布的一份报告显示，中国8月份的制造业活动跌至三年来最低水平，当前生产和新订单都不断减少。中国制造业走势疲软，投资者似乎越来越担心全球经济后继乏力。用道家思想炒股 在中国股市的动荡引发全球担忧之际，上海自然道信...</p>
-<p>
-	<small> ============== 8天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/cc30xijinping-collection/" target="nyt-mirror">习近平访美之旅</a>
-</h2>
-<p>2015年9月，习近平对美国进行国事访问。中美就南海争议、网络安全等议题展开讨论。习近平还会见了美国科技企业高管。                    Doug Mills/The New York Times                    奥巴马和习近平离开白宫到对面布莱尔国宾馆参加晚宴。                                        Michael Appleton for The New York Times                    中国国家主席习近平在联合国大会上发表演讲。                    2015年9月22...</p>
 <p>
 	<small> ============== 8天前</small>
 </p>
