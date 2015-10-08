@@ -21,7 +21,13 @@
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
+</h2>
+<p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯女记者和俄语散文作家斯维拉娜·阿列克谢耶维奇。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">2015年诺贝尔文学奖揭晓</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>前美国驻华大使芮效俭（J. Stapleton Roy）周三（10月7日）在华盛顿表示，中国应对跨太平洋伙伴关系协定（TPP），不如先搞定中美双边投资协定（BIT）。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_germany_france_eu" target="bbc-mirror">德法领袖呼吁欧盟团结一致应对难民危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151007_us_obama_msf_apology" target="bbc-mirror">奥巴马致电无国界医生就误炸医院致歉</a>
 </h2>
 <p>白宫表示，美国总统奥巴马，致电无国界医生主席廖满嫦，就美军向“无国界医生”在阿富汗昆都士的医院发动空袭作出道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_taiwan_america_gang" target="bbc-mirror">台湾与多国合作打击竹联帮拉美诈骗团伙</a>
-</h2>
-<p>BBC中文网从巴拿马警方获悉，台湾司法当局开展国际合作，查获台湾竹联帮在拉美国家建立越洋诈骗电话网点的案件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
