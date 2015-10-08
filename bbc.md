@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。英中两国在彼此眼中的地位和重要性如何？BBC中文网请英国资深专家学者进行深入分析。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
 </h2>
