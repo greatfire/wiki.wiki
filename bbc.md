@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_twletter_hongxiuzhu" target="bbc-mirror">台湾来鸿：国民党强硬换柱，换得成吗？</a>
+</h2>
+<p>国民党发动换柱行动，在中常会通过「洪下朱上」提案，轻松赢得第一战，第二战临时全代会也似乎胜券在握，但洪秀柱仍可祭出法律战，保障自己的提名资格。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_qingdao_prawn_scandal" target="bbc-mirror">中国黄金周：“大虾事件”引来全民声讨</a>
 </h2>
 <p>香港科技大学教授丁学良表示，“青岛大虾”事件却改变了消费者权益难以得到政府保护的局面，“因为很多人现在可以用智能手机把投诉发到社交网络上。”</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国国庆假期刚刚结束，经过一周迎接中国游客的日本各大都市商业区、景点周四开始整理货架、盘点过去一周的得失。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_suu_kyi_myanmar_election" target="bbc-mirror">缅甸大选：昂山素季声言将领导政府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151007_uk_china_visit" target="bbc-mirror">习近平访英：女王都见过哪些中国领导人</a>
 </h2>
 <p>在江泽民1999年访英之前，曾有三位重要的中国领导人访问过英国，其中华国锋和赵紫阳都受到英国女王的正式宴请。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151007_uk_ni_confucius" target="bbc-mirror">“孔子学院促进北爱和中国各领域交流”</a>
-</h2>
-<p>英国奥斯特大学孔子学院在北爱尔兰融入当地社会，促进英中文化、贸易等多层次交流，受到当地民众的普遍欢迎，在英国的孔子学院中独树一帜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
