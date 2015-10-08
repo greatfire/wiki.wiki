@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08sino-tiananmen/" target="nyt-mirror">假日天安门广场上反乌托邦的一幕</a>
+</h2>
+<p>国庆长假的天安门广场上，节日气氛被短暂打破：一名貌似抗议者的男子被警察迅速制服带走。在广场上举任何标语都可能是禁忌。                    Didi Kirsten Tatlow/The New York Times                    周五，一名像是抗议者的男子被北京警方抓住。                                        Didi Kirsten Tatlow/The New York Times                    有人给该男子披上了一件黑色夹克。他身旁放着一个纸团，纸上写的有东西。           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151008/c08tradepolitics/" target="nyt-mirror">TPP：美国制衡中国的经济航母</a>
 </h2>
 <p>美国牵头的12国跨太平洋伙伴关系协定的签署受到亚洲国家的欢迎。有分析认为，该贸易协定可以对中国的扩张构成制约，标志着美国在亚洲的持久影响力。                    Stephen Crowley/The New York Times                    奥巴马总统在周二表示，该贸易协定为美国商品创造了“一个公平竞争的环境”。                    北京——本周二，“跨太平洋伙伴关系协定”（Trans Pacific Partnership，简称TPP）的签订受到了欢迎，它被视为美国在亚洲地区与中国角力的一场胜利，而美国的盟友也对这个12国贸易协...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150930/c30sino-adviser/" target="nyt-mirror">中共智囊王沪宁的集权政治见解</a>
 </h2>
 <p>上世纪80年代，身为学者的王沪宁就发表文章，主张中共搞权力集中，防止在现代化过程中出现重大不稳定和社会分化。他因此被高层发现，进入权力中心。                Ruth Fremson/The New York Times                上周，习近平访美期间出席在波音公司埃弗雷特工厂举办的一项活动时，王沪宁（右三）陪同在侧。王是习近平的重要幕僚之一。                20世纪80年代末的中国正处于变革时代。邓小平已经拉开了经济改革的帷幕，把中国的大门向世界敞开。党的领导层中，穿双排纽扣西服的新官员也已开始取代穿中山装的红军指挥员。虽然邓小平指定的继承人...</p>
-<p>
-	<small> ============== 8天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20150930/c30paris/" target="nyt-mirror">巴黎公厕改造，“嘘嘘女士”面临失业群起抗议</a>
-</h2>
-<p>公厕清洁员“嘘嘘女士”一直是巴黎生活圈的标志之一。但随着政府委托商业公司将免费公厕改造为奢华的付费厕所，要求清洁人员有“接待阿曼的苏丹”的能力，她们遭到解雇。                Pierre Terdjman for The New York Times                在巴黎卢浮宫附近一座全新翻修后的厕所。这里出售厕纸，一次用量售价1.5欧元。                                    Pierre Terdjman for The New York Times                    人们站在巴黎香榭丽舍大道上的Point...</p>
 <p>
 	<small> ============== 8天前</small>
 </p>
