@@ -33,13 +33,13 @@
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_cm_investment_dong" target="bbc-mirror">报道：中国民生投资否认董事长出逃</a>
 </h2>
 <p>据中国媒体报道，中国民生投资公司指有关董事长董文标外逃日本的传闻是“恶意中伤”，并称他目前在海外处理一个并购项目。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_china_tourists_japan" target="bbc-mirror">国庆假期中国游客访日“爆买”的质变</a>
 </h2>
