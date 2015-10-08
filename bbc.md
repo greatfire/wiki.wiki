@@ -63,7 +63,7 @@
 </h2>
 <p>北约秘书长斯托尔滕贝格表示面对俄国在叙利亚的军事干预“升级”，北约将履行保卫一切盟友的诺言。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_southchinasea" target="bbc-mirror">美国军舰据报将驶入南海人工岛海域</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往南沙人工岛海域</a>
 </h2>
