@@ -209,7 +209,7 @@ rechts
 根据国际足联的章程规定，布拉特的国际足联主席职务由现任副主席、喀麦隆人哈亚图（ Issa Hayatou ）临时接任。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkTt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国总裁或去年已对排放问题知情</a>
 </h2>
@@ -665,7 +665,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkBt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希特勒要来解决难民危机？</a>
 </h2>
