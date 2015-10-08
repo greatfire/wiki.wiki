@@ -105,7 +105,7 @@
 </h2>
 <p>中国国庆假期刚刚结束，经过一周迎接中国游客的日本各大都市商业区、景点周四开始整理货架、盘点过去一周的得失。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_suu_kyi_myanmar_election" target="bbc-mirror">缅甸大选：昂山素季声言将领导政府</a>
 </h2>

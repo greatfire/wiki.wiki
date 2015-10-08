@@ -17,6 +17,183 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GkTt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国总裁或去年已对排放问题知情</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国会周四举行大众操控尾气测试丑闻听证会，大众美国总裁霍恩（Michael Horn）将在会上发言并且回答问题。</p>
+<p>
+这名51岁的德国人去年成为大众美国公司总裁。今年9月，相关丑闻爆发，数以百万的大众汽车被指
+<a href="http://dw.com/zh/%E8%99%BD%E9%99%B7%E6%9F%B4%E6%B2%B9%E9%97%A8%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BC%97%E6%9A%82%E4%B8%8D%E8%A3%81%E5%91%98/a-18764655">安装了违规装置</a>
+，操控尾气排放值。</p>
+<p>
+在一份提交给美国国会的书面声明中，霍恩表示，他第一次得知可能出现"排放违规"是在去年年初。</p>
+<p>
+《纽约时报》引述一份霍恩参加听证会准备的证词稿，霍恩说，他当时被告知"有可能排放违规"。 但是大众的工程师会与环保局合作，解决这一问题。同一年晚些时候，霍恩又被告知，大众汽车的技术团队有一个具体的应对计划。</p>
+<p>
+然而，这份书面证词曝光之后，大众发言人吉尼维安（Jeannine Ginivan）接受美联社采访时表示，霍恩将会作证，他"在过去的几个星期"才发现作弊软件的事情。</p>
+<p>
+公开道歉</p>
+<p>
+霍恩在这份声明中表示："我代表大众公司和德国同事，对大众使用软件程序在尾气排放测试上作弊表示真诚的道歉。……这些事件让人深感不安。我没有想到大众集团会发生这种事情。我们辜负了顾客、经销商、员工、公众和监管部门的信任。"</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18751591">
+<div class="mediaItem" data-media-id="18751591">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150930_002_madeingermany_01f_sd"><input type="hidden" name="file_duration" value="119"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。"><input type="hidden" name="media_id" value="18751591"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18730201_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:59
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18751591">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Gg91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82+http%3A%2F%2Fdw.com%2Fp%2F1Gg91&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%20-%20%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1Gg91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&name=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82&description=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591%7D&title=%7B%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&tags=&blurb=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1Gg91</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>这一丑闻震惊了整个汽车产业。《法兰克福汇报》（Frankfurter Allgemeine Zeitung）昨日（10月7日）发表了一篇大众集团总裁穆勒（Matthias Müller）的采访。这位新上任不久的大众总裁表示，只有一少部分员工参与了作假。他还补充表示，他不相信他的
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%96%B0%E6%8E%8C%E9%97%A8%E4%BA%BA%E9%80%89%E6%AD%A3%E5%BC%8F%E7%A1%AE%E5%AE%9A/a-18742284">前任文德恩</a>
+（Martin Winterkorn）对此知情。</p>
+<p>
+他估计，召回涉及"柴油门"事件所有的问题车辆大概需要约一年的时间。他说："如果一切按照计划进行，我们可以从明年一月份开始召回受到影响的汽车"，他还表示，所有涉事汽车将会在2016年年底前完成修理。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GkTj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：北京对TPP表现淡定并不为怪</a>
+</h2>
+<p>
+<p>
+<b>德国之声：本周达成的《跨太平洋伙伴关系协定》（</b><b>TPP</b><b>）在美国国内一直以来遭到许多民主党议员和工会的反对。曾支持</b><b>TPP</b><b>的民主党总统候选人希拉里</b><b>·</b><b>克林顿(Hillary Clinton)周四也公开批评该协定。这是否意味着</b><b>TPP</b><b>可能在美国国会难以通过？</b></p>
+<p>
+Claudia Schmucker：美国国会在TPP协定中扮演非常重要的角色。也就是说，即使现在各国达成了协议，还要美国国会点头才行。希拉里·克林顿正在竞选，民主党的选民大多反对TPP。他们担心工作流失和环境标准由此降低。正在拉选票的希拉里很难表示支持TPP。但是她也没有明确说："我们不需要这个协定。"她只是不想吓到自己的选民。至于最后她是否真的会投反对票就另当别论了。美国国会目前由共和党主导。他们倾向于支持自贸协定。如果说能有一项贸易协定在国会通过的话，那么很可能就是自贸协定了。它由民主党籍的奥巴马总统牵头，而且受到大多数共和党议员的支持。因此国会通过TPP的几率不小，但是也不会太容易。</p>
+<p>
+<b>德国之声：</b><b>TPP</b><b>协定被普遍认为意在抗衡中国。而中国官方对该协定的达成却较为淡定。您对北京的反应感到惊讶吗？</b></p>
+<p>
+Claudia Schmucker：我并不感到惊讶。TPP的谈判历经数年，之前也已经有迹象显示，这个协定将很快将要达成。中国对亚太地区当然也很感兴趣。但是众所周知，中国正在跟亚洲地区贸易伙伴谈判《东南亚区域全面经济伙伴协定》（RCEP）。这也是中国在该地区加强投资、贸易和全球贸易链的手段。因此中国应该会加快促成这一谈判，以明确自己在该地区的影响力。中国可能也会和美国签订中美双边贸易协定。总而言之，中国的官方反应并不出乎我的意料。</p>
+<p>
+<b>德国之声：但是我们也看到，中国网民对</b><b>TPP</b><b>的达成忧心忡忡、甚至极为不满。这种担心合理吗？</b></p>
+<p>
+Claudia Schmucker：奥巴马提出"转向亚洲"的战略，第一箭是出于安全政策的考量加强和亚洲盟友的合作。其次就是这个TPP协定。理论上，该协定是面向所有愿意遵守规则的国家，所以中国也包括在内。但是普遍的理解却是，美国想先中国一步制定很高的标准，奥巴马在协定达成后也强调了这一点。所以当然可以说，这份协定是间接针对中国的，但是中国也是可以加入的，当然前提是遵守美国制定的条件。</p>
+<p>
+<b>德国之声：西方一直强调要共同考虑如何将中国融入到自由贸易的世界秩序中。但是中国并不在TPP的谈判国行列中。这是不是有些自相矛盾？</b></p>
+<p>
+Claudia Schmucker：中国是世贸组织的成员国，也将在国际货币基金组织中扮演更重要的角色，在世界银行里也会有更大的权利。这是西方的目标：将中国纳入世界和国际机构中。再看实际行动，不能说多哈回合贸易谈判失败了，但确实鲜有进步。因此美国和欧洲决定签订这些大型地区贸易协定。如果美国和欧盟达成协定，那么则不仅关系到关税，而且也将在公共采购和国有企业等领域制定标准。而中国尚且无法和欧盟及美国就这些标准谈判。</p>
+<p>
+<b>德国之声：中国在不久的将来加入</b><b>TPP</b><b>的可能性有多大？</b></p>
+<p>
+Claudia Schmucker：我觉得可能性很小。因为中国的首要任务不会是努力尽快加入美国牵头的TPP，而是设法制定自己的标准。中国的重点将是《东南亚区域全面经济伙伴协定》。这个协定是一个类似的协定，只是不包括美国、围绕亚洲国家展开。</p>
+<p>
+<b>德国之声：</b><b>TPP</b><b>对德国又有什么具体的影响?</b></p>
+<p>
+Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸易协定。而亚洲被视为经济增长地区，我们也很希望和亚洲国家加强合作。欧盟也有和亚洲签署一份协定的意向，但是以失败告终。所以现在欧盟尝试和单个的国家签署协定，由此而加强进入亚洲市场的通道。现在已没有德国贸易政策，只有欧洲贸易政策。德国是以出口为导向的。也就是说，我们的竞争者如日本通过这种协定获得优势，那我们就会处于劣势，特别是在敏感行业如关税特别高的汽车业，我们肯定会遭遇明显的损失。</p>
+<p>
+<i>Claudia Schmucker是德国外交政策协会研究全球和世界经济问题的负责人。</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GkRG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白俄罗斯女作家获诺贝尔文学奖</a>
 </h2>
 <p>
@@ -852,97 +1029,6 @@ SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是�
 按照SWIFT今年8月的统计数字，美元目前仍然稳居全球支付货币排行榜之首，占全球总量的44.82%。随后是欧元（27.2%）和英镑（8.45%）。</p>
 <p>
 作为世界第二大经济体的中国，也希望能够加速人民币的国际化进程。法新社援引分析人士预测称，有朝一日，人民币将挑战美元这一全球最重要的储备货币。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gjbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前联大主席被指收受中国地产大亨贿赂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国联邦检察官周二（10月6日）表示，2011至2014年期间，约翰‧阿什(John Ashe) 利用担任安提瓜和巴布达常驻联合国代表,、以及第68届联合国大会主席的职位收取贿款，帮助中国富商吴立胜取得投资和政府合约，推动联合国在澳门兴建会议中心，并由吴立胜的公司负责建造。</p>
-<p>
-起诉书中也提到吴立胜助手的名字。吴立胜和助手已于9月下旬被美国联邦执法机构逮捕，他们涉嫌于2013至2015年期间多次乘私人飞机将逾450万美元巨额现金带进美国。美联社报道称，至于检察官是否相信这些钱部分被用于安提瓜的行贿活动中，目前尚不清楚。</p>
-<p>
-检察官指出，阿什将受贿的钱部分用于家人旅游和在其纽约州Dobbs Ferry的家中建造篮球场。检察官补充说，他为接受资金开设了两个银行账户，并且少报了120万美元的收入。商人们邀请阿什和妻孩乘坐头等舱前往新奥尔良，并且安排他们入住850美元一晚的酒店。</p>
-<p>
-阿什周二被捕，尚不清楚他的代理律师是谁。联合国通讯录已将其除名。联大的代表没有回复美联社的置评请求。其他涉案被捕的六个人还包括多米尼加共和国的外交官朗西斯‧罗仁佐(Francis Lorenzo)。</p>
-<p>
-检察官介绍，另外两个和吴立胜有关的是美国公民Sheri Yan和Heidi Park，他们定居在中国，协助行贿，目前还不知道他们将由哪位律师代理。</p>
-<p>
-路透社报道称，联合国秘书长潘基文的发言人斯特凡•杜加里克（Stephane Dujarric）表示，潘基文对阿什受到的指控表示震惊。他强调："腐败在联合国并不寻常，"并指美国当局已连续联合国秘书处，他们会配合当局的工作。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GjZA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反腐股灾经济缓 奔驰依然很好卖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在中国经济发展趋缓、股市动荡的背景下，德国车商戴姆勒-奔驰逆流而上，在中国市场创下新的销售记录。该公司于本周二（10月6日）发布消息称，今年9月，戴姆勒在中国市场销售了38663辆汽车，比去年同期增长了53%，创下该公司在中国的月销售额记录。</p>
-<p>
-得益于向市场推出大量新车型，戴姆勒-奔驰今年8月在中国市场也创下了类似的增长率。同时，市场竞争者奥迪和宝马最近在中国市场的销量均有所下降。</p>
-<p>
-中国作为世界上最大的汽车销售市场，在经济放缓、政府大力反腐、股市巨幅震荡的情况下，需求量有所减少。市场中的德国车商近几个月来一直担心销量会大幅下降。大众汽车"尾气门"的曝光，更是让德国汽车制造业雪上加霜。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18764744/18230013" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18230013_401,00.jpg" alt="Symbolbild Autos deutscher Herstellung in China" title="在许多中国消费者眼中，奔驰依然是德国豪车的代表"></a>
-<p>在许多中国消费者眼中，奔驰依然是德国豪车的代表</p>
-</div> <p>
-<b>危机？哪来的危机？</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A5%BF%E6%96%B9%E6%B1%BD%E8%BD%A6%E5%8E%82%E5%95%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%90%E7%82%B9/a-18561201" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">西方汽车厂商的中国拐点</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>对于西方汽车厂商而言，中国市场十多年来一直是流淌着蜜与奶的商业乐土。然而，现在他们却面临着幻灭，销售数据不再增长，甚至还出现了下滑趋势。 (05.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%94%E9%A9%B0%E8%AF%9A%E6%81%B3%E6%8E%A5%E5%A4%A9%E4%BB%B7%E7%BD%9A%E5%8D%95/a-18402659" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奔驰“诚恳”接天价罚单</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国监管机构周四（4月23日）宣布，豪华车制造商梅赛德斯-奔驰（Mercedes-Benz ）因在华实施价格垄断被处3.5亿元罚款。 (23.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%94%E9%A9%B0%E5%AE%9D%E9%A9%AC%E7%8B%99%E5%87%BB%E4%B8%AD%E5%9B%BD%E7%81%B0%E8%BD%A6%E4%BA%A4%E6%98%93/a-18360517" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奔驰宝马狙击中国“灰车”交易</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国市场找到“世纪金矿”，已经赚的盆满钵满的德国车商看来并不满足。宝马、奔驰如今将目光瞄向了自贸区内的“灰色”汽车交易。 (04.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%88%B4%E5%A7%86%E5%8B%92%E5%AE%A3%E5%B8%83%E5%9C%A8%E5%8D%8E%E9%9B%84%E5%BF%83%E5%8B%83%E5%8B%83%E7%9B%AE%E6%A0%87/a-18246989" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">戴姆勒宣布在华雄心勃勃目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>著名德国汽车生产商梅赛德斯—奔驰的母公司戴姆勒对其在华竞争对手发动攻势。以在当地生产的车型及增加经营点，戴姆勒决意在中国赢得更多顾客。与此同时，戴姆勒之于中国的依赖性也迅速增加。
-(10.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>但从目前的情况看来，德国老牌豪华车商奔驰所受影响还非常有限。公司最新公布的数据显示，今年9月，奔驰在全球市场出售了总共188444辆汽车，增长幅度为16%。在今年的9个月内，奔驰已经销售了包括从A系小型车到迈巴赫超豪华车在内的137.6万辆汽车。</p>
-<p>
-奔驰表示，除了小型车以外，该公司最近推出的一系列包括GLC、GLE在内的SUV新车型也很受市场欢迎。今年九月，该公司的SUV及越野车型销售量为5万辆，比去年同期增长33%。增长速度最慢的是奔驰家乡的德国市场，这里今年1月至9月的销售量与去年同期相比只增加了5%。</p>
-<p>
-今年8月，中国汽车市场已经连续三个月呈现萎缩。但德新社报道称，由于奔驰晚于其它竞争者进入中国市场，所以目前该公司正处于一种特殊的上升时期。戴姆勒公司首席执行官迪特暡坛海―ieter Zetsche）在刚刚结束的法兰克福国际车展上表示，他对公司明年在中国市场的表现持乐观态度。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
