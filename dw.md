@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GkSd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">三位国际足联高官被停职　</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际足联主席、瑞士人布拉特（ Joseph Blatter）和副主席兼欧洲足联主席普拉蒂尼（Michel Platini ）分别被暂时停职90天，前国际足联副主席郑梦准（Chung Mong Joon）被禁止参选主席６年。</p>
+<p>
+周四，国际足联道德委员会宣布了这一决定。 </p>
+<p>
+对国际足联秘书长瓦尔克（Jerome Valcke）的停职处理已经不再局限于９０天，而是要求其无限期离任。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18768183/18506678" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18506678_404,00.jpg" alt="Russland FIFA Jerome Valcke PK in Samara" title="国际足联秘书长瓦尔克被无限期停职。
+"></a>
+<p>国际足联秘书长瓦尔克被无限期停职。
+</p>
+</div> <p>
+国际足联道德委员会称，对现年79岁的布拉特作出停职处理是因其涉嫌违反了国际足联的道德准则。９月底，瑞士联邦检察院已经对自1998年以来一直担任国际足联主席的布拉特启动诉讼程序。</p>
+<p>
+根据国际足联的章程规定，布拉特的国际足联主席职务由现任副主席、喀麦隆人哈亚图（ Issa Hayatou ）临时接任。</p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GkTt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国总裁或去年已对排放问题知情</a>
 </h2>
 <p>
@@ -159,7 +185,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkTj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：北京对TPP表现淡定并不为怪</a>
 </h2>
@@ -192,7 +218,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 <i>Claudia Schmucker是德国外交政策协会研究全球和世界经济问题的负责人。</i></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkRG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白俄罗斯女作家获诺贝尔文学奖</a>
 </h2>
@@ -210,7 +236,7 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：没有北京的贸易</a>
 </h2>
@@ -974,64 +1000,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gjcw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币成为全球第四大支付货币</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据全称环球银行金融电讯协会（SWIFT）最新公布的消息，按照使用量计算，人民币已经超过日元，成为全球第四大支付货币。</p>
-<p>
-近年来，中国政府一直在循序渐进的推动人民币国际化进程。按照SWIFT机构今年8月的统计，人民币在全球货币支付总量中占2.79的比重，超过日元所占的2.76%。日元由此下滑至第五位。</p>
-<p>
-<b>继美元之后的强势货币</b></p>
-<p>
-SWIFT机构指出，在过去的三年中，人民币在排名上超过了7国货币。2012年8月，排名第12位的人民币还只占全球货币支付交易总额的0.84%。SWIFT表示，人民币在贸易金融方面，已经成为继美元之后的强势货币。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%9B%BD%E9%99%85%E5%8C%96%E5%8A%BF%E4%B8%8D%E5%8F%AF%E6%8C%A1/a-17884933" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“人民币国际化势不可挡”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国银行周二在法兰克福正式启动人民币清算业务，德语媒体指出，中国正逐渐清除贸易障碍，人民币的国际化指日可待。 (27.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BD%BF%E7%94%A8%E4%BA%BA%E6%B0%91%E5%B8%81%E7%9A%84%E5%BE%B7%E4%BC%81%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A/a-17770343" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">使用人民币的德企越来越多</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 根据汇丰银行的一份调研，人民币在国际贸易中使用的比例越来越大，5年后，人民币将取得自由兑换。 (12.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%8D%A2%E6%A3%AE%E5%A0%A1%E5%B0%86%E5%BC%80%E8%AE%BE%E4%BA%BA%E6%B0%91%E5%B8%81%E7%BB%93%E7%AE%97%E4%B8%AD%E5%BF%83/a-17747605" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴黎、卢森堡将开设人民币结算中心</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央行周日宣布，中国已经与法国、卢森堡签订协议，即将在这两国开设人民币结算业务。中国央行希望借此进一步推动人民币的国际化。 (30.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>路透社报道称，今年8月，有100多个国家使用人民币支付，其中逾90%支付流量集中于10个国家。新加坡占人民币支付处理量的24.4%，其次为英国的21.6%。</p>
-<p>
-同时，有超过1700家金融机构以人民币进行全球支付，较去年同期增加14%。其中约600家机构虽没有在中国或香港设点，仍使用人民币支付。</p>
-<p>
-SWIFT指出，人民币的8月外汇交易金额较前月成长20%，可能是受到中国央行安排人民币中间价贬值的举动影响。</p>
-<p>
-按照SWIFT今年8月的统计数字，美元目前仍然稳居全球支付货币排行榜之首，占全球总量的44.82%。随后是欧元（27.2%）和英镑（8.45%）。</p>
-<p>
-作为世界第二大经济体的中国，也希望能够加速人民币的国际化进程。法新社援引分析人士预测称，有朝一日，人民币将挑战美元这一全球最重要的储备货币。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
