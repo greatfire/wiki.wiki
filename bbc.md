@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
+</h2>
+<p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_libya_crisis_un_unity_government" target="bbc-mirror">利比亚危机：联合国建议组建联合政府</a>
+</h2>
+<p>经过长达数月的艰难谈判，联合国驻利比亚特使建议利比亚组建一个全国联合政府。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_smoking" target="bbc-mirror">研究：中国2030年烟民死亡人数可能达200万</a>
 </h2>
 <p>医学期刊《柳叶刀》刊登研究报告，指中国每三名年轻男性中，有一人会因吸烟死亡，不过如果烟民戒烟的话，死亡数字将会下跌。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_politician_durunsheng" target="bbc-mirror">“中国农村改革之父”杜润生去世</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往美济岛海域</a>
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151008_fifa_blattvalckeplatini" target="bbc-mirror">国际足联：布拉特普拉蒂尼和瓦尔克停职</a>
-</h2>
-<p>因为对腐败指控的调查，国际足联已经暂停其主席布拉特，秘书长瓦尔克和副主席普拉蒂尼职务90天。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
-</h2>
-<p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
