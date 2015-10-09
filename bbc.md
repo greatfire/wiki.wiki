@@ -75,7 +75,7 @@
 </h2>
 <p>马达加斯加，曼妙的美人鱼被靠海为生的渔夫尊崇为女神。不过，现代科技与古老传统的完美融合，让渔夫获益非浅。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">中国称反对在联合国会费分摊上被区别对待</a>
 </h2>
