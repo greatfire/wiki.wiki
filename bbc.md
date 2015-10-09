@@ -81,7 +81,7 @@
 </h2>
 <p>经过长达数月的艰难谈判，联合国驻利比亚特使建议利比亚组建一个全国联合政府。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_smoking" target="bbc-mirror">研究：中国2030年烟民死亡人数可能达200万</a>
 </h2>
