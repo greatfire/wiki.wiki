@@ -17,6 +17,148 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlSp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国年轻人就业难上难</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2014年，全球范围内年龄15至24岁的失业青年人数为7330万，少于2009年失业高峰期的7660万人。</p>
+<p>
+不过，中国的青年人失业率却从2010年的9.3%上升到去年的10.6%。国际劳工组织表示，根据估计，这个比例今年会涨到10.8 ％，明年将升至11.1％。</p>
+<p>
+实际上，过去七年中中国的青年人数量已经缩水约1/4，降为1.81亿人，但在同一时期，青年无业者的人数仅下降了100万人左右。</p>
+<p>
+国际劳工组织就业部门负责人阿瓦德（Azita Berar-Awad）表示，经济增长缓慢也意味着移居到城市的年轻中国人
+<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93%E4%B8%8D%E5%8F%AF%E6%80%95-%E5%B0%B1%E4%B8%9A%E9%97%AE%E9%A2%98%E6%9B%B4%E9%97%B9%E5%BF%83/a-18385311">就业机会减少</a>
+。另外，应届毕业生人数过剩也是导致众多年轻人失业的一大原因。她说："过去这些年，
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E5%88%B6%E5%BA%A6%E7%9A%84%E5%91%BD%E8%BF%90%E8%B5%8C%E5%B1%80/a-18561872">大学应届毕业生</a>
+人数激增，他们之中，并不是每一个人都能找到一份合适的工作。"</p>
+<p>
+在一些国家，一部分年轻人离开劳工市场，更多的人选择走进大学深造，这有助于减少年轻人失业率。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="16992048">
+<div class="mediaItem" data-media-id="16992048">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2013/bchi130801_003_job_01v_sd"><input type="hidden" name="file_duration" value="171"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="中国大学生就业难"><input type="hidden" name="media_id" value="16992048"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2013/bchi130801_003_job_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:51
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>中国大学生就业难</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/16992048">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F19IPI" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE+http%3A%2F%2Fdw.com%2Fp%2F19IPI&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%20-%20%E4%BB%8A%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%B8%83%E7%99%BE%E4%B8%87%E6%AF%95%E4%B8%9A%E7%94%9F%E8%B5%B0%E5%87%BA%E9%AB%98%E6%A0%A1%EF%BC%8C%E8%A7%84%E6%A8%A1%E7%A9%BA%E5%89%8D%E3%80%82%E4%BB%96%E4%BB%AC%E9%83%BD%E5%B8%8C%E6%9C%9B%E6%9C%80%E5%A5%BD%E8%83%BD%E5%9C%A8%E4%B8%80%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%9B%BD%E4%BC%81%E6%88%96%E8%80%85%E5%9B%BD%E5%AE%B6%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%EF%BC%8C%E8%80%8C%E4%BB%8A%E5%B9%B4%E7%94%B1%E4%BA%8E%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E6%94%BE%E7%BC%93%EF%BC%8C%E8%A6%81%E6%89%BE%E5%88%B0%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%B0%86%E4%BC%9A%E6%AF%94%E4%BB%A5%E5%BE%80%E6%9B%B4%E5%8A%A0%E5%9B%B0%E9%9A%BE%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F19IPI" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE&description=%E4%BB%8A%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%B8%83%E7%99%BE%E4%B8%87%E6%AF%95%E4%B8%9A%E7%94%9F%E8%B5%B0%E5%87%BA%E9%AB%98%E6%A0%A1%EF%BC%8C%E8%A7%84%E6%A8%A1%E7%A9%BA%E5%89%8D%E3%80%82%E4%BB%96%E4%BB%AC%E9%83%BD%E5%B8%8C%E6%9C%9B%E6%9C%80%E5%A5%BD%E8%83%BD%E5%9C%A8%E4%B8%80%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%9B%BD%E4%BC%81%E6%88%96%E8%80%85%E5%9B%BD%E5%AE%B6%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%EF%BC%8C%E8%80%8C%E4%BB%8A%E5%B9%B4%E7%94%B1%E4%BA%8E%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E6%94%BE%E7%BC%93%EF%BC%8C%E8%A6%81%E6%89%BE%E5%88%B0%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%B0%86%E4%BC%9A%E6%AF%94%E4%BB%A5%E5%BE%80%E6%9B%B4%E5%8A%A0%E5%9B%B0%E9%9A%BE%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048%7D&title=%7B%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&tags=&blurb=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/19IPI</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>中国大学生就业难</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>德国电视一台曾经指出，许多中国父母最大的期望便是子女能获得大学文凭。但企业表示，中国不需要如此多的大学毕业生，而许多大学所提供的教育品质不佳，毕业生难以进入职场竞争。</p>
+<p>
+国际劳工组织指出，全球来看， 过去三年，青年人失业率约为13%。预计显示，今年的数值会出现2003年以来的首次上升，达到13.1%，2018年，失业率将升至13.2%。</p>
+<p>
+国际劳工组织也在报告中指出，在许多发展中国家，许多有工作的年轻人的生活水平在联合国贫困线以下。全球有1.69亿有工作的年轻人每天的生活费少于2美元。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlMq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外媒：美军舰两周内或驶入南海人工岛海域</a>
 </h2>
 <p>
@@ -903,80 +1045,6 @@ $('.share_whatsapp').show();
 <p>成为纪念品的柏林墙墙体部分</p>
 </div> <p>
 会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gk8r?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德警告“欧洲覆灭”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"欧洲应该主动的保护它的公民"，这是法国总统奥朗德在斯特拉斯堡的欧洲议会发表讲话时的表态。他在举例时提及了金融危机、高失业率、难民危机和恐怖袭击。这位社会党政治家表示："每一个危机都让人们感到害怕。"</p>
-<p>
-谈到眼前的难民危机，奥朗德承认"欧洲迟迟没有意识到，非洲和中东的悲剧早晚也会对欧洲大陆产生影响"。如果欧洲人想要得到土耳其的帮助，也就必须帮助土耳其。</p>
-<p>
-奥朗德同时也要求深化欧盟建设。"目前的讨论不是说应该有更多或者更少的欧洲。而是是否能让欧洲变得更强，还是让它覆灭。"这位法国总统呼吁应该加深欧元区国家的相互融合。同时，他呼吁应该加强由19个国家组成的欧元区的实力。为此尤其应该加大投资。他举例提及了欧盟委员会主席容克提出的加大投资力度的计划。</p>
-<p>
-<b>向土耳其示好</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%89%E6%B1%82%E4%BA%8E%E5%9C%9F%E8%80%B3%E5%85%B6-%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%98%B2%E7%AC%91%E4%B9%8B%E4%BD%99%E6%8F%90%E6%9D%A1%E4%BB%B6/a-18762863" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟有求于土耳其 埃尔多安嘲笑之余提条件</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总统埃尔多安在和欧盟官员的会晤中建议在叙利亚边境设立“缓冲区”和“禁飞区”，以从根本上解决难民危机。刚侵犯土耳其上空不久的俄罗斯立即对此作出回应。 (05.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8A%A8%E6%91%87/a-18760312" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国撑不住了？默克尔难民政策不动摇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对源源不断的难民潮，德国执政联盟内部越来越多的声音要求默克尔“踩刹车”。然而这位铁娘子为自己的难民政策做出辩护，强调当下必须直面问题，寻找出路。 (04.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%94%E6%B0%9B%E8%BD%AC%E5%90%91%E6%9B%B4%E5%A4%9A%E5%BE%B7%E5%9B%BD%E4%BA%BA%E5%9B%A0%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E8%80%8C%E6%8B%85%E5%BF%A7/a-18758359" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">气氛转向？更多德国人因难民问题而担忧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>最新民意调查显示，近来德国对于难民问题心存恐惧的人数明显上升，人们对于外来移民对德国是否有利的怀疑也在增加。一直民众支持率高居不下的默克尔，也因该问题而受欢迎度大打折扣。 (02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E5%88%86%E6%AD%A7%E4%B8%A5%E9%87%8D/a-18736265" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民问题峰会 欧盟各国分歧严重</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三晚间在布鲁塞尔召开的欧盟峰会主题是眼下的难民危机。会议不仅关系到难民的命运，也关系到欧盟的未来。在难民问题上欧盟内部的分歧日益加深。
-(23.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%A4%A7%E9%80%89%E8%83%9C%E5%88%A9-%E5%80%BA%E5%8A%A1%E5%87%8F%E5%85%8D%E5%86%8D%E4%B8%8A%E8%AE%AE%E7%A8%8B/a-18727731" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">齐普拉斯大选胜利 债务减免再上议程</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>凭借新的选举胜利，齐普拉斯打算重启与国际债权方有关债务减免的谈判。此前延续了数月的谈判拉锯战莫非要卷土重来，欧盟伙伴们对于这位希腊总理的表态又作何反应？ (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德国总理默克尔在欧洲议会上提及叙利亚内战时指出，为了解决冲突，如今必须启动一种"政治进程"。这位德国总理强调，在处理难民危机的问题上，土耳其扮演了一种"关键角色"。土耳其接受了大约200万名来自叙利亚的难民，做出了"卓越"的贡献。</p>
-<p>
-<strong>科尔和密特朗</strong></p>
-<p>
-德法两国领导人到访斯特拉斯堡被视为极具象征意义：上一次两国领导人同时在欧洲议会讲话的时候要追溯到大约26年前。当时德国总理科尔和法国总统密特朗于柏林墙被推倒不到两周后，在欧洲议会阐述了对当时中欧和东欧政治时局发展的观点。</p>
-<p>
-欧洲议会主席舒尔茨（Martin Schulz 德国社民党人士）向德法两国领导人发出了邀请。他指出，在东西德统一25年后不久，两国领导人再次共同出现在欧洲议会上，发出了"强有力的信号"。外界对两国领导人的讲话都抱有很高的期望。因为讲话的时机正值欧盟在内部和外部事物上需要面对一系列巨大挑战。除了难民危机以外，欧盟还必须面对乌克兰和叙利亚的冲突局势，以及欧元债务危机的影响。此外，英国可能退出欧盟以及许多成员国中民粹主义势力愈发强大，也是欧洲目前所要面对的棘手难题。</p>
 
 </p>
 <p>
