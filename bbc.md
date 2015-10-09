@@ -27,19 +27,19 @@
 </h2>
 <p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_hero_stabbed" target="bbc-mirror">美国反恐英雄遇刺受伤 送院救治</a>
 </h2>
 <p>今年8月在法国列车上成功阻止恐怖袭击发生的3个美国英雄之一的斯通，在加州首府被刺伤，身中数刀，送医后情况稳定。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151008_fallon_british_troops" target="bbc-mirror">英国向波罗的海国家提供军训扼制俄罗斯</a>
 </h2>
 <p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的总统大选</a>
 </h2>
