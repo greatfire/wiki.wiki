@@ -39,7 +39,7 @@
 </h2>
 <p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_us_scs_china_reaction" target="bbc-mirror">中国：“绝不允许”侵犯南海领海领空</a>
 </h2>
