@@ -69,7 +69,7 @@
 </h2>
 <p>北约秘书长斯托尔滕贝格表示面对俄国在叙利亚的军事干预“升级”，北约将履行保卫一切盟友的诺言。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_southchinasea" target="bbc-mirror">美国军舰据报将驶入南海人工岛海域</a>
 </h2>
