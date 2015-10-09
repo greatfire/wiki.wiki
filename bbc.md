@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_smoking" target="bbc-mirror">研究：中国2030年烟民死亡人数可能达200万</a>
+</h2>
+<p>医学期刊《柳叶刀》刊登研究报告，指中国每三名年轻男性中，有一人会因吸烟死亡，不过如果烟民戒烟的话，死亡数字将会下跌。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
 </h2>
 <p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_syriafighting_explainer" target="bbc-mirror">视频：叙利亚内战错综复杂的交战各方关系</a>
 </h2>
 <p>叙利亚内战，到底交战的各方都是什么人？他们之间的关系又是如何呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
-</h2>
-<p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯女记者和俄语散文作家斯维拉娜·阿列克谢耶维奇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
