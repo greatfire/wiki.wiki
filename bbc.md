@@ -33,13 +33,13 @@
 </h2>
 <p>英国《金融时报》时报的报道说，中国昨日启用人民币跨境支付系统，这是中国推动人民币国际化努力的一大步。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_china_us_human_right" target="bbc-mirror">中国：美国对中国人权状况有偏见</a>
 </h2>
 <p>美国国会及行政部门中国委员会说，中国人权状况和法制“令人不安的恶化，对美国的国家利益以及中美关系构成直接的挑战”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在朝鲜劳动党庆祝建党70年之际BBC记者埃文斯获准进入平壤，他看到当地反映资本主义已到临的转变。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nkorea_capitalism" target="bbc-mirror">BBC看朝鲜：资本主义悄然发生</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_britain_focus_childless_women" target="bbc-mirror">漫话英伦：聪明的女人少生孩儿</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
 </h2>
