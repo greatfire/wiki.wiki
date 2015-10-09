@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151010/c10sino-tuyouyou/" target="nyt-mirror">屠呦呦谈诺奖争议：西方奖项更重视个人</a>
+</h2>
+<p>屠呦呦接受采访，谈及青蒿素研究起源、文革中的工作条件等。针对荣誉应属集体或个人的争论，她表示集体作用不可忽视，但强调是自己领导团队做出发现。                Gilles Sabrie for The New York Times                本周获得诺贝尔医学奖的屠呦呦，在其北京家中。                屠呦呦的家在北京一座公寓的20层，来开门的是她的丈夫李廷昭。李廷昭是一位冶金工程师，而自从本周屠呦呦成为第一位获得诺贝尔科学类奖项的中华人民共和国公民后，他一直忙于帮助妻子应对纷至沓来的电话和祝福。屠呦呦因发现青蒿素获奖，这一药物现已成为治疗痢疾标...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151009/cc09bits-disney/" target="nyt-mirror">迪士尼让未来科技更好玩（英文）</a>
 </h2>
 <p>迪士尼及科技之星公司共同为10家初创公司提供12万美元，合作开发更吸引孩子的未来科技。（中文网欢迎读者试译本文。）摘要：周三，10家初创公司在迪士尼总部向观众展示他们如何利用科技让未来的产品更有趣。很多创意发明都利用了数据处理技术，有的甚至直接从人类大脑采集数据。BURBANK, Calif. — How will Disney use technology to captivate the children of the future? It keeps those plans close to its sparkly vest, but there may have been clues ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08tuyouyou/" target="nyt-mirror">屠呦呦、诺贝尔奖和毛主席的号召</a>
 </h2>
 <p>文革初期，中国政府秘密设立科研项目，研究抗疟疾药物。参加该项目的屠呦呦从古代医书获得启发，成功提取出青蒿素。本周，她因此获得诺贝尔医学奖。北京——在1960年代文化大革命动乱期间，中国很多受过西方教育的科学家都遭到了冷落和迫害，而政府面临着一个紧迫的科学问题需要解决。中国的重要盟友北越当时正在与美国作战，因为疟疾逐渐对氯喹药物有了抗药性，他们希望中国帮助减少北越士兵的疟疾死亡率。而且当时疟疾也在中国南方肆虐，夺去了很多人的生命。为了寻找解决方案，毛泽东成立了一个秘密军事项目，称为523项目，这个名字来自于它的启动日期1967年5月23日。但是，就像动乱期间的其他很多中国人一样，疟疾研究领域的顶...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151008/c08latam/" target="nyt-mirror">中国“铁路外交”在南美频繁受挫</a>
-</h2>
-<p>本国经济放缓之际，中国在南美推进超级铁路计划寻找新市场。但各国担忧过分依赖中国，警惕其谋取资源及插手地区事务的筹码。                Marizilda Cruppe for The New York Times                工人在巴西出口动物蛋白质的BRF食品公司位于贝尔德河畔卢卡斯的工厂里。中国与拉美之间的总体贸易额已从2000年的120亿美元，激增至2014年的2850亿美元。                                    Marizilda Cruppe for The New York Times                ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
