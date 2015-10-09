@@ -237,7 +237,7 @@ rechts
 拉加德对中国经济向来持较为乐观的态度，对中国经济的前景表示看好。国际货币基金组织总裁任期五年，拉加德已经在任四年。本周在秘鲁召开的年度会议上，拉加德曾经暗示，在2016年任期结束后可能会寻求连任。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打击“伊斯兰国” 俄美谁更“给力”?</a>
 </h2>
