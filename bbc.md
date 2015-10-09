@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_hero_stabbed" target="bbc-mirror">美国反恐英雄遇刺受伤 送院救治</a>
 </h2>
