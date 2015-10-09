@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlMq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外媒：美军舰两周内或驶入南海人工岛海域</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一名美国官员告诉英国《金融时报》记者，美国军舰将在未来两星期内驶入南海人工岛附近12海里的水域，中国宣称该海域为中国领海。</p>
+<p>
+美国《海军时报》引述美国官员的话说，美国海军可能于数天内采取行动，不过还要等待奥巴马政府的最后批准。</p>
+<p>
+一名美国国防部官员拒绝证实已就此事做出任何决定。不过提及美国国防部助理部长施大伟（David Shear）上个月在国会作证时的说法，即"所有选项都有可能"。</p>
+<p>
+这名不愿透露姓名的国防部官员还说，"我们正在研究此事。"</p>
+<p>
+白宫发言人厄内斯特（Josh Earnest ）表示，他知道相关报道，但对于美国的未来政策不予置评。</p>
+<p>
+厄内斯特在例行新闻会上还表示，"如果采取任何这类行动，应该不会引起中国的显著反应，总统奥巴马致力维护南海自由航行的原则。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18771668/16877815" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16877815_401,00.jpg" alt="Hua Chunying Sprecherin chinesisches Außenministerium" title="中国外交部发言人华春莹"></a>
+<p>中国外交部发言人华春莹</p>
+</div> <p>
+<b>外交部:中方已关注</b></p>
+<p>
+中国外交部发言人华春莹在周四举行的例行新闻发布会上表示，中国注意到相关报道，中美在南海问题上保持着"非常彻底的沟通"。</p>
+<p>
+她表示，"我们希望美方能够客观、公正的看待目前南海的情况，并同中国在一起，在维护南海地区和平与稳定方面真正发挥建设性作用。"</p>
+<p>
+美国总统奥巴马在上个月习近平访美时曾对中国国家主席表示，"对争议区域的填海造地、建设及军事化，表示'很大担忧'。"</p>
+<p>
+习近平说，这些岛屿并未军事化。但华盛顿分析人士和美国官员说，中国已经开始建立军事设施，唯一的问题是中国准备在岛上装备多少军事设施。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GlMr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国富商与前联大主席双双被捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德新社消息，61岁的前联合国大会主席
+<a href="http://dw.com/zh/%E5%89%8D%E8%81%94%E5%A4%A7%E4%B8%BB%E5%B8%AD%E8%A2%AB%E6%8C%87%E6%94%B6%E5%8F%97%E4%B8%AD%E5%9B%BD%E5%9C%B0%E4%BA%A7%E5%A4%A7%E4%BA%A8%E8%B4%BF%E8%B5%82/a-18764900">约翰·阿什</a>
+（John Ashe）周二在纽约附近被逮捕。纽约州检察院公布了这个消息。他涉嫌利用职位收取贿款，帮助中国富商吴立胜取得投资和政府合约，推动联合国在澳门兴建会议中心，并由吴立胜的公司负责建造。另外他也涉嫌逃税。</p>
+<p>
+香港《苹果日报》昨日曾致电澳门政府，但后者没有做出评论。该媒体指出，约翰·阿什涉嫌接受多名中国商界人士，其中包括地产商人吴立胜的贿赂。</p>
+<p>
+《星岛日报》本周三发表的一篇相关报道指出，吴立胜被认为美国民主党的长期"金主"。《南方都市报》报道称，吴立胜已被美国司法当局正式起诉，指控其涉嫌向阿什提供逾13 0万美元的贿赂，以换取对方支持。据悉，吴立胜曾卷入美国上世纪9 0年代的"政治捐款案"，美剧《纸牌屋》出现的中国商人也是对他的影射。</p>
+<p>
+负责调查约翰·阿什案件的检察官巴拉拉（Preet Bharara）表示："如果证明属实，那么指控将证实，已经在太多地方和国家政府肆虐的腐败恶瘤现在也蔓延到了联合国。……如起诉书所指控的，约翰·阿什，为了劳力士手表、定制西装、私人篮球场，他出卖了自己和他所在的这个全球性组织。"</p>
+<p>
+联合国秘书长潘基文表示震惊。根据联合国在其网站上发表的一则新闻，联合国秘书长潘基文昨日（10月8日）通过发言人发表了声明，称，鉴于美国联邦当局的指控，他已请求联合国内部监督事务厅启动程序。他再次申明将不会容忍在联合国或以联合国名义的任何形式的腐败行为，并表示，这涉及到联合国和其成员国工作的核心价值。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多遣返难民，制造震慑效应</a>
 </h2>
 <p>
@@ -919,139 +977,6 @@ $('.share_whatsapp').show();
 德法两国领导人到访斯特拉斯堡被视为极具象征意义：上一次两国领导人同时在欧洲议会讲话的时候要追溯到大约26年前。当时德国总理科尔和法国总统密特朗于柏林墙被推倒不到两周后，在欧洲议会阐述了对当时中欧和东欧政治时局发展的观点。</p>
 <p>
 欧洲议会主席舒尔茨（Martin Schulz 德国社民党人士）向德法两国领导人发出了邀请。他指出，在东西德统一25年后不久，两国领导人再次共同出现在欧洲议会上，发出了"强有力的信号"。外界对两国领导人的讲话都抱有很高的期望。因为讲话的时机正值欧盟在内部和外部事物上需要面对一系列巨大挑战。除了难民危机以外，欧盟还必须面对乌克兰和叙利亚的冲突局势，以及欧元债务危机的影响。此外，英国可能退出欧盟以及许多成员国中民粹主义势力愈发强大，也是欧洲目前所要面对的棘手难题。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gk3I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄军撑腰 阿萨德政权发起地面攻势</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)在俄罗斯的空中支援下，叙利亚政府军在该国西北部向反对派武装发动了大规模地面攻势。叙利亚人权观察组织周三透露，哈玛市(Hama)北郊发生了数月以来最为激烈的战斗，俄军战机空袭了数十处目标。</p>
-<p>
-俄罗斯国防部长绍伊古(Sergej Schoigu)则表示，俄军首次从里海的战舰上发射导弹，袭击了叙利亚境内共11处"伊斯兰国"目标。根据俄国防部的说法，巡航导弹需要飞越伊朗以及伊拉克上空才能进入叙利亚境内。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18766612/18261830" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18261830_404,00.jpg" alt="Syrien Hama Zerstörung " title="古城哈玛毁坏严重"></a>
-<p>古城哈玛毁坏严重</p>
-</div> <p>
-俄罗斯空军则宣布，将就叙利亚境内的空袭事宜与美国加强协调。此前，俄军与美军之间的交流仅限于较低层面，以避免在叙利亚境内发生冲突。</p>
-<p>
-俄罗斯军方还表示，俄军周三正在和土耳其方面进行磋商，避免今后在叙利亚土耳其边境发生冲突。在刚刚过去的周末，
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF%E4%BE%B5%E7%8A%AF%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18761621">俄军飞机两次进入土耳其领空</a>
-，并被土耳其空军拦截。土耳其官方已经就此表示了强烈抗议。克里姆林宫发言人佩斯科夫(Dmitri Peskow)则表示，这是一场"令人遗憾的误会"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E6%9C%89%E6%B1%82%E4%BA%8E%E5%9C%9F%E8%80%B3%E5%85%B6-%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%98%B2%E7%AC%91%E4%B9%8B%E4%BD%99%E6%8F%90%E6%9D%A1%E4%BB%B6/a-18762863" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟有求于土耳其 埃尔多安嘲笑之余提条件</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总统埃尔多安在和欧盟官员的会晤中建议在叙利亚边境设立“缓冲区”和“禁飞区”，以从根本上解决难民危机。刚侵犯土耳其上空不久的俄罗斯立即对此作出回应。 (05.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF%E4%BE%B5%E7%8A%AF%E5%9C%9F%E8%80%B3%E5%85%B6%E9%A2%86%E7%A9%BA/a-18761621" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北约谴责俄罗斯侵犯土耳其领空</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自上周起，俄罗斯开始对叙利亚进行颇具争议的空袭，其打击"反阿萨德阵营"的做法引发土耳其不满。近日，俄罗斯更是侵犯土耳其领空，受到土耳其和北约的抗议与谴责。 (05.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%A9%BA%E8%A2%AD%E5%BC%95%E4%B8%A5%E9%87%8D%E5%85%B3%E5%88%87/a-18758118" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯在叙利亚空袭引“严重关切”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟本周五（10月2日）就俄罗斯对叙利亚的轰炸造成平民伤亡表示关切。英、法、德、卡塔尔、沙特、土耳其和美国7个国家也发表声明，呼吁俄罗斯立即停止对叙利亚反对派和平民的袭击。 (02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%8A%A0%E5%85%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E5%9C%B0%E9%9D%A2%E6%88%98%E4%BA%89/a-18757006" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊朗加入叙利亚地面战争</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有消息称，伊朗部队已抵达叙利亚并加入黎巴嫩真主党支持阿萨德政权的一次主要地面攻势。俄罗斯已在叙利亚开始空袭反叛武装据点。 (02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%A7%B0is%E9%9D%9E%E5%94%AF%E4%B8%80%E7%A9%BA%E8%A2%AD%E7%9B%AE%E6%A0%87/a-18756494" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯称IS非唯一空袭目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯连续第二日在叙利亚进行空袭。美国共和党议员麦凯恩表示，俄罗斯的袭击目标包括美国所支持的叙利亚反对派武装。 (01.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E5%B1%95%E5%BC%80%E7%A9%BA%E8%A2%AD/a-18752072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯在叙利亚展开空袭 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在俄罗斯上院批准在国外实施军事打击后，俄罗斯军队在叙利亚霍姆斯附近发动空袭。部分国家质疑，俄罗斯的目标并非极端组织“伊斯兰国”。 (30.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>俄军坚称空袭针对的是极端分子</b></p>
-<p>
-一周前，
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%A9%BA%E8%A2%AD%E5%BC%95%E4%B8%A5%E9%87%8D%E5%85%B3%E5%88%87/a-18758118">俄军开始在叙利亚境内发起空袭</a>
-。俄军称空袭是为了打击极端恐怖组织"伊斯兰国"。不过据德新社报道，大部分空袭实际上却打击了其它反对派所控制的地区。有观察人士认为，俄罗斯此举是为了巩固阿萨德政权。</p>
-<p>
-俄罗斯则否认了这些指控，坚持表示俄军空袭了"伊斯兰国"等极端组织的武装分子。俄国防部长绍伊古强调，目前已经摧毁了恐怖分子的19处指挥所以及12座军火库。</p>
-<p>
-<b>伊朗、黎巴嫩什叶派武装人员入境</b></p>
-<p>
-叙利亚人权观察组织负责人阿卜德拉玛(Abdelrahman)认为，阿萨德的此次攻势只是更大规模攻势的预演。温和反对派武装"自由叙利亚军"(FSA)的军事顾问赛义德(Osama Abu Seid)则认为，此次地面攻势已经正式开始，"没有人会用那么大规模的火力来搞预演。"</p>
-<p>
-阿萨德政权的支持者以及反对者近日都透露，来自伊朗、黎巴嫩的数千名什叶派武装人员已经进入叙利亚，协助阿萨德的军队向反对派武装发起地面攻势。赛义德说，有消息显示伊朗人指挥了这场攻势。</p>
-<p>
-目前发生战事的区域暂时仍由叙利亚反对派控制，他们既与阿萨德政权为敌，也与"伊斯兰国"为敌。这些反对派中，有受到西方支持的温和派，也有包括基地组织分支在内的极端派。这些反对派本周都对阿萨德政权以及俄罗斯表示了强烈抗议。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gk2q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察： 高校如何“去政治化”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因为路人皆知的政治原因，香港大学校委会先是拖延、最终否决了法律学院前院长陈文敏教授的副校长任命。一周以来，它是香港的舆论焦点，即便半途杀出前特首曾荫权涉嫌贪腐被起诉案也未能冲淡。消息传到内地，也在网络上引发了激烈的争论。</p>
-<p>
-对于两地师生来说，此事都是那么不可思议。在香港人看来，就算对"一国"挤压"两制"有思想准备，也不会料到中共当局对高校的政治审查会如此直接而粗暴。陈文敏教授公开表达对香港民主运动的支持，香港亲共媒体及内地媒体对他进行持续攻击，明确表示他不适合出任港大副校长，果然遭到否决。港大师生周二发起黑衣静默游行，表达强烈抗议，誓要坚持院校自主及学术自由。</p>
-<p>
-反对政府干扰院校自主而游行示威？对于内地民众来说，这是想都不敢想的事情。但是，这并没有引来想象中的"羡慕忌妒恨"。内地哪一所高校的副校长，不需要经过党委会决定或者同意？不要说校长、副校长、系主任，即便是普通教师，公开表达对政府的批评意见，也有可能丢掉工作。华东政法大学前副教授张雪忠，就因为宣讲民主宪政而被解职。西北政法大学法律社会学研究所前所长、副教授谌洪果，也因为政治观点而遭到挤压，被逼辞职。最新的消息说，西安高校教师张红莲（网名"无眠"），同样因为批评政府而被停课。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18766584/17665334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="长平是中国资深媒体人、时事评论作家，现居德国。"></a>
-<p>长平是中国资深媒体人、时事评论作家，现居德国。</p>
-</div>
-<p>这些教师因为正直敢言而失去工作，得到内地很多民众的同情，但是更多的人认为他们触及敏感问题，"咎由自取"或者说"理当承担后果"。假如当局仅仅阻止他们成为校领导，连这些同情都将消失殆尽，会被认为是理所当然。因为这样的事情组织游行，不用政府出面，网民也会把组织者和参与者骂个半死。</p>
-<p>
-<b>政治压迫与思想自由</b></p>
-<p>
-这些内地网民并非不讲道理，而是认为自己理直气壮。其中一个掷地有声的说法是：高校应当去政治化，或者说让课堂远离政治。这个理由让很多人心悦诚服，然而稍加思索就会发现它是多么匪夷所思。如果说"去政治化"是指与现实政治保持距离的话，香港师生们争取的不就是这样的空间吗？如果说"去政治化"是要明哲保身、限制思想，那么有了这样的空间也毫无意义。高校的很多专业，如法律、政治、哲学、文学、经济等等，不思考现实政治就没有完整的存在。即便人们以为可以远离政治的医学、数学、物理、天文等等专业，事实上也从来都处于政治干扰之中，"文革"就是一个极端的例子。</p>
-<p>
-也正是因为"文革"这场政治灾难没有得到彻底的反思，人们根据官方引导，将其原因归结为"过度政治化"。因此，很多人反对教师在课堂上谈论政治，理由就是"不要再回到'文革'"。香港学生争取民主运动，被很多内地人称作"红卫兵"。</p>
-<p>
-无论"文革"之中还是之前之后，中共从来没有想要"去政治化"。恰恰相反，它从来都宣称高校是"意识形态斗争的前沿阵地"，一定要"加强高校思想政治工作"。今年初，中共中央再次引发《关于进一步加强和改进新形势下高校宣传思想工作的意见》，并让各高校作出"旗帜鲜明"的表态。</p>
-<p>
-如果真的要在高校"去政治化"，显然应该反对这些政治审查和思想钳制，而不是反对法律课堂讨论司法独立、哲学课堂讨论自由主义、社会学课堂讨论公民社会。然而，"文革"和"六四"的阴影在人们心里挥之不去，被扭曲的"去政治化"成为掩盖怯懦与恐惧的借口。</p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 
 </p>
 <p>
