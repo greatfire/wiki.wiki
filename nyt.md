@@ -128,7 +128,7 @@
 </h2>
 <p>国庆长假的天安门广场上，节日气氛被短暂打破：一名貌似抗议者的男子被警察迅速制服带走。在广场上举任何标语都可能是禁忌。                    Didi Kirsten Tatlow/The New York Times                    周五，一名像是抗议者的男子被北京警方抓住。                                        Didi Kirsten Tatlow/The New York Times                    有人给该男子披上了一件黑色夹克。他身旁放着一个纸团，纸上写的有东西。           ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151008/c08tradepolitics/" target="nyt-mirror">TPP：美国制衡中国的经济航母</a>
 </h2>
