@@ -27,7 +27,7 @@
 </h2>
 <p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_libya_crisis_un_unity_government" target="bbc-mirror">利比亚危机：联合国建议组建联合政府</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_hero_stabbed" target="bbc-mirror">美国反恐英雄遇刺受伤 送院救治</a>
 </h2>
