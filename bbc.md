@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151009_lagarde_china_economy" target="bbc-mirror">拉加德：中国经济并非完全是“前景黯淡”</a>
+</h2>
+<p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
 </h2>
 <p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>经过长达数月的艰难谈判，联合国驻利比亚特使建议利比亚组建一个全国联合政府。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_smoking" target="bbc-mirror">研究：中国2030年烟民死亡人数可能达200万</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往南沙人工岛海域</a>
-</h2>
-<p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151008_press_warship" target="bbc-mirror">英媒：美军舰两周内驶往美济岛海域</a>
 </h2>
 <p>今日英媒关注：美军舰两周内或驶往中国在南沙建造的人工岛附近12海里以内水域；澳洲牧场和中国同性恋“矫治”。</p>
 <p>
