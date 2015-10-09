@@ -23,6 +23,18 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize" target="bbc-mirror">2015诺贝尔和平奖颁给突尼斯国家对话机构</a>
+</h2>
+<p>2015诺贝尔和平奖颁给突尼斯国家对话机构，与此前媒体广泛预测不同。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_communist_youth_league" target="bbc-mirror">专家：号召共青团改革是“梦想”</a>
+</h2>
+<p>中国共青团机关报旗下刊物《冰点》杂志的前主编李大同表示，共青团的存在已是一种“政治惰性”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_hongkong_postbox" target="bbc-mirror">保育人士反对香港邮政取代英国王室徽号邮筒</a>
 </h2>
 <p>香港邮政正研究方案取代邮筒上的王冠及英国王室徽号，引起保育人士反对。香港邮政发言人在10月9日世界邮政日回应说，邮筒上的王冠及英国王室徽号“并不合适”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_southchinasea" target="bbc-mirror">美国军舰据报将驶入南海人工岛海域</a>
 </h2>
 <p>英国和美国媒体报道说，美国军舰将在两周内驶入南海人工岛12海里的水域，向中国发出强烈信号：美国不承认中国对该区域的领土主张。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_hijab_model" target="bbc-mirror">视频：戴头巾模特期望大众对穆斯林妇女改观</a>
-</h2>
-<p>伊德里西是著名时装店H&M起用的第一位戴头巾的模特，她说穆斯林妇女像其他妇女一样注意仪容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
-</h2>
-<p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
