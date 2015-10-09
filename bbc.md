@@ -33,7 +33,7 @@
 </h2>
 <p>继美英媒体报道美国军舰两周内将驶入中国南海人工岛12海里水域消息后，中国官方首度表示反对。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港邮政正研究方案取代邮筒上的王冠及英国王室徽号，引起保育人士反对。香港邮政发言人在10月9日世界邮政日回应说，邮筒上的王冠及英国王室徽号“并不合适”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151009_lagarde_china_economy" target="bbc-mirror">拉加德：中国经济并非完全是“前景黯淡”</a>
 </h2>
