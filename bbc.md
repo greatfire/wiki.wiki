@@ -21,7 +21,7 @@
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>高薪、高职、高学历，聪明女人；少生、晚生、不生孩子，女人聪明。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize_update01" target="bbc-mirror">突尼斯国家对话四方机制获诺贝尔和平奖</a>
 </h2>
