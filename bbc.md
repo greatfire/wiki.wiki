@@ -69,7 +69,7 @@
 </h2>
 <p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的总统大选</a>
 </h2>
