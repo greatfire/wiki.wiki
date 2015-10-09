@@ -21,13 +21,13 @@
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
 <p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_campus_shootings" target="bbc-mirror">美国发生两起校园枪击案两人被打死</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中共中央政治局常委、中央书记处书记刘云山今天抵达朝鲜访问并会见了朝鲜最高领导人，朝鲜劳动党第一书记金正恩。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_taiwan_china_ship" target="bbc-mirror">台民代指中国海警越界登船导致船长死亡</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">直播预告：外媒用“有色眼镜”看中国？</a>
 </h2>
 <p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151009_press_review" target="bbc-mirror">英媒：人民币挑战美元中国迈出一大步</a>
 </h2>
