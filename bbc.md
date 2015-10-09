@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
 </h2>
