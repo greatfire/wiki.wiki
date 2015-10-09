@@ -87,7 +87,7 @@
 </h2>
 <p>被特许访问平壤的BBC记者在采访过程中发现了很多悄然而生的资本主义萌芽。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_luoyu_new_book_hk" target="bbc-mirror">罗瑞卿儿子自爆曾与香港艳星狄娜结婚</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>马达加斯加，曼妙的美人鱼被靠海为生的渔夫尊崇为女神。不过，现代科技与古老传统的完美融合，让渔夫获益非浅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">中国称反对在联合国会费分摊上被区别对待</a>
 </h2>
