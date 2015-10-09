@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151009/c09ebooks-reader/" target="nyt-mirror">电子书销量下滑，看衰纸书尚早</a>
+</h2>
+<p>曾有预言说，电子书会在2015年前取代纸质书。但美国今年头五个月的电子书销量下滑了10%。看衰纸质书的预言似乎发生了情节转变。                A J Mast for The New York Times                去年，企鹅兰登书屋将位于印第安纳州克劳福兹维尔的出版中心扩充一倍，从而增加图书的出版量。                                    Ilana Panich-Linsman for The New York Times                    德克萨斯奥斯汀一家书店的所有者史蒂芬·贝克，2015年，这里的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151009/c09sino-col-liumingfu/" target="nyt-mirror">《中国梦》作者谈中美开战可能性</a>
 </h2>
 <p>刘明福称中美关系已进入危险的“比赛最后一局”，美国通过结盟和非政府组织与中共作对，发生战争的可能性不能无视。为增进了解，美国官员应该来中央党校学习。                    Gilles Sabrie for The New York Times                    刘明福大校                    现年64岁的刘明福大校已从解放军退役，他直言不讳地支持中国取代美国在世界上的主导地位的必然性。这些观点表达在他的书中，其中最有名的是2010年出版的《中国梦》，该书分析了美国与中国之间日益增长的战略竞争。刘明福及其他持强硬态度的军事思想家的观点在国家...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151008/c08latam/" target="nyt-mirror">中国“铁路外交”在南美频繁受挫</a>
 </h2>
 <p>本国经济放缓之际，中国在南美推进超级铁路计划寻找新市场。但各国担忧过分依赖中国，警惕其谋取资源及插手地区事务的筹码。                Marizilda Cruppe for The New York Times                工人在巴西出口动物蛋白质的BRF食品公司位于贝尔德河畔卢卡斯的工厂里。中国与拉美之间的总体贸易额已从2000年的120亿美元，激增至2014年的2850亿美元。                                    Marizilda Cruppe for The New York Times                ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08fushun/" target="nyt-mirror">“煤都”抚顺：因煤而兴，因煤而困</a>
-</h2>
-<p>煤炭曾助抚顺成为中国经济支柱之一，但从1980年代开始陷入煤矿工业缓慢消亡的泥潭。野蛮采矿模式也造成各种城市安全隐患。                Gilles Sabrie for The New York Times                抚顺西露天矿是亚洲最大的露天煤矿，目前在缩减规模。抚顺煤炭储量估计为15亿吨，其中三分之二被开采。                                    Gilles Sabrie for The New York Times                    一名女子走过一座墙体出现裂缝的房子，这些裂缝由抚顺几座煤矿附近的...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
