@@ -257,7 +257,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlMq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外媒：美军舰两周内或驶入南海人工岛海域</a>
 </h2>
@@ -315,7 +315,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlJ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">更多遣返难民，制造震慑效应</a>
 </h2>
