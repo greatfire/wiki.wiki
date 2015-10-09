@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Glyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国再度发生校园枪击事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地警察局长福勒（Gregory Fowler）通报说，涉嫌凶手的身份已被确认，是北亚利桑那大学新生，名叫琼斯（Steven Jones），手持一把手枪，同数名其他大学生发生"冲突"。</p>
+<p>
+校方通报说，琼斯在冲突中开了枪，打死一人，打伤3人。死伤者的身份也均已确认，伤者迅速被送入了医院抢救。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774009/18774001" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18774001_401,00.jpg" alt="USA, Schießerei an Universität in Flagstaff" title="枪击事发现场，人们相拥而泣。（2015.10.9）"></a>
+<p>枪击事发现场，人们相拥而泣。（2015.10.9）</p>
+</div> <p>
+枪击事件发生于当地时间凌晨1时20分，距奥巴马总统预定访问上周发生校园枪击事件的俄勒冈州罗斯堡，与9名遇难者的家属举行私人会面不过数小时。</p>
+<p>
+福勒局长称，琼斯在开枪杀人后，未试图逃离，随后被校方警卫逮捕，并愿意与当局合作。</p>
+<p>
+他指出，根据亚利桑那州法律，校园内不允许携带武器。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774009/18773997" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18773997_401,00.jpg" alt="USA, Schießerei an Universität in Flagstaff" title="枪击事件发生现场（2015.10.9）"></a>
+<p>枪击事件发生现场（2015.10.9）</p>
+</div> <p>
+事件发生后，北亚利桑那大学校长强调，这是一起"孤立事件"。</p>
+<p>
+据学校网站提供的数字，亚利桑那大学约有2万名学生。</p>
+<p>
+奥巴马总统在俄勒冈州社区学院枪击事件发生后曾指出，美国是发达国家中唯一一个"每隔数月便发生一次枪击血案的国家"，要求制定严格的枪械法。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁状告违宪     慕尼黑与柏林分歧加剧</a>
 </h2>
 <p>
@@ -904,150 +943,6 @@ rechts
 国际足联道德委员会称，对现年79岁的布拉特作出停职处理是因其涉嫌违反了国际足联的道德准则。９月底，瑞士联邦检察院已经对自1998年以来一直担任国际足联主席的布拉特启动诉讼程序。</p>
 <p>
 根据国际足联的章程规定，布拉特的国际足联主席职务由现任副主席、喀麦隆人哈亚图（ Issa Hayatou ）临时接任。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkTt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众美国总裁或去年已对排放问题知情</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国会周四举行大众操控尾气测试丑闻听证会，大众美国总裁霍恩（Michael Horn）将在会上发言并且回答问题。</p>
-<p>
-这名51岁的德国人去年成为大众美国公司总裁。今年9月，相关丑闻爆发，数以百万的大众汽车被指
-<a href="http://dw.com/zh/%E8%99%BD%E9%99%B7%E6%9F%B4%E6%B2%B9%E9%97%A8%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BC%97%E6%9A%82%E4%B8%8D%E8%A3%81%E5%91%98/a-18764655">安装了违规装置</a>
-，操控尾气排放值。</p>
-<p>
-在一份提交给美国国会的书面声明中，霍恩表示，他第一次得知可能出现"排放违规"是在去年年初。</p>
-<p>
-《纽约时报》引述一份霍恩参加听证会准备的证词稿，霍恩说，他当时被告知"有可能排放违规"。 但是大众的工程师会与环保局合作，解决这一问题。同一年晚些时候，霍恩又被告知，大众汽车的技术团队有一个具体的应对计划。</p>
-<p>
-然而，这份书面证词曝光之后，大众发言人吉尼维安（Jeannine Ginivan）接受美联社采访时表示，霍恩将会作证，他"在过去的几个星期"才发现作弊软件的事情。</p>
-<p>
-公开道歉</p>
-<p>
-霍恩在这份声明中表示："我代表大众公司和德国同事，对大众使用软件程序在尾气排放测试上作弊表示真诚的道歉。……这些事件让人深感不安。我没有想到大众集团会发生这种事情。我们辜负了顾客、经销商、员工、公众和监管部门的信任。"</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18751591">
-<div class="mediaItem" data-media-id="18751591">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150930_002_madeingermany_01f_sd"><input type="hidden" name="file_duration" value="119"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。"><input type="hidden" name="media_id" value="18751591"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18730201_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:59
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18751591">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Gg91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82+http%3A%2F%2Fdw.com%2Fp%2F1Gg91&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%20-%20%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1Gg91" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&name=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82&description=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591%7D&title=%7B%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&title=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%2Fav-18751591&tags=&blurb=%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B1%BD%E8%BD%A6%E5%B7%A5%E4%B8%9A%E6%98%AF%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E6%97%97%E8%88%B0%E3%80%82%E7%84%B6%E8%80%8C%E5%A4%A7%E4%BC%97%E4%B8%91%E9%97%BB%E5%8D%B4%E7%BB%99%E6%95%B4%E4%B8%AA%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%A2%E8%B1%A1%E8%92%99%E4%B8%8A%E4%B8%80%E5%B1%82%E9%98%B4%E5%BD%B1%E3%80%82', '18751591', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1Gg91</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>汽车工业是德国经济的旗舰。然而大众丑闻却给整个行业的形象蒙上一层阴影。</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>这一丑闻震惊了整个汽车产业。《法兰克福汇报》（Frankfurter Allgemeine Zeitung）昨日（10月7日）发表了一篇大众集团总裁穆勒（Matthias Müller）的采访。这位新上任不久的大众总裁表示，只有一少部分员工参与了作假。他还补充表示，他不相信他的
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%96%B0%E6%8E%8C%E9%97%A8%E4%BA%BA%E9%80%89%E6%AD%A3%E5%BC%8F%E7%A1%AE%E5%AE%9A/a-18742284">前任文德恩</a>
-（Martin Winterkorn）对此知情。</p>
-<p>
-他估计，召回涉及"柴油门"事件所有的问题车辆大概需要约一年的时间。他说："如果一切按照计划进行，我们可以从明年一月份开始召回受到影响的汽车"，他还表示，所有涉事汽车将会在2016年年底前完成修理。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
