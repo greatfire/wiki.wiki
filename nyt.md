@@ -32,7 +32,7 @@
 </h2>
 <p>迪士尼及科技之星公司共同为10家初创公司提供12万美元，合作开发更吸引孩子的未来科技。（中文网欢迎读者试译本文。）摘要：周三，10家初创公司在迪士尼总部向观众展示他们如何利用科技让未来的产品更有趣。很多创意发明都利用了数据处理技术，有的甚至直接从人类大脑采集数据。BURBANK, Calif. — How will Disney use technology to captivate the children of the future? It keeps those plans close to its sparkly vest, but there may have been clues ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151009/c09sino-col-liumingfu/" target="nyt-mirror">《中国梦》作者谈中美开战可能性</a>
 </h2>
