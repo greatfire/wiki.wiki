@@ -62,6 +62,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3896035812471773" target="freeweibo-mirror">不信的去百度一下</a>
+</h2>
+<p>不信的去百度一下<br><img src="http://ww1.sinaimg.cn/large/006f11n6gw1ewuun4h1puj30jc0ed78x.jpg"></p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3896019110430011" target="freeweibo-mirror">【被亲姐下药算计，她不小心被一个陌生人毁了清白】楼主家里规定…</a>
 </h2>
 <p>【被亲姐下药算计，她不小心被一个陌生人毁了清白】楼主家里规定在继承家里财产之前，必须是雏儿，楼主一直守身如玉，可是姐姐为了抢夺家产居然联合楼主的追求者对楼主下药！楼主拼命逃跑，可惜最后还是被一个陌生人毁了清白……#九哥读物#<br><img src="http://ww4.sinaimg.cn/large/8e285f26gw1ewusimp75tj20c82qbk68.jpg"></p>
@@ -84,7 +90,7 @@
 </h2>
 <p>[思考]谁是影响中国共产党领导人的“精神教父”？马列主义毛泽东思想还是杜润生？杜润生去世，媒体倾巢出动大搞“浮夸风”，新浪财经：杜润生：影响中国领导人的“精神教父！搜狐网：揭秘杜润生：系习近平和王岐山的“精神教父”，凤凰财经：“九号院的灵魂是杜润生，网易：中国农村改革之父杜润生。<br><img src="http://ww1.sinaimg.cn/large/be3a7defjw1ewuq7oy15uj203c023a9u.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3895992892040462" target="freeweibo-mirror">一位科学家和一群丽春院院士。#诺贝尔奖就是打脸专业户#</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3895769213611603" target="freeweibo-mirror">五年前的今天</a>
 </h2>
 <p>五年前的今天<br><img src="http://ww2.sinaimg.cn/large/857a392dgw1ewu00sw2qqj20go11q43c.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3895751907879898" target="freeweibo-mirror">在今天这个日子里，我们当祝贺一下五年前荣获和平奖的刘晓波。祈…</a>
-</h2>
-<p>在今天这个日子里，我们当祝贺一下五年前荣获和平奖的刘晓波。祈愿他在狱中身体健康！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
