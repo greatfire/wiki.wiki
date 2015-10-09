@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlxQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国应美国要求逮捕黑客</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社本周五（10月9日）报道称，中国政府出人意料地逮捕了美国政府所要求逮捕的几名计算机黑客。这几名黑客涉嫌将从美国公司窃取的机密信息交给中国国有企业。路透社援引《华盛顿邮报》报道了这一消息。</p>
+<p>
+相关报道称，中国方面已经于今年9月，也就是习近平正式访美前逮捕了数名黑客。对企业和政府机构的黑客袭击是目前中美两国之间最具争议的焦点话题之一。</p>
+<p>
+考虑到事件的敏感性，《华盛顿邮报》援引不愿意透露姓名的人士发表了上述报道。报道称，美国情报和司法机关之前向中国提供了一份黑客的名单。一位知情人士表示，美国政府官员曾向中国表态："我们必须知道你们是认真的。所以我们给了他们一份名单，然后告诉他们'看，就是这些家伙。把他们抓起来。'"</p>
+<p>
+《华盛顿邮报》报道称，中国政府随后逮捕了几名嫌犯，但没有对外公布这一举措。</p>
+<p>
+习近平首次正式访美期间，中美签署了网络安全协议，保证双方都不会指挥或在知情的情况下支持窃取企业秘密或商业信息。一旦发生黑客攻击，两国会立刻回应彼此对提供进一步资讯、打击黑客与援助的要求。</p>
+<p>
+《华盛顿邮报》在报道中分析称，奥巴马政府目前正静观这些嫌犯是否会受到公开审判，而这也会对其他潜在黑客产生威慑作用。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18773936/18742863" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742863_401,00.jpg" alt="Staatsbankett für chinesischen Präsidenten Xi in Washington " title="习近平首次正式访美期间，中美签署了网络安全协议"></a>
+<p>习近平首次正式访美期间，中美签署了网络安全协议</p>
+</div> <p>
+<b>黑客袭击破坏中美关系</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E7%A7%B0%E4%B8%AD%E6%83%85%E5%B1%80%E4%BB%8E%E9%A9%BB%E5%8D%8E%E4%BD%BF%E9%A6%86%E6%92%A4%E5%9B%9E%E7%89%B9%E5%B7%A5/a-18753197" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美媒称中情局从驻华使馆撤回特工</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据《华盛顿邮报》报道，因大规模数据被盗造成美国联邦雇员资料泄露，美国中情局为保护特工，从美国驻华大使馆撤回一批人员。 (01.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E4%B8%AD%E5%9B%BD%E5%BA%94%E5%81%9C%E6%AD%A2%E6%94%AF%E6%8C%81%E7%BD%91%E7%BB%9C%E9%97%B4%E8%B0%8D/a-18728425" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赖斯：中国应停止支持网络间谍</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在习近平到访美国前一天，美国国家安全顾问赖斯表示，中国必须停止支持网络间谍活动。 (21.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B9%E6%9E%9C%E6%89%BF%E8%AE%A4%E5%A4%9A%E6%AC%BE%E5%BA%94%E7%94%A8%E8%BD%AF%E4%BB%B6%E6%84%9F%E6%9F%93%E6%81%B6%E6%84%8F%E7%97%85%E6%AF%92/a-18726589" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">苹果承认多款应用软件感染恶意病毒</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一向以不容易受病毒感染自居的苹果公司，如今也不得不承认黑客已经成功的向苹果应用商店里的多款软件注入了木马病毒。黑客此次作案手段高明，从源头下手。更有报道指出，这些黑客来自中国。 (21.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E6%84%BF%E5%90%8C%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA/a-18719815" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国表示愿同美国合作打击网络犯罪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平访美在即，包括网络安全、司法合作等在内的话题届时将成为两国领导人会晤时的重点。 (17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>今年6月，美国政府宣布黑客通过发动网络袭击，掌握了该国人事管理局(OPM)超过2500万名雇员的个人资料。华盛顿没有公开指责这一袭击与中国有关。不过美国政界仍有许多声音认为中国政府就是相关黑客袭击背后的推手。黑客掌握了美国公务员，民间承包商雇员的信息，以及包括其家人、亲属和朋友在内的个人资料，还包括有权阅览机密信息的政府官员。</p>
+<p>
+有美国高级官员认为中国黑客盗取了美国人事管理局资料。美国国家情报总监办公室6月曾发表声明说："虽然这一事件仍在调查之中，国家情报总监办公室清楚地认为中国仍是主要的嫌疑方。" 中国外交部则驳斥说，有关指控"莫须有"，而且"不负责任"。</p>
+<p>
+《华盛顿邮报》几周前报道称，作为对美国人事管理局敏感个人资料被盗的反应，美国中情局从驻华大使馆撤回了一批特工。美国官员私下表示，人事管理局的档案包含了对外交部雇员的背景调查，中国方面可以通过对比驻华大使馆的人员名单发现哪些是真正的外交官，哪些有可能是中情局特工。美国高级官员还认为，美国人事管理局资料被盗是政治间谍行为，目的在于找出间谍以及可以被吸收为间谍的人。</p>
+<p>
+在中国国家主席习近平今年访美期间，美国总统奥巴马表示，如果中国不兑现打击网络间谍行为的承诺，美国将动用制裁、司法和其它手段予以回应。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlsY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巨人靠边站”</a>
 </h2>
 <p>
@@ -64,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glqr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：出人意料的诺贝尔和平奖得主</a>
 </h2>
@@ -963,24 +1049,6 @@ Claudia Schmucker：我觉得可能性很小。因为中国的首要任务不会
 Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸易协定。而亚洲被视为经济增长地区，我们也很希望和亚洲国家加强合作。欧盟也有和亚洲签署一份协定的意向，但是以失败告终。所以现在欧盟尝试和单个的国家签署协定，由此而加强进入亚洲市场的通道。现在已没有德国贸易政策，只有欧洲贸易政策。德国是以出口为导向的。也就是说，我们的竞争者如日本通过这种协定获得优势，那我们就会处于劣势，特别是在敏感行业如关税特别高的汽车业，我们肯定会遭遇明显的损失。</p>
 <p>
 <i>Claudia Schmucker是德国外交政策协会研究全球和世界经济问题的负责人。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkRG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">白俄罗斯女作家获诺贝尔文学奖</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）瑞典学院周四（10月8日）宣布，白俄罗斯女记者斯维特拉娜·阿蕾克榭维奇（Swetlana Alexijewitsch）荣获2015年度诺贝尔文学奖，"她的复调写作是我们这个时代苦难和勇气的丰碑。"</p>
-<p>
-这名作家曾于2013年获颁德国书业和平奖。阿列克谢耶维奇的纪实性文学作品被视为是对分崩离析的前苏联的道德记忆。</p>
-<p>
-中国人较为熟知的日本作家村上春树已连续6年被视为诺贝尔文学奖热门人选，今年又与该奖失之交臂。</p>
-<p>
-去年获奖的是法国人莫迪亚诺，其代表作之一是1978年出版的《失踪者》（Rue des boutiques obscures）。中国作家莫言曾于2012年获奖，成为首位获得此奖的中国公民。此前在2000年，另一位出生于中国的作家高行健也曾获奖，但当时他已入籍法国。</p>
-<p>
-诺贝尔文学奖是今年第四个公布得奖者的奖项。和平奖和经济学奖将分别于10月9日和12日公布。依照惯例，颁奖仪式将于12月10日于瑞典首都斯德哥尔摩举行。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
