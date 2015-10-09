@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_eu_referendum_new_exit_group" target="bbc-mirror">英国新“退出欧盟”团体发起宣传活动</a>
+</h2>
+<p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_us_scs_china_reaction" target="bbc-mirror">中国：“绝不允许”侵犯南海领海领空</a>
+</h2>
+<p>继美英媒体报道美国军舰两周内将驶入中国南海人工岛12海里水域消息后，中国官方首度表示反对。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
 </h2>
 <p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_britain_focus_childless_women" target="bbc-mirror">漫话英伦：聪明的女人少生孩儿</a>
 </h2>
@@ -33,7 +45,7 @@
 </h2>
 <p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>医学期刊《柳叶刀》刊登研究报告，指中国每三名年轻男性中，有一人会因吸烟死亡，不过如果烟民戒烟的话，死亡数字将会下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151008_fallon_british_troops" target="bbc-mirror">英国向波罗的海国家提供军训扼制俄罗斯</a>
 </h2>
 <p>英国国防部证实，将派遣100名英军前往爱沙尼亚、拉脱维亚和立陶宛。另外还将派遣25名英军参加乌克兰的训练项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的总统大选</a>
-</h2>
-<p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的台湾总统大选</a>
-</h2>
-<p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
