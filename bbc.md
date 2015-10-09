@@ -75,7 +75,7 @@
 </h2>
 <p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_evans_nkorea" target="bbc-mirror">视频：资本主义悄悄进入朝鲜</a>
 </h2>
