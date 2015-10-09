@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
+</h2>
+<p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_campus_shootings" target="bbc-mirror">美国发生两起校园枪击案两人被打死</a>
+</h2>
+<p>在美国得克萨斯州和亚利桑那州的两所大学分别发生枪击，两人被打死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_korea_liu_yunshan" target="bbc-mirror">刘云山访问朝鲜会见金正恩“力求沟通”</a>
 </h2>
 <p>中共中央政治局常委、中央书记处书记刘云山今天抵达朝鲜访问并会见了朝鲜最高领导人，朝鲜劳动党第一书记金正恩。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>金门县议员陈沧江说，厦门的海警强行登上一艘由泉州返回的金门货轮，“暴力压制”船员，导致船长落海死亡。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
 </h2>
 <p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
 </h2>
@@ -45,7 +57,7 @@
 </h2>
 <p>BBC中文网记者叶靖斯主持讨论会探讨香港未来民主发展。嘉宾包括中国全国港澳研究会理事王磊教授、曾参与占中的学生以及其他学者。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
 </h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>继美英媒体报道美国军舰两周内将驶入中国南海人工岛12海里水域消息后，中国官方首度表示反对。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize_update01" target="bbc-mirror">突尼斯国家对话四方机制获诺贝尔和平奖</a>
 </h2>
 <p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
-</h2>
-<p>马达加斯加，曼妙的美人鱼被靠海为生的渔夫尊崇为女神。不过，现代科技与古老传统的完美融合，让渔夫获益非浅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">中国称反对在联合国会费分摊上被区别对待</a>
-</h2>
-<p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

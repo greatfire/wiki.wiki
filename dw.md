@@ -310,7 +310,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国执行死刑人数仍为世界之最</a>
 </h2>
@@ -372,7 +372,7 @@ rechts
 <p>胡佳提到，当年和自己一起要求过“财产公示”的人，都被羁押过。参考香港的“雨伞运动”，胡佳认为中国的人权状况是一个动态的过程，但是概括来说，“没有波峰，只有波谷，甚至还没有看到波谷，因为现在还不敢说已经是最差的情况了。”</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德对中国经济表示乐观</a>
 </h2>
