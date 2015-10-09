@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打击“伊斯兰国” 俄美谁更“给力”?</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）华盛顿布鲁金斯研究所的东欧问题专家皮佛尔（Steven Pifer）对俄罗斯媒体的这一报道感到惊讶。他说："俄罗斯称其空军在打击'伊斯兰国'的斗争中，仅用数天时间就超过美国为首的盟军取得更多胜利，这种说法很奇怪。"皮佛尔说，
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E5%B0%86%E5%8A%A0%E5%A4%A7%E7%A9%BA%E8%A2%AD%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8A%9B%E5%BA%A6/a-18759583">俄罗斯的空袭</a>
+只有一小部分是针对叙利亚的"伊斯兰国"武装的。</p>
+<p>
+美国外交政策委员会的布朗克（Stephen Blank）认为，俄罗斯媒体的报道是"典型的俄罗斯式自我吹嘘"。几天之内投放几颗炸弹就取得通常需要几个月才能达到的战绩是不可能的。</p>
+<p>
+布鲁金斯研究所的奥汉龙（Michael O'Hanlon ）表示，俄罗斯打击"伊斯兰国"的行动"非常缺乏效率"。他认为，只有莫斯科将推翻叙利亚总统阿萨德（Baschar al-Assad）作为目标，俄罗斯的空袭才能被视为是成功的。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18772179/18752917" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18752917_401,00.jpg" alt="俄罗斯空军空袭叙利亚“伊斯兰国”目标" title="俄罗斯空军空袭叙利亚“伊斯兰国”目标"></a>
+<p>俄罗斯空军空袭叙利亚“伊斯兰国”目标</p>
+</div> <p>
+<b>从里海发射导弹</b></p>
+<p>
+美国领导的国际军事联盟对"伊斯兰国"的空袭已经一年有余。华盛顿方面表示，大部分军事行动是从伊拉克领土上发起的。据来自美国五角大楼的消息，截至9月底，国际军事联盟已经对"伊斯兰国"发起了7000多次空袭，其中4500多次空袭的目标是伊拉克境内的"伊斯兰国"武装。</p>
+<p>
+而俄罗斯从9月底才正式开始打击"伊斯兰国"的军事行动，而且迄今只限于叙利亚。不过有国际和俄罗斯媒体猜测，
+<a href="http://dw.com/zh/%E4%BF%84%E5%9C%A8%E5%8F%99%E5%86%9B%E4%BA%8B%E6%B4%BB%E5%8A%A8%E5%A2%9E%E5%8A%A0-%E5%8C%97%E7%BA%A6%E8%A1%A8%E5%BF%A7%E8%99%91/a-18705058">俄罗斯的军事打击行动</a>
+也将扩大到伊拉克。俄罗斯国防部称，自开始打击行动以来，俄罗斯武装力量每天的空袭超过20次。周三（10月6日），俄罗斯军舰首次从里海向叙利亚的目标发射了导弹。</p>
+<p>
+<b>莫斯科攻击目标不明确</b></p>
+<p>
+奥汉龙认为，俄罗斯首先想保护阿萨德及其在叙利亚塔尔图斯港的海军基地。他不排除俄罗斯军队开展地面进攻的可能性。但是对于西方媒体有关俄罗斯准备开展地面进攻的报道，莫斯科一再予以否认。</p>
+<p>
+莫斯科在叙利亚开展军事行动的真正目的是什么呢？布朗克认为，现在的俄罗斯就和昔日的苏联一样，想巩固它在中东的军事和政治地位。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlSp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国年轻人就业难上难</a>
 </h2>
 <p>
@@ -1009,27 +1046,6 @@ $('.share_whatsapp').show();
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
-<p>
-与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
-<p>成为纪念品的柏林墙墙体部分</p>
-</div> <p>
-会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克奥巴马白宫会谈 赠柏林墙纪念品</a>
 </h2>
 <p>
 <p>
