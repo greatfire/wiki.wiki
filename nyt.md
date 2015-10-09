@@ -128,7 +128,7 @@
 </h2>
 <p>发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。（中文网欢迎读者试译本文。）摘要：发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。Calcium, eaten in foods or taken as supplements, has little or no effect on bone density or the risk of fracture in people over 50, according to two large reviews of studies...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20150917/c17sino-chinese-lawyers/" target="nyt-mirror">风雨如晦，中国维权律师奋斗不止</a>
 </h2>
