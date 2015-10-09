@@ -93,7 +93,7 @@
 </h2>
 <p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_politician_durunsheng" target="bbc-mirror">“中国农村改革之父”杜润生去世</a>
 </h2>
