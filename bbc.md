@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize_update01" target="bbc-mirror">突尼斯国家对话四方机制获诺贝尔和平奖</a>
+</h2>
+<p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
 </h2>
 <p>马达加斯加，曼妙的美人鱼被靠海为生的渔夫尊崇为女神。不过，现代科技与古老传统的完美融合，让渔夫获益非浅。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>2015诺贝尔和平奖颁给突尼斯国家对话机构，与此前媒体广泛预测不同。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_communist_youth_league" target="bbc-mirror">专家：号召共青团改革是“梦想”</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>杜润生所在的中共中央农村政策研究室所在的北京西黄城根南街“九号院”具有极强的标志意义，很多中共现任领导人曾在此工作或讨论农村改革，被视为杜的门生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_uk_xi_visit_expert_views1" target="bbc-mirror">英国专家看习近平访问：奥斯本主义</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_viewpoint_hk_democracy_freedom" target="bbc-mirror">观点：没有民主， 香港怎能在“风雨中抱紧自由”?</a>
 </h2>
 <p>“雨伞运动”一周年过去，香港的民主路还可以怎样走下去？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
-</h2>
-<p>北约秘书长斯托尔滕贝格表示面对俄国在叙利亚的军事干预“升级”，北约将履行保卫一切盟友的诺言。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
