@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Glbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国执行死刑人数仍为世界之最</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国每年被执行死刑的人数估计相当于世界其它国家被处死人数的总合。人权组织大赦国际估计，中国每年有数千人被
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E4%B8%AD%E5%9B%BD%E9%95%BF%E6%9C%9F%E7%9B%AE%E6%A0%87%E5%BA%94%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18353432">执行死刑</a>
+。</p>
+<p>
+根据总部设于美国的对话基金会的谨慎估计，2013年，中国有2400名死刑犯被处决。但实际数字难以查明，因为相关信息属于国家机密。在中国，不仅严重的暴力行为如杀人将被判处死刑，非暴力的严重犯罪行为如贩毒和贪污腐败也可被判处死刑。</p>
+<p>
+从2007年开始，中国最高法院必须对所有死刑判决重新审核。此外，政府
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%9F%E4%BF%AE%E6%94%B9%E5%88%91%E6%B3%95-%E5%8F%96%E6%B6%889%E9%A1%B9%E6%AD%BB%E5%88%91%E7%BD%AA%E5%90%8D/a-18022779">减少了可以判处死刑的罪名</a>
+。由于采取了这些措施，近年来，中国被判处死刑的人数大幅度下降。不过人权组织还指责中国政府对持不同政见者判处死刑，并列举了在穆斯林聚居的新疆地区开展的反恐行动中以及镇压宗教运动法轮功过程中发生的案例。</p>
+<p>
+除此之外，长期以来中国对死刑犯进行器官移植也受到人权组织的抨击。现在，北京政府已经宣布禁止移植死刑犯器官。</p>
+<p>
+迄今中国执行死刑的方法主要是枪决，现在开始越来越多的使用注射死刑。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlZt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">胡佳：中国人权“没有波峰，只有波谷”</a>
 </h2>
 <p>
@@ -942,146 +963,6 @@ Claudia Schmucker：欧洲有许多自贸协定，但是我们却缺少亚洲贸
 苏树林曾被石油同行称为"东西二虎"中的"东北虎"，而"西北虎"廖永远及另外多名石油、石化领域的高级官员也已先后被调查。</p>
 <p>
 德新社文章总结说，习近平上台三年来发起的反腐运动比分析人士此前预计的时间还要长，打击的人数也将更多，而且不仅只为打击惩治贪官。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkFd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔："我们能够做到"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）面对数十万
-<a href="http://dw.com/zh/%E4%B8%A4%E5%9C%B0%E9%9A%BE%E6%B0%91%E7%BE%A4%E6%AE%B4-%E6%94%BF%E5%BA%9C%E7%B2%89%E9%A5%B0%E5%A4%AA%E5%B9%B3/a-18765556">涌向欧洲的难民</a>
-，默克尔表示，她"坚信，这是可行的。"接受采访时她表示，作为德国总理，面对这种历史性的考验，她的任务是"竭尽所能，持乐观态度，抱有问题是能够解决的一种笃定内心去面对。"她就是这样做的。默克尔还表示，"我坚信，我们能够做到"。</p>
-<p>
-这位德国总理还强调表示，"我有一个计划"。具体的规划内容不仅取决于德国，也需要其它欧洲国家共同行动才能完成。她说："有些人推脱责任。"这种情况必须得到改变，在这方面人们需要时间。</p>
-<p>
-她参加了德国公共电视台的一档政治脱口秀"Anne Will"。面对是否必须制止接受难民的问题，她反问道："这怎么行的通？人们不能关闭边境。不能停止接受难民。另外，这种做法没有意义。好像我们这样做就真的能掌握了主导权，能够左右难民数量一样。"</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18722361">
-<div class="mediaItem" data-media-id="18722361">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150918_001_suche_01v_sd"><input type="hidden" name="file_duration" value="127"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="冒险穿越边境"><input type="hidden" name="media_id" value="18722361"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150918_001_suche_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:07
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>冒险穿越边境</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/32487/18722361">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83+http%3A%2F%2Fdw.com%2Fp%2F1GYXZ&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%20-%20%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GYXZ" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&name=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83&description=%E4%BB%96%E4%BB%AC%E5%81%9A%E5%88%B0%E4%BA%86%E5%8E%9F%E6%9C%AC%E5%B7%B2%E4%B8%8D%E5%86%8D%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E6%88%90%E5%8A%9F%E7%A9%BF%E8%B6%8A%E7%BB%BF%E8%89%B2%E8%BE%B9%E7%95%8C%E5%88%B0%E8%BE%BE%E4%BA%86%E5%8C%88%E7%89%99%E5%88%A9%E5%90%8E%EF%BC%8C%E8%B4%BE%E9%87%8C%E5%B0%94%E5%92%8C%E5%85%B6%E4%BB%96%E6%9D%A5%E8%87%AA%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E6%9C%8B%E5%8F%8B%E4%BB%AC%E5%B7%B2%E7%BB%8F%E7%B2%BE%E7%96%B2%E5%8A%9B%E5%B0%BD%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361%7D&title=%7B%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&title=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83%2Fav-18722361&tags=&blurb=%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%86%92%E9%99%A9%E7%A9%BF%E8%B6%8A%E8%BE%B9%E5%A2%83', '18722361', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GYXZ</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>冒险穿越边境</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>近来，默克尔的难民政策招致了来自执政伙伴基社盟和社民党的批评之声，尤其是基社盟政治人物
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8A%A8%E6%91%87/a-18760312">泽霍费尔(Horst Seehofer) </a>
-公开地表示了批评的态度。</p>
-<p>
-默克尔承认，她与泽霍费尔之间存在分歧。她认为，人们现在需要一个"秩序信号"。她说，同等重要的是，人们现在也要关注难民原籍国危机的解决方法。</p>
-<p>
-泽霍费尔本周三发出警告，如果政府不限制难民涌入，他可能会引入"紧急措施" 。</p>
-<p>
-德国政府在周三发布了一些难民数据，统计显示，今年前9个月在德国登记的有57.7万寻求庇护者，其中三分之一的人自称来自叙利亚。</p>
 
 </p>
 <p>
