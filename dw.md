@@ -89,7 +89,7 @@
 迄今中国执行死刑的方法主要是枪决，现在开始越来越多的使用注射死刑。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlZt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">胡佳：中国人权“没有波峰，只有波谷”</a>
 </h2>
