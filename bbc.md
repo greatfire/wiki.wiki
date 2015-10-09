@@ -27,13 +27,13 @@
 </h2>
 <p>金门县议员陈沧江说，厦门的海警强行登上一艘由泉州返回的金门货轮，“暴力压制”船员，导致船长落海死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
 </h2>
 <p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>BBC中文网记者叶靖斯主持讨论会探讨香港未来民主发展。嘉宾包括中国全国港澳研究会理事王磊教授、曾参与占中的学生以及其他学者。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
 </h2>
