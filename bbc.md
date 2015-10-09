@@ -17,6 +17,30 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
+</h2>
+<p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
+</h2>
+<p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151009_press_review" target="bbc-mirror">英媒：人民币挑战美元中国迈出一大步</a>
+</h2>
+<p>英国《金融时报》时报的报道说，中国昨日启用人民币跨境支付系统，这是中国推动人民币国际化努力的一大步。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_china_us_human_right" target="bbc-mirror">中国：美国对中国人权状况有偏见</a>
+</h2>
+<p>美国国会及行政部门中国委员会说，中国人权状况和法制“令人不安的恶化，对美国的国家利益以及中美关系构成直接的挑战”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
 </h2>
 <p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
@@ -51,7 +75,7 @@
 </h2>
 <p>继美英媒体报道美国军舰两周内将驶入中国南海人工岛12海里水域消息后，中国官方首度表示反对。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
 </h2>
@@ -105,35 +129,11 @@
 </h2>
 <p>香港邮政正研究方案取代邮筒上的王冠及英国王室徽号，引起保育人士反对。香港邮政发言人在10月9日世界邮政日回应说，邮筒上的王冠及英国王室徽号“并不合适”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151009_lagarde_china_economy" target="bbc-mirror">拉加德：中国经济并非完全是“前景黯淡”</a>
 </h2>
 <p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
-</h2>
-<p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_libya_crisis_un_unity_government" target="bbc-mirror">利比亚危机：联合国建议组建联合政府</a>
-</h2>
-<p>经过长达数月的艰难谈判，联合国驻利比亚特使建议利比亚组建一个全国联合政府。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_smoking" target="bbc-mirror">研究：中国2030年烟民死亡人数可能达200万</a>
-</h2>
-<p>医学期刊《柳叶刀》刊登研究报告，指中国每三名年轻男性中，有一人会因吸烟死亡，不过如果烟民戒烟的话，死亡数字将会下跌。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
-</h2>
-<p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
