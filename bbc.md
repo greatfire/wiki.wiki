@@ -21,7 +21,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>今年8月在法国列车上成功阻止恐怖袭击发生的3个美国英雄之一的斯通，在加州首府被刺伤，身中数刀，送医后情况稳定。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151008_fallon_british_troops" target="bbc-mirror">英国向波罗的海国家提供军训扼制俄罗斯</a>
 </h2>
