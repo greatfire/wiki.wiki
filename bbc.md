@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
+</h2>
+<p>马达加斯加，曼妙的美人鱼被靠海为生的渔夫尊崇为女神。不过，现代科技与古老传统的完美融合，让渔夫获益非浅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">中国称反对在联合国会费分摊上被区别对待</a>
 </h2>
 <p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>香港邮政正研究方案取代邮筒上的王冠及英国王室徽号，引起保育人士反对。香港邮政发言人在10月9日世界邮政日回应说，邮筒上的王冠及英国王室徽号“并不合适”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151009_lagarde_china_economy" target="bbc-mirror">拉加德：中国经济并非完全是“前景黯淡”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nato_assurance" target="bbc-mirror">叙利亚危机：北约重申誓将保卫所有盟友</a>
 </h2>
 <p>北约秘书长斯托尔滕贝格表示面对俄国在叙利亚的军事干预“升级”，北约将履行保卫一切盟友的诺言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_us_china_southchinasea" target="bbc-mirror">美国军舰据报将驶入南海人工岛海域</a>
-</h2>
-<p>英国和美国媒体报道说，美国军舰将在两周内驶入南海人工岛12海里的水域，向中国发出强烈信号：美国不承认中国对该区域的领土主张。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
