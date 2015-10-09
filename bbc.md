@@ -57,7 +57,7 @@
 </h2>
 <p>谁是2015诺贝尔和平奖提名人选</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_viewpoint_hk_democracy_freedom" target="bbc-mirror">观点：没有民主， 香港怎能在“风雨中抱紧自由”?</a>
 </h2>
