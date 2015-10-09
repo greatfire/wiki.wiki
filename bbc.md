@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
+</h2>
+<p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_britain_focus_childless_women" target="bbc-mirror">漫话英伦：聪明的女人少生孩儿</a>
 </h2>
 <p>高薪、高职、高学历，聪明女人；少生、晚生、不生孩子，女人聪明。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国共青团机关报旗下刊物《冰点》杂志的前主编李大同表示，共青团的存在已是一种“政治惰性”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_hongkong_postbox" target="bbc-mirror">保育人士反对香港邮政取代英国王室徽号邮筒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_taiwan_election_countdown" target="bbc-mirror">特稿：进入倒计时的台湾总统大选</a>
 </h2>
 <p>台湾明年一月的总统及立法院改选投票日距今仅剩百日，在声势大幅领先的民进党总统参选人蔡英文访日与日方政要见面之际，执政的国民党则可能撤换总统参选人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151008_vid_nobel_prize_new" target="bbc-mirror">视频：谁是2015诺贝尔和平奖提名人选</a>
-</h2>
-<p>谁是2015诺贝尔和平奖提名人选</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

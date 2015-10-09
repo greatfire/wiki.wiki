@@ -56,7 +56,7 @@ rechts
 <p>胡佳提到，当年和自己一起要求过“财产公示”的人，都被羁押过。参考香港的“雨伞运动”，胡佳认为中国的人权状况是一个动态的过程，但是概括来说，“没有波峰，只有波谷，甚至还没有看到波谷，因为现在还不敢说已经是最差的情况了。”</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德对中国经济表示乐观</a>
 </h2>
@@ -115,7 +115,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlSp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国年轻人就业难上难</a>
 </h2>
