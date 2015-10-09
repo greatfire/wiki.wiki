@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GlR4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拉加德对中国经济表示乐观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在持续多年的高速增长后，中国经济开始逐渐放缓，对经济增长的预期值也在不断下调。目前的增长动力已不足以支撑早前"保八"的目标，去年的增速仅为7.4%。根据中国政府的预测，今年的增长速度将会再次降低到7%，而国际货币基金组织给出的预期值则只有6.8%。</p>
+<p>
+对于中国经济目前面临的困境，国际货币基金组织总裁拉加德在接受英国广播公司BBC的采访中表示了审慎的乐观。拉加德认为，这是经济复苏过程中的稍许减速，预期明年将会重新获得增长动力。目前，中国正处在大规模的经济转型期。她还表示，世界的整体经济状况已经发生了巨大变化，而包括新兴经济体在内的世界经济必须去适应这种新形势，如商品价格的大幅回落。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18771930/18684911" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18684911_404,00.jpg" alt="China Symbolbild Einbruch Wirtschaft Export Börse" title="堆积在中国港口的集装箱"></a>
+<p>堆积在中国港口的集装箱</p>
+</div> <p>
+中国正在努力推动经济转型，由出口型经济向消费型经济转变。拉加德说，国际货币基金组织对此表示支持。在汇率方面中国也在做出进一步的改善，拉加德期待中国能够与外部保持良好的沟通，让世界了解中国经济所发生的变化。同时，她也希望人们有足够的耐心，向市场主导经济的变化不可能马上实现，不会一夜之间实现世界大同。</p>
+<p>
+拉加德对中国经济向来持较为乐观的态度，对中国经济的前景表示看好。国际货币基金组织总裁任期五年，拉加德已经在任四年。本周在秘鲁召开的年度会议上，拉加德曾经暗示，在2016年任期结束后可能会寻求连任。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GlV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打击“伊斯兰国” 俄美谁更“给力”?</a>
 </h2>
 <p>
@@ -52,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlSp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国年轻人就业难上难</a>
 </h2>
@@ -1041,27 +1063,6 @@ $('.share_whatsapp').show();
 <p>电影《他又回來了》讲述希特勒在当今德国重新复活（电影剧照）</p>
 </div> <p>
 《每日镜报》指出，这纯属是排版技术层面上的失误，并为这种图片和文字"没有品味的"关联感到抱歉。但同时，德国的社交媒体上有许多人不愿意接受这种道歉。德国演员巴瑞克（Elyas M'Barek）在社交网络中问道："怎么样，今天是哪个实习生把排版搞成这样？"德国喜剧演员贝森海茨（Micky Beisenherz）在推特上表示："@每日镜报在最后定版的时候确实需要一个更好的领导"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkAe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克总统与奥巴马白宫会谈 赠送柏林墙砖石纪念统一</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三，奥巴马在白宫接待了来访的德国联邦总统高克（Joachim Gauck）。除了德国统一25周年这一议题之外，叙利亚和难民危机也是双方讨论的主要议题。高克总统在会晤前表示，与奥巴马在白宫会晤好似实现了一生中的一个梦想。德国联邦总统上一次到访白宫是在1997年，当时担任德国总统的是罗曼·赫尔佐克（Roman Herzog）</p>
-<p>
-与奥巴马会谈后，高克总统计划同美国副总统拜登（Joe Biden ）和国务卿克里（John Kerry）进行会晤。参加会晤的还将有在德国统一谈判中扮演了重要角色的美国前国务卿贝克（James Baker）。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18767068/17822385" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17822385_401,00.jpg" alt="Bildband Die Berliner Mauer in der Welt" title="成为纪念品的柏林墙墙体部分"></a>
-<p>成为纪念品的柏林墙墙体部分</p>
-</div> <p>
-会谈结束后，高克总统向奥巴马赠送了一块具有象征意义的柏林墙墙体部分。当地时间周三晚上，高克总统将结束对美国的访问返回柏林。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
