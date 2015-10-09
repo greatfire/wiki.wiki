@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
+</h2>
+<p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_politician_durunsheng" target="bbc-mirror">“中国农村改革之父”杜润生去世</a>
+</h2>
+<p>杜润生所在的中共中央农村政策研究室所在的北京西黄城根南街“九号院”具有极强的标志意义，很多中共现任领导人曾在此工作或讨论农村改革，被视为杜的门生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_uk_xi_visit_expert_views1" target="bbc-mirror">英国专家看习近平访问：奥斯本主义</a>
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。英中两国在彼此眼中的地位和重要性如何？BBC中文网请英国资深专家学者进行深入分析。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">白俄罗斯女作家获2015年诺贝尔文学奖</a>
 </h2>
 <p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯女记者和俄语散文作家斯维拉娜·阿列克谢耶维奇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_nobel_literature" target="bbc-mirror">2015年诺贝尔文学奖揭晓</a>
-</h2>
-<p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_murdoch_obama" target="bbc-mirror">默多克：奥巴马不是真正黑人总统</a>
-</h2>
-<p>媒体大亨默多克在社交媒体上表示，美国总统奥巴马不是“真正黑人总统”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
