@@ -63,7 +63,7 @@
 </h2>
 <p>高薪、高职、高学历，聪明女人；少生、晚生、不生孩子，女人聪明。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize_update01" target="bbc-mirror">突尼斯国家对话四方机制获诺贝尔和平奖</a>
 </h2>
