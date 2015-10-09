@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nkorea_capitalism" target="bbc-mirror">BBC看朝鲜：资本主义悄然发生</a>
+</h2>
+<p>被特许访问平壤的BBC记者在采访过程中发现了很多悄然而生的资本主义萌芽。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_luoyu_new_book_hk" target="bbc-mirror">罗瑞卿儿子自爆曾与香港艳星狄娜结婚</a>
 </h2>
 <p>前解放军总参谋长罗瑞卿大将的儿子罗宇在香港出版回忆录，披露自己曾为香港已故著名艳星狄娜的丈夫20年。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_libya_crisis_un_unity_government" target="bbc-mirror">利比亚危机：联合国建议组建联合政府</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
 </h2>
 <p>据路透社引述缅甸和平谈判人员指中国介入了缅甸执政党与反叛武装的停火谈判，中国外交部则否认了这一指控。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_china_politician_durunsheng" target="bbc-mirror">“中国农村改革之父”杜润生去世</a>
-</h2>
-<p>杜润生所在的中共中央农村政策研究室所在的北京西黄城根南街“九号院”具有极强的标志意义，很多中共现任领导人曾在此工作或讨论农村改革，被视为杜的门生。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
