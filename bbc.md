@@ -27,7 +27,7 @@
 </h2>
 <p>在朝鲜劳动党庆祝建党70年之际BBC记者埃文斯获准进入平壤，他看到当地反映资本主义已到临的转变。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nkorea_capitalism" target="bbc-mirror">BBC看朝鲜：资本主义悄然发生</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_britain_focus_childless_women" target="bbc-mirror">漫话英伦：聪明的女人少生孩儿</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>医学期刊《柳叶刀》刊登研究报告，指中国每三名年轻男性中，有一人会因吸烟死亡，不过如果烟民戒烟的话，死亡数字将会下跌。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_myanmar_peace_talk_china" target="bbc-mirror">缅甸官员指中国干预反政府军和平谈判</a>
 </h2>
