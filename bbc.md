@@ -75,7 +75,7 @@
 </h2>
 <p>前联合国大会主席约翰·阿什（John Ashe）10月6日被指控涉嫌受贿腐败，并被美国司法当局以逃税罪名正式起诉。被一起起诉的还有澳门华商吴立胜。联合国秘书长潘基文重申，不容忍任何形式的腐败行为。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_libya_crisis_un_unity_government" target="bbc-mirror">利比亚危机：联合国建议组建联合政府</a>
 </h2>
