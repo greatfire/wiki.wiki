@@ -33,13 +33,13 @@
 </h2>
 <p>杜润生所在的中共中央农村政策研究室所在的北京西黄城根南街“九号院”具有极强的标志意义，很多中共现任领导人曾在此工作或讨论农村改革，被视为杜的门生。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_uk_xi_visit_expert_views1" target="bbc-mirror">英国专家看习近平访问：奥斯本主义</a>
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。英中两国在彼此眼中的地位和重要性如何？BBC中文网请英国资深专家学者进行深入分析。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
 </h2>
