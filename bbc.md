@@ -45,7 +45,7 @@
 </h2>
 <p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_us_scs_china_reaction" target="bbc-mirror">中国：“绝不允许”侵犯南海领海领空</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国共青团机关报旗下刊物《冰点》杂志的前主编李大同表示，共青团的存在已是一种“政治惰性”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_hongkong_postbox" target="bbc-mirror">保育人士反对香港邮政取代英国王室徽号邮筒</a>
 </h2>
