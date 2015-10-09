@@ -140,7 +140,7 @@
 </h2>
 <p>本国经济放缓之际，中国在南美推进超级铁路计划寻找新市场。但各国担忧过分依赖中国，警惕其谋取资源及插手地区事务的筹码。                Marizilda Cruppe for The New York Times                工人在巴西出口动物蛋白质的BRF食品公司位于贝尔德河畔卢卡斯的工厂里。中国与拉美之间的总体贸易额已从2000年的120亿美元，激增至2014年的2850亿美元。                                    Marizilda Cruppe for The New York Times                ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151008/c08fushun/" target="nyt-mirror">“煤都”抚顺：因煤而兴，因煤而困</a>
 </h2>

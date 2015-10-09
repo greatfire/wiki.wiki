@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
+</h2>
+<p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_evans_nkorea" target="bbc-mirror">视频：资本主义悄悄进入朝鲜</a>
+</h2>
+<p>在朝鲜劳动党庆祝建党70年之际BBC记者埃文斯获准进入平壤，他看到当地反映资本主义已到临的转变。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_luoyu_new_book_hk" target="bbc-mirror">罗瑞卿儿子自爆曾与香港艳星狄娜结婚</a>
 </h2>
 <p>前解放军总参谋长罗瑞卿大将的儿子罗宇在香港出版回忆录，披露自己曾为香港已故著名艳星狄娜的丈夫20年。</p>
@@ -63,13 +75,13 @@
 </h2>
 <p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">联合国会费：中国反对增加分摊比例</a>
 </h2>
 <p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize" target="bbc-mirror">2015诺贝尔和平奖颁给突尼斯国家对话机构</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>国际货币基金组织（IMF）总裁与BBC谈论了世界第二大经济体的前景，她认为明年开始或许会不一样。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_corruption_china" target="bbc-mirror">联大前主席被控受贿 潘基文称不容忍腐败</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>杜润生所在的中共中央农村政策研究室所在的北京西黄城根南街“九号院”具有极强的标志意义，很多中共现任领导人曾在此工作或讨论农村改革，被视为杜的门生。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151008_china_uk_xi_visit_expert_views1" target="bbc-mirror">英国专家看习近平访问：奥斯本主义</a>
-</h2>
-<p>中国国家主席习近平即将对英国进行国事访问。英中两国在彼此眼中的地位和重要性如何？BBC中文网请英国资深专家学者进行深入分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_russia_missiles_iran" target="bbc-mirror">美官员称4枚俄导弹落在伊朗 伤亡不详</a>
-</h2>
-<p>匿名的美国官员透露，俄罗斯从里海向叙利亚发射的巡航导弹，有4枚落入伊朗境内，暂时不清楚有没有造成伤亡。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
