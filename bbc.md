@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">中国称反对在联合国会费分摊上被区别对待</a>
+</h2>
+<p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_hongkong_postbox" target="bbc-mirror">保育人士反对香港邮政取代英国王室徽号邮筒</a>
 </h2>
 <p>香港邮政正研究方案取代邮筒上的王冠及英国王室徽号，引起保育人士反对。香港邮政发言人在10月9日世界邮政日回应说，邮筒上的王冠及英国王室徽号“并不合适”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151009_lagarde_china_economy" target="bbc-mirror">拉加德：中国经济并非完全是“前景黯淡”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_japan_press_abe_caiyingwen" target="bbc-mirror">日媒：安倍晋三可能与蔡英文非正式接触</a>
 </h2>
 <p>日本媒体报道，日本首相安倍晋三周四（10月8日）下午在东京可能与台湾在野民进党主席蔡英文有过非正式接触，但当事人则否认。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151008_profile_svetlana_alexievich" target="bbc-mirror">新闻人物：斯维拉娜·阿列克谢耶维奇</a>
-</h2>
-<p>2015年诺贝尔文学奖揭晓，获奖者是白俄罗斯作家斯维拉娜·阿列克谢耶维奇。BBC中文网为您介绍这位作家的背景资料。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
