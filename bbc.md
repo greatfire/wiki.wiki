@@ -21,7 +21,7 @@
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_evans_nkorea" target="bbc-mirror">视频：资本主义悄悄进入朝鲜</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_un_china_membership_fee" target="bbc-mirror">联合国会费：中国反对增加分摊比例</a>
 </h2>
 <p>联合国预算委员会本月关于2016至2018年的常规预算欲提高中国的分摊比例。中国表示反对任何在联合国经常预算比额方面把中国同其他发展中国家区别对待的做法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nobel_peace_prize" target="bbc-mirror">2015诺贝尔和平奖颁给突尼斯国家对话机构</a>
 </h2>
