@@ -93,7 +93,7 @@
 </h2>
 <p>中国共青团机关报旗下刊物《冰点》杂志的前主编李大同表示，共青团的存在已是一种“政治惰性”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_hongkong_postbox" target="bbc-mirror">保育人士反对香港邮政取代英国王室徽号邮筒</a>
 </h2>
