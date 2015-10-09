@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151009/c09nobelpeace/" target="nyt-mirror">突尼斯国家对话四方组织获诺贝尔和平奖</a>
+</h2>
+<p>突尼斯国家对话四方组织获诺贝尔和平奖。突尼斯国家对话四方组织(Tunisia National Dialogue Quartet)获得2015年诺贝尔和平奖。相关文章:纽约时报中文网 国际纵览</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151009/c09up-clinton/" target="nyt-mirror">希拉里将如何监管华尔街</a>
 </h2>
 <p>出台怎样的金融监管政策，这是希拉里竞选道路上的一大考验。她似乎做好了走平衡木的准备：既反对竞争对手的彻底改革主张，也提出了一些收紧监管的方案。最能曝露民主党行动主义者和捐款人阶层之间鸿沟的东西，莫过于对华尔街的监管政策。对“大到不能倒”的银行施以痛击的热望激励着左翼人士，推动了参议员伊丽莎白·沃伦(Elizabeth Warren)的行动，以及伯尼·桑德斯(Bernie Sanders)的总统竞选。但是党内不少大手笔的捐助者来自金融业，他们可不喜欢这种诋毁。而对华尔街管制的放松发生在比尔·克林顿(Bill Clinton)执政时期。由于这些因素，希拉里·克林顿(Hillary Clinton)...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151008/c08tradepolitics/" target="nyt-mirror">TPP：美国制衡中国的经济航母</a>
 </h2>
 <p>美国牵头的12国跨太平洋伙伴关系协定的签署受到亚洲国家的欢迎。有分析认为，该贸易协定可以对中国的扩张构成制约，标志着美国在亚洲的持久影响力。                    Stephen Crowley/The New York Times                    奥巴马总统在周二表示，该贸易协定为美国商品创造了“一个公平竞争的环境”。                    北京——本周二，“跨太平洋伙伴关系协定”（Trans Pacific Partnership，简称TPP）的签订受到了欢迎，它被视为美国在亚洲地区与中国角力的一场胜利，而美国的盟友也对这个12国贸易协...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151008/cc08well-calcium/" target="nyt-mirror">补钙其实无助于增强骨质（英文）</a>
-</h2>
-<p>发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。（中文网欢迎读者试译本文。）摘要：发表在《英国医学杂志》上的两份研究发现，在膳食中补充钙对骨密度基本没有什么影响，和降低骨折风险也没有太多关联。Calcium, eaten in foods or taken as supplements, has little or no effect on bone density or the risk of fracture in people over 50, according to two large reviews of studies...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
