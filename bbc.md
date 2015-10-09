@@ -39,7 +39,7 @@
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_hk_protest_one_yr" target="bbc-mirror">视频讨论：从“占中”一周年看香港民主路</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_us_scs_china_reaction" target="bbc-mirror">中国：“绝不允许”侵犯南海领海领空</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>突尼斯国家对话四方机制因成功促成和平和民主化过渡，被授予2015年诺贝尔和平奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151009_fooc_madagascar_mermaid_fisherman" target="bbc-mirror">记者来鸿：情迷美人鱼的渔夫</a>
 </h2>
