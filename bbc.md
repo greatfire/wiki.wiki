@@ -51,7 +51,7 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致80多人死伤</a>
 </h2>
