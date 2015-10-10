@@ -21,7 +21,13 @@
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
+</h2>
+<p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
 </h2>
 <p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
-</h2>
-<p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
