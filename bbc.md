@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_sea_world_killer_whale" target="bbc-mirror">海洋世界被禁繁殖人工控制环境中的鲸鱼</a>
+</h2>
+<p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
 <p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
 </h2>
 <p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_britain_focus_childless_women" target="bbc-mirror">漫话英伦：聪明的女人少生孩儿</a>
-</h2>
-<p>高薪、高职、高学历，聪明女人；少生、晚生、不生孩子，女人聪明。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
