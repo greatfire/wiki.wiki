@@ -77,7 +77,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国的堵车学</a>
 </h2>
@@ -111,7 +111,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刘云山会见金正恩 朝鲜庆祝劳动党70周年</a>
 </h2>
@@ -239,7 +239,7 @@ rechts
 奥巴马总统在俄勒冈州社区学院枪击事件发生后曾指出，美国是发达国家中唯一一个"每隔数月便发生一次枪击血案的国家"，要求制定严格的枪械法。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁状告违宪     慕尼黑与柏林分歧加剧</a>
 </h2>
@@ -877,7 +877,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlHS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总部及私人住宅被搜查</a>
 </h2>

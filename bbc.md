@@ -21,7 +21,7 @@
 </h2>
 <p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>在美国得克萨斯州和亚利桑那州的两所大学分别发生枪击，两人被打死。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_korea_liu_yunshan" target="bbc-mirror">刘云山访问朝鲜会见金正恩“力求沟通”</a>
 </h2>
