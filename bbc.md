@@ -57,7 +57,7 @@
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_hk_protest_one_yr" target="bbc-mirror">视频讨论：从“占中”一周年看香港民主路</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>英国《金融时报》时报的报道说，中国昨日启用人民币跨境支付系统，这是中国推动人民币国际化努力的一大步。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_china_us_human_right" target="bbc-mirror">中国：美国对中国人权状况有偏见</a>
 </h2>
 <p>美国国会及行政部门中国委员会说，中国人权状况和法制“令人不安的恶化，对美国的国家利益以及中美关系构成直接的挑战”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
 </h2>
