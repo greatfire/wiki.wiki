@@ -21,7 +21,7 @@
 </h2>
 <p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
 </h2>
