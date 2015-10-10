@@ -51,7 +51,7 @@
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
