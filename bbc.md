@@ -33,7 +33,7 @@
 </h2>
 <p>在美国得克萨斯州和亚利桑那州的两所大学分别发生枪击，两人被打死。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_korea_liu_yunshan" target="bbc-mirror">刘云山访问朝鲜会见金正恩“力求沟通”</a>
 </h2>
