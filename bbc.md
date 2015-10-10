@@ -27,7 +27,7 @@
 </h2>
 <p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
