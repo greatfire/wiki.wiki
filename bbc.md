@@ -33,7 +33,7 @@
 </h2>
 <p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜劳动党成立70周年将举行盛大阅兵</a>
 </h2>
@@ -42,6 +42,12 @@
 	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年阅兵</a>
+</h2>
+<p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年盛大阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
 </h2>
 <p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_evans_nkorea" target="bbc-mirror">视频：资本主义悄悄进入朝鲜</a>
-</h2>
-<p>在朝鲜劳动党庆祝建党70年之际BBC记者埃文斯获准进入平壤，他看到当地反映资本主义已到临的转变。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
