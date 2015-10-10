@@ -21,7 +21,7 @@
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都连续爆炸致多人死伤</a>
 </h2>
