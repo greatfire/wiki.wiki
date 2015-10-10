@@ -27,7 +27,7 @@
 </h2>
 <p>以色列安全部队在与加沙地带边界附近的冲突中开枪打死两名巴勒斯坦青少年，另外有四名以色列人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国安徽芜湖某私人小餐馆发生液化气罐爆炸，已导致17人死亡；爆炸原因在调查中。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
 </h2>
