@@ -57,7 +57,7 @@
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_hk_protest_one_yr" target="bbc-mirror">视频讨论：从“占中”一周年看香港民主路</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>在朝鲜劳动党庆祝建党70年之际BBC记者埃文斯获准进入平壤，他看到当地反映资本主义已到临的转变。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_nkorea_capitalism" target="bbc-mirror">BBC看朝鲜：资本主义悄然发生</a>
 </h2>
