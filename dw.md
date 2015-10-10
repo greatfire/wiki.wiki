@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gm9N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国数万人示威向欧美加自贸协定说“不”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）抗议当天，天公作美。在阳光普照的柏林，数万名德国民众聚集在一起，举行抗议活动反对酝酿中的欧美加自由贸易协定。</p>
+<p>
+以"阻止TTIP和CETA"为主题的抗议活动从柏林火车站主站出发。据当地警方统计，共有4万5千人聚集在此。而抗议活动的主办方则声称有远远超过10万人加入了示威队伍。此次抗议活动的发起方包括多家工会、环境和消费者保护组织以及反全球化人士。</p>
+<p>
+<b>"挽救民主"</b></p>
+<p>
+德国绿党和左翼党也表示对抗议欧盟自贸协议TTIP和欧加自贸协议CETA的示威活动表示支持。来自全德国的示威抗议者乘坐五辆特别列车以及超过600辆大客车来到德国首都。德国自然之友协会联邦主席穆勒（Michael Müller）在开场演说中表示："我们聚集在这里，因为我们不想让市场主导未来，而是要挽救民主。"台下民众齐声高喊"阻止TTIP！"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774677/18774595" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18774595_401,00.jpg" alt="Demonstration gegen das transatlantische Handelsabkommen TTIP und Ceta" title="抗议现场的一台主题花车"></a>
+<p>抗议现场的一台主题花车</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%8F%E5%B8%83%E4%BB%80%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9F%8F%E6%9E%97%E6%89%93%E5%93%8D%E5%A4%96%E4%BA%A4%E7%AC%AC%E4%B8%80%E7%82%AE/a-18506025" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“小布什二号”在柏林打响外交“第一炮”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将宣布竞选下一届美国总统的杰布·布什（Jeb Bush）在柏林完成了他的第一次外交政策演说。在拉拢德国和欧盟的同时，他向俄罗斯发出了强硬的表态。 (09.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E6%AC%A7%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E5%A4%A7%E4%BC%81%E4%B8%9A%E6%98%AF%E6%9C%80%E5%A4%A7%E8%B5%A2%E5%AE%B6/a-17656722" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美欧自贸协定:大企业是最大赢家？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国和欧盟正在谈判的双边自由贸易协定继续备受争议。国民经济学家Christoph Scherrer主要批评了其中规定的企业诉讼权。他认为这种诉讼权有悖法治国家的理念。 (23.05.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E5%86%B3%E5%BF%83%E6%8E%A8%E8%BF%9B%E8%87%AA%E8%B4%B8%E8%B0%88%E5%88%A4/a-17439300" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美决心推进自贸谈判</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 欧盟和美国关于TTIP（跨大西洋贸易与投资伙伴协定）的第四轮谈判将于下月举行。双方代表本周一和周二在华盛顿举行第四轮谈判的预备性会谈，强调了推进这一全球最大规模自贸区谈判的决心。
+(18.02.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B8%8E%E6%AC%A7%E7%9B%9F%E7%9A%84%E8%87%AA%E8%B4%B8%E5%8C%BA%E8%B0%88%E5%88%A4/a-17136802" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国取消与欧盟的自贸区谈判</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (05.10.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E5%BC%80%E5%A7%8B%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E8%B0%88%E5%88%A4/a-16936118" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美开始自由贸易协定谈判</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>如果双方签署自由贸易协定，欧盟和美国这两个巨大的经济区将最终建成全球最大的无关税、无限额、无障碍的共同经济贸易区。但是最近曝出的"棱镜门事件"给双方的谈判笼罩了一层阴影。 (08.07.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>抗议活动的路线沿着市中心直达柏林动物公园的胜利女神之柱，并将在这里举行当天最终的示威活动。届时德国工会联合会（DGB）主席、德国社民党人士以及德国文化委员会的代表都将发表讲话。自贸协定的批评人士担心协定的签署会导致社会、环境和消费者保护水平降低，而且也会削弱各大民主机构的影响力。</p>
+<p>
+<b>"只知阻挠者，必败"</b></p>
+<p>
+与此相对照的是，德国联邦经济部长加布里尔（Sigmar Gabriel）通过多家报纸发表了一封公开信，呼吁民众支持TTIP协议。其中指出，签署相关协议的意义在于自己参与制定全球化的规则。</p>
+<p>
+加布里尔解释称："如果我们失败，就得被别人牵着鼻子走"。虽然他赞赏各大协会和活跃人士要求谈判过程更加透明而组织抗议活动。但他表示欧洲现在必须"自信且勇敢的推广它自己有关贸易自由，为民负责的理念"。</p>
+<p>
+此外，德国经济界之前也大力推广欧美加谈判中的自由贸易协定。德国工业联合会(BDI)主席格里洛(Ulrich Grillo)表示："我们作为欧洲人必须愿意参与制定全球化的规则……只知道加以阻挠的人，必定会失败。"他强调，一个公平、全面的自贸协定能够促进欧洲的繁荣与发展。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gm5c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币国际化指日可待</a>
 </h2>
 <p>
@@ -769,148 +852,6 @@ rechts
 奥汉龙认为，俄罗斯首先想保护阿萨德及其在叙利亚塔尔图斯港的海军基地。他不排除俄罗斯军队开展地面进攻的可能性。但是对于西方媒体有关俄罗斯准备开展地面进攻的报道，莫斯科一再予以否认。</p>
 <p>
 莫斯科在叙利亚开展军事行动的真正目的是什么呢？布朗克认为，现在的俄罗斯就和昔日的苏联一样，想巩固它在中东的军事和政治地位。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GlSp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国年轻人就业难上难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2014年，全球范围内年龄15至24岁的失业青年人数为7330万，少于2009年失业高峰期的7660万人。</p>
-<p>
-不过，中国的青年人失业率却从2010年的9.3%上升到去年的10.6%。国际劳工组织表示，根据估计，这个比例今年会涨到10.8 ％，明年将升至11.1％。</p>
-<p>
-实际上，过去七年中中国的青年人数量已经缩水约1/4，降为1.81亿人，但在同一时期，青年无业者的人数仅下降了100万人左右。</p>
-<p>
-国际劳工组织就业部门负责人阿瓦德（Azita Berar-Awad）表示，经济增长缓慢也意味着移居到城市的年轻中国人
-<a href="http://dw.com/zh/%E7%BB%8F%E6%B5%8E%E6%94%BE%E7%BC%93%E4%B8%8D%E5%8F%AF%E6%80%95-%E5%B0%B1%E4%B8%9A%E9%97%AE%E9%A2%98%E6%9B%B4%E9%97%B9%E5%BF%83/a-18385311">就业机会减少</a>
-。另外，应届毕业生人数过剩也是导致众多年轻人失业的一大原因。她说："过去这些年，
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2%E5%88%B6%E5%BA%A6%E7%9A%84%E5%91%BD%E8%BF%90%E8%B5%8C%E5%B1%80/a-18561872">大学应届毕业生</a>
-人数激增，他们之中，并不是每一个人都能找到一份合适的工作。"</p>
-<p>
-在一些国家，一部分年轻人离开劳工市场，更多的人选择走进大学深造，这有助于减少年轻人失业率。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="16992048">
-<div class="mediaItem" data-media-id="16992048">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2013/bchi130801_003_job_01v_sd"><input type="hidden" name="file_duration" value="171"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="中国大学生就业难"><input type="hidden" name="media_id" value="16992048"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2013/bchi130801_003_job_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:51
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>中国大学生就业难</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/16992048">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F19IPI" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE+http%3A%2F%2Fdw.com%2Fp%2F19IPI&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%20-%20%E4%BB%8A%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%B8%83%E7%99%BE%E4%B8%87%E6%AF%95%E4%B8%9A%E7%94%9F%E8%B5%B0%E5%87%BA%E9%AB%98%E6%A0%A1%EF%BC%8C%E8%A7%84%E6%A8%A1%E7%A9%BA%E5%89%8D%E3%80%82%E4%BB%96%E4%BB%AC%E9%83%BD%E5%B8%8C%E6%9C%9B%E6%9C%80%E5%A5%BD%E8%83%BD%E5%9C%A8%E4%B8%80%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%9B%BD%E4%BC%81%E6%88%96%E8%80%85%E5%9B%BD%E5%AE%B6%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%EF%BC%8C%E8%80%8C%E4%BB%8A%E5%B9%B4%E7%94%B1%E4%BA%8E%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E6%94%BE%E7%BC%93%EF%BC%8C%E8%A6%81%E6%89%BE%E5%88%B0%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%B0%86%E4%BC%9A%E6%AF%94%E4%BB%A5%E5%BE%80%E6%9B%B4%E5%8A%A0%E5%9B%B0%E9%9A%BE%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F19IPI" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&name=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE&description=%E4%BB%8A%E5%B9%B4%E4%B8%AD%E5%9B%BD%E6%9C%89%E4%B8%83%E7%99%BE%E4%B8%87%E6%AF%95%E4%B8%9A%E7%94%9F%E8%B5%B0%E5%87%BA%E9%AB%98%E6%A0%A1%EF%BC%8C%E8%A7%84%E6%A8%A1%E7%A9%BA%E5%89%8D%E3%80%82%E4%BB%96%E4%BB%AC%E9%83%BD%E5%B8%8C%E6%9C%9B%E6%9C%80%E5%A5%BD%E8%83%BD%E5%9C%A8%E4%B8%80%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%9B%BD%E4%BC%81%E6%88%96%E8%80%85%E5%9B%BD%E5%AE%B6%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%EF%BC%8C%E8%80%8C%E4%BB%8A%E5%B9%B4%E7%94%B1%E4%BA%8E%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E6%94%BE%E7%BC%93%EF%BC%8C%E8%A6%81%E6%89%BE%E5%88%B0%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%B0%86%E4%BC%9A%E6%AF%94%E4%BB%A5%E5%BE%80%E6%9B%B4%E5%8A%A0%E5%9B%B0%E9%9A%BE%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048%7D&title=%7B%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&title=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE%2Fav-16992048&tags=&blurb=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%B0%B1%E4%B8%9A%E9%9A%BE', '16992048', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/19IPI</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>中国大学生就业难</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>德国电视一台曾经指出，许多中国父母最大的期望便是子女能获得大学文凭。但企业表示，中国不需要如此多的大学毕业生，而许多大学所提供的教育品质不佳，毕业生难以进入职场竞争。</p>
-<p>
-国际劳工组织指出，全球来看， 过去三年，青年人失业率约为13%。预计显示，今年的数值会出现2003年以来的首次上升，达到13.1%，2018年，失业率将升至13.2%。</p>
-<p>
-国际劳工组织也在报告中指出，在许多发展中国家，许多有工作的年轻人的生活水平在联合国贫困线以下。全球有1.69亿有工作的年轻人每天的生活费少于2美元。</p>
 
 </p>
 <p>
