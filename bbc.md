@@ -63,7 +63,7 @@
 </h2>
 <p>中共中央政治局常委、中央书记处书记刘云山今天抵达朝鲜访问并会见了朝鲜最高领导人，朝鲜劳动党第一书记金正恩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_taiwan_china_ship" target="bbc-mirror">台民代指中国海警越界登船导致船长死亡</a>
 </h2>
