@@ -21,7 +21,7 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜劳动党成立70周年将举行盛大阅兵</a>
 </h2>
