@@ -54,7 +54,7 @@
 奥巴马总统在俄勒冈州社区学院枪击事件发生后曾指出，美国是发达国家中唯一一个"每隔数月便发生一次枪击血案的国家"，要求制定严格的枪械法。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁状告违宪     慕尼黑与柏林分歧加剧</a>
 </h2>
@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlxQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国应美国要求逮捕黑客</a>
 </h2>
@@ -172,7 +172,7 @@
 在中国国家主席习近平今年访美期间，美国总统奥巴马表示，如果中国不兑现打击网络间谍行为的承诺，美国将动用制裁、司法和其它手段予以回应。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlsY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巨人靠边站”</a>
 </h2>
