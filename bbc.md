@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
+</h2>
+<p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
 </h2>
 <p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
 </h2>
@@ -39,11 +45,17 @@
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致80多人死伤</a>
+</h2>
+<p>土耳其首都安卡拉发生两宗爆炸，至少86人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_sea_world_killer_whale" target="bbc-mirror">海洋世界被禁繁殖人工控制环境中的鲸鱼</a>
 </h2>
 <p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
-</h2>
-<p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_campus_shootings" target="bbc-mirror">美国发生两起校园枪击案两人被打死</a>
-</h2>
-<p>在美国得克萨斯州和亚利桑那州的两所大学分别发生枪击，两人被打死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
