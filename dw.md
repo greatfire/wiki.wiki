@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">双十国庆大典，马英九忧虑两岸未来</a>
 </h2>
@@ -72,7 +72,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkTS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国--"经济巨人、文化侏儒"</a>
 </h2>
