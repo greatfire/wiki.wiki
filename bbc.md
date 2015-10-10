@@ -21,7 +21,7 @@
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
 </h2>
@@ -81,19 +81,19 @@
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年盛大阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_unesco_nanking" target="bbc-mirror">“南京大屠杀”通过名列世界记忆名录</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
