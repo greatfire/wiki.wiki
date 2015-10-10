@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
+</h2>
+<p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
 </h2>
 <p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_china_us_human_right" target="bbc-mirror">中国：美国对中国人权状况有偏见</a>
 </h2>
 <p>美国国会及行政部门中国委员会说，中国人权状况和法制“令人不安的恶化，对美国的国家利益以及中美关系构成直接的挑战”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151009_coc_china_paoguan_yaoguan" target="bbc-mirror">大家谈中国：如何禁止“跑官要官”的歪风</a>
-</h2>
-<p>中国官场上的潜规则 -- “不跑不送，听天由命；光跑不送，原地不动；又跑又送，提拔重用” --  已经成为公众对官员上升途径的普遍认识。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
