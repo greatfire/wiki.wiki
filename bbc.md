@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>中国安徽芜湖某私人小餐馆发生液化气罐爆炸，已导致17人死亡；爆炸原因在调查中。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
