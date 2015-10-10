@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
+</h2>
+<p>以色列安全部队在与加沙地带边界附近的冲突中开枪打死两名巴勒斯坦青少年，另外有四名以色列人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
 </h2>
 <p>俄罗斯国防部说，它正在增加对在叙利亚的伊斯兰国的空袭行动。美国官员表示两国官员就如何避免在空袭时发生冲突举行视频会议。</p>
@@ -33,19 +39,19 @@
 </h2>
 <p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
 </h2>
 <p>因为受到腐败指控而被国际足联停职的欧足联主席普拉蒂尼提出不服上诉。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
 </h2>
 <p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
 </h2>
 <p>多个团体周五晚上于香港大学发起集会，抗议校委会否决任命前法律学院院长陈文敏出任副校长（学术及人事资源）一职，最终数千人参加了集会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_usa_syria_talks" target="bbc-mirror">美俄“继续进行叙利亚领空安全谈判”</a>
-</h2>
-<p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
