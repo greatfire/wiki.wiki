@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3896331460345675" target="freeweibo-mirror">//@王双增的博客://@夏天1984666: 如果不喊万岁…</a>
+</h2>
+<p>//@王双增的博客://@夏天1984666: 如果不喊万岁、不树毛像、不给林彪拉上去、普普通通的毛泽东一个人能将全国搞乱吗？ //@孟庆德:</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3896313466617299" target="freeweibo-mirror">SPAM 金正恩热情拥抱刘云山</a>
 </h2>
 <p>SPAM 金正恩热情拥抱刘云山<br><img src="http://ww2.sinaimg.cn/large/656952ecjw1ewvqj5khyng20aq07g4qr.gif"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3895949052695882" target="freeweibo-mirror">SPAM //@金陵薛冰:江山易改,本性难移.[偷笑] //…</a>
 </h2>
 <p>SPAM //@金陵薛冰:江山易改,本性难移.[偷笑] //@Bookman吳興文:歷史的教訓<br><br>RE: 读邱会作回忆录，有一段回忆令人感到好笑又笑不出来，与诸位盆友分享。<br><img src="http://ww3.sinaimg.cn/large/6fcafa2fgw1ewthzn1seuj206007kaa1.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3895942828374319" target="freeweibo-mirror">踢屁屁！</a>
-</h2>
-<p>踢屁屁！<br><br>RE: 【TPP,不是美国排斥，是中国不敢】银行、开发商、富豪、官员都要完蛋，房贷利率2%企业贷款率4%，哪家中国银行能存活？制造业大幅降低成本，中国人买到低70%的房子和汽车能不高兴？开发商和官员咋活？以美国为标准，中国90%以上的党政官员都要下岗。中国碰到一道了巨大难题。http://t.cn/RyQ3MZ2。<br><img src="http://ww4.sinaimg.cn/large/41693645gw1ewui94psy3j20x70oan2a.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
