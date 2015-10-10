@@ -172,7 +172,7 @@
 在中国国家主席习近平今年访美期间，美国总统奥巴马表示，如果中国不兑现打击网络间谍行为的承诺，美国将动用制裁、司法和其它手段予以回应。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlsY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“巨人靠边站”</a>
 </h2>
