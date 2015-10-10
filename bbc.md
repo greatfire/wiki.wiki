@@ -41,11 +41,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致多人死伤</a>
+</h2>
+<p>土耳其首都安卡拉发生两宗爆炸，至少30人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
 <p>据报道，来自五大洲的400余位中外学者参加首届“世界马克思主义”大会，其中120余位专家学者将在大会上发言。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_us_hongkong_report" target="bbc-mirror">美国国会：北京与香港对自治理解有巨大差异</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_taiwan_china_ship" target="bbc-mirror">台民代指中国海警越界登船导致船长死亡</a>
 </h2>
 <p>金门县议员陈沧江说，厦门的海警强行登上一艘由泉州返回的金门货轮，“暴力压制”船员，导致船长落海死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
-</h2>
-<p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
