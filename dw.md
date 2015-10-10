@@ -54,7 +54,7 @@
 奥巴马总统在俄勒冈州社区学院枪击事件发生后曾指出，美国是发达国家中唯一一个"每隔数月便发生一次枪击血案的国家"，要求制定严格的枪械法。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gly6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威胁状告违宪     慕尼黑与柏林分歧加剧</a>
 </h2>
@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlxQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国应美国要求逮捕黑客</a>
 </h2>
@@ -331,7 +331,7 @@ rechts
 迄今中国执行死刑的方法主要是枪决，现在开始越来越多的使用注射死刑。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GlZt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">胡佳：中国人权“没有波峰，只有波谷”</a>
 </h2>
