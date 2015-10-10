@@ -39,19 +39,19 @@
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年盛大阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_unesco_nanking" target="bbc-mirror">“南京大屠杀”通过名列世界记忆名录</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
