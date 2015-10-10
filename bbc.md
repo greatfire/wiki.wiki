@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
+</h2>
+<p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>土耳其首都安卡拉周六发生两宗爆炸，造成死伤，原因暂时未明。根据当地媒体报道，爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜劳动党成立70周年将举行盛大阅兵</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
 </h2>
 <p>台湾民进党主席蔡英文从日本返回台湾，她表示，此行虽然成果丰富，并由台湾“全民共享外交成果”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_hk_protest_one_yr" target="bbc-mirror">视频讨论：从“占中”一周年看香港民主路</a>
-</h2>
-<p>BBC中文网记者叶靖斯主持讨论会探讨香港未来民主发展。嘉宾包括中国全国港澳研究会理事王磊教授、曾参与占中的学生以及其他学者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
