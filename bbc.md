@@ -69,7 +69,7 @@
 </h2>
 <p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_sea_world_killer_whale" target="bbc-mirror">海洋世界被禁繁殖人工控制环境中的鲸鱼</a>
 </h2>

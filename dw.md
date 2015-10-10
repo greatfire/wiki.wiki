@@ -194,7 +194,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glyl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国的堵车学</a>
 </h2>
@@ -228,7 +228,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刘云山会见金正恩 朝鲜庆祝劳动党70周年</a>
 </h2>
