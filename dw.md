@@ -38,7 +38,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm2D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刘强东的“网络丝绸之路”铺到了德国</a>
 </h2>
@@ -72,7 +72,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数德国人认为难民数量已不可承受</a>
 </h2>

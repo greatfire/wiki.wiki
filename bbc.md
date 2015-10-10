@@ -21,7 +21,7 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在美国得克萨斯州和亚利桑那州的两所大学分别发生枪击，两人被打死。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_korea_liu_yunshan" target="bbc-mirror">刘云山访问朝鲜会见金正恩“力求沟通”</a>
 </h2>
