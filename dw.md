@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gm2D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刘强东的“网络丝绸之路”铺到了德国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）10月9日京东"德国馆"的启动仪式在德国北威州的科隆市举行。莱茵河畔迎来了数百家德国企业和华人代表。尽管没有迎来刚刚大婚的京东集团首席执行官刘强东的到来，尽管由于他的缺席让会场少了些"星味儿"，但德国却是刘强东"网络丝绸之路"不可或缺的一站。</p>
+<p>
+原因很简单，京东全球购总监邱煌在接受德国之声采访时表示，"德国的制造业、德国的母婴类、小家电和药妆产品都受到中国消费者的欢迎"， 尤其是德国的纸尿裤、乳制品等。</p>
+<p>
+在数百名德企代表中，德国最大的乳制品制造商之一DMK旗下的欧德堡（Oldenburger）当天还与京东举行了签约仪式。</p>
+<p>
+实际上，京东组建"德国馆"的目的很明确，"为德国企业填补空白。"</p>
+<p>
+"德国馆"启动仪式主办方、京东德国事务代理陈威表示，"目前跨境电商对德国企业，尤其是德国政府而言可以说是一个空白。今天（德国馆启动）之前，他们（德企）大部分对到中国的网上开店并没有任何概念。所以我们抓住了这个空白，做德国人的伙伴，为他们提供通往'丝绸之路'的可能。"</p>
+<p>
+"引进来、走出去"是刘强东"网上丝绸之路"的战略。未来京东要得不仅仅是引进外国产品，还希望将"中国制造"的产品带到国外。</p>
+<p>
+年初，京东分别开设了"法国馆"、"韩国馆"和"日本馆"，之后还要开设"英国馆"和"意大利馆"。</p>
+<p>
+作为中国电商巨头，2014年京东的净收入为185亿美元，位居全球第三。前两名分别是苹果和亚马逊商城。</p>
+<p>
+<b>中国跨境电商的痛点和拐点</b></p>
+<p>
+然而对于在跨境电商刚刚起步的中国电商而言，2015年可以说是一个拐点。邱煌说，"今年年初，中国跨境电商才大规模运作起来，在政策规范统一上，各地还有差异。"</p>
+<p>
+他举例说，例如德国商品在进入京东在杭州、郑州或广州的保税区后，在产品入库程序上会遇到地方上不统一的政策。比如在广州可能就会多一道产品质检的程序。</p>
+<p>
+由于中国目前和越来越多的国家签订了自由贸易协定，因此邱煌认为，从国家层面或者政策上京东的解读是国家还是鼓励跨境电商或进口商品。</p>
+<p>
+在被问及是否"跨境电商"会对中国本地产品造成冲击时，他总结说，"一方面，外国好的产品进来可能会冲击国产市场，但另一方面如果你单从产业本身来讲这确实是一件好事，比如说，国内受欢迎的进口乳制品市场，它的到来可能代表了更高的质量品质。其实对中国市场来讲还是起到了促进作用。"</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gm1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数德国人认为难民数量已不可承受</a>
 </h2>
 <p>
@@ -200,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国再度发生校园枪击事件</a>
 </h2>
@@ -874,65 +908,6 @@ $('.share_whatsapp').show();
 欧盟将从各国召集并组建一支有700名官员参加的机构，分配到难民抵达的欧盟"前沿"国家如意大利和希腊等，以减轻办理难民登记的压力。德国答应将向这个组织派遣50名专家。</p>
 <p>
 不过在哪些国家属于"安全国家"的问题上，欧盟内政部长们没有达成一致，事实上，这是加速难民遣返的关键问题。欧盟委员会建议，安全国家清单上要添加6个巴尔干西部国家：阿尔巴尼亚、波黑、科索沃、黑山、马其顿和塞尔维亚。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GlHS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众总部及私人住宅被搜查</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据参与该行动的调查人员说，共有3名检察官以及50名警员介入周四的搜查。除大众汽车总部外，还在哪里进行了搜查行动，检察官对此保持了缄默。警方在搜索尾气排放作弊人员的详细行动线索。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E7%BE%8E%E5%9B%BD%E6%80%BB%E8%A3%81%E6%88%96%E5%8E%BB%E5%B9%B4%E5%B7%B2%E5%AF%B9%E6%8E%92%E6%94%BE%E9%97%AE%E9%A2%98%E7%9F%A5%E6%83%85/a-18768261" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众美国总裁或去年已对排放问题知情</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国会就大众"柴油门"举行听证会前夕，大众美国总裁霍恩表示，他第一次听到柴油引擎出现问题是在去年年初。然而这种表态与该集团一名发言人的说法并不一致。 (08.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E6%98%8E%E5%B9%B4%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%8F%AC%E5%9B%9E%E5%8F%97%E6%8E%92%E6%94%BE%E9%97%A8%E5%BD%B1%E5%93%8D%E6%B1%BD%E8%BD%A6/a-18765264" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众明年大规模召回受"排放门"影响汽车</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>新任大众汽车总裁向一家德国纸媒透露，该公司将从明年一月开始大规模召回受尾气排放测试丑闻影响的汽车。此外，因"排放门"大众一高管将参加在华盛顿举行的听证会。 (07.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%99%BD%E9%99%B7%E6%9F%B4%E6%B2%B9%E9%97%A8%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BC%97%E6%9A%82%E4%B8%8D%E8%A3%81%E5%91%98/a-18764655" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">虽陷“柴油门”　德国大众暂不裁员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正深受尾气数据造假丑闻困扰的德国大众集团周二召开员工大会。公司高层宣布将加大节约力度，但暂时不会裁员。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-大众公司一名发言人宣布，向调查人员交付了"内容详实的文件总集"，并将"尽全力配合检察院对事件以及负责人员的调查。这有利于迅速全面地澄清真相，并高度符合大众公司的利益。"</p>
-<p>
-检察院发文指，在大众总部以及其它地方同时进行的搜查只有一个目的，那就是不能让有关的重要文件以及文件载体失落。</p>
-<p>
-<b>大众美国总裁在国会接受问讯</b></p>
-<p>
-大众公司美国总裁霍恩（Michael Horn）在周四的国会听证会上宣誓后表示，他在"柴油们"事件曝光的几天前才得知该公司的柴油车安装了作弊软件。他还说，2014年春季人们发现大众车在路面行驶和实验室测试时尾气排放值不一致，专家向他许诺将澄清此事。</p>
-<p>
-霍恩还在美国国会宣布该公司将在美国采取技术补救措施，以让汽车达到当地排放标准，其中包括对大约43万辆作弊柴油车做较大改动，安装新油箱，或者安装净化装置。另外的新型柴油车只需对软件"升级"即可，即删除作弊的部分。</p>
-<p>
-他还说，大众此外还出台了一个在资金方面帮助美国汽车销售商的计划。目前，因为"柴油门"丑闻许多大众车不再被人问津。</p>
-<p>
-大众公司方面自己声称，目前不清楚是否在欧洲范围内也启动了作弊软件。此前德国《南德意志报》、《北德电台》和《西德意志电台》的联合调查记者小组报道，大众不仅在美国、同时也在欧洲系统性使用了作弊软件。</p>
-<p>
-3周前，欧洲规模最大的汽车生产商大众公司公开承认，在其柴油发动机汽车内为测量尾气时作弊安装了电脑软件。</p>
 
 </p>
 <p>

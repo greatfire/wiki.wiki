@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
+</h2>
+<p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
+</h2>
+<p>据报道，来自五大洲的400余位中外学者参加首届“世界马克思主义”大会，其中120余位专家学者将在大会上发言。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
 </h2>
 <p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">直播预告：外媒用“有色眼镜”看中国？</a>
 </h2>
 <p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151009_press_review" target="bbc-mirror">英媒：人民币挑战美元中国迈出一大步</a>
-</h2>
-<p>英国《金融时报》时报的报道说，中国昨日启用人民币跨境支付系统，这是中国推动人民币国际化努力的一大步。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_china_us_human_right" target="bbc-mirror">中国：美国对中国人权状况有偏见</a>
-</h2>
-<p>美国国会及行政部门中国委员会说，中国人权状况和法制“令人不安的恶化，对美国的国家利益以及中美关系构成直接的挑战”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
