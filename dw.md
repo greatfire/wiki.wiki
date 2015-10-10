@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmEZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议南京大屠杀档案入选世界记忆名录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，日本周六对联合国教科文组织将南京大屠杀有关档案列入"世界记忆名录"的决定表示"极度遗憾"，并呼吁对相关评审程序进行改革。</p>
+<p>
+周五，联合国教科文组织公布了最新入选"世界记忆名录"的47个项目名单，其中包括北京提交的关于1937年日军在南京实施大屠杀行为的档案资料。对于关系本就时常陷入紧张的中日两国来说，南京大屠杀是一个敏感话题，北京一直指责东京拒绝承认这一历史罪行。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%90%91%E5%89%8D%E7%9C%8B/a-18691048" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本呼吁中国“向前看”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周四，中国举行纪念抗战胜利70周年阅兵。日本方面则发出呼吁，要求中国不要总是关注“不幸的历史”，而是要“向前看”。 (03.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%97%B6%E9%97%B4%E6%B5%81%E9%80%9D%E7%BD%AA%E8%B4%A3%E6%B0%B8%E5%AD%98/a-18650124" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：时间流逝，罪责永存！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在纪念二战结束70周年的声明中，日本首相安倍晋三尽管作出了一些反省表示，但依然没有真正的和解姿态。德国之声记者Alexander Freund认为，其实大家本来也不指望持保守民族主义立场的安倍晋三能够作出真正的道歉姿态。 (14.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%AE%B0%E5%8F%96%E6%88%98%E4%BA%89%E6%95%99%E8%AE%AD-%E4%BF%83%E8%BF%9B%E5%92%8C%E8%A7%A3/a-18650728" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：记取战争教训 促进和解</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国商人约翰•拉贝在南京大屠杀期间，拯救了20多万平民。其孙托马斯•拉贝近期应邀访问台湾，获马英九总统颁赠褒扬令，并接受德国之声专访。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>日本政府已经呼吁联合国教科文组织将南京大屠杀档案从上述名录中剔除，并指责该机构被"政治化"。</p>
+<p>
+东京外务省周六发表一份声明："一个原本应该保持中立公正的国际组织，不顾日本政府的一再反对，将相关档案列入世界记忆名录，这是令人极度遗憾的。"该声明还指出，作为联合国教科文组织一个"富有责任感的成员国"，日本将寻求对这一重要项目进行改革，防止其被"政治利用"。</p>
+<p>
+据"新浪网"援引日本媒体报道，2014年日本在联合国教科文组织各成员国中承担的经费比例占第二位(37亿日元)。日本政府内部人士透露，"政府正在考虑重新审定对联合国教科文组织经费支援"。</p>
+<p>
+联合国教科文组织的相关决定是在为期两年的审议程序之后作出的。上周日到本周二，该组织的专家们在阿联酋对来自40个国家的所有提名申请进行了审核，最后表决通过了新入选项目名单。</p>
+<p>
+据中国官方媒体新华社报道，北京对日方的这一抗议予以驳回。中国外交部发言人华春莹表示："南京大屠杀是第二次世界大战期间日本军国主义犯下的严重罪行，是国际社会公认的历史事实。"她还强调："事实不容否认，历史不容篡改。"</p>
+<p>
+新华社此前还报道称，联合国教科文组织的相关决定是对南京大屠杀历史的一种"国际认可"。</p>
+<p>
+中国方面表示，发生于1937年的持续六个星期的南京大屠杀造成30万人死亡。国际上一些知名学者所估计的死亡人数略低，但是很少有主流学者对大屠杀的发生持怀疑态度。</p>
+<p>
+不过，在日本有一些保守派和民族主义者否认大屠杀的存在，称这只是中方的"政治宣传"。而东京政府对此的官方立场则是承认的确发生过"对大批非参战人员的杀戮和抢掠"，但是也指出实际受害者人数"难以确定"。</p>
+<p>
+联合国教科文组织的"世界记忆名录"（Memory of the World）建立于1992年，旨在保留人类历史档案遗产，目前该名录收录了348份来自世界各国的档案资料。 </p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gm9N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林爆发大规模示威 向欧美加自贸协定说“不”</a>
 </h2>
 <p>
@@ -912,47 +982,6 @@ rechts
 除此之外，长期以来中国对死刑犯进行器官移植也受到人权组织的抨击。现在，北京政府已经宣布禁止移植死刑犯器官。</p>
 <p>
 迄今中国执行死刑的方法主要是枪决，现在开始越来越多的使用注射死刑。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GlZt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">胡佳：中国人权“没有波峰，只有波谷”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周五，本年度诺贝尔和平奖得主在挪威公布；而此前一天，则是中国异见人士刘晓波获得诺贝尔奖五周年纪念日。在他获奖时，已经在狱中服刑将近一年。北京政府指控他“煽动颠覆国家政权”，而外界普遍认为刘晓波是因为批评政府而因言获罪。</p>
-<p>
-<strong>胡佳：刘晓波健康无大碍</strong></p>
-<p>
-胡佳在接受德国之声采访时表示，目前刘晓波的健康基本正常，他妻子刘霞对他的探望也基本能够得到保障。而且，因为他毕竟是一位诺贝尔奖获得者，所以狱警也不希望他在羁押期间出现任何闪失。刘晓波会得到定时体检，健康没有大碍。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18772477/15680555" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15680555_404,00.jpg" alt="Liu Xiaobo" title="刘晓波入狱已近六年（资料图片）"></a>
-<p>刘晓波入狱已近六年（资料图片）</p>
-</div>
-<p>关于记者提出的“刘晓波有无可能提前以减刑、假释，或者保外就医的方式出狱”的问题，胡佳说，中国的法律规定，只有犯人认罪，才可以得到“减刑”或者“假释”，所以刘晓波没有可能以这两种方式提前出狱。至于“保外就医”，胡佳认为，这是一种常见的“政治性交易或要挟”，中共当局对刘霞的弟弟刘辉就采取了这种方式，以警示刘霞不要和别的人权人士，或者外交官、记者接触。</p>
-<p>
-刘晓波在狱中已经有将近六年时间，其间国际社会多次呼吁中国政府提前释放刘晓波。在今年的诺贝尔和平奖颁奖之际，再次有人提出类似呼吁。胡佳对此的看法是：国际上释放刘晓波的呼吁，带给中国政府的压力还不够，尽管曾经有多达134名诺奖获得者签署联名信这种方式。</p>
-<p>
-胡佳非常清楚地表示，自己不愿意看到刘晓波必须服完全部11年刑期。但是如果要达到使刘晓波提前释放的目标，还需要国内的压力。因为随着时间的推移，大家已经对“刘晓波在狱中”这个状态习以为常。而且这个压力必须是同时的，好像“共振”一样，并且要坚持，才能使中共释放刘晓波。因为中共在乎的是国内的压力，而非国际的压力。</p>
-<p>
-<b>习近平维稳超“江胡”</b></p>
-<p>
-胡佳在谈到中国目前人权状况时表示，局势严峻，看不到可以让人乐观的因素：“习近平维稳，下手的果断和手段，都超过江泽民、胡锦涛，尤其是胡锦涛。原以为政法委体制在周永康时代已经登峰造极，但是习上任的第一年，就设立了国家安全委员会，而且自己担任负责人，是真正的‘政治沙皇’。他维稳的力度和效率都超过同时代的人，而且继承了毛、邓‘不惜代价，肯下重手’的特点”。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18772477/15661717" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15661717_404,00.jpg" alt="Chinesischer Bürgerrechtler Hu Jia freigelassen" title="胡佳：中国人权状况让人无法乐观（资料图片）"></a>
-<p>胡佳：中国人权状况让人无法乐观（资料图片）</p>
-</div>
-<p>胡佳提到，当年和自己一起要求过“财产公示”的人，都被羁押过。参考香港的“雨伞运动”，胡佳认为中国的人权状况是一个动态的过程，但是概括来说，“没有波峰，只有波谷，甚至还没有看到波谷，因为现在还不敢说已经是最差的情况了。”</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
