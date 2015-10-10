@@ -33,7 +33,7 @@
 </h2>
 <p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_campus_shootings" target="bbc-mirror">美国发生两起校园枪击案两人被打死</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中共中央政治局常委、中央书记处书记刘云山今天抵达朝鲜访问并会见了朝鲜最高领导人，朝鲜劳动党第一书记金正恩。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_taiwan_china_ship" target="bbc-mirror">台民代指中国海警越界登船导致船长死亡</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>BBC中文网记者叶靖斯主持讨论会探讨香港未来民主发展。嘉宾包括中国全国港澳研究会理事王磊教授、曾参与占中的学生以及其他学者。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
 </h2>
