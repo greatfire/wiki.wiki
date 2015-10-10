@@ -27,7 +27,7 @@
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
