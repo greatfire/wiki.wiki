@@ -45,7 +45,7 @@
 </h2>
 <p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
@@ -75,19 +75,19 @@
 </h2>
 <p>土耳其首都安卡拉发生两宗爆炸，至少86人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都连续爆炸致多人死伤</a>
 </h2>
 <p>土耳其首都安卡拉周六发生两宗爆炸，造成死伤，原因暂时未明。根据当地媒体报道，爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致多人死伤</a>
 </h2>
 <p>土耳其首都安卡拉发生两宗爆炸，至少30人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
