@@ -39,7 +39,7 @@
 </h2>
 <p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
