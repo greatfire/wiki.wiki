@@ -483,7 +483,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数德国人认为难民数量已不可承受</a>
 </h2>
