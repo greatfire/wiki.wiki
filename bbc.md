@@ -21,13 +21,25 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都连续爆炸致多人死伤</a>
+</h2>
+<p>土耳其首都安卡拉周六发生两宗爆炸，造成死伤，原因暂时未明。根据当地媒体报道，爆炸发生之前，左派团体计划发动反政府游行。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
 <p>据报道，来自五大洲的400余位中外学者参加首届“世界马克思主义”大会，其中120余位专家学者将在大会上发言。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_us_hongkong_report" target="bbc-mirror">美国国会：北京与香港对自治理解有巨大差异</a>
+</h2>
+<p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_sea_world_killer_whale" target="bbc-mirror">海洋世界被禁繁殖人工控制环境中的鲸鱼</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_vid_hk_protest_one_yr" target="bbc-mirror">视频讨论：从“占中”一周年看香港民主路</a>
 </h2>
 <p>BBC中文网记者叶靖斯主持讨论会探讨香港未来民主发展。嘉宾包括中国全国港澳研究会理事王磊教授、曾参与占中的学生以及其他学者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">视频直播：西方媒体看中国带着“有色眼镜”？</a>
-</h2>
-<p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151009_google_hangout_media_china" target="bbc-mirror">直播预告：外媒用“有色眼镜”看中国？</a>
-</h2>
-<p>面对中国，西方媒体标榜的客观公正是否有双重标准？西方媒体是否总盯着中国的“负面”新闻？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
