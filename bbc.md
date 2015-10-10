@@ -51,7 +51,7 @@
 </h2>
 <p>当国民党“换柱”的企图越来越明显的时候，该党总统候选人洪秀柱打出了忠党爱国的策略，竭力试图改变局面。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_campus_shootings" target="bbc-mirror">美国发生两起校园枪击案两人被打死</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>中共中央政治局常委、中央书记处书记刘云山今天抵达朝鲜访问并会见了朝鲜最高领导人，朝鲜劳动党第一书记金正恩。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_taiwan_china_ship" target="bbc-mirror">台民代指中国海警越界登船导致船长死亡</a>
 </h2>
 <p>金门县议员陈沧江说，厦门的海警强行登上一艘由泉州返回的金门货轮，“暴力压制”船员，导致船长落海死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
 </h2>
 <p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
 </h2>
