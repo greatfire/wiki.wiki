@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_us_russia_syria" target="bbc-mirror">俄美将恢复就叙利亚轰炸空中安全进行会谈</a>
+</h2>
+<p>美国五角大楼说，俄国同意恢复和美国就在叙利亚的轰炸行动中保持空中安全的问题进行的会谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosions_update" target="bbc-mirror">土耳其首都两起爆炸死者增至近百人</a>
 </h2>
 <p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>以色列安全部队在与加沙地带边界附近的冲突中开枪打死两名巴勒斯坦青少年，另外有四名以色列人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
 </h2>
 <p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
-</h2>
-<p>多个团体周五晚上于香港大学发起集会，抗议校委会否决任命前法律学院院长陈文敏出任副校长（学术及人事资源）一职，最终数千人参加了集会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
