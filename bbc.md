@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_usa_syria_talks" target="bbc-mirror">美俄“继续进行叙利亚领空安全谈判”</a>
+</h2>
+<p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜劳动党成立70周年将举行盛大阅兵</a>
+</h2>
+<p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_unesco_nanking" target="bbc-mirror">“南京大屠杀”通过名列世界记忆名录</a>
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_eu_referendum_new_exit_group" target="bbc-mirror">英国新“退出欧盟”团体发起宣传活动</a>
 </h2>
 <p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_us_scs_china_reaction" target="bbc-mirror">中国：“绝不允许”侵犯南海领海领空</a>
-</h2>
-<p>继美英媒体报道美国军舰两周内将驶入中国南海人工岛12海里水域消息后，中国官方首度表示反对。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151009_elephants_lower_cancer" target="bbc-mirror">为什么大象的患癌机率比较低</a>
-</h2>
-<p>科学家试图解释为什么大象患癌的机率比预期的要低，因为之前有研究显示体积越大，危险也越大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
