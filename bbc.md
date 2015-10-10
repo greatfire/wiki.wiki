@@ -105,7 +105,7 @@
 </h2>
 <p>被特许访问平壤的BBC记者在采访过程中发现了很多悄然而生的资本主义萌芽。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_luoyu_new_book_hk" target="bbc-mirror">罗瑞卿儿子自爆曾与香港艳星狄娜结婚</a>
 </h2>
