@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151010/c10sino-escalator/" target="nyt-mirror">又一起自动扶梯死亡事故引发安全担忧</a>
+</h2>
+<p>一名重庆男童被困自动扶梯，伤重不治身亡。公众在痛惜之余，再次表达了对公共设施安全问题的担忧和愤怒。类似事件近几个月来已有多次发生。最新的一起自动扶梯死亡事故，引发了中国公众对公共基础设施安全性的担忧，这些设施往往草草建成，以满足中国特大城市蓬勃发展的需要。本周四，在西南城市重庆的一个轻轨站，一名4岁男孩在被困自动扶梯死亡。目击者在社交媒体上的帖子，以及国有公共交通运营部门的声明均表示，小男孩当时无人看管，他的手卡在了自动扶梯的扶手里。社交媒体上的照片和视频显示，男孩身体卡在自动扶梯的扶手底部，两腿伸出。运营部门表示，当天晚些时候，男孩伤重不治。它表达了对此事“非常遗憾和痛心”，并呼吁乘客出行时...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151010/c10facebook/" target="nyt-mirror">Facebook新表情让你表达负面情绪</a>
 </h2>
 <p>除了“赞”之外，Facebook终于准备上线一组新的表情符号，让用户可以表达吃惊、愤怒、悲伤等不同情绪。扎克伯格上月曾说，提供“赞”之外的选项很重要。旧金山——尽管Facebook的帖子每个月都会收到数十亿个“赞”，但还是缺了点东西：表达不同情感的选项。Facebook在周四宣布将开始测试六个新的表情符号，用户可以通过简单的表情符号表达情绪，与该社交网络服务捧红的大拇指符号代表的“赞”类似。这六个新表情符号描述了各种各样的表情，从表示吃惊的张大嘴巴，到表示愤怒的红脸。另外四个符号分别代表爱、大笑、悲伤和支持欢呼。至本周末，西班牙及爱尔兰的大部分Facebook用户将可以开始使用这些新表情符号。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151008/c08latam/" target="nyt-mirror">中国“铁路外交”在拉丁美洲频繁受挫</a>
 </h2>
 <p>本国经济放缓之际，中国在拉丁美洲推进超级铁路计划寻找新市场。但各国担忧在经济上过分依赖中国，警惕中国借修建铁路谋取资源及插手地区事务的筹码。                Marizilda Cruppe for The New York Times                工人在巴西出口动物蛋白质的BRF食品公司位于贝尔德河畔卢卡斯的工厂里。中国与拉美之间的总体贸易额已从2000年的120亿美元，激增至2014年的2850亿美元。                                    Marizilda Cruppe for The New York Times    ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151008/cc08scitake/" target="nyt-mirror">日本科学家自拍短片测猩猩记忆（英文）</a>
-</h2>
-<p>两名日本研究员为猩猩放映自编自导自演短片，测试它们的记忆力。实验发现猩猩只看过一遍就能记住影片中的精彩桥段。（中文网欢迎读者试译本文。）摘要：为了测试猩猩的记忆能力，两名日本研究员自编自导自演了两部短片，放映给猩猩观看。实验发现，猩猩们只要看过一遍，就能记住片中的精彩桥段。A career in science has never been easy to pursue. There are all those years of graduate school, postdoctoral research positions that don’t necessarily lead to a f...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
