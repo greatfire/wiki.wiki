@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
 </h2>
 <p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
 </h2>
