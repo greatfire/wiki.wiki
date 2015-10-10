@@ -27,7 +27,7 @@
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>多个团体周五晚上于香港大学发起集会，抗议校委会否决任命前法律学院院长陈文敏出任副校长（学术及人事资源）一职，最终数千人参加了集会。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_usa_syria_talks" target="bbc-mirror">美俄“继续进行叙利亚领空安全谈判”</a>
 </h2>

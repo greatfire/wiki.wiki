@@ -54,7 +54,7 @@ IWF的改革方案对投票权制定了新规，对中国和巴西等新兴国�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm4A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宏大的阅兵式 冷清的嘉宾台</a>
 </h2>
@@ -324,7 +324,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GkTS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国--"经济巨人、文化侏儒"</a>
 </h2>
