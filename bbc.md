@@ -87,7 +87,7 @@
 </h2>
 <p>据报道，来自五大洲的400余位中外学者参加首届“世界马克思主义”大会，其中120余位专家学者将在大会上发言。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_us_hongkong_report" target="bbc-mirror">美国国会：北京与香港对自治理解有巨大差异</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
 </h2>
