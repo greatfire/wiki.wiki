@@ -33,7 +33,7 @@
 </h2>
 <p>中国安徽芜湖某私人小餐馆发生液化气罐爆炸，已导致17人死亡；爆炸原因在调查中。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
 </h2>
