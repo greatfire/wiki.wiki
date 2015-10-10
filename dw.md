@@ -98,7 +98,7 @@
 此外，德国经济界之前也大力推广欧美加谈判中的自由贸易协定。德国工业联合会(BDI)主席格里洛(Ulrich Grillo)表示："我们作为欧洲人必须愿意参与制定全球化的规则……只知道加以阻挠的人，必定会失败。"他强调，一个公平、全面的自贸协定能够促进欧洲的繁荣与发展。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmAb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“天网”撒向离岸公司和地下钱庄</a>
 </h2>
@@ -356,7 +356,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其首都发生两起爆炸</a>
 </h2>
@@ -540,7 +540,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm1E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">双十国庆大典，马英九忧虑两岸未来</a>
 </h2>
