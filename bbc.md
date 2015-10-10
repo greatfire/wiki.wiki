@@ -45,7 +45,7 @@
 </h2>
 <p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
 </h2>
