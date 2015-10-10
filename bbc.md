@@ -21,7 +21,7 @@
 </h2>
 <p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
 </h2>
