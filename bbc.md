@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
+</h2>
+<p>因为受到腐败指控而被国际足联停职的欧足联主席普拉蒂尼提出不服上诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
 </h2>
 <p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致80多人死伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜举行劳动党成立70周年盛大阅兵</a>
 </h2>
 <p>在周六（10月10日）举行的朝鲜劳动党建党70周年阅兵式预计将是该国有史以来最盛大的庆祝活动之一，但没有任何外国元首会出席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_unesco_nanking" target="bbc-mirror">“南京大屠杀”通过名列世界记忆名录</a>
-</h2>
-<p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
