@@ -140,7 +140,7 @@
 </h2>
 <p>突尼斯国家对话四方组织获诺贝尔和平奖。突尼斯国家对话四方组织(Tunisia National Dialogue Quartet)获得2015年诺贝尔和平奖。相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151009/c09up-clinton/" target="nyt-mirror">希拉里将如何监管华尔街</a>
 </h2>
