@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
+</h2>
+<p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
 </h2>
 <p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
 </h2>
@@ -57,19 +63,19 @@
 </h2>
 <p>土耳其首都安卡拉发生两宗爆炸，至少86人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都连续爆炸致多人死伤</a>
 </h2>
 <p>土耳其首都安卡拉周六发生两宗爆炸，造成死伤，原因暂时未明。根据当地媒体报道，爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致多人死伤</a>
 </h2>
 <p>土耳其首都安卡拉发生两宗爆炸，至少30人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_n-korea_70th_anniversary_parade" target="bbc-mirror">朝鲜劳动党成立70周年将举行盛大阅兵</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_unesco_nanking" target="bbc-mirror">“南京大屠杀”通过名列世界记忆名录</a>
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_sea_world_killer_whale" target="bbc-mirror">海洋世界被禁繁殖人工控制环境中的鲸鱼</a>
-</h2>
-<p>加利福尼亚当局禁止海洋世界繁殖人工培养的鲸鱼，因此令海洋世界最吸引人的虎鲸前途未卜。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
