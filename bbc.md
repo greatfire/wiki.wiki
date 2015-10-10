@@ -69,13 +69,13 @@
 </h2>
 <p>金门县议员陈沧江说，厦门的海警强行登上一艘由泉州返回的金门货轮，“暴力压制”船员，导致船长落海死亡。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151009_usa_syria_training" target="bbc-mirror">美国停止为更多叙利亚反叛提供培训</a>
 </h2>
 <p>美国将停止训练更多的叙利亚反叛武装，美国表示将改为向现有的反叛武装提供装备和武器。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_tsai_taipei_japan" target="bbc-mirror">蔡英文结束访日返台否认曾密会安倍晋三</a>
 </h2>
