@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_hongkong_hku_rally" target="bbc-mirror">四千人集会抗议香港大学否决陈文敏任命</a>
+</h2>
+<p>多个团体周五晚上于香港大学发起集会，抗议校委会否决任命前法律学院院长陈文敏出任副校长（学术及人事资源）一职，最终数千人参加了集会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_usa_syria_talks" target="bbc-mirror">美俄“继续进行叙利亚领空安全谈判”</a>
 </h2>
 <p>美国国防部透露，俄罗斯方面已经同意继续与美国就叙利亚领空安全问题谈判，而土耳其领空也可能受到俄罗斯战机侵犯。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_luoyu_new_book_hk" target="bbc-mirror">罗瑞卿儿子自爆曾与香港艳星狄娜结婚</a>
 </h2>
 <p>前解放军总参谋长罗瑞卿大将的儿子罗宇在香港出版回忆录，披露自己曾为香港已故著名艳星狄娜的丈夫20年。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_eu_referendum_new_exit_group" target="bbc-mirror">英国新“退出欧盟”团体发起宣传活动</a>
-</h2>
-<p>主张英国退出欧盟的人士发起了一个跨党派的宣传活动，他们可能组成一个主张退出欧盟的“统一势力”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
