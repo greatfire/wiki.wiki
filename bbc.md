@@ -87,7 +87,7 @@
 </h2>
 <p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
 </h2>
