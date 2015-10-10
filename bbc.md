@@ -21,7 +21,7 @@
 </h2>
 <p>中国以记录南京大屠杀的档案向联合国教科文组织申请登录“世界记忆名录”获得通过，但是“慰安妇”的档案被挡下。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151009_ana_taiwan_kmt_hung" target="bbc-mirror">分析：洪秀柱诉诸“忠党爱国”最后反击</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>前解放军总参谋长罗瑞卿大将的儿子罗宇在香港出版回忆录，披露自己曾为香港已故著名艳星狄娜的丈夫20年。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151009_eu_referendum_new_exit_group" target="bbc-mirror">英国新“退出欧盟”团体发起宣传活动</a>
 </h2>
