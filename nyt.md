@@ -110,7 +110,7 @@
 </h2>
 <p>曾有预言说，电子书会在2015年前取代纸质书。但美国今年头五个月的电子书销量下滑了10%。看衰纸质书的预言似乎发生了情节转变。                A J Mast for The New York Times                去年，企鹅兰登书屋将位于印第安纳州克劳福兹维尔的出版中心扩充一倍，从而增加图书的出版量。                                    Ilana Panich-Linsman for The New York Times                    德克萨斯奥斯汀一家书店的所有者史蒂芬·贝克，2015年，这里的...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151009/c09sino-col-liumingfu/" target="nyt-mirror">《中国梦》作者谈中美开战可能性</a>
 </h2>
