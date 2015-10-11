@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gjsh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国有组织犯罪数量上升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当前与难民相关的话题几乎无处不在，将其与有组织犯相提并论也早已不是什么新鲜事。而人口买卖向来是一本万利的事。周二德国内政部长德迈齐埃（Thomas de Maizière）在柏林召开的联邦有组织犯罪状况会议上表示，人口走私问题已经发展非常严重的程度。2014年登记在案的此类犯罪高达2149起，而2013年还只有1500起，比去年明显要少得多。德梅齐埃和联邦刑事局局长缪恩希（Holger Münch）认为，今年的情况将继续呈现急剧上升的态势。</p>
+<p>
+内政部长还着重驳斥了有关难民营里存在收取保护费之类的有组织犯罪的谣言。他说："我们手上没有具体的相关证据。"德迈齐埃表示，没有理由去怀疑所有难民。联邦刑事局局长缪恩希也表示，在打击走私集团犯罪活动中，德国与欧洲警察署紧密合作，主要精力集中在巴尔干地区以及土耳其。</p>
+<p>
+去年有组织犯罪案件的数量为571起，与前一年的580起几乎持平，没有太大变化，而其中很大一部分涉及毒品交易以及走私，占了整个诉讼案数量的三分之一。五分之一涉及财物犯罪，如入室盗抢以及偷车等。即便是这样的"经典犯罪"也在进行国际分工合作，德梅齐埃列举了活跃于德国和法国的格鲁吉亚犯罪集团。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18765955/18651717" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18651717_404,00.jpg" alt="Deutschland Bundespolizei Schleuserkriminalität Symbolbild" title="德国联邦警察在检查过往车辆"></a>
+<p>德国联邦警察在检查过往车辆</p>
+</div> <p>
+<b>德国籍犯罪嫌疑人数量下降</b></p>
+<p>
+在谈到犯罪嫌疑人的国籍时，德迈齐埃强调说不会随便去指责某些人，这里所谈论的是一个"清醒理智的现状"。在所有犯罪嫌疑人中德国人占了36.1%，低于去年40.5%的平均水平。相比之下，非德国籍犯罪嫌疑人的数量由59%上升到了62.6%，另有1%犯罪嫌疑人的国籍不能确定或者是无国籍者。</p>
+<p>
+为了预防打击犯罪行为，德迈齐埃和缪恩希表示要改善相应的框架条件，增加联邦刑事局的工作人员，警方与司法密切配合以及加强国际间的合作。缪恩希认为，网络犯罪将会不断增加，犯罪分子会利用技术的进步来阻止组织犯罪、消除犯罪痕迹，从而达到自己的犯罪目的。他希望在打击网络犯罪方面应该提高技术水平，有更多熟悉相关软件的网络专家参与其中。</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GmJZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其爆炸过后的悲伤和愤怒</a>
 </h2>
 <p>
@@ -469,7 +496,7 @@ g小调大提琴与钢琴奏鸣曲，作品65</p>
 </div> 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmEZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议南京大屠杀档案入选世界记忆名录</a>
 </h2>
@@ -1191,92 +1218,6 @@ rechts
 <p>
 泽霍费尔州长批评了默克尔总理和欧委会主席容克关于难民潮无法阻挡这一论点。他表示，在他看来，这一说法无异于投降。他称，"巴伐利亚州政府的工具箱里没有投降这件工具"。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GlxQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：中国应美国要求逮捕黑客</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社本周五（10月9日）报道称，中国政府出人意料地逮捕了美国政府所要求逮捕的几名计算机黑客。这几名黑客涉嫌将从美国公司窃取的机密信息交给中国国有企业。路透社援引《华盛顿邮报》报道了这一消息。</p>
-<p>
-相关报道称，中国方面已经于今年9月，也就是习近平正式访美前逮捕了数名黑客。对企业和政府机构的黑客袭击是目前中美两国之间最具争议的焦点话题之一。</p>
-<p>
-考虑到事件的敏感性，《华盛顿邮报》援引不愿意透露姓名的人士发表了上述报道。报道称，美国情报和司法机关之前向中国提供了一份黑客的名单。一位知情人士表示，美国政府官员曾向中国表态："我们必须知道你们是认真的。所以我们给了他们一份名单，然后告诉他们'看，就是这些家伙。把他们抓起来。'"</p>
-<p>
-《华盛顿邮报》报道称，中国政府随后逮捕了几名嫌犯，但没有对外公布这一举措。</p>
-<p>
-习近平首次正式访美期间，中美签署了网络安全协议，保证双方都不会指挥或在知情的情况下支持窃取企业秘密或商业信息。一旦发生黑客攻击，两国会立刻回应彼此对提供进一步资讯、打击黑客与援助的要求。</p>
-<p>
-《华盛顿邮报》在报道中分析称，奥巴马政府目前正静观这些嫌犯是否会受到公开审判，而这也会对其他潜在黑客产生威慑作用。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18773936/18742863" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18742863_401,00.jpg" alt="Staatsbankett für chinesischen Präsidenten Xi in Washington " title="习近平首次正式访美期间，中美签署了网络安全协议"></a>
-<p>习近平首次正式访美期间，中美签署了网络安全协议</p>
-</div> <p>
-<b>黑客袭击破坏中美关系</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%AA%92%E7%A7%B0%E4%B8%AD%E6%83%85%E5%B1%80%E4%BB%8E%E9%A9%BB%E5%8D%8E%E4%BD%BF%E9%A6%86%E6%92%A4%E5%9B%9E%E7%89%B9%E5%B7%A5/a-18753197" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美媒称中情局从驻华使馆撤回特工</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据《华盛顿邮报》报道，因大规模数据被盗造成美国联邦雇员资料泄露，美国中情局为保护特工，从美国驻华大使馆撤回一批人员。 (01.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B5%96%E6%96%AF%E4%B8%AD%E5%9B%BD%E5%BA%94%E5%81%9C%E6%AD%A2%E6%94%AF%E6%8C%81%E7%BD%91%E7%BB%9C%E9%97%B4%E8%B0%8D/a-18728425" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">赖斯：中国应停止支持网络间谍</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在习近平到访美国前一天，美国国家安全顾问赖斯表示，中国必须停止支持网络间谍活动。 (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B9%E6%9E%9C%E6%89%BF%E8%AE%A4%E5%A4%9A%E6%AC%BE%E5%BA%94%E7%94%A8%E8%BD%AF%E4%BB%B6%E6%84%9F%E6%9F%93%E6%81%B6%E6%84%8F%E7%97%85%E6%AF%92/a-18726589" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">苹果承认多款应用软件感染恶意病毒</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一向以不容易受病毒感染自居的苹果公司，如今也不得不承认黑客已经成功的向苹果应用商店里的多款软件注入了木马病毒。黑客此次作案手段高明，从源头下手。更有报道指出，这些黑客来自中国。 (21.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E6%84%BF%E5%90%8C%E7%BE%8E%E5%9B%BD%E5%90%88%E4%BD%9C%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA/a-18719815" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国表示愿同美国合作打击网络犯罪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平访美在即，包括网络安全、司法合作等在内的话题届时将成为两国领导人会晤时的重点。 (17.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今年6月，美国政府宣布黑客通过发动网络袭击，掌握了该国人事管理局(OPM)超过2500万名雇员的个人资料。华盛顿没有公开指责这一袭击与中国有关。不过美国政界仍有许多声音认为中国政府就是相关黑客袭击背后的推手。黑客掌握了美国公务员，民间承包商雇员的信息，以及包括其家人、亲属和朋友在内的个人资料，还包括有权阅览机密信息的政府官员。</p>
-<p>
-有美国高级官员认为中国黑客盗取了美国人事管理局资料。美国国家情报总监办公室6月曾发表声明说："虽然这一事件仍在调查之中，国家情报总监办公室清楚地认为中国仍是主要的嫌疑方。" 中国外交部则驳斥说，有关指控"莫须有"，而且"不负责任"。</p>
-<p>
-《华盛顿邮报》几周前报道称，作为对美国人事管理局敏感个人资料被盗的反应，美国中情局从驻华大使馆撤回了一批特工。美国官员私下表示，人事管理局的档案包含了对外交部雇员的背景调查，中国方面可以通过对比驻华大使馆的人员名单发现哪些是真正的外交官，哪些有可能是中情局特工。美国高级官员还认为，美国人事管理局资料被盗是政治间谍行为，目的在于找出间谍以及可以被吸收为间谍的人。</p>
-<p>
-在中国国家主席习近平今年访美期间，美国总统奥巴马表示，如果中国不兑现打击网络间谍行为的承诺，美国将动用制裁、司法和其它手段予以回应。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
