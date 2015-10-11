@@ -63,13 +63,13 @@
 </h2>
 <p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_anhui_explosion" target="bbc-mirror">安徽芜湖液化气罐爆炸餐馆“无营业执照”</a>
 </h2>
 <p>中国官方媒体报道称，安徽芜湖市发生液化燃气罐爆炸造成17人死亡的餐馆开业近两个月，但没有营业执照。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tourism_5a" target="bbc-mirror">中国撤销山海关旅游景区等级并罢免两人</a>
 </h2>
