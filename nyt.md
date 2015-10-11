@@ -50,7 +50,7 @@
 </h2>
 <p>来自地球的微生物可能通过探测器被带上火星。但这些微生物多处于休眠状态，目前火星尚保持洁净。（中文网欢迎读者试译本文。）摘要：据NASA的“星球保护”官员称，人类对火星的探测行为，或许会将地球上的微生物、细菌等通过探测器带上火星。但这些微生物多处于休眠状态，因而目前为止火星还保持“洁净”，未受到来自地球的污染。At the National Aeronautics and Space Administration, Catharine A. Conley has a lofty job title: planetary protection officer.That conjures to mi...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151010/c10sino-escalator/" target="nyt-mirror">又一起自动扶梯死亡事故引发安全担忧</a>
 </h2>
