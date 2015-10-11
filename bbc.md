@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
+</h2>
+<p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
+</h2>
+<p>在周六进行的2016年欧洲杯预选赛中，由于同组的塞浦路斯击败以色列，威尔士国家队结束了57年未进大赛决赛圈的历史。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_us_russia_syria" target="bbc-mirror">俄美将恢复就叙利亚轰炸空中安全进行会谈</a>
 </h2>
 <p>美国五角大楼说，俄国同意恢复和美国就在叙利亚的轰炸行动中保持空中安全的问题进行的会谈。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosions_update" target="bbc-mirror">土耳其首都两起爆炸死者增至近百人</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_us_hongkong_report" target="bbc-mirror">美国国会：北京与香港对自治理解有巨大差异</a>
 </h2>
 <p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_taiwan_oct_10_ceremony" target="bbc-mirror">台湾总统参选人齐聚“双十节”典礼</a>
-</h2>
-<p>台湾下届总统的多名参选人在“双十节”集聚在总统府前广场参加国庆典礼，这是即将在明年离任的总统马英九任内最后一次主持。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_nobel_prize_winner_japan" target="bbc-mirror">特写：来自日本农家的诺贝尔科学奖得主</a>
-</h2>
-<p>获得诺贝尔生理学或医学奖的大村智加入了近年频频获奖的日本科学家行列，BBC中文网记者报道，日本在科学领域的成绩得益于战后日本政治体制和社会价值观。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
