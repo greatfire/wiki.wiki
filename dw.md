@@ -327,7 +327,7 @@
 此外，德国经济界之前也大力推广欧美加谈判中的自由贸易协定。德国工业联合会(BDI)主席格里洛(Ulrich Grillo)表示："我们作为欧洲人必须愿意参与制定全球化的规则……只知道加以阻挠的人，必定会失败。"他强调，一个公平、全面的自贸协定能够促进欧洲的繁荣与发展。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm5c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">人民币国际化指日可待</a>
 </h2>
@@ -963,7 +963,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Glbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国执行死刑人数仍为世界之最</a>
 </h2>
