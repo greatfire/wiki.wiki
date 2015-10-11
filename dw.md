@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmKf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF批评美对中国等获更多话语权横加阻拦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）10月9-11日，国际货币基金组织（IMF）和世界银行在秘鲁首都利马举行秋季年会。会上，国际货币基金组织严厉批评了美国阻碍投票权改革的行为。"我们对于持续的延迟非常失望"，利马年会的结束文件中说。</p>
+<p>
+事实上，国际货币基金组织早在2010年就决定进行投票改革，然而至今没有实施。各成员国财长和央行行长要求在IMF中所占分量最重的美国"尽可能早地"通过相关决议。</p>
+<p>
+<b>给予新兴国家更多话语权</b></p>
+<p>
+国际货币基金组织的主席拉加德（Christine Lagarde）说，她希望华盛顿能在今年年底前履行这一要求。据德国财长朔伊布勒（Wolfgang Schäuble）称，美国财长杰克·卢（Jack Lew）承诺将在美国国会致力于此事。</p>
+<p>
+"投票改革"是对于中国、巴西等上升中经济体表决权的重新安排：中、巴等国依据其经济实力在国际货币基金组织中获得更多影响和话语权。然而美国一直阻止该改革的进行。对于国际货币基金组织任何重大决定，都需要85%的多数表决通过，而美国凭借其近17%的票数拥有否决权。</p>
+<p>
+鉴于目前世界经济前景的疲软，国际货币基金组织考虑要扩建财政安全网路，而在这个问题上，落实投票改革也有重要意义。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18775377/18774182" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774182_404,00.jpg" alt="IWF und Weltbank Jahrestagung in Lima Jim Yong Kim" title="利马秋季年会上的世界银行行长金墉"></a>
+<p>利马秋季年会上的世界银行行长金墉</p>
+</div> <p>
+<b>致力于气候保护</b></p>
+<p>
+在气候保护领域，这场金融大会传达了积极而充满希望的讯息，为对抗气候变化而投入更多的资金；世界银行行长金墉（Jim Yong Kim）表示，将其支付额度从目前的103亿美元提高至160亿；法国财政部代表称，其他发展银行也作出了类似承诺。</p>
+<p>
+此外，工业发达国家在原则上保证，从2020年起每年拿出1000亿美元建立一个绿色气候基金，以供发展中国家通过该基金更好地在保护、改善气候方面有所作为。</p>
+<p>
+对于12月在巴黎举行的联合国气候大会而言，这是一个重要的信号。在巴黎，190多个国家计划签署一份关于减少温室气体排放的新全球协议。与此同时，发展中国家和新兴国家要求，在应对全球变暖及其后果时得到更多财政援助。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GkPg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国八月份出口大幅回落</a>
 </h2>
 <p>
@@ -38,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gjsh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国有组织犯罪数量上升</a>
 </h2>
@@ -1173,45 +1209,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Glyb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国再度发生校园枪击事件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地警察局长福勒（Gregory Fowler）通报说，涉嫌凶手的身份已被确认，是北亚利桑那大学新生，名叫琼斯（Steven Jones），手持一把手枪，同数名其他大学生发生"冲突"。</p>
-<p>
-校方通报说，琼斯在冲突中开了枪，打死一人，打伤3人。死伤者的身份也均已确认，伤者迅速被送入了医院抢救。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774009/18774001" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18774001_401,00.jpg" alt="USA, Schießerei an Universität in Flagstaff" title="枪击事发现场，人们相拥而泣。（2015.10.9）"></a>
-<p>枪击事发现场，人们相拥而泣。（2015.10.9）</p>
-</div> <p>
-枪击事件发生于当地时间凌晨1时20分，距奥巴马总统预定访问上周发生校园枪击事件的俄勒冈州罗斯堡，与9名遇难者的家属举行私人会面不过数小时。</p>
-<p>
-福勒局长称，琼斯在开枪杀人后，未试图逃离，随后被校方警卫逮捕，并愿意与当局合作。</p>
-<p>
-他指出，根据亚利桑那州法律，校园内不允许携带武器。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774009/18773997" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18773997_401,00.jpg" alt="USA, Schießerei an Universität in Flagstaff" title="枪击事件发生现场（2015.10.9）"></a>
-<p>枪击事件发生现场（2015.10.9）</p>
-</div> <p>
-事件发生后，北亚利桑那大学校长强调，这是一起"孤立事件"。</p>
-<p>
-据学校网站提供的数字，亚利桑那大学约有2万名学生。</p>
-<p>
-奥巴马总统在俄勒冈州社区学院枪击事件发生后曾指出，美国是发达国家中唯一一个"每隔数月便发生一次枪击血案的国家"，要求制定严格的枪械法。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
