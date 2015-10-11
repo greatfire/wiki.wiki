@@ -45,7 +45,7 @@
 </h2>
 <p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_anhui_explosion" target="bbc-mirror">安徽芜湖液化气罐爆炸餐馆“无营业执照”</a>
 </h2>
