@@ -45,13 +45,13 @@
 </h2>
 <p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
 </h2>
 <p>因为受到腐败指控而被国际足联停职的欧足联主席普拉蒂尼提出不服上诉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
 </h2>
