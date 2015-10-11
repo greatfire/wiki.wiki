@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家旅游局以涉嫌价格欺诈等问题为由取消了著名旅游景区山海关的“5A级景区资质”之后，该景区免去了两名旅游监察部门负责人职务。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_north_korea_china_kim" target="bbc-mirror">韩国学者：金正恩演说显示朝中关系步入重整</a>
 </h2>
