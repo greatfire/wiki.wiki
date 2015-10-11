@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_russia_saudi_arabia" target="bbc-mirror">普京会见沙特国防部长商讨叙利亚前途</a>
+</h2>
+<p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
 </h2>
 <p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
 </h2>
 <p>俄罗斯国防部说，它正在增加对在叙利亚的伊斯兰国的空袭行动。美国官员表示两国官员就如何避免在空袭时发生冲突举行视频会议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_soldier_jackpot_win" target="bbc-mirror">英国士兵25便士赌注赢得千万英镑奖金</a>
-</h2>
-<p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
