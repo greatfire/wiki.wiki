@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_gal_uk_lord_howe_hongkong" target="bbc-mirror">图辑：前英国外相贺维的香港足迹</a>
+</h2>
+<p>前英国财相、外相贺维（杰弗里·豪）男爵逝世，享年88岁。他曾经在香港前途谈判中担当重要角色。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_iran_missile_test" target="bbc-mirror">伊朗宣布成功试射新型远程导弹</a>
 </h2>
 <p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
 </h2>
 <p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
-</h2>
-<p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
