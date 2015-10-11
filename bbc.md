@@ -21,7 +21,7 @@
 </h2>
 <p>韩国学者认为，朝鲜最高领导人金正恩在劳动党党庆上的表现，显示中国与朝鲜开始重整其冰冻关系。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china_espionage" target="bbc-mirror">“又有日本人涉嫌间谍活动在中国被捕”</a>
 </h2>
