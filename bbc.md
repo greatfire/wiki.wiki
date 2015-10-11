@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151011_eib_vw_loan" target="bbc-mirror">欧洲投资银行“可能收回大众贷款”</a>
+</h2>
+<p>德国媒体报道，欧洲投资银行行长霍耶尔说，鉴于“排气门”丑闻，欧投行可能考虑收回给大众汽车公司的贷款。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_russia_saudi_arabia" target="bbc-mirror">普京会见沙特国防部长商讨叙利亚前途</a>
 </h2>
 <p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>多名日本政府消息人士透露，中国国务委员杨洁篪最快于下周访日。分析人士指出，中日高层交流仍然在向前推进，关系有回暖迹象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
 </h2>
 <p>以色列安全部队在与加沙地带边界附近的冲突中开枪打死两名巴勒斯坦青少年，另外有四名以色列人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_russia_syria" target="bbc-mirror">叙利亚冲突：俄罗斯加紧空袭</a>
-</h2>
-<p>俄罗斯国防部说，它正在增加对在叙利亚的伊斯兰国的空袭行动。美国官员表示两国官员就如何避免在空袭时发生冲突举行视频会议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
