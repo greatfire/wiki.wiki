@@ -39,7 +39,7 @@
 </h2>
 <p>俄罗斯国防部说，它正在增加对在叙利亚的伊斯兰国的空袭行动。美国官员表示两国官员就如何避免在空袭时发生冲突举行视频会议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_soldier_jackpot_win" target="bbc-mirror">英国士兵25便士赌注赢得千万英镑奖金</a>
 </h2>
