@@ -21,7 +21,7 @@
 </h2>
 <p>韩国总统朴槿惠将于周二开始对美国进行为期4天的访问，其间将与总统奥巴马举行首脑会谈。随同朴槿惠访美的有160多人，人数是历年之冠。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_uk_landlords" target="bbc-mirror">英打击非法移民 要求房东查身份引发争议</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>韩国学者认为，朝鲜最高领导人金正恩在劳动党党庆上的表现，显示中国与朝鲜开始重整其冰冻关系。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china_espionage" target="bbc-mirror">“又有日本人涉嫌间谍活动在中国被捕”</a>
 </h2>
