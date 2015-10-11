@@ -21,7 +21,7 @@
 </h2>
 <p>美国五角大楼说，俄国同意恢复和美国就在叙利亚的轰炸行动中保持空中安全的问题进行的会谈。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosions_update" target="bbc-mirror">土耳其首都两起爆炸死者增至近百人</a>
 </h2>
