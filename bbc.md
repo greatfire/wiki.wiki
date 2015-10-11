@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_skorea_obama" target="bbc-mirror">韩总统访美日程出炉 “朴奥会”定于16日</a>
+</h2>
+<p>韩国总统朴槿惠将于周二开始对美国进行为期4天的访问，其间将与总统奥巴马举行首脑会谈。随同朴槿惠访美的有160多人，人数是历年之冠。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_uk_landlords" target="bbc-mirror">英打击非法移民 要求房东查身份引发争议</a>
 </h2>
 <p>英国政府计划要求房东对房客的移民身份进行更严厉的检查，不过工党表示，这可能会带来“大范围的歧视”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中国国家旅游局以涉嫌价格欺诈等问题为由取消了著名旅游景区山海关的“5A级景区资质”之后，该景区免去了两名旅游监察部门负责人职务。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_north_korea_china_kim" target="bbc-mirror">韩国学者：金正恩演说显示朝中关系步入重整</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
 </h2>
 <p>中国安徽芜湖某私人小餐馆发生液化气罐爆炸，已导致17人死亡；爆炸原因在调查中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
-</h2>
-<p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
