@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
+</h2>
+<p>美国第一夫人米歇尔主持弗吉尼亚级潜艇“伊利诺伊”号的命名仪式，并按传统在艇身打破一瓶香槟。不过她重击了3下，才把香槟打破。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_skorea_obama" target="bbc-mirror">韩总统访美日程出炉 “朴奥会”定于16日</a>
 </h2>
 <p>韩国总统朴槿惠将于周二开始对美国进行为期4天的访问，其间将与总统奥巴马举行首脑会谈。随同朴槿惠访美的有160多人，人数是历年之冠。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
 </h2>
 <p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_anhui_explosion" target="bbc-mirror">中国安徽芜湖一餐馆液化气罐爆炸17死</a>
-</h2>
-<p>中国安徽芜湖某私人小餐馆发生液化气罐爆炸，已导致17人死亡；爆炸原因在调查中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
