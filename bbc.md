@@ -39,7 +39,7 @@
 </h2>
 <p>美国第一夫人米歇尔主持弗吉尼亚级潜艇“伊利诺伊”号的命名仪式，并按传统在艇身打破一瓶香槟。不过她重击了3下，才把香槟打破。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_skorea_obama" target="bbc-mirror">韩总统访美日程出炉 “朴奥会”定于16日</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>前英国财相、外相贺维（杰弗里·豪）男爵逝世，享年88岁。他曾经在香港前途谈判中担当重要角色。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_iran_missile_test" target="bbc-mirror">伊朗宣布成功试射新型远程导弹</a>
 </h2>
