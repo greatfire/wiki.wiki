@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_uk_landlords" target="bbc-mirror">英打击非法移民 要求房东查身份引发争议</a>
+</h2>
+<p>英国政府计划要求房东对房客的移民身份进行更严厉的检查，不过工党表示，这可能会带来“大范围的歧视”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_gal_uk_lord_howe_hongkong" target="bbc-mirror">图辑：前英国外相贺维的香港足迹</a>
 </h2>
 <p>前英国财相、外相贺维（杰弗里·豪）男爵逝世，享年88岁。他曾经在香港前途谈判中担当重要角色。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_china_light_tower_spratly_installations" target="bbc-mirror">中国外交部：将继续在南沙群岛建公益设施</a>
 </h2>
 <p>中国完成在南沙华阳礁和赤瓜礁建设灯塔。中方表示会在南沙群岛有关驻礁岛上建其它民事和国际公益设施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_ebola_nurse_ill_again" target="bbc-mirror">英感染埃博拉护士再度“情况危急”</a>
-</h2>
-<p>在西非感染埃博拉并一度康复出院的一名英国护士再度被紧急送如特别隔离病房。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
