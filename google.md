@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.googlestable.cn/"
+                <!-- <td><a href="http://www.ppx.pw/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -20,6 +20,6 @@
 <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
     <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
     <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
-    <li><a href="http://163.fm/FNQFnN2">http://163.fm/FNQFnN2</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
     </ul>
