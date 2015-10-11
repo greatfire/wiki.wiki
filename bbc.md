@@ -75,7 +75,7 @@
 </h2>
 <p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
 </h2>
