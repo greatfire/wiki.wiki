@@ -98,7 +98,7 @@
 </h2>
 <p>纽约华人家庭灭门案疑犯当庭认罪，承认在2013年杀害了表嫂和四个年幼的孩子。该犯说自从来到美国，每个人似乎都过得比他好。                Anthony Lanzilote for The New York Times                2013年10月，陈明东（音）在布鲁克林上庭。本周三，陈明东表示认罪，承认杀害了表嫂及其四名年幼的孩子。                一名27岁的男子在周三表示认罪，承认自己住在布鲁克林的表兄家时杀害了表嫂和四个年幼的孩子。此人名为陈明东（音），站在州最高法院法官文森特·M·戴朱迪斯(Vincent M. Del Guidice)面...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151009/cc09bits-disney/" target="nyt-mirror">迪士尼让未来科技更好玩（英文）</a>
 </h2>
