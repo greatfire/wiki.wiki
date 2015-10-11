@@ -33,7 +33,7 @@
 </h2>
 <p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_anhui_explosion" target="bbc-mirror">安徽芜湖液化气罐爆炸餐馆“无营业执照”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在周六进行的2016年欧洲杯预选赛中，由于同组的塞浦路斯击败以色列，威尔士国家队结束了57年未进大赛决赛圈的历史。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_us_russia_syria" target="bbc-mirror">俄美将恢复就叙利亚轰炸空中安全进行会谈</a>
 </h2>
