@@ -33,7 +33,7 @@
 </h2>
 <p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
 </h2>
