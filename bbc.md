@@ -33,7 +33,7 @@
 </h2>
 <p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_china_students_overseas_survey" target="bbc-mirror">调查：中国留学生难入当地“朋友圈”</a>
 </h2>
