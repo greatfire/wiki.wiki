@@ -85,7 +85,7 @@
 联合国教科文组织的"世界记忆名录"（Memory of the World）建立于1992年，旨在保留人类历史档案遗产，目前该名录收录了348份来自世界各国的档案资料。 </p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gm9N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林爆发大规模示威 向欧美加自贸协定说“不”</a>
 </h2>
