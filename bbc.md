@@ -57,13 +57,13 @@
 </h2>
 <p>韩国总统朴槿惠将于周二开始对美国进行为期4天的访问，其间将与总统奥巴马举行首脑会谈。随同朴槿惠访美的有160多人，人数是历年之冠。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_uk_landlords" target="bbc-mirror">英打击非法移民 要求房东查身份引发争议</a>
 </h2>
 <p>英国政府计划要求房东对房客的移民身份进行更严厉的检查，不过工党表示，这可能会带来“大范围的歧视”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_gal_uk_lord_howe_hongkong" target="bbc-mirror">图辑：前英国外相贺维的香港足迹</a>
 </h2>
