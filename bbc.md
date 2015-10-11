@@ -51,7 +51,7 @@
 </h2>
 <p>多名日本政府消息人士透露，中国国务委员杨洁篪最快于下周访日。分析人士指出，中日高层交流仍然在向前推进，关系有回暖迹象。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
 </h2>
