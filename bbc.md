@@ -27,7 +27,7 @@
 </h2>
 <p>周日（10月11日）在北京举行的2015中国网球公开赛男单决赛中，塞尔维亚选手德约科维奇以2比0战胜西班牙选手纳达尔，夺得冠军。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china" target="bbc-mirror">“杨洁篪即将访日” 中日关系或变暖</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国政府计划要求房东对房客的移民身份进行更严厉的检查，不过工党表示，这可能会带来“大范围的歧视”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_gal_uk_lord_howe_hongkong" target="bbc-mirror">图辑：前英国外相贺维的香港足迹</a>
 </h2>
