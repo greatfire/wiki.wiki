@@ -57,7 +57,7 @@
 </h2>
 <p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
 </h2>
