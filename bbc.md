@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china" target="bbc-mirror">“杨洁篪即将访日” 中日关系或变暖</a>
+</h2>
+<p>多名日本政府消息人士透露，中国国务委员杨洁篪最快于下周访日。分析人士指出，中日高层交流仍然在向前推进，关系有回暖迹象。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
 </h2>
 <p>美国第一夫人米歇尔主持弗吉尼亚级潜艇“伊利诺伊”号的命名仪式，并按传统在艇身打破一瓶香槟。不过她重击了3下，才把香槟打破。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>日本媒体传出消息称，一名日本籍中国女子在上海涉嫌间谍活动被捕，是近来因同类嫌疑被捕的第四人。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
 </h2>
 <p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_viewpoint_tpp_china_gao" target="bbc-mirror">观点：TPP签了 中国该怎么办？</a>
-</h2>
-<p>TPP（跨太平洋伙伴关系协定）是驴是马，到了拉出来遛遛的时候了。不管TPP到底是什么，中国就在这里。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
