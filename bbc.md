@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_china_students_overseas_survey" target="bbc-mirror">调查：中国留学生难入当地“朋友圈”</a>
+</h2>
+<p>在北京发布的一份调查报告称，中国留学生是过日子的好手、擅长购物，但是，人际交往仍然是最大难关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tennis_open" target="bbc-mirror">中国网球公开赛德约科维奇击败纳达尔夺冠</a>
 </h2>
 <p>周日（10月11日）在北京举行的2015中国网球公开赛男单决赛中，塞尔维亚选手德约科维奇以2比0战胜西班牙选手纳达尔，夺得冠军。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
 </h2>
 <p>因为受到腐败指控而被国际足联停职的欧足联主席普拉蒂尼提出不服上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
-</h2>
-<p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
