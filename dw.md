@@ -17,6 +17,323 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Glr8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不能错过的德国风景名胜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国旅游中心也想知道答案，于是他们通过智能手机和网络做了问卷调查。提问的问题是：您2015年在德国旅游最难忘的是什么？来自40多个国家的8000余人给出了回答。虽然他们并不能代表7500万来德国旅游的游客，不过还是一份很有意思的调查结果。下面我们将列出问卷中最受游客欢迎的德国景点。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741468">
+<div class="mediaItem" data-media-id="18741468">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw2015092_neuschwanstein_sd"><input type="hidden" name="file_duration" value="74"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="新天鹅堡"><input type="hidden" name="media_id" value="18741468"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,16992925_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:14
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>新天鹅堡</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>著名的建筑</b></p>
+<p>
+"莱茵河畔实在是太美了！"当人们登上漫步在莱茵河边举目远眺科隆大教堂都会情不自禁地发出这样的赞叹。科隆以她特有的魅力源源不断地吸引着游客，据该市旅游公司的统计数字，至2015年外国游客数量已经连续五年攀升。集教堂与名胜古迹于一身的科隆大教堂同时也是世界文化遗产，自1978年亚琛被联合国教科文组织列为世界遗产以来，德国已有40处文化以及自然景观成为世界遗产。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741436">
+<div class="mediaItem" data-media-id="18741436">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_dom_sd"><input type="hidden" name="file_duration" value="83"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="科隆大教堂"><input type="hidden" name="media_id" value="18741436"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18012439_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:23
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>科隆大教堂</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>历史名城</b></p>
+<p>
+除了带有世界遗产标签的名胜外，那些带有19世纪烙印的德国画面也深深地吸引着游客。于是海德堡便成为很多外国旅游者的向往之地，他们大多回去参观浪漫的古堡废墟，当然走进老城站在横跨内卡河的桥上也别有一番感受。在远道而来的客人中有美国著名作家马克·吐温，并且在1880年以自己的经历出版了《游荡欧洲》一书。这也是海德堡人的骄傲。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741466">
+<div class="mediaItem" data-media-id="18741466">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_heidelberg_sd"><input type="hidden" name="file_duration" value="79"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="海德堡"><input type="hidden" name="media_id" value="18741466"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,17798835_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:19
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>海德堡</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+还有一个深受游客喜爱的地方是罗腾堡，在《今日美国》最近的一次读者调查中，这座位于弗兰肯中部童话般的小城被选为欧洲最浪漫的古城之一。与巴黎、罗马等相比，这里的浪漫没有被过度炒作，更多了一份神秘感。现在就已经有成千的外国游客漫步在中世纪的小胡同里。虽然没有那么神秘了，但绝对是原汁原味的"老欧洲"。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741462">
+<div class="mediaItem" data-media-id="18741462">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_rothenburg_sd"><input type="hidden" name="file_duration" value="73"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="罗腾堡"><input type="hidden" name="media_id" value="18741462"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18623865_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:13
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>罗腾堡</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>大都市</b></p>
+<p>
+动感十足的生活、时尚的会所、浓郁的商业气息，象法兰克福、科隆、慕尼黑、汉堡以及柏林等德国大都市吸引了大量的年轻旅游者，在此逗留过夜的人数不断上升。去年《纽约时报》将柏林作为推荐旅游城市，美国记者对路德斯海默大街、沙洛特堡的小街巷大加赞美，而之前它们并没有引起人们的特别关注。自此之后，这里也开始热闹非凡。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741429">
+<div class="mediaItem" data-media-id="18741429">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_brandenburg_sd"><input type="hidden" name="file_duration" value="73"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="勃兰登堡门"><input type="hidden" name="media_id" value="18741429"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18445635_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:13
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>勃兰登堡门</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+勃兰登堡门以及柏林墙当然是游客的必到之处，当1989年11月9日晚上柏林墙倒塌时，德国人在勃兰登堡柏林墙上欢呼的画面传遍了全世界，随之而来的是大量游客的涌入。今天，来自世界各地的游人沿着柏林墙的遗址，在查理检查站或者是"东面画廊"前寻找着历史的记忆。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741455">
+<div class="mediaItem" data-media-id="18741455">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_mauer_sd"><input type="hidden" name="file_duration" value="79"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="柏林墙"><input type="hidden" name="media_id" value="18741455"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,17175778_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:19
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>柏林墙</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+<b>自然景观</b></p>
+<p>
+不仅传统的名胜古迹另人叹为观止，德国的自然景观也吸引着越来越的游客。摩泽尔河、莱茵河、黑森林、博登湖以及慕尼黑周围地区都是旅游热点，这些地方的外国游客最多。其中巴伐利亚的阿尔卑斯山楚格峰最受欢迎，尤其是来自阿拉伯的游客非常喜欢去这座德国最高的山峰，这里距巴伐利亚首府慕尼黑只有一个小时的车程。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741470">
+<div class="mediaItem" data-media-id="18741470">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_zugspitze_sd"><input type="hidden" name="file_duration" value="85"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="阿尔卑斯山楚格峰"><input type="hidden" name="media_id" value="18741470"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18155818_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:25
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>阿尔卑斯山楚格峰</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+感觉好像很远，而实际上从一个地方到另一个地方，从一个教堂到另一处景点只有几分钟的路程-这就是人们对博登湖的感受。花岛迈瑙和世界遗产赖歇瑙修道院岛有南德地区最明媚的阳光，盛产鲜花、水果以及各种蔬菜。在德国、法国、意大利和瑞士的四国交界处，吸引着大量来自中国和印度的游客。</p>
+<p>
+<b>休闲的好去处</b></p>
+<p>
+美国于1971年在弗罗里达修建的第一座迪斯尼乐园也给德国的休闲娱乐场所带来了影响。各种动物园、博物馆以及主体公园等等混合在一起，其中德国最大的休闲场地当属巴登符腾堡的欧洲公园，今年将迎来开园40周年庆典。尤其是年轻人以及一家子可以在这里一天走遍欧洲，因为公园设立了13个国家主题。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741452">
+<div class="mediaItem" data-media-id="18741452">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_bodensee_sd"><input type="hidden" name="file_duration" value="78"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="博登湖"><input type="hidden" name="media_id" value="18741452"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,17856050_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:18
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>博登湖</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+最著名也是最受欢迎的旅游路线就是"浪漫之路"，这条400公里长的旅游路线自1950年以来就成为了德国浪漫的一部分，尤其深受美国和日本游客的青睐，它穿越巴伐利亚的前阿尔卑斯兰地区结束于小城弗森，而城门前不远的地方就伫立着德国著名的童话城堡-新天鹅堡。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18741459">
+<div class="mediaItem" data-media-id="18741459">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="hw/hw20150925_europapark_sd"><input type="hidden" name="file_duration" value="67"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="欧洲公园"><input type="hidden" name="media_id" value="18741459"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18566384_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:07
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>欧洲公园</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GmEZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议南京大屠杀档案入选世界记忆名录</a>
 </h2>
 <p>
@@ -961,27 +1278,6 @@ rechts
 虽然习近平做不到，潘基文先生，我还是要把他的一句话送给您：反腐败要"苍蝇"、"老虎"一起打。而且我想告诉您：如果您知道哪些蛋糕发霉了，"苍蝇"正围绕着它们飞舞，就不会对"大老虎"感到震惊了。</p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Glbg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国执行死刑人数仍为世界之最</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国每年被执行死刑的人数估计相当于世界其它国家被处死人数的总合。人权组织大赦国际估计，中国每年有数千人被
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%9D%83%E4%B8%93%E5%91%98%E4%B8%AD%E5%9B%BD%E9%95%BF%E6%9C%9F%E7%9B%AE%E6%A0%87%E5%BA%94%E5%BA%9F%E9%99%A4%E6%AD%BB%E5%88%91/a-18353432">执行死刑</a>
-。</p>
-<p>
-根据总部设于美国的对话基金会的谨慎估计，2013年，中国有2400名死刑犯被处决。但实际数字难以查明，因为相关信息属于国家机密。在中国，不仅严重的暴力行为如杀人将被判处死刑，非暴力的严重犯罪行为如贩毒和贪污腐败也可被判处死刑。</p>
-<p>
-从2007年开始，中国最高法院必须对所有死刑判决重新审核。此外，政府
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8B%9F%E4%BF%AE%E6%94%B9%E5%88%91%E6%B3%95-%E5%8F%96%E6%B6%889%E9%A1%B9%E6%AD%BB%E5%88%91%E7%BD%AA%E5%90%8D/a-18022779">减少了可以判处死刑的罪名</a>
-。由于采取了这些措施，近年来，中国被判处死刑的人数大幅度下降。不过人权组织还指责中国政府对持不同政见者判处死刑，并列举了在穆斯林聚居的新疆地区开展的反恐行动中以及镇压宗教运动法轮功过程中发生的案例。</p>
-<p>
-除此之外，长期以来中国对死刑犯进行器官移植也受到人权组织的抨击。现在，北京政府已经宣布禁止移植死刑犯器官。</p>
-<p>
-迄今中国执行死刑的方法主要是枪决，现在开始越来越多的使用注射死刑。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
