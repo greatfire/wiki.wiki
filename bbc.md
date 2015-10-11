@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tennis_open" target="bbc-mirror">中国网球公开赛德约科维奇击败纳达尔夺冠</a>
+</h2>
+<p>周日（10月11日）在北京举行的2015中国网球公开赛男单决赛中，塞尔维亚选手德约科维奇以2比0战胜西班牙选手纳达尔，夺得冠军。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china" target="bbc-mirror">“杨洁篪即将访日” 中日关系或变暖</a>
 </h2>
 <p>多名日本政府消息人士透露，中国国务委员杨洁篪最快于下周访日。分析人士指出，中日高层交流仍然在向前推进，关系有回暖迹象。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>日本媒体传出消息称，一名日本籍中国女子在上海涉嫌间谍活动被捕，是近来因同类嫌疑被捕的第四人。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_car_hailing-didi_uber_regulations_taxi" target="bbc-mirror">中国出租车管理新规 私车做专车受限</a>
 </h2>
 <p>中国交通运输部出台新规，禁止私车直接成为专车，专车要明码标价，拼车、合乘运营也受到限制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_geoffrey_howe_death" target="bbc-mirror">香港谈判关键人物、前英国财相杰弗里·豪去世</a>
-</h2>
-<p>英中关于香港前途问题谈判关键人物之一杰弗里·豪男爵心脏病突发去世，终年88岁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
