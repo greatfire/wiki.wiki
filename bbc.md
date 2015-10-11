@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
+</h2>
+<p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_china_students_overseas_survey" target="bbc-mirror">调查：中国留学生难入当地“朋友圈”</a>
 </h2>
 <p>在北京发布的一份调查报告称，中国留学生是过日子的好手、擅长购物，但是，人际交往仍然是最大难关。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>前英国财相、外相贺维（杰弗里·豪）男爵逝世，享年88岁。他曾经在香港前途谈判中担当重要角色。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_iran_missile_test" target="bbc-mirror">伊朗宣布成功试射新型远程导弹</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151010_uk_soldier_jackpot_win" target="bbc-mirror">英国士兵25便士赌注赢得千万英镑奖金</a>
 </h2>
 <p>英国一名士兵靠着25便士的赌注，赢得1320万英镑的奖金，一夜暴富。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2015/10/151010_fifa_platini" target="bbc-mirror">欧足联主席普拉蒂尼就停职处罚提出上诉</a>
-</h2>
-<p>因为受到腐败指控而被国际足联停职的欧足联主席普拉蒂尼提出不服上诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
