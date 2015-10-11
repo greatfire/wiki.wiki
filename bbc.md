@@ -27,7 +27,7 @@
 </h2>
 <p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
 </h2>
