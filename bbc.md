@@ -27,7 +27,7 @@
 </h2>
 <p>英国政府计划要求房东对房客的移民身份进行更严厉的检查，不过工党表示，这可能会带来“大范围的歧视”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_gal_uk_lord_howe_hongkong" target="bbc-mirror">图辑：前英国外相贺维的香港足迹</a>
 </h2>
