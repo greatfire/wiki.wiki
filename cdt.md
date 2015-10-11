@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,75 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%A5%BD%E5%A5%87%E5%BF%83%E6%97%A5%E6%8A%A5-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%8F%91%E5%B8%83%E6%96%B0%E8%A7%84-%E4%BB%A5%E5%90%8E%E5%8F%AF%E8%83%BD%E5%BE%97%E5%92%8C%E4%BE%BF%E5%AE%9C%E4%B8%93/" target="cdt-mirror">好奇心日报 | 交通部发布新规 以后可能得和便宜专车说再见了</a>
+</h2>
+<p><p>从今天开始，我们熟悉的“专车”服务可能会有很大的变化。</p>
+<p>今天下午，国家交通部公布了《网络预约出租汽车经营服务管理暂行办法》，虽然只是征求意见稿，理论上还有修改的可能，当中指向了国内“专车”运作的未来。一旦这个管理办法实施，合法的“专车”就只限定为“网络预约出租汽车”（简称“网约车”），而我们熟知的“专车”规矩也会大变。</p>
+<ul><li>车辆：要有《道路运输证》才能上路，只能为 7 座以下的乘用车；</li>
+<li>司机：要有 3 年或以上驾龄，还需要经过考试，取得预约出租汽车驾驶员的从业资格证才能开网约车，而且司机还要求和打车服务签订劳动合同，这也意味着，一个司机想同时用滴滴、快的和 Uber？没门了；</li>
+<li>价格：实行政府指导价或者市场调节价，如果打车软件想要做折扣优惠，需要提前 10 天将方案向社会公告。</li>
+<li>服务器：专车平台的服务器必需设置在中国大陆，受监管。</li>
+</ul><p><strong>对现在所有的专车软件会有什么影响？</strong></p>
+<p>以后不会有兼职的专车司机了，因为“网约车”司机都要和打车软件，如滴滴或者 Uber 签署劳动合同，兼职司机想继续开专车？就只能辞掉现在的工作了。而这劳动合同，也意味着司机不会像以前那样“动态”加入这些打车服务的可能。</p>
+<p>另外，由于车辆都要将性质变更为“客运性质”，根据 2013 年发布的相关规定，如果做专车，那么就要执行 8 年报废的规定，连二手车都卖不出去（普通私家车是没有报废年限的）。</p>
+<p>除了对平台没有利润的顺风车以外，不会有超级便宜的专车了。除了兼职司机的影响外，补贴也会受到监管。至于现在微信里满天飞的打车红包还能不能使用？那就要看《管理办法》是否把红包算在“折扣和促销”的范围了。</p>
+<p>总之，如果 11 月 9 日通过的管理办法没什么改变并得到严格执行，那曾经想要彻底干掉出租车的专车革命在中国也就差不多了。</p>
+<p><strong>专车平台都怎么说？</strong></p>
+<p>针对《管理办法》建议稿，采用租赁公司司机的易到对《好奇心日报》表示自己没有什么影响。另一家采用相同经营方式的神州专车则表示支持。</p>
+<p>受影响较大的是滴滴快的和 Uber。滴滴快的回应称“网约车管理办法目前还在征求意见期间，我们对此表示关注，也会继续和相关主管部门沟通和反馈。“青山遮不住，毕竟东流去”。</p>
+<p>而我们从 Uber 收到的回应则基本可以总结为“支持、认可、主动适应新常态”，此外 Uber 的服务器和运营实体已经全部到了中国。</p>
+<p>理论上意见稿也接受你的意见，如果你觉得你写的东西有什么用的话，这里是国务院列出的方法：</p>
+<blockquote><p>1、登陆中国政府法制信息网（网址：http://www.chinalaw.gov.cn）,进入首页左侧的“部门规章草案意见征集系统”提出意见。</p>
+<p>2、登陆交通运输部网站（网址：http://www.mot.gov.cn），进入首页右侧的“意见征集”点击“关于《网络预约出租汽车经营服务管理暂行办法》（征求意见稿）公开征求意见的通知”提出意见。</p>
+<p>3、电子邮箱：taxi@mot.gov.cn</p>
+<p>4、通信地址：北京市建国门内大街11号交通运输部运输服务司出租汽车管理处（100736）</p></blockquote>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%A5%BD%E5%A5%87%E5%BF%83%E6%97%A5%E6%8A%A5-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%8F%91%E5%B8%83%E6%96%B0%E8%A7%84-%E4%BB%A5%E5%90%8E%E5%8F%AF%E8%83%BD%E5%BE%97%E5%92%8C%E4%BE%BF%E5%AE%9C%E4%B8%93/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/uber/?category=18271" rel="tag">uber</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%93%E8%BD%A6/?category=18271" rel="tag">专车</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%93%E8%BD%A6%E8%BD%AF%E4%BB%B6/?category=18271" rel="tag">专车软件</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BDuber%E4%BA%89%E8%AE%AE/?category=18271" rel="tag">中国uber争议</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%A4%E9%80%9A%E9%83%A8/?category=18271" rel="tag">交通部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%BA%E7%A7%9F%E8%BD%A6/?category=18271" rel="tag">出租车</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9E%84%E6%96%AD/?category=18271" rel="tag">垄断</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E5%BA%9C%E5%B9%B2%E9%A2%84/?category=18271" rel="tag">政府干预</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9B%91%E7%AE%A1/?category=18271" rel="tag">监管</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E4%B8%A4%E7%BD%90%E9%9B%AA%E8%8A%B1%EF%BC%9A1896%E5%B9%B4%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%E9%87%87%E8%AE%BF%E6%9D%8E%E9%B8%BF%E7%AB%A0%E5%8E%9F%E6%96%87%E5%8F%8A%E8%AF%91%E6%96%87/" target="cdt-mirror">两罐雪花：1896年纽约时报采访李鸿章原文及译文</a>
+</h2>
+<p><p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9D%8E%E9%B8%BF%E7%AB%A0.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9D%8E%E9%B8%BF%E7%AB%A0.jpg" alt="李鸿章" width="400" height="216"></a></p>
+<p>以下引自《帝国的回忆》的翻译，原文在最后。</p>
+<p>离开在欧洲考察访问的最后一站英国后，大清帝国前直隶总督兼北洋大臣李鸿章乘“圣-路易斯”号邮轮于当地时间1896年8月28日抵达美国纽约，开始对美国进行访问。李鸿章在美国受到了美国总统克利夫兰的接见，并和美国一些要员及群众见面，受到了“史无前例的礼遇”（《纽约时报》）。9月2日上午9时许，李鸿章在纽约华尔道夫饭店接受了记者的采访。</p>
+<p>美国记者：尊敬的阁下，您已经谈了我们很多事情，您能否告诉我们，什么是您认为我们做得不好的事的呢？</p>
+<p>李鸿章：我不想批评美国，我对美国政府给予我的接待毫无怨言，这些都是我所期待的。只是一件事让我吃惊或失望，那就是你们国家有形形色色的政党存在，而我只对其中一部分有所了解。其他政党会不会使国家出现混乱呢？你们的报纸能不能靠国家利益将各个政党联合起来呢？</p>
+<p>美国记者：那么阁下，您在这个国家的所见所闻中什么最使您最感兴趣呢？</p>
+<p>李鸿章：我对我在美国见到的一切都很喜欢，所有事情都让我高兴。最使我感到惊讶的是20层或更高一些的摩天大楼，我在中国和欧洲从没见过这种高楼。这些楼看起来建得很牢固，能抗任何狂风吧？但中国不能建这么高的楼房，因台风会很快把它吹倒，而且高层建筑若没有你们这样好的电梯配套也很不方便。</p>
+<p>美国记者：阁下，您赞成贵国的普通百姓都接受教育吗？</p>
+<p>李鸿章：我们的习惯是送所有男孩上学。（翻译插话：在清国，男孩，才是真正的孩子。）我们有很好的学校，但只得付得起学费的富家子弟才能上学，穷人家的孩子没有机会上学。但是，我们现在还没有你们这么多的学校和学堂，我们计划将来在国内建立更多的学校。</p>
+<p>美国记者：阁下，您赞成妇女接受教育吗？</p>
+<p>李鸿章（停顿一会儿）：在我们清国，女孩在家中请女教师提供教育，所有有经济能力的家庭都会雇请女家庭教师。我们现在还没有女子就读的公立学校，也没有更高一级的教育机构。这是由于我们的风俗习惯与你们（包括欧洲和美国）不同，也许我们应该学习你们的教育制度，并将最适合我们国情的那种引入国内，这确是我们所需要的。</p>
+<p>记者：总督阁下，您期待对现存的排华法案进行任何修改吗？</p>
+<p>李鸿章：我知道，你们又将进行选举了，新政府必然会在施政上有些变化。因此，我不敢在修改法案前发表任何要求废除《格利法》的言论，我只是期望美国新闻界能助清国移民一臂之力。我知道报纸在这个国家有很大的影响力，希望整个报界都能帮助清国侨民，呼吁废除排华法案，或至少对《格利法》进行较大修改。</p>
+<p>美国记者：阁下，您能说明选择经加拿大而非美国西部回国路线的理由吗？是不是您的同胞在我国西部一些地区没有受到善待？</p>
+<p>李鸿章：我有两个原因不愿经过美国西部各州。</p>
+<p>第一，当我在清国北方港口城市担任高官时，听到了很多加州清国侨民的抱怨。这些抱怨表明，清国人在那里未能获得美国宪法赋予他们的权利，他们请求我帮助他们使他们的美国移民身份得到完全承认，并享受作为美国移民所应享有的权利。而你们的《格利法》不但不给予他们与其他国家移民同等的权利，还拒绝保障他们合法的权益，因此我不希望经过以这种方式对待我同胞的地方，也不打算接受当地华人代表递交的要求保证他们在西部各州权益的请愿信。</p>
+<p>第二，当我还是一名优秀的水手时，就知道必须学会自己照顾自己。我比别人年纪要大好多岁，从温哥华回国的航程要比从旧金山出发更短些。我现在才知道，清国“皇后号”船体宽阔舒适，在太平洋的所有港口都难以找到如此之好的远洋客船。</p>
+<p>排华法案是世界上最不公平的法案。所有的政治经济学家都承认，竞争促使全世界的市场迸发活力，而竞争既适用于商品也适用于劳动力。我们知道，《格利法》是由于受到爱尔兰裔移民欲独霸加州劳工市场的影响，因为清国人是他们很强的竞争对手，所以他们想排除华人。如果我们清国也抵制你们的产品，拒绝购买美国商品，取消你们的产品销往清国的特许权，试问你们将作何感想呢？不要把我当成清国什么高官，而要当成一名国际主义者，不要把我当成达官贵人，而要当作清国或世界其他国家一名普通公民。请让我问问，你们把廉价的华人劳工逐出美国究竟能获得什么呢？廉价劳工意味着更便宜的商品，顾客以低廉价格就能买到高质量的商品。</p>
+<p>你们不是很为你们作为美国人自豪吗？你们的国家代表着世界上最高的现代文明，你们因你们的民主和自由而自豪，但你们的排华法案对华人来说是自由的吗？这不是自由！因为你们禁止使用廉价劳工生产的产品，不让他们在农场干活。你们专利局的统计数据表明，你们是世界上最有创造力的人，你们发明的东西比任何其他国家的总和都多。在这方面，你们走在了欧洲的前面。因为你们不限制你们在制造业方面的发展，搞农业的人不限于搞农业，他们还将农业、商业和工业结合了起来。你们不象英国，他们只是世界的作坊。你们致力于一切进步和发展的事业。在工艺技术和产品质量方面，你们也领先于欧洲国家。但不幸的是，你们还竞争不过欧洲，因为你们的产品比他们的贵。这都是因为你们的劳动力太贵，以致生产的产品因价格太高而不能成功地与欧洲国家竞争。劳动力太贵，是因为你们排除华工。这是你们的失误。如果让劳动力自由竞争，你们就能够获得廉价的劳力。华人比爱尔兰人和美国其他劳动阶级都更勤俭，所以其他族裔的劳工仇视华人。</p>
+<p>我相信美国报界能帮助华人一臂之力，取消排华法案。</p>
+<p>美国记者：美国资本在清国投资有什么出路吗？</p>
+<p>李鸿章：只有将货币、劳动力和土地都有机地结合起来，才会产生财富。清国政府非常高兴地欢迎任何资本到我国投资。我的好朋友格兰特将军曾对我说，你们必须要求欧美资本进入清国以建立现代化的工业企业，帮助清国人民开发利用本国丰富的自然资源。但这些企业的管理权应掌握在清国政府手中。我们欢迎你们来华投资，资金和技工由你们提供。但是，对于铁路、电讯等事物，要由我们自己控制。我们必须保护国家主权，不允许任何人危及我们的神圣权力。我将牢记格兰特将军的遗训，所有资本，无论是美国的还是欧洲的，都可以自由来华投资。</p>
+<p>美国记者：阁下，您赞成将美国的或欧洲的报纸介绍到贵国吗？</p>
+<p>李鸿章：中国办有报纸，但遗憾的是中国的编辑们不愿将真相告诉读者，他们不像你们的报纸讲真话，只讲真话。中国的编辑们在讲真话的时候十分吝啬，他们只讲部分的真实，而且他们的报纸也没有你们报纸这么大的发行量。由于不能诚实地说明真相，我们的报纸就失去了新闻本身的高贵价值，也就未能成为广泛传播文明的方式了。</p>
+<p>评论：中堂大人真乃穿越者。</p>
+<p><img src="http://mmbiz.qpic.cn/mmbiz/VibV3F8O8quga9aQUn2tbZ7YtsrfgcOTs5pCFh4zPDPiaWz9X0ctliaIvPtogNDFOZibMic68fI05Nb3xcic8ZnhDS0Q/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1" alt=""></p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E4%B8%A4%E7%BD%90%E9%9B%AA%E8%8A%B1%EF%BC%9A1896%E5%B9%B4%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%E9%87%87%E8%AE%BF%E6%9D%8E%E9%B8%BF%E7%AB%A0%E5%8E%9F%E6%96%87%E5%8F%8A%E8%AF%91%E6%96%87/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%AE%B6%E4%B8%BB%E6%9D%83/?category=18271" rel="tag">国家主权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%AE%B6%E5%88%A9%E7%9B%8A/?category=18271" rel="tag">国家利益</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E6%83%85/?category=18271" rel="tag">国情</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB/?category=18271" rel="tag">新闻</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E7%95%8C/?category=18271" rel="tag">新闻界</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E9%B8%BF%E7%AB%A0/?category=18271" rel="tag">李鸿章</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5/?category=18271" rel="tag">纽约时报</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/x%E5%8D%9A%E5%A3%AB%EF%BD%9C%E4%BB%96%E4%BB%AC%E8%AF%95%E5%9B%BE%E8%AE%BA%E8%AF%81%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96%E8%8E%B7%E5%BE%97%E8%80%85%E4%B8%8D%E6%98%AF%E8%AF%97/" target="cdt-mirror">X博士｜他们试图论证诺贝尔文学奖获得者“不是诗人”</a>
 </h2>
 <p><p><em>本文首发无界新闻</em></p>
@@ -100,7 +166,7 @@
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%9B%E4%BD%9C%E8%87%AA%E7%94%B1/?category=18271" rel="tag">创作自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%89%8D%E8%8B%8F%E8%81%94/?category=18271" rel="tag">前苏联</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%A0%E8%A8%80%E8%8E%B7%E7%BD%AA/?category=18271" rel="tag">因言获罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">异议人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96/?category=18271" rel="tag">诺贝尔文学奖</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%A4%AA%E9%98%B3%E6%8A%A5%EF%BD%9C%E9%A6%AE%E6%B5%B7%E8%81%9E%EF%BC%9A%E4%BA%94%E4%B8%AD%E5%85%A8%E6%9C%83%E9%97%9C%E4%B9%8E%E5%A4%A7%E5%9C%8B%E5%A4%A2%E6%83%B3/" target="cdt-mirror">太阳报｜馮海聞：五中全會關乎大國夢想</a>
 </h2>
@@ -214,7 +280,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%B7%E5%85%8B
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91/?category=18271" rel="tag">中国农村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%8E%AF%E5%A2%83%E9%97%AE%E9%A2%98/?category=18271" rel="tag">中国环境问题</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E4%B8%9A/?category=18271" rel="tag">农业</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E6%B0%91/?category=18271" rel="tag">农民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%B9%E9%9D%A9/?category=18271" rel="tag">改革</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%9C%E6%B6%A6%E7%94%9F/?category=18271" rel="tag">杜润生</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%EF%BD%9C%E5%B1%A0%E5%91%A6%E5%91%A6%E8%B0%88%E8%AF%BA%E5%A5%96%E4%BA%89%E8%AE%AE%EF%BC%9A%E8%A5%BF%E6%96%B9%E5%A5%96%E9%A1%B9%E6%9B%B4%E9%87%8D%E8%A7%86%E4%B8%AA/" target="cdt-mirror">纽约时报｜屠呦呦谈诺奖争议：西方奖项更重视个人</a>
 </h2>
@@ -641,52 +707,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%9B%BD
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E4%B8%AD%E5%85%B1%E5%BC%80%E6%98%8E%E6%B4%BE%E6%94%B9%E9%9D%A9%E5%85%88%E9%94%8B%E6%9D%9C%E6%B6%A6%E7%94%9F%E7%97%85%E9%80%9D/" target="cdt-mirror">美国之音 | 中共开明派改革先锋杜润生病逝</a>
-</h2>
-<p><div><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2015/10/U10361P31DT20151009080135.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2015/10/U10361P31DT20151009080135.jpg?resize=350%2C501" alt="杜润生" data-recalc-dims="1"></a><p>杜润生</p></div>
-<p>据中国媒体报道，原中央农村政策研究室和国务院农村发展研究中心主任杜润生，10月9日清晨病逝，终年102岁。</p>
-<p>有“中国农村改革之父”之称的杜润生，早年就读北平师范大学文史系，是中共党内最资深的农村问题专家之一，曾力倡家庭承包责任制，上世纪80年代对推行农村一系列改革发挥了重要作用。</p>
-<p>不过，杜润生也因思想和政策观点开明屡次遭受打击。在中国50年代农业合作化运动中，被点名批评并解除职务。1966年文革开始后，再受冲击，被停职检查。1989年六四期间，他与多位高级干部反对军队开枪方式处理学生运动，后遭中央顾问委员会开会批判，曾险被开除出党。</p>
-<p>杜润生近年坚定支持自由派标杆性月刊“炎黄春秋”，直到该刊最新的今年第9期，仍是排名第一位的顾问。</p>
-<p>杜润生曾先后主管多个党政部门，包括中纪委书记王岐山在内的多位现任高官都曾在他手下工作。</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="http://onlineapk.com/download-freebrowser-apk/">这里</a>下载FreeBrowser，将它的APK文件下载到本地然后传到手机中安装，即可翻墙。</p>
-<hr><p><small>© 翻翻更健康 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E4%B8%AD%E5%85%B1%E5%BC%80%E6%98%8E%E6%B4%BE%E6%94%B9%E9%9D%A9%E5%85%88%E9%94%8B%E6%9D%9C%E6%B6%A6%E7%94%9F%E7%97%85%E9%80%9D/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/80%E5%B9%B4%E4%BB%A3/?category=18271" rel="tag">80年代</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91/?category=18271" rel="tag">中国农村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AD%E5%9B%9B/?category=18271" rel="tag">六四</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E6%8A%A5%E9%81%93/?category=18271" rel="tag">媒体报道</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%A6%E7%94%9F%E8%BF%90%E5%8A%A8/?category=18271" rel="tag">学生运动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%9C%E6%B6%A6%E7%94%9F/?category=18271" rel="tag">杜润生</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B/?category=18271" rel="tag">炎黄春秋</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E6%B5%B7%E6%B6%9B%E8%AF%84%E8%AE%BA-%E5%8E%9F%E6%9D%A5-%E6%96%B0%E9%97%BB%E5%B7%A5%E4%BD%9C%E8%80%85%E8%8E%B7%E8%AF%BA%E5%A5%96%E7%9A%84%E6%BD%9C%E5%8A%9B%E5%B7%A8%E5%A4%A7/" target="cdt-mirror">海涛评论 | 原来 新闻工作者获诺奖的潜力巨大</a>
-</h2>
-<p><p>如果黄晓明早几天办婚礼，他就不会被编入青岛大虾的段子里——在38元大虾故事之后，有人终于“明白”，生于青岛的黄晓明为什么在上海办婚宴。</p>
-<p>我引用这个笑话，没有调侃青岛的意思，而是想表达，现实太超乎人们的想象——吃完虾被告知38元一只，现实中的故事，远比小说精彩。这不，今年的诺贝尔文学奖，授予了一个非虚构作家。</p>
-<p>我对文学没有太大的兴趣，之前也没关注过诺贝尔文学奖。包括莫言在内，每一年的诺贝尔文学奖获得者，我都是无感的。</p>
-<p>今年诺贝尔文学奖比较另类，获奖的是一个非虚构作家，出生于前苏联的调查记者，斯维拉娜·亚历塞维奇。这倒引起了我的兴趣，调查记者的作品，算是文学吗？于是，我简单搜索了一下，她的代表作《切尔诺贝利的回忆:核灾难口述史》。</p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2015/10/%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9%E7%81%BE%E9%9A%BE.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2015/10/%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9%E7%81%BE%E9%9A%BE.jpg?resize=529%2C695" alt="切尔诺贝利灾难" data-recalc-dims="1"></a></p>
-<p>切尔诺贝利核灾难，是1986年4月26日，发生在前苏联现乌克兰境内的一场灾难。那场爆炸，导致的死亡，污染，撤离，疾病，至今影响还在。多数欧洲国家受到了影响，以至于苏联的“党中央”是从瑞典科学家的报告中得知了事情的严重性。</p>
-<p>切尔诺贝利灾难的“模式”是这样的——事故发生后，当局反应迟钝，应对失措，试图掩盖，压制舆论，蒙蔽民众。事故实在无法掩盖之后，直到5月14日，戈尔巴乔夫才公开表达了事故的严重性：“核能脱离了人类的控制。”</p>
-<p>那场灾难，让200多万人长期生活在恐惧和痛苦之中，整个事件暴露了貌似强大的苏联是多么的脆弱。戈尔巴乔夫后来在分析苏联解体的原因时曾说，切尔诺贝利核事故可能成为5年之后苏联解体的真正原因，那场灾难是一个历史转折点，其前后的两个时代迥然不同。</p>
-<p>此次获得诺奖的斯维拉娜·亚历塞维奇，花费数年时间，采访了遇难者家属和幸存者，写成了她的重要代表作《切尔诺贝利的回忆:核灾难口述史》，记录了灾难之下的人们的愤怒、恐惧、坚韧。</p>
-<p>我实在无法将这本书与文学关联起来。在我狭隘的认识里，文学，是虚构和想象。当然，我也相信，从这个角度上说，再伟大的想象力，都写不出人类在具有苏联特色的切尔诺贝利事故中的遭遇。</p>
-<p>前些年，当我看到余华的小说《第七天》的时候，笑了。我能看出余华彻底失去了“想象力”，他竟然用新闻故事写小说，我能看出一个作家在面对现实的时候的“沮丧”。现实比小说精彩多了，文学向现实妥协，作家向现实投降，于是，诺贝尔经文学奖向现实的记录者致敬——诺贝尔文学奖家颁给斯维拉娜·亚历塞维奇，大概也有这个意味吧。</p>
-<p>关于前苏联，我了解太少。1995年的时候，HBO曾经拍过一部小成本的电影《CITIZEN X》，公民X，。我看这部电影的时候，超过15年了，但印象依然深刻。当时年轻，无法理解。前些日子，重新看了一遍，一下子又找到了具有苏联特色的灾难的感觉。</p>
-<p>那部电影，讲述乌克兰一个性无能的男子，连续杀害妇女和儿童的故事。每当一个人失踪，当局首先想到的是掩盖，由于信息不公开，更多的妇女儿童不知道危险就在身边。嫌疑人是一名受人尊敬的老师，如果宣布他是罪犯，将会让受人尊敬的人民教师蒙羞，也会让国家蒙羞，因此，领导宣布他不可能是凶手。于是，这个人民教师，继续作案。直到若干年后苏联解体，人民教师终于被擒，这个时候，人们才直到，已经有超过50个妇女儿童被杀。当一具具尸体被挖出，你已经无法确认，那些人是死于变态杀手还是死于变态的体制。</p>
-<p>整个电影，故事简单而沉闷，你可以看到，那个致力于破案的警察，不是在跟变态的罪犯做斗争，而是在跟变态的领导作斗争。这部电影，不排除HBO黑苏联的意识形态，但我相信电影的编剧如果没有真实故事做底稿，是想象不出那样的情节的。我注意到，电影的片头注明，根据真实故事改编</p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2015/10/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%AE%B6%E9%A3%8E.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2015/10/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%AE%B6%E9%A3%8E.jpg?resize=550%2C529" alt="人民日报家风" data-recalc-dims="1"></a><br>
-回到现实中来，我们也经常目睹一些我们超出我们想象的事情发生。比如，一个省长前一段还在报纸上论证“正家风是领导干部严以修身的必修课”，然后，没过多久，他被宣布涉嫌严重违纪……我有时候觉得，有些人做报纸是一件尴尬的事情，他们精心做出来的版面，似乎不堪重新翻阅，但从另一个角度，也让那些诺贝尔文学奖获奖者的作品“失色”——说不定，有一天，有些报纸，也可以获得诺奖。</p>
-<p>这么说，似乎，大面积的诺贝尔文学奖正在向新闻工作者扑面而来。遗憾的是，他们中相当多的人，出于种种原因，把精力用于记录黄晓明们的婚礼了……</p>
-<p> </p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E6%B5%B7%E6%B6%9B%E8%AF%84%E8%AE%BA-%E5%8E%9F%E6%9D%A5-%E6%96%B0%E9%97%BB%E5%B7%A5%E4%BD%9C%E8%80%85%E8%8E%B7%E8%AF%BA%E5%A5%96%E7%9A%84%E6%BD%9C%E5%8A%9B%E5%B7%A8%E5%A4%A7/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%8C%E5%85%8B%E5%85%B0/?category=18271" rel="tag">乌克兰</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9/?category=18271" rel="tag">切尔诺贝利</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%89%8D%E8%8B%8F%E8%81%94/?category=18271" rel="tag">前苏联</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%A3%E8%BF%B0%E5%8F%B2/?category=18271" rel="tag">口述史</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E7%9F%A5/?category=18271" rel="tag">新知</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E5%B7%A5%E4%BD%9C%E8%80%85/?category=18271" rel="tag">新闻工作者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%8B%8F%E8%81%94%E8%A7%A3%E4%BD%93/?category=18271" rel="tag">苏联解体</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96/?category=18271" rel="tag">诺贝尔文学奖</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%98%BF%E5%88%97%E5%85%8B%E8%B0%A2%E8%80%B6%E7%BB%B4%E5%A5%87/?category=18271" rel="tag">阿列克谢耶维奇</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -698,7 +718,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%8C%E5%85%8B
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3l3lkinz3f56t.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -708,5 +728,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%8C%E5%85%8B
                 <td></td>
                 
         
-        <td><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/></td>    </tr>
 </table>
