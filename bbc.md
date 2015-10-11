@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_iran_missile_test" target="bbc-mirror">伊朗宣布成功试射新型远程导弹</a>
+</h2>
+<p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_anhui_explosion" target="bbc-mirror">安徽芜湖液化气罐爆炸餐馆“无营业执照”</a>
+</h2>
+<p>中国官方媒体报道称，安徽芜湖市发生液化燃气罐爆炸造成17人死亡的餐馆开业近两个月，但没有营业执照。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tourism_5a" target="bbc-mirror">中国撤销山海关旅游景区等级并罢免两人</a>
+</h2>
+<p>中国国家旅游局以涉嫌价格欺诈等问题为由取消了著名旅游景区山海关的“5A级景区资质”之后，该景区免去了两名旅游监察部门负责人职务。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_north_korea_china_kim" target="bbc-mirror">韩国学者：金正恩演说显示朝中关系步入重整</a>
 </h2>
 <p>韩国学者认为，朝鲜最高领导人金正恩在劳动党党庆上的表现，显示中国与朝鲜开始重整其冰冻关系。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_japan_china_nanjing_unesco_protest" target="bbc-mirror">日本将抗议联合国登录南京大屠杀档案</a>
 </h2>
 <p>南京大屠杀档案登录“世界记忆名录”，日本表示，将通过外交途径向中国政府和国际教科文组织提出抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致80多人死伤</a>
-</h2>
-<p>土耳其首都安卡拉发生两宗爆炸，至少86人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都连续爆炸致多人死伤</a>
-</h2>
-<p>土耳其首都安卡拉周六发生两宗爆炸，造成死伤，原因暂时未明。根据当地媒体报道，爆炸发生之前，左派团体计划发动反政府游行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致多人死伤</a>
-</h2>
-<p>土耳其首都安卡拉发生两宗爆炸，至少30人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
