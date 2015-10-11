@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_north_korea_china_kim" target="bbc-mirror">韩国学者：金正恩演说显示朝中关系步入重整</a>
+</h2>
+<p>韩国学者认为，朝鲜最高领导人金正恩在劳动党党庆上的表现，显示中国与朝鲜开始重整其冰冻关系。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china_espionage" target="bbc-mirror">“又有日本人涉嫌间谍活动在中国被捕”</a>
+</h2>
+<p>日本媒体传出消息称，一名日本籍中国女子在上海涉嫌间谍活动被捕，是近来因同类嫌疑被捕的第四人。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
 </h2>
 <p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosion" target="bbc-mirror">土耳其首都发生两起爆炸致多人死伤</a>
 </h2>
 <p>土耳其首都安卡拉发生两宗爆炸，至少30人死亡。爆炸发生之前，左派团体计划发动反政府游行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_beijing_marxism_conference" target="bbc-mirror">首届世界马克思主义大会在京召开引热议</a>
-</h2>
-<p>据报道，来自五大洲的400余位中外学者参加首届“世界马克思主义”大会，其中120余位专家学者将在大会上发言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151010_us_hongkong_report" target="bbc-mirror">美国国会：北京与香港对自治理解有巨大差异</a>
-</h2>
-<p>美国国会及行政当局中国委员会发表年度报告，提议重新审视《美国－香港政策法》给予香港的特别待遇。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
