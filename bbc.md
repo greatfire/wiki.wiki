@@ -27,7 +27,7 @@
 </h2>
 <p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
 </h2>
