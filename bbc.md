@@ -33,7 +33,7 @@
 </h2>
 <p>坦桑尼亚的中国籍女子因涉嫌走私象牙被当局被捕，她的代表律师表示，这位杨女士是无辜的，将会向高等法院提出上诉。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>2015年9月20日，习近平主席访美前两天，网上流传一份文件《六十四问习近平》。初见此文件我就即兴模拟访问对象回答了几个。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">英学者昂格斯·迪顿荣获诺贝尔经济学奖</a>
 </h2>
