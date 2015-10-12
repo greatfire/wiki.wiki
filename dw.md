@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmWm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚危机：普京“安抚”沙特防长</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日，普京与沙特阿拉伯国防大臣默罕默德·本·萨勒曼（Mohammed bin Salman）在俄罗斯南部城市索契展开会谈，俄外长拉夫罗夫和能源部长诺瓦克也一并出席。默罕默德·本·萨勒曼是沙特国王萨勒曼之子，身兼王储继承人和第二副首相之职。</p>
+<p>
+拉夫罗夫会后对媒体表示，俄罗斯和沙特通过本次会谈更好地了解到如何寻求叙利亚危机的政治解决方案，"我们多年来与沙特密切合作，应对叙利亚危机"。</p>
+<p>
+拉夫罗夫进一步强调："双方确认沙特与俄罗斯在叙利亚议题上拥有相近的目标。最为重要的是，不让恐怖主义伊斯兰神权掌控该国。"</p>
+<p>
+这位俄罗斯外长同时透露，莫斯科准备与利雅得政府展开更为密切的合作，以向外界明确展示，俄罗斯确实在打击"伊斯兰国"、叙利亚胜利阵线(Jabhat al-Nusra)及叙利亚境内其他恐怖组织的重要据点。</p>
+<p>
+萨勒曼表示，利雅得政府对俄罗斯在叙利亚的军事行动颇感忧虑。沙特担心莫斯科会与
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%8A%A0%E5%85%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E5%9C%B0%E9%9D%A2%E6%88%98%E4%BA%89/a-18757006">伊朗</a>
+结成联盟。</p>
+<p>
+他进一步指出，沙特仅支持通过政治方式解决叙利亚危机，其中包括叙利亚现任总统阿萨德必须离职。</p>
+<p>
+外界普遍认为阿萨德是莫斯科政府的忠实盟友。</p>
+<p>
+<b>俄方支持阿萨德</b></p>
+<p>
+9月30日，俄罗斯政府对叙利亚境内反叛组织目标
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%A7%B0is%E9%9D%9E%E5%94%AF%E4%B8%80%E7%A9%BA%E8%A2%AD%E7%9B%AE%E6%A0%87/a-18756494">展开空袭</a>
+，以支援叙政府军。</p>
+<p>
+俄罗斯国防部长周日表示，俄方战机已在哈马（Hama）、拉塔基亚(Latakia)、伊德里卜（Idlib）和拉卡（Raqqa）等省份发动63次空袭，摧毁53个"伊斯兰国"据点</p>
+<p>
+美国领导的国际联盟此前已经针对叙利亚境内"伊斯兰国"势力展开空中打击，而俄方的"加入"
+<a href="http://dw.com/zh/%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD-%E4%BF%84%E7%BE%8E%E8%B0%81%E6%9B%B4%E7%BB%99%E5%8A%9B/a-18772179">使局面变得更为复杂</a>
+。</p>
+<p>
+此外，一些西方国家政府指责称，莫斯科将叙利亚境内所有反对阿萨德的力量均视为军事打击目标，而并非其所声称的仅以"伊斯兰国"为空袭对象。</p>
+<p>
+不过普京在周日仅仅表示，俄方行动的目的是"稳定合法政权，为寻找政治妥协创造条件。"</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GmUg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民意下滑难撼默克尔难民立场</a>
 </h2>
 <p>
@@ -1252,29 +1292,6 @@ rechts
 朝鲜目前维持"军事第一"的政策，称需要凭此对抗韩国和美国方面的威胁。然而近来，朝鲜官员们也开始强调
 <a href="http://dw.com/zh/%E5%B9%B3%E5%A3%A4%E5%8D%8E%E4%B8%BD%E7%AD%B9%E5%BA%86%E5%85%B8-%E4%B9%A1%E9%97%B4%E5%9B%B0%E8%8B%A6%E8%B0%81%E9%97%AE%E6%B4%A5/a-18766050">提高人民生活水平</a>
 。在周年庆典前，朝鲜媒体赞誉有加地报道，该国启动了大规模建设与发展项目。这其中包括新的水力发电站和高层公寓楼。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gm32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其首都发生两起爆炸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据土耳其多安通讯社（Dogan）周六（10月10日）报道，两起爆炸间隔只有几分钟。第一起发生在当地时间早上10点左右。和平团体和左翼组织原本计划于当天中午在安卡拉举行游行，抗议土耳其东南部政府军和库尔德工人党武装组织展开的武装冲突。今年7月，土耳其政府军对库尔德工人党武装组织进行空袭后，双方中止了此前两年的停火协议。</p>
-<p>
-在爆炸现场的路透社记者称，至少有15具尸体被旗帜盖住。据土耳其官方的阿纳多卢通讯社（Anadolu Agency）报道，其中一起爆炸由自杀性炸弹引起，但是信息来源不详。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="tr" dir="ltr">GÜNCELLENDİ: Ankara’da barış mitinginde patlama, çok sayıda yaralı var
-<a href="http://t.co/75pcS9QD4y">http://t.co/75pcS9QD4y</a> <a href="http://t.co/02yR1G4Yx6">pic.twitter.com/02yR1G4Yx6</a></p>— imc tv (@imc_televizyonu) <a href="https://twitter.com/imc_televizyonu/status/652751847028076545">October 10, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-当地的通讯社电视画面显示，一些受伤人员躺在路边。目前还没有更多具体细节。</p>
 
 </p>
 <p>
