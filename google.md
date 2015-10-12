@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.sdeng.cn/">http://www.sdeng.cn/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+<li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
+    <li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.77jiasu.com/?from=techzero">http://www.77jiasu.com/?from=techzero</a></li>
+    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
     </ul>
