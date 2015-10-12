@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
+</h2>
+<p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库再次发生爆炸</a>
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>先前被指“发言不当”而被世界台商会停权一年的英格兰台商会会长董淑贞在社交媒体发文称“退出国民党”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
-</h2>
-<p>中国国庆节假期连续七天休市之后，上证指数连续两天飘红。中国央行出台的最新刺激方案让升浪延续。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
