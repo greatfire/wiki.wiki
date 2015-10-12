@@ -44,7 +44,7 @@
 今后伦敦警方将以怎样的形式对阿桑奇进行隐秘的监视，警方并未作表态。据悉，为了监控阿桑奇，英国纳税人已经为此支付了超过1600万欧元的资金，这样高昂的监视代价也一再成为媒体报道的头条。"自从阿桑奇进入厄瓜多尔大使馆以来，已经过去很长时间"，伦敦警方的声明表示，"尽管各方付出很多努力，近期还没有通过外交或者司法途径解决这一问题的迹象。"</p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmu1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十八届五中全会：经济和人事均有看点</a>
 </h2>
@@ -329,7 +329,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋洁敏、李春城被判10余年监禁</a>
 </h2>
