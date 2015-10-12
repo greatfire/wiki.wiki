@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
+</h2>
+<p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151012_cancer_research" target="bbc-mirror">慈善机构出资1亿英镑寻找抗癌新途径</a>
 </h2>
 <p>英国抗癌慈善机构——癌症研究希望这笔资金能吸引全世界科学家共同攻克癌症研究7大难题。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_cr_china_politics_direction" target="bbc-mirror">点评中国：中国政治现状及可能的走向</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_russia_saudi_arabia" target="bbc-mirror">普京会见沙特国防部长商讨叙利亚前途</a>
 </h2>
 <p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
-</h2>
-<p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
