@@ -27,7 +27,7 @@
 </h2>
 <p>先前被指“发言不当”而被世界台商会停权一年的英格兰台商会会长董淑贞在社交媒体发文称“退出国民党”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
 </h2>
@@ -58,6 +58,12 @@
 <p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_simulating_xi_jinping" target="bbc-mirror">读者来稿：模拟习总答客问　</a>
+</h2>
+<p>2015年9月20日，习近平主席访美前两天，网上流传一份文件《六十四问习近平》。初见此文件我就即兴模拟访问对象回答了几个。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">2015年诺贝尔经济学奖揭晓</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国运输部门官员承认目前出租车运营模式效率较低，政府试图改变监管方式，让新兴“专车”服务合法共存。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_russia_syria_putin" target="bbc-mirror">普京：俄罗斯空袭叙利亚旨在稳定合法政权</a>
-</h2>
-<p>俄罗斯总统普京在国营电视台上为空袭叙利亚辩护，称其目的是要“稳定”总统阿萨德的“合法政权”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>

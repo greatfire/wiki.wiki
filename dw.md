@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmto?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中朝还是朋友”和“李嘉诚其人”</a>
 </h2>
@@ -150,7 +150,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmkf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎卢浮宫举办《狂人毕加索》展览</a>
 </h2>
@@ -523,7 +523,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmUg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民意下滑难撼默克尔难民立场</a>
 </h2>
