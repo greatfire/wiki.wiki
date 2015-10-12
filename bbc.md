@@ -57,13 +57,13 @@
 </h2>
 <p>安卡拉爆炸案过后，中共《环球时报》促请土耳其反思极端主义危害，并批评该国民间组织对新疆反恐“说三道四”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_uber_regulation_china" target="bbc-mirror">改革出租车　中国尝试让“专车”合法化</a>
 </h2>
 <p>中国运输部门官员承认目前出租车运营模式效率较低，政府试图改变监管方式，让新兴“专车”服务合法共存。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_russia_syria_putin" target="bbc-mirror">普京：俄罗斯空袭叙利亚旨在稳定合法政权</a>
 </h2>
