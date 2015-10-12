@@ -21,9 +21,15 @@
 </h2>
 <p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库再次发生爆炸</a>
+</h2>
+<p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库发生爆炸</a>
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
@@ -93,7 +99,7 @@
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151012_coc_stewadess_luggage" target="bbc-mirror">大家谈中国：空姐咋变成了行李？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_cr_china_politics_direction" target="bbc-mirror">点评中国：中国政治现状及可能的走向</a>
-</h2>
-<p>中国目前的政治状况在国内外都十分引人瞩目。最高层的经常自相矛盾的表述和捉摸不定的权力斗争引起人们的兴趣。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
