@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,155 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/bbc-%E8%92%8B%E6%B4%81%E6%95%8F%E3%80%81%E6%9D%8E%E6%98%A5%E5%9F%8E%E5%9B%A0%E5%8F%97%E8%B4%BF%E7%BD%AA%E8%A2%AB%E5%88%A4%E5%8D%81%E4%BD%99%E5%B9%B4%E5%BE%92%E5%88%91/" target="cdt-mirror">BBC | 蒋洁敏、李春城因受贿罪被判十余年徒刑</a>
+</h2>
+<p><div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/150413050340_cn_jiang_jiemin_court_976x549_xinhua.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/150413050340_cn_jiang_jiemin_court_976x549_xinhua.jpg" alt="国资委前主任蒋洁敏被控受贿、巨额财产来源不明及滥用职权" width="550" height="309"></a><p>国资委前主任蒋洁敏被控受贿、巨额财产来源不明及滥用职权</p></div>
+<p>中国国资委前主任蒋洁敏因受贿、巨额财产来源不明、国企人员滥用职权被判入狱16年，没收个人财产人民币100万元。</p>
+<p>中国媒体报道，在湖北汉江中院在公开审判中，蒋洁敏当庭表示服判，不上诉。</p>
+<p>蒋洁敏被控受贿、巨额财产来源不明、国企人员滥用职权，4月中旬在湖北汉江中级法院审理。</p>
+<p>蒋洁敏被指在2004至2013年，在中石油集团及中石油股份有限公司担任不同职位期间，利用职务上的便利，为他人在项目建设、职务调整、职级晋升等事上谋取利益，直接或透过妻子索取或非法收受14个单位和个人的财物。</p>
+<p>蒋洁敏曾受中共前政治局常委周永康之托，利用职权为他人在获得油气田区块合作开采权、燃气轮机发电机组项目招标、天然气供应指标等事项上提供帮助，其行为严重扰乱了国家油气资源管理秩序，致使国家利益遭受特别重大损失。</p>
+<p>蒋洁敏还被指个人及家庭财产及支出明显超过个人及家庭合法收入，差额庞大，但他不能说明财产来源，加上他在中石油任职期间，出现滥用职权的情况。</p>
+<p><strong>与周永康关系密切</strong></p>
+<p>蒋洁敏是在2013年9月1日被宣布涉嫌严重违纪，接受组织调查。他当时出任国务院国有资产管理委员会主任，并成为自中共十八大以来第一个落马的中央委员。</p>
+<p>而在就任国资委主任前，蒋洁敏曾长期在中石油集团任职，最后离任时担任中国石油天然气集团董事长、党组书记。</p>
+<p>周永康曾经长期在石油行业任职，因此被视为是中国政坛“石油帮”的首领，而蒋洁敏则是“石油帮”主要成员，与周永康关系密切。</p>
+<p>周永康在2012年中共十八大卸任中央政法委书记，但于2014年7月29日被指“涉嫌严重违纪”受到中纪委调查，并在2014年12月5日被开除党籍，随后被检察机关立案逮捕。</p>
+<p>6月11日，周永康在天津被判无期徒刑，剥夺政治权利终身，并被没收个人财产。</p>
+<p><strong>另：</strong></p>
+<p><strong>BBC | 李春城因受贿罪被判13年徒刑</strong></p>
+<p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
+<p>4月23日在湖北受审时，李春城被控在担任成都市市长和市委书记期间，他曾在周永康授意下为人谋利。</p>
+<p>李春城是中共领导人习近平反腐中第一批倒下的高级官员。</p>
+<div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/150423035528_li_chuncheng_640x360_xianningintermediatepeoplescourt.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/150423035528_li_chuncheng_640x360_xianningintermediatepeoplescourt.jpg" alt="李春城涉嫌受贿和滥用职权一案4月份在咸宁中院开审" width="550" height="309"></a><p>李春城涉嫌受贿和滥用职权一案4月份在咸宁中院开审</p></div>
+<p>李春城案是在2012年12月初被揭开的。中央纪委监察部在网站上说，李春城“利用职务上的便利为他人谋取利益，收受巨额贿赂；利用职务上的便利为他人谋取利益，其妻、女收受他人所送巨额财物；利用职务上的便利为其弟经营活动谋取利益；滥用职权进行封建迷信活动，造成国家财政资金巨额损失；腐化堕落”。</p>
+<p>今年3月19日，李春城经湖北省咸宁市人民检察院向咸宁市中级人民法院提起公诉。</p>
+<p>在此之前，李春城已经被开除党籍与公职。</p>
+<p>李春城据信是原中共中央政治局常委、中央政法委原书记周永康的亲信。</p>
+<p>在调往中央之前，周永康曾长期在石油系统和四川任职。李春城是在周永康任上被提拔为享受副省级待遇的成都市长，并在周永康离开四川之前被安排为十六届中央候补委员候选人。</p>
+<p>周永康在2012年中共十八大卸任中央政法委书记，2014年7月29日被指“涉嫌严重违纪”受到中纪委调查，并在2014年12月5日被开除党籍，随后被检察机关立案逮捕。</p>
+<p>6月11日，周永康在天津被判无期徒刑，剥夺政治权利终身，并被没收个人财产。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/bbc-%E8%92%8B%E6%B4%81%E6%95%8F%E3%80%81%E6%9D%8E%E6%98%A5%E5%9F%8E%E5%9B%A0%E5%8F%97%E8%B4%BF%E7%BD%AA%E8%A2%AB%E5%88%A4%E5%8D%81%E4%BD%99%E5%B9%B4%E5%BE%92%E5%88%91/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA/?category=18271" rel="tag">严重违纪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%97%E8%B4%BF%E7%BD%AA/?category=18271" rel="tag">受贿罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E6%B0%B8%E5%BA%B7/?category=18271" rel="tag">周永康</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E6%B0%B8%E5%BA%B7%E5%8F%8C%E8%A7%84/?category=18271" rel="tag">周永康案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E6%96%97%E4%BA%89/?category=18271" rel="tag">政治斗争</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%8E%E6%98%A5%E5%9F%8E/?category=18271" rel="tag">李春城</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%92%8B%E6%B4%81%E6%95%8F/?category=18271" rel="tag">蒋洁敏</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%A7%9A%E7%91%B6%EF%BC%9A%E5%8C%B9%E5%A4%AB%E4%B9%8B%E6%80%92%E8%A1%80%E6%BA%85%E4%BA%94%E6%AD%A5-%E6%9C%80%E8%BF%9115%E5%B9%B4%E6%9D%A5%E7%9A%8411%E8%B5%B7%E8%A1%80%E6%80%A7%E5%A4%8D%E4%BB%87/" target="cdt-mirror">姚瑶：匹夫之怒血溅五步 最近15年来的11起血性复仇事件</a>
+</h2>
+<p><p>广西爆炸案，再次揭开访民绝望后血腥复仇的一幕。这里仅选取11例影响较大的访民复仇案件，还有诸多小案暂不在此列举。</p>
+<p>我的按语，也如15年前公安部的批示所云：“公安机关要注意了解、总结为什么矛盾激化到如此程度？案发的深层次原因是什么？经验教训在哪里？如何有效防范？”</p>
+<p>防不是堵，堵只能导致匹夫之怒、血溅五步。至此，一切发生了的都无法挽回。</p>
+<p><strong>01-广西柳城爆炸案</strong></p>
+<p>时间：2015年9月30日</p>
+<p>人物：韦银勇，壮族，出生于1982年，是柳城县洛崖同境村大坟山志毫采石场员工。联合早报新闻报道，嫌犯2013年曾以网名“无奈的眼神”在社交网络上发帖称：“我杀人的时间快到了，是当地政府让我走这条死路。”他随后因扰乱公共秩序而被拘留。</p>
+<p>名言：“我杀人的时间快到了，是当地政府让我走这条死路。”</p>
+<p>事件：广西柳州市柳城县县城及周边连续发生多起爆炸事件，连续爆炸点共17处，包括商贸城、监狱、大埔镇政府、超市、车站、医院、畜牧局宿舍、菜市、疾控中心等地。事故致10人死亡、51人不同程度受伤。</p>
+<p><strong>02 湖北刀袭法官</strong></p>
+<p>2015年9月9号 上午9点50分左右，一合议庭在法院内公开宣判一案件时，一劳务纠纷案件的当事人（一审原告、二审上诉人）拔出刀具袭击了四名法官，将包括民三庭庭长胡韧在内的4名法官捅伤。伤者为郑飞、刘坦、胡韧、刘占省。</p>
+<p>法院事后证实疑凶姓胡，43岁，因未签订劳动合同，要求厂方赔偿工资一审败诉，正进行二审上诉。</p>
+<p><strong>03 西安拆迁户六年寻仇</strong></p>
+<p>时间：2015年5月25日</p>
+<p>人物：郝建宗，1960年生人，驾驶摩的为生，拆迁户。</p>
+<p>事件：陕西省西安市自强东路一公交站旁一名男子倒在公交站旁人行道上，左侧肋部插着一把匕首，地上一片猩红刺目的血迹。在躺在地上这名男子左前方地上有一个红色无纺布袋子，袋子旁边地上还躺着一把斧头。</p>
+<p>当时死者刚下公交车,就被守候在此地的 凶手拦住,先是用刀连续刺了数下后,又用斧头在死者头部猛砍几下。</p>
+<p>目击者称，当时有旁边店铺和一名路人竭力劝阻凶手不要做错事，但凶手表示，他已经堵这名男子6年了，一直都在找他。行凶完毕之后，这名男子并没有离开现场，而是用一张报纸擦了手上的血迹，然后告诉旁边人称，他住在生产路附近，多年前因为拆迁的问题，一直在寻找被刺的人。</p>
+<p>被他杀死的是大明宫遗址公园附近一个拆迁办的负责人曹钧喜，负责车站北广场地区改造，区域包括太华路以北，自强路以南等地区的拆迁工作。出事时，曹钧喜的照片仍在西安火车站北广场拆迁项目部小组组长公示牌上。</p>
+<p>后续：据网传，目前当地拆迁赔偿已经全部到位。</p>
+<p><strong>04 钱明奇7年上访未果 三弹复仇</strong></p>
+<p>时间：2011年5月26日</p>
+<p>人物：钱明奇（1959年－2011年5月26日），江西省抚州市临川区居民，生于北京。2002年5月，以修建京福高速公路为由，钱明奇新建的房屋被拆除，据称征地拆迁安置补偿款被私分。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E9%92%B1%E6%98%8E%E5%A5%87.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E9%92%B1%E6%98%8E%E5%A5%87.jpg" alt="钱明奇" width="323" height="258"></a></p>
+<p>事件：江西省抚州市市内的抚州市检察院、临川区政府大楼和及临川区药监局大楼遭到炸弹袭击。有报道称抚州爆炸案嫌疑人疑为新浪微博用户钱明奇，已死亡。</p>
+<p>据钱明奇的微博客撰文所称，其进行炸弹袭击的动机是因为现任临川区区长习东森在2002年5月修建京福高速公路时擅自降低补偿标准，克扣征地拆迁款约计1000余万元，此举导致钱损失近200万。钱起诉到当地法院但法院终审驳回钱的诉讼请求，最终使他进行炸弹袭击。</p>
+<p>钱明奇从2002年起上访10年未果。2011年5月25日，钱明奇在他的新浪微博上写到“呼吁只是精神安慰，行动才能解决根本！奋斗才能得到解放！”，“5·26”爆炸案发生后，抚州市开展了一项“百日信访大复查”的活动，“有道理”的信访案将被解决。5月31日，抚州市中级人民法院高效率审理后，与钱明奇一同上访的张来义拿到了38万多元的拆迁补偿款，其他访民也分别得到数额不等的补偿款。此案始于7年之前，终结于爆炸案发生5天后。个中滋味，让张来义无限感慨。</p>
+<p>南都周刊报道：</p>
+<p>区行政中心大楼爆炸后，在附近围观的人群中，传出了阵阵笑声，而网络上发出的，也是一片叫好声。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E9%92%B1%E6%98%8E%E5%A5%872.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E9%92%B1%E6%98%8E%E5%A5%872.jpg" alt="钱明奇2" width="500" height="334"></a></p>
+<p><strong>05 朱军三枪闯法院</strong></p>
+<p>时间：2010年6月1日上午10时许</p>
+<p>人物：朱军（又名朱小军，男，46岁），永州市邮政局零陵分局押钞员、保安队长</p>
+<p>事件：朱军开邮政押钞车到零陵区法院，携带枪支冲到院办公楼四楼农村法庭办公室门口，先用冲锋枪朝办公室里开枪扫射，然后掏手枪继续向办公室内干警射击 。用枪扫射致法官三死三伤后，吞枪自尽。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9C%B1%E5%86%9B.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9C%B1%E5%86%9B.jpg" alt="朱军" width="500" height="383"></a></p>
+<p>据新华社引用公安部门初步调查结果称，朱军2006年因房屋买卖纠纷诉至零陵区法院，零陵区法院判决朱军胜诉，并由对方继续履行合同、支付违约金2万元，八个月后由法院执行到位。但朱军认为执行时间拖延太长，且滞纳金和房产证未执行到位，加之2003年与妻子协议离婚，2006年身患鼻咽癌，至今年诊断为晚期，由此产生怨恨、报复心理和轻生厌世念头。</p>
+<p>朱军作案前后的诸多细节尚未公开，遗书内容未得到确证，他作案的真正动机如何，仍不明朗。</p>
+<p>死者：赵沪宁（水口山法庭庭长）、蒋启东（水口山法庭副庭长）、谭斌（珠山法庭副庭长）黄岚（审判管理办公室审判员），案发后,三人被追为烈士,骨灰安放零陵日月同辉陵园。</p>
+<p><strong>06 叶开国酒后捆炸药包</strong></p>
+<p>时间：2010年2月16日，大年初三，上午10时28分</p>
+<p>地点：白河县城人民路中段（陕西白河县政府大楼）</p>
+<p>人物：叶开国，男，文盲，单身，现年56岁，系白河县城关镇农民，2008年8月曾因盗窃被治安拘留过。犯罪嫌疑人自称去年在外省某地砖厂务工，工头欠他2800元工资拿不到手，到法院等有关部门反应无果，心里很窝气。</p>
+<p>事件：白河县城人民路中段（陕西白河县政府大楼）发生一起爆炸案件。 11时40分，将犯罪嫌疑人抓获归案。犯罪嫌疑人对其犯罪事实供认不讳。公安机关还从其家中搜出了炸药、雷管和导火索。2月15日晚，叶开国在家与人喝了酒后，将6年前私藏的炸药扎成炸药包，装进一黄色提袋。2月16日上午，到县城超市购买了白酒和花生豆，将一瓶白酒喝完后，携炸药包行至人民路中段引爆，造成部分财物损坏，3名过往群众受轻伤(经医院医治已回家)。</p>
+<p><strong>07 刀客杨佳</strong></p>
+<p>时间：2008年7月1日上午9时40分</p>
+<p>地点：中华人民共和国上海市闸北区天目中路600号（上海市公安局闸北分局）</p>
+<p>人物：杨佳，（1980年8月27日－2008年11月26日），汉族，祖籍河北省冀县，户籍地北京市东城区前圆恩寺胡同，身高171厘米，体重77公斤</p>
+<p>武器：燃烧瓶、匕首</p>
+<p>名言：“任何事情，你要给我一个说法， 你不给我一个说法，我就给你一个说法”</p>
+<p>事件：</p>
+<p>2007年10月5日晚，杨佳骑自行车途径上海市芷江西路普善路口时，因自行车未挂牌而被闸北分局芷江西路派出所的巡逻民警叫停并进行例行检查。杨佳不愿出示个人证件和解释车辆来源后，被带往派出所进行调查。后被释放。</p>
+<p>至案发前，杨佳曾多次通过信件、电子邮件等方式向上海市公安局和闸北分局的监督部门致函投诉，并且在信件中要求开除当值警员，并向警方对其在公众场合被调查等情况索要精神赔偿。</p>
+<p>2008年6月12日至23日，杨佳抵达上海并租住在芷江西路派出所周边20米的旅店。26日，又居住于闸北分局旁的某招待所，并先后购买了催泪瓦斯喷雾剂、单刃刀、打火机等工具。</p>
+<p>2008年7月1日晨9时40分，杨佳携带8个自制的汽油瓶前往闸北分局。杨佳首先在天目西路处的警车停放场投掷两个汽油瓶，但并未燃烧，其又在闸北分局正门西侧三米左右的花坛处投掷了剩余5个汽油瓶。在汽油瓶燃烧后，正门处的保安前往救火。杨佳利用保安离岗之际通过大楼的便民服务通道进入大楼。</p>
+<p>杨佳在进入大楼后，造成6死5伤。</p>
+<p>2008年11月26日上午，上海市二中院依据执行令对杨佳实施注射死刑。</p>
+<p>以杨佳母亲为主角的电影《我还有话要说》获得了第65届瑞士罗加诺国际电影节最佳导演奖、最佳女主角奖。</p>
+<p>死亡民警事后均被授予“革命烈士”称号。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9D%A8%E4%BD%B3.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E6%9D%A8%E4%BD%B3.jpg" alt="杨佳" width="550" height="411"></a></p>
+<p><strong>08 憨厚老农同归于尽</strong></p>
+<p>时间：2006年1月6日9时20分</p>
+<p>地点：张掖市民乐县</p>
+<p>人物：钱文昭，1944出生于甘肃省民乐县洪水镇新丰村，革命后代。</p>
+<p>事件：张掖市民乐县人民法院四楼会议室正召开年终考核会议，到场的有负责法院考核的县委第二考核组成员，组长由县委副书记陈兴荣担任。9时20分，民乐县洪水镇新丰村农民钱文昭携带爆炸物闯进会场，引爆爆炸物，致使县委副书记陈兴荣、县人民法院院长王强、县直机关工委副书记黄建功、县法院办公室副主任王英华与钱文昭一起被炸身亡。另外还有5人受重伤，17人轻伤。</p>
+<p>经过公安机关初步调查查明：钱文昭今年62岁，此前儿子钱多福和儿媳汤惠兰发生离婚纠纷，民乐县人民法院受理这起离婚官司后，做出一审判决。原告汤惠兰不服上诉，张掖市中级人民法院于2004年4月5日做出终审判决，判处钱多福付给原告汤惠兰财产分割款7.1万元。判决生效后，钱多福只履行5000多元后就离开张掖市。汤惠兰在2004年8月11日向民乐县人民法院提出强制执行申请。2005年5月8日民乐县人民法院派员前往新疆伊宁对被执行人钱多福执行司法拘留，5月17日晚，执法人员从新疆乘车押解钱多福回民乐，18日到达乌鲁木齐，当晚住在乌市新农大厦。19日凌晨4时左右，钱多福猝死。汤惠兰随后于2005年10月22日因病死亡。</p>
+<p>新华社报道，2005年11月1日，经过协商，民乐县人民法院一次性补偿给钱文昭现金98000元，并于2005年11月23日一次性给付，钱文昭对处理结果表示满意。（网络文章称赔偿并没有到位）<br>
+后续：五位死者被定为革命烈士。</p>
+<p><strong>09 残疾老人绝望寻仇</strong></p>
+<p>时间：2006年4月7日</p>
+<p>地点：四川广元</p>
+<p>人物：夏玉开，残疾人士，广元市市中区杨家岩办事处杨柳村，生于1947年农历2月20日。</p>
+<p>事件：</p>
+<p>媒体报道：在煤矿转让过程中，夏玉开和杨某围绕转让协议发生纠纷。夏玉开于是将杨某告到广元市中区法院。广元市中区法院作出的判决让夏玉开不满，他又上诉到广元市中级人民法院。市中院驳回市中区法院的结果要求重审。结果市中区法院重审判决和前一份判决内容一样，夏玉开再次上诉到广元市中级人民法院。出乎他意料的是，市中级法院维持了市中区法院的原判决。 夏玉开仍不服，又将诉状送到市中级人民法院再审庭，要求法院再次审理他和杨某的经济合同纠纷。等了很久，法官告诉他维持原判，而且为终审判决，不得再上诉。</p>
+<p>家属韩文清女士称：我的丈夫夏玉开1988年开始在杨家岩村雍家湾开采煤矿，后来经人介绍将煤矿以23万转让给广元市市中区检察院反贪局局长杨全碧。在签定合同时杨全碧说为了逃税我们将23万写成2万好不好？当时夏玉开相信他就答应了。后来夏玉开找杨全碧要钱的时候，杨全碧说你还找我要什么钱？我已经将2万快钱给你了。夏玉开为了要回钱就把杨全碧告上法院。结果广元两级法院都判夏玉开败诉。后来夏玉开想不开就去炸了法院。</p>
+<p>访民称：去年4月5日上午，广元煤矿老板夏玉开前往广元市检察院，准备炸死该院反贪副局长杨全碧，未得逞，遂前往广元市中级人民法院办公大楼，准备炸死承办法官王友勤，致使自己当场死亡，王友勤则被炸得皮开肉绽。</p>
+<p>后续：家属称，后来以法院的名义给了她12万政府补助。</p>
+<p><strong>10 湖南农民制造精密炸弹</strong></p>
+<p>时间：2005年2月25日15时许</p>
+<p>地点：湖南省永兴县</p>
+<p>人物：湘阴渡镇夹口村水塘组农民，他的儿子黄虎因为断指被劳动仲裁获赔30万元，而曹华一审仅判其获赔1.6万余元。</p>
+<p>事件：湖南省永兴县法院内5号家属楼二楼楼梯间发现了一个来历不明的脑白金礼盒。 一个姓罗的妇女发现该礼盒，提到家里发现不像礼品，放回原处。5时许，罗的丈夫将其丢弃到楼下。晚7时许，好奇的罗家亲属下楼继续查看该礼盒，终于发现礼盒的电源线，感觉不妙，就致电县法院办公室主任曹兴虎，曹到现场立刻报告院长李开清。李正在该院执行局副局长兼执行二庭庭长曹华家里吃饭，两人一起到达现场。 有人看见礼盒内的电线和铜丝，怀疑是一个炸药包。李伸手从里面抠出一些粉末，闻了一下说，这是硝胺炸药，用水打湿就不会炸了。 曹华上楼提来一桶水浇淋礼盒，突然爆炸声起，花坛被炸出一个深达70CM的坑，两栋住宿楼的玻璃几乎全被震碎、跌落。三个法官——曹华的脑袋被炸得粉碎，李开清的双眼被炸伤，伤及右眼晶体；曹兴虎脚被炸伤，右耳鼓膜穿孔。</p>
+<p>侦破：警方判断曹华遭遇报复极有可能缘自审案。警方开始聚焦和梳理曹华曾经审理过的案件。 类似黄运财不服曹华的审判，提起上诉的有多起，郴州市中级人民法院的判决书对此提及，警方将黄的这条线索和其他几十条类似线索均列为一般线索。</p>
+<p>警方进一步调查得知：今年43岁的黄运财做过木匠、会修手表和电视机，还曾到山上炸过石头盖房子，具备制造爆炸案的能力。</p>
+<p>检察机关指控说，黄一心要炸死曹华，但他知道他无法进入曹家，炸药包只能放到曹家外面。 而寻常的一次压合触动引爆，炸药包可能就在曹家外面爆炸。他就想制造一个三次压合触动引爆炸药包——需要提放三次才导致开关连接电源，实现引爆。</p>
+<p>2004年11月7日，黄在永兴县复和乡一个煤矿打工时偷得炸药二十筒，电雷管两枚。后来在他母亲家取回了一个脑白金礼盒，开始了他的冒险历程。</p>
+<p>判决书介绍了这个三次压合触动引爆炸药包的制造过程，精细得令人眼花缭乱。但这个农民只可能得到一些诸如棒棒糖棍、一次性注射器、电池等材料。黄到村里小卖店花5毛钱买了一支圆珠笔，将该笔上的弹簧按钮取下，就成为他理想中的自动装置。</p>
+<p>黄还盘算着如何增强炸药杀伤力，最后他砸烂了一个棕色的农药瓶，把碎片掺进炸药。</p>
+<p>2005年2月24日晚，黄将炸药包藏在家外100多米的草丛里。次日，黄将它带到湘阴渡镇集市。中午12时许，黄带着炸药包乘坐一台摩托车来到县城，将其放置于曹家门口，乘汽车回家。</p>
+<p>判决：2006年7月10日，湖南省郴州市中级人民法院一审判决黄运财爆炸罪成立，判处死刑，剥夺政治权利终身。</p>
+<p>黄被判处死刑之外，还被判令附带民事赔偿曹华丧葬费6858元、死亡赔偿金172349元、曹的孩子和母亲的抚养费40000元，加上曹的一个被炸毁的手机3180元，共计222388元。</p>
+<p><strong>11 胡文海以暴制暴</strong></p>
+<p>时间：2001年10月26日晚上</p>
+<p>人物：胡文海（1954年11月11日－2002年1月25日），山西晋中市榆次区乌金山镇人。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%83%A1%E6%96%87%E6%B5%B7.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%83%A1%E6%96%87%E6%B5%B7.jpg" alt="胡文海" width="437" height="241"></a></p>
+<p>事件：2001年10月26日 21时许，晋中市榆次区大峪口村村民胡文海在自家门前开枪打死村煤矿销售员李继，并勒令旁边的刘海旺用消防斧将原村支书胡根生劈伤。之后，胡文海又开枪射击，再伤胡根生。刘海旺被逼伤人后，因恐惧逃走。胡文海孤身一人，持双管猎枪继续报复杀人。他依次来到村会计张敬林家，杀死其妻和次女；到光棍汉高彦苏家，杀死高彦苏；到前村长冀金堂开设的小卖部，杀死冀金堂，打伤其妻胡拉弟；到村民胡福龙家，杀死胡福龙及其妻；到村民胡三计(也是胡文海的本家大伯)家，杀死胡三计、他的儿媳以及儿媳的两个妹夫；到村煤矿矿长刘海生家，打伤刘海生；到前村支书李利生家，杀死李利生及其妻女。在不到3个小时的时间内，胡文海相继枪杀14人，枪伤3人。</p>
+<p>2001年12月25日，晋中市中级法院法庭，胡文海的最后陈述:</p>
+<p>“我生在新社会，长在红旗下……，我希望自己成为一个正直善良的人，为此，我不断的去努力实现自己的理想，自己从小的性格就是仗义执言，敢做敢为。村里的那些无权无势的善良的村民和我和睦相处，有时，我就成了他们利益的代言人。</p>
+<p>然而，近年来，历任村干部贪污行贿，欺压百姓，村里的小煤矿（村民冒着生命危险）等企业上交的 400余万元被他们瓜分。4年来，我和村民多次向有关部门检举反映都石沉大海，一些官老爷给尽了我们冷漠与白眼，我们到哪里去说理呢？谁又为我们做主呢？我只有以暴制暴了，我只能自己来维护老百姓的利益了！我不能让这些蛀虫们再欺压人了……</p>
+<p>实际上我每年的(炒股)收入都有四五万，我完全可以不管这些事，但是，我不能，我的良心告诉我不能这样做，我不能对此置之度外。我知道我将死去，如果我的死能够引起官老爷们的注意，能够查办了那些贪官污吏，我将死而无憾，否则我变成厉鬼也不放过他们……”</p>
+<p>公安部部长贾春旺在祝贺山西警方迅速破案的同时，也批示指出：“公安机关要注意了解、总结为什么矛盾激化到如此程度？案发的深层次原因是什么？经验教训在哪里？如何有效防范？”</p>
+<p>后续：贾樟柯2013年执导的电影《天注定》，姜武角色疑似改编自“胡文海事件”。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%A7%9A%E7%91%B6%EF%BC%9A%E5%8C%B9%E5%A4%AB%E4%B9%8B%E6%80%92%E8%A1%80%E6%BA%85%E4%BA%94%E6%AD%A5-%E6%9C%80%E8%BF%9115%E5%B9%B4%E6%9D%A5%E7%9A%8411%E8%B5%B7%E8%A1%80%E6%80%A7%E5%A4%8D%E4%BB%87/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B8%E6%B3%95%E4%B8%8D%E5%85%AC/?category=18271" rel="tag">司法不公</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%8D%E4%BB%87%E4%BA%8B%E4%BB%B6/?category=18271" rel="tag">复仇事件</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%89%B0%E4%B9%B1%E5%85%AC%E5%85%B1%E7%A7%A9%E5%BA%8F/?category=18271" rel="tag">扰乱公共秩序</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%A5%E5%A4%8D/?category=18271" rel="tag">报复</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB/?category=18271" rel="tag">新闻</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9A%B4%E5%8A%9B%E4%BA%8B%E4%BB%B6/?category=18271" rel="tag">暴力事件</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%89%E5%85%B3%E9%83%A8%E9%97%A8/?category=18271" rel="tag">有关部门</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A2%AD%E5%87%BB/?category=18271" rel="tag">袭击</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%BF%E6%B0%91/?category=18271" rel="tag">访民</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%80%81%E5%A4%A7%E5%93%A5%E5%9C%A8qq%E4%B8%8A%E7%9C%8B%E7%9D%80%E4%BD%A0/" target="cdt-mirror">【网络民议】老大哥在网上看着你</a>
 </h2>
 <p><p><strong>新闻背景：</strong></p>
@@ -611,7 +757,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%B7%E5%85%8B
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91/?category=18271" rel="tag">中国农村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%8E%AF%E5%A2%83%E9%97%AE%E9%A2%98/?category=18271" rel="tag">中国环境问题</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E4%B8%9A/?category=18271" rel="tag">农业</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%9C%E6%B0%91/?category=18271" rel="tag">农民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%B9%E9%9D%A9/?category=18271" rel="tag">改革</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%9C%E6%B6%A6%E7%94%9F/?category=18271" rel="tag">杜润生</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%EF%BD%9C%E5%B1%A0%E5%91%A6%E5%91%A6%E8%B0%88%E8%AF%BA%E5%A5%96%E4%BA%89%E8%AE%AE%EF%BC%9A%E8%A5%BF%E6%96%B9%E5%A5%96%E9%A1%B9%E6%9B%B4%E9%87%8D%E8%A7%86%E4%B8%AA/" target="cdt-mirror">纽约时报｜屠呦呦谈诺奖争议：西方奖项更重视个人</a>
 </h2>
@@ -799,64 +945,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E5%BB%B6%E5%AE%89%E7%BA%A2%E8%89%B2%E6%97%85%E6%B8%B8%E5%8D%87%E6%B8%A9%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8F%92%E9%98%9F%E5%9C%B0%E6%8E%A8%E4%B8%BB/" target="cdt-mirror">【真理部】延安红色旅游升温习近平插队地推“主席套餐”</a>
-</h2>
-<p><p>全网查删中新网《延安红色旅游升温习近平插队地推“主席套餐”》一文。</p>
-<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="http://chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg" alt="" width="550" height="120"></a></p>
-<p>附：　《延安红色旅游升温习近平插队地推“主席套餐”》　</p>
-<p>中新網延安10月7日電 (冽瑋 高慶國)2015年春節前夕，中共中央總書記、中國國家主席習近平赴陝西考察調研，第一站到延川縣文安驛鎮梁家河村看望鄉親。目前，梁家河已成為延安紅色旅游的重要一站，“十一”黃金周期間，日均接待游客逾3000人次。</p>
-<p>　　坐落於黃土高原的延安市延川縣梁家河村，原本是個默默無聞的小山村，46年前，習近平在此開始了他艱苦卻受益終生的插隊歲月。據村史館管理員石玉興介紹，這幾年，每年都有近10萬游客慕名來參觀。今年長假期間，外地散客大幅增長，以闔家自駕游為主。</p>
-<p>　　7日一早，在梁家河村村口，停滿各地牌照的大小車輛，旅游景點常見的電瓶擺渡車將游客送往村中參觀。崖畔間閃現著“土雞蛋”“農家樂”等匾牌，農戶售賣陝北小吃與紅棗等土產。</p>
-<p>　　在習近平當年的入黨介紹人梁玉明家，游客們爭相品嘗“主席套餐”，一桌價格為860元人民幣，每天約售出20桌，套餐主要包括油旋、年糕、麻湯飯、燉羊肉、洋芋叉叉、蕎麥□□等。</p>
-<p>　　“那天習總書記在俺家吃飯，第一個菜是豆錢錢飯，他說當年這不是好飯，但很有營養。還准備了他愛吃的醃酸菜，他吃了不少。”梁玉明表示，梁家河興起紅色旅游後，村里增加了就業機會，許多在外打工的村民返鄉辦農家樂，從事擺渡車司機、保安、服務員等職業。</p>
-<p>　　據悉，梁家河村正在籌劃發展深度鄉村文化旅游，改善交通住宿環境，完善村莊綠化。(完)</p>
-<p>(內容由新浪北京提供。未經授權，不得轉載。)</p>
-<hr><p><small>© Xiao Qiang for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E5%BB%B6%E5%AE%89%E7%BA%A2%E8%89%B2%E6%97%85%E6%B8%B8%E5%8D%87%E6%B8%A9%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8F%92%E9%98%9F%E5%9C%B0%E6%8E%A8%E4%B8%BB/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AA%E4%BA%BA%E5%B4%87%E6%8B%9C/?category=18271" rel="tag">个人崇拜</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E7%8E%8B%E5%AE%87%E7%8B%AC%E5%AD%90%E5%8C%85%E5%8D%93%E8%BD%A9%E5%9C%A8%E7%BC%85%E7%94%B8%E8%BE%B9%E5%A2%83%E8%A2%AB%E8%AD%A6%E5%B8%A6%E8%B5%B0/" target="cdt-mirror">自由亚洲｜王宇独子包卓轩在缅甸边境被警带走</a>
-</h2>
-<p><div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/image2.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/image2.jpg" alt="image" width="575" height="329"></a><p>王宇16岁的儿子包卓轩。（图片：维权网）</p></div>
-<p>仍被囚禁的北京维权律师王宇、包龙军夫妇年仅十六岁的儿子包卓轩，周二（6日）在缅甸边境被当地警方带走，迄今下落不明。同行的两名大陆维权人士也同时被带走。其中一名维权人士幸清贤在成都的家中，则遭内蒙和成都警方的联合搜查。（罗文山 报道）</p>
-<p>北京维权律师王宇的儿子包卓轩及维权人士幸清贤、唐志顺，周二（6日）中午在缅甸边境小城猛拉的华都宾馆房间内，被缅甸警方带走。维权网周五引述宾馆老板娘称，当时来了十多名员警，并出示了缅甸的员警证件，带走三人，并搜查了房间。</p>
-<p>次日，有朋友和律师到当地警察局和政法处查询，但当地警方和政法处都称没有抓人。周四晚上十一时，被抓维权人士辛清贤家在成都的住所，则被警方抄家，抄家的员警分别来自王宇老家所在地的内蒙古兴安盟公安局和成都公安局。</p>
-<p>此后，事发的缅北猛拉华都宾馆的老板娘疑似被当地员警要求封口。</p>
-<p>一直为王宇呼吁的中国人权律师余文生称，他们已经知道了这个消息，但还不清楚具体情况。但根据内蒙警方办案的情况推测，包卓轩可能已经在大陆员警手中。</p>
-<p>他说：具体什么情况现在还不清楚，因为今天才刚刚知道这个事情。我现在就是搞不清楚就是人被缅甸警方抓的，还是中国大陆当局越境抓的。现在人在缅甸还是被移送大陆了，现在都搞不太清楚。群里也看到一点，是内蒙的国保在办理这个案子，但具体很多东西现在很难确定在哪个点。有可能人已经在大陆警方控制了，有可能。</p>
-<p>本台记者此前在猛拉实地采访的情况显示，猛拉是缅北地方武装所称的第四特区的首府，是原缅共815军区负责人林贤明和其子林道德所控制的区域。林贤明原是海南知青，后越境加入缅共并成为一方大员。猛拉名义上属缅甸的主权领土，但中国当局在当地拥有从货币、金融到通讯、邮政的实际控制权。城区居民多为中国人，官方语言是汉语，流通货币是中国的人民币，通讯是中国移动和联通公司，并沿用西双版纳州的电话区号。中国云南西双版纳州警方，对当地的事务，也有极大的干预能力。</p>
-<div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/bao2-620.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/bao2-620.jpg" alt="中国警方的管制令在缅北猛拉也能迅速地执行。（图片：当地居民翻拍自猛拉警方的通告）" width="500" height="530"></a><p>中国警方的管制令在缅北猛拉也能迅速地执行。（图片：当地居民翻拍自猛拉警方的通告）</p></div>
-<p>为此，本台记者致电缅北地方武装控制的猛拉警察局，希望了解包卓轩被抓的详情，但该局的员警称，他不知道情况，但他认为，抓人应该有抓人的理由。</p>
-<p>他说：你掌握情况是我们带走的？应该这边有案子吧，没案子的话怎么会带走嘛？这个有关公事嘛，有什么事情我也不清楚。</p>
-<p>在被问及他们究竟是听命于缅甸政府还是中国警方时，他称，这个问题不是他说了算。</p>
-<p>他说：听中国的还是听缅甸的这个不是我说了算。这个你有什么找我们领导反映好了。</p>
-<p>记者又致电云南西双版纳州公安局，该局员警承认，有必要的时候，他们可以跨境抓人。但对王宇儿子包卓轩失踪的事情，他则称不知道，不用问他。</p>
-<p>记者：请问是西双版纳州公安局吗？<br>
-西双版纳州公安局员警：啊。<br>
-记者：如果有人在缅甸的猛拉失踪了，可以向你们报告吗？<br>
-西双版纳州公安局员警：啊，可以啊。打电话给那个指挥中心，你打0691110。<br>
-记者：你们平时会跨境去抓人吗？<br>
-西双版纳州公安局员警：有必要的时候就去嘛。<br>
-记者：就是你们直接就可以过去了是吧？<br>
-西双版纳州公安局员警：啊。<br>
-记者：包卓轩是王宇律师的儿子，还是未成年人，你们为什么会在猛拉把他抓走？<br>
-西双版纳州公安局员警：这个我怎么知道？你跟我说这些没有用。</p>
-<p>周五，香港中国人权律师关注组发表声明，对包卓轩、幸清贤、唐志顺的安危表示强烈关注，并呼吁国际社会立即关注三人的基本人权得到保障。关注组强烈谴责中国政府对人权律师子女采取任意剥夺人身自由的行动；并对缅甸政府参与强迫失踪的行动表示极度遗憾。</p>
-<p>声明又强烈要求中国政府严格遵守国际“禁止酷刑和其他残忍、不人道或有辱人格的待遇或处罚公约”和“儿童权利公约”的缔约义务和责任。确保上述三人的基本人权和身心安全得到保障。</p>
-<p>包卓轩是人权律师王宇与人权捍卫者包龙军的独生子。包龙军、王宇夫妇于今年7月9日被当局扣留，以涉嫌煽动颠覆国家政权罪被秘密关押至今。作为未成年人的包卓轩也多次受到传唤和威胁，其赴澳洲留学，也被当局禁止出境。</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E7%8E%8B%E5%AE%87%E7%8B%AC%E5%AD%90%E5%8C%85%E5%8D%93%E8%BD%A9%E5%9C%A8%E7%BC%85%E7%94%B8%E8%BE%B9%E5%A2%83%E8%A2%AB%E8%AD%A6%E5%B8%A6%E8%B5%B0/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8B%AC%E8%A3%81/?category=18271" rel="tag">独裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E5%AE%87/?category=18271" rel="tag">王宇</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88/?category=18271" rel="tag">维权律师</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%A7%E6%8A%93%E6%8D%95/?category=18271" rel="tag">维权律师大抓捕</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -868,7 +956,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://db4ntzw9weua3.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -878,5 +966,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94
                 <td></td>
                 
         
-        <td><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
