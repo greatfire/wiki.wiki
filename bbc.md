@@ -123,13 +123,13 @@
 </h2>
 <p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151012_fooc_russians_intervention_syria" target="bbc-mirror">记者来鸿：俄国人真为普京空袭叫好？</a>
 </h2>
 <p>西方国家指责普京空袭叙利亚是“假途灭虢”；俄国官媒美誉普京“挽救欧洲”。俄国人、特别是穆斯林怎样看？普京面临哪些风险？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_judicial_review_hongkong" target="bbc-mirror">黄之锋申请司法复核  降低立法会参选年龄</a>
 </h2>
