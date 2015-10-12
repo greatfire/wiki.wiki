@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库再次发生爆炸</a>
+</h2>
+<p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
 </h2>
 <p>土耳其总理艾哈迈德·达武特奥卢指责“伊斯兰国”是造成周六将近100人遇难的安卡拉爆炸案的元凶。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
 </h2>
@@ -117,7 +123,7 @@
 </h2>
 <p>中国目前的政治状况在国内外都十分引人瞩目。最高层的经常自相矛盾的表述和捉摸不定的权力斗争引起人们的兴趣。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_election_kmt" target="bbc-mirror">台湾选举：国民党“换柱临全会”日期敲定</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国国庆节假期连续七天休市之后，上证指数连续两天飘红。中国央行出台的最新刺激方案让升浪延续。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_turkey_blasts_china" target="bbc-mirror">土耳其安卡拉爆炸过后　中国《环时》促反思</a>
-</h2>
-<p>安卡拉爆炸案过后，中共《环球时报》促请土耳其反思极端主义危害，并批评该国民间组织对新疆反恐“说三道四”。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
