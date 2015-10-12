@@ -21,13 +21,13 @@
 </h2>
 <p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
 </h2>
 <p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>先前被指“发言不当”而被世界台商会停权一年的英格兰台商会会长董淑贞在社交媒体发文称“退出国民党”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
 </h2>
