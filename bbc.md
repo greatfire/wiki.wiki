@@ -123,7 +123,7 @@
 </h2>
 <p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
 </h2>
