@@ -21,13 +21,13 @@
 </h2>
 <p>中国官方媒体报道，中共十八届五中全会定于10月26日至29日召开。预料中国经济和高层人事议题是两大关注焦点。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_china_hsia" target="bbc-mirror">台陆委会：不以开放海峡中线换陆客中转</a>
 </h2>
 <p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_election_kmt" target="bbc-mirror">台湾选举：国民党“换柱临全会”日期敲定</a>
 </h2>
