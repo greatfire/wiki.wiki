@@ -21,7 +21,7 @@
 </h2>
 <p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_judicial_review_hongkong" target="bbc-mirror">黄之锋申请司法复核  降低立法会参选年龄</a>
 </h2>
