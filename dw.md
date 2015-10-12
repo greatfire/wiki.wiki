@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋洁敏、李春城被判10余年监禁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）蒋洁敏为国资委原主任，被判16年有期徒刑。湖北汉江中级法院一审判决，蒋洁敏犯有受贿罪、巨额财产来源不明罪和国有公司人员滥用职权罪。</p>
+<p>
+蒋洁敏曾任中石油总经理。去年落马的中共前政治局常委周永康也曾担任过这一职务。周永康于今年6月被判处终身监禁。天津中级法院判决他犯有受贿罪、滥用职权罪、故意泄露国家秘密罪。蒋洁敏被认为属于周永康的"石油帮"。</p>
+<p>
+中国官方新华网报道，汉江中级法院称，2004年至2013年，蒋洁敏利用职务便利，为他人在项目建设、职务调整等事项上谋取利益，收受贿赂折合人民币1403.9073万元；蒋洁敏个人和家庭财产、支出明显超过其个人和家庭合法收入，对于差额部分中的1476.6174万元的巨额财产不能说明来源。</p>
+<p>
+汉江中级法院称，2004年至2008年，蒋洁敏在周永康指使或授意下，违反规定，为他人开展经营活动提供帮助，致使国家利益遭受特别重大损失。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18776795/18402335" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18402335_401,00.jpg" alt="China Li Chuncheng " title="李春城出庭受审（2015年4月23日） "></a>
+<p>李春城出庭受审（2015年4月23日） </p>
+</div> 
+<p>
+李春城为四川省委原副书记，被判处13年监禁。四川省被认为是周永康过去的权力大本营。周永康曾任四川省委书记。湖北咸宁中级法院判决李春城犯有受贿罪和滥用职权罪。</p>
+<p>
+咸宁中级法院发布微博称，李春城在四川任职期间，利用职务便利，为他人牟利，直接或通过其妻等人非法收受财物折合人民币3979.7597万元；违规为特定关系人在经营活动中提供帮助，造成公共财产损失57282.5179万元。</p>
+<p>
+蒋洁敏和李春城均被判处没收个人财产100万元人民币。受贿、来源不明财产予以追缴，上缴国库。二人均当庭表示服从判决，不上诉。</p>
+<p>
+中共总书记习近平上任以来，大张旗鼓地掀起反腐运动。但批评人士认为，反腐需要体制性的改革。</p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gme4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国计划六年内实现全民脱贫</a>
 </h2>
 <p>
@@ -106,7 +138,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：美官员证实将在南海人工岛海域巡逻</a>
 </h2>
@@ -1186,82 +1218,6 @@ g小调大提琴与钢琴奏鸣曲，作品65</p>
 加布里尔解释称："如果我们失败，就得被别人牵着鼻子走"。虽然他赞赏各大协会和活跃人士要求谈判过程更加透明而组织抗议活动。但他表示欧洲现在必须"自信且勇敢的推广它自己有关贸易自由，为民负责的理念"。</p>
 <p>
 此外，德国经济界之前也大力推广欧美加谈判中的自由贸易协定。德国工业联合会(BDI)主席格里洛(Ulrich Grillo)表示："我们作为欧洲人必须愿意参与制定全球化的规则……只知道加以阻挠的人，必定会失败。"他强调，一个公平、全面的自贸协定能够促进欧洲的繁荣与发展。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GmAb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“天网”撒向离岸公司和地下钱庄</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国当局下定决心，加大对违法向境外转移赃款行为的打击力度。据中国央行10月9日公布的消息，中国人民银行、公安部、最高人民法院、最高人民检察院、国家外汇管理局在北京联合召开了打击利用离岸公司和地下钱庄转移赃款专项行动推进会。目的是让各机构之间交流经验，进一步深入专项行动。</p>
-<p>
-中国央行公布消息称，根据中央反腐败协调小组国际追逃追赃工作办公室统一部署，从今年4月开始，中国人民银行联合公安部、最高人民法院、最高人民检察院、国家外汇管理局在全国范围开展打击利用离岸公司和地下钱庄转移赃款专项行动。此次专项行动是反腐败国际追逃追赃"天网"行动的重要组成部分，重点是对地下钱庄违法犯罪活动，利用离岸公司账户、非居民账户等协助贪污贿赂等上游犯罪向境外转移犯罪所得及其收益的犯罪活动等进行集中打击，最大限度切断贪污贿赂等犯罪的违法所得及其收益的转移通道，切实维护国家正常的金融秩序。相关消息指出，专项行动开展以来，全国共破获相关重大案件92起，涉案金额8000余亿元。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774753/18721734" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18721734_401,00.jpg" alt="Screenshot Central Commission for Discipline Inspection EINSCHRÄNKUNG" title="中纪委曾在官方网站的头条位置公布遣返杨进军的消息和照片（2015年9月18日）"></a>
-<p>中纪委曾在官方网站的头条位置公布遣返杨进军的消息和照片（2015年9月18日）</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%A6%96%E6%AC%A1%E9%81%A3%E8%BF%94%E7%BA%A2%E9%80%9A%E5%AB%8C%E7%8A%AF/a-18721966" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国首次遣返“红通”嫌犯</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平正式访美前不久，美国首次向中国遣返一位受“红色通缉”人员。这表明，中国政府肃贪的“天网行动”，如今能够得到美国方面的支持。 (18.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E7%BD%91%E8%A1%8C%E5%8A%A8%E9%A6%96%E5%90%8D%E7%BA%A2%E8%89%B2%E9%80%9A%E7%BC%89%E4%BB%A4%E5%AB%8C%E7%8A%AF%E8%90%BD%E7%BD%91/a-18408506" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“天网”行动：首名红色通缉令嫌犯落网</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日前中国当局公布了百名涉嫌犯罪外逃人员的红色通缉令，显示全球追捕决心。周六，一名潜回国内的嫌犯被逮捕，成为通缉令上首名落入“天网”的人。 (25.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E5%8A%A0%E5%BC%BA%E5%90%88%E4%BD%9C%E9%81%A3%E8%BF%94%E5%A4%96%E9%80%83%E4%BA%BA%E5%91%98/a-18378465" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美加强合作遣返外逃人员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国土安全部发表声明称，美中双方同意精简程序遣返贪官等外逃人员。 (13.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A9%E7%BD%91%E7%8C%8E%E7%8B%90%E4%B8%80%E5%A4%96%E9%80%83%E4%BA%BA%E5%91%98%E4%BB%8E%E5%B8%8C%E8%85%8A%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%9B%9E%E4%B8%AD%E5%9B%BD/a-18373816" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“天网猎狐”：一外逃人员从希腊被引渡回中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国媒体报道称，尽管中国与希腊没有引渡协议，仍成功促成一名经济犯罪嫌疑人从希腊被引渡回中国。 (10.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%8C%8E%E7%8B%90%E4%B9%8B%E5%A4%96%E8%BF%98%E6%9C%89%E5%A4%A9%E7%BD%91/a-18343151" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“猎狐”之外，还有“天网”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>去年，中共展开了海外追逃追赃的“猎狐2014”专项行动。日前，中央反腐败协调小组决定启动2015年的反腐败国际追逃追赃行动，将其命名为“天网”。 (26.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今年3月底，中央反腐败协调小组决定启动2015年的反腐败国际追逃追赃行动，将其命名为"天网"。据中纪委网站消息，"天网"行动是中央反腐败协调小组部署开展的针对外逃腐败分子的行动 。中国官方部门从今年4月开始，综合运用警务、检务、外交、金融等手段，集中时间、集中力量"抓捕一批腐败分子，清理一批违规证照，打击一批地下钱庄，追缴一批涉案资产，劝返一批外逃人员。"</p>
-<p>
-<b>"天网"恢恢</b></p>
-<p>
-另外，中国公安部从2015年4月1日起组织开展"猎狐2015"专项行动，重点对象是外逃经济犯罪嫌疑人、外逃党员和国家工作人员、涉腐案件外逃人员。据中国官方新华社报道，"猎狐2015"专项行动是中共中央反腐协调小组部署的"天网"行动的重要组成部分。</p>
-<p>
-中国最高反腐机构--中共中央纪律检查委员会曾于9月18日发布消息称，在中央反腐败协调小组国际追逃追赃工作办公室的统筹协调下，中美两国司法执法和外交等部门密切合作，已经将潜逃美国14年的贪污贿赂犯罪嫌疑人杨进军强制遣返回中国。中纪委表示，这是"天网"行动开展以来职务犯罪国际追逃追赃专项行动取得的一项重要战果，也是美国首次向中国遣返公开曝光的"百名红通人员"。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
