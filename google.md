@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.258369.cn/"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
     <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="http://google.sidney-aldebaran.me/">http://google.sidney-aldebaran.me/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     </ul>
