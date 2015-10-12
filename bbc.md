@@ -45,7 +45,7 @@
 </h2>
 <p>俄罗斯总统普京在国营电视台上为空袭叙利亚辩护，称其目的是要“稳定”总统阿萨德的“合法政权”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151011_eib_vw_loan" target="bbc-mirror">欧洲投资银行“可能收回大众贷款”</a>
 </h2>
