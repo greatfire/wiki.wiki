@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmto?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中朝还是朋友”和“李嘉诚其人”</a>
 </h2>
@@ -98,7 +98,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmnv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：少年求学，该当何罪？</a>
 </h2>
