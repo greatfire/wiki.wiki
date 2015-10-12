@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_turkey_blasts_china" target="bbc-mirror">土耳其安卡拉爆炸过后　中国《环时》促反思</a>
+</h2>
+<p>安卡拉爆炸案过后，中共《环球时报》促请土耳其反思极端主义危害，并批评该国民间组织对新疆反恐“说三道四”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_uber_regulation_china" target="bbc-mirror">改革出租车　中国尝试让“专车”合法化</a>
+</h2>
+<p>中国运输部门官员承认目前出租车运营模式效率较低，政府试图改变监管方式，让新兴“专车”服务合法共存。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_russia_syria_putin" target="bbc-mirror">普京：俄罗斯空袭叙利亚旨在稳定合法政权</a>
+</h2>
+<p>俄罗斯总统普京在国营电视台上为空袭叙利亚辩护，称其目的是要“稳定”总统阿萨德的“合法政权”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151011_eib_vw_loan" target="bbc-mirror">欧洲投资银行“可能收回大众贷款”</a>
 </h2>
 <p>德国媒体报道，欧洲投资银行行长霍耶尔说，鉴于“排气门”丑闻，欧投行可能考虑收回给大众汽车公司的贷款。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
 </h2>
 <p>在周六进行的2016年欧洲杯预选赛中，由于同组的塞浦路斯击败以色列，威尔士国家队结束了57年未进大赛决赛圈的历史。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_us_russia_syria" target="bbc-mirror">俄美将恢复就叙利亚轰炸空中安全进行会谈</a>
-</h2>
-<p>美国五角大楼说，俄国同意恢复和美国就在叙利亚的轰炸行动中保持空中安全的问题进行的会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_turkey_explosions_update" target="bbc-mirror">土耳其首都两起爆炸死者增至近百人</a>
-</h2>
-<p>土耳其官方表示，周六（10月10日）在首都安卡拉一场和平集会上发生的两次爆炸，死亡人数已经上升到95人，245人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151010_israel_palestan_violence" target="bbc-mirror">以色列巴勒斯坦人继续暴力冲突</a>
-</h2>
-<p>以色列安全部队在与加沙地带边界附近的冲突中开枪打死两名巴勒斯坦青少年，另外有四名以色列人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
