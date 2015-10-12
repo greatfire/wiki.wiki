@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gme4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国计划六年内实现全民脱贫</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管二十年来中国经济飞速增长，中国、特别是农村地区仍存在严重的贫困问题，由于缺少就业机会，人们不得不去其他省份和地区打工，并因此出现很多的留守儿童和老人。</p>
+<p>
+中国国务院扶贫开发领导小组办公室副主任洪天云周一（10月12日）在一次发布会上表示，实现全部脱贫仅剩六年时间。中国政府设立的目标是2020年全面建成小康社会。</p>
+<p>
+洪天云表示，根据去年国家统计局的数字，中国还有7017万贫困人口。中国的现行标准是，年收入低于2300元人民币的人处于贫困线以下。中国的贫困人口大部分生活在农村。</p>
+<p>
+洪天云表示，六年时间减贫7000万，每年要减贫1170万，平均每个月要减贫100万。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18776580/15939634" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15939634_404,00.jpg" alt="Esel am Getreidemahlen – China " title="中国贫困人口大部分在农村"></a>
+<p>中国贫困人口大部分在农村</p>
+</div>
+<p>他说："如果没有特殊的重大举措，要完成这个任务非常艰难"，中央到地方已经把压力自上而下全部传导下去。</p>
+<p>
+路透社援引分析人士称，由于去年扶贫力度不够，中国国家财政部今年已加拨扶贫基金。</p>
+<p>
+中国官方媒体报道，2014年有约1230万人脱贫，相形之下，2011年的这一数字是4330万。</p>
+<p>
+中国设立2020年实现全面小康社会的目标，并制定方案推进职业教育、改善公共服务、鼓励创业、提高农村医疗保健水平、扩建道路等。</p>
+<p>
+不过，随着世界第二大经济体增速放缓，对中国贫富差距加剧的忧虑也增加。</p>
+<p>
+即便是高校毕业生，也面临严峻的就业压力。中国领导人表示，在经济放缓之际，避免出现大规模失业，是政策的重中之重。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gma9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京在叙利亚的代理人战争</a>
 </h2>
 <p>
@@ -1226,89 +1262,6 @@ g小调大提琴与钢琴奏鸣曲，作品65</p>
 另外，中国公安部从2015年4月1日起组织开展"猎狐2015"专项行动，重点对象是外逃经济犯罪嫌疑人、外逃党员和国家工作人员、涉腐案件外逃人员。据中国官方新华社报道，"猎狐2015"专项行动是中共中央反腐协调小组部署的"天网"行动的重要组成部分。</p>
 <p>
 中国最高反腐机构--中共中央纪律检查委员会曾于9月18日发布消息称，在中央反腐败协调小组国际追逃追赃工作办公室的统筹协调下，中美两国司法执法和外交等部门密切合作，已经将潜逃美国14年的贪污贿赂犯罪嫌疑人杨进军强制遣返回中国。中纪委表示，这是"天网"行动开展以来职务犯罪国际追逃追赃专项行动取得的一项重要战果，也是美国首次向中国遣返公开曝光的"百名红通人员"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gm9N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国数万人示威向欧美加自贸协定说“不”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）抗议当天，天公作美。在阳光普照的柏林，数万名德国民众聚集在一起，举行抗议活动反对酝酿中的欧美加自由贸易协定。</p>
-<p>
-以"阻止TTIP和CETA"为主题的抗议活动从柏林火车站主站出发。据当地警方统计，共有4万5千人聚集在此。而抗议活动的主办方则声称有远远超过10万人加入了示威队伍。此次抗议活动的发起方包括多家工会、环境和消费者保护组织以及反全球化人士。</p>
-<p>
-<b>"挽救民主"</b></p>
-<p>
-德国绿党和左翼党也表示对抗议欧盟自贸协议TTIP和欧加自贸协议CETA的示威活动表示支持。来自全德国的示威抗议者乘坐五辆特别列车以及超过600辆大客车来到德国首都。德国自然之友协会联邦主席穆勒（Michael Müller）在开场演说中表示："我们聚集在这里，因为我们不想让市场主导未来，而是要挽救民主。"台下民众齐声高喊"阻止TTIP！"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774677/18774595" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18774595_401,00.jpg" alt="Demonstration gegen das transatlantische Handelsabkommen TTIP und Ceta" title="抗议现场的一台主题花车"></a>
-<p>抗议现场的一台主题花车</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%8F%E5%B8%83%E4%BB%80%E4%BA%8C%E5%8F%B7%E5%9C%A8%E6%9F%8F%E6%9E%97%E6%89%93%E5%93%8D%E5%A4%96%E4%BA%A4%E7%AC%AC%E4%B8%80%E7%82%AE/a-18506025" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“小布什二号”在柏林打响外交“第一炮”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>即将宣布竞选下一届美国总统的杰布·布什（Jeb Bush）在柏林完成了他的第一次外交政策演说。在拉拢德国和欧盟的同时，他向俄罗斯发出了强硬的表态。 (09.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E6%AC%A7%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E5%A4%A7%E4%BC%81%E4%B8%9A%E6%98%AF%E6%9C%80%E5%A4%A7%E8%B5%A2%E5%AE%B6/a-17656722" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美欧自贸协定:大企业是最大赢家？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国和欧盟正在谈判的双边自由贸易协定继续备受争议。国民经济学家Christoph Scherrer主要批评了其中规定的企业诉讼权。他认为这种诉讼权有悖法治国家的理念。 (23.05.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E5%86%B3%E5%BF%83%E6%8E%A8%E8%BF%9B%E8%87%AA%E8%B4%B8%E8%B0%88%E5%88%A4/a-17439300" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美决心推进自贸谈判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 欧盟和美国关于TTIP（跨大西洋贸易与投资伙伴协定）的第四轮谈判将于下月举行。双方代表本周一和周二在华盛顿举行第四轮谈判的预备性会谈，强调了推进这一全球最大规模自贸区谈判的决心。
-(18.02.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B8%8E%E6%AC%A7%E7%9B%9F%E7%9A%84%E8%87%AA%E8%B4%B8%E5%8C%BA%E8%B0%88%E5%88%A4/a-17136802" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美国取消与欧盟的自贸区谈判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (05.10.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%BE%8E%E5%BC%80%E5%A7%8B%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E8%B0%88%E5%88%A4/a-16936118" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧美开始自由贸易协定谈判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>如果双方签署自由贸易协定，欧盟和美国这两个巨大的经济区将最终建成全球最大的无关税、无限额、无障碍的共同经济贸易区。但是最近曝出的"棱镜门事件"给双方的谈判笼罩了一层阴影。 (08.07.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>抗议活动的路线沿着市中心直达柏林动物公园的胜利女神之柱，并将在这里举行当天最终的示威活动。届时德国工会联合会（DGB）主席、德国社民党人士以及德国文化委员会的代表都将发表讲话。自贸协定的批评人士担心协定的签署会导致社会、环境和消费者保护水平降低，而且也会削弱各大民主机构的影响力。</p>
-<p>
-<b>"只知阻挠者，必败"</b></p>
-<p>
-与此相对照的是，德国联邦经济部长加布里尔（Sigmar Gabriel）通过多家报纸发表了一封公开信，呼吁民众支持TTIP协议。其中指出，签署相关协议的意义在于自己参与制定全球化的规则。</p>
-<p>
-加布里尔解释称："如果我们失败，就得被别人牵着鼻子走"。虽然他赞赏各大协会和活跃人士要求谈判过程更加透明而组织抗议活动。但他表示欧洲现在必须"自信且勇敢的推广它自己有关贸易自由，为民负责的理念"。</p>
-<p>
-此外，德国经济界之前也大力推广欧美加谈判中的自由贸易协定。德国工业联合会(BDI)主席格里洛(Ulrich Grillo)表示："我们作为欧洲人必须愿意参与制定全球化的规则……只知道加以阻挠的人，必定会失败。"他强调，一个公平、全面的自贸协定能够促进欧洲的繁荣与发展。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
