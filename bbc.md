@@ -33,7 +33,7 @@
 </h2>
 <p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_cr_china_politics_direction" target="bbc-mirror">点评中国：中国政治现状及可能的走向</a>
 </h2>
