@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151012_cancer_research" target="bbc-mirror">慈善机构出资1亿英镑寻找抗癌新途径</a>
+</h2>
+<p>英国抗癌慈善机构——癌症研究希望这笔资金能吸引全世界科学家共同攻克癌症研究7大难题。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_korea_textbook" target="bbc-mirror">韩国政府强行通过统编历史教科书引争议</a>
 </h2>
 <p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>行李架是放置行李的地方，然而，在昆明航空公司，行李架却变成了安全员恶作剧的道具，空姐变成了安全员取乐的对象。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
 </h2>
 <p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_china_students_overseas_survey" target="bbc-mirror">调查：中国留学生难入当地“朋友圈”</a>
-</h2>
-<p>在北京发布的一份调查报告称，中国留学生是过日子的好手、擅长购物，但是，人际交往仍然是最大难关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
