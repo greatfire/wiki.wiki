@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
+</h2>
+<p>中国官方媒体报道，中共十八届五中全会定于10月26日至29日召开。预料中国经济和高层人事议题是两大关注焦点。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_china_hsia" target="bbc-mirror">台陆委会：不以开放海峡中线换陆客中转</a>
+</h2>
+<p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
 </h2>
 <p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_iran_missile_test" target="bbc-mirror">伊朗宣布成功试射新型远程导弹</a>
 </h2>
 <p>伊朗国防部长侯赛因·达赫甘11日宣布，伊朗当天成功试射一枚新型远程地对地导弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_anhui_explosion" target="bbc-mirror">安徽芜湖液化气罐爆炸餐馆“无营业执照”</a>
-</h2>
-<p>中国官方媒体报道称，安徽芜湖市发生液化燃气罐爆炸造成17人死亡的餐馆开业近两个月，但没有营业执照。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tourism_5a" target="bbc-mirror">中国撤销山海关旅游景区等级并罢免两人</a>
-</h2>
-<p>中国国家旅游局以涉嫌价格欺诈等问题为由取消了著名旅游景区山海关的“5A级景区资质”之后，该景区免去了两名旅游监察部门负责人职务。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
