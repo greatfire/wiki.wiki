@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gma9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京在叙利亚的代理人战争</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：美官员证实将在南海人工岛海域巡逻</a>
 </h2>

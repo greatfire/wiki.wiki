@@ -21,7 +21,7 @@
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
 </h2>
