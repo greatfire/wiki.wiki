@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜举行盛大庆祝活动，纪念执政的朝鲜劳动党建党70周年，BBC和其他国际新闻媒体获准进入朝鲜进行采访。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_kmt_tung" target="bbc-mirror">英格兰台商会会长董淑贞宣布退出国民党</a>
 </h2>
