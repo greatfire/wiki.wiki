@@ -57,7 +57,7 @@
 </h2>
 <p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国抗癌慈善机构——癌症研究希望这笔资金能吸引全世界科学家共同攻克癌症研究7大难题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_korea_textbook" target="bbc-mirror">韩国政府强行通过统编历史教科书引争议</a>
 </h2>
