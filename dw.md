@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：美官员证实将在南海人工岛海域巡逻</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据《华尔街日报》网站周一（10月12日）报道，一名美国官员周日证实，已做出在人工岛海域巡逻行动的决定，但尚未确定具体日期和地点。但这名官员表示，这只是时间早晚的事。另一名美国官员暗示，巡逻行动可能在近日内即将展开。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E5%AA%92%E7%BE%8E%E5%86%9B%E8%88%B0%E4%B8%A4%E5%91%A8%E5%86%85%E6%88%96%E9%A9%B6%E5%85%A5%E5%8D%97%E6%B5%B7%E4%BA%BA%E5%B7%A5%E5%B2%9B%E6%B5%B7%E5%9F%9F/a-18771668" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外媒：美军舰两周内或驶入南海人工岛海域</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社援引美国国防部一名高官周四表示，美国考虑派出军舰到南海人工岛附近海域，以此向中国发出强烈信号：美国不承认中国对该区域领土的主张。 (09.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E9%AB%98%E5%AE%98%E6%B5%B7%E5%9F%9F%E8%87%AA%E7%94%B1%E4%B8%8D%E8%83%BD%E6%A8%AA%E5%8A%A0%E9%99%90%E5%88%B6/a-18763399" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军高官：海域自由不能横加限制</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国太平洋舰队司令斯威夫特上将周二就南海问题做出强硬表态，他表示美国将继续像"以往一样"维护南海地区所有国家的航行自由，并说，在有主权争议地区限制海域自由的做法尤为恶劣。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E9%9D%A2%E4%BF%B1%E8%B0%88%E5%88%86%E6%AD%A7%E4%BB%8D%E5%9C%A8/a-18742716" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会：面面俱谈，分歧仍在</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>从人权到经济，从数字安全到南海争议，还有气候保护，奥巴马和习近平周五的在白宫椭圆办公室的会谈对美中两国存在的主要分歧都进行了交流。 (25.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>上周，英国《金融时报》报道，一名美国官员表示，美国军舰将在未来两周内驶入南中国海人工岛附近12海里的水域。</p>
+<p>
+中国外交部发言人华春莹上周四对相关报道表示严重关切，称绝不允许任何国家以"维护航行和飞越自由"为名侵犯中国在南沙群岛的领海和领空，并敦促有关方面不得采取任何挑衅性言行。</p>
+<p>
+《华尔街日报》网站报道称，今年早些时候，美国国防部长卡特已表示，太平洋舰队已做好准备实施维护航行自由的行动。但由于9月下旬中国国家主席习近平访美并与美国总统奥巴马会晤，为避免对峰会产生消极影响，美方推迟了相关行动。</p>
+<p>
+报道称，习近平在与奥巴马会晤后举行的新闻发布会上表示，北京没有意图在南中国海人工岛上实施军事化。知情人称，习近平在与奥巴马的个人讨论中并未做出相关表态。新闻发布会后，美国官员未能有时间立即与中国澄清"军事化"的具体含义。</p>
+<p>
+《华尔街日报》报道称，根据联合国海洋法公约，天然岛礁12海里以内属于领海。但海面以下的暗礁不适用该原则，即便通过填海造地修建成人工岛。</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GmWm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚危机：普京“安抚”沙特防长</a>
 </h2>
 <p>
@@ -191,7 +251,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmUS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克鼓励朝鲜半岛对话</a>
 </h2>
@@ -1232,66 +1292,6 @@ g小调大提琴与钢琴奏鸣曲，作品65</p>
 国际货币基金组织的成员国对美国一直抵制5年前就应实施的表决法改革提出尖锐批评。参加利马国际货币基金组织和世界银行秋季年会的各国财长和央行行长要求美国尽快批准2010年就商定的改革方案。</p>
 <p>
 IWF的改革方案对投票权制定了新规，对中国和巴西等新兴国家赋予更多的表决权，以使这些国家在国际货币基金组织拥有更多的影响力。但是由于美国的阻挠，该份额改革方案至今未能落实。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gm4A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">宏大的阅兵式 冷清的嘉宾台</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"朝鲜劳动党万岁"，一条飘舞在金日成广场上方、由大气球拉起的横幅上写道。广场周边的大楼也挂满了满是红色的锤子和镰刀的党旗，以及朝鲜蓝、白、红三色的国旗。</p>
-<p>
-除了正式的阅兵队伍外，位于平壤市中心的金日成广场在这个周六是一片色彩的海洋，数万人挥舞着手中的花朵和彩旗。</p>
-<p>
-据朝中社报道，周六凌晨，金正恩已经前往金日成、金正日陵墓所在的锦绣山太阳宫，向其祖父和父亲致敬。</p>
-<p>
-<b>阅兵现场</b></p>
-<p>
-在电视直播中，金正恩穿着标志性的中山装，走下红毯，接受军仪队司令官的敬礼。刚刚，成千上万的士兵踢着正步进入了平壤金正日广场。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774354/18774206" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774206_404,00.jpg" alt="Nordkorea feiert 70. Gründungstag der herrschenden Arbeiterpartei"></a>
-
-</div> <p>
-金正恩走上一个主席台，朝着军队挥手。这场阅兵式没有世界首脑参加，朝鲜的传统盟友
-<a href="http://dw.com/zh/%E5%88%98%E4%BA%91%E5%B1%B1%E4%BC%9A%E8%A7%81%E9%87%91%E6%AD%A3%E6%81%A9-%E6%9C%9D%E9%B2%9C%E5%BA%86%E7%A5%9D%E5%8A%B3%E5%8A%A8%E5%85%9A70%E5%91%A8%E5%B9%B4/a-18774174">中国派出了中共中央政治局常委、中央书记处书记刘云山</a>
-。</p>
-<p>
-刘云山站在金正恩的左边鼓掌，右边则是朝鲜高官。在金正恩通过翻译与刘云山交谈时，金笑容满面。</p>
-<p>
-在庆典的电视讲话中，金正恩说朝鲜已经做好了"与美国进行任何形式战争"的准备。</p>
-<p>
-"（朝鲜劳动）党的革命性武器手段意味着我们做好迎接由美帝国主义发动的任何战争的准备"，金正恩在这个以他祖父名字命名的广场上说。</p>
-<p>
-对于这类语调，人们并不陌生。朝鲜经常谴责美国、韩国方面的军事对策是在为战争作准备。</p>
-<p>
-金正恩发言后，各方队入场：先是身着象征抗日战争期间革命力量的方队，然后是坦克方队和其他军事力量。武器装备方面，除坦克外，装甲车、火箭发射器和多种弹道导弹也在展示的行列。</p>
-<p>
-四天前拍摄的演习卫星图片已经透露了这次阅兵的规模--800顶帐篷、700辆卡车、200辆装甲车，而执政高层在二月宣布此次阅兵的"宏大规模"时，强调了适合现代战争的"前沿"武器装备的重要性。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18774354/18774334" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774334_404,00.jpg" alt="Nordkorea feiert 70. Gründungstag der herrschenden Arbeiterpartei"></a>
-
-</div> <p>
-<b>当今朝鲜</b></p>
-<p>
-平日安静而孤立的平壤在这个周六人声鼎沸，到处充斥着游客、国际媒体、生活在海外的朝鲜族代表团以及一些要研究朝鲜政治理念的无名俄罗斯、蒙古团体。</p>
-<p>
-一些外国分析人士表示，如此大张旗鼓地庆祝此次建党70周年庆典标志着，金正恩正试图建立他自己在党和军队中的地位。尽管金正恩、朝鲜劳动党和人民军大权在握，但是朝鲜不同国家部门之间的力量平衡非常微妙，保持其平衡是维持金氏政权稳固的关键。</p>
-<p>
-朝鲜目前维持"军事第一"的政策，称需要凭此对抗韩国和美国方面的威胁。然而近来，朝鲜官员们也开始强调
-<a href="http://dw.com/zh/%E5%B9%B3%E5%A3%A4%E5%8D%8E%E4%B8%BD%E7%AD%B9%E5%BA%86%E5%85%B8-%E4%B9%A1%E9%97%B4%E5%9B%B0%E8%8B%A6%E8%B0%81%E9%97%AE%E6%B4%A5/a-18766050">提高人民生活水平</a>
-。在周年庆典前，朝鲜媒体赞誉有加地报道，该国启动了大规模建设与发展项目。这其中包括新的水力发电站和高层公寓楼。</p>
 
 </p>
 <p>
