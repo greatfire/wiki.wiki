@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_election_kmt" target="bbc-mirror">台湾选举：国民党“换柱临全会”日期敲定</a>
+</h2>
+<p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
 </h2>
 <p>中国国庆节假期连续七天休市之后，上证指数连续两天飘红。中国央行出台的最新刺激方案让升浪延续。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_turkey_blasts_china" target="bbc-mirror">土耳其安卡拉爆炸过后　中国《环时》促反思</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china_espionage" target="bbc-mirror">“又有日本人涉嫌间谍活动在中国被捕”</a>
 </h2>
 <p>日本媒体传出消息称，一名日本籍中国女子在上海涉嫌间谍活动被捕，是近来因同类嫌疑被捕的第四人。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
-</h2>
-<p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
