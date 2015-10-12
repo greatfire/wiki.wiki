@@ -39,7 +39,7 @@
 </h2>
 <p>在北京发布的一份调查报告称，中国留学生是过日子的好手、擅长购物，但是，人际交往仍然是最大难关。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_china_tennis_open" target="bbc-mirror">中国网球公开赛德约科维奇击败纳达尔夺冠</a>
 </h2>
