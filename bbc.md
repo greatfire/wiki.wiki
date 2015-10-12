@@ -21,7 +21,7 @@
 </h2>
 <p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_judicial_review_hongkong" target="bbc-mirror">黄之锋申请司法复核  降低立法会参选年龄</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
 </h2>
