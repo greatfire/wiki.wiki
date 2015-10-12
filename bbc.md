@@ -81,7 +81,7 @@
 </h2>
 <p>2015年9月20日，习近平主席访美前两天，网上流传一份文件《六十四问习近平》。初见此文件我就即兴模拟访问对象回答了几个。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">2015年诺贝尔经济学奖揭晓</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_cr_china_politics_direction" target="bbc-mirror">点评中国：中国政治现状及可能的走向</a>
 </h2>
