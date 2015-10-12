@@ -151,7 +151,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmQ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：对土耳其的袭击</a>
 </h2>

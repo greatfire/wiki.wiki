@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯总统普京在国营电视台上为空袭叙利亚辩护，称其目的是要“稳定”总统阿萨德的“合法政权”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151011_eib_vw_loan" target="bbc-mirror">欧洲投资银行“可能收回大众贷款”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
 </h2>
