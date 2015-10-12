@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gmnv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：少年求学，该当何罪？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）包卓轩是一位16岁的少年，没有犯任何罪，却被警察软禁在家。警察没收了他的护照，不允许他按计划前往澳大利亚上学，而是将其从天津押往内蒙，入读指定学校。几天前，他在父母朋友的帮助下，逃到了缅甸的边境小镇勐拉，希望能辗转前往美国读书。中国警察跨国追捕，再次将他抓回去，予以更加严密的监控。</p>
+<p>
+中国每天都在发生大量儿童和妇女被拐卖事件，警察通常会以"警力不足"为理由拒绝追查。而仅仅到勐拉那家小旅馆抓捕包卓轩的警察，就多达十多个。为什么警察会以如此豪华阵容追捕一个渴望上学的孩子？仅仅因为他的母亲王宇和父亲包龙军是人权律师。他们用法律维护人权，在今年7月开始的新一轮打压行动中，被当局拘捕。</p>
+<p>
+中国是联合国《儿童权利公约》的签署国。该公约规定："缔约国应采取一切适当措施确保儿童得到保护，不受基于儿童父母、法定监护人或家庭成员的身份、活动、所表达的观点或信仰而加诸的一切形式的歧视或惩罚。"中国也制定了自己的《未成年人权益保护法》，其中也有类似规定。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18777191/17665334" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17665334_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="作者长平"></a>
+<p>作者长平</p>
+</div>
+<p>这些法律都假设应该受政府管控的罪犯嫌疑人，或者违背政府意愿的政府工作人员，对未成年人实施犯罪活动，政府作为未成年人权利保护者，对他们予以坚决的打击。签署公约并制定法律的中国政府，自己就是犯罪主体，派出大量警察软禁、监视和追捕没有任何犯罪行为的少年，以达到对他们勇敢地维护人权的父母的报复和控制目的。这是对人类基本良知的侮辱，对联合国公约的嘲弄，对国际社会共同底线的挑战。</p>
+<p>
+<strong>被政府侵犯的孩子不计其数</strong></p>
+<p>
+包卓轩并非遭遇这种荒唐处境的第一个未成年人。根据维权律师在维权网发表的报告，十多年来，人权律师及异议人士子女遭受的迫害持续不断，施害部门包括公安部门、国家安全部门和学校，施害手段多种多样，在侵犯人身自由方面，包括绑架、强迫失踪、拘禁、殴打、禁止入学、单独讯问、贴身监控（如押送上学）、禁止与外界通讯、骚扰（如重复传唤）、禁止出境等。在心理和精神打击方面，包括辱骂、恐吓、威胁、污名化其父母、孤立、当众羞辱、被迫目睹父母被殴打或被警员带走等。</p>
+<p>
+除了包卓轩外，这些受迫害的孩子还包括李春富律师的5岁儿子、李和平律师的15岁儿子和5岁女儿、余文生律师的10岁儿子、江天勇律师的7岁女儿、刘士辉律师的12岁儿子、高智晟律师的13岁女儿和3岁儿子、郭飞雄律师的11岁女儿和6岁儿子、郑恩宠律师上中学的女儿等。</p>
+<p>
+这个名单没有列入的，还有盲人律师陈光诚软禁期间被骚扰的孩子、维权人士张林被阻止上学的女儿、异议人士刘贤斌被迫出走的女儿等等一长串名字。这些孩子身心遭受严重创伤，学业受到重重阻碍，有的对父母充满怨言，有的对社会不能理解，有的患上精神疾病。其中有些孩子得到帮助，背井离乡，异国求学，终身再难见到父亲或母亲，而他们还算其中的幸运者。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-18777191/18555353" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18555353_404,00.jpg" alt="China Rudong Kinder " title="中国儿童常常面临各种危险"></a>
+<p>中国儿童常常面临各种危险</p>
+</div>
+<p>回溯历史，中共自建政开始，就以政权或者政府部门作为犯罪主体，侵害未成年人权利。那些被伤害的孩子，有的是地主、富农的子女，有的是"走资派"的子女，有的是农民工的子女，有的是四川地震中豆腐渣校舍中的学生，有的是黑煤窑里受奴役的童工，有的是喝三鹿奶粉的婴儿，有的是被注射过期疫苗的儿童，有的出生前就携带了艾滋病病毒，有的是空气污染下的患儿，有的是被校长和老师带去"开房"的女生，有的是医疗体制之恶的受害者。还有无数孩子的权利被剥夺，仅仅因为他们的民族身份。更不用说，1995年被达赖喇嘛宣布为十一世班禅喇嘛六岁男童更登确吉尼玛，被中国政府人员从其家中带走，至今不知其踪。</p>
+<p>
+<strong>国际公约成为一纸废文</strong></p>
+<p>
+音乐人周云蓬有首歌《不要做中国人的孩子》，唱出了中国父母心中的痛苦，也批评了他们未能承担养育和保护的责任："不要做中国人的孩子，爸爸妈妈都是些怯懦的人。为证明他们的铁石心肠，死到临头让领导先走 。"</p>
+<p>
+其实不只中国父母，整个国际社会都是怯懦的。做苏丹的孩子是不幸的，但是他们在饥荒中待毙的照片还能引发全球关注；做伊拉克的孩子是不幸的，但是美国没能为他们建设民主政治还能受到批评；做叙利亚的孩子是不幸的，但是他们还有机会逃往欧洲……中国政府在侵犯这些孩子的权利之后，还会理直气壮地谴责国际社会的关注，要求他们不要"干涉内政"。而以联合国为代表的国际组织，真的就会装聋作哑，任凭自己制定并倡导的公约成为一纸废文。</p>
+<p>
+长平是中国资深媒体人、时事评论作家，现居德国。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gmkf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎卢浮宫举办《狂人毕加索》展览</a>
 </h2>
 <p>
@@ -110,7 +162,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmjl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"网络约车"或受更严厉管控</a>
 </h2>
@@ -288,7 +340,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：美官员证实将在南海人工岛海域巡逻</a>
 </h2>
@@ -830,73 +882,6 @@ rechts
 土耳其总统埃尔多安宣布土耳其为遇难者哀悼三天。他作出承诺将对此事件全面澄清。土耳且政府目前认为这是两起自杀式袭击事件。土耳其总理达武特奥卢（Ahmet Davutoglu ）认为，这场暴力事件的策划者可能是"伊斯兰国"、库尔德工人党或则是极端左翼恐怖团体。</p>
 <p>
 法新社报道称，社交网站推特表示，有土耳其网民反映他们不能使用推特服务。人们不清楚具体原因。不过土耳其政府在发生敏感事件时曾多次封锁网络。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GkKh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">贝多芬音乐节音乐精彩回放</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在一个名为"从可爱的男人到罗伯特魔鬼"的室内乐之夜，观众可以有幸欣赏到著名大提琴家索尔·加贝塔的精湛演奏。乐曲《可爱的男人》由贝多芬改编自莫扎特的《魔笛》中的一个片断。而肖邦也以类似的手法对梅耶贝尔的歌剧《罗伯特魔鬼》进行了改编。</p>
-
-<div class="col2">
-<div class="group">
-
-
-<div class="imgTeaserM audio" data-media-id="18760635">
-<div class="mediaItem" data-media-id="18760635">
-
-<input type="hidden" name="player_type" value="audio"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://radio-download.dw.de/Events/dwelle/dira/mp3/deu/D7583784_2.mp3"><input type="hidden" name="file_duration" value="5261"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="点击箭头收听音乐"><input type="hidden" name="media_id" value="18760635"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18656616_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">收听音频</span>
-<span class="right">	01:27:41
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>点击箭头收听音乐</h2>
-</div>
-</div>
-</div>
-
-
-</div>
-</div> <p>
-<b>路德维希·范·贝多芬</b></p>
-<p>
-大提琴钢琴二重奏"男人对爱的感觉"，选自莫扎特的歌剧《魔笛》降E大调作品46。</p>
-<p>
-<b>路德维希·范·贝多芬</b></p>
-<p>
-三号大提琴与钢琴奏鸣曲，A大调作品69</p>
-<p>
-<b>弗里德里克·肖邦</b></p>
-<p>
-g小调大提琴与钢琴奏鸣曲，作品65</p>
-<p>
-<b>弗里德里克·肖邦</b></p>
-<p>
-《罗伯特魔鬼》E大调大提琴与钢琴二重奏</p>
-<p>
-<b>弗里德里克·肖邦</b></p>
-<p>
-改编自亚历山大·格拉祖诺夫的大提琴与钢琴升C小调练习曲（加演）</p>
-<p>
-<b>德米特里·肖斯塔柯维奇</b></p>
-<p>
-大提琴与钢琴奏鸣曲谐谑曲（加演）</p>
-<p>
-表演者：索尔·加贝塔（Sol Gabetta） / 贝尔特兰德·查马尤（Bertrand Chamayou）</p>
-<p>
-由科隆德意志广播电台2015年9月9日于波恩贝多芬音乐厅录制。</p>
 
 </p>
 <p>
