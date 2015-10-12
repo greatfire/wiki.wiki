@@ -105,7 +105,7 @@
 </h2>
 <p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_simulating_xi_jinping" target="bbc-mirror">读者来稿：模拟习总答客问　</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>瑞典科学院说，英国学者昂格斯·迪顿因“分析消费，贫困和福利”而获得诺贝尔经济学奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">2015年诺贝尔经济学奖揭晓</a>
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151012_coc_stewadess_luggage" target="bbc-mirror">大家谈中国：空姐咋变成了行李？</a>
 </h2>
