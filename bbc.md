@@ -81,7 +81,7 @@
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151012_coc_stewadess_luggage" target="bbc-mirror">大家谈中国：空姐咋变成了行李？</a>
 </h2>
