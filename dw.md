@@ -17,6 +17,142 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmUg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民意下滑难撼默克尔难民立场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周日晚间（10月11日），德国总理默克尔（基民盟）与德国内政部以及各联邦州内政部长举行了会晤，就难民危机进行了探讨。这场持续约5个小时的会晤最终没有取得任何具体成果。</p>
+<p>
+社民党籍北威州内政部长耶格尔（Ralf Jäger）在会后表示，人们对各个州、市、镇面临的问题进行了广泛的讨论。可以明确地是，在这场危机之中，单一举措不能解决问题，必须出台一套应对措施。关于在边界设置难民过境区的讨论还将继续。耶格尔指出，这是一个棘手的问题。难民问题协调员阿尔特迈尔（Peter Altmaier，基民盟）表示，德国政府将会在近期对此作出决定。过境区是指，在这个区域的申请庇护者，他们的申请会进入快速审定程序，如果没有得到批准，将被遣返。</p>
+<p>
+类似的特殊规定已经在机场得到实施。乘飞机抵达后，如果没有身份证明或者持伪造的身份证件，或者是来自一个被列为安全原籍国的地方，会在机场被扣留，他的庇护申请审核几天内就会得出结果。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18770887">
+<div class="mediaItem" data-media-id="18770887">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi151008_001_chaos_01v_sd.mp4"><input type="hidden" name="file_duration" value="162"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="混乱不堪的难民登记站"><input type="hidden" name="media_id" value="18770887"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151008_001_chaos_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:42
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>混乱不堪的难民登记站</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18770887">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GlAF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99+http%3A%2F%2Fdw.com%2Fp%2F1GlAF&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%20-%20%E6%97%A9%E4%B8%8A%E5%85%AD%E7%82%B9%E9%92%9F%EF%BC%8C%E6%9F%8F%E6%9E%97%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%E8%BF%98%E6%B2%A1%E6%9C%89%E5%BC%80%E9%97%A8%EF%BC%8C%E5%89%8D%E6%9D%A5%E7%99%BB%E8%AE%B0%E7%9A%84%E4%BA%BA%E7%BE%A4%E5%B0%B1%E5%B7%B2%E7%BB%8F%E6%8B%A5%E6%8C%A4%E4%B8%8D%E5%A0%AA%E4%BA%86%E3%80%82%E8%AD%A6%E5%AF%9F%E5%92%8C%E7%A7%81%E4%BA%BA%E4%BF%9D%E5%AE%89%E4%B8%8D%E5%9C%A8%E7%8E%B0%E5%9C%BA%EF%BC%8C%E7%BF%BB%E5%80%92%E7%9A%84%E9%9A%94%E7%A6%BB%E6%A0%8F%E4%B8%8B%E8%BA%BA%E7%9D%80%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%A4%A7%E5%8F%A3%E5%A4%A7%E5%8F%A3%E5%9C%B0%E5%96%98%E7%9D%80%E6%B0%94%EF%BC%8C%E5%9C%BA%E9%9D%A2%E4%B8%80%E7%89%87%E6%B7%B7%E4%B9%B1%20%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GlAF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&name=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99&description=%E6%97%A9%E4%B8%8A%E5%85%AD%E7%82%B9%E9%92%9F%EF%BC%8C%E6%9F%8F%E6%9E%97%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%E8%BF%98%E6%B2%A1%E6%9C%89%E5%BC%80%E9%97%A8%EF%BC%8C%E5%89%8D%E6%9D%A5%E7%99%BB%E8%AE%B0%E7%9A%84%E4%BA%BA%E7%BE%A4%E5%B0%B1%E5%B7%B2%E7%BB%8F%E6%8B%A5%E6%8C%A4%E4%B8%8D%E5%A0%AA%E4%BA%86%E3%80%82%E8%AD%A6%E5%AF%9F%E5%92%8C%E7%A7%81%E4%BA%BA%E4%BF%9D%E5%AE%89%E4%B8%8D%E5%9C%A8%E7%8E%B0%E5%9C%BA%EF%BC%8C%E7%BF%BB%E5%80%92%E7%9A%84%E9%9A%94%E7%A6%BB%E6%A0%8F%E4%B8%8B%E8%BA%BA%E7%9D%80%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%A4%A7%E5%8F%A3%E5%A4%A7%E5%8F%A3%E5%9C%B0%E5%96%98%E7%9D%80%E6%B0%94%EF%BC%8C%E5%9C%BA%E9%9D%A2%E4%B8%80%E7%89%87%E6%B7%B7%E4%B9%B1+%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887%7D&title=%7B%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&tags=&blurb=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GlAF</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>混乱不堪的难民登记站</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+北威州内政部长耶格尔表示，默克尔和各部长也谈到了申根区贯彻"都柏林协议"的事情。根据这项协议，难民应在入境欧盟的第一个成员国家申请庇护。该协议也适用于挪威、冰岛、瑞士和列支敦士登。</p>
+<p>
+默克尔立场不变</p>
+<p>
+默克尔再次在接受采访时解释了难民政策。她接受《图片报》采访时表示，在处理难民危机上，不会增收税款，也不会向民众增收"团结附加税"。她补充道："我们应该感到高兴，我们多年来经济管理妥善，目前的经济形势也很好。"</p>
+<p>
+上周末公布的一份调查显示，48%的被访人都不赞同默克尔的难民政策。约有39%的人表示支持默克尔。不过，这个结果并没有动摇她在难民政策上的立场。这位德国总理说："民调不是我的标尺。"她指出，过去几年她的民调支持率都在波动。她的标尺是解决问题。"而这正是我全身心投入做的事情。"</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GmQ1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：对土耳其的袭击</a>
 </h2>
 <p>
@@ -1127,68 +1263,6 @@ rechts
 由于中国目前和越来越多的国家签订了自由贸易协定，因此邱煌认为，从国家层面或者政策上京东的解读是国家还是鼓励跨境电商或进口商品。</p>
 <p>
 在被问及是否"跨境电商"会对中国本地产品造成冲击时，他总结说，"一方面，外国好的产品进来可能会冲击国产市场，但另一方面如果你单从产业本身来讲这确实是一件好事，比如说，国内受欢迎的进口乳制品市场，它的到来可能代表了更高的质量品质。其实对中国市场来讲还是起到了促进作用。"</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gm1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多数德国人认为难民数量已不可承受</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在两周前，57%的受访者还表示有信心终能驾驭难民问题，而持悲观态度的人只占40%。如今气氛发生了变化：超过半数（51%）的不再相信，德国能够承受如此大量的难民，而持积极态度的减少为45%。</p>
-<p>
-<b>德国人的担忧</b></p>
-<p>
-调查显示，74%的受访者表示，恐怕因为在难民方面的支出而在其他方面减少开销；62%的受访者认为，大量的难民会导致德国犯罪率的增加。</p>
-<p>
-不过，认为难民将会影响德国的社会、文化价值的只是少数（33%），近三分之二（61%）的受访者不这样认为。</p>
-<p>
-尽管如此，德国社会主体（54%）对于难民融入德国社会持悲观态度，持乐观态度的仅为39%。50%的受访者认为，难民没有融入德国社会的愿望；认为难民有此愿望的占44%。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18774198/18772366" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18772366_404,00.jpg" alt="Rettungsaktion von Ärzte ohne Grenzen Mittelmeer"></a>
-
-</div> <p>
-<b>默克尔形象受损</b></p>
-<p>
-伴随着对难民问题怀疑的增多，德国民众对于多年来备受欢迎的女总理默克尔的不满度也有所上升，如今认为默克尔在难民和避难问题上表现良好的只有46%，而48%的人则认为她办事不力，与上次调查相比增加了5%。</p>
-<p>
-在德国民众眼中最重要政客排行榜上，目前排在第一位的是财长朔伊布勒，第二位是外长施泰因迈尔，默克尔屈居第三。</p>
-<p>
-<b>难民营前的冲突</b></p>
-<p>
-围绕难民问题的暴力不断。在萨克森、勃兰登堡的两处难民营前，紧张局势升级：试图保护难民的警员周五（10月9日）傍晚受到了右翼极端势力的攻击。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18774198/18697121" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18697121_404,00.jpg" alt="Polizeiwagen"></a>
-
-</div> <p>
-在勃兰登堡科特布斯，警方在难民收容所前解散了一组没有提前登记的示威人群。警方称，参加示威的400人中包括一些当地有名的新纳粹分子，但也包括一些妇女、儿童。人群喊着仇外的口号，朝警员吐口水、泼啤酒。在警方控制住局势后，这些右翼分子表示"我们还会再来的"。</p>
-<p>
-在德累斯顿，警方同样受到反难民团体的攻击，他们朝警车扔瓶子、鞭炮和石头、喊着仇外口号。</p>
-<p>
-德国宪法保护部门提醒，鉴于德国社会对于难民政策的不满增加，一些"被鼓动"的民众可能与极端右翼政党站在一起、结成同盟。</p>
-<p>
-德国内政部长德迈齐埃（Thomas de Maizière）周四对媒体表示，今年迄今为止已发生490余起针对难民营的犯罪行为，这种发展令他不安。</p>
-<p>
-他表示，其中三分之二的犯罪嫌犯是"此前无可指摘的民众"，"我们必须让他们明白，他们正在从事令人无法接受的犯罪行为"。这位内政部长还将此类犯罪称为"德国的耻辱"。</p>
-<p>
-<b>欧盟将出台针对难民的团结互助税？</b></p>
-<p>
-据《南德意志报》报道，鉴于目前的难民危机，欧盟可能推出新的"团结互助税"来从财政上支持难民政策的相关措施。</p>
-<p>
-报道中称，德国政府和欧盟委员会有所准备，通过一个额外的征税增加欧盟在应对难民问题时的预算。这个"欧洲团结互助税"可能通过各国提高石油税、增值税来筹集再汇总至欧盟，一部分用来支持西班牙、意大利、保加利亚、希腊等这些国家的边界安全，另一部分则用于难民原籍国，以便支持在当地接受和料理难民。该税的具体数额尚且不详，取决于具体花销。</p>
-<p>
-德国总理默克尔和德国政府在过去几周一再强调，难民危机是一个"欧洲挑战"，只能共同解决。《南德意志报》在报道中称，是德国财长朔伊布勒提出了"团结互助税"的这个方案。</p>
 
 </p>
 <p>
