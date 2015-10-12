@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
+</h2>
+<p>中国国庆节假期连续七天休市之后，上证指数连续两天飘红。中国央行出台的最新刺激方案让升浪延续。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_turkey_blasts_china" target="bbc-mirror">土耳其安卡拉爆炸过后　中国《环时》促反思</a>
 </h2>
 <p>安卡拉爆炸案过后，中共《环球时报》促请土耳其反思极端主义危害，并批评该国民间组织对新疆反恐“说三道四”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_turkey_blasts" target="bbc-mirror">土耳其全国为安卡拉爆炸袭击哀悼三天</a>
 </h2>
 <p>在首都安卡拉的两起爆炸造成95人丧生后，土耳其全国哀悼三天；中国使馆建议公民慎重前往当地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_wales_euro2016_qualifier" target="bbc-mirror">威尔士破57年“魔咒”出线欧洲杯决赛圈</a>
-</h2>
-<p>在周六进行的2016年欧洲杯预选赛中，由于同组的塞浦路斯击败以色列，威尔士国家队结束了57年未进大赛决赛圈的历史。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
