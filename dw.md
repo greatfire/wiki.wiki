@@ -321,7 +321,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmWm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特国防大臣：俄空袭叙利亚或导致“危险后果”</a>
 </h2>
@@ -490,7 +490,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gma9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京在叙利亚的代理人战争</a>
 </h2>
