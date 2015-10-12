@@ -659,7 +659,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmUS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克鼓励朝鲜半岛对话</a>
 </h2>
