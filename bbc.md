@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151012_vid_north_korea_relax" target="bbc-mirror">视频：与朝鲜平壤民众共度休闲的一天</a>
+</h2>
+<p>朝鲜举行盛大庆祝活动，纪念执政的朝鲜劳动党建党70周年，BBC和其他国际新闻媒体获准进入朝鲜进行采访。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_kmt_tung" target="bbc-mirror">英格兰台商会会长董淑贞宣布退出国民党</a>
+</h2>
+<p>先前被指“发言不当”而被世界台商会停权一年的英格兰台商会会长董淑贞在社交媒体发文称“退出国民党”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
 </h2>
 <p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
@@ -124,18 +136,6 @@
 <p>俄罗斯总统普京在国营电视台上为空袭叙利亚辩护，称其目的是要“稳定”总统阿萨德的“合法政权”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151011_eib_vw_loan" target="bbc-mirror">欧洲投资银行“可能收回大众贷款”</a>
-</h2>
-<p>德国媒体报道，欧洲投资银行行长霍耶尔说，鉴于“排气门”丑闻，欧投行可能考虑收回给大众汽车公司的贷款。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_russia_saudi_arabia" target="bbc-mirror">普京会见沙特国防部长商讨叙利亚前途</a>
-</h2>
-<p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
