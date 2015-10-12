@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151012/c12heng/" target="nyt-mirror">TPP令中国在亚洲陷入孤立？</a>
+</h2>
+<p>在中国经济放缓之际，美国牵头的跨太平洋伙伴关系协定的签署，将使亚洲国家更加向美国靠拢，摆脱对中国的依赖。在中国经济放缓之际，美国牵头的跨太平洋伙伴关系协定的签署，将使亚洲国家更加向美国靠拢，摆脱对中国的依赖。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151012/c12turkey/" target="nyt-mirror">土耳其爆炸近百人遇难，引发反政府示威</a>
 </h2>
 <p>安卡拉发生的两起爆炸是土耳其现代历史上最严重的恐怖袭击，受害者多为库尔德人，抗议者指政府应对此负责。该国下月举行大选。伊斯坦布尔——周日，成千上万名悼念者聚集在土耳其首都安卡拉市中心献花并批评政府。一天前，土耳其发生了该国现代史上最严重的恐怖袭击，导致近100人死亡。聚集的人群挥舞着旗帜，宣泄对国家的愤怒，他们认为土耳其政府应对前一天发生的惨剧负责。悼念者大部分是库尔德人。周六的两场惨烈爆炸，打破了当天的一场和平集会，爆炸的死伤者主要是库尔德人。其中一个口号是“埃尔多安是凶手！”这里的埃尔多安指的是该国总统雷杰普·塔伊普·埃尔多安(Recep Tayyip Erdogan)。其他口号还包括“警...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151009/cc09bits-disney/" target="nyt-mirror">迪士尼让未来科技更好玩（英文）</a>
 </h2>
 <p>迪士尼及科技之星公司共同为10家初创公司提供12万美元，合作开发更吸引孩子的未来科技。（中文网欢迎读者试译本文。）摘要：周三，10家初创公司在迪士尼总部向观众展示他们如何利用科技让未来的产品更有趣。很多创意发明都利用了数据处理技术，有的甚至直接从人类大脑采集数据。BURBANK, Calif. — How will Disney use technology to captivate the children of the future? It keeps those plans close to its sparkly vest, but there may have been clues ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151009/c09ebooks-reader/" target="nyt-mirror">电子书销量下滑，看衰纸书尚早</a>
-</h2>
-<p>曾有预言说，电子书会在2015年前取代纸质书。但美国今年头五个月的电子书销量下滑了10%。看衰纸质书的预言似乎发生了情节转变。                A J Mast for The New York Times                去年，企鹅兰登书屋将位于印第安纳州克劳福兹维尔的出版中心扩充一倍，从而增加图书的出版量。                                    Ilana Panich-Linsman for The New York Times                    德克萨斯奥斯汀一家书店的所有者史蒂芬·贝克，2015年，这里的...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
