@@ -21,7 +21,7 @@
 </h2>
 <p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151012_cancer_research" target="bbc-mirror">慈善机构出资1亿英镑寻找抗癌新途径</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>《卫报》和《金融时报》都报道了中国开始关注大众汽车排气作弊问题。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_thailand_hk_journalist" target="bbc-mirror">中国外交部：首次听说港记者被泰国起诉</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国官方媒体报道，中共十八届五中全会定于10月26日至29日召开。预料中国经济和高层人事议题是两大关注焦点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_china_hsia" target="bbc-mirror">台陆委会：不以开放海峡中线换陆客中转</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国国庆节假期连续七天休市之后，上证指数连续两天飘红。中国央行出台的最新刺激方案让升浪延续。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_turkey_blasts_china" target="bbc-mirror">土耳其安卡拉爆炸过后　中国《环时》促反思</a>
 </h2>
