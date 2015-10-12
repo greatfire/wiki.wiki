@@ -93,7 +93,7 @@
 </h2>
 <p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_simulating_xi_jinping" target="bbc-mirror">读者来稿：模拟习总答客问　</a>
 </h2>
