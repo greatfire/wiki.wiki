@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_thailand_hk_journalist" target="bbc-mirror">中国外交部：首次听说港记者被泰国起诉</a>
+</h2>
+<p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">2015年诺贝尔经济学奖揭晓</a>
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
 </h2>
 <p>美国第一夫人米歇尔主持弗吉尼亚级潜艇“伊利诺伊”号的命名仪式，并按传统在艇身打破一瓶香槟。不过她重击了3下，才把香槟打破。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_skorea_obama" target="bbc-mirror">韩总统访美日程出炉 “朴奥会”定于16日</a>
-</h2>
-<p>韩国总统朴槿惠将于周二开始对美国进行为期4天的访问，其间将与总统奥巴马举行首脑会谈。随同朴槿惠访美的有160多人，人数是历年之冠。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
