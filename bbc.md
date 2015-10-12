@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_us_syria_airdrop_weapons" target="bbc-mirror">美军向叙反对派空投武器打击“伊斯兰国”</a>
+</h2>
+<p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
 </h2>
 <p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
 </h2>
 <p>中国官方媒体报道，中共十八届五中全会定于10月26日至29日召开。预料中国经济和高层人事议题是两大关注焦点。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_china_hsia" target="bbc-mirror">台陆委会：不以开放海峡中线换陆客中转</a>
-</h2>
-<p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
