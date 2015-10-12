@@ -111,7 +111,7 @@
 </h2>
 <p>2015年9月20日，习近平主席访美前两天，网上流传一份文件《六十四问习近平》。初见此文件我就即兴模拟访问对象回答了几个。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">英学者昂格斯·迪顿荣获诺贝尔经济学奖</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>行李架是放置行李的地方，然而，在昆明航空公司，行李架却变成了安全员恶作剧的道具，空姐变成了安全员取乐的对象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
 </h2>
