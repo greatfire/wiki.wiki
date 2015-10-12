@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
+</h2>
+<p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
 </h2>
 <p>坦桑尼亚的中国籍女子因涉嫌走私象牙被当局被捕，她的代表律师表示，这位杨女士是无辜的，将会向高等法院提出上诉。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国抗癌慈善机构——癌症研究希望这笔资金能吸引全世界科学家共同攻克癌症研究7大难题。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_korea_textbook" target="bbc-mirror">韩国政府强行通过统编历史教科书引争议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_china_hsia" target="bbc-mirror">台陆委会：不以开放海峡中线换陆客中转</a>
 </h2>
 <p>在接受台湾立法院质询的时候，陆委会主委夏立言表示，不会在某些问题上让步，也会向中国方面就卡式台胞证提出抗议。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_lichuncheng_sentence" target="bbc-mirror">李春城因受贿罪被判13年徒刑</a>
-</h2>
-<p>原四川省委副书记李春城涉受贿罪获刑13年，没收个人财产人民币100万元。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
