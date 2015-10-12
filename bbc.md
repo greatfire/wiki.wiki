@@ -21,7 +21,7 @@
 </h2>
 <p>德国媒体报道，欧洲投资银行行长霍耶尔说，鉴于“排气门”丑闻，欧投行可能考虑收回给大众汽车公司的贷款。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_russia_saudi_arabia" target="bbc-mirror">普京会见沙特国防部长商讨叙利亚前途</a>
 </h2>
