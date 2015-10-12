@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
+</h2>
+<p>坦桑尼亚的中国籍女子因涉嫌走私象牙被当局被捕，她的代表律师表示，这位杨女士是无辜的，将会向高等法院提出上诉。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
 </h2>
 <p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
@@ -27,13 +33,13 @@
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库发生爆炸</a>
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_japan_yang" target="bbc-mirror">杨洁篪即将访问日本 预计与安倍会谈</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151012_fooc_russians_intervention_syria" target="bbc-mirror">记者来鸿：俄国人真为普京空袭叫好？</a>
 </h2>
 <p>西方国家指责普京空袭叙利亚是“假途灭虢”；俄国官媒美誉普京“挽救欧洲”。俄国人、特别是穆斯林怎样看？普京面临哪些风险？</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_judicial_review_hongkong" target="bbc-mirror">黄之锋申请司法复核  降低立法会参选年龄</a>
-</h2>
-<p>香港“占中”学生领袖黄之锋今日（周一）正式向香港高等法院提出司法复核，将参选立法会的最低年龄从21岁降低至18岁，与投票年龄一致。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
