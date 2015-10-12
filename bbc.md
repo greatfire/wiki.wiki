@@ -57,7 +57,7 @@
 </h2>
 <p>中国目前的政治状况在国内外都十分引人瞩目。最高层的经常自相矛盾的表述和捉摸不定的权力斗争引起人们的兴趣。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_election_kmt" target="bbc-mirror">台湾选举：国民党“换柱临全会”日期敲定</a>
 </h2>
