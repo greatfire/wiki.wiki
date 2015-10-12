@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
+</h2>
+<p>《卫报》和《金融时报》都报道了中国开始关注大众汽车排气作弊问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_thailand_hk_journalist" target="bbc-mirror">中国外交部：首次听说港记者被泰国起诉</a>
 </h2>
 <p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151012_china_stock_market_stimulus" target="bbc-mirror">中国央行再度释放流动性  上证指数持续上涨</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151011_japan_china" target="bbc-mirror">“杨洁篪即将访日” 中日关系或变暖</a>
 </h2>
 <p>多名日本政府消息人士透露，中国国务委员杨洁篪最快于下周访日。分析人士指出，中日高层交流仍然在向前推进，关系有回暖迹象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_us_submarine_launch" target="bbc-mirror">米歇尔主持核潜艇命名 按传统打破香槟</a>
-</h2>
-<p>美国第一夫人米歇尔主持弗吉尼亚级潜艇“伊利诺伊”号的命名仪式，并按传统在艇身打破一瓶香槟。不过她重击了3下，才把香槟打破。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

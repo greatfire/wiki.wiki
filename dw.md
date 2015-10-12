@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GmWm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特国防大臣：俄空袭叙利亚或导致“危险后果”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周日，普京与沙特阿拉伯国防大臣默罕默德·本·萨勒曼（Mohammed bin Salman）在俄罗斯南部城市索契展开会谈，俄外长拉夫罗夫和能源部长诺瓦克也一并出席。默罕默德·本·萨勒曼是沙特国王萨勒曼之子，身兼王储继承人和第二副首相之职。</p>
+<p>
+拉夫罗夫会后对媒体表示，俄罗斯和沙特通过本次会谈更好地了解到如何寻求叙利亚危机的政治解决方案，"我们多年来与沙特密切合作，应对叙利亚危机"。</p>
+<p>
+拉夫罗夫进一步强调："双方确认沙特与俄罗斯在叙利亚议题上拥有相近的目标。最为重要的是，不让恐怖主义伊斯兰神权掌控该国。"</p>
+<p>
+这位俄罗斯外长同时透露，莫斯科准备与利雅得政府展开更为密切的合作，以向外界明确展示，俄罗斯确实在打击"伊斯兰国"、叙利亚胜利阵线(Jabhat al-Nusra)及叙利亚境内其他恐怖组织的重要据点。</p>
+<p>
+萨勒曼表示，利雅得政府对俄罗斯在叙利亚的军事行动颇感忧虑。沙特担心莫斯科会与
+<a href="http://dw.com/zh/%E4%BC%8A%E6%9C%97%E5%8A%A0%E5%85%A5%E5%8F%99%E5%88%A9%E4%BA%9A%E5%9C%B0%E9%9D%A2%E6%88%98%E4%BA%89/a-18757006">伊朗</a>
+结成联盟。</p>
+<p>
+他进一步指出，沙特仅支持通过政治方式解决叙利亚危机，其中包括叙利亚现任总统阿萨德必须离职。</p>
+<p>
+外界普遍认为阿萨德是莫斯科政府的忠实盟友。</p>
+<div>
+另据沙特消息人士透露，沙特领导人在周日对俄方表示，俄罗斯在叙利亚的军事干预将会造成威胁后果，计划当地的战争局势，并引发全球各地武装分子加人其中。</div>
+<div>
+该名人士表示，沙特会继续支援叙利亚温和反对派。国防大臣萨勒曼和外交大臣朱贝尔（Adel al-Jubeir）在周日与俄方会谈时明确表达了这一立场。</div>
+<div>
+此外，沙特要求俄罗斯政府加入已经成立的、20多个国家组成的反“伊斯兰国”国际联盟，打击叙利亚境内恐怖分子。</div>
+<p>
+<b>俄方支持阿萨德</b></p>
+<p>
+9月30日，俄罗斯政府对叙利亚境内反叛组织目标
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%A7%B0is%E9%9D%9E%E5%94%AF%E4%B8%80%E7%A9%BA%E8%A2%AD%E7%9B%AE%E6%A0%87/a-18756494">展开空袭</a>
+，以支援叙政府军。</p>
+<p>
+俄罗斯国防部长周日表示，俄方战机已在哈马（Hama）、拉塔基亚(Latakia)、伊德里卜（Idlib）和拉卡（Raqqa）等省份发动63次空袭，摧毁53个"伊斯兰国"据点</p>
+<p>
+美国领导的国际联盟此前已经针对叙利亚境内"伊斯兰国"势力展开空中打击，而俄方的"加入"
+<a href="http://dw.com/zh/%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD-%E4%BF%84%E7%BE%8E%E8%B0%81%E6%9B%B4%E7%BB%99%E5%8A%9B/a-18772179">使局面变得更为复杂</a>
+。</p>
+<p>
+此外，一些西方国家政府指责称，莫斯科将叙利亚境内所有反对阿萨德的力量均视为军事打击目标，而并非其所声称的仅以"伊斯兰国"为空袭对象。</p>
+<p>
+不过普京在周日仅仅表示，俄方行动的目的是"稳定合法政权，为寻找政治妥协创造条件。"</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gmjl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"网络约车"或受更严厉管控</a>
 </h2>
 <p>
@@ -70,7 +116,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmhX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒋洁敏、李春城被判10余年监禁</a>
 </h2>
@@ -1123,76 +1169,6 @@ g小调大提琴与钢琴奏鸣曲，作品65</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GmEZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本抗议南京大屠杀档案入选世界记忆名录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，日本周六对联合国教科文组织将南京大屠杀有关档案列入"世界记忆名录"的决定表示"极度遗憾"，并呼吁对相关评审程序进行改革。</p>
-<p>
-周五，联合国教科文组织公布了最新入选"世界记忆名录"的47个项目名单，其中包括北京提交的关于1937年日军在南京实施大屠杀行为的档案资料。对于关系本就时常陷入紧张的中日两国来说，南京大屠杀是一个敏感话题，北京一直指责东京拒绝承认这一历史罪行。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%90%91%E5%89%8D%E7%9C%8B/a-18691048" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本呼吁中国“向前看”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周四，中国举行纪念抗战胜利70周年阅兵。日本方面则发出呼吁，要求中国不要总是关注“不幸的历史”，而是要“向前看”。 (03.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%A4%A9%E7%9A%87%E5%AF%B9%E4%BA%8C%E6%88%98%E8%A1%A8%E7%A4%BA%E6%B7%B1%E5%88%87%E6%87%8A%E6%82%94/a-18650786" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本天皇对二战表示“深切懊悔”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>8月15日第二次世界大战对日战争胜利70周年之际，日本举行全国战死者哀悼仪式，明仁天皇首次使用了“深切懊悔”的字眼。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E6%97%B6%E9%97%B4%E6%B5%81%E9%80%9D%E7%BD%AA%E8%B4%A3%E6%B0%B8%E5%AD%98/a-18650124" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：时间流逝，罪责永存！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在纪念二战结束70周年的声明中，日本首相安倍晋三尽管作出了一些反省表示，但依然没有真正的和解姿态。德国之声记者Alexander Freund认为，其实大家本来也不指望持保守民族主义立场的安倍晋三能够作出真正的道歉姿态。 (14.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E8%AE%B0%E5%8F%96%E6%88%98%E4%BA%89%E6%95%99%E8%AE%AD-%E4%BF%83%E8%BF%9B%E5%92%8C%E8%A7%A3/a-18650728" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：记取战争教训 促进和解</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国商人约翰•拉贝在南京大屠杀期间，拯救了20多万平民。其孙托马斯•拉贝近期应邀访问台湾，获马英九总统颁赠褒扬令，并接受德国之声专访。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>日本政府已经呼吁联合国教科文组织将南京大屠杀档案从上述名录中剔除，并指责该机构被"政治化"。</p>
-<p>
-东京外务省周六发表一份声明："一个原本应该保持中立公正的国际组织，不顾日本政府的一再反对，将相关档案列入世界记忆名录，这是令人极度遗憾的。"该声明还指出，作为联合国教科文组织一个"富有责任感的成员国"，日本将寻求对这一重要项目进行改革，防止其被"政治利用"。</p>
-<p>
-据"新浪网"援引日本媒体报道，2014年日本在联合国教科文组织各成员国中承担的经费比例占第二位(37亿日元)。日本政府内部人士透露，"政府正在考虑重新审定对联合国教科文组织经费支援"。</p>
-<p>
-联合国教科文组织的相关决定是在为期两年的审议程序之后作出的。上周日到本周二，该组织的专家们在阿联酋对来自40个国家的所有提名申请进行了审核，最后表决通过了新入选项目名单。</p>
-<p>
-据中国官方媒体新华社报道，北京对日方的这一抗议予以驳回。中国外交部发言人华春莹表示："南京大屠杀是第二次世界大战期间日本军国主义犯下的严重罪行，是国际社会公认的历史事实。"她还强调："事实不容否认，历史不容篡改。"</p>
-<p>
-新华社此前还报道称，联合国教科文组织的相关决定是对南京大屠杀历史的一种"国际认可"。</p>
-<p>
-中国方面表示，发生于1937年的持续六个星期的南京大屠杀造成30万人死亡。国际上一些知名学者所估计的死亡人数略低，但是很少有主流学者对大屠杀的发生持怀疑态度。</p>
-<p>
-不过，在日本有一些保守派和民族主义者否认大屠杀的存在，称这只是中方的"政治宣传"。而东京政府对此的官方立场则是承认的确发生过"对大批非参战人员的杀戮和抢掠"，但是也指出实际受害者人数"难以确定"。</p>
-<p>
-联合国教科文组织的"世界记忆名录"（Memory of the World）建立于1992年，旨在保留人类历史档案遗产，目前该名录收录了348份来自世界各国的档案资料。 </p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
