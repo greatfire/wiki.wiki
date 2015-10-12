@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_japan_yang" target="bbc-mirror">杨洁篪即将访问日本 预计与安倍会谈</a>
+</h2>
+<p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
 </h2>
 <p>土耳其总理艾哈迈德·达武特奥卢指责“伊斯兰国”是造成周六将近100人遇难的安卡拉爆炸案的元凶。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>行李架是放置行李的地方，然而，在昆明航空公司，行李架却变成了安全员恶作剧的道具，空姐变成了安全员取乐的对象。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_cr_china_politics_direction" target="bbc-mirror">点评中国：中国政治现状及可能的走向</a>
 </h2>
 <p>中国目前的政治状况在国内外都十分引人瞩目。最高层的经常自相矛盾的表述和捉摸不定的权力斗争引起人们的兴趣。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_election_kmt" target="bbc-mirror">台湾选举：国民党“换柱临全会”日期敲定</a>
-</h2>
-<p>台湾中国国民党决定于本周末召开全国代表大会临时会，是否撤换总统提名人洪秀柱将有分晓。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
