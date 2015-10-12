@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151012/c12medicine/" target="nyt-mirror">诺贝尔奖之后，中医现代化再陷争议漩涡</a>
+</h2>
+<p>尽管诺贝尔委员会已表示颁予屠呦呦医学奖并非针对中医，支持者仍认为这是对中医的肯定。但也有中医专家指出，如果采取屠呦呦的方式进行中医现代化，则是对传统的不敬。                Gilles Sabrie for The New York Times                上周五，在中国中医科学院的针灸医院，一名失眠患者正在接受治疗。                                    Gilles Sabrie for The New York Times                    研究人员在中国中医科学院的一个实验室里工作。         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151012/c12heng/" target="nyt-mirror">TPP令中国在亚洲陷入孤立？</a>
 </h2>
 <p>在中国经济放缓之际，美国牵头的跨太平洋伙伴关系协定的签署，将使亚洲国家更加向美国靠拢，摆脱对中国的依赖。在中国经济放缓之际，美国牵头的跨太平洋伙伴关系协定的签署，将使亚洲国家更加向美国靠拢，摆脱对中国的依赖。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151010/c10plea/" target="nyt-mirror">纽约华人家庭灭门案疑凶认罪</a>
 </h2>
 <p>纽约华人家庭灭门案疑犯当庭认罪，承认在2013年杀害了表嫂和四个年幼的孩子。该犯说自从来到美国，每个人似乎都过得比他好。                Anthony Lanzilote for The New York Times                2013年10月，陈明东（音）在布鲁克林上庭。本周三，陈明东表示认罪，承认杀害了表嫂及其四名年幼的孩子。                一名27岁的男子在周三表示认罪，承认自己住在布鲁克林的表兄家时杀害了表嫂和四个年幼的孩子。此人名为陈明东（音），站在州最高法院法官文森特·M·戴朱迪斯(Vincent M. Del Guidice)面...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151009/cc09bits-disney/" target="nyt-mirror">迪士尼让未来科技更好玩（英文）</a>
-</h2>
-<p>迪士尼及科技之星公司共同为10家初创公司提供12万美元，合作开发更吸引孩子的未来科技。（中文网欢迎读者试译本文。）摘要：周三，10家初创公司在迪士尼总部向观众展示他们如何利用科技让未来的产品更有趣。很多创意发明都利用了数据处理技术，有的甚至直接从人类大脑采集数据。BURBANK, Calif. — How will Disney use technology to captivate the children of the future? It keeps those plans close to its sparkly vest, but there may have been clues ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
