@@ -32,7 +32,7 @@
 </h2>
 <p>科学家从4500年前的骨骼化石中复原了基因组，结果显示非洲古人类与现今的非洲居民区别明显。（中文网欢迎读者试译本文。）摘要：上周四，科学家报告称，他们从在埃塞俄比亚发现的4500年前的男子骨骼中成功复原了基因组。这是首次从非洲的古人类化石中实现这一成就。基因组显示，非洲古人类与现今在非洲生活的人有很大不同。研究带来启示，科学家或可恢复远至100万年前的来自非洲的古人类基因组。A team of scientists reported on Thursday that it had recovered the genome from a 4,500-year-old human skeleton...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151010/cc10northkoreanparade/" target="nyt-mirror">朝鲜阅兵，金正恩三年来首次公开讲话</a>
 </h2>
