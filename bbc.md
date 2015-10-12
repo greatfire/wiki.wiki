@@ -27,13 +27,13 @@
 </h2>
 <p>俄罗斯总统普京周日与沙特国防部长会面，讨论叙利亚问题的政治解决方案可能性。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151011_egypt_actress_pornography" target="bbc-mirror">称色情片有益 埃及女演员恐吃官司</a>
 </h2>
 <p>一名埃及女演员、脱口秀主持人日前说，看色情片对未婚男子有帮助，目前面临吃官司的可能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151011_china_students_overseas_survey" target="bbc-mirror">调查：中国留学生难入当地“朋友圈”</a>
 </h2>
