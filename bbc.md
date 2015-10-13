@@ -39,7 +39,7 @@
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
 </h2>
