@@ -122,7 +122,7 @@
 </h2>
 <p>围绕2012年美国驻利比亚班加西领馆遇袭事件的调查进展缓慢，调查委员会把主要精力放在了希拉里使用个人邮箱办公的问题。共和党被指借题发挥。                Stephen Crowley/The New York Times                2014年，出席众议院班加西委员会听证会的证人。原本计划今年召开的公众听证会尚未举行。                                    Christopher Gregory/The New York Times                    2013年1月，时任国务卿希拉里·罗德姆·克林顿在参议院委...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151012/c12nobel/" target="nyt-mirror">普林斯顿教授获得诺贝尔经济学奖</a>
 </h2>
