@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
+</h2>
+<p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_japan_china_dialogue" target="bbc-mirror">日中高官会晤 同意推进双边政治对话</a>
 </h2>
 <p>日本国家安全保障局局长谷内正太郎在东京饭仓公馆与中国国务委员杨洁篪举行会谈。日方对中国南京大屠杀申报世界记忆遗产提出了抗议。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_myanmar_election" target="bbc-mirror">缅甸历史性大选11月8日“将如期举行”</a>
+</h2>
+<p>缅甸选举委员会宣布该国具有历史意义的大选将会于11月8日如期举行。此前有关方面曾经就推迟选举时间进行过讨论。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>俄罗斯驻叙利亚使馆外举行支持俄国空袭叙利亚的集会时，两枚导弹击中使馆。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/10/151013_hkreview_lijiacheng_choice" target="bbc-mirror">香港观察：李嘉诚的选择</a>
-</h2>
-<p>最近中国内地某媒体喊出：“别让李嘉诚跑了”，引发了热议。让香港首富“不寒而栗”。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151013_fooc_euope_politeness_eloquence" target="bbc-mirror">记者来鸿：欧洲家门这出戏令人心动心碎</a>
-</h2>
-<p>“两个月了，梦总和难民有关”……长期报道，如同旁观一场大戏：有个性鲜明的人物，有曲折多变的情节；有幽默、也有泪水。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
