@@ -41,11 +41,23 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国教授被指剽窃 校方要求实名举报</a>
+</h2>
+<p>中国政法大学有关机构就该校教授孙选中被指抄袭剽窃一事向媒体表示，举报论文抄袭首先需要实名制，之后才能交由相关部门处理。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_tingwai_monastery_scandal" target="bbc-mirror">香港定慧寺董事怒告女住持挪用善款</a>
+</h2>
+<p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
 </h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>“两个月了，梦总和难民有关”……长期报道，如同旁观一场大戏：有个性鲜明的人物，有曲折多变的情节；有幽默、也有泪水。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰恐吓向奶粉下毒疑犯被起诉</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_netherlands_mh17_report" target="bbc-mirror">马航MH17空难：荷兰将发表报告剖析空难原因</a>
-</h2>
-<p>荷兰安全委员会将发表马航MH17空难的最终报告，剖析空难原因。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_redcross_china_yunnan_scandal" target="bbc-mirror">中国红会再曝丑闻  一官员遭情人举报后被降级</a>
-</h2>
-<p>一家县级红十字会副会长被情人网络举报后遭纪委调查。纪委调查通报称其与他人通奸，决定给予留党察看处分，降为科员。</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
