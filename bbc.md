@@ -39,7 +39,7 @@
 </h2>
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_lawyer_son" target="bbc-mirror">“中国维权律师王宇儿子包卓轩从缅甸押返内蒙古”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>荷兰安全委员会将发表马航MH17空难的最终报告，剖析空难原因。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_redcross_china_yunnan_scandal" target="bbc-mirror">中国红会再曝丑闻  一官员遭情人举报后被降级</a>
 </h2>
