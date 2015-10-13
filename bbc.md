@@ -45,7 +45,7 @@
 </h2>
 <p>中国政法大学有关机构就该校教授孙选中被指抄袭剽窃一事向媒体表示，举报论文抄袭首先需要实名制，之后才能交由相关部门处理。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
