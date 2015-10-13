@@ -87,7 +87,7 @@
 </h2>
 <p>李嘉诚基金会捐资1.3亿美元支持汕头大学与以色列理工学院合作筹办广东以色列理工学院。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
