@@ -27,7 +27,7 @@
 </h2>
 <p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_breaking_mh17_report" target="bbc-mirror">最新消息：马航17客机确认被导弹击落</a>
 </h2>
@@ -56,6 +56,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国政法大学：将调查论文抄袭举报</a>
+</h2>
+<p>就中国政法大学教授、前商学院院长孙选中被举报其博士论文涉嫌抄袭一事，政法大学校方做出回应，表示要进行调查。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -129,13 +135,7 @@
 </h2>
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
 <p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日官员和政客展开新一波改善关系互动</a>
-</h2>
-<p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
-<p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
