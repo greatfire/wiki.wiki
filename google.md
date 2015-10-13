@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wanzi138.com/"
+                <!-- <td><a href="http://g.linkscholar.org/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+<li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
     </ul>
