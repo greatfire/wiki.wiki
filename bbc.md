@@ -63,7 +63,7 @@
 </h2>
 <p>土耳其总理艾哈迈德·达武特奥卢指责“伊斯兰国”是造成周六将近100人遇难的安卡拉爆炸案的元凶。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151012_vid_north_korea_relax" target="bbc-mirror">视频：与朝鲜平壤民众共度休闲的一天</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151012_cancer_research" target="bbc-mirror">慈善机构出资1亿英镑寻找抗癌新途径</a>
 </h2>
