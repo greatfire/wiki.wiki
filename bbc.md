@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_china_xia_zhang" target="bbc-mirror">台陆委会主委夏立言抵广州参加“夏张二会”</a>
+</h2>
+<p>台湾陆委会主委夏立言抵达广州进行为期三天的参访，和中国国台办主任张志军进行“夏张二会”，双方均表示期待此次会面能深化两岸关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_kmt" target="bbc-mirror">国民党主席朱立伦为＂换柱＂向洪秀柱道歉</a>
 </h2>
 <p>台湾国民党讨论更换该党总统提名人洪秀柱的临时全代会将在本周六进行，而朱立伦则说他在临全会及本周三的中常会上都会向洪秀柱致歉。</p>
@@ -117,7 +123,7 @@
 </h2>
 <p>最近中国内地某媒体喊出：“别让李嘉诚跑了”，引发了热议。让香港首富“不寒而栗”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151013_fooc_euope_politeness_eloquence" target="bbc-mirror">记者来鸿：欧洲家门这出戏令人心动心碎</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰恐吓向奶粉下毒疑犯被起诉</a>
 </h2>
 <p>新西兰警方周二起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰起诉一名扬言向奶粉下毒疑犯</a>
-</h2>
-<p>新西兰警方起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
