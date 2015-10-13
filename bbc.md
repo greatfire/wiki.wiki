@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_playboy_nudity" target="bbc-mirror">成人杂志《花花公子》停止刊登全裸女性照片</a>
+</h2>
+<p>这家杂志的主办人说，色情杂志已经不再具有商业上的生命力，他们已经被自己所启动的变化甩在了后面。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
 </h2>
 <p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国教授被指剽窃 校方要求实名举报</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_lawyer_son" target="bbc-mirror">“中国维权律师王宇儿子包卓轩从缅甸押返内蒙古”</a>
-</h2>
-<p>被捕中国维权律师王宇的儿子包卓轩据报被警方从缅甸押回内蒙古乌兰浩特监视居住。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
