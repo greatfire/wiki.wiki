@@ -105,7 +105,7 @@
 </h2>
 <p>中外摄影师镜头里的中国。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_russia_syria" target="bbc-mirror">两枚导弹击中俄罗斯驻叙利亚使馆</a>
 </h2>
