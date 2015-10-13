@@ -75,7 +75,7 @@
 </h2>
 <p>俄罗斯驻叙利亚使馆外举行支持俄国空袭叙利亚的集会时，两枚导弹击中使馆。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/10/151013_hkreview_lijiacheng_choice" target="bbc-mirror">香港观察：李嘉诚的选择</a>
 </h2>
