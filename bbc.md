@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_redcross_china_yunnan_scandal" target="bbc-mirror">中国红会再曝丑闻  一官员遭情人举报后被降级</a>
+</h2>
+<p>一家县级红十字会副会长被情人网络举报后遭纪委调查。纪委调查通报称其与他人通奸，决定给予留党察看处分，降为科员。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_space_us_china" target="bbc-mirror">美宇航局长：美应让中国参与太空项目合作</a>
+</h2>
+<p>美国宇航局长查尔斯·博尔顿表示，美国应当在人类太空项目上与中国合作，否则在将人类送往国际空间站以外的太空项目中，美国会被排除在外。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_us_syria_airdrop_weapons" target="bbc-mirror">美军向叙反对派空投武器打击“伊斯兰国”</a>
 </h2>
 <p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_nobel_economics" target="bbc-mirror">2015年诺贝尔经济学奖揭晓</a>
 </h2>
 <p>英国微观经济学家Angus Deaton获得2015年诺贝尔经济学奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151012_coc_stewadess_luggage" target="bbc-mirror">大家谈中国：空姐咋变成了行李？</a>
-</h2>
-<p>行李架是放置行李的地方，然而，在昆明航空公司，行李架却变成了安全员恶作剧的道具，空姐变成了安全员取乐的对象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_cpc_economics_plan" target="bbc-mirror">中共中央将召开全会 经济及人事受关注</a>
-</h2>
-<p>中国官方媒体报道，中共十八届五中全会定于10月26日至29日召开。预料中国经济和高层人事议题是两大关注焦点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
