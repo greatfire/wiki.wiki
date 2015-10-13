@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_russia_syria" target="bbc-mirror">两枚导弹击中俄罗斯驻叙利亚使馆</a>
+</h2>
+<p>俄罗斯驻叙利亚使馆外举行支持俄国空袭叙利亚的集会时，两枚导弹击中使馆。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/hong_kong_review/2015/10/151013_hkreview_lijiacheng_choice" target="bbc-mirror">香港观察：李嘉诚的选择</a>
+</h2>
+<p>最近中国内地某媒体喊出：“别让李嘉诚跑了”，引发了热议。让香港首富“不寒而栗”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151013_fooc_euope_politeness_eloquence" target="bbc-mirror">记者来鸿：欧洲家门这出戏令人心动心碎</a>
 </h2>
 <p>“两个月了，梦总和难民有关”……长期报道，如同旁观一场大戏：有个性鲜明的人物，有曲折多变的情节；有幽默、也有泪水。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_japan_yang" target="bbc-mirror">杨洁篪即将访问日本 预计与安倍会谈</a>
 </h2>
 <p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_ankara_bombing" target="bbc-mirror">土耳其总理称伊斯兰国是安卡拉爆炸主嫌</a>
-</h2>
-<p>土耳其总理艾哈迈德·达武特奥卢指责“伊斯兰国”是造成周六将近100人遇难的安卡拉爆炸案的元凶。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151012_vid_north_korea_relax" target="bbc-mirror">视频：与朝鲜平壤民众共度休闲的一天</a>
-</h2>
-<p>朝鲜举行盛大庆祝活动，纪念执政的朝鲜劳动党建党70周年，BBC和其他国际新闻媒体获准进入朝鲜进行采访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
