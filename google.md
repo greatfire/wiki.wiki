@@ -17,7 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
     </ul>
