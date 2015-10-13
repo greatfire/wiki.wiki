@@ -51,7 +51,7 @@
 </h2>
 <p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库再次发生爆炸</a>
 </h2>
