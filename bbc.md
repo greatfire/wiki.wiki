@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
+</h2>
+<p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_xijinping_uk" target="bbc-mirror">习近平将访英5天 中国公布日程细节</a>
+</h2>
+<p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>
 <p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
@@ -51,7 +63,7 @@
 </h2>
 <p>著名美国男性成人杂志《花花公子》（Playboy）决定停止刊登裸体女人的形象，因为互联网已经让裸体形象过时。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_playboy_nudity" target="bbc-mirror">成人杂志《花花公子》停止刊登全裸女性照片</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国政法大学：将调查论文抄袭举报</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
-</h2>
-<p>中外摄影师镜头里的中国。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_russia_syria" target="bbc-mirror">两枚导弹击中俄罗斯驻叙利亚使馆</a>
-</h2>
-<p>俄罗斯驻叙利亚使馆外举行支持俄国空袭叙利亚的集会时，两枚导弹击中使馆。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
