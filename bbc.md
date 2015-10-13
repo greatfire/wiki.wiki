@@ -39,7 +39,7 @@
 </h2>
 <p>被捕中国维权律师王宇的儿子包卓轩据报被警方从缅甸押回内蒙古乌兰浩特监视居住。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进口降幅收窄</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
 </h2>
