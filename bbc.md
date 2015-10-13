@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰恐吓向奶粉下毒疑犯被起诉</a>
+</h2>
+<p>新西兰警方周二起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_hebei_high-court_li_gang" target="bbc-mirror">“我爸是李刚”的李刚被指办“假案 ”</a>
 </h2>
 <p>2000年10月， 一起交通事故的肇事司机说了一句“我爸是李刚”而红遍中国互联网。5年后，“我爸是李刚”的李刚却因为被指办“假案”，再次回到公众的视野。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_taiwan_kmt_tung" target="bbc-mirror">英格兰台商会会长董淑贞宣布退出国民党</a>
 </h2>
 <p>先前被指“发言不当”而被世界台商会停权一年的英格兰台商会会长董淑贞在社交媒体发文称“退出国民党”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
-</h2>
-<p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
