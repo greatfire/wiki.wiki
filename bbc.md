@@ -27,7 +27,7 @@
 </h2>
 <p>海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_netherlands_mh17_report" target="bbc-mirror">马航MH17空难：荷兰将发表报告剖析空难原因</a>
 </h2>
