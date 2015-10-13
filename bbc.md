@@ -21,7 +21,7 @@
 </h2>
 <p>新西兰警方周二起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_hebei_high-court_li_gang" target="bbc-mirror">“我爸是李刚”的李刚被指办“假案 ”</a>
 </h2>
