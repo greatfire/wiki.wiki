@@ -21,7 +21,7 @@
 </h2>
 <p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_xijinping_uk" target="bbc-mirror">习近平将访英5天 中国公布日程细节</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>李嘉诚基金会捐资1.3亿美元支持汕头大学与以色列理工学院合作筹办广东以色列理工学院。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_tingwai_monastery_scandal" target="bbc-mirror">香港定慧寺董事怒告女住持挪用善款</a>
 </h2>
 <p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
