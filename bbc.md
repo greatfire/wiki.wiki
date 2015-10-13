@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日官员和政客展开新一波改善关系互动</a>
+</h2>
+<p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_lawyer_son" target="bbc-mirror">“中国维权律师王宇儿子包卓轩从缅甸押返内蒙古”</a>
 </h2>
 <p>被捕中国维权律师王宇的儿子包卓轩据报被警方从缅甸押回内蒙古乌兰浩特监视居住。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>荷兰安全委员会将发表马航MH17空难的最终报告，剖析空难原因。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_redcross_china_yunnan_scandal" target="bbc-mirror">中国红会再曝丑闻  一官员遭情人举报后被降级</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>坦桑尼亚的中国籍女子因涉嫌走私象牙被当局被捕，她的代表律师表示，这位杨女士是无辜的，将会向高等法院提出上诉。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
 </h2>
 <p>《卫报》和《金融时报》都报道了中国开始关注大众汽车排气作弊问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_thailand_hk_journalist" target="bbc-mirror">中国外交部：首次听说港记者被泰国起诉</a>
-</h2>
-<p>对于香港记者关学津“违反武器规定”被泰国当局起诉，中国外交部发言人华春莹说自己对有关情况并不了解。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
