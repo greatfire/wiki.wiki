@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://"
+                <!-- <td><a href="http://hk.kuaiso.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,5 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://">https://</a></li>
+<li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
     </ul>
