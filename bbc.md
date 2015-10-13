@@ -45,13 +45,13 @@
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库发生爆炸</a>
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_japan_yang" target="bbc-mirror">杨洁篪即将访问日本 预计与安倍会谈</a>
 </h2>
