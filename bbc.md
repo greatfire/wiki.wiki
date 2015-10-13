@@ -45,13 +45,13 @@
 </h2>
 <p>缅甸选举委员会宣布该国具有历史意义的大选将会于11月8日如期举行。此前有关方面曾经就推迟选举时间进行过讨论。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_china_xia_zhang" target="bbc-mirror">台陆委会主委夏立言抵广州参加“夏张二会”</a>
 </h2>
 <p>台湾陆委会主委夏立言抵达广州进行为期三天的参访，和中国国台办主任张志军进行“夏张二会”，双方均表示期待此次会面能深化两岸关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_kmt" target="bbc-mirror">国民党主席朱立伦为＂换柱＂向洪秀柱道歉</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>就中国政法大学教授、前商学院院长孙选中被举报其博士论文涉嫌抄袭一事，政法大学校方做出回应，表示要进行调查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国教授被指剽窃 校方要求实名举报</a>
 </h2>
 <p>中国政法大学有关机构就该校教授孙选中被指抄袭剽窃一事向媒体表示，举报论文抄袭首先需要实名制，之后才能交由相关部门处理。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
