@@ -105,7 +105,7 @@
 </h2>
 <p>最近中国内地某媒体喊出：“别让李嘉诚跑了”，引发了热议。让香港首富“不寒而栗”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151013_fooc_euope_politeness_eloquence" target="bbc-mirror">记者来鸿：欧洲家门这出戏令人心动心碎</a>
 </h2>
