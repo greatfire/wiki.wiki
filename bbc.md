@@ -99,7 +99,7 @@
 </h2>
 <p>《卫报》和《金融时报》都报道了中国开始关注大众汽车排气作弊问题。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_thailand_hk_journalist" target="bbc-mirror">中国外交部：首次听说港记者被泰国起诉</a>
 </h2>
