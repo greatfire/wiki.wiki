@@ -21,13 +21,19 @@
 </h2>
 <p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_israel" target="bbc-mirror">李嘉诚斥巨资办广东以色列理工学院</a>
+</h2>
+<p>李嘉诚基金会捐资1.3亿美元支持汕头大学与以色列理工学院合作筹办广东以色列理工学院。</p>
+<p>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_us_syria_airdrop_weapons" target="bbc-mirror">美军向叙反对派空投武器打击“伊斯兰国”</a>
 </h2>
 <p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
-</h2>
-<p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
