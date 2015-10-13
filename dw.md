@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GnTb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日中就推进对话和修复关系达成一致</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社援引日本政府官员报道，日中两国高层达成一致，将继续致力于推进双边高层对话以修复关系。</p>
+<p>
+正在东京访问的中国国务委员杨洁篪周二与日本国家安全保障局长谷内正太郎举行了会谈，双方一致同意继续推动双边对话机制，包括两国首脑的会谈。</p>
+<p>
+"两国之间仍然存在一些分歧，比如有关东海海域主权的争议。但是我希望我们今天能够坦诚地交换意见，以推动双边关系进一步向前发展"，在与杨洁篪进行闭门会谈之前，谷内正太郎对媒体记者表示。</p>
+<p>
+据悉，两位高层政治人物之间的会谈主题包括日中作为亚洲两个最大经济体之间的关系，双方的安全政策，以及建立两国军方紧急对话交流机制的努力等等。不过，谷内正太郎没有对媒体透露更多细节信息。</p>
+<p>
+据悉杨洁篪此次访日除了商讨双边关系之外，还旨在为中、日、韩三国即将举行的高层会谈作准备。周三，杨洁篪还计划与日本首相安倍晋三举行会晤。有消息称，在预计最早本月内举行的中日韩三国峰会上，中日高层可能还会进一步为给安倍和习近平之间可能举行的会晤铺路。</p>
+<p>
+谷内正太郎是日本首相安倍晋三在国家安全事务上的重要决策顾问，他在东京再次重申了日方对于中国将南京大屠杀档案申报成为联合国教科文组织"世界记忆名录"这一举动的关切。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18779775/18122829" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18122829_404,00.jpg" alt="China Nanjing Massacre Memorial Hall Gedenkstätte" title="南京大屠杀遇难同胞纪念馆"></a>
+<p>南京大屠杀遇难同胞纪念馆</p>
+</div> <p>
+中国方面的主流观点一直认为，侵华日军在1937年的南京大屠杀中杀害了30万中国人。不过在二战结束后，对日本战犯进行审讯的法庭则认为遇难人数大约在这个数字的一半。</p>
+<p>
+中日两国的关系长期由于东海一系列岛屿的主权争议以及日本对待侵华历史的态度问题而受到影响，不过在2014年11月日本首相安倍晋三与中国国家主席习近平短暂会晤之后，双边关系似乎现出回暖之兆。</p>
+<p>
+然而，在上周中国将南京大屠杀档案申报联合国教科文组织"世界记忆名录"成功之后，两国关系中又出现了新的摩擦点。周二早些时候，日本政府一名发言人表示，东京正在考虑停止向联合国教科文组织缴纳经费。中国外交部对这一威胁表示"震惊"。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GnNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：对中国经济担心过头</a>
 </h2>
 <p>
@@ -723,61 +756,6 @@ rechts
 此外，一些西方国家政府指责称，莫斯科将叙利亚境内所有反对阿萨德的力量均视为军事打击目标，而并非其所声称的仅以"伊斯兰国"为空袭对象。</p>
 <p>
 不过普京在周日仅仅表示，俄方行动的目的是"稳定合法政权，为寻找政治妥协创造条件。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gmjl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"网络约车"或受更严厉管控</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国交通部近日发布了《关于深化改革进一步推进出租汽车行业健康发展的指导意见（征求意见稿）》和《网络预约出租汽车经营服务管理暂行办法（征求意见稿）》两个意见稿。其中规定，认可"优步"（Uber）、"滴滴快的"等网络预约出租汽车服务为合法经营，并纳入出租车管理范畴。</p>
-<p>
-法新社援引《中国日报》周一发表的一篇报道指出，如果规定得到实施，车辆和司机必须向政府登记。</p>
-<p>
-通过互联网专车服务，客户可用智能手机直接与司机取得联系，它已给传统出租车行业带来威胁，也引发了出租车司机举行抗议活动。</p>
-<p>
-获得互联网巨头腾讯和阿里巴巴支持的"滴滴快的"是中国十分流行的打车软件。而提供预约出租车服务的"优步"正
-<a href="http://dw.com/zh/uber%E6%8A%A2%E6%94%BB%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA-%E5%B7%B2%E8%9E%8D%E8%B5%8412%E4%BA%BF%E7%BE%8E%E5%85%83/a-18701795">积极扩展中国市场</a>
-，它得到了百度的融资。"优步"表示，计划在中国投资约10亿美元，将会在一年内把业务扩展到100个中国城市。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18071157">
-<div class="mediaItem" data-media-id="18071157">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141118_001_uber_01v_sd"><input type="hidden" name="file_duration" value="166"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="拼车软件冲击出租车行业"><input type="hidden" name="media_id" value="18071157"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2014/bchi141118_001_uber_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:46
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>拼车软件冲击出租车行业</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-根据草案，外国公司必须在中国设置服务器，并且要符合"国家安全" 审查的相关规定，但是没有提到具体细节。</p>
-<p>
-分析人士表示表示，如果实行这些规定，可能会给新兴业务"网络约车"带来伤害。易观国际分析师张旭接受彭博社采访时表示："如果规定生效，这将对（互联网专车）带来毁灭性的打击。互联网专车将需要支付高昂的成本，留住现有的私家车司机，最终，他们可能没有办法挽留住去意已决的司机们。"</p>
-<p>
-上个星期，优步表示已正式入驻上海自贸区，该公司表示将申请网络预约出租汽车平台许可证。而"滴滴快的"则宣布，他们已经获得了上海市交通委颁发网络约租车平台经营资格许可。</p>
 
 </p>
 <p>
