@@ -93,7 +93,7 @@
 </h2>
 <p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
 </h2>
