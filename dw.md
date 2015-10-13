@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GnF8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄驻叙使馆领地遭火箭弹袭击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据现场记者报道，当时约300人聚集，支持俄罗斯新近干预叙利亚局势。正在此时，火箭弹击中位于Mazraa区的俄使馆领地。</p>
+<p>
+现场一片恐慌，但目前尚无人员伤亡的具体信息。</p>
+<p>
+当时，声援莫斯科的集会者挥舞俄罗斯国旗，高举大幅普京画像。</p>
+<p>
+叙利亚人权观察组织称，火箭弹从大马士革东部郊区发射，该地区由伊斯兰反叛组织控制。</p>
+<p>
+俄罗斯大使馆过去就曾是火箭弹袭击的目标。</p>
+<p>
+9月21日，俄驻大马士革使馆领地受到炮弹袭击，莫斯科要求"采取切实行动"。9天后，俄罗斯开始参与叙利亚空中军事行动。</p>
+<p>
+5月，俄大使馆附近受到迫击炮袭击，一人死亡。4月，迫击炮落入使馆领地内，三人受伤。</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GnBo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德武装被指严重侵犯人权</a>
 </h2>
 <p>
@@ -105,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gn53?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗议会批准核协议</a>
 </h2>
@@ -754,66 +775,6 @@ rechts
 <p>
 尽管普京带着善意的表情，解释自己只有最良好的愿望，不过，听他说话的，似乎人数寥寥。或许，他也并不在意这一点。因为，一场长期冲突可能正合他的心意：毕竟，对油价来说，没有比"正义战争"而好的手段了。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GmXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美媒：美官员证实将在南海人工岛海域巡逻</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据《华尔街日报》网站周一（10月12日）报道，一名美国官员周日证实，已做出在人工岛海域巡逻行动的决定，但尚未确定具体日期和地点。但这名官员表示，这只是时间早晚的事。另一名美国官员暗示，巡逻行动可能在近日内即将展开。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E8%88%9E%E5%8F%B0%E5%8F%88%E6%B7%BB%E6%96%B0%E6%88%8F-%E7%81%AF%E5%A1%94%E4%B9%8B%E5%90%8E%E6%88%96%E6%9C%89%E7%BB%AD%E9%9B%86/a-18775414" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海"舞台"又添"新戏" 灯塔之后或有续集</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在南中国海有主权争议海域已完成两座灯塔的建设。北京政府昨日宣布了这个消息，并表示还计划建立更多设施。 (11.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%96%E5%AA%92%E7%BE%8E%E5%86%9B%E8%88%B0%E4%B8%A4%E5%91%A8%E5%86%85%E6%88%96%E9%A9%B6%E5%85%A5%E5%8D%97%E6%B5%B7%E4%BA%BA%E5%B7%A5%E5%B2%9B%E6%B5%B7%E5%9F%9F/a-18771668" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外媒：美军舰两周内或驶入南海人工岛海域</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社援引美国国防部一名高官周四表示，美国考虑派出军舰到南海人工岛附近海域，以此向中国发出强烈信号：美国不承认中国对该区域领土的主张。 (09.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E9%AB%98%E5%AE%98%E6%B5%B7%E5%9F%9F%E8%87%AA%E7%94%B1%E4%B8%8D%E8%83%BD%E6%A8%AA%E5%8A%A0%E9%99%90%E5%88%B6/a-18763399" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军高官：海域自由不能横加限制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国太平洋舰队司令斯威夫特上将周二就南海问题做出强硬表态，他表示美国将继续像"以往一样"维护南海地区所有国家的航行自由，并说，在有主权争议地区限制海域自由的做法尤为恶劣。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E5%A5%A5%E4%BC%9A%E9%9D%A2%E9%9D%A2%E4%BF%B1%E8%B0%88%E5%88%86%E6%AD%A7%E4%BB%8D%E5%9C%A8/a-18742716" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习奥会：面面俱谈，分歧仍在</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>从人权到经济，从数字安全到南海争议，还有气候保护，奥巴马和习近平周五的在白宫椭圆办公室的会谈对美中两国存在的主要分歧都进行了交流。 (25.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>上周，英国《金融时报》报道，一名美国官员表示，美国军舰将在未来两周内驶入南中国海人工岛附近12海里的水域。</p>
-<p>
-中国外交部发言人华春莹上周四对相关报道表示严重关切，称绝不允许任何国家以"维护航行和飞越自由"为名侵犯中国在南沙群岛的领海和领空，并敦促有关方面不得采取任何挑衅性言行。</p>
-<p>
-《华尔街日报》网站报道称，今年早些时候，美国国防部长卡特已表示，太平洋舰队已做好准备实施维护航行自由的行动。但由于9月下旬中国国家主席习近平访美并与美国总统奥巴马会晤，为避免对峰会产生消极影响，美方推迟了相关行动。</p>
-<p>
-报道称，习近平在与奥巴马会晤后举行的新闻发布会上表示，北京没有意图在南中国海人工岛上实施军事化。知情人称，习近平在与奥巴马的个人讨论中并未做出相关表态。新闻发布会后，美国官员未能有时间立即与中国澄清"军事化"的具体含义。</p>
-<p>
-《华尔街日报》报道称，根据联合国海洋法公约，天然岛礁12海里以内属于领海。但海面以下的暗礁不适用该原则，即便通过填海造地修建成人工岛。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
