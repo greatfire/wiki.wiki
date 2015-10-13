@@ -33,7 +33,7 @@
 </h2>
 <p>李嘉诚基金会捐资1.3亿美元支持汕头大学与以色列理工学院合作筹办广东以色列理工学院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
@@ -50,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_tingwai_monastery_scandal" target="bbc-mirror">香港一寺庙女住持被指挪用善款兼假结婚</a>
+</h2>
+<p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -87,13 +93,13 @@
 </h2>
 <p>新西兰警方周二起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰起诉一名扬言向奶粉下毒疑犯</a>
 </h2>
 <p>新西兰警方起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_hebei_high-court_li_gang" target="bbc-mirror">“我爸是李刚”的李刚被指办“假案 ”</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国今年头三季度进出口仍然下跌</a>
-</h2>
-<p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进出口仍然下跌</a>
 </h2>
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
