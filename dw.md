@@ -870,7 +870,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmPO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">女难民之觞：住处虽有、安全难保</a>
 </h2>
@@ -886,7 +886,7 @@ rechts
 <p>
 在波恩的难民营也并非问题全无。内斯林介绍说，她得和"至少一百人"共用洗手间。这些人中当然也包括男性。这令难民女性们备感不适。人满为患的住处，男女共用洗手间，房间的门不能从门内锁上。这让女性和儿童缺乏安全感，他们会感到害怕。</p></p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmLi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">我们的25年与你们的70年——总统高克赴韩访问</a>
 </h2>
