@@ -51,7 +51,7 @@
 </h2>
 <p>著名美国男性成人杂志《花花公子》（Playboy）决定停止刊登裸体女人的形象，因为互联网已经让裸体形象过时。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_playboy_nudity" target="bbc-mirror">成人杂志《花花公子》停止刊登全裸女性照片</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国政法大学：将调查论文抄袭举报</a>
 </h2>
