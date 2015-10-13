@@ -65,7 +65,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GmxK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英警方撤销对阿桑奇全天候监视</a>
 </h2>
@@ -175,7 +175,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmto?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中朝还是朋友”和“李嘉诚其人”</a>
 </h2>
