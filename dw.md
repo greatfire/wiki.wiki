@@ -48,7 +48,7 @@
 然而，在上周中国将南京大屠杀档案申报联合国教科文组织"世界记忆名录"成功之后，两国关系中又出现了新的摩擦点。周二早些时候，日本政府一名发言人表示，东京正在考虑停止向联合国教科文组织缴纳经费。中国外交部对这一威胁表示"震惊"。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：对中国经济担心过头</a>
 </h2>
@@ -258,7 +258,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gn5H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谜团或许减少 真凶依然难定</a>
 </h2>
