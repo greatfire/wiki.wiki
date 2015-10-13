@@ -32,7 +32,7 @@
 </h2>
 <p>德国中医学者文树德在访谈中回顾了中国人近代以来对中医从弃若敝屣到洋为中用的态度转变。他认为，中国人用西方医学方法研究中医取得了成功，屠呦呦获奖就是证明。                Gilles Sabrie for The New York Times                在位于北京的中国医学科学院，药剂师正在准备传统中药。                现年72岁的文树德(Paul U. Unschuld)是研究中国传统医学史及中医指导思想的著名学者。他曾在当时名为“约翰霍普金斯大学医学院卫生和公共健康学院”(Johns Hopkins University School of...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151013/c13tianjin/" target="nyt-mirror">天津港爆炸两月后，天津又一仓库起火</a>
 </h2>
