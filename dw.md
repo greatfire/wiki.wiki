@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gn8N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众再添热闹       "尾气门"将被搬上荧幕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社消息，《纽约时报》记者杰克•尤因（Jack Ewing）所著的有关大众丑闻的新书虽然还未上市，不过美国派拉蒙影业和莱昂纳多的制作公司已经买下该书的电影版权。位于纽约的玛俐‧卢索夫（Marly Rusoff）文学经纪公司周一公布了这个消息。执导这部电影以及主演的信息目前人们尚不知晓。</p>
+<p>
+上个月，大众汽车被曝出故意在柴油车上安装了尾气排放操控软件。这是该集团有史以来爆出的最大一起丑闻。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18778459/17754307" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17754307_404,00.jpg" alt="Leonardo Di Caprio Premiere The Wolf of Wall Street" title="莱昂纳多是电影《华尔街之狼》的男主角"></a>
+<p>莱昂纳多是电影《华尔街之狼》的男主角</p>
+</div> <p>
+好莱坞男演员莱昂纳多在台湾的译名叫做李奥纳多，所以许多网友们亲切地叫他"小李子"。这位影星是电影《华尔街之狼》（The Wolf of Wall Street）的制片人，他也是这部片子的主演。</p>
+<p>
+2014年，他凭借《华尔街之狼》中的表演获得了金球奖最佳男主角奖，并获得了当年奥斯卡影帝提名，不过"小李子"最终还是没有逃脱"陪跑"的命运，败给《达拉斯买家俱乐部》的男主角马修·麦康纳(Matthew McConaughey)。有趣的是，马修也参演了《华尔街之狼》一片。</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gn5H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谜团或许减少 真凶依然难定</a>
 </h2>
 <p>
@@ -791,142 +814,6 @@ rechts
 此外，一些西方国家政府指责称，莫斯科将叙利亚境内所有反对阿萨德的力量均视为军事打击目标，而并非其所声称的仅以"伊斯兰国"为空袭对象。</p>
 <p>
 不过普京在周日仅仅表示，俄方行动的目的是"稳定合法政权，为寻找政治妥协创造条件。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GmUg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民意下滑难撼默克尔难民立场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周日晚间（10月11日），德国总理默克尔（基民盟）与德国内政部以及各联邦州内政部长举行了会晤，就难民危机进行了探讨。这场持续约5个小时的会晤最终没有取得任何具体成果。</p>
-<p>
-社民党籍北威州内政部长耶格尔（Ralf Jäger）在会后表示，人们对各个州、市、镇面临的问题进行了广泛的讨论。可以明确地是，在这场危机之中，单一举措不能解决问题，必须出台一套应对措施。关于在边界设置难民过境区的讨论还将继续。耶格尔指出，这是一个棘手的问题。难民问题协调员阿尔特迈尔（Peter Altmaier，基民盟）表示，德国政府将会在近期对此作出决定。过境区是指，在这个区域的申请庇护者，他们的申请会进入快速审定程序，如果没有得到批准，将被遣返。</p>
-<p>
-类似的特殊规定已经在机场得到实施。乘飞机抵达后，如果没有身份证明或者持伪造的身份证件，或者是来自一个被列为安全原籍国的地方，会在机场被扣留，他的庇护申请审核几天内就会得出结果。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18770887">
-<div class="mediaItem" data-media-id="18770887">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi151008_001_chaos_01v_sd.mp4"><input type="hidden" name="file_duration" value="162"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="混乱不堪的难民登记站"><input type="hidden" name="media_id" value="18770887"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151008_001_chaos_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:42
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>混乱不堪的难民登记站</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/101388/18770887">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GlAF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99+http%3A%2F%2Fdw.com%2Fp%2F1GlAF&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%20-%20%E6%97%A9%E4%B8%8A%E5%85%AD%E7%82%B9%E9%92%9F%EF%BC%8C%E6%9F%8F%E6%9E%97%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%E8%BF%98%E6%B2%A1%E6%9C%89%E5%BC%80%E9%97%A8%EF%BC%8C%E5%89%8D%E6%9D%A5%E7%99%BB%E8%AE%B0%E7%9A%84%E4%BA%BA%E7%BE%A4%E5%B0%B1%E5%B7%B2%E7%BB%8F%E6%8B%A5%E6%8C%A4%E4%B8%8D%E5%A0%AA%E4%BA%86%E3%80%82%E8%AD%A6%E5%AF%9F%E5%92%8C%E7%A7%81%E4%BA%BA%E4%BF%9D%E5%AE%89%E4%B8%8D%E5%9C%A8%E7%8E%B0%E5%9C%BA%EF%BC%8C%E7%BF%BB%E5%80%92%E7%9A%84%E9%9A%94%E7%A6%BB%E6%A0%8F%E4%B8%8B%E8%BA%BA%E7%9D%80%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%A4%A7%E5%8F%A3%E5%A4%A7%E5%8F%A3%E5%9C%B0%E5%96%98%E7%9D%80%E6%B0%94%EF%BC%8C%E5%9C%BA%E9%9D%A2%E4%B8%80%E7%89%87%E6%B7%B7%E4%B9%B1%20%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GlAF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&name=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99&description=%E6%97%A9%E4%B8%8A%E5%85%AD%E7%82%B9%E9%92%9F%EF%BC%8C%E6%9F%8F%E6%9E%97%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%E8%BF%98%E6%B2%A1%E6%9C%89%E5%BC%80%E9%97%A8%EF%BC%8C%E5%89%8D%E6%9D%A5%E7%99%BB%E8%AE%B0%E7%9A%84%E4%BA%BA%E7%BE%A4%E5%B0%B1%E5%B7%B2%E7%BB%8F%E6%8B%A5%E6%8C%A4%E4%B8%8D%E5%A0%AA%E4%BA%86%E3%80%82%E8%AD%A6%E5%AF%9F%E5%92%8C%E7%A7%81%E4%BA%BA%E4%BF%9D%E5%AE%89%E4%B8%8D%E5%9C%A8%E7%8E%B0%E5%9C%BA%EF%BC%8C%E7%BF%BB%E5%80%92%E7%9A%84%E9%9A%94%E7%A6%BB%E6%A0%8F%E4%B8%8B%E8%BA%BA%E7%9D%80%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%A4%A7%E5%8F%A3%E5%A4%A7%E5%8F%A3%E5%9C%B0%E5%96%98%E7%9D%80%E6%B0%94%EF%BC%8C%E5%9C%BA%E9%9D%A2%E4%B8%80%E7%89%87%E6%B7%B7%E4%B9%B1+%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887%7D&title=%7B%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&title=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99%2Fav-18770887&tags=&blurb=%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%B7%B7%E4%B9%B1%E4%B8%8D%E5%A0%AA%E7%9A%84%E9%9A%BE%E6%B0%91%E7%99%BB%E8%AE%B0%E7%AB%99', '18770887', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GlAF</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>混乱不堪的难民登记站</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-北威州内政部长耶格尔表示，默克尔和各部长也谈到了申根区贯彻"都柏林协议"的事情。根据这项协议，难民应在入境欧盟的第一个成员国家申请庇护。该协议也适用于挪威、冰岛、瑞士和列支敦士登。</p>
-<p>
-默克尔立场不变</p>
-<p>
-默克尔再次在接受采访时解释了难民政策。她接受《图片报》采访时表示，在处理难民危机上，不会增收税款，也不会向民众增收"团结附加税"。她补充道："我们应该感到高兴，我们多年来经济管理妥善，目前的经济形势也很好。"</p>
-<p>
-上周末公布的一份调查显示，48%的被访人都不赞同默克尔的难民政策。约有39%的人表示支持默克尔。不过，这个结果并没有动摇她在难民政策上的立场。这位德国总理说："民调不是我的标尺。"她指出，过去几年她的民调支持率都在波动。她的标尺是解决问题。"而这正是我全身心投入做的事情。"</p>
 
 </p>
 <p>
