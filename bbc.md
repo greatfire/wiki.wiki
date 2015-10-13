@@ -33,13 +33,13 @@
 </h2>
 <p>五角大楼官员表示，美军C-17运输机在战斗机护航下空投物资，报道指物资包括小型武器、弹药及手榴弹。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
 </h2>
 <p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
 </h2>
