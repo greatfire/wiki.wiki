@@ -111,13 +111,13 @@
 </h2>
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日官员和政客展开新一波改善关系互动</a>
 </h2>
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_lawyer_son" target="bbc-mirror">“中国维权律师王宇儿子包卓轩从缅甸押返内蒙古”</a>
 </h2>
