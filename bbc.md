@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰起诉一名扬言向奶粉下毒疑犯</a>
+</h2>
+<p>新西兰警方起诉一名扬言对婴幼儿奶粉下毒的男性，事件令当地发达的乳品业蒙上阴影。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_hebei_high-court_li_gang" target="bbc-mirror">“我爸是李刚”的李刚被指办“假案 ”</a>
 </h2>
 <p>2000年10月， 一起交通事故的肇事司机说了一句“我爸是李刚”而红遍中国互联网。5年后，“我爸是李刚”的李刚却因为被指办“假案”，再次回到公众的视野。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国今年头三季度进出口仍然下跌</a>
 </h2>
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进出口仍然下跌</a>
 </h2>
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_netherlands_mh17_report" target="bbc-mirror">马航MH17空难：荷兰将发表报告剖析空难原因</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库发生爆炸</a>
 </h2>
 <p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_japan_yang" target="bbc-mirror">杨洁篪即将访问日本 预计与安倍会谈</a>
-</h2>
-<p>日中两国政府发布消息称，中国负责外交事务的国务委员杨洁篪将于13日访问日本，14日将同首相安倍晋三会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
