@@ -19,7 +19,7 @@
 <ul>
 <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
     <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
+    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.gog.pw/">http://www.gog.pw/</a></li>
+    <li><a href="http://g.yon.hk/">http://g.yon.hk/</a></li>
     </ul>

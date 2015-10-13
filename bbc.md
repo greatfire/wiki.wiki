@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
+</h2>
+<p>中外摄影师镜头里的中国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_russia_syria" target="bbc-mirror">两枚导弹击中俄罗斯驻叙利亚使馆</a>
 </h2>
 <p>俄罗斯驻叙利亚使馆外举行支持俄国空袭叙利亚的集会时，两枚导弹击中使馆。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>“两个月了，梦总和难民有关”……长期报道，如同旁观一场大戏：有个性鲜明的人物，有曲折多变的情节；有幽默、也有泪水。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰恐吓向奶粉下毒疑犯被起诉</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
 </h2>
 <p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151012_china_tianjin_blast" target="bbc-mirror">天津爆炸两个月后 一仓库再次发生爆炸</a>
-</h2>
-<p>天津市北辰区西堤头镇一座仓库起火。起火原因为酒精原料外溢起火，后蔓延到整个仓库。目前，火场已报灭，现场无人员伤亡 。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
