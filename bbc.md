@@ -87,13 +87,13 @@
 </h2>
 <p>就中国政法大学教授、前商学院院长孙选中被举报其博士论文涉嫌抄袭一事，政法大学校方做出回应，表示要进行调查。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国教授被指剽窃 校方要求实名举报</a>
 </h2>
 <p>中国政法大学有关机构就该校教授孙选中被指抄袭剽窃一事向媒体表示，举报论文抄袭首先需要实名制，之后才能交由相关部门处理。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
