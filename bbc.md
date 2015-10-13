@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_hebei_high-court_li_gang" target="bbc-mirror">“我爸是李刚”的李刚被指办“假案 ”</a>
+</h2>
+<p>2000年10月， 一起交通事故的肇事司机说了一句“我爸是李刚”而红遍中国互联网。5年后，“我爸是李刚”的李刚却因为被指办“假案”，再次回到公众的视野。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日官员和政客展开新一波改善关系互动</a>
 </h2>
 <p>中国主管外交的国务委员杨洁篪周二（10月13日）起访问东京，预计将先后与日本国家安全保障局局长谷内正太郎和首相安倍晋三等会谈。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进口降幅收窄</a>
 </h2>
 <p>海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国今年头三季度进出口仍然下跌</a>
+</h2>
+<p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -69,7 +81,7 @@
 </h2>
 <p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_fishing_and_ultraviolence" target="bbc-mirror">揭秘伊斯兰国：钓鱼和极端暴力</a>
 </h2>
 <p>所谓的“伊斯兰国”以其残酷著名，但是它也用更为微妙的方式来让人上钩。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151012_cancer_research" target="bbc-mirror">慈善机构出资1亿英镑寻找抗癌新途径</a>
-</h2>
-<p>英国抗癌慈善机构——癌症研究希望这笔资金能吸引全世界科学家共同攻克癌症研究7大难题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_korea_textbook" target="bbc-mirror">韩国政府强行通过统编历史教科书引争议</a>
-</h2>
-<p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
