@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
+</h2>
+<p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
+</h2>
+<p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_instagram_china" target="bbc-mirror">视频：中外摄影师镜头里的中国</a>
 </h2>
 <p>中外摄影师镜头里的中国。</p>
@@ -81,19 +93,19 @@
 </h2>
 <p>海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国今年头三季度进出口仍然下跌</a>
 </h2>
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进出口仍然下跌</a>
 </h2>
 <p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_netherlands_mh17_report" target="bbc-mirror">马航MH17空难：荷兰将发表报告剖析空难原因</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_world_air_france_staff_arrested" target="bbc-mirror">法航裁员引发暴力冲突5名员工被拘留</a>
 </h2>
 <p>由于上周在法航总部门口参加抗议活动时动粗，5名法航员工“引火烧身”，遭到警方拘留。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_tanzania_ivory_chinese" target="bbc-mirror">中国“象牙女王”非洲被捕 律师称将上诉</a>
-</h2>
-<p>坦桑尼亚的中国籍女子因涉嫌走私象牙被当局被捕，她的代表律师表示，这位杨女士是无辜的，将会向高等法院提出上诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151012_uk_pro_eu_campaign" target="bbc-mirror">英亲欧盟团体警告：“脱离欧盟即跳入黑暗”</a>
-</h2>
-<p>英国著名连锁超市“马莎”前总裁罗斯领衔出任亲欧盟团体的负责人。他警告说，“脱离欧盟即跳入黑暗，这个风险不能冒”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
