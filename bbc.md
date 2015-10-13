@@ -51,13 +51,13 @@
 </h2>
 <p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_corruption_sentence_reactions" target="bbc-mirror">专家评蒋洁敏李春诚量刑引发的热议</a>
 </h2>
 <p>中共原高官蒋洁敏、李春诚贪腐罪判决受到网民质疑，专家指法官量刑不只看贪腐数目，还有很多综合因素要考量。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_israel" target="bbc-mirror">李嘉诚斥巨资办广东以色列理工学院</a>
 </h2>
