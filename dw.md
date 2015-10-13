@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnMs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民主党首场电视辩论考验希拉里</a>
 </h2>
@@ -235,7 +235,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gn8N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众再添热闹       "尾气门"将被搬上荧幕</a>
 </h2>
@@ -316,7 +316,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gn1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国进出口数据续呈弱势</a>
 </h2>
