@@ -45,7 +45,7 @@
 </h2>
 <p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_breaking_mh17_report" target="bbc-mirror">最新消息：马航17客机确认被导弹击落</a>
 </h2>
