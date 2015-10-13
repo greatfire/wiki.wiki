@@ -51,7 +51,7 @@
 </h2>
 <p>2000年10月， 一起交通事故的肇事司机说了一句“我爸是李刚”而红遍中国互联网。5年后，“我爸是李刚”的李刚却因为被指办“假案”，再次回到公众的视野。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日双方展开新一波改善关系互动</a>
 </h2>
