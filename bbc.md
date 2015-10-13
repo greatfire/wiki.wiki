@@ -21,7 +21,7 @@
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>最近中国内地某媒体喊出：“别让李嘉诚跑了”，引发了热议。让香港首富“不寒而栗”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151013_fooc_euope_politeness_eloquence" target="bbc-mirror">记者来鸿：欧洲家门这出戏令人心动心碎</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>被捕中国维权律师王宇的儿子包卓轩据报被警方从缅甸押回内蒙古乌兰浩特监视居住。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进口降幅收窄</a>
 </h2>
