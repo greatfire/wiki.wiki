@@ -75,7 +75,7 @@
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_tingwai_monastery_scandal" target="bbc-mirror">香港一寺庙女住持被指挪用善款兼假结婚</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>“两个月了，梦总和难民有关”……长期报道，如同旁观一场大戏：有个性鲜明的人物，有曲折多变的情节；有幽默、也有泪水。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_new_zealand_poisoning_threat" target="bbc-mirror">新西兰恐吓向奶粉下毒疑犯被起诉</a>
 </h2>
