@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进出口仍然下跌</a>
+</h2>
+<p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_netherlands_mh17_report" target="bbc-mirror">马航MH17空难：荷兰将发表报告剖析空难原因</a>
 </h2>
 <p>荷兰安全委员会将发表马航MH17空难的最终报告，剖析空难原因。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151012_korea_textbook" target="bbc-mirror">韩国政府强行通过统编历史教科书引争议</a>
 </h2>
 <p>韩国政府强行将原先由民间出版社编撰的初高中历史科教科书统一改为国编，引发社会各界激烈争论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151012_press_review" target="bbc-mirror">英媒：中国质检机构关注大众汽车排气作弊</a>
-</h2>
-<p>《卫报》和《金融时报》都报道了中国开始关注大众汽车排气作弊问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
