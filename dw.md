@@ -75,7 +75,7 @@
 5月，俄大使馆附近受到迫击炮袭击，一人死亡。4月，迫击炮落入使馆领地内，三人受伤。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnBo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库尔德武装被指严重侵犯人权</a>
 </h2>
@@ -220,7 +220,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gn1t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾发声，支持美国南海巡逻计划</a>
 </h2>
@@ -248,7 +248,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmxk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟吁俄推动政治解决叙利亚危机</a>
 </h2>

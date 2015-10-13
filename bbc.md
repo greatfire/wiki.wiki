@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
+</h2>
+<p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_breaking_mh17_report" target="bbc-mirror">最新消息：马航17客机确认被导弹击落</a>
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
 </h2>
 <p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_corruption_sentence_reactions" target="bbc-mirror">专家评蒋洁敏李春诚量刑引发的热议</a>
+</h2>
+<p>中共原高官蒋洁敏、李春诚贪腐罪判决受到网民质疑，专家指法官量刑不只看贪腐数目，还有很多综合因素要考量。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_lawyer_son" target="bbc-mirror">“中国维权律师王宇儿子包卓轩从缅甸押返内蒙古”</a>
 </h2>
 <p>被捕中国维权律师王宇的儿子包卓轩据报被警方从缅甸押回内蒙古乌兰浩特监视居住。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国公布前三季度进出口数据  进口降幅收窄</a>
-</h2>
-<p>海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_china_trade_q3" target="bbc-mirror">中国今年头三季度进出口仍然下跌</a>
-</h2>
-<p>中国海关发言人称，预计促进外贸稳定增长的措施在四季度继续显现，四季度出口增速有望回升，进口降幅有可能收窄。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
