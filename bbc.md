@@ -21,7 +21,7 @@
 </h2>
 <p>这家杂志的主办人说，色情杂志已经不再具有商业上的生命力，他们已经被自己所启动的变化甩在了后面。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
 </h2>
