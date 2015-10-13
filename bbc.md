@@ -57,7 +57,7 @@
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
 </h2>
