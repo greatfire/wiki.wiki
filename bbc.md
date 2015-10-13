@@ -21,13 +21,13 @@
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
 </h2>
 <p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_israel" target="bbc-mirror">李嘉诚斥巨资办广东以色列理工学院</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>2000年10月， 一起交通事故的肇事司机说了一句“我爸是李刚”而红遍中国互联网。5年后，“我爸是李刚”的李刚却因为被指办“假案”，再次回到公众的视野。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_china_japan_relations" target="bbc-mirror">中日双方展开新一波改善关系互动</a>
 </h2>
