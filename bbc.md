@@ -27,7 +27,7 @@
 </h2>
 <p>台湾国民党讨论更换该党总统提名人洪秀柱的临时全代会将在本周六进行，而朱立伦则说他在临全会及本周三的中常会上都会向洪秀柱致歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_vid_playboy" target="bbc-mirror">视频：《花花公子》停止刊登全裸女性照片</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>这家杂志的主办人说，色情杂志已经不再具有商业上的生命力，他们已经被自己所启动的变化甩在了后面。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
 </h2>
