@@ -98,7 +98,7 @@
 国民党在去年11月29日举行的"九合一地方选举"中遭到重挫。其过于"亲中"的政策方向被视为败选的关键因素。由于党内大老纷纷"避战"，作风泼辣、行事果断的洪秀柱出人意料地成为国民党总统候选人。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gnk4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">仅三成德国人赞同默克尔难民政策</a>
 </h2>
@@ -317,7 +317,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnXZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚将加入美国在海上"挑战"中国</a>
 </h2>
