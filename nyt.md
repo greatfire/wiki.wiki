@@ -128,7 +128,7 @@
 </h2>
 <p>近年来，美国亚裔学生兄弟会不断发生酗酒或虐待致死事件。随着兄弟会这种形式在亚裔学生中间普及，对新生的暴力折辱也普遍起来，引发各界的担心。                Jason Henry for The New York Times                加州大学伯克利分校西格玛-斐-欧米伽姐妹会的贾丝廷·张表示，亚裔大学生联谊会需就欺辱问题进行坦诚的讨论。                                    Brendan Bannon for The New York Times                    雪城大学的一名学生在纽-阿尔法-斐兄弟会的...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151013/c13syria/" target="nyt-mirror">美国增加对叙利亚叛军武器援助</a>
 </h2>
