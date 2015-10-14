@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
+</h2>
+<p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_japan_meeting" target="bbc-mirror">杨洁篪在东京与安倍晋三举行会谈</a>
 </h2>
 <p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
@@ -69,7 +75,7 @@
 </h2>
 <p>BBC中文网记者走进华盛顿的一家酒吧，和美国公众一起观看民主党总统初选辩论的电视直播。从现场情况看，只有桑德斯赢得了次数不少于、分贝不低于希拉里‧克林顿的欢呼声。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_india_japan_military_drill" target="bbc-mirror">美日印联合军演登场 被指针对中国</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>美国民主党总统参选人周一的首场辩论，大热人选希拉里及伯尼·桑德斯针锋相对，希拉里抨击桑德斯对枪械管制立场不够强硬。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>
 <p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_japan_china_dialogue" target="bbc-mirror">日中高官会晤 同意推进双边政治对话</a>
-</h2>
-<p>日本国家安全保障局局长谷内正太郎在东京饭仓公馆与中国国务委员杨洁篪举行会谈。日方对中国南京大屠杀申报世界记忆遗产提出了抗议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
