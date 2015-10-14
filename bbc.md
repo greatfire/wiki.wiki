@@ -45,13 +45,13 @@
 </h2>
 <p>缅甸选举委员会宣布该国具有历史意义的大选将会于11月8日如期举行。此前有关方面曾经就推迟选举时间进行过讨论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_china_xia_zhang" target="bbc-mirror">台陆委会主委夏立言抵广州参加“夏张二会”</a>
 </h2>
 <p>台湾陆委会主委夏立言抵达广州进行为期三天的参访，和中国国台办主任张志军进行“夏张二会”，双方均表示期待此次会面能深化两岸关系。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_kmt" target="bbc-mirror">国民党主席朱立伦为＂换柱＂向洪秀柱道歉</a>
 </h2>
