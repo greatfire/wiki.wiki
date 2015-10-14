@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
+</h2>
+<p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
 </h2>
 <p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>夏立言在谈话中说到，黄花岗起义对辛亥革命的成功有深远影响，造就亚洲第一个民主共和国——中华民国。这是夏立言在此行第一次说出“中华民国”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting" target="bbc-mirror">第四次两岸事务首长会议在广州举行</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_china_xia_zhang" target="bbc-mirror">台陆委会主委夏立言抵广州参加“夏张二会”</a>
 </h2>
 <p>台湾陆委会主委夏立言抵达广州进行为期三天的参访，和中国国台办主任张志军进行“夏张二会”，双方均表示期待此次会面能深化两岸关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_kmt" target="bbc-mirror">国民党主席朱立伦为＂换柱＂向洪秀柱道歉</a>
-</h2>
-<p>台湾国民党讨论更换该党总统提名人洪秀柱的临时全代会将在本周六进行，而朱立伦则说他在临全会及本周三的中常会上都会向洪秀柱致歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
