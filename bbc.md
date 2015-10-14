@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人华春莹暗指美国在南中国海地区一再展示其军事力量，在“秀肌肉”，并警告说，绝不允许任何国家，以保护航道和航线自由的名义侵犯中国水域和领空。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_syria_us_russia_meeting" target="bbc-mirror">美俄将举行会议商讨叙利亚空袭安全问题</a>
 </h2>
 <p>俄国说，他们已经准备好了一份“最新的提议”，可以在两国的视频会议上讨论。上周六（10日），两国的战机险些在空中相撞，仅相差10到20英里。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151014_fooc_german_merkel_migrants" target="bbc-mirror">记者来鸿：德国—难民潮推涨极右潮</a>
 </h2>
