@@ -21,13 +21,13 @@
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_japan_china_dialogue" target="bbc-mirror">日中高官会晤 同意推进双边政治对话</a>
 </h2>
 <p>日本国家安全保障局局长谷内正太郎在东京饭仓公馆与中国国务委员杨洁篪举行会谈。日方对中国南京大屠杀申报世界记忆遗产提出了抗议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_myanmar_election" target="bbc-mirror">缅甸历史性大选11月8日“将如期举行”</a>
 </h2>
