@@ -32,7 +32,7 @@
 </h2>
 <p>将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。（中文网欢迎读者试译本文。）摘要：将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。SOME hominid along the evolutionary path to humans was probably the first animal with the cognitive ability to understand that it would someday die. To b...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151014/c14malaysiaair/" target="nyt-mirror">马航MH17空难调查结果：导弹极可能来自俄罗斯</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>韩国从2017年起将由政府发行中学历史教科书，民营出版商不得出版非官方的教科书。批评者称官方垄断历史是向着独裁倒退。韩国首尔——韩国于周一表示，从2017年开始，韩国的初、高中生将使用政府发行的课本学习历史，因此有批评说朴槿惠总统的保守政府要让教育回归旧日的专制。政府的政令将从私营出版商手中夺回对历史教科书的控制权，此前公众就如何向孩子教授历史的问题已经展开了数月的激烈争论。争议主要集中在如何刻画近现代韩国的历史，包括日本在20世纪早期的殖民统治以及动荡的、时有流血事件发生的韩国民主化进程。多年来，保守派的批评人士对左倾作者一直多有责难，称他们用“意识形态偏见”毒害了当前的教科书和学生们的思想...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151013/c13tehran/" target="nyt-mirror">伊朗试射远程导弹或违反核协议</a>
 </h2>
