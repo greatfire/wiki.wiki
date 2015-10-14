@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
+</h2>
+<p>夏立言在谈话中说到，黄花岗起义对辛亥革命的成功有深远影响，造就亚洲第一个民主共和国——中华民国。这是夏立言在此行第一次说出“中华民国”。</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting" target="bbc-mirror">第四次两岸事务首长会议在广州举行</a>
 </h2>
 <p>中国大陆国台办主任张志军和台湾陆委会主委夏立言在广东迎宾馆会面并举行会议，双方均在发言中再次表示坚持“九二共识”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_israel" target="bbc-mirror">李嘉诚斥巨资办广东以色列理工学院</a>
 </h2>
 <p>李嘉诚基金会捐资1.3亿美元支持汕头大学与以色列理工学院合作筹办广东以色列理工学院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
-</h2>
-<p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
