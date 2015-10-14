@@ -21,13 +21,13 @@
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
