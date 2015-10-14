@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_us_row" target="bbc-mirror">中国谴责美国在南中国海展示军力</a>
+</h2>
+<p>中国外交部发言人华春莹暗指美国在南中国海地区一再展示其军事力量，在“秀肌肉”，并警告说，绝不允许任何国家，以保护航道和航线自由的名义侵犯中国水域和领空。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
 </h2>
 <p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_british_council_ielts_test" target="bbc-mirror">雅思官方刮起抽查风 中国考生受影响</a>
 </h2>
 <p>从今年7月至今，雅思（IELTS）主办方共永久扣发了约 350位中国考生的成绩。这是雅思官方在中国全境抽查考生成绩后的结果。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>中国大陆国台办主任张志军和台湾陆委会主委夏立言在广东迎宾馆会面并举行会议，双方均在发言中再次表示坚持“九二共识”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_democratic_party_debate" target="bbc-mirror">美国民主党总统参选人进行首场辩论</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>香港名人律师翁静晶公开实名举报佛教定慧寺女住持释智定涉嫌假结婚后，入境处调查人员到寺庙搜查。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
-</h2>
-<p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
