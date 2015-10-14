@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
+</h2>
+<p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾国民党讨论更换该党总统提名人洪秀柱的临时全代会将在本周六进行，而朱立伦则说他在临全会及本周三的中常会上都会向洪秀柱致歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_vid_playboy" target="bbc-mirror">视频：《花花公子》停止刊登全裸女性照片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
 </h2>
 <p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_tingwai_monastery_scandal" target="bbc-mirror">香港一寺庙女住持被指挪用善款兼假结婚</a>
-</h2>
-<p>曾出演多部电影、后来转行做职业律师并兼职定慧寺董事的翁静晶召开记者会，宣布投诉定慧寺女住持释智定挪用善款和假结婚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
