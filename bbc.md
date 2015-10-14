@@ -21,13 +21,13 @@
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
 </h2>
 <p>夏立言在谈话中说到，黄花岗起义对辛亥革命的成功有深远影响，造就亚洲第一个民主共和国——中华民国。这是夏立言在此行第一次说出“中华民国”。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting" target="bbc-mirror">第四次两岸事务首长会议在广州举行</a>
 </h2>
