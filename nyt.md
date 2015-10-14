@@ -140,7 +140,7 @@
 </h2>
 <p>一个不受规则约束、自由竞争的市场会促成经济上的成功，这或许是学校里教授的广为推崇的理论。但在一本新书中，两名经济学家论证了它的不足。（中文网欢迎读者试译本文。）摘要：一个不受规则约束、自由竞争的市场会促成经济上的成功，这或许是学校里教授的广为推崇的理论。但在一本新书中，两名经济学家论证了它的不足。不受管制的经济竞争将不可避免地产生大量的操纵和欺骗。Perhaps the most widely admired of all the economic theories taught in our universities is the notion that an unregulated com...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151013/c13global/" target="nyt-mirror">研究称中国近三成年轻男性将死于吸烟</a>
 </h2>
