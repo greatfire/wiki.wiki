@@ -69,7 +69,7 @@
 </h2>
 <p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_filiao_piety_tax" target="bbc-mirror">广州一家公司推行“孝顺税”引发网上热议</a>
 </h2>
