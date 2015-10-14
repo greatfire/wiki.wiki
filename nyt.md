@@ -32,7 +32,7 @@
 </h2>
 <p>将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。（中文网欢迎读者试译本文。）摘要：将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。SOME hominid along the evolutionary path to humans was probably the first animal with the cognitive ability to understand that it would someday die. To b...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151014/c14malaysiaair/" target="nyt-mirror">马航MH17空难调查结果：导弹极可能来自俄罗斯</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>德国中医学者文树德在访谈中回顾了中国人近代以来对中医从弃若敝屣到洋为中用的态度转变。他认为，中国人用西方医学方法研究中医取得了成功，屠呦呦获奖就是证明。                Gilles Sabrie for The New York Times                在位于北京的中国医学科学院，药剂师正在准备传统中药。                现年72岁的文树德(Paul U. Unschuld)是研究中国传统医学史及中医指导思想的著名学者。他曾在当时名为“约翰霍普金斯大学医学院卫生和公共健康学院”(Johns Hopkins University School of...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151014/c14okinawa/" target="nyt-mirror">日本冲绳知事撤销新建美国空军基地许可</a>
+</h2>
+<p>多年来冲绳民众呼吁关闭普天间美军基地，但安倍政府为巩固日美防务合作，坚持推行屡遭抵制的搬迁计划，引发民间更多不满。东京——美国海军陆战队的一座航空基地计划搬迁，这在日本引发了旷日持久的政治争议。周二，这场纷争进入了新阶段，因为冲绳县知事撤消了在规划地点建设施工的许可。这个决定是一项持续了20年的尝试所面临的最新挫折。过去20年来，日本和美国军方的规划人员一直试图把美国海军陆战队普天间航空基地(Marine Corps Air Station Futenma)迁移到岛上人口较为稀疏的地方。该基地目前位于冲绳岛上一座人口稠密的城市当中。日本首相安倍晋三(Shinzo Abe)上台后，围绕该基地的冲...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151014/c14dem-debate/" target="nyt-mirror">民主党首辩，希拉里和对手们</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151013/cc13view/" target="nyt-mirror">不受约束的自由市场缺陷到底在哪？（英文）</a>
 </h2>
 <p>一个不受规则约束、自由竞争的市场会促成经济上的成功，这或许是学校里教授的广为推崇的理论。但在一本新书中，两名经济学家论证了它的不足。（中文网欢迎读者试译本文。）摘要：一个不受规则约束、自由竞争的市场会促成经济上的成功，这或许是学校里教授的广为推崇的理论。但在一本新书中，两名经济学家论证了它的不足。不受管制的经济竞争将不可避免地产生大量的操纵和欺骗。Perhaps the most widely admired of all the economic theories taught in our universities is the notion that an unregulated com...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151013/c13global/" target="nyt-mirror">研究称中国近三成年轻男性将死于吸烟</a>
-</h2>
-<p>《柳叶刀》刊载的一篇论文估计，中国有三分之二的男性吸烟。从十几岁就开始吸烟的人增多，这将加剧健康风险。预计到2050年每年将有300万人死于与吸烟有关的疾病。中英两国的科学家推断，眼下中国男性抽的香烟数量占全世界的三分之一，且中国三分之一的年轻男性注定终究会死于吸烟这个习惯。上周，他们的研究论文发表在了《柳叶刀》(The Lancet)上。文章估计，中国三分之二的男性吸烟，此外还有更多人正在沾染吸烟的习惯，从十几岁就开始吸烟的人也增多了。从十几岁就开始吸烟会加剧健康风险。随着人口增长停滞，到2030年，60岁或以上的男性人数预计会翻一番，而死于和吸烟有关的疾病的人数每年都会增加两倍，并在205...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
