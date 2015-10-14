@@ -51,7 +51,7 @@
 </h2>
 <p>“第四次两岸事务首长会议”在广州落幕，国台办和陆委会在会后各自举行记者会，承认会前备受关注的“陆客中转”议题仍未取得共识。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151014_germany_cars_co2" target="bbc-mirror">德国经济部长反对完全放弃柴油汽车技术</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_japan_meeting" target="bbc-mirror">杨洁篪在东京与安倍晋三举行会谈</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_syria_us_russia_meeting" target="bbc-mirror">美俄将举行会议商讨叙利亚空袭安全问题</a>
 </h2>
 <p>俄国说，他们已经准备好了一份“最新的提议”，可以在两国的视频会议上讨论。上周六（10日），两国的战机险些在空中相撞，仅相差10到20英里。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151014_fooc_german_merkel_migrants" target="bbc-mirror">记者来鸿：德国—难民潮推涨极右潮</a>
 </h2>
