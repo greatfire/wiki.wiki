@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_corbyn_human_rights_xi_visit" target="bbc-mirror">习近平访伦敦 英工党领袖拟与中方谈人权</a>
+</h2>
+<p>英国工党新领袖杰雷米·科尔宾争取在下周中国国家主席习近平对英国国事访问期间同中共官员会面讨论人权问题 。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_taiwan_china_xia_zhang" target="bbc-mirror">特写：夏立言参访广州看到中华民国国旗</a>
 </h2>
 <p>台湾陆委会主委夏立言周三（14日）在广州度过了忙碌的一天，除了与中国大陆国台办主任张志军举行会晤外，还到访了多个地方。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_british_council_ielts_test" target="bbc-mirror">雅思官方刮起抽查风 中国考生受影响</a>
 </h2>
 <p>从今年7月至今，雅思（IELTS）主办方共永久扣发了约 350位中国考生的成绩。这是雅思官方在中国全境抽查考生成绩后的结果。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_india_japan_military_drill" target="bbc-mirror">美日印联合军演登场 被指针对中国</a>
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
-</h2>
-<p>夏立言在谈话中说到，黄花岗起义对辛亥革命的成功有深远影响，造就亚洲第一个民主共和国——中华民国。这是夏立言在此行第一次说出“中华民国”。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
