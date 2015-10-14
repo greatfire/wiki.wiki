@@ -27,7 +27,7 @@
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
 </h2>
