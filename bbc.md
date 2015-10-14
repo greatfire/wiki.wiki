@@ -45,7 +45,7 @@
 </h2>
 <p>夏立言在谈话中说到，黄花岗起义对辛亥革命的成功有深远影响，造就亚洲第一个民主共和国——中华民国。这是夏立言在此行第一次说出“中华民国”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting" target="bbc-mirror">第四次两岸事务首长会议在广州举行</a>
 </h2>
