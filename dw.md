@@ -48,7 +48,7 @@
 然而，在上周中国将南京大屠杀档案申报联合国教科文组织"世界记忆名录"成功之后，两国关系中又出现了新的摩擦点。周二早些时候，日本政府一名发言人表示，东京正在考虑停止向联合国教科文组织缴纳经费。中国外交部对这一威胁表示"震惊"。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：对中国经济担心过头</a>
 </h2>
@@ -529,7 +529,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmu1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十八届五中全会：经济和人事均有看点</a>
 </h2>
@@ -567,7 +567,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gmto?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“中朝还是朋友”和“李嘉诚其人”</a>
 </h2>
