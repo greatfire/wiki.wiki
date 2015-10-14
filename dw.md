@@ -200,7 +200,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gnhv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国消费价格停涨 低油价带来零通胀</a>
 </h2>
@@ -273,7 +273,7 @@ rechts
 德国家庭部长兼社民党副主席施韦西格（Manuela Schwesig ）在推特网站发表短消息说，该事件暴露了那些自称是普通公民的示威者的真实想法。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnbD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：“难民过境区”是伪命题</a>
 </h2>
