@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
+</h2>
+<p>在世界最有实力的城市排名中，伦敦连续四次夺魁，主要原因是伦敦经济充满活力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_usa_china_religious_freedom" target="bbc-mirror">美指中国限制宗教自由促释放基督教律师</a>
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_british_council_ielts_test" target="bbc-mirror">雅思官方刮起抽查风 中国考生受影响</a>
 </h2>
 <p>从今年7月至今，雅思（IELTS）主办方共永久扣发了约 350位中国考生的成绩。这是雅思官方在中国全境抽查考生成绩后的结果。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
-</h2>
-<p>习近平访问英国前英国发生的一段舆论风波涉及中英两国的工作态度，为中英两国差异和微妙关系增添了一个注脚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
