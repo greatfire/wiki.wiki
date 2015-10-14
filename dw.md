@@ -79,7 +79,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnoV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党通过“废洪案”  民进党控告违法</a>
 </h2>
@@ -381,7 +381,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnXZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚将加入美国在海上"挑战"中国</a>
 </h2>
@@ -731,7 +731,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
