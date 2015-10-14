@@ -105,7 +105,7 @@
 </h2>
 <p>中国广州一家公司推出了一项独特的“孝顺税”，从公司员工的工资中扣除5%到10%的钱，直接打入员工父母的帐户。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
 </h2>
