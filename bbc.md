@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_tw_mainland_xia_zhang_second_meeting" target="bbc-mirror">夏张二会：未就“陆客中转”达成协议</a>
+</h2>
+<p>“第四次两岸事务首长会议”在广州落幕，国台办和陆委会在会后各自举行记者会，承认会前备受关注的“陆客中转”议题仍未取得共识。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151014_germany_cars_co2" target="bbc-mirror">德国经济部长反对完全放弃柴油汽车技术</a>
 </h2>
 <p>前不久曾发生德国大众汽车公司排气造假丑闻，这促使人们对柴油汽车的发展前景产生了疑问。</p>
@@ -34,6 +40,12 @@
 <p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_vid_jupiter" target="bbc-mirror">视频：木星“大红斑”高清晰照片曝光</a>
+</h2>
+<p>美国宇航局公布了木星高清晰的照片，显示了著名的 “大红斑”的详细情况。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151014_coc_china_museum_indicator" target="bbc-mirror">大家谈中国：谁把博物馆“娇惯”成了错字连篇？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_democratic_party_debate" target="bbc-mirror">美国民主党总统参选人进行首场辩论</a>
 </h2>
 <p>美国民主党总统参选人周一的首场辩论，大热人选希拉里及伯尼·桑德斯针锋相对，希拉里抨击桑德斯对枪械管制立场不够强硬。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
-</h2>
-<p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
-</h2>
-<p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
