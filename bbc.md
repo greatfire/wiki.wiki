@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网记者走进华盛顿的一家酒吧，和美国公众一起观看民主党总统初选辩论的电视直播。从现场情况看，只有桑德斯赢得了次数不少于、分贝不低于希拉里‧克林顿的欢呼声。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_india_japan_military_drill" target="bbc-mirror">美日印联合军演登场 被指针对中国</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国民主党总统参选人周一的首场辩论，大热人选希拉里及伯尼·桑德斯针锋相对，希拉里抨击桑德斯对枪械管制立场不够强硬。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_xijinping_uk" target="bbc-mirror">习近平将访英5天 中国公布日程细节</a>
 </h2>
