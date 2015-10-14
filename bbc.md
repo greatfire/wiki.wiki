@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting" target="bbc-mirror">第四次两岸事务首长会议在广州举行</a>
+</h2>
+<p>中国大陆国台办主任张志军和台湾陆委会主委夏立言在广东迎宾馆会面并举行会议，双方均在发言中再次表示坚持“九二共识”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_democratic_party_debate" target="bbc-mirror">美国民主党总统参选人进行首场辩论</a>
+</h2>
+<p>美国民主党总统参选人周一的首场辩论，大热人选希拉里及伯尼·桑德斯针锋相对，希拉里抨击桑德斯对枪械管制立场不够强硬。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
@@ -29,11 +41,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_hongkong_buddhist_monastery_scandal" target="bbc-mirror">香港入境处调查定慧寺住持假结婚嫌疑</a>
+</h2>
+<p>香港名人律师翁静晶公开实名举报佛教定慧寺女住持释智定涉嫌假结婚后，入境处调查人员到寺庙搜查。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
 <p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_xijinping_uk" target="bbc-mirror">习近平将访英5天 中国公布日程细节</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151013_press_review" target="bbc-mirror">英媒：习总到访迎来乒乓外交的黄金时代</a>
 </h2>
 <p>英国主流报章周二（13日）有关中国的报道关注了习近平访英、工党议员向卫生大臣夫人道歉、北京准备管制Uber等消息。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国政法大学：将调查论文抄袭举报</a>
-</h2>
-<p>就中国政法大学教授、前商学院院长孙选中被举报其博士论文涉嫌抄袭一事，政法大学校方做出回应，表示要进行调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_china_palgiary" target="bbc-mirror">中国教授被指剽窃 校方要求实名举报</a>
-</h2>
-<p>中国政法大学有关机构就该校教授孙选中被指抄袭剽窃一事向媒体表示，举报论文抄袭首先需要实名制，之后才能交由相关部门处理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_mh17_report" target="bbc-mirror">荷兰当局发表马航MH17空难调查报告</a>
-</h2>
-<p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
