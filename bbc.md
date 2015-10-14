@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
+</h2>
+<p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151014_coc_china_museum_indicator" target="bbc-mirror">大家谈中国：谁把博物馆“娇惯”成了错字连篇？</a>
+</h2>
+<p>之所以博物馆明目张胆让提示牌错别字错下去，就是因此错没有明确的法律成本，也没有明确的问责“明白账”，一直是错字无责。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
 </h2>
 <p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
@@ -81,7 +93,7 @@
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
 <p>全球社交媒体推特（Twitter）宣布为了重组团队，将裁员336人，占全球雇员总数的8%。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_xijinping_uk" target="bbc-mirror">习近平将访英5天 中国公布日程细节</a>
-</h2>
-<p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
-</h2>
-<p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
