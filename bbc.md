@@ -21,13 +21,19 @@
 </h2>
 <p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_syria_us_russia_meeting" target="bbc-mirror">美俄将举行会议商讨叙利亚空袭安全问题</a>
+</h2>
+<p>俄国说，他们已经准备好了一份“最新的提议”，可以在两国的视频会议上讨论。上周六（10日），两国的战机险些在空中相撞，仅相差10到20英里。</p>
+<p>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151014_fooc_german_merkel_migrants" target="bbc-mirror">记者来鸿：德国—难民潮推涨极右潮</a>
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国大陆国台办主任张志军和台湾陆委会主委夏立言在广东迎宾馆会面并举行会议，双方均在发言中再次表示坚持“九二共识”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_democratic_party_debate" target="bbc-mirror">美国民主党总统参选人进行首场辩论</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_vid_playboy" target="bbc-mirror">视频：《花花公子》停止刊登全裸女性照片</a>
 </h2>
 <p>著名美国男性成人杂志《花花公子》（Playboy）决定停止刊登裸体女人的形象，因为互联网已经让裸体形象过时。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_playboy_nudity" target="bbc-mirror">成人杂志《花花公子》停止刊登全裸女性照片</a>
-</h2>
-<p>这家杂志的主办人说，色情杂志已经不再具有商业上的生命力，他们已经被自己所启动的变化甩在了后面。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
