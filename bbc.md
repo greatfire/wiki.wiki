@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151014_germany_cars_co2" target="bbc-mirror">德国经济部长反对完全放弃柴油汽车技术</a>
+</h2>
+<p>前不久曾发生德国大众汽车公司排气造假丑闻，这促使人们对柴油汽车的发展前景产生了疑问。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_us_row" target="bbc-mirror">中国谴责美国在南中国海展示军力</a>
 </h2>
 <p>中国外交部发言人华春莹暗指美国在南中国海地区一再展示其军事力量，在“秀肌肉”，并警告说，绝不允许任何国家，以保护航道和航线自由的名义侵犯中国水域和领空。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_hongkong_buddhist_monastery_scandal" target="bbc-mirror">香港入境处调查定慧寺住持假结婚嫌疑</a>
-</h2>
-<p>香港名人律师翁静晶公开实名举报佛教定慧寺女住持释智定涉嫌假结婚后，入境处调查人员到寺庙搜查。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
