@@ -274,7 +274,7 @@ rechts
 国民党在去年11月29日举行的"九合一地方选举"中遭到重挫。其过于"亲中"的政策方向被视为败选的关键因素。由于党内大老纷纷"避战"，作风泼辣、行事果断的洪秀柱出人意料地成为国民党总统候选人。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gnk4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">仅三成德国人赞同默克尔难民政策</a>
 </h2>
@@ -385,7 +385,7 @@ rechts
 德国家庭部长兼社民党副主席施韦西格（Manuela Schwesig ）在推特网站发表短消息说，该事件暴露了那些自称是普通公民的示威者的真实想法。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnbD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：“难民过境区”是伪命题</a>
 </h2>
