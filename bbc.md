@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党新领袖杰雷米·科尔宾争取在下周中国国家主席习近平对英国国事访问期间同中共官员会面讨论人权问题 。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_taiwan_china_xia_zhang" target="bbc-mirror">特写：夏立言参访广州看到中华民国国旗</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_british_council_ielts_test" target="bbc-mirror">雅思官方刮起抽查风 中国考生受影响</a>
 </h2>
 <p>从今年7月至今，雅思（IELTS）主办方共永久扣发了约 350位中国考生的成绩。这是雅思官方在中国全境抽查考生成绩后的结果。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
 </h2>
