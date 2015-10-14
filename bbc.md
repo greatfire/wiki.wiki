@@ -45,7 +45,7 @@
 </h2>
 <p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_japan_meeting" target="bbc-mirror">杨洁篪在东京与安倍晋三举行会谈</a>
 </h2>
