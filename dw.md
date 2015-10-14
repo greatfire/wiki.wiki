@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GnoV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党通过“废洪案”  民进党控告违法</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国民党中常会周三正式通过"洪秀柱提名废止"的提案，将交由周六的临时全代会作最后决定。媒体报道称，党主席朱立伦在会上两度向洪秀柱致以歉意。</p>
+<p>
+外界认为，目前兼任新北市市长的朱立伦将很可能取代洪秀柱，参加明年的总统大选。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%8F%AC%E5%BC%80%E5%85%A8%E4%BB%A3%E4%BC%9A-%E5%90%AF%E5%8A%A8%E6%8D%A2%E6%9F%B1%E8%A1%8C%E5%8A%A8/a-18765263" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过召开全代会 启动“换柱”行动</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E8%A6%81%E6%8D%A2%E6%9F%B1-%E5%B0%8F%E8%BE%A3%E6%A4%92%E4%B8%8D%E7%AD%94%E5%BA%94/a-18763693" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党要“换柱” “小辣椒”不答应</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾媒体报道称，鉴于民调持续低迷，国民党考虑换下目前的总统选举候选人洪秀柱，推举主席朱立伦上阵。洪秀柱则在周二表示，不会主动让位退选。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E5%BA%86%E6%B4%AA%E7%A7%80%E6%9F%B1%E8%B4%A8%E7%96%91%E5%88%86%E5%AE%B6%E4%BA%A7/a-18710838" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出席国庆，洪秀柱质疑"分家产"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾最大在野党民进党总统参选人蔡英文表态，愿意出席双十国庆大典，被外界解读是向"中间路线"靠拢，但对手国民党参选人洪秀柱质疑蔡英文此举像是"分家产"。 (12.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B4%AA%E7%A7%80%E6%9F%B1%E9%97%AD%E5%85%B3-%E5%A4%96%E7%95%8C%E8%AE%AE%E8%AE%BA%E7%BA%B7%E7%BA%B7/a-18695211" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">洪秀柱闭关 外界议论纷纷</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国民党总统参选人洪秀柱周三(2日)突然在脸书发文，宣布暂停选举行程，洪阵营强调洪秀柱绝对不会退选，民进党方面则质疑，洪秀柱闭关是为了回避连战参观中国阅兵带来的冲击。 (05.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%8B%E6%A5%9A%E7%91%9C%E6%8A%95%E5%85%A5%E5%A4%A7%E9%80%89%E6%B4%AA%E7%A7%80%E6%9F%B1%E9%80%89%E6%83%85%E5%91%8A%E6%80%A5/a-18650727" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">宋楚瑜投入大选，洪秀柱选情告急</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾在野小党亲民党主席宋楚瑜投入2016总统大选，让选情发生变化，多数媒体民调都显示，宋楚瑜支持度赢过国民党总统参选人洪秀柱，成为目前领先的民进党总统参选人蔡英文主要对手。 (15.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89-%E5%B0%8F%E8%BE%A3%E6%A4%92pk%E5%B0%8F%E8%8B%B1/a-18594198" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾总统大选 "小辣椒"PK"小英"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>洪秀柱在国民党代会上正式成为该党派2016年总统候选人，虽然洪秀柱在民调上落后蔡英文，不过有着"小辣椒"之称的这位女政客并非胜算全无。 (19.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>今年7月，国民党通过党内程序确定立法院副院长洪秀柱代表本党参加计划于2016年1月16日举行的总统大选。但是此后有关洪秀柱的争议不断，尤其她屡屡发表被视为倾向"统派"立场的言论，甚至影响本党立委选情，引发部分党内同志不满。</p>
+<p>
+而且，被称为"小辣椒"的洪秀柱在被确定提名后，民调支持率始终大幅落后于民进党参选人蔡英文。有关"换柱"的传闻始终不断，但始终遭到洪秀柱竞选团对的否认。</p>
+<p>
+<b>"换柱"涉嫌触犯《选罢法》？</b></p>
+<p>
+上周，民进党立法委员陈亭妃指称国民党主席朱立伦向洪秀柱提出交换条件，希望以此说服洪主动退选。如果这一指控属实，将触犯台湾《总统副总统选举罢免法》的相关规定。</p>
+<p>
+媒体报道称，陈亭妃指控朱立伦曾在三个不同场合要求洪秀柱退选。其行为涉嫌违反《选罢法》中有关不得"行求期约或交付贿赂或其他不正利益，而约其放弃竞选或为一定之竞选活动者"的规定。</p>
+<p>
+但陈亭妃并未直接提出涉嫌违法的原始证据。</p>
+<p>
+台湾媒体报道称，洪秀柱要求得到5亿新台币作为"退选"的补偿，但相关报道并未引述消息来源。洪秀柱本人则表示，"5亿元退选说"是对其人格的侮辱。国民党也否认相关指控。</p>
+<p>
+台湾最高检察院特侦组主任郭文东周三（10月14日）对法新社确认，已经接获相关举报，并在当日展开调查。高检方面同时表示，如果调查工作需要，将会传唤朱立伦。</p>
+<p>
+国民党在去年11月29日举行的"九合一地方选举"中遭到重挫。其过于"亲中"的政策方向被视为败选的关键因素。由于党内大老纷纷"避战"，作风泼辣、行事果断的洪秀柱出人意料地成为国民党总统候选人。</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gnk4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">仅三成德国人赞同默克尔难民政策</a>
 </h2>
 <p>
@@ -660,35 +743,6 @@ rechts
 <p>
 欧盟外长呼吁对叙利亚政府等冲突各方拥有影响力者，鼓励展开政治转型，结束暴力冲突的循环。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GmxK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英警方撤销对阿桑奇全天候监视</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社报道，英国警方已经取消了为期三年多的对厄瓜多尔驻伦敦大使馆的全天候监控，维基解密创始人阿桑奇（Julian Assange）就生活在该使馆内。据伦敦警察厅周一表示，警力资源有限，继续派遣警员在那里进行24小时的监控已经"不再适当"。不过，只要阿桑奇离开使馆大楼，伦敦警方还是会"尽一切努力"对其实施逮捕。</p>
-<p>
-"形势并没有发生改变"，维基解密发言人拉芬森（Kristinn Hrafnsson）对德新社表示，伦敦警方仅仅是用隐秘的调查追踪代替了身穿制服的警察巡逻。他还指出，其实英国早就可以解决这一问题，只需保证阿桑奇在被引渡到瑞典之后不会被引渡到美国受审即可。</p>
-<p>
-厄瓜多尔愿意为阿桑奇提供政治庇护，但是只要他一踏出使馆大门，就会有被捕的危险。据美联社记者报道，周一下午，厄瓜多尔大使馆门口已经不见巡逻警察的身影，只有一些媒体记者聚集在门口附近，还有一位送外卖比萨饼的男子送来一个写着收件人为阿桑奇的盒子。</p>
-<p>
-2012年6月以来至今，阿桑奇一直生活在厄瓜多尔驻伦敦使馆内，以逃避被引渡到瑞典。这位44岁的维基解密创始人因为涉嫌性犯罪而遭到瑞典警方的通缉。阿桑奇否认自己犯有相关罪行，但他担心自己会被引渡到美国，并且因为维基解密曝光的政治内幕资料而受到审判。斯德哥尔摩检察院的一名发言人表示，伦敦警方作出的决定对于瑞典警方的逮捕令不造成任何改变。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18777774/18559621" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18559621_404,00.jpg" alt="Wikileaks-Gründer Julian Assange " title="维基解密创始人阿桑奇"></a>
-<p>维基解密创始人阿桑奇</p>
-</div>
-<p>此前有种种迹象表明，在这个陷入僵局的案件中有可能出现新的进展。今年9月，厄瓜多尔总统科雷亚（Rafael Correa）表示愿意签署司法合作协议。这样，瑞典方面将有可能在使馆内对阿桑奇进行审讯。这也是阿桑奇本人的要求。"我们仍然在与厄方进行谈判，希望能够在圣诞节前达成一致"，瑞典司法部一位发言人透露。针对阿桑奇的性犯罪指控已经失去法律时效，但是他还面临另一项涉嫌强奸的指控。</p>
-<p>
-厄瓜多尔副外长拉索（Xavier Lasso）则表示，与瑞典方面的谈判取得了"实质性的进展"。他还透露，本月稍晚将在厄瓜多尔首都基多举行有关这一议题的新会谈。拉索认为伦敦警方撤除巡逻监视警力是"明智之举"。"这也是我们一直建议英方去做的，这样他们就不用抱怨成本太高了。"</p>
-<p>
-今后伦敦警方将以怎样的形式对阿桑奇进行隐秘的监视，警方并未作表态。据悉，为了监控阿桑奇，英国纳税人已经为此支付了超过1600万欧元的资金，这样高昂的监视代价也一再成为媒体报道的头条。"自从阿桑奇进入厄瓜多尔大使馆以来，已经过去很长时间"，伦敦警方的声明表示，"尽管各方付出很多努力，近期还没有通过外交或者司法途径解决这一问题的迹象。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
