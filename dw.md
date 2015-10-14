@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GoZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拒绝收拾北美烂摊子 范安德离开大众</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这对于被丑闻缠身的大众集团来说，无疑是雪上加霜的一个消息：刚刚被任命为大众北美区业务主管的范安德（Winfried Vahland）出人意料地拒绝了这一新职位，并且离开了大众集团。周三，斯柯达汽车公司宣布，由于目前担任这家大众旗下子公司董事长的范安德对大众在北美业务的构架方面的意见与集团高层不和，因此选择离开。一位知情人士对路透社记者透露，私人原因也在范安德做出辞职决定的过程中发挥了一定作用。在效力大众集团25年之后，范安德希望寻找新的事业发展方向。</p>
+<p>
+大众集团最近将美国、墨西哥和加拿大市场合并成为新的北美区，按照原计划，斯柯达董事会主席范安德将成为该区域负责人，并自11月1日起履新。大众汽车操纵柴油车排放数据的丑闻就是在美国"东窗事发"，因此这位集团元老被任命的新职位肩负救集团于危难之中的重任，尤其是与操纵丑闻相关的各种罚金的支付以及各种理赔诉讼的处理等等。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18783978/18742667" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18742667_404,00.jpg" alt="Matthias Müller Nachfolger Winterkorn Volkswagen" title="总裁穆勒"></a>
+<p>总裁穆勒</p>
+</div>
+<p>据美联社报道，大众集团新任总裁穆勒（Matthias Müller）对范安德服务大众的25年中"为公司所做出的巨大贡献"表示感谢。在斯柯达公司发布的声明中，穆勒表示："我们尊重他的决定，并对他卓越的工作业绩表示感谢。"</p>
+<p>
+此前，范安德也曾被视为大众集团前总裁文德恩（Martin Winterkorn）可能的继任者之一，不过后来保时捷总裁穆勒拿到了接力棒。对于穆勒来说，这次范安德的离开无疑是一个沉重的打击：按照原计划，穆勒将于周四在莱比锡举行的一次会议上向高层介绍集团的新发展路线和结构重组计划。品牌总监迪斯（ Herbert Diess）此前宣布的大众主品牌重新定位计划也在其中占据重要地位。大众未来将把更多精力集中在电动汽车领域上。此外，外界还猜测穆勒可能会在这次会议上宣布节约开支计划。此前该集团已经宣布，将每年的投资金额削减10亿欧元。据圈内人士透露，可能奥迪也要实行缩减开支的计划。</p>
+<p>
+<b>穆勒失去"左膀右臂"</b></p>
+<p>
+范安德的离去使得大众集团失去了一位业务能力得到公认的实力干将。2005到2010年，范安德担任大众中国总裁期间留下了令人瞩目的成绩：他带领公司抓住了中国汽车市场繁荣的大好时机，扩建了当时急需的组装生产能力，并且将新的车型引入中国市场，为大众在今天这个全球最大轿车市场取得的成功奠定了坚实基础。2010年，他回到此前效力过的斯柯达公司，担任董事长。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18783978/17798938" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17798938_404,00.jpg" alt="Präsentation des Citigo von Skoda " title="斯柯达的紧凑车型Citigo吸引城市年轻一族"></a>
+<p>斯柯达的紧凑车型Citigo吸引城市年轻一族</p>
+</div>
+<p>在范安德治下，斯柯达这个捷克品牌彻底摆脱了过去的"市井"形象，更全面的车型，新的Logo和更高品质的设计和装备使其具备了与大众旗下其它"同门姐妹"相竞争的实力。现在，斯柯达也是大众集团重要的盈利品牌之一。</p>
+<p>
+与此同时，大众方面否认了"明镜在线"的一篇报道，即至少30名该集团经理人参与到尾气排放数据的操纵事件中。该报道援引了从大众内部审计和外部参与调查的律师事务所Jones Day获取的信息。报道称，EA189型柴油引擎自2008年投入使用以来，多次接受审查，看其是否能达到不同市场的尾气排放标准。一名大众经理人称，该柴油引擎在未配备柴油发动机通常必备的昂贵尾气洁净设备的情况下达标，理应引起"每一位引擎研发人员的质疑"。大众公司一名发言人称相关报道是缺乏事实根据的。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GnsI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁来和你“政治对话”？</a>
 </h2>
 <p>
@@ -65,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”丑闻扩大</a>
 </h2>
@@ -246,7 +285,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnaL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反伊斯兰化示威者高举绞架惊动检察院</a>
 </h2>
@@ -707,31 +746,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gn1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国进出口数据续呈弱势</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据中国官媒新华社援引海关总署公布的数据，今年９月，中国进出口总值２.２２万亿元，同比下降８.８％。其中出口１．３万亿元，下降１.１％，进口９２４０亿元，下降１７.７％。</p>
-<p>
-今年前三个季度，中国进出口总值同比下降了7.9%，其中，出口下降1.8%，贸易顺差扩大82.1%，达到了2.61万亿元，进口下降15.1%，德新社指出，这是经济增长放缓和对原材料需求减弱的标志。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18778058/17663466" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17663466_404,00.jpg" alt="China Wirtschaft Fabrik Produktion" title="专家预计中国经济增长在第三季度继续放缓"></a>
-<p>专家预计中国经济增长在第三季度继续放缓</p>
-</div>
-<p>最新的官方增长数据将会在下周一发布。德新社指出，因为举办
-<a href="http://dw.com/zh/%E7%94%B0%E5%BE%84%E4%B8%96%E9%94%A6%E8%B5%9B%E5%B0%86%E5%BC%80%E5%B9%95-%E5%8C%97%E4%BA%AC%E5%85%A8%E5%8A%9B%E4%BF%9D%E8%93%9D%E5%A4%A9/a-18660091">田径世锦赛</a>
-和大阅兵，为了改善活动期间的空气质量，北京临时关闭了一些工厂，这一因素会影响增加值。有专家认为，中国经济增长在第三季度继续放缓，这也会给德国出口带来负面影响。</p>
-<p>
-有分析人士向路透社表示，9月进口值加速下坠表明国内需求依旧十分疲弱。总体来看，中国经济下行压力依旧。预计第三季度GDP增速在6.8%左右，而第四季度经济增速可能进一步下沉。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
