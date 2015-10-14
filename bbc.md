@@ -27,7 +27,7 @@
 </h2>
 <p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾国民党讨论更换该党总统提名人洪秀柱的临时全代会将在本周六进行，而朱立伦则说他在临全会及本周三的中常会上都会向洪秀柱致歉。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_vid_playboy" target="bbc-mirror">视频：《花花公子》停止刊登全裸女性照片</a>
 </h2>
