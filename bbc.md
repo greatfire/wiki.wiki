@@ -45,7 +45,7 @@
 </h2>
 <p>台湾陆委会主委夏立言周三（14日）在广州度过了忙碌的一天，除了与中国大陆国台办主任张志军举行会晤外，还到访了多个地方。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_kmt_election" target="bbc-mirror">国民党中常会确定提案废止洪秀柱提名</a>
 </h2>
