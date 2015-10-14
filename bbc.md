@@ -51,13 +51,13 @@
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡航合作举行磋商</a>
 </h2>
 <p>美国和澳大利亚官员警告说，他们将致力于确保南中国海的航行自由。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_hongkong_buddhist_monastery_scandal" target="bbc-mirror">香港入境处调查定慧寺住持假结婚嫌疑</a>
 </h2>
