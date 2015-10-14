@@ -45,7 +45,7 @@
 </h2>
 <p>前不久曾发生德国大众汽车公司排气造假丑闻，这促使人们对柴油汽车的发展前景产生了疑问。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_us_row" target="bbc-mirror">中国谴责美国在南中国海展示军力</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中国广州一家公司推出了一项独特的“孝顺税”，从公司员工的工资中扣除5%到10%的钱，直接打入员工父母的帐户。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
 </h2>
 <p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>习近平访问英国前英国发生的一段舆论风波涉及中英两国的工作态度，为中英两国差异和微妙关系增添了一个注脚。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_hillary_clinton_us_election" target="bbc-mirror">在美国酒吧观看民主党总统初选辩论</a>
 </h2>
