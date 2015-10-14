@@ -99,13 +99,13 @@
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_british_council_ielts_test" target="bbc-mirror">雅思官方刮起抽查风 中国考生受影响</a>
 </h2>
 <p>从今年7月至今，雅思（IELTS）主办方共永久扣发了约 350位中国考生的成绩。这是雅思官方在中国全境抽查考生成绩后的结果。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
 </h2>
