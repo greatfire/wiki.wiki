@@ -39,7 +39,7 @@
 </h2>
 <p>日本国家安全保障局局长谷内正太郎在东京饭仓公馆与中国国务委员杨洁篪举行会谈。日方对中国南京大屠杀申报世界记忆遗产提出了抗议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_myanmar_election" target="bbc-mirror">缅甸历史性大选11月8日“将如期举行”</a>
 </h2>
