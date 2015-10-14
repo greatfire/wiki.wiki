@@ -21,7 +21,13 @@
 </h2>
 <p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_filiao_piety_tax" target="bbc-mirror">广州一家公司推行“孝顺税”引发网上热议</a>
+</h2>
+<p>中国广州一家公司推出了一项独特的“孝顺税”，从公司员工的工资中扣除5%到10%的钱，直接打入员工父母的帐户。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_japan_china_dialogue" target="bbc-mirror">日中高官会晤 同意推进双边政治对话</a>
 </h2>
 <p>日本国家安全保障局局长谷内正太郎在东京饭仓公馆与中国国务委员杨洁篪举行会谈。日方对中国南京大屠杀申报世界记忆遗产提出了抗议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_myanmar_election" target="bbc-mirror">缅甸历史性大选11月8日“将如期举行”</a>
-</h2>
-<p>缅甸选举委员会宣布该国具有历史意义的大选将会于11月8日如期举行。此前有关方面曾经就推迟选举时间进行过讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
