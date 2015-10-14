@@ -75,7 +75,7 @@
 </h2>
 <p>香港名人律师翁静晶公开实名举报佛教定慧寺女住持释智定涉嫌假结婚后，入境处调查人员到寺庙搜查。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151013_twitter_cut" target="bbc-mirror">推特全球将裁员8% 望重组发展</a>
 </h2>
