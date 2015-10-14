@@ -122,7 +122,7 @@
 </h2>
 <p>通过并购数据存储厂商EMC，戴尔试图向企业服务供应商转型。其扩大规模的策略，与惠普、eBay等大型科技企业非常不同。                Ben Sklar for The New York Times                德克萨斯州朗德罗克的戴尔公司所在地。VMware提供追踪股是并购EMC的关键一步。                                    Damon Winter/The New York Times                    迈克尔·S·戴尔。去年10月，他致电EMC的CEO乔·图奇，为这次并购打下了基础。         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151010/cc12genome/" target="nyt-mirror">科学家首次复原非洲古人类基因组（英文）</a>
 </h2>
