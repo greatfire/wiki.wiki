@@ -61,7 +61,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnaL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反伊斯兰化示威者高举绞架惊动检察院</a>
 </h2>
@@ -196,7 +196,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnXZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">澳大利亚将加入美国在海上"挑战"中国</a>
 </h2>
