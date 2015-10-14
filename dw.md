@@ -88,7 +88,7 @@ rechts
 针对目前的难民问题，拉夫罗夫称，叙利亚难民有权决定去哪个国家寻求庇护，他表示鉴于涌入约旦、黎巴嫩的大量难民，俄罗斯对两国提供了财政和人道主义援助。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GoZO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">拒绝收拾北美烂摊子 范安德离开大众</a>
 </h2>
@@ -428,7 +428,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班称撤离昆都士 警告将更好地"返回"</a>
 </h2>
