@@ -21,7 +21,7 @@
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>
