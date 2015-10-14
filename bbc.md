@@ -111,7 +111,7 @@
 </h2>
 <p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
 </h2>
