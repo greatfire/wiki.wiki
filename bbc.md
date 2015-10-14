@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>台湾执政的国民党在召开中常会后确定提案废止洪秀柱的总统提名，该提案将在周六的临全会上处理，党主席朱立伦称此一临全会是该党＂救亡图存＂时刻。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_tw_mainland_xia_zhang_second_meeting" target="bbc-mirror">夏张二会：未就“陆客中转”达成协议</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国外交部发言人华春莹暗指美国在南中国海地区一再展示其军事力量，在“秀肌肉”，并警告说，绝不允许任何国家，以保护航道和航线自由的名义侵犯中国水域和领空。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
 </h2>
