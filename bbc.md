@@ -45,7 +45,7 @@
 </h2>
 <p>习近平访问英国前英国发生的一段舆论风波涉及中英两国的工作态度，为中英两国差异和微妙关系增添了一个注脚。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_hillary_clinton_us_election" target="bbc-mirror">在美国酒吧观看民主党总统初选辩论</a>
 </h2>
