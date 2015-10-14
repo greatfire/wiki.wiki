@@ -177,7 +177,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnsA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众“尾气门”丑闻扩大</a>
 </h2>
@@ -358,7 +358,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnaL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反伊斯兰化示威者高举绞架惊动检察院</a>
 </h2>
@@ -428,7 +428,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班称撤离昆都士 警告将更好地"返回"</a>
 </h2>
