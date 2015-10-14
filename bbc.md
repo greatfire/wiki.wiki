@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151014_fooc_german_merkel_migrants" target="bbc-mirror">记者来鸿：德国—难民潮推涨极右潮</a>
+</h2>
+<p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151014_china_watch_hunt_disput" target="bbc-mirror">透视中国：英国人该像中国人一样勤奋吗？</a>
+</h2>
+<p>习近平访问英国前英国发生的一段舆论风波涉及中英两国的工作态度，为中英两国差异和微妙关系增添了一个注脚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_hillary_clinton_us_election" target="bbc-mirror">在美国酒吧观看民主党总统初选辩论</a>
 </h2>
 <p>BBC中文网记者走进华盛顿的一家酒吧，和美国公众一起观看民主党总统初选辩论的电视直播。从现场情况看，只有桑德斯赢得了次数不少于、分贝不低于希拉里‧克林顿的欢呼声。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
 </h2>
 <p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_breaking_mh17_report" target="bbc-mirror">最新消息：马航17客机确认被导弹击落</a>
-</h2>
-<p>荷兰调查部门说，确认去年在乌克兰上空坠毁的马航MH17航班波音777型客机是被导弹击落。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151013_av_karachi_landslide" target="bbc-mirror">视频：巴基斯坦卡拉奇贫民区山体滑坡</a>
-</h2>
-<p>巴基斯坦卡拉奇贫民区发生山体滑坡，原因尚不清楚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
