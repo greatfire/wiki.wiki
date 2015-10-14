@@ -57,7 +57,7 @@
 </h2>
 <p>之所以博物馆明目张胆让提示牌错别字错下去，就是因此错没有明确的法律成本，也没有明确的问责“明白账”，一直是错字无责。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>日本护卫舰“冬月号”搭载约200名海上自卫队官兵参加的美国和印度军演“马拉巴”周三（10月14日）在印度南部的钦奈开始，日本时事通信社报道的标题是“日美印海上军演开始 在印度洋牵制中国”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_taiwan_zhang_hsia_meeting_guangzhou" target="bbc-mirror">夏立言拜谒黄花岗烈士墓　首次提及“中华民国”</a>
 </h2>
