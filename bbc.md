@@ -129,7 +129,7 @@
 </h2>
 <p>BBC中文网记者走进华盛顿的一家酒吧，和美国公众一起观看民主党总统初选辩论的电视直播。从现场情况看，只有桑德斯赢得了次数不少于、分贝不低于希拉里‧克林顿的欢呼声。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_india_japan_military_drill" target="bbc-mirror">美日印联合军演登场 被指针对中国</a>
 </h2>
