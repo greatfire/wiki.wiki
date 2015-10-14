@@ -33,7 +33,7 @@
 </h2>
 <p>美国据报将派遣军舰在南中国海中方所建人工岛海域巡逻。菲律宾表示，国际社会确保在有争议的海域航行自由，这一点至关重要。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_japan_china_dialogue" target="bbc-mirror">日中高官会晤 同意推进双边政治对话</a>
 </h2>
