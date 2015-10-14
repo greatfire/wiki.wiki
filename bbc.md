@@ -39,7 +39,7 @@
 </h2>
 <p>中国大陆国台办主任张志军和台湾陆委会主委夏立言在广东迎宾馆会面并举行会议，双方均在发言中再次表示坚持“九二共识”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_democratic_party_debate" target="bbc-mirror">美国民主党总统参选人进行首场辩论</a>
 </h2>
