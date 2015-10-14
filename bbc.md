@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
+</h2>
+<p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151014_fooc_german_merkel_migrants" target="bbc-mirror">记者来鸿：德国—难民潮推涨极右潮</a>
 </h2>
 <p>默克尔对难民的“开门政策”正在国内引起反弹。没有抒发恐惧和担心的民主渠道，一些普通百姓也被推入极右势力的怀抱。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_playboy_nudity" target="bbc-mirror">成人杂志《花花公子》停止刊登全裸女性照片</a>
 </h2>
 <p>这家杂志的主办人说，色情杂志已经不再具有商业上的生命力，他们已经被自己所启动的变化甩在了后面。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_israel_palestan" target="bbc-mirror">以色列发生枪击和刀刺事件  三人死亡</a>
-</h2>
-<p>以色列警方说，在耶路撒冷和以色列中部发生枪击和持刀行凶事件，至少3名以色列人死亡，多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
