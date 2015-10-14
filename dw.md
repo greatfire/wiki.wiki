@@ -127,7 +127,7 @@ rechts
 与此同时，大众方面否认了"明镜在线"的一篇报道，即至少30名该集团经理人参与到尾气排放数据的操纵事件中。该报道援引了从大众内部审计和外部参与调查的律师事务所Jones Day获取的信息。报道称，EA189型柴油引擎自2008年投入使用以来，多次接受审查，看其是否能达到不同市场的尾气排放标准。一名大众经理人称，该柴油引擎在未配备柴油发动机通常必备的昂贵尾气洁净设备的情况下达标，理应引起"每一位引擎研发人员的质疑"。大众公司一名发言人称相关报道是缺乏事实根据的。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnsI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁来和你“政治对话”？</a>
 </h2>
@@ -457,7 +457,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnXa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美民主党总统参选人首辩亮点多</a>
 </h2>
