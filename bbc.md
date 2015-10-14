@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_japan_meeting" target="bbc-mirror">杨洁篪在东京与安倍晋三举行会谈</a>
+</h2>
+<p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
 </h2>
 <p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>BBC中文网记者走进华盛顿的一家酒吧，和美国公众一起观看民主党总统初选辩论的电视直播。从现场情况看，只有桑德斯赢得了次数不少于、分贝不低于希拉里‧克林顿的欢呼声。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_india_japan_military_drill" target="bbc-mirror">美日印联合军演登场 被指针对中国</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>美国民主党总统参选人周一的首场辩论，大热人选希拉里及伯尼·桑德斯针锋相对，希拉里抨击桑德斯对枪械管制立场不够强硬。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_us_australia_china_sea_diplomacy" target="bbc-mirror">美国澳大利亚就南海巡逻与合作举行磋商</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_myanmar_election" target="bbc-mirror">缅甸历史性大选11月8日“将如期举行”</a>
 </h2>
 <p>缅甸选举委员会宣布该国具有历史意义的大选将会于11月8日如期举行。此前有关方面曾经就推迟选举时间进行过讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151013_taiwan_china_xia_zhang" target="bbc-mirror">台陆委会主委夏立言抵广州参加“夏张二会”</a>
-</h2>
-<p>台湾陆委会主委夏立言抵达广州进行为期三天的参访，和中国国台办主任张志军进行“夏张二会”，双方均表示期待此次会面能深化两岸关系。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
