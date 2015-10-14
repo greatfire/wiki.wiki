@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平将访问伦敦和曼彻斯特。他将在伦敦出席英国女王主持的国事访问系列活动，包括欢迎式、检阅皇家骑兵卫队、欢迎晚宴等。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151013_philippines_us_china" target="bbc-mirror">美军舰计划巡逻南海 菲律宾表示欢迎</a>
 </h2>

@@ -32,7 +32,7 @@
 </h2>
 <p>将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。（中文网欢迎读者试译本文。）摘要：将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。SOME hominid along the evolutionary path to humans was probably the first animal with the cognitive ability to understand that it would someday die. To b...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151014/c14malaysiaair/" target="nyt-mirror">马航MH17空难调查结果：导弹极可能来自俄罗斯</a>
 </h2>
