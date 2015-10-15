@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_uk_hinkley_deal" target="bbc-mirror">中国大使：中英核电站项目谈判取得进展</a>
+</h2>
+<p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
 </h2>
 <p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">香港“占中”殴打案七名警员被正式起诉</a>
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">“占中”警察殴打案七名警员被正式起诉</a>
-</h2>
-<p>“占中”示威者曾健超疑似被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，不过，曾健超同日被通知，警方将“预约逮捕”他。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
