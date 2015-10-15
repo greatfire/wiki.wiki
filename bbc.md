@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
+</h2>
+<p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
 <p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
@@ -34,6 +40,12 @@
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_magna_carta_china" target="bbc-mirror">视频：中国民众《大宪章》观后感</a>
+</h2>
+<p>在北京英国大使馆观看了英国大宪章的展览的观众对BBC讲述他们的看法。</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
@@ -81,13 +93,13 @@
 </h2>
 <p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
 </h2>
 <p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">香港“占中”殴打案七名警员被正式起诉</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ebola_survivors_semen" target="bbc-mirror">研究：埃博拉病毒可在精液中存活九个月</a>
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
-</h2>
-<p>在世界最有实力的城市排名中，伦敦连续四次夺魁，主要原因是伦敦经济充满活力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_usa_china_religious_freedom" target="bbc-mirror">美指中国限制宗教自由促释放基督教律师</a>
-</h2>
-<p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
