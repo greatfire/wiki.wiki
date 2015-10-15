@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gp5g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧足联挺普拉蒂尼，却也两手准备</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在对目前被停职的欧足联主席普拉蒂尼的未来进行了激烈争论后，德国足联主席尼尔斯巴赫（Wolfgang Niersbach）一言不发地离开了瑞士尼永的欧足联总部。</p>
+<p>
+从官方表态来看，欧足联没有放弃目前受冲击的普拉蒂尼，即便在大危机中也愿意继续支持他竞选国际足联主席一职。然而在幕后，早就有了关于B计划的讨论。 </p>
+<p>
+国际足联道德委员会上周四决定，
+<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183">对国际足联主席布拉特、欧足联主席普拉蒂尼等人做出暂时停职90天、进行调查的处理</a>
+。其中布拉特涉嫌腐败，普拉蒂尼则因2011年接受国际足联的一笔200万瑞郎的款项而被卷入布拉特涉腐案。</p>
+<p>
+<b>表面的支持与背后的讨论</b></p>
+<p>
+在经过颇具争议的讨论后，欧足联54个成员协会和执委会虽然在立场上达成了统一，然而他们还将"力挺"普拉蒂尼多久，现在很难说。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18785980/18785969" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18785969_404,00.jpg" alt="UEFA-Generalsekretär Gianni Infantino" title="欧足联秘书长因凡蒂诺"></a>
+<p>欧足联秘书长因凡蒂诺</p>
+</div> <p>
+"我们支持普拉蒂尼享有公正流程的权利和昭雪其名的权利"，欧足联秘书长因凡蒂诺（Gianni Infantino）周四（10月15日）在他近一小时长的新闻发布会开头宣读了这个简短的声明。</p>
+<p>
+对此，德国足联主席尼尔斯巴赫不愿意自己作出表态，而是让其发言人代其发声。欧洲俱乐部协会主席鲁梅尼格（Karl-Heinz Rummenigge）也没有立刻作评。在表象外，欧足联是否继续支持普拉蒂尼存在争议。</p>
+<p>
+尽管欧足联秘书长因凡蒂诺声称，继续支持普拉蒂尼竞选国际足联主席一职。在上周四被停职前，普拉蒂尼已经按时提交了所需的支持票，不过他仍然需要通过一次道德审核。在目前批评声四起的情况下，很难想象他能通过该审核。</p>
+<p>
+因此欧足联有可能在下周二的国际足联执委会议上，就取代普拉蒂尼的人选达成共识。因凡蒂诺也在新闻发布会上表示，将继续对未来几天的走向进行讨论，表示现在作评为时过早。</p>
+<p>
+本周四，约旦王子侯赛因（Ali bin al-Hussein）提交了他参加角逐国际足联主席一职的申请。这位约旦王子在5月也曾参加该职位的竞选。在布拉特票数大幅领先的情况下，侯赛因退出了后一轮的竞选，他当时获得了欧洲方面的支持。</p>
+<p>
+此外，如果普拉蒂尼退出角逐，荷兰人范·普拉赫（Michael van Praag）和德国足联主席尼尔斯巴赫都是可能的替补人选。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gp55?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟将继续“截流” 限制难民涌入</a>
 </h2>
 <p>
@@ -803,89 +843,6 @@ rechts
 <p>洪秀柱的支持者在国民党中央党部外抗议“换柱”</p>
 </div>
 <p>台湾最高检察院特侦组主任郭文东周三（10月14日）对法新社确认，已经接获相关举报，并在当日展开调查。高检方面同时表示，如果调查工作需要，将会传唤朱立伦。</p>
-<p>
-国民党在去年11月29日举行的"九合一地方选举"中遭到重挫。其过于"亲中"的政策方向被视为败选的关键因素。由于党内大老纷纷"避战"，作风泼辣、行事果断的洪秀柱出人意料地成为国民党总统候选人。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GnoV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党通过“废洪案”  民进党控告违法</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国民党中常会周三正式通过"洪秀柱提名废止"的提案，将交由周六的临时全代会作最后决定。媒体报道称，党主席朱立伦在会上两度向洪秀柱致以歉意。</p>
-<p>
-外界认为，目前兼任新北市市长的朱立伦将很可能取代洪秀柱，参加明年的总统大选。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%8F%AC%E5%BC%80%E5%85%A8%E4%BB%A3%E4%BC%9A-%E5%90%AF%E5%8A%A8%E6%8D%A2%E6%9F%B1%E8%A1%8C%E5%8A%A8/a-18765263" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过召开全代会 启动“换柱”行动</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E8%A6%81%E6%8D%A2%E6%9F%B1-%E5%B0%8F%E8%BE%A3%E6%A4%92%E4%B8%8D%E7%AD%94%E5%BA%94/a-18763693" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党要“换柱” “小辣椒”不答应</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾媒体报道称，鉴于民调持续低迷，国民党考虑换下目前的总统选举候选人洪秀柱，推举主席朱立伦上阵。洪秀柱则在周二表示，不会主动让位退选。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E5%B8%AD%E5%9B%BD%E5%BA%86%E6%B4%AA%E7%A7%80%E6%9F%B1%E8%B4%A8%E7%96%91%E5%88%86%E5%AE%B6%E4%BA%A7/a-18710838" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出席国庆，洪秀柱质疑"分家产"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾最大在野党民进党总统参选人蔡英文表态，愿意出席双十国庆大典，被外界解读是向"中间路线"靠拢，但对手国民党参选人洪秀柱质疑蔡英文此举像是"分家产"。 (12.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B4%AA%E7%A7%80%E6%9F%B1%E9%97%AD%E5%85%B3-%E5%A4%96%E7%95%8C%E8%AE%AE%E8%AE%BA%E7%BA%B7%E7%BA%B7/a-18695211" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">洪秀柱闭关 外界议论纷纷</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国民党总统参选人洪秀柱周三(2日)突然在脸书发文，宣布暂停选举行程，洪阵营强调洪秀柱绝对不会退选，民进党方面则质疑，洪秀柱闭关是为了回避连战参观中国阅兵带来的冲击。 (05.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%8B%E6%A5%9A%E7%91%9C%E6%8A%95%E5%85%A5%E5%A4%A7%E9%80%89%E6%B4%AA%E7%A7%80%E6%9F%B1%E9%80%89%E6%83%85%E5%91%8A%E6%80%A5/a-18650727" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">宋楚瑜投入大选，洪秀柱选情告急</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾在野小党亲民党主席宋楚瑜投入2016总统大选，让选情发生变化，多数媒体民调都显示，宋楚瑜支持度赢过国民党总统参选人洪秀柱，成为目前领先的民进党总统参选人蔡英文主要对手。 (15.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89-%E5%B0%8F%E8%BE%A3%E6%A4%92pk%E5%B0%8F%E8%8B%B1/a-18594198" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾总统大选 "小辣椒"PK"小英"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>洪秀柱在国民党代会上正式成为该党派2016年总统候选人，虽然洪秀柱在民调上落后蔡英文，不过有着"小辣椒"之称的这位女政客并非胜算全无。 (19.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今年7月，国民党通过党内程序确定立法院副院长洪秀柱代表本党参加计划于2016年1月16日举行的总统大选。但是此后有关洪秀柱的争议不断，尤其她屡屡发表被视为倾向"统派"立场的言论，甚至影响本党立委选情，引发部分党内同志不满。</p>
-<p>
-而且，被称为"小辣椒"的洪秀柱在被确定提名后，民调支持率始终大幅落后于民进党参选人蔡英文。有关"换柱"的传闻始终不断，但始终遭到洪秀柱竞选团对的否认。</p>
-<p>
-<b>"换柱"涉嫌触犯《选罢法》？</b></p>
-<p>
-上周，民进党立法委员陈亭妃指称国民党主席朱立伦向洪秀柱提出交换条件，希望以此说服洪主动退选。如果这一指控属实，将触犯台湾《总统副总统选举罢免法》的相关规定。</p>
-<p>
-媒体报道称，陈亭妃指控朱立伦曾在三个不同场合要求洪秀柱退选。其行为涉嫌违反《选罢法》中有关不得"行求期约或交付贿赂或其他不正利益，而约其放弃竞选或为一定之竞选活动者"的规定。</p>
-<p>
-但陈亭妃并未直接提出涉嫌违法的原始证据。</p>
-<p>
-台湾媒体报道称，洪秀柱要求得到5亿新台币作为"退选"的补偿，但相关报道并未引述消息来源。洪秀柱本人则表示，"5亿元退选说"是对其人格的侮辱。国民党也否认相关指控。</p>
-<p>
-台湾最高检察院特侦组主任郭文东周三（10月14日）对法新社确认，已经接获相关举报，并在当日展开调查。高检方面同时表示，如果调查工作需要，将会传唤朱立伦。</p>
 <p>
 国民党在去年11月29日举行的"九合一地方选举"中遭到重挫。其过于"亲中"的政策方向被视为败选的关键因素。由于党内大老纷纷"避战"，作风泼辣、行事果断的洪秀柱出人意料地成为国民党总统候选人。</p>
 </p>
