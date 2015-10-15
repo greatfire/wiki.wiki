@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
+</h2>
+<p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">香港“占中”殴打案七名警员被正式起诉</a>
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
 </h2>
 <p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_japan_meeting" target="bbc-mirror">杨洁篪在东京与安倍晋三举行会谈</a>
-</h2>
-<p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
