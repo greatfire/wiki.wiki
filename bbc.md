@@ -57,7 +57,7 @@
 </h2>
 <p>“第四次两岸事务首长会议”在广州落幕，国台办和陆委会在会后各自举行记者会，承认会前备受关注的“陆客中转”议题仍未取得共识。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151014_germany_cars_co2" target="bbc-mirror">德国经济部长反对完全放弃柴油汽车技术</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国外交部发言人华春莹暗指美国在南中国海地区一再展示其军事力量，在“秀肌肉”，并警告说，绝不允许任何国家，以保护航道和航线自由的名义侵犯中国水域和领空。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
 </h2>
