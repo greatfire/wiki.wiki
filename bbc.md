@@ -33,7 +33,7 @@
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
 </h2>
