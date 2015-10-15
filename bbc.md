@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ana_china_uk_xi_state_visit_gift" target="bbc-mirror">观察：英国如何消化中国的“大礼包”</a>
+</h2>
+<p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_rights_lawyer_son_global-times_reax" target="bbc-mirror">中共官媒：警方称反华势力“裹挟”王宇之子</a>
 </h2>
 <p>中共官媒《人民日报》旗下小报《环球时报》引述中国警方指，中国维权律师王宇之子包卓轩涉嫌“偷越国境”在缅甸被带回内蒙古。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
 </h2>
 <p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_syria_us_russia_meeting" target="bbc-mirror">美俄将举行会议商讨叙利亚空袭安全问题</a>
-</h2>
-<p>俄国说，他们已经准备好了一份“最新的提议”，可以在两国的视频会议上讨论。上周六（10日），两国的战机险些在空中相撞，仅相差10到20英里。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
