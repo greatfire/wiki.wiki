@@ -81,7 +81,7 @@
 </h2>
 <p>中国学者在湖南道县发现的牙齿化石可能挑战公认的人类起源理论，将现代人最早出现的年代推前2万年，以及现代人类的共同祖先来自非洲的定论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151015_press_review" target="bbc-mirror">英媒：查尔斯不出席习近平国宴为哪般？</a>
 </h2>
@@ -111,13 +111,13 @@
 </h2>
 <p>缅甸政府与地方反叛力量达成停火协议；参加和谈的15支力量中有7支没有签协议。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
 </h2>
 <p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151015_fooc_kazakhstan_ambitions" target="bbc-mirror">记者来鸿：总设计师“有钱真任性”？</a>
 </h2>
