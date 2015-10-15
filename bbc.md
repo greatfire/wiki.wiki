@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_myanmar_peace_deal" target="bbc-mirror">缅甸政府与地方反叛武装达成停火协议</a>
+</h2>
+<p>缅甸政府与地方反叛力量达成停火协议；参加和谈的15支力量中有7支没有签协议。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
 </h2>
 <p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">“占中”警察殴打案七名警员被正式起诉</a>
 </h2>
 <p>“占中”示威者曾健超疑似被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，不过，曾健超同日被通知，警方将“预约逮捕”他。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ana_china_uk_xi_state_visit_gift" target="bbc-mirror">观察：英国如何消化中国的“大礼包”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_russia_us_talk_syria" target="bbc-mirror">俄外长：美国不接受协商叙利亚空袭提议</a>
 </h2>
 <p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151014_twletter_facebook" target="bbc-mirror">台湾来鸿：这段时间脸书上留言必须小心</a>
-</h2>
-<p>台湾即将在明年1月中旬举行总统和立法委员的选举，虽然现在还没有报名，但是情况的敏感，体现在社交媒体上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
