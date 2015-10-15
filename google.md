@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
+<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
     <li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
+    <li><a href="http://google.kainidi.cn/">http://google.kainidi.cn/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
     </ul>
