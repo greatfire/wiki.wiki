@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.jiuminghu.com/"
+                <!-- <td><a href="http://google.kainidi.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge.date/">https://www.guge.date/</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+<li><a href="http://www.ppx.pw/">http://www.ppx.pw/</a></li>
     <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="http://www.socks163.com/?from=techzero">http://www.socks163.com/?from=techzero</a></li>
-    <li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
+    <li><a href="https://www.guge.date/">https://www.guge.date/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
     </ul>
