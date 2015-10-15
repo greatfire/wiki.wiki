@@ -63,7 +63,7 @@
 </h2>
 <p>前不久曾发生德国大众汽车公司排气造假丑闻，这促使人们对柴油汽车的发展前景产生了疑问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_china_us_row" target="bbc-mirror">中国谴责美国在南中国海展示军力</a>
 </h2>
