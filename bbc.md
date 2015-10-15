@@ -123,7 +123,7 @@
 </h2>
 <p>台湾陆委会主委夏立言已经结束了在广东的3天访问返回台湾。他表示，两岸制度性的协商，不但应该持续，更应该加强。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_myanmar_peace_deal" target="bbc-mirror">缅甸政府与地方反叛武装达成停火协议</a>
 </h2>
