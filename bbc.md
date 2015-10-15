@@ -39,7 +39,7 @@
 </h2>
 <p>去年在香港 “占中”期间遭人殴打的示威者曾健超被起诉袭警及拘捕罪名。此前，怀疑殴打他的7名警员也在同一天遭到检控。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_london_taiwan_show" target="bbc-mirror">视频：为何在伦敦举办台湾精品展?</a>
 </h2>
@@ -123,13 +123,13 @@
 </h2>
 <p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
 </h2>
 <p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">香港“占中”殴打案七名警员被正式起诉</a>
 </h2>
