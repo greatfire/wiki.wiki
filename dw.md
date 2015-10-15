@@ -44,7 +44,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Goq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长欲推电动汽车补贴</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Goil?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：打人者与被打者都有麻烦</a>
 </h2>

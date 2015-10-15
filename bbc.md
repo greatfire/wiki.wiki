@@ -21,7 +21,7 @@
 </h2>
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>据德国媒体报道，联邦汽车交通局此前拒绝了大众提出的由车主主动把车送去修理的建议。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_taiwan_china_xialiyan" target="bbc-mirror">夏立言：两岸事务首长应加强互动</a>
 </h2>
