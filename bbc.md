@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
+</h2>
+<p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_japan_meeting" target="bbc-mirror">习近平在北京会见山口并接受安倍亲笔信</a>
 </h2>
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">“占中”警察殴打案七名警员被正式起诉</a>
 </h2>
 <p>“占中”示威者曾健超疑似被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，不过，曾健超同日被通知，警方将“预约逮捕”他。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ana_china_uk_xi_state_visit_gift" target="bbc-mirror">观察：英国如何消化中国的“大礼包”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
 </h2>
 <p>中国国家主席习近平即将于下周访英，白金汉宫将设国宴招待，王储查尔斯王子将不出席，不过他将与习近平“面对面会晤”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_corbyn_human_rights_xi_visit" target="bbc-mirror">习近平访伦敦 英工党领袖拟与中方谈人权</a>
-</h2>
-<p>英国工党新领袖杰雷米·科尔宾争取在下周中国国家主席习近平对英国国事访问期间同中共官员会面讨论人权问题 。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
