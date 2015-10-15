@@ -51,13 +51,13 @@
 </h2>
 <p>去年在香港 “占中”期间遭人殴打的示威者曾健超被起诉袭警及拘捕罪名。此前，怀疑殴打他的7名警员也在同一天遭到检控。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_london_taiwan_show" target="bbc-mirror">视频：为何在伦敦举办台湾精品展?</a>
 </h2>
 <p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
