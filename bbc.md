@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_navy_south_china_sea" target="bbc-mirror">美海军作战部长：美舰巡航南海并非挑衅</a>
+</h2>
+<p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_japan_china_un_nanjing" target="bbc-mirror">安倍指示对南京大屠杀档案入遗展开调查</a>
 </h2>
 <p>日本首相安倍晋三指示对《南京大屠杀档案》列入世界记忆遗产的原委展开调查。自民党计划设立调查组，向政府提出建议。</p>
@@ -130,12 +136,6 @@
 <p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
-</h2>
-<p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
