@@ -21,7 +21,7 @@
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国工党新领袖杰雷米·科尔宾争取在下周中国国家主席习近平对英国国事访问期间同中共官员会面讨论人权问题 。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_taiwan_china_xia_zhang" target="bbc-mirror">特写：夏立言参访广州看到中华民国国旗</a>
 </h2>
 <p>台湾陆委会主委夏立言周三（14日）在广州度过了忙碌的一天，除了与中国大陆国台办主任张志军举行会晤外，还到访了多个地方。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_kmt_election" target="bbc-mirror">国民党中常会确定提案废止洪秀柱提名</a>
 </h2>
