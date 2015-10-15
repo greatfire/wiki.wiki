@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
+</h2>
+<p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_police_arrest" target="bbc-mirror">香港“占中”被殴者曾健超被控袭警罪名</a>
 </h2>
 <p>去年在香港 “占中”期间遭人殴打的示威者曾健超被起诉袭警及拘捕罪名。此前，怀疑殴打他的7名警员也在同一天遭到检控。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_london_taiwan_show" target="bbc-mirror">视频：为何在伦敦举办台湾精品展?</a>
+</h2>
+<p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -124,18 +136,6 @@
 <p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_buddhist_monastery_bail" target="bbc-mirror">香港涉嫌兩度假結婚女住持释智定獲准保釋</a>
-</h2>
-<p>香港涉嫌与两名和尚假结婚的定慧寺女住持释智定及另外三名相关人士周四获准保释。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_rights_lawyer_son_global-times_reax" target="bbc-mirror">中共官媒：警方称反华势力“裹挟”王宇之子</a>
-</h2>
-<p>中共官媒《人民日报》旗下小报《环球时报》引述中国警方指，中国维权律师王宇之子包卓轩涉嫌“偷越国境”在缅甸被带回内蒙古。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
