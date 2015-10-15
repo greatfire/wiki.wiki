@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
+</h2>
+<p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
 </h2>
 <p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151014_coc_china_museum_indicator" target="bbc-mirror">大家谈中国：谁把博物馆“娇惯”成了错字连篇？</a>
 </h2>
 <p>之所以博物馆明目张胆让提示牌错别字错下去，就是因此错没有明确的法律成本，也没有明确的问责“明白账”，一直是错字无责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
-</h2>
-<p>《泰晤士报》报道说，英国《大宪章》800周年全球巡展中国站的展览突然改换地点，显示这份古老的文件仍然会引起当权者的不安。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

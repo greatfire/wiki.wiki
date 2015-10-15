@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Goil?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：打人者与被打者都有麻烦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年10月中旬，香港媒体公布了一段警方在驱散占中示威者时
+<a href="http://dw.com/zh/%E6%B8%AF%E8%AD%A6%E6%B6%89%E5%AB%8C%E6%96%BD%E6%9A%B4-%E6%B0%91%E4%BC%97%E6%80%92%E6%89%B9%E8%AD%A6%E5%AF%9F%E6%89%93%E4%BA%BA%E5%8F%AF%E8%80%BB/a-17998246">涉嫌殴打民主派人士曾健超的视频</a>
+。曾健超是公民党成员。法新社援引香港警方一名女发言人本周四表示："7名警察因涉嫌意图导致他人身体严重受伤被正式起诉。" 但是她并没有透露警员的具体姓名和年龄。这些警员已经获准保释，预计下周一开庭（10月19日）。 </p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="17997893">
+<div class="mediaItem" data-media-id="17997893">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141015_004_hktunnel_01v_sd"><input type="hidden" name="file_duration" value="66"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="香港警方涉嫌殴打示威者"><input type="hidden" name="media_id" value="17997893"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2014/bchi141015_004_hktunnel_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	01:06
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>香港警方涉嫌殴打示威者</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+<p>
+根据"新城电台"周四报道，曾健超周四接到警方电话，对方表示预约拘捕他，指控曾健超涉及袭警和阻差办公。曾健超说，这一年发生太多荒唐的, 已经有心理准备可能被拘捕，但接到电话时仍然感到突然。 </p>
+<p>
+根据《苹果日报》报道，曾健超表示，警方对他预约拘捕一事"夸张、荒诞、失实"。他还说，警方此举是为了淡化人们对7警受起诉消息的关注。该媒体指出，去年10月，曾健超在高处向警员泼液体，之后即场被警员拘捕，之后媒体拍到他被拉往附近暗处，一群警察涉嫌对他拳打脚踢。视频被曝光后全港哗然。警方之后将涉案警察停职调查，去年11月末以涉嫌袭击致造成实际身体伤害罪将他们拘捕。</p>
+<p>
+法新社报道称，到目前为止，警方拒绝对曾健超案件置评。</p>
+
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GohM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：难民危机是对欧洲的历史性考验</a>
 </h2>
 <p>
@@ -47,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gogk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美吁中国停止软禁维权律师王宇之子</a>
 </h2>
@@ -727,54 +778,6 @@ rechts
 中日两国的关系长期由于东海一系列岛屿的主权争议以及日本对待侵华历史的态度问题而受到影响，不过在2014年11月日本首相安倍晋三与中国国家主席习近平短暂会晤之后，双边关系似乎现出回暖之兆。</p>
 <p>
 然而，在上周中国将南京大屠杀档案申报联合国教科文组织"世界记忆名录"成功之后，两国关系中又出现了新的摩擦点。周二早些时候，日本政府一名发言人表示，东京正在考虑停止向联合国教科文组织缴纳经费。中国外交部对这一威胁表示"震惊"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GnNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：对中国经济担心过头</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)全球经济增长率较过去几年有所放缓，短期内还无法看见上升趋势。德国《商报》周二发表评论"过度担忧"（Übertriebene Sorgen）指出，虽然中国等新兴工业化国家的经济增长势头有所减缓，但不必悲观看待。</p>
-<p>
-“在所谓的新兴市场中，过去一贯的增长势头大幅减缓至约3%到4%。这是金融危机以来最缓慢的增速。这些国家的货币汇率更创下2002年以来的新低，大量的资金正在外流。"</p>
-<p>
-"中国的股市在三个月内大跌近40%。中国央行因此在今年夏季多次让人民币贬值，进而冲击全球经济。种种因素足以使悲观者感到不安。"</p>
-<p>
-作者Kasper Rorsted认为，许多新兴市场的萎靡乃是合理的结果。许多原材料丰富的国家没有利用经济蓬勃、原材料价格飞涨之机，降低对矿藏的依赖并进一步发展经济体制。不过作者也表明，新兴经济体的根本性危机还距离人们相当遥远。他举了中国为例称：</p>
-<p>
-"中国政府有意加速结构性改革，强化经济……尽管人们对新兴工业化国家的担忧不无道理，我认为悲观以及幸灾乐祸的劝导都是不合适的。中国（经济）并未动摇，只是放缓了前进的步调。就算经济增速'只剩下'4%至6%，还是能对全球经济带来巨大贡献。"</p>
-<p>
-"我并不是要对显而易见的问题视若无睹。但在部分增长地区经历了过去几年的'淘金热潮'后，我们或许应该要承认，经济中存在有起有落的循环。对中国等国家而言，重新整顿甚至是件好事，因为经济繁荣的同时还囤积了许多风险，如环境负担，银行、企业和省政府的高负债率，以及如雨后春笋般兴起的影子银行。"</p>
-<p>
-即使许多新兴市场的景气不如以往，作者仍深信，新兴工业化国家将在全球经济中占有举足轻重的地位。文章分析称，多数新兴工业化国家的人口增长迅速，获得良好教育的中产阶级不在少数，至今已为许多国际企业提供了人力。随着中产阶级的崛起，人们对消费以及生活品质的需求也有所提高。<br>
-"中国和印度在数码化时代也拥有无穷潜力。直至今日，当地已经有超过10亿的互联网用户，而且此趋势仍继续强劲增长。"作者因此认为："新兴工业化国家虽放缓了步伐，但没有理由不对他们的未来抱持信心。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18779423/17499967" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17499967_401,00.jpg" alt="China Raucher in der Provinz Guizhou, Zhaoxing" title="全球三分之二的吸烟者生活在中国"></a>
-<p>全球三分之二的吸烟者生活在中国</p>
-</div> 
-<p>
-<b>吸烟有害健康</b></p>
-<p>
-国际知名医学期刊《柳叶刀》日前刊登的一项研究报告显示，全球三分之二的吸烟者生活在中国。若不采取行动，中国因吸烟致死的人数将不断上升。德国《法兰克福汇报》却认为，北京对于这样的研究结果感到无所谓，因为中国政府能从烟草业中获得大量利润。</p>
-<p>
-文章开头介绍道，北京自今年夏季开始在公共场所执行严格禁烟令，而且确实有所成效，北京的餐馆和办公室中的空气开始变得清新。</p>
-<p>
-"罚款和监管人员在街头控烟或多或少都有助于北京禁烟令的落实。但在其它城市中还是存在阻碍，因为中国是个吸烟大国。全球三分之二烟民生活在中国，人数约为3亿人。"</p>
-<p>
-作者引述医学期刊《柳叶刀》称，虽然中国女性极少抽烟，但男性多有吸烟习惯，而且是在年轻时便养成。研究结果显示，截至2030年，在中国因吸烟死亡的人数将增加一倍至200万人，若不采取行动，2050年时吸烟致死的中国人将上升至300万人。</p>
-<p>
-研究人员呼吁发起健康生活运动鼓励戒烟。但文章接着指出："中国政府通过对烟草业的行政垄断，从中获得大笔利润。全球42%的香烟来自中国。当地的香烟价格便宜，一盒香烟换算价格相当于1.5欧元。"</p>
-<p>
-"中国控制吸烟协会还抱怨，中国人受到电影和电视剧中大量吞云吐雾画面的鼓舞而吸烟。在年度最受欢迎的30部电影中，共有21个吸烟镜头。70%的流行电视剧中也多有吸烟的画面。另一个负面的例子是，许多在中国播放的历史剧中，总是突出革命领导人毛泽东和邓小平的老烟枪形象。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
