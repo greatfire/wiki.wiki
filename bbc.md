@@ -21,7 +21,7 @@
 </h2>
 <p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_japan_china_un_nanjing" target="bbc-mirror">安倍指示对南京大屠杀档案入遗展开调查</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在北京英国大使馆观看了英国大宪章的展览的观众对BBC讲述他们的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
