@@ -99,7 +99,7 @@
 </h2>
 <p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_buddhist_monastery_bail" target="bbc-mirror">香港涉嫌兩度假結婚女住持释智定獲准保釋</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
 </h2>
