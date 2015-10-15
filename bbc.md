@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
 </h2>
