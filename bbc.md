@@ -105,7 +105,7 @@
 </h2>
 <p>中国学者在湖南道县发现的牙齿化石可能挑战公认的人类起源理论，将现代人最早出现的年代推前2万年，以及现代人类的共同祖先来自非洲的定论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151015_press_review" target="bbc-mirror">英媒：查尔斯不出席习近平国宴为哪般？</a>
 </h2>
