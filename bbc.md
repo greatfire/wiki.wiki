@@ -27,7 +27,7 @@
 </h2>
 <p>中共官媒《人民日报》旗下小报《环球时报》引述中国警方指，中国维权律师王宇之子包卓轩涉嫌“偷越国境”在缅甸被带回内蒙古。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ebola_survivors_semen" target="bbc-mirror">研究：埃博拉病毒可在精液中存活九个月</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
 </h2>
