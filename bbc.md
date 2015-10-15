@@ -21,7 +21,7 @@
 </h2>
 <p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151015_fooc_kazakhstan_ambitions" target="bbc-mirror">记者来鸿：总设计师“有钱真任性”？</a>
 </h2>
