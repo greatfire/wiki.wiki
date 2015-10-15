@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_iran_plane_engine" target="bbc-mirror">伊朗客机引擎坠地 三百旅客高空惊魂</a>
+</h2>
+<p>伊朗一架搭载300名乘客的波音客机自德黑兰起飞后不久，一个发动机突然脱落坠地，引发旅客惊慌，幸好无人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_navy_south_china_sea" target="bbc-mirror">美海军作战部长：美舰巡航南海并非挑衅</a>
 </h2>
 <p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
 </h2>
 <p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151015_fooc_kazakhstan_ambitions" target="bbc-mirror">记者来鸿：总设计师“有钱真任性”？</a>
-</h2>
-<p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
