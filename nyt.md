@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151015/c15greece/" target="nyt-mirror">希腊小村欢迎难民，半为慈悲半为商机</a>
+</h2>
+<p>希腊边境的村庄不断涌入来此落脚的难民。一些村民认为难民带来了商机，甚至趁机抬高价格大发难民财。而也有村民伸出了援手，冒着被判重罪的危险帮助难民度过难关。                Samuel Aranda for The New York Times                一个叙利亚难民家庭在希腊伊多梅尼村附近的火车道上休息，分享刚刚购买的食物。该村庄位于希腊与马其顿的交界地区。                希腊埃夫佐诺伊——过去一年，数以千计精疲力尽的难民和移民抵达这个希腊北部与马其顿交界地区的村庄，他们以各种方式留下了他们的印记。有七间客房的维尔吉娜旅店外有了用阿拉伯语写的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/c15state/" target="nyt-mirror">硅谷公司之死：生于富贵毁于奢华</a>
 </h2>
 <p>创业公司Leap Transit曾立志掀起城市公交革命。他们的豪华巴士配备真皮座椅，甚至还有时髦的零食餐吧。这种奢华产品是那些硅谷精英想出来的，也只是服务于他们。                Jason Henry for The New York Times                提供豪华大巴交通服务的旧金山初创企业Leap Transit一败涂地。                光顾科技创业公司时，你注意到的第一件事就是硅谷赋予零食的文化重要性。一家公司的小吃吧通常可以粗略地体现出它的雄心壮志。杰克·多尔西(Jack Dorsey)创办的支付业务公司Square拥有一间闪亮的咖啡...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151014/c14biden/" target="nyt-mirror">假想拜登与希拉里的竞选辩论</a>
 </h2>
 <p>拜登与克林顿在奥巴马政府时期代表着美国外交政策的一阴一阳，一个主张更加保守慎重地使用武力，另一个则主张积极干预。                Doug Mills/The New York Times                2009年，副总统拜登和时任国务卿希拉里·克林顿在白宫椭圆形办公室。他们在阿富汗增兵行动上存在分歧。                华盛顿——她到场时带了一些用不同颜色标识的地图。他则写了长长的私人备忘录。她主张派遣更多部队打击敌人，并帮助重建一个国家。他则主张执行更有针对性的任务，部署较少的兵力，并对驻扎时间加以限制。2009年在白宫局势研究室(Situatio...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151014/c14sino-paul-qa/" target="nyt-mirror">访谈：中医现代化的上下求索之路</a>
-</h2>
-<p>德国中医学者文树德在访谈中回顾了中国人近代以来对中医从弃若敝屣到洋为中用的态度转变。他认为，中国人用西方医学方法研究中医取得了成功，屠呦呦获奖就是证明。                Gilles Sabrie for The New York Times                在位于北京的中国医学科学院，药剂师正在准备传统中药。                现年72岁的文树德(Paul U. Unschuld)是研究中国传统医学史及中医指导思想的著名学者。他曾在当时名为“约翰霍普金斯大学医学院卫生和公共健康学院”(Johns Hopkins University School of...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

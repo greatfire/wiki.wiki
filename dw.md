@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Got2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克赞蒙古民主发展可成中俄榜样</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）正在亚洲访问的德国总统高克周四在蒙古国与该国领导人进行会谈。蒙古总统额勒贝格道尔吉(Tsakhiagiin Elbegdorj)在该国首都乌兰巴托以隆重军礼迎接高克到访。高克盛赞该国在"强化民主与法制"上的成就。他在阅读事先备好的演讲稿时表示，额勒贝格道尔吉以"坚定的决心"推动了上述发展。高克还称蒙古国可以作为中国和俄罗斯的榜样。他表示，目前蒙古具备了为邻国树立公平和自由选举榜样的能力。高克还指出，虽然内政问题并不总是容易解决，但蒙古能遵重民主原则，令德方感到印象深刻。</p>
+<p>
+蒙古是全球原材料资源最丰富的国家之一。大型国际企业对该国的煤炭、铜和黄金等矿产资源充满投资兴趣。蒙古曾受苏联控制长达数十年。四分之一世纪前，蒙古脱离了共产主义发展成为民主政体。 </p>
+<p>
+德国2015年庆祝两德统一25年，蒙古国的民主发展也迈入第25个年头。在东欧政局生变后，1990年6月29日蒙古首度举行自由选举。不过蒙古国近期传出的腐败丑闻使其形象受损，陷入困境的经济发展也导致蒙古国的政治氛围恶化。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18785196/18785300" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18785300_404,00.jpg" alt="Bundespräsident Gauck mit Tsakhia Elbegdorj in Ulan Bator in der Mongolei " title="高克周四访问蒙古首都乌兰巴托"></a>
+<p>高克周四访问蒙古首都乌兰巴托</p>
+</div> 
+<p>
+高克表示，德国和蒙古国将在学术、文化和研究领域密切合作，同时扩大已建立多年的原材料伙伴关系，旅游业也将扮演日益重要的角色。蒙古总统额勒贝格道尔吉则承诺改善外国企业投资环境，后者抱怨蒙古国向其征收高额投资税。</p>
+<p>
+高克在访问蒙古国期间还与德国-蒙古资源技术理工学院的师生进行交流。这所成立于2011年的学校是德蒙原材料伙伴关系的一部分。直至2016年，德国经济合作及发展部为该项目共支出400万欧元。德国-蒙古理工学院目前约有75名学生和数名德国教师。</p>
+<p>
+高克周五将参访位于蒙古哈拉和林的重要联合考古研究项目，之后结束近一周的东亚访问行程。自约20年前开始，德国及蒙古的考古学家在距离乌兰巴托约300公里的哈拉和林进行由德方赞助的联合考古研究。</p>
+
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Goq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长欲推电动汽车补贴</a>
 </h2>
 <p>
@@ -239,7 +268,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gocm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官媒批评美国南海巡逻计划</a>
 </h2>
@@ -283,7 +312,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GoZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚苍穹下——战火不断 俄美会谈</a>
 </h2>
@@ -739,35 +768,6 @@ rechts
 
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GnaO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">塔利班称撤离昆都士 警告将更好地"返回"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）阿富汗安全部队在昆都士同塔利班进行激战后，暂时夺回了该市的控制权。塔利班周二（10月13日）宣布撤离阿富汗北部城市昆都士，以避免美军的空袭继续造成平民伤亡及塔利班不必要的消耗。</p>
-<p>
-塔利班还表示，他们在任何时候都有能力重新夺回阿富汗的任何城市。昆都士省警察局长卡西姆·扬加巴格（Kasim Dschangalbag）说：目前塔利班圣战者已经撤离昆都士。但在周边地区，战斗仍在继续。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18780196/18751132" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18751132_401,00.jpg" alt="Afghanistan Kämpfe um Kundus" title="两周前塔利班武装占领了昆都士"></a>
-<p>两周前塔利班武装占领了昆都士</p>
-</div> 
-<p>
-上个月，塔利班武装占领了昆都士。这是自2001年美军领导的联军进入阿富汗以来塔利班控制的首个城市。阿富汗政府军是在北约驻阿安全部队的支持下重新夺回昆都士。</p>
-<p>
-在美军展开的空袭中，"医生无疆界"组织位于阿富汗昆都士的一家医院遭到猛烈轰炸，造成22人死亡。美国政府就该起事件造成的人员伤亡表示道歉。</p>
-<p>
-两年前，德国联邦国防军开始撤离阿富汗。</p>
-
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
