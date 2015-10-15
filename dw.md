@@ -234,7 +234,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Goq8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长欲推电动汽车补贴</a>
 </h2>
@@ -432,7 +432,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gogf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与日欧不锈钢管贸易争端 中国败诉</a>
 </h2>
