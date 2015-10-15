@@ -32,6 +32,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3898322903451804" target="freeweibo-mirror">SPAM [围观]需要的麻麻看过来~</a>
+</h2>
+<p>SPAM [围观]需要的麻麻看过来~</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3898313755399660" target="freeweibo-mirror">下午，鲁小本带着他的老乡荷兰Stedelijk美术馆摄影策展…</a>
 </h2>
 <p>下午，鲁小本带着他的老乡荷兰Stedelijk美术馆摄影策展人Anne Ruygt来映画廊访问，并带来他和马丁帕尔一起策划编辑，《光圈》出版的大型画册《中国摄影书》……里面除了有很多“伟大的毛主席”之外，还有“伟大的蒋主席”……还有各种“天安门广场”……<br><img src="http://ww3.sinaimg.cn/large/70d85613jw1ex2498ktrcj218g0xcnfa.jpg"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3897855163182807" target="freeweibo-mirror">无言</a>
 </h2>
 <p>无言</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3897846002460014" target="freeweibo-mirror">一个不敢直视自己过往历史的民族，焉有光明的前途？//@茅于轼…</a>
-</h2>
-<p>一个不敢直视自己过往历史的民族，焉有光明的前途？//@茅于轼: //@用户魏巍: 必须彻底反思 //@袁国宝: //@赵克罗:人尊严尽失的黑暗年代，竟然不能否定，是何道理？ //@贾康:古训高悬：前事不忘后事之师，知史方能明智。<br><br>RE: 士可杀而不可辱！只有彻底反思文革，才能真正推动改革！@赵晓 @茅于轼 @任志强 @于建嵘 @贾康 @演员孙海英<br><img src="http://ww1.sinaimg.cn/large/709b1d0egw1ewzvgn2kqvj20go0c0q3i.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
