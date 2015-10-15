@@ -66,7 +66,7 @@ rechts
 其实如果按照都柏林协议，德国完全可以将每天都成千上万地涌入德国的难民送回奥地利或希腊。但是默克尔认为这完全不具有可操作性。但这却正是巴伐利亚州所要求的。欧盟各国首脑已经一致同意，最迟到明年3月份之前，要制定出有关都柏林协议的改革建议。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：危险的演习</a>
 </h2>
@@ -542,7 +542,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gocm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国官媒批评美国南海巡逻计划</a>
 </h2>

@@ -75,7 +75,7 @@
 </h2>
 <p>在北京英国大使馆观看了英国大宪章的展览的观众对BBC讲述他们的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>未来中国社会谁来纳税？谁来消费？谁来养老？单靠调整“单独二胎”为“全面放开”就能奏效？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_taiwan_china_xialiyan" target="bbc-mirror">夏立言：两岸事务首长应加强互动</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
