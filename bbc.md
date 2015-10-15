@@ -51,7 +51,7 @@
 </h2>
 <p>台湾执政的国民党在召开中常会后确定提案废止洪秀柱的总统提名，该提案将在周六的临全会上处理，党主席朱立伦称此一临全会是该党＂救亡图存＂时刻。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_tw_mainland_xia_zhang_second_meeting" target="bbc-mirror">夏张二会：未就“陆客中转”达成协议</a>
 </h2>
