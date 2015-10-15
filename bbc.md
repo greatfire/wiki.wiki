@@ -27,7 +27,7 @@
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>台湾执政的国民党在召开中常会后确定提案废止洪秀柱的总统提名，该提案将在周六的临全会上处理，党主席朱立伦称此一临全会是该党＂救亡图存＂时刻。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_tw_mainland_xia_zhang_second_meeting" target="bbc-mirror">夏张二会：未就“陆客中转”达成协议</a>
 </h2>
 <p>“第四次两岸事务首长会议”在广州落幕，国台办和陆委会在会后各自举行记者会，承认会前备受关注的“陆客中转”议题仍未取得共识。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151014_germany_cars_co2" target="bbc-mirror">德国经济部长反对完全放弃柴油汽车技术</a>
 </h2>
