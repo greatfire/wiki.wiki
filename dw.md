@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gogf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">与日欧不锈钢管贸易争端 中国败诉</a>
 </h2>
@@ -83,7 +83,7 @@
 <p>
 美国和澳大利亚官员本周二（10月13日）举行会晤后，美国国防秘书长卡特（Ash Carter）发出警告，华盛顿将将继续派遣军队到国际法律允许的地域，包括南中国海。</p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gocn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德情报局被指窃听盟国</a>
 </h2>
