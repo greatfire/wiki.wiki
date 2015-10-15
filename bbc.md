@@ -45,7 +45,7 @@
 </h2>
 <p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>香港 “占中”示威者曾健超去年怀疑被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，他们获准保释，案件周一将于香港东区裁判法院提堂。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">“占中”警察殴打案七名警员被正式起诉</a>
 </h2>
 <p>“占中”示威者曾健超疑似被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，不过，曾健超同日被通知，警方将“预约逮捕”他。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ana_china_uk_xi_state_visit_gift" target="bbc-mirror">观察：英国如何消化中国的“大礼包”</a>
 </h2>
