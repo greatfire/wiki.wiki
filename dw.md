@@ -25,7 +25,7 @@
 <p>
 美国和澳大利亚官员本周二（10月13日）举行会晤后，美国国防秘书长卡特（Ash Carter）发出警告，华盛顿将将继续派遣军队到国际法律允许的地域，包括南中国海。</p></p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gocn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德情报局被指窃听盟国</a>
 </h2>
@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GoZT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚苍穹下——战火不断 俄美会谈</a>
 </h2>
@@ -171,7 +171,7 @@ rechts
 与此同时，大众方面否认了"明镜在线"的一篇报道，即至少30名该集团经理人参与到尾气排放数据的操纵事件中。该报道援引了从大众内部审计和外部参与调查的律师事务所Jones Day获取的信息。报道称，EA189型柴油引擎自2008年投入使用以来，多次接受审查，看其是否能达到不同市场的尾气排放标准。一名大众经理人称，该柴油引擎在未配备柴油发动机通常必备的昂贵尾气洁净设备的情况下达标，理应引起"每一位引擎研发人员的质疑"。大众公司一名发言人称相关报道是缺乏事实根据的。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GnsI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：谁来和你“政治对话”？</a>
 </h2>
