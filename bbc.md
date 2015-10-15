@@ -117,7 +117,7 @@
 </h2>
 <p>据德国媒体报道，联邦汽车交通局此前拒绝了大众提出的由车主主动把车送去修理的建议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151015_coc_baby_boom" target="bbc-mirror">大家谈中国：全面放开二胎不是灵丹妙药</a>
 </h2>
