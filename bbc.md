@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平即将于下周访英，白金汉宫将设国宴招待，王储查尔斯王子将不出席，不过他将与习近平“面对面会晤”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_corbyn_human_rights_xi_visit" target="bbc-mirror">习近平访伦敦 英工党领袖拟与中方谈人权</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_vid_jupiter" target="bbc-mirror">视频：木星“大红斑”高清晰照片曝光</a>
 </h2>
 <p>美国宇航局公布了木星高清晰的照片，显示了著名的 “大红斑”的详细情况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151014_coc_china_museum_indicator" target="bbc-mirror">大家谈中国：谁把博物馆“娇惯”成了错字连篇？</a>
 </h2>
