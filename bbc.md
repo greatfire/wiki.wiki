@@ -45,7 +45,7 @@
 </h2>
 <p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
