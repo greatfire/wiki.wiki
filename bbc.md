@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_buddhist_monastery_bail" target="bbc-mirror">香港涉嫌兩度假結婚女住持释智定獲准保釋</a>
+</h2>
+<p>香港涉嫌与两名和尚假结婚的定慧寺女住持释智定及另外三名相关人士周四获准保释。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_rights_lawyer_son_global-times_reax" target="bbc-mirror">中共官媒：警方称反华势力“裹挟”王宇之子</a>
 </h2>
 <p>中共官媒《人民日报》旗下小报《环球时报》引述中国警方指，中国维权律师王宇之子包卓轩涉嫌“偷越国境”在缅甸被带回内蒙古。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>在世界最有实力的城市排名中，伦敦连续四次夺魁，主要原因是伦敦经济充满活力。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_usa_china_religious_freedom" target="bbc-mirror">美指中国限制宗教自由促释放基督教律师</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
 </h2>
 <p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_israel_security" target="bbc-mirror">以色列警方封锁耶路撒冷部分地区</a>
-</h2>
-<p>以色列内阁授权警方封锁耶路撒冷部分地区，以图阻止再度发生致命暴力攻击事件。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
