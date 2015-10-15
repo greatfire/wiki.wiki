@@ -21,7 +21,7 @@
 </h2>
 <p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_police_arrest" target="bbc-mirror">香港“占中”被殴者曾健超被控袭警罪名</a>
 </h2>
