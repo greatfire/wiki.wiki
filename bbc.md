@@ -75,7 +75,7 @@
 </h2>
 <p>俄国外长拉夫罗夫说，美国没有接受莫斯科提出的就空袭叙利亚的协调问题举行高层军事会谈提议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_vid_jupiter" target="bbc-mirror">视频：木星“大红斑”高清晰照片曝光</a>
 </h2>
