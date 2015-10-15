@@ -21,7 +21,7 @@
 </h2>
 <p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_japan_meeting" target="bbc-mirror">习近平在北京会见山口并接受安倍亲笔信</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>台湾陆委会主委夏立言已经结束了在广东的3天访问返回台湾。他表示，两岸制度性的协商，不但应该持续，更应该加强。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_myanmar_peace_deal" target="bbc-mirror">缅甸政府与地方反叛武装达成停火协议</a>
 </h2>
