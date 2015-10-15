@@ -27,7 +27,7 @@
 </h2>
 <p>日本首相安倍晋三指示对《南京大屠杀档案》列入世界记忆遗产的原委展开调查。自民党计划设立调查组，向政府提出建议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_uk_hinkley_deal" target="bbc-mirror">中国大使：中英核电站项目谈判取得进展</a>
 </h2>
