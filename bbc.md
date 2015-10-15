@@ -27,7 +27,7 @@
 </h2>
 <p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
 </h2>
@@ -51,19 +51,19 @@
 </h2>
 <p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
 </h2>
 <p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
 </h2>
 <p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
