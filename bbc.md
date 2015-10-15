@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
+</h2>
+<p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
 <p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
@@ -105,13 +111,13 @@
 </h2>
 <p>香港涉嫌与两名和尚假结婚的定慧寺女住持释智定及另外三名相关人士周四获准保释。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_rights_lawyer_son_global-times_reax" target="bbc-mirror">中共官媒：警方称反华势力“裹挟”王宇之子</a>
 </h2>
 <p>中共官媒《人民日报》旗下小报《环球时报》引述中国警方指，中国维权律师王宇之子包卓轩涉嫌“偷越国境”在缅甸被带回内蒙古。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ebola_survivors_semen" target="bbc-mirror">研究：埃博拉病毒可在精液中存活九个月</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_usa_china_religious_freedom" target="bbc-mirror">美指中国限制宗教自由促释放基督教律师</a>
 </h2>
 <p>美国国务卿克里周三呼吁中国释放去年8月在美国高级特使访问前被关押的基督徒人权律师。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_uk_china_xi_charles" target="bbc-mirror">“查尔斯不出席国宴 将与习近平单独会晤”</a>
-</h2>
-<p>中国国家主席习近平即将于下周访英，白金汉宫将设国宴招待，王储查尔斯王子将不出席，不过他将与习近平“面对面会晤”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
