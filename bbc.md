@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151015_fooc_kazakhstan_ambitions" target="bbc-mirror">记者来鸿：总设计师“有钱真任性”？</a>
+</h2>
+<p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
 </h2>
 <p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_buddhist_monastery_bail" target="bbc-mirror">香港涉嫌兩度假結婚女住持释智定獲准保釋</a>
 </h2>
@@ -125,15 +131,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_vid_jupiter" target="bbc-mirror">视频：木星“大红斑”高清晰照片曝光</a>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151014_twletter_facebook" target="bbc-mirror">台湾来鸿：这段时间脸书上留言必须小心</a>
 </h2>
-<p>美国宇航局公布了木星高清晰的照片，显示了著名的 “大红斑”的详细情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151014_coc_china_museum_indicator" target="bbc-mirror">大家谈中国：谁把博物馆“娇惯”成了错字连篇？</a>
-</h2>
-<p>之所以博物馆明目张胆让提示牌错别字错下去，就是因此错没有明确的法律成本，也没有明确的问责“明白账”，一直是错字无责。</p>
+<p>台湾即将在明年1月中旬举行总统和立法委员的选举，虽然现在还没有报名，但是情况的敏感，体现在社交媒体上。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
