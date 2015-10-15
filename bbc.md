@@ -39,7 +39,7 @@
 </h2>
 <p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_afghan_obama_troops" target="bbc-mirror">阿富汗形势不稳 奥巴马宣布推迟撤军</a>
 </h2>
@@ -123,19 +123,19 @@
 </h2>
 <p>缅甸政府与地方反叛力量达成停火协议；参加和谈的15支力量中有7支没有签协议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
 </h2>
 <p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151015_fooc_kazakhstan_ambitions" target="bbc-mirror">记者来鸿：总设计师“有钱真任性”？</a>
 </h2>
 <p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
