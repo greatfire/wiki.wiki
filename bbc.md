@@ -51,7 +51,7 @@
 </h2>
 <p>在世界最有实力的城市排名中，伦敦连续四次夺魁，主要原因是伦敦经济充满活力。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151014_usa_china_religious_freedom" target="bbc-mirror">美指中国限制宗教自由促释放基督教律师</a>
 </h2>
