@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gfss.cc.wallpai.com/scholar/"
+                <!-- <td><a href="http://www.wanzi138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+<li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
     <li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
     <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
-    <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
-    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
     </ul>

@@ -21,7 +21,7 @@
 </h2>
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
@@ -39,7 +39,13 @@
 </h2>
 <p>据德国媒体报道，联邦汽车交通局此前拒绝了大众提出的由车主主动把车送去修理的建议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_taiwan_china_xialiyan" target="bbc-mirror">夏立言：两岸事务首长应加强互动</a>
+</h2>
+<p>台湾陆委会主委夏立言已经结束了在广东的3天访问返回台湾。他表示，两岸制度性的协商，不但应该持续，更应该加强。”</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_myanmar_peace_deal" target="bbc-mirror">缅甸政府与地方反叛武装达成停火协议</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_taiwan_china_xia_zhang" target="bbc-mirror">特写：夏立言参访广州看到中华民国国旗</a>
 </h2>
 <p>台湾陆委会主委夏立言周三（14日）在广州度过了忙碌的一天，除了与中国大陆国台办主任张志军举行会晤外，还到访了多个地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_kmt_election" target="bbc-mirror">国民党中常会确定提案废止洪秀柱提名</a>
-</h2>
-<p>台湾执政的国民党在召开中常会后确定提案废止洪秀柱的总统提名，该提案将在周六的临全会上处理，党主席朱立伦称此一临全会是该党＂救亡图存＂时刻。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
