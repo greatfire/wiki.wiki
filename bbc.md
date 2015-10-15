@@ -21,7 +21,7 @@
 </h2>
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
