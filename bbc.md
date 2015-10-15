@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151015_coc_baby_boom" target="bbc-mirror">大家谈中国：全面放开二胎不是灵丹妙药</a>
+</h2>
+<p>未来中国社会谁来纳税？谁来消费？谁来养老？单靠调整“单独二胎”为“全面放开”就能奏效？</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_taiwan_china_xialiyan" target="bbc-mirror">夏立言：两岸事务首长应加强互动</a>
 </h2>
 <p>台湾陆委会主委夏立言已经结束了在广东的3天访问返回台湾。他表示，两岸制度性的协商，不但应该持续，更应该加强。”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_corbyn_human_rights_xi_visit" target="bbc-mirror">习近平访伦敦 英工党领袖拟与中方谈人权</a>
 </h2>
 <p>英国工党新领袖杰雷米·科尔宾争取在下周中国国家主席习近平对英国国事访问期间同中共官员会面讨论人权问题 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_taiwan_china_xia_zhang" target="bbc-mirror">特写：夏立言参访广州看到中华民国国旗</a>
-</h2>
-<p>台湾陆委会主委夏立言周三（14日）在广州度过了忙碌的一天，除了与中国大陆国台办主任张志军举行会晤外，还到访了多个地方。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
