@@ -21,7 +21,7 @@
 </h2>
 <p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>据德国媒体报道，联邦汽车交通局此前拒绝了大众提出的由车主主动把车送去修理的建议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151015_coc_baby_boom" target="bbc-mirror">大家谈中国：全面放开二胎不是灵丹妙药</a>
 </h2>
