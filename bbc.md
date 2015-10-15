@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_japan_meeting" target="bbc-mirror">习近平在北京会见山口并接受安倍亲笔信</a>
+</h2>
+<p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
 <p>中国学者在湖南道县发现的牙齿化石可能挑战公认的人类起源理论，将现代人最早出现的年代推前2万年，以及现代人类的共同祖先来自非洲的定论。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_buddhist_monastery_bail" target="bbc-mirror">香港涉嫌兩度假結婚女住持释智定獲准保釋</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_kmt_election" target="bbc-mirror">国民党中常会确定提案废止洪秀柱提名</a>
 </h2>
 <p>台湾执政的国民党在召开中常会后确定提案废止洪秀柱的总统提名，该提案将在周六的临全会上处理，党主席朱立伦称此一临全会是该党＂救亡图存＂时刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_tw_mainland_xia_zhang_second_meeting" target="bbc-mirror">夏张二会：未就“陆客中转”达成协议</a>
-</h2>
-<p>“第四次两岸事务首长会议”在广州落幕，国台办和陆委会在会后各自举行记者会，承认会前备受关注的“陆客中转”议题仍未取得共识。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
