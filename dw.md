@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Got2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">高克赞蒙古民主发展可成中俄榜样</a>
 </h2>
@@ -400,7 +400,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gogk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美吁中国停止软禁维权律师王宇之子</a>
 </h2>
