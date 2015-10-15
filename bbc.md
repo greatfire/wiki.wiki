@@ -27,13 +27,13 @@
 </h2>
 <p>哈萨克斯坦石油财富滚滚来。铁腕总统打造面子工程，大草原中科幻般的新首都拔地而起。人定胜天不说，还誓言闯入世界30强！</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_xi_speech_literature_arts" target="bbc-mirror">习近平文艺座谈会长篇讲话原文会后一年公布</a>
 </h2>
 <p>评论认为，习近平这一讲话和中共前领导人毛泽东1942年在延安文艺座谈会上的讲话一样针对性很强，但时代背景发生了很大变化。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">香港“占中”殴打案七名警员被正式起诉</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
 </h2>
