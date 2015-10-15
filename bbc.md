@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_uk_china_body_mandelson" target="bbc-mirror">工党元老曼德尔森接任英中协会主席职务</a>
+</h2>
+<p>英国工党的重量级人物曼德尔森被任命为促进英中关系的机构的新主席。他说，习近平的访问标志着英中关系达到了新高度。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_iran_plane_engine" target="bbc-mirror">伊朗客机引擎坠地 三百旅客高空惊魂</a>
 </h2>
 <p>伊朗一架搭载300名乘客的波音客机自德黑兰起飞后不久，一个发动机突然脱落坠地，引发旅客惊慌，幸好无人受伤。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
 </h2>
 <p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_myanmar_peace_deal" target="bbc-mirror">缅甸政府与地方反叛武装达成停火协议</a>
 </h2>
 <p>缅甸政府与地方反叛力量达成停火协议；参加和谈的15支力量中有7支没有签协议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hurun_report" target="bbc-mirror">胡润百富榜：王健林重新成为中国首富</a>
-</h2>
-<p>万达集团董事长及其家族以上升52%的财富重新成为胡润百富榜上的中国首富，阿里巴巴主席马云则排在第二。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
