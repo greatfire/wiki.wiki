@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">纽约时报中文网招聘启事</a>
+</h2>
+<p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/c15chinatrends/" target="nyt-mirror">在中国，如何确保设备和个人信息安全？</a>
 </h2>
 <p>中国有着世界上最危险的互联网环境之一，存在网络攻击和恶意软件。前美国安全官员托马斯·帕朗蒂对确保信息安全提出了建议。香港——中国有着世界上最危险的互联网环境之一，风险包括政府支持的网络攻击行为、盗版和恶意软件。前美国国家安全局(National Security Agency)官员托马斯·帕朗蒂(Thomas Parenty)目前经营着一家安全咨询公司，对于如何在中国确保设备和个人信息的安全，他提出了一些建议，摘录如下。外国企业在中国遭受的最大威胁是什么？企业最大的危险来自于内部：本地的员工、供应商或合作伙伴。对西方企业影响最大的因素，就是与当地合作伙伴分享关键信息，却没有采取充分的防范措施，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151014/cc14buyingpower/" target="nyt-mirror">权力有价？美国大选背后的豪门家庭</a>
 </h2>
 <p>美国大选在即，有158个豪门家族，连同其拥有或控制的企业，为美国总统选举第一轮贡献了1亿7600万美元，几乎占总统大选全部捐款额的一半。这些富豪的背景十分多样化，多为年老的白人男性，还有一些是来自古巴、前苏联、巴基斯坦、印度和以色列的移民。他们比美国人平均多挣3.5倍的薪水，受过高等教育的可能性也高出一倍。在这158个富豪家族中，138个家族支持共和党，支持民主党的只有20个。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151014/c14fraidy/" target="nyt-mirror">终止美国的儿童婚姻</a>
-</h2>
-<p>美国近年有数千未成年人登记结婚，一些人的年龄低至10岁。很多州法律允许未成年人在父母同意的情况下结婚，这些陈旧的法规应该废除。在当今美国，近年有数以千计不满18岁的孩子立下了结婚誓言——主要是女孩嫁给成年男人，他们通常会获得地方法官的许可。至少在一个案例中，一名10岁的男孩已经合法结婚。这怎么可能呢？大多数州的最低结婚年龄为18岁，但每个州都允许存在例外，允许18岁以下的未成年人结婚。第一个常见的例外就是子女在“父母同意”的情况下可以结婚。大多数州允许16或17岁的孩子结婚，只要他们的父母签署了结婚证申请书。当然，某人的“父母同意”可能意味着另一个人遭到“父母强迫”，但州法律通常不要求任何人调...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

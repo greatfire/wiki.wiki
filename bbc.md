@@ -51,7 +51,7 @@
 </h2>
 <p>未来中国社会谁来纳税？谁来消费？谁来养老？单靠调整“单独二胎”为“全面放开”就能奏效？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_taiwan_china_xialiyan" target="bbc-mirror">夏立言：两岸事务首长应加强互动</a>
 </h2>
