@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_ken_tsang_police_prosecution" target="bbc-mirror">“占中”警察殴打案七名警员被正式起诉</a>
+</h2>
+<p>“占中”示威者曾健超疑似被七名警员带到暗角掌打脚踢，事件发生一年后，七名警员周四被正式起诉，不过，曾健超同日被通知，警方将“预约逮捕”他。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_ana_china_uk_xi_state_visit_gift" target="bbc-mirror">观察：英国如何消化中国的“大礼包”</a>
 </h2>
 <p>对于此次中英高层访问，两国官方表达了非常高的预期。然而，作为一个非常传统的欧洲国家，英国是否已在监管政策、市场标准等方面做好准备，来消化这份来自中国的“大礼包”了呢？</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>据一项最新的研究报告发现，埃博拉病毒可以在男性康复患者的精液中存活至少九个月，远远超过人们以前的估计。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151014_london_top_city" target="bbc-mirror">全球城市实力排名 伦敦连续四次夺魁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_filiao_piety_tax" target="bbc-mirror">广州一家公司推行“孝顺税”引发网上热议</a>
 </h2>
 <p>中国广州一家公司推出了一项独特的“孝顺税”，从公司员工的工资中扣除5%到10%的钱，直接打入员工父母的帐户。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151014_aud_hongkong_buddhist_scandal" target="bbc-mirror">音频：翁静晶谈揭发香港佛寺丑闻经过</a>
-</h2>
-<p>香港入境处搜查佛教定慧寺，并带走四人。实名举报该寺住持涉嫌假结婚的名人律师翁静晶向BBC记者讲述调查经过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
