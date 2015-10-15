@@ -87,7 +87,7 @@
 </h2>
 <p>之所以博物馆明目张胆让提示牌错别字错下去，就是因此错没有明确的法律成本，也没有明确的问责“明白账”，一直是错字无责。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151014_press_magna_carta_china" target="bbc-mirror">英媒：大宪章为中国的专制竖起一面镜子</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>中国国务委员杨洁篪星期三（10月14日）在东京与日本首相安倍晋三举行了45分钟会谈。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151014_china_filiao_piety_tax" target="bbc-mirror">广州一家公司推行“孝顺税”引发网上热议</a>
 </h2>
