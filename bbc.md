@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_indonesia_high_speed_rail" target="bbc-mirror">中国与印度尼西亚正式签署高铁合约</a>
+</h2>
+<p>中国击败日本，取得兴建印尼高铁的项目，两国于周五签署合约，意味中国正式赢得首项海外高铁项目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
 </h2>
 <p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
 <p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_japan_meeting" target="bbc-mirror">习近平在北京会见山口并接受安倍亲笔信</a>
-</h2>
-<p>正在中国访问的日本执政公明党代表山口那津男周四（10月15日）下午在北京人民大会堂与中国国家主席习近平见面时，转交了日本首相安倍晋三的亲笔信。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
