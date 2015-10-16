@@ -44,6 +44,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3898625287815789" target="freeweibo-mirror">视频录下了整个杀人过程[怒][怒][怒]#神转评##人肉搜索…</a>
+</h2>
+<p>视频录下了整个杀人过程[怒][怒][怒]#神转评##人肉搜索#追查凶手[话筒] http://t.cn/RyrWlmP .</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3898613367499270" target="freeweibo-mirror">别译成马若德了，还是翻译成麦克法考尔吧。//@一杯半冰咖啡:…</a>
 </h2>
 <p>别译成马若德了，还是翻译成麦克法考尔吧。//@一杯半冰咖啡: 最近胡编状况不对<br><br>RE: 环球又傻逼了吧？哈佛大学历史和政治学教授马若德本周三致电邮给《环球时报》，称该报在报道本月在北京举行的世界马克思主义大会时，说他称赞“中国梦”会对人类发展作出巨大贡献，“完全是捏造的”。<br><img src="http://ww3.sinaimg.cn/large/7cc9aaf1gw1ex31123llcj20f00qotd0.jpg"></p>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3898313755399660" target="freeweibo-mirror">下午，鲁小本带着他的老乡荷兰Stedelijk美术馆摄影策展…</a>
 </h2>
 <p>下午，鲁小本带着他的老乡荷兰Stedelijk美术馆摄影策展人Anne Ruygt来映画廊访问，并带来他和马丁帕尔一起策划编辑，《光圈》出版的大型画册《中国摄影书》……里面除了有很多“伟大的毛主席”之外，还有“伟大的蒋主席”……还有各种“天安门广场”……<br><img src="http://ww3.sinaimg.cn/large/70d85613jw1ex2498ktrcj218g0xcnfa.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3898298487893074" target="freeweibo-mirror">贪腐是一种分配方式，反贪也是</a>
-</h2>
-<p>贪腐是一种分配方式，反贪也是</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
