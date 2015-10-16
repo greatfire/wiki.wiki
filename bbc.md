@@ -33,7 +33,7 @@
 </h2>
 <p>国民党周六（17日）举行临时全国代表大会，其目的据称就是将先前选出的该党总统候选人洪秀柱换下。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_climatechange_report" target="bbc-mirror">英国环境组织发“中国绿色大跃进”报告</a>
 </h2>
