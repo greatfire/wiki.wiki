@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">《纽约时报》招聘启事</a>
+</h2>
+<p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151016/c16troops/" target="nyt-mirror">美国暂停阿富汗撤军计划</a>
 </h2>
 <p>奥巴马周四宣布，美国将停止从阿富汗撤军，剩下的数千名美军士兵将一直留守到2017年他任期结束。这一决定延长了美国在一场漫长战争中所扮演的角色。华盛顿——奥巴马总统周四宣布，美国将停止从阿富汗撤军，该国剩下的数千名美军士兵将一直留守到2017年他任期结束时。这一决定延长了美国在一场持续了14年的战争中所扮演的角色。奥巴马在白宫罗斯福厅(Roosevelt Room)发表简短讲话，称他不支持“无止境的战争”这个想法，但相信延长美国在阿富汗的驻军，对该国未来和美国的国家安全都极其重要。“尽管美国在阿富汗的作战任务可能已经结束了，但我们对阿富汗和阿富汗民众的承诺保持不变，”奥巴马说。“我不会允许阿富汗...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151014/cc14miller/" target="nyt-mirror">存储大脑结构就可以在未来复活吗？（英文）</a>
 </h2>
 <p>将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。（中文网欢迎读者试译本文。）摘要：将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。SOME hominid along the evolutionary path to humans was probably the first animal with the cognitive ability to understand that it would someday die. To b...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151014/c14malaysiaair/" target="nyt-mirror">马航MH17空难调查结果：导弹极可能来自俄罗斯</a>
-</h2>
-<p>空难调查结果显示在飞机驾驶舱内发现了与俄制山毛榉导弹样式相似的弹片。该结论与之前推测一致，或增加俄罗斯的地缘政治压力。巴黎——周二，荷兰航空事故调查人员表示，在对乌克兰东部上空解体的马航MH17班机进行了15个月的调查后，他们得出结论，认为它极有可能是一枚俄罗斯制造的导弹击落的。调查小组得出这个结论的部分依据是一个独特的弹片样式，它是在驾驶舱里发现的，靠近导弹击中的位置。调查小组的成员来自五个国家，他们在调查过程中收集并仔细检查了数吨碎片和人类遗骸，甚至还重建了这架飞机。“MH17航班的坠毁，是一枚弹头在驾驶舱左侧上方的机体外发生爆炸的结果，”荷兰安全委员会主席季贝·尤斯特拉(Tjibbe J...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
