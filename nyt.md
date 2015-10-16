@@ -38,13 +38,13 @@
 </h2>
 <p>在国家宣传的影响下，中国人对美国的态度矛盾而极端。中国政府将塑造美国成强大而心怀恶意的外部敌人，从而维护自身的合法性。9·11事件十周年之际，中国的凤凰卫视播出了一部纪录片，调查中国人如何看待9·11事件，以及如何看待美国。一位小店主模样的男人大声叫好：“炸得太帅了！”一位穿花衬衫的中年男人认为“应该给美国多来几下”。在天安门广场上，一位学生说自己很高兴，因为“美国是霸权主义”，“它被人欺负了，我很高兴。”几乎就在同一时间，记者问他对未来有什么打算。他说他喜欢美国，马上就要去美国留学，“能不回来就不回来了，”他说。这节目是四年前录制的，四年之后，中国人的美国观并没有太大变化。9月3日，习近平在...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">《纽约时报》招聘启事</a>
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151016/c16troops/" target="nyt-mirror">美国暂停阿富汗撤军计划</a>
 </h2>
