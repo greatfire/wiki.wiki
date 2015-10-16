@@ -27,7 +27,7 @@
 </h2>
 <p>伊朗一架搭载300名乘客的波音客机自德黑兰起飞后不久，一个发动机突然脱落坠地，引发旅客惊慌，幸好无人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_navy_south_china_sea" target="bbc-mirror">美海军作战部长：美舰巡航南海并非挑衅</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本首相安倍晋三指示对《南京大屠杀档案》列入世界记忆遗产的原委展开调查。自民党计划设立调查组，向政府提出建议。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_uk_hinkley_deal" target="bbc-mirror">中国大使：中英核电站项目谈判取得进展</a>
 </h2>
