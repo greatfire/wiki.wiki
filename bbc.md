@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
+</h2>
+<p>越南领导人年轻化进程继续，多名太子党人物纷纷出任要职。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：中国第三季度GDP数据五大看点</a>
+</h2>
+<p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_poverty_promise" target="bbc-mirror">习近平承诺5年内让七千万人口脱贫</a>
+</h2>
+<p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
 <p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
@@ -51,7 +69,7 @@
 </h2>
 <p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_nepal_china_fuel" target="bbc-mirror">尼泊尔计划进口中国燃油破印度封锁</a>
 </h2>
@@ -99,7 +117,7 @@
 </h2>
 <p>澳大利亚媒体说，澳洲军方高层对中资企业岚桥集团获得北领地达尔文港口99年的租赁权表示关注。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_usa_drug_arrest" target="bbc-mirror">美国打击非法合成大麻交易拘捕151人</a>
 </h2>
@@ -118,24 +136,6 @@
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_uk_china_body_mandelson" target="bbc-mirror">工党元老曼德尔森接任英中协会主席职务</a>
-</h2>
-<p>英国工党的重量级人物曼德尔森被任命为促进英中关系的机构的新主席。他说，习近平的访问标志着英中关系达到了新高度。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_iran_plane_engine" target="bbc-mirror">伊朗客机引擎坠地 三百旅客高空惊魂</a>
-</h2>
-<p>伊朗一架搭载300名乘客的波音客机自德黑兰起飞后不久，一个发动机突然脱落坠地，引发旅客惊慌，幸好无人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_navy_south_china_sea" target="bbc-mirror">美海军作战部长：美舰巡航南海并非挑衅</a>
-</h2>
-<p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
