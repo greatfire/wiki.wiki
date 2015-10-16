@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
+</h2>
+<p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
 </h2>
 <p>国民党周六（17日）举行临时全国代表大会，其目的据称就是将先前选出的该党总统候选人洪秀柱换下。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>尼泊尔表示，鉴于印度封锁边境的经验教训，计划未来开始从中国进口部分石油产品。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>中国中共中央纪委在周五（10月16日）同一时间宣布四名中央委员和候补委员因“严重违纪”被“双开”，并在关于四人陈述中均提到“政治规矩”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
-</h2>
-<p>中国国家主席习近平即将对英国进行国事访问。除了英国官方密锣紧鼓筹备，中国驻英国大使馆亦不敢怠慢。据了解，中方已经通过在英国各地的中国留学生社团，组织学生前往伦敦支持习近平到访。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
