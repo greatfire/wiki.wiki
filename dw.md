@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpMg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国危机拖累德国企业</a>
 </h2>
@@ -549,6 +549,46 @@ rechts
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1Gp0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“气候罪人”的承诺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"在巴黎气候大会、美中两国领导人处理地球大问题前，白宫和北京中共中央的公关谋士们先要解决很多小问题：巴黎勒布尔歇会议中心的聚光灯、话筒、摄影师都安排在哪里？奥巴马和习近平是否会像他们11个月前宣布美中要共同对抗全球变暖问题时一样，不过是握握手，还是他们会互相拍拍肩膀？是否会有新的（中美）联合声明？如果有的话，谁先来介绍它呢？"《时代周报》周四（10月15日）的一篇文章在开头这样问道。</p>
+<p>
+"无论如何，11月30日这巴黎气候大会第一天的图像将会传遍世界。这些图像将会展现东方与西方、工业发达国家和新兴国家以及这两个迄今为止几乎没有参与对抗气候变化国家的齐心合力。这将给予百万人希望，而这尤其应鼓舞其他国家领导人也来参与巴黎的大规模气候协议。"</p>
+<p>
+文章写道，数月以来，奥巴马和习近平一直在大力宣传这项旨在减排的全球协议，两人在9月底的联合呼吁中要求达成"有抱负的"共识。不过，两国本身对气候保护的贡献可算不上有抱负。"即便是这些中庸的承诺，能否兑现也还令人质疑。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18785678/18742060" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18742060_404,00.jpg" alt="Xi Jinping und Barack Obama in Washington" title="奥巴马9月底在白宫接待了来访的习近平"></a>
+<p>奥巴马9月底在白宫接待了来访的习近平</p>
+</div> <p>
+奥巴马宣布，在未来十年对比2005年减排28%，而习近平则称，中国的排放量将在2030年前达到峰值。"这听起来不错。然而事实上，两个承诺都是非约束性的。"</p>
+<p>
+文章随后写道，虽然习近平表示，排放量应最迟在2030年不再上升，但习近平没有说，排放量在达到峰值前还将增加多少。他也没有说，排放量在达到峰值后将下降多少。</p>
+<p>
+"北京宣称，想要在2030年前，单位GDP最高减排65%。然而这并没有强制性抑制排放量的增长。说到底中国经济产值继续攀升，从实际数值来看，其排放量也可能继续增加。毕竟决定气候变化的是空气中的二氧化碳量，而不是习近平承诺的发展曲线。"</p>
+<p>
+<b>"气候政策上进入攻势的中国"</b></p>
+<p>
+《新苏黎世报》也关注了中国在气候变化问题上的表现。该报10月14日的文章称，北京如今定下雄心勃勃的减排目标，然而对于"这些计划在庞大的中国能否落实，仍存在怀疑"。</p>
+<p>
+"中国于巴黎气候大会前，在气候政策方面开始进入攻势，并表现出外交敏锐度：中国开始自觉地扮演起一个积极角色。"文章援引世界资源研究所的专家宋冉平（音）称："纵观中国的新角色，终于不是只有豪言壮语，而是也有行动了。提出一个全国性的碳排放交易系统是一个鲜明的信号。这就像中国在其他计划中一样，先是在五个城市、两个省份引入试验项目，以便从中获得建立全国系统的经验。"</p>
+<p>
+文章写道，中国计划到2017年，全国使用统一的碳排放交易系统。"然而对于这一目标的公布，很快就能听到质疑中国是否能够在全国建立这样一个系统以及该系统是否能够可靠运行的声音。"</p>
+<p>
+"这涉及的是这样一些问题：中国能否让该国大量企业协调一致？ 能否让这些企业的行为得到监督？能否确实对违规行为进行处罚？据德国联邦环境署消息，中国已将针对碳排放的相关测量仪器、措施投入使用。另外，反腐行动……以及社会价值的变化也让人们对中国成功引入一个全国性（碳排放交易）系统寄予希望。如果说中国人曾经在很长时间里，都毫无怨言地接受以污染环境为代价实现富裕，这一页已经翻过去了。如今中国政府知道，要避免保持其权力稳固，必须注意人们对骇人听闻的环境条件的不满。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gp0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“劳改所”来的中国与美国</a>
 </h2>
 <p>
@@ -846,57 +886,6 @@ rechts
 艾未未指出："我生活在一个否定人类自由和价值的极权社会中（家父亦然）。消除个人记忆是当局用以控制思想的重要手段。因此，此类政治文化造成个人以及家族回忆的撰写变得极端艰难。极权主义违反了人类的本性和理想。极权主义的历史特点是，一个国家不停试图摧毁个人的记忆。"</p>
 <p>
 艾未未经常通过作品吸引人们对中国不公现象的关注。他曾经参与2008年北京奥运会主场"鸟巢" 的设计，日后则表示后悔加入该项目。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Goil?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"占中"殴打事件：打人者与被打者都有麻烦</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）去年10月中旬，香港媒体公布了一段警方在驱散占中示威者时
-<a href="http://dw.com/zh/%E6%B8%AF%E8%AD%A6%E6%B6%89%E5%AB%8C%E6%96%BD%E6%9A%B4-%E6%B0%91%E4%BC%97%E6%80%92%E6%89%B9%E8%AD%A6%E5%AF%9F%E6%89%93%E4%BA%BA%E5%8F%AF%E8%80%BB/a-17998246">涉嫌殴打民主派人士曾健超的视频</a>
-。曾健超是公民党成员。法新社援引香港警方一名女发言人本周四表示："7名警察因涉嫌意图导致他人身体严重受伤被正式起诉。" 但是她并没有透露警员的具体姓名和年龄。这些警员已经获准保释，预计下周一开庭（10月19日）。 </p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="17997893">
-<div class="mediaItem" data-media-id="17997893">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141015_004_hktunnel_01v_sd"><input type="hidden" name="file_duration" value="66"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="香港警方涉嫌殴打示威者"><input type="hidden" name="media_id" value="17997893"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2014/bchi141015_004_hktunnel_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	01:06
-</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>香港警方涉嫌殴打示威者</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
-<p>
-根据"新城电台"周四报道，曾健超周四接到警方电话，对方表示预约拘捕他，指控曾健超涉及袭警和阻差办公。曾健超说，这一年发生太多荒唐的, 已经有心理准备可能被拘捕，但接到电话时仍然感到突然。 </p>
-<p>
-根据《苹果日报》报道，曾健超表示，警方对他预约拘捕一事"夸张、荒诞、失实"。他还说，警方此举是为了淡化人们对7警受起诉消息的关注。该媒体指出，去年10月，曾健超在高处向警员泼液体，之后即场被警员拘捕，之后媒体拍到他被拉往附近暗处，一群警察涉嫌对他拳打脚踢。视频被曝光后全港哗然。警方之后将涉案警察停职调查，去年11月末以涉嫌袭击致造成实际身体伤害罪将他们拘捕。</p>
-<p>
-法新社报道称，到目前为止，警方拒绝对曾健超案件置评。</p>
-
 
 </p>
 <p>
