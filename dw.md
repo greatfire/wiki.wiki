@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GpNQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦参议院通过难民法新条例</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 德国联邦参议院通过了难民法的修改议案。其中包括以下几个要点：一是在其它三个巴尔干国家被列为"安全来源国"之后，阿尔巴尼亚、科索沃和黑山也被列入"安全来源国"之列，来自这些国家的申请庇护者将可以
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E7%9A%84%E9%81%BF%E9%9A%BE%E6%9D%83%E5%88%B0%E5%BA%95%E6%9C%89%E6%B2%A1%E6%9C%89%E9%99%90/a-18765724">更迅速地被遣送回乡。</a>
+</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18787080/18745196" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18745196_404,00.jpg" alt="Serbien Wiederaufnahme-Lager in Sabac Esszimmer" title="新难民法规定增建难民营"></a>
+<p>新难民法规定增建难民营</p>
+</div>
+<p>二是申请庇护者总的来说将在难民收容所逗留更长时间（最多长达6个月而不再是以往的3个月） ，在此期间难民收容所将尽快完成庇护审核工作。根据新的规定，今后最多预支申请庇护者1个月的难民生活补贴。</p>
+<p>
+三是
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8A%A8%E6%91%87/a-18760312">庇护申请被拒</a>
+，但是拒绝按期回乡的难民，只能获得有限的难民福利。</p>
+<p>
+四是有望获得避难者可以在融入培训班接受培训。</p>
+<p>
+五是减少官僚主义障碍，建设
+<a href="http://dw.com/zh/%E4%BB%85%E4%B8%89%E6%88%90%E5%BE%B7%E5%9B%BD%E4%BA%BA%E8%B5%9E%E5%90%8C%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E6%94%BF%E7%AD%96/a-18780796">新的难民营</a>
+。</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,779213_4,00.jpg" alt="Kosovo-Flüchtlinge" title="德国政府鼓励联邦州为难民发放医疗卡"><p>德国政府鼓励联邦州为难民发放医疗卡</p>
+</div> 
+<p>
+六是联邦政府为各联邦州创造前提条件，鼓励各联邦州在自愿的基础上为申请避难者发放医疗卡，使他们有病可以直接凭卡就医。</p>
+<p>
+最后一点是允许学医的避难申请者协助难民营的医疗保健工作。</p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GpNQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦理事会通过难民法新条例</a>
 </h2>
 <p>
@@ -465,7 +507,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp5g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧足联挺普拉蒂尼，却也两手准备</a>
 </h2>
@@ -888,28 +930,6 @@ rechts
 那么德国总理有何反应呢？起初，默克尔在内部表现出对补贴的开放态度，现在她让自己的发言人赛博特（Steffen Seibert）宣布："目前尚不确定补贴的形式。"政府将于今年年底前就广泛补贴及其形式的问题作出回应。</p>
 <p>
 截至目前，德国电动汽车拥有的特权主要是可以使用公共汽车车道和免费停车。毋庸置疑的是：说服足够的民众购买高出传统汽车价格一倍的电动汽车，这些特权是不够的。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GomI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国寻求深化与伊朗军事关系</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国人民解放军副总参谋长、上将孙建国向伊朗国防部长德赫甘（Hossein Dehghan）表示，中方高度重视发展与伊朗的关系。</p>
-<p>
-据中国国防部网站消息，孙建国说，此次代表团来访，就是为了进一步增进友谊，深化合作，与伊方就两军关系及共同关心的问题交换看法，推动两军关系不断向前发展，维护国际与地区和平稳定。</p>
-<p>
-中国和伊朗有着紧密的外交、经济、贸易和能源关系，中国也积极推动美国与伊朗在伊核争议问题上达成一致。</p>
-<p>
-根据7月签署的一项多边协议，美国、欧盟和联合国对伊朗的制裁将逐步取消，条件是伊朗同意长期削减其核能力。</p>
-<p>
-中国是伊朗石油最大的购买国。孙建国对伊核问题达成全面协议表示祝贺。</p>
-<p>
-去年，两艘中国战舰首次在伊朗班达尔阿巴斯港停靠，参加海湾地区联合海军演习。一名伊朗上将参观一艘中国潜艇和战舰。</p>
-<p>
-伊朗和俄罗斯都在叙利亚内战中为总统阿萨德提供支持。尽管中国对中东地区的石油十分依赖，但在该地区的外交斡旋中保持低调。北京多次强调，军事行动无法结束叙利亚危机，呼吁通过谈判寻找政治解决途径。</p>
 
 </p>
 <p>
