@@ -33,7 +33,7 @@
 </h2>
 <p>中国击败日本，取得兴建印尼高铁的项目，两国于周五签署合约，意味中国正式赢得首项海外高铁项目。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>以美国辑毒局（DEA）为首的调查行动发现，超过400类新的“定制”毒品当中大部分来自中国的地下工场，所得利润则流往一些中东国家。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展　会晤安倍才有意义</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>日本首相安倍晋三指示对《南京大屠杀档案》列入世界记忆遗产的原委展开调查。自民党计划设立调查组，向政府提出建议。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_uk_hinkley_deal" target="bbc-mirror">中国大使：中英核电站项目谈判取得进展</a>
 </h2>
