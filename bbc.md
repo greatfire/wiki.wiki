@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
+</h2>
+<p>中国领导人习近平首次英国国事访问在即。有北京民众说想起了英国的炸鱼数条，也有人希望习主席反映签证难的问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_alibaba_yuku" target="bbc-mirror">阿里巴巴宣布全面收购优酷土豆集团</a>
 </h2>
 <p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
+</h2>
+<p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_afghan_obama_troops" target="bbc-mirror">阿富汗形势不稳 奥巴马宣布推迟撤军</a>
 </h2>
 <p>美国总统奥巴马宣布放缓撤军计划，数以千计的美军2016年之后将继续留在阿富汗。他说，“阿富汗军队作战能力还不够强。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_police_arrest" target="bbc-mirror">香港“占中”被殴者曾健超被控袭警罪名</a>
-</h2>
-<p>去年在香港 “占中”期间遭人殴打的示威者曾健超被起诉袭警及拘捕罪名。此前，怀疑殴打他的7名警员也在同一天遭到检控。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_london_taiwan_show" target="bbc-mirror">视频：为何在伦敦举办台湾精品展?</a>
-</h2>
-<p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
