@@ -51,7 +51,7 @@
 </h2>
 <p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
 </h2>
