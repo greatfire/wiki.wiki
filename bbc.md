@@ -21,7 +21,7 @@
 </h2>
 <p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
 </h2>
