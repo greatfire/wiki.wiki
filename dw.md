@@ -230,7 +230,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpNQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦理事会通过难民法新条例</a>
 </h2>
@@ -272,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpMb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：批评习近平？不，你赞美他了</a>
 </h2>
