@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
+</h2>
+<p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>澳大利亚媒体说，澳洲军方高层对中资企业岚桥集团获得北领地达尔文港口99年的租赁权表示关注。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_usa_drug_arrest" target="bbc-mirror">美国打击非法合成大麻交易拘捕151人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
 </h2>
 <p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
-</h2>
-<p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
