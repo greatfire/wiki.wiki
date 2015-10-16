@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2006年德国世界杯惊爆黑幕</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《明镜周刊》的报道并没有给出消息来源。报道指出，申办2006年世界杯时，德国足协通过一个灰色账户向国际足联执委会相关官员行贿，德国也因此获得了关键的4票。</p>
+<p>
+周五下午，德国足协发布新闻公告，承认当初确实有过一笔670万欧元的不正常资金流向国际足联。但是公告同时也指出，"没有证据显示德国在申办世界杯过程中向国际足联执委行贿拉票。"</p>
+<p>
+值得注意的是，现任德国足协主席尼尔斯巴赫(Wolfgang Niersbach)当时是2006年世界杯组委会副主席，主席则是"足球皇帝"德国人贝肯鲍尔(Franz Beckenbauer)。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787522" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787522_404,00.jpg" alt="Symbolbild Sommermärchen " title="2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后原来也暗藏着那么多的龌龊呢。"></a>
+<p>2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后原来也暗藏着那么多的龌龊呢。</p>
+</div> <p>
+<b>"不正常资金流动"</b></p>
+<p>
+《明镜周刊》报道中披露，申办过程中，当时阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)向申办委员会提供了1300万马克的私人借款，而这笔钱就用来贿赂国际足联的四名亚洲籍执委。在最终的决定性投票轮次中，依靠这四票以及欧洲籍执委的支持，德国总共获得了12票，险胜获得11票的南非。</p>
+<p>
+《明镜周刊》指出，在2006年世界杯前大约1年半，路易-德莱福斯向德国足协讨要这笔借款。2005年4月，德国世界杯组委会以资助文化项目为名，向国际足联汇去一笔670万欧元的款项--合1300万马克；而这笔款项又通过国际足联，辗转到了路易-德莱福斯手中。</p>
+<p>
+这笔670万欧元的汇款，就是德国足协现在承认的"不正常资金流动"，新闻公报中称，这笔资金"可能没有被用于当时所正式公布的目的"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787079" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787079_404,00.jpg" alt="Josef Blatter, Wolfgang Niersbach und Michel Platini" title="尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。"></a>
+<p>尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。</p>
+</div> <p>
+阿迪达斯总裁路易-德莱福斯已经在2009年去世，阿迪达斯公司方面目前尚未对《明镜周刊》的这篇报道作出任何回应。贝肯鲍尔的经纪人团队也暂时不愿对此事置评。《明镜周刊》报道中提到的四名亚洲执委，目前尚有3人在世，但也都拒绝对此作出表态。</p>
+<p>
+韩国籍执委郑梦准说，《明镜周刊》提出的问题不值得去回答。就在不久前，郑梦准被国际足联纪律委员会判定今后6年不得从事足球相关工作。他被指控在韩国申办2022年世界杯过程中违规。2022年世界杯主办权最终归属卡塔尔。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E8%B6%B3%E8%81%94%E6%8C%BA%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%8D%B4%E4%B9%9F%E4%B8%A4%E6%89%8B%E5%87%86%E5%A4%87/a-18785980" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧足联挺普拉蒂尼，却也两手准备</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧足联周四表态，继续支持目前被停职的主席普拉蒂尼。不过，他们同时也开始讨论第二手准备，一个最终决定可能在不久后出炉。 (15.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
+(08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>尼尔斯巴赫曾自称"手脚干净"</b></p>
+<p>
+目前，国际足联计划将调查此案。该组织宣布，审计与合规委员会已经接手调查。德国司法部长马斯(Heiko Mass)也通过推特表示，此事"必须予以彻查，球迷们拥有知情权。"</p>
+<p>
+早在2012年，国际足联主席布拉特就曾经暗示德国世界杯申办过程中存在不正常现象。尼尔斯巴赫当时则回应说："我们可是手脚干净的。"</p>
+<p>
+近日来，国际足联深受腐败丑闻困扰，主席布拉特以及欧足联主席普拉蒂尼都已经被停职。尼尔斯巴赫在遭到《明镜周刊》指控前，一度还被认为有望接任欧足联主席职位，甚至出任国际足联主席。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GpcX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">犹太教圣地遭袭 以色列怒火中烧</a>
 </h2>
 <p>
@@ -149,7 +230,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpNQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦理事会通过难民法新条例</a>
 </h2>
@@ -191,7 +272,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpMb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：批评习近平？不，你赞美他了</a>
 </h2>
@@ -444,7 +525,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpFO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国倡议明年与东盟在南海联合训练</a>
 </h2>
@@ -479,7 +560,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpC2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国重申反对武力解决叙利亚危机的立场</a>
 </h2>
@@ -807,46 +888,6 @@ rechts
 <i>德国之声专栏作者泽林已经在北京生活了20年。</i></p>
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gp0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“气候罪人”的承诺</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"在巴黎气候大会、美中两国领导人处理地球大问题前，白宫和北京中共中央的公关谋士们先要解决很多小问题：巴黎勒布尔歇会议中心的聚光灯、话筒、摄影师都安排在哪里？奥巴马和习近平是否会像他们11个月前宣布美中要共同对抗全球变暖问题时一样，不过是握握手，还是他们会互相拍拍肩膀？是否会有新的（中美）联合声明？如果有的话，谁先来介绍它呢？"《时代周报》周四（10月15日）的一篇文章在开头这样问道。</p>
-<p>
-"无论如何，11月30日这巴黎气候大会第一天的图像将会传遍世界。这些图像将会展现东方与西方、工业发达国家和新兴国家以及这两个迄今为止几乎没有参与对抗气候变化国家的齐心合力。这将给予百万人希望，而这尤其应鼓舞其他国家领导人也来参与巴黎的大规模气候协议。"</p>
-<p>
-文章写道，数月以来，奥巴马和习近平一直在大力宣传这项旨在减排的全球协议，两人在9月底的联合呼吁中要求达成"有抱负的"共识。不过，两国本身对气候保护的贡献可算不上有抱负。"即便是这些中庸的承诺，能否兑现也还令人质疑。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18785678/18742060" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18742060_404,00.jpg" alt="Xi Jinping und Barack Obama in Washington" title="奥巴马9月底在白宫接待了来访的习近平"></a>
-<p>奥巴马9月底在白宫接待了来访的习近平</p>
-</div> <p>
-奥巴马宣布，在未来十年对比2005年减排28%，而习近平则称，中国的排放量将在2030年前达到峰值。"这听起来不错。然而事实上，两个承诺都是非约束性的。"</p>
-<p>
-文章随后写道，虽然习近平表示，排放量应最迟在2030年不再上升，但习近平没有说，排放量在达到峰值前还将增加多少。他也没有说，排放量在达到峰值后将下降多少。</p>
-<p>
-"北京宣称，想要在2030年前，单位GDP最高减排65%。然而这并没有强制性抑制排放量的增长。说到底中国经济产值继续攀升，从实际数值来看，其排放量也可能继续增加。毕竟决定气候变化的是空气中的二氧化碳量，而不是习近平承诺的发展曲线。"</p>
-<p>
-<b>"气候政策上进入攻势的中国"</b></p>
-<p>
-《新苏黎世报》也关注了中国在气候变化问题上的表现。该报10月14日的文章称，北京如今定下雄心勃勃的减排目标，然而对于"这些计划在庞大的中国能否落实，仍存在怀疑"。</p>
-<p>
-"中国于巴黎气候大会前，在气候政策方面开始进入攻势，并表现出外交敏锐度：中国开始自觉地扮演起一个积极角色。"文章援引世界资源研究所的专家宋冉平（音）称："纵观中国的新角色，终于不是只有豪言壮语，而是也有行动了。提出一个全国性的碳排放交易系统是一个鲜明的信号。这就像中国在其他计划中一样，先是在五个城市、两个省份引入试验项目，以便从中获得建立全国系统的经验。"</p>
-<p>
-文章写道，中国计划到2017年，全国使用统一的碳排放交易系统。"然而对于这一目标的公布，很快就能听到质疑中国是否能够在全国建立这样一个系统以及该系统是否能够可靠运行的声音。"</p>
-<p>
-"这涉及的是这样一些问题：中国能否让该国大量企业协调一致？ 能否让这些企业的行为得到监督？能否确实对违规行为进行处罚？据德国联邦环境署消息，中国已将针对碳排放的相关测量仪器、措施投入使用。另外，反腐行动……以及社会价值的变化也让人们对中国成功引入一个全国性（碳排放交易）系统寄予希望。如果说中国人曾经在很长时间里，都毫无怨言地接受以污染环境为代价实现富裕，这一页已经翻过去了。如今中国政府知道，要避免保持其权力稳固，必须注意人们对骇人听闻的环境条件的不满。"</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的观点</i><i>]</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>

@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_why_nkorea_stand_firmly" target="bbc-mirror">观点：朝鲜何以屹立不倒？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_corruption_4_officials" target="bbc-mirror">中共纪委宣布“双开”四名省级干部</a>
 </h2>
