@@ -21,7 +21,7 @@
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>澳大利亚媒体说，澳洲军方高层对中资企业岚桥集团获得北领地达尔文港口99年的租赁权表示关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_usa_drug_arrest" target="bbc-mirror">美国打击非法合成大麻交易拘捕151人</a>
 </h2>
