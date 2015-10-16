@@ -27,7 +27,7 @@
 </h2>
 <p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_poverty_promise" target="bbc-mirror">习近平承诺5年内让七千万人口脱贫</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
 </h2>
