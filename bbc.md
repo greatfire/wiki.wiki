@@ -63,7 +63,7 @@
 </h2>
 <p>从19日晚伦敦希思罗机场落地，到23日喝完下午茶从曼城机场返京，中国国家主席习近平访英细节公布。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
 </h2>
