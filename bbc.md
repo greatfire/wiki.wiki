@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_why_nkorea_stand_firmly" target="bbc-mirror">观点：朝鲜何以屹立不倒？</a>
 </h2>
