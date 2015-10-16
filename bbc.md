@@ -69,7 +69,7 @@
 </h2>
 <p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_xi_uk_state_visit" target="bbc-mirror">前瞻习近平大不列颠访问行程的每一步</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
 </h2>
