@@ -21,7 +21,7 @@
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>旅法中国学者宋鲁郑日前跟随代表团到朝鲜进行了为期8天的访问，走访该国多处地方。他为BBC中文网撰写此文，讲述他的见闻和感受。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
 </h2>
