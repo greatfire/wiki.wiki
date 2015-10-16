@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_usa_drug_arrest" target="bbc-mirror">美国打击非法合成大麻交易拘捕151人</a>
+</h2>
+<p>以美国辑毒局（DEA）为首的调查行动发现，超过400类新的“定制”毒品当中大部分来自中国的地下工场，所得利润则流往一些中东国家。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展　会晤安倍才有意义</a>
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_vw_germany_recall" target="bbc-mirror">德国监管部门命令大众收回240万辆汽车</a>
 </h2>
 <p>据德国媒体报道，联邦汽车交通局此前拒绝了大众提出的由车主主动把车送去修理的建议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151015_coc_baby_boom" target="bbc-mirror">大家谈中国：全面放开二胎不是灵丹妙药</a>
-</h2>
-<p>未来中国社会谁来纳税？谁来消费？谁来养老？单靠调整“单独二胎”为“全面放开”就能奏效？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
