@@ -511,7 +511,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpB8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民峰会达共识 匈牙利关边境</a>
 </h2>
@@ -554,7 +554,7 @@ $('.share_whatsapp').show();
 另据匈牙利外长西亚尔托(Peter Szijjarto)周五宣布，该国将在周五夜间关闭通往邻国克罗地亚的边境。此前一天，匈牙利政府就透露匈克边境的铁丝网已经建造完成。克罗地亚与匈牙利都是欧盟国家，但是前者暂时还未加入申根协定。匈牙利希望通过这一措施，来阻挡难民经由克罗地亚进入匈牙利。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpB8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一难民被击毙 匈牙利关边境 难民峰会蒙阴影</a>
 </h2>
@@ -597,7 +597,7 @@ $('.share_whatsapp').show();
 另据匈牙利外长西亚尔托(Peter Szijjarto)周五宣布，该国将在周五夜间关闭通往邻国克罗地亚的边境。此前一天，匈牙利政府就透露匈克边境的铁丝网已经建造完成。克罗地亚与匈牙利都是欧盟国家，但是前者暂时还未加入申根协定。匈牙利希望通过这一措施，来阻挡难民经由克罗地亚进入匈牙利。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp8y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平"笑"了？日本"信使"邀其赴日赏樱</a>
 </h2>
