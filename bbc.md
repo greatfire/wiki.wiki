@@ -51,7 +51,7 @@
 </h2>
 <p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。除了英国官方密锣紧鼓筹备，中国驻英国大使馆亦不敢怠慢。据了解，中方已经通过在英国各地的中国留学生社团，组织学生前往伦敦支持习近平到访。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_indonesia_high_speed_rail" target="bbc-mirror">中国与印度尼西亚正式签署高铁合约</a>
 </h2>
