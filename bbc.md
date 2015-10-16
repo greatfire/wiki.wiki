@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_why_nkorea_stand_firmly" target="bbc-mirror">观点：朝鲜何以屹立不倒？</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国击败日本，取得兴建印尼高铁的项目，两国于周五签署合约，意味中国正式赢得首项海外高铁项目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
 </h2>
