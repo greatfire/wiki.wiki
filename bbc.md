@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
+</h2>
+<p>中国国家主席习近平即将对英国进行国事访问。除了英国官方密锣紧鼓筹备，中国驻英国大使馆亦不敢怠慢。据了解，中方已经通过在英国各地的中国留学生社团，组织学生前往伦敦支持习近平到访。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
 </h2>
 <p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_magna_carta_china" target="bbc-mirror">视频：中国民众《大宪章》观后感</a>
 </h2>
 <p>在北京英国大使馆观看了英国大宪章的展览的观众对BBC讲述他们的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
-</h2>
-<p>中国学者在湖南道县发现的牙齿化石可能挑战公认的人类起源理论，将现代人最早出现的年代推前2万年，以及现代人类的共同祖先来自非洲的定论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
