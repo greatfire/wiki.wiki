@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_climatechange_report" target="bbc-mirror">英国环境组织发“中国绿色大跃进”报告</a>
+</h2>
+<p>在习近平访问英国前夕，英国两大气候变化非营利机构联合发布报告称，中国正在走向低碳经济，为英国公司提供了商机。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
 </h2>
 <p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_nepal_china_fuel" target="bbc-mirror">尼泊尔计划进口中国燃油破印度封锁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_corruption_4_officials" target="bbc-mirror">中共纪委宣布“双开”四名省级干部</a>
 </h2>
 <p>中国中共中央纪委在周五（10月16日）同一时间宣布四名中央委员和候补委员因“严重违纪”被“双开”，并在关于四人陈述中均提到“政治规矩”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
-</h2>
-<p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
