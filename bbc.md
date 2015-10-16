@@ -27,7 +27,7 @@
 </h2>
 <p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_kmt_saga" target="bbc-mirror">台湾大选：国民党山雨欲来风满楼</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>从19日晚伦敦希思罗机场落地，到23日喝完下午茶从曼城机场返京，中国国家主席习近平访英细节公布。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
 </h2>
