@@ -17,6 +17,129 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GpMg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国危机拖累德国企业</a>
+</h2>
+<p>
+
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18787024">
+<div class="mediaItem" data-media-id="18787024">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.de/Events/mp4/vdt_zh/2015/bchi151016_001_igus_01v_sd.mp4"><input type="hidden" name="file_duration" value="166"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="中国危机拖累德国企业"><input type="hidden" name="media_id" value="18787024"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151016_001_igus_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:46
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>中国危机拖累德国企业</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1682/18787024">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GpMW" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A+http%3A%2F%2Fdw.com%2Fp%2F1GpMW&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%20-%20%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%B9%81%E8%8D%A3%E8%AE%A9%E5%BE%88%E5%A4%9A%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%8F%97%E7%9B%8A%E5%8C%AA%E6%B5%85%EF%BC%8C%E8%80%8C%E7%9B%AE%E5%89%8D%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E4%BD%8E%E8%BF%B7%EF%BC%8C%E4%B9%9F%E8%AE%A9%E5%AE%83%E4%BB%AC%E6%84%9F%E5%8F%97%E5%88%B0%E4%BA%86%E5%AF%92%E6%84%8F%EF%BC%8C%E6%98%AF%E6%92%A4%E7%A6%BB%E8%BF%98%E6%98%AF%E7%95%99%E4%B8%8B%E6%9D%A5%EF%BC%9F%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%EF%BC%8C%E4%B8%8D%E5%90%8C%E4%BC%81%E4%B8%9A%E6%9C%89%E7%9D%80%E4%B8%8D%E5%90%8C%E7%9A%84%E6%89%93%E7%AE%97%E3%80%82%20%E4%BD%8D%E4%BA%8E%E7%A7%91%E9%9A%86%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9AIGUS%E4%B8%93%E9%97%A8%E7%94%9F%E4%BA%A7%E6%9F%94%E6%80%A7%E5%A1%91%E6%96%99%E9%93%BE%E6%9D%A1%EF%BC%8C%E5%AE%83%E8%A2%AB%E5%B9%BF%E6%B3%9B%E5%BA%94%E7%94%A8%E4%BA%8E%E6%B1%BD%E8%BD%A6%E3%80%81%E8%88%B9%E8%88%B6%E7%AD%89%E5%B7%A5%E4%B8%9A%E9%A2%86%E5%9F%9F%E3%80%82%E8%BF%99%E7%A7%8D%E4%BA%A7%E5%93%81%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%BE%9B%E4%B8%8D%E5%BA%94%E6%B1%82%EF%BC%8C%E5%87%A0%E4%B9%8E%E5%9B%9B%E5%88%86%E4%B9%8B%E4%B8%80%E7%9A%84%E4%BA%A7%E5%93%81%E9%83%BD%E6%98%AF%E5%8D%96%E5%88%B0%E4%B8%9C%E4%BA%9A%E5%B8%82%E5%9C%BA%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GpMW" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&name=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A&description=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%B9%81%E8%8D%A3%E8%AE%A9%E5%BE%88%E5%A4%9A%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%8F%97%E7%9B%8A%E5%8C%AA%E6%B5%85%EF%BC%8C%E8%80%8C%E7%9B%AE%E5%89%8D%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E4%BD%8E%E8%BF%B7%EF%BC%8C%E4%B9%9F%E8%AE%A9%E5%AE%83%E4%BB%AC%E6%84%9F%E5%8F%97%E5%88%B0%E4%BA%86%E5%AF%92%E6%84%8F%EF%BC%8C%E6%98%AF%E6%92%A4%E7%A6%BB%E8%BF%98%E6%98%AF%E7%95%99%E4%B8%8B%E6%9D%A5%EF%BC%9F%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%EF%BC%8C%E4%B8%8D%E5%90%8C%E4%BC%81%E4%B8%9A%E6%9C%89%E7%9D%80%E4%B8%8D%E5%90%8C%E7%9A%84%E6%89%93%E7%AE%97%E3%80%82+%E4%BD%8D%E4%BA%8E%E7%A7%91%E9%9A%86%E7%9A%84%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9AIGUS%E4%B8%93%E9%97%A8%E7%94%9F%E4%BA%A7%E6%9F%94%E6%80%A7%E5%A1%91%E6%96%99%E9%93%BE%E6%9D%A1%EF%BC%8C%E5%AE%83%E8%A2%AB%E5%B9%BF%E6%B3%9B%E5%BA%94%E7%94%A8%E4%BA%8E%E6%B1%BD%E8%BD%A6%E3%80%81%E8%88%B9%E8%88%B6%E7%AD%89%E5%B7%A5%E4%B8%9A%E9%A2%86%E5%9F%9F%E3%80%82%E8%BF%99%E7%A7%8D%E4%BA%A7%E5%93%81%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%BE%9B%E4%B8%8D%E5%BA%94%E6%B1%82%EF%BC%8C%E5%87%A0%E4%B9%8E%E5%9B%9B%E5%88%86%E4%B9%8B%E4%B8%80%E7%9A%84%E4%BA%A7%E5%93%81%E9%83%BD%E6%98%AF%E5%8D%96%E5%88%B0%E4%B8%9C%E4%BA%9A%E5%B8%82%E5%9C%BA%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&title=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&title=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024%7D&title=%7B%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&title=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&title=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A%2Fav-18787024&tags=&blurb=%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A', '18787024', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GpMW</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>中国危机拖累德国企业</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GpK0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国人欧洲行 购物可用支付宝</a>
 </h2>
 <p>
@@ -766,38 +889,6 @@ rechts
 周日，默克尔将前往土耳其，就难民危机、叙利亚局势以及签证安全等问题与该国进行商谈。</p>
 <p>
 周四，联邦政府就新的难民法方案发表政府声明后，联邦议院就该方案进行讨论。基社盟主席泽霍费尔（Horst Seehofer）周四早些时候指出，唯有联邦政府要对移民及其前提负责。"当联邦政府没有作为，而我们地方受到现实的影响时，联邦政府就要为所有当前和今后的问题承担所有政治责任。"</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gogk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美吁中国停止软禁维权律师王宇之子</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国务院周三针对被捕维权律师王宇的未成年儿子包卓轩在内蒙古被监视住居一事表达担忧。</p>
-<p>
-根据媒体报道，16岁的包卓轩日前试图从缅甸边境小镇前往美国，但被中国有关当局带回。包卓轩的母亲王宇曾为知名异议人士伊力哈木·土赫提辩护，后者在2014年被新疆法院以"煽动分裂罪"无期徒刑。王宇及其丈夫包龙军目前遭到中国警方羁押超过三个月。</p>
-<p>
-美国国务院发言人柯比（John Kirby）表示："我们呼吁中国履行对国际人权的承诺，保护这个未成年孩子的健康和安全。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18784434/18110991" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18110991_404,00.jpg" alt="Pentagonsprecher John Kirby " title="美国国务院发言人柯比呼吁中国保障包卓轩安全"></a>
-<p>美国国务院发言人柯比呼吁中国保障包卓轩安全</p>
-</div> 
-<p>
-柯比称，美方对于"中国系统性针对和平挑战官方政策并致力保障他人权益的中国公民的家属感到忧虑"。</p>
-<p>
-他呼吁中国解除对包卓轩行动自由的限制，并再次敦促中方无条件释放王宇及包龙军。</p>
-<p>
-海外媒体报道称，包卓轩7月9日曾经在父亲包龙军的陪同下前往北京首都机场，打算赴澳大利亚读书，但在过安检时被扣押。《纽约时报》引述美国国会及行政部门中国问题委员会的一份报告称，包卓轩的护照当时被注销并被送去与外祖父母同住，而他的父亲则遭拘押。其母王宇也在同日晚间被带走，至今下落不明。</p>
-<p>
-柯比表示，中国应该允许包卓轩依照家人意愿离境前往海外念书。"如果包卓轩的家属希望他同成千上万中国学生一般到海外求学，中国就应该允许他离境。"</p>
-<p>
-德新社指出，王宇因为承办女权人士以及其他人权活动人士的案件而与中国当局发生摩擦。在此次被羁押前，王宇已曾入狱服刑两年半。</p>
 
 </p>
 <p>
