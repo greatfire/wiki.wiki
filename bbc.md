@@ -21,7 +21,7 @@
 </h2>
 <p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国击败日本，取得兴建印尼高铁的项目，两国于周五签署合约，意味中国正式赢得首项海外高铁项目。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>以美国辑毒局（DEA）为首的调查行动发现，超过400类新的“定制”毒品当中大部分来自中国的地下工场，所得利润则流往一些中东国家。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展　会晤安倍才有意义</a>
 </h2>
