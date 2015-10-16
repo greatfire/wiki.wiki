@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151016/c16iht-edmurong/" target="nyt-mirror">美国，中国人又爱又恨的“外部敌人”</a>
+</h2>
+<p>在国家宣传的影响下，中国人对美国的态度矛盾而极端。中国政府将塑造美国成强大而心怀恶意的外部敌人，从而维护自身的合法性。9·11事件十周年之际，中国的凤凰卫视播出了一部纪录片，调查中国人如何看待9·11事件，以及如何看待美国。一位小店主模样的男人大声叫好：“炸得太帅了！”一位穿花衬衫的中年男人认为“应该给美国多来几下”。在天安门广场上，一位学生说自己很高兴，因为“美国是霸权主义”，“它被人欺负了，我很高兴。”几乎就在同一时间，记者问他对未来有什么打算。他说他喜欢美国，马上就要去美国留学，“能不回来就不回来了，”他说。这节目是四年前录制的，四年之后，中国人的美国观并没有太大变化。9月3日，习近平在...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">《纽约时报》招聘启事</a>
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
@@ -141,12 +147,6 @@
 <p>凭借完美首辩，希拉里在党内候选人争夺中重获主动权。现任副总统拜登迟迟未作出决定，陷入进退两难。民主党资深人士称如果他现在参选，等于“自惹麻烦”。拉斯维加斯——副总统乔·拜登(Joe Biden)如果参加总统竞选，能否找到一个立足之地？周三，民主党人对此表达了越来越深的怀疑。在拉斯维加斯举行的首场民主党辩论中，希拉里·罗德姆·克林顿(Hillary Rodham Clinton)掌控了局面，顿时平息了人们对其候选资格的异议。并没有哪一部分选民显然会支持拜登，他的竞选前景越来越取决于克林顿重复一些失误并遭遇挫折的可能性。克林顿自从今年早些时候宣布参选之后确实有过一些失误，而较为严重的是，她被曝在担...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151014/cc14miller/" target="nyt-mirror">存储大脑结构就可以在未来复活吗？（英文）</a>
-</h2>
-<p>将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。（中文网欢迎读者试译本文。）摘要：将人的大脑细节以某种形式记录，在未来植入机器躯体或其他物质，被认为是长生不老的一种可能。但大脑十分复杂，“未来”或达几百万年之久。SOME hominid along the evolutionary path to humans was probably the first animal with the cognitive ability to understand that it would someday die. To b...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
