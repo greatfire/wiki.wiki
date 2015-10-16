@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
+</h2>
+<p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
 </h2>
 <p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>《经济学人》一篇题为“非常中式的棒击”的文章，称李克强是中国近几十年历任总理中最弱的一位；他的问题并非无能（incompetence），更主要在于无奈（impotence）。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：中国第三季度GDP数据五大看点</a>
 </h2>
 <p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_poverty_promise" target="bbc-mirror">习近平承诺5年内让七千万人口脱贫</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_indonesia_high_speed_rail" target="bbc-mirror">中国与印度尼西亚正式签署高铁合约</a>
 </h2>
 <p>中国击败日本，取得兴建印尼高铁的项目，两国于周五签署合约，意味中国正式赢得首项海外高铁项目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
-</h2>
-<p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
