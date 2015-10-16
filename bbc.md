@@ -33,7 +33,7 @@
 </h2>
 <p>越南领导人年轻化进程继续，多名太子党人物纷纷出任要职。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：李克强 -- 中国历任总理中最弱的一位</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>从街头巡逻到DNA验证，从路边测速到监控室操作，大批志愿者正在做着职业警察的工作。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
 </h2>
