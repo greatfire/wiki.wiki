@@ -29,11 +29,23 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_britain_focus_police_volunteers" target="bbc-mirror">漫话英伦：“开过警车吗？想不想开？”</a>
+</h2>
+<p>从街头巡逻到DNA验证，从路边测速到监控室操作，大批志愿者正在做着职业警察的工作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
 </h2>
 <p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_nepal_china_fuel" target="bbc-mirror">尼泊尔计划进口中国燃油破印度封锁</a>
+</h2>
+<p>尼泊尔表示，鉴于印度封锁边境的经验教训，计划未来开始从中国进口部分石油产品。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_uk_hinkley_deal" target="bbc-mirror">中国大使：中英核电站项目谈判取得进展</a>
 </h2>
 <p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
-</h2>
-<p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_afghan_obama_troops" target="bbc-mirror">阿富汗形势不稳 奥巴马宣布推迟撤军</a>
-</h2>
-<p>美国总统奥巴马宣布放缓撤军计划，数以千计的美军2016年之后将继续留在阿富汗。他说，“阿富汗军队作战能力还不够强。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
