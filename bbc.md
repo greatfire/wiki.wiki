@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_india_beef" target="bbc-mirror">印度执政党高层呼吁穆斯林不要吃黄牛肉</a>
+</h2>
+<p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
 <p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_nepal_china_fuel" target="bbc-mirror">尼泊尔计划进口中国燃油破印度封锁</a>
 </h2>
 <p>尼泊尔表示，鉴于印度封锁边境的经验教训，计划未来开始从中国进口部分石油产品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
-</h2>
-<p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
