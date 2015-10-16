@@ -39,7 +39,7 @@
 </h2>
 <p>在习近平访问英国前夕，英国两大气候变化非营利机构联合发布报告称，中国正在走向低碳经济，为英国公司提供了商机。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>越南领导人年轻化进程继续，多名太子党人物纷纷出任要职。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：李克强 -- 中国历任总理中最弱的一位</a>
 </h2>
