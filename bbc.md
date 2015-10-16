@@ -81,7 +81,7 @@
 </h2>
 <p>英国工党的重量级人物曼德尔森被任命为促进英中关系的机构的新主席。他说，习近平的访问标志着英中关系达到了新高度。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_iran_plane_engine" target="bbc-mirror">伊朗客机引擎坠地 三百旅客高空惊魂</a>
 </h2>
