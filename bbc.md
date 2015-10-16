@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
+</h2>
+<p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
 <p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
 </h2>
@@ -39,7 +45,7 @@
 </h2>
 <p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
 <p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_corruption_4_officials" target="bbc-mirror">中共纪委宣布“双开”四名省级干部</a>
-</h2>
-<p>中国中共中央纪委在周五（10月16日）同一时间宣布四名中央委员和候补委员因“严重违纪”被“双开”，并在关于四人陈述中均提到“政治规矩”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
