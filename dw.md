@@ -59,7 +59,7 @@
 如果有人作为政府，或者宗教、社会组织的雇员，需要匿名，则受保密义务保护。他的资料原则上将不被储存。对于所有需要保守职业秘密的人，按照刑事诉讼法有权拒绝作证的，他们的数据不允许被检索——即使这些数据之前已被存储。这包括在职业行使范围内的牧师，律师，医生，药剂师，国会议员，以及记者。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpNQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦参议院通过难民法新条例</a>
 </h2>
@@ -637,7 +637,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp5g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧足联挺普拉蒂尼，却也两手准备</a>
 </h2>
