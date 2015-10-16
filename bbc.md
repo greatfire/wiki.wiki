@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_alibaba_yuku" target="bbc-mirror">阿里巴巴宣布全面收购优酷土豆集团</a>
+</h2>
+<p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
 <p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>澳大利亚媒体说，澳洲军方高层对中资企业岚桥集团获得北领地达尔文港口99年的租赁权表示关注。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_usa_drug_arrest" target="bbc-mirror">美国打击非法合成大麻交易拘捕151人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151015_vid_london_taiwan_show" target="bbc-mirror">视频：为何在伦敦举办台湾精品展?</a>
 </h2>
 <p>特别到伦敦主持今年台湾精品展开幕的台湾外贸协会副董事长单骥向BBC中文网解释在伦敦举办精品展的原因。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
-</h2>
-<p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
