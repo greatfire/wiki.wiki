@@ -29,11 +29,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_kmt_saga" target="bbc-mirror">台湾大选：国民党山雨欲来风满楼</a>
+</h2>
+<p>台湾执政的国民党周六举行的临时全代会，传出絶大多数党代表已签署癈除洪秀柱总统提名改征召朱立伦参选。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
 <p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
 </h2>
 <p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_nepal_china_fuel" target="bbc-mirror">尼泊尔计划进口中国燃油破印度封锁</a>
-</h2>
-<p>尼泊尔表示，鉴于印度封锁边境的经验教训，计划未来开始从中国进口部分石油产品。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
