@@ -32,7 +32,7 @@
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151016/c16troops/" target="nyt-mirror">美国暂停阿富汗撤军计划</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>华融资产管理公司是中国最大的不良债务管理公司，从中国各大银行接收不良贷款。公司计划本月在香港启动首次公开募股。香港——中国华融资产管理公司是该国最大的不良债务管理公司，它希望本月在香港的首次公开募股(IPO)中筹集最高达25亿美元的资金。对招股交易条款有直接了解的人士透露，该银行将以每股3.03到3.39港元的价格发行57.7亿股。这意味着可以筹集到23亿到25亿美元资金。华融已经从10个“基石”投资者，即大型机构投资者那里落实了16亿美元的认购资金。从上市之日起，这些投资者在半年内不能出售股份。其最大的基石投资者是房地产开发商远洋地产的子公司巨宝投资(Fabulous Treasure)，它...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151016/c16hongkong/" target="nyt-mirror">香港警员涉嫌殴打占中抗议者被起诉</a>
 </h2>
