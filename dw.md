@@ -55,7 +55,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp55?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟将继续“截流” 限制难民涌入</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 其实如果按照都柏林协议，德国完全可以将每天都成千上万地涌入德国的难民送回奥地利或希腊。但是默克尔认为这完全不具有可操作性。但这却正是巴伐利亚州所要求的。欧盟各国首脑已经一致同意，最迟到明年3月份之前，要制定出有关都柏林协议的改革建议。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：危险的演习</a>
 </h2>
@@ -139,7 +139,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gp0o?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“劳改所”来的中国与美国</a>
 </h2>
