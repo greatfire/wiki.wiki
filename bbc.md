@@ -51,7 +51,7 @@
 </h2>
 <p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
