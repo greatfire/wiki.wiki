@@ -21,7 +21,7 @@
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_uk_china_body_mandelson" target="bbc-mirror">工党元老曼德尔森接任英中协会主席职务</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国总统奥巴马宣布放缓撤军计划，数以千计的美军2016年之后将继续留在阿富汗。他说，“阿富汗军队作战能力还不够强。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_police_arrest" target="bbc-mirror">香港“占中”被殴者曾健超被控袭警罪名</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
 </h2>
 <p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151015_china_investment" target="bbc-mirror">中国年内已批准二百多基建项目促增长</a>
 </h2>
