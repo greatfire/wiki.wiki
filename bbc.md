@@ -69,7 +69,7 @@
 </h2>
 <p>台湾外贸协会在英国举办台湾制造的精品展，共有百余项产品参加，有的不起眼但是都有特别的设计和 功能。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_us_afghan_obama_troops" target="bbc-mirror">阿富汗形势不稳 奥巴马宣布推迟撤军</a>
 </h2>
