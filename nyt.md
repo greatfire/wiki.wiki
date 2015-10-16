@@ -32,7 +32,7 @@
 </h2>
 <p>为防止近亲交配，丹麦一家动物园杀死了9个月大的健康幼狮，在包括儿童在内的观众面前解剖。（中文网欢迎读者试译本文。）摘要：为防止近亲交配，丹麦欧登赛一家动物园于今年2月杀死了一头9个月大的幼年母狮，近日，动物园在包括儿童在内的观众面前对尸体进行解刨，事件在社交媒体上引起极大争议。去年，哥本哈根一家动物园曾以相同的理由杀死了一头身体健康的两岁长颈鹿。Denmark — land of delightful fairy tales, modish wood furniture and Senator Bernie Sanders’s favorite health care system — is ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151016/c16iht-edmurong/" target="nyt-mirror">美国，中国人又爱又恨的“外部敌人”</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>凭借完美首辩，希拉里在党内候选人争夺中重获主动权。这让现任副总统拜登的处境显得进退两难，他现在如果参选几乎毫无优势。拉斯维加斯——副总统乔·拜登(Joe Biden)如果参加总统竞选，能否找到一个立足之地？周三，民主党人对此表达了越来越深的怀疑。在拉斯维加斯举行的首场民主党辩论中，希拉里·罗德姆·克林顿(Hillary Rodham Clinton)掌控了局面，顿时平息了人们对其候选资格的异议。并没有哪一部分选民显然会支持拜登，他的竞选前景越来越取决于克林顿重复一些失误并遭遇挫折的可能性。克林顿自从今年早些时候宣布参选之后确实有过一些失误，而较为严重的是，她被曝在担任国务卿时使用了私人电邮服务...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151015/c15greece/" target="nyt-mirror">希腊小村欢迎难民，半为慈悲半为商机</a>
 </h2>
