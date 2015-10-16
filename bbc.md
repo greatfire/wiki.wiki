@@ -63,7 +63,7 @@
 </h2>
 <p>中国驻英国大使透露，两个中国公司投资英国核电厂的协议谈判取得了实质性进展，可能成为习近平访问期间将签署的协议之一。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_london_taiwan_excellence" target="bbc-mirror">推科技、展创意、台湾制造精品伦敦亮相</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统奥巴马宣布放缓撤军计划，数以千计的美军2016年之后将继续留在阿富汗。他说，“阿富汗军队作战能力还不够强。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_hongkong_police_arrest" target="bbc-mirror">香港“占中”被殴者曾健超被控袭警罪名</a>
 </h2>
