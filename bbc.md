@@ -87,7 +87,7 @@
 </h2>
 <p>今年头九个月中国有二百多个基建项目获的批准。政府希望通过基建投资刺激经济。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_china_japan_meeting" target="bbc-mirror">习近平在北京会见山口并接受安倍亲笔信</a>
 </h2>
