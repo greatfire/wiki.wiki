@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_corruption_4_officials" target="bbc-mirror">中共纪委宣布“双开”四名省级干部</a>
+</h2>
+<p>中国中共中央纪委在周五（10月16日）同一时间宣布四名中央委员和候补委员因“严重违纪”被“双开”，并在关于四人陈述中均提到“政治规矩”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。除了英国官方密锣紧鼓筹备，中国驻英国大使馆亦不敢怠慢。据了解，中方已经通过在英国各地的中国留学生社团，组织学生前往伦敦支持习近平到访。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_indonesia_high_speed_rail" target="bbc-mirror">中国与印度尼西亚正式签署高铁合约</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_australia_darwin_port_chinese_deal" target="bbc-mirror">澳军方高层关注中企获达尔文港99年租赁权</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>英国工党的重量级人物曼德尔森被任命为促进英中关系的机构的新主席。他说，习近平的访问标志着英中关系达到了新高度。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_iran_plane_engine" target="bbc-mirror">伊朗客机引擎坠地 三百旅客高空惊魂</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_leung_uk_visit_media" target="bbc-mirror">中国媒体对梁振英访问英国消息保持沉默</a>
 </h2>
 <p>香港行政长官梁振英正在对英国进行为期两天的访问，但是中国媒体对他的这次访问只做了很有限的报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151015_china_myanmar_election" target="bbc-mirror">中国关注缅甸大选并支持少数族裔反对党</a>
-</h2>
-<p>若开邦民族党领导人艾芒在访问中国时曾得到中国官员的鼓励，中国官员对他说，如果你需要什么，尽管要。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
