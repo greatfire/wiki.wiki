@@ -27,7 +27,7 @@
 </h2>
 <p>中国中共中央纪委在周五（10月16日）同一时间宣布四名中央委员和候补委员因“严重违纪”被“双开”，并在关于四人陈述中均提到“政治规矩”。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
