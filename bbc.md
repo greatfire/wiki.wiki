@@ -117,7 +117,7 @@
 </h2>
 <p>尼泊尔表示，鉴于印度封锁边境的经验教训，计划未来开始从中国进口部分石油产品。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
