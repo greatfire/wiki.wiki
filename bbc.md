@@ -21,7 +21,7 @@
 </h2>
 <p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
