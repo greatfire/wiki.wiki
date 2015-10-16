@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_viewpoint_china_uk_relations_golden-year" target="bbc-mirror">观点：中英开创两国关系“黄金期”</a>
+</h2>
+<p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_australia_darwin_port_chinese_deal" target="bbc-mirror">澳军方高层关注中企获达尔文港99年租赁权</a>
 </h2>
 <p>澳大利亚媒体说，澳洲军方高层对中资企业岚桥集团获得北领地达尔文港口99年的租赁权表示关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151015_hunan_human_fossile" target="bbc-mirror">湖南出土化石挑战“人类源自非洲”学说</a>
 </h2>
 <p>中国学者在湖南道县发现的牙齿化石可能挑战公认的人类起源理论，将现代人最早出现的年代推前2万年，以及现代人类的共同祖先来自非洲的定论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151015_press_review" target="bbc-mirror">英媒：查尔斯不出席习近平国宴为哪般？</a>
-</h2>
-<p>英国《泰晤士报》星期四（15日）报道了英国查尔斯王储决定不出席下周将到访英国的中国国家主席习近平国宴的消息。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
