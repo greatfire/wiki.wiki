@@ -39,13 +39,13 @@
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展，与安倍会面才有意义</a>
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_uk_china_body_mandelson" target="bbc-mirror">工党元老曼德尔森接任英中协会主席职务</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_japan_china_un_nanjing" target="bbc-mirror">安倍指示对南京大屠杀档案入遗展开调查</a>
 </h2>
