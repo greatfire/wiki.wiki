@@ -27,7 +27,7 @@
 </h2>
 <p>国民党周六（17日）举行临时全国代表大会，其目的据称就是将先前选出的该党总统候选人洪秀柱换下。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>中国领导人习近平首次英国国事访问在即。有北京民众说想起了英国的炸鱼数条，也有人希望习主席反映签证难的问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_alibaba_yuku" target="bbc-mirror">阿里巴巴宣布全面收购优酷土豆集团</a>
 </h2>
 <p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_britain_focus_police_volunteers" target="bbc-mirror">漫话英伦：“开过警车吗？想不想开？”</a>
 </h2>
