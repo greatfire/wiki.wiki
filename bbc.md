@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家主席习近平即将对英国进行国事访问。除了英国官方密锣紧鼓筹备，中国驻英国大使馆亦不敢怠慢。据了解，中方已经通过在英国各地的中国留学生社团，组织学生前往伦敦支持习近平到访。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_indonesia_high_speed_rail" target="bbc-mirror">中国与印度尼西亚正式签署高铁合约</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_australia_darwin_port_chinese_deal" target="bbc-mirror">澳军方高层关注中企获达尔文港99年租赁权</a>
 </h2>
