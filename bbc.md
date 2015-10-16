@@ -45,7 +45,7 @@
 </h2>
 <p>旅法中国学者宋鲁郑日前跟随代表团到朝鲜进行了为期8天的访问，走访该国多处地方。他为BBC中文网撰写此文，讲述他的见闻和感受。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>从19日晚伦敦希思罗机场落地，到23日喝完下午茶从曼城机场返京，中国国家主席习近平访英细节公布。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
 </h2>
