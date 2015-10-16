@@ -33,7 +33,7 @@
 </h2>
 <p>美国海军作战部长理查森表示，美国海军在南海国际水域航行，包括中国宣称主权的水域，不能被视为“挑衅”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151015_japan_china_un_nanjing" target="bbc-mirror">安倍指示对南京大屠杀档案入遗展开调查</a>
 </h2>
