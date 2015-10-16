@@ -81,7 +81,7 @@
 </h2>
 <p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_xi_uk_state_visit" target="bbc-mirror">前瞻习近平大不列颠访问行程的每一步</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>从街头巡逻到DNA验证，从路边测速到监控室操作，大批志愿者正在做着职业警察的工作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
 </h2>
