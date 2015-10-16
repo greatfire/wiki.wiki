@@ -21,7 +21,7 @@
 </h2>
 <p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_us_skorea_china_nkorea_diplomacy" target="bbc-mirror">波拉克：中韩在很多方面比中朝走得更近</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国央视日前揭发韩国赌场以提供性招待的方式，非法招揽中国观光客赴济州岛旅游消费；济州赌场业者发表联合声明，称这项指责“不符事实”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_uk_xi_visit_students_view" target="bbc-mirror">中国驻英使馆组织留学生欢迎习近平到访</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展，与安倍会面才有意义</a>
 </h2>
 <p>正在美国访问的韩国总统朴槿惠周四（10月15日）在华盛顿表示，可以与日本首相安倍晋三举行双边会谈，但是双方要在慰安妇一事上取得进展，会面才有意义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151015_uk_china_body_mandelson" target="bbc-mirror">工党元老曼德尔森接任英中协会主席职务</a>
 </h2>
