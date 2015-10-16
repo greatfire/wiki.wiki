@@ -27,7 +27,7 @@
 </h2>
 <p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
 </h2>

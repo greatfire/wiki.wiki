@@ -70,7 +70,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpC2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国重申反对武力解决叙利亚危机</a>
 </h2>
@@ -90,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpB8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名难民被边警击毙 欧盟难民峰会蒙阴影</a>
 </h2>
