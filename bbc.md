@@ -21,7 +21,7 @@
 </h2>
 <p>曾经有人建议，韩国总统朴槿惠访问华盛顿、与美国总统奥巴马会面时，最好对她参加中国抗战胜利70周年大阅兵的事只字不提：别解释，也不需要道歉。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_jeju_chinese_gaming_sex" target="bbc-mirror">济州赌场业者声明否认赴中“性买卖揽客”</a>
 </h2>
