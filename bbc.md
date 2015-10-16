@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_why_nkorea_stand_firmly" target="bbc-mirror">观点：朝鲜何以屹立不倒？</a>
 </h2>
