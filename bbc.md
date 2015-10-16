@@ -21,7 +21,7 @@
 </h2>
 <p>几个月来，中英外交官们为如何表述不断升温的两国关系而绞尽脑汁。部分原因在于，现有的“全面战略伙伴关系”的表述难以体现中英关系的特色。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_australia_darwin_port_chinese_deal" target="bbc-mirror">澳军方高层关注中企获达尔文港99年租赁权</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>以美国辑毒局（DEA）为首的调查行动发现，超过400类新的“定制”毒品当中大部分来自中国的地下工场，所得利润则流往一些中东国家。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_skorea_president_park_geun-hye_us" target="bbc-mirror">朴槿惠：慰安妇问题有进展　会晤安倍才有意义</a>
 </h2>
