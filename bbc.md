@@ -27,7 +27,7 @@
 </h2>
 <p>“泰坦尼克号”沉没第二天拍摄到这幅照片的“阿达尔伯特王子号”船员当时并不知道“泰坦尼克号”遭遇的灾难，但是看到了冰山侧面的红色油漆划痕。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
 </h2>
