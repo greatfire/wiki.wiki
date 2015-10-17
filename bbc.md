@@ -33,7 +33,7 @@
 </h2>
 <p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统参选人并准备访美</a>
 </h2>
