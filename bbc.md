@@ -33,7 +33,7 @@
 </h2>
 <p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
 </h2>
