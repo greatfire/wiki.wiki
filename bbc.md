@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论是否废止洪秀柱参选资格</a>
+</h2>
+<p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
 <p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_xi_uk_state_visit" target="bbc-mirror">前瞻习近平大不列颠访问行程的每一步</a>
 </h2>
 <p>从19日晚伦敦希思罗机场落地，到23日喝完下午茶从曼城机场返京，中国国家主席习近平访英细节公布。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
-</h2>
-<p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
