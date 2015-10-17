@@ -21,7 +21,7 @@
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
