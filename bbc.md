@@ -33,7 +33,7 @@
 </h2>
 <p>台湾执政的国民党周六举行的临时全代会，传出絶大多数党代表已签署癈除洪秀柱总统提名改征召朱立伦参选。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
