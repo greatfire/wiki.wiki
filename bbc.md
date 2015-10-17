@@ -69,7 +69,7 @@
 </h2>
 <p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
 </h2>
