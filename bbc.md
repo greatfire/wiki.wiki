@@ -21,7 +21,7 @@
 </h2>
 <p>中国维族学者伊力哈木·土赫提周四与家人见面要求申诉他的案件，不过他的家人还未决定以伊力哈木自己还是家属的名义进行申诉。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_xiangshan_forum_south-china-sea" target="bbc-mirror">范长龙：主权问题上不轻言诉诸武力</a>
 </h2>
