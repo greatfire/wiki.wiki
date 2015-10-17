@@ -21,7 +21,7 @@
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
 </h2>
