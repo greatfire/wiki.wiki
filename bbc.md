@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
+</h2>
+<p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_thailand_norwegian_rescued" target="bbc-mirror">泰国男子救援挪威游客成为网上热门视频</a>
 </h2>
 <p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>匈牙利关闭与克罗地亚边界，迫使移民改道，斯洛文尼亚政府被迫出动军队协助维持治安。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
 </h2>
 <p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
-</h2>
-<p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
