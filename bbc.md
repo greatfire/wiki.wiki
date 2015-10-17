@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
+</h2>
+<p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
 </h2>
 <p>中国维族学者伊力哈木·土赫提周四与家人见面要求申诉他的案件，不过他的家人还未决定以伊力哈木自己还是家属的名义进行申诉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
 </h2>
 <p>越南领导人年轻化进程继续，多名太子党人物纷纷出任要职。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：李克强 -- 中国历任总理中最弱的一位</a>
-</h2>
-<p>《经济学人》一篇题为“非常中式的棒击”的文章，称李克强是中国近几十年历任总理中最弱的一位；他的问题并非无能（incompetence），更主要在于无奈（impotence）。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
