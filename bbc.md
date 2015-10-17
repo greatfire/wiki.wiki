@@ -75,7 +75,7 @@
 </h2>
 <p>越南领导人年轻化进程继续，多名太子党人物纷纷出任要职。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：李克强 -- 中国历任总理中最弱的一位</a>
 </h2>
