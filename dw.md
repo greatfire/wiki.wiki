@@ -59,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首批难民告别克罗地亚、抵达斯诺文尼亚</a>
 </h2>
@@ -172,6 +172,51 @@ rechts
 </p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇刺 出于仇外的行凶？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这名男子手持一把长刀，朝着科隆市市长选举候选人何珂（Henriette Reker）和其他四人走去。事件发生在周六（10月17日）上午科隆西部城区Braunsfeld的一个集市上。</p>
+<p>
+据警方介绍，何珂和另一个人严重受伤，其余三人受轻伤。科隆警方表示，颈部受刺的何珂周六下午“情况稳定，但还没有度过危险”。</p>
+<p>
+<strong>仇外是作案动机？</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18788434" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18788434_404,00.jpg" alt="Köln Messerattacke auf OB-Spitzenkandidatin Henriette Reker" title="案发现场"></a>
+<p>案发现场</p>
+</div> <p>
+警方称，持刀伤人的男子今年44岁，行凶后立即被捕。据《莱茵河邮报》报道，凶手在袭击后站在现场不动，并喊道："我必须这么做，我要保护你们所有人。"</p>
+<p>
+《科隆日报》（Kölner Stadt-Anzeiger）报道称，被警方带走的路上，凶手间接地表示因为何珂的难民政策而行凶。德国《图片报》称，警方消息人士向该报证实了这种说法。</p>
+<p>
+据报道，这名行凶的男子是德国人，其行凶原因可能是德国的难民政策。依据警方的消息，此名男子没有案底，此次应该是单人作案。他承认是“出于仇外的动机”对何珂进行攻击。</p>
+<p>
+<strong>“对我们所有人的袭击”</strong></p>
+<p>
+德国总理默克尔对于这次袭击事件感到震惊。据一名政府发言人称，默克尔已向北威州基社盟主席表达了自己希望何珂早日康复的祝福。司法部长马斯（Heiko Maas）谴责袭击是“令人无法理解、丑恶的行径”。北威州州长克拉夫特（Hannelore Kraft）也在推特上写道：“这是对我们所有人的袭击。”</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18694494" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18694494_404,00.jpg" alt="Deutschland Oberbürgermeister-Wahl in Köln"></a>
+
+</div> <p>
+何珂最新就难民政策发表的声明表示："科隆有责任保证因为内战或受到迫害而失去所有一切的人获得有尊严的支持和融合机会。我们将目前的难民危机视作科隆的机会。只有在城镇受到国家资助的情况下，我们才能接受面临的挑战。"</p>
+<p>
+何珂是周日举行的科隆市长选举中的热门人选。这名无党派人士受到绿党、基民盟（CDU）和自民党（FDP）的支持。此次共有7名候选人参与市长角逐。原计划于9月13日举行的选举因为选票有错而被推后了五周。</p>
+<p>
+尽管出现此意外事件，周日的投票仍将照常举行。如果何珂当选，则将创下两项先例：她将是科隆的首位女市长，同时也是首位无党派的市长。</p>
+</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市市长独立候选人遇刺</a>
 </h2>
@@ -933,34 +978,6 @@ $('.share_whatsapp').show();
 使用
 <a href="http://dw.com/zh/%E6%9C%89%E4%BA%86%E6%89%8B%E6%9C%BA%E8%BF%98%E8%A6%81%E9%92%B1%E5%8C%85%E5%81%9A%E4%BB%80%E4%B9%88/a-16072336">支付宝付款操作简便</a>
 ，只需在智能手机的屏幕上扫描一下条形码。支付宝的一位负责人说，虽然店家也在考虑是否也采用支付宝竞争对手如苹果，三星和谷歌安卓的移动支付服务，但是这些支付系统在中国不是很普及。在可预见的未来时间内，支付宝移动支付服务不会提供给欧洲客户使用。因为这是中国网上交易平台阿里巴巴旗下的一个手机支付服务。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpJz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国在印尼高铁项目中胜出</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在上月末日本竞标出局后，周五来自中国的官员和财团在雅加达签署了在印尼建造高铁的协议。</p>
-<p>
-中国中铁国际有限公司董事长杨忠民和印尼国企联合体主席迪威·温达尔( Dwi Windarto)托正式签署了价值55亿美元的高铁建设协议。上月末印尼政府拒绝日本提出的政府担保要求之后，中国就预期会得到这一东南亚经济体的最大建设项目。</p>
-<p>
-印尼计划建造一条全长750公里的新铁路，长150公里的雅加达至万隆高铁是其中的一部分，中国和日本都参与了该项目的竞争。</p>
-<p>
-新的合资公司由印尼国有公司与多家道路建设公司、铁路运营公司以及种植园企业组成。合资公司董事长卢姆班·高尔（Sahala Lumban Gaol）在签字仪式上表示："我们希望这家新公司能够在印尼以外竞争高铁项目"。他说明年早些时候将会开工建设，2018年完工，2019年初 投入运营。全程设有八个站点，速度为250公里每小时，票价16美元左右。而目前开往西爪哇省首府万隆的普通列车需要运行三个小时，票价约8美元。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18786867/16479744" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16479744_404,00.jpg" alt="Bildergalerie Hochgeschwindigkeitszüge China CRH3" title="中国生产的高速列车"></a>
-<p>中国生产的高速列车</p>
-</div> 
-<p>
-印尼总统佐科·维多多（Joko Widodo）有着雄心勃勃的基础设施建设计划，以此来带动印尼的制造业，并创造成千上万个新工作岗位。</p>
-<p>
-该高铁项目可谓一波三折，印尼一直徘徊在建与不建之间，其间中国和日本展开了激烈竞争。为取得建设权，中国方面将不会要求印尼政府出资或者是政府担保贷款。中国希望持有合资公司40%的股份，项目费用的75%由国有的中国国家开发银行融资。中国中铁国际有限公司董事长杨忠民对记者表示："我们愿意与印尼方一道来确保项目的质量和安全，我们会始终信守自己的承诺。"</p>
 
 </p>
 <p>
