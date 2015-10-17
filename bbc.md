@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
 </h2>
