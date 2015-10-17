@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
+</h2>
+<p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
+</h2>
+<p>匈牙利关闭与克罗地亚边界，迫使移民改道，斯洛文尼亚政府被迫出动军队协助维持治安。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
 </h2>
 <p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
@@ -75,19 +87,19 @@
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时全国代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的国民党重量级人物均有出席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论是否废止洪秀柱参选资格</a>
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党临全会投票表决废止洪秀柱参选资格</a>
 </h2>
 <p>国民党周六（10月17日）下午举手表决赞成废除洪秀柱的总统参选人资格，党主席朱立伦将成为参加选人，国民党希望借此挽救低迷的选情。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
 <p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_kmt_saga" target="bbc-mirror">台湾大选：国民党山雨欲来风满楼</a>
-</h2>
-<p>台湾执政的国民党周六举行的临时全代会，传出絶大多数党代表已签署癈除洪秀柱总统提名改征召朱立伦参选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
-</h2>
-<p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
