@@ -75,7 +75,7 @@
 </h2>
 <p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_kmt_saga" target="bbc-mirror">台湾大选：国民党山雨欲来风满楼</a>
 </h2>
