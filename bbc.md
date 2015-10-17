@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
+</h2>
+<p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_india_beef" target="bbc-mirror">印度执政党高层呼吁穆斯林不要吃黄牛肉</a>
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_britain_focus_police_volunteers" target="bbc-mirror">漫话英伦：“开过警车吗？想不想开？”</a>
 </h2>
 <p>从街头巡逻到DNA验证，从路边测速到监控室操作，大批志愿者正在做着职业警察的工作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151016_fooc_portland_sex_toys" target="bbc-mirror">记者来鸿：一意孤行坚守怪异的美国城市</a>
-</h2>
-<p>潮人的乐园，嬉皮的天堂，奇才的练兵场。波特兰以怪为荣，吸引大批不墨守陈规的人。真是波特兰怪？还是美国其他城市更怪？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
