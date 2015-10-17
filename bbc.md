@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论废止洪秀柱参选资格</a>
+</h2>
+<p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时全国代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的国民党重量级人物均有出席。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论是否废止洪秀柱参选资格</a>
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_india_beef" target="bbc-mirror">印度执政党高层呼吁穆斯林不要吃黄牛肉</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>台湾执政的国民党周六举行的临时全代会，传出絶大多数党代表已签署癈除洪秀柱总统提名改征召朱立伦参选。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
 </h2>
 <p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_xi_uk_state_visit" target="bbc-mirror">前瞻习近平大不列颠访问行程的每一步</a>
-</h2>
-<p>从19日晚伦敦希思罗机场落地，到23日喝完下午茶从曼城机场返京，中国国家主席习近平访英细节公布。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
