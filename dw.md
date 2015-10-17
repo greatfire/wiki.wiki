@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被指行贿足联 德足协矢口否认</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《明镜周刊》的报道并没有给出消息来源。报道指出，申办2006年世界杯时，德国足协通过一个灰色账户向国际足联执委会相关官员行贿，德国也因此获得了关键的4票。</p>
+<p>
+德国足球协会称，《明镜周刊》的指责“毫无根据”，“文章作者得出的结论：世界杯的举办权是买来的，也是没有任何事实可以证明的。”</p>
+<p>
+德国足协主席尼尔斯巴赫(Wolfgang Niersbach)虽然没有像一些人希望的那样召开新闻发布会，但是该协会周五当天就此发表了两份声明。最新的声明写道，德国足协愿意在承担一切后果的情况下再次明确重申，足协主席其他委员会的成员都未参与或获悉此类事件。足协将保留对《明镜周刊》采取法律手段的权利。</p>
+<p>
+德国足协在第一份声明中承认，当初确实有过一笔670万欧元的不正常资金流向国际足联。但是声明同时也指出，"没有证据显示德国在申办世界杯过程中向国际足联执委行贿拉票。"</p>
+<p>
+值得注意的是，主席尼尔斯巴赫当时是2006年世界杯组委会副主席，主席则是"足球皇帝"德国人贝肯鲍尔(Franz Beckenbauer)。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787522" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787522_404,00.jpg" alt="Symbolbild Sommermärchen " title="2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后可能也有黑暗的一面"></a>
+<p>2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后可能也有黑暗的一面</p>
+</div> <p>
+<b>"不正常资金流动"</b></p>
+<p>
+《明镜周刊》报道中披露，申办过程中，当时阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)向申办委员会提供了1300万马克的私人借款，而这笔钱就用来贿赂国际足联的四名亚洲籍执委。在最终的决定性投票轮次中，依靠这四票以及欧洲籍执委的支持，德国总共获得了12票，险胜获得11票的南非。</p>
+<p>
+《明镜周刊》指出，在2006年世界杯前大约1年半，路易-德莱福斯向德国足协讨要这笔借款。2005年4月，德国世界杯组委会以资助文化项目为名，向国际足联汇去一笔670万欧元的款项--合1300万马克；而这笔款项又通过国际足联，辗转到了路易-德莱福斯手中。</p>
+<p>
+这笔670万欧元的汇款，就是德国足协现在承认的"不正常资金流动"，新闻公报中称，这笔资金"可能没有被用于当时所正式公布的目的"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787079" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787079_404,00.jpg" alt="Josef Blatter, Wolfgang Niersbach und Michel Platini" title="尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。"></a>
+<p>尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。</p>
+</div> <p>
+阿迪达斯总裁路易-德莱福斯已经在2009年去世，阿迪达斯公司方面目前尚未对《明镜周刊》的这篇报道作出任何回应。贝肯鲍尔的经纪人团队也暂时不愿对此事置评。《明镜周刊》报道中提到的四名亚洲执委，目前尚有3人在世，但也都拒绝对此作出表态。</p>
+<p>
+韩国籍执委郑梦准说，《明镜周刊》提出的问题不值得去回答。就在不久前，郑梦准被国际足联纪律委员会判定今后6年不得从事足球相关工作。他被指控在韩国申办2022年世界杯过程中违规。2022年世界杯主办权最终归属卡塔尔。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E8%B6%B3%E8%81%94%E6%8C%BA%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%8D%B4%E4%B9%9F%E4%B8%A4%E6%89%8B%E5%87%86%E5%A4%87/a-18785980" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧足联挺普拉蒂尼，却也两手准备</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧足联周四表态，继续支持目前被停职的主席普拉蒂尼。不过，他们同时也开始讨论第二手准备，一个最终决定可能在不久后出炉。 (15.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
+(08.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>尼尔斯巴赫曾自称"手脚干净"</b></p>
+<p>
+目前，国际足联计划将调查此案。该组织宣布，审计与合规委员会已经接手调查。德国司法部长马斯(Heiko Mass)也通过推特表示，此事"必须予以彻查，球迷们拥有知情权。"</p>
+<p>
+早在2012年，国际足联主席布拉特就曾经暗示德国世界杯申办过程中存在不正常现象。尼尔斯巴赫当时则回应说："我们可是手脚干净的。"</p>
+<p>
+近日来，国际足联深受腐败丑闻困扰，主席布拉特以及欧足联主席普拉蒂尼都已经被停职。尼尔斯巴赫在遭到《明镜周刊》指控前，一度还被认为有望接任欧足联主席职位，甚至出任国际足联主席。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gpgx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍不拜靖国神社但献供品   中日韩峰会举行在即</a>
 </h2>
 <p>
@@ -885,46 +970,6 @@ $('.share_whatsapp').show();
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gp5g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧足联挺普拉蒂尼，却也两手准备</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在对目前被停职的欧足联主席普拉蒂尼的未来进行了激烈争论后，德国足联主席尼尔斯巴赫（Wolfgang Niersbach）一言不发地离开了瑞士尼永的欧足联总部。</p>
-<p>
-从官方表态来看，欧足联没有放弃目前受冲击的普拉蒂尼，即便在大危机中也愿意继续支持他竞选国际足联主席一职。然而在幕后，早就有了关于B计划的讨论。 </p>
-<p>
-国际足联道德委员会上周四决定，
-<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183">对国际足联主席布拉特、欧足联主席普拉蒂尼等人做出暂时停职90天、进行调查的处理</a>
-。其中布拉特涉嫌腐败，普拉蒂尼则因2011年接受国际足联的一笔200万瑞郎的款项而被卷入布拉特涉腐案。</p>
-<p>
-<b>表面的支持与背后的讨论</b></p>
-<p>
-在经过颇具争议的讨论后，欧足联54个成员协会和执委会虽然在立场上达成了统一，然而他们还将"力挺"普拉蒂尼多久，现在很难说。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18785980/18785969" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18785969_404,00.jpg" alt="UEFA-Generalsekretär Gianni Infantino" title="欧足联秘书长因凡蒂诺"></a>
-<p>欧足联秘书长因凡蒂诺</p>
-</div> <p>
-"我们支持普拉蒂尼享有公正流程的权利和昭雪其名的权利"，欧足联秘书长因凡蒂诺（Gianni Infantino）周四（10月15日）在他近一小时长的新闻发布会开头宣读了这个简短的声明。</p>
-<p>
-对此，德国足联主席尼尔斯巴赫不愿意自己作出表态，而是让其发言人代其发声。欧洲俱乐部协会主席鲁梅尼格（Karl-Heinz Rummenigge）也没有立刻作评。在表象外，欧足联是否继续支持普拉蒂尼存在争议。</p>
-<p>
-尽管欧足联秘书长因凡蒂诺声称，继续支持普拉蒂尼竞选国际足联主席一职。在上周四被停职前，普拉蒂尼已经按时提交了所需的支持票，不过他仍然需要通过一次道德审核。在目前批评声四起的情况下，很难想象他能通过该审核。</p>
-<p>
-因此欧足联有可能在下周二的国际足联执委会议上，就取代普拉蒂尼的人选达成共识。因凡蒂诺也在新闻发布会上表示，将继续对未来几天的走向进行讨论，表示现在作评为时过早。</p>
-<p>
-本周四，约旦王子侯赛因（Ali bin al-Hussein）提交了他参加角逐国际足联主席一职的申请。这位约旦王子在5月也曾参加该职位的竞选。在布拉特票数大幅领先的情况下，侯赛因退出了后一轮的竞选，他当时获得了欧洲方面的支持。</p>
-<p>
-此外，如果普拉蒂尼退出角逐，荷兰人范·普拉赫（Michael van Praag）和德国足联主席尼尔斯巴赫都是可能的替补人选。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

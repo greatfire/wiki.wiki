@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
-    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
-    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
     <li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
+    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
+    <li><a href="https://www.guge119.com/imghp">https://www.guge119.com/imghp</a></li>
     </ul>
