@@ -21,13 +21,13 @@
 </h2>
 <p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
 <p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
 </h2>
