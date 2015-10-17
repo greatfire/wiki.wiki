@@ -69,7 +69,7 @@
 </h2>
 <p>旅法中国学者宋鲁郑日前跟随代表团到朝鲜进行了为期8天的访问，走访该国多处地方。他为BBC中文网撰写此文，讲述他的见闻和感受。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>《经济学人》一篇题为“非常中式的棒击”的文章，称李克强是中国近几十年历任总理中最弱的一位；他的问题并非无能（incompetence），更主要在于无奈（impotence）。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：中国第三季度GDP数据五大看点</a>
 </h2>
 <p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_poverty_promise" target="bbc-mirror">习近平承诺5年内让七千万人口脱贫</a>
 </h2>
