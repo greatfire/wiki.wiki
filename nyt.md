@@ -140,7 +140,7 @@
 </h2>
 <p>创业公司Leap Transit曾立志掀起城市公交革命。他们的豪华巴士配备真皮座椅，甚至还有时髦的零食餐吧。这种奢华产品是那些硅谷精英想出来的，也只是服务于他们。                Jason Henry for The New York Times                提供豪华大巴交通服务的旧金山初创企业Leap Transit一败涂地。                光顾科技创业公司时，你注意到的第一件事就是硅谷赋予零食的文化重要性。一家公司的小吃吧通常可以粗略地体现出它的雄心壮志。杰克·多尔西(Jack Dorsey)创办的支付业务公司Square拥有一间闪亮的咖啡...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151015/c15magnacarta/" target="nyt-mirror">英国《大宪章》未能走进中国大学</a>
 </h2>
