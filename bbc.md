@@ -21,7 +21,7 @@
 </h2>
 <p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
 </h2>
