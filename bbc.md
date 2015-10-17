@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia" target="bbc-mirror">匈克边界封锁 移民涌向斯洛文尼亚</a>
+</h2>
+<p>匈牙利决定关闭与克罗地亚边界后，希望假道前往西欧的移民潮涌向斯洛文尼亚。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
 <p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_myanmar_signs_peace_deal" target="bbc-mirror">国际纵横：缅甸各方签停火协议意义</a>
 </h2>
 <p>缅甸的停火协议应是具历史意义的事件。政府希望由此结束困扰国家多年的流血冲突。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
-</h2>
-<p>中国国家主席习近平展开对英国的国事访问之际，正值人民币国际化加大步伐之时，伦敦金融城也在期待在人民币国际化上发挥更大作用。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
