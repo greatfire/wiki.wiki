@@ -27,7 +27,7 @@
 </h2>
 <p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在习近平访问英国前夕，英国两大气候变化非营利机构联合发布报告称，中国正在走向低碳经济，为英国公司提供了商机。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
 </h2>
