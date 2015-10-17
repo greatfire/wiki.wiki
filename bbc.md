@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_thailand_norwegian_rescued" target="bbc-mirror">泰国男子救援挪威游客成为网上热门视频</a>
+</h2>
+<p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
 </h2>
 <p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
 <p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_india_beef" target="bbc-mirror">印度执政党高层呼吁穆斯林不要吃黄牛肉</a>
-</h2>
-<p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
