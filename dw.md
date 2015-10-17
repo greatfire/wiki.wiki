@@ -100,7 +100,7 @@ rechts
 近日来，国际足联深受腐败丑闻困扰，主席布拉特以及欧足联主席普拉蒂尼都已经被停职。尼尔斯巴赫在遭到《明镜周刊》指控前，一度还被认为有望接任欧足联主席职位，甚至出任国际足联主席。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpgx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍不拜靖国神社但献供品   中日韩峰会举行在即</a>
 </h2>
