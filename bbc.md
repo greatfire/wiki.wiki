@@ -27,7 +27,7 @@
 </h2>
 <p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
