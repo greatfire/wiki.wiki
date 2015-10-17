@@ -27,7 +27,7 @@
 </h2>
 <p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_thailand_norwegian_rescued" target="bbc-mirror">泰国男子救援挪威游客成为网上热门视频</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_israel_more_stabbing" target="bbc-mirror">中东：三名持刀巴勒斯坦人被击毙</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>匈牙利决定关闭与克罗地亚边界后，希望假道前往西欧的移民潮涌向斯洛文尼亚。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
