@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
+</h2>
+<p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
 </h2>
 <p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
 <p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
-</h2>
-<p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
