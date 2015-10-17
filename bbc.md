@@ -51,7 +51,7 @@
 </h2>
 <p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中共中央军委副主席范长龙周六（10月17日）在香山论坛发表主旨演讲时表示，即使在涉及领土主权的问题上，中方亦决不轻言诉诸武力。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论废止洪秀柱参选资格</a>
 </h2>
