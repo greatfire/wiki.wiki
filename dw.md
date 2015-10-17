@@ -17,6 +17,94 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GnNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济陷困境 产业劳工度日难</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）进出口疲软、经济增速放缓，最近一段时间以来，要找一条有关中国经济的令人振奋的消息并不容易。尤其是长期支撑中国出口的制造业面临严峻局面。</p>
+<p>
+一份最新公布的报告似乎从另一个角度进一步确认了这一趋势。位于香港的劳工权益组织"中国劳工通讯"近日发表报告称，中国第三季度制造工人抗争事件数量创下年内新高。从7月到9月，共发生593起罢工或抗议活动，其中制造业219起，超过第一季度（164起）和第二季度（198起）。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%96%B0%E5%B7%A5%E4%BA%BA%E8%BF%90%E5%8A%A8%E5%90%91%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%87%BA%E6%8C%91%E6%88%98/a-18478690" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新工人运动向中国社会发出挑战</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%A2%E5%B7%A5%E4%B8%8D%E6%96%AD-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E4%BA%BA%E9%80%90%E6%B8%90%E8%A7%89%E9%86%92/a-18363240" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">罢工不断 中国工人逐渐觉醒</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据劳工组织统计，去年中国有1300余起罢工抗议事件。春节以来，珠江三角洲就已发生30余起罢工。中国的工人阶层占据总人口的半壁江山。 (06.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8A%B3%E8%B5%84%E7%9F%9B%E7%9B%BE%E5%A2%9E%E5%8A%A0-%E5%85%A8%E6%80%BB%E7%BB%88%E6%9C%89%E4%BD%9C%E4%B8%BA/a-18232365" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">劳资矛盾增加 全总终有作为？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国全国总工会周二宣布将推行重大典型劳动违法案件曝光和公开谴责制度，并点名指出富士康等企业长期违法加班致人过劳死或自杀。中国官办、也是唯一合法的工会终于要开始发挥应有的作用了？
+(03.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8A%B3%E5%B7%A5%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E5%A4%84%E5%A2%83%E6%80%8E%E4%B8%80%E4%B8%AA%E7%B3%9F%E5%AD%97%E4%BA%86%E5%BE%97/a-18208470" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国劳工维权人士处境：怎一个“糟”字了得？ </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着中国经济放缓，工潮不断出现。与此同时，中国独立劳工维权人士表示他们受到的打压程度前所未有，而且据其预计今年这种情况将会更加糟糕。 (25.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AF%E4%BB%A5%E7%BD%A2%E5%B7%A5/a-18197407" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：出租车司机为什么可以罢工?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国宪法不承认公民的罢工权利，但是出租车行业是一个例外。时评人长平认为，这与政府在出租车司机罢工中扮演的可疑角色有关。 (17.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> "中国劳工通讯"传媒总监克罗塞尔（Geoffrey Crothall）对德国之声表示，所有数据都来自于中国内部的社交媒体报道，包括工人、公民记者以及观察人士发布的信息："我们无法精确核实每一个细节，但是我们很有信心认为，这些事件的基本情况，比如工人的诉求、参与的工人数量、地点等等的真实性。"</p>
+<p>
+<b>制造业不景气增加劳资纠纷</b></p>
+<p>
+"近阶段制造业工人抗争频发"的说法得到了民间组织深圳市春风劳动争议服务部的负责人张治儒的确认。他认为，除了工人维权意识提高的因素之外，经济萧条引发工厂搬迁和倒闭浪潮，导致劳动争议增加。</p>
+<p>
+以珠三角地区为代表的广东省制造业原本在中国处于龙头地位，但由于劳动力成本的增加，不少企业或者关门大吉，或者是向中国内地或东南亚地区国家转移。而这也使得广东地区的工人不满尤为严重。根据"中国劳工通讯"的统计，今年第三季度，广东地区的产业工人抗争事件高达59起，远远超过其他省份。</p>
+<p>
+"很显然，中国制造业下滑是罢工增加的一个重要因素。许多走上街头举行抗议的劳工，是因为没有拿到工资，或者他们的工厂关闭、搬迁，他们却没有得到足够的补偿"，克罗塞尔解释道。</p>
+<p>
+根据"中国劳工通讯"的数据，第三季度的罢工事件中，超过三分之一都发生在制造业企业。而中国制造业劳工恰恰是所谓"农民工"群体的主要组成部分。中国国家统计局的数据显示，2014年制造业农民工比例占到总数的31.3%，为各行业之首。</p>
+<p>
+<b>劳资双方的力量平衡</b></p>
+<p>
+为了提高工人待遇，减少劳资纠纷，中国政府也制定了一些相应措施。10月初，24个城市上调最低工资标准，其中制造业集中的深圳及广东分别以每月2030元和1895年排在第一和第三位。"中国劳工通讯"的克罗塞尔认为，上调后的最低工资标准仍然称不上令人满意，"而且问题的关键还不仅是工资水平，而是总体工作条件以及中国工厂里劳资双方之间的力量平衡。"</p>
+<p>
+克罗塞尔认为，尽管中国官方的中华全国总工会并不真正代表工人利益，但一些工人和维权人士正在尝试由下而上的改变工会："他们尝试在工厂一级的工会组织中更为积极活跃。向地方工会组织施加压力，要求他们真正代表和捍卫工人的利益。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18779404/17572992" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17572992_404,00.jpg" alt="Streik in einer Schuhfabrik in Dongguan" title="去年4月东莞某鞋厂工人罢工（资料图片）"></a>
+<p>去年4月东莞某鞋厂工人罢工（资料图片）</p>
+</div>
+<p>但是，劳工维权人士指出，在经济环境恶劣的情况下，草根组织的活动也受到了更大的限制和影响。深圳市春风劳动争议服务部的负责人张治儒表示，经济形势较好时，地方政府对工人维权还是有一定的宽容，如果经济条件不好，政府便会压制工人维权行动和诉求："有关部门会给我们警告，或者给房东打招呼，不让我们租房办公。有一些活动会受到干预，给工人提供一些维权服务的时候， 一方面干预我们，一方面干预工人，他们找到工人，让工人解除对我们的委托，不让工人与我们接触。"</p>
+<p>
+官方压制民间工人维权运动，但中国制造业的颓势却不会因此而得到扼制。最新数据显示，中国采购经理指数（PMI）连续7个月处于50以下的收缩水平。今年9月PMI终值更是降到47.2。而这一趋势的具体表现为"订单减少，企业降低产量和价格以及削减工作岗位的速度加快。"</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2006年德国世界杯惊爆黑幕</a>
 </h2>
 <p>
@@ -858,39 +946,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gp4p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：危险的演习</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国海军舰队似乎已经准备，驶入南沙群岛（国际称斯普拉特利群岛）12英里海域--起码一位美国高官是这样宣布的。虽然这位高官更愿意匿名表态，但他却没少透露细节：在未来两周美国的一次军事演习中就将这样做。中国声称，对这些北京在过去数月建立起来的人工岛屿周边12英里的海域拥有主权。</p>
-<p>
-如果之前有人认为，中美之间的大国冲突已经缓和，至少现在应该警醒了。最迟自今夏美国国防部长卡特（Ashton Carte）在涉及中国主权要求时强调美国将继续在国际水域、空域活动的那一刻起，这一点已然明显：这种冲突可能发生。不过在上月中国国家主席习近平访问华盛顿前，一切似乎都风平浪静。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-18785927/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作者泽林"></a>
-<p>德国之声专栏作者泽林</p>
-</div> <p>
-<b>可能紧张升级？</b></p>
-<p>
-然而华盛顿只是短暂地没有作声：数月以来，五角大楼一直试图说服白宫，针对中国在南中国海填海造岛、军事扩张采取更鲜明的立场。美国目前正处于选战中，而其中痛斥中国几乎已经成为了传统。但是南沙群岛如今真的会成为让两国紧张升级的导火索吗？</p>
-<p>
-中国外交部发言人华春莹在北京友好但果断地回应："我们希望，美国能从客观公正的角度看待当前南海局势，与中国一道在维护南海和平稳定中扮演建设性角色。"事实上，在这方面存在很多分歧很大的看法。中国人称，这些岛屿历史上一直是中国领土。美国和中国的那些邻国则表示，中国对岛屿强取豪夺。</p>
-<p>
-<b>最危险的冲突</b></p>
-<p>
-目前看不到妥协，甚至也看不到争端的冷却，即便中国如今是美国的第三大出口市场、两国去年双边贸易额超过6000亿美元。除了在领土主权方面争吵不休外，中美过去一段时间里也在网络间谍、操纵汇率、人权等问题上，不断发生口角、关系紧张。人们现在只能希望，双方保持冷静，不要开始军事对立。在中美之间的各种冲突中，岛屿之争是最为危险的。</p>
-<p>
-<i>德国之声专栏作者泽林已经在北京生活了20年。</i></p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
