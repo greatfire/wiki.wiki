@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
+</h2>
+<p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
 </h2>
 <p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_city_xi" target="bbc-mirror">习近平访英和金融城助力人民币国际化</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_china_asean_joint" target="bbc-mirror">中国提议与东盟国家在南海联合军演</a>
 </h2>
 <p>中国国防部长常万全提议与东盟国家2016年在南海争议地区举行联合军演。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
-</h2>
-<p>中国领导人习近平首次英国国事访问在即。有北京民众说想起了英国的炸鱼数条，也有人希望习主席反映签证难的问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

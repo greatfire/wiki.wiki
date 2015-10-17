@@ -42,7 +42,7 @@
 </h2>
 <p>楼主显然不符合腊包的猪蹄思想</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3898857773931655" target="freeweibo-mirror">SPAM 王大姨雄文：没文化真可怕，假装有更可怕</a>
 </h2>
