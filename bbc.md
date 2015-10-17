@@ -21,7 +21,7 @@
 </h2>
 <p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
