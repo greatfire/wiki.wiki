@@ -51,7 +51,7 @@
 </h2>
 <p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
