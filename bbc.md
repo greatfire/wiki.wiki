@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
+</h2>
+<p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
 <p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151016_vid_xi_visit_beijing_voxpops" target="bbc-mirror">视频：北京民众对习近平访英期望</a>
 </h2>
 <p>中国领导人习近平首次英国国事访问在即。有北京民众说想起了英国的炸鱼数条，也有人希望习主席反映签证难的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_alibaba_yuku" target="bbc-mirror">阿里巴巴宣布全面收购优酷土豆集团</a>
-</h2>
-<p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
