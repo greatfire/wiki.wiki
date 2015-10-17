@@ -21,7 +21,7 @@
 </h2>
 <p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
