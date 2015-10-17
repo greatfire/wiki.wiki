@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
+</h2>
+<p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_us_curbs_arctic_offshore_drilling" target="bbc-mirror">美国限制北极海域石油天然气开发</a>
 </h2>
 <p>美国政府宣布对阿拉斯加外海的北极圈原油和天然气开发计划实施新的限制。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_alibaba_yuku" target="bbc-mirror">阿里巴巴宣布全面收购优酷土豆集团</a>
 </h2>
 <p>由马云控制的阿里巴巴集团周五（16日）宣布，已经向中国视频内容门户优酷土豆董事会提出全面收购的计划，预计有关交易涉及总金额将超过45亿美元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151016_britain_focus_police_volunteers" target="bbc-mirror">漫话英伦：“开过警车吗？想不想开？”</a>
-</h2>
-<p>从街头巡逻到DNA验证，从路边测速到监控室操作，大批志愿者正在做着职业警察的工作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
