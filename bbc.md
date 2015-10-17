@@ -21,7 +21,7 @@
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
