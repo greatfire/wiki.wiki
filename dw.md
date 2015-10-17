@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GpmQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"，2016大选再出发</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本次国民党临时全会唯一讨论议案就是废止洪秀柱的提名，定调为"凝聚共识，团结胜选"。会中决定采取举手表决，在891名出席的党代表中，有812人举手赞成，超过9成，表决通过，确定换柱。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9C%80%E5%90%8E%E5%85%B3%E5%A4%B4%E6%8D%A2%E6%9F%B1%E6%9C%B1%E7%AB%8B%E4%BC%A6%E8%BF%8E%E6%88%98%E8%94%A1%E8%8B%B1%E6%96%87/a-18788531" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党最后关头"换柱"，朱立伦迎战蔡英文</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾执政的国民党周六做出决定，废止提名洪秀柱参选台湾总统，同时征召党主席朱立伦迎战目前气势高昂的民进党总统侯选人蔡英文。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%BA%9F%E6%B4%AA%E6%A1%88-%E6%B0%91%E8%BF%9B%E5%85%9A%E7%AB%8B%E5%A7%94%E6%8E%A7%E5%91%8A%E8%BF%9D%E6%B3%95/a-18781071" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过“废洪案” 民进党立委控告违法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离台湾总统大选不到一百天，国民党中常会通过“废除洪秀柱总统候选人提名”的提案。而检方针对“换柱”传言中涉嫌违法干涉选举的做法展开调查，恐让国民党雪上加霜。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%8F%AC%E5%BC%80%E5%85%A8%E4%BB%A3%E4%BC%9A-%E5%90%AF%E5%8A%A8%E6%8D%A2%E6%9F%B1%E8%A1%8C%E5%8A%A8/a-18765263" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过召开全代会 启动“换柱”行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国民党“换柱”风波越演愈烈。在周三的中常会上，国民党通过召开临时全代会，届时将讨论是否废止总统参选人洪秀柱提名。国民党主席朱立伦会前表示，洪秀柱的两岸政策与国民党长期主张有落差。 (07.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E8%A6%81%E6%8D%A2%E6%9F%B1-%E5%B0%8F%E8%BE%A3%E6%A4%92%E4%B8%8D%E7%AD%94%E5%BA%94/a-18763693" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党要“换柱” “小辣椒”不答应</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾媒体报道称，鉴于民调持续低迷，国民党考虑换下目前的总统选举候选人洪秀柱，推举主席朱立伦上阵。洪秀柱则在周二表示，不会主动让位退选。 (06.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+对于党中央以民调支持度不振，以及两岸政策主张悖离民意决定换柱，洪秀柱在表决前致词表示，身为总统参选人，希望为两岸创造和平，这是责无旁贷的使命，这不是投降、卖台。和平协定当然符合主流民意，如果党的总统参选人不敢坚持这点，这才是违反党章、悖离民意。</p>
+<p>
+洪秀柱重申，临全会如果废止她的提名，在合理性、正当性和程序合法性上均有高度争议，她无法认同，但身为党员，只有被迫接受。党可以不要她，但她绝不会放弃党。</p>
+<p>
+<b>朱立伦强调国民党危急存亡</b></p>
+<p>
+获得国民党征召参选总统的朱立伦主席对立法院副院长洪秀柱表达最诚挚的歉意，但他说，这是不得不作的决定，洪秀柱与洪的支持者，"一个不能少，一个都不能丢"。</p>
+<p>
+朱立伦强调，现在是危急存亡之秋、救亡图存的时刻，不是抱怨、彼此互推责任的时刻。若明年全面溃败，台湾将要变成民进党一党独大，中央、国会、地方，都没有制衡，也就没有民主。</p>
+<p>
+有关两岸关係，朱立伦表示，两岸和平是国民党多年努力成果，九二共识、一中各表的基础必须坚持，国家认同上，也没有一丝模煳空间，唯一认同就是中华民国。</p>
+<p>
+<b>挺柱者七成将挺朱</b></p>
+<p>
+明年五月任期届满的马英九总统也在国民党临全会致词表示，回顾国民党过去的历史，团结才能胜利，分裂必定失败，目前距离总统与立委大选不到3个月，国民党一定要团结振作，才能赢得胜选。</p>
+<p>
+国民党中央评估，只要朱立伦登高一呼参选总统大位，并取得洪秀柱的谅解与支持后，以深蓝为主的挺柱支持者，应该会有七成回流到挺朱。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市市长独立候选人遇刺</a>
 </h2>
 <p>
@@ -875,26 +944,6 @@ $('.share_whatsapp').show();
 <p>
 香山论坛每两年举办一次，去年开始，中国决定每年举行一次，并提高参与者的人数。去年约有47个国家和300名中外代表参加。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpC2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国重申反对武力解决叙利亚危机的立场</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)周五，中国外交部长重申了反对武力解决叙利亚危机的立场，表示政治协商是解决叙危机的唯一途径。</p>
-<p>
-上月末俄罗斯在叙利亚展开空袭行动，外部势力的介入加剧了紧张局势。西方批评俄罗斯军事行动的目的不是为了打击"伊斯兰国"，而是意在支持巴沙尔·阿萨德政权。</p>
-<p>
-美国及其盟国也已针对"伊斯兰国"展开空袭行动，同时支持叙反对派与阿萨德的战斗。</p>
-<p>
-中国外长王毅在访问保加利亚期间表示，中国支持在国际法框架下的国际反恐行动以及相关国家参与其中。王毅说："在国际反恐行动中应该协调一致，并且不应该带有怀疑和指责。"他补充说："武力不能够解决问题，政治仍然是解决问题的根本。"</p>
-<p>
-虽然中国在有关叙利亚问题的安理会表决中与另外一个常任理事国俄罗斯一起投了反对票，但对外部势力介入叙利亚内政表示关注，并多次呼吁政治解决叙危机。中国严重依赖中东地区的石油，然而在外交上一直保持低调。中国曾多次提出警告，军事手段不能够结束危机。</p>
-<p>
-中国也对战斗在叙利亚以及伊拉克，来自西部动荡不安的新疆的伊斯兰武装分子表示担忧。王毅说，中国已经以自己的方式参与到国际反恐合作中。此外，中国商务部宣布，将额外向叙利亚、约旦、黎巴嫩等国捐赠1亿元人民币，用于帮助那里的叙利亚难民。</p>
 
 </p>
 <p>
