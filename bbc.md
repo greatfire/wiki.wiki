@@ -45,7 +45,7 @@
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>国民党周六（17日）举行临时全国代表大会，其目的据称就是将先前选出的该党总统候选人洪秀柱换下。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_climatechange_report" target="bbc-mirror">英国环境组织发“中国绿色大跃进”报告</a>
 </h2>
