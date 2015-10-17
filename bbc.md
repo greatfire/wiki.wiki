@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_titanic_iceberg_photo" target="bbc-mirror">撞沉泰坦尼克号冰山照片即将在英国拍卖</a>
+</h2>
+<p>“泰坦尼克号”沉没第二天拍摄到这幅照片的“阿达尔伯特王子号”船员当时并不知道“泰坦尼克号”遭遇的灾难，但是看到了冰山侧面的红色油漆划痕。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
 </h2>
 <p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_thailand_norwegian_rescued" target="bbc-mirror">泰国男子救援挪威游客成为网上热门视频</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_israel_more_stabbing" target="bbc-mirror">中东：三名持刀巴勒斯坦人被击毙</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党临全会投票表决废止洪秀柱参选资格</a>
 </h2>
 <p>国民党周六（10月17日）下午举手表决赞成废除洪秀柱的总统参选人资格，党主席朱立伦将成为参加选人，国民党希望借此挽救低迷的选情。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
-</h2>
-<p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
