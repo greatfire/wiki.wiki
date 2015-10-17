@@ -33,7 +33,7 @@
 </h2>
 <p>台湾执政的国民党周六举行的临时全代会，传出絶大多数党代表已签署癈除洪秀柱总统提名改征召朱立伦参选。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>旅法中国学者宋鲁郑日前跟随代表团到朝鲜进行了为期8天的访问，走访该国多处地方。他为BBC中文网撰写此文，讲述他的见闻和感受。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_vietnam_princelings" target="bbc-mirror">越南领导人换代 太子党纷纷登场</a>
 </h2>
