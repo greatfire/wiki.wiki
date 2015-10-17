@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cellmean.com/imghp"
+                <!-- <td><a href="https://www.guge.click/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
+    <li><a href="https://www.guge119.com/imghp">https://www.guge119.com/imghp</a></li>
     <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
-    <li><a href="http://www.gufen163.com/">http://www.gufen163.com/</a></li>
-    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
+    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     </ul>

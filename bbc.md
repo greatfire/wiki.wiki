@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
+</h2>
+<p>中国维族学者伊力哈木·土赫提周四与家人见面要求申诉他的案件，不过他的家人还未决定以伊力哈木自己还是家属的名义进行申诉。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_xiangshan_forum_south-china-sea" target="bbc-mirror">范长龙：主权问题上不轻言诉诸武力</a>
+</h2>
+<p>中共中央军委副主席范长龙周六（10月17日）在香山论坛发表主旨演讲时表示，即使在涉及领土主权的问题上，中方亦决不轻言诉诸武力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论废止洪秀柱参选资格</a>
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时全国代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的国民党重量级人物均有出席。</p>
@@ -57,7 +69,7 @@
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：中国第三季度GDP数据五大看点</a>
 </h2>
 <p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_china_poverty_promise" target="bbc-mirror">习近平承诺5年内让七千万人口脱贫</a>
-</h2>
-<p>习近平周五在出席在北京举行的2015年的“减贫与发展论坛”上表示，未来五年要让中国贫穷线下七千多万人口脱贫 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_leung_visit_uk_speech" target="bbc-mirror">香港特首梁振英访英 着重商贸避谈政治</a>
-</h2>
-<p>香港特区行政长官梁振英正在英国进行其任后首次正式访问，但在访问中很少提及香港的政治议题及去年发生的抗议示威。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
