@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
+</h2>
+<p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_israel_more_stabbing" target="bbc-mirror">中东：三名持刀巴勒斯坦人被击毙</a>
+</h2>
+<p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
 <p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统参选人并准备访美</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_fifa_blatter" target="bbc-mirror">国际足联：布拉特同普拉蒂尼有君子协定</a>
 </h2>
 <p>国际足联主席约瑟夫·布拉特说关于2011年他给欧洲足球协会联盟135万英镑的付款他同普拉蒂尼有协定。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151016_ana_kmt_hung" target="bbc-mirror">特稿：不太适合种植“小辣椒”的国民党</a>
-</h2>
-<p>国民党周六（17日）举行临时全国代表大会，其目的据称就是将先前选出的该党总统候选人洪秀柱换下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_climatechange_report" target="bbc-mirror">英国环境组织发“中国绿色大跃进”报告</a>
-</h2>
-<p>在习近平访问英国前夕，英国两大气候变化非营利机构联合发布报告称，中国正在走向低碳经济，为英国公司提供了商机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
