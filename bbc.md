@@ -21,7 +21,7 @@
 </h2>
 <p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_israel_more_stabbing" target="bbc-mirror">中东：三名持刀巴勒斯坦人被击毙</a>
 </h2>
