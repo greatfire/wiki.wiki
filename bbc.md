@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党临全会投票表决废止洪秀柱参选资格</a>
+</h2>
+<p>国民党周六（10月17日）下午举手表决赞成废除洪秀柱的总统参选人资格，党主席朱立伦将成为参加选人，国民党希望借此挽救低迷的选情。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_japan_yasukuni_shrine_abe" target="bbc-mirror">安倍向靖国献杨桐“显示对中韩的顾虑”</a>
 </h2>
 <p>日本首相安倍晋三周六（10月17日）向当天开始秋季祭奠的靖国神社奉献了一株杨桐，奉献牌匾上注明“内阁总理大臣安倍晋三”，不过安倍私费支付这一奉献。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_kmt_saga" target="bbc-mirror">台湾大选：国民党山雨欲来风满楼</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：李克强 -- 中国历任总理中最弱的一位</a>
 </h2>
 <p>《经济学人》一篇题为“非常中式的棒击”的文章，称李克强是中国近几十年历任总理中最弱的一位；他的问题并非无能（incompetence），更主要在于无奈（impotence）。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151016_press_likeqiang" target="bbc-mirror">英媒：中国第三季度GDP数据五大看点</a>
-</h2>
-<p>中国在英基建投资和经济放缓对奢侈品牌影响得到报刊关注；《经济学人》分析中国总理李克强是无能还是无能为力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
