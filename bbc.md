@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
+</h2>
+<p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统参选人并准备访美</a>
+</h2>
+<p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统侯选人并准备访美</a>
 </h2>
 <p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151016_uk_china_climatechange_report" target="bbc-mirror">英国环境组织发“中国绿色大跃进”报告</a>
 </h2>
 <p>在习近平访问英国前夕，英国两大气候变化非营利机构联合发布报告称，中国正在走向低碳经济，为英国公司提供了商机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_israel_palestan_tomb" target="bbc-mirror">犹太圣地约瑟夫墓被巴勒斯坦人纵火烧毁</a>
-</h2>
-<p>在巴以关系紧张之际，巴勒斯坦人在西岸城市纳布卢斯（Nablus）纵火焚烧犹太圣地。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_myanmar_signs_peace_deal" target="bbc-mirror">国际纵横：缅甸各方签停火协议意义</a>
-</h2>
-<p>缅甸的停火协议应是具历史意义的事件。政府希望由此结束困扰国家多年的流血冲突。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
