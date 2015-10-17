@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
+</h2>
+<p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
 </h2>
 <p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_iceland_arctic_circle_forum" target="bbc-mirror">第三届北极圈论坛大会冰岛开幕</a>
 </h2>
 <p>中国派出官员出往冰岛出席第三届北极圈论坛大会，讨论北极未来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_usa_s-korea_china" target="bbc-mirror">奥巴马：美国希望中韩有良好关系</a>
-</h2>
-<p>美国总统与到访的韩国总统朴槿惠在白宫发表联合声明，希望推进朝鲜半岛半核化，并在这方面与中国加强合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
