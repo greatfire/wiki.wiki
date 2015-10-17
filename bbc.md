@@ -75,7 +75,7 @@
 </h2>
 <p>匈牙利决定关闭与克罗地亚边界后，希望假道前往西欧的移民潮涌向斯洛文尼亚。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
