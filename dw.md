@@ -37,7 +37,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpqE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：王健林--只有中国才有的故事</a>
 </h2>
@@ -81,7 +81,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首批难民告别克罗地亚、抵达斯诺文尼亚</a>
 </h2>
