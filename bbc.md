@@ -33,7 +33,7 @@
 </h2>
 <p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
 </h2>
