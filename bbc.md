@@ -21,7 +21,7 @@
 </h2>
 <p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
 </h2>
