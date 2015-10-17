@@ -193,7 +193,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇刺 出于仇外的行凶？</a>
 </h2>
@@ -556,7 +556,7 @@ rechts
 官方压制民间工人维权运动，但中国制造业的颓势却不会因此而得到扼制。最新数据显示，中国采购经理指数（PMI）连续7个月处于50以下的收缩水平。今年9月PMI终值更是降到47.2。而这一趋势的具体表现为"订单减少，企业降低产量和价格以及削减工作岗位的速度加快。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2006年德国世界杯惊爆黑幕</a>
 </h2>
