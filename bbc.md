@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
+</h2>
+<p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
 </h2>
 <p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151016_india_beef" target="bbc-mirror">印度执政党高层呼吁穆斯林不要吃黄牛肉</a>
 </h2>
 <p>印度哈里亚纳邦行政首长哈塔尔说，黄牛是印度教的象征，所以该国穆斯林应该放弃吃黄牛肉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151016_ibm_source_code_china" target="bbc-mirror">IBM允许中国政府审查其产品源代码</a>
-</h2>
-<p>中国向美国科技公司施加压力要求他们交出源代码以避免安全风险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
