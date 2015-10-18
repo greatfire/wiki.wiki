@@ -45,7 +45,7 @@
 </h2>
 <p>日本首相安倍晋三搭乘部署在美海军横须贺基地的“里根”号航空母舰。这是日本在任首相首次搭乘美国航母。此举是为了彰显牢固的日美同盟。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_xi_student" target="bbc-mirror">英国大学生期待了解更多习近平访英详情</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
 </h2>
