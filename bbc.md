@@ -51,13 +51,13 @@
 </h2>
 <p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
 </h2>
 <p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
 </h2>
