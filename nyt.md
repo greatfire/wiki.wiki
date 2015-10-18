@@ -122,7 +122,7 @@
 </h2>
 <p>智能手机存储着我们的基本信息、银行卡和通讯录数据等。手机丢失后，哪些操作可以跟踪它的位置，清除内部资料？苹果和安卓系统各有方法。（中文网欢迎读者试译本文。）摘要：智能手机存储着我们的基本信息、银行卡和通讯录数据等。因此，对很多人来说，丢失手机几乎意味着一场灾难。手机丢失后，哪些操作可以跟踪它的位置，清除内部资料？苹果和安卓系统各有方法。Smartphones increasingly hold our lives — our contacts, messages, credit card data, health care information and the controls to our...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151015/c15makeindia/" target="nyt-mirror">“印度制造”能否取代“中国制造”？</a>
 </h2>
