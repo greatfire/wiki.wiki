@@ -66,7 +66,7 @@ rechts
 帮助难民组织Pro Asyl的梅索维奇则认为，难民的安置设施的紧缺和涨价是德国政府在这一领域向私企敞开市场所致，比如将福利住房项目交给房地产商的做法。梅索维奇说，"需求的增大，加上过去的一些遗留问题亟待解决，这完全是给炒作抬价的商人送上门的机会。"</p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GoyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习近平访英重在“视觉冲击”</a>
 </h2>
