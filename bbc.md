@@ -27,7 +27,7 @@
 </h2>
 <p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_us_abe_carrier" target="bbc-mirror">安倍登美军“里根”号航母突显日美同盟</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国中央电视台播出被捕维权律师王宇谴责境外力量协助儿子包蒙蒙出逃片段，与其相熟的律师对其言论存疑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_gal_hk_victoria_harbour_swim" target="bbc-mirror">图辑：香港维港渡海泳吸引逾两千人参加</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
 </h2>
