@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gq2p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚称中国正在“没必要地挑衅”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，马来西亚武装部队首长祖基菲里在北京举行的香山论坛上公开发表了这一较为罕见的批评看法。他说："我认为中国在南中国海区域填海造岛的行为是不必要的挑衅。"</p>
+<p>
+中国同包括菲律宾和越南在内的多个东南亚国家之间的关系日趋紧张。这些国家都宣称对南中国海拥有主权，而北京方面的态度越发强硬。</p>
+<p>
+去年，北京方面加快了填海造岛的进程。中国方面宣称填海造岛考虑的更多的是民事功能，是为了更好履行海上导航、救援等国际义务。但这一做法也遭到华盛顿政府的批评。</p>
+<p>
+马来西亚武装部队首长祖基菲里说："时间会告诉我们中国（填海造岛）的意图究竟是什么。与此同时我们不得不接受中国政府宣称的建设发展这些岛屿的理由。"</p>
+<p>
+他补充说："我希望中国是善意的，而且是对全人类都是善意的。"</p>
+<p>
+与菲律宾和越南不同，在有关南中国海主权冲突的问题上，马来西亚相对来说一贯都是态度较为温和谨慎。而菲律宾和越南则常常同中国之间相互指责，甚至发生小规模的冲突。</p>
+<p>
+但是中国曾两次在曾母暗沙（James Shoal）区域举行军事演习。中国船只还进入了马来西亚的专属经济区。马来西亚一名高级外交人员在接受路透社采访时说，北京方面的做法促使马方去年开始改变原有的态度。</p>
+<p>
+10月上旬，中国交通运输部在南中国海地区举行了华阳灯塔和赤瓜礁灯塔竣工发光仪式。两座灯塔建造在斯普拉特利群岛（中国称南沙群岛）。中方称，"这两座灯塔的修建可为船舶提供定位参考、航路指引、航海安全信息等高效的导航助航服务，有利于提升周边水域助航、通航管理以及应急搜救能力"。</p>
+<p>
+中国外交部副部长刘振民昨天（10月17日）在香山论坛上表示，中国还会继续在南中国海区域修建类似华阳灯塔和赤瓜礁灯塔之类的设施，但是他没有讲述更多的细节。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gnfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府的难题 私企的商机</a>
 </h2>
 <p>
@@ -716,91 +741,6 @@ rechts
 <p>
 施泰因迈尔将于周日前往沙特阿拉伯-伊朗的死敌，并于周二访问约旦。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被指行贿足联 德足协矢口否认</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《明镜周刊》的报道并没有给出消息来源。报道指出，申办2006年世界杯时，德国足协通过一个灰色账户向国际足联执委会相关官员行贿，德国也因此获得了关键的4票。</p>
-<p>
-德国足球协会称，《明镜周刊》的指责“毫无根据”，“文章作者得出的结论：世界杯的举办权是买来的，也是没有任何事实可以证明的。”</p>
-<p>
-德国足协主席尼尔斯巴赫(Wolfgang Niersbach)虽然没有像一些人希望的那样召开新闻发布会，但是该协会周五当天就此发表了两份声明。最新的声明写道，德国足协愿意在承担一切后果的情况下再次明确重申，足协主席其他委员会的成员都未参与或获悉此类事件。足协将保留对《明镜周刊》采取法律手段的权利。</p>
-<p>
-德国足协在第一份声明中承认，当初确实有过一笔670万欧元的不正常资金流向国际足联。但是声明同时也指出，"没有证据显示德国在申办世界杯过程中向国际足联执委行贿拉票。"</p>
-<p>
-值得注意的是，主席尼尔斯巴赫当时是2006年世界杯组委会副主席，主席则是"足球皇帝"德国人贝肯鲍尔(Franz Beckenbauer)。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787522" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787522_404,00.jpg" alt="Symbolbild Sommermärchen " title="2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后可能也有黑暗的一面"></a>
-<p>2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后可能也有黑暗的一面</p>
-</div> <p>
-<b>"不正常资金流动"</b></p>
-<p>
-《明镜周刊》报道中披露，申办过程中，当时阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)向申办委员会提供了1300万马克的私人借款，而这笔钱就用来贿赂国际足联的四名亚洲籍执委。在最终的决定性投票轮次中，依靠这四票以及欧洲籍执委的支持，德国总共获得了12票，险胜获得11票的南非。</p>
-<p>
-《明镜周刊》指出，在2006年世界杯前大约1年半，路易-德莱福斯向德国足协讨要这笔借款。2005年4月，德国世界杯组委会以资助文化项目为名，向国际足联汇去一笔670万欧元的款项--合1300万马克；而这笔款项又通过国际足联，辗转到了路易-德莱福斯手中。</p>
-<p>
-这笔670万欧元的汇款，就是德国足协现在承认的"不正常资金流动"，新闻公报中称，这笔资金"可能没有被用于当时所正式公布的目的"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787079" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787079_404,00.jpg" alt="Josef Blatter, Wolfgang Niersbach und Michel Platini" title="尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。"></a>
-<p>尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。</p>
-</div> <p>
-阿迪达斯总裁路易-德莱福斯已经在2009年去世，阿迪达斯公司方面目前尚未对《明镜周刊》的这篇报道作出任何回应。贝肯鲍尔的经纪人团队也暂时不愿对此事置评。《明镜周刊》报道中提到的四名亚洲执委，目前尚有3人在世，但也都拒绝对此作出表态。</p>
-<p>
-韩国籍执委郑梦准说，《明镜周刊》提出的问题不值得去回答。就在不久前，郑梦准被国际足联纪律委员会判定今后6年不得从事足球相关工作。他被指控在韩国申办2022年世界杯过程中违规。2022年世界杯主办权最终归属卡塔尔。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E8%B6%B3%E8%81%94%E6%8C%BA%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%8D%B4%E4%B9%9F%E4%B8%A4%E6%89%8B%E5%87%86%E5%A4%87/a-18785980" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧足联挺普拉蒂尼，却也两手准备</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧足联周四表态，继续支持目前被停职的主席普拉蒂尼。不过，他们同时也开始讨论第二手准备，一个最终决定可能在不久后出炉。 (15.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
-(08.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>尼尔斯巴赫曾自称"手脚干净"</b></p>
-<p>
-目前，国际足联计划将调查此案。该组织宣布，审计与合规委员会已经接手调查。德国司法部长马斯(Heiko Mass)也通过推特表示，此事"必须予以彻查，球迷们拥有知情权。"</p>
-<p>
-早在2012年，国际足联主席布拉特就曾经暗示德国世界杯申办过程中存在不正常现象。尼尔斯巴赫当时则回应说："我们可是手脚干净的。"</p>
-<p>
-近日来，国际足联深受腐败丑闻困扰，主席布拉特以及欧足联主席普拉蒂尼都已经被停职。尼尔斯巴赫在遭到《明镜周刊》指控前，一度还被认为有望接任欧足联主席职位，甚至出任国际足联主席。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
