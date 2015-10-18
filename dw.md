@@ -48,7 +48,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">建不建过境区 德国政府内部争执升级</a>
 </h2>

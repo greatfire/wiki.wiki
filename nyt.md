@@ -56,7 +56,7 @@
 </h2>
 <p>为防止近亲交配，丹麦一家动物园杀死了9个月大的健康幼狮，在包括儿童在内的观众面前解剖。（中文网欢迎读者试译本文。）摘要：为防止近亲交配，丹麦欧登赛一家动物园于今年2月杀死了一头9个月大的幼年母狮，近日，动物园在包括儿童在内的观众面前对尸体进行解刨，事件在社交媒体上引起极大争议。去年，哥本哈根一家动物园曾以相同的理由杀死了一头身体健康的两岁长颈鹿。Denmark — land of delightful fairy tales, modish wood furniture and Senator Bernie Sanders’s favorite health care system — is ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151016/c16iht-edmurong/" target="nyt-mirror">美国，中国人又爱又恨的“外部敌人”</a>
 </h2>
