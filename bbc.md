@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_bishops_refugees" target="bbc-mirror">英国84名主教呼吁政府接收5万难民</a>
+</h2>
+<p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
 </h2>
 <p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平访英将取得一系列重要经贸成果，有利于推动中英两国在“一带一路”大战略下，在金融领域展开更广泛的合作。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151018_press_xi_peng" target="bbc-mirror">英媒：习近平彭丽媛谁的光环更亮？</a>
 </h2>
@@ -63,13 +69,13 @@
 </h2>
 <p>2015年度的“维港泳”周日在香港标志性维多利亚港举行，有2500人参与的业余游泳比赛却有多人因“偷步”而被取消成绩。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
 </h2>
 <p>匈牙利关闭与克罗地亚边界，迫使移民改道，斯洛文尼亚政府被迫出动军队协助维持治安。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
-</h2>
-<p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
