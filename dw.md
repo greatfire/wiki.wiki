@@ -211,7 +211,7 @@ rechts
 <i>曾锐生是英国诺丁汉大学现代中国研究教授，同时也是该校现代中国政策研究所高级研究员。</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本两名内阁大臣参拜靖国神社</a>
 </h2>

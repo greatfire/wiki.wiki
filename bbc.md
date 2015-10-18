@@ -57,7 +57,7 @@
 </h2>
 <p>中国驻英国大使刘晓明接受BBC采访时表示，他不认为英国工党领导人科尔宾将利用下周国宴机会向中国领导人习近平提出人权问题。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_china_lawyer_son" target="bbc-mirror">王宇央视谴责外力助儿偷渡　维权律师存疑</a>
 </h2>
