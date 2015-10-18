@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平即将访英，虽然中英双方已敲定其访问行程，但仍有不少英国大学生表示，并不清楚有关习近平访英的细节内容。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_ana_china_uk_xi_finance" target="bbc-mirror">观点：习近平访英与中英金融合作的新期许</a>
 </h2>

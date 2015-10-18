@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
-    <li><a href="https://www.guge119.com/imghp">https://www.guge119.com/imghp</a></li>
-    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+<li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
     <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
-    <li><a href="https://safesearch.avira.com/">https://safesearch.avira.com/</a></li>
+    <li><a href="https://search.disconnect.me/">https://search.disconnect.me/</a></li>
+    <li><a href="http://suche.web.de/">http://suche.web.de/</a></li>
+    <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
     </ul>
