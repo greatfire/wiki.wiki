@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151018/c18kristof/" target="nyt-mirror">为什么亿万印度儿童营养不良？</a>
+</h2>
+<p>前总理辛格称儿童营养不良为“一个国家的耻辱”，但印度并没有表现出解决问题的政治意愿。女性地位低下、卫生条件堪忧严重损害儿童健康。                Nicholas Kristof/The New York Times                莎莉罕·巴诺和她 11 个月大的女儿莫妮， 在农村地区。                                    Damon Winter/The New York Times                    纪思道                    印度勒克瑙——我踏上了今年的“与纪思道同行”旅途，带着一位大学...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151016/cc16zoo/" target="nyt-mirror">丹麦动物园公开解剖狮子引发愤怒（英文）</a>
 </h2>
 <p>为防止近亲交配，丹麦一家动物园杀死了9个月大的健康幼狮，在包括儿童在内的观众面前解剖。（中文网欢迎读者试译本文。）摘要：为防止近亲交配，丹麦欧登赛一家动物园于今年2月杀死了一头9个月大的幼年母狮，近日，动物园在包括儿童在内的观众面前对尸体进行解刨，事件在社交媒体上引起极大争议。去年，哥本哈根一家动物园曾以相同的理由杀死了一头身体健康的两岁长颈鹿。Denmark — land of delightful fairy tales, modish wood furniture and Senator Bernie Sanders’s favorite health care system — is ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/c15state/" target="nyt-mirror">硅谷公司之死：生于富贵毁于奢华</a>
 </h2>
 <p>创业公司Leap Transit曾立志掀起城市公交革命。他们的豪华巴士配备真皮座椅，甚至还有时髦的零食餐吧。这种奢华产品是那些硅谷精英想出来的，也只是服务于他们。                Jason Henry for The New York Times                提供豪华大巴交通服务的旧金山初创企业Leap Transit一败涂地。                光顾科技创业公司时，你注意到的第一件事就是硅谷赋予零食的文化重要性。一家公司的小吃吧通常可以粗略地体现出它的雄心壮志。杰克·多尔西(Jack Dorsey)创办的支付业务公司Square拥有一间闪亮的咖啡...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151015/c15magnacarta/" target="nyt-mirror">英国《大宪章》未能走进中国大学</a>
-</h2>
-<p>原定在人民大学展出的《大宪章》原件临时改在英国使馆展出。这份800年前的文件保障了个人权利，规定统治者必须遵守法律。香港——长期以来，中国领导人一直表现得好像什么都吓不倒他们。但一份800年前用拉丁文写在羊皮纸上的文件，却可能吓到他们了。今年，《大宪章》(Magna Carta)巡回展出，纪念该文件颁布800周年。英格兰国王约翰(King John of England)在1215年颁布的《大宪章》，被认为是世界上最重要的文件之一，因为它的条文保障了个人权利，并规定统治者也须遵守法律。从13世纪流传下来的《大宪章》仅有几份存世。英国大使馆上周在其微信账号上表示，从本周二到周四，其中一份抄本将在...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
