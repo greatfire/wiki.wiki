@@ -51,7 +51,7 @@
 </h2>
 <p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
 </h2>
