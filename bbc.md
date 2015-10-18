@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
+</h2>
+<p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
 </h2>
 <p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
 </h2>
 <p>中国维族学者伊力哈木·土赫提周四与家人见面要求申诉他的案件，不过他的家人还未决定以伊力哈木自己还是家属的名义进行申诉。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_xiangshan_forum_south-china-sea" target="bbc-mirror">范长龙：主权问题上不轻言诉诸武力</a>
-</h2>
-<p>中共中央军委副主席范长龙周六（10月17日）在香山论坛发表主旨演讲时表示，即使在涉及领土主权的问题上，中方亦决不轻言诉诸武力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
