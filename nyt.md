@@ -32,7 +32,7 @@
 </h2>
 <p>前总理辛格称儿童营养不良为“一个国家的耻辱”，但印度并没有表现出解决问题的政治意愿。女性地位低下、卫生条件堪忧严重损害儿童健康。                Nicholas Kristof/The New York Times                莎莉罕·巴诺和她 11 个月大的女儿莫妮， 在农村地区。                                    Damon Winter/The New York Times                    纪思道                    印度勒克瑙——我踏上了今年的“与纪思道同行”旅途，带着一位大学...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151018/c18sino-zhang/" target="nyt-mirror">清华美院副院长：中国的艺术市场极不稳定</a>
 </h2>
