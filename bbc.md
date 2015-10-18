@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_gal_hk_victoria_harbour_swim" target="bbc-mirror">图辑：香港维港渡海泳吸引逾两千人参加</a>
+</h2>
+<p>2015年度的“维港泳”周日在香港标志性维多利亚港举行，有2500人参与的业余游泳比赛却有多人因“偷步”而被取消成绩。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_cameron_uk_xi_visit" target="bbc-mirror">访英前夕卡梅伦习近平互道中英长远利益</a>
 </h2>
 <p>中国国家主席习近平即将访英，习近平与英国首相卡梅伦互相接受对方媒体采访。卡梅伦称这是“非常重要的时刻”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统侯选人并准备访美</a>
 </h2>
 <p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia" target="bbc-mirror">匈克边界封锁 移民涌向斯洛文尼亚</a>
-</h2>
-<p>匈牙利决定关闭与克罗地亚边界后，希望假道前往西欧的移民潮涌向斯洛文尼亚。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
