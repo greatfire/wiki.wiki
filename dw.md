@@ -34,7 +34,7 @@
 司法部长马斯（Heiko Maas）批评说，联盟党提出的过境区实际上是一种"拘留区"。"我们无需为边境线上停留的成千上万的难民建立大规模的监狱，"马斯在接受《莱茵邮报》采访时说，"过境区从法律的角度看存在疑问而且也解决不了问题。"</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访问土耳其谈难民危机</a>
 </h2>
@@ -178,7 +178,7 @@ rechts
 <i>曾锐生是英国诺丁汉大学现代中国研究教授，同时也是该校现代中国政策研究所高级研究员。</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本两名内阁大臣参拜靖国神社</a>
 </h2>
