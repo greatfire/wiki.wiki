@@ -132,7 +132,7 @@ rechts
 首相安倍晋三2013年12月参拜靖国神社，引发中韩的愤怒反应。据共同社报道，周六（10月17日），安倍晋三以内阁总理大臣的名义献上了被称为"真榊"的供品。他在截至20日的例行大祭期间不会前往参拜。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpQb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：反希特勒斗争的楷模—曼家族的故事</a>
 </h2>
@@ -202,7 +202,7 @@ Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpN9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国启动援助项目帮助雅兹迪女性</a>
 </h2>
