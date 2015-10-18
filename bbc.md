@@ -39,7 +39,7 @@
 </h2>
 <p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_us_abe_carrier" target="bbc-mirror">安倍登美军“里根”号航母突显日美同盟</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>中国中央电视台播出被捕维权律师王宇谴责境外力量协助儿子包蒙蒙出逃片段，与其相熟的律师对其言论存疑。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_gal_hk_victoria_harbour_swim" target="bbc-mirror">图辑：香港维港渡海泳吸引逾两千人参加</a>
 </h2>
 <p>2015年度的“维港泳”周日在香港标志性维多利亚港举行，有2500人参与的业余游泳比赛却有多人因“偷步”而被取消成绩。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
