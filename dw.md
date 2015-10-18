@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GoyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习近平访英重在“视觉冲击”</a>
+</h2>
+<p>
+<p>
+<b>德国之声：习近平这次对英国的国事访问有一个尤为特殊的地方是，英国是他此行的唯一一站。中国为何如此重视英国？</b></p>
+<p>
+曾锐生：对于习近平而言，这次旅程最为重要的目的是在中国国内造成的视觉冲击效果。就这方面而言，英国可能算得上世界冠军。乘坐女王马车，在白金汉宫受到女王接见，你很难从别的地方得到更为具有视觉效果的欢迎。</p>
+<p>
+人们不应指望一次国事访问会就任何严肃、艰苦的议题展开谈判，这并不是国事访问的意义所在。在中国政策方面受到财政大臣奥斯本极大影响的英国政府将与中国就一些重大项目发表共同声明，而这些项目其实基本上在奥斯本上个月访华期间就已经谈好。这次我们不会看到任何实质性的谈判，这些事情在习近平离开中国前往英国之前就已经完成了。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18785529/18785026" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18785026_404,00.jpg" alt="Prof. Steve Tsang" title="曾锐生：“在外交方面，中国人的风格非常强硬”"></a>
+<p>曾锐生：“在外交方面，中国人的风格非常强硬”</p>
+</div>
+<p>德国之声：您的意思是，这次访问除了盛大场面之外并不会有太多实质性的内容，而这些场面更主要是为了展现给中国国内民众，让他们感到中国领导人在英国是多么受到欢迎？</p>
+<p>
+曾锐生：国事访问一般都是这样，而在对待中国领导人的国事访问时更是如此。如果中国领导人觉得事情可能会不顺利，那么他可能就不会前来访问。而这也许就足以驱使东道主国家就中国人的需求而做出调整。在外交方面，中国人的风格非常强硬。</p>
+<p>
+<b>德国之声：您刚才提到英国财政大臣奥斯本上个月访问新疆，成为第一位前往当地的英国内阁成员。此外，他在访问行程中对人权问题采取低调处理，这一做法受到人权人士和部分观察家的批评，但得到了中国官方媒体的赞许。这是英国对待中国的外交新模式？</b></p>
+<p>
+曾锐生：这并非新的模式，对于世界其他国家也是如此。虽然身为财政大臣，奥斯本对于英国的外交政策拥有超乎寻常的影响力。当重要的外交事务不是由外交部长说了算，而是被财政部长掌控时会发生什么事情，眼前就是一个非常经典的例子。财政部长们处理外交问题的方式是相当特殊的。</p>
+<p>
+<b>德国之声：英国是首批加入中国领导的亚投行的国家之一，而且是在美国强烈反对的情况之下。此外，英国在诸如南中国海主权争议、网络间谍问题等话题上也表现得非常克制。这是否意味着英美对华政策出现分歧？美英关系是否会因此受到影响？ </b></p>
+<p>
+曾锐生：我不认为美英两国的对华政策有根本性的不同。奥巴马也是一位相当迁就中国的美国总统，我不记得近20年来有任何一位美国总统比奥巴马更为迁就中国。在英国，这一说法也同样适用于卡梅伦。而英国比美国走得要远得多，我认为有两个原因。首先，美国事实上是一个亚太地区强权，这导致美国的战略利益和其他利益与中国形成直接竞争关系，英国已经不再是一个亚太地区有影响力的国家。我们与中国人并没有直接的利益冲突。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18785529/18736522" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18736522_404,00.jpg" alt="George Osborne China Besuch Urumqi Schule Schüler " title="“中国领导层知道英国政府在奥斯本的影响下会愿意提供更高的报价”"></a>
+<p>“中国领导层知道英国政府在奥斯本的影响下会愿意提供更高的报价”</p>
+</div>
+<p>第二个原因确实在于奥斯本在英国对华政策方面所起到的重要作用。奥斯本似乎认为，迁就中国当局，便可以获得中国政府的友谊，这样可以增强英中关系，英国可以在与中国打交道时比其他西方盟友占据更为有利的位置。在短期效果而言，比如习近平这次访问英国，他可以看到一些回报。但是除此之外，他的做法根本不会给英国带来任何好处。事实上，奥斯本的政策会鼓励中国政府对英国政府提高要价，以换取北京的合作。因为他们知道英国政府在奥斯本的影响下会愿意提供更高的报价。这不一定意味着英国给予（中国在当地的）核电项目更多补贴，也可以是英国内阁大臣访问新疆、向外界释放"英国不关心中国人权问题"的错误讯息。而我并不认为奥斯本的做法一定会在英国得到广泛支持。</p>
+<p>
+<i>曾锐生是英国诺丁汉大学现代中国研究教授，同时也是该校现代中国政策研究所高级研究员。</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gpyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本两名内阁大臣参拜靖国神社</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总务大臣高市早苗是保守派首相安倍晋三的亲信之一。日本政府官员参拜靖国神社经常引发中国和韩国的愤怒。</p>
+<p>
+据日本共同社报道，靖国神社正在举行秋季例行大祭。这是第三次安倍改组内阁上台后，首次有内阁成员参拜靖国神社。</p>
+<p>
+共同社报道称，岩城向记者表示，此次参拜是为了"向为国作战并献出宝贵生命的英灵表示诚挚的谢意。"他还表示:"今年恰逢战后70周年，更新了对和平的意愿。"高市表示:"向为国策殉职的英灵表示了衷心的感谢。不带有外交性质。"</p>
+<p>
+针对此举被指可能招致中韩批评一事，岩城强调:"不论哪个国家都会向为国捐躯者表示敬意。这是遵循各国传统进行的。"岩城以国务大臣的名义自费献上了"玉串料"（祭祀费）。</p>
+<p>
+位于东京的靖国神社有145年的历史，供奉有250万日本为国捐躯者的灵位，也包括14位二战甲级战犯的灵位。二战中被日本占领的邻国视之为日本军国主义历史的象征。日本政界人士参拜靖国神社被视为东京仍未与军国主义的过去划清界限。</p>
+<p>
+首相安倍晋三2013年12月参拜靖国神社，引发中韩的愤怒反应。据共同社报道，周六（10月17日），安倍晋三以内阁总理大臣的名义献上了被称为"真榊"的供品。他在截至20日的例行大祭期间不会前往参拜。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GpQb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：反希特勒斗争的楷模—曼家族的故事</a>
 </h2>
 <p>
@@ -85,7 +151,7 @@ Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpN9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国启动援助项目帮助雅兹迪女性</a>
 </h2>
@@ -134,7 +200,7 @@ rechts
 她希望有所作为，因此她讲述了自己的故事，好让世界不要忘记，还有成千上万的女性还在遭受伊斯兰国的囚禁。</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpnJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希望寄托在“锚孩儿”身上</a>
 </h2>
@@ -179,7 +245,7 @@ rechts
 林德霍尔茨告知，德国已对有关法律进行了修订，明年初将开始生效。届时，无成人陪伴的未成年难民将更难隐瞒自己的真实年龄了，因为利用医学手段鉴定年龄的做法将会得到更好的法律依据。这些年轻难民在全德的分配机制也将比现在更为公正，使得许多青少年事务局将能有更多的时间和精力来了解这些人的逃难情况，提供相应的帮助。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国记者报道西藏有多难？</a>
 </h2>
@@ -717,175 +783,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GnNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济陷困境 产业劳工度日难</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）进出口疲软、经济增速放缓，最近一段时间以来，要找一条有关中国经济的令人振奋的消息并不容易。尤其是长期支撑中国出口的制造业面临严峻局面。</p>
-<p>
-一份最新公布的报告似乎从另一个角度进一步确认了这一趋势。位于香港的劳工权益组织"中国劳工通讯"近日发表报告称，中国第三季度制造工人抗争事件数量创下年内新高。从7月到9月，共发生593起罢工或抗议活动，其中制造业219起，超过第一季度（164起）和第二季度（198起）。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%96%B0%E5%B7%A5%E4%BA%BA%E8%BF%90%E5%8A%A8%E5%90%91%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%87%BA%E6%8C%91%E6%88%98/a-18478690" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">新工人运动向中国社会发出挑战</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BD%A2%E5%B7%A5%E4%B8%8D%E6%96%AD-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E4%BA%BA%E9%80%90%E6%B8%90%E8%A7%89%E9%86%92/a-18363240" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">罢工不断 中国工人逐渐觉醒</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据劳工组织统计，去年中国有1300余起罢工抗议事件。春节以来，珠江三角洲就已发生30余起罢工。中国的工人阶层占据总人口的半壁江山。 (06.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8A%B3%E8%B5%84%E7%9F%9B%E7%9B%BE%E5%A2%9E%E5%8A%A0-%E5%85%A8%E6%80%BB%E7%BB%88%E6%9C%89%E4%BD%9C%E4%B8%BA/a-18232365" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">劳资矛盾增加 全总终有作为？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国全国总工会周二宣布将推行重大典型劳动违法案件曝光和公开谴责制度，并点名指出富士康等企业长期违法加班致人过劳死或自杀。中国官办、也是唯一合法的工会终于要开始发挥应有的作用了？
-(03.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8A%B3%E5%B7%A5%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB%E5%A4%84%E5%A2%83%E6%80%8E%E4%B8%80%E4%B8%AA%E7%B3%9F%E5%AD%97%E4%BA%86%E5%BE%97/a-18208470" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国劳工维权人士处境：怎一个“糟”字了得？ </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着中国经济放缓，工潮不断出现。与此同时，中国独立劳工维权人士表示他们受到的打压程度前所未有，而且据其预计今年这种情况将会更加糟糕。 (25.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AF%E4%BB%A5%E7%BD%A2%E5%B7%A5/a-18197407" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：出租车司机为什么可以罢工?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国宪法不承认公民的罢工权利，但是出租车行业是一个例外。时评人长平认为，这与政府在出租车司机罢工中扮演的可疑角色有关。 (17.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> "中国劳工通讯"传媒总监克罗塞尔（Geoffrey Crothall）对德国之声表示，所有数据都来自于中国内部的社交媒体报道，包括工人、公民记者以及观察人士发布的信息："我们无法精确核实每一个细节，但是我们很有信心认为，这些事件的基本情况，比如工人的诉求、参与的工人数量、地点等等的真实性。"</p>
-<p>
-<b>制造业不景气增加劳资纠纷</b></p>
-<p>
-"近阶段制造业工人抗争频发"的说法得到了民间组织深圳市春风劳动争议服务部的负责人张治儒的确认。他认为，除了工人维权意识提高的因素之外，经济萧条引发工厂搬迁和倒闭浪潮，导致劳动争议增加。</p>
-<p>
-以珠三角地区为代表的广东省制造业原本在中国处于龙头地位，但由于劳动力成本的增加，不少企业或者关门大吉，或者是向中国内地或东南亚地区国家转移。而这也使得广东地区的工人不满尤为严重。根据"中国劳工通讯"的统计，今年第三季度，广东地区的产业工人抗争事件高达59起，远远超过其他省份。</p>
-<p>
-"很显然，中国制造业下滑是罢工增加的一个重要因素。许多走上街头举行抗议的劳工，是因为没有拿到工资，或者他们的工厂关闭、搬迁，他们却没有得到足够的补偿"，克罗塞尔解释道。</p>
-<p>
-根据"中国劳工通讯"的数据，第三季度的罢工事件中，超过三分之一都发生在制造业企业。而中国制造业劳工恰恰是所谓"农民工"群体的主要组成部分。中国国家统计局的数据显示，2014年制造业农民工比例占到总数的31.3%，为各行业之首。</p>
-<p>
-<b>劳资双方的力量平衡</b></p>
-<p>
-为了提高工人待遇，减少劳资纠纷，中国政府也制定了一些相应措施。10月初，24个城市上调最低工资标准，其中制造业集中的深圳及广东分别以每月2030元和1895年排在第一和第三位。"中国劳工通讯"的克罗塞尔认为，上调后的最低工资标准仍然称不上令人满意，"而且问题的关键还不仅是工资水平，而是总体工作条件以及中国工厂里劳资双方之间的力量平衡。"</p>
-<p>
-克罗塞尔认为，尽管中国官方的中华全国总工会并不真正代表工人利益，但一些工人和维权人士正在尝试由下而上的改变工会："他们尝试在工厂一级的工会组织中更为积极活跃。向地方工会组织施加压力，要求他们真正代表和捍卫工人的利益。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18779404/17572992" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17572992_404,00.jpg" alt="Streik in einer Schuhfabrik in Dongguan" title="去年4月东莞某鞋厂工人罢工（资料图片）"></a>
-<p>去年4月东莞某鞋厂工人罢工（资料图片）</p>
-</div>
-<p>但是，劳工维权人士指出，在经济环境恶劣的情况下，草根组织的活动也受到了更大的限制和影响。深圳市春风劳动争议服务部的负责人张治儒表示，经济形势较好时，地方政府对工人维权还是有一定的宽容，如果经济条件不好，政府便会压制工人维权行动和诉求："有关部门会给我们警告，或者给房东打招呼，不让我们租房办公。有一些活动会受到干预，给工人提供一些维权服务的时候， 一方面干预我们，一方面干预工人，他们找到工人，让工人解除对我们的委托，不让工人与我们接触。"</p>
-<p>
-官方压制民间工人维权运动，但中国制造业的颓势却不会因此而得到扼制。最新数据显示，中国采购经理指数（PMI）连续7个月处于50以下的收缩水平。今年9月PMI终值更是降到47.2。而这一趋势的具体表现为"订单减少，企业降低产量和价格以及削减工作岗位的速度加快。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpdH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2006年德国世界杯惊爆黑幕</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《明镜周刊》的报道并没有给出消息来源。报道指出，申办2006年世界杯时，德国足协通过一个灰色账户向国际足联执委会相关官员行贿，德国也因此获得了关键的4票。</p>
-<p>
-周五下午，德国足协发布新闻公告，承认当初确实有过一笔670万欧元的不正常资金流向国际足联。但是公告同时也指出，"没有证据显示德国在申办世界杯过程中向国际足联执委行贿拉票。"</p>
-<p>
-值得注意的是，现任德国足协主席尼尔斯巴赫(Wolfgang Niersbach)当时是2006年世界杯组委会副主席，主席则是"足球皇帝"德国人贝肯鲍尔(Franz Beckenbauer)。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787522" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787522_404,00.jpg" alt="Symbolbild Sommermärchen " title="2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后原来也暗藏着那么多的龌龊呢。"></a>
-<p>2006年世界杯被称为“夏日童话”，谁又能料想到童话故事的背后原来也暗藏着那么多的龌龊呢。</p>
-</div> <p>
-<b>"不正常资金流动"</b></p>
-<p>
-《明镜周刊》报道中披露，申办过程中，当时阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)向申办委员会提供了1300万马克的私人借款，而这笔钱就用来贿赂国际足联的四名亚洲籍执委。在最终的决定性投票轮次中，依靠这四票以及欧洲籍执委的支持，德国总共获得了12票，险胜获得11票的南非。</p>
-<p>
-《明镜周刊》指出，在2006年世界杯前大约1年半，路易-德莱福斯向德国足协讨要这笔借款。2005年4月，德国世界杯组委会以资助文化项目为名，向国际足联汇去一笔670万欧元的款项--合1300万马克；而这笔款项又通过国际足联，辗转到了路易-德莱福斯手中。</p>
-<p>
-这笔670万欧元的汇款，就是德国足协现在承认的"不正常资金流动"，新闻公报中称，这笔资金"可能没有被用于当时所正式公布的目的"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18788063/18787079" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787079_404,00.jpg" alt="Josef Blatter, Wolfgang Niersbach und Michel Platini" title="尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。"></a>
-<p>尼尔斯巴赫(中)前些天还被认为有望出任欧足联、甚至国际足联的主席，现在也许将步布拉特(左)以及普拉蒂尼(右)之后程。</p>
-</div> <p>
-阿迪达斯总裁路易-德莱福斯已经在2009年去世，阿迪达斯公司方面目前尚未对《明镜周刊》的这篇报道作出任何回应。贝肯鲍尔的经纪人团队也暂时不愿对此事置评。《明镜周刊》报道中提到的四名亚洲执委，目前尚有3人在世，但也都拒绝对此作出表态。</p>
-<p>
-韩国籍执委郑梦准说，《明镜周刊》提出的问题不值得去回答。就在不久前，郑梦准被国际足联纪律委员会判定今后6年不得从事足球相关工作。他被指控在韩国申办2022年世界杯过程中违规。2022年世界杯主办权最终归属卡塔尔。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E8%B6%B3%E8%81%94%E6%8C%BA%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%8D%B4%E4%B9%9F%E4%B8%A4%E6%89%8B%E5%87%86%E5%A4%87/a-18785980" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧足联挺普拉蒂尼，却也两手准备</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧足联周四表态，继续支持目前被停职的主席普拉蒂尼。不过，他们同时也开始讨论第二手准备，一个最终决定可能在不久后出炉。 (15.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%B3%E8%81%94%E5%86%8D%E9%9C%87%E8%8D%A1-%E5%B8%83%E6%8B%89%E7%89%B9%E6%99%AE%E6%8B%89%E8%92%82%E5%B0%BC%E5%9D%87%E8%A2%AB%E5%81%9C%E8%81%8C/a-18768183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">足联再震荡： 布拉特、普拉蒂尼均被停职　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际足联道德委员会决定，对国际足联主席布拉特和欧洲足联主席普拉蒂尼分别做出暂时停职90天的处理。国际足联道德委员会周四还宣布，国际足联秘书长瓦尔克也被停职。普拉蒂尼不服上诉。
-(08.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%BB%E5%B8%AD%E6%88%96%E6%99%9A%E8%8A%82%E9%9A%BE%E4%BF%9D/a-18743006" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际足联主席或“晚节难保”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继国际足联深陷一系列受贿丑闻之后，该组织再次遭遇“大地震”。曾经强大而不可一世的国际足联主席布拉特，在即将退位时却要面对司法机关的刑事调查。 (26.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>尼尔斯巴赫曾自称"手脚干净"</b></p>
-<p>
-目前，国际足联计划将调查此案。该组织宣布，审计与合规委员会已经接手调查。德国司法部长马斯(Heiko Mass)也通过推特表示，此事"必须予以彻查，球迷们拥有知情权。"</p>
-<p>
-早在2012年，国际足联主席布拉特就曾经暗示德国世界杯申办过程中存在不正常现象。尼尔斯巴赫当时则回应说："我们可是手脚干净的。"</p>
-<p>
-近日来，国际足联深受腐败丑闻困扰，主席布拉特以及欧足联主席普拉蒂尼都已经被停职。尼尔斯巴赫在遭到《明镜周刊》指控前，一度还被认为有望接任欧足联主席职位，甚至出任国际足联主席。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
