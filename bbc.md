@@ -27,7 +27,7 @@
 </h2>
 <p>围绕南海问题，马来西亚的态度一向比较谨慎，与越南和菲律宾强硬指责中国搞扩张主义有所不同。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_itali_expo_baguette" target="bbc-mirror">意法面包师联手烤出世界最长面包棍</a>
 </h2>

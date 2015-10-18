@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151019/cc19china-uk/" target="nyt-mirror">访谈：习近平访英与中英利益权衡</a>
+</h2>
+<p>习近平本周对英国进行国事访问。此时卡梅伦政府也因在中国人权问题上立场软弱而被责难。华威大学教授布雷斯林称，英国为吸引中资，会在敏感问题上避免冲突。习近平将于本周对英国展开国事访问，此时卡梅伦领导的保守党政府被指控为了发展与北京的经贸往来和吸引来自中国的投资者，不断地搁置中国的政治纷争和问题，其中包括对于公民社会和英国前殖民地香港争取民主的行动逐渐升级的镇压。作为两国亲密关系的信号，卡梅伦和其他几位英国高官今年数次宣称这将是中英关系“黄金时期”的开始。而中国官员和媒体也迅速做出了积极回应。尽管习近平的此次访问是自2005年后中国最高领导人首次到访英国，但在过去的一年多时间里，两国高层领导人互访十...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151019/c19china/" target="nyt-mirror">习近平来访，英国政府谈钱不谈政治</a>
 </h2>
 <p>习近平周一将访问英国，对此，英国政府强调希望两国达成在经济贸易方面的更多合作，避谈有关中国人权、网络安全及领土争议等敏感话题，招致广泛批评。北京——英国财政大臣乔治·奥斯本(George Osborne)上个月访华时，选择了一个非同寻常的目的地，他飞到了动荡的新疆地区，那是人权组织指责北京迫害维吾尔少数民族的地方。他是在为中国国家主席习近平对英国进行国事访问做准备工作，习近平周一抵达英国。奥斯本希望能为英国建筑公司在一个雄心勃勃的项目中拿到合同，该项目将把新疆变成公路、铁路和油气管道的门户，把中国通过中亚与欧洲连结起来。“让我们共同合作，让英国成为中国在西方最好的伙伴，”奥斯本热情洋溢地说，这...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151018/c18kristof/" target="nyt-mirror">为什么亿万印度儿童营养不良？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">纽约时报中文网招聘启事</a>
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/c15chinatrends/" target="nyt-mirror">在中国，如何确保设备和个人信息安全？</a>
-</h2>
-<p>中国有着世界上最危险的互联网环境之一，存在网络攻击和恶意软件。前美国安全官员托马斯·帕朗蒂对确保信息安全提出了建议。香港——中国有着世界上最危险的互联网环境之一，风险包括政府支持的网络攻击行为、盗版和恶意软件。前美国国家安全局(National Security Agency)官员托马斯·帕朗蒂(Thomas Parenty)目前经营着一家安全咨询公司，对于如何在中国确保设备和个人信息的安全，他提出了一些建议，摘录如下。外国企业在中国遭受的最大威胁是什么？企业最大的危险来自于内部：本地的员工、供应商或合作伙伴。对西方企业影响最大的因素，就是与当地合作伙伴分享关键信息，却没有采取充分的防范措施，...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
