@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
+</h2>
+<p>中国驻英国大使刘晓明接受BBC采访时表示，他不认为英国工党领导人科尔宾将利用下周国宴机会向中国领导人习近平提出人权问题。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
 </h2>
 <p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_ilham_tohti_update" target="bbc-mirror">中国维族学者伊力哈木要求家人申诉案件</a>
-</h2>
-<p>中国维族学者伊力哈木·土赫提周四与家人见面要求申诉他的案件，不过他的家人还未决定以伊力哈木自己还是家属的名义进行申诉。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
