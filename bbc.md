@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
+</h2>
+<p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论废止洪秀柱参选资格</a>
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时全国代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的国民党重量级人物均有出席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论是否废止洪秀柱参选资格</a>
-</h2>
-<p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
