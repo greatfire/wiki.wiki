@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
+</h2>
+<p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
+</h2>
+<p>围绕南海问题，马来西亚的态度一向比较谨慎，与越南和菲律宾强硬指责中国搞扩张主义有所不同。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_itali_expo_baguette" target="bbc-mirror">意法面包师联手烤出世界最长面包棍</a>
 </h2>
 <p>120米！在意大利米兰世界博览会上，来自法国和意大利的面包师合力烘烤出全球最长的法式长棍面包！</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
 </h2>
 <p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_thailand_norwegian_rescued" target="bbc-mirror">泰国男子救援挪威游客成为网上热门视频</a>
-</h2>
-<p>两名挪威赏鸟游客在泰国受困在烂泥中，一名泰国男子趴倒在烂泥上让他们两人撑着他的身体脱困，整个过程被视频拍下，受到全球网民点赞。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_germany_cologne_attack" target="bbc-mirror">德国科隆市长候选人遭反移民者持刀攻击</a>
-</h2>
-<p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
