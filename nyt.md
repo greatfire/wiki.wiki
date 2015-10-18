@@ -32,7 +32,7 @@
 </h2>
 <p>前总理辛格称儿童营养不良为“一个国家的耻辱”，但印度并没有表现出解决问题的政治意愿。女性地位低下、卫生条件堪忧严重损害儿童健康。                Nicholas Kristof/The New York Times                莎莉罕·巴诺和她 11 个月大的女儿莫妮， 在农村地区。                                    Damon Winter/The New York Times                    纪思道                    印度勒克瑙——我踏上了今年的“与纪思道同行”旅途，带着一位大学...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/culture/20151018/c18sino-zhang/" target="nyt-mirror">清华美院副院长：中国的艺术市场极不稳定</a>
 </h2>
@@ -98,7 +98,7 @@
 </h2>
 <p>美国笔会中心公布了12家出版商签署的一份宣言，承诺共同抵制中国对翻译作品的审查。面对中国这个庞大的图书市场，这些出版商表示仍应坚持言论自由的原则。                Sam Hodgson for The New York Times                今年5月，美国书展举办之前，示威者在纽约公共图书馆前举行集会，反对中国审查制度。                今年可以被铭记为中国出版业真正走向世界的一年。5月，一个庞大的中国出版商队伍作为主宾国代表，参加了出版业盛会美国书展(BookExpo America)。周四，中国政府支持的行业团体中国出版协会被国际出版商协会...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151016/c16prexy/" target="nyt-mirror">伊拉克的教训影响奥巴马阿富汗决策</a>
 </h2>
