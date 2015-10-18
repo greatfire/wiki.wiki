@@ -39,7 +39,7 @@
 </h2>
 <p>“泰坦尼克号”沉没第二天拍摄到这幅照片的“阿达尔伯特王子号”船员当时并不知道“泰坦尼克号”遭遇的灾难，但是看到了冰山侧面的红色油漆划痕。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
 </h2>
