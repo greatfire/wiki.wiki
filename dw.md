@@ -319,7 +319,7 @@ rechts
 西班牙记者加德纳则对德国之声表示，在中国当局的这种信息管制策略下，西藏的真实情况就彻底被隐藏在一片黑暗之中，媒体无从去知晓。"受影响的不仅仅是无法写出好报道的记者，还有生活在那里的西藏民众。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gptr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架德国女人质在喀布尔获释</a>
 </h2>
