@@ -21,7 +21,7 @@
 </h2>
 <p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
 </h2>
