@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
+</h2>
+<p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_us_abe_carrier" target="bbc-mirror">安倍登美军“里根”号航母突显日美同盟</a>
+</h2>
+<p>日本首相安倍晋三搭乘部署在美海军横须贺基地的“里根”号航空母舰。这是日本在任首相首次搭乘美国航母。此举是为了彰显牢固的日美同盟。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_xi_student" target="bbc-mirror">英国大学生期待了解更多习近平访英详情</a>
 </h2>
 <p>中国国家主席习近平即将访英，虽然中英双方已敲定其访问行程，但仍有不少英国大学生表示，并不清楚有关习近平访英的细节内容。</p>
@@ -33,7 +45,7 @@
 </h2>
 <p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
 </h2>
 <p>一个美国陪审团判科技巨头苹果支付威斯康星麦迪逊大学2.34亿美元专利侵权赔偿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_israel_more_stabbing" target="bbc-mirror">中东：三名持刀巴勒斯坦人被击毙</a>
-</h2>
-<p>巴以骤然紧张，巴勒斯坦人袭击以色列人事件几乎每日发生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
-</h2>
-<p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
