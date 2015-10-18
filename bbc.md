@@ -33,7 +33,7 @@
 </h2>
 <p>120米！在意大利米兰世界博览会上，来自法国和意大利的面包师合力烘烤出全球最长的法式长棍面包！</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151018_amazon_reviews" target="bbc-mirror">电商巨头亚马逊诉讼1千多名虚假评论者</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国国家主席习近平即将访英，虽然中英双方已敲定其访问行程，但仍有不少英国大学生表示，并不清楚有关习近平访英的细节内容。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_ana_china_uk_xi_finance" target="bbc-mirror">观点：习近平访英与中英金融合作的新期许</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
 </h2>
