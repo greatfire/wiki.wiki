@@ -113,7 +113,7 @@
 中国外交部副部长刘振民昨天（10月17日）在香山论坛上表示，中国还会继续在南中国海区域修建类似华阳灯塔和赤瓜礁灯塔之类的设施，但是他没有讲述更多的细节。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gnfr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政府的难题 私企的商机</a>
 </h2>
