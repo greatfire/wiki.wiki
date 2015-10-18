@@ -45,7 +45,7 @@
 </h2>
 <p>中国中央电视台播出被捕维权律师王宇谴责境外力量协助儿子包蒙蒙出逃片段，与其相熟的律师对其言论存疑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_gal_hk_victoria_harbour_swim" target="bbc-mirror">图辑：香港维港渡海泳吸引逾两千人参加</a>
 </h2>
