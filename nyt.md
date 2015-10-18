@@ -74,7 +74,7 @@
 </h2>
 <p>奥巴马周四宣布，美国将停止从阿富汗撤军，剩下的数千名美军士兵将一直留守到2017年他任期结束。这一决定延长了美国在一场漫长战争中所扮演的角色。华盛顿——奥巴马总统周四宣布，美国将停止从阿富汗撤军，该国剩下的数千名美军士兵将一直留守到2017年他任期结束时。这一决定延长了美国在一场持续了14年的战争中所扮演的角色。奥巴马在白宫罗斯福厅(Roosevelt Room)发表简短讲话，称他不支持“无止境的战争”这个想法，但相信延长美国在阿富汗的驻军，对该国未来和美国的国家安全都极其重要。“尽管美国在阿富汗的作战任务可能已经结束了，但我们对阿富汗和阿富汗民众的承诺保持不变，”奥巴马说。“我不会允许阿富汗...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151016/c16db-chinaipo/" target="nyt-mirror">中国坏账管理公司IPO目标25亿美元</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/c15chinatrends/" target="nyt-mirror">在中国，如何确保设备和个人信息安全？</a>
 </h2>
