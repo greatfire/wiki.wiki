@@ -21,13 +21,13 @@
 </h2>
 <p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_titanic_iceberg_photo" target="bbc-mirror">撞沉泰坦尼克号冰山照片即将在英国拍卖</a>
 </h2>
