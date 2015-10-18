@@ -39,7 +39,7 @@
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_titanic_iceberg_photo" target="bbc-mirror">撞沉泰坦尼克号冰山照片即将在英国拍卖</a>
 </h2>
