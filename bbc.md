@@ -51,7 +51,7 @@
 </h2>
 <p>警方表示，这名男子对雷克尔女士发动攻击是出于种族主义动机，他反对政府接纳大批移民的政策。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
 </h2>
@@ -80,6 +80,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
 <p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_hongkong_localist" target="bbc-mirror">特写：香港争议声中的“本土派”</a>
+</h2>
+<p>在香港，“本土派”极具争议。他们的抗争手法激烈。躁动不安的背后，这群“本土派”在想甚么？他们如何看香港的社运模式、中港关系、身份认同？</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论是否废止洪秀柱参选资格</a>
 </h2>
 <p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的人物均有出席。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党临全会投票表决废止洪秀柱参选资格</a>
-</h2>
-<p>国民党周六（10月17日）下午举手表决赞成废除洪秀柱的总统参选人资格，党主席朱立伦将成为参加选人，国民党希望借此挽救低迷的选情。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
