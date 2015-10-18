@@ -33,7 +33,7 @@
 </h2>
 <p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>匈牙利关闭与克罗地亚边界，迫使移民改道，斯洛文尼亚政府被迫出动军队协助维持治安。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_apple_univ_patent" target="bbc-mirror">苹果专利案：美国大学将获巨额赔偿</a>
 </h2>
