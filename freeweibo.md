@@ -72,7 +72,7 @@
 </h2>
 <p>#亚蒙看法#【南都记者刘伟采访王林案被拘】有多少人想不明白？[疑问]<br><img src="http://ww2.sinaimg.cn/large/681521d1jw1ex4w3orro5j20ku0pawid.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3899114422947446" target="freeweibo-mirror">江西警方牛逼，但再牛逼也不能瞎整。你们要么把#记者刘伟#关着…</a>
 </h2>
