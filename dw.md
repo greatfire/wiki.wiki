@@ -62,7 +62,7 @@ rechts
 <i>曾锐生是英国诺丁汉大学现代中国研究教授，同时也是该校现代中国政策研究所高级研究员。</i></p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本两名内阁大臣参拜靖国神社</a>
 </h2>
@@ -81,7 +81,7 @@ rechts
 首相安倍晋三2013年12月参拜靖国神社，引发中韩的愤怒反应。据共同社报道，周六（10月17日），安倍晋三以内阁总理大臣的名义献上了被称为"真榊"的供品。他在截至20日的例行大祭期间不会前往参拜。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpQb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：反希特勒斗争的楷模—曼家族的故事</a>
 </h2>
@@ -151,7 +151,7 @@ Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpN9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国启动援助项目帮助雅兹迪女性</a>
 </h2>
@@ -200,7 +200,7 @@ rechts
 她希望有所作为，因此她讲述了自己的故事，好让世界不要忘记，还有成千上万的女性还在遭受伊斯兰国的囚禁。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpnJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希望寄托在“锚孩儿”身上</a>
 </h2>
