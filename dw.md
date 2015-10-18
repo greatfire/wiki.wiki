@@ -211,7 +211,7 @@ rechts
 <i>曾锐生是英国诺丁汉大学现代中国研究教授，同时也是该校现代中国政策研究所高级研究员。</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpyh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本两名内阁大臣参拜靖国神社</a>
 </h2>
@@ -417,7 +417,7 @@ rechts
 西班牙记者加德纳则对德国之声表示，在中国当局的这种信息管制策略下，西藏的真实情况就彻底被隐藏在一片黑暗之中，媒体无从去知晓。"受影响的不仅仅是无法写出好报道的记者，还有生活在那里的西藏民众。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gptr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架德国女人质在喀布尔获释</a>
 </h2>
