@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_xi_student" target="bbc-mirror">英国大学生期待了解更多习近平访英详情</a>
+</h2>
+<p>中国国家主席习近平即将访英，虽然中英双方已敲定其访问行程，但仍有不少英国大学生表示，并不清楚有关习近平访英的细节内容。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_ana_china_uk_xi_finance" target="bbc-mirror">观点：习近平访英与中英金融合作的新期许</a>
 </h2>
 <p>中国国家主席习近平访英将取得一系列重要经贸成果，有利于推动中英两国在“一带一路”大战略下，在金融领域展开更广泛的合作。</p>
@@ -33,7 +39,13 @@
 </h2>
 <p>中国驻英国大使刘晓明接受BBC采访时表示，他不认为英国工党领导人科尔宾将利用下周国宴机会向中国领导人习近平提出人权问题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_china_lawyer_son" target="bbc-mirror">王宇央视谴责外力助儿偷渡　维权律师存疑</a>
+</h2>
+<p>中国中央电视台播出被捕维权律师王宇谴责境外力量协助儿子包蒙蒙出逃片段，与其相熟的律师对其言论存疑。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_gal_hk_victoria_harbour_swim" target="bbc-mirror">图辑：香港维港渡海泳吸引逾两千人参加</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151017_profile_tw_ericchu" target="bbc-mirror">新闻人物：台湾国民党总统参选人朱立伦</a>
 </h2>
 <p>台湾国民党主席、新北市长朱立伦宣布参加2016台湾总统大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_hongkong_localist" target="bbc-mirror">特写：香港争议声中的“本土派”</a>
-</h2>
-<p>在香港，“本土派”极具争议。他们的抗争手法激烈。躁动不安的背后，这群“本土派”在想甚么？他们如何看香港的社运模式、中港关系、身份认同？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统参选人并准备访美</a>
-</h2>
-<p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
