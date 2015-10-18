@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151018_amazon_reviews" target="bbc-mirror">电商巨头亚马逊诉讼1千多名虚假评论者</a>
+</h2>
+<p>亚马逊表示，自身品牌的声誉因“虚假、误导和不真实”的评论受损。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_bishops_refugees" target="bbc-mirror">英国84名主教呼吁政府接收5万难民</a>
 </h2>
 <p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_india_rapecases" target="bbc-mirror">印度强奸危机：德里两名幼儿遇袭</a>
 </h2>
 <p>印度德里继上周发生强奸案后，又有两名幼儿惨遭强奸；德里首席部长对此强烈谴责。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia_wave" target="bbc-mirror">移民危机：斯洛文尼亚军队紧急出动</a>
-</h2>
-<p>匈牙利关闭与克罗地亚边界，迫使移民改道，斯洛文尼亚政府被迫出动军队协助维持治安。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
