@@ -48,7 +48,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">建不建过境区 德国政府内部争执升级</a>
 </h2>
@@ -67,7 +67,7 @@
 司法部长马斯（Heiko Maas）批评说，联盟党提出的过境区实际上是一种"拘留区"。"我们无需为边境线上停留的成千上万的难民建立大规模的监狱，"马斯在接受《莱茵邮报》采访时说，"过境区从法律的角度看存在疑问而且也解决不了问题。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访问土耳其谈难民危机</a>
 </h2>
