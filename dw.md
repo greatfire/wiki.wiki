@@ -34,7 +34,7 @@
 司法部长马斯（Heiko Maas）批评说，联盟党提出的过境区实际上是一种"拘留区"。"我们无需为边境线上停留的成千上万的难民建立大规模的监狱，"马斯在接受《莱茵邮报》采访时说，"过境区从法律的角度看存在疑问而且也解决不了问题。"</p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访问土耳其谈难民危机</a>
 </h2>
@@ -131,7 +131,7 @@ rechts
 帮助难民组织Pro Asyl的梅索维奇则认为，难民的安置设施的紧缺和涨价是德国政府在这一领域向私企敞开市场所致，比如将福利住房项目交给房地产商的做法。梅索维奇说，"需求的增大，加上过去的一些遗留问题亟待解决，这完全是给炒作抬价的商人送上门的机会。"</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GoyP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：习近平访英重在“视觉冲击”</a>
 </h2>
