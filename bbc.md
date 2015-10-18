@@ -39,7 +39,7 @@
 </h2>
 <p>亚马逊表示，自身品牌的声誉因“虚假、误导和不真实”的评论受损。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_bishops_refugees" target="bbc-mirror">英国84名主教呼吁政府接收5万难民</a>
 </h2>
