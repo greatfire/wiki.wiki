@@ -746,7 +746,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpTm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">数据保存：法律版本2.0</a>
 </h2>
