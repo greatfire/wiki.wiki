@@ -349,7 +349,7 @@ rechts
 她希望有所作为，因此她讲述了自己的故事，好让世界不要忘记，还有成千上万的女性还在遭受伊斯兰国的囚禁。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpnJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希望寄托在“锚孩儿”身上</a>
 </h2>
