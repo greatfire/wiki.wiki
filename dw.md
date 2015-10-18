@@ -85,7 +85,7 @@ Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpN9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国启动援助项目帮助雅兹迪女性</a>
 </h2>
@@ -134,7 +134,7 @@ rechts
 她希望有所作为，因此她讲述了自己的故事，好让世界不要忘记，还有成千上万的女性还在遭受伊斯兰国的囚禁。</p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpnJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希望寄托在“锚孩儿”身上</a>
 </h2>
@@ -179,7 +179,7 @@ rechts
 林德霍尔茨告知，德国已对有关法律进行了修订，明年初将开始生效。届时，无成人陪伴的未成年难民将更难隐瞒自己的真实年龄了，因为利用医学手段鉴定年龄的做法将会得到更好的法律依据。这些年轻难民在全德的分配机制也将比现在更为公正，使得许多青少年事务局将能有更多的时间和精力来了解这些人的逃难情况，提供相应的帮助。</p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpy0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国记者报道西藏有多难？</a>
 </h2>
@@ -202,7 +202,7 @@ rechts
 西班牙记者加德纳则对德国之声表示，在中国当局的这种信息管制策略下，西藏的真实情况就彻底被隐藏在一片黑暗之中，媒体无从去知晓。"受影响的不仅仅是无法写出好报道的记者，还有生活在那里的西藏民众。"</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gptr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架德国女人质在喀布尔获释</a>
 </h2>
