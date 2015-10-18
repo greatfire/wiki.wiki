@@ -68,7 +68,7 @@
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151016/c16troops/" target="nyt-mirror">美国暂停阿富汗撤军计划</a>
 </h2>
