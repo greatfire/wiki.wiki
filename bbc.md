@@ -21,7 +21,7 @@
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国国家主席习近平访英将取得一系列重要经贸成果，有利于推动中英两国在“一带一路”大战略下，在金融领域展开更广泛的合作。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151018_press_xi_peng" target="bbc-mirror">英媒：习近平彭丽媛谁的光环更亮？</a>
 </h2>
