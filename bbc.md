@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_cameron_uk_xi_visit" target="bbc-mirror">访英前夕卡梅伦习近平互道中英长远利益</a>
+</h2>
+<p>中国国家主席习近平即将访英，习近平与英国首相卡梅伦互相接受对方媒体采访。卡梅伦称这是“非常重要的时刻”。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_china_xiangshan_forum_south-china-sea" target="bbc-mirror">范长龙：主权问题上不轻言诉诸武力</a>
 </h2>
 <p>中共中央军委副主席范长龙周六（10月17日）在香山论坛发表主旨演讲时表示，即使在涉及领土主权的问题上，中方亦决不轻言诉诸武力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_taiwan_kmt_meeting" target="bbc-mirror">国民党开临全会讨论废止洪秀柱参选资格</a>
-</h2>
-<p>台湾国民党周六（10月17日）下午2时在台北国父纪念馆召开临时全国代表大会，或将表决是否废除洪秀柱的总统参选人资格。包括马英九、连战、王金平在内的国民党重量级人物均有出席。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
