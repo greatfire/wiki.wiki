@@ -81,7 +81,7 @@
 </h2>
 <p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_cameron_uk_xi_visit" target="bbc-mirror">访英前夕卡梅伦习近平互道中英长远利益</a>
 </h2>
