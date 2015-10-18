@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_ana_china_uk_xi_finance" target="bbc-mirror">观点：习近平访英与中英金融合作的新期许</a>
+</h2>
+<p>中国国家主席习近平访英将取得一系列重要经贸成果，有利于推动中英两国在“一带一路”大战略下，在金融领域展开更广泛的合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151018_press_xi_peng" target="bbc-mirror">英媒：习近平彭丽媛谁的光环更亮？</a>
 </h2>
 <p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>2015年度的“维港泳”周日在香港标志性维多利亚港举行，有2500人参与的业余游泳比赛却有多人因“偷步”而被取消成绩。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统参选人并准备访美</a>
-</h2>
-<p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_zhu" target="bbc-mirror">朱立伦接任国民党总统侯选人并准备访美</a>
 </h2>
 <p>国民党举行临时全国代表大会罢免洪秀柱总统参选人资格；党主席朱立伦宣布参选。</p>
 <p>
