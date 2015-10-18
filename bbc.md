@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
+</h2>
+<p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
+</h2>
+<p>土耳其总统埃尔多安和德国总理默克尔在伊斯坦布尔会谈。埃尔多安表示，土耳其和德国同意，将进一步密切合作。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
 </h2>
 <p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
@@ -39,7 +51,7 @@
 </h2>
 <p>亚马逊表示，自身品牌的声誉因“虚假、误导和不真实”的评论受损。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_bishops_refugees" target="bbc-mirror">英国84名主教呼吁政府接收5万难民</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_titanic_iceberg_photo" target="bbc-mirror">撞沉泰坦尼克号冰山照片即将在英国拍卖</a>
 </h2>
 <p>“泰坦尼克号”沉没第二天拍摄到这幅照片的“阿达尔伯特王子号”船员当时并不知道“泰坦尼克号”遭遇的灾难，但是看到了冰山侧面的红色油漆划痕。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151017_tw_kmt_reaction" target="bbc-mirror">台湾大选：柱下朱上的新局面</a>
-</h2>
-<p>台湾执政的国民党在周末的临时全代会，一如预期地完成了废除洪秀柱总统提名改由党主席朱立伦上阵参选，使得三个多月来的无一日稍止的＂谣言＂终于到了成真的一刻。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_ni_grenade_attack" target="bbc-mirror">北爱尔兰首府连续两天出现爆炸物威胁</a>
-</h2>
-<p>星期五晚间，警察在接到有关反社会行为的报告后前去现场处理，返回警车时遭投掷手雷攻击，但手雷没有爆炸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
