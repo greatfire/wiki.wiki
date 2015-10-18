@@ -88,7 +88,7 @@
 除难民危机外，两国领导人还将讨论反恐和叙利亚形势。上周，土耳其首都安卡拉遭受自杀式爆炸袭击，102人死亡。有未经证实的报道称，袭击由"伊斯兰国"在土耳其的一个分支实施。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq2p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚称中国正在“没必要地挑衅”</a>
 </h2>
@@ -230,7 +230,7 @@ rechts
 首相安倍晋三2013年12月参拜靖国神社，引发中韩的愤怒反应。据共同社报道，周六（10月17日），安倍晋三以内阁总理大臣的名义献上了被称为"真榊"的供品。他在截至20日的例行大祭期间不会前往参拜。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpQb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：反希特勒斗争的楷模—曼家族的故事</a>
 </h2>
@@ -300,7 +300,7 @@ Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpN9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国启动援助项目帮助雅兹迪女性</a>
 </h2>
