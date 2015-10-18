@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平即将访英，习近平与英国首相卡梅伦互相接受对方媒体采访。卡梅伦称这是“非常重要的时刻”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
