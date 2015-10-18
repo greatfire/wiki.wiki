@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151018_press_xi_peng" target="bbc-mirror">英媒：习近平彭丽媛谁的光环更亮？</a>
+</h2>
+<p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
 </h2>
 <p>中国驻英国大使刘晓明接受BBC采访时表示，他不认为英国工党领导人科尔宾将利用下周国宴机会向中国领导人习近平提出人权问题。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_migrants_slovenia" target="bbc-mirror">匈克边界封锁 移民涌向斯洛文尼亚</a>
 </h2>
 <p>匈牙利决定关闭与克罗地亚边界后，希望假道前往西欧的移民潮涌向斯洛文尼亚。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151017_fifa_investigate_germany" target="bbc-mirror">国际足联将调查德国世界杯贿赂指控</a>
-</h2>
-<p>最新的指控称德国在申办2006年世界杯期间有贿赂行为，国际足联称将展开独立调查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
