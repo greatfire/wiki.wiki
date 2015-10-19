@@ -63,7 +63,7 @@
 </h2>
 <p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_us_abe_carrier" target="bbc-mirror">安倍登美军“里根”号航母突显日美同盟</a>
 </h2>
