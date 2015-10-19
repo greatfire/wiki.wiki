@@ -99,13 +99,13 @@
 </h2>
 <p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
 <p>在中国国家主席习近平即将开始对英国的国事访问之际，中国央视一套将播出英国威廉王子反对象牙走私贸易的演讲。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151019_fooc_vwcar_crisis" target="bbc-mirror">记者来鸿：金牙换现金—愁云笼罩大众家</a>
 </h2>
