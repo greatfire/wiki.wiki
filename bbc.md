@@ -21,7 +21,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 0分钟前</small>
+	<small> ============== 6分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
