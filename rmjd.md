@@ -29,7 +29,7 @@
       
       </p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151014/15217.html" target="rmjd-mirror">神秘商人徐京华在京被查 </a>
 </h2>
@@ -399,7 +399,7 @@
       
       </p>
 <p>
-	<small> ============== 20天前</small>
+	<small> ============== 21天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//zhengyizhijian/20150926/15203.html" target="rmjd-mirror">美国众议院议长博纳宣布辞职 </a>
 </h2>
