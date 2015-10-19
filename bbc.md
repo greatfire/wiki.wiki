@@ -51,7 +51,7 @@
 </h2>
 <p>中共中央巡视组最新公布反馈情况显示，《人民日报》的社属媒体被批存在有偿新闻、有偿不闻和新闻敲诈现象。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_taiwan_election_kmt" target="bbc-mirror">台湾选举：朱立伦决定带职参选总统</a>
 </h2>
