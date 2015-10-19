@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
+</h2>
+<p>旅英华裔作家马建：当习近平下榻伦敦白金汉宫时，我真不清楚是英国政府侮辱了皇室，还是皇室羞辱了英国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_anti_corruption_media" target="bbc-mirror">巡视组：人民日报社下属单位搞新闻敲诈</a>
+</h2>
+<p>中共中央巡视组最新公布反馈情况显示，《人民日报》的社属媒体被批存在有偿新闻、有偿不闻和新闻敲诈现象。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_taiwan_election_kmt" target="bbc-mirror">台湾选举：朱立伦决定带职参选总统</a>
+</h2>
+<p>取代洪秀柱出任国民党台湾总统参选人的朱立伦宣布向新北市请假竞选，民进党市议员随随即发动罢免。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151019_china_economy" target="bbc-mirror">保七失败　中国三季度GDP增长6.9%</a>
 </h2>
 <p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151018_vid_xi_visit_london_voxpops" target="bbc-mirror">视频：伦敦人认识习近平吗？</a>
 </h2>
 <p>中英关系随着习近平的首次国事访问而升温，BBC中文网记者街头采访伦敦民众对习近平和中国的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_japan_war_shrine" target="bbc-mirror">日本两名内阁大臣先后参拜靖国神社</a>
-</h2>
-<p>刚改组的日本安倍晋三内阁两名阁员乘秋祭到靖国神社参拜，预料中国与韩国将提出严厉批评。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_cameron_uk_xi_visit" target="bbc-mirror">访英前夕卡梅伦习近平互道中英长远利益</a>
-</h2>
-<p>中国国家主席习近平即将访英，习近平与英国首相卡梅伦互相接受对方媒体采访。卡梅伦称这是“非常重要的时刻”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
-</h2>
-<p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
