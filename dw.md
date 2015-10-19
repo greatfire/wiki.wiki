@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqJz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家：中国经济软着陆 GDP数据不可信</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据中国国家统计局周一（10月19日）公布的数据，今年第三季度中国国内生产总值（GDP）同比增长6.9%，达到6年以来的最低水准。部分分析人士担心这一趋势将持续下去，认为政府应采取更多措施阻止经济继续下滑。作为全球第二大经济体，中国的景气关系到全球经济的脉搏。</p>
+<p>
+中国经济长期高速发展一度建立在基础建设投资、出口和借贷基础上的。尽管近年来增速放缓，但根据世界银行的统计，中国的GDP在2006到2014年间还是翻了一番。而目前政府力图实现的经济转型，是一种由国内市场需求支撑的更为缓慢但可持续的增长。</p>
+<p>
+"中国的经济增长依旧乏力，许多风险仍然存在"，澳新银行（ANZ Banking Group）大中华区首席经济师刘利刚在接受法新社采访时这样评价。"我们不应该过于乐观，中国的经济增长会继续放慢"，他认为明年的GDP增速或许只能达到6.4%。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18790711/17441668" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17441668_401,00.jpg" alt="China Frankreich Wirtschaft Auto Dongfeng Peugeot Citroen Automobilfabrik in Wuhan" title="可持续的增长不会是飞速的增长"></a>
+<p>可持续的增长不会是飞速的增长</p>
+</div> <p>
+分析人士普遍认为，政府将采取进一步举措刺激支出，放宽货币政策，以防止经济继续下滑。过去一年内，中国央行已经5次降息，并降低银行存款准备金率。但上述措施似乎并未对实体经济起到推动作用。</p>
+<p>
+<b>有谁还相信中国的</b><b>GDP</b><b>数据？</b></p>
+<p>
+更多的业界专家则认为中国政府公布的经济数据不可信。荷兰国际直销银行（ING-DiBa）首席经济师布尔泽斯基（Carsten Brzeski）在接受德国之声电视采访时，对中国官方的经济数据提出质疑，他认为6.9%增长率"好得让人无法相信"，"从其他数据推断，中国经济的实际增速要低得多"。</p>
+<p>
+但布尔泽斯基认为，不能因此断定中国经济的辉煌时代已经过去。他指出，中国经济正在从以出口为主导向内需推动型转变，虽然GDP增速放缓，但消费和服务业市场均在增长，从这些积极的迹象看，"中国经济的软着陆正在发生"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18790711/18582640" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18582640_404,00.jpg" alt="荷兰国际直销银行（ING-DiBa）首席经济师Carsten Brzeski" title="Carsten Brzeski"></a>
+<p>Carsten Brzeski</p>
+</div> <p>
+根据他的预测，从长期看，中国经济的增幅会明显降低，但不会出现危机，因此也不会导致全球范围的衰退。</p>
+<p>
+<b>保七不再？</b></p>
+<p>
+据美联社报道，一些分析预测人士推测，过去几个月中国经济的实际增长速度只有5%。报道援引牛津经济学院（Oxford Economics）的经济学者Louis Kuijs的一份报告称，房地产业和出口业的疲软是导致中国国内生产总值的主要原因，但私人消费和基础设施建设保持强劲，避免了硬着陆的发生。今年9月，中国市场的消费支出同比增长10.9%。</p>
+<p>
+另据路透社报道，部分专家认为，今年第三季度的GDP增幅或许会成为谷底。而接下来几个月将有一系列刺激经济措施出台。报道援引德国商业银行驻新加坡经济师周浩的话说，中国经济面临的整体下滑压力仍然巨大，而政府在本月底公布新的五年计划时可能下调年度经济增长目标。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqJ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦铺上红毯迎接中国国家主席</a>
 </h2>
 <p>
@@ -721,51 +765,6 @@ rechts
 <p>
 国民党中央评估，只要朱立伦登高一呼参选总统大位，并取得洪秀柱的谅解与支持后，以深蓝为主的挺柱支持者，应该会有七成回流到挺朱。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇袭 出于仇外的行凶？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这名男子手持一把长刀，朝着科隆市市长选举候选人何珂（Henriette Reker）和其他四人走去。事件发生在周六（10月17日）上午科隆西部城区Braunsfeld的一个集市上。</p>
-<p>
-据警方介绍，何珂和另一个人严重受伤，其余三人受轻伤。科隆警方表示，颈部受刺的何珂周六下午“情况稳定，但还没有度过危险”。</p>
-<p>
-<strong>仇外是作案动机？</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18788434" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18788434_404,00.jpg" alt="Köln Messerattacke auf OB-Spitzenkandidatin Henriette Reker" title="案发现场"></a>
-<p>案发现场</p>
-</div> <p>
-警方称，持刀伤人的男子今年44岁，行凶后立即被捕。据《莱茵河邮报》报道，凶手在袭击后站在现场不动，并喊道："我必须这么做，我要保护你们所有人。"</p>
-<p>
-《科隆日报》（Kölner Stadt-Anzeiger）报道称，被警方带走的路上，凶手间接地表示因为何珂的难民政策而行凶。德国《图片报》称，警方消息人士向该报证实了这种说法。</p>
-<p>
-据报道，这名行凶的男子是德国人，其行凶原因可能是德国的难民政策。依据警方的消息，此名男子没有案底，此次应该是单人作案。他承认是“出于仇外的动机”对何珂进行攻击。</p>
-<p>
-<strong>“对我们所有人的袭击”</strong></p>
-<p>
-德国总理默克尔对于这次袭击事件感到震惊。据一名政府发言人称，默克尔已向北威州基社盟主席表达了自己希望何珂早日康复的祝福。司法部长马斯（Heiko Maas）谴责袭击是“令人无法理解、丑恶的行径”。北威州州长克拉夫特（Hannelore Kraft）也在推特上写道：“这是对我们所有人的袭击。”</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18694494" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18694494_404,00.jpg" alt="Deutschland Oberbürgermeister-Wahl in Köln"></a>
-
-</div> <p>
-何珂最新就难民政策发表的声明表示："科隆有责任保证因为内战或受到迫害而失去所有一切的人获得有尊严的支持和融合机会。我们将目前的难民危机视作科隆的机会。只有在城镇受到国家资助的情况下，我们才能接受面临的挑战。"</p>
-<p>
-何珂是周日举行的科隆市长选举中的热门人选。这名无党派人士受到绿党、基民盟（CDU）和自民党（FDP）的支持。此次共有7名候选人参与市长角逐。原计划于9月13日举行的选举因为选票有错而被推后了五周。</p>
-<p>
-尽管出现此意外事件，周日的投票仍将照常举行。如果何珂当选，则将创下两项先例：她将是科隆的首位女市长，同时也是首位无党派的市长。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
