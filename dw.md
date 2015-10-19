@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqfM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寒风与大雨中的苦等</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联合国难民署的发言人舒尼奇（Melita Sunjic）在周一（10月19日）上午将塞尔维亚边界地带Berkasovo称为 "地狱前院"。她表示，近3000名难民滞留在此，等待进入克罗地亚，很多人已经在大雨中露天过了两夜。</p>
+<p>
+舒尼奇称，造成目前的难民窘境的是斯洛文尼亚政府。该政府于上周末决定，每天只还允许2500名难民入境。这位联合国难民署女发言人称，这引发了多米诺骨牌效应。与此同时，仅周日就有大约一万人从马其顿、希腊前往塞尔维亚--比起之前几天明显增多。显然，很多难民都想抓住最后的机会，从这条所谓的"巴尔干线路"前往西欧。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18792036/18791518" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18791518_401,00.jpg" alt="Slowenien Kroatien Flüchtlingskrise " title="想挤上从斯洛文尼亚开往奥地利大巴的难民们"></a>
+<p>想挤上从斯洛文尼亚开往奥地利大巴的难民们</p>
+</div> <p>
+不过，在塞尔维亚与克罗地亚的边界Berkasovo，等待得到了回报。周一下午，边界在没有提前预告的情况下打开。当所有等待中的人们突然允许入境克罗地亚时， 联合国难民署的舒尼奇几乎无法相信自己的眼睛。"最后（通过边界）的是一个没有腿的男孩，我们用轮椅帮助他通过了边界"，她说。</p>
+<p>
+<b>斯洛文尼亚截住入境的难民潮</b></p>
+<p>
+在斯洛文尼亚与克罗地亚的边界，形势依旧紧张。上千名难民被挡在该国国界外，他们中的很多人是
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E5%B3%B0%E4%BC%9A%E8%BE%BE%E5%85%B1%E8%AF%86-%E5%8C%88%E7%89%99%E5%88%A9%E5%85%B3%E8%BE%B9%E5%A2%83/a-18786318">因为匈牙利上周五夜间关闭其与克罗地亚边界</a>
+，而不得不改走这条路线。</p>
+<p>
+周日，大约1800名难民乘火车抵达斯洛文尼亚边界检查点Sredisce ob Dravi，斯洛文尼亚同意接收其中的500人--据法新社报道是妇女和儿童，将其带往当地的登记点。而剩下的人则被当局拒绝步行入境后，不得不在寒风和大雨中过夜。</p>
+<p>
+在过去的一年里，数十万名难民通过了欧洲东部匈牙利、斯洛文尼亚等国，而德国、奥地利才是他们心中的目标。上周末，超过2500名难民通过斯洛文尼亚进入奥地利。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqIU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多方质疑爆料真实性 《明镜周刊》压力大</a>
 </h2>
 <p>
@@ -358,7 +389,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：台前幕后换换位？</a>
 </h2>
@@ -761,22 +792,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gptr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭绑架德国女人质在喀布尔获释</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 德国外交人士消息称，德国国际合作公司（GIZ）的一名女性员工于周六上午（10月17日）在喀布尔获释。</p>
-<p>
-8月中旬，这名德国女性在喀布尔市中心的Qala-Fatullah区被不明身份者劫持。她所供职的德国国际合作公司的办公地点就在该城区。</p>
-<p>
-今年6月，来自荷兰的发展援助工作人员德贝尔（Anja de Beer）在喀布尔被劫持，至今踪迹全无。</p>
-<p>
-自2014年底北约结束在阿富汗的军事使命以来，该国暴力增多，安全局势恶化。即便在长期以来被认为相对安全的首都喀布尔，绑架和袭击事件也时有发生。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
