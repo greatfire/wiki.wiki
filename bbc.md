@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151019_china_economy" target="bbc-mirror">保七失败　中国三季度GDP增长6.9%</a>
+</h2>
+<p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_uk_china_nuclear_safety" target="bbc-mirror">英反对党质疑中英核电站项目威胁国家安全</a>
 </h2>
 <p>英国工党影子能源大臣南迪表示，英国政府与中国有关核电站的投资协议危害英国国家安全。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151017_titanic_iceberg_photo" target="bbc-mirror">撞沉泰坦尼克号冰山照片即将在英国拍卖</a>
-</h2>
-<p>“泰坦尼克号”沉没第二天拍摄到这幅照片的“阿达尔伯特王子号”船员当时并不知道“泰坦尼克号”遭遇的灾难，但是看到了冰山侧面的红色油漆划痕。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
