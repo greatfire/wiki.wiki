@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_ebola_nurse_pauline" target="bbc-mirror">在西非感染埃博拉病毒的英国护士病情好转</a>
+</h2>
+<p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
 <p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror">岭南大学校董与抗议学生对话图化解不满</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_anti_corruption_media" target="bbc-mirror">巡视组：人民日报社下属单位搞新闻敲诈</a>
 </h2>
 <p>中共中央巡视组最新公布反馈情况显示，《人民日报》的社属媒体被批存在有偿新闻、有偿不闻和新闻敲诈现象。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_taiwan_election_kmt" target="bbc-mirror">台湾选举：朱立伦决定带职参选总统</a>
-</h2>
-<p>取代洪秀柱出任国民党台湾总统参选人的朱立伦宣布向新北市请假竞选，民进党市议员随随即发动罢免。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
