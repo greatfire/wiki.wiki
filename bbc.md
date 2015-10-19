@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_arrival" target="bbc-mirror">习近平抵达英国 开始为期四天国事访问</a>
+</h2>
+<p>中国国家主席习近平在夫人彭丽媛陪同下抵达伦敦希思罗机场。他是10年来首位访英的中国国家元首。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_china_relations" target="bbc-mirror">施维尔：中英关系成熟可以谈任何问题</a>
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror">岭南大学校董与抗议学生对话图化解不满</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_taiwan_election_kmt" target="bbc-mirror">台湾选举：朱立伦决定带职参选总统</a>
 </h2>
 <p>取代洪秀柱出任国民党台湾总统参选人的朱立伦宣布向新北市请假竞选，民进党市议员随随即发动罢免。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151019_china_economy" target="bbc-mirror">保七失败　中国三季度GDP增长6.9%</a>
-</h2>
-<p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
