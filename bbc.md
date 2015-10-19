@@ -57,7 +57,7 @@
 </h2>
 <p>中国官媒曝料，中国“气功大师”王林案被移送公安部直接办理，地方办案民警涉嫌违法犯罪，南都记者也牵涉其中。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hongkong_occupy_assault" target="bbc-mirror">香港“占中”殴打案曾健超与警员同提讯</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
 </h2>
