@@ -21,7 +21,7 @@
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>阿里巴巴集团创建人、中国亿万富翁马云接受聘请，担任为英国首相卡梅伦提供商业咨询的顾问。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151019_uk_press_review" target="bbc-mirror">英媒：英国向中国叩头？人权不上国宴？</a>
 </h2>
