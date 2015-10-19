@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在夫人彭丽媛陪同下抵达伦敦希思罗机场。他是10年来首位访英的中国国家元首。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_china_relations" target="bbc-mirror">施维尔：中英关系成熟可以谈任何问题</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿里巴巴集团创建人、中国亿万富翁马云接受聘请，担任为英国首相卡梅伦提供商业咨询的顾问。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
 </h2>
