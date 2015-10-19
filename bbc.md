@@ -69,7 +69,7 @@
 </h2>
 <p>中国官媒曝料，中国“气功大师”王林案被移送公安部直接办理，地方办案民警涉嫌违法犯罪，南都记者也牵涉其中。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hongkong_occupy_assault" target="bbc-mirror">香港“占中”殴打案曾健超与警员同提讯</a>
 </h2>
