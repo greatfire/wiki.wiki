@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_hamleys" target="bbc-mirror">中国三胞集团收购英国哈姆雷斯玩具店</a>
+</h2>
+<p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
 <p>南非的前奥运会和残奥会选手著名的“刀锋战士”被监禁将近一年后获释改为软禁，他因为杀死其女友而被监禁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_cr_rui_sheng_rural_reform" target="bbc-mirror">点评中国：不要给杜润生戴上“农村改革之父”的桂冠</a>
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
-</h2>
-<p>中国官媒曝料，中国“气功大师”王林案被移送公安部直接办理，地方办案民警涉嫌违法犯罪，南都记者也牵涉其中。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
