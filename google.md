@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://gtlds.me/imghp"
+                <!-- <td><a href="http://www.google52.com/img"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
+<li><a href="http://www.google52.com/img">http://www.google52.com/img</a></li>
     <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
-    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
-    <li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+    <li><a href="https://gtlds.me/imghp">https://gtlds.me/imghp</a></li>
+    <li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
     </ul>

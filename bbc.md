@@ -21,7 +21,7 @@
 </h2>
 <p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>120米！在意大利米兰世界博览会上，来自法国和意大利的面包师合力烘烤出全球最长的法式长棍面包！</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151018_amazon_reviews" target="bbc-mirror">电商巨头亚马逊诉讼1千多名虚假评论者</a>
 </h2>
