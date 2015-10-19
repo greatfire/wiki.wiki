@@ -39,7 +39,7 @@
 </h2>
 <p>20多位香港岭南大学董事和抗议学生沟通，希望能够尽快结束因为特首担任校监而引起的抗议风波。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_cameron_mayun" target="bbc-mirror">马云应聘当顾问　指导英国首相卡梅伦</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>应英国女王伊丽莎白二世邀请，中国国家主席习近平将于10月19日至23日对英国进行国事访问。伦敦欢迎仪式进入倒计时。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_xinjiang_uighur" target="bbc-mirror">习近平访英 热比娅称“红地毯沾满鲜血”</a>
 </h2>
