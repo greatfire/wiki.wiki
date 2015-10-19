@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
+</h2>
+<p>南非的前奥运会和残奥会选手著名的“刀锋战士”被监禁将近一年后获释改为软禁，他因为杀死其女友而被监禁。</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_croatia" target="bbc-mirror">欧洲难民危机：克罗地亚开放边境</a>
 </h2>
 <p>克罗地亚向难民开放了与塞尔维亚的边境，为数千名争取北上的难民打开了通道。</p>
@@ -28,6 +34,12 @@
 <p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_investment" target="bbc-mirror">中国私营公司本周将在英投资50亿英镑</a>
+</h2>
+<p>中富（英国）集团将在此次中国国家主席习近平访英期间宣布在英国超过50亿英镑的投资。</p>
+<p>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
@@ -93,7 +105,7 @@
 </h2>
 <p>英国各主流报章都大篇幅地报道中国国家主席习近平即将到访伦敦，并且探讨了中英之间友好关系背后的隐忧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
 <p>中国官媒曝料，中国“气功大师”王林案被移送公安部直接办理，地方办案民警涉嫌违法犯罪，南都记者也牵涉其中。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hongkong_occupy_assault" target="bbc-mirror">香港“占中”殴打案曾健超与警员同提讯</a>
-</h2>
-<p>在“占领中环”抗议期间涉嫌殴打示威者曾健超的七名香港警员与被控袭警等罪的曾健超本人同日到法院应讯。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
-</h2>
-<p>旅英华裔作家马建：当习近平下榻伦敦白金汉宫时，我真不清楚是英国政府侮辱了皇室，还是皇室羞辱了英国。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
