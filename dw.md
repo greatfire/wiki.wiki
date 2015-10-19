@@ -17,6 +17,60 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqJ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦铺上红毯迎接中国国家主席</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）和女王共进私人午餐，与重要的皇室成员见面，下榻白金汉宫-在周二（10月20日）至周五对英国的国事访问中，习近平将受到最为隆重的接待。而此次访问距其前任胡锦涛正式访问英国已有十年时间。</p>
+<p>
+在习近平来访之前，英国首相卡梅伦盛赞英中关系进入了"黄金时代"。不过，伦敦保守派政府对中国如此"殷勤"，也令其招致一系列批评。</p>
+<p>
+中国的西方伙伴</p>
+<p>
+卡梅伦的目的是尽量吸引中国投资者到英国投资，向发展中的中国经济推销英国的金融服务。简言之，伦敦希望成为北京的西方伙伴。为此，卡梅伦9月派遣英国内阁财政大臣奥斯本（<i>George Osborne</i>）率领庞大的代表团访华。而引起中国方面恼怒的卡梅伦2012年与西藏流亡精神领袖
+<a href="http://dw.com/zh/%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E5%B0%86%E5%85%88%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%80%E6%AD%A5%E8%AE%BF%E8%8B%B1/a-18540956">达赖喇嘛</a>
+的会晤似乎已被北京抛在了脑后。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18790656/18766940" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18766940_404,00.jpg" alt="Manchester - Parteitag der Konservativen " title="英国首相卡梅伦盛赞英中关系进入了黄金时代。"></a>
+<p>英国首相卡梅伦盛赞英中关系进入了"黄金时代"。</p>
+</div> <p>
+具体而言，中国方面将投资英国的核产业。在习近平本次访问中，双方可能签署有关协议，为中国在英国投资合建一个核反应堆项目开绿灯。英国财政大臣奥斯本还暗示，下一步，中国可以在英国单独修建核设施。安全专家则对这样的可能性提出警告。</p>
+<p>
+不是来谈人权的</p>
+<p>
+人权组织和工党也对英国千方百计接近中国政府持批判态度，并指责政府对中国的不公正现象充耳不闻。人权组织计划在习近平访英期间举行数次游行。</p>
+<p>
+不过，中国驻英国大使刘晓明认为，反对党工党主席杰里米·科尔宾（Jeremy Corbyn）不会在白金汉宫举行的国宴上谈及中国的人权问题。他在上周日接受BBC采访时表示，习近平是为合作而来，"不是来谈人权的"，英国人知道该怎么做。</p>
+<p>
+英国王储查尔斯不会参加周二白金汉宫举行的国宴，并且没有给出理由。查尔斯是达赖喇嘛长期的支持者。不过，周二下午，他将和习近平举行会晤。除了与英国女王夫妇、查尔斯夫妇外，习近平还将和剑桥公爵夫妇（威廉王子与凯特王妃）见面。威廉王子王子今年三月曾首度访华。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18790656/18790525" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18790525_404,00.jpg" alt="Chinesischer Präsident Xi Jinping" title="习近平：英国愿做对华最开放的西方国家是明智的战略选择"></a>
+<p>习近平：英国愿做对华最开放的西方国家是明智的战略选择</p>
+</div> <p>
+接受路透专访</p>
+<p>
+路透社10月18日刊登对习近平的的长篇采访问答全文。习近平表示期待"共同开启中英全面战略伙伴关系的'黄金时代'"，并称"英国表示愿做对华最开放的西方国家，这是一个明智的战略选择，也完全符合英国自身的长远利益。"对于英国人所关心的伦敦将在中国金融市场发展中扮演何种角色的问题，习近平说，"只要条件具备，中国愿意积极考虑加强
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E8%A1%8C%E5%B0%86%E5%9C%A8%E4%BC%A6%E6%95%A6%E5%8F%91%E8%A1%8C%E7%9F%AD%E6%9C%9F%E4%BA%BA%E6%B0%91%E5%B8%81%E5%80%BA%E5%88%B8/a-18727214">两国金融市场互联互通</a>
+。伦敦可以发挥金融领域的独特优势……。"</p>
+<p>
+谈及中国在全球事务中将扮演的角色，习近平表示中国将更加积极地参与国际和地区事务，但不想成为所谓的"世界警察"，更不是要取代谁。对于路透社提出的他认为中国今年是否能够实现7%增长目标，习近平没有明确表态，只是表示"全球经济情况总体偏弱，中国不可能独善其身"，但"中国经济稳定发展的基本面没有改变……中国经济的前景十分光明。"</p>
+<p>
+在应对全球气候变化、南海、反腐等问题上，习近平均重申了中国的既有立场。路透社最后一个问题涉及足球领域，习近平表示期待"中国足球能跻身世界强队"，并称"中国将深化足球体制改革，以发展青少年足球、改革足球职业体制、加强国际合作、壮大足球产业等目标为抓手，走出一条既符合足球发展规律又适合中国实际的足球发展路子。"</p>
+<p>
+据报道，习近平将在访问行程中访问曼彻斯特并参观那里的"城市足球集团"（the City Football Group）。该集团与遍布欧、美、非、亚四大洲的十余个国家青少年足球训练机构有多项种合作。</p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqE2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国第三季度经济增长创六年来最低水平</a>
 </h2>
 <p>
@@ -73,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：台前幕后换换位？</a>
 </h2>
@@ -672,51 +726,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇袭 出于仇外的行凶？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这名男子手持一把长刀，朝着科隆市市长选举候选人何珂（Henriette Reker）和其他四人走去。事件发生在周六（10月17日）上午科隆西部城区Braunsfeld的一个集市上。</p>
-<p>
-据警方介绍，何珂和另一个人严重受伤，其余三人受轻伤。科隆警方表示，颈部受刺的何珂周六下午“情况稳定，但还没有度过危险”。</p>
-<p>
-<strong>仇外是作案动机？</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18788434" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18788434_404,00.jpg" alt="Köln Messerattacke auf OB-Spitzenkandidatin Henriette Reker" title="案发现场"></a>
-<p>案发现场</p>
-</div> <p>
-警方称，持刀伤人的男子今年44岁，行凶后立即被捕。据《莱茵河邮报》报道，凶手在袭击后站在现场不动，并喊道："我必须这么做，我要保护你们所有人。"</p>
-<p>
-《科隆日报》（Kölner Stadt-Anzeiger）报道称，被警方带走的路上，凶手间接地表示因为何珂的难民政策而行凶。德国《图片报》称，警方消息人士向该报证实了这种说法。</p>
-<p>
-据报道，这名行凶的男子是德国人，其行凶原因可能是德国的难民政策。依据警方的消息，此名男子没有案底，此次应该是单人作案。他承认是“出于仇外的动机”对何珂进行攻击。</p>
-<p>
-<strong>“对我们所有人的袭击”</strong></p>
-<p>
-德国总理默克尔对于这次袭击事件感到震惊。据一名政府发言人称，默克尔已向北威州基社盟主席表达了自己希望何珂早日康复的祝福。司法部长马斯（Heiko Maas）谴责袭击是“令人无法理解、丑恶的行径”。北威州州长克拉夫特（Hannelore Kraft）也在推特上写道：“这是对我们所有人的袭击。”</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18788611/18694494" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18694494_404,00.jpg" alt="Deutschland Oberbürgermeister-Wahl in Köln"></a>
-
-</div> <p>
-何珂最新就难民政策发表的声明表示："科隆有责任保证因为内战或受到迫害而失去所有一切的人获得有尊严的支持和融合机会。我们将目前的难民危机视作科隆的机会。只有在城镇受到国家资助的情况下，我们才能接受面临的挑战。"</p>
-<p>
-何珂是周日举行的科隆市长选举中的热门人选。这名无党派人士受到绿党、基民盟（CDU）和自民党（FDP）的支持。此次共有7名候选人参与市长角逐。原计划于9月13日举行的选举因为选票有错而被推后了五周。</p>
-<p>
-尽管出现此意外事件，周日的投票仍将照常举行。如果何珂当选，则将创下两项先例：她将是科隆的首位女市长，同时也是首位无党派的市长。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇刺 出于仇外的行凶？</a>
 </h2>
 <p>
 <p>
