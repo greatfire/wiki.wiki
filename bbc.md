@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在夫人彭丽媛陪同下，乘坐专机离开北京，前往英国进行为期4天的国事访问。他是10年来首位访英的中国国家元首。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151019_pic_uk_china_xi_visit" target="bbc-mirror">图辑：习近平访英 伦敦迎接仪式倒计时</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国官媒曝料，中国“气功大师”王林案被移送公安部直接办理，地方办案民警涉嫌违法犯罪，南都记者也牵涉其中。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hongkong_occupy_assault" target="bbc-mirror">香港“占中”殴打案曾健超与警员同提讯</a>
 </h2>
