@@ -39,7 +39,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror">岭南大学校董与抗议学生对话图化解不满</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>在“占领中环”抗议期间涉嫌殴打示威者曾健超的七名香港警员与被控袭警等罪的曾健超本人同日到法院应讯。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
 </h2>
