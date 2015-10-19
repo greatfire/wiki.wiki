@@ -111,7 +111,7 @@
 </h2>
 <p>旅英华裔作家马建：当习近平下榻伦敦白金汉宫时，我真不清楚是英国政府侮辱了皇室，还是皇室羞辱了英国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_anti_corruption_media" target="bbc-mirror">巡视组：人民日报社下属单位搞新闻敲诈</a>
 </h2>
