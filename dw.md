@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">以色列在耶路撒冷开建"围墙"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）位于巴勒斯坦聚居区和犹太人社区的正在修建的一段围墙下竖起了一个名为"警方临时移动隔离区"的牌子。据当地政府报告，这里刚刚建起了六个高2.5米、宽两米的围墙，将有共300米长的新的隔离围墙在这里建成。</p>
+<p>
+最近，不断有人从巴黎勒斯坦聚居区向犹太人社区投掷燃烧物和石块。上周，三名来自Dschabal Mukaber地区的巴勒斯坦人在耶路撒冷两起袭击事件中试图袭击伊斯列人时被以色列安全人员开枪打死 。</p>
+<p>
+仅上周末，就有5名以色列人被打死，袭击者均是巴勒斯坦人。同样，在以色列南部城市贝尔谢巴市中央汽车站的一次枪击事件中，造成3人死亡。以色利军方表示，遇难者中包括袭击者、士兵和一名男子。还有11名伤者，其中包括四名士兵和7位平民。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18790893/18790230" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18790230_401,00.jpg" alt="Israel, Palästinenser, Gewalt" title="冲突导致伤亡不断"></a>
+<p>冲突导致伤亡不断</p>
+</div> <p>
+本月初开始，发生了约30起巴勒斯坦人用刀和武器对以色列人进行的袭击事件，其中造成7名以色列人遇难。有超过40名巴勒斯坦人死亡，其中几乎一半被证实或涉嫌袭击。</p>
+<p>
+袭击事件的导火索是对耶路撒冷阿克萨清真寺议题的争议。巴勒斯坦人指责以色列，把巴勒斯坦人认为的"圣地"占为己有。尽管以色列已宣布，保持目前的现状。以色列总理内塔尼亚胡认为，"以色列并没有制造问题而是想解决问题。"内塔尼亚胡拒绝法国的提议，向阿克萨清真寺所在的圣殿山派遣国际观察员。</p>
+<p>
+本周以色列总理塔尼亚胡将于美国国务卿克里在柏林举行会谈。</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqJz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家：中国经济软着陆 GDP数据不可信</a>
 </h2>
 <p>
@@ -696,75 +724,6 @@ rechts
 与尚未加入申根协定的克罗地亚不同的是，欧盟成员国斯洛文尼亚已是申根成员国，因此斯洛文尼亚与克罗地亚的边界其实是外部边界。出于这个原因，所有到达的难民都要登记。据当局信息，斯洛文尼亚每天可以毫无问题地向奥地利方向运送5000人。</p>
 <p>
 仅在上月，就有14万人从克罗地亚通过目前已经被封锁的克匈边境、前往匈牙利。而上月通过该国的总人数甚至达到18.6万，这些寻求庇护的人都想前往德国、奥地利。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpmQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"，2016大选再出发</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本次国民党临时全会唯一讨论议案就是废止洪秀柱的提名，定调为"凝聚共识，团结胜选"。会中决定采取举手表决，在891名出席的党代表中，有812人举手赞成，超过9成，表决通过，确定换柱。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9C%80%E5%90%8E%E5%85%B3%E5%A4%B4%E6%8D%A2%E6%9F%B1%E6%9C%B1%E7%AB%8B%E4%BC%A6%E8%BF%8E%E6%88%98%E8%94%A1%E8%8B%B1%E6%96%87/a-18788531" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党最后关头"换柱"，朱立伦迎战蔡英文</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾执政的国民党周六做出决定，废止提名洪秀柱参选台湾总统，同时征召党主席朱立伦迎战目前气势高昂的民进党总统侯选人蔡英文。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%BA%9F%E6%B4%AA%E6%A1%88-%E6%B0%91%E8%BF%9B%E5%85%9A%E7%AB%8B%E5%A7%94%E6%8E%A7%E5%91%8A%E8%BF%9D%E6%B3%95/a-18781071" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过“废洪案” 民进党立委控告违法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距离台湾总统大选不到一百天，国民党中常会通过“废除洪秀柱总统候选人提名”的提案。而检方针对“换柱”传言中涉嫌违法干涉选举的做法展开调查，恐让国民党雪上加霜。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%8F%AC%E5%BC%80%E5%85%A8%E4%BB%A3%E4%BC%9A-%E5%90%AF%E5%8A%A8%E6%8D%A2%E6%9F%B1%E8%A1%8C%E5%8A%A8/a-18765263" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过召开全代会 启动“换柱”行动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国民党“换柱”风波越演愈烈。在周三的中常会上，国民党通过召开临时全代会，届时将讨论是否废止总统参选人洪秀柱提名。国民党主席朱立伦会前表示，洪秀柱的两岸政策与国民党长期主张有落差。 (07.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E8%A6%81%E6%8D%A2%E6%9F%B1-%E5%B0%8F%E8%BE%A3%E6%A4%92%E4%B8%8D%E7%AD%94%E5%BA%94/a-18763693" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党要“换柱” “小辣椒”不答应</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾媒体报道称，鉴于民调持续低迷，国民党考虑换下目前的总统选举候选人洪秀柱，推举主席朱立伦上阵。洪秀柱则在周二表示，不会主动让位退选。 (06.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-对于党中央以民调支持度不振，以及两岸政策主张悖离民意决定换柱，洪秀柱在表决前致词表示，身为总统参选人，希望为两岸创造和平，这是责无旁贷的使命，这不是投降、卖台。和平协定当然符合主流民意，如果党的总统参选人不敢坚持这点，这才是违反党章、悖离民意。</p>
-<p>
-洪秀柱重申，临全会如果废止她的提名，在合理性、正当性和程序合法性上均有高度争议，她无法认同，但身为党员，只有被迫接受。党可以不要她，但她绝不会放弃党。</p>
-<p>
-<b>朱立伦强调国民党危急存亡</b></p>
-<p>
-获得国民党征召参选总统的朱立伦主席对立法院副院长洪秀柱表达最诚挚的歉意，但他说，这是不得不作的决定，洪秀柱与洪的支持者，"一个不能少，一个都不能丢"。</p>
-<p>
-朱立伦强调，现在是危急存亡之秋、救亡图存的时刻，不是抱怨、彼此互推责任的时刻。若明年全面溃败，台湾将要变成民进党一党独大，中央、国会、地方，都没有制衡，也就没有民主。</p>
-<p>
-有关两岸关係，朱立伦表示，两岸和平是国民党多年努力成果，九二共识、一中各表的基础必须坚持，国家认同上，也没有一丝模煳空间，唯一认同就是中华民国。</p>
-<p>
-<b>挺柱者七成将挺朱</b></p>
-<p>
-明年五月任期届满的马英九总统也在国民党临全会致词表示，回顾国民党过去的历史，团结才能胜利，分裂必定失败，目前距离总统与立委大选不到3个月，国民党一定要团结振作，才能赢得胜选。</p>
-<p>
-国民党中央评估，只要朱立伦登高一呼参选总统大位，并取得洪秀柱的谅解与支持后，以深蓝为主的挺柱支持者，应该会有七成回流到挺朱。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
