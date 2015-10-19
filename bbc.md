@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
+</h2>
+<p></p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
+</h2>
+<p>中国国家主席习近平在夫人彭丽媛陪同下，乘坐专机离开北京，前往英国进行为期4天的国事访问。他是10年来首位访英的中国国家元首。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151019_pic_uk_china_xi_visit" target="bbc-mirror">图辑：习近平访英 伦敦迎接仪式倒计时</a>
 </h2>
 <p>应英国女王伊丽莎白二世邀请，中国国家主席习近平将于10月19日至23日对英国进行国事访问。伦敦欢迎仪式进入倒计时。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
@@ -75,7 +87,7 @@
 </h2>
 <p>在“占领中环”抗议期间涉嫌殴打示威者曾健超的七名香港警员与被控袭警等罪的曾健超本人同日到法院应讯。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
 </h2>
 <p>围绕南海问题，马来西亚的态度一向比较谨慎，与越南和菲律宾强硬指责中国搞扩张主义有所不同。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_itali_expo_baguette" target="bbc-mirror">意法面包师联手烤出世界最长面包棍</a>
-</h2>
-<p>120米！在意大利米兰世界博览会上，来自法国和意大利的面包师合力烘烤出全球最长的法式长棍面包！</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151018_amazon_reviews" target="bbc-mirror">电商巨头亚马逊诉讼1千多名虚假评论者</a>
-</h2>
-<p>亚马逊表示，自身品牌的声誉因“虚假、误导和不真实”的评论受损。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
