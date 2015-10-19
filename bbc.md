@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_croatia" target="bbc-mirror">欧洲难民危机：克罗地亚开放边境</a>
+</h2>
+<p>克罗地亚向难民开放了与塞尔维亚的边境，为数千名争取北上的难民打开了通道。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_ebola_nurse_pauline" target="bbc-mirror">在西非感染埃博拉病毒的英国护士病情好转</a>
 </h2>
 <p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
@@ -87,7 +93,7 @@
 </h2>
 <p>英国各主流报章都大篇幅地报道中国国家主席习近平即将到访伦敦，并且探讨了中英之间友好关系背后的隐忧。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>在中国国家主席习近平即将开始对英国的国事访问之际，中国央视一套将播出英国威廉王子反对象牙走私贸易的演讲。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151019_fooc_vwcar_crisis" target="bbc-mirror">记者来鸿：金牙换现金—愁云笼罩大众家</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
 </h2>
 <p>旅英华裔作家马建：当习近平下榻伦敦白金汉宫时，我真不清楚是英国政府侮辱了皇室，还是皇室羞辱了英国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_anti_corruption_media" target="bbc-mirror">巡视组：人民日报社下属单位搞新闻敲诈</a>
-</h2>
-<p>中共中央巡视组最新公布反馈情况显示，《人民日报》的社属媒体被批存在有偿新闻、有偿不闻和新闻敲诈现象。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
