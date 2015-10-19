@@ -33,7 +33,7 @@
 </h2>
 <p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>日本首相安倍晋三搭乘部署在美海军横须贺基地的“里根”号航空母舰。这是日本在任首相首次搭乘美国航母。此举是为了彰显牢固的日美同盟。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_xi_student" target="bbc-mirror">英国大学生期待了解更多习近平访英详情</a>
 </h2>
 <p>中国国家主席习近平即将访英，虽然中英双方已敲定其访问行程，但仍有不少英国大学生表示，并不清楚有关习近平访英的细节内容。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_ana_china_uk_xi_finance" target="bbc-mirror">观点：习近平访英与中英金融合作的新期许</a>
 </h2>
