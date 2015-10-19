@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151019/c19repair/" target="nyt-mirror">大众承认欺骗，车主却不愿修车</a>
+</h2>
+<p>大众承诺修复美国近50万辆柴油车上的尾气作弊软件，但很多车主可能不愿意返修，因为那可能意味着他们汽车性能的降低。                David Ryder for The New York Times                “如果油耗增加了10%，我可以接受，但肯定是不高兴的，”捷达车主帕特里克·当斯说。                汽车制造商大众公司(Volkswagen)正着手修复美国近50万辆柴油车上被其关闭的排放系统，但即便在此时，他们也还要面临又一个障碍：说服车主返修车辆。这是因为，大众用来在联邦排放测试中作弊的软件开启时，柴油车的性能和节油性就会降低。所以，为...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151019/c19heng/" target="nyt-mirror">奥巴马该怎么“插足”南海？</a>
 </h2>
 <p>奥巴马一直寻求转向亚洲，实现外交政策再平衡。但中国势力已在亚太地区崛起，中国宣称南海大部分海域是其领土，对转向亚洲构成阻碍。中国宣称南海大部分海域是其领土，奥巴马还挤得进来吗？相关文章:美国南海巡航计划挑战中国领海主张TPP令中国在亚洲陷入孤立？美国欢迎尊贵的客人纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151015/cc15track/" target="nyt-mirror">手机丢了别恐慌，做好这几件事（英文）</a>
 </h2>
 <p>智能手机存储着我们的基本信息、银行卡和通讯录数据等。手机丢失后，哪些操作可以跟踪它的位置，清除内部资料？苹果和安卓系统各有方法。（中文网欢迎读者试译本文。）摘要：智能手机存储着我们的基本信息、银行卡和通讯录数据等。因此，对很多人来说，丢失手机几乎意味着一场灾难。手机丢失后，哪些操作可以跟踪它的位置，清除内部资料？苹果和安卓系统各有方法。Smartphones increasingly hold our lives — our contacts, messages, credit card data, health care information and the controls to our...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151015/c15makeindia/" target="nyt-mirror">“印度制造”能否取代“中国制造”？</a>
-</h2>
-<p>一些跨国公司由于中国代工厂劳动力短缺，工资飙升和政治风险等因素，将投资转向人力更充足便宜的印度。然而效率低下，基础设施滞后等问题，让印度吸引外资充满挑战。印度浦那——几十年来，培乐多(Play-Doh)、大富翁(Monopoly)，以及孩之宝(Hasbro)的几乎所有其他玩具都在中国生产。现在，孩之宝开始改弦更张。虽然孩之宝旗下较为昂贵、复杂的玩具，比如电子的“亲亲宠物”(FurReal Friends)系列，仍然在中国加工制造，但该公司的生产订单也发往了土耳其、印度尼西亚、越南和墨西哥。它进军最积极的地方是印度，孩之宝现在已经在印度有了几家相当大的工厂，而且还计划再开一家。世界各地的跨国公司...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
