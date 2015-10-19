@@ -50,7 +50,13 @@
 </h2>
 <p>大众承诺修复美国近50万辆柴油车上的尾气作弊软件，但很多车主可能不愿意返修，因为那可能意味着他们汽车性能的降低。                David Ryder for The New York Times                “如果油耗增加了10%，我可以接受，但肯定是不高兴的，”捷达车主帕特里克·当斯说。                汽车制造商大众公司(Volkswagen)正着手修复美国近50万辆柴油车上被其关闭的排放系统，但即便在此时，他们也还要面临又一个障碍：说服车主返修车辆。这是因为，大众用来在联邦排放测试中作弊的软件开启时，柴油车的性能和节油性就会降低。所以，为...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151018/c19india/" target="nyt-mirror">印度现作家“退奖”潮，莫迪政府面临考验</a>
+</h2>
+<p>大批印度作家批评政府对印度教民族主义者针对知识分子的暴力行为不作为甚至默许，同时称印度的言论自由状况令人担忧。抗议活动令莫迪在国内外精心经营的个人形象遭遇考验。新德里——小说家娜扬塔拉·萨加尔(Nayantara Sahgal)宣布将退还印度最高的文学荣誉，以表达对所有“生活在恐惧和不确定中的持异见者”的同情。短篇小说家G·S·波拉尔(G. S. Bhullar)也宣称将退还该奖项，以抗议“残暴的倒退势力在文学和文化领域的独裁。”孟加拉诗人曼达科兰塔·森(Mandakranta Sen)称，她会归还自己的奖项，以抗议“对唯理主义者的攻击”。在上个月，35名重要的印度作家和诗人退还了令人梦寐以求...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151019/c19heng/" target="nyt-mirror">奥巴马该怎么“插足”南海？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">《纽约时报》招聘启事</a>
 </h2>
 <p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151016/c16troops/" target="nyt-mirror">美国暂停阿富汗撤军计划</a>
-</h2>
-<p>奥巴马周四宣布，美国将停止从阿富汗撤军，剩下的数千名美军士兵将一直留守到2017年他任期结束。这一决定延长了美国在一场漫长战争中所扮演的角色。华盛顿——奥巴马总统周四宣布，美国将停止从阿富汗撤军，该国剩下的数千名美军士兵将一直留守到2017年他任期结束时。这一决定延长了美国在一场持续了14年的战争中所扮演的角色。奥巴马在白宫罗斯福厅(Roosevelt Room)发表简短讲话，称他不支持“无止境的战争”这个想法，但相信延长美国在阿富汗的驻军，对该国未来和美国的国家安全都极其重要。“尽管美国在阿富汗的作战任务可能已经结束了，但我们对阿富汗和阿富汗民众的承诺保持不变，”奥巴马说。“我不会允许阿富汗...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
