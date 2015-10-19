@@ -67,7 +67,7 @@
 司法部长马斯（Heiko Maas）批评说，联盟党提出的过境区实际上是一种"拘留区"。"我们无需为边境线上停留的成千上万的难民建立大规模的监狱，"马斯在接受《莱茵邮报》采访时说，"过境区从法律的角度看存在疑问而且也解决不了问题。"</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访问土耳其谈难民危机</a>
 </h2>
@@ -611,7 +611,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇袭 出于仇外的行凶？</a>
 </h2>
