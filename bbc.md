@@ -21,7 +21,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
