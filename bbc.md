@@ -45,7 +45,7 @@
 </h2>
 <p>120米！在意大利米兰世界博览会上，来自法国和意大利的面包师合力烘烤出全球最长的法式长棍面包！</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151018_amazon_reviews" target="bbc-mirror">电商巨头亚马逊诉讼1千多名虚假评论者</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>日本首相安倍晋三搭乘部署在美海军横须贺基地的“里根”号航空母舰。这是日本在任首相首次搭乘美国航母。此举是为了彰显牢固的日美同盟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_xi_student" target="bbc-mirror">英国大学生期待了解更多习近平访英详情</a>
 </h2>
