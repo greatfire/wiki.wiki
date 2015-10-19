@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151019/c19heng/" target="nyt-mirror">奥巴马该怎么“插足”南海？</a>
+</h2>
+<p>奥巴马一直寻求转向亚洲，实现外交政策再平衡。但中国势力已在亚太地区崛起，中国宣称南海大部分海域是其领土，对转向亚洲构成阻碍。中国宣称南海大部分海域是其领土，奥巴马还挤得进来吗？相关文章:美国南海巡航计划挑战中国领海主张TPP令中国在亚洲陷入孤立？美国欢迎尊贵的客人纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151019/cc19china-uk/" target="nyt-mirror">访谈：习近平访英与中英利益权衡</a>
 </h2>
 <p>习近平本周对英国进行国事访问。此时卡梅伦政府也因在中国人权问题上立场软弱而被责难。华威大学教授布雷斯林称，英国为吸引中资，会在敏感问题上避免冲突。习近平将于本周对英国展开国事访问，此时卡梅伦领导的保守党政府被指控为了发展与北京的经贸往来和吸引来自中国的投资者，不断地搁置中国的政治纷争和问题，其中包括对于公民社会和英国前殖民地香港争取民主的行动逐渐升级的镇压。作为两国亲密关系的信号，卡梅伦和其他几位英国高官今年数次宣称这将是中英关系“黄金时期”的开始。而中国官员和媒体也迅速做出了积极回应。尽管习近平的此次访问是自2005年后中国最高领导人首次到访英国，但在过去的一年多时间里，两国高层领导人互访十...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151015/c15makeindia/" target="nyt-mirror">“印度制造”能否取代“中国制造”？</a>
 </h2>
 <p>一些跨国公司由于中国代工厂劳动力短缺，工资飙升和政治风险等因素，将投资转向人力更充足便宜的印度。然而效率低下，基础设施滞后等问题，让印度吸引外资充满挑战。印度浦那——几十年来，培乐多(Play-Doh)、大富翁(Monopoly)，以及孩之宝(Hasbro)的几乎所有其他玩具都在中国生产。现在，孩之宝开始改弦更张。虽然孩之宝旗下较为昂贵、复杂的玩具，比如电子的“亲亲宠物”(FurReal Friends)系列，仍然在中国加工制造，但该公司的生产订单也发往了土耳其、印度尼西亚、越南和墨西哥。它进军最积极的地方是印度，孩之宝现在已经在印度有了几家相当大的工厂，而且还计划再开一家。世界各地的跨国公司...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151015/cn-recruitment/" target="nyt-mirror">纽约时报中文网招聘启事</a>
-</h2>
-<p>《纽约时报》近期招聘信息汇总，岗位包括《纽约时报》版权合作部门区域客户经理、纽约时报中文网助理编辑及新闻实习生等。有意者请发送相关信息至指定邮箱，欢迎加入我们的团队！ROLE DESCRIPTION: ACCOUNT MANAGER, PR CHINAThe New York Times News Service & Syndicate is looking for a consultant to develop syndication and licensing content sales revenue opportunities in Asia Pacific region with a...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
