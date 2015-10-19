@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱立伦带职参选 民进党议员发动“罢朱”</a>
 </h2>
