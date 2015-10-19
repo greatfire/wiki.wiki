@@ -656,7 +656,7 @@ rechts
 尽管出现此意外事件，周日的投票仍将照常举行。如果何珂当选，则将创下两项先例：她将是科隆的首位女市长，同时也是首位无党派的市长。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市长候选人遇刺 出于仇外的行凶？</a>
 </h2>
@@ -701,7 +701,7 @@ rechts
 尽管出现此意外事件，周日的投票仍将照常举行。如果何珂当选，则将创下两项先例：她将是科隆的首位女市长，同时也是首位无党派的市长。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆市市长独立候选人遇刺</a>
 </h2>
@@ -735,7 +735,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gpkp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党最后关头"换柱"，朱立伦将迎战蔡英文</a>
 </h2>
