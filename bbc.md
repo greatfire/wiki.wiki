@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_china_relations" target="bbc-mirror">施维尔：中英关系成熟可以谈任何问题</a>
+</h2>
+<p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
 </h2>
 <p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror">岭南大学校董与抗议学生对话图化解不满</a>
+</h2>
+<p>20多位香港岭南大学董事和抗议学生沟通，希望能够尽快结束因为特首担任校监而引起的抗议风波。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
-</h2>
-<p>土耳其总统埃尔多安和德国总理默克尔在伊斯坦布尔会谈。埃尔多安表示，土耳其和德国同意，将进一步密切合作。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
-</h2>
-<p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
