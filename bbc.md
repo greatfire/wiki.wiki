@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_arrival" target="bbc-mirror">习近平抵达英国 开始为期四天国事访问</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
