@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
+</h2>
+<p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
 <p>在中国国家主席习近平即将开始对英国的国事访问之际，中国央视一套将播出英国威廉王子反对象牙走私贸易的演讲。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>在“占领中环”抗议期间涉嫌殴打示威者曾健超的七名香港警员与被控袭警等罪的曾健超本人同日到法院应讯。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_bishops_refugees" target="bbc-mirror">英国84名主教呼吁政府接收5万难民</a>
 </h2>
 <p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
-</h2>
-<p>英国《星期天邮报》获得的文件显示，在美国2003年攻打伊拉克之前一年，英国前首相布莱尔就承诺加入美国在伊拉克的战争。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
