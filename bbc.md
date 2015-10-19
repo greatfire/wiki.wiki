@@ -21,7 +21,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>应英国女王伊丽莎白二世邀请，中国国家主席习近平将于10月19日至23日对英国进行国事访问。伦敦欢迎仪式进入倒计时。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_xinjiang_uighur" target="bbc-mirror">习近平访英 热比娅称“红地毯沾满鲜血”</a>
 </h2>

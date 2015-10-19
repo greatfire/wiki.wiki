@@ -56,7 +56,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">pegida举行周年庆祝  反对者人数增多</a>
 </h2>
