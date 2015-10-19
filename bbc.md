@@ -21,7 +21,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>这可是世界最大汽车厂的所在地！人们真会缺钱到这种地步？“检测门”冲击下，德国小城沃尔夫斯堡人对未来忧心忡忡。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_cr_rui_sheng_rural_reform" target="bbc-mirror">点评中国：不要给杜润生戴上“农村改革之父”的桂冠</a>
 </h2>
