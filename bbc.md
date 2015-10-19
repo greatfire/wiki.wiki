@@ -21,7 +21,7 @@
 </h2>
 <p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
