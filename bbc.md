@@ -21,7 +21,7 @@
 </h2>
 <p>这可是世界最大汽车厂的所在地！人们真会缺钱到这种地步？“检测门”冲击下，德国小城沃尔夫斯堡人对未来忧心忡忡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_cr_rui_sheng_rural_reform" target="bbc-mirror">点评中国：不要给杜润生戴上“农村改革之父”的桂冠</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
 </h2>
