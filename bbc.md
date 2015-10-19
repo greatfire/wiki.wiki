@@ -111,7 +111,7 @@
 </h2>
 <p>取代洪秀柱出任国民党台湾总统参选人的朱立伦宣布向新北市请假竞选，民进党市议员随随即发动罢免。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151019_china_economy" target="bbc-mirror">保七失败　中国三季度GDP增长6.9%</a>
 </h2>

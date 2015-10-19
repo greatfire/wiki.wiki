@@ -56,7 +56,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqNO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">pegida举行周年庆祝  反对者人数增多</a>
 </h2>
@@ -141,7 +141,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqJz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家：中国经济软着陆 GDP数据不可信</a>
 </h2>
