@@ -51,7 +51,7 @@
 </h2>
 <p>土耳其总统埃尔多安和德国总理默克尔在伊斯坦布尔会谈。埃尔多安表示，土耳其和德国同意，将进一步密切合作。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
 </h2>
