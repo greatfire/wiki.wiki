@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151019_fooc_vwcar_crisis" target="bbc-mirror">记者来鸿：金牙换现金—愁云笼罩大众家</a>
+</h2>
+<p>这可是世界最大汽车厂的所在地！人们真会缺钱到这种地步？“检测门”冲击下，德国小城沃尔夫斯堡人对未来忧心忡忡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_cr_rui_sheng_rural_reform" target="bbc-mirror">点评中国：不要给杜润生戴上“农村改革之父”的桂冠</a>
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151018_press_xi_peng" target="bbc-mirror">英媒：习近平彭丽媛谁的光环更亮？</a>
 </h2>
 <p>英国各大媒体在周日都对习近平即将访英进行突出报道。 虽然多数媒体都把重点放在中国主席身上，但对第一夫人彭丽媛有何表现也开展分析。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_uk_china_rights" target="bbc-mirror">习近平访英“工党领袖不会在国宴谈人权”</a>
-</h2>
-<p>中国驻英国大使刘晓明接受BBC采访时表示，他不认为英国工党领导人科尔宾将利用下周国宴机会向中国领导人习近平提出人权问题。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
