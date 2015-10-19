@@ -93,13 +93,13 @@
 </h2>
 <p>英国各主流报章都大篇幅地报道中国国家主席习近平即将到访伦敦，并且探讨了中英之间友好关系背后的隐忧。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
 </h2>
 <p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
