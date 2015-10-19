@@ -33,7 +33,7 @@
 </h2>
 <p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151019_uk_press_review" target="bbc-mirror">英媒：英国向中国叩头？人权不上国宴？</a>
 </h2>
