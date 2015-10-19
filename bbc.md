@@ -39,7 +39,7 @@
 </h2>
 <p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
 </h2>
