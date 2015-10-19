@@ -21,13 +21,13 @@
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
 </h2>
 <p>土耳其总统埃尔多安和德国总理默克尔在伊斯坦布尔会谈。埃尔多安表示，土耳其和德国同意，将进一步密切合作。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>围绕南海问题，马来西亚的态度一向比较谨慎，与越南和菲律宾强硬指责中国搞扩张主义有所不同。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_itali_expo_baguette" target="bbc-mirror">意法面包师联手烤出世界最长面包棍</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国圣公会84位主教致函首相卡梅伦，呼吁他接收至少5万名叙利亚难民。这显示了他们没有看到政府方面令人满意的做法而感到非常沮丧。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_uk_us_iraq_blair" target="bbc-mirror">电邮曝光布莱尔私下向美承诺攻打伊拉克</a>
 </h2>
