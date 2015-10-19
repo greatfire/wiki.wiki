@@ -75,7 +75,7 @@
 </h2>
 <p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中共中央巡视组最新公布反馈情况显示，《人民日报》的社属媒体被批存在有偿新闻、有偿不闻和新闻敲诈现象。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_taiwan_election_kmt" target="bbc-mirror">台湾选举：朱立伦决定带职参选总统</a>
 </h2>
