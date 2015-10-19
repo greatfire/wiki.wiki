@@ -27,7 +27,7 @@
 </h2>
 <p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平在夫人彭丽媛陪同下，乘坐专机离开北京，前往英国进行为期4天的国事访问。他是10年来首位访英的中国国家元首。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151019_pic_uk_china_xi_visit" target="bbc-mirror">图辑：习近平访英 伦敦迎接仪式倒计时</a>
 </h2>
