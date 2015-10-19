@@ -81,7 +81,7 @@
 </h2>
 <p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
 </h2>
