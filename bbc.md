@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
+</h2>
+<p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_china_relations" target="bbc-mirror">施维尔：中英关系成熟可以谈任何问题</a>
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>阿里巴巴集团创建人、中国亿万富翁马云接受聘请，担任为英国首相卡梅伦提供商业咨询的顾问。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151019_uk_press_review" target="bbc-mirror">英媒：英国向中国叩头？人权不上国宴？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151019_china_economy" target="bbc-mirror">保七失败　中国三季度GDP增长6.9%</a>
 </h2>
 <p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
-</h2>
-<p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
