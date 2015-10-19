@@ -39,7 +39,7 @@
 </h2>
 <p>中国公布今年三季度国内生产总值同比增长6.9%，是2009年一季度以来表现最差。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_germany_cologne_mayor" target="bbc-mirror">遭反移民者持刀攻击的候选人当选科隆市长</a>
 </h2>
