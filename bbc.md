@@ -21,7 +21,7 @@
 </h2>
 <p>南非的前奥运会和残奥会选手著名的“刀锋战士”被监禁将近一年后获释改为软禁，他因为杀死其女友而被监禁。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_croatia" target="bbc-mirror">欧洲难民危机：克罗地亚开放边境</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
 </h2>
 <p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151019_uk_press_review" target="bbc-mirror">英媒：英国向中国叩头？人权不上国宴？</a>
 </h2>
