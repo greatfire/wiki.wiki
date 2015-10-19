@@ -542,7 +542,7 @@ rechts
 仅在上月，就有14万人从克罗地亚通过目前已经被封锁的克匈边境、前往匈牙利。而上月通过该国的总人数甚至达到18.6万，这些寻求庇护的人都想前往德国、奥地利。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GpmQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"，2016大选再出发</a>
 </h2>
