@@ -45,7 +45,7 @@
 </h2>
 <p>德国西部城市科隆选举中遭一名男子持刀攻击的主要候选人当选科隆市长。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151018_turkey_eu_migrant" target="bbc-mirror">难民危机：土耳其称与德国商谈取得进展</a>
 </h2>
