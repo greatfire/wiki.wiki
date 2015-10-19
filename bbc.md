@@ -21,7 +21,13 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_cameron_mayun" target="bbc-mirror">马云应聘当顾问　指导英国首相卡梅伦</a>
+</h2>
+<p>阿里巴巴集团创建人、中国亿万富翁马云接受聘请，担任为英国首相卡梅伦提供商业咨询的顾问。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151018_big_ben_repair" target="bbc-mirror">伦敦大本钟修缮“可能花费4千万英镑”</a>
 </h2>
 <p>英国政界人士警告，如果不尽快修缮伦敦著名地标之一——大本钟，人们可能再也听不到它的钟声。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151018_malaysia_xi_south_china_sea" target="bbc-mirror">大马高官指中国南海造地“不必要挑衅”</a>
-</h2>
-<p>围绕南海问题，马来西亚的态度一向比较谨慎，与越南和菲律宾强硬指责中国搞扩张主义有所不同。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
