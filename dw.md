@@ -72,7 +72,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqMv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">以色列在耶路撒冷开建"围墙"</a>
 </h2>
@@ -144,7 +144,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqJ6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦铺上红毯迎接中国国家主席</a>
 </h2>
