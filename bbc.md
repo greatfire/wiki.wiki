@@ -21,7 +21,7 @@
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_wanglin_case_" target="bbc-mirror">王林案改高层办理 南都记者和贪警涉案</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在“占领中环”抗议期间涉嫌殴打示威者曾健超的七名香港警员与被控袭警等罪的曾健超本人同日到法院应讯。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_uk_xi_big_brother" target="bbc-mirror">观点：习近平访英——老大哥真来了</a>
 </h2>
