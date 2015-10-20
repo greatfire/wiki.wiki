@@ -67,7 +67,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">60年的等待 12小时的相聚</a>
 </h2>
@@ -129,7 +129,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
 </h2>
@@ -183,7 +183,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被Pegida分裂的德累斯顿</a>
 </h2>
@@ -264,7 +264,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqof?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一个分裂的社会</a>
 </h2>
@@ -302,7 +302,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqnB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本约70名国会议员集体参拜靖国神社</a>
 </h2>
