@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
+</h2>
+<p>英国王室成员与政治人物将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_uk_china_xi_greet" target="bbc-mirror">习近平访英：王室及议员周二举行欢迎仪式</a>
 </h2>
 <p>英国王室成员与议员将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_xinjiang_uighur" target="bbc-mirror">习近平访英 热比娅称“红地毯沾满鲜血”</a>
 </h2>
 <p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
-</h2>
-<p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
