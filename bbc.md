@@ -27,7 +27,7 @@
 </h2>
 <p>虽然中国传媒称中国国家主席习近平访英之旅是代表中英关系的“黄金时代”，不过相比上月习近平访美之旅，媒体报道相较失色。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_prince_william_speech" target="bbc-mirror">习近平访英：剑桥公爵演讲反对野生动物贸易</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>南非的前奥运会和残奥会选手著名的“刀锋战士”被监禁将近一年后获释改为软禁，他因为杀死其女友而被监禁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_croatia" target="bbc-mirror">欧洲难民危机：克罗地亚开放边境</a>
 </h2>
