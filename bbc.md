@@ -33,7 +33,7 @@
 </h2>
 <p>英国王室成员与议员将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_china_xijinping_uk_visit_media" target="bbc-mirror">习近平访英：中国媒体指“不应抱太大期望”</a>
 </h2>
