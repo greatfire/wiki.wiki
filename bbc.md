@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_prince_william_speech" target="bbc-mirror">习近平访英：剑桥公爵演讲反对野生动物贸易</a>
+</h2>
+<p>中国国家主席习近平访英之际，英国剑桥公爵威廉王子为中国央视录播反野生动物贸易走私演讲，并称“中国有能力领导世界保护濒临动物。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_canada_election_liberals_victory" target="bbc-mirror">加拿大选举：自由党赢得历史性胜利</a>
 </h2>
 <p>加拿大选举初步投票结果显示，自由党取得选举胜利，打破保守党九年的执政。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
 </h2>
 <p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
-</h2>
-<p>在中国国家主席习近平即将开始对英国的国事访问之际，中国央视一套将播出英国威廉王子反对象牙走私贸易的演讲。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
