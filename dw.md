@@ -129,7 +129,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
 </h2>
@@ -183,7 +183,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被Pegida分裂的德累斯顿</a>
 </h2>
@@ -364,7 +364,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqjO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破保守党"魔咒" 加拿大自由党赢得大选</a>
 </h2>
