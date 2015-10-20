@@ -46,7 +46,7 @@
 在过去的一年里，数十万名难民通过了欧洲东部匈牙利、斯洛文尼亚等国，而德国、奥地利才是他们心中的目标。上周末，超过2500名难民通过斯洛文尼亚进入奥地利。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqIU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多方质疑爆料真实性 《明镜周刊》压力大</a>
 </h2>
