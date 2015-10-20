@@ -33,7 +33,7 @@
 </h2>
 <p>克罗地亚向难民开放了与塞尔维亚的边境，为数千名争取北上的难民打开了通道。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_ebola_nurse_pauline" target="bbc-mirror">在西非感染埃博拉病毒的英国护士病情好转</a>
 </h2>
