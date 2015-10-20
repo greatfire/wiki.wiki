@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.guge119.com/scholar/"
+                <!-- <td><a href="http://gfss.cc.wallpai.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
