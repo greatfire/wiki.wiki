@@ -57,7 +57,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gr3B?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：贪官免死，民意若何？</a>
 </h2>
@@ -478,7 +478,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqof?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一个分裂的社会</a>
 </h2>
@@ -516,7 +516,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqnB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本约70名国会议员集体参拜靖国神社</a>
 </h2>
