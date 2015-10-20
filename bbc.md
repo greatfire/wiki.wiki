@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151020_vid_xijinping_arrive" target="bbc-mirror">视频：习近平抵达伦敦开始国事访问</a>
+</h2>
+<p>中国国家主席习近平偕同夫人彭丽媛应英国女王邀请，开始在英国的国事访问。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
 </h2>
 <p>英国王室成员与政治人物将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151019_pic_uk_china_xi_visit" target="bbc-mirror">图辑：习近平访英 伦敦迎接仪式倒计时</a>
 </h2>
 <p>应英国女王伊丽莎白二世邀请，中国国家主席习近平将于10月19日至23日对英国进行国事访问。伦敦欢迎仪式进入倒计时。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_xinjiang_uighur" target="bbc-mirror">习近平访英 热比娅称“红地毯沾满鲜血”</a>
-</h2>
-<p>世界维吾尔人大会主席热比娅称，英国人迎接习近平的红地毯“是用维吾尔人、藏人和异见人士的血染红的”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
