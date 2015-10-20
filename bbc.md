@@ -57,7 +57,7 @@
 </h2>
 <p>中国国家主席习近平在夫人彭丽媛陪同下抵达伦敦希思罗机场。他是10年来首位访英的中国国家元首。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_china_relations" target="bbc-mirror">施维尔：中英关系成熟可以谈任何问题</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>阿里巴巴集团创建人、中国亿万富翁马云接受聘请，担任为英国首相卡梅伦提供商业咨询的顾问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_visit" target="bbc-mirror">习近平即将抵达伦敦 开始访英行程</a>
 </h2>
