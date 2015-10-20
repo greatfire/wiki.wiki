@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqjX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英中有望签署300亿英镑合同</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英中两国政府都以习近平访英为契机，宣布双边关系开启了"黄金时代"。两国尤其致力于加强经贸领域的合作，其中包括核能。不过卡梅伦政府周二没有谈到英中核能合作项目的细节。在这个计划耗资245亿英镑的项目中，中国将扮演关键角色。该核电厂位于英国西南部，是该国近几十年来修建的第一座核电厂。法国《回声报》（Les Echos）报道，法国电力公司同中国广核集团（China General Nuclear Corporation）以及中国核工业集团公司（China National Nuclear Corporation）达成一项协议，取得该项目33.5%的股权。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AB%98%E8%A7%84%E6%A0%BC%E7%B2%BE%E5%AE%89%E6%8E%92-%E4%BC%A6%E6%95%A6%E9%93%BA%E7%BA%A2%E6%AF%AF%E8%BF%8E%E4%B9%A0%E8%BF%91%E5%B9%B3/a-18790656" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高规格、精安排 伦敦铺红毯迎习近平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平开始对英国为期四天的访问，加强两国贸易联系。在伦敦，他和彭丽媛将入住白金汉宫，接受女王款待。德新社认为，对于数月来对中国展开魅力攻势的伦敦来说，这是一件大事，也是一件棘手的外交事务。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E8%8B%B1%E9%87%8D%E5%9C%A8%E8%A7%86%E8%A7%89%E5%86%B2%E5%87%BB/a-18785529" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：习近平访英重在“视觉冲击”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>10月20日，中国国家主席习近平开始其任内对英国的首次国事访问。英国诺丁汉大学中国问题专家曾锐生表示，习近平此行主旨是希望在中国国内营造“视觉冲击”效果。 (18.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+习近平和卡梅伦还将按计划前往曼彻斯特市并签署一系列协议，旨在推动英国北部经济发展，为过分开发以伦敦为中心的经济模式寻找平衡点。</p>
+<p>
+前不久，英国财政大臣奥斯本（George Osborne）刚刚结束为期5天的对华访问。访问期间，奥斯本展开了接连伦敦和该国北部城市的高铁项目的招标。约10年前，时任中国国家主席的胡锦涛也对英国进行了国事访问。但在2012年卡梅伦首相会晤达赖喇嘛后，英中关系开始降温，直到一年后卡梅伦访问中国后，双边关系才得到修复。</p>
+<p>
+不久前曾访问中国的威廉王子在习近平访英伊始，为中国央视录播了一份保护野生动物的讲演。他说，必须制止野生动物的非法贩卖活动，如果不加以杜绝非法捕猎野生动物的话，与其女儿夏洛特小公主同生于一年的小朋友，"将在他们25岁的时候看到最后的野生大象和犀牛的死亡。"</p>
+<p>
+今年2月，中国政府宣布临时禁止进口象牙，暂定为期一年。</p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqjO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破保守党"魔咒" 加拿大自由党赢得大选</a>
 </h2>
 <p>
@@ -37,7 +80,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqfM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寒风与大雨中的苦等</a>
 </h2>
@@ -774,76 +817,6 @@ rechts
 位于东京的靖国神社有145年的历史，供奉有250万日本为国捐躯者的灵位，也包括14位二战甲级战犯的灵位。二战中被日本占领的邻国视之为日本军国主义历史的象征。日本政界人士参拜靖国神社被视为东京仍未与军国主义的过去划清界限。</p>
 <p>
 首相安倍晋三2013年12月参拜靖国神社，引发中韩的愤怒反应。据共同社报道，周六（10月17日），安倍晋三以内阁总理大臣的名义献上了被称为"真榊"的供品。他在截至20日的例行大祭期间不会前往参拜。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GpQb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：反希特勒斗争的楷模—曼家族的故事</a>
-</h2>
-<p>
-<p>
-<b>（德国之声中文网）德国之声：60年前的1955年8月，诺贝尔奖得主和著名艺术家庭的一家之长托马斯</b><b>·</b><b>曼（Thomas Mann）逝世，为什么曼家族的成员至今仍令人关注？</b></p>
-<p>
-Tilmann Lahme:托马斯·曼是20世纪最伟大的天才之一。有人说他是自歌德之后德国最大的散文作家。与其他知名人物不同的是，不仅仅是他一个人史上留名，而且也包括他的整个才华横溢，同时也很不幸的家庭成员。这更增加了人们关注的兴趣。</p>
-<p>
-<b>德国之声：这个家族是否就如同德国的王室贵族？如同温莎（Windsor ）或肯尼迪（Kennedy）家族？</b></p>
-<p>
-Tilmann Lahme:我们没有能够引起我们关注的王室，但是我们有这样一个家族。有关他们的资料多得令人难以置信。我们有大量的日记和信件，我手中也有迄今还无人研究过的家庭成员之间的往来信件。我不排除其中涉及人们对色情内容的好奇，不过这也没什么，毕竟曼家族已将其提到文学层面。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18787277/18777212" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18777212_404,00.jpg" alt="Tilmann Lahme" title="曼家族传记作者Tilmann Lahme"></a>
-<p>曼家族传记作者Tilmann Lahme</p>
-</div>
-<p>德国之声：传记追溯到20世纪20年代魏玛共和国时期，也就是托马斯和卡蒂亚<b>·</b><b>曼（Katia Mann ）的所有六个孩子都出世以后一直到2002年家族的最后一位幸存者伊丽莎白（Elisabeth）逝世，主要描写曼家族的孩子及其他们的父母。他们兄弟姐妹之间有什么共同之处吗？</b></p>
-<p>
-Tilmann Lahme:实际上所有孩子的共同问题是他们都离不开父母。6个孩子和他们的父母都住在同一栋房子里，生活全部依赖父亲，这也包括经济来源。他们缺乏独立生活的意愿。例如克劳斯·曼（Klaus Mann）本来完全有能力依靠自己的才华独立生活。然而，他下不了离家的决心。所有的孩子都围着父亲转。只有最小的女儿伊丽莎白摆脱了家庭的影响。</p>
-<p>
-<b>德国之声：您在书中对埃利卡和克劳斯进行了这样的描述：</b><b>"</b><b>这对姐弟以其智慧和大胆再加上其父亲的盛名在世界获得了声誉。</b><b>"</b><b>曼家孩子们的成名是因其本身的艺术天赋还是因其父亲的知名度？</b></p>
-<p>
-Tilmann Lahme:这正是像这样一位伟大天才的子女们所面临的一个主要问题。无论是现在在柏林，还是以后在纽约或者洛杉矶，如果大门为曼家子女敞开，人们很难弄清是因为克劳斯是一个魅力十足的年轻人，还是因为他是托马斯·曼的儿子。当然总是两种因素都有。曼家的孩子们也很清楚这一点。他们必须要付出极大努力来展示自己的个人魅力，同时他们也明白：父亲的光环始终在起作用。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18787277/16973178" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16973178_404,00.jpg" alt="Deutschland Literatur Geschichte Thomas Mann um 1905" title="诺贝尔文学奖得主托马斯·曼是反对希特勒的先锋"></a>
-<p>诺贝尔文学奖得主托马斯·曼是反对希特勒的先锋</p>
-</div> <p>
-<b>德国之声：在他们的那个年代，曼家族的人是否属于很开放的类型，也包括在同性恋问题上，再有就是他们的移民命运，这似乎也正是目前难民危机中一个非常现实的问题。</b></p>
-<p>
-Tilmann Lahme:他们是非常的开放。或许对我们的时代来说并不那么非同寻常：克劳斯·曼是男同性恋者，戈洛·曼（Golo Mann）也是。她的姐姐埃利卡（ Erika）既爱女人也爱男人。但对那个时代就非同一般了。</p>
-<p>
-<b>德国之声：与魏玛共和国时期的许多知识分子所不同的是，曼家族很早就认识到希特勒很危险，这是为什么？</b></p>
-<p>
-Tilmann Lahme:或许这是因为其生活观，或许也是因为他们重视个体，而不是集体的审美观。克劳斯·曼在阐明政治立场之前就已经受到右翼媒体的指责，原因就是他描写了毒品、同性恋、世界上的孤独与寂寞以及颓废和抑郁。托马斯·曼在魏玛共和国时期就旗帜鲜明的反对纳粹，当时持这种立场的德国知识分子寥寥无几。也正是因为如此，1933年全家人不得不说：德国已经没有我们的立足之地。</p>
-<p>
-<b>德国之声：是因为曼家族反对纳粹的立场我们才对他们如此崇敬吗？德国人是否都希望自己的家族也像曼家族那样旗帜鲜明，立场坚定？</b></p>
-<p>
-Tilmann Lahme:当然人们都希望自己的前辈能够像曼家族一样，因为我们大多数家庭中都曾经有人参加过纳粹。这更为曼家族神话增添色彩。因为这个家族成员不仅很有意思、很有天赋，写了很多深受欢迎的文学书籍，而且在20世纪的关键问题上，作出了正确的决定。这是一个英雄史。令我感兴趣的是，他们自己是怎样制造了这一神话的，他们是如何将自我表现为"更高尚的德国人"以及反希特勒斗争中的模范家庭的，以及他们如何编织谎言来加强其神话的。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18787277/16973150" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16973150_404,00.jpg" alt="Deutschland Literatur Geschichte Thomas Mann in Nida Sommerhaus" title="托马斯·曼与孩子们在自家别墅前的幸福合影"></a>
-<p>托马斯·曼与孩子们在自家别墅前的幸福合影</p>
-</div> <p>
-<b>德国之声: 曼家族先去了瑞士，后去法国，最后到达美国。移民对整个家族意味着什么呢？ 从经济上来看，他们在</b><b>蔚蓝海岸的滨海萨纳里拥有别墅，之后在普林斯顿和加州的生活也相当不错。</b></p>
-<p>
-Tilmann Lahme:经济上他们没问题。他们将一半的诺贝尔奖金带到了国外，而且还不断有稿酬收入。甚至很长时间内，其岳父还从慕尼黑给他们汇款。</p>
-<p>
-<b>德国之声：托马斯·曼在美国流亡时说："我在哪里，哪里就是德国。"托马斯·曼是否迄今一直是德国文化在海外最典型的代表？ </b></p>
-<p>
-Tilmann Lahme:从整个世纪的角度来看，我认为他在第三帝国这一中心问题上始终扮演着某种解放者的角色。文学评论家赖希·拉尼茨基（Marcel Reich-Ranicki）就曾说过："如果希特勒是德国的厄运，那么托马斯·曼就是那个可怕时期的德国的幸运。"在世界许多地方，人们至今仍然对他保留着这样的看法。我希望人们将继续阅读他的作品。</p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
