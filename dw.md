@@ -612,7 +612,7 @@ rechts
 除难民危机外，两国领导人还将讨论反恐和叙利亚形势。上周，土耳其首都安卡拉遭受自杀式爆炸袭击，102人死亡。有未经证实的报道称，袭击由"伊斯兰国"在土耳其的一个分支实施。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gq2p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马来西亚称中国正在“没必要地挑衅”</a>
 </h2>
