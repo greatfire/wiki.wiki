@@ -51,7 +51,7 @@
 1990年麦加朝圣也曾经发生过严重的踩踏事故。那场事故总共造成1426人死亡。</p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqyI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：另一个德国</a>
 </h2>
