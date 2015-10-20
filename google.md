@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.guge.link/imghp"
+                <!-- <td><a href="https://google-hk.wewell.net/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
+    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
     <li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
-    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
     </ul>

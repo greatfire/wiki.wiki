@@ -21,7 +21,7 @@
 </h2>
 <p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>中富（英国）集团将在此次中国国家主席习近平访英期间宣布在英国超过50亿英镑的投资。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
 <p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_arrival" target="bbc-mirror">习近平抵达英国 开始为期四天国事访问</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在中国国家主席习近平即将抵达英国进行国事访问之际，英国外交部次官施维尔表示，首相卡梅伦将借与习近平多次会晤的机会，讨论各种不同问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.co.uk/asset/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror"></a>
 </h2>
