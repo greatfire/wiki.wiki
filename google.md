@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google52.com/scholar.html"
+                <!-- <td><a href="http://www.fcczp.com/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+<li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
+    <li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+    <li><a href="https://www.guge119.com/imghp">https://www.guge119.com/imghp</a></li>
     <li><a href="https://xueshu.tk/scholar/">https://xueshu.tk/scholar/</a></li>
-    <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
-    <li><a href="https://www.ppx.pw/imghp">https://www.ppx.pw/imghp</a></li>
     </ul>
