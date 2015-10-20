@@ -33,7 +33,7 @@
 </h2>
 <p>中国国家主席习近平访英之际，英国剑桥公爵威廉王子为中国央视录播反野生动物贸易走私演讲，并称“中国有能力领导世界保护濒临动物。”</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_canada_election_liberals_victory" target="bbc-mirror">加拿大选举：自由党赢得历史性胜利</a>
 </h2>
