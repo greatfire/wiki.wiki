@@ -39,7 +39,7 @@
 </h2>
 <p>加拿大选举初步投票结果显示，自由党取得选举胜利，打破保守党九年的执政。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_us_china_internet_crime_diplomacy" target="bbc-mirror">网络安全报告指&quot;中国黑客多次入侵美公司&quot;</a>
 </h2>
