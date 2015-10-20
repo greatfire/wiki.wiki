@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_uk_china_xi_greet" target="bbc-mirror">习近平访英：王室及议员周二举行欢迎仪式</a>
+</h2>
+<p>英国王室成员与议员将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_china_xijinping_uk_visit_media" target="bbc-mirror">习近平访英：中国媒体指“不应抱太大期望”</a>
+</h2>
+<p>虽然中国传媒称中国国家主席习近平访英之旅是代表中英关系的“黄金时代”，不过相比上月习近平访美之旅，媒体报道相较失色。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_prince_william_speech" target="bbc-mirror">习近平访英：剑桥公爵演讲反对野生动物贸易</a>
 </h2>
 <p>中国国家主席习近平访英之际，英国剑桥公爵威廉王子为中国央视录播反野生动物贸易走私演讲，并称“中国有能力领导世界保护濒临动物。”</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151019_coc_internet_search_and_privacy" target="bbc-mirror">大家谈中国：警惕人肉地铁“吐痰男”的伪正义</a>
 </h2>
 <p>公共场合吐痰、飙脏话固然可恶、有伤文明，也该被谴责，但舆论决不能越线，形成对不文明行为的“私刑”态势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151019_uk_press_review" target="bbc-mirror">英媒：英国向中国叩头？人权不上国宴？</a>
-</h2>
-<p>英国各主流报章都大篇幅地报道中国国家主席习近平即将到访伦敦，并且探讨了中英之间友好关系背后的隐忧。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/indepth/2015/10/151019_viewpoint_xi_affect_sino_british_relation" target="bbc-mirror">观点：习主席访英对中英未来关系的影响</a>
-</h2>
-<p>欧盟一体化进程所遇到的挑战超出了英国的承受能力，而英国选择中国作为下一步发展的战略伙伴，对英国而言几乎是完全的红利。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
