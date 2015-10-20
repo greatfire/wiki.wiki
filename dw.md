@@ -530,7 +530,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqof?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一个分裂的社会</a>
 </h2>
@@ -568,7 +568,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqnB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本约70名国会议员集体参拜靖国神社</a>
 </h2>
