@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平偕同夫人彭丽媛应英国女王邀请，开始在英国的国事访问。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>虽然中国传媒称中国国家主席习近平访英之旅是代表中英关系的“黄金时代”，不过相比上月习近平访美之旅，媒体报道相较失色。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_prince_william_speech" target="bbc-mirror">习近平访英：剑桥公爵演讲反对野生动物贸易</a>
 </h2>
