@@ -63,7 +63,7 @@
 </h2>
 <p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
