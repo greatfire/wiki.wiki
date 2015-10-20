@@ -56,7 +56,7 @@ Pegida，即"反对欧洲伊斯兰化的爱国欧洲人"的缩写，周一晚间
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺奖得主呼吁卡梅伦敦促中国释放刘晓波</a>
 </h2>
@@ -284,7 +284,7 @@ rechts
 许多德累斯顿市民也是这样想的。他们对于Pegida运动毁了这座城市的名声感到十分愤怒。因为对于这座历史文化名城来说，旅游业是第二大经济支柱产业。然而如今有很多外国游客感到担心，去德累斯顿旅游是否还能保证安全。也许正是出于这个原因，反对Pegida的游行才能动员了这么多市民走上街头。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqor?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">招公务员人数创纪录 政府"花钱买稳定"？</a>
 </h2>
