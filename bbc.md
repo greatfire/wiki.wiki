@@ -33,7 +33,7 @@
 </h2>
 <p>英国王室成员与议员将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_china_xijinping_uk_visit_media" target="bbc-mirror">习近平访英：中国媒体指“不应抱太大期望”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平访英之际，英国剑桥公爵威廉王子为中国央视录播反野生动物贸易走私演讲，并称“中国有能力领导世界保护濒临动物。”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_canada_election_liberals_victory" target="bbc-mirror">加拿大选举：自由党赢得历史性胜利</a>
 </h2>
