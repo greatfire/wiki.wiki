@@ -189,7 +189,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">60年的等待 12小时的相聚</a>
 </h2>
@@ -493,7 +493,7 @@ rechts
 中国外交部新闻发言人华春莹在19日举行的记者会上表示，"中方敦促日方切实正视和深刻反省侵略历史，同军国主义划清界限，以实际行动取信于亚洲邻国和国际社会"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqjX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英中有望签署300亿英镑合同</a>
 </h2>
