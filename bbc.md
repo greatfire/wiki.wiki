@@ -75,7 +75,7 @@
 </h2>
 <p>20多位香港岭南大学董事和抗议学生沟通，希望能够尽快结束因为特首担任校监而引起的抗议风波。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_cameron_mayun" target="bbc-mirror">马云应聘当顾问　指导英国首相卡梅伦</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平在夫人彭丽媛陪同下，乘坐专机离开北京，前往英国进行为期4天的国事访问。他是10年来首位访英的中国国家元首。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151019_pic_uk_china_xi_visit" target="bbc-mirror">图辑：习近平访英 伦敦迎接仪式倒计时</a>
 </h2>
