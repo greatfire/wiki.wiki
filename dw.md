@@ -56,7 +56,7 @@ Pegida，即"反对欧洲伊斯兰化的爱国欧洲人"的缩写，周一晚间
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺奖得主呼吁卡梅伦敦促中国释放刘晓波</a>
 </h2>
@@ -305,7 +305,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqof?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一个分裂的社会</a>
 </h2>

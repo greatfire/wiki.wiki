@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平偕同夫人彭丽媛应英国女王邀请，开始在英国的国事访问。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>加拿大选举初步投票结果显示，自由党取得选举胜利，打破保守党九年的执政。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_us_china_internet_crime_diplomacy" target="bbc-mirror">网络安全报告指&quot;中国黑客多次入侵美公司&quot;</a>
 </h2>
 <p>美国网络安全公司的研究报告说，在美中两国就网络安全在上月达成有关协议后，中国黑客被指多次入侵美国电脑网络系统。但中国外交部重申中国反对网络攻击，并称中国是黑客攻击的受害国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_hamleys" target="bbc-mirror">中国三胞集团收购英国哈姆雷斯玩具店</a>
 </h2>
