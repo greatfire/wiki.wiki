@@ -21,7 +21,7 @@
 </h2>
 <p>英国王室成员与政治人物将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_uk_china_xi_greet" target="bbc-mirror">习近平访英：王室及议员周二举行欢迎仪式</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>医院透露，2014年年底在西非塞拉利昂感染埃博拉病毒的苏格兰护士再度病发后情况有所好转。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_china_uk_investment" target="bbc-mirror">中国私营公司本周将在英投资50亿英镑</a>
 </h2>

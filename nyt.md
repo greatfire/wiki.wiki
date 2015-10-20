@@ -32,7 +32,7 @@
 </h2>
 <p>社交媒体时代，乘客早就不再写信投诉，800电话也OUT了。要想争取到满意的客户，航空公司必须学习使用Twitter等社交平台。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                Clarabridge公司主要运营社交媒体分析软件，该公司主管Sid Banerjee在芝加哥奥黑尔国际机场遭滞留时，用Twitter向客服求助解决了问题。                摘要：美国多家航空公司在Twitter上开启客户服务，乘客如需帮助，可以不用再拨打客服热线进行漫长的等待，只需在Twitte...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151020/c20xibritain/" target="nyt-mirror">委婉的抗议：英王储不参加欢迎习近平宴会</a>
 </h2>
