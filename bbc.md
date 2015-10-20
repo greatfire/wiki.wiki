@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平偕同夫人彭丽媛应英国女王邀请，开始在英国的国事访问。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>加拿大选举初步投票结果显示，自由党取得选举胜利，打破保守党九年的执政。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_us_china_internet_crime_diplomacy" target="bbc-mirror">网络安全报告指&quot;中国黑客多次入侵美公司&quot;</a>
 </h2>
