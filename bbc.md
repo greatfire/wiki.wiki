@@ -21,7 +21,7 @@
 </h2>
 <p>英国王室成员与政治人物将在周二举行仪式与国宴，欢迎中国国家主席习近平展开为期四天的国事访问之旅。预计将签署多项合作协议，人权议题及现场抗议人士将也成关注。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_uk_china_xi_greet" target="bbc-mirror">习近平访英：王室及议员周二举行欢迎仪式</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>虽然中国传媒称中国国家主席习近平访英之旅是代表中英关系的“黄金时代”，不过相比上月习近平访美之旅，媒体报道相较失色。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_prince_william_speech" target="bbc-mirror">习近平访英：剑桥公爵演讲反对野生动物贸易</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>南非的前奥运会和残奥会选手著名的“刀锋战士”被监禁将近一年后获释改为软禁，他因为杀死其女友而被监禁。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_croatia" target="bbc-mirror">欧洲难民危机：克罗地亚开放边境</a>
 </h2>
