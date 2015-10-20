@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
-    <li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+<li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
     <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
-    <li><a href="https://hei.so/imghp">https://hei.so/imghp</a></li>
-    <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
     </ul>

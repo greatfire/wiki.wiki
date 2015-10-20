@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gr02?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社统计麦加朝圣踩踏事故死亡人数超2000</a>
 </h2>
@@ -96,7 +96,7 @@
 1990年麦加朝圣也曾经发生过严重的踩踏事故。那场事故总共造成1426人死亡。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqyI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：另一个德国</a>
 </h2>
