@@ -67,7 +67,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">60年的等待 12小时的相聚</a>
 </h2>
@@ -129,7 +129,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
 </h2>
@@ -183,7 +183,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被Pegida分裂的德累斯顿</a>
 </h2>
@@ -386,7 +386,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqfM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寒风与大雨中的苦等</a>
 </h2>
