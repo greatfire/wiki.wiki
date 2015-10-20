@@ -60,7 +60,7 @@
 许多德累斯顿市民也是这样想的。他们对于Pegida运动毁了这座城市的名声感到十分愤怒。因为对于这座历史文化名城来说，旅游业是第二大经济支柱产业。然而如今有很多外国游客感到担心，去德累斯顿旅游是否还能保证安全。也许正是出于这个原因，反对Pegida的游行才能动员了这么多市民走上街头。</p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqor?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">招公务员人数创纪录 政府"花钱买稳定"？</a>
 </h2>
@@ -96,7 +96,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqof?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：一个分裂的社会</a>
 </h2>
@@ -134,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqnB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本约70名国会议员集体参拜靖国神社</a>
 </h2>
