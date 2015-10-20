@@ -58,7 +58,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqjO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">打破保守党"魔咒" 加拿大自由党赢得大选</a>
 </h2>
