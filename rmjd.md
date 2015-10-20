@@ -20,17 +20,6 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="http://www.rmjdw.com//shipintai/20151015/15218.html" target="rmjd-mirror">丹麦电视台：反腐败 </a>
-</h2>
-<p>
-	  <iframe frameborder="0" width="630" height="477" marginheight="0" marginwidth="0" scrolling="no" src="/plus/play.php?aid=15218&play=1"></iframe>
-	  
-	  
-      
-      </p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
 	<a href="http://www.rmjdw.com//guanzhuzhongguo/20151014/15217.html" target="rmjd-mirror">神秘商人徐京华在京被查 </a>
 </h2>
 <p>
@@ -1427,6 +1416,37 @@ Play下载地址 <a href="https://play.google.com/store/apps/details?id=org.grea
       </p>
 <p>
 	<small> ============== 54天前</small>
+</p><h2>
+	<a href="http://www.rmjdw.com//shehuijilu/20150825/15157.html" target="rmjd-mirror">网曝“职校校长让女生陪酒” </a>
+</h2>
+<p>
+	  <p style="text-align: center;">
+	<span style="font-size:18px;"><img alt="" src="http://www.rmjdw.com/uploads/allimg/150825/095S55047-0.jpg"></span></p>
+<p class="picIntro">
+	<span style="font-size:18px;">    网帖照片：KTV里，一女子在唱歌，另一中年男子与一年轻女子坐在一起</span></p>
+<p>
+	<span style="font-size: 18px;">    华商报汉中讯（记者曾春）8月24日，汉中一校长KTV内让女学生陪酒的网帖及照片引起关注。对此，照片中当事“校长”称自己确实和女生喝酒，是女生喊他去KTV。目前，该校上级部门汉台区卫生和计划生育局已介入调查。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    网帖：曝校长让女生陪酒</strong></span></p>
+<p>
+	<span style="font-size:18px;">    网帖称：“在洋县某KTV里，汉中市卫生职业技术学校校长让学校4名女生陪酒，期间还对一名女生动手动脚”。网帖还附有照片：KTV里，一女子（面部被打马赛克）在唱歌，另一中年男子与一年轻女子坐在一起，女子朝男子看着。华商报记者联系发帖人，但未获回复。</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    发帖女生：发短信道歉称已删帖</strong></span></p>
+<p>
+	<span style="font-size:18px;">    24日中午，汉中市卫生职业技术学校校长李某称，照片中的男子是学校副校长杜某，但不清楚其身边的女子是否是该校学生。24日下午，杜某在电话中称，照片是真的，事发去年，学校一女生和班主任等去KTV唱歌，也喊了他去，“我去了后，喝酒了，账也是我结的。”</span></p>
+<p>
+	<span style="font-size:18px;">    24日，当晚和杜某一起唱歌的两位班主任之一荣某介绍，当晚不仅有杜某，还有他们班和另外班上的女生以及杜某的两个朋友。另一班主任肖某介绍，当时是学校组织学生到洋县春游，当天一名女生过生日，就喊了班主任、班干部和杜校长一起去KTV唱歌。</span></p>
+<p>
+	<span style="font-size:18px;">    杜某称，发帖的是学校一张姓女生，并提供了其电话。但华商报记者并未联系上该女生。华商报记者随后在李某的手机上看到了张某给杜某所发的道歉短信（为杜某转发给李某）：“杜校长，我错了，我听同学们还有以前的代课老师说我们上出来也没有用，都是中专，医院根本不会要我们，一生气犯下这样的错误，我已经把发的全部删除了！对不起。”</span></p>
+<p>
+	<span style="font-size:18px;"><strong>    主管部门：将加强师德师风建设</strong></span></p>
+<p>
+	<span style="font-size:18px;">    8月24日下午，该校上级主管部门汉台区卫生和计划生育局回复华商报记者：该校是1988年9月在原汉中市卫生进修学校的基础上批准成立的事业单位，隶属汉台区卫计局管理。2005年起，学校以委托管理形式引入社会力量办学，委托管理者为杜某。2014年6月，学校收回自主管理权，目前杜某只负责处理2013级及以前学生的学籍管理、毕业证发放等后续工作。回复还称，杜某不是教职工，作为学校委托管理人参与学校部分业务管理工作。汉台区卫计局将进一步调查核实，如属实将对涉事人员严肃处理，同时也将进一步加强师德师风建设和学生日常管理。</span></p>
+
+      
+      </p>
+<p>
+	<small> ============== 56天前</small>
 </p>
 <table>
     <tr>
