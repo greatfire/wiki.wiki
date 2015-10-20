@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：金主为大 核业堪忧？</a>
 </h2>
@@ -231,7 +231,7 @@ Pegida，即"反对欧洲伊斯兰化的爱国欧洲人"的缩写，周一晚间
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺奖得主呼吁卡梅伦敦促中国释放刘晓波</a>
 </h2>
@@ -345,7 +345,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
 </h2>
@@ -399,7 +399,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">12小时的相聚 60年的等待</a>
 </h2>
@@ -414,7 +414,7 @@ rechts
 朝韩在2000年的历史性会晤后，决定定期举办离散家庭团聚活动。然而随着两国关系紧张加剧，团聚的次数也被减少。朝鲜曾数次在最后时刻取消家庭团聚。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚边派兵保边界 边向欧盟求助</a>
 </h2>
@@ -449,7 +449,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被Pegida分裂的德累斯顿</a>
 </h2>
