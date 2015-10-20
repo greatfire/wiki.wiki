@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_us_china_internet_crime_diplomacy" target="bbc-mirror">网络安全报告指&quot;中国黑客多次入侵美公司&quot;</a>
+</h2>
+<p>美国网络安全公司的研究报告说，在美中两国就网络安全在上月达成有关协议后，中国黑客被指多次入侵美国电脑网络系统。但中国外交部重申中国反对网络攻击，并称中国是黑客攻击的受害国。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_hamleys" target="bbc-mirror">中国三胞集团收购英国哈姆雷斯玩具店</a>
 </h2>
 <p>BBC中文网获悉，中国三胞集团将在10月22日对外宣布收购英国著名玩具店哈姆雷斯（Hamleys）的消息。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_south_africa_blade_runner" target="bbc-mirror">杀女友的南非“刀锋战士”出狱改为软禁</a>
 </h2>
@@ -45,13 +51,13 @@
 </h2>
 <p>中富（英国）集团将在此次中国国家主席习近平访英期间宣布在英国超过50亿英镑的投资。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
 <p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_arrival" target="bbc-mirror">习近平抵达英国 开始为期四天国事访问</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151019_fooc_vwcar_crisis" target="bbc-mirror">记者来鸿：金牙换现金—愁云笼罩大众家</a>
 </h2>
 <p>这可是世界最大汽车厂的所在地！人们真会缺钱到这种地步？“检测门”冲击下，德国小城沃尔夫斯堡人对未来忧心忡忡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_cr_rui_sheng_rural_reform" target="bbc-mirror">点评中国：不要给杜润生戴上“农村改革之父”的桂冠</a>
-</h2>
-<p>杜润生老去世，在关于老人的报道中，杜润生是“中国农村改革之父”的说法，慢慢开始流行。当然，此说法以前就有，只是没有像现在这样广泛而已。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
