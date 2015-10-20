@@ -63,13 +63,13 @@
 </h2>
 <p>中富（英国）集团将在此次中国国家主席习近平访英期间宣布在英国超过50亿英镑的投资。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151019_air_near_miss_russia_france" target="bbc-mirror">俄罗斯:法军机同俄客机贴近造成危险</a>
 </h2>
 <p>俄罗斯说周一法国军机和一架俄罗斯客机险些相撞，俄罗斯外交部传唤法国大使表示对此事表示关注。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_uk_china_xi_arrival" target="bbc-mirror">习近平抵达英国 开始为期四天国事访问</a>
 </h2>
