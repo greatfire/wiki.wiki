@@ -17,6 +17,174 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GqtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺奖得主呼吁卡梅伦敦促中国释放刘晓波</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美国人权组织Freedom now的消息，以南非大主教图图为首的12位诺贝尔和平奖得主在9月2日致卡梅伦的信中呼吁这位英国首相关注刘晓波夫妇的命运并向中国施加压力。</p>
+<p>
+Freedom now公布的这封信中写道："我们相信，除非像您这样的领导人以公开及私人的方式采取紧急行动，否则中国会继续认为其所作所为可以不受惩罚，也没有任何后果。"</p>
+<p>
+习近平上个月访问华盛顿前，
+<a href="http://dw.com/zh/%E8%AF%BA%E5%92%8C%E5%B9%B3%E5%A5%96%E5%BE%97%E4%B8%BB%E4%B8%8A%E4%B9%A6-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7/a-18736501">这些诺奖得主也对美国总统奥巴马发出类似呼吁</a>
+，但奥巴马没有公开和习近平谈论该问题。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792903/17024376" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17024376_404,00.jpg" alt="China Prozess gegen Schwager von Friedensnobelpreisträger Liu Xiaobo Liu Xia" title="刘霞身体状况去年急剧恶化"></a>
+<p>刘霞身体状况去年急剧恶化</p>
+</div> <p>
+诺贝尔和平奖得主在致卡梅伦的信中说，刘晓波妻子刘霞的身体状况去年急剧恶化，应该允许她按照自己的愿望出国就医。信中还说，尽管中国政府称刘霞没有受到法律限制，但其住所24小时被监控，她的一举一动都全面受到限制。2014年，刘霞突发心脏病，此外，她还患有严重的背部疼痛和抑郁症，也受着焦虑的折磨。医生警告说，除非生活条件得到改变，否则其精神健康可能出问题。</p>
+<p>
+Freedom Now创办人里德‧甘瑟(Jared Genser)说，除非卡梅伦表明他将私下采取行动，否则他应当在习近平结束国事访问前公开呼吁让刘晓波夫妇获得自由。</p>
+<p>
+现年59岁的刘晓波2009年被以"煽动颠覆国家政权罪"判处有期徒刑11年。2010年，他荣获诺贝尔和平奖。</p>
+<p>
+<strong>中国外交部驳斥流亡维族领袖言论</strong></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792903/17215154" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17215154_404,00.jpg" alt="Rebiya Kadeer Uigurische Menschrenrechtsaktivistin" title="界维吾尔大会主席热比娅·卡迪尔"></a>
+<p>界维吾尔大会主席热比娅·卡迪尔</p>
+</div>
+<p></p>
+<p>
+本周二，中国外交部发言人对流亡维族领袖、世界维吾尔大会主席热比娅·卡迪尔本周一在东京的言论予以强烈谴责。热比娅说，英国本周为欢迎习近平铺开的红地毯上沾满了维族、藏族和异议人士的鲜血，中国的压迫政策将维吾尔人的家乡新疆"几乎变成了一个战区"。</p>
+<p>
+据路透社报道，中国外交部发言人华春莹在新闻会上表示，新疆各族人民都在和平中生活工作。只有一小撮人想破坏中国的民族和谐和社会稳定。他们的言行必须受到谴责。</p>
+<p>
+据自由亚洲电台报道，上个月
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E6%96%B0%E7%96%86%E4%B8%80%E7%85%A4%E7%9F%BF%E4%B8%A4%E5%91%A8%E5%89%8D%E9%81%AD%E6%9A%B4%E8%A2%AD50%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18752659">至少有50人死于新疆一处煤矿发生的袭击事件</a>
+。警方称这是持刀分裂分子所为，事件发生在中国庆祝新疆维吾尔自治区成立60周年前夕。</p>
+<p>
+不过，流亡人士以及人权组织却表示，中国从来没有拿出证据证明武装团体存在，大多数骚乱事件都可以归因为中国控制维族人文化和宗教引起的愤满。对相关指责，北京方面予以强烈驳斥。</p>
+<p>
+中国视热比娅是反华分裂主义分子。热比娅曾是一名商人，当选过政协委员，1999年因向境外组织非法提供国家情报被判刑入狱，2005年以保外就医的名义离开中国，现生活在美国。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">60年的等待 12小时的相聚</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）前面四辆插着红十字会旗帜的轿车开路，后面是大巴车队，从韩国港口城市束草开往重兵把守的朝韩边界。车上是等待着与分别了60多年亲人见面的一群老者。</p>
+<p>
+通过固城检查点后，大巴当地时间下午一点半抵达了位于朝韩边界的金刚山度假地，比计划中为期3天家庭团聚的开始时间提前了两小时。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792670" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18792670_404,00.jpg" alt="Nordkorea Familienzusammenführung" title="韩方大巴抵达"></a>
+<p>韩方大巴抵达</p>
+</div> <p>
+这是过去5年中的第二次朝韩离散家庭团聚，属于今年8月两国达成协议的一部分。</p>
+<p>
+朝韩在2000年的历史性会晤后，决定定期举办离散家庭团聚活动。然而伴随着两国关系紧张加剧，团聚的次数也被减少。朝鲜曾数次在最后时刻取消家庭团聚。</p>
+<p>
+<b>60余年等一回</b></p>
+<p>
+发生在1950年至1953年间的朝鲜战争造成数百万人与亲人离散，朝鲜半岛自此一分为南北两个国家--韩国和朝鲜。很多与家人离散者直到离世，也没有机会得到亲人的消息。</p>
+<p>
+目前，约6.5万韩国人还在离散家庭团聚的等待名单上，因此能够前往金刚山的人算是非常幸运的少数。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792680" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18792680_401,00.jpg" alt="Nordkorea Familienzusammenführung"></a>
+
+</div> <p>
+"我整夜都睡不着觉"，一名82岁的老者说，他将在这里与他哥哥见面。他表示，全家都以为哥哥死了，"我们甚至每年给他举行纪念仪式"。"当我得到消息，他还活着，想要见我们。这就像是他死而复生了。"</p>
+<p>
+跟随韩国大巴的是两辆救护车，毕竟此次参加团聚的很多人已是高龄、身体状况不佳。其中20多人活动时需要轮椅，一名老妇在上车前就不得不输氧，还有4人因为身体不适未能成行。</p>
+<p>
+<b>太短的团聚</b></p>
+<p>
+72岁不能说话的金子玉是来见她哥哥的，他在1951年被朝鲜军方强召入伍。</p>
+<p>
+"我们都以为他死了"，陪同金子玉来参加团聚的丈夫说。"事实上，我们都知道这是我们能够参加团聚的唯一也是最后一次机会。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792818" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18792818_404,00.jpg" alt="Nordkorea Familienzusammenführung" title="3天里，他们总共有12个小时相聚的机会"></a>
+<p>3天里，他们总共有12个小时相聚的机会</p>
+</div> <p>
+"他的父母被埋葬在了他的家乡，我们希望，有朝一日，他或者他的孩子们可以去墓上看看。"</p>
+<p>
+由于朝韩生活水平差距很大，所有韩国家庭都带了礼物，包括冬装、手表、化妆品等，但更多的是美元现金。但韩国官员特别提前提醒，任何给亲属的大额现金都会被朝鲜当局没收。</p>
+<p>
+对于步履蹒跚的老者们而言，这次团聚太短了。在三天里，他们总共有机会与离散的家人见六面。每次见面2小时，这意味着总共12个小时，来排解60余年来的思念和等待。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）面对强大的难民潮不妨调动军队曾被提到议事日程。昨晚，斯洛文尼亚政府召集危机会议，通宵达旦，草拟了一份相关法律修改案，周二送交议会表决。根据这份草案，该国军队将协助警察参与维护边界的使命，阻止难民从克罗地亚穿过边界来到斯洛文尼亚境内。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%92%E9%A3%8E%E4%B8%8E%E5%A4%A7%E9%9B%A8%E4%B8%AD%E7%9A%84%E8%8B%A6%E7%AD%89/a-18792036" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">寒风与大雨中的苦等</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>面对难民大量涌入，克罗地亚、塞尔维亚和斯洛文尼亚三国逐渐感到招架不住，开始部分关闭边界，这导致很多人这个周一滞留在边界地带。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%96%E6%89%B9%E9%9A%BE%E6%B0%91%E5%91%8A%E5%88%AB%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E6%8A%B5%E8%BE%BE%E6%96%AF%E8%AF%BA%E6%96%87%E5%B0%BC%E4%BA%9A/a-18788704" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">首批难民告别克罗地亚、抵达斯诺文尼亚</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在匈牙利关闭了其与克罗地亚的边境后，大批难民开始选择新路线，从北面涌入欧盟。克罗地亚目前将难民分流至毗邻的小国斯诺文尼亚。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E4%BB%A5%E6%8B%9B%E6%9E%B6%E9%9A%BE%E6%B0%91%E6%BD%AE-%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E5%85%B3%E9%97%A8%E9%80%81%E5%AE%A2/a-18724104" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难以招架难民潮 克罗地亚“关门送客”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日益扩大的难民潮令欧盟边境国家无力招架。克罗地亚表示将继续“强迫”匈牙利接受难民。匈牙利则已在与克罗地亚接壤边境架设长达41公里的铁丝网。
+(19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+斯洛文尼亚政府还同时向欧盟各成员国以及欧盟机构发出紧急呼吁，向陷入困境之中的该国施以援手。</p>
+<p>
+"过去3天里，难民洪流来势迅猛，斯洛文尼亚已无法招架。"该国政府认为，作为巴尔干难民路线上的最小国家，在其边界安置难民的能力十分有限，因此，军队在"特殊条件下必须执行特殊任务"。</p>
+<p>
+按计划，斯洛文尼亚军队在新的使命中只需完成对运送难民的支持。该国总理采拉尔（Miro Cerar）强调，新措施并不意味着国家进入"非常状态"，但斯洛文尼亚必须应对新的局面，因为邻国克罗地亚在难民危机中进行合作。他还说，让一个只有200万人口的小国来解决许多大国都无法解决的问题，是不切实际的幻想。</p>
+<p>
+匈牙利关闭通往克罗地亚的边界后，部分情势急转直下，斯洛文尼亚成为难民前往奥地利和德国的新的突破口。</p>
+<p>
+据斯洛文尼亚政府的数据，仅周一一天就有超过8000名难民经过克罗地亚进入斯洛文尼亚，他们当中只有2000人继续前往奥地利，因为奥地利对避难者发放的入境名额有限。而奥地利一方则严词驳回了以上指责。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GqpD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被Pegida分裂的德累斯顿</a>
 </h2>
 <p>
@@ -743,79 +911,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gq77?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：台前幕后换换位？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港《明报》发表文章《示威游行的作用》，作者庞永欣指出，港大2000师生静默游行，再有4000人中山阶集会抗议，当权者毫无回应，还再行使其任命权，让明显政治归边者进入岭大当校董。"他似乎很清楚，权在我手，就可以顺着程序规章，随心所欲，管他甚麽践踏香港核心价值和公义"。</p>
-<p>
-庞永欣说，在民主开放的社会，示威游行是民众表达诉求的合法工具，因为影响选情，政府会重视和回应；只有在专制独裁社会，政府才不予理睬，甚或视为打压对象。"今天，示威游行对政府有多少作用，大家有目共睹吧"。</p>
-<p>
-<b>专政权力从幕后走到幕前</b></p>
-<p>
-时评人李怡在香港《苹果日报》发表评论说，这次港大的副校风波，先由左报发动批斗式对提名人选的攻击，继而是梁特首安插李国章进校委会并传将接任主席的安排，都显示特首担任大学校监，已不同过去那样只属象徵性，而变成了实权性，并且从左报发动来看，其权力的运作更是服从于幕后的一党专政权力。尤其是，现在一党已从幕后走向幕前。</p>
-<p>
-李怡认为，既然眼前的事实是特首藉条例对院校自主作实质干预，那么捍卫院校自主的唯一做法就是使条例"不存在"。对付梁振英的强硬好斗，为公义、求自主、不愿眼看着大学的"独立之精神、自由之思想"走向沉沦的大学同学们，恐怕也别无选择，"只有用尽所有方式包括激进手段，力求大学条例修改"。</p>
-<p>
-<b>中美希望在睁开眼睛的中国人</b></p>
-<p>
-作家慕容雪村在《纽约时报》发表专栏文章《美国，中国人又爱又恨的"外部敌人"》，指出许多中国人羡慕美国的制度和生活方式，同时却又对美国怀有强烈的敌意。中国人对美国的仇恨，主要是因为国家宣传的影响。</p>
-<p>
-慕容雪村说，和大多数专制政府一样，中国政府也喜欢扮演"人民的保护神"，但如果没有一个强大的外部敌人，它的保护显然将失去意义。中国政府需要一个"强大而心怀恶意的"美国，这已经成了它的合法性的重要来源。</p>
-<p>
-但在全球化时代，随着中美两国的接触日多，交流日繁，政府已经不可能封锁全部消息，越来越多的人开始了解、研究和学习美国。一些普通中国人睁开了眼睛，更现实也更清醒地审视这个国家和我们所处的世界。而美国领导人也应该意识到，这部分才是中美关系的希望所在。</p>
-<p>
-<b>民进党准备好"完全执政"了吗？</b></p>
-<p>
-台湾《自由时报》发表社论《如果民进党首度"完全执政"》指出，洪秀柱的"群众魅力"，姑且不管这些群众的人数有多少，实来自于她明白说出"同属一中"、"终极统一"的路线。这急统的主张，不只让台湾的深蓝选民感觉很爽快，因而在面对国民党准备撤换洪秀柱提名资格时急欲救柱，甚至也外溢到了对岸中国，连北京传声筒都跟着紧张。</p>
-<p>
-社论说，民进党作为一个明年元月就将产生的准执政党，而且极高机率会是行政与立法有史以来第一次全拿的完全执政，2016年是新的开展，或是困难的延续？其间的关键点，至少在现阶段，大家会从细微处来观察，包括如何在发表政见的同时，使人对于政策品质有所信服，同意其兼具务实与前瞻，而不是只对特定对象画大饼。</p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gq4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">建不建过境区 德国政府内部争执升级</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）默克尔近日在接受《法兰克福汇报》采访时曾表示："我们正处在一种特殊的境地，有时候非常规的方法也会奏效。"而德国警察工会方面认为，只有先在边境处修建围栏，过境区才会真正生效。</p>
-<p>
-警察工会主席文特（Rainer Wendt）在接受《世界报》周日版采访时说："如果我们真的想同邻国一起对边境进行检查，那么我们必须在德国边境线上修建围栏。"</p>
-<p>
-这样一道围栏会引发连锁反应。这有可能导致奥地利关闭同斯洛文尼亚之间的边境。文特说："这一效应正是我们想看到的。计划中的过境区在围栏建起来前无法真正生效。"</p>
-<p>
-过去一段时间默克尔一再强调反对关闭边境。她表示即便建立起过境区德国边境也不应该被隔离。来自安全国家的难民申请者递交的避难申请将在过境区被拒绝。</p>
-<p>
-默克尔表示："过境区不是万能药，但是有益于帮助恢复难民在边境的秩序。"</p>
-<p>
-司法部长马斯（Heiko Maas）批评说，联盟党提出的过境区实际上是一种"拘留区"。"我们无需为边境线上停留的成千上万的难民建立大规模的监狱，"马斯在接受《莱茵邮报》采访时说，"过境区从法律的角度看存在疑问而且也解决不了问题。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gq38?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访问土耳其谈难民危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周日抵达土耳其，与该国总统埃尔多安举行会晤。这是2013年2月以来，两国领导人首次会晤。2013年，土耳其爆发盖齐公园抗议，受到当局的镇压。</p>
-<p>
-此次默克尔与埃尔多安会谈的主要议题是应对欧盟难民危机。有批评者认为，鉴于土耳其将于11月1日举行大选，默克尔此次访问对埃尔多安有利。</p>
-<p>
-继匈牙利日前关闭与克罗地亚的边境后，难民涌入斯洛文尼亚，进而前往欧洲其它国家。</p>
-<p>
-欧盟表示愿意为土耳其提供至少30亿欧元的援助款，帮助安卡拉政府安置已抵达该国的200万余名难民。此外，土耳其公民获得欧盟签证将更为简单。土耳其加入欧盟的谈判也将重新注入生机。</p>
-<p>
-欧盟期待土耳其改善其避难申请和登记程序，加强边境和海岸巡逻，以控制经由该国进入欧盟的难民人数。土耳其官员本周称，相关计划尚在草拟阶段，尚未达成一致。</p>
-<p>
-本周，埃尔多安对该国接收难民的努力未被认可表示不满。他批评说，此前有人说默克尔允许数十万难民入境德国应获诺贝尔和平奖，"我们有250万难民，但没人在乎"。</p>
-<p>
-除难民危机外，两国领导人还将讨论反恐和叙利亚形势。上周，土耳其首都安卡拉遭受自杀式爆炸袭击，102人死亡。有未经证实的报道称，袭击由"伊斯兰国"在土耳其的一个分支实施。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
