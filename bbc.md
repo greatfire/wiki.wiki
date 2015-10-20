@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_canada_election_liberals_victory" target="bbc-mirror">加拿大选举：自由党赢得历史性胜利</a>
+</h2>
+<p>加拿大选举初步投票结果显示，自由党取得选举胜利，打破保守党九年的执政。</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151020_us_china_internet_crime_diplomacy" target="bbc-mirror">网络安全报告指&quot;中国黑客多次入侵美公司&quot;</a>
 </h2>
 <p>美国网络安全公司的研究报告说，在美中两国就网络安全在上月达成有关协议后，中国黑客被指多次入侵美国电脑网络系统。但中国外交部重申中国反对网络攻击，并称中国是黑客攻击的受害国。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_william_ivory_beijing" target="bbc-mirror">中国央视将播出英国威廉王子反象牙走私演讲</a>
 </h2>
 <p>在中国国家主席习近平即将开始对英国的国事访问之际，中国央视一套将播出英国威廉王子反对象牙走私贸易的演讲。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151019_fooc_vwcar_crisis" target="bbc-mirror">记者来鸿：金牙换现金—愁云笼罩大众家</a>
-</h2>
-<p>这可是世界最大汽车厂的所在地！人们真会缺钱到这种地步？“检测门”冲击下，德国小城沃尔夫斯堡人对未来忧心忡忡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
