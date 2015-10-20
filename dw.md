@@ -107,7 +107,7 @@ rechts
 曾经多年担任国际足联媒体事务总监的托格诺尼(Guido Tognoni)则将矛头对准茨旺齐格。他说："很多人都知道，尼尔斯巴赫与其前任茨旺齐格并不是什么紧密盟友。在《明镜周刊》的报道中，茨旺齐格明显受到了袒护。所以有问题的也很可能就是茨旺齐格。"</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqVp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京的38.7万双眼睛”</a>
 </h2>
