@@ -76,7 +76,7 @@
 到目前为止，美国国防部说，叙利亚上空已出现过数起意外危险事件。而CNN援引五角大楼一个匿名消息来源报道，一架俄罗斯战斗机逼近一架美国飞机，距离仅为150米。另外一个例子是，俄罗斯一架飞机同两架美国战机的距离不到500米。</p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德亲赴莫斯科感谢俄方空袭</a>
 </h2>
