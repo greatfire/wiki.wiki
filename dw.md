@@ -125,7 +125,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsG2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：欧洲不能被中国分化</a>
 </h2>
@@ -283,7 +283,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs5Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：童话幻影中人权双输</a>
 </h2>
