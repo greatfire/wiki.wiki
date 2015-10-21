@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GrKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德亲赴莫斯科感谢俄方空袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周二，叙利亚总统阿萨德出人意料地对莫斯科进行了闪电访问。此前，该消息没有向外界透露。这是2011年叙利亚爆发内战以来阿萨德首次进行的国外之行。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E8%8B%8D%E7%A9%B9%E4%B8%8B%E6%88%98%E7%81%AB%E4%B8%8D%E6%96%AD-%E4%BF%84%E7%BE%8E%E4%BC%9A%E8%B0%88/a-18783983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚苍穹下——战火不断 俄美会谈</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在阿萨德政府对大马士革附近的反对派武装展开激烈攻击之际，美、俄周三就在叙利亚领空的飞行安全、避免发生军事冲突等问题举行了第三轮军方会谈。
+(14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E8%A2%AB%E4%BF%84%E8%AF%AF%E8%A2%AD-%E5%9B%BD%E6%B3%B0%E5%81%9C%E9%A3%9E%E4%BC%8A%E6%9C%97%E9%87%8C%E6%B5%B7%E4%B8%8A%E7%A9%BA/a-18780178" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐被俄误袭 国泰停飞伊朗、里海上空</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲航空安全局发出有关俄罗斯空袭叙利亚的安全警告后，香港国泰航空暂停飞越伊朗和里海上空，以避开危险区域。也有航空公司同时表示不会采取停飞措施。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%90%81%E4%BF%84%E6%8E%A8%E5%8A%A8%E6%94%BF%E6%B2%BB%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18777800" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟吁俄推动政治解决叙利亚危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟外长呼吁俄罗斯结束不仅是针对“伊斯兰国”的空袭行动，运用对叙利亚的影响力推动政治解决叙利亚危机。 (12.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在莫斯科，阿萨德会晤了俄罗斯总统普京。克里姆林宫一名发言人对当地通讯社表示，阿萨德总统周二晚间对俄罗斯进行了"工作访问"。但他没有透露阿萨德在俄日程持续到什么时间。他还说，两位总统就联合打击伊斯兰国的军事行动进行了探讨。</p>
+<p>
+根据通讯社得到了会谈记录翻译稿，普京总统感谢阿萨德总统接受了出访莫斯科的邀请并表示，俄罗斯原意帮助促进叙利亚的军事以及政治发展进程。普京还说，将同其他国家的领导人紧密沟通，和平解决叙利亚问题。</p>
+<p>
+阿萨德总统则向普京就俄罗斯的军事援助表示了"极大感谢"。他说，俄罗斯的支持使叙利亚避免了发生"悲剧"；恐怖主义是政治解决叙利亚问题的障碍。阿萨德还表示，并非叙利亚目前执政的精英，而是该国全体人民都希望参与到决定国家前途的进程中。</p>
+<p>
+周三，阿萨德总统已返回大马士革。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GrIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大决定退出打击"伊斯兰国"的空袭行动</a>
 </h2>
 <p>
@@ -772,47 +823,6 @@ rechts
 在这个周一，茨旺齐格并没有对申克的提问作答，不过他在表态时向现任德国足协主席尼尔斯巴赫施压。据《图片报》援引茨旺齐格的律师称，尼尔斯巴赫早就知道这笔670欧元（1300万马克）款额的问题。“3年来，茨旺齐格博士一直要求德足协主席尼尔斯巴赫，履行职责、澄清此事。因为2006年伟大的世界杯不容因为猜疑而蒙羞。”</p>
 <p>
 曾经多年担任国际足联媒体事务总监的托格诺尼(Guido Tognoni)则将矛头对准茨旺齐格。他说："很多人都知道，尼尔斯巴赫与其前任茨旺齐格并不是什么紧密盟友。在《明镜周刊》的报道中，茨旺齐格明显受到了袒护。所以有问题的也很可能就是茨旺齐格。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqVp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京的38.7万双眼睛”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"在德国，人们还为赞成或反对监控摄像头进行激烈的争论；在中国，根本没有民众就此发言的机会。北京市管理部门自豪地宣布，从10月1日起，拥有2000万人口的北京在每条街道都安装了监控摄像头"，《日报》10月19日的一篇文章在开头这样写道。</p>
-<p>
-文章说，自2005年起，北京在全市安装了超过38.7万个监控摄像头。据媒体报道，其中去年一年就新安装了近10万个。而那些公车、地铁、列车等公共交通设施上的摄像头还没有被计算在内。</p>
-<p>
-"北京市政府要对全市所有区域进行完全监控。其给出的原因与在其它城市一样是打击犯罪，表示摄像头将对犯罪分子起到威慑作用，另外也能帮助破案。"</p>
-<p>
-文章表示，中国领导层迄今已经采取了一系列旨在改善公共安全的措施，另外一部反恐法也在计划中。2014年，中国发生了多起袭击事件，政府称始作俑者是新疆的分裂分子。</p>
-<p>
-"然而北京与其他很多大规模使用监控摄像头的城市一样，对于究竟谁来对大量（视频）材料进行评估，没有明确规定。尽管几十万摄像头都开着，然而一般这些数据只在事生时才有用。想要安保力量一直盯着监控屏幕，以便防患于未然，这个可能性不大。"</p>
-<p>
-另外北京还面临另外一个问题："在很多日子里，这里的雾霾非常严重，以至于监控屏幕上看不到什么。而可以透过雾霾进行监控的仪器，还没有被发明出来。"</p>
-<p>
-<b>中国经济第三季度仅增长6.9% </b></p>
-<p>
-中国国家统计局周一（10月19日）公布了今年第三季度的经济数据。"明镜在线"就此写道："这是2009年全球金融危机以来，（中国）增长数字首次降到7%以下。尽管如此，这仍然好于很多分析师此前6.7%、6.8%的预期。给出的增速放缓的原因包括今夏的股市跳水，以及数据核算上的调整（中国的季度GDP原来采用累计核算方式，如今采用分季度核算方式）。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18791445/17663466" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17663466_404,00.jpg" alt="China Wirtschaft Fabrik Produktion"></a>
-
-</div> <p>
-文章写道，人们非常关注这次数据公布，是因为中国GDP增长也是世界经济走向的一个核心指标。文章以德国经济为例，写到中国增速的放缓，也影响到了德国企业的生意。</p>
-<p>
-"仅在9月，（中德）外贸就下降了8.8%，其中中国方面的进口更是较上月大幅缩水了17%--这也显示出，在华德企的日子开始不那么好过。"</p>
-<p>
-文章写到，中国第三季度增速放缓还受到另一个因素的影响："为了改善北京国庆大阅兵和田径世锦赛期间的空气质量，很多工厂停工或者减产数周。"</p>
-<p>
-"如今对于北京而言，想在年底实现'7%左右'的经济增长目标越来越难"，文章写到，中国经济目前正在经历深层变革。由于以前"世界工厂"的模式行不通了，政府希望推动企业创新，凭借高科技在世界市场上与西方工业国家的大企业竞争，而要实现这一点，必须加强服务行业和内需。</p>
-<p>
-<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
