@@ -117,7 +117,7 @@
 </h2>
 <p>20多位香港岭南大学董事和抗议学生沟通，希望能够尽快结束因为特首担任校监而引起的抗议风波。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151019_uk_cameron_mayun" target="bbc-mirror">马云应聘当顾问　指导英国首相卡梅伦</a>
 </h2>
