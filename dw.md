@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GrMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国同俄罗斯达成空袭叙利亚备忘录</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自今年9月底以来，俄罗斯已向内战之中的叙利亚发动了500多次空中打击。莫斯科方面称，空袭旨在打退"恐怖分子"的进攻，而由美国主导的联盟也在向盘踞在叙利亚的伊斯兰国发动空袭。他们二者之间的军事行动没有协调，不仅如此，各自轰炸的目标也存在着巨大差别。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%98%BF%E8%90%A8%E5%BE%B7%E4%BA%B2%E8%B5%B4%E8%8E%AB%E6%96%AF%E7%A7%91%E6%84%9F%E8%B0%A2%E4%BF%84%E6%96%B9%E7%A9%BA%E8%A2%AD/a-18794593" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿萨德亲赴莫斯科感谢俄方空袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>叙利亚内战爆发4年来，该国总统阿萨德首次闪电般出访国外，目的地是莫斯科。 (21.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%86%B3%E5%AE%9A%E9%80%80%E5%87%BA%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%9A%84%E7%A9%BA%E8%A2%AD%E8%A1%8C%E5%8A%A8/a-18794461" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">加拿大决定退出打击"伊斯兰国"的空袭行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚在竞选中获胜的加拿大侯任总理特鲁多在选战时就已发出类似承诺：要撤走参与多国部队针对"伊斯兰国"展开空袭的加拿大战机。现在特鲁多要将这一承诺付诸实施。 (21.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%94%B3%E5%8F%8D%E5%AF%B9%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18786374" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国重申反对武力解决叙利亚危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国外长王毅在访问保加利亚期间表示，中国支持在国际法框架下的国际反恐行动，军事行动无助于叙利亚危机的解决。 (16.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%B8%AE%E5%8A%A9%E8%A7%A3%E5%86%B3%E5%8F%99%E5%8D%B1%E6%9C%BA/a-18788470" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长敦促伊朗帮助解决叙危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国外长施泰因迈尔周六抵达德黑兰，对伊朗展开首次访问，会晤总统鲁哈尼，主要议题包括伊朗核协议的落实和叙利亚冲突。
+(17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+美国谴责俄罗斯，认为俄方轰炸的目标除了伊斯兰国之外，还包括西方支持的温和反对派，为的是支持阿萨德政府。华盛顿的立场是，政治解决叙利亚危机只有在阿萨德下台的前提下才能实现。</p>
+<p>
+目前在叙利亚上空执行军事任务达成的协定，可以看作是美俄处在僵局当中采取的谨慎步骤。文件就轰炸机同无人轰炸机之间保持"安全距离"达成了一致。美国五角大楼发言人没有对此作进一步阐述，比如多大范围是安全距离，但他表示，如果飞行员在空中不能直接对讲，那么地面将增设联络管道。他还说，因莫斯科方面的请求，该文件暂不对外发表。</p>
+<p>
+俄罗斯国防部称该协议是一"重要步骤"。该部一名军官对国际文传通讯社表示，协定的文字经过双方的仔细磋商而产生，"我们希望，这份文件对所有参与打击伊斯兰国联盟的军队都有效。美国有义务，向所有伙伴国家传达这份文件的规定。"</p>
+<p>
+据五角大楼传出的消息，一个美俄工作小组将负责协调遵守该协议。</p>
+<p>
+到目前为止，美国国防部说，叙利亚上空已出现过数起意外危险事件。而CNN援引五角大楼一个匿名消息来源报道，一架俄罗斯战斗机逼近一架美国飞机，距离仅为150米。另外一个例子是，俄罗斯一架飞机同两架美国战机的距离不到500米。</p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GrKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德亲赴莫斯科感谢俄方空袭</a>
 </h2>
 <p>
@@ -762,67 +823,6 @@ rechts
 周日，大约1800名难民乘火车抵达斯洛文尼亚边界检查点Sredisce ob Dravi，斯洛文尼亚同意接收其中的500人--据法新社报道是妇女和儿童，将其带往当地的登记点。而剩下的人则被当局拒绝步行入境后，不得不在寒风和大雨中过夜。</p>
 <p>
 在过去的一年里，数十万名难民通过了欧洲东部匈牙利、斯洛文尼亚等国，而德国、奥地利才是他们心中的目标。上周末，超过2500名难民通过斯洛文尼亚进入奥地利。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqIU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">多方质疑爆料真实性 《明镜周刊》压力大</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）“就2006年世界杯主办权一事，我从来没有向任何人行贿过”，有“足球皇帝”之称的贝肯鲍尔是2006年世界杯组委会主席，他通过经纪人表示，他相信当年的申办委员会中，没有任何人有过行贿行为。</p>
-<p>
-德国老牌新闻杂志《明镜周刊》在报道中披露，其手中机密材料显示，德国2006年的世界杯主办权是靠行贿获得的。在2000年申办世界杯时，当时阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)向申办委员会提供了1300万马克的私人款项，而这笔钱就是用来贿赂国际足联的四名亚洲籍执委。在最终的决定性投票中，依靠这4票以及欧洲籍执委的支持，德国总共获得了12票，险胜获得11票的南非。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18790618/18787413" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787413_404,00.jpg" alt="Wolfgang Niersbach und Franz Beckenbauer" title="尼尔斯巴赫（左）和贝肯鲍尔"></a>
-<p>尼尔斯巴赫（左）和贝肯鲍尔</p>
-</div> <p>
-<strong>“童话没有幻灭”</strong></p>
-<p>
-现任德国足协主席、当年的组委会副主席尼尔斯巴赫(Wolfgang Niersbach)在多特蒙德的一场新闻发布会上说：“那曾是一场夏天的童话，如今也仍然是一场夏天的童话。童话没有幻灭，因为我可以保证：从没有过灰色帐户，也从没有过购买选票的行为。”</p>
-<p>
-不过这位64岁的德国足协主席也承认，需要澄清“那笔汇款的用途究竟是什么”。他表示，目前内部的德国足协检查委员会和外部的会计师事务所都在对此进行调查。德国足协已经在上周五承认存在这笔汇款。</p>
-<p>
-曾担任德国国家队主教练的沃勒尔(Rudi Völler)也力挺尼尔斯巴赫。他坚信，“德国足协在尼尔斯巴赫的领导下将迅速查清事实”。沃勒尔还说，他“百分之一千地支持尼尔斯巴赫”。</p>
-<p>
-<strong>德国足协律师要求经济赔偿</strong></p>
-<p>
-相比之下，曾经以德国国家队队长身份率队夺得2014年世界杯冠军的拉姆(Philipp Lahm)则谨慎许多。他说："对于每一个经历过2006年德国世界杯的人来说，这篇报道都不那么令人愉快。到目前为止，还没有任何事实得以确证。我们还需要等待，看看到底是怎么回事。"2006年，拉姆也以主力边后卫的身份随队参加了在本土举办的世界杯。</p>
-<p>
-德国足协的律师舍尔茨（Christian Schertz）在接受电视采访时表示，将对爆料的《明镜周刊》采取法律手段、要求经济赔偿。他表示，自己无法在报道中找到指控德国申办委员会的证据，并建议德国足协及其主席坚定地驳回指控。</p>
-<p>
-<strong>《图片报》：德莱福斯2002年才汇款</strong></p>
-<p>
-德国《图片报》周一也对《明镜周刊》的报道提出质疑，表示德莱福斯的那笔款项在2002年才汇出——也就是宣布德国获得06世界杯主办权的两年后，因此“这笔钱应该与世界杯获得主办权无关”。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18790618/18790159" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18790159_404,00.jpg" alt="Theo Zwanziger FIFA Sportfunktionär" title="茨旺齐格"></a>
-<p>茨旺齐格</p>
-</div> <p>
-<strong>茨旺齐格了解哪些情况？</strong></p>
-<p>
-1998年-2005年间担任德国内政部长的席利(Otto Schily)则表示，他暂时没有看到行贿的线索。他说："作为世界杯组委会的成员，我从来没有得到过有关灰色账户的任何信息。"席利还说，当时德国足协的所有资金流动、会计账目都是由主管财务的茨旺齐格(Theo Zwanziger)严格审核的。茨旺齐格后来还曾出任德国足协主席。</p>
-<p>
-席利还说，如果德国足协在向国际足联汇款时，确有异常，那此事应归国际足联管辖，而非世界杯组委会。"茨旺齐格后来还成为了国际足联执委，肯定也参与了国际足联的财务事宜，所以他最能够就此事披露一些信息。"</p>
-<p>
-“透明国际”（Transparency International）的申克（Sylvia Schenk）也表示，自己目前要向茨旺齐格提出的问题最多。“他当时了解哪些情况？为何什么也没有说？或者他真的就没有深究？但是这对于他而言很不寻常。”</p>
-<p>
-申克还称，《明镜周刊》的文章“非常薄弱”，其中部分批评很陈旧。 “我感觉，《明镜》文章发得太早了，本来应该做更多的调查研究。”</p>
-<p>
-<strong>茨旺齐格向尼尔斯巴赫施压</strong></p>
-<p>
-在这个周一，茨旺齐格并没有对申克的提问作答，不过他在表态时向现任德国足协主席尼尔斯巴赫施压。据《图片报》援引茨旺齐格的律师称，尼尔斯巴赫早就知道这笔670欧元（1300万马克）款额的问题。“3年来，茨旺齐格博士一直要求德足协主席尼尔斯巴赫，履行职责、澄清此事。因为2006年伟大的世界杯不容因为猜疑而蒙羞。”</p>
-<p>
-曾经多年担任国际足联媒体事务总监的托格诺尼(Guido Tognoni)则将矛头对准茨旺齐格。他说："很多人都知道，尼尔斯巴赫与其前任茨旺齐格并不是什么紧密盟友。在《明镜周刊》的报道中，茨旺齐格明显受到了袒护。所以有问题的也很可能就是茨旺齐格。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
