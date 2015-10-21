@@ -44,7 +44,7 @@
 </h2>
 <p>经济放缓后，中国巨大的钢铁库存向英国和欧洲输送。英国用来加固混凝土建筑的钢筋有40%来自中国。当地钢铁厂无力与之竞争，被迫关闭，大批钢铁工人面临失业。                Andrew Testa for The New York Times                位于英格兰雷德卡市的提赛德钢铁厂。前景是渔民的小屋。这家工厂成立于1917年，曾经为全世界多个地标建筑供应钢材。                                    Andrew Testa for The New York Times                    “没有人真正关心东北地...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151021/c21japan/" target="nyt-mirror">日本议员参拜靖国神社，安倍回避</a>
 </h2>
