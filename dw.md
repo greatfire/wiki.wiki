@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GrNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港游遭遇悲剧 内地客遭围殴致死</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一名54岁黑龙江男子被证实在香港一珠宝店因不满强迫购物与导游发生冲突后被殴打致死的案件激起了网民进一步抵制到香港旅游的呼声。</p>
+<p>
+法新社报道称，长期以来，香港一直作为内地游客最喜爱的购物旅游"胜地"，但投诉遭遇"旅游黑幕"的声音也不绝于耳。</p>
+<p>
+中国国家旅游局周二（10月29日）发声明，指高度关注该事件，希望香港方面尽快查清事件，并维护内地游客合法权益。</p>
+<p>
+<strong>从天堂变为地狱</strong></p>
+<p>
+香港大公网透露，目前香港警方已拘捕的四名涉案人中包括与死者同行的一名53岁女同事和同团内地女团长，及在同店购物的另一旅游团的香港男导游和内地男领队。警方表示，案件仍在调查当中。</p>
+<p>
+文章称，其中一名被拘捕的男导游去年带内地团时，被怀疑强迫团友购物遭人投诉。</p>
+<p>
+香港大公报发表社论指出，由于此宗购物杀人事件，由于强迫购物恶行的禁令屡禁不止，再加上长期以来香港商家短斤缺粮，以假乱真，欺客载客的行为不断出现--"香港购物天堂的美誉看来快要改为购物地狱了"。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,621467_4,00.jpg" alt="Skyline von Hongkong" title="香港还是以前的购物天堂吗？"><p>香港还是以前的购物天堂吗？</p>
+</div> <p>
+<strong>谋杀还是误杀？</strong></p>
+<p>
+香港凤凰卫视总编辑吕宁思在一档评论节目中还表示，让香港导游"声名狼藉"得不一定是正规旅行社所为，也与内地从业者有关。</p>
+<p>
+被警方扣留调查的四名嫌犯中，包括三名内地人，1名香港人。吕宁思认为，这是一宗错综复杂，骗上加骗得案件。</p>
+<p>
+一名香港资深警官对港媒记者表示，目前正等待对死者进行尸检，以确定死因，才会决定对嫌疑人进行谋杀或误杀罪行的起诉。</p>
+<p>
+<strong>紧张关系</strong><strong>加剧</strong></p>
+<p>
+法新社文章分析说，最近几年，内地游客仍是推动香港旅游业发展的主要动力。港民抱怨，内地游客的涌入导致香港物价暴涨。此外，内地游客在港的不良行为也加剧了香港和内地的紧张关系。</p>
+<p>
+2013年，中国出台了第一部旅游法，旨在规范快速增长的旅游业，保护游客的合法权益。而其中的一个目的就是为防止"强迫购物或变相强迫游客购物"。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GrNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚议会批准向边界派出军队</a>
 </h2>
 <p>
@@ -67,7 +108,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrNH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军高级代表团访华 登上辽宁号</a>
 </h2>
@@ -812,49 +853,6 @@ rechts
 中日韩峰会计划于11月初在韩国首尔举行，届时中国国务院总理李克强，韩国总统朴槿惠和日本首相安倍晋三将出席三方会谈。韩国方面对日本国会议员集体参拜靖国神社的做法表示谴责。</p>
 <p>
 中国外交部新闻发言人华春莹在19日举行的记者会上表示，"中方敦促日方切实正视和深刻反省侵略历史，同军国主义划清界限，以实际行动取信于亚洲邻国和国际社会"。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqjX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英中有望签署300亿英镑合同</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英中两国政府都以习近平访英为契机，宣布双边关系开启了"黄金时代"。两国尤其致力于加强经贸领域的合作，其中包括核能。不过卡梅伦政府周二没有谈到英中核能合作项目的细节。在这个计划耗资245亿英镑的项目中，中国将扮演关键角色。该核电厂位于英国西南部，是该国近几十年来修建的第一座核电厂。法国《回声报》（Les Echos）报道，法国电力公司同中国广核集团（China General Nuclear Corporation）以及中国核工业集团公司（China National Nuclear Corporation）达成一项协议，取得该项目33.5%的股权。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AB%98%E8%A7%84%E6%A0%BC%E7%B2%BE%E5%AE%89%E6%8E%92-%E4%BC%A6%E6%95%A6%E9%93%BA%E7%BA%A2%E6%AF%AF%E8%BF%8E%E4%B9%A0%E8%BF%91%E5%B9%B3/a-18790656" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">高规格、精安排 伦敦铺红毯迎习近平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平开始对英国为期四天的访问，加强两国贸易联系。在伦敦，他和彭丽媛将入住白金汉宫，接受女王款待。德新社认为，对于数月来对中国展开魅力攻势的伦敦来说，这是一件大事，也是一件棘手的外交事务。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%BF%E8%8B%B1%E9%87%8D%E5%9C%A8%E8%A7%86%E8%A7%89%E5%86%B2%E5%87%BB/a-18785529" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：习近平访英重在“视觉冲击”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>10月20日，中国国家主席习近平开始其任内对英国的首次国事访问。英国诺丁汉大学中国问题专家曾锐生表示，习近平此行主旨是希望在中国国内营造“视觉冲击”效果。 (18.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-习近平和卡梅伦还将按计划前往曼彻斯特市并签署一系列协议，旨在推动英国北部经济发展，为过分开发以伦敦为中心的经济模式寻找平衡点。</p>
-<p>
-前不久，英国财政大臣奥斯本（George Osborne）刚刚结束为期5天的对华访问。访问期间，奥斯本展开了接连伦敦和该国北部城市的高铁项目的招标。约10年前，时任中国国家主席的胡锦涛也对英国进行了国事访问。但在2012年卡梅伦首相会晤达赖喇嘛后，英中关系开始降温，直到一年后卡梅伦访问中国后，双边关系才得到修复。</p>
-<p>
-不久前曾访问中国的威廉王子在习近平访英伊始，为中国央视录播了一份保护野生动物的讲演。他说，必须制止野生动物的非法贩卖活动，如果不加以杜绝非法捕猎野生动物的话，与其女儿夏洛特小公主同生于一年的小朋友，"将在他们25岁的时候看到最后的野生大象和犀牛的死亡。"</p>
-<p>
-今年2月，中国政府宣布临时禁止进口象牙，暂定为期一年。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
