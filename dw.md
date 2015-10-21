@@ -75,7 +75,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsG2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：欧洲不能被中国分化</a>
 </h2>
@@ -400,7 +400,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国同俄罗斯达成空袭叙利亚备忘录</a>
 </h2>
