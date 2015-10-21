@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
-    <li><a href="https://guge.in/">https://guge.in/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
     <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="https://guge.in/">https://guge.in/</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
     </ul>
