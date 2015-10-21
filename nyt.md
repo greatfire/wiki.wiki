@@ -32,7 +32,7 @@
 </h2>
 <p>经济放缓后，中国巨大的钢铁库存向英国和欧洲输送。英国用来加固混凝土建筑的钢筋有40%来自中国。当地钢铁厂无力与之竞争，被迫关闭，大批钢铁工人面临失业。                Andrew Testa for The New York Times                位于英格兰雷德卡市的提赛德钢铁厂。前景是渔民的小屋。这家工厂成立于1917年，曾经为全世界多个地标建筑供应钢材。                                    Andrew Testa for The New York Times                    “没有人真正关心东北地...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 7分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151021/c21japan/" target="nyt-mirror">日本议员参拜靖国神社，安倍回避</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>关于中共领导人私生活和内幕消息的“禁书”如今在香港主要书店已难见踪影。中央政府通过资本控股的方式钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151020/cc20itineraries/" target="nyt-mirror">航空公司学用社交媒体做客服（英文）</a>
 </h2>
