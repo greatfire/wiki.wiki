@@ -32,7 +32,7 @@
 今年5月，"伊斯兰国"将阿萨德政权的支持者赶出了帕尔米拉。82岁的叙利亚著名考古学家哈利德·阿萨德（Chaled al-Assad ）惨遭斩首，之后其尸首被悬挂在绿洲古城帕尔米拉的一个古罗马廊柱上。他曾任帕尔米拉市考古主管数十年；自2003年退休以来，一直继续担任政府机构的考古顾问。"伊斯兰国"因此将这位考古学家视为政府的追随者，指责他代表叙利亚当权者巴沙尔·阿萨德领导的政府在国外与"无信仰者"一起出席会议。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs6P?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：中国绿茶还是英国红茶</a>
 </h2>
@@ -243,7 +243,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国同俄罗斯达成空袭叙利亚备忘录</a>
 </h2>
