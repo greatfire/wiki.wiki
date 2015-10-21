@@ -140,7 +140,7 @@
 </h2>
 <p>经济放缓后，中国为消化巨大的钢铁库存，向英国和欧洲低价倾销钢材。本土钢铁厂无力竞争被迫关闭，大量钢铁工人面临失业。                Andrew Testa for The New York Times                位于英格兰雷德卡市的提赛德钢铁厂。前景是渔民的小屋。这家工厂成立于1917年，曾经为全世界多个地标建筑供应钢材。                                    Andrew Testa for The New York Times                    “没有人真正关心东北地区，”雷德卡下岗钢铁工人阿兰·邦恩(...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151020/c20roomfordebate-asian/" target="nyt-mirror">针对亚裔美国人的隐形歧视（二）</a>
 </h2>
