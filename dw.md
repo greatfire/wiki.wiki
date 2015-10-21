@@ -66,7 +66,7 @@
 周三，阿萨德总统已返回大马士革。</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大决定退出打击"伊斯兰国"的空袭行动</a>
 </h2>
