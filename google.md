@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://www.roolin.com/"
+                <!-- <td><a href="http://m.wcuckoo.com/search/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://go.hibenben.com/">http://go.hibenben.com/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
-    <li><a href="http://www.gufen138.com/">http://www.gufen138.com/</a></li>
-    <li><a href="https://xueshu.tk/imghp">https://xueshu.tk/imghp</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
+<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://scholar.g363.com/">http://scholar.g363.com/</a></li>
+    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+    <li><a href="http://www.googlestable.cn/">http://www.googlestable.cn/</a></li>
+    <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
     </ul>
