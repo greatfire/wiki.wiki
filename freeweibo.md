@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM #习大大英国行# 这两天正好习大大访英，于是外国网友也开始google起了我们天朝的老大，其中有一个被谷歌最多的问题就是"How tall is Xi Jinping?"习大大有多高？这个问题也引起了BBC记者的无限好奇。。。于是产生了下面的推理。。。为了知道我们老大的身高，你们也真的是拼了[笑cry]<br><img src="http://ww2.sinaimg.cn/large/63a2e07cgw1ex90ozijsij20c82ewaj3.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900442981408005" target="freeweibo-mirror">对老百姓来讲，更是没什么。</a>
 </h2>
@@ -120,13 +120,13 @@
 </h2>
 <p>【权钱交易？权色交易？权贵资本主义？中国修正主义？特色社会主义？】<br><img src="http://ww2.sinaimg.cn/large/54611fd5jw1ex8npoyky6j20c86oxhdt.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900363579313477" target="freeweibo-mirror">SPAM 搞混了，李雪主或算rock团。 //@鹰隼N1A晏…</a>
 </h2>
 <p>SPAM 搞混了，李雪主或算rock团。 //@鹰隼N1A晏欢:崔健团队的？[偷笑]//@头发颇浓密: //@凯雷: soprano</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900335112669118" target="freeweibo-mirror">//@路更强1://@杨玉圣:就人品而论，与不厚妻书面作证相…</a>
 </h2>
