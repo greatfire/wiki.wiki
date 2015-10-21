@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.google52.com/img"
+                <!-- <td><a href="http://www.sdeng.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+<li><a href="http://www.imgoogle.cn/">http://www.imgoogle.cn/</a></li>
     <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+    <li><a href="http://hisbig.com/">http://hisbig.com/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
     </ul>
