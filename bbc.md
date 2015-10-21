@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平偕同夫人彭丽媛应英国女王邀请，开始在英国的国事访问。</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151020_xi_jinping_live" target="bbc-mirror">直播：中国国家主席习近平访问英国</a>
 </h2>
