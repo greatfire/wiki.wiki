@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.wanzi138.com/"
+                <!-- <td><a href="http://www.gufen138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.google52.com/">http://www.google52.com/</a></li>
-    <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
-    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+<li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
+    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
     <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
-    <li><a href="https://g.searcher.top/">https://g.searcher.top/</a></li>
     </ul>
