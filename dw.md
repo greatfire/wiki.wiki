@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内塔尼亚胡访德  大屠杀言论引波澜</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔周三（10月21日）在柏林会见以色列总理内塔尼亚胡。就不断升级的中东危机，默克尔在会谈中呼吁："我们希望各方努力缓解紧张局势。"她说。以色列有义务保护本国国民，但是也要保持平衡，维护以色列的安全和存在是德国国家利益的一部分，这一点将不变。</p>
+<p>
+内塔尼亚胡强调，以色列希望和平。他指责巴勒斯坦人拒绝谈判，他还指出，巴勒斯坦人拒绝谴责恐怖主义。</p>
+<p>
+<b>叙利亚危机</b></p>
+<p>
+默克尔还呼吁俄罗斯，通过其对叙利亚总统阿萨德的影响力避免因为争夺阿勒颇而造成悲剧。她指出，在这样一个饱受内战摧残的国家尽快找到政治解决方案的希望渺茫，目前最重要的是保护叙利亚人民。</p>
+<p>
+就叙利亚问题，内塔尼亚胡还表示，他已向俄罗斯总统普京表明了以色列自卫的决心。他说："我们很担心，叙利亚冲突可能不会仅限于叙利亚境内。以色列也有可能受到攻击。我向普京表明了我们坚决不会容许受到来自叙利亚的攻击。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798502/18794944" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18794944_401,00.jpg" alt="Deutschland Berlin Adolf Hitler Großmufti von Jerusalem Amin al Husseini " title="1941年，当时的耶路撒冷大穆夫提阿明•侯赛尼和希特勒举行会晤"></a>
+<p>1941年，当时的耶路撒冷大穆夫提阿明•侯赛尼和希特勒举行会晤</p>
+</div> <p>
+<b>语出惊人</b></p>
+<p>
+就在内塔尼亚胡访德的几个小时之前，他表示，希特勒是因为受到一名巴勒斯坦人的教唆对犹太人展开大屠杀的。他周二在世界犹太复国主义大会上说，希特勒"当年并没有想要对犹太人赶尽杀绝"，"他只想把他们驱逐出境 "，内塔尼亚继续说，当年的耶路撒冷大穆夫提阿明•侯赛尼（Hadsch Amin al-Hussein）在和希特勒的一次会晤中说，如果驱逐他们，"他们就会从欧洲都来这里（当时的英属巴勒斯坦托管地）"，当希特勒问那应该如何处理他们时，这位大穆夫提说，"烧死他们"。</p>
+<p>
+内塔尼亚胡的此番发言引起轩然大波。不仅巴勒斯坦人对此提出强烈批评，以色列的犹太人也表示无法理解。</p>
+<p>
+联合国秘书长潘基文随后呼吁以巴双方尽快缓解冲突。</p>
+<p>
+<b>再次强调</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798502/18794335" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18794335_404,00.jpg" alt="Israel: Premier Benjamin Netanjahu empfängt UN-Generalsekretär Ban Ki Moon" title="联合国秘书长潘基文随后呼吁以巴双方尽快缓解冲突"></a>
+<p>联合国秘书长潘基文随后呼吁以巴双方尽快缓解冲突</p>
+</div>
+<p>内塔尼亚胡周三在柏林与默克尔会晤后再次强调，大穆夫提阿明•侯赛尼是党卫军负责人希姆莱（Heinrich Himmler）和犹太人大屠杀刽子手阿道夫·艾希曼（Adolf Eichmann）的犯罪帮凶，他帮助他们执行了大屠杀。"这个人是一个战犯。他是和纳粹合作的人。"</p>
+<p>
+内塔尼亚胡同时也指出，纳粹独裁者希特勒要为犹太人大屠杀负主要责任。"希特勒要为犹太人大屠杀负责，没有人能否认这一点。"</p>
+<p>
+默克尔在记者会上就此强调，德国政府和她本人认为纳粹要为导致"文明断裂"的犹太人大屠杀负责。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsLB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访英 签400亿英镑协议</a>
 </h2>
 <p>
@@ -367,7 +417,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrNH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军高级代表团访华 登上辽宁号</a>
 </h2>
@@ -869,60 +919,6 @@ rechts
 由于朝韩生活水平差距很大，所有韩国家庭都带了礼物，包括冬装、手表、化妆品等，但更多的是美元现金。但韩国官员特别提前提醒，任何给亲属的大额现金都会被朝鲜当局没收。</p>
 <p>
 对于步履蹒跚的老者们而言，这次团聚太短了。在三天里，他们总共有机会与离散的家人见六面。每次见面2小时，这意味着总共12个小时，来排解60余年来的思念和等待。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gqt8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚将派兵阻止难民潮</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）面对强大的难民潮不妨调动军队曾被提到议事日程。昨晚，斯洛文尼亚政府召集危机会议，通宵达旦，草拟了一份相关法律修改案，周二送交议会表决。根据这份草案，该国军队将协助警察参与维护边界的使命，阻止难民从克罗地亚穿过边界来到斯洛文尼亚境内。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%92%E9%A3%8E%E4%B8%8E%E5%A4%A7%E9%9B%A8%E4%B8%AD%E7%9A%84%E8%8B%A6%E7%AD%89/a-18792036" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">寒风与大雨中的苦等</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>面对难民大量涌入，克罗地亚、塞尔维亚和斯洛文尼亚三国逐渐感到招架不住，开始部分关闭边界，这导致很多人这个周一滞留在边界地带。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%96%E6%89%B9%E9%9A%BE%E6%B0%91%E5%91%8A%E5%88%AB%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E6%8A%B5%E8%BE%BE%E6%96%AF%E8%AF%BA%E6%96%87%E5%B0%BC%E4%BA%9A/a-18788704" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">首批难民告别克罗地亚、抵达斯诺文尼亚</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在匈牙利关闭了其与克罗地亚的边境后，大批难民开始选择新路线，从北面涌入欧盟。克罗地亚目前将难民分流至毗邻的小国斯诺文尼亚。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E4%BB%A5%E6%8B%9B%E6%9E%B6%E9%9A%BE%E6%B0%91%E6%BD%AE-%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A%E5%85%B3%E9%97%A8%E9%80%81%E5%AE%A2/a-18724104" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难以招架难民潮 克罗地亚“关门送客”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日益扩大的难民潮令欧盟边境国家无力招架。克罗地亚表示将继续“强迫”匈牙利接受难民。匈牙利则已在与克罗地亚接壤边境架设长达41公里的铁丝网。
-(19.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-斯洛文尼亚政府还同时向欧盟各成员国以及欧盟机构发出紧急呼吁，向陷入困境之中的该国施以援手。</p>
-<p>
-"过去3天里，难民洪流来势迅猛，斯洛文尼亚已无法招架。"该国政府认为，作为巴尔干难民路线上的最小国家，在其边界安置难民的能力十分有限，因此，军队在"特殊条件下必须执行特殊任务"。</p>
-<p>
-按计划，斯洛文尼亚军队在新的使命中只需完成对运送难民的支持。该国总理采拉尔（Miro Cerar）强调，新措施并不意味着国家进入"非常状态"，但斯洛文尼亚必须应对新的局面，因为邻国克罗地亚在难民危机中进行合作。他还说，让一个只有200万人口的小国来解决许多大国都无法解决的问题，是不切实际的幻想。</p>
-<p>
-匈牙利关闭通往克罗地亚的边界后，部分情势急转直下，斯洛文尼亚成为难民前往奥地利和德国的新的突破口。</p>
-<p>
-据斯洛文尼亚政府的数据，仅周一一天就有超过8000名难民经过克罗地亚进入斯洛文尼亚，他们当中只有2000人继续前往奥地利，因为奥地利对避难者发放的入境名额有限。而奥地利一方则严词驳回了以上指责。</p>
 
 </p>
 <p>
