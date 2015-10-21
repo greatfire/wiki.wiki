@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151021/cc21well-whiteners/" target="nyt-mirror">漂白牙齿会损害健康吗？（英文）</a>
+</h2>
+<p>使用洁白牙贴或喷剂可能会让过敏牙齿有暂时痛感。但没有证据表明牙贴会对牙本质造成永久伤害。（中文网欢迎读者试译本文。）摘要：使用洁白牙贴或喷剂可能会让过敏的牙齿有痛感，但这是暂时的。没有证据表明牙贴或其他洗牙方式会对牙本质造成永久伤害。Question:Should I be concerned that teeth whitening strips or procedures could damage my teeth over the years?Answer:There is no indication that frequent, long-term use of teeth white...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151021/c21househack/" target="nyt-mirror">即使远离网络，也难摆脱黑客攻击</a>
 </h2>
 <p>从一个Facebook页面下手，两个黑客迅速侵入了沃尔什的生活。他们遥控了她的电视，进入了她的PayPal账户，甚至打开她的车库大门，进入了她的房间......                Jason Henry for The New York Times                沃尔什自认为家中没有任何“智能设备”。                                    Jason Henry for The New York Times                    沃尔什在门上挂了一个牌子，写着：“欢迎黑客！”                      ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151019/c19chinagdp/" target="nyt-mirror">中国经济三季度增6.9%，2009年以来最低</a>
 </h2>
 <p>中国统计机构周一发布的前三季度经济数据显示，中国经济第三季度同比增长仅为6.9%，为2009年金融危机以来的历史新低。香港——中国经济在第三季度同比增长6.9%。由于不断加剧的工业上的衰败，以及大幅下滑的股市行情，导致这是自2009年全球金融危机以来，中国经济最为缓慢的季度增长。7月至9月的季度增长弱于今年前两个季度7%的增长，但要略高于经济学家所预测的6.8%的增长率。中国政府今年经济增长的官方目标约为7%。周一上午，中国官方统计机构在北京发布统计数据并在声明中称，在今年前九个月中，“国内经济下行压力加大”。但声明中补充道：“经济运行总体平稳，呈现稳中有进、稳中向好的发展态势。”相关文章:煤...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151019/c19xinjiang/" target="nyt-mirror">新疆持刀者血洗汉人煤矿，政府封锁消息</a>
-</h2>
-<p>据悉一伙暴徒9月18日袭击了当地一座煤矿，造成50多人死亡。但官方严密封锁消息，拜城全城戒严，中国媒体完全没有报道。当地人说不知道发生了什么。中国拜城——9月18日，一伙持刀者在夜深人静时袭击了一座煤矿。他们首先杀死了警卫，然后袭击了在宿舍床上睡觉的矿工。据受害者亲属和居民说，这场杀戮最终导致逾50人死亡，其中至少有五名警察，另有数十人受伤。遇难者大部分是汉人，他们受到稳定的工作和不错的工资吸引，前来遥远的西部新疆地区这个偏僻的角落打工。拜城张贴的通缉令显示，袭击者是维吾尔人，他们似乎全部逃进了天山崎岖陡峭的山麓中，那里距离中国与吉尔吉斯斯坦和哈萨克斯坦边境不远。尽管拜城县处于戒严状态，大规模...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
