@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cellmean.com/"
+                <!-- <td><a href="http://www.wanzi163.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
-    <li><a href="https://google-hk.wewell.net/">https://google-hk.wewell.net/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="http://www.ggooo.net/">http://www.ggooo.net/</a></li>
+<li><a href="http://gg.cellmean.com/">http://gg.cellmean.com/</a></li>
+    <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     </ul>
