@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrBp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：金主为大 核业堪忧？</a>
 </h2>
@@ -190,7 +190,7 @@ rechts
 1990年麦加朝圣也曾经发生过严重的踩踏事故。那场事故总共造成1426人死亡。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GqyI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：另一个德国</a>
 </h2>
