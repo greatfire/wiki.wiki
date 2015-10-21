@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://"
+                <!-- <td><a href="http://google.kainidi.cn/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,5 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://">https://</a></li>
+<li><a href="https://google.xface.me/">https://google.xface.me/</a></li>
+    <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
+    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+    <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
+    <li><a href="https://g.yh.gs/">https://g.yh.gs/</a></li>
     </ul>
