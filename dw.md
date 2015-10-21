@@ -56,7 +56,7 @@
 2013年，中国出台了第一部旅游法，旨在规范快速增长的旅游业，保护游客的合法权益。而其中的一个目的就是为防止"强迫购物或变相强迫游客购物"。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrNc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚议会批准向边界派出军队</a>
 </h2>
@@ -108,7 +108,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrNH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军高级代表团访华 登上辽宁号</a>
 </h2>
