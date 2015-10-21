@@ -52,7 +52,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs9k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">破坏历史古迹的不仅仅是IS</a>
 </h2>
@@ -247,7 +247,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrNH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军高级代表团访华 登上辽宁号</a>
 </h2>
