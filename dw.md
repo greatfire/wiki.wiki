@@ -125,7 +125,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsG2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：欧洲不能被中国分化</a>
 </h2>
@@ -283,7 +283,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs5Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：童话幻影中人权双输</a>
 </h2>
@@ -511,7 +511,7 @@ rechts
 到目前为止，美国国防部说，叙利亚上空已出现过数起意外危险事件。而CNN援引五角大楼一个匿名消息来源报道，一架俄罗斯战斗机逼近一架美国飞机，距离仅为150米。另外一个例子是，俄罗斯一架飞机同两架美国战机的距离不到500米。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GrKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德亲赴莫斯科感谢俄方空袭</a>
 </h2>
