@@ -32,13 +32,13 @@
 </h2>
 <p>韩国会议员认为朝鲜正准备进行新一次核试验，但不会在短期内。朝鲜从2006年到2013年进行了三次核试，专家认为朝鲜可能还需试验缩小核弹头的技术。韩国首尔——韩国议员表示，该国国家情报院(National Intelligence Service)称其认为朝鲜正准备进行另一次核试验，但不会在短期内。这些议员本周二与该情报机构官员参加了一个闭门会议。议员李喆雨(Lee Cheol-woo)和辛京珉(Shin Kyoung-min)向韩国新闻媒体透露了该会议的情况，但只表示韩国在通过“人工”和“技术”手段监测朝鲜的核设施，并未谈及其他细节。对于议员的这些说法，情报院发言人办公室拒绝置评。朝鲜在200...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151021/c21sino-hkbookstore/" target="nyt-mirror">北京加强资本控制，香港图书出版自由收紧</a>
 </h2>
 <p>关于中共领导人私生活和内幕消息的“禁书”如今在香港主要书店已难见踪影。中央政府通过资本控股的方式钳制出版自由；业内人士在高压下进行自我审查。                Lam Yik Fei for The New York Times                部分是由于内地游客被导游告知不允许携带禁书或杂志，专营中文禁书的1908书社经历了业务上的显著下滑。                                    Lam Yik Fei for The New York Times                    香港商务印书馆的十四家书店之一，这里不出售在中国...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151020/cc20itineraries/" target="nyt-mirror">航空公司学用社交媒体做客服（英文）</a>
 </h2>
