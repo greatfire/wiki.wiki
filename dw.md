@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsfA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席：申办一切合法 绝无花钱贿选</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)尼尔斯巴赫(Wolfgang Niersbach)周四在一次临时召集的新闻发布会上透露，这笔汇给国际足联的670万欧元款项"是获得国际足联2.5亿欧元资金支持的条件"。他强调，德国申办2006年世界杯的"一切行为都是合法的，没有什么灰色账户，也没有什么花钱买选票的事情。"</p>
+<p>
+与此同时，尼尔斯巴赫也承认，这笔670万欧元先是直接由时任阿迪达斯总裁路易-德莱福斯(Robert Louis-Dreyfus)汇给国际足联财政委员会的，后来德国世界杯组委会又辗转通过一个国际足联的银行账户将钱还给了路易-德莱福斯。尼尔斯巴赫说："我当时不知道汇给国际足联的文化项目资金其实是用于还款。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-18799712/18787413" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787413_404,00.jpg" alt="Wolfgang Niersbach und Franz Beckenbauer" title="贝肯鲍尔、尼尔斯巴赫当年分别担任世界杯组委会正、副主席"></a>
+<p>贝肯鲍尔、尼尔斯巴赫当年分别担任世界杯组委会正、副主席</p>
+</div> <p>
+尼尔斯巴赫承认，他在这一系列事件中也有过错，"我没有及早通知管理层内的其他同事。"他同时也指出，还有很多问题并没有弄清楚，因此他现在暂时无法告知"彻底调查的结果"。</p>
+<p>
+现任德国主席尼尔斯巴赫在2006年世界杯组委会中担任副主席，主管财政事务。组委会主席则是足坛名宿贝肯鲍尔，他正在接受国际足联纪律委员会的
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E5%AF%B9%E8%B4%9D%E8%82%AF%E9%B2%8D%E5%B0%94%E7%9A%84%E8%B0%83%E6%9F%A5%E5%8D%B3%E5%B0%86%E7%BB%93%E6%9D%9F/a-18798220">调查</a>
+。</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gscy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴姆勒增势难挡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管全球汽车景气呈现弱势，戴姆勒仍保持原定年度目标。鉴于中国市场的明显增长弱势，总部位于德国斯图加特的戴姆勒康采恩虽收回了原先对全球汽车市场增长2%的预估值，预期今年全球小汽车将与去年持平，但对于戴姆勒车的销售，该公司则依然确信会有明显增长。</p>
+<p>
+财务主管于贝尔（Bodo Uebber）在电话会议上表示，尤其是在中国，放缓的市场发展未影响到戴姆勒。今年，戴姆勒在这个最重要市场上的汽车销售量将超过30万台。至9月底，销售量已达27.7万台，增幅27%。</p>
+<p>
+9月中旬曝光的大众废气丑闻迄今也未对戴姆勒的经营造成影响。于贝尔称，过去数星期里，销售按计划进行。戴姆勒继续将重点放在柴油车上。他透露，有可能实施更符合真实条件的废气检测程序，而它所带来的成本已打入研发预算。政界目前正讨论是否应进一步改变现行的检测台测量方法。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18799576/18714740" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18714740_404,00.jpg" alt="IAA 2015 Dieter Zetsche " title="戴姆勒董事会主席蔡彻"></a>
+<p>戴姆勒董事会主席蔡彻</p>
+</div> <p>
+<b>盈利明显上升</b></p>
+<p>
+第三季度，戴姆勒在全球范围销售了50万台汽车。汽车占该公司经营量的一半，第三季度，汽车经营量增长13%，达到373亿欧元，税前和利率前盈利增加约三分之一，为37亿欧元。</p>
+<p>
+小汽车盈利率达到10.4%，高于10%的这一目标。戴姆勒董事会主席蔡彻（Dieter Zetsche）强调，这表明，"我们运用了正确的战略，提供了正确的产品和技术"。</p>
+<p>
+今年第二季度，戴姆勒多年来首次获得两位数净盈利。宝马和奥迪这样的竞争对手早已长期实现了这一目标。</p>
+<p>
+不过，载重车板块依然构成问题。戴姆勒预期，今年在巴西的销售量将锐减50%，而计算基础本已相当低。巴西曾是南美的一个火爆市场。不久前，戴姆勒已预期在巴西的销售量将下降40%。由于除巴西外，在印尼的销售量也将下降，戴姆勒已收回今年载重车的原先销售预测数，而是预期，载重车的总销售量最多只是小幅增长，而不会大幅上升。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsTE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不是繁荣也不是危机</a>
 </h2>
 <p>
@@ -117,7 +172,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国计划动用军机遣返难民</a>
 </h2>
@@ -161,7 +216,7 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍率经济高层出访蒙古及中亚</a>
 </h2>
@@ -839,87 +894,6 @@ rechts
 据五角大楼传出的消息，一个美俄工作小组将负责协调遵守该协议。</p>
 <p>
 到目前为止，美国国防部说，叙利亚上空已出现过数起意外危险事件。而CNN援引五角大楼一个匿名消息来源报道，一架俄罗斯战斗机逼近一架美国飞机，距离仅为150米。另外一个例子是，俄罗斯一架飞机同两架美国战机的距离不到500米。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GrKb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿萨德亲赴莫斯科感谢俄方空袭</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周二，叙利亚总统阿萨德出人意料地对莫斯科进行了闪电访问。此前，该消息没有向外界透露。这是2011年叙利亚爆发内战以来阿萨德首次进行的国外之行。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%88%A9%E4%BA%9A%E8%8B%8D%E7%A9%B9%E4%B8%8B%E6%88%98%E7%81%AB%E4%B8%8D%E6%96%AD-%E4%BF%84%E7%BE%8E%E4%BC%9A%E8%B0%88/a-18783983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙利亚苍穹下——战火不断 俄美会谈</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在阿萨德政府对大马士革附近的反对派武装展开激烈攻击之际，美、俄周三就在叙利亚领空的飞行安全、避免发生军事冲突等问题举行了第三轮军方会谈。
-(14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E8%A2%AB%E4%BF%84%E8%AF%AF%E8%A2%AD-%E5%9B%BD%E6%B3%B0%E5%81%9C%E9%A3%9E%E4%BC%8A%E6%9C%97%E9%87%8C%E6%B5%B7%E4%B8%8A%E7%A9%BA/a-18780178" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">恐被俄误袭 国泰停飞伊朗、里海上空</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲航空安全局发出有关俄罗斯空袭叙利亚的安全警告后，香港国泰航空暂停飞越伊朗和里海上空，以避开危险区域。也有航空公司同时表示不会采取停飞措施。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%90%81%E4%BF%84%E6%8E%A8%E5%8A%A8%E6%94%BF%E6%B2%BB%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18777800" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟吁俄推动政治解决叙利亚危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟外长呼吁俄罗斯结束不仅是针对“伊斯兰国”的空袭行动，运用对叙利亚的影响力推动政治解决叙利亚危机。 (12.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在莫斯科，阿萨德会晤了俄罗斯总统普京。克里姆林宫一名发言人对当地通讯社表示，阿萨德总统周二晚间对俄罗斯进行了"工作访问"。但他没有透露阿萨德在俄日程持续到什么时间。他还说，两位总统就联合打击伊斯兰国的军事行动进行了探讨。</p>
-<p>
-根据通讯社得到了会谈记录翻译稿，普京总统感谢阿萨德总统接受了出访莫斯科的邀请并表示，俄罗斯原意帮助促进叙利亚的军事以及政治发展进程。普京还说，将同其他国家的领导人紧密沟通，和平解决叙利亚问题。</p>
-<p>
-阿萨德总统则向普京就俄罗斯的军事援助表示了"极大感谢"。他说，俄罗斯的支持使叙利亚避免了发生"悲剧"；恐怖主义是政治解决叙利亚问题的障碍。阿萨德还表示，并非叙利亚目前执政的精英，而是该国全体人民都希望参与到决定国家前途的进程中。</p>
-<p>
-周三，阿萨德总统已返回大马士革。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GrIT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">加拿大决定退出打击"伊斯兰国"的空袭行动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继加拿大自由党赢得竞选之后，也意味着该国将停止参与多国部队针对伊拉克和叙利亚境内"伊斯兰国"的空袭。特鲁多在渥太华对媒体表示，他通过电话向奥巴马通报了这一决定。</p>
-<p>
-特鲁多说，尽管如此，加拿大仍是以美国为首的多国联盟的"强有力支持者"。但他告知奥巴马，将终止加拿大继续参与空袭行动。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18794461/17576717" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17576717_401,00.jpg" alt="Kampfflugzeug vom Typ CF-18 Hornet der Kanadischen Luftwaffe " title="加拿大派往伊拉克和叙利亚参与打击“伊斯兰国”的大黄蜂战机"></a>
-<p>加拿大派往伊拉克和叙利亚参与打击“伊斯兰国”的大黄蜂战机</p>
-</div> <p>
-此前，加拿大空军已派出CF18型战机参与打击"伊斯兰国"的空袭行动中。2014年11月，加拿大宣布加入这一以美国为首的军事行动，除战机外，还派出70余名特种部队士兵，到伊拉克北部训练库尔德族人。特鲁多在选战时已承诺，结束派军行动，他没有透露具体时间。但培训库尔德人的任务将继续。</p>
-<p>
-<b>自由党的完胜</b></p>
-<p>
-据初步计票结果显示，加拿大周一举行的议会选举中，由特鲁多领导的自由党获得了众议院338个席位中的184个。败选后的加拿大总理哈珀宣布辞去保守党党魁职务。2011年，哈珀任总理期间决定让加拿大退出《京都议定书》。</p>
-<p>
-在对12月将在巴黎召开的联合国气候变化会议的议题上，美国白宫发言人厄内斯特(Josh Earnest)表示，哈珀领导的政府尽管做出了一些"实质性承诺"，但华盛顿认为，加拿大可以在这一议题上"做的更多"。</p>
-<p>
-此外，自由党获胜后还宣布，将通过对富人增加税收，为该国基础设施建设提供更多资金刺激加拿大的经济增长。特鲁多还说，"大选涉及的不只是政府的更迭，而是组建一个更好的政府。"此外，特鲁多还宣布在年底接收25000名叙利亚难民。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
