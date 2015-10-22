@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsfH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美以敦促结束暴力和挑衅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）以色列总理内塔尼亚胡起初注意听着；末了，他情绪激动地重申了对巴勒斯坦人所持的偏激立场。他再度称巴勒斯坦总统阿巴斯要对新近的暴力浪潮负责，他指控阿巴斯一而再、再而三散布"谎言"。</p>
+<p>
+周四（10月22日）在柏林举行的会谈上，内塔尼亚胡与美国国务卿克里的共同点只是在呼吁上：呼吁立即停止暴力和挑衅。就像日前在同德国总理默克尔会谈时一样，内塔尼亚胡的态度十分强硬。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18799719/18799715" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18799715_404,00.jpg" alt="Berlin Bundesaußenminister Steinmeier und John Kerry" title="德国外长施泰因迈尔也试图斡旋（2015.10.22）"></a>
+<p>德国外长施泰因迈尔也试图斡旋（2015.10.22）</p>
+</div>
+<p>内塔尼亚胡对克里表示，"毫无疑问，这一暴力浪潮是煽风点火的直接产物，哈马斯煽风点火、以色列境内的伊斯兰运动煽风点火、阿巴斯总统-对不起，我不得不这么说-煽风点火、巴勒斯坦自治当局煽风点火。"他称，"为实现希望，必须阻止恐怖主义；而为阻止恐怖主义，就必须阻止煽风点火"。他强调，国际社会必须要求阿巴斯，停止煽风点火行为，并因其言行而追究他的责任。</p>
+<p>
+这位以色列政府首脑指责阿巴斯，无中生有，谎称以色列有意改变位于耶路撒冷的圣殿山的现状。圣殿山同为犹太人和穆斯林的圣地。穆斯林圣物-岩石清真寺和阿克萨清真寺就位于此处。有关对圣殿山的拜访权和祈祷权的争议被认为是新近冲突激化的导因。以色列人和巴勒斯坦人之间的新一轮暴力浪潮已持续了3周。</p>
+<p>
+克里国务卿表示同意并指出，问题的关键是停止一切煽风点火和暴力，必须采取步骤，终止相互指责。他试图显示乐观，并称，以巴双方毕竟都愿意缓和局势。</p>
+<p>
+德国外长施泰因迈尔今天也分别会晤内塔尼亚胡和克里。这位社民党籍政治家刚结束了为期数天的中东之行回国。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsfA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席：申办一切合法 绝无花钱贿选</a>
 </h2>
 <p>
@@ -39,7 +67,7 @@
 。</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gscy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴姆勒增势难挡</a>
 </h2>
@@ -70,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不是繁荣也不是危机</a>
 </h2>
@@ -133,7 +161,7 @@
 Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因为客人当时在自己的包间内。但他说，前去提供用餐服务的工作人员先前看到客人们互相大喊大叫，"他们都是朋友，看起来在争论什么事。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中资参建核电 英国舆论质疑</a>
 </h2>
@@ -833,67 +861,6 @@ rechts
 <p>
 在中国打造"蓝水海军"的计划中，航空母舰是一个关键的组成部分。这支海军要有能力维护中国作为世界第二大经济体不断扩展的利益。而中国也会在国际海事争议中采取更为主动的立场。</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GrMF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国同俄罗斯达成空袭叙利亚备忘录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）自今年9月底以来，俄罗斯已向内战之中的叙利亚发动了500多次空中打击。莫斯科方面称，空袭旨在打退"恐怖分子"的进攻，而由美国主导的联盟也在向盘踞在叙利亚的伊斯兰国发动空袭。他们二者之间的军事行动没有协调，不仅如此，各自轰炸的目标也存在着巨大差别。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%98%BF%E8%90%A8%E5%BE%B7%E4%BA%B2%E8%B5%B4%E8%8E%AB%E6%96%AF%E7%A7%91%E6%84%9F%E8%B0%A2%E4%BF%84%E6%96%B9%E7%A9%BA%E8%A2%AD/a-18794593" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">阿萨德亲赴莫斯科感谢俄方空袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>叙利亚内战爆发4年来，该国总统阿萨德首次闪电般出访国外，目的地是莫斯科。 (21.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%86%B3%E5%AE%9A%E9%80%80%E5%87%BA%E6%89%93%E5%87%BB%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E7%9A%84%E7%A9%BA%E8%A2%AD%E8%A1%8C%E5%8A%A8/a-18794461" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">加拿大决定退出打击"伊斯兰国"的空袭行动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚在竞选中获胜的加拿大侯任总理特鲁多在选战时就已发出类似承诺：要撤走参与多国部队针对"伊斯兰国"展开空袭的加拿大战机。现在特鲁多要将这一承诺付诸实施。 (21.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%94%B3%E5%8F%8D%E5%AF%B9%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E5%8F%99%E5%88%A9%E4%BA%9A%E5%8D%B1%E6%9C%BA/a-18786374" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国重申反对武力解决叙利亚危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外长王毅在访问保加利亚期间表示，中国支持在国际法框架下的国际反恐行动，军事行动无助于叙利亚危机的解决。 (16.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%B8%AE%E5%8A%A9%E8%A7%A3%E5%86%B3%E5%8F%99%E5%8D%B1%E6%9C%BA/a-18788470" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长敦促伊朗帮助解决叙危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国外长施泰因迈尔周六抵达德黑兰，对伊朗展开首次访问，会晤总统鲁哈尼，主要议题包括伊朗核协议的落实和叙利亚冲突。
-(17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-美国谴责俄罗斯，认为俄方轰炸的目标除了伊斯兰国之外，还包括西方支持的温和反对派，为的是支持阿萨德政府。华盛顿的立场是，政治解决叙利亚危机只有在阿萨德下台的前提下才能实现。</p>
-<p>
-目前在叙利亚上空执行军事任务达成的协定，可以看作是美俄处在僵局当中采取的谨慎步骤。文件就轰炸机同无人轰炸机之间保持"安全距离"达成了一致。美国五角大楼发言人没有对此作进一步阐述，比如多大范围是安全距离，但他表示，如果飞行员在空中不能直接对讲，那么地面将增设联络管道。他还说，因莫斯科方面的请求，该文件暂不对外发表。</p>
-<p>
-俄罗斯国防部称该协议是一"重要步骤"。该部一名军官对国际文传通讯社表示，协定的文字经过双方的仔细磋商而产生，"我们希望，这份文件对所有参与打击伊斯兰国联盟的军队都有效。美国有义务，向所有伙伴国家传达这份文件的规定。"</p>
-<p>
-据五角大楼传出的消息，一个美俄工作小组将负责协调遵守该协议。</p>
-<p>
-到目前为止，美国国防部说，叙利亚上空已出现过数起意外危险事件。而CNN援引五角大楼一个匿名消息来源报道，一架俄罗斯战斗机逼近一架美国飞机，距离仅为150米。另外一个例子是，俄罗斯一架飞机同两架美国战机的距离不到500米。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
