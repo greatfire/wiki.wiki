@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长警告社会极端化</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦政府内政部长德迈齐埃（基民盟籍）在周四（10月22日）一期的《帕绍新闻报》上指出，在具有右翼倾向的民粹主义组织"爱国主义欧洲人反对欧洲伊斯兰化"（Pegida）的组织者那里存在着仇视和煽动，"他们当中有危险的极右分子"。他表示，必须坚定对抗他们，因为，他们"不仅在语言和内容上跨越了界限"。</p>
+<p>
+<b>社会的部分极端化</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798704/18784713" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18784713_404,00.jpg" alt="Deutschland Bundestag Thomas de Maiziere " title="德迈齐埃"></a>
+<p>德迈齐埃</p>
+</div>
+<p>德迈齐埃强调，人们看到的是，社会上出现了比迄今更大部分的"危险的极端化"，其中包括"起于互联网、越来越多地转移到街头的日益野蛮的语言"。他呼吁，社会上的大多数必须表明自己的立场："这已走得太远"。</p>
+<p>
+在本周一晚间Pegida集会上出现煽动性仇恨演说后，许多政界人士深为震惊。联邦政府明确表示，不再将Pegida视为感到忧虑的公民群体，而是一个至少是部分的极右运动。</p>
+<p>
+德迈齐埃部长同时表示，极右的"仇视和煽惑"也要对针对难民和为庇护申请人提供帮助的政界人士的暴力行为增加这一现象负责。他谴责说，对难民营的袭击"使我们的国家蒙羞"。他指出，目前，行为者多为个别人，还没有形成右翼恐怖主义，但是，他警告说，存在着出现右翼恐怖主义的危险，必须对此保持高度警惕。</p>
+<p>
+<b>意识形态认可</b></p>
+<p>
+另据报道，联邦刑事局预期，围绕庇护政策，德国国内仇视外国人的刑事犯罪行为将会增加。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798704/18760401" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18760401_404,00.jpg" alt="Brandanschlag auf Flüchtlingsheim in Bischhagen" title="2015年，德国国内难民营遭袭击事件大幅增加。"></a>
+<p>2015年，德国国内难民营遭袭击事件大幅增加。</p>
+</div> 
+<p>
+据《南德意志报》、北德电台和西德电台获得的信息，联邦刑事局在新近完成的一份分析报告中担心，难民营的经营人和政界人士也可能成为攻击目标。该分析报告是在科隆地方政治家雷克遇刺事件发生后数天撰写的。联邦刑事局在分析报告中担心，可能会出现新的仇外行动方式，例如，封锁铁路或高速公路，以阻止更多难民进入。</p>
+<p>
+根据联邦刑事局的统计，今年，针对难民营的袭击事件同比已增加了一倍以上。尤其令人忧虑的是，这一迄今单纯的极右势力在其反对庇护政策的行动中在社会上得到了某种意识形态上的认可。</p>
+<p>
+凝炼/李鱼（法新社）</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsLe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">内塔尼亚胡访德  大屠杀言论引波澜</a>
 </h2>
 <p>
@@ -857,68 +901,6 @@ rechts
 不过，流亡人士以及人权组织却表示，中国从来没有拿出证据证明武装团体存在，大多数骚乱事件都可以归因为中国控制维族人文化和宗教引起的愤满。对相关指责，北京方面予以强烈驳斥。</p>
 <p>
 中国视热比娅是反华分裂主义分子。热比娅曾是一名商人，当选过政协委员，1999年因向境外组织非法提供国家情报被判刑入狱，2005年以保外就医的名义离开中国，现生活在美国。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqtM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">60年的等待 12小时的相聚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）前面四辆插着红十字会旗帜的轿车开路，后面是大巴车队，从韩国港口城市束草开往重兵把守的朝韩边界。车上是等待着与分别了60多年亲人见面的一群老者。</p>
-<p>
-通过固城检查点后，大巴当地时间下午一点半抵达了位于朝韩边界的金刚山度假地，比计划中为期3天家庭团聚的开始时间提前了两小时。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792670" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18792670_404,00.jpg" alt="Nordkorea Familienzusammenführung" title="韩方大巴抵达"></a>
-<p>韩方大巴抵达</p>
-</div> <p>
-这是过去5年中的第二次朝韩离散家庭团聚，属于今年8月两国达成协议的一部分。</p>
-<p>
-朝韩在2000年的历史性会晤后，决定定期举办离散家庭团聚活动。然而伴随着两国关系紧张加剧，团聚的次数也被减少。朝鲜曾数次在最后时刻取消家庭团聚。</p>
-<p>
-<b>60余年等一回</b></p>
-<p>
-发生在1950年至1953年间的朝鲜战争造成数百万人与亲人离散，朝鲜半岛自此一分为南北两个国家--韩国和朝鲜。很多与家人离散者直到离世，也没有机会得到亲人的消息。</p>
-<p>
-目前，约6.5万韩国人还在离散家庭团聚的等待名单上，因此能够前往金刚山的人算是非常幸运的少数。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792680" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18792680_401,00.jpg" alt="Nordkorea Familienzusammenführung"></a>
-
-</div> <p>
-"我整夜都睡不着觉"，一名82岁的老者说，他将在这里与他哥哥见面。他表示，全家都以为哥哥死了，"我们甚至每年给他举行纪念仪式"。"当我得到消息，他还活着，想要见我们。这就像是他死而复生了。"</p>
-<p>
-跟随韩国大巴的是两辆救护车，毕竟此次参加团聚的很多人已是高龄、身体状况不佳。其中20多人活动时需要轮椅，一名老妇在上车前就不得不输氧，还有4人因为身体不适未能成行。</p>
-<p>
-<b>太短的团聚</b></p>
-<p>
-72岁不能说话的金子玉是来见她哥哥的，他在1951年被朝鲜军方强召入伍。</p>
-<p>
-"我们都以为他死了"，陪同金子玉来参加团聚的丈夫说。"事实上，我们都知道这是我们能够参加团聚的唯一也是最后一次机会。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792904/18792818" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18792818_404,00.jpg" alt="Nordkorea Familienzusammenführung" title="3天里，他们总共有12个小时相聚的机会"></a>
-<p>3天里，他们总共有12个小时相聚的机会</p>
-</div> <p>
-"他的父母被埋葬在了他的家乡，我们希望，有朝一日，他或者他的孩子们可以去墓上看看。"</p>
-<p>
-由于朝韩生活水平差距很大，所有韩国家庭都带了礼物，包括冬装、手表、化妆品等，但更多的是美元现金。但韩国官员特别提前提醒，任何给亲属的大额现金都会被朝鲜当局没收。</p>
-<p>
-对于步履蹒跚的老者们而言，这次团聚太短了。在三天里，他们总共有机会与离散的家人见六面。每次见面2小时，这意味着总共12个小时，来排解60余年来的思念和等待。</p>
 
 </p>
 <p>
