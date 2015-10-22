@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM 你们猜对了几个？[偷笑][偷笑][偷笑]<br><img src="http://ww3.sinaimg.cn/large/756ed4dfgw1exa1dxqd6uj20ku11277i.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900780291268012" target="freeweibo-mirror">SPAM #要快感，更需要安全感#天了噜，现在竟然能0佣金包…</a>
 </h2>
