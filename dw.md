@@ -43,7 +43,7 @@
 Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因为客人当时在自己的包间内。但他说，前去提供用餐服务的工作人员先前看到客人们互相大喊大叫，"他们都是朋友，看起来在争论什么事。"</p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中资参建核电 英国舆论质疑</a>
 </h2>
@@ -82,7 +82,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国计划动用军机遣返难民</a>
 </h2>
