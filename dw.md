@@ -17,6 +17,70 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsTr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍率经济高层出访蒙古及中亚</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）安倍首相在大约50位公司主管的陪同下，周四携夫人在东京羽田机场启程前往蒙古首都乌兰巴托，开始其具有重要经济意义的中亚之旅。这是2012年底安倍第二次就任日本首相以来首次对蒙古进行访问。据共同社报道，日本首相上一次访问蒙古是2006年8月，当时的首相是小泉纯一郎。周四当天抵达乌兰巴托后，安倍即同蒙古总统额勒贝格道尔吉进行了会晤，并就经济合作达成了一致。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E7%AB%8B%E7%BE%A420%E5%A4%9A%E5%9B%BD%E5%9C%A8%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AD%89%E5%BE%85%E5%90%8D%E5%8D%95%E4%B8%8A/a-18724999" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金立群：20多国在亚投行等待名单上</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>候任的亚投行行长金立群透露，超过20个国家在等待加入亚投行。他还暗示美日，亚投行大门对他们始终敞开，只要考虑清楚了，“打个电话就行”。 (19.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%80%9A%E8%BF%87%E8%A7%84%E5%88%99%E8%80%8C%E4%B8%8D%E6%98%AF%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E4%B8%BB%E6%9D%83%E4%BA%89%E7%AB%AF/a-18642341" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“通过规则、而不是武力解决主权争端”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国外交大臣哈蒙德周三抵北京访问，与中方讨论双边安全合作，为习近平今秋访英做准备。在北京大学的演讲中，他提到解决南海主权争议的问题。
+(12.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%B0%86%E4%B8%BA%E4%BA%9A%E6%B4%B2%E5%9F%BA%E5%BB%BA%E6%8A%95%E8%B5%841000%E4%BA%BF%E7%BE%8E%E5%85%83/a-18458133" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本将为亚洲基建投资1000亿美元</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本宣布出资1000亿美元投资亚洲的公路、铁路以及其他基建设施。这个数字同中国主导的亚投行的首批融资目标"恰巧"一致。 (19.05.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+安倍此次中亚之行还包括哈萨克斯坦、乌兹别克斯坦以及土库曼斯坦、塔吉克斯坦和吉尔吉斯斯坦，定于本月28日回国。后三个国家将迎来历史上日本首相的首访。</p>
+<p>
+周四登机前，安倍在机场对记者说，"蒙古和中亚位于亚洲中部，地缘意义十分重要。"他表示，中亚国家过去曾一向依赖自然资源的出口，但现在却寻求建设高质量的基础设施以及高增值产业，在这里日本可以发挥作用。"我希望迈开大步，增进同它们的经济关系。"</p>
+<p>
+为开拓日本的海外贸易关系，促进经济繁荣，安倍上台以来已对十多个国家进行了访问。</p>
+<p>
+本次中亚之行期间，日本工程企业JGC以及其它4家公司有望在土库曼斯坦签署价值83亿美元的天然气开采项目。据日本媒体报道，这一工程将接连天然气气田。</p>
+<p>
+作为日本的竞争对手，中国今年成立的亚洲基础设施投资银行也希望在中亚地区推动"一带一路"项目，在此背景下，安倍做出许诺，全球范围内将修建基础设施项目增加3倍，计划在2020年之前，将用于该领域的项目资金提高到2500亿美元。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18799011/18364419" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18364419_401,00.jpg" alt="Mongolei Ulan Bator Jurten Zelte Häuser Stadtübersicht " title="蒙古首都乌兰巴托"></a>
+<p>蒙古首都乌兰巴托</p>
+</div> <p>
+中国主导的亚投行被看作是位于华盛顿的世界银行以及位于马尼拉的亚洲发展银行的竞争对手。后者自1966年成立以来，日本一直扮演最大出资国的角色。美日两国对亚投行也保持距离。</p>
+<p>
+观察家认为，在俄罗斯对中亚地区的影响力降低之后，中国取而代之。目前，中国已成为该地最大的贸易伙伴。</p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密发表中情局局长私人邮件</a>
 </h2>
 <p>
@@ -885,47 +949,6 @@ rechts
 另外也有4名中国籍朝觐者在这场事故中不幸遇难。</p>
 <p>
 1990年麦加朝圣也曾经发生过严重的踩踏事故。那场事故总共造成1426人死亡。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqyI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：另一个德国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德累斯顿市中心森柏歌剧院大厦，人们清楚地看到"我们不作仇外的舞台背景"的横幅。太有创意的言词。出于这个原因，以往灯火辉煌的歌剧大厦，在周一夜晚灭掉了所有灯光。为另一个德国提供昏暗的背景。</p>
-<p>
-Pegida，即"反对欧洲伊斯兰化的爱国欧洲人"的缩写，周一晚间在德累斯顿市中心举行该组织成立一周年活动，估计有1万5千人甚至两万人参加，他们的首领巴赫曼（Lutz Bachmann）邀请了欧洲其他国家的右翼民粹分子。接下来的3个小时堪称德国的黑暗时代。</p>
-<p>
-<b>比林西："遗憾的是，集中营目前不在运营状态"</b></p>
-<p>
-还在集会正式开始前，该晚发出的第一个呼声便是"默克尔必须下台"，出现最频繁的词汇是"反抗"。巴赫曼自豪地宣称请到比林西（Akif Pirincci）嘉宾，此人兼有德国、土耳其两国的背景。比林西的演讲，应该这么评价：不仅急具煽动之势，而且令人作呕，一种恶意鼓噪。在他那里，政治家成了"与人民为敌官员"，难民成了"当前的入侵者"。他说，"遗憾的是，集中营目前不在运营状态。"比林西还以引用爱尔福特市穆斯林社区一名发言人的话称，"谈到同德国文化的共同点，就形同肛门同制造香水。"他大发奇想，说德国政权就将被外国人拿下；说"穆斯林在强掳德国女子、并为她们注入穆斯林汁液之后，占有她们"。</p>
-<p>
-巴赫曼对他的嘉宾非常自豪，之前他已这样表达。</p>
-<p>
-<b>他们正在经历另外一个的德国</b></p>
-<p>
-在德累斯顿市中心，不仅有右翼极端分子。带着孩子的家长，上了年纪的夫妇，他们都是该市的市民。不过，让比林西停止演说的呼吁并不响亮。站在这里的人，不是希望一个另外的德国，他们正在经历一个另外的德国；这个德国，不是我的国家。</p>
-<p>
-该晚，人们感觉到尊重为何意。一位年轻年子在Pegida集会开始前，拿着一个写有"欢迎难民"的标语牌站立在一个进口处，泰然地面对人们的奚落；以及警员们，越到后来，他们工作的压力便越大，艰难地将流亡、右翼同左翼示威者分开。有时只有骑马的警员，打着响鞭，才能真正执行任务，因为双方都有很强的侵犯性。敬意还献给柏林的高层政治家如默克尔总理、内政部长德迈奇艾（Thomas de Maizière）、司法部长马斯（Heiko Maas）以及绿党议会党团主席格林-艾哈德（Katrin Göring-Eckardt），他们在这里被肆意地谩骂。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-18793210/18376544" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376544_404,00.jpg" alt="Strack Christoph Kommentarbild App" title="Christoph Strack"></a>
-<p>Christoph Strack</p>
-</div> <p>
-<b>右翼极端分子的舞台</b></p>
-<p>
-政界和司法部门必须行动。联邦内政部长德迈奇艾还在周一Pegida举行集会前便表示，该组织的核心由"右翼极端分子"组成。那么，应该允许他们登台发表演说吗？默克尔总理早在今年的新年献词中就提出警告，指出Pegida的煽动民粹所带来的风险。Pegida即将成为除难民问题以外德国面临的重大挑战。</p>
-<p>
-局在当晚，多名记者在集会现场遭到谩骂以及推搡，德国之声一名通讯员在人群中被推挤后受到殴打，侥幸才得以逃离危险现场。</p>
-<p>
-在周一的这个夜晚，森柏歌剧院最终还是充当了"仇外的舞台背景"，而且不仅于此。德累斯顿像一个被撕裂的城市，它昔日的灯火不再辉煌。</p>
-<p>
-<b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
