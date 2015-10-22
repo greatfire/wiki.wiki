@@ -53,7 +53,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GshI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱立伦将赴美  巩固国民党和美国关系</a>
 </h2>
@@ -475,7 +475,7 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 美国民主党总统候选人希拉里·克林顿在其任职国务卿期间使用私人帐号处理公务而引发的批评之声还没有消散，便有爆出了类似事件。在克林顿事件上，政治对手共和党谴责其使用私人信箱的目的，是保证信函交往的黑箱作业。克林顿则反驳说，她这样做是出于方便的考虑。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长警告社会极端化</a>
 </h2>
