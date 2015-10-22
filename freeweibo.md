@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 维尼熊~[偷笑]<br><br>RE: [哈哈]</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900665136916736" target="freeweibo-mirror">SPAM 今日最佳段子: 伊丽莎白女王要听英国首相关于习近平…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>三十年前。 女：跟我去英国吧。 男：我去英国后做什么？你养我？  女：就算在便利店打工也可以的。 男 : 我不给鬼佬打工。 女：要去英国还不给鬼佬打工，难道你还想让女王请你吃饭？ 男：好啊，女王请我吃饭我就去。 三十年后，2015年10月20日 女人接到一个电话：明天女王请我吃饭，你来不来？<br><img src="http://ww3.sinaimg.cn/large/53873621jw1ex9637hhxgj20c808wabc.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900521839051808" target="freeweibo-mirror">SPAM 霸气侧漏！//@我的大几把岁了: 现已加入豪华表情…</a>
 </h2>
