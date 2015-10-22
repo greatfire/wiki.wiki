@@ -348,7 +348,7 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国计划动用军机遣返难民</a>
 </h2>
