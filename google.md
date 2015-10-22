@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.jiuminghu.com/"
+                <!-- <td><a href="http://webwebweb.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
-    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+<li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
     <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
+    <li><a href="https://xueshu.tk/scholar/">https://xueshu.tk/scholar/</a></li>
+    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
     </ul>
