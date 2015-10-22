@@ -149,7 +149,7 @@ rechts
 范世平称，虽然台湾和美国在1979年断交，但台湾在政治、经济，特别是安全、军事上非常依赖美国的支持和协助，所以朱立伦的赴美说明立场是有必要的。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsfH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美以敦促结束暴力和挑衅</a>
 </h2>
