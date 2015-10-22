@@ -50,7 +50,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs9g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喋血庆生宴：嫌犯将被移交中方</a>
 </h2>
@@ -78,7 +78,7 @@
 Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因为客人当时在自己的包间内。但他说，前去提供用餐服务的工作人员先前看到客人们互相大喊大叫，"他们都是朋友，看起来在争论什么事。"</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中资参建核电 英国舆论质疑</a>
 </h2>
