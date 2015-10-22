@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM //@迷与悟-AvB:宁赠友邦,不予家奴——皇帝梦。<br><br>RE: 中国有句俗语：“不知者不怪”！<br><img src="http://ww4.sinaimg.cn/large/e415f869gw1ex9rxu31bgj20du0a30tg.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900819583301954" target="freeweibo-mirror">SPAM //@曾家山-居士:幸福来得太突然了。</a>
 </h2>
@@ -42,7 +42,13 @@
 </h2>
 <p>SPAM //@王亚东521:都怨胡德华，非说“他就没读过什么书！”[哈哈][哈哈][哈哈]<br><br>RE: 刚才看到一个新段子差点没把我笑死：全球最全的图书馆在哪儿？答案：陕北梁家河村大队借阅室！[笑cry][笑cry][笑cry]<br><img src="http://ww2.sinaimg.cn/large/75c66d3bjw1ex9zqh6pr5j20c809vmyi.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3900810263942637" target="freeweibo-mirror">今天报纸这大标题看着有点意思[偷笑]</a>
+</h2>
+<p>今天报纸这大标题看着有点意思[偷笑]<br><img src="http://ww4.sinaimg.cn/large/3cb04232jw1exa2zcz7emj218g0p045m.jpg"></p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900805226250678" target="freeweibo-mirror">SPAM //@绍兴师爷在北京: 转发微博</a>
 </h2>
@@ -60,7 +66,7 @@
 </h2>
 <p>SPAM #要快感，更需要安全感#天了噜，现在竟然能0佣金包养超级英雄为你打工！@阿里钱盾 表示，只要下载“阿里钱盾”APP就能召唤神盾局特工，让你“购”安全，10月22日-24日更有神秘彩蛋大派送！[doge]这位客官，先来挑一下人吧↓↓↓<br><img src="http://ww4.sinaimg.cn/large/5e0b3d25gw1ex9zizshlyg207p0ciagh.gif"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900776399632537" target="freeweibo-mirror">转：打伞的问题，可能真就是个习惯！</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3900685428789130" target="freeweibo-mirror">//@周泽律师:这可不能追加处分：开除党籍。</a>
 </h2>
 <p>//@周泽律师:这可不能追加处分：开除党籍。<br><br>RE: 中共党史上最重大的一次“妄议大政方针”应该是遵义会议吧？毛找王稼祥私下妄议，会上公开反对党的既定路线和一把手。改开之初反对“两个凡是”其实也是“妄议”。<br><img src="http://ww1.sinaimg.cn/large/61fcc2a9jw1ex9mqalcpmj20fb0d3q4v.jpg"></p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3900684858698557" target="freeweibo-mirror">SPAM #张根硕2015 JKS LIVE IN SHAN…</a>
-</h2>
-<p>SPAM #张根硕2015 JKS LIVE IN SHANGHAI#个人演唱会将于10月24日在上海国际体操中心举行，相信很多粉丝已经等不及了，还有3天，3天，赶紧调整一下激动的心情吧！<br><img src="http://ww4.sinaimg.cn/large/9a448e76jw1ex9nhw1sh2j20f00l70wk.jpg"></p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
