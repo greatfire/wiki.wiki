@@ -53,7 +53,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GshI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱立伦将赴美  巩固国民党和美国关系</a>
 </h2>
@@ -335,7 +335,7 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍率经济高层出访蒙古及中亚</a>
 </h2>
