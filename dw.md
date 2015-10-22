@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gsu7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英发表联合宣言 习近平、卡梅伦“庄园会晤”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平、英国首相卡梅伦在首相别墅--契克斯庄园会晤。</p>
+<p>
+会晤前，中英发表《关于构建面向21世纪全球全面战略伙伴关系的联合宣言》，称加强两国关系具有"全球性、战略性重要意义"。宣言称，"英方欢迎中方企业逐步参与英民用核能项目"，"双方欢迎欣克利角C核电站项目达成商业协议"，"双方鼓励两国企业深入参与高铁项目"。此外，"英方欢迎中国在伦敦发行中国之外首支人民币主权债券"。"双方同意，以富有竞争力的价格提供多年、多次访客签证。"</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
+<p lang="en" dir="ltr">David Cameron’s staff at Chequers prepare it for President Xi’s visit. <a href="https://t.co/7AVFGc5kgF">pic.twitter.com/7AVFGc5kgF</a></p>— HaveIGotNewsForYou (@haveigotnews) <a href="https://twitter.com/haveigotnews/status/657176627118522368">October 22, 2015</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+宣言称，双方对中方"一带一路"倡议和英方基础设施升级投资计划抱有浓厚兴趣。"中方赞赏英国第一个成为亚洲基础设施投资银行意向创始成员国的主要西方国家。"</p>
+<p>
+宣言还写道，"中国正在进行大规模的经济转型，双方坚定相信，中国庞大的经济体量和增长潜力将使今后一个时期中国经济保持较强劲的增长"。</p>
+<p>
+此次访问，卡梅伦和习近平低调处理在人权等议题上的分歧。在宣言中也写道，"双方愿根据平等相待、相互尊重的原则进一步增进政治互信，基于这种精神，双方认同彼此对自身政治体制、发展道路、核心利益和重大关切的重视"。</p>
+<p>
+卡梅伦办公室表示，周四的会晤将集中在国际和反恐议题。</p>
+<p>
+中国在叙利亚问题上的立场也受到西方政府的关注。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18800639/18800658" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18800658_401,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="在契克斯庄园的会谈"></a>
+<p>在契克斯庄园的会谈</p>
+</div> <p>
+周四早些时候，习近平与妻子彭丽媛在白金汉宫度过两晚后，与英国女王告别。周五，习近平将访问曼彻斯特，之后结束为期四天的国事访问。</p>
+<p>
+中国官媒《环球时报》21日发表社评称，中英关系迎来"黄金时代"的大丰收。</p>
+<p>
+这与2013年该报的社评颇有不同。当年12月卡梅伦访华时，该报写道："英国已不再是什么'大国'，它就是一个欧洲老牌国家，适合旅游和留学，有几支好球队。"</p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gspa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不只会仿造</a>
 </h2>
 <p>
@@ -134,7 +177,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsfA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席：申办一切合法 绝无花钱贿选</a>
 </h2>
@@ -399,7 +442,7 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 观察家认为，在俄罗斯对中亚地区的影响力降低之后，中国取而代之。目前，中国已成为该地最大的贸易伙伴。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密发表中情局局长私人邮件</a>
 </h2>
@@ -826,47 +869,6 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 <p>
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GrNR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港游遭遇悲剧 内地客遭围殴致死</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一名54岁黑龙江男子被证实在香港一珠宝店因不满强迫购物与导游发生冲突后被殴打致死的案件激起了网民进一步抵制到香港旅游的呼声。</p>
-<p>
-法新社报道称，长期以来，香港一直作为内地游客最喜爱的购物旅游"胜地"，但投诉遭遇"旅游黑幕"的声音也不绝于耳。</p>
-<p>
-中国国家旅游局周二（10月29日）发声明，指高度关注该事件，希望香港方面尽快查清事件，并维护内地游客合法权益。</p>
-<p>
-<strong>从天堂变为地狱</strong></p>
-<p>
-香港大公网透露，目前香港警方已拘捕的四名涉案人中包括与死者同行的一名53岁女同事和同团内地女团长，及在同店购物的另一旅游团的香港男导游和内地男领队。警方表示，案件仍在调查当中。</p>
-<p>
-文章称，其中一名被拘捕的男导游去年带内地团时，被怀疑强迫团友购物遭人投诉。</p>
-<p>
-香港大公报发表社论指出，由于此宗购物杀人事件，由于强迫购物恶行的禁令屡禁不止，再加上长期以来香港商家短斤缺粮，以假乱真，欺客载客的行为不断出现--"香港购物天堂的美誉看来快要改为购物地狱了"。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,621467_4,00.jpg" alt="Skyline von Hongkong" title="香港还是以前的购物天堂吗？"><p>香港还是以前的购物天堂吗？</p>
-</div> <p>
-<strong>谋杀还是误杀？</strong></p>
-<p>
-香港凤凰卫视总编辑吕宁思在一档评论节目中还表示，让香港导游"声名狼藉"得不一定是正规旅行社所为，也与内地从业者有关。</p>
-<p>
-被警方扣留调查的四名嫌犯中，包括三名内地人，1名香港人。吕宁思认为，这是一宗错综复杂，骗上加骗得案件。</p>
-<p>
-一名香港资深警官对港媒记者表示，目前正等待对死者进行尸检，以确定死因，才会决定对嫌疑人进行谋杀或误杀罪行的起诉。</p>
-<p>
-<strong>紧张关系</strong><strong>加剧</strong></p>
-<p>
-法新社文章分析说，最近几年，内地游客仍是推动香港旅游业发展的主要动力。港民抱怨，内地游客的涌入导致香港物价暴涨。此外，内地游客在港的不良行为也加剧了香港和内地的紧张关系。</p>
-<p>
-2013年，中国出台了第一部旅游法，旨在规范快速增长的旅游业，保护游客的合法权益。而其中的一个目的就是为防止"强迫购物或变相强迫游客购物"。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
