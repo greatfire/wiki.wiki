@@ -102,7 +102,7 @@
 </h2>
 <p>[汗] //@张晨初艺术空间:右边别吓我！[汗]//@梦中缘196388:是这个张教授画滴@张晨初艺术空间 [笑cry][笑cry][笑cry]//@美裙小鸟儿:不大可能吧[可爱] //@曾家山-居士:故意的？//@九龙河: 查查，脸上的白粉是哪家生产的，绝对三无。把厂长揪出来，弃市。//@我是风啊1888_80g: 谁干的？抓起来<br><br>RE: 化妝師完蛋了！<br><img src="http://ww1.sinaimg.cn/large/8856a58egw1ex9q43qg5cj20d20ihabn.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900752353266537" target="freeweibo-mirror">SPAM 珠江新城、广州大道因为有老外高官所以封路，麻痹习大…</a>
 </h2>
@@ -126,7 +126,7 @@
 </h2>
 <p>安利朋友的我 和 被我安利下的朋友<br><img src="http://ww3.sinaimg.cn/large/7085f3c4jw1ex9rscuezkj20hs0bv0ui.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900715154231777" target="freeweibo-mirror">@中国日报 刚刚英国皇室推特账号发布了一条来自女王伊丽莎白的…</a>
 </h2>
