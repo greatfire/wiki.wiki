@@ -111,7 +111,7 @@
 </h2>
 <p></p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151019_hk_uni_protest" target="bbc-mirror">岭南大学校董与抗议学生对话图化解不满</a>
 </h2>
