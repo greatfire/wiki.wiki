@@ -20,6 +20,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3900929499300652" target="freeweibo-mirror">习总太客气了，我们保证不妄议朝政。。//@徐战前: 习总客气…</a>
+</h2>
+<p>习总太客气了，我们保证不妄议朝政。。//@徐战前: 习总客气！所在国人民怎么发言？最大的发言权还是在你那里嘛。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3900916786650557" target="freeweibo-mirror">//@benben马甲://@蓦然回首时评微博:转发微博</a>
 </h2>
 <p>//@benben马甲://@蓦然回首时评微博:转发微博</p>
@@ -30,7 +36,7 @@
 </h2>
 <p>SPAM the economist和Time關於Xi的封面，最後一張是未被time採用的封面（Tim O'Brien）<br><img src="http://ww4.sinaimg.cn/large/6e5beb41gw1exae4yl9z6j20b40emtaj.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900890391918168" target="freeweibo-mirror">SPAM 中石油应该解散 //@陶景洲:[挤眼]//@孟彦弘…</a>
 </h2>
@@ -60,7 +66,7 @@
 </h2>
 <p>SPAM 【人大教授包政：“有电无商”不是好电商！（值得深思）】新型电商，不应该是简单地圈顾客，而是把传统大叔中的赢家及其赢的道理或称经营范式，移植到互联网及其IT系统中去，用互联网的特点来玩赢家的范式。 http://t.cn/RU7nIuM</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900877406890961" target="freeweibo-mirror">SPAM 薄熙来被带走时高喊：“我没罪！”      htt…</a>
 </h2>
@@ -133,12 +139,6 @@
 <p>SPAM //@绍兴师爷在北京: 转发微博<br><br>RE: 【鲁迅说过：】做奴隶虽然不幸，但并不可怕，因为知道挣扎，毕竟还有挣脱的希望；若是从奴隶生活中寻出美来，赞叹、陶醉，就是万劫不复的奴才了！#微博时评#<br><img src="http://ww3.sinaimg.cn/large/42412704jw1ex9ly2gsg3j208s0cgwey.jpg"></p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3900796578067847" target="freeweibo-mirror">SPAM 你们猜对了几个？[偷笑][偷笑][偷笑]</a>
-</h2>
-<p>SPAM 你们猜对了几个？[偷笑][偷笑][偷笑]<br><img src="http://ww3.sinaimg.cn/large/756ed4dfgw1exa1dxqd6uj20ku11277i.jpg"></p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
