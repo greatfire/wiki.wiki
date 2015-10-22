@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GsPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密发表中情局局长私人邮件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）维基解密称，在得到的文件中，包括一份布伦南就任美国中央情报局局长时填写的一份表格。该表格涵盖的内容广泛，共有50多页，包括布伦南迄今的职业生涯以及私人交往的领域。他还就得到最机密文件许可填写了一份申请。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E8%AD%A6%E6%96%B9%E6%92%A4%E9%94%80%E5%AF%B9%E9%98%BF%E6%A1%91%E5%A5%87%E5%85%A8%E5%A4%A9%E5%80%99%E7%9B%91%E8%A7%86/a-18777774" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英警方撤销对阿桑奇全天候监视</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>三年多来，在厄瓜多尔驻伦敦使馆门前，每天24小时都有警察在巡逻监视，一旦阿桑奇踏出使馆大门，他们就要将其抓捕。现在英国终于撑不下去，撤销了监控。但这并不意味着阿桑奇的处境有所改观。 (12.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%98%BF%E6%A1%91%E5%A5%87%E5%AE%98%E5%8F%B8%E6%9C%AA%E4%BA%86/a-18656183" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密创始人阿桑奇官司未了</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对维基解密创始人朱利安·阿桑奇四项指控中的第三项已经过期。第四项指控要到2020年才到期。对瑞典司法机构的做法及其所使用手段是否合适的怀疑在增加。 (22.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%B9%9F%E8%A2%AB%E7%BE%8E%E7%9B%91%E6%8E%A7%E9%98%BF%E6%A1%91%E5%A5%87%E5%8A%9D%E4%B8%9C%E4%BA%AC%E5%88%AB%E6%8A%B1%E5%B9%BB%E6%83%B3/a-18619920" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本也被美监控？阿桑奇劝东京别抱幻想</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维基解密网站周五（7月31日）公布了名为“目标东京”的文件，称美国政府也对日本的政府和企业届进行了监控活动。 (31.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%89%E5%B1%80%E5%AF%B9%E8%81%94%E9%82%A6%E6%94%BF%E5%BA%9C%E6%90%9E%E5%88%BA%E6%8E%A2%E6%B4%BB%E5%8A%A8/a-18557129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密：美国国安局对联邦政府搞刺探活动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维基解密最新爆料显示不仅德国总理的手机被窃听，遭受类似命运的还包括联邦部长以及高层官员。该活动从上世纪90年代就已开始。 (02.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+维基解密称，文件出自布伦南的私人邮件信箱。它们还包括，一名参议员就人们质疑的中情局审讯手段向情报委员会成员发出的信函。这位名为邦德（ Christopher Bond）的前参议员认为，今后只须列出明文禁止的审讯手段即可，比如水刑（Waterboarding）或者电击，在一本军事手册中被允许的审讯方式不需再提及。这样做将使情报人员有能力开发新的"同法律保持一致"的审讯手段。</p>
+<p>
+泄密文件中还包括中情局就怎样同伊朗打交道做出的建议。这份建议认为，伊朗就其地理战略而言具有"重大意义"，因此无论那里在台上的是怎样一个政府，美国除了同德黑兰保持交往外，别无选择。还有一份中情局同一个私人公司的工作关系的传真也被曝光。</p>
+<p>
+维基解密声称，其它文件将在今后数天内陆续发表。但它没有就文件的真伪出示证据。</p>
+<p>
+<b>中情局：对私人领域的肆意侵犯</b></p>
+<p>
+从发表的文件可以看出，它们产生的时间均在布伦南2013年3月上任中情局局长之前。在一份声明中，中情局称，"刺探布伦南家庭的私人邮件是犯罪行为"，是对布伦南家庭私人领域的"肆意侵犯"。声明还写道，没有迹象显示，这里公布的文件属于秘密范畴。</p>
+<p>
+维基解密报道，布伦南有时使用其私人信箱处理重要的情报项目。过去数年里，维基解密多次曝光美国的机密文件，从而导致政府的恼怒。</p>
+<p>
+<b>黑客袭击是出于对美国外交政策的不满</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798755/16648501" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16648501_404,00.jpg" alt="Neuer CIA-Direktor John Brennan " title="美国中央情报局局长布伦南"></a>
+<p>美国中央情报局局长布伦南</p>
+</div>
+<p>本次维基解密发表中情局局长的私人文件，发生在一名少年黑客声称潜入中情局局长布伦南设在AOL的私人邮箱数天之后。这名少年黑客还匿名表示，他看到了许多秘密文件，并会将这些文件公布于众，以表达对美国外交政策的不满。这名黑客自称是一名年仅13岁的中学生，他已电话联络了多名记者。</p>
+<p>
+美国民主党总统候选人希拉里·克林顿在其任职国务卿期间使用私人帐号处理公务而引发的批评之声还没有消散，便有爆出了类似事件。在克林顿事件上，政治对手共和党谴责其使用私人信箱的目的，是保证信函交往的黑箱作业。克林顿则反驳说，她这样做是出于方便的考虑。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GsOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德内政部长警告社会极端化</a>
 </h2>
 <p>
@@ -849,58 +925,6 @@ Pegida，即"反对欧洲伊斯兰化的爱国欧洲人"的缩写，周一晚间
 在周一的这个夜晚，森柏歌剧院最终还是充当了"仇外的舞台背景"，而且不仅于此。德累斯顿像一个被撕裂的城市，它昔日的灯火不再辉煌。</p>
 <p>
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GqtL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">诺奖得主呼吁卡梅伦敦促中国释放刘晓波</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美国人权组织Freedom now的消息，以南非大主教图图为首的12位诺贝尔和平奖得主在9月2日致卡梅伦的信中呼吁这位英国首相关注刘晓波夫妇的命运并向中国施加压力。</p>
-<p>
-Freedom now公布的这封信中写道："我们相信，除非像您这样的领导人以公开及私人的方式采取紧急行动，否则中国会继续认为其所作所为可以不受惩罚，也没有任何后果。"</p>
-<p>
-习近平上个月访问华盛顿前，
-<a href="http://dw.com/zh/%E8%AF%BA%E5%92%8C%E5%B9%B3%E5%A5%96%E5%BE%97%E4%B8%BB%E4%B8%8A%E4%B9%A6-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7/a-18736501">这些诺奖得主也对美国总统奥巴马发出类似呼吁</a>
-，但奥巴马没有公开和习近平谈论该问题。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792903/17024376" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17024376_404,00.jpg" alt="China Prozess gegen Schwager von Friedensnobelpreisträger Liu Xiaobo Liu Xia" title="刘霞身体状况去年急剧恶化"></a>
-<p>刘霞身体状况去年急剧恶化</p>
-</div> <p>
-诺贝尔和平奖得主在致卡梅伦的信中说，刘晓波妻子刘霞的身体状况去年急剧恶化，应该允许她按照自己的愿望出国就医。信中还说，尽管中国政府称刘霞没有受到法律限制，但其住所24小时被监控，她的一举一动都全面受到限制。2014年，刘霞突发心脏病，此外，她还患有严重的背部疼痛和抑郁症，也受着焦虑的折磨。医生警告说，除非生活条件得到改变，否则其精神健康可能出问题。</p>
-<p>
-Freedom Now创办人里德‧甘瑟(Jared Genser)说，除非卡梅伦表明他将私下采取行动，否则他应当在习近平结束国事访问前公开呼吁让刘晓波夫妇获得自由。</p>
-<p>
-现年59岁的刘晓波2009年被以"煽动颠覆国家政权罪"判处有期徒刑11年。2010年，他荣获诺贝尔和平奖。</p>
-<p>
-<strong>中国外交部驳斥流亡维族领袖言论</strong></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18792903/17215154" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17215154_404,00.jpg" alt="Rebiya Kadeer Uigurische Menschrenrechtsaktivistin" title="界维吾尔大会主席热比娅·卡迪尔"></a>
-<p>界维吾尔大会主席热比娅·卡迪尔</p>
-</div>
-<p></p>
-<p>
-本周二，中国外交部发言人对流亡维族领袖、世界维吾尔大会主席热比娅·卡迪尔本周一在东京的言论予以强烈谴责。热比娅说，英国本周为欢迎习近平铺开的红地毯上沾满了维族、藏族和异议人士的鲜血，中国的压迫政策将维吾尔人的家乡新疆"几乎变成了一个战区"。</p>
-<p>
-据路透社报道，中国外交部发言人华春莹在新闻会上表示，新疆各族人民都在和平中生活工作。只有一小撮人想破坏中国的民族和谐和社会稳定。他们的言行必须受到谴责。</p>
-<p>
-据自由亚洲电台报道，上个月
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E6%96%B0%E7%96%86%E4%B8%80%E7%85%A4%E7%9F%BF%E4%B8%A4%E5%91%A8%E5%89%8D%E9%81%AD%E6%9A%B4%E8%A2%AD50%E4%BA%BA%E6%AD%BB%E4%BA%A1/a-18752659">至少有50人死于新疆一处煤矿发生的袭击事件</a>
-。警方称这是持刀分裂分子所为，事件发生在中国庆祝新疆维吾尔自治区成立60周年前夕。</p>
-<p>
-不过，流亡人士以及人权组织却表示，中国从来没有拿出证据证明武装团体存在，大多数骚乱事件都可以归因为中国控制维族人文化和宗教引起的愤满。对相关指责，北京方面予以强烈驳斥。</p>
-<p>
-中国视热比娅是反华分裂主义分子。热比娅曾是一名商人，当选过政协委员，1999年因向境外组织非法提供国家情报被判刑入狱，2005年以保外就医的名义离开中国，现生活在美国。</p>
 
 </p>
 <p>
