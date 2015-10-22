@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151022/cc22quantum/" target="nyt-mirror">荷兰科学家证实量子纠缠（英文）</a>
+</h2>
+<p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。（欢迎读者试译本文。）摘要：爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。In a landmark study, scientists at the Delft University of Technology in the Netherlands reported they have conducted an experiment they say proves one of t...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151021/c21fukushima/" target="nyt-mirror">日本为福岛核事故善后工人支付癌症赔偿</a>
 </h2>
 <p>4万名工人参加了福岛核泄漏之后的清理工作，他们中一些人后来患上了癌症。政府发放工伤赔偿等于首次承认当地环境存在危险。东京——福岛第一核电站灾后清理团队的一名男性成员在患上白血病后，从日本政府那里获得了工伤赔偿，这相当于首次正式承认暴露在那里的辐射环境中可能诱发癌症。厚生劳动省(Ministry of Health, Labor and Welfare)本周二表示，在2012年10月至2013年12月期间，该名男子在被损毁的反应堆设施上安装防护罩；此人的姓名未被披露。在四年半前的海啸中，福岛第一核电站多个反应堆熔融，导致该地被有毒碎片覆盖，逾4万名工人参加了费时费力的清理工作。此后，其中一些工人...</p>
@@ -141,12 +147,6 @@
 <p>从一个Facebook页面下手，两个黑客迅速侵入了沃尔什的生活。他们遥控了她的电视，进入了她的PayPal账户，甚至打开她的车库大门，进入了她的房间......                Jason Henry for The New York Times                沃尔什自认为家中没有任何“智能设备”。                                    Jason Henry for The New York Times                    沃尔什在门上挂了一个牌子，写着：“欢迎黑客！”                      ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151020/cc20itineraries/" target="nyt-mirror">航空公司学用社交媒体做客服（英文）</a>
-</h2>
-<p>社交媒体时代，乘客早就不再写信投诉，800电话也OUT了。要想争取到满意的客户，航空公司必须学习使用Twitter等社交平台。（中文网欢迎读者试译本文。）                Drew Angerer for The New York Times                Clarabridge公司主要运营社交媒体分析软件，该公司主管Sid Banerjee在芝加哥奥黑尔国际机场遭滞留时，用Twitter向客服求助解决了问题。                摘要：美国多家航空公司在Twitter上开启客户服务，乘客如需帮助，可以不用再拨打客服热线进行漫长的等待，只需在Twitte...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
