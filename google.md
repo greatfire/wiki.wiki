@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
-    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+<li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
     <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
     </ul>
