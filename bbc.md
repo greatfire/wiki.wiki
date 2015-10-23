@@ -33,7 +33,7 @@
 </h2>
 <p>BBC中国编辑凯瑞在中国追寻中国国家主席习近平的足迹，刨根究底，理顺习近平踏上最高权力的脉络。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
 </h2>
