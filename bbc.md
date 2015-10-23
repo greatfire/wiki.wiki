@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
+</h2>
+<p>英国首相卡梅伦说，英国政府振兴北方经济的“北方动力”项目正在积蓄力量，现在“又得到了中国的支持”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
 </h2>
 <p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_chna_decrease_interest_rate" target="bbc-mirror">央行降准降息同时放开存款利率浮动上限</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>中国国家主席习近平访问英国期间，BBC在北京的记者采访街头民众谈对习近平访问英国的看法。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_xi_factor_pt_1" target="bbc-mirror">视频：习近平的因素（第一部分）</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_chequers_hk" target="bbc-mirror">英媒：习近平与卡梅伦庄园会谈提及香港问题</a>
 </h2>
 <p>卡梅伦试图敦促习近平对保障香港政治自由作出承诺。卡梅伦称，香港政府应该保持半自治状态，香港应该被赋予自由选举领导人的权力，而不是由中国政府进行预先筛查。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_brazil_first_world_indigenous_games" target="bbc-mirror">巴西帕尔马斯将举办首届世界土著人运动会</a>
-</h2>
-<p>来自巴西多个土著部落和该国以外的23个国家约2000名土著人，将出席在巴西举办的首届世界土著人运动会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
