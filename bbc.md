@@ -21,7 +21,7 @@
 </h2>
 <p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC中国编辑凯瑞在中国追寻中国国家主席习近平的足迹，刨根究底，理顺习近平踏上最高权力的脉络。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
 </h2>
