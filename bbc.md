@@ -57,7 +57,7 @@
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_uk_ipa_history" target="bbc-mirror">习近平英国酒吧饮酒的“杯中故事”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_world_france_crash_death" target="bbc-mirror">法国酒乡恶性交通事故四十余人死亡</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国国家主席习近平对英国的国事访问接近尾声。最后一程的故事将属于“足球城”曼彻斯特。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_manchester_football" target="bbc-mirror">习近平访英：最后一日将参观曼城俱乐部</a>
 </h2>
