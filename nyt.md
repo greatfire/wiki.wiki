@@ -32,7 +32,7 @@
 </h2>
 <p>汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，构成安全隐患。（欢迎读者试译本文。）摘要：汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，造成的干扰不亚于一边开车一边算账。同样的问题也出现在苹果、谷歌和微软等公司的语音系统上。When driving, don’t talk to your car — or your phone.That’s the underlying message of new neuroscience published Thursday that raises...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23uknuke/" target="nyt-mirror">中国参与英国核工业是否带来安全隐患</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>欧洲两大经济体德国和英国正在为赢得中国欢心而竞争。它们避谈人权、国家安全等敏感话题，为获得贸易和投资机会采取“沉默外交”，避免公开批评中国。中国国家主席习近平对英国的访问充分表现出，随着欧洲各国竞相从中国日益增长的经济实力中获益，这些国家在如何减少强调人权和安全问题。自2012年以来，英国首相戴维·卡梅伦(David Cameron)和其财政大臣乔治·奥斯本(George Osborne)一直在减弱公开批评中国政治、军事和人权问题的声音。在过去几天的习近平在这里访问期间，卡梅伦和奥斯本一直在强调增加贸易和投资怎样可以为英国创造更多的就业机会。但是，因与中国做生意的诱惑而改变的欧洲计算完全不是仅...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23sino-confuciusprize/" target="nyt-mirror">津巴布韦威权总统获颁孔子和平奖</a>
+</h2>
+<p>被西方视为非洲最强硬独裁者的津巴布韦总统穆加贝获得了孔子和平奖。该奖的香港创始人认为，穆加贝大力支持非洲独立，心中有个非洲梦。津巴布韦总统罗伯特·穆加贝(Robert Mugabe)查封了白人拥有的农场，并把这些土地交给他的亲信。他颁布的经济政策导致严重的通货膨胀和贫困。他受到西方政府的广泛谴责，被认为是非洲最强硬的独裁者之一。现在，他却可以宣称自己荣获了孔子和平奖(Confucius Peace Prize)，也就是中国版的诺贝尔和平奖。一家总部位于香港的组织自称是始创于2010年的孔子和平奖的官方主办单位。它宣布，选择穆加贝为今年的得奖者。入围人选还包括联合国秘书长潘基文(Ban Ki-m...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23sino-confuciusprize/" target="nyt-mirror">津巴布韦强权总统获颁孔子和平奖</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151022/cc22quantum/" target="nyt-mirror">荷兰科学家证实量子纠缠（英文）</a>
 </h2>
 <p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。（欢迎读者试译本文。）摘要：爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。In a landmark study, scientists at the Delft University of Technology in the Netherlands reported they have conducted an experiment they say proves one of t...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151021/c21fukushima/" target="nyt-mirror">日本为福岛核事故善后工人支付癌症赔偿</a>
-</h2>
-<p>4万名工人参加了福岛核泄漏之后的清理工作，他们中一些人后来患上了癌症。政府发放工伤赔偿等于首次承认当地环境存在危险。东京——福岛第一核电站灾后清理团队的一名男性成员在患上白血病后，从日本政府那里获得了工伤赔偿，这相当于首次正式承认暴露在那里的辐射环境中可能诱发癌症。厚生劳动省(Ministry of Health, Labor and Welfare)本周二表示，在2012年10月至2013年12月期间，该名男子在被损毁的反应堆设施上安装防护罩；此人的姓名未被披露。在四年半前的海啸中，福岛第一核电站多个反应堆熔融，导致该地被有毒碎片覆盖，逾4万名工人参加了费时费力的清理工作。此后，其中一些工人...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
