@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
+</h2>
+<p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
 </h2>
 <p>英国领导人款待访客多会安排下酒吧一节。传统文化对酒吧的甄别讲究也大有学问。</p>
@@ -69,13 +75,13 @@
 </h2>
 <p>习近平访问英国被说成开启两国关系的“黄金时代”，不过对中国的人权质疑一直受到媒体关注。在习近平在伦敦访问期间，BBC驻北京的记者沙垒（John Sudworth）在北京沿着一条非同寻常的路线进行了一下采访：</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151023_coc_migrant_workers_trade_unions" target="bbc-mirror">大家谈中国：农民工纳入工会不能让金湾“独唱”</a>
 </h2>
 <p>农民工被纳入工会服务，在中国也是个新鲜物。农民工从此成为城市职工的一员，显然具有划时代意义。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151023_fooc_ireland_holy_mountain" target="bbc-mirror">记者来鸿：人满为患  圣山也发飚？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_brazil_first_world_indigenous_games" target="bbc-mirror">巴西帕尔马斯将举办首届世界土著人运动会</a>
 </h2>
 <p>来自巴西多个土著部落和该国以外的23个国家约2000名土著人，将出席在巴西举办的首届世界土著人运动会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_clinton_libya" target="bbc-mirror">希拉里国会听证称对班加西遭袭事件负责</a>
-</h2>
-<p>美国国会就2012年美驻利比亚班加西领馆遇袭案再次举行听证，时任美国国务卿的希拉里·克林顿接受了国会质询，表示对事件承担责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
