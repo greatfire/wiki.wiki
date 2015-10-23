@@ -93,13 +93,13 @@
 </h2>
 <p>有消息称，陈鸿桥此前意欲出境，发现自己被实施边控而遭劝返。陈鸿桥2003年起任深圳证券交易所副总经理，2014年6月起至今正式出任国信证券总裁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151023_hongkong_tourist_death_update" target="bbc-mirror">大陆游客被殴毙　港涉事旅社疑办虚假文件</a>
 </h2>
 <p>黑龙江的游客在香港被殴打致死，香港旅游业议会指，本地接待旅游团的天马国际旅行社被怀疑伪造文件，周四已报警。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_live_xi_uk_visit_last_day" target="bbc-mirror">图文直播：习近平将在曼城结束访英行程</a>
 </h2>
