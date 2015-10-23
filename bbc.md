@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
+</h2>
+<p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_iraq_raid_is" target="bbc-mirror">美伊营救行动阻止“伊斯兰国的杀戮”</a>
 </h2>
 <p>五角大楼说，美国和伊拉克突击队的营救行动拯救了约70名伊斯兰国“即将”处决的人质的生命。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151022_china_buys_hamleys" target="bbc-mirror">中国千百度正式宣布收购英国老店哈姆雷斯</a>
-</h2>
-<p>中国在香港的上市公司千百度与法国吕登多股份有限公司正式宣布，将在不久签署收购英国著名玩具店哈姆雷斯的协议</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
