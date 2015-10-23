@@ -51,7 +51,7 @@
 </h2>
 <p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
 </h2>
