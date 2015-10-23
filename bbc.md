@@ -45,13 +45,13 @@
 </h2>
 <p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_chna_decrease_interest_rate" target="bbc-mirror">央行降准降息同时放开存款利率浮动上限</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>中国国家主席习近平访问英国期间，BBC在北京的记者采访街头民众谈对习近平访问英国的看法。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_xi_factor_pt_1" target="bbc-mirror">视频：习近平的因素（第一部分）</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>有消息称，陈鸿桥此前意欲出境，发现自己被实施边控而遭劝返。陈鸿桥2003年起任深圳证券交易所副总经理，2014年6月起至今正式出任国信证券总裁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151023_hongkong_tourist_death_update" target="bbc-mirror">大陆游客被殴毙　港涉事旅社疑办虚假文件</a>
 </h2>
