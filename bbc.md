@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>BBC中国编辑凯瑞在中国追寻中国国家主席习近平的足迹，刨根究底，理顺习近平踏上最高权力的脉络。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
 </h2>
