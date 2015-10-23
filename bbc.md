@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦说，英国政府振兴北方经济的“北方动力”项目正在积蓄力量，现在“又得到了中国的支持”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国人民银行决定下调金融机构人民币贷款和存款基准利率，以进一步降低社会融资成本。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
