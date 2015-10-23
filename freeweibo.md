@@ -42,7 +42,7 @@
 </h2>
 <p>SPAM 我看这报纸的总编辑应该下台了。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901083350828348" target="freeweibo-mirror">SPAM 是吗？</a>
 </h2>
@@ -65,6 +65,12 @@
 	<a href="https://freeweibo.com/weibo/3901054225263975" target="freeweibo-mirror">SPAM //@诗享家16:洋鬼子不知足，几百亿给早了？ […</a>
 </h2>
 <p>SPAM //@诗享家16:洋鬼子不知足，几百亿给早了？ [偷笑]//@加菲炮1314cat: //@牧野天涯3253:哪壶不开提哪壶[哈哈]/<br><br>RE: 事頭婆！<br><img src="http://ww4.sinaimg.cn/large/006eZyw6jw1ex9ygseanlj30k00lcjul.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3901049880049710" target="freeweibo-mirror">BBC的女记者问习一个很有意思的问题：为什么你认为英国民众应…</a>
+</h2>
+<p>BBC的女记者问习一个很有意思的问题：为什么你认为英国民众应该高兴与这样的一个国家加强贸易往来？它不民主、不透明、对人权的态度令人深深不安。习总书记摘下耳机，回答的也挺有意思：1、中国重视人权；2、没有一个国家的人权是完美的；3、中国愿意和英国加强人权对话。<br><img src="http://ww2.sinaimg.cn/large/4ea0dee9jw1exauhuwjrsj20q10gygp3.jpg"></p>
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
@@ -114,7 +120,7 @@
 </h2>
 <p>SPAM 我见过最实在的一家电商，转给那些想开网-店，想自主创-业的朋友，不用进货，无库存风险，我们提供技术支持哦！也不用太多的时间和经验，一部智能手机或一台电脑就可以啦！非常适合个人创-业！我们快速为您提供开-店支持！成交量非常大。如果你感兴趣就加Q：2851868576</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901027436768357" target="freeweibo-mirror">禁止党内民主吗？党内都不能妄议，社会主义核心价值观怎样体现？…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3901006414528800" target="freeweibo-mirror">【京东为何沦为假货避难所，还被国际商标联盟列入“恶名市场”？…</a>
 </h2>
 <p>【京东为何沦为假货避难所，还被国际商标联盟列入“恶名市场”？】国际商标联盟指出，京东因其假货、侵权商品和销售无授权商品等问题而恶名昭著，有很大比例的假货来自其第三方市场。而且，“根据一个非官方调查，由于阿里巴巴打击假货取得成效，一大批假货商已经向京东转移。”http://t.cn/RU7WZWp<br><img src="http://ww2.sinaimg.cn/large/872e8974gw1exapic9qghj20f609c0u3.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901003982503255" target="freeweibo-mirror">SPAM 新表情get //@使徒子:卧槽.... //@p…</a>
-</h2>
-<p>SPAM 新表情get //@使徒子:卧槽.... //@phantania:共勉<br><br>RE: 一个没忍住……与君共勉@易北<br><img src="http://ww1.sinaimg.cn/large/5855b225gw1exa6dxaakbj20dw09a3zy.jpg"></p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
