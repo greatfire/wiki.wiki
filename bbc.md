@@ -21,7 +21,7 @@
 </h2>
 <p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_uk_ipa_history" target="bbc-mirror">习近平英国酒吧饮酒的“杯中故事”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_world_france_crash_death" target="bbc-mirror">法国酒乡恶性交通事故四十余人死亡</a>
 </h2>
