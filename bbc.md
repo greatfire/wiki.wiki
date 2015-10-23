@@ -87,7 +87,7 @@
 </h2>
 <p>中国国家主席习近平对英国的国事访问接近尾声。最后一程的故事将属于“足球城”曼彻斯特。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_manchester_football" target="bbc-mirror">习近平访英：最后一日将参观曼城俱乐部</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>来自巴西多个土著部落和该国以外的23个国家约2000名土著人，将出席在巴西举办的首届世界土著人运动会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_clinton_libya" target="bbc-mirror">希拉里国会听证称对班加西遭袭事件负责</a>
 </h2>
