@@ -21,13 +21,13 @@
 </h2>
 <p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国国家主席习近平访问英国期间，BBC在北京的记者采访街头民众谈对习近平访问英国的看法。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_xi_factor_pt_1" target="bbc-mirror">视频：习近平的因素（第一部分）</a>
 </h2>
