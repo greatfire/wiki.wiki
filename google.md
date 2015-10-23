@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://gg.cytbj.com/scholar/"
+                <!-- <td><a href="http://www.dodosou.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.wanzi138.com/">http://www.wanzi138.com/</a></li>
-    <li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
-    <li><a href="https://www.roolin.com/">https://www.roolin.com/</a></li>
+<li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
     <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
-    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
     </ul>
