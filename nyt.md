@@ -32,7 +32,7 @@
 </h2>
 <p>汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，构成安全隐患。（欢迎读者试译本文。）摘要：汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，造成的干扰不亚于一边开车一边算账。同样的问题也出现在苹果、谷歌和微软等公司的语音系统上。When driving, don’t talk to your car — or your phone.That’s the underlying message of new neuroscience published Thursday that raises...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23uknuke/" target="nyt-mirror">中国参与英国核工业是否带来安全隐患</a>
 </h2>
