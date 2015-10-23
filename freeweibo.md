@@ -38,6 +38,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3901122739880033" target="freeweibo-mirror">刚刚手癌删了，再发一次吧！简直毫无违和感哈哈哈哈哈哈哈</a>
+</h2>
+<p>刚刚手癌删了，再发一次吧！简直毫无违和感哈哈哈哈哈哈哈<br><img src="http://ww4.sinaimg.cn/large/7085f3c4gw1exb2ksthj0j20m80gogmd.jpg"></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3901106796718677" target="freeweibo-mirror">他们重视官权，不在乎人权。//@蓝星虫语://@艾群策微博:…</a>
 </h2>
 <p>他们重视官权，不在乎人权。//@蓝星虫语://@艾群策微博:抓我司股东一赵岩记者，再抓蒲志强、王宇、张凯律师一一我司法律顾问，人权…<br><br>RE: BBC的女记者问习一个很有意思的问题：为什么你认为英国民众应该高兴与这样的一个国家加强贸易往来？它不民主、不透明、对人权的态度令人深深不安。习总书记摘下耳机，回答的也挺有意思：1、中国重视人权；2、没有一个国家的人权是完美的；3、中国愿意和英国加强人权对话。<br><img src="http://ww2.sinaimg.cn/large/4ea0dee9jw1exauhuwjrsj20q10gygp3.jpg"></p>
@@ -102,7 +108,7 @@
 </h2>
 <p>没有人歧视维族，那是害怕，维族里的某些人和公知走得很近，人们都害怕。 //@洋溢天空: //@悠悠又见南山:维族要多从自身找问题，要反思，为什么不查别人专查你，维族对自己民族的害群之马都做了哪些反击？或者不是害群之马，是民族英雄是圣战士<br><br>RE: 我在08年暑假在京某酒店实习，培训时经理就曾说：见到新疆西藏的就说没房。次日经理查看身份证才发现我是维吾尔族，当天就被开除了，我北京同学却被留下来了。新疆人就算顺利入住也会被特殊检查，这是为了排查坏人，但是却寒了多少老百姓的心，值吗？望找到更好的办法！ http://t.cn/RU7cKc4 .</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901040011167888" target="freeweibo-mirror">//@北京杨博: 限制言论自由，新京报公开违宪？</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3901033044354675" target="freeweibo-mirror">老了 眼花了 谁帮我看看 屏幕上是 达赖喇嘛 还是达赖喇叭？…</a>
 </h2>
 <p>老了 眼花了 谁帮我看看 屏幕上是 达赖喇嘛 还是达赖喇叭？？<br><img src="http://ww3.sinaimg.cn/large/53b3bff5jw1exasjz64ynj20c307wmxq.jpg"></p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901031555929653" target="freeweibo-mirror">喇叭在喇嘛手里，说明已经换完了。我比较关心那个哑巴拿着二斤挞…</a>
-</h2>
-<p>喇叭在喇嘛手里，说明已经换完了。我比较关心那个哑巴拿着二斤挞嘛跑去西藏干什么 ？感觉阴谋很大唉！！//@斯库里:这是真的和哑巴换了…… /@斯库里:这是真的和哑巴换了……<br><br>RE: 達賴喇叭<br><img src="http://ww2.sinaimg.cn/large/a770158cgw1exagi8qz09j20qo0lttaw.jpg"></p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
