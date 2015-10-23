@@ -65,6 +65,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151023_coc_migrant_workers_trade_unions" target="bbc-mirror">大家谈中国：农民工纳入工会不能让金湾“独唱”</a>
+</h2>
+<p>农民工被纳入工会服务，在中国也是个新鲜物。农民工从此成为城市职工的一员，显然具有划时代意义。</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151023_fooc_ireland_holy_mountain" target="bbc-mirror">记者来鸿：人满为患  圣山也发飚？</a>
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>法国西南部酒乡波尔多发生恶性交通事故，大客车与卡车相撞，造成四十余人死亡。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_chenhongqiao_guosen_suicide" target="bbc-mirror">国信证券总裁陈鸿桥身亡 曾任深交所副总经理</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国国家主席在英国国事访问之旅的最后一天将到访曼彻斯特，与卡梅伦一同参观曼城俱乐部。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_china_japan_war-time_chemical_weapons" target="bbc-mirror">中日继续联合国舌战似逆民间感情趋势</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>卡梅伦试图敦促习近平对保障香港政治自由作出承诺。卡梅伦称，香港政府应该保持半自治状态，香港应该被赋予自由选举领导人的权力，而不是由中国政府进行预先筛查。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_brazil_first_world_indigenous_games" target="bbc-mirror">巴西帕尔马斯将举办首届世界土著人运动会</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151022_uk_china_chequers" target="bbc-mirror">庄园会晤：卡梅伦与习近平酒吧小酌谈天</a>
 </h2>
 <p>英国首相卡梅伦尽地主之谊，请中国国家主席习近平在契克斯庄园附近的酒吧一起去“喝一杯”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151022_twletter_straits_status_quo" target="bbc-mirror">台湾来鸿：维持什么现状</a>
-</h2>
-<p>台湾总统选举进入倒计时，民进党参选蔡英文提出两岸维持现状，国民党参选人都对蔡英文提出质疑，她要维持的是什么样的现状。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
