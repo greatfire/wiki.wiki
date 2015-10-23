@@ -42,13 +42,13 @@
 </h2>
 <p>//@亮剑兄来了://@励志香港: 说的太他么帮了</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901127802489597" target="freeweibo-mirror">SPAM </a>
 </h2>
 <p>SPAM </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901122739880033" target="freeweibo-mirror">刚刚手癌删了，再发一次吧！简直毫无违和感哈哈哈哈哈哈哈</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>SPAM [哈哈]//@燕山刀客A:我看这报纸的总编辑应该下台了。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901094348908318" target="freeweibo-mirror">英国单车男PK中国爱国青年http://t.cn/RUzpr…</a>
 </h2>
@@ -138,7 +138,7 @@
 </h2>
 <p>//@荣剑2001:陶律说得好！<br><br>RE: 邓时代是“不争论”，胡时代是“不折腾”。现在提出“不妄议”。什么是妄议？其实，牛顿、达尔文、爱因斯坦当年哪个不是“妄议”？邓小平的“中国特色社会主义”理论也是对毛泽东思想的妄议。习仲勋先生当年说“保护不同意见者的一切权利，不受刑罚，也不受其他处分，这样才能让人畅所欲言……”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
