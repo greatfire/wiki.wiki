@@ -134,7 +134,7 @@
 </h2>
 <p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。（欢迎读者试译本文。）摘要：爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。In a landmark study, scientists at the Delft University of Technology in the Netherlands reported they have conducted an experiment they say proves one of t...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151021/c21fukushima/" target="nyt-mirror">日本为福岛核事故善后工人支付癌症赔偿</a>
 </h2>
