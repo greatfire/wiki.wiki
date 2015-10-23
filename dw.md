@@ -163,7 +163,7 @@ rechts
 范世平称，虽然台湾和美国在1979年断交，但台湾在政治、经济，特别是安全、军事上非常依赖美国的支持和协助，所以朱立伦的赴美说明立场是有必要的。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsfH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美以敦促结束暴力和挑衅</a>
 </h2>
@@ -281,7 +281,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gs9g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喋血庆生宴：嫌犯将被移交中方</a>
 </h2>
