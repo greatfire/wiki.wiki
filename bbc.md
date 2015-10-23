@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
+</h2>
+<p>习近平访问英国被说成开启两国关系的“黄金时代”，不过对中国的人权质疑一直受到媒体关注。在习近平在伦敦访问期间，BBC驻北京的记者沙垒（John Sudworth）在北京沿着一条非同寻常的路线进行了一下采访：</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151023_fooc_ireland_holy_mountain" target="bbc-mirror">记者来鸿：人满为患  圣山也发飚？</a>
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
@@ -81,7 +87,7 @@
 </h2>
 <p>卡梅伦试图敦促习近平对保障香港政治自由作出承诺。卡梅伦称，香港政府应该保持半自治状态，香港应该被赋予自由选举领导人的权力，而不是由中国政府进行预先筛查。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_brazil_first_world_indigenous_games" target="bbc-mirror">巴西帕尔马斯将举办首届世界土著人运动会</a>
 </h2>
@@ -119,21 +125,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_iraq_raid_is" target="bbc-mirror">美伊营救行动阻止“伊斯兰国的杀戮”</a>
+</h2>
+<p>五角大楼说，美国和伊拉克突击队的营救行动拯救了约70名伊斯兰国“即将”处决的人质的生命。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151022_china_buys_hamleys" target="bbc-mirror">中国千百度正式宣布收购英国老店哈姆雷斯</a>
 </h2>
 <p>中国在香港的上市公司千百度与法国吕登多股份有限公司正式宣布，将在不久签署收购英国著名玩具店哈姆雷斯的协议</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151022_uk_china_jointstatement" target="bbc-mirror">习近平访英：中英发布29点联合宣言</a>
-</h2>
-<p>在中国国家主席习近平访英行程接近尾声的时候，两国发表了“面向21世纪全球全面战略伙伴关系”的联合宣言。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151022_vid_xi_queen_farewell" target="bbc-mirror">视频:习近平夫妇离开白金汉宫</a>
-</h2>
-<p>习近平与彭丽媛入住王宫两晚后，于10月22日中午与英女王和王夫道别继续伦敦的其他访问活动，于晚上坐飞机到曼彻斯特。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
