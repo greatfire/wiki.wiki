@@ -57,7 +57,7 @@
 </h2>
 <p>黑龙江的游客在香港被殴打致死，香港旅游业议会指，本地接待旅游团的天马国际旅行社被怀疑伪造文件，周四已报警。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_live_xi_uk_visit_last_day" target="bbc-mirror">图文直播：习近平将在曼城结束访英行程</a>
 </h2>
