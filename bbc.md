@@ -39,7 +39,7 @@
 </h2>
 <p>习近平访问英国被说成开启两国关系的“黄金时代”，不过对中国的人权质疑一直受到媒体关注。在习近平在伦敦访问期间，BBC驻北京的记者沙垒（John Sudworth）在北京沿着一条非同寻常的路线进行了一下采访：</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151023_fooc_ireland_holy_mountain" target="bbc-mirror">记者来鸿：人满为患  圣山也发飚？</a>
 </h2>
