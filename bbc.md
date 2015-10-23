@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
+</h2>
+<p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
 </h2>
 <p>英国首相卡梅伦说，英国政府振兴北方经济的“北方动力”项目正在积蓄力量，现在“又得到了中国的支持”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_china_japan_war-time_chemical_weapons" target="bbc-mirror">中日继续联合国舌战似逆民间感情趋势</a>
 </h2>
 <p>中国驻联合国裁军大使傅聪纽约时间周四（10月22日）继续两天前谴责日本可能核武装的攻势，再次在联合国第一位员会裁军会议上谴责日本二战期间使用化学武器的问题。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_chequers_hk" target="bbc-mirror">英媒：习近平与卡梅伦庄园会谈提及香港问题</a>
-</h2>
-<p>卡梅伦试图敦促习近平对保障香港政治自由作出承诺。卡梅伦称，香港政府应该保持半自治状态，香港应该被赋予自由选举领导人的权力，而不是由中国政府进行预先筛查。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
