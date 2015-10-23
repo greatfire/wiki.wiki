@@ -27,7 +27,7 @@
 </h2>
 <p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_world_france_crash_death" target="bbc-mirror">法国酒乡恶性交通事故四十余人死亡</a>
 </h2>
