@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>卡梅伦试图敦促习近平对保障香港政治自由作出承诺。卡梅伦称，香港政府应该保持半自治状态，香港应该被赋予自由选举领导人的权力，而不是由中国政府进行预先筛查。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_brazil_first_world_indigenous_games" target="bbc-mirror">巴西帕尔马斯将举办首届世界土著人运动会</a>
 </h2>
