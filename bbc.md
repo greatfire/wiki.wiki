@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
+</h2>
+<p>英国领导人款待访客多会安排下酒吧一节。传统文化对酒吧的甄别讲究也大有学问。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平结束对英国国事访问启程回国</a>
 </h2>
 <p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_clinton_libya" target="bbc-mirror">希拉里国会听证称对班加西遭袭事件负责</a>
 </h2>
 <p>美国国会就2012年美驻利比亚班加西领馆遇袭案再次举行听证，时任美国国务卿的希拉里·克林顿接受了国会质询，表示对事件承担责任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151022_uk_china_chequers" target="bbc-mirror">庄园会晤：卡梅伦与习近平酒吧小酌谈天</a>
-</h2>
-<p>英国首相卡梅伦尽地主之谊，请中国国家主席习近平在契克斯庄园附近的酒吧一起去“喝一杯”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
