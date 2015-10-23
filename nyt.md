@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151023/c23takata/" target="nyt-mirror">高田气囊致命故障调查范围扩大</a>
+</h2>
+<p>美国联邦最高汽车安全监管机构表示，对易爆炸的高田安全气囊的调查范围将扩展至侧面安全气囊，如果确定存在问题，可能扩大召回范围。高田气囊爆炸已造成数起死亡事故。                Matt Roth for The New York Times                美国国家公路交通安全局局长马克·罗斯金德。该局宣布将扩大对高田安全气囊的调查范围。                华盛顿——会发生爆炸的高田安全气囊的召回规模可能会进一步扩大，这是美国历史上最大、最复杂的汽车召回案。周四，联邦最高汽车安全监管机构美国国家公路交通安全局(National Highway Traffi...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23sino-confuciusprize/" target="nyt-mirror">津巴布韦威权总统获颁孔子和平奖</a>
 </h2>
 <p>被西方视为非洲最强硬独裁者的津巴布韦总统穆加贝获得了孔子和平奖。该奖的香港创始人认为，穆加贝大力支持非洲独立，心中有个非洲梦。津巴布韦总统罗伯特·穆加贝(Robert Mugabe)查封了白人拥有的农场，并把这些土地交给他的亲信。他颁布的经济政策导致严重的通货膨胀和贫困。他受到西方政府的广泛谴责，被认为是非洲最强硬的独裁者之一。现在，他却可以宣称自己荣获了孔子和平奖(Confucius Peace Prize)，也就是中国版的诺贝尔和平奖。一家总部位于香港的组织自称是始创于2010年的孔子和平奖的官方主办单位。它宣布，选择穆加贝为今年的得奖者。入围人选还包括联合国秘书长潘基文(Ban Ki-m...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151022/c22bidenout2/" target="nyt-mirror">拜登不参加竞选，希拉里又少一个障碍</a>
 </h2>
 <p>副总统拜登的正式表态结束了人们长期以来的猜测，也意味着希拉里·克林顿又少了一个威胁。希拉里在随后的声明中赞扬拜登是个“好人”，也是个了不起的副总统。华盛顿——美国副总统小约瑟夫·R·拜登(Joseph R. Biden Jr.)本周三表示，他不会参加2016年的总统竞选，给历时三个月的探寻画上了句号。这段时期在他长子去世后不久开始，给民主党带来了分裂的可能。在奥巴马总统的注视下，拜登于白宫玫瑰园宣布了这个决定，标志着这场在政治道路上犹豫不绝的事件终告结束，上一次因类似事件受到公众瞩目的是1991年的纽约州州长马里奥·M·科莫(Mario M. Cuomo)，当时他让一架飞往新罕布什尔州的飞机在...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151022/cc22quantum/" target="nyt-mirror">荷兰科学家证实量子纠缠（英文）</a>
-</h2>
-<p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。（欢迎读者试译本文。）摘要：爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。In a landmark study, scientists at the Delft University of Technology in the Netherlands reported they have conducted an experiment they say proves one of t...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
