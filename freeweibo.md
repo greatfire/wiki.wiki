@@ -26,11 +26,35 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3901238976585375" target="freeweibo-mirror">//@特许连锁李维华://@水兵李铭://@陈业文新大都:[…</a>
+</h2>
+<p>//@特许连锁李维华://@水兵李铭://@陈业文新大都:[笑哈哈]只转，无需评。 //@新罗居士:转发微博<br><br>RE: 要不是几个老头子1976年妄议大政方针，搞了一下子，我们现在肯定在歌颂毛新宇。1992年，有个退休老党员北京呆不住，跑到南方妄议大政方针去了。。<br><img src="http://ww1.sinaimg.cn/large/6362d8eagw1exb77xoubxj20m80gowfn.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3901238619778147" target="freeweibo-mirror">//@水兵李铭://@陈业文新大都:[笑哈哈]只转，无需评。…</a>
+</h2>
+<p>//@水兵李铭://@陈业文新大都:[笑哈哈]只转，无需评。 //@新罗居士:转发微博<br><br>RE: 要不是几个老头子1976年妄议大政方针，搞了一下子，我们现在肯定在歌颂毛新宇。1992年，有个退休老党员北京呆不住，跑到南方妄议大政方针去了。。<br><img src="http://ww1.sinaimg.cn/large/6362d8eagw1exb77xoubxj20m80gowfn.jpg"></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3901223935300010" target="freeweibo-mirror">//@三庹的家: //@张维玉律师: ！ //@陈光武律师:…</a>
 </h2>
 <p>//@三庹的家: //@张维玉律师: ！ //@陈光武律师://@干卫东律师: //@反腐史记://@营口81岁被劳教: //@上海向华: 恳求公安部派调查组查明真相！这太令人发指了。@公安部打四黑除四害 @澎湃新闻</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3901220186062651" target="freeweibo-mirror">[笑哈哈]只转，无需评。 //@新罗居士:转发微博</a>
+</h2>
+<p>[笑哈哈]只转，无需评。 //@新罗居士:转发微博<br><br>RE: 要不是几个老头子1976年妄议大政方针，搞了一下子，我们现在肯定在歌颂毛新宇。1992年，有个退休老党员北京呆不住，跑到南方妄议大政方针去了。。<br><img src="http://ww1.sinaimg.cn/large/6362d8eagw1exb77xoubxj20m80gowfn.jpg"></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3901210258221782" target="freeweibo-mirror">@葳蕤00望星空:@营口81岁被劳教@上海向华: 恳求公安部…</a>
+</h2>
+<p>@葳蕤00望星空:@营口81岁被劳教@上海向华: 恳求公安部派调查组查明真相！这太令人发指了。@公安部打四黑除四害 @澎湃新闻//@是我的永远是我的777: //@南充热点://@四川罗天:比起横店编导们拍的电视剧里的小日本善良@张晨初艺术空间 @佛山孔智勇- @赵晓 @北疆观点 认为呢？[伤心] //@鱼说天下:眼前的黑</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901192880595110" target="freeweibo-mirror">SPAM 夹个5.6只应该可以吧 //@荷包蛋一块七:@沈虹…</a>
 </h2>
@@ -54,7 +78,7 @@
 </h2>
 <p>长期闭口不谈，当今知道1999年丰城事件的人恐怕不多了，年轻人尤少。<br><br>RE: 镇长和干部被从二楼扔下，愤怒的农民当场在政府创了一个大坑将此二人活埋。派出所长和民警被当场打死，所长的尸体被吊在树上示众。从此以后中国取消农民一切税费！ http://t.cn/aBEtQ9<br><img src="http://ww1.sinaimg.cn/large/8c0fd53fjw1exatsm9ba0j208c05j74e.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901159150841213" target="freeweibo-mirror">[吃惊][吃惊][吃惊]//@张修林09: 取消农业税，一是…</a>
 </h2>
@@ -115,30 +139,6 @@
 <p>//@蓝星虫No1://@小佩的快乐时光:不要脸，//@徐昕:中国比英国更重视人权，至少五倍<br><br>RE: BBC的女记者问习一个很有意思的问题：为什么你认为英国民众应该高兴与这样的一个国家加强贸易往来？它不民主、不透明、对人权的态度令人深深不安。习总书记摘下耳机，回答的也挺有意思：1、中国重视人权；2、没有一个国家的人权是完美的；3、中国愿意和英国加强人权对话。<br><img src="http://ww2.sinaimg.cn/large/4ea0dee9jw1exauhuwjrsj20q10gygp3.jpg"></p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901098005792536" target="freeweibo-mirror">SPAM [哈哈]//@燕山刀客A:我看这报纸的总编辑应该下…</a>
-</h2>
-<p>SPAM [哈哈]//@燕山刀客A:我看这报纸的总编辑应该下台了。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901094348908318" target="freeweibo-mirror">英国单车男PK中国爱国青年http://t.cn/RUzpr…</a>
-</h2>
-<p>英国单车男PK中国爱国青年http://t.cn/RUzprQE</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901089411880075" target="freeweibo-mirror">SPAM 我看这报纸的总编辑应该下台了。</a>
-</h2>
-<p>SPAM 我看这报纸的总编辑应该下台了。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901083350828348" target="freeweibo-mirror">SPAM 是吗？</a>
-</h2>
-<p>SPAM 是吗？</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
