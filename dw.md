@@ -773,7 +773,7 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍率经济高层出访蒙古及中亚</a>
 </h2>
