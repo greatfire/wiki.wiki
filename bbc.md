@@ -117,7 +117,7 @@
 </h2>
 <p>中国国家主席在英国国事访问之旅的最后一天将到访曼彻斯特，与卡梅伦一同参观曼城俱乐部。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_china_japan_war-time_chemical_weapons" target="bbc-mirror">中日继续联合国舌战似逆民间感情趋势</a>
 </h2>
