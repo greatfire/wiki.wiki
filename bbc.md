@@ -21,7 +21,7 @@
 </h2>
 <p>叙利亚的盟友俄罗斯表示，应该举行叙利亚政府和“全部”反对派之间的谈判。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>习近平在英国乡村酒吧饮酒的一幕被中国媒体追踪报道；孰又知区区艾尔酒的历史和背后的故事呢？</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_beijing_vox_pop_xi_visit" target="bbc-mirror">视频：北京街头民众谈习近平访问英国</a>
 </h2>
