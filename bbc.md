@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
+</h2>
+<p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_china_bank_rate" target="bbc-mirror">人行“促经济”即日起开放存款利率上限</a>
 </h2>
 <p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>英国首相卡梅伦说，英国政府振兴北方经济的“北方动力”项目正在积蓄力量，现在“又得到了中国的支持”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
 </h2>
@@ -69,7 +75,7 @@
 </h2>
 <p>中国人民银行决定下调金融机构人民币贷款和存款基准利率，以进一步降低社会融资成本。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151023_hongkong_tourist_death_update" target="bbc-mirror">大陆游客被殴毙　港涉事旅社疑办虚假文件</a>
 </h2>
 <p>黑龙江的游客在香港被殴打致死，香港旅游业议会指，本地接待旅游团的天马国际旅行社被怀疑伪造文件，周四已报警。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_live_xi_uk_visit_last_day" target="bbc-mirror">图文直播：习近平将在曼城结束访英行程</a>
-</h2>
-<p>中国国家主席习近平对英国的国事访问接近尾声。最后一程的故事将属于“足球城”曼彻斯特。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
