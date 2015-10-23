@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gswp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里表示对班加西事件负责</a>
 </h2>
@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gsug?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欲炸毁难民营？德极右团伙被捕</a>
 </h2>
