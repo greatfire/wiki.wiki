@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
+</h2>
+<p>利比亚东部城市班加西的集会示威者遭数枚迫击炮弹袭击，炸死6人，至少35人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
 </h2>
 <p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_chenhongqiao_guosen_suicide" target="bbc-mirror">国信证券总裁陈鸿桥身亡 曾任深交所副总经理</a>
 </h2>
 <p>有消息称，陈鸿桥此前意欲出境，发现自己被实施边控而遭劝返。陈鸿桥2003年起任深圳证券交易所副总经理，2014年6月起至今正式出任国信证券总裁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151023_hongkong_tourist_death_update" target="bbc-mirror">大陆游客被殴毙　港涉事旅社疑办虚假文件</a>
-</h2>
-<p>黑龙江的游客在香港被殴打致死，香港旅游业议会指，本地接待旅游团的天马国际旅行社被怀疑伪造文件，周四已报警。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
