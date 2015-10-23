@@ -21,7 +21,7 @@
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
