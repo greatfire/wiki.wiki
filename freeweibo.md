@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 赶紧看哦。<br><br>RE: 分享视频 http://t.cn/RUZW2IJ .</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901269502209154" target="freeweibo-mirror">//@黎勇01://@许志彪律师: 自信哪里去了？大声喊“好…</a>
 </h2>
@@ -65,6 +65,12 @@
 	<a href="https://freeweibo.com/weibo/3901260783060972" target="freeweibo-mirror">//@宏鑫88: //@崖上尋芳草://@台北101二: […</a>
 </h2>
 <p>//@宏鑫88: //@崖上尋芳草://@台北101二: [思考]。。。还是不予置评！//@jhw777: @台北101二 这位英国人蛮了解中国国情，对不？<br><br>RE: 分享视频 http://t.cn/RUZW2IJ .</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3901260035976823" target="freeweibo-mirror">学习了。</a>
+</h2>
+<p>学习了。<br><img src="http://ww1.sinaimg.cn/large/62553213gw1exbimy703fj20yi08waet.jpg"></p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -120,7 +126,7 @@
 </h2>
 <p>@葳蕤00望星空:@营口81岁被劳教@上海向华: 恳求公安部派调查组查明真相！这太令人发指了。@公安部打四黑除四害 @澎湃新闻//@是我的永远是我的777: //@南充热点://@四川罗天:比起横店编导们拍的电视剧里的小日本善良@张晨初艺术空间 @佛山孔智勇- @赵晓 @北疆观点 认为呢？[伤心] //@鱼说天下:眼前的黑</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901192880595110" target="freeweibo-mirror">SPAM 夹个5.6只应该可以吧 //@荷包蛋一块七:@沈虹…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3901190893189374" target="freeweibo-mirror">//@章国锡: 告诉我们一个真理:从来没有白送的权利！//@…</a>
 </h2>
 <p>//@章国锡: 告诉我们一个真理:从来没有白送的权利！//@网络正义战士://@萧山维权者戴鸿: //@承德刘松波://@林州老狗:转发微博</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901184471385711" target="freeweibo-mirror">//@萧山维权者戴鸿: //@承德刘松波://@林州老狗:转…</a>
-</h2>
-<p>//@萧山维权者戴鸿: //@承德刘松波://@林州老狗:转发微博</p>
 <p>
 	<small> ============== 7小时前</small>
 </p>
