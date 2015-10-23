@@ -110,7 +110,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GshI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朱立伦将赴美  巩固国民党和美国关系</a>
 </h2>
@@ -191,7 +191,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsfA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足协主席：申办一切合法 绝无花钱贿选</a>
 </h2>
