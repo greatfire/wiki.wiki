@@ -167,7 +167,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gswo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国可能提前实施新难民法</a>
 </h2>
@@ -194,7 +194,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gswp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里表示对班加西事件负责</a>
 </h2>
