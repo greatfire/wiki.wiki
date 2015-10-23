@@ -21,7 +21,7 @@
 </h2>
 <p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_russia_syria" target="bbc-mirror">叙利亚战争：俄国称应举行全面谈判</a>
 </h2>
