@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM 哈哈哈哈，媒体人的文化…<br><br>RE: 老了 眼花了 谁帮我看看 屏幕上是 达赖喇嘛 还是达赖喇叭？？<br><img src="http://ww3.sinaimg.cn/large/53b3bff5jw1exasjz64ynj20c307wmxq.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901054225263975" target="freeweibo-mirror">SPAM //@诗享家16:洋鬼子不知足，几百亿给早了？ […</a>
 </h2>
@@ -108,7 +108,7 @@
 </h2>
 <p>//@benben马甲://@蓦然回首时评微博:转发微博</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3900908557679487" target="freeweibo-mirror">SPAM the economist和Time關於Xi的封面…</a>
 </h2>
