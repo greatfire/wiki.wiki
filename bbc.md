@@ -51,7 +51,7 @@
 </h2>
 <p>习近平在英国乡村酒吧饮酒的一幕被中国媒体追踪报道；孰又知区区艾尔酒的历史和背后的故事呢？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_beijing_vox_pop_xi_visit" target="bbc-mirror">视频：北京街头民众谈习近平访问英国</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>中国驻联合国裁军大使傅聪纽约时间周四（10月22日）继续两天前谴责日本可能核武装的攻势，再次在联合国第一位员会裁军会议上谴责日本二战期间使用化学武器的问题。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_chequers_hk" target="bbc-mirror">英媒：习近平与卡梅伦庄园会谈提及香港问题</a>
 </h2>
