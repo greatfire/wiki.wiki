@@ -84,7 +84,7 @@
 </h2>
 <p>SPAM 我看这报纸的总编辑应该下台了。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901083350828348" target="freeweibo-mirror">SPAM 是吗？</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM OPPO R7s广州品鉴会。 #OPPO拍照手机R7s# http://t.cn/RZLmA0q<br><img src="http://ww4.sinaimg.cn/large/851b9922gw1exaxf37550j21w01w01kx.jpg"></p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901067987632984" target="freeweibo-mirror">SPAM 哈哈哈哈，媒体人的文化…</a>
 </h2>
