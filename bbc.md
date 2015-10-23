@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平结束对英国国事访问启程回国</a>
+</h2>
+<p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
@@ -28,6 +34,12 @@
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_uk_ipa_history" target="bbc-mirror">习近平英国酒吧饮酒的“杯中故事”</a>
+</h2>
+<p>习近平在英国乡村酒吧饮酒的一幕被中国媒体追踪报道；孰又知区区艾尔酒的历史和背后的故事呢？</p>
+<p>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_beijing_vox_pop_xi_visit" target="bbc-mirror">视频：北京街头民众谈习近平访问英国</a>
 </h2>
@@ -87,7 +99,7 @@
 </h2>
 <p>中国驻联合国裁军大使傅聪纽约时间周四（10月22日）继续两天前谴责日本可能核武装的攻势，再次在联合国第一位员会裁军会议上谴责日本二战期间使用化学武器的问题。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_chequers_hk" target="bbc-mirror">英媒：习近平与卡梅伦庄园会谈提及香港问题</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_un_czech_migrants" target="bbc-mirror">联合国批捷克当局移民政策侵犯人权</a>
 </h2>
 <p>联合国指责捷克当局在对待难民和移民时“有组织地”侵犯人权，将移民拘押在“有辱人格”的环境里长达90天之久。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_philippines_china_shooting" target="bbc-mirror">中国驻菲外交官枪击案 凶手将被移交北京</a>
-</h2>
-<p>在菲律宾中部城市发生的餐馆枪击案之后，菲律宾当局说，两名涉嫌杀死同事的中国外交官将被给予外交豁免权，并被移交给中国当局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_iraq_raid_is" target="bbc-mirror">美伊营救行动阻止“伊斯兰国的杀戮”</a>
-</h2>
-<p>五角大楼说，美国和伊拉克突击队的营救行动拯救了约70名伊斯兰国“即将”处决的人质的生命。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
