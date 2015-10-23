@@ -54,7 +54,7 @@
 </h2>
 <p>刚刚手癌删了，再发一次吧！简直毫无违和感哈哈哈哈哈哈哈<br><img src="http://ww4.sinaimg.cn/large/7085f3c4gw1exb2ksthj0j20m80gogmd.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901106796718677" target="freeweibo-mirror">他们重视官权，不在乎人权。//@蓝星虫语://@艾群策微博:…</a>
 </h2>
