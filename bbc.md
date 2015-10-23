@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_chna_decrease_interest_rate" target="bbc-mirror">央行降准降息同时放开存款利率浮动上限</a>
+</h2>
+<p>中国人民银行决定下调金融机构人民币贷款和存款基准利率，以进一步降低社会融资成本。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>习近平在英国乡村酒吧饮酒的一幕被中国媒体追踪报道；孰又知区区艾尔酒的历史和背后的故事呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_beijing_vox_pop_xi_visit" target="bbc-mirror">视频：北京街头民众谈习近平访问英国</a>
 </h2>
@@ -99,7 +105,7 @@
 </h2>
 <p>中国驻联合国裁军大使傅聪纽约时间周四（10月22日）继续两天前谴责日本可能核武装的攻势，再次在联合国第一位员会裁军会议上谴责日本二战期间使用化学武器的问题。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_xi_visit_chequers_hk" target="bbc-mirror">英媒：习近平与卡梅伦庄园会谈提及香港问题</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151022_twletter_straits_status_quo" target="bbc-mirror">台湾来鸿：维持什么现状</a>
 </h2>
 <p>台湾总统选举进入倒计时，民进党参选蔡英文提出两岸维持现状，国民党参选人都对蔡英文提出质疑，她要维持的是什么样的现状。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_un_czech_migrants" target="bbc-mirror">联合国批捷克当局移民政策侵犯人权</a>
-</h2>
-<p>联合国指责捷克当局在对待难民和移民时“有组织地”侵犯人权，将移民拘押在“有辱人格”的环境里长达90天之久。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
