@@ -17,6 +17,142 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GtSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙危机四国会未见实质性结果</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五(10月23日)，美国国务卿克里、俄罗斯外长拉夫罗夫、土耳其外长斯尼尔利奥卢(Feridun Sinirlioglu)和沙特外交大臣朱拜尔（Adel al-Dschubeir）在维也纳举行会晤，试图重新激活已陷入困境的外交努力，寻找解决叙利亚危机的方案。</p>
+<p>
+四方会谈之后，美国国务卿克里表示："我确信，今天的会议具有建设性并且取得了成果。" 他还说，下个星期五，这四个国家的代表可能再次举行会议，与会者的规模将会扩大。俄罗斯外长拉夫罗夫要求，未来的会议应该有更多国家的代表参加，比如埃及和伊朗。不过克里驳回了将伊朗拉进谈判的要求。</p>
+<p>
+9月末起，
+<a href="http://dw.com/zh/%E9%98%BF%E8%90%A8%E5%BE%B7%E4%BA%B2%E8%B5%B4%E8%8E%AB%E6%96%AF%E7%A7%91%E6%84%9F%E8%B0%A2%E4%BF%84%E6%96%B9%E7%A9%BA%E8%A2%AD/a-18794593">俄罗斯开始在叙利亚进行空袭</a>
+。美国领导的国际军事联盟对疑是"伊斯兰国"基地的空袭已一年有余。华盛顿向莫斯科发出指责，认为后者打击的目标并不是"伊斯兰国"，而是反对派，以此支援阿萨德。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18691905">
+<div class="mediaItem" data-media-id="18691905">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150903_001_flucht_01v_sd"><input type="hidden" name="file_duration" value="141"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="逃离叙利亚"><input type="hidden" name="media_id" value="18691905"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150903_001_flucht_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:21
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>逃离叙利亚</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18691905">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GQcL" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A+http%3A%2F%2Fdw.com%2Fp%2F1GQcL&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%20-%20%E6%AE%8B%E9%85%B7%E7%9A%84%E6%AD%A6%E8%A3%85%E5%86%B2%E7%AA%81%E5%B7%B2%E7%BB%8F%E6%8C%81%E7%BB%AD%E4%BA%86%E8%BF%91%E4%BA%94%E5%B9%B4%EF%BC%8C%E7%A9%BA%E8%A2%AD%E3%80%81%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%EF%BC%8C%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%92%8C%E6%AD%A3%E8%A7%84%E5%86%9B%E4%B9%8B%E9%97%B4%E7%9A%84%E6%BF%80%E7%83%88%E6%88%98%E6%96%97%E5%87%A0%E4%B9%8E%E5%A4%A9%E5%A4%A9%E9%83%BD%E5%9C%A8%E8%BF%9B%E8%A1%8C%E3%80%82%E5%8D%B3%E4%BE%BF%E6%98%AF%E9%82%A3%E4%BA%9B%E5%9D%9A%E5%AE%88%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%B9%9F%E5%AF%B9%E5%B1%80%E5%8A%BF%E4%BC%9A%E5%9C%A8%E8%BF%91%E6%9C%9F%E6%94%B9%E5%8F%98%E4%B8%8D%E6%8A%B1%E5%B8%8C%E6%9C%9B%E4%BA%86%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GQcL" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&name=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A&description=%E6%AE%8B%E9%85%B7%E7%9A%84%E6%AD%A6%E8%A3%85%E5%86%B2%E7%AA%81%E5%B7%B2%E7%BB%8F%E6%8C%81%E7%BB%AD%E4%BA%86%E8%BF%91%E4%BA%94%E5%B9%B4%EF%BC%8C%E7%A9%BA%E8%A2%AD%E3%80%81%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%EF%BC%8C%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%92%8C%E6%AD%A3%E8%A7%84%E5%86%9B%E4%B9%8B%E9%97%B4%E7%9A%84%E6%BF%80%E7%83%88%E6%88%98%E6%96%97%E5%87%A0%E4%B9%8E%E5%A4%A9%E5%A4%A9%E9%83%BD%E5%9C%A8%E8%BF%9B%E8%A1%8C%E3%80%82%E5%8D%B3%E4%BE%BF%E6%98%AF%E9%82%A3%E4%BA%9B%E5%9D%9A%E5%AE%88%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%B9%9F%E5%AF%B9%E5%B1%80%E5%8A%BF%E4%BC%9A%E5%9C%A8%E8%BF%91%E6%9C%9F%E6%94%B9%E5%8F%98%E4%B8%8D%E6%8A%B1%E5%B8%8C%E6%9C%9B%E4%BA%86%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%7D&title=%7B%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&tags=&blurb=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1GQcL</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>逃离叙利亚</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>虽然面临着国际社会的批评，俄罗斯还是坚持支持阿萨德的立场。在会议过后，俄罗斯外长拉夫罗夫表示，只有叙利亚人民能够决定叙利亚的命运："但不是通过战争，或者是通过任何的暴动，而是通过政治对话（的方式）。"</p>
+<p>
+会议结束后，各方依旧坚持己见，根据俄罗斯国际文传电讯社（Interfax）的报道，沙特外交大臣朱拜尔强调，叙利亚过渡政府中没有阿萨德的位置。他还表示，在维也纳会议上，与会者在"阿萨德未来之路上存在分歧"。沙特王室支持叙利亚反政府武装。美国也要求叙利亚更换政府。今年9月末的联大会议上，美国总统奥巴马称阿萨德是一个暴君。</p>
+<p>
+美国驻联合国大使鲍尔(Samantha Power)本周五对俄罗斯至今在叙利亚的态度上提出了批评。她说："帮助阿萨德和给政治过渡设置阻碍只会延长冲突，造成更多的痛苦，助长（"伊斯兰国"恐怖民兵）的势力"。</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GtQU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平结束访英行程</a>
 </h2>
 <p>
@@ -699,82 +835,6 @@ Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。
 中国主导的亚投行被看作是位于华盛顿的世界银行以及位于马尼拉的亚洲发展银行的竞争对手。后者自1966年成立以来，日本一直扮演最大出资国的角色。美日两国对亚投行也保持距离。</p>
 <p>
 观察家认为，在俄罗斯对中亚地区的影响力降低之后，中国取而代之。目前，中国已成为该地最大的贸易伙伴。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GsPj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维基解密发表中情局局长私人邮件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）维基解密称，在得到的文件中，包括一份布伦南就任美国中央情报局局长时填写的一份表格。该表格涵盖的内容广泛，共有50多页，包括布伦南迄今的职业生涯以及私人交往的领域。他还就得到最机密文件许可填写了一份申请。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E8%AD%A6%E6%96%B9%E6%92%A4%E9%94%80%E5%AF%B9%E9%98%BF%E6%A1%91%E5%A5%87%E5%85%A8%E5%A4%A9%E5%80%99%E7%9B%91%E8%A7%86/a-18777774" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英警方撤销对阿桑奇全天候监视</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>三年多来，在厄瓜多尔驻伦敦使馆门前，每天24小时都有警察在巡逻监视，一旦阿桑奇踏出使馆大门，他们就要将其抓捕。现在英国终于撑不下去，撤销了监控。但这并不意味着阿桑奇的处境有所改观。 (12.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%98%BF%E6%A1%91%E5%A5%87%E5%AE%98%E5%8F%B8%E6%9C%AA%E4%BA%86/a-18656183" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密创始人阿桑奇官司未了</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对维基解密创始人朱利安·阿桑奇四项指控中的第三项已经过期。第四项指控要到2020年才到期。对瑞典司法机构的做法及其所使用手段是否合适的怀疑在增加。 (22.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%B9%9F%E8%A2%AB%E7%BE%8E%E7%9B%91%E6%8E%A7%E9%98%BF%E6%A1%91%E5%A5%87%E5%8A%9D%E4%B8%9C%E4%BA%AC%E5%88%AB%E6%8A%B1%E5%B9%BB%E6%83%B3/a-18619920" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本也被美监控？阿桑奇劝东京别抱幻想</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维基解密网站周五（7月31日）公布了名为“目标东京”的文件，称美国政府也对日本的政府和企业届进行了监控活动。 (31.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%9F%BA%E8%A7%A3%E5%AF%86%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%89%E5%B1%80%E5%AF%B9%E8%81%94%E9%82%A6%E6%94%BF%E5%BA%9C%E6%90%9E%E5%88%BA%E6%8E%A2%E6%B4%BB%E5%8A%A8/a-18557129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维基解密：美国国安局对联邦政府搞刺探活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维基解密最新爆料显示不仅德国总理的手机被窃听，遭受类似命运的还包括联邦部长以及高层官员。该活动从上世纪90年代就已开始。 (02.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-维基解密称，文件出自布伦南的私人邮件信箱。它们还包括，一名参议员就人们质疑的中情局审讯手段向情报委员会成员发出的信函。这位名为邦德（ Christopher Bond）的前参议员认为，今后只须列出明文禁止的审讯手段即可，比如水刑（Waterboarding）或者电击，在一本军事手册中被允许的审讯方式不需再提及。这样做将使情报人员有能力开发新的"同法律保持一致"的审讯手段。</p>
-<p>
-泄密文件中还包括中情局就怎样同伊朗打交道做出的建议。这份建议认为，伊朗就其地理战略而言具有"重大意义"，因此无论那里在台上的是怎样一个政府，美国除了同德黑兰保持交往外，别无选择。还有一份中情局同一个私人公司的工作关系的传真也被曝光。</p>
-<p>
-维基解密声称，其它文件将在今后数天内陆续发表。但它没有就文件的真伪出示证据。</p>
-<p>
-<b>中情局：对私人领域的肆意侵犯</b></p>
-<p>
-从发表的文件可以看出，它们产生的时间均在布伦南2013年3月上任中情局局长之前。在一份声明中，中情局称，"刺探布伦南家庭的私人邮件是犯罪行为"，是对布伦南家庭私人领域的"肆意侵犯"。声明还写道，没有迹象显示，这里公布的文件属于秘密范畴。</p>
-<p>
-维基解密报道，布伦南有时使用其私人信箱处理重要的情报项目。过去数年里，维基解密多次曝光美国的机密文件，从而导致政府的恼怒。</p>
-<p>
-<b>黑客袭击是出于对美国外交政策的不满</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18798755/16648501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16648501_404,00.jpg" alt="Neuer CIA-Direktor John Brennan " title="美国中央情报局局长布伦南"></a>
-<p>美国中央情报局局长布伦南</p>
-</div>
-<p>本次维基解密发表中情局局长的私人文件，发生在一名少年黑客声称潜入中情局局长布伦南设在AOL的私人邮箱数天之后。这名少年黑客还匿名表示，他看到了许多秘密文件，并会将这些文件公布于众，以表达对美国外交政策的不满。这名黑客自称是一名年仅13岁的中学生，他已电话联络了多名记者。</p>
-<p>
-美国民主党总统候选人希拉里·克林顿在其任职国务卿期间使用私人帐号处理公务而引发的批评之声还没有消散，便有爆出了类似事件。在克林顿事件上，政治对手共和党谴责其使用私人信箱的目的，是保证信函交往的黑箱作业。克林顿则反驳说，她这样做是出于方便的考虑。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
