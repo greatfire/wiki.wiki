@@ -81,7 +81,7 @@
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_uk_ipa_history" target="bbc-mirror">习近平英国酒吧饮酒的“杯中故事”</a>
 </h2>
