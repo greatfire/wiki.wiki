@@ -21,7 +21,7 @@
 </h2>
 <p>英国首相卡梅伦带习近平去酒吧喝啤酒吃英国的国菜“炸鱼和薯条”，英国各大报纸竞相报道。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_beijing_vox_pop_xi_visit" target="bbc-mirror">视频：北京街头民众谈习近平访问英国</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_world_france_crash_death" target="bbc-mirror">法国酒乡恶性交通事故四十余人死亡</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>来自巴西多个土著部落和该国以外的23个国家约2000名土著人，将出席在巴西举办的首届世界土著人运动会。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151022_us_clinton_libya" target="bbc-mirror">希拉里国会听证称对班加西遭袭事件负责</a>
 </h2>
