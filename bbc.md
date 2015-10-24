@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_israel_jordan" target="bbc-mirror">以色列约旦拟降低耶路撒冷圣地紧张局势</a>
+</h2>
+<p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
 </h2>
 <p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_china_bank_rate" target="bbc-mirror">人行“促经济”即日起开放存款利率上限</a>
-</h2>
-<p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
