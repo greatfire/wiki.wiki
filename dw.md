@@ -151,7 +151,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtQU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平结束访英行程</a>
 </h2>
@@ -596,7 +596,7 @@ rechts
 。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gscy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴姆勒增势难挡</a>
 </h2>
@@ -627,7 +627,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsTE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：不是繁荣也不是危机</a>
 </h2>
