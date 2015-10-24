@@ -50,7 +50,7 @@
 在这封联名信中，施泰因迈尔和德迈齐埃还表示，德国政府愿意为西巴尔干国家的公民通过合法渠道移民德国提供更多机会。他们也希望向这些国家的居民解释清楚，想要以难民身份留在德国，这条路是走不通的。</p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gsla?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大学生创业：满腔热情 前途渺茫</a>
 </h2>
@@ -103,7 +103,7 @@
 "他们的经营管理技能很差"，龙洲经讯的崔尔楠表示，"我所观察的创业大学生当中，成功的很少。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gskl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国走进古稀之年</a>
 </h2>
@@ -146,7 +146,7 @@
 普罗伊格还指出，尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色。包括地区冲突和环境保护等全球性的问题都需要全球化的解决方案。"没有哪个国家可以单独找到解决这些问题的办法。全球化的解决之道需要全球化的机构。这样的机构我们只拥有一家--联合国。"</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gr32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的黑暗角落</a>
 </h2>

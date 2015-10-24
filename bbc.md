@@ -39,7 +39,7 @@
 </h2>
 <p>美国联邦食品与药物管理局扣押了多批外国进口的药物，这些药物以前曾用来执行死刑。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
 </h2>
