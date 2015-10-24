@@ -51,7 +51,7 @@
 </h2>
 <p>英国皇家邮政推出十八枚新邮票庆祝即将上映的新片《星球大战7：原力觉醒》。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_cyber_crime_calls" target="bbc-mirror">英国商界：打击网络犯罪是当务之急</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
 </h2>
