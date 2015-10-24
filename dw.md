@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gtj8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:“共产党官员更懂资本主义?”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士<b>《新苏黎世报》</b>继续关注了刚刚结束的习近平英国之行。评论以"宣传机关表示感谢"为题，指出英国毫无批评地盛情接待习近平，打破了西方国家的潜在对华共识。</p>
+<p>
+"中国国家主席与英国王室共进晚餐，与上下两院代表会晤。英国政府还说两国关系正处于'黄金时期'。中国的官方媒体如沐春风--英国人为他们准备好了所有的宣传材料。"</p>
+<p>
+"仅仅在三年前，英国这一西方国家的首相还因会晤达赖喇嘛而惹恼中国；而现在，英国与中国却上演了这样一台大戏，难免有些奇怪。固然，中国经济依然有着不错的增长前景，中国市场也有着大量的潜在消费者，没有任何一个出口导向型的经济体能够绕开中国市场。但是，目前的西方国家之间本来其实是有着一个心照不宣的共识的：西方国家在保持一定距离的情况下，无法继续将威权政治下的中国当作经济伙伴。即便是在德国--中国在欧洲最重要的经贸伙伴--习近平也没能摆脱人权问题的指责。不久前在华盛顿，习近平国事访问接近尾声时，那里的气氛也相当低调。诚然，在商贸关系占主导的背景下，纯粹出于完成义务的心态来指点中国不尽如任意的人权状况有些虚伪。而奥巴马总统则还相当明确地指出了美中关系的其他问题：他就北京的网络攻击问题威胁称要采取制裁措施，还指控中国的工业间谍行为，并对中国在南海海域的咄咄逼人态势进行了警告。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18803802/18794345" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18794345_404,00.jpg" alt="London: Chinas Präsident Xi Jinping auf Kutschfahrt mit Königin Elizabeth II. "></a>
+
+</div> <p>
+"可是英国人却对这一切视而不见。面对捉襟见肘的国家财政，中国人在交通、能源等领域的大手笔投资十分受欢迎。伦敦有望成为人民币海外交易的中心，这一前景也十分诱人。英国人由此逐渐梳理了欧洲大陆的(对华)政策，这在质疑欧盟的人看来，甚至还挺不错。而来自华盛顿的警告，也许也随之平静。" </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%BB%93%E6%9D%9F%E8%AE%BF%E8%8B%B1%E8%A1%8C%E7%A8%8B/a-18802646" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平结束访英行程</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平结束了对英国国为期四天的国事访问。行程接近尾声时，习近平强调希望看到一个团结的欧盟。 另据法新社报道，“八九民运”人士邵江在英抗议后被捕。
+(23.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%B0%86%E7%BB%B4%E6%8C%81%E6%96%B0%E5%B8%B8%E6%80%81/a-18803474" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国经济增长将维持“新常态”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国人民银行副行长易纲表示，未来三五年经济增长率将维持在6%到7%之间。周五，央行刚刚宣布了下调存款准备金率和基准利率的宽松型货币政策。 (24.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BD%AF%E7%9D%80%E9%99%86-gdp%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%8F%AF%E4%BF%A1/a-18790711" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济软着陆 GDP数据不可信</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>今年第三季度中国GDP增长幅度继续下滑，中国的经济增长速度再次成为全球关注的话题。一些业界人士担心这一趋势将持续下去，也有专家指出，中国经济正在软着陆。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"总有一天，英国人不得不将经济上的获益和与一个非法治国家紧密合作带来的弊端一同对照。现在，英国人正在讨中国的欢心，给中国国家主席提供了一个其他欧洲国家从来没有提供过的舞台。习近平则可以笑着回家。在努力提升中国国际地位的道路上，习近平又向欧洲钉入了一个楔子。"</p>
+<p>
+瑞士<b>《经济金融报》</b>则以"中国不会崩溃"为题刊发客席评论，人民币的汇率正在重归稳定，资本外流也得到了抑制，逐步放开汇率机制的政策之实际效果也好于外界预期；今年夏天，外界曾普遍担忧的中国经济崩盘也许真的能够得以避免。</p>
+<p>
+"中国经历了一个跌宕起伏的夏天，主要有3个原因：经济疲软、金融市场恐慌以及(当局)的应对措施。任何一个单独的因素都不会对全球经济造成威胁。但是真正的危险却在于这三个因素构成的恶性循环。经济疲软的数据导致金融市场恐慌，然后再触发政府作出错误的决策。这将导致进一步的恐慌、疲软和进一步的错误。"</p>
+<p>
+"这种不断自我强化的恶性循环比一般的经贸问题更能损害全球经济，我们已经通过2008年、2009年的全球经济危机认识到了这一点。现在的问题是，今年夏天中国开始的这种恶性循环是否会继续下去。"</p>
+<p>
+作者仔细分析后认为，相比过去的几个月，现在的中国经济政策似乎不再如之前那样无能为力了。"夏天时大家曾担心的中国经济崩盘也许真的能够避免，而在这一过程中，其他新兴国家、发展中国家的经济也能够得以稳定。" </p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18803802/18684911" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18684911_404,00.jpg" alt="China Symbolbild Einbruch Wirtschaft Export Börse"></a>
+
+</div> <p>
+"2008年后，整个世界都了解到，金融市场的预期与政府的错误决策所构成的恶性循环能有多么的危险。它能够让原先不大不小的经济问题发展成一场灾难，这在美国以及欧洲已经得到了证实。如果中国的共产党官员真的能够比西方自由市场拥趸更好地理解金融市场、实体经济以及经济政策的相互转换关系，那这实在是历史的讽刺。"</p>
+<p>
+<i>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GthQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">债友来访 热情相迎</a>
 </h2>
 <p>
@@ -983,49 +1060,6 @@ $('.share_whatsapp').show();
 <p>
 被捕团伙中有11名男子，两名女性，年龄介于21岁和36岁之间不等。其中有三人有被捕记录。调查人员在上、中弗兰肯地区（Ober- und Mittelfranken）的 12所住处里发现配有弹药的枪支、违禁的炸药、棒球棍、利器和右翼宣传资料。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gsu7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英发表联合宣言 习卡“庄园会晤”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平、英国首相卡梅伦在首相别墅--契克斯庄园会晤。</p>
-<p>
-会晤前，中英发表《关于构建面向21世纪全球全面战略伙伴关系的联合宣言》，称加强两国关系具有"全球性、战略性重要意义"。宣言称，"英方欢迎中方企业逐步参与英民用核能项目"，"双方欢迎欣克利角C核电站项目达成商业协议"，"双方鼓励两国企业深入参与高铁项目"。此外，"英方欢迎中国在伦敦发行中国之外首支人民币主权债券"。"双方同意，以富有竞争力的价格提供多年、多次访客签证。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">David Cameron’s staff at Chequers prepare it for President Xi’s visit. <a href="https://t.co/7AVFGc5kgF">pic.twitter.com/7AVFGc5kgF</a></p>— HaveIGotNewsForYou (@haveigotnews) <a href="https://twitter.com/haveigotnews/status/657176627118522368">October 22, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-宣言称，双方对中方"一带一路"倡议和英方基础设施升级投资计划抱有浓厚兴趣。"中方赞赏英国第一个成为亚洲基础设施投资银行意向创始成员国的主要西方国家。"</p>
-<p>
-宣言还写道，"中国正在进行大规模的经济转型，双方坚定相信，中国庞大的经济体量和增长潜力将使今后一个时期中国经济保持较强劲的增长"。</p>
-<p>
-此次访问，卡梅伦和习近平低调处理在人权等议题上的分歧。在宣言中也写道，"双方愿根据平等相待、相互尊重的原则进一步增进政治互信，基于这种精神，双方认同彼此对自身政治体制、发展道路、核心利益和重大关切的重视"。</p>
-<p>
-卡梅伦办公室表示，周四的会晤将集中在国际和反恐议题。</p>
-<p>
-中国在叙利亚问题上的立场也受到西方政府的关注。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18800639/18800658" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18800658_401,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="在契克斯庄园的会谈"></a>
-<p>在契克斯庄园的会谈</p>
-</div> <p>
-周四早些时候，习近平与妻子彭丽媛在白金汉宫度过两晚后，与英国女王告别。周五，习近平将访问曼彻斯特，之后结束为期四天的国事访问。</p>
-<p>
-中国官媒《环球时报》21日发表社评称，中英关系迎来"黄金时代"的大丰收。</p>
-<p>
-这与2013年该报的社评颇有不同。当年12月卡梅伦访华时，该报写道："英国已不再是什么'大国'，它就是一个欧洲老牌国家，适合旅游和留学，有几支好球队。"</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
