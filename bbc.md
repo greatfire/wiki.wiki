@@ -27,7 +27,7 @@
 </h2>
 <p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_asylum_bike_russia" target="bbc-mirror">国际纵横：非法移民的自行车之旅</a>
 </h2>
