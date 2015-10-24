@@ -108,7 +108,7 @@
 </h2>
 <p>//@鹿小靓://@活着是煎熬二网易: //@卡瓦又归来:</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901393276977320" target="freeweibo-mirror">//@乐尚歌: //@任志强:历史传统！</a>
 </h2>
