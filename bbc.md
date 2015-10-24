@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
+</h2>
+<p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
+</h2>
+<p>英国皇家邮政推出十八枚新邮票庆祝即将上映的新片《星球大战7：原力觉醒》。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_cyber_crime_calls" target="bbc-mirror">英国商界：打击网络犯罪是当务之急</a>
 </h2>
 <p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>马尔代夫副总统阿迪布被逮捕。内政部长指称他图谋炸死总统。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_japan_china_skorea_relations" target="bbc-mirror">中日韩准备三国峰会发表《联合宣言》</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
 </h2>
 <p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
-</h2>
-<p>英国首相卡梅伦说，英国政府振兴北方经济的“北方动力”项目正在积蓄力量，现在“又得到了中国的支持”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
-</h2>
-<p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

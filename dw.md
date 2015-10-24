@@ -48,7 +48,7 @@
 对于今夏以来一直备受全球金融人士关注的中国股市，易纲表示相关的调整工作已经大部分完成，而在8月份突然贬值的人民币如今也已经稳定下来。</p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtdV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒爆料：FIFA要求向非洲捐款</a>
 </h2>
@@ -122,7 +122,7 @@
 <strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtZf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中纪委反腐“利剑”指向金融领域</a>
 </h2>
