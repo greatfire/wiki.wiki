@@ -381,7 +381,7 @@ rechts
 自从中国国家主席、中共总书记习近平发起打击腐败的行动以来，已经有数千名中共官员落马。但也有批评声音认为，中共如果不能实行体制的改革，包括实行官员公布个人财产等，就无法彻底根除腐败。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtYx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾警方向中国交付领事枪杀案嫌犯</a>
 </h2>
@@ -496,7 +496,7 @@ rechts
 "他们的经营管理技能很差"，龙洲经讯的崔尔楠表示，"我所观察的创业大学生当中，成功的很少。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gskl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国走进古稀之年</a>
 </h2>
@@ -539,7 +539,7 @@ rechts
 普罗伊格还指出，尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色。包括地区冲突和环境保护等全球性的问题都需要全球化的解决方案。"没有哪个国家可以单独找到解决这些问题的办法。全球化的解决之道需要全球化的机构。这样的机构我们只拥有一家--联合国。"</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gr32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的黑暗角落</a>
 </h2>
