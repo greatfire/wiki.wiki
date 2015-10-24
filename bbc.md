@@ -51,7 +51,7 @@
 </h2>
 <p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
 </h2>
