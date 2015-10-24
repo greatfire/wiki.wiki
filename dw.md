@@ -669,7 +669,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gsu7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英发表联合宣言 习卡“庄园会晤”</a>
 </h2>
