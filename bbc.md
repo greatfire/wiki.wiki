@@ -21,7 +21,7 @@
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
 </h2>
