@@ -45,13 +45,13 @@
 </h2>
 <p>正当数以万计非法移民从地中海涌入欧洲同时，俄国挪威边境一带自行车生意突然火了起来。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_ukraine_russia_flight_ban" target="bbc-mirror">乌克兰制裁俄罗斯即将停止直飞</a>
 </h2>
 <p>基辅提出全新制裁即将生效，俄罗斯与乌克兰之间的直航将周日（10月25日）停飞。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_maldives_plot" target="bbc-mirror">马尔代夫政局不稳副总统“叛国”被捕</a>
 </h2>
