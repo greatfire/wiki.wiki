@@ -21,7 +21,7 @@
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>气象学家表示，有史以来最强飓风之一“帕克里夏”已登陆墨西哥西部的哈利斯科州。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_us_lethal_injection" target="bbc-mirror">美国联邦药物管理部门扣押死刑使用药物</a>
 </h2>

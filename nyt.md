@@ -86,7 +86,7 @@
 </h2>
 <p>美国联邦最高汽车安全监管机构表示，对易爆炸的高田安全气囊的调查范围将扩展至侧面安全气囊，如果确定存在问题，可能扩大召回范围。高田气囊爆炸已造成数起死亡事故。                Matt Roth for The New York Times                美国国家公路交通安全局局长马克·罗斯金德。该局宣布将扩大对高田安全气囊的调查范围。                华盛顿——会发生爆炸的高田安全气囊的召回规模可能会进一步扩大，这是美国历史上最大、最复杂的汽车召回案。周四，联邦最高汽车安全监管机构美国国家公路交通安全局(National Highway Traffi...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23sino-confuciusprize/" target="nyt-mirror">津巴布韦威权总统获颁孔子和平奖</a>
 </h2>
