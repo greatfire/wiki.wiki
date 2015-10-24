@@ -57,7 +57,7 @@
 </h2>
 <p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>中国人民银行决定下调金融机构人民币贷款和存款基准利率，以进一步降低社会融资成本。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151023_press_review" target="bbc-mirror">英媒：“炸鱼和薯条还行，哪有醋和盐呢？”</a>
 </h2>
