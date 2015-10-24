@@ -81,7 +81,7 @@
 </h2>
 <p>一名浙江大学教授在一篇博客文章中建议低收入男人可以合娶妻子，引发网上关于如何解决中国男女失衡问题的舆论争议。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
 </h2>
