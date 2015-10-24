@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150928/c28indiatech/" target="nyt-mirror">印度取代中国成美科技公司新乐园</a>
+</h2>
+<p>因在中国受到屏蔽或不堪承受政府繁琐的要求，Facebook、谷歌等科技巨头、创业公司和投资者都将印度视为下一个大机会。                Kuni Takahashi for The New York Times                只有六分之一的印度人掌握英语的熟练程度足以让他们浏览英文网页。但以印度语或印度的另外21 种官方语言制作的网页非常之少。                                    Kuni Takahashi for The New York Times                    作为世界上增长最快的大型经济体，印度正...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151023/cc23distraction/" target="nyt-mirror">别和你的汽车说话（英文）</a>
 </h2>
 <p>汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，构成安全隐患。（欢迎读者试译本文。）摘要：汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，造成的干扰不亚于一边开车一边算账。同样的问题也出现在苹果、谷歌和微软等公司的语音系统上。When driving, don’t talk to your car — or your phone.That’s the underlying message of new neuroscience published Thursday that raises...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151022/c22miller-reader/" target="nyt-mirror">存储大脑结构就可以在未来复活吗？</a>
 </h2>
 <p>将人的大脑细节以某种形式记录下来，等待神经科学的发展，在未来植入机器躯体或其他物质，被认为是长生不老的可能之一。但大脑的结构十分复杂，“未来”或达几百万年之久。在各支类人猿的进化过程当中，通向人类的一支可能是第一种有认知能力懂得自己总有一天会死亡的动物。显然，成为人类就是要应对这样的认知。现在尽管很多人已经从生命可以超越现实世界的宗教预言当中得到安慰，但另一些人则着迷于在现实世界中寻找可以远离死亡的希望，像胡安·庞塞·德莱昂寻找的不老泉，包括目前正在兴起的医学低温冷冻法，但显然被证明是无法实现的。 最近一段时间，一种已经变得颇具吸引力的说法就是将你死亡的大脑进行冷冻保存足够久，这样，有朝一日一...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151022/c22sino-japan/" target="nyt-mirror">美国该为掩盖731部队人体试验暴行道歉吗？</a>
-</h2>
-<p>新的731部队罪证陈列馆揭露了侵华日军利用人体进行生物武器研究的暴行，及美国对日本战争罪行的掩盖和纵容。随着中美关系日渐紧张，美国是否应就此道歉也引发讨论。                Gilles Sabrie for The New York Times                位于日本生化武器实验遗址的侵华日军第七三一部队罪证陈列馆于8月15日开馆。                                    Gilles Sabrie for The New York Times                    七三一部队罪证陈列馆的一项展品展示了日本军队对囚犯...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
