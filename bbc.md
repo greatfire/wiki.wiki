@@ -33,7 +33,7 @@
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
