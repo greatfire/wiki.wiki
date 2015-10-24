@@ -75,7 +75,7 @@
 </h2>
 <p>最新专家报告说，气候变暖正威胁雪豹的生存环境，使其栖息地越来越退化，并将加速了雪豹的濒危状况。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_professor_women_controversy" target="bbc-mirror">中国大学教授提出“穷人合娶老婆”引众怒</a>
 </h2>
