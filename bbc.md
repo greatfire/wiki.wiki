@@ -27,7 +27,7 @@
 </h2>
 <p>气象学家表示，有史以来最强飓风之一“帕克里夏”已登陆墨西哥西部的哈利斯科州。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_us_lethal_injection" target="bbc-mirror">美国联邦药物管理部门扣押死刑使用药物</a>
 </h2>
