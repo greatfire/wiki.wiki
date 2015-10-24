@@ -80,7 +80,7 @@
 </h2>
 <p>未来世界的冲突迥异于冷战时期，现有秩序在动摇，恐怖分子和网络罪犯对大国领袖提出了新的挑战。下一任美国总统不好当。                    Josh Haner/The New York Times                    托马斯·L·弗里德曼                     在看到各种辩论和这许多竞选总统的人后，我不禁想问：为什么现在还有人想干这份工作？你们意识到世界上发生什么事情了吗？奥巴马的头发开始花白不是没有原因的。我的意思是，空军一号确实很棒，但总统现在要面对阿富汗、ISIS、共和党自由党团(Republican Freedom Caucus)这些难...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151023/c23takata/" target="nyt-mirror">高田气囊致命故障调查范围扩大</a>
 </h2>
