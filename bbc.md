@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
+</h2>
+<p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_asylum_bike_russia" target="bbc-mirror">国际纵横：非法移民的自行车之旅</a>
 </h2>
 <p>正当数以万计非法移民从地中海涌入欧洲同时，俄国挪威边境一带自行车生意突然火了起来。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_ukraine_russia_flight_ban" target="bbc-mirror">乌克兰制裁俄罗斯即将停止直飞</a>
 </h2>
 <p>基辅提出全新制裁即将生效，俄罗斯与乌克兰之间的直航将周日（10月25日）停飞。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_maldives_plot" target="bbc-mirror">马尔代夫政局不稳副总统“叛国”被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
 </h2>
 <p>英国领导人款待访客多会安排下酒吧一节。传统文化对酒吧的甄别讲究也大有学问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平结束对英国国事访问启程回国</a>
-</h2>
-<p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
