@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
+</h2>
+<p>俄罗斯说，它已经准备好帮助美国支持的叙利亚反叛武装“自由叙利亚军”，条件是后者打击伊斯兰国等组织。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_israel_jordan" target="bbc-mirror">以色列约旦拟降低耶路撒冷圣地紧张局势</a>
 </h2>
 <p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
 </h2>
 <p>利比亚东部城市班加西的集会示威者遭数枚迫击炮弹袭击，炸死6人，至少35人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
-</h2>
-<p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
