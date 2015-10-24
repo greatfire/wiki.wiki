@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
+</h2>
+<p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
 </h2>
 <p>美国俄克拉何马州警方表示，一辆汽车冲撞观看游行的群众，造成3人死亡，30多人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_harry_potter_sequel_theatre" target="bbc-mirror">《哈利‧波特》将推出续集　以舞台剧形式演出</a>
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
-</h2>
-<p>气象学家表示，有史以来最强飓风之一“帕克里夏”已登陆墨西哥西部的哈利斯科州。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
