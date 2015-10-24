@@ -17,6 +17,96 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gtfz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"  绿营质疑有代价</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)叶匡时在脸书贴文指出，洪秀柱曾公开承诺不拿国民党补助经费，因此一直不愿拿党内补助款，但随着选战节奏，确实有募款不足之虞，经他与洪秀柱、党部多次协调，决定先向党部借支经费，等选后再由候选人选举补助款归还。</p>
+<p>
+叶匡时说，国民党秘书长李四川在10月5日交付一张三千万元支票给他，抬头为"洪秀柱的政治献金专户"，当天他将支票交给洪秀柱，洪秀柱自认候选人身分被挑战之际，不宜收支票，他便将支票退还给国民党行管会主委林佑贤。叶匡时强调，此事在当天就告知主要干部，呼吁谣言止于智者。</p>
+<p>
+<b>民进党质疑</b><b>"</b><b>空中串证</b><b>"</b></p>
+<p>
+不过，民进党籍立法委员陈其迈召开记者会指称叶匡时透过脸书进行"空中串证"，叶匡时的说法也证实"换柱"过程确实涉及三千万元金钱交易、搓圆仔汤条款。</p>
+<p>
+陈其迈质疑，本月4日已有国民党中常委提案要换柱，7日中常会就决定17日召开临时全代会，李四川却在5日同意支付三千万元，哪有说一边要换柱，一边又开支票给洪秀柱？而且按照政治献金法规定，政治献金专户属于无偿捐献，有进无出，假如洪秀柱退选，结余款项要缴回国库，国民党不会笨到这种地步。陈其迈还说，当时洪秀柱的政治献金专户已有五千万元，还要借款三千万元，这不符合经验法则。</p>
+<p>
+国民党方面表示，国民党开给该党前总统候选人洪秀柱的支票是以预支方式支持洪秀柱的竞选经费，发言人林奕华说，质疑这笔款项的民进党立委陈其迈应该放弃民意代表免责权为自己的言论负责。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18803607/18788633" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18788633_401,00.jpg" alt="Taiwan Wahlen Eric Chu" title="台湾执政的国民党征召主席朱立伦（图）取代原本提名的洪秀柱参选总统"></a>
+<p>台湾执政的国民党征召主席朱立伦（图）取代原本提名的洪秀柱参选总统</p>
+</div> <p>
+<b>陈亭妃再爆</b><b>"</b><b>换柱</b><b>"</b><b>谈判有</b><b>2</b><b>名关键证人</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%B1%E7%AB%8B%E4%BC%A6%E5%B0%86%E8%B5%B4%E7%BE%8E-%E5%B7%A9%E5%9B%BA%E5%9B%BD%E6%B0%91%E5%85%9A%E5%92%8C%E7%BE%8E%E5%9B%BD%E5%85%B3%E7%B3%BB/a-18799844" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朱立伦将赴美 巩固国民党和美国关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距台湾大选投票日不到90天，国民党总统参选人朱立伦仍决定11月中以前赴美，学者专家剖析朱立伦赴美的必要性和可能传达的讯息。 (22.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%B1%E7%AB%8B%E4%BC%A6%E5%B8%A6%E8%81%8C%E5%8F%82%E9%80%89-%E6%B0%91%E8%BF%9B%E5%85%9A%E8%AE%AE%E5%91%98%E5%8F%91%E5%8A%A8%E7%BD%A2%E6%9C%B1/a-18790338" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朱立伦带职参选 民进党议员发动“罢朱”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>获征召参加2016台湾总统大选的国民党主席、新北市长朱立伦是否将辞去市长职务，周一有了明确答案。朱立伦宣布即日起请假3个月带职参选。民进党新北市议员则于同日发起“罢朱行动”。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9F%B1%E4%B8%8B%E6%9C%B1%E4%B8%8A2016%E5%A4%A7%E9%80%89%E5%86%8D%E5%87%BA%E5%8F%91/a-18788630" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党"柱下朱上"，2016大选再出发</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾执政的国民党周六召开临时全国代表大会，表决通过废止洪秀柱代表国民党参选总统提名，同时也鼓掌通过征召国民党主席朱立伦参选总统。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9C%80%E5%90%8E%E5%85%B3%E5%A4%B4%E6%8D%A2%E6%9F%B1%E6%9C%B1%E7%AB%8B%E4%BC%A6%E8%BF%8E%E6%88%98%E8%94%A1%E8%8B%B1%E6%96%87/a-18788531" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党最后关头"换柱"，朱立伦迎战蔡英文</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾执政的国民党周六做出决定，废止提名洪秀柱参选台湾总统，同时征召党主席朱立伦迎战目前气势高昂的民进党总统侯选人蔡英文。 (17.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%BA%9F%E6%B4%AA%E6%A1%88-%E6%B0%91%E8%BF%9B%E5%85%9A%E7%AB%8B%E5%A7%94%E6%8E%A7%E5%91%8A%E8%BF%9D%E6%B3%95/a-18781071" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过“废洪案” 民进党立委控告违法</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>距离台湾总统大选不到一百天，国民党中常会通过“废除洪秀柱总统候选人提名”的提案。而检方针对“换柱”传言中涉嫌违法干涉选举的做法展开调查，恐让国民党雪上加霜。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>由于民进党立委陈亭妃及台联党立委周倪安的告发，特侦组周三约询朱立伦、洪秀柱、李四川与叶匡时，厘清国民党总统参选人"柱下朱上"是否违反《总统副总统选举罢免法》的"搓圆仔汤条款"。在台湾政坛，"搓圆仔汤"的意思就是利用各种手段，使得对方放弃参选。</p>
+<p>
+据报导，朱立伦、洪秀柱等4人都否认有"搓圆仔汤"情事，辩称只是协调总统参选人，这是政党内部事务，绝无违反总统副总统选罢法。但民进党立委陈亭妃仍言之凿凿，再爆朱、李、洪3人"换柱"谈判录音档，有2名关键证人知情，特侦组下周将传唤陈亭妃，请她提供2名证人数据，尽速厘清案情。</p>
+<p>
+<b>朱立伦抨击民进党滥用司法资源</b></p>
+<p>
+国民党参选人朱立伦强调， 面对空穴来风、无稽之谈的报导，他坦坦荡荡，尊重司法，但对民进党滥用司法资源，用这样的方式干扰大选，非常不以为然，他希望未来的选举会是正面的选举。</p>
+<p>
+特侦组一天两度约谈朱立伦，媒体认为有速战速决的意味。法务部次长陈明堂表示，特侦组对这件案子很慎重且积极处理，因侦查需要补充了解，才会一天之内二度传唤朱立伦，没有特殊意义。</p>
+<p>
+然而，这出"柱下朱上"戏码引起的风波不仅如此，民进党新北市议会党团对于身为新北市长的朱立伦特地选在27日总质询前夕请假投入选战，除了已经严重践踏民意外，更有躲避机关监督的疑虑，因此试图在22日的会议上促请监察院弹劾朱立伦，但国民党议员们却"拒绝出席"使会议无法进行。</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gtdq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国经济增长将维持“新常态”</a>
 </h2>
 <p>
@@ -920,44 +1010,6 @@ $('.share_whatsapp').show();
 中国官媒《环球时报》21日发表社评称，中英关系迎来"黄金时代"的大丰收。</p>
 <p>
 这与2013年该报的社评颇有不同。当年12月卡梅伦访华时，该报写道："英国已不再是什么'大国'，它就是一个欧洲老牌国家，适合旅游和留学，有几支好球队。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gspa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不只会仿造</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》周四（10月22日）在其企业版发表署名文章"中国不只会仿造（China kann nicht nur kopieren）"。文章开头提到德国今夏的一个新闻标题：顾客可以在Aldi超市用智能手机付款。"而中国人早在三年前就开始用手机结账，虽然不少人对他们都有'只会仿造、不会创造'的偏见。中国人不仅可以用手机在超市里付钱，还能用手机在小卖店里买口香糖。拿手机扫一下QR码，钱就从账上转走了。从酒吧账单、手机话费到电影票和出租车车费--许多中国人甚至用手机缴电费。就连给新人的红包也用手机一键送上。"</p>
-<p>
-文章随后以微信转账为例具体说明中国人如何在聚餐后简易快速地分摊账单，并提及微信在中国已有超过1亿用户。"用手机聊天的主意来自美国，用手机付钱则最先遍布于中国：根据咨询公司麦肯锡（McKinsey)的定义，微信是一种创新。中国人不断地智慧升级这一想法，以至于它现在能带来丰厚的收益，并且得以在全球竞争中与其它创新抗衡。麦肯锡国际研究院在一份新报告中写道：'在许多工业领域，中国已成为强大的创新者'。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18800358/18074762" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18074762_404,00.jpg" alt="China Zensur Messenger App" title="“微信是一种创新”"></a>
-<p>“微信是一种创新”</p>
-</div>
-<p>《法兰克福汇报》的作者接着提到就中国崛起最常讨论的问题之一：除了复制，中国人是否还会创新，并且凭借国家的巨额资助进行低价生产？"西方对这个问题的答案各有不同，但多少都有些担心自己的经济地位受到削弱。惠普公司前董事长卡莉·费奥莉娜（Carly Fiorina）在参与美国总统竞选的数月前指出：'中国没有企业精神，因此中国人偷窃我们的知识产权'。《纽约时报》则在十年前就预测了新的'中国世纪'：'中国改变了自己，现在在改变世界'。根据一份最新的调查，德国工业经理甚至认为，中国将在未来五年内成为世界上最具创新的国家。"</p>
-<p>
-<br><b>"干干净净迈向未来"</b></p>
-<p>
-周四的《柏林报》也将目光投向中国的未来。该报的作者从唐山发来题为"干干净净迈向未来（Sauber in die Zukunft）"的文章。文章从唐山市半壁店钢铁有限公司拆除高炉的行动写起。报纸的作者注意到："唐山市附近的污染工厂接连关闭。当地政府今年五月宣布，河北省在过去两年内关闭了一万多家老旧的工厂。目标是：企业生产应专注于使用现代高效技术和提高环保标准。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18800358/18632066" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18632066_404,00.jpg" alt="China Windenergie" title="风力发电厂在全中国拔地而起"></a>
-<p>风力发电厂在全中国拔地而起</p>
-</div>
-<p>文章继续写道："中国政府在过去几年内重新制定了工作重点。总理李克强说，中国不计一切代价发展经济的时代已经结束。可持续性发展，环保和提高人民生活质量在中国的经济计划中更为重要。李克强也表明要坚决'向污染宣战'。"</p>
-<p>
-作者随后提到，联合国计划在今年年底举行的巴黎气候大会上通过2020年全球气候协议，中国已提交其雄心勃勃的目标：二氧化碳排放在2030年左右达到峰值并争取尽早达峰，之后开始下降。"为实现这一自我制定的目标，仅仅关闭工厂是不够的，中国开始逐步减少煤炭在能源消费结构中的比重。人们在河北也能觉察到该计划的成效。……中国正在摸索自己的能源转型之路。正如张家口，新的风力发电厂和太阳能收集场在全中国拔地而起。"<br><br><em>[摘编自其他媒体的内容，不代表德国之声的立场或观点]</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
