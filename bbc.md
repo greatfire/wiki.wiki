@@ -69,13 +69,13 @@
 </h2>
 <p>临行前，习近平在曼城斯特机场发表讲话，表示中国将增进与英国在基础设施建设上的合作。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平访问曼城斯特 足球与经济各有侧重</a>
 </h2>
 <p>中国国家主席习近平周五在英格兰北部城市曼彻斯特展开对英国国事访问的最后一日行程。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_chna_decrease_interest_rate" target="bbc-mirror">央行降准降息同时放开存款利率浮动上限</a>
 </h2>
