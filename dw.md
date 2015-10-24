@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GthQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">债友来访 热情相迎</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是希腊爆发债务危机之后的首次：一位贵客被允许在希腊议会发表讲话。他被授予勋章，获赠雅典大学荣誉博士头衔，他也能够在音乐的伴随下，与希腊总理齐普拉斯晚宴上温馨相见。得到如此殊荣的人是奥朗德，这位法国总统在希腊留欧问题上发挥了重要作用，雅典以此方式对他表示感谢。</p>
+<p>
+退欧已不是问题？</p>
+<p>
+
+<a href="http://dw.com/zh/%E9%BD%90%E6%99%AE%E6%8B%89%E6%96%AF%E5%A4%A7%E9%80%89%E8%83%9C%E5%88%A9-%E5%80%BA%E5%8A%A1%E5%87%8F%E5%85%8D%E5%86%8D%E4%B8%8A%E8%AE%AE%E7%A8%8B/a-18727731">齐普拉斯</a>
+本人似乎证实了这个说法，与奥朗德在雅典举行的联合新闻发布会上，他表示，奥朗德使他确信，为了不使欧盟分崩离析，向国际债权人妥协是必要之举。不过齐普拉斯也提出警告，这个话题并非已画上句点。奥朗德则表达了略有差异的观点：如果各方都遵守诺言，希腊退欧危机已经过去。</p>
+<p>
+雅典对巴黎态度更为友好，这份好感源于希腊媒体转载的一份英国《卫报》发表的记录。据信，这份文件是7月12日召开的欧盟-希腊峰会会议记录。其中写道，因为法国和意大利的反对，所以德国只能收回暂时让雅典退欧的建议。是否确有其事？记者卡尔法斯（Thanassis Kalfas）表示，这很有可能。他曾多年担任雅典媒体驻巴黎的特派记者，接受德国之声采访时他表示："欧委会主席容克也站在了希腊一边，不过在欧盟峰会中，奥朗德发挥了关键性的作用。"</p>
+<p>
+而雅典政治学家考索利斯（Levteris Koussoulis）则提出了相反的观点，他提出了质疑：雅典和巴黎之间传统友好关系的地位要低于欧洲的利益。挑拨德法之间的关系，这种做法是错误的，因为这两个国家在重要的欧洲政治问题上总是站在同一战线。不过每个欧盟成员国的外交政策都应该有活动的空间。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18629528">
+<div class="mediaItem" data-media-id="18629528">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150805_003_gerichen_01f_sd"><input type="hidden" name="file_duration" value="173"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="希囧：“我的房子、我的贷款”"><input type="hidden" name="media_id" value="18629528"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150805_003_gerichen_01f.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	02:53
+</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>希囧：“我的房子、我的贷款”</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>今年10月初奥朗德与默克尔在欧洲议会上共同亮相时，他就出人预料地明确地要求给希腊债务制定新规。这次访问希腊，他也给雅典带来了盼望已久的一丝曙光，不过这带有前提条件。与齐普拉斯的联合记者会上，奥朗德表示："如果希腊履行其义务，对希腊改革的评估已经完成，债务重组的讨论也会开始。"简而言之：国际债权人有可能对齐普拉斯采取让步，这样，齐普拉斯就能够兑现一个重要的竞选诺言; 不过，为此他必须在今年年末之前全面实施预先已承诺下的48个改革措施。</p>
+<p>
+政治学家考索利斯认为，对齐普拉斯来说，更为重要的是得到奥朗德的政治认同："这位法国总统来到雅典，用这种姿态表达他对齐普拉斯的重视和尊重，把他当作一个同等的对话者，愿意让他参与决策。"</p>
+<p>
+这次随同奥朗德访问的包括一个庞大的经济代表团。目前有120家法国企业在希腊落户，为希腊创造了1.2万个工作岗位。在雅典议会上发表讲话时，奥朗德向法国公司发出呼吁，希望他们扩大在希腊的投资，尤其是在卫生领域的投资。他还表示，在基础设施和新技术项目上，法国也可以作出更多贡献。他的建议是否会得到采纳，还需要拭目以待。</p>
+<p>
+值得注意的是，法国总统这次来访没有得到希腊媒体的关注，因为，恰恰是在周五这一天，希腊电视记者进行了罢工。只有希腊国家电视广播公司ERT进行了现场转播，不过整个过程只有画面并无解说。希腊新闻工作者们抗议递交到议会的一项新的新闻法，这项法案将重新布局媒体，其中重要的一条就是取消私人广播公司的税收优惠。不过对于奥朗德这并不是一次新体验：2013年他上次访问雅典的时候，记者们就曾经举行过罢工。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gtfz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"  绿营质疑有代价</a>
 </h2>
 <p>
@@ -574,7 +633,7 @@ $('.share_whatsapp').show();
 从这个角度来看，德国始终没有发出一个明确的信号。左翼党人士莱纳尔说："在奥地利，曾有15万人走上街头，支持难民反对种族歧视。而在我们这里，这股力量始终没有达到这样的规模。"这也是社工拉里施的期望。她现在处于警方的半保护状态之下，只有在特定时间内才能出门。"我的行动自由受到了限制，而那些将我逼到这一境地的人，却能每天自由来去。"</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙危机四国会未见实质性结果</a>
 </h2>
@@ -929,49 +988,6 @@ $('.share_whatsapp').show();
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gsu7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英发表联合宣言 习卡“庄园会晤”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平、英国首相卡梅伦在首相别墅--契克斯庄园会晤。</p>
-<p>
-会晤前，中英发表《关于构建面向21世纪全球全面战略伙伴关系的联合宣言》，称加强两国关系具有"全球性、战略性重要意义"。宣言称，"英方欢迎中方企业逐步参与英民用核能项目"，"双方欢迎欣克利角C核电站项目达成商业协议"，"双方鼓励两国企业深入参与高铁项目"。此外，"英方欢迎中国在伦敦发行中国之外首支人民币主权债券"。"双方同意，以富有竞争力的价格提供多年、多次访客签证。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="en" dir="ltr">David Cameron’s staff at Chequers prepare it for President Xi’s visit. <a href="https://t.co/7AVFGc5kgF">pic.twitter.com/7AVFGc5kgF</a></p>— HaveIGotNewsForYou (@haveigotnews) <a href="https://twitter.com/haveigotnews/status/657176627118522368">October 22, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-宣言称，双方对中方"一带一路"倡议和英方基础设施升级投资计划抱有浓厚兴趣。"中方赞赏英国第一个成为亚洲基础设施投资银行意向创始成员国的主要西方国家。"</p>
-<p>
-宣言还写道，"中国正在进行大规模的经济转型，双方坚定相信，中国庞大的经济体量和增长潜力将使今后一个时期中国经济保持较强劲的增长"。</p>
-<p>
-此次访问，卡梅伦和习近平低调处理在人权等议题上的分歧。在宣言中也写道，"双方愿根据平等相待、相互尊重的原则进一步增进政治互信，基于这种精神，双方认同彼此对自身政治体制、发展道路、核心利益和重大关切的重视"。</p>
-<p>
-卡梅伦办公室表示，周四的会晤将集中在国际和反恐议题。</p>
-<p>
-中国在叙利亚问题上的立场也受到西方政府的关注。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18800639/18800658" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18800658_401,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="在契克斯庄园的会谈"></a>
-<p>在契克斯庄园的会谈</p>
-</div> <p>
-周四早些时候，习近平与妻子彭丽媛在白金汉宫度过两晚后，与英国女王告别。周五，习近平将访问曼彻斯特，之后结束为期四天的国事访问。</p>
-<p>
-中国官媒《环球时报》21日发表社评称，中英关系迎来"黄金时代"的大丰收。</p>
-<p>
-这与2013年该报的社评颇有不同。当年12月卡梅伦访华时，该报写道："英国已不再是什么'大国'，它就是一个欧洲老牌国家，适合旅游和留学，有几支好球队。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gsu7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中英发表联合宣言 习近平、卡梅伦“庄园会晤”</a>
 </h2>
 <p>
 <p>
