@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
+</h2>
+<p>美国俄克拉何马州警方表示，一辆汽车冲撞观看游行的群众，造成3人死亡，30多人受伤。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_china_aiweiwei_lego" target="bbc-mirror">艾未未称乐高拒绝为其“政治作品”供货</a>
 </h2>
 <p>中国的异见艺术家艾未未说，在澳大利亚的展览开始前，乐高玩具公司告诉他“不同意用乐高积木做政治作品”。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
 </h2>
 <p>气象学家表示，有史以来最强飓风之一“帕克里夏”已登陆墨西哥西部的哈利斯科州。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_us_lethal_injection" target="bbc-mirror">美国联邦药物管理部门扣押死刑使用药物</a>
-</h2>
-<p>美国联邦食品与药物管理局扣押了多批外国进口的药物，这些药物以前曾用来执行死刑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
