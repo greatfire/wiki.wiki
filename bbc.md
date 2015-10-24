@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
+</h2>
+<p>中共纪委最新一轮纪律巡视的对象当中多数为金融单位，而有关当局也明言检查的重点是“政治纪律和政治规矩”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_harry_potter_sequel_theatre" target="bbc-mirror">《哈利‧波特》将推出续集　以舞台剧形式演出</a>
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美国联邦食品与药物管理局扣押了多批外国进口的药物，这些药物以前曾用来执行死刑。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>叙利亚的盟友俄罗斯表示，应该举行叙利亚政府和“全部”反对派之间的谈判。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
 </h2>
 <p>习近平访问英国被说成开启两国关系的“黄金时代”，不过对中国的人权质疑一直受到媒体关注。在习近平在伦敦访问期间，BBC驻北京的记者沙垒（John Sudworth）在北京沿着一条非同寻常的路线进行了一下采访：</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151023_coc_migrant_workers_trade_unions" target="bbc-mirror">大家谈中国：农民工纳入工会不能让金湾“独唱”</a>
-</h2>
-<p>农民工被纳入工会服务，在中国也是个新鲜物。农民工从此成为城市职工的一员，显然具有划时代意义。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
