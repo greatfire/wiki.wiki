@@ -39,7 +39,7 @@
 </h2>
 <p>叙利亚的盟友俄罗斯表示，应该举行叙利亚政府和“全部”反对派之间的谈判。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
 </h2>
