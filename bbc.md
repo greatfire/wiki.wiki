@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_cyber_crime_calls" target="bbc-mirror">英国商界：打击网络犯罪是当务之急</a>
+</h2>
+<p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
 </h2>
 <p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_taiwan_kmt_fund" target="bbc-mirror">台湾总统大选：三千万台币“换柱”疑云</a>
 </h2>
 <p>国民党发言人说，国民党开给该党前总统候选人洪秀柱的三千万元新台币支票是以预支方式支援洪秀柱的竞选经费。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_pub_culture" target="bbc-mirror">英国首相到底该选怎样的酒吧招待来访元首？</a>
-</h2>
-<p>英国领导人款待访客多会安排下酒吧一节。传统文化对酒吧的甄别讲究也大有学问。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
