@@ -57,7 +57,7 @@
 </h2>
 <p>马尔代夫副总统阿迪布被逮捕。内政部长指称他图谋炸死总统。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_japan_china_skorea_relations" target="bbc-mirror">中日韩准备三国峰会发表《联合宣言》</a>
 </h2>
