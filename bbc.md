@@ -63,7 +63,7 @@
 </h2>
 <p>英国领导人款待访客多会安排下酒吧一节。传统文化对酒吧的甄别讲究也大有学问。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_xi_manchester_visit_uk" target="bbc-mirror">习近平结束对英国国事访问启程回国</a>
 </h2>
