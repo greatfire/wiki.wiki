@@ -45,7 +45,7 @@
 </h2>
 <p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
 </h2>
