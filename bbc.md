@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
+</h2>
+<p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
 <p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
@@ -63,7 +69,7 @@
 </h2>
 <p>马尔代夫副总统阿迪布被逮捕。内政部长指称他图谋炸死总统。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_japan_china_skorea_relations" target="bbc-mirror">中日韩准备三国峰会发表《联合宣言》</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_china_bank_rate" target="bbc-mirror">人行“促经济”即日起开放存款利率上限</a>
 </h2>
 <p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_russia_syria" target="bbc-mirror">叙利亚战争：俄国称应举行全面谈判</a>
-</h2>
-<p>叙利亚的盟友俄罗斯表示，应该举行叙利亚政府和“全部”反对派之间的谈判。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
