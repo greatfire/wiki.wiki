@@ -21,7 +21,7 @@
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_china_bank_rate" target="bbc-mirror">人行“促经济”即日起开放存款利率上限</a>
 </h2>
 <p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_russia_syria" target="bbc-mirror">叙利亚战争：俄国称应举行全面谈判</a>
 </h2>
