@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
+</h2>
+<p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
 </h2>
 <p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
@@ -45,13 +51,13 @@
 </h2>
 <p>正当数以万计非法移民从地中海涌入欧洲同时，俄国挪威边境一带自行车生意突然火了起来。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_ukraine_russia_flight_ban" target="bbc-mirror">乌克兰制裁俄罗斯即将停止直飞</a>
 </h2>
 <p>基辅提出全新制裁即将生效，俄罗斯与乌克兰之间的直航将周日（10月25日）停飞。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_maldives_plot" target="bbc-mirror">马尔代夫政局不稳副总统“叛国”被捕</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_russia_syria" target="bbc-mirror">叙利亚战争：俄国称应举行全面谈判</a>
 </h2>
 <p>叙利亚的盟友俄罗斯表示，应该举行叙利亚政府和“全部”反对派之间的谈判。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151023_hkg_bridge" target="bbc-mirror">香港机场主要干道关闭导致航班普遍推迟</a>
-</h2>
-<p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
