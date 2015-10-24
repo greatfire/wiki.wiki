@@ -21,7 +21,7 @@
 </h2>
 <p>日本官方电视台NHK周六（10月24日）报道，预定11月1日在韩国首尔举行的中日韩三国峰会准备发表一份包含针对朝鲜问题的《联合宣言》，目前三国政府之间正在调整内容。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_philippines_china_diplomats_death_immunity" target="bbc-mirror">中国驻菲领事枪击案　疑犯被送回中国</a>
 </h2>
