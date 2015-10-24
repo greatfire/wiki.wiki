@@ -21,7 +21,7 @@
 </h2>
 <p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>日本官方电视台NHK周六（10月24日）报道，预定11月1日在韩国首尔举行的中日韩三国峰会准备发表一份包含针对朝鲜问题的《联合宣言》，目前三国政府之间正在调整内容。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_philippines_china_diplomats_death_immunity" target="bbc-mirror">中国驻菲领事枪击案　疑犯被送回中国</a>
 </h2>
@@ -87,13 +87,13 @@
 </h2>
 <p>中共纪委最新一轮纪律巡视的对象当中多数为金融单位，而有关当局也明言检查的重点是“政治纪律和政治规矩”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_harry_potter_sequel_theatre" target="bbc-mirror">《哈利‧波特》将推出续集　以舞台剧形式演出</a>
 </h2>
 <p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
 </h2>
