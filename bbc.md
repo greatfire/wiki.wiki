@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_mexico_hurricane_patricia" target="bbc-mirror">超强飓风“帕特里夏”登陆墨西哥</a>
+</h2>
+<p>气象学家表示，有史以来最强飓风之一“帕克里夏”已登陆墨西哥西部的哈利斯科州。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_us_lethal_injection" target="bbc-mirror">美国联邦药物管理部门扣押死刑使用药物</a>
+</h2>
+<p>美国联邦食品与药物管理局扣押了多批外国进口的药物，这些药物以前曾用来执行死刑。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
 </h2>
 <p>利比亚东部城市班加西的集会示威者遭数枚迫击炮弹袭击，炸死6人，至少35人受伤。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151023_fooc_ireland_holy_mountain" target="bbc-mirror">记者来鸿：人满为患  圣山也发飚？</a>
 </h2>
 <p>浓雾弥漫、狂风呼啸。被人利用、滥用，圣山也愤怒。如何保护圣山呢？也许，只有爱尔兰守护神圣帕特里克自己才知道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_world_france_crash_death" target="bbc-mirror">法国酒乡恶性交通事故四十余人死亡</a>
-</h2>
-<p>法国西南部酒乡波尔多发生恶性交通事故，大客车与卡车相撞，造成四十余人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_chenhongqiao_guosen_suicide" target="bbc-mirror">国信证券总裁陈鸿桥身亡 曾任深交所副总经理</a>
-</h2>
-<p>有消息称，陈鸿桥此前意欲出境，发现自己被实施边控而遭劝返。陈鸿桥2003年起任深圳证券交易所副总经理，2014年6月起至今正式出任国信证券总裁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
