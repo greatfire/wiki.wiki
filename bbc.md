@@ -39,7 +39,7 @@
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>利比亚东部城市班加西的集会示威者遭数枚迫击炮弹袭击，炸死6人，至少35人受伤。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
 </h2>
