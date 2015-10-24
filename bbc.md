@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯说，它已经准备好帮助美国支持的叙利亚反叛武装“自由叙利亚军”，条件是后者打击伊斯兰国等组织。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_israel_jordan" target="bbc-mirror">以色列约旦拟降低耶路撒冷圣地紧张局势</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_asylum_bike_russia" target="bbc-mirror">国际纵横：非法移民的自行车之旅</a>
 </h2>
