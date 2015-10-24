@@ -21,7 +21,7 @@
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
 </h2>
