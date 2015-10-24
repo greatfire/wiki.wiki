@@ -63,7 +63,7 @@
 </h2>
 <p>连接香港国际机场的汲水门大桥疑似被船只碰撞、大桥一度关闭，机场交通几乎中断，大批旅客无法前往机场登机。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_northerpowerhouse_china" target="bbc-mirror">卡梅伦：振兴北部经济“有了中国支持”</a>
 </h2>
