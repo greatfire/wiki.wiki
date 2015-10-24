@@ -134,7 +134,7 @@
 </h2>
 <p>新飞机将由波音747-8改装，可空中加油，能抵御核爆炸产生的电磁波脉冲，装备导弹防御系统。但至少要到2023年才可交付使用，即使希拉里当了总统，可能也坐不上。                Damon Winter/The New York Times                奥巴马总统2012年在佛罗里达州举行完竞选活动，登上“空军一号”。                                    Doug Mills/The New York Times                    今年1月，奥巴马视察密歇根州和亚利桑那州，准备返回华盛顿前，“空军一号”机组人员...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151022/c22up-social/" target="nyt-mirror">职场成功秘诀：幼儿园也许比大学更重要</a>
 </h2>
