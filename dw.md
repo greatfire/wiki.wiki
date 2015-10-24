@@ -272,7 +272,7 @@
 到目前为止，中国外交部没有公开与此次枪击案有关的进一步信息。中国驻当地使馆发言人李凌霄（音）向法新社表示，不会对菲律宾政府向中方转交在押人员的做法予以评论。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtXm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国正式实施更严厉难民法</a>
 </h2>
