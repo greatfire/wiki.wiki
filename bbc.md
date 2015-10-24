@@ -81,7 +81,7 @@
 </h2>
 <p>一名浙江大学教授在一篇博客文章中建议低收入男人可以合娶妻子，引发网上关于如何解决中国男女失衡问题的舆论争议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
 </h2>
