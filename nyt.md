@@ -110,7 +110,7 @@
 </h2>
 <p>研究陈列部主任高玉宝接受采访，称修建该馆意在还原日本生物战罪行和美国姑息隐瞒的真相，强调不会出于政治考虑歪曲历史。                Gilles Sabrie for The New York Times                参观侵华日军第七三一部队罪证陈列馆的游客查看在囚犯身上做实验时用到的医疗器械。                                    Gilles Sabrie for The New York Times                    陈列馆里复制的桌子。当时，桌子被用来固定接受医学实验的囚犯。              ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151022/c22shrimp4/" target="nyt-mirror">虾仔传奇（四）：FBI无间道和一个“好人”</a>
 </h2>
