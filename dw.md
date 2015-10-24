@@ -17,6 +17,220 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gskl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国走进古稀之年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊斯兰恐怖分子、乌克兰战争、北朝鲜发出的核威胁、中东动荡……这一切还只是全球乱局中的一小部分。如果这个世界上没有一个像联合国那样的全球性和平守卫者，人们就需要创造一个。不过在联合国成立70周年之际，对于联合国不像是一个和平的守卫者而更像是一个昂贵的、做不出决定却喋喋不休讨论起来没完没了的俱乐部。</p>
+<p>
+很多人批评说，那些坐在位于纽约曼哈顿联合国总部的工作人员距离世界上的战争危机地区无比遥远。今年3月，21个救援组织齐声指责联合国在解决叙利亚危机的问题上彻底失败。国际人权组织大赦国际秘书长谢蒂（Salil Shetty）今年7月曾表示，难民危机已经成为21世纪人类所需面对的最大挑战之一，联合国至此的所作所为却只能被称之为"令人感到羞耻的失败"。</p>
+<p>
+<b>成员国间缺乏合作</b></p>
+<p>
+德国前驻联合国常驻大使舒马赫（Hanns Heinrich Schumacher，2001/2002）认为，造成这一局面的原因主要在于各成员国。他说，联合国成员国之间在遇到危机的时候，常常因为拒绝合作或者采取反对的态度而阻止问题的解决。他认为，5年前联合国安理会就应该针对叙利亚内战通过一份声明。现如今叙利亚内战已经造成25万人死亡，而叙利亚国内局势呈现出前所未有的混乱局面。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18800059/18756810" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18756810_401,00.jpg" alt="USA UN Deutschland Außenminister Frank-Walter Steinmeier Vollversammlung" title="联合国70年前成立"></a>
+<p>联合国70年前成立</p>
+</div> <p>
+舒马赫对联合国安理会的结构提出了特别批评。现在包括美国、俄罗斯、中国、法国和英国在内的5个常任理事国可以利用手中的否决权否定所有不被他们支持的决议。因此很多原本十分必要的决议是否能够通过就要取决于是否符合5个常任理事国的国家利益。另外安理会常任理事国还阻扰联合国进行任何有可能会限制这些国家各自权力的改革。有关改革联合国的讨论从1990年就开始了。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18800059/18118739" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18118739_401,00.jpg" alt="Beni Demokratische Republik Kongo Blauhelmsoldaten 23.10.2014" title="尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色"></a>
+<p>尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色</p>
+</div> <p>
+<b>特权下的不作为</b></p>
+<p>
+一个多星期前，德国联邦外长施泰因迈尔在联邦议院提交的一份政府声明中提出，应该说服联合国安理会通过改革的方式顺应世界政治格局的新发展。这其中就包括限制否决权。施泰因迈尔说："我们不能让（否决权这一）特权把联合国变成一个面对大规模反人道犯罪时无所作为的机构组织。"</p>
+<p>
+<b>联合国最成功的历史</b></p>
+<p>
+德国前驻联合国常驻大使普罗伊格（Gunter Pleuger 2002-2006）在接受德国之声采访时说，联合国在历史上也取得了一系列成就。除了加强人权，在推翻殖民统治方面联合国曾书写下光辉的历史。从1940年至2002年，联合国总共帮助120个殖民地国家实现独立。</p>
+<p>
+普罗伊格指出，去殖民化的讨论和进程帮助人们觉悟意识到，通过暴力维护不民主的统治的做法不再合法。他认为，这一进程同样对历史上东欧地区经历的民主运动以及两德以非暴力的形式实现统一都起到了巨大的影响作用。</p>
+<p>
+普罗伊格还指出，尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色。包括地区冲突和环境保护等全球性的问题都需要全球化的解决方案。"没有哪个国家可以单独找到解决这些问题的办法。全球化的解决之道需要全球化的机构。这样的机构我们只拥有一家--联合国。"</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gr32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的黑暗角落</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"去给自己买瓶盐酸，不然我们会去给你买！"--卡伦·拉里施（Karen Larisch）时常会受到这样的恐吓信。她说，如果袭击了她甚至还能得到悬赏。但是这位社工没有想过要停止自己的工作。她所负责的一个跨文化交流中心项目--"五彩联盟俱乐部"（Villa Kunterbündnis）也已经多次遭到极右翼分子的毁坏。"我已经为此报警120多次了"，这位40多岁的女性讲述道。</p>
+<p>
+拉里施在政治上也很活跃。她在梅克伦堡-前波莫瑞州的城市居斯特罗（Güstrow）参加抵制右翼极端主义的活动，并因此引起了对立阵营的注意。"他们会从战略的角度在每个城市寻找一个对立目标--而在居斯特罗选中的就是我。"右翼势力这样做的用意是警告其他人，不要参加政治活动。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18787888" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787888_404,00.jpg" alt="Mecklenburg-Vorpommern - Stadtvertreterin Karen Larisch" title="社工拉里施"></a>
+<p>社工拉里施</p>
+</div>
+<p>居斯特罗整体的气氛都被渲染上暴力的色彩。"一些青少年俱乐部遭到袭击，里面的年轻人被浇上了滚烫的焦油；还有残疾人受到攻击。"拉里施表示，那里的暴力倾向在去年又得到了加强。"难民的涌入对所有人来说都有些应对乏力 "，右翼势力就充分利用了这一点。如今这座城市到处都弥漫着恐惧的气息，市民们都如惊弓之鸟。</p>
+<p>
+<b>"冲破了文明的底线"</b></p>
+<p>
+在德国，尤其是东部的一些地区在这一年来发生了很大变化：今年8月，全德国带有右翼背景的刑事犯罪数量达到了最高峰。仅仅在这一个月里，就有1450桩右翼倾向的刑事犯罪案件登记在案。内政部长德迈齐埃表示，今年到目前为止，难民居所遭袭击的事件一共达到490起。相比较之下，去年全年的这类袭击事件一共不到200起。德迈齐埃对这一数字变化评论道："人们已经冲破了文明的底线。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18778483" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18778483_401,00.jpg" alt="Deutschland Pegida Kundgebung in Dresden" title="在德累斯顿手举绞刑架的Pegida示威者"></a>
+<p>在德累斯顿手举绞刑架的Pegida示威者</p>
+</div>
+<p>9月初，德国宪法保护局警告，右翼暴力倾向可能会继续抬头，并且不排除一些组织已经做好准备"实施右翼极端主义的袭击"。该机构表示，造成这一局面的原因之一，就是极端右翼党派所煽动鼓吹的反对难民思潮。事实上，有关难民的争论使得原本已经声势渐衰的Pegida运动（全称是"爱国欧洲人反对西方伊斯兰化"）又获得了重生，之前被认为已经毫无前途的"德国选项党"（AfD）也出现抬头之势。</p>
+<p>
+从上周开始，Pegida运动的集会活动又风风火火地搞了起来，而且参与人数众多。示威者将难民称作"牲口"，并且把总理默克尔和副总理加布里尔所代表的政策挂上了"绞刑架"。"Pegida是一个种族主义和反民主主义的运动"，左翼党成员、研究右翼极端主义的专家莱纳尔（Martina Renner）评价道。德累斯顿检察院正在对上周该运动的游行中示威者高举绞刑架的行为进行调查，他们可能会面临宣扬暴力犯罪和煽动民众的指控。参与相关调查的一位检察官甚至还遭到了谋杀威胁。</p>
+<p>
+莱纳尔认为右翼倾向的暴力事件增加与右翼民族主义势力的壮大之间有着明显的关联。"有些人把自己当成了'广大人民意志的执行者'，而Pegida正是将这种人民意志在街头表达了出来"，她分析道。</p>
+<p>
+<b>右翼极端主义和市民中间派之间的模糊界限</b></p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18760402" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18760402_401,00.jpg" alt="Brandanschlag auf Flüchtlingsheim in Bischhagen" title="在图林根州城市Bischhagen被烧毁的难民住所顶棚"></a>
+<p>在图林根州城市Bischhagen被烧毁的难民住所顶棚</p>
+</div>
+<p>这种自封的"人民意志执行者"的危险性之高，不仅仅志愿服务者，民选的公民代表也深有体会。德国电视一台ARD拍摄的纪录片《德国的黑暗面》（Dunkles Deutschland）展现了，看起来简单无害的公民抗议活动是如何转化为暴力的。"正直的人们没有站出来反抗"，勃兰登堡州瑙恩市（Nauen）市长弗莱施曼（Detlef Fleischmann）说。这位市长此前不顾右翼势力的反对，坚持要接收难民。先是一些市民走上街头抗议这一决定，接下来他就收到了直接的人身威胁，最后一座原计划用于收容难民的体育馆被纵火。"这简直就是恐怖主义"，这位来自社民党的市长说。尽管如此，他还是按计划实施难民居所的修建工程。</p>
+<p>
+从上述纪录片可以看出，通常情况下，从普通的公民抗议活动到纵火焚烧难民营的事态演变程序都是类似的：首先是一些品行端正的公民举行示威，他们组织了一些保护家乡的倡议活动，然后极右翼组织就跳出来了。比如在萨克森-安哈特州的小城特罗格利茨（Tröglitz），右翼势力就很成气候。今年4月，那里的市长尼尔特（Markus Nierth）迫于压力辞职。"我实在是得不到任何支持力量，不管是民众中还是在政界都没有后盾"，这位前市长解释道。</p>
+
+<div class="col2 right">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18793400">
+<div class="mediaItem" data-media-id="18793400">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151020_002_muslimdresden_01v_sd"><input type="hidden" name="file_duration" value="189"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="生活在阴影下：穆斯林学生在德累斯顿"><input type="hidden" name="media_id" value="18793400"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151020_002_muslimdresden_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">	03:09
+</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>生活在阴影下：穆斯林学生在德累斯顿</h2>
+<p>
+<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1680/18793400">发送</a>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Gr1M" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF+http%3A%2F%2Fdw.com%2Fp%2F1Gr1M&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%20-%20Pegida%E8%BF%90%E5%8A%A8%E6%AF%8F%E5%91%A8%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E4%B8%BE%E8%A1%8C%E7%9A%84%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C%E8%AE%A9%E8%BF%99%E9%87%8C%E7%9A%84%E5%A4%96%E5%9B%BD%E7%A7%BB%E6%B0%91%E6%84%9F%E5%88%B0%E4%B8%8D%E5%AE%89%EF%BC%8C%E4%BD%86%E4%BB%96%E4%BB%AC%E4%B8%8D%E6%84%BF%E7%94%9F%E6%B4%BB%E5%9C%A8%E6%81%90%E6%83%A7%E4%B8%AD%E3%80%82%E4%B8%80%E4%BD%8D%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%B7%A5%E5%A4%A7%E5%B0%B1%E8%AF%BB%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%BF%B0%E4%BA%86%E4%BB%96%E7%9B%AE%E5%89%8D%E7%9A%84%E7%94%9F%E6%B4%BB%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1Gr1M" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof MobileEsp != undefined) {
+if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&name=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF&description=Pegida%E8%BF%90%E5%8A%A8%E6%AF%8F%E5%91%A8%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E4%B8%BE%E8%A1%8C%E7%9A%84%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C%E8%AE%A9%E8%BF%99%E9%87%8C%E7%9A%84%E5%A4%96%E5%9B%BD%E7%A7%BB%E6%B0%91%E6%84%9F%E5%88%B0%E4%B8%8D%E5%AE%89%EF%BC%8C%E4%BD%86%E4%BB%96%E4%BB%AC%E4%B8%8D%E6%84%BF%E7%94%9F%E6%B4%BB%E5%9C%A8%E6%81%90%E6%83%A7%E4%B8%AD%E3%80%82%E4%B8%80%E4%BD%8D%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%B7%A5%E5%A4%A7%E5%B0%B1%E8%AF%BB%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%BF%B0%E4%BA%86%E4%BB%96%E7%9B%AE%E5%89%8D%E7%9A%84%E7%94%9F%E6%B4%BB%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400%7D&title=%7B%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&tags=&blurb=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1Gr1M</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>生活在阴影下：穆斯林学生在德累斯顿</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> <p>
+柏林自由大学退休教授、政治学家冯克（Hajo Funke）认为，在包括易北河畔的城市麦森（Meißen）等地区，公开的右翼极端主义和市民中间派之间的界限越来越模糊。从上面提到的几个城市来看，右翼组织以其暴力倾向大行其道--并且得到了许多中间派市民的容忍默认。</p>
+<p>
+从这个角度来看，德国始终没有发出一个明确的信号。左翼党人士莱纳尔说："在奥地利，曾有15万人走上街头，支持难民反对种族歧视。而在我们这里，这股力量始终没有达到这样的规模。"这也是社工拉里施的期望。她现在处于警方的半保护状态之下，只有在特定时间内才能出门。"我的行动自由受到了限制，而那些将我逼到这一境地的人，却能每天自由来去。"</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GtSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙危机四国会未见实质性结果</a>
 </h2>
 <p>
@@ -727,114 +941,6 @@ Lighthouse餐馆经理表示，餐馆工作人员没有目击到枪击案，因�
 <p>
 英国反对核能的民间力量并不十分壮大。核废料的处理和核电站安全的话题在公众舆论的讨论中也不占据显著的地位。承建欣克利角核反应堆的法国电力集团表示，该电站尤其安全，但一旦发生意外事故，也会波及包括德国在内的其他欧洲国家。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GsTx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国计划动用军机遣返难民</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）围绕难民政策，一切都将加快速度：联邦政府的一项计划给人留下了这一印象。通常，申请未果的庇护申请人将乘坐专门租用的飞机或普通民航班机被遣返。而现在，根据相关计划，联邦国防军将动用其大型运输机提供帮助。</p>
-<p>
-到目前为止，每逢德国气候转冷，个别联邦州便冻结遣返。冬季停止遣返这一政策将不再有效。在大多数州，地方议会也已因为难民数量庞大而做出决定：即使是在冬季也实施对遭拒的避难申请人的遣返。在这一点上，联邦政府和州一级政府似乎已不再有分歧。联邦政府发言人塞伯特本周三（10月21日）表示，联邦政府预期，各州会抓紧完成其任务，联邦政府保证向各州提供支持。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18799017/18634940" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18634940_404,00.jpg" alt="TV-Spot Bundesinnenministerium Balkan Flüchtlinge Rüchführungsvideo" title="德政府决意加快遣返遭拒难民程序"></a>
-<p>德政府决意加快遣返遭拒难民程序</p>
-</div> <p>
-<b>减少"容忍居留"数量</b></p>
-<p>
-在难民事务协调员、总理府部长阿尔特迈尔（Peter Altmeier）和联邦内政部长德迈齐埃（Thomas de Maiziére）的具体领导下，联盟党提出的关于在边界线设置"转运区"的方案将继续讨论。这一方案一直引起争议，尚未形成政府决议。此外，俗称的"国界-程序"的其它措施也将继续讨论。根据这些措施，德方与遭拒的避难申请者的来源国谈判遣返问题。</p>
-<p>
-根据德国"外籍人士登记总处"提供的数字，目前，约有19万难民必须离境，因为，他们没有庇护理由。不过，他们当中有三分之二获得所谓的"容忍居留"身份。有此身份，他们实际上不得被遣送。现在，"容忍居留"的条件要重新评估。</p>
-<p>
-更多细节问题，比如患病是否应继续是无法遣返的理由，不再细究。不过，当事人护照丢失或没有护照不再构成遣返的障碍。一个由联邦和州两级政府共同设置的"护照替代文件中心"签发在欧盟全境得到认可的旅行文件。</p>
-<p>
-<b>不预先通知</b></p>
-<p>
-迄今，遣返程序依循严格的繁文缛节。起先是一份否决申请决定，在该决定中，当事人被要求离境，并设定了期限。如果遭拒的庇护申请人不在期限内主动离境，便启动遣返程序，其中包括外国人管理当局动用警察强制手段。强行离境的日期迄今也以书面形式提前通知。未来，这一提前通知将被取消，以免使当事人有机会躲藏起来或干脆消失不见。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18799017/18622755" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18622755_404,00.jpg" alt="Symbolbild Abschiebung Deutschland" title="遣返示意图"></a>
-<p>遣返示意图</p>
-</div> <p>
-<b>人权组织质疑</b></p>
-<p>
-Pro Asyl等支持难民的人权组织对加快遣返这一做法提出批评。该组织称，只要出现庇护权受到限制的蛛丝马迹，马上就会采取法律手段。不过，北威州难民委员会一名发言人指出，相关的计划尚处于起草阶段，还不成熟，因此，各人权组织目前还不愿作更多表态。</p>
-<p>
-批评者们尤其对计划动用联邦国防军为遣返难民提供帮助表示不满。他们指出，根据基本法，联邦国防军根本就不能参与警察任务。对此，联邦国防部一名发言人在政府新闻会上表示，不排除联邦国防军提供支持的可能性，不过，要注意的是，首先必须使用民用飞机；此外，相关帮助不能损害国防军的其它使命，尤其是在北约中承担的义务。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GsTr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安倍率经济高层出访蒙古及中亚</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）安倍首相在大约50位公司主管的陪同下，周四携夫人在东京羽田机场启程前往蒙古首都乌兰巴托，开始其具有重要经济意义的中亚之旅。这是2012年底安倍第二次就任日本首相以来首次对蒙古进行访问。据共同社报道，日本首相上一次访问蒙古是2006年8月，当时的首相是小泉纯一郎。周四当天抵达乌兰巴托后，安倍即同蒙古总统额勒贝格道尔吉进行了会晤，并就经济合作达成了一致。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E7%AB%8B%E7%BE%A420%E5%A4%9A%E5%9B%BD%E5%9C%A8%E4%BA%9A%E6%8A%95%E8%A1%8C%E7%AD%89%E5%BE%85%E5%90%8D%E5%8D%95%E4%B8%8A/a-18724999" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金立群：20多国在亚投行等待名单上</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>候任的亚投行行长金立群透露，超过20个国家在等待加入亚投行。他还暗示美日，亚投行大门对他们始终敞开，只要考虑清楚了，“打个电话就行”。 (19.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%80%9A%E8%BF%87%E8%A7%84%E5%88%99%E8%80%8C%E4%B8%8D%E6%98%AF%E6%AD%A6%E5%8A%9B%E8%A7%A3%E5%86%B3%E4%B8%BB%E6%9D%83%E4%BA%89%E7%AB%AF/a-18642341" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“通过规则、而不是武力解决主权争端”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国外交大臣哈蒙德周三抵北京访问，与中方讨论双边安全合作，为习近平今秋访英做准备。在北京大学的演讲中，他提到解决南海主权争议的问题。
-(12.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%B0%86%E4%B8%BA%E4%BA%9A%E6%B4%B2%E5%9F%BA%E5%BB%BA%E6%8A%95%E8%B5%841000%E4%BA%BF%E7%BE%8E%E5%85%83/a-18458133" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本将为亚洲基建投资1000亿美元</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本宣布出资1000亿美元投资亚洲的公路、铁路以及其他基建设施。这个数字同中国主导的亚投行的首批融资目标"恰巧"一致。 (19.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-安倍此次中亚之行还包括哈萨克斯坦、乌兹别克斯坦以及土库曼斯坦、塔吉克斯坦和吉尔吉斯斯坦，定于本月28日回国。后三个国家将迎来历史上日本首相的首访。</p>
-<p>
-周四登机前，安倍在机场对记者说，"蒙古和中亚位于亚洲中部，地缘意义十分重要。"他表示，中亚国家过去曾一向依赖自然资源的出口，但现在却寻求建设高质量的基础设施以及高增值产业，在这里日本可以发挥作用。"我希望迈开大步，增进同它们的经济关系。"</p>
-<p>
-为开拓日本的海外贸易关系，促进经济繁荣，安倍上台以来已对十多个国家进行了访问。</p>
-<p>
-本次中亚之行期间，日本工程企业JGC以及其它4家公司有望在土库曼斯坦签署价值83亿美元的天然气开采项目。据日本媒体报道，这一工程将接连天然气气田。</p>
-<p>
-作为日本的竞争对手，中国今年成立的亚洲基础设施投资银行也希望在中亚地区推动"一带一路"项目，在此背景下，安倍做出许诺，全球范围内将修建基础设施项目增加3倍，计划在2020年之前，将用于该领域的项目资金提高到2500亿美元。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18799011/18364419" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18364419_401,00.jpg" alt="Mongolei Ulan Bator Jurten Zelte Häuser Stadtübersicht " title="蒙古首都乌兰巴托"></a>
-<p>蒙古首都乌兰巴托</p>
-</div> <p>
-中国主导的亚投行被看作是位于华盛顿的世界银行以及位于马尼拉的亚洲发展银行的竞争对手。后者自1966年成立以来，日本一直扮演最大出资国的角色。美日两国对亚投行也保持距离。</p>
-<p>
-观察家认为，在俄罗斯对中亚地区的影响力降低之后，中国取而代之。目前，中国已成为该地最大的贸易伙伴。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
