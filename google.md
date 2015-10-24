@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
+<li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
+    <li><a href="http://cn.5ask.com/">http://cn.5ask.com/</a></li>
+    <li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
     <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
     </ul>

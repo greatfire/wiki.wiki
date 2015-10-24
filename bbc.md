@@ -21,7 +21,7 @@
 </h2>
 <p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_asylum_bike_russia" target="bbc-mirror">国际纵横：非法移民的自行车之旅</a>
 </h2>
