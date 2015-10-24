@@ -128,7 +128,7 @@
 </h2>
 <p>新飞机将由波音747-8改装，可空中加油，能抵御核爆炸产生的电磁波脉冲，装备导弹防御系统。但至少要到2023年才可交付，不仅奥巴马坐不上，他的继任者也可能无缘。                Damon Winter/The New York Times                奥巴马总统2012年在佛罗里达州举行完竞选活动，登上“空军一号”。                                    Doug Mills/The New York Times                    今年1月，奥巴马视察密歇根州和亚利桑那州，准备返回华盛顿前，“空军一号”机组人...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151022/c22whletter/" target="nyt-mirror">飞了25年，“空军一号”终于要换新</a>
 </h2>
