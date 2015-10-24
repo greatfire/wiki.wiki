@@ -21,7 +21,7 @@
 </h2>
 <p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>最新专家报告说，气候变暖正威胁雪豹的生存环境，使其栖息地越来越退化，并将加速了雪豹的濒危状况。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_professor_women_controversy" target="bbc-mirror">中国大学教授提出“穷人合娶老婆”引众怒</a>
 </h2>
