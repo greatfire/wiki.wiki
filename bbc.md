@@ -21,7 +21,7 @@
 </h2>
 <p>日本官方电视台NHK周六（10月24日）报道，预定11月1日在韩国首尔举行的中日韩三国峰会准备发表一份包含针对朝鲜问题的《联合宣言》，目前三国政府之间正在调整内容。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_philippines_china_diplomats_death_immunity" target="bbc-mirror">中国驻菲领事枪击案　疑犯被送回中国</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>最新专家报告说，气候变暖正威胁雪豹的生存环境，使其栖息地越来越退化，并将加速了雪豹的濒危状况。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_professor_women_controversy" target="bbc-mirror">中国大学教授提出“穷人合娶老婆”引众怒</a>
 </h2>
