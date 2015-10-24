@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
+</h2>
+<p>最新专家报告说，气候变暖正威胁雪豹的生存环境，使其栖息地越来越退化，并将加速了雪豹的濒危状况。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
 </h2>
 <p>中共纪委最新一轮纪律巡视的对象当中多数为金融单位，而有关当局也明言检查的重点是“政治纪律和政治规矩”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_xi_factor_pt_1" target="bbc-mirror">视频：习近平的因素（第一部分）</a>
 </h2>
 <p>BBC中国编辑凯瑞在中国追寻中国国家主席习近平的足迹，刨根究底，理顺习近平踏上最高权力的脉络。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151023_vid_sudworth_beijing" target="bbc-mirror">视频：BBC记者在习近平访英期间在京的人权之旅</a>
-</h2>
-<p>习近平访问英国被说成开启两国关系的“黄金时代”，不过对中国的人权质疑一直受到媒体关注。在习近平在伦敦访问期间，BBC驻北京的记者沙垒（John Sudworth）在北京沿着一条非同寻常的路线进行了一下采访：</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

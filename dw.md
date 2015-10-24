@@ -50,7 +50,7 @@
 在这封联名信中，施泰因迈尔和德迈齐埃还表示，德国政府愿意为西巴尔干国家的公民通过合法渠道移民德国提供更多机会。他们也希望向这些国家的居民解释清楚，想要以难民身份留在德国，这条路是走不通的。</p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gsla?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大学生创业：满腔热情 前途渺茫</a>
 </h2>
@@ -755,7 +755,7 @@ $('.share_whatsapp').show();
 这与2013年该报的社评颇有不同。当年12月卡梅伦访华时，该报写道："英国已不再是什么'大国'，它就是一个欧洲老牌国家，适合旅游和留学，有几支好球队。"</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gspa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国不只会仿造</a>
 </h2>
