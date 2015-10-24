@@ -39,7 +39,7 @@
 </h2>
 <p>利比亚东部城市班加西的集会示威者遭数枚迫击炮弹袭击，炸死6人，至少35人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151023_uk_china_education" target="bbc-mirror">特稿：中国的中小学“剥夺儿童的个性”</a>
 </h2>
