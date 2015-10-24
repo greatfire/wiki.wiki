@@ -39,7 +39,7 @@
 </h2>
 <p>一名浙江大学教授在一篇博客文章中建议低收入男人可以合娶妻子，引发网上关于如何解决中国男女失衡问题的舆论争议。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美国联邦食品与药物管理局扣押了多批外国进口的药物，这些药物以前曾用来执行死刑。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_libya_death" target="bbc-mirror">利比亚示威人群遭炮弹袭击6人死亡</a>
 </h2>
@@ -75,13 +75,13 @@
 </h2>
 <p>英国的一名著名的教育专家说，中国的教育制度正在剥夺中国儿童成为独特的个人的机会。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151023_china_bank_rate" target="bbc-mirror">人行“促经济”即日起开放存款利率上限</a>
 </h2>
 <p>中国人民银行13日宣布，从周六起下调贷款基准利率以及降低存款准备金率，并且不再向金融机构设定存款利率上限。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151023_russia_syria" target="bbc-mirror">叙利亚战争：俄国称应举行全面谈判</a>
 </h2>
