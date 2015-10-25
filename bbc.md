@@ -21,7 +21,7 @@
 </h2>
 <p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrants_warning" target="bbc-mirror">移民危机：欧盟峰会商讨更广范围解决办法</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>10月24日晚间，超过60国、200座知名地标点上象征联合国官方的蓝色光，纪念这个国际组织成立70周年，位于瑞士日内瓦的欧洲总部也在当天开放民众参观。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cnta_notification" target="bbc-mirror">中国旅游局：“不合理低价游”游客将受“处理”</a>
 </h2>
