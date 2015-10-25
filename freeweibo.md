@@ -20,11 +20,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://freeweibo.com/weibo/3901772416628550" target="freeweibo-mirror">//@张佳珅0://@睡马99:没沙翁的书，也不和女性出去玩…</a>
+</h2>
+<p>//@张佳珅0://@睡马99:没沙翁的书，也不和女性出去玩，难怪会问啥士比呀//@aoliduo--:  http://t.cn/RU2fFbp //@书生药师:没有什么好书看[挖鼻] //@aoliduo--:[阴险] //@布衣-乱-弹://@木乃益:这个老农未能与党中央保持一致。[抓狂][抓狂]<br><br>RE: BBC妄议中央，泄露了关于莎士比亚的国家机密。建议中国媒体赶快采访当事农民，辟谣、重讲。（坐等被删）【秒拍视频 ：http://t.cn/RysB4Oh</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3901759044655351" target="freeweibo-mirror">中国梦呓。[笑cry]→_→//@太空行者2011:腐败需要…</a>
 </h2>
 <p>中国梦呓。[笑cry]→_→//@太空行者2011:腐败需要根治，但是铲除腐败的根源和土壤更重要，体制出了问题，不仅仅是腐败，低效、形式主义、弄虚作假、个人崇拜……，要是马云当minister，任志强当secretary，王石当发改委主任，龙应台当宣传部长，A股说不定涨到1万点(梦语)</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901747862811850" target="freeweibo-mirror">应该是自费去的了。</a>
 </h2>
@@ -42,13 +48,13 @@
 </h2>
 <p>公有制变成了官有制。//@教育不是忽悠人:公有制其实是政府所有制，但国企始终解决不了低效、浪费的问题，国企加大垄断程度，整体经济已经岌岌可危。//@京都探花:民企亏了，做不下去了，关门；国企央企亏了，谁在给它输血？<br><br>RE: 任大炮说“公有制不应该是在市场中占主导地位，而应该是在非市场中占主导，比如国防、教育、安全、法律、医疗、养老，环境保护等。”事实上，国企一直在与民争利，甚至把住房教育医疗当垄断生意来做。但截止九月末，国企负债总额居然已超77万亿元，P民要人均分摊欠款6万元…甚至连收费公路居然亏了钱？<br><img src="http://ww4.sinaimg.cn/large/005SvoAtgw1excyazb0dxj30cs0atta4.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901743693369496" target="freeweibo-mirror">//@雷颐:转发微博</a>
 </h2>
 <p>//@雷颐:转发微博</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901742133157026" target="freeweibo-mirror">求什么，得什么，这是最幸福的事。</a>
 </h2>
@@ -108,7 +114,7 @@
 </h2>
 <p>SPAM 我喜欢招代理，但我不喜欢劝人做代理。我可以保证货的品质和优质的售后服务，跟对了团队就等于成功了一大半。想加入的扫微信[悠闲]<br><img src="http://ww2.sinaimg.cn/large/6f60361cgw1excoc8nnexj20e80e8gm7.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901618174711224" target="freeweibo-mirror">[哈哈]大家的智商都在80以上吧！//@京都探花: “保护人…</a>
 </h2>
@@ -120,7 +126,7 @@
 </h2>
 <p>【最贵之尴尬演讲】英国下院议长约翰•伯考介绍习并表示：“希望中国成为不仅军事强大的国家，而且是给百姓福利待遇，给人民道德灵感的国家。英国欢迎中国的经济合作，但是希望经济果实由全体中国人民分享，而不希望经济果实由极少数政客亲属所垄断……”话音未落掌声雷动！那么多钱都堵不上人的嘴！转<br><img src="http://ww2.sinaimg.cn/large/006g4yq3jw1excmkqtlpfj30bo08agly.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901599564762865" target="freeweibo-mirror">SPAM 看上去像是照镜子、洗洗澡... //@徐昕:不是二…</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3901584163654287" target="freeweibo-mirror">习近平报书名，越来越有趣。BBC率先扒坟，采访习近平插队时同…</a>
 </h2>
 <p>习近平报书名，越来越有趣。BBC率先扒坟，采访习近平插队时同屋的农民，其表示习读的是毛选和报纸。淳朴的农民，哪里想到敌对势力的险恶用心？更有甚者，网友连大陆编译莎士比亚的时间表都翻出来了。这就是疯狂打压民意和拼命极权的后果，中共越打造习近平伟大形象，网友偏偏喜欢冷嘲热讽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3901581122421637" target="freeweibo-mirror">SPAM 下个月也许有机会去实地寻访一二//@殆知阁: //…</a>
-</h2>
-<p>SPAM 下个月也许有机会去实地寻访一二//@殆知阁: //@小Mr五柳: ....................<br><br>RE: 好多台湾网友发现：爷爷家老房子的浴室墙砖上有这种羞羞的图案。难怪以前台湾的出生率比现在高...<br><img src="http://ww2.sinaimg.cn/large/bff7300fgw1excj0ojsavj20ey0k0gmg.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
