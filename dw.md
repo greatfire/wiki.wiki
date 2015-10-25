@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gty1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布莱尔：出兵伊拉克“是一个错误”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）CNN新闻电视台在其官方网站上公布了一段
+<a href="http://edition.cnn.com/2015/10/25/europe/tony-blair-iraq-war/" rel="nofollow" target="external" class="icon external">采访前英国首相布莱尔的视频节选。</a>
+布莱尔在其中首先为入侵伊拉克表示道歉。指出："我非常抱歉，我们当时获取的情报是错误的。虽然萨达姆曾经大范围的对自己的国民和他人使用了化学武器，但没有达到我们当时想象中的规模。所以我可以为此道歉。我还可以为我们在策划伊拉克战争中所犯下的一些错误道歉，为一些我们对罢免该国政府后，会发生什么事情的错误理解道歉。"但这位前英国首相强调："但我觉得很难为让萨达姆下台而道歉。因为我觉得，就算从如今2015年的角度出发，他不在那里都比他在那里更好。"</p>
+<p>
+CNN的记者向布莱尔发问：当人们看到伊斯兰国壮大的同时，许多人指出，当年入侵伊拉克的做法从根本上导致了IS如今能发展壮大。布莱尔回应称，这种说法里面"有一些事实的因素"。但他也同时表示，做出相关表态时必须"十分谨慎"，否则就会错误理解当今伊拉克和叙利亚的局势。他指出："你当然不能说当时在2003年让萨达姆下台的人不用为2015年所发生的一切担负任何责任。但有两点也是人们需要特别注意的。第一：2011年开始的阿拉伯之春运动也会对今天的伊拉克产生影响。第二：伊斯兰国势力其实是从叙利亚起源，而不是伊拉克。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18804725/18787863" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18787863_401,00.jpg" alt="IS Kolonne Fahrzeuge Toyota" title="布莱尔总体认为如今IS伊斯兰国的崛起不是出兵伊拉克造成的"></a>
+<p>布莱尔总体认为如今IS伊斯兰国的崛起不是出兵伊拉克造成的</p>
+</div> <p>
+<b>推翻萨达姆"是正确的决定"</b></p>
+<p>
+2003年，布莱尔领导下的英国政府决定加入时任美国总统布什对伊拉克发起的战争。两国当时发起战争的理由是，有大量可信证据显示萨达姆政权拥有大规模杀伤性武器，威胁到了该地区的整体安全。但随后事实并非英美两国声称的那样。出兵伊拉克的决定在西方媒体中也被形容为是"对伊拉克的入侵"。</p>
+<p>
+尽管如此，布莱尔仍然认为当时英国政府决定帮助推翻萨达姆政权的决定是正确的。他在采访中表示："如果今天我们回顾一下我们的政策。我们在伊拉克尝试的是进行干预并派兵。在利比亚尝试了进行干预不派兵。然后又在叙利亚尝试了不进行干预，但要求政府更迭。"他总结称："如果说我们当时的政策都不管用，而后续政策却更为有效，我对此并不确信。"</p>
+<p>
+英国前首相布莱尔在被问及自己因出兵伊拉克的决定被有些人说成是"战争犯"时表示，他认为他当时所做的决定是正确的。</p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gtv8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：从未要死守7%的点位</a>
 </h2>
 <p>
@@ -984,142 +1013,6 @@ $('.share_whatsapp').show();
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GtSy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙危机四国会未见实质性结果</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本周五(10月23日)，美国国务卿克里、俄罗斯外长拉夫罗夫、土耳其外长斯尼尔利奥卢(Feridun Sinirlioglu)和沙特外交大臣朱拜尔（Adel al-Dschubeir）在维也纳举行会晤，试图重新激活已陷入困境的外交努力，寻找解决叙利亚危机的方案。</p>
-<p>
-四方会谈之后，美国国务卿克里表示："我确信，今天的会议具有建设性并且取得了成果。" 他还说，下个星期五，这四个国家的代表可能再次举行会议，与会者的规模将会扩大。俄罗斯外长拉夫罗夫要求，未来的会议应该有更多国家的代表参加，比如埃及和伊朗。不过克里驳回了将伊朗拉进谈判的要求。</p>
-<p>
-9月末起，
-<a href="http://dw.com/zh/%E9%98%BF%E8%90%A8%E5%BE%B7%E4%BA%B2%E8%B5%B4%E8%8E%AB%E6%96%AF%E7%A7%91%E6%84%9F%E8%B0%A2%E4%BF%84%E6%96%B9%E7%A9%BA%E8%A2%AD/a-18794593">俄罗斯开始在叙利亚进行空袭</a>
-。美国领导的国际军事联盟对疑是"伊斯兰国"基地的空袭已一年有余。华盛顿向莫斯科发出指责，认为后者打击的目标并不是"伊斯兰国"，而是反对派，以此支援阿萨德。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18691905">
-<div class="mediaItem" data-media-id="18691905">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150903_001_flucht_01v_sd"><input type="hidden" name="file_duration" value="141"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="逃离叙利亚"><input type="hidden" name="media_id" value="18691905"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi150903_001_flucht_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	02:21
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>逃离叙利亚</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/293/18691905">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1GQcL" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A+http%3A%2F%2Fdw.com%2Fp%2F1GQcL&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%20-%20%E6%AE%8B%E9%85%B7%E7%9A%84%E6%AD%A6%E8%A3%85%E5%86%B2%E7%AA%81%E5%B7%B2%E7%BB%8F%E6%8C%81%E7%BB%AD%E4%BA%86%E8%BF%91%E4%BA%94%E5%B9%B4%EF%BC%8C%E7%A9%BA%E8%A2%AD%E3%80%81%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%EF%BC%8C%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%92%8C%E6%AD%A3%E8%A7%84%E5%86%9B%E4%B9%8B%E9%97%B4%E7%9A%84%E6%BF%80%E7%83%88%E6%88%98%E6%96%97%E5%87%A0%E4%B9%8E%E5%A4%A9%E5%A4%A9%E9%83%BD%E5%9C%A8%E8%BF%9B%E8%A1%8C%E3%80%82%E5%8D%B3%E4%BE%BF%E6%98%AF%E9%82%A3%E4%BA%9B%E5%9D%9A%E5%AE%88%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%B9%9F%E5%AF%B9%E5%B1%80%E5%8A%BF%E4%BC%9A%E5%9C%A8%E8%BF%91%E6%9C%9F%E6%94%B9%E5%8F%98%E4%B8%8D%E6%8A%B1%E5%B8%8C%E6%9C%9B%E4%BA%86%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1GQcL" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&name=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A&description=%E6%AE%8B%E9%85%B7%E7%9A%84%E6%AD%A6%E8%A3%85%E5%86%B2%E7%AA%81%E5%B7%B2%E7%BB%8F%E6%8C%81%E7%BB%AD%E4%BA%86%E8%BF%91%E4%BA%94%E5%B9%B4%EF%BC%8C%E7%A9%BA%E8%A2%AD%E3%80%81%E8%87%AA%E6%9D%80%E5%BC%8F%E8%A2%AD%E5%87%BB%EF%BC%8C%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%92%8C%E6%AD%A3%E8%A7%84%E5%86%9B%E4%B9%8B%E9%97%B4%E7%9A%84%E6%BF%80%E7%83%88%E6%88%98%E6%96%97%E5%87%A0%E4%B9%8E%E5%A4%A9%E5%A4%A9%E9%83%BD%E5%9C%A8%E8%BF%9B%E8%A1%8C%E3%80%82%E5%8D%B3%E4%BE%BF%E6%98%AF%E9%82%A3%E4%BA%9B%E5%9D%9A%E5%AE%88%E5%9C%A8%E5%8F%99%E5%88%A9%E4%BA%9A%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%B9%9F%E5%AF%B9%E5%B1%80%E5%8A%BF%E4%BC%9A%E5%9C%A8%E8%BF%91%E6%9C%9F%E6%94%B9%E5%8F%98%E4%B8%8D%E6%8A%B1%E5%B8%8C%E6%9C%9B%E4%BA%86%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905%7D&title=%7B%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&title=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A%2Fav-18691905&tags=&blurb=%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E9%80%83%E7%A6%BB%E5%8F%99%E5%88%A9%E4%BA%9A', '18691905', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1GQcL</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>逃离叙利亚</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>虽然面临着国际社会的批评，俄罗斯还是坚持支持阿萨德的立场。在会议过后，俄罗斯外长拉夫罗夫表示，只有叙利亚人民能够决定叙利亚的命运："但不是通过战争，或者是通过任何的暴动，而是通过政治对话（的方式）。"</p>
-<p>
-会议结束后，各方依旧坚持己见，根据俄罗斯国际文传电讯社（Interfax）的报道，沙特外交大臣朱拜尔强调，叙利亚过渡政府中没有阿萨德的位置。他还表示，在维也纳会议上，与会者在"阿萨德未来之路上存在分歧"。沙特王室支持叙利亚反政府武装。美国也要求叙利亚更换政府。今年9月末的联大会议上，美国总统奥巴马称阿萨德是一个暴君。</p>
-<p>
-美国驻联合国大使鲍尔(Samantha Power)本周五对俄罗斯至今在叙利亚的态度上提出了批评。她说："帮助阿萨德和给政治过渡设置阻碍只会延长冲突，造成更多的痛苦，助长（"伊斯兰国"恐怖民兵）的势力"。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
