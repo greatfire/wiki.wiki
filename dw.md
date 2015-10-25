@@ -174,7 +174,7 @@ CNN的记者向布莱尔发问：当人们看到伊斯兰国壮大的同时，�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsXO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么瑞典的移民融入做得更出色？</a>
 </h2>
@@ -266,6 +266,45 @@ rechts
 </p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gtnc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“新常态”下的新五年规划</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)和70年代相比，当今的中国是一个截然不同的国家。从前是赤贫的第三世界国家，如今是全球第二大经济体。从前是为富可耻，今天的有钱人则乐于展现其富有。城市高楼遍立，过去的自行车大军变成了如今六车道高速公路上的大塞车。中国有很多自相矛盾的地方，其中之一便是：恰恰是共产党将中国引向了资本主义道路。</p>
+<p>
+但是，中国的计划经济依然留有印记：全球第二大经济体现在依然在制定五年规划。当然，这不再像毛泽东时代那样管制物价、分配资源、农业集体化。德国维尔茨堡大学的中国经济问题专家费多丽教授(Doris Fischer)说，相比78年之前的五年计划，如今的五年规划只是制订一些框架性的目标，"不会再具体规定某家工厂必须年产多少吨产品、也不会具体规定供应商要给这家工厂供应多少原料。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18804080/17730163" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17730163_404,00.jpg" alt="China Yuan Währung Geld" title="今后的经济发展靠什么来拉动？"></a>
+<p>今后的经济发展靠什么来拉动？</p>
+</div> <p>
+<b>增幅必然下滑</b></p>
+<p>
+10月26日至10月29日，中共十八届五中全会将在北京召开。官方媒体透露，会上将制订第十三个五年规划。目前，中国经济疲软，第三季度的GDP同比增幅只有6.9%。中共中央政治局7月召开会议时指出，"十三五"时期是全面建成小康社会的决定性阶段，"十三五"规划必须紧紧围绕实现这个奋斗目标来制定，"我国经济发展进入新常态，我国发展既面临大有作为的重大战略机遇期，也面临诸多矛盾相互叠加的严峻挑战。"</p>
+<p>
+"十三五"的核心内容将是中国增长模式的转变。习近平今年五月在对党内高级干部讲话时强调，必须提升经济发展的质量与效率，今后的经济增长应更多地靠消费来拉动，而非仅仅依靠投资与出口。</p>
+<p>
+虽然不会全面私有化，但是国有企业也将面临改革。"十三五"期间，中国经济增长预计将进一步减速，但是却会更为可持续，这也就是中国政府所说的"新常态"。费多丽教授说："中国经济一直在连续增长，这也意味着增长幅度必然连续下滑。"费多丽估计，中国政府制订的经济增长目标将逐步降低到6.5%左右，"但是这一目标只是一种政治信号，现实中的中国经济之波动幅度也越来越大。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18804080/18751554" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18751554_404,00.jpg" alt="Symbolbild Gegensatz von Armut und Reichtum" title="贫富差距将进一步拉大？"></a>
+<p>贫富差距将进一步拉大？</p>
+</div> <p>
+<b>全面脱贫困难重重</b></p>
+<p>
+在"十三五"规划中，中国政府还雄心勃勃地力争在2020年前全面消除贫困。政府将通过加大教育投入、为企业提供资金补贴、建设基础设施、改善医疗卫生体系来实现脱贫目标。尽管中国在过去数十年间让6亿人口脱离了极度贫困，但是如今中国依然有大约7000万民众生活在贫困线以下，即年收入低于2300元人民币。贫困人口的大部分生活在乡村以及西部偏远地区。</p>
+<p>
+而随着经济降温，不少人也在担心社会贫富差距将进一步被拉大。中国官方发布的数字也印证了扶贫工作的难度：2011年的全年脱贫人数为4330万人，而到了2014年，全年脱贫人数则仅为1230万。</p>
+</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gtn2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">以巴冲突未停止  新规定或缓和局势</a>
 </h2>
@@ -839,177 +878,6 @@ rechts
 普罗伊格指出，去殖民化的讨论和进程帮助人们觉悟意识到，通过暴力维护不民主的统治的做法不再合法。他认为，这一进程同样对历史上东欧地区经历的民主运动以及两德以非暴力的形式实现统一都起到了巨大的影响作用。</p>
 <p>
 普罗伊格还指出，尽管联合国现在面对诸多批评和指责，但是该机构仍然在处理应对国际事务中扮演着重要角色。包括地区冲突和环境保护等全球性的问题都需要全球化的解决方案。"没有哪个国家可以单独找到解决这些问题的办法。全球化的解决之道需要全球化的机构。这样的机构我们只拥有一家--联合国。"</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gr32?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的黑暗角落</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"去给自己买瓶盐酸，不然我们会去给你买！"--卡伦·拉里施（Karen Larisch）时常会受到这样的恐吓信。她说，如果袭击了她甚至还能得到悬赏。但是这位社工没有想过要停止自己的工作。她所负责的一个跨文化交流中心项目--"五彩联盟俱乐部"（Villa Kunterbündnis）也已经多次遭到极右翼分子的毁坏。"我已经为此报警120多次了"，这位40多岁的女性讲述道。</p>
-<p>
-拉里施在政治上也很活跃。她在梅克伦堡-前波莫瑞州的城市居斯特罗（Güstrow）参加抵制右翼极端主义的活动，并因此引起了对立阵营的注意。"他们会从战略的角度在每个城市寻找一个对立目标--而在居斯特罗选中的就是我。"右翼势力这样做的用意是警告其他人，不要参加政治活动。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18787888" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18787888_404,00.jpg" alt="Mecklenburg-Vorpommern - Stadtvertreterin Karen Larisch" title="社工拉里施"></a>
-<p>社工拉里施</p>
-</div>
-<p>居斯特罗整体的气氛都被渲染上暴力的色彩。"一些青少年俱乐部遭到袭击，里面的年轻人被浇上了滚烫的焦油；还有残疾人受到攻击。"拉里施表示，那里的暴力倾向在去年又得到了加强。"难民的涌入对所有人来说都有些应对乏力 "，右翼势力就充分利用了这一点。如今这座城市到处都弥漫着恐惧的气息，市民们都如惊弓之鸟。</p>
-<p>
-<b>"冲破了文明的底线"</b></p>
-<p>
-在德国，尤其是东部的一些地区在这一年来发生了很大变化：今年8月，全德国带有右翼背景的刑事犯罪数量达到了最高峰。仅仅在这一个月里，就有1450桩右翼倾向的刑事犯罪案件登记在案。内政部长德迈齐埃表示，今年到目前为止，难民居所遭袭击的事件一共达到490起。相比较之下，去年全年的这类袭击事件一共不到200起。德迈齐埃对这一数字变化评论道："人们已经冲破了文明的底线。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18778483" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18778483_401,00.jpg" alt="Deutschland Pegida Kundgebung in Dresden" title="在德累斯顿手举绞刑架的Pegida示威者"></a>
-<p>在德累斯顿手举绞刑架的Pegida示威者</p>
-</div>
-<p>9月初，德国宪法保护局警告，右翼暴力倾向可能会继续抬头，并且不排除一些组织已经做好准备"实施右翼极端主义的袭击"。该机构表示，造成这一局面的原因之一，就是极端右翼党派所煽动鼓吹的反对难民思潮。事实上，有关难民的争论使得原本已经声势渐衰的Pegida运动（全称是"爱国欧洲人反对西方伊斯兰化"）又获得了重生，之前被认为已经毫无前途的"德国选项党"（AfD）也出现抬头之势。</p>
-<p>
-从上周开始，Pegida运动的集会活动又风风火火地搞了起来，而且参与人数众多。示威者将难民称作"牲口"，并且把总理默克尔和副总理加布里尔所代表的政策挂上了"绞刑架"。"Pegida是一个种族主义和反民主主义的运动"，左翼党成员、研究右翼极端主义的专家莱纳尔（Martina Renner）评价道。德累斯顿检察院正在对上周该运动的游行中示威者高举绞刑架的行为进行调查，他们可能会面临宣扬暴力犯罪和煽动民众的指控。参与相关调查的一位检察官甚至还遭到了谋杀威胁。</p>
-<p>
-莱纳尔认为右翼倾向的暴力事件增加与右翼民族主义势力的壮大之间有着明显的关联。"有些人把自己当成了'广大人民意志的执行者'，而Pegida正是将这种人民意志在街头表达了出来"，她分析道。</p>
-<p>
-<b>右翼极端主义和市民中间派之间的模糊界限</b></p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-18793504/18760402" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18760402_401,00.jpg" alt="Brandanschlag auf Flüchtlingsheim in Bischhagen" title="在图林根州城市Bischhagen被烧毁的难民住所顶棚"></a>
-<p>在图林根州城市Bischhagen被烧毁的难民住所顶棚</p>
-</div>
-<p>这种自封的"人民意志执行者"的危险性之高，不仅仅志愿服务者，民选的公民代表也深有体会。德国电视一台ARD拍摄的纪录片《德国的黑暗面》（Dunkles Deutschland）展现了，看起来简单无害的公民抗议活动是如何转化为暴力的。"正直的人们没有站出来反抗"，勃兰登堡州瑙恩市（Nauen）市长弗莱施曼（Detlef Fleischmann）说。这位市长此前不顾右翼势力的反对，坚持要接收难民。先是一些市民走上街头抗议这一决定，接下来他就收到了直接的人身威胁，最后一座原计划用于收容难民的体育馆被纵火。"这简直就是恐怖主义"，这位来自社民党的市长说。尽管如此，他还是按计划实施难民居所的修建工程。</p>
-<p>
-从上述纪录片可以看出，通常情况下，从普通的公民抗议活动到纵火焚烧难民营的事态演变程序都是类似的：首先是一些品行端正的公民举行示威，他们组织了一些保护家乡的倡议活动，然后极右翼组织就跳出来了。比如在萨克森-安哈特州的小城特罗格利茨（Tröglitz），右翼势力就很成气候。今年4月，那里的市长尼尔特（Markus Nierth）迫于压力辞职。"我实在是得不到任何支持力量，不管是民众中还是在政界都没有后盾"，这位前市长解释道。</p>
-
-<div class="col2 right">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18793400">
-<div class="mediaItem" data-media-id="18793400">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi151020_002_muslimdresden_01v_sd"><input type="hidden" name="file_duration" value="189"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="生活在阴影下：穆斯林学生在德累斯顿"><input type="hidden" name="media_id" value="18793400"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="http://www.dw.com/static/stills/images/vdt_zh/2015/bchi151020_002_muslimdresden_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">	03:09
-</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>生活在阴影下：穆斯林学生在德累斯顿</h2>
-<p>
-<a class="icon external overlayLink" rel="nofollow" href="#" link="http://dw.com/overlay/overlay_sendcontent/1680/18793400">发送</a>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1Gr1M" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF+http%3A%2F%2Fdw.com%2Fp%2F1Gr1M&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%20-%20Pegida%E8%BF%90%E5%8A%A8%E6%AF%8F%E5%91%A8%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E4%B8%BE%E8%A1%8C%E7%9A%84%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C%E8%AE%A9%E8%BF%99%E9%87%8C%E7%9A%84%E5%A4%96%E5%9B%BD%E7%A7%BB%E6%B0%91%E6%84%9F%E5%88%B0%E4%B8%8D%E5%AE%89%EF%BC%8C%E4%BD%86%E4%BB%96%E4%BB%AC%E4%B8%8D%E6%84%BF%E7%94%9F%E6%B4%BB%E5%9C%A8%E6%81%90%E6%83%A7%E4%B8%AD%E3%80%82%E4%B8%80%E4%BD%8D%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%B7%A5%E5%A4%A7%E5%B0%B1%E8%AF%BB%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%BF%B0%E4%BA%86%E4%BB%96%E7%9B%AE%E5%89%8D%E7%9A%84%E7%94%9F%E6%B4%BB%E3%80%82%20http%3A%2F%2Fdw.com%2Fp%2F1Gr1M" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof MobileEsp != undefined) {
-if (MobileEsp.DetectIphoneOrIpod() || MobileEsp.DetectAndroid()) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&name=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF&description=Pegida%E8%BF%90%E5%8A%A8%E6%AF%8F%E5%91%A8%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E4%B8%BE%E8%A1%8C%E7%9A%84%E7%A4%BA%E5%A8%81%E6%B8%B8%E8%A1%8C%E8%AE%A9%E8%BF%99%E9%87%8C%E7%9A%84%E5%A4%96%E5%9B%BD%E7%A7%BB%E6%B0%91%E6%84%9F%E5%88%B0%E4%B8%8D%E5%AE%89%EF%BC%8C%E4%BD%86%E4%BB%96%E4%BB%AC%E4%B8%8D%E6%84%BF%E7%94%9F%E6%B4%BB%E5%9C%A8%E6%81%90%E6%83%A7%E4%B8%AD%E3%80%82%E4%B8%80%E4%BD%8D%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E5%B7%A5%E5%A4%A7%E5%B0%B1%E8%AF%BB%E7%9A%84%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%BF%B0%E4%BA%86%E4%BB%96%E7%9B%AE%E5%89%8D%E7%9A%84%E7%94%9F%E6%B4%BB%E3%80%82" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400%7D&title=%7B%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&title=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%2Fav-18793400&tags=&blurb=%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E7%94%9F%E6%B4%BB%E5%9C%A8%E9%98%B4%E5%BD%B1%E4%B8%8B%EF%BC%9A%E7%A9%86%E6%96%AF%E6%9E%97%E5%AD%A6%E7%94%9F%E5%9C%A8%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF', '18793400', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1Gr1M</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>生活在阴影下：穆斯林学生在德累斯顿</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> <p>
-柏林自由大学退休教授、政治学家冯克（Hajo Funke）认为，在包括易北河畔的城市麦森（Meißen）等地区，公开的右翼极端主义和市民中间派之间的界限越来越模糊。从上面提到的几个城市来看，右翼组织以其暴力倾向大行其道--并且得到了许多中间派市民的容忍默认。</p>
-<p>
-从这个角度来看，德国始终没有发出一个明确的信号。左翼党人士莱纳尔说："在奥地利，曾有15万人走上街头，支持难民反对种族歧视。而在我们这里，这股力量始终没有达到这样的规模。"这也是社工拉里施的期望。她现在处于警方的半保护状态之下，只有在特定时间内才能出门。"我的行动自由受到了限制，而那些将我逼到这一境地的人，却能每天自由来去。"</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
