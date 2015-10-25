@@ -21,7 +21,7 @@
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
