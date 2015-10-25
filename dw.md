@@ -61,7 +61,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsXO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么瑞典的移民融入做得更出色？</a>
 </h2>
@@ -116,7 +116,7 @@
 现在的问题是，有多少新来的移民会利用这些福利。不过可以想见，很多瑞典大学的生源都将会变得像莫勒瓦根广场一样多姿多彩。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林一座历史悠久的难民收容所</a>
 </h2>
@@ -152,7 +152,7 @@ rechts
 来自叙利亚的哈米德很了解马林菲尔德收容所的历史。位于他住房旁边的收容所博物馆他已经参观多次。他说：“沦为难民并非是个耻辱。因为是类似叙利亚这样的战争使我们沦为难民。”展示50年代难民收容所人满为患状况的这些图片表明，也曾有德国人在这里寻求庇护，这使哈米德受到鼓舞，尤其是当他对在德国的命发满牢骚的时候。</p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gtn2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">以巴冲突未停止  新规定或缓和局势</a>
 </h2>
