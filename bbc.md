@@ -27,7 +27,7 @@
 </h2>
 <p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火17死71伤</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>超强飓风帕特里夏在墨西哥上空迅速减弱，不过当局警告，大雨仍然可能造成洪水和泥石流。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
 </h2>
