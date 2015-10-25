@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
 </h2>
