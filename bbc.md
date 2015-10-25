@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在牛津布鲁克斯大学揭牌成立，夯实英国在孔子学院领域内欧洲龙头老大的地位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
 </h2>
