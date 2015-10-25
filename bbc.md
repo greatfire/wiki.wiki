@@ -21,13 +21,13 @@
 </h2>
 <p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_egypt_pyramid_scan" target="bbc-mirror">多国科学家联手使用高科技探测金字塔</a>
 </h2>
 <p>来自法国、日本、加拿大和埃及的专家将联手合作，使用高科技手段深入探测，试图解开金字塔之谜。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在布鲁塞尔召集这次峰会的欧盟委员会主席容克发出呼吁，要求各国在面对混乱的情况下不要把移民推给邻国。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_syria_rebels_russia" target="bbc-mirror">叙利亚战争：反叛组织拒绝俄罗斯帮助</a>
 </h2>
