@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_taiwan_retrocession_ma" target="bbc-mirror">马英九撰文强调国民政府合法光复台湾</a>
+</h2>
+<p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
 	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_mexico_hurricane_patricia" target="bbc-mirror">帕特里夏飓风：在墨西哥减弱但风险仍在</a>
+</h2>
+<p>超强飓风帕特里夏在墨西哥上空迅速减弱，不过当局警告，大雨仍然可能造成洪水和泥石流。</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_philippines_china_diplomats_death_immunity" target="bbc-mirror">中国驻菲领事枪击案　疑犯被送回中国</a>
 </h2>
 <p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151024_snow_leopards_climate_change" target="bbc-mirror">报告指雪豹面临“新的气候变化威胁”</a>
-</h2>
-<p>最新专家报告说，气候变暖正威胁雪豹的生存环境，使其栖息地越来越退化，并将加速了雪豹的濒危状况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_professor_women_controversy" target="bbc-mirror">中国大学教授提出“穷人合娶老婆”引众怒</a>
-</h2>
-<p>一名浙江大学教授在一篇博客文章中建议低收入男人可以合娶妻子，引发网上关于如何解决中国男女失衡问题的舆论争议。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
