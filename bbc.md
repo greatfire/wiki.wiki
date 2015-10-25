@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
+</h2>
+<p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
 </h2>
 <p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_cyber_crime_calls" target="bbc-mirror">英国商界：打击网络犯罪是当务之急</a>
 </h2>
 <p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
-</h2>
-<p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
