@@ -39,7 +39,7 @@
 </h2>
 <p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>BBC电视节目《广角镜》（Panorama）在习近平访英前播出纪录片The Xi Factor《习近平因素》。BBC中国编辑凯瑞（Carr­ie Gracie）从习近平的家庭背景说到他集权于一身的经过。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_mexico_hurricane_patricia" target="bbc-mirror">帕特里夏飓风：在墨西哥减弱但风险仍在</a>
 </h2>
