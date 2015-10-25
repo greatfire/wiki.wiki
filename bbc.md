@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrants_warning" target="bbc-mirror">移民危机：欧盟峰会商讨更广范围解决办法</a>
+</h2>
+<p>参加峰会的斯洛文尼亚总理警告说，必须立即采取切实行动应对难民危机，否则欧盟将开始四分五裂。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cpc_economy" target="bbc-mirror">十八届五中全会：经济重头戏人事受关注</a>
+</h2>
+<p>中共十八届五中全会将于26日在北京召开。预期此次为期四天的会议上，提振经济将是议程重头戏，人事变动则备受各界关注。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrant_summit" target="bbc-mirror">中欧和巴尔干国家举行峰会讨论移民危机</a>
 </h2>
 <p>在布鲁塞尔召集这次峰会的欧盟委员会主席容克发出呼吁，要求各国在面对混乱的情况下不要把移民推给邻国。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
 </h2>
 <p>美国俄克拉何马州警方表示，一辆汽车冲撞观看游行的群众，造成3人死亡，30多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_china_aiweiwei_lego" target="bbc-mirror">艾未未称乐高拒绝为其“政治作品”供货</a>
-</h2>
-<p>中国的异见艺术家艾未未说，在澳大利亚的展览开始前，乐高玩具公司告诉他“不同意用乐高积木做政治作品”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_oxford_brookes_fltrp_ci" target="bbc-mirror">习近平走后 又一特色孔子学院英国落户</a>
-</h2>
-<p>全球首家以出版为特色的孔子学院在牛津布鲁克斯大学揭牌成立，夯实英国在孔子学院领域内欧洲龙头老大的地位。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
