@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_asean_china_sea" target="bbc-mirror">日媒：东盟出草案欲主导解决南海问题</a>
+</h2>
+<p>据日本媒体报道，东盟将在年内制订东盟共同体十年计划草案，11月在马来西亚首都吉隆坡召开的东盟峰会上，表决通过。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_uk_blair_iraq_war" target="bbc-mirror">布莱尔承认IS崛起与伊拉克战争有关</a>
 </h2>
 <p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
-</h2>
-<p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
