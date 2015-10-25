@@ -33,7 +33,7 @@
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
 </h2>
