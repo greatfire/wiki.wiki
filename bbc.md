@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_uk_blair_iraq_war" target="bbc-mirror">布莱尔承认IS崛起与伊拉克战争有关</a>
+</h2>
+<p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火17死71伤</a>
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，死亡人数增至17人，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_gal_un_anniversary_70" target="bbc-mirror">图辑：世界地标点上“联合国蓝”庆祝联合国70周年</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>习近平访英，中英两国签下400亿英镑大单成关注焦点，但两国电影业的合作前景也吸引了不少人的眼球。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_taiwan_retrocession_ma" target="bbc-mirror">马英九撰文强调国民政府合法光复台湾</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
 </h2>
 <p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
-</h2>
-<p>英国皇家邮政推出十八枚新邮票庆祝即将上映的新片《星球大战7：原力觉醒》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
