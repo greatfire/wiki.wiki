@@ -63,7 +63,7 @@
 </h2>
 <p>中国的异见艺术家艾未未说，在澳大利亚的展览开始前，乐高玩具公司告诉他“不同意用乐高积木做政治作品”。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_oxford_brookes_fltrp_ci" target="bbc-mirror">习近平走后 又一特色孔子学院英国落户</a>
 </h2>
