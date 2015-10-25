@@ -39,7 +39,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在牛津布鲁克斯大学揭牌成立，夯实英国在孔子学院领域内欧洲龙头老大的地位。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
 </h2>
