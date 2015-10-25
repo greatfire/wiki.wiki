@@ -21,7 +21,7 @@
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，死亡人数增至17人，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>10月24日晚间，超过60国、200座知名地标点上象征联合国官方的蓝色光，纪念这个国际组织成立70周年，位于瑞士日内瓦的欧洲总部也在当天开放民众参观。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cnta_notification" target="bbc-mirror">中国旅游局：“不合理低价游”游客将受“处理”</a>
 </h2>
