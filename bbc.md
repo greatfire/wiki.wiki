@@ -39,7 +39,7 @@
 </h2>
 <p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
 </h2>
