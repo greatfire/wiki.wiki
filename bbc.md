@@ -21,7 +21,7 @@
 </h2>
 <p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
 </h2>
