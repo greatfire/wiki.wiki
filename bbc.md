@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
+</h2>
+<p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
 </h2>
 <p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_mexico_hurricane_patricia" target="bbc-mirror">帕特里夏飓风：在墨西哥减弱但风险仍在</a>
 </h2>
 <p>超强飓风帕特里夏在墨西哥上空迅速减弱，不过当局警告，大雨仍然可能造成洪水和泥石流。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
-</h2>
-<p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
