@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火17死71伤</a>
+</h2>
+<p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，死亡人数增至17人，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
 </h2>
 <p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
 </h2>
 <p>英国皇家邮政推出十八枚新邮票庆祝即将上映的新片《星球大战7：原力觉醒》。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_cyber_crime_calls" target="bbc-mirror">英国商界：打击网络犯罪是当务之急</a>
-</h2>
-<p>电话公司TalkTalk被黑客袭击，客户信息泄露；工商领袖吁紧急应对网络犯罪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
