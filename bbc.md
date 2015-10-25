@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
+</h2>
+<p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
 </h2>
 <p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国俄克拉何马州警方表示，一辆汽车冲撞观看游行的群众，造成3人死亡，30多人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_china_aiweiwei_lego" target="bbc-mirror">艾未未称乐高拒绝为其“政治作品”供货</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_professor_women_controversy" target="bbc-mirror">中国大学教授提出“穷人合娶老婆”引众怒</a>
 </h2>
 <p>一名浙江大学教授在一篇博客文章中建议低收入男人可以合娶妻子，引发网上关于如何解决中国男女失衡问题的舆论争议。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
-</h2>
-<p>中共纪委最新一轮纪律巡视的对象当中多数为金融单位，而有关当局也明言检查的重点是“政治纪律和政治规矩”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
