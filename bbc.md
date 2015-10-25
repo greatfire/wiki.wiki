@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_florida_bear_hunt" target="bbc-mirror">美国佛罗里达州批准猎杀320头黑熊</a>
+</h2>
+<p>美国佛罗里达州政府20多年来首次允许猎手猎杀黑熊，但这一决定受到动物保护组织的反对。一名16岁少年猎手说，他终于实现了自己的梦想。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_asean_china_sea" target="bbc-mirror">日媒：东盟出草案欲主导解决南海问题</a>
 </h2>
 <p>据日本媒体报道，东盟将在年内制订东盟共同体十年计划草案，11月在马来西亚首都吉隆坡召开的东盟峰会上，表决通过。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，死亡人数增至17人，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火12死71伤</a>
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，至少造成12人死亡，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_israel_jordan" target="bbc-mirror">以色列约旦拟降低耶路撒冷圣地紧张局势</a>
 </h2>
 <p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_hk_wong_uk_uni_speech" target="bbc-mirror">特写：黄之锋的英国大学演讲之旅</a>
-</h2>
-<p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
