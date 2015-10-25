@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gtv8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：从未要死守7%的点位</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）李克强说，他对中国的经济能力有信心，能够战胜目前的下行困境。中国是全球第二大经济体，上周公布的数据显示，今年中国第3季度的增长率同比只有6.9%，首次滑至指标性的7%以下从而"破7"，而7%左右的经济增长目标是李克强今年3月在人大会议期间宣布的目标。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%88%9B%E5%85%AD%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E%E6%B0%B4%E5%B9%B3/a-18790342" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国第三季度经济增长创六年来最低水平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国公布的最新统计数据显示，今年第三季度国内生产总值（GDP）同比增长6.9%，是2009年初全球经济衰退以来的最低水准。 (19.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9C%9C%E9%99%8D%E8%BF%8E%E6%9D%A5%E5%8F%8C%E9%99%8D/a-18802255" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“霜降”迎来“双降”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国本周公布今年第三季度GDP同比增长6.9%，为2009年以来最低水平后，中国央行中国人民银行周五（10月23日）宣布，从次日（10月24日）起下调金融机构人民币存贷款基准利率，同时下调金融机构人民币存款准备金率。 (23.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/8%E6%9C%88%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E6%95%B0%E5%AD%97%E5%8F%91%E5%B8%83-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%BB%A7%E7%BB%AD%E8%BD%AC%E5%86%B7/a-18711718" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">8月宏观经济数字发布 中国经济继续转冷</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>7%是中国政府为今年制订的经济增长目标。而国家统计局周日公布的一系列宏观经济数字显示，中国经济在继续转冷。分析人士担心，今年第三季度的经济增长率可能会跌破7%，进一步加剧了外界对中国经济硬着陆的担心。 (13.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在周六的演讲中，李克强表示，"我们从来没有说过要死守某个点，而是要让中国经济要保持在合理区间"。</p>
+<p>
+李克强认为，在全球经济和贸易低迷、国际市场动荡的背景下，中国去年的经济发展状况并不差，"我们有理由保持乐观，比如就业比例、游客消费服务行业都在扩大。他还表示，不论是全国人民辛勤的工作，还是中国经济所具备的巨大潜力，都使我们充满战胜困难的信心和勇气。李克强的此番讲话正值中共中央于下周一召开为下一个五年计划制定框架的18届5中全会，会议将持续到下周四。</p>
+<p>
+中国国内消息人士对路透社说，中央希望发出的信号是，维持7%左右的经济增长仍是其工作重心，也是下一个5年计划的目标。</p>
+<p>
+周五，中国央行宣布双降及降准降息，这已是自去年年底以来第6次下调。中国央行此举在于让银行获得更多发放贷款的空间，以为不景气的经济输血打气。</p>
+<p>
+为确保下一个5年计划中，即2020年前让中国的GDP同2010年相比增长一倍，中国必须保证每年7%的发展速度。然而，最近股市发生的大规模震荡以及人民币的贬值，在政策制定者当中引发忧虑，他们担心经济继续下行将不断带来风险并造成动荡。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GttI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA要挟德国献金？布拉特：没那回事儿！</a>
 </h2>
 <p>
@@ -1063,66 +1116,6 @@ $('.share_whatsapp').show();
 会议结束后，各方依旧坚持己见，根据俄罗斯国际文传电讯社（Interfax）的报道，沙特外交大臣朱拜尔强调，叙利亚过渡政府中没有阿萨德的位置。他还表示，在维也纳会议上，与会者在"阿萨德未来之路上存在分歧"。沙特王室支持叙利亚反政府武装。美国也要求叙利亚更换政府。今年9月末的联大会议上，美国总统奥巴马称阿萨德是一个暴君。</p>
 <p>
 美国驻联合国大使鲍尔(Samantha Power)本周五对俄罗斯至今在叙利亚的态度上提出了批评。她说："帮助阿萨德和给政治过渡设置阻碍只会延长冲突，造成更多的痛苦，助长（"伊斯兰国"恐怖民兵）的势力"。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GtQU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平结束访英行程</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）结束对英国为期四天的国事访问，中国国家主席习近平周五（10月23日）偕夫人彭丽媛启程回国。</p>
-<p>
-在英国访问的最后一天，习近平参观了曼彻斯特大学国家石墨烯研究院和曼彻斯特城市足球学院，并出席了该市市政府举行的欢迎宴会。</p>
-<p>
-据新浪认证的英国驻华大使馆官方微博消息，"足球迷习主席在英国首相卡梅伦的陪伴下参观曼城俱乐部的主场。作为首个在英超联赛中进球的中国籍球员，孙继海也以曼城俱乐部中国区形象大使的新身份出现在这里。"</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" width="550" lang="zh">
-<p lang="zh" dir="ltr">.<a href="https://twitter.com/aguerosergiokun">@aguerosergiokun</a>: "Thank you for the selfie, President Xi" 感谢能与您自拍，习主席！<a href="https://twitter.com/hashtag/CFAStateVisit?src=hash">#CFAStateVisit</a> <a href="https://t.co/4du2zIaacY">pic.twitter.com/4du2zIaacY</a></p>— Manchester City FC (@MCFC) <a href="https://twitter.com/MCFC/status/657520042184175616">October 23, 2015</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-曼城球员阿圭罗在活动现场与习近平和卡梅伦自拍合影留念，并在推特上发文表示："感谢与您自拍，习主席。"</p>
-<p>
-习近平和曼彻斯特金融城市长在曼彻斯特市政厅会面，英国驻华大使馆称："英格兰北部振兴计划将鼓励更多外国企业来北英格兰投资，同时也欢迎中国游客到访英国的时候，来此地感受独特的风情。"</p>
-<p>
-启程回国前，习近平还参观了曼彻斯特空港城项目。据大使馆介绍，这是2012年以来英国最大的基础设施项目，也是中国公司首次以股权投资模式在英国开展的建设项目。</p>
-<p>
-<b>习近平：希望看到团结的欧盟</b></p>
-<p>
-中国外交部周五（10月23日）发布声明称，周四晚些时候，习近平与卡梅伦在契克斯首相乡间别墅举行会晤。习近平表示，欧盟是中国的全面战略伙伴和最大贸易伙伴。</p>
-<p>
-习近平对英国首相卡梅伦称，中国希望看到一个繁荣的欧洲、团结的欧盟，希望英方作为欧盟重要成员国为推动中欧关系深入发展发挥更加积极和建设性的作用。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18802646/18800659" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18800659_404,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="周四晚，卡梅伦与习近平在契克斯庄园附近的酒吧小酌"></a>
-<p>周四晚，卡梅伦与习近平在契克斯庄园附近的酒吧小酌</p>
-</div>
-<p>路透社就此指出，习近平借此间接地请求英国留在欧盟内。卡梅伦正在寻求就英国与欧盟的关系重新进行协商，而英国将于2017年之前就是否脱离欧盟举行公投，眼下"留欧"和"脱欧"运动正在为公投做准备。</p>
-<p>
-中国外交部网站周五当天刊文"外交部长王毅谈习近平主席对英国进行国事访问"。文章中，王毅强调："在中英全面战略伙伴关系步入第二个十年、中欧建交40周年之际，习近平主席首次对英国进行国事访问，全面推动中英关系发展，开启中英全面战略伙伴关系黄金时代，为中欧合作注入了新动力，为中西交流互鉴谱写了新篇章。"</p>
-<p>
-王毅在文章最后强调："习近平主席在短短一个月内接连访问美、英这两个西方政治重镇，有力促进了大国之间的良性互动，展现了中国外交的生机活力。接下来，我们还将与法国、德国等欧洲大国和中东欧国家等开展一系列密集的高层互动，中欧四大伙伴关系建设将迎来新的契机，中国对欧外交将展现更加丰富多彩、均衡务实的局面。"</p>
-<p>
-<b>"六四"幸存者在英抗议被捕</b></p>
-<p>
-另外，法新社周五援引英国警方报道称，习近平访英时，"八九民运"人士邵江因挡住其车队，而被警方逮捕，随后还遭遇搜家。</p>
-<p>
-英国"第四频道"（Channel 4）周三播出的电视画面显示，邵江突破保安护栏，独自站在车队前，然后被数名警察拉走。</p>
-<p>
-伦敦警方介绍，人权组织大赦国际（Amnesty International）博主兼学者邵江被捕，因涉嫌"谋划实施威胁行为"。</p>
-<p>
-法新社还称，与邵江一起被捕的还有两名藏人女子。警方搜查了他们三人的住所，在被羈押一晚后他们于周四都已获保释，调查在继续进行中。</p>
-<p>
-邵江的妻子Johanna Zhang向法新社表示，她对丈夫被捕并且遭遇搜家一事感到吃惊。她说："我十分震惊。我不敢相信这种事情竟然发生在英国。这让我想起了我们从中国逃出来成为政治难民前遭遇的搜家。"</p>
 
 </p>
 <p>
