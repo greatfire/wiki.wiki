@@ -33,7 +33,7 @@
 </h2>
 <p>中国的异见艺术家艾未未说，在澳大利亚的展览开始前，乐高玩具公司告诉他“不同意用乐高积木做政治作品”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
 </h2>
