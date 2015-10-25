@@ -45,7 +45,7 @@
 </h2>
 <p>中共十八届五中全会将于26日在北京召开。预期此次为期四天的会议上，提振经济将是议程重头戏，人事变动则备受各界关注。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrant_summit" target="bbc-mirror">中欧和巴尔干国家举行峰会讨论移民危机</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火17死71伤</a>
 </h2>
