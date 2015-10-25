@@ -57,7 +57,7 @@
 </h2>
 <p>叙利亚反叛武装“自由叙利亚军”表示，他们拒绝接受俄罗斯提供帮助。该组织发言人说，莫斯科不可信赖，因为俄罗斯一直在支持阿萨德总统。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_florida_bear_hunt" target="bbc-mirror">美国佛罗里达州批准猎杀320头黑熊</a>
 </h2>
