@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_egypt_pyramid_scan" target="bbc-mirror">多国科学家联手使用高科技探测金字塔</a>
+</h2>
+<p>来自法国、日本、加拿大和埃及的专家将联手合作，使用高科技手段深入探测，试图解开金字塔之谜。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
 </h2>
 <p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
 </h2>
 <p>BBC电视节目《广角镜》（Panorama）在习近平访英前播出纪录片The Xi Factor《习近平因素》。BBC中国编辑凯瑞（Carr­ie Gracie）从习近平的家庭背景说到他集权于一身的经过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_mexico_hurricane_patricia" target="bbc-mirror">帕特里夏飓风：在墨西哥减弱但风险仍在</a>
-</h2>
-<p>超强飓风帕特里夏在墨西哥上空迅速减弱，不过当局警告，大雨仍然可能造成洪水和泥石流。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
