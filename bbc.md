@@ -99,7 +99,7 @@
 </h2>
 <p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
 </h2>
