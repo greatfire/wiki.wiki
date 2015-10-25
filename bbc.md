@@ -69,7 +69,7 @@
 </h2>
 <p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
 </h2>
