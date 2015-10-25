@@ -39,7 +39,7 @@
 </h2>
 <p>在布鲁塞尔召集这次峰会的欧盟委员会主席容克发出呼吁，要求各国在面对混乱的情况下不要把移民推给邻国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_syria_rebels_russia" target="bbc-mirror">叙利亚战争：反叛组织拒绝俄罗斯帮助</a>
 </h2>
