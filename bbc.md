@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_oxford_brookes_fltrp_ci" target="bbc-mirror">习近平走后 又一特色孔子学院英国落户</a>
+</h2>
+<p>全球首家以出版为特色的孔子学院在牛津布鲁克斯大学揭牌成立，夯实英国在孔子学院领域内欧洲龙头老大的地位。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
 </h2>
 <p>俄罗斯说，它已经准备好帮助美国支持的叙利亚反叛武装“自由叙利亚军”，条件是后者打击伊斯兰国等组织。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_china_corruption_ccdi_inspection" target="bbc-mirror">中共对21家金融机构进行“政治巡视”</a>
 </h2>
 <p>中共纪委最新一轮纪律巡视的对象当中多数为金融单位，而有关当局也明言检查的重点是“政治纪律和政治规矩”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_harry_potter_sequel_theatre" target="bbc-mirror">《哈利‧波特》将推出续集　以舞台剧形式演出</a>
-</h2>
-<p>J.K罗林宣布，哈利‧波特系列将会推出续集，以舞台剧形式演出，剧名是《哈利‧波特与被诅咒的孩子》。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
