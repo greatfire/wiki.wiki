@@ -98,7 +98,7 @@
 </h2>
 <p>随着人口增加，香港墓地空间日益不足。政府大力推广“绿色丧葬”，鼓励公众将骨灰撒在花园和大海里，但因挑战传统观念，被认为“对死者不敬”，遭到民众和殡葬业抗议。                Lam Yik Fei for The New York Times                港人去位于香港北部的和合石坟场为亲人扫墓。                                    Lam Yik Fei for The New York Times                    和合石坟场内的骨灰堂。                                  ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151023/cc23quantum-reader/" target="nyt-mirror">荷兰科学家证实量子纠缠</a>
 </h2>
