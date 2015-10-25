@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
+</h2>
+<p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrants_warning" target="bbc-mirror">移民危机：欧盟峰会商讨更广范围解决办法</a>
 </h2>
 <p>参加峰会的斯洛文尼亚总理警告说，必须立即采取切实行动应对难民危机，否则欧盟将开始四分五裂。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_london_stpancras_protest" target="bbc-mirror">支持移民抗议者被警方赶出伦敦欧洲之星车站</a>
 </h2>
 <p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
-</h2>
-<p>美国俄克拉何马州警方表示，一辆汽车冲撞观看游行的群众，造成3人死亡，30多人受伤。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
