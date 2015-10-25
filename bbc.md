@@ -21,7 +21,7 @@
 </h2>
 <p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国佛罗里达州政府20多年来首次允许猎手猎杀黑熊，但这一决定受到动物保护组织的反对。一名16岁少年猎手说，他终于实现了自己的梦想。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_asean_china_sea" target="bbc-mirror">日媒：东盟出草案欲主导解决南海问题</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火17死71伤</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
 </h2>
