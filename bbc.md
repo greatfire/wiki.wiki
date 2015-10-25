@@ -57,7 +57,7 @@
 </h2>
 <p>据日本媒体报道，东盟将在年内制订东盟共同体十年计划草案，11月在马来西亚首都吉隆坡召开的东盟峰会上，表决通过。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_uk_blair_iraq_war" target="bbc-mirror">布莱尔承认IS崛起与伊拉克战争有关</a>
 </h2>
