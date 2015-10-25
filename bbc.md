@@ -51,7 +51,7 @@
 </h2>
 <p>过去一个星期，不少英国媒体都聚焦在中国国家主席习近平得国事访问。但与此同时，香港的一个19岁的小伙子却同样争取到不少媒体的篇幅。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_indonesia_1965_massacre_cancelled" target="bbc-mirror">印尼取缔1965大屠杀纪念活动</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>在维也纳会晤美国代表之后，俄国周六罕见提出叙利亚应该通过选举结束内战危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_star_war_stamps" target="bbc-mirror">英国为《星球大战7》推出纪念邮票</a>
 </h2>
