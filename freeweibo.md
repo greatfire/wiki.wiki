@@ -48,7 +48,7 @@
 </h2>
 <p>前任领导人的外交秀<br><img src="http://ww2.sinaimg.cn/large/005y5v8jgw1exdod67sfzj30r80kfae1.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901887155933722" target="freeweibo-mirror">[白眼]//@彭幼生: 普列汉诺夫美学文论《论艺术》是左翼文…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>//@porton: //@北京朱维民: 英国绅士爱打猎、 现在已经到了狩猎季节。//@顶楼风大:后面墙上还有枪呢啊//@北京朱维民:安排临时演员、是前苏联发明、流行于所有共产国家的特殊技术、虽然屡屡被识破、但仍坚韧不拔地实践在外交场合。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3901820126359533" target="freeweibo-mirror">//@北京朱维民:安排临时演员、是前苏联发明、流行于所有共产…</a>
 </h2>
