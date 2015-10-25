@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
+</h2>
+<p>习近平访英，中英两国签下400亿英镑大单成关注焦点，但两国电影业的合作前景也吸引了不少人的眼球。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_taiwan_retrocession_ma" target="bbc-mirror">马英九撰文强调国民政府合法光复台湾</a>
 </h2>
 <p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_maldives_plot" target="bbc-mirror">马尔代夫政局不稳副总统“叛国”被捕</a>
 </h2>
 <p>马尔代夫副总统阿迪布被逮捕。内政部长指称他图谋炸死总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_japan_china_skorea_relations" target="bbc-mirror">中日韩准备三国峰会发表《联合宣言》</a>
-</h2>
-<p>日本官方电视台NHK周六（10月24日）报道，预定11月1日在韩国首尔举行的中日韩三国峰会准备发表一份包含针对朝鲜问题的《联合宣言》，目前三国政府之间正在调整内容。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
