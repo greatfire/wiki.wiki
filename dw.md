@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gtj8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:“共产党官员更懂资本主义?”</a>
 </h2>
@@ -326,7 +326,7 @@ rechts
 对于今夏以来一直备受全球金融人士关注的中国股市，易纲表示相关的调整工作已经大部分完成，而在8月份突然贬值的人民币如今也已经稳定下来。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtdV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒爆料：FIFA要求向非洲捐款</a>
 </h2>
@@ -359,7 +359,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gtcz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“哈哈”，江泽民形象咸鱼翻身？</a>
 </h2>
