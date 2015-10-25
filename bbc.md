@@ -87,7 +87,7 @@
 </h2>
 <p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_gal_un_anniversary_70" target="bbc-mirror">图辑：世界地标点上“联合国蓝”庆祝联合国70周年</a>
 </h2>
