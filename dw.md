@@ -147,7 +147,7 @@
 现在的问题是，有多少新来的移民会利用这些福利。不过可以想见，很多瑞典大学的生源都将会变得像莫勒瓦根广场一样多姿多彩。</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林一座历史悠久的难民收容所</a>
 </h2>
