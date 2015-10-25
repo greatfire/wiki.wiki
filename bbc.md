@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
+</h2>
+<p>BBC电视节目《广角镜》（Panorama）在习近平访英前播出纪录片The Xi Factor《习近平因素》。BBC中国编辑凯瑞（Carr­ie Gracie）从习近平的家庭背景说到他集权于一身的经过。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_mexico_hurricane_patricia" target="bbc-mirror">帕特里夏飓风：在墨西哥减弱但风险仍在</a>
 </h2>
 <p>超强飓风帕特里夏在墨西哥上空迅速减弱，不过当局警告，大雨仍然可能造成洪水和泥石流。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_japan_china_skorea_relations" target="bbc-mirror">中日韩准备三国峰会发表《联合宣言》</a>
 </h2>
 <p>日本官方电视台NHK周六（10月24日）报道，预定11月1日在韩国首尔举行的中日韩三国峰会准备发表一份包含针对朝鲜问题的《联合宣言》，目前三国政府之间正在调整内容。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151024_philippines_china_diplomats_death_immunity" target="bbc-mirror">中国驻菲领事枪击案　疑犯被送回中国</a>
-</h2>
-<p>中国驻菲律宾领事枪击案，中方指两人是外交人员，运用外交豁免权，周五已送回厦门。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
