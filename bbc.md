@@ -33,13 +33,13 @@
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，死亡人数增至17人，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火12死71伤</a>
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，至少造成12人死亡，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
 </h2>
