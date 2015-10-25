@@ -21,13 +21,13 @@
 </h2>
 <p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrants_warning" target="bbc-mirror">移民危机：欧盟峰会商讨更广范围解决办法</a>
 </h2>
 <p>参加峰会的斯洛文尼亚总理警告说，必须立即采取切实行动应对难民危机，否则欧盟将开始四分五裂。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cpc_economy" target="bbc-mirror">十八届五中全会：经济重头戏人事受关注</a>
 </h2>
