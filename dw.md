@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GttI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FIFA要挟德国献金？布拉特：没那回事儿！</a>
 </h2>
