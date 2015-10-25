@@ -21,7 +21,7 @@
 </h2>
 <p>英国伦敦的警察将支持移民和难民的抗议者驱逐出市中心的圣潘克拉斯火车站。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_oklahoma_drunk_driver" target="bbc-mirror">美国俄克拉何马州游行发生死亡车祸</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>承诺要调查1965年大屠杀真相，并向受害者还以公道的印尼政府，勒令停止纪念研讨活动。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_russia_syria_vote" target="bbc-mirror">俄国：叙利亚应该选举解决政权危机</a>
 </h2>
