@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
+</h2>
+<p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_gal_un_anniversary_70" target="bbc-mirror">图辑：世界地标点上“联合国蓝”庆祝联合国70周年</a>
+</h2>
+<p>10月24日晚间，超过60国、200座知名地标点上象征联合国官方的蓝色光，纪念这个国际组织成立70周年，位于瑞士日内瓦的欧洲总部也在当天开放民众参观。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cnta_notification" target="bbc-mirror">中国旅游局：“不合理低价游”游客将受“处理”</a>
 </h2>
 <p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_bangladesh_shia_attack" target="bbc-mirror">孟加拉什叶派穆斯林遭袭一人死亡</a>
 </h2>
 <p>一起针对孟加拉什叶派穆斯林的炸弹袭击造成一人死亡五十多人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_world_asylum_bike_russia" target="bbc-mirror">国际纵横：非法移民的自行车之旅</a>
-</h2>
-<p>正当数以万计非法移民从地中海涌入欧洲同时，俄国挪威边境一带自行车生意突然火了起来。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_ukraine_russia_flight_ban" target="bbc-mirror">乌克兰制裁俄罗斯即将停止直飞</a>
-</h2>
-<p>基辅提出全新制裁即将生效，俄罗斯与乌克兰之间的直航将周日（10月25日）停飞。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
