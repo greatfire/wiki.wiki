@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrant_summit" target="bbc-mirror">中欧和巴尔干国家举行峰会讨论移民危机</a>
+</h2>
+<p>在布鲁塞尔召集这次峰会的欧盟委员会主席容克发出呼吁，要求各国在面对混乱的情况下不要把移民推给邻国。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_syria_rebels_russia" target="bbc-mirror">叙利亚战争：反叛组织拒绝俄罗斯帮助</a>
+</h2>
+<p>叙利亚反叛武装“自由叙利亚军”表示，他们拒绝接受俄罗斯提供帮助。该组织发言人说，莫斯科不可信赖，因为俄罗斯一直在支持阿萨德总统。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_florida_bear_hunt" target="bbc-mirror">美国佛罗里达州批准猎杀320头黑熊</a>
 </h2>
 <p>美国佛罗里达州政府20多年来首次允许猎手猎杀黑熊，但这一决定受到动物保护组织的反对。一名16岁少年猎手说，他终于实现了自己的梦想。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151024_uk_oxford_brookes_fltrp_ci" target="bbc-mirror">习近平走后 又一特色孔子学院英国落户</a>
 </h2>
 <p>全球首家以出版为特色的孔子学院在牛津布鲁克斯大学揭牌成立，夯实英国在孔子学院领域内欧洲龙头老大的地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_russia_syria" target="bbc-mirror">叙利亚战争：俄国将“协助一反叛组织”</a>
-</h2>
-<p>俄罗斯说，它已经准备好帮助美国支持的叙利亚反叛武装“自由叙利亚军”，条件是后者打击伊斯兰国等组织。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151024_us_israel_jordan" target="bbc-mirror">以色列约旦拟降低耶路撒冷圣地紧张局势</a>
-</h2>
-<p>美国国务卿克里说，以色列和约旦已达成协议，同意采取措施降低耶路撒冷圣地紧张局势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
