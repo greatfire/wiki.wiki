@@ -21,7 +21,7 @@
 </h2>
 <p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
