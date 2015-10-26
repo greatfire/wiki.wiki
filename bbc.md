@@ -21,13 +21,13 @@
 </h2>
 <p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_hamilton_f1_championship" target="bbc-mirror">英国车手汉米尔顿第三次夺得F1世界冠军</a>
 </h2>
 <p>英国赛车手汉密尔顿（Lewis Hamilton）第三度赢得一级方程式赛车（F1）世界冠军。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明物体” 致130人受伤</a>
 </h2>
