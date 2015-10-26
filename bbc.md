@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
+</h2>
+<p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
+</h2>
+<p>10月24日，专家学者聚集伦敦帝国理工学院，参加首届中英科技合作峰会，探讨中英两国在智能城市和科技创业等领域的合作机会及挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_yangzhou_fried_rice" target="bbc-mirror">吉尼斯官方宣布“扬州炒饭”挑战纪录无效</a>
 </h2>
 <p>吉尼斯世界纪录大中华区市场总监杨丽娜表示，日前在江苏省扬州市举行的“最大份炒饭”挑战活动由于存在浪费食物情况，其挑战纪录无效。</p>
@@ -51,13 +63,13 @@
 </h2>
 <p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_hamilton_f1_championship" target="bbc-mirror">英国车手汉米尔顿第三次夺得F1世界冠军</a>
 </h2>
 <p>英国赛车手汉密尔顿（Lewis Hamilton）第三度赢得一级方程式赛车（F1）世界冠军。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明物体” 致130人受伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrant_summit" target="bbc-mirror">中欧和巴尔干国家举行峰会讨论移民危机</a>
 </h2>
 <p>在布鲁塞尔召集这次峰会的欧盟委员会主席容克发出呼吁，要求各国在面对混乱的情况下不要把移民推给邻国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_syria_rebels_russia" target="bbc-mirror">叙利亚战争：反叛组织拒绝俄罗斯帮助</a>
-</h2>
-<p>叙利亚反叛武装“自由叙利亚军”表示，他们拒绝接受俄罗斯提供帮助。该组织发言人说，莫斯科不可信赖，因为俄罗斯一直在支持阿萨德总统。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_florida_bear_hunt" target="bbc-mirror">美国佛罗里达州批准猎杀320头黑熊</a>
-</h2>
-<p>美国佛罗里达州政府20多年来首次允许猎手猎杀黑熊，但这一决定受到动物保护组织的反对。一名16岁少年猎手说，他终于实现了自己的梦想。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
