@@ -45,13 +45,13 @@
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世卫组织：经常吃加工肉增加患癌风险</a>
 </h2>
 <p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>吉尼斯世界纪录大中华区市场总监杨丽娜表示，日前在江苏省扬州市举行的“最大份炒饭”挑战活动由于存在浪费食物情况，其挑战纪录无效。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_jenny_bakery_brand" target="bbc-mirror">香港“聪明小熊饼干”：未在内地开实体店</a>
 </h2>
 <p>香港手工饼干店“聪明小熊饼干”(Jenny Bakery) 近日爆出在上海开有“分店”，但上海排队顾客质疑“上海熊”为“山寨”货。香港店家回应称，未在大陆开设实体店。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_cr_china_retirement_age" target="bbc-mirror">点评中国：中国延迟退休不能一刀切</a>
 </h2>
