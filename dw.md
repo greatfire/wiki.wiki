@@ -37,7 +37,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gubs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未在柏林——登讲台、选学生</a>
 </h2>
@@ -367,7 +367,7 @@ rechts
 但是考古学家不是从古文物的货币价值角度看待问题，而更关注的是非法挖掘给民族历史带来的毁灭：因为走出了墓穴的每件物品都将无法再延续其历史。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挑战中国强势 印非峰会规模空前</a>
 </h2>
