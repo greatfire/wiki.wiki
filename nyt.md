@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151026/c26binladen1/" target="nyt-mirror">本·拉登之死（一）：未终结的历史疑案</a>
+</h2>
+<p>本·拉登之死不仅是美军的胜利，也是一场美国叙事的胜利。对历史的构建从拉登尸体倒地的那一刻便启动。只不过，历史并未终结，刺杀拉登整个事件的真实性正受到质疑。                    Doug Mills/The New York Times                    奥巴马在白宫宣布，美军已经击毙奥萨玛·本·拉登。                    2011年5月1日那天晚上，马克·鲍登(Mark Bowden)正在观看费城人队与大都会队的一场棒球比赛，电视台却突然切换到奥巴马总统在白宫东厅的画面。总统说，“今晚，我可以向美国人民和全世界宣布，美国发起的一次行动已经...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151026/c26kristof/" target="nyt-mirror">废除21世纪的奴隶制</a>
 </h2>
 <p>尼泊尔女孩塔帕曾被拐卖到妓院，成为遭受虐待和剥削的劳工。有人建议以性交易合法化来应对人口拐卖，但这只会让“现代奴隶”处境更糟。                Nicholas Kristof/The New York Times                 卜纳姆·塔帕。                                    Damon Winter/The New York Times                    纪思道                    听人说起美国或国外的“现代奴隶制”，读者可能会翻白眼，认为那是夸大其词。奴隶制？真的？现代奴隶制？如果你...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151023/cc23distraction/" target="nyt-mirror">别和你的汽车说话（英文）</a>
 </h2>
 <p>汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，构成安全隐患。（欢迎读者试译本文。）摘要：汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，造成的干扰不亚于一边开车一边算账。同样的问题也出现在苹果、谷歌和微软等公司的语音系统上。When driving, don’t talk to your car — or your phone.That’s the underlying message of new neuroscience published Thursday that raises...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151023/c23uknuke/" target="nyt-mirror">中国参与英国核工业是否带来安全隐患</a>
-</h2>
-<p>新协议允许中国作为投资人和承包商深度参与英国核工业，这成为习近平访问英伦的一大亮点，得到两国领导人的欢迎。批评者担心英国可能会暴露基础设施的安全漏洞。伦敦——英国和中国政府本周三签订协议，让中国可以作为投资者和承包商深度参与英国的核工业。这是中国在行业影响力和全球影响力上的一次重大突破。 习近平为期四天的英国之行频频上演盛大场面，该协议是此行在商业上的亮点。英国渴望从中国获得更多投资，并将更多的英国产品出口到中国， 在协议签订后的简短新闻发布会上，英国首相戴维·卡梅伦(David Cameron)称其具有历史意义，将为英国创造数以千计的就业机会。卡梅伦说，“英中之间的关系越牢固，我们就越能在存...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
