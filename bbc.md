@@ -39,31 +39,31 @@
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。目前，还没有官方的人员伤亡数字，但有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震致多人死伤</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震至少70人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震100多百人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。目前已知至少100多人死亡， 数百人受伤。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震有报告称人员伤亡</a>
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
@@ -129,13 +129,13 @@
 </h2>
 <p>纵观全球退休年龄来说，中国的退休年龄的确是出奇的低。除了非洲的一些国家之外，大多数国家都是在65岁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_ana_cpc_party_meeting" target="bbc-mirror">中共十八届五中全会：经济议题重回中心？</a>
 </h2>
 <p>如果以中共十八大以来三年的反腐行动和树立政治规矩为序章，以五中全会为标志，经济议题有望重回中国政坛的中心。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>

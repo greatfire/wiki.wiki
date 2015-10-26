@@ -58,7 +58,7 @@ rechts
 过去德国经济界在中国市场上最吃香的就是机械制造业，但如今随着中国经济机构的调整，这一局面也发生了变化。韩博天指出，在机器人制造、控制技术、节能环保技术、特殊化学品以及新材料等领域存在非常大的发展潜力。</p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuNd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日拟减驻日美军经费  或引美国不悦</a>
 </h2>
@@ -258,7 +258,7 @@ rechts
 此外，印度还在与南非就购买煤矿的事宜进行谈判，如果交易能够谈成，未来相关煤矿将能够每年为印度不断增长的钢铁工业提供至多9000万吨的焦煤。</p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuCq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为了难民，也是为了欧洲自己</a>
 </h2>
