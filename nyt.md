@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖“女儿国”，中国最后的母系社会</a>
+</h2>
+<p>成千上万的游客来云南泸沽湖旅游。母系社会的传统让当地摩梭文化对他们而言颇具吸引力。但随着与外界文明的交流互动，摩梭人也开始考虑结婚。                Adam Dean for The New York Times                一名摩梭男子在泸沽湖畔的洛水村打鱼。                中国泸沽湖——一名身穿白衬衫、黑裤子和红腰带的年轻男子突然沿着木屋侧面爬上去，从二层的花格窗跃入房间。“摩梭男人就是这样爬进女人的‘花房’，”可木（音）对游客解释称。这名得意洋洋的情郎把头伸出花房的窗外，挥舞着帽子。“花房”即为女性的私人卧室。洛水村位于中国西南部的泸沽湖...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151026/c26binladen1/" target="nyt-mirror">本·拉登之死（一）：未终结的历史疑案</a>
 </h2>
 <p>本·拉登之死不仅是美军的胜利，也是一场美国叙事的胜利。对历史的构建从拉登尸体倒地的那一刻便启动。只不过，历史并未终结，刺杀拉登整个事件的真实性正受到质疑。                    Doug Mills/The New York Times                    奥巴马在白宫宣布，美军已经击毙奥萨玛·本·拉登。                    2011年5月1日那天晚上，马克·鲍登(Mark Bowden)正在观看费城人队与大都会队的一场棒球比赛，电视台却突然切换到奥巴马总统在白宫东厅的画面。总统说，“今晚，我可以向美国人民和全世界宣布，美国发起的一次行动已经...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150928/c28indiatech/" target="nyt-mirror">印度取代中国成美科技公司新乐园</a>
 </h2>
 <p>因在中国受到屏蔽或不堪承受政府繁琐的要求，Facebook、谷歌等科技巨头、创业公司和投资者都将印度视为下一个大机会。                Kuni Takahashi for The New York Times                只有六分之一的印度人掌握英语的熟练程度足以让他们浏览英文网页。但以印度语或印度的另外21 种官方语言制作的网页非常之少。                                    Kuni Takahashi for The New York Times                    作为世界上增长最快的大型经济体，印度正...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151023/cc23distraction/" target="nyt-mirror">别和你的汽车说话（英文）</a>
-</h2>
-<p>汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，构成安全隐患。（欢迎读者试译本文。）摘要：汽车商宣传他们的语音控制系统让司机解放双手，安全驾驶，但最新研究显示，语音互动会让司机分心长达27秒，造成的干扰不亚于一边开车一边算账。同样的问题也出现在苹果、谷歌和微软等公司的语音系统上。When driving, don’t talk to your car — or your phone.That’s the underlying message of new neuroscience published Thursday that raises...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
