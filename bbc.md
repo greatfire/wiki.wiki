@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁男子被捕</a>
+</h2>
+<p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
 </h2>
 <p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世卫组织：经常吃加工肉增加患癌风险</a>
-</h2>
-<p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
 	<small> ============== 12小时前</small>
 </p>
