@@ -21,7 +21,7 @@
 </h2>
 <p>日本政府基本决定，将向“对华接近”动向明显的英国表示不愿看到在未谈及海洋活动和人权问题的情况下与中国深化关系。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
 </h2>
@@ -117,13 +117,13 @@
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世卫组织：经常吃加工肉增加患癌风险</a>
 </h2>
 <p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
 </h2>
