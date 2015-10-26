@@ -57,7 +57,7 @@
 </h2>
 <p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_egypt_pyramid_scan" target="bbc-mirror">多国科学家联手使用高科技探测金字塔</a>
 </h2>
