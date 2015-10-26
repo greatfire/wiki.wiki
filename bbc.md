@@ -45,7 +45,7 @@
 </h2>
 <p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_cpc_plenum_begins" target="bbc-mirror">中共十八届五中全会开幕　重点谈经济</a>
 </h2>
