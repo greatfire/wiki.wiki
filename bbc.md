@@ -53,6 +53,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震150多人丧生</a>
+</h2>
+<p>阿富汗东北部和巴基斯坦发生强烈地震，至少150多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震100多百人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。目前已知至少100多人死亡， 数百人受伤。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>纵观全球退休年龄来说，中国的退休年龄的确是出奇的低。除了非洲的一些国家之外，大多数国家都是在65岁。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_ana_cpc_party_meeting" target="bbc-mirror">中共十八届五中全会：经济议题重回中心？</a>
-</h2>
-<p>如果以中共十八大以来三年的反腐行动和树立政治规矩为序章，以五中全会为标志，经济议题有望重回中国政坛的中心。</p>
-<p>
-	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
