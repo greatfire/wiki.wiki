@@ -75,49 +75,49 @@
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。目前，还没有官方的人员伤亡数字，但有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震致多人死伤</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震至少70人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震150多人丧生</a>
 </h2>
 <p>阿富汗东北部和巴基斯坦发生强烈地震，至少150多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震100多百人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。目前已知至少100多人死亡， 数百人受伤。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震有报告称人员伤亡</a>
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震200多人丧生</a>
 </h2>
 <p>阿富汗东北部和巴基斯坦发生强烈地震，200多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震250多人丧生</a>
 </h2>
 <p>阿富汗东北部和巴基斯坦发生强烈地震，250多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
