@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
 </h2>
