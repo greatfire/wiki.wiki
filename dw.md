@@ -69,7 +69,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuUa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：五年一次</a>
 </h2>
@@ -112,7 +112,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuQu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对华合作：德国何以被英国挤到一边？</a>
 </h2>
@@ -466,7 +466,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gu84?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟决心终结西巴尔干难民潮的混乱局面</a>
 </h2>

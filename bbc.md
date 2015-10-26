@@ -87,7 +87,7 @@
 </h2>
 <p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
