@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
 </h2>
