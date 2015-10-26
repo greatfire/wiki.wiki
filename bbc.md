@@ -69,7 +69,7 @@
 </h2>
 <p>周一英国主流报章刊出了网友们对乐高拒售艾未未该公司积木的愤怒反应，以及亚投行“首任行长”金立群的专访。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151026_fooc_china_open_factories_in_india" target="bbc-mirror">记者来鸿：中国货印度造的喜与忧</a>
 </h2>
