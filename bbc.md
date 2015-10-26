@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
+</h2>
+<p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市高开</a>
 </h2>
 <p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
 </h2>
 <p>习近平访英，中英两国签下400亿英镑大单成关注焦点，但两国电影业的合作前景也吸引了不少人的眼球。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_taiwan_retrocession_ma" target="bbc-mirror">马英九撰文强调国民政府合法光复台湾</a>
-</h2>
-<p>台湾总统马英九在二战台湾光复70周年之际投书媒体，强调中华民国政府当年是合法收复台湾主权。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
