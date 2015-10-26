@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震伤亡情况不详</a>
+</h2>
+<p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。目前，还没有官方的人员伤亡数字，但有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
@@ -32,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世卫组织：经常吃加工肉增加患癌风险</a>
+</h2>
+<p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市飘红</a>
 </h2>
 <p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市高开</a>
-</h2>
-<p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_cpc_plenum_begins" target="bbc-mirror">中共十八届五中全会开幕　重点谈经济</a>
-</h2>
-<p>中共十八届五中全会一连四天在北京召开。预期提振经济将是此次会议的重头戏，人事变动则备受各界关注。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
