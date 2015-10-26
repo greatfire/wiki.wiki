@@ -33,7 +33,7 @@
 </h2>
 <p>中共十八届五中全会一连四天在北京召开。预期提振经济将是此次会议的重头戏，人事变动则备受各界关注。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
 </h2>
