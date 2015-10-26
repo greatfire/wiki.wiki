@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市飘红</a>
+</h2>
+<p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市高开</a>
 </h2>
 <p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
 </h2>
 <p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
-</h2>
-<p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
