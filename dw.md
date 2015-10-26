@@ -67,7 +67,7 @@
 此外，印度还在与南非就购买煤矿的事宜进行谈判，如果交易能够谈成，未来相关煤矿将能够每年为印度不断增长的钢铁工业提供至多9000万吨的焦煤。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuCq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为了难民，也是为了欧洲自己</a>
 </h2>
