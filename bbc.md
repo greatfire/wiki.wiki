@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明物体” 致130人受伤</a>
+</h2>
+<p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明物体”，致130人受伤。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_gal_un_anniversary_70" target="bbc-mirror">图辑：世界地标点上“联合国蓝”庆祝联合国70周年</a>
 </h2>
 <p>10月24日晚间，超过60国、200座知名地标点上象征联合国官方的蓝色光，纪念这个国际组织成立70周年，位于瑞士日内瓦的欧洲总部也在当天开放民众参观。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cnta_notification" target="bbc-mirror">中国旅游局：“不合理低价游”游客将受“处理”</a>
-</h2>
-<p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
