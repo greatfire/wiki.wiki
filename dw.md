@@ -106,7 +106,7 @@
 昨晚欧盟峰会上达成的结论如果执行得好，也只会短暂的缓和局势。因为人们还是应该在紧张的压力下共商大计，讨论长期解决问题的办法，这不只是为了难民，也更是为了欧洲自己。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gu9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰大选向右转</a>
 </h2>

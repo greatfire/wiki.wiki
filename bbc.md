@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
+</h2>
+<p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151026_coc_cheap_false_tour_contract" target="bbc-mirror">大家谈中国：国家旅游局能为低价游定性吗？</a>
+</h2>
+<p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151026_uk_press" target="bbc-mirror">英媒：乐高拒售艾未未积木与谁的亚投行</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中共十八届五中全会一连四天在北京召开。预期提振经济将是此次会议的重头戏，人事变动则备受各界关注。</p>
 <p>
 	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
-</h2>
-<p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_egypt_pyramid_scan" target="bbc-mirror">多国科学家联手使用高科技探测金字塔</a>
-</h2>
-<p>来自法国、日本、加拿大和埃及的专家将联手合作，使用高科技手段深入探测，试图解开金字塔之谜。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
