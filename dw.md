@@ -219,7 +219,7 @@ rechts
 过去德国经济界在中国市场上最吃香的就是机械制造业，但如今随着中国经济机构的调整，这一局面也发生了变化。韩博天指出，在机器人制造、控制技术、节能环保技术、特殊化学品以及新材料等领域存在非常大的发展潜力。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuNd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日拟减驻日美军经费  或引美国不悦</a>
 </h2>
@@ -241,7 +241,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuMw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丰田汽车翻身 销售额再超大众</a>
 </h2>
@@ -791,7 +791,7 @@ CNN的记者向布莱尔发问：当人们看到伊斯兰国壮大的同时，�
 现在的问题是，有多少新来的移民会利用这些福利。不过可以想见，很多瑞典大学的生源都将会变得像莫勒瓦根广场一样多姿多彩。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GsCi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林一座历史悠久的难民收容所</a>
 </h2>
