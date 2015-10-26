@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
+</h2>
+<p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>中共十八届五中全会一连四天在北京召开。预期提振经济将是此次会议的重头戏，人事变动则备受各界关注。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_china_cnta_notification" target="bbc-mirror">中国旅游局：“不合理低价游”游客将受“处理”</a>
 </h2>
 <p>中国国家旅游局发出公告，称游客若与旅行社签订虚假合同参加“不合理低价游”，也将会“受到处理”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_ana_uk_china_film" target="bbc-mirror">观察：中英电影“联姻”的前景</a>
-</h2>
-<p>习近平访英，中英两国签下400亿英镑大单成关注焦点，但两国电影业的合作前景也吸引了不少人的眼球。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
