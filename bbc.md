@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震有报告称人员伤亡</a>
+</h2>
+<p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市飘红</a>
-</h2>
-<p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
 <p>
 	<small> ============== 9小时前</small>
 </p>
