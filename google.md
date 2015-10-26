@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.geiso.cn/"
+                <!-- <td><a href="http://cn.5ask.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
