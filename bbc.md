@@ -33,7 +33,7 @@
 </h2>
 <p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世卫组织：经常吃加工肉增加患癌风险</a>
 </h2>
 <p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
 </h2>
