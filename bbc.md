@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
+</h2>
+<p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
 </h2>
 <p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_egypt_pyramid_scan" target="bbc-mirror">多国科学家联手使用高科技探测金字塔</a>
 </h2>
 <p>来自法国、日本、加拿大和埃及的专家将联手合作，使用高科技手段深入探测，试图解开金字塔之谜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
-</h2>
-<p>英国知名电视剧《神探夏洛克》将在2016年元旦播出特辑。BBC电视一台首播同时，还将在100多家英国影院同时播映！</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
