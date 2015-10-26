@@ -615,7 +615,7 @@ rechts
 对于今夏以来一直备受全球金融人士关注的中国股市，易纲表示相关的调整工作已经大部分完成，而在8月份突然贬值的人民币如今也已经稳定下来。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GtdV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德媒爆料：FIFA要求向非洲捐款</a>
 </h2>
