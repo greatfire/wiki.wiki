@@ -21,7 +21,7 @@
 </h2>
 <p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_japan_uk_china_reactions" target="bbc-mirror">日媒：英“对华接近”东京拟向伦敦表关切</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。英方负责人表示，学术要自由，基础是信任。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_cai_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院中方谈中国文化“软实力”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1950年代美国爱达荷州农林部门官员的这个创新纪录在胶片上，但被马大哈贴错标签归错了档。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震伤亡情况不详</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151026_coc_cheap_false_tour_contract" target="bbc-mirror">大家谈中国：国家旅游局能为低价游定性吗？</a>
 </h2>
