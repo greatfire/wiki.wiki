@@ -69,7 +69,7 @@
 </h2>
 <p>1950年代美国爱达荷州农林部门官员的这个创新纪录在胶片上，但被马大哈贴错标签归错了档。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震伤亡情况不详</a>
 </h2>
