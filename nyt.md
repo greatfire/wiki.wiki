@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151026/c26facebook/" target="nyt-mirror">Facebook推免费网络，让印度人买账不容易</a>
+</h2>
+<p>Facebook今年2月开始联合印度电信商，为贫困偏远的民众提供带有免费网络的套餐，但进展并不顺利。批评者质疑免费的真实性，称这是其想成为互联网守门人的举措。                Asmita Parelkar for The New York Times                 “信实的信号时断时续，”“我得费很大劲向顾客推销。”绍义卜·汗说，他的香水和手机店开在孟买的贫民窟里。                                    Poulomi Basu for The New York Times                    位于印度北阿坎德...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖“女儿国”，中国最后的母系社会</a>
 </h2>
 <p>成千上万的游客来云南泸沽湖旅游。母系社会的传统让当地摩梭文化对他们而言颇具吸引力。但随着与外界文明的交流互动，摩梭人也开始考虑结婚。                Adam Dean for The New York Times                一名摩梭男子在泸沽湖畔的洛水村打鱼。                中国泸沽湖——一名身穿白衬衫、黑裤子和红腰带的年轻男子突然沿着木屋侧面爬上去，从二层的花格窗跃入房间。“摩梭男人就是这样爬进女人的‘花房’，”可木（音）对游客解释称。这名得意洋洋的情郎把头伸出花房的窗外，挥舞着帽子。“花房”即为女性的私人卧室。洛水村位于中国西南部的泸沽湖...</p>
@@ -141,12 +147,6 @@
 <p>一项研究调查了逾16万名3-18岁儿童的医疗记录，发现定期服用抗生素可能让体重增长得更快。而且这种增重作用可能持续到成年后。（中文网欢迎读者试译本文。）摘要：一项研究调查了逾16万名3-18岁儿童的医疗记录，发现定期服用抗生素可能让体重增长得更快，而且这种增重作用可能会持续到成年后。研究者指出，除非情况紧急或有致命危险，儿童应尽量避免系统性的使用抗生素。Children who regularly use antibiotics gain weight faster than those who have never taken the drugs, according to new rese...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20150928/c28indiatech/" target="nyt-mirror">印度取代中国成美科技公司新乐园</a>
-</h2>
-<p>因在中国受到屏蔽或不堪承受政府繁琐的要求，Facebook、谷歌等科技巨头、创业公司和投资者都将印度视为下一个大机会。                Kuni Takahashi for The New York Times                只有六分之一的印度人掌握英语的熟练程度足以让他们浏览英文网页。但以印度语或印度的另外21 种官方语言制作的网页非常之少。                                    Kuni Takahashi for The New York Times                    作为世界上增长最快的大型经济体，印度正...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
