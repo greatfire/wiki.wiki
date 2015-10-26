@@ -57,13 +57,13 @@
 </h2>
 <p>纵观全球退休年龄来说，中国的退休年龄的确是出奇的低。除了非洲的一些国家之外，大多数国家都是在65岁。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_ana_cpc_party_meeting" target="bbc-mirror">中共十八届五中全会：经济议题重回中心？</a>
 </h2>
 <p>如果以中共十八大以来三年的反腐行动和树立政治规矩为序章，以五中全会为标志，经济议题有望重回中国政坛的中心。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_japan_turkey_brawl" target="bbc-mirror">日本东京闹市发生罕见土耳其人打斗</a>
 </h2>
@@ -93,13 +93,13 @@
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明物体”，致130人受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市飘红</a>
 </h2>
