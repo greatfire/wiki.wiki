@@ -44,7 +44,7 @@
 </h2>
 <p>被毁掉半张脸的女人，无法用鼻子呼吸的男人……背负丑陋伤痕让这些脱北者的生存愈发艰难，他们遭遇就业歧视，缺少社会交往。一项免费的整形服务可能改变他们的人生。                Jean Chung for The New York Times                韩国首尔，洪正根（音译）博士在诊所内使用激光祛除脱北者胳膊上的纹身。                                    Jean Chung for The New York Times                    首尔，脱北者祛除烧伤伤疤后，韩国警司金景硕（音译）与其合影。     ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151026/c26abenomics/" target="nyt-mirror">“安倍经济学”三年未见真正成效</a>
 </h2>
