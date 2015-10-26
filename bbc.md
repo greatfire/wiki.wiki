@@ -75,7 +75,7 @@
 </h2>
 <p>物质奖励刺激着中国企业扎堆儿印度。中国人多了，担心也来了：从餐馆娱乐到基础设施、官僚作风，印度许多方面仍需改善。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_tv_bribe" target="bbc-mirror">TVB陈志云腐败案　香港法院翻盘判有罪</a>
 </h2>

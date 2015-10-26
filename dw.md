@@ -17,6 +17,28 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GuNd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日拟减驻日美军经费  或引美国不悦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）日本上个月通过了安保法案，在国家利益受到威胁的情况，允许军队在日本或海外行使"集体自卫权"。安保法的通过意味着，自二战结束以来日本自卫队将能首次在海外参与军事行动。</p>
+<p>
+此项法案旨在赋予日军二战以来的最大的国际性角色，同时增强与盟国的合作。面对不断崛起的中国，华盛顿正在寻求增强亚太地区的安全。</p>
+<p>
+驻日美军驻留经费负担（又称"体贴预算"）用于支付在美军基地工作的日本人薪金，以及设施维修费和训练费用。最新财年，日本政府直接支付给驻日美军的费用为1899亿日元。而日本的防卫经费总和为4.98万亿日元。</p>
+<p>
+日本政府还承担驻日美军整编计划的大部分费用。日本财务省表示："鉴于新安全法赋予日本的新角色、日元疲软、严峻的财政状况，日本需要重新审视和削减诸如（驻日美军驻留经费负担）等费用。"</p>
+<p>
+在周一的一次顾问会议中，日本财务省向该国财务大臣麻生太郎（Taro Aso）展示了这一提案。会议就2016财年的预算展开讨论。</p>
+<p>
+1978年，在日元迅速强劲、日本通货膨胀加剧、美国财政状况恶化的背景下，日本开始向驻日美军提供"体贴预算"。</p>
+<p>
+日美两国每五年都会审视一次这笔预算，并就预算金额达成一致。按计划，他们将于今年年底前达成新的协议，以取代明年3月到期的旧协议。</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GuMw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丰田汽车翻身 销售额再超大众</a>
 </h2>
 <p>
@@ -37,7 +59,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuL3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际邮轮公司的“中国化”</a>
 </h2>
@@ -826,96 +848,6 @@ rechts
 <p>
 值得注意的是，法国总统这次来访没有得到希腊媒体的关注，因为，恰恰是在周五这一天，希腊电视记者进行了罢工。只有希腊国家电视广播公司ERT进行了现场转播，不过整个过程只有画面并无解说。希腊新闻工作者们抗议递交到议会的一项新的新闻法，这项法案将重新布局媒体，其中重要的一条就是取消私人广播公司的税收优惠。不过对于奥朗德这并不是一次新体验：2013年他上次访问雅典的时候，记者们就曾经举行过罢工。</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gtfz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国民党"柱下朱上"  绿营质疑有代价</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)叶匡时在脸书贴文指出，洪秀柱曾公开承诺不拿国民党补助经费，因此一直不愿拿党内补助款，但随着选战节奏，确实有募款不足之虞，经他与洪秀柱、党部多次协调，决定先向党部借支经费，等选后再由候选人选举补助款归还。</p>
-<p>
-叶匡时说，国民党秘书长李四川在10月5日交付一张三千万元支票给他，抬头为"洪秀柱的政治献金专户"，当天他将支票交给洪秀柱，洪秀柱自认候选人身分被挑战之际，不宜收支票，他便将支票退还给国民党行管会主委林佑贤。叶匡时强调，此事在当天就告知主要干部，呼吁谣言止于智者。</p>
-<p>
-<b>民进党质疑</b><b>"</b><b>空中串证</b><b>"</b></p>
-<p>
-不过，民进党籍立法委员陈其迈召开记者会指称叶匡时透过脸书进行"空中串证"，叶匡时的说法也证实"换柱"过程确实涉及三千万元金钱交易、搓圆仔汤条款。</p>
-<p>
-陈其迈质疑，本月4日已有国民党中常委提案要换柱，7日中常会就决定17日召开临时全代会，李四川却在5日同意支付三千万元，哪有说一边要换柱，一边又开支票给洪秀柱？而且按照政治献金法规定，政治献金专户属于无偿捐献，有进无出，假如洪秀柱退选，结余款项要缴回国库，国民党不会笨到这种地步。陈其迈还说，当时洪秀柱的政治献金专户已有五千万元，还要借款三千万元，这不符合经验法则。</p>
-<p>
-国民党方面表示，国民党开给该党前总统候选人洪秀柱的支票是以预支方式支持洪秀柱的竞选经费，发言人林奕华说，质疑这笔款项的民进党立委陈其迈应该放弃民意代表免责权为自己的言论负责。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18803607/18788633" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18788633_401,00.jpg" alt="Taiwan Wahlen Eric Chu" title="台湾执政的国民党征召主席朱立伦（图）取代原本提名的洪秀柱参选总统"></a>
-<p>台湾执政的国民党征召主席朱立伦（图）取代原本提名的洪秀柱参选总统</p>
-</div> <p>
-<b>陈亭妃再爆</b><b>"</b><b>换柱</b><b>"</b><b>谈判有</b><b>2</b><b>名关键证人</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%B1%E7%AB%8B%E4%BC%A6%E5%B0%86%E8%B5%B4%E7%BE%8E-%E5%B7%A9%E5%9B%BA%E5%9B%BD%E6%B0%91%E5%85%9A%E5%92%8C%E7%BE%8E%E5%9B%BD%E5%85%B3%E7%B3%BB/a-18799844" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朱立伦将赴美 巩固国民党和美国关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距台湾大选投票日不到90天，国民党总统参选人朱立伦仍决定11月中以前赴美，学者专家剖析朱立伦赴美的必要性和可能传达的讯息。 (22.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%B1%E7%AB%8B%E4%BC%A6%E5%B8%A6%E8%81%8C%E5%8F%82%E9%80%89-%E6%B0%91%E8%BF%9B%E5%85%9A%E8%AE%AE%E5%91%98%E5%8F%91%E5%8A%A8%E7%BD%A2%E6%9C%B1/a-18790338" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朱立伦带职参选 民进党议员发动“罢朱”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>获征召参加2016台湾总统大选的国民党主席、新北市长朱立伦是否将辞去市长职务，周一有了明确答案。朱立伦宣布即日起请假3个月带职参选。民进党新北市议员则于同日发起“罢朱行动”。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9F%B1%E4%B8%8B%E6%9C%B1%E4%B8%8A2016%E5%A4%A7%E9%80%89%E5%86%8D%E5%87%BA%E5%8F%91/a-18788630" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党"柱下朱上"，2016大选再出发</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾执政的国民党周六召开临时全国代表大会，表决通过废止洪秀柱代表国民党参选总统提名，同时也鼓掌通过征召国民党主席朱立伦参选总统。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E6%9C%80%E5%90%8E%E5%85%B3%E5%A4%B4%E6%8D%A2%E6%9F%B1%E6%9C%B1%E7%AB%8B%E4%BC%A6%E8%BF%8E%E6%88%98%E8%94%A1%E8%8B%B1%E6%96%87/a-18788531" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党最后关头"换柱"，朱立伦迎战蔡英文</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾执政的国民党周六做出决定，废止提名洪秀柱参选台湾总统，同时征召党主席朱立伦迎战目前气势高昂的民进党总统侯选人蔡英文。 (17.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E6%B0%91%E5%85%9A%E9%80%9A%E8%BF%87%E5%BA%9F%E6%B4%AA%E6%A1%88-%E6%B0%91%E8%BF%9B%E5%85%9A%E7%AB%8B%E5%A7%94%E6%8E%A7%E5%91%8A%E8%BF%9D%E6%B3%95/a-18781071" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国民党通过“废洪案” 民进党立委控告违法</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>距离台湾总统大选不到一百天，国民党中常会通过“废除洪秀柱总统候选人提名”的提案。而检方针对“换柱”传言中涉嫌违法干涉选举的做法展开调查，恐让国民党雪上加霜。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>由于民进党立委陈亭妃及台联党立委周倪安的告发，特侦组周三约询朱立伦、洪秀柱、李四川与叶匡时，厘清国民党总统参选人"柱下朱上"是否违反《总统副总统选举罢免法》的"搓圆仔汤条款"。在台湾政坛，"搓圆仔汤"的意思就是利用各种手段，使得对方放弃参选。</p>
-<p>
-据报导，朱立伦、洪秀柱等4人都否认有"搓圆仔汤"情事，辩称只是协调总统参选人，这是政党内部事务，绝无违反总统副总统选罢法。但民进党立委陈亭妃仍言之凿凿，再爆朱、李、洪3人"换柱"谈判录音档，有2名关键证人知情，特侦组下周将传唤陈亭妃，请她提供2名证人数据，尽速厘清案情。</p>
-<p>
-<b>朱立伦抨击民进党滥用司法资源</b></p>
-<p>
-国民党参选人朱立伦强调， 面对空穴来风、无稽之谈的报导，他坦坦荡荡，尊重司法，但对民进党滥用司法资源，用这样的方式干扰大选，非常不以为然，他希望未来的选举会是正面的选举。</p>
-<p>
-特侦组一天两度约谈朱立伦，媒体认为有速战速决的意味。法务部次长陈明堂表示，特侦组对这件案子很慎重且积极处理，因侦查需要补充了解，才会一天之内二度传唤朱立伦，没有特殊意义。</p>
-<p>
-然而，这出"柱下朱上"戏码引起的风波不仅如此，民进党新北市议会党团对于身为新北市长的朱立伦特地选在27日总质询前夕请假投入选战，除了已经严重践踏民意外，更有躲避机关监督的疑虑，因此试图在22日的会议上促请监察院弹劾朱立伦，但国民党议员们却"拒绝出席"使会议无法进行。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
