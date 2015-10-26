@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
+</h2>
+<p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_xijinping_visit_uk_welcoming-crowd" target="bbc-mirror">读者来稿：形形色色的迎送人</a>
 </h2>
 <p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
+</h2>
+<p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
 </h2>
 <p>10月24日，专家学者聚集伦敦帝国理工学院，参加首届中英科技合作峰会，探讨中英两国在智能城市和科技创业等领域的合作机会及挑战。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_yangzhou_fried_rice" target="bbc-mirror">吉尼斯官方宣布“扬州炒饭”挑战纪录无效</a>
-</h2>
-<p>吉尼斯世界纪录大中华区市场总监杨丽娜表示，日前在江苏省扬州市举行的“最大份炒饭”挑战活动由于存在浪费食物情况，其挑战纪录无效。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_jenny_bakery_brand" target="bbc-mirror">香港“聪明小熊饼干”：未在内地开实体店</a>
-</h2>
-<p>香港手工饼干店“聪明小熊饼干”(Jenny Bakery) 近日爆出在上海开有“分店”，但上海排队顾客质疑“上海熊”为“山寨”货。香港店家回应称，未在大陆开设实体店。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
