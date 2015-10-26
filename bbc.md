@@ -75,7 +75,7 @@
 </h2>
 <p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_tv_bribe" target="bbc-mirror">TVB陈志云腐败案　香港法院翻盘判有罪</a>
 </h2>
