@@ -67,7 +67,7 @@
 此外，印度还在与南非就购买煤矿的事宜进行谈判，如果交易能够谈成，未来相关煤矿将能够每年为印度不断增长的钢铁工业提供至多9000万吨的焦煤。</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuCq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：为了难民，也是为了欧洲自己</a>
 </h2>
@@ -106,7 +106,7 @@
 昨晚欧盟峰会上达成的结论如果执行得好，也只会短暂的缓和局势。因为人们还是应该在紧张的压力下共商大计，讨论长期解决问题的办法，这不只是为了难民，也更是为了欧洲自己。</p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gu9c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">波兰大选向右转</a>
 </h2>
