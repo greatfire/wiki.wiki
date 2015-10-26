@@ -33,13 +33,13 @@
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明物体”，致130人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明漂浮物” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明漂浮物”，致130人受伤。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市飘红</a>
 </h2>
