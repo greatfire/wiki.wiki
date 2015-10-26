@@ -21,7 +21,7 @@
 </h2>
 <p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
 </h2>
