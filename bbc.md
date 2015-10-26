@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_hamilton_f1_championship" target="bbc-mirror">英国车手汉米尔顿第三次夺得F1世界冠军</a>
+</h2>
+<p>英国赛车手汉密尔顿（Lewis Hamilton）第三度赢得一级方程式赛车（F1）世界冠军。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明物体” 致130人受伤</a>
 </h2>
 <p>一艘从澳门开往香港的高速客轮在香港西部大屿山水域附近撞击“不明物体”，致130人受伤。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中共十八届五中全会一连四天在北京召开。预期提振经济将是此次会议的重头戏，人事变动则备受各界关注。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151025_ai_weiwei_lego" target="bbc-mirror">艾未未称遭拒绝供货　推特网民认捐乐高</a>
 </h2>
 <p>中国异议艺术家艾未未公开表示遭丹麦乐高公司拒绝供应积木以制作政治作品，引发网民在Twitter上向其认捐。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_gal_un_anniversary_70" target="bbc-mirror">图辑：世界地标点上“联合国蓝”庆祝联合国70周年</a>
-</h2>
-<p>10月24日晚间，超过60国、200座知名地标点上象征联合国官方的蓝色光，纪念这个国际组织成立70周年，位于瑞士日内瓦的欧洲总部也在当天开放民众参观。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
