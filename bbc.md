@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
+</h2>
+<p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。英方负责人表示，学术要自由，基础是信任。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_cai_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院中方谈中国文化“软实力”</a>
+</h2>
+<p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
+</h2>
+<p>1950年代美国爱达荷州农林部门官员的这个创新纪录在胶片上，但被马大哈贴错标签归错了档。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震伤亡情况不详</a>
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。目前，还没有官方的人员伤亡数字，但有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
@@ -32,6 +50,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震至少70人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震100多百人丧生</a>
+</h2>
+<p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。目前已知至少100多人死亡， 数百人受伤。</p>
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
@@ -112,30 +136,6 @@
 <p>如果以中共十八大以来三年的反腐行动和树立政治规矩为序章，以五中全会为标志，经济议题有望重回中国政坛的中心。</p>
 <p>
 	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_japan_turkey_brawl" target="bbc-mirror">日本东京闹市发生罕见土耳其人打斗</a>
-</h2>
-<p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_tv_bribe" target="bbc-mirror">TVB陈志云腐败案　香港法院翻盘判有罪</a>
-</h2>
-<p>一审判处无罪四年多后，香港无线电视业务总经理陈志云涉嫌贪腐案被高等法院改判有罪，发还下级法院量刑。</p>
-<p>
-	<small> ============== 7小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
-</h2>
-<p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
-<p>
-	<small> ============== 9小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_hamilton_f1_championship" target="bbc-mirror">英国车手汉米尔顿第三次夺得F1世界冠军</a>
-</h2>
-<p>英国赛车手汉密尔顿（Lewis Hamilton）第三度赢得一级方程式赛车（F1）世界冠军。</p>
-<p>
-	<small> ============== 9小时前</small>
 </p>
 <table>
     <tr>
