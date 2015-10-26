@@ -27,7 +27,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>10月24日，专家学者聚集伦敦帝国理工学院，参加首届中英科技合作峰会，探讨中英两国在智能城市和科技创业等领域的合作机会及挑战。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_yangzhou_fried_rice" target="bbc-mirror">吉尼斯官方宣布“扬州炒饭”挑战纪录无效</a>
 </h2>
