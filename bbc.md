@@ -21,7 +21,19 @@
 </h2>
 <p>吉尼斯世界纪录大中华区市场总监杨丽娜表示，日前在江苏省扬州市举行的“最大份炒饭”挑战活动由于存在浪费食物情况，其挑战纪录无效。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_jenny_bakery_brand" target="bbc-mirror">香港“聪明小熊饼干”：未在内地开实体店</a>
+</h2>
+<p>香港手工饼干店“聪明小熊饼干”(Jenny Bakery) 近日爆出在上海开有“分店”，但上海排队顾客质疑“上海熊”为“山寨”货。香港店家回应称，未在大陆开设实体店。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_cr_china_retirement_age" target="bbc-mirror">点评中国：中国延迟退休不能一刀切</a>
+</h2>
+<p>纵观全球退休年龄来说，中国的退休年龄的确是出奇的低。除了非洲的一些国家之外，大多数国家都是在65岁。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_ana_cpc_party_meeting" target="bbc-mirror">中共十八届五中全会：经济议题重回中心？</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_florida_bear_hunt" target="bbc-mirror">美国佛罗里达州批准猎杀320头黑熊</a>
 </h2>
 <p>美国佛罗里达州政府20多年来首次允许猎手猎杀黑熊，但这一决定受到动物保护组织的反对。一名16岁少年猎手说，他终于实现了自己的梦想。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_asean_china_sea" target="bbc-mirror">日媒：东盟出草案欲主导解决南海问题</a>
-</h2>
-<p>据日本媒体报道，东盟将在年内制订东盟共同体十年计划草案，11月在马来西亚首都吉隆坡召开的东盟峰会上，表决通过。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_uk_blair_iraq_war" target="bbc-mirror">布莱尔承认IS崛起与伊拉克战争有关</a>
-</h2>
-<p>英国前首相布莱尔在接受美国有线新闻网CNN采访时说，“我们这些推翻萨达姆的人”的确应该为今天伊拉克的局面承担一些责任。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
