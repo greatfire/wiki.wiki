@@ -107,6 +107,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震250多人丧生</a>
+</h2>
+<p>阿富汗东北部和巴基斯坦发生强烈地震，250多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
@@ -130,12 +136,6 @@
 <p>世界卫生组织在最新发表的报告中说，一天吃50克的加工肉，也就是说不到两片培根，可能增加患结直肠癌18%的几率。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_china_jp_korea_summit" target="bbc-mirror">中日韩领导人会议将在韩国重开</a>
-</h2>
-<p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
