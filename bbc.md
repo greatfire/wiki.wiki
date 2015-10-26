@@ -117,7 +117,7 @@
 </h2>
 <p>中国外交部发言人华春莹宣布，在中国总理李克强即将访问韩国期间，将出席在该国举行的中日韩三国领导人会议。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151026_uk_press" target="bbc-mirror">英媒：乐高拒售艾未未积木与谁的亚投行</a>
 </h2>
