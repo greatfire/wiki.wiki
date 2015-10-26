@@ -17,17 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_japan_turkey_brawl" target="bbc-mirror">日本东京闹市发生罕见土耳其人打斗</a>
+</h2>
+<p>土耳其驻日本大使馆外发生土耳其侨民与库尔德人打斗事件引起广泛关注，日本政府称正了解事件。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
 </h2>
 <p>中共十八届五中全会如何制定经济政策大纲，成为了旨在讨论中日关系的北京—东京论坛一个意外大题。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_hamilton_f1_championship" target="bbc-mirror">英国车手汉米尔顿第三次夺得F1世界冠军</a>
 </h2>
 <p>英国赛车手汉密尔顿（Lewis Hamilton）第三度赢得一级方程式赛车（F1）世界冠军。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_hongkong_ferry" target="bbc-mirror">港澳高速船撞“不明物体” 致130人受伤</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_indonesia_karaoke_fire" target="bbc-mirror">印尼一卡拉OK酒吧发生大火12死71伤</a>
 </h2>
 <p>印尼苏拉维西岛一家卡拉OK酒吧发生大火，至少造成12人死亡，全部是印尼人，另外有71人吸入浓烟不适送院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_koreas_boat_shot" target="bbc-mirror">朝鲜船只一度越界 韩国军方警告射击</a>
-</h2>
-<p>韩国海军向一艘越过延坪岛附近北方界线的朝鲜渔政船开炮警告。朝鲜当局谴责韩国方面故意发起挑衅。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
