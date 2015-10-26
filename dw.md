@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gu89?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共十八届五中全会开幕  中外媒体齐聚焦</a>
 </h2>
@@ -134,7 +134,7 @@
 在马拉松式的峰会结束之后，默克尔能够装在手提包里带回德国的实质内容并不多。"我们最大的担忧就是"，容克也过来帮默克尔说话，"有些人认为，德国、瑞典和奥地利这几个国家必须自己解决所有问题。"不过，这位欧盟委员会主席认为，巴尔干国家目前应该已经放弃了这个念头。他的这一判断是否正确，还需要未来几天的事实来证明。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gty1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布莱尔：出兵伊拉克“是一个错误”</a>
 </h2>
