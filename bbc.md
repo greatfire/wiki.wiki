@@ -63,13 +63,13 @@
 </h2>
 <p>周一英国主流报章刊出了网友们对乐高拒售艾未未该公司积木的愤怒反应，以及亚投行“首任行长”金立群的专访。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151026_fooc_china_open_factories_in_india" target="bbc-mirror">记者来鸿：中国货印度造的喜与忧</a>
 </h2>
 <p>物质奖励刺激着中国企业扎堆儿印度。中国人多了，担心也来了：从餐馆娱乐到基础设施、官僚作风，印度许多方面仍需改善。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
 </h2>
