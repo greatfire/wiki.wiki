@@ -21,7 +21,7 @@
 </h2>
 <p>吉尼斯世界纪录大中华区市场总监杨丽娜表示，日前在江苏省扬州市举行的“最大份炒饭”挑战活动由于存在浪费食物情况，其挑战纪录无效。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_ana_cpc_party_meeting" target="bbc-mirror">中共十八届五中全会：经济议题重回中心？</a>
 </h2>

@@ -122,7 +122,7 @@
 </h2>
 <p>因在中国受到屏蔽或不堪承受政府繁琐的要求，Facebook、谷歌等科技巨头、创业公司和投资者都将印度视为下一个大机会。                Kuni Takahashi for The New York Times                只有六分之一的印度人掌握英语的熟练程度足以让他们浏览英文网页。但以印度语或印度的另外21 种官方语言制作的网页非常之少。                                    Kuni Takahashi for The New York Times                    作为世界上增长最快的大型经济体，印度正...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151023/cc23distraction/" target="nyt-mirror">别和你的汽车说话（英文）</a>
 </h2>
