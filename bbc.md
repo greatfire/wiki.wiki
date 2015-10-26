@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_japan_uk_china_reactions" target="bbc-mirror">日媒：英“对华接近”东京拟向伦敦表关切</a>
+</h2>
+<p>日本政府基本决定，将向“对华接近”动向明显的英国表示不愿看到在未谈及海洋活动和人权问题的情况下与中国深化关系。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
 </h2>
 <p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151026_fooc_china_open_factories_in_india" target="bbc-mirror">记者来鸿：中国货印度造的喜与忧</a>
 </h2>
 <p>物质奖励刺激着中国企业扎堆儿印度。中国人多了，担心也来了：从餐馆娱乐到基础设施、官僚作风，印度许多方面仍需改善。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_china_uk_sci_cooperation" target="bbc-mirror">首届中英科技合作峰会在伦敦举行</a>
-</h2>
-<p>10月24日，专家学者聚集伦敦帝国理工学院，参加首届中英科技合作峰会，探讨中英两国在智能城市和科技创业等领域的合作机会及挑战。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
