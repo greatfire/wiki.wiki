@@ -87,7 +87,7 @@
 </h2>
 <p>10月24日，专家学者聚集伦敦帝国理工学院，参加首届中英科技合作峰会，探讨中英两国在智能城市和科技创业等领域的合作机会及挑战。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_yangzhou_fried_rice" target="bbc-mirror">吉尼斯官方宣布“扬州炒饭”挑战纪录无效</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>一审判处无罪四年多后，香港无线电视业务总经理陈志云涉嫌贪腐案被高等法院改判有罪，发还下级法院量刑。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_china_plenum_japan" target="bbc-mirror">中日各界高层代表北京讨论五中全会</a>
 </h2>
