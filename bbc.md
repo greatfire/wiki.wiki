@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151026_china_stock_market" target="bbc-mirror">中国央行再发文释利率新政  股市高开</a>
+</h2>
+<p>中国人民银行称，放开存款利率上限后，央行仍将在一段时期内继续公布存贷款基准利率。沪深股市以红盘回应。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_million_pound_towns" target="bbc-mirror">英国三个平均房价过百万英镑小镇曝光</a>
 </h2>
 <p>英格兰的三个小镇，成为伦敦以外首批平均房价超过一百万英镑的地方。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>中共十八届五中全会将于26日在北京召开。预期此次为期四天的会议上，提振经济将是议程重头戏，人事变动则备受各界关注。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_europe_migrant_summit" target="bbc-mirror">中欧和巴尔干国家举行峰会讨论移民危机</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151025_vatican_synod" target="bbc-mirror">梵蒂冈在分歧中结束世界主教会议</a>
 </h2>
 <p>罗马天主教世界主教会议在多项争议性议题上达成妥协，教皇方济各其后发表意指保守派主教不是的言论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151025_vid_xi_factor_pt_2" target="bbc-mirror">视频：习近平的因素（第二部分）</a>
-</h2>
-<p>BBC电视节目《广角镜》（Panorama）在习近平访英前播出纪录片The Xi Factor《习近平因素》。BBC中国编辑凯瑞（Carr­ie Gracie）从习近平的家庭背景说到他集权于一身的经过。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
