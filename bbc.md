@@ -39,7 +39,7 @@
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151026_coc_cheap_false_tour_contract" target="bbc-mirror">大家谈中国：国家旅游局能为低价游定性吗？</a>
 </h2>
