@@ -63,7 +63,7 @@
 </h2>
 <p>来自法国、日本、加拿大和埃及的专家将联手合作，使用高科技手段深入探测，试图解开金字塔之谜。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151025_sherlock_special" target="bbc-mirror">《神探夏洛克》新剧新气象 将上大银幕</a>
 </h2>
