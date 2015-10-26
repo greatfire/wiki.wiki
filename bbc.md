@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_xijinping_visit_uk_welcoming-crowd" target="bbc-mirror">读者来稿：形形色色的迎送人</a>
+</h2>
+<p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。英方负责人表示，学术要自由，基础是信任。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_jenny_bakery_brand" target="bbc-mirror">香港“聪明小熊饼干”：未在内地开实体店</a>
 </h2>
 <p>香港手工饼干店“聪明小熊饼干”(Jenny Bakery) 近日爆出在上海开有“分店”，但上海排队顾客质疑“上海熊”为“山寨”货。香港店家回应称，未在大陆开设实体店。</p>
-<p>
-	<small> ============== 6小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_cr_china_retirement_age" target="bbc-mirror">点评中国：中国延迟退休不能一刀切</a>
-</h2>
-<p>纵观全球退休年龄来说，中国的退休年龄的确是出奇的低。除了非洲的一些国家之外，大多数国家都是在65岁。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p>
