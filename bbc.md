@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
+</h2>
+<p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：中国南海主权争议岛礁</a>
+</h2>
+<p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_nsa_bbc_int" target="bbc-mirror">美国国安局就网络安全发出新警告</a>
 </h2>
 <p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>革命、反革命犹如走马灯，埃及变化并不大。许多人甘愿牺牲点民主、换取点稳定。问题是，要付出多少自由？何时才能找回呢？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
 </h2>
 <p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_japan_uk_china_reactions" target="bbc-mirror">日媒：英“对华接近”东京拟向伦敦表关切</a>
-</h2>
-<p>日本政府基本决定，将向“对华接近”动向明显的英国表示不愿看到在未谈及海洋活动和人权问题的情况下与中国深化关系。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
-</h2>
-<p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
