@@ -21,7 +21,7 @@
 </h2>
 <p>美国官员称，这并不是一时冲动所做出的一次性行为，华盛顿是经过数月的酝酿才做出这一决定的.这只是一个开始，今后美国还将多次巡航该海域。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
 </h2>
