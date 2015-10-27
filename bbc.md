@@ -21,7 +21,7 @@
 </h2>
 <p>更值得关注的是中国宣布取消存款利率上限，被认为是中国实现利率市场化的巨大一步，显示了中国推进金融市场化改革的决心。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
 </h2>
