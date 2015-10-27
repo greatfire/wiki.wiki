@@ -32,13 +32,13 @@
 </h2>
 <p>去哪儿的大股东百度用45%的去哪儿股权换携程25%股权。双方希望合并后覆盖更多用户群，扩大服务对象。尽管对中国经济的健康状况存在担忧，但旅游市场仍在增长。为抓紧中国经济的一大亮点，中国两家业内领先的旅游企业决定联手。周一，中国旅游预订公司携程旅行网同意了与旅行搜索引擎去哪儿网的股票交易。两家公司同意在不同服务领域展开合作。二者的上市实体分别为携程国际有限公司(Ctrip.com International)和去哪儿开曼群岛有限公司(Qunar Cayman Islands)。去哪儿的大股东百度将178702519股去哪儿的A类股和11450000股去哪儿的B类股，置换为携程增发的1148838...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151027/c27amazon-reader/" target="nyt-mirror">亚马逊的残酷丛林法则</a>
 </h2>
 <p>时报采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐会。但一些做了父亲的员工表示，由于受...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151027/c27quake/" target="nyt-mirror">阿富汗巴基斯坦发生7.5级强震，逾200人丧生</a>
 </h2>
