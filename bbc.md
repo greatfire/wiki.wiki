@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_social_credit" target="bbc-mirror">中国欲建社会信用系统  八企业试点</a>
+</h2>
+<p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_uk_mi6_officers" target="bbc-mirror">BBC独家：詹姆士·邦德与真实的MI6特务</a>
 </h2>
@@ -57,13 +63,13 @@
 </h2>
 <p>美国国防部宣布派遣拉森号导弹驱逐舰巡航南中国海人工岛礁附近，中国外长王毅告诫美方“不要无事生非”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁男子被捕</a>
 </h2>
 <p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震至少70人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震150多人丧生</a>
-</h2>
-<p>阿富汗东北部和巴基斯坦发生强烈地震，至少150多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
