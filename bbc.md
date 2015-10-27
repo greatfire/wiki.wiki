@@ -33,7 +33,7 @@
 </h2>
 <p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_japan_uk_china_reactions" target="bbc-mirror">日媒：英“对华接近”东京拟向伦敦表关切</a>
 </h2>
