@@ -27,7 +27,7 @@
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：南海主权争议岛礁</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>革命、反革命犹如走马灯，埃及变化并不大。许多人甘愿牺牲点民主、换取点稳定。问题是，要付出多少自由？何时才能找回呢？</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
