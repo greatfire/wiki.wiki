@@ -45,7 +45,7 @@
 </h2>
 <p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
 </h2>
