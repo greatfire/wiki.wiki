@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
+</h2>
+<p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域后，中国国防部披露，派出“兰州”号导弹驱逐舰和“台州”号护卫舰实施监视警告。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151027_coc_numerous_marriage_certifications" target="bbc-mirror">大家谈中国：结婚证不能证明婚姻状况？</a>
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151027_fooc_delete_photo_from_phone" target="bbc-mirror">记者来鸿：照片惹翻警察—稳定也有价？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_india_africa_summit" target="bbc-mirror">印度版“走进非洲”：筹建国家项目发展公司</a>
-</h2>
-<p>印度正在寻找与非洲开展经贸合作的新机会，同时促进本国经济更快增长。印非贸易额已达到每年720亿美元，但仍远远落后于中国。</p>
 <p>
 	<small> ============== 10小时前</small>
 </p>
