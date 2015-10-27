@@ -39,7 +39,7 @@
 </h2>
 <p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>在新加坡，只要安分守己勤肯做工，买楼是理所当然的；在香港，竟然如此艰难。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_sichuan_aba_tibetan" target="bbc-mirror">特稿：四川省阿坝州藏区的大骨节病</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
 </h2>
