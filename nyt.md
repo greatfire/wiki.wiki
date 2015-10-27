@@ -38,7 +38,7 @@
 </h2>
 <p>时报采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐会。但一些做了父亲的员工表示，由于受...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151027/c27quake/" target="nyt-mirror">阿富汗巴基斯坦发生7.5级强震，逾200人丧生</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>尼泊尔女孩塔帕曾被拐卖到妓院，成为遭受虐待和剥削的劳工。有人建议以性交易合法化来应对人口拐卖，但这只会让“现代奴隶”处境更糟。                Nicholas Kristof/The New York Times                 卜纳姆·塔帕。                                    Damon Winter/The New York Times                    纪思道                    听人说起美国或国外的“现代奴隶制”，读者可能会翻白眼，认为那是夸大其词。奴隶制？真的？现代奴隶制？如果你...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151026/c26ghost/" target="nyt-mirror">古老的幽灵又回到了挪威</a>
 </h2>
