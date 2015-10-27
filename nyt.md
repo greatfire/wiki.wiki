@@ -134,7 +134,7 @@
 </h2>
 <p>Facebook今年2月开始联合印度电信商，为贫困偏远的民众提供带有免费网络的套餐，但进展并不顺利。批评者质疑免费的真实性，称这是其想成为互联网守门人的举措。                Asmita Parelkar for The New York Times                 “信实的信号时断时续，”“我得费很大劲向顾客推销。”绍义卜·汗说，他的香水和手机店开在孟买的贫民窟里。                                    Poulomi Basu for The New York Times                    位于印度北阿坎德...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151026/c26lugu/" target="nyt-mirror">泸沽湖“女儿国”，中国最后的母系社会</a>
 </h2>
