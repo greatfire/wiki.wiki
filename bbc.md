@@ -117,13 +117,13 @@
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国召见美驻华大使抗议美国军舰巡南海岛礁</a>
 </h2>
 <p>中国外交部星期二（10月27日）召见美国驻华大使，抗议美国派遣拉森号导弹驱逐舰巡航南中国海人工岛礁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_uk_mi6_officers" target="bbc-mirror">BBC独家：詹姆士·邦德与真实的MI6特务</a>
 </h2>
