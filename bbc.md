@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：南海主权争议岛礁</a>
+</h2>
+<p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：中国南海主权争议岛礁</a>
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151027_fooc_delete_photo_from_phone" target="bbc-mirror">记者来鸿：照片惹翻警察—稳定也有价？</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>针对美中两国在南海的紧张情势升高，台湾军方说其对情况有效掌握，台外交部则称美台之间的互信坚强，有多元密切的沟通渠道。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国“强烈不满”美国军舰巡南海岛礁</a>
 </h2>
@@ -111,7 +117,7 @@
 </h2>
 <p>更值得关注的是中国宣布取消存款利率上限，被认为是中国实现利率市场化的巨大一步，显示了中国推进金融市场化改革的决心。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁少年被捕</a>
 </h2>
 <p>英国警方在北爱尔兰拘捕一名15岁少年，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
-</h2>
-<p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
