@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151027/c27global/" target="nyt-mirror">惩戒毒品还是抗击艾滋？联合国面临两难考验</a>
+</h2>
+<p>为减少HIV通过针头传播的几率，有的国家减少或免除了对吸毒者的刑罚，以让他们接受预防或治疗措施。联合国开始考虑以其他方式取代对吸毒者的刑罚以抗击艾滋。                Adam Dean for The New York Times                在缅甸克钦邦，一名男子正在注射海洛因。就对吸毒行为采取刑事处罚展开的争论之所以转换了方向，有部分原因在于艾滋病毒(HIV)的传播。                打击毒品的斗争会妨碍抗击艾滋病(AIDS)吗？艾滋病疫情的问题，有可能令政府更愿意把吸毒者视为承受痛苦的患者，而不是不知悔改的罪犯吗？上周，一则失实的新闻报道让...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151027/cc27climate/" target="nyt-mirror">极端湿热天气或在世纪末降临波斯湾（英文）</a>
 </h2>
 <p>通过计算湿球温度，一项研究预测，2100年前的极端高温将使中东居民暴露在室外数小时便面临生命威胁，还将影响工农业生产和麦加朝圣。（中文网欢迎读者试译本文。）摘要：一份最新研究预测，2100年前，中东波斯湾地区将经历极端湿热天气。通过计算湿球温度，研究人员称，高温将致人类自身的温控能力失调，使得暴露在室外数小时便可威胁生命，这种不利影响将涉及从事工农业生产的人员，此外还有每年吸引了大约200万人参加的麦加朝圣仪式。By the end of this century, areas of the Persian Gulf could be hit by waves of heat and humi...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151026/c26scars/" target="nyt-mirror">背负伤痕的脱北者，期盼通过整形重获新生</a>
 </h2>
 <p>被毁掉半张脸的女人，无法用鼻子呼吸的男人……背负丑陋伤痕让这些脱北者的生存愈发艰难，他们遭遇就业歧视，缺少社会交往。一项免费的整形服务可能改变他们的人生。                Jean Chung for The New York Times                韩国首尔，洪正根（音译）博士在诊所内使用激光祛除脱北者胳膊上的纹身。                                    Jean Chung for The New York Times                    首尔，脱北者祛除烧伤伤疤后，韩国警司金景硕（音译）与其合影。     ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151026/c26heng/" target="nyt-mirror">中英“黄金时代”，美国怎么办？（漫画）</a>
-</h2>
-<p>英国首相戴维·卡梅伦在本月习近平访英时称，两国关系进入了新时代。英国为经济利益积极示好中国，美国又该如何面对“不听话”的盟友？英国首相戴维·卡梅伦在习近平访英时称，两国关系进入了新时代。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
