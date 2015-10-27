@@ -57,7 +57,7 @@
 </h2>
 <p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_us_police" target="bbc-mirror">视频：美国高中生“被警察又拽又抛”</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美国官员称，这并不是一时冲动所做出的一次性行为，华盛顿是经过数月的酝酿才做出这一决定的.这只是一个开始，今后美国还将多次巡航该海域。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_china_writer_western" target="bbc-mirror">特写：中国作家如何叩开西方市场？</a>
 </h2>
