@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
+</h2>
+<p>美国国防部宣布派遣拉森号导弹驱逐舰巡航南中国海人工岛礁附近，中国外长王毅告诫美方“不要无事生非”。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁男子被捕</a>
 </h2>
 <p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_xijinping_visit_uk_welcoming-crowd" target="bbc-mirror">读者来稿：形形色色的迎送人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151026_coc_cheap_false_tour_contract" target="bbc-mirror">大家谈中国：国家旅游局能为低价游定性吗？</a>
 </h2>
 <p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151026_red_meat_cancer" target="bbc-mirror">世界卫生组织将公布红肉与癌症关系</a>
-</h2>
-<p>全球健康专家将公布红肉以及加工肉制品可能带来的健康危险的指南。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
