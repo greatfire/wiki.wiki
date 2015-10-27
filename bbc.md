@@ -33,7 +33,7 @@
 </h2>
 <p>日本政府基本决定，将向“对华接近”动向明显的英国表示不愿看到在未谈及海洋活动和人权问题的情况下与中国深化关系。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
 </h2>
