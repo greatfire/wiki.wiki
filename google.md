@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.sdeng.cn/"
+                <!-- <td><a href="http://gg.cytbj.com/scholar/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -19,7 +19,7 @@
 <ul>
 <li><a href="http://www.fcczp.com/scholar/">http://www.fcczp.com/scholar/</a></li>
     <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
+    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
-    <li><a href="http://www.ggooo.net/imghp">http://www.ggooo.net/imghp</a></li>
-    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
     </ul>
