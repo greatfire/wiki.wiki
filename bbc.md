@@ -93,7 +93,7 @@
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_india_africa_summit" target="bbc-mirror">印度版“走进非洲”：筹建国家项目发展公司</a>
 </h2>
