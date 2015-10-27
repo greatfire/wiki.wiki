@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://hisbig.com/imghp"
+                <!-- <td><a href="http://m.search.aol.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
-    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://www.google52.com/scholar.html">http://www.google52.com/scholar.html</a></li>
+    <li><a href="http://g.linkscholar.org/">http://g.linkscholar.org/</a></li>
+    <li><a href="http://www.gool.wang/">http://www.gool.wang/</a></li>
+    <li><a href="http://gfss.cc.wallpai.com/scholar/">http://gfss.cc.wallpai.com/scholar/</a></li>
+    <li><a href="http://gg.cellmean.com/imghp">http://gg.cellmean.com/imghp</a></li>
     </ul>
