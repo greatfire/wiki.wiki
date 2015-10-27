@@ -21,7 +21,7 @@
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_india_africa_summit" target="bbc-mirror">印度版“走进非洲”：筹建国家项目发展公司</a>
 </h2>
