@@ -134,7 +134,7 @@
 </h2>
 <p>尽管信仰正统宗教的人在挪威逐年减少，但对鬼神灵异现象的兴趣却在回潮。一些自称理性的无神论者也开始相信灵媒，仿佛科学与世俗化没有消灭宗教，却让古代幽灵复活。                Mauricio Lima for The New York Times                在挪威莫斯的郊区，家具堆放在豪华酒店Refsnes Gods的塔楼内。一些当地人认为该酒店在闹鬼。                                    Mauricio Lima for The New York Times                    19岁的马丁·奥尔门和22岁...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151026/c26scars/" target="nyt-mirror">背负伤痕的脱北者，期盼通过整形重获新生</a>
 </h2>
