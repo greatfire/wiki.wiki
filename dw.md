@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv90?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：默克尔正是问题的一部分</a>
 </h2>
@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv1L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国央行何时加息？</a>
 </h2>
@@ -319,7 +319,7 @@ rechts
 美国是台湾最重要的盟友，并向台湾出售武器，这也是引发中国不满的原因之一。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GulV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚应对乏力 德国警察来救急</a>
 </h2>
@@ -389,7 +389,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gukx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北极航道--"贸易、野心"两手抓？</a>
 </h2>
@@ -427,7 +427,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GujL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼有意加入美国主导的TPP</a>
 </h2>
