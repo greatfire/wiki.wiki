@@ -21,13 +21,13 @@
 </h2>
 <p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
 <p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域后，中国国防部披露，派出“兰州”号导弹驱逐舰和“台州”号护卫舰实施监视警告。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151027_coc_numerous_marriage_certifications" target="bbc-mirror">大家谈中国：结婚证不能证明婚姻状况？</a>
 </h2>
