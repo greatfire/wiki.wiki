@@ -21,7 +21,7 @@
 </h2>
 <p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
 </h2>
