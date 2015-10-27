@@ -57,7 +57,7 @@
 </h2>
 <p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151027_fooc_delete_photo_from_phone" target="bbc-mirror">记者来鸿：照片惹翻警察—稳定也有价？</a>
 </h2>
