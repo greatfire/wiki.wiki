@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151027/c27binladen2/" target="nyt-mirror">拉登死亡之谜（二）：胜利的几个版本</a>
+</h2>
+<p>美国的历史写满了事后证明虚假的战争故事；媒体不仅寻找事实，也在追寻好的叙事。本·拉登之死的叙事是不是美国编造神话的另一个例子？还是我们太多疑了？拉登死亡之谜（一）：未终结的历史疑案奥萨马·本·拉登(Osama bin Laden)之死对美国政治的改变，可能怎样形容也不为过。从纯粹现实的角度来看，它使奥巴马在2012年竞选连任前将自己重铸为一名无畏的领导者，而不是一个过度谨慎的总统。这对那次选举的结果产生了不可忽视的影响。（“奥萨马·本·拉登死了，通用汽车[General Motors]活了，”乔•拜登在竞选过程中很喜欢这样自夸。）在战略上，本·拉登之死让奥巴马可以宣称战胜了基地组织，并给了他开...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27wealth/" target="nyt-mirror">“网络遗嘱”引发法律界争议</a>
 </h2>
 <p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151026/c26kristof/" target="nyt-mirror">废除21世纪的奴隶制</a>
 </h2>
 <p>尼泊尔女孩塔帕曾被拐卖到妓院，成为遭受虐待和剥削的劳工。有人建议以性交易合法化来应对人口拐卖，但这只会让“现代奴隶”处境更糟。                Nicholas Kristof/The New York Times                 卜纳姆·塔帕。                                    Damon Winter/The New York Times                    纪思道                    听人说起美国或国外的“现代奴隶制”，读者可能会翻白眼，认为那是夸大其词。奴隶制？真的？现代奴隶制？如果你...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151026/c26ghost/" target="nyt-mirror">古老的幽灵又回到了挪威</a>
-</h2>
-<p>尽管信仰正统宗教的人在挪威逐年减少，但对鬼神灵异现象的兴趣却在回潮。一些自称理性的无神论者也开始相信灵媒，仿佛科学与世俗化没有消灭宗教，却让古代幽灵复活。                Mauricio Lima for The New York Times                在挪威莫斯的郊区，家具堆放在豪华酒店Refsnes Gods的塔楼内。一些当地人认为该酒店在闹鬼。                                    Mauricio Lima for The New York Times                    19岁的马丁·奥尔门和22岁...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
