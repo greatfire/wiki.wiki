@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GutF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾国防报告书警告"中共军力威胁"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年台湾"国防报告书"中指出，尽管中共与台湾有较密切的政治关系，"但共军近年来陆续换装多项主战装备，两岸军事冲突的威胁始终存在。"在中共更换的军事装备中，重点提升远程投射力量，规划2020年前完备攻台作战能力。</p>
+<p>
+报告指出，过去十年，中共每年的军费开支增幅均超过两位数，仅次于美国。</p>
+<p>
+台湾两年一度的国防报告书中还提出，中共正加强在该区域的海空战斗力，阻止任何外国势力的干预。</p>
+<p>
+报告书还说，"中共最大的担心是，如果进攻台湾，会引发外国势力介入。"</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,592626_4,00.jpg" alt="Chinesische Armee" title="中国军力远超台湾"><p>中国军力远超台湾</p>
+</div> 
+<p>
+<strong>“拒绝放弃武力统一台湾”</strong></p>
+<p>
+2008年马英九担任台湾总统以来，台湾与大陆关系出现回暖。</p>
+<p>
+但中国始终把台湾视为中国领土的一部分，拒绝放弃以武力统一台湾的政治宣示。</p>
+<p>
+在台湾受到的安全挑战议题上，国防报告书中提及，中共虽一再宣称期望和平解决台海争议，但从中共利用发展战略机遇期，持续加强对台军事整备，中共谋台野心未随两岸关系改善而有调整。</p>
+<p>
+报告指出，中共运用各类卫星，结合空中预警机，无人侦察机及组建数位化数据链路系统，大幅提升早期预警、指挥控制、战场侦搜、机舰导航，通讯保密和武器精准打击效能。现已具备第一岛链以西海空域全时段监察能力。</p>
+<p>
+报告书还指，为应对中共威胁，台军方要加速国防转型，提升联合作战效能。"持续强化东沙岛、太平岛防务和海上巡防能量，以维护岛屿主权、海洋权益及保障公海航行自由。"</p>
+<p>
+<strong>蔡英文和其“维持现状”的承诺</strong></p>
+<p>
+明年一月，台湾将举行总统大选。主张台湾独立的民进党候选人蔡英文将参选总统。</p>
+<p>
+蔡英文已承诺，如果其赢得大选，将"维持台湾现状"，但一些分析者质疑她是否能维持两岸和平。</p>
+<p>
+国防报告书还对中国公布的军费开支提出质疑，认为中共的军费开支显然被低估，实际数字至少是中共官方公布的2到3倍，已和美国及俄罗斯不相上下。</p>
+<p>
+美国是台湾最重要的盟友，并向台湾出售武器，这也是引发中国不满的原因之一。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GulV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚应对乏力 德国警察来救急</a>
 </h2>
 <p>
@@ -754,59 +799,6 @@ CNN的记者向布莱尔发问：当人们看到伊斯兰国壮大的同时，�
 尽管如此，布莱尔仍然认为当时英国政府决定帮助推翻萨达姆政权的决定是正确的。他在采访中表示："如果今天我们回顾一下我们的政策。我们在伊拉克尝试的是进行干预并派兵。在利比亚尝试了进行干预不派兵。然后又在叙利亚尝试了不进行干预，但要求政府更迭。"他总结称："如果说我们当时的政策都不管用，而后续政策却更为有效，我对此并不确信。"</p>
 <p>
 英国前首相布莱尔在被问及自己因出兵伊拉克的决定被有些人说成是"战争犯"时表示，他认为他当时所做的决定是正确的。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gtv8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强：从未要死守7%的点位</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）李克强说，他对中国的经济能力有信心，能够战胜目前的下行困境。中国是全球第二大经济体，上周公布的数据显示，今年中国第3季度的增长率同比只有6.9%，首次滑至指标性的7%以下从而"破7"，而7%左右的经济增长目标是李克强今年3月在人大会议期间宣布的目标。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%88%9B%E5%85%AD%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E%E6%B0%B4%E5%B9%B3/a-18790342" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国第三季度经济增长创六年来最低水平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国公布的最新统计数据显示，今年第三季度国内生产总值（GDP）同比增长6.9%，是2009年初全球经济衰退以来的最低水准。 (19.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9C%9C%E9%99%8D%E8%BF%8E%E6%9D%A5%E5%8F%8C%E9%99%8D/a-18802255" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“霜降”迎来“双降”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国本周公布今年第三季度GDP同比增长6.9%，为2009年以来最低水平后，中国央行中国人民银行周五（10月23日）宣布，从次日（10月24日）起下调金融机构人民币存贷款基准利率，同时下调金融机构人民币存款准备金率。 (23.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/8%E6%9C%88%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E6%95%B0%E5%AD%97%E5%8F%91%E5%B8%83-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%BB%A7%E7%BB%AD%E8%BD%AC%E5%86%B7/a-18711718" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">8月宏观经济数字发布 中国经济继续转冷</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>7%是中国政府为今年制订的经济增长目标。而国家统计局周日公布的一系列宏观经济数字显示，中国经济在继续转冷。分析人士担心，今年第三季度的经济增长率可能会跌破7%，进一步加剧了外界对中国经济硬着陆的担心。 (13.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在周六的演讲中，李克强表示，"我们从来没有说过要死守某个点，而是要让中国经济要保持在合理区间"。</p>
-<p>
-李克强认为，在全球经济和贸易低迷、国际市场动荡的背景下，中国去年的经济发展状况并不差，"我们有理由保持乐观，比如就业比例、游客消费服务行业都在扩大。他还表示，不论是全国人民辛勤的工作，还是中国经济所具备的巨大潜力，都使我们充满战胜困难的信心和勇气。李克强的此番讲话正值中共中央于下周一召开为下一个五年计划制定框架的18届5中全会，会议将持续到下周四。</p>
-<p>
-中国国内消息人士对路透社说，中央希望发出的信号是，维持7%左右的经济增长仍是其工作重心，也是下一个5年计划的目标。</p>
-<p>
-周五，中国央行宣布双降及降准降息，这已是自去年年底以来第6次下调。中国央行此举在于让银行获得更多发放贷款的空间，以为不景气的经济输血打气。</p>
-<p>
-为确保下一个5年计划中，即2020年前让中国的GDP同2010年相比增长一倍，中国必须保证每年7%的发展速度。然而，最近股市发生的大规模震荡以及人民币的贬值，在政策制定者当中引发忧虑，他们担心经济继续下行将不断带来风险并造成动荡。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
