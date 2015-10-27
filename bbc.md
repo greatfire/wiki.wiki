@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_china_writer_western" target="bbc-mirror">特写：中国作家如何叩开西方市场？</a>
+</h2>
+<p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
 <p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：南海主权争议岛礁</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>革命、反革命犹如走马灯，埃及变化并不大。许多人甘愿牺牲点民主、换取点稳定。问题是，要付出多少自由？何时才能找回呢？</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>美国国防部宣布派遣拉森号导弹驱逐舰巡航南中国海人工岛礁附近，中国外长王毅告诫美方“不要无事生非”。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁男子被捕</a>
-</h2>
-<p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
