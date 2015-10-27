@@ -39,7 +39,7 @@
 </h2>
 <p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_xijinping_visit_uk_welcoming-crowd" target="bbc-mirror">读者来稿：形形色色的迎送人</a>
 </h2>
