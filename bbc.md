@@ -99,13 +99,13 @@
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：中国南海主权争议岛礁</a>
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_nsa_bbc_int" target="bbc-mirror">美国国安局就网络安全发出新警告</a>
 </h2>
