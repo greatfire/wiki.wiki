@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
+</h2>
+<p>在新加坡，只要安分守己勤肯做工，买楼是理所当然的；在香港，竟然如此艰难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_cai_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院中方谈中国文化“软实力”</a>
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
-</h2>
-<p>1950年代美国爱达荷州农林部门官员的这个创新纪录在胶片上，但被马大哈贴错标签归错了档。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
