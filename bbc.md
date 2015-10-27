@@ -21,7 +21,7 @@
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域后，中国国防部披露，派出“兰州”号导弹驱逐舰和“台州”号护卫舰实施监视警告。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151027_coc_numerous_marriage_certifications" target="bbc-mirror">大家谈中国：结婚证不能证明婚姻状况？</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
