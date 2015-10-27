@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美国导弹驱逐舰“拉森号”</a>
+</h2>
+<p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美军最强导弹驱逐舰之一“拉森号”</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_beaver_parachuted" target="bbc-mirror">视频：湮没六载的“空降水獭”纪录片</a>
 </h2>
 <p>1950年代美国爱达荷州农林部门官员的这个创新纪录在胶片上，但被马大哈贴错标签归错了档。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震伤亡情况不详</a>
-</h2>
-<p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。目前，还没有官方的人员伤亡数字，但有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
