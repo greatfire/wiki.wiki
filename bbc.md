@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
+</h2>
+<p>欧洲理事会主席图斯克对欧洲议会说，移民危机也是欧盟在10年来面临的最大挑战。</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
 <p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国“强烈不满”美国军舰巡南海岛礁</a>
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国召见美驻华大使抗议美国军舰巡南海岛礁</a>
-</h2>
-<p>中国外交部星期二（10月27日）召见美国驻华大使，抗议美国派遣拉森号导弹驱逐舰巡航南中国海人工岛礁。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
