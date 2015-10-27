@@ -51,7 +51,7 @@
 </h2>
 <p>美国南卡罗来纳州斯普林谷高中一名学生多次被教师下令离开教室而拒绝从命，校方叫来警察，结果发生了视频里那样的情况。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151027_press_review" target="bbc-mirror">英媒：拉森舰拉开中美在南沙较量的序幕</a>
 </h2>
@@ -111,25 +111,25 @@
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美国导弹驱逐舰“拉森号”</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美军最强导弹驱逐舰之一“拉森号”</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_social_credit" target="bbc-mirror">中国欲建社会信用系统  八企业试点</a>
 </h2>
 <p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
 </h2>
