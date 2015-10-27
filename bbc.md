@@ -57,7 +57,7 @@
 </h2>
 <p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。英方负责人表示，学术要自由，基础是信任。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_cai_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院中方谈中国文化“软实力”</a>
 </h2>
