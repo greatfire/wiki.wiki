@@ -51,7 +51,7 @@
 </h2>
 <p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
 </h2>
