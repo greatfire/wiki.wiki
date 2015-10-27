@@ -27,7 +27,7 @@
 </h2>
 <p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151027_fooc_delete_photo_from_phone" target="bbc-mirror">记者来鸿：照片惹翻警察—稳定也有价？</a>
 </h2>
@@ -111,11 +111,17 @@
 </h2>
 <p>针对美中两国在南海的紧张情势升高，台湾军方说其对情况有效掌握，台外交部则称美台之间的互信坚强，有多元密切的沟通渠道。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国“强烈不满”美国军舰巡南海岛礁</a>
 </h2>
 <p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国召见美驻华大使抗议美国军舰巡南海岛礁</a>
+</h2>
+<p>中国外交部星期二（10月27日）召见美国驻华大使，抗议美国派遣拉森号导弹驱逐舰巡航南中国海人工岛礁。</p>
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
 </h2>
 <p>更值得关注的是中国宣布取消存款利率上限，被认为是中国实现利率市场化的巨大一步，显示了中国推进金融市场化改革的决心。</p>
-<p>
-	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
-</h2>
-<p>美国国防部宣布派遣拉森号导弹驱逐舰巡航南中国海人工岛礁附近，中国外长王毅告诫美方“不要无事生非”。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
