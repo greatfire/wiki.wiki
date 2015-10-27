@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151027_fooc_delete_photo_from_phone" target="bbc-mirror">记者来鸿：照片惹翻警察—稳定也有价？</a>
+</h2>
+<p>革命、反革命犹如走马灯，埃及变化并不大。许多人甘愿牺牲点民主、换取点稳定。问题是，要付出多少自由？何时才能找回呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
@@ -95,6 +101,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁少年被捕</a>
+</h2>
+<p>英国警方在北爱尔兰拘捕一名15岁少年，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_us_south_china_sea" target="bbc-mirror">美国防部：24小时内派军舰驶进南海岛礁</a>
 </h2>
 <p>美国国防部宣布，将于24小时内派遣导弹驱逐舰，到中国在南海岛礁12海里水域的范围内航行。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
 </h2>
 <p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_paul_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院英方负责人谈学术自由</a>
-</h2>
-<p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。英方负责人表示，学术要自由，基础是信任。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_video_cai_confuscius_institute_obu" target="bbc-mirror">视频：牛津孔院中方谈中国文化“软实力”</a>
-</h2>
-<p>全球首家以出版为特色的孔子学院在英国牛津布鲁克斯大学成立。中方认为，交流提升带来文化层面的更多交流。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
