@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
+</h2>
+<p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域，日本政府对此举持欢迎态度。日本期待美国对中国起到遏制作用。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_taiwan_hk_huang_kinap" target="bbc-mirror">香港富商黄坤在台遭绑架逾月后获救</a>
+</h2>
+<p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域后，中国国防部披露，派出“兰州”号导弹驱逐舰和“台州”号护卫舰实施监视警告。</p>
@@ -124,18 +136,6 @@
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_social_credit" target="bbc-mirror">中国欲建社会信用系统  八企业试点</a>
-</h2>
-<p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
-</h2>
-<p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
