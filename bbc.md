@@ -21,11 +21,17 @@
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
 </h2>
 <p>欧洲理事会主席图斯克对欧洲议会说，移民危机也是欧盟在10年来面临的最大挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_boris_poppy" target="bbc-mirror">视频：泰晤士河畔拔河赛 市长亲自上阵</a>
+</h2>
+<p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：南海主权争议岛礁</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>革命、反革命犹如走马灯，埃及变化并不大。许多人甘愿牺牲点民主、换取点稳定。问题是，要付出多少自由？何时才能找回呢？</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_india_africa_summit" target="bbc-mirror">印度版“走进非洲”：筹建国家项目发展公司</a>
 </h2>
 <p>印度正在寻找与非洲开展经贸合作的新机会，同时促进本国经济更快增长。印非贸易额已达到每年720亿美元，但仍远远落后于中国。</p>
-<p>
-	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south-china-sea_taiwan-reax" target="bbc-mirror">台湾军方称对南海情况“有效掌握”</a>
-</h2>
-<p>针对美中两国在南海的紧张情势升高，台湾军方说其对情况有效掌握，台外交部则称美台之间的互信坚强，有多元密切的沟通渠道。</p>
 <p>
 	<small> ============== 8小时前</small>
 </p>
