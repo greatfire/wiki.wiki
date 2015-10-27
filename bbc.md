@@ -57,7 +57,7 @@
 </h2>
 <p>欧洲理事会主席图斯克对欧洲议会说，移民危机也是欧盟在10年来面临的最大挑战。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_boris_poppy" target="bbc-mirror">视频：泰晤士河畔拔河赛 市长亲自上阵</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
