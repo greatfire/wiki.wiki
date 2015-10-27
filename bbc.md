@@ -51,7 +51,7 @@
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
 </h2>
