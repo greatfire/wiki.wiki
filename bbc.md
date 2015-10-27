@@ -21,7 +21,7 @@
 </h2>
 <p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
 </h2>
