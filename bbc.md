@@ -75,7 +75,7 @@
 </h2>
 <p>美国南卡罗来纳州斯普林谷高中一名学生多次被教师下令离开教室而拒绝从命，校方叫来警察，结果发生了视频里那样的情况。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151027_press_review" target="bbc-mirror">英媒：拉森舰拉开中美在南沙较量的序幕</a>
 </h2>
