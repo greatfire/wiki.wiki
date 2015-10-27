@@ -39,7 +39,7 @@
 </h2>
 <p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_south_china_sea_japan_reax" target="bbc-mirror">日本重视国际合作支持美国军舰行动</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>印度正在寻找与非洲开展经贸合作的新机会，同时促进本国经济更快增长。印非贸易额已达到每年720亿美元，但仍远远落后于中国。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south-china-sea_taiwan-reax" target="bbc-mirror">台湾军方称对南海情况“有效掌握”</a>
 </h2>
