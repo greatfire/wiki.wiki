@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151027_press_review" target="bbc-mirror">英媒：拉森舰拉开中美在南沙较量的序幕</a>
+</h2>
+<p>美国官员称，这并不是一时冲动所做出的一次性行为，华盛顿是经过数月的酝酿才做出这一决定的.这只是一个开始，今后美国还将多次巡航该海域。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
 </h2>
 <p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
@@ -111,7 +117,7 @@
 </h2>
 <p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁男子被捕</a>
 </h2>
 <p>英国警方在北爱尔兰拘捕一名15岁男子，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151026_uk_cyber_attack_boy" target="bbc-mirror">英电信运营商网站被黑 15岁少年被捕</a>
-</h2>
-<p>英国警方在北爱尔兰拘捕一名15岁少年，他涉嫌与电讯及宽频网路供应商TalkTalk早前被黑客入侵有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
