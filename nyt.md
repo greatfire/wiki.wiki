@@ -32,7 +32,7 @@
 </h2>
 <p>去哪儿的大股东百度用45%的去哪儿股权换携程25%股权。双方希望合并后覆盖更多用户群，扩大服务对象。尽管对中国经济的健康状况存在担忧，但旅游市场仍在增长。为抓紧中国经济的一大亮点，中国两家业内领先的旅游企业决定联手。周一，中国旅游预订公司携程旅行网同意了与旅行搜索引擎去哪儿网的股票交易。两家公司同意在不同服务领域展开合作。二者的上市实体分别为携程国际有限公司(Ctrip.com International)和去哪儿开曼群岛有限公司(Qunar Cayman Islands)。去哪儿的大股东百度将178702519股去哪儿的A类股和11450000股去哪儿的B类股，置换为携程增发的1148838...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151027/c27amazon-reader/" target="nyt-mirror">亚马逊的残酷丛林法则</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>至少208人丧生，死亡人数仍可能大幅度上升。初步测定震级为7.5级，阿富汗首都喀布尔、巴基斯坦的白沙瓦和伊斯兰堡均在地震中受损，震感远至印度新德里。阿富汗喀布尔——本周一下午，阿富汗和巴基斯坦北部地区发生地震，造成重大损失，也在世界上最贫穷、最饱受战争蹂躏的地区之一引发了恐慌。据报道至少有208人丧生，其中逾131人在巴基斯坦。两国官员都说，这一数字很有可能大幅上升。地震发生时，在巴基斯坦的白沙瓦和伊斯兰堡，以及阿富汗首都喀布尔，建筑物在地震中发生了晃动和破裂，人们纷纷涌上街道。“我一直在盯着这座高楼大厦，担心它随时会崩塌，把我压在下面，”白沙瓦一座购物区的商贩穆哈默德·阿里(Muhammad...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27wealth/" target="nyt-mirror">“网络遗嘱”引发法律界争议</a>
+</h2>
+<p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151027/c27global/" target="nyt-mirror">惩戒毒品还是抗击艾滋？联合国面临两难考验</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151026/c26ghost/" target="nyt-mirror">古老的幽灵又回到了挪威</a>
 </h2>
 <p>尽管信仰正统宗教的人在挪威逐年减少，但对鬼神灵异现象的兴趣却在回潮。一些自称理性的无神论者也开始相信灵媒，仿佛科学与世俗化没有消灭宗教，却让古代幽灵复活。                Mauricio Lima for The New York Times                在挪威莫斯的郊区，家具堆放在豪华酒店Refsnes Gods的塔楼内。一些当地人认为该酒店在闹鬼。                                    Mauricio Lima for The New York Times                    19岁的马丁·奥尔门和22岁...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151026/c26scars/" target="nyt-mirror">背负伤痕的脱北者，期盼通过整形重获新生</a>
-</h2>
-<p>被毁掉半张脸的女人，无法用鼻子呼吸的男人……背负丑陋伤痕让这些脱北者的生存愈发艰难，他们遭遇就业歧视，缺少社会交往。一项免费的整形服务可能改变他们的人生。                Jean Chung for The New York Times                韩国首尔，洪正根（音译）博士在诊所内使用激光祛除脱北者胳膊上的纹身。                                    Jean Chung for The New York Times                    首尔，脱北者祛除烧伤伤疤后，韩国警司金景硕（音译）与其合影。     ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
