@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
+</h2>
+<p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_us_police" target="bbc-mirror">视频：美国高中生“被警察又拽又抛”</a>
 </h2>
 <p>美国南卡罗来纳州斯普林谷高中一名学生多次被教师下令离开教室而拒绝从命，校方叫来警察，结果发生了视频里那样的情况。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>美国官员称，这并不是一时冲动所做出的一次性行为，华盛顿是经过数月的酝酿才做出这一决定的.这只是一个开始，今后美国还将多次巡航该海域。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_china_writer_western" target="bbc-mirror">特写：中国作家如何叩开西方市场？</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>中国外交部星期二（10月27日）召见美国驻华大使，抗议美国派遣拉森号导弹驱逐舰巡航南中国海人工岛礁。</p>
 <p>
 	<small> ============== 8小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_uk_mi6_officers" target="bbc-mirror">BBC独家：詹姆士·邦德与真实的MI6特务</a>
-</h2>
-<p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
-<p>
-	<small> ============== 10小时前</small>
 </p>
 <table>
     <tr>
