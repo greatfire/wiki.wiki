@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_us_china_sea_zoellick" target="bbc-mirror">佐立克谈南海：美国需要对中国直截了当</a>
+</h2>
+<p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
 <p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
@@ -93,13 +99,13 @@
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：中国南海主权争议岛礁</a>
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_nsa_bbc_int" target="bbc-mirror">美国国安局就网络安全发出新警告</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
-</h2>
-<p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美国导弹驱逐舰“拉森号”</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
