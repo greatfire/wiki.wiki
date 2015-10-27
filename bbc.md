@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
+</h2>
+<p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域，日本政府对此举持欢迎态度。日本期待美国对中国起到遏制作用。</p>
@@ -27,7 +33,7 @@
 </h2>
 <p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美国导弹驱逐舰“拉森号”</a>
-</h2>
-<p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：美军最强导弹驱逐舰之一“拉森号”</a>
 </h2>
 <p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
 <p>
