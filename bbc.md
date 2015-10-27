@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151027_asia_markets_reax_china_rate_cut" target="bbc-mirror">中国降息未能点燃亚洲股市热情</a>
+</h2>
+<p>更值得关注的是中国宣布取消存款利率上限，被认为是中国实现利率市场化的巨大一步，显示了中国推进金融市场化改革的决心。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
 </h2>
 <p>美国国防部宣布派遣拉森号导弹驱逐舰巡航南中国海人工岛礁附近，中国外长王毅告诫美方“不要无事生非”。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_france_germany_china" target="bbc-mirror">习近平刚结束访英 德法领导人接连访华</a>
 </h2>
 <p>中国外交部发言人陆慷10月26日宣布，法国总统弗朗索瓦·奥朗德将于11月2日至3日对中国进行国事访问。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151026_coc_cheap_false_tour_contract" target="bbc-mirror">大家谈中国：国家旅游局能为低价游定性吗？</a>
-</h2>
-<p>国家旅游局的新规，让人绝对意想不到，参与低价游的游客居然也要被罚。国家旅游局这条规定，有道理吗？有法律依据吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
