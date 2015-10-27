@@ -33,7 +33,7 @@
 </h2>
 <p>日本政府基本决定，将向“对华接近”动向明显的英国表示不愿看到在未谈及海洋活动和人权问题的情况下与中国深化关系。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
 </h2>

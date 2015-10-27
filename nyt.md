@@ -32,7 +32,7 @@
 </h2>
 <p>时报采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐会。但一些做了父亲的员工表示，由于受...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151027/c27quake/" target="nyt-mirror">阿富汗巴基斯坦发生7.5级强震，逾200人丧生</a>
 </h2>
@@ -44,13 +44,13 @@
 </h2>
 <p>中国应把TPP视为推动改革开放的契机，发挥区域影响力，促进竞争性的双边和多边框架的建立。任何基于民族主义情绪的消极封闭政策，都是与改革开放、和平崛起相悖的。                Jabin Botsford/The New York Times                奥巴马总统及其内阁成员在与民主党州长协会谈话。TPP是奥巴马任内所剩经济议程的基石。                10月5日，美国亚特兰大，“跨太平洋伙伴关系协定”（Trans Pacific Partnership，简称TPP）经过美国、日本、加拿大、澳大利亚，墨西哥等12个国家之间的艰难谈判，包括饱受争议、...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27zuckerberg/" target="nyt-mirror">扎克伯格清华中文演讲引经据典赞扬中国</a>
 </h2>
 <p>Facebook首席执行官扎克伯格在清华大学赞扬中国历史上的创造力，并强调他的公司有决心克服困难，进入中国市场。他说：“只要功夫深，铁杵磨成针。”北京——马克·扎克伯格(Mark Zuckerberg)知道怎样取悦中国用户：他周末在北京清华大学的演讲中，充满了对中国历史的颂扬之词，还用了体现中国传统智慧的成语。Facebook首席执行官扎克伯格称中国是历史上有名的创新国家，他用带着浓重口音的普通话，在讲演中与学生分享了他如何在哈佛大学校园创办自己的公司这个人们已经熟悉了的故事。扎克伯格会说普通话已不再是新闻。他的演讲凸显了Facebook希望进入中国的渴望，目前Facebook仍被中国政府屏蔽...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/education/20151026/cc26testing/" target="nyt-mirror">美国学生也要减负，奥巴马吁减少考试（英文）</a>
 </h2>
