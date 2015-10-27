@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_explainer_uss_lassen" target="bbc-mirror">新闻背景：拉森号是美军最强导弹驱逐舰之一</a>
+</h2>
+<p>美国周二派出“拉森号”导弹驱逐舰（USS Lassen）到南海岛礁，令中美关系再次掀起波澜。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_social_credit" target="bbc-mirror">中国欲建社会信用系统  八企业试点</a>
 </h2>
 <p>中国政府正让八家信用评级公司做试点的“社会信用”评分。关于新信用系统的细节还未出台，但可以肯定的是以后每个中国人和每家中国企业都将被评级。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震致多人死伤</a>
-</h2>
-<p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部发生强烈地震至少70人丧生</a>
 </h2>
 <p>阿富汗北部发生强烈地震，连巴基斯坦和印度北部都有震感。有消息称，至少70人死亡。</p>
 <p>
