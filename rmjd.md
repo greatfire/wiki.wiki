@@ -410,7 +410,7 @@
       
       </p>
 <p>
-	<small> ============== 19天前</small>
+	<small> ============== 20天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//fayanguancha/20151006/15214.html" target="rmjd-mirror">“21世纪贸易协定”TPP达成协议 </a>
 </h2>
