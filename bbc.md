@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_nsa_bbc_int" target="bbc-mirror">美国国安局就网络安全发出新警告</a>
+</h2>
+<p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
 <p>在新加坡，只要安分守己勤肯做工，买楼是理所当然的；在香港，竟然如此艰难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_sichuan_aba_tibetan" target="bbc-mirror">特稿：四川省阿坝州藏区的大骨节病</a>
+</h2>
+<p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_uk_china_buddhism_yinshun" target="bbc-mirror">专访印顺大和尚：到伦敦取经的中国僧侣</a>
 </h2>
 <p>身兼中国佛教协会副会长的深圳弘法寺方丈印顺大和尚到访英国，并来到BBC总部接受专访，详细讲述了他对中国佛教最新发展的看法。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151026_xijinping_visit_uk_welcoming-crowd" target="bbc-mirror">读者来稿：形形色色的迎送人</a>
-</h2>
-<p>10月20日，英国女王为到访的中国国家主席习近平举行了正式欢迎仪式。与此同时，各种背景的人也聚集白金汉宫外的林荫大道两旁，以不同的方式欢迎他。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151026_vid_afghanistan_smuggler" target="bbc-mirror">视频：BBC记者采访阿富汗“蛇头”</a>
-</h2>
-<p>视频：BBC记者采访了阿富汗一名从事组织偷渡的阿富汗“蛇头”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
