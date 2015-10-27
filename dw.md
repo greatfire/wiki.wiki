@@ -68,7 +68,7 @@
 "地区力量均衡的含义就是，不能只有一个声音说了算，而是各方都有发声的机会，如果各方都会因为现实情况的改变而受到影响的话"，阿基诺补充道。</p>
 </p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Guc4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">贝肯鲍尔：“有犯错，但主办权不是买来的”</a>
 </h2>

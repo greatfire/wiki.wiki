@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south-china-sea_taiwan-reax" target="bbc-mirror">台湾军方称对南海情况“有效掌握”</a>
+</h2>
+<p>针对美中两国在南海的紧张情势升高，台湾军方说其对情况有效掌握，台外交部则称美台之间的互信坚强，有多元密切的沟通渠道。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_south_china_sea_beijing" target="bbc-mirror">中国“强烈不满”美国军舰巡南海岛礁</a>
+</h2>
+<p>中国外交部称已追踪并警告巡航南海岛礁的美军拉森号舰，并“强烈不满”美方做法，措辞明显比外长王毅激烈。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_uk_mi6_officers" target="bbc-mirror">BBC独家：詹姆士·邦德与真实的MI6特务</a>
 </h2>
 <p>BBC与两名现任军情六处的情报人员进行独家采访，尝试揭开军情六处的神秘面纱。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>更值得关注的是中国宣布取消存款利率上限，被认为是中国实现利率市场化的巨大一步，显示了中国推进金融市场化改革的决心。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_south_china_sea" target="bbc-mirror">王毅评美国军舰巡南海岛礁：勿无事生非</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗北部遭遇强地震有报告称人员伤亡</a>
 </h2>
 <p>阿富汗北部遭遇强地震，连巴基斯坦和印度北部都有震感。有报告说，在巴基斯坦的西北部有至少13人死亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震200多人丧生</a>
-</h2>
-<p>阿富汗东北部和巴基斯坦发生强烈地震，200多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151026_afghaninstan_earthquake" target="bbc-mirror">阿富汗巴基斯坦发生强地震250多人丧生</a>
-</h2>
-<p>阿富汗东北部和巴基斯坦发生强烈地震，250多人死亡， 数百人受伤，大部分遇难者都是在巴基斯坦。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
