@@ -39,7 +39,7 @@
 </h2>
 <p>以美国为基地的《自由之家》发表了2015年度全球网络自由度报告，中国在65个受调查的国家中位居榜末。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离网控制难民涌入</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_afghanistan_pakistan_quake" target="bbc-mirror">阿富汗—巴基斯坦地震：无数灾民难度寒冬</a>
 </h2>
