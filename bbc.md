@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离栏控制难民涌入</a>
+</h2>
+<p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离栏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
 <p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
@@ -130,12 +136,6 @@
 <p>美国国防部长卡特婉转地向国会议员证实拉森号驱逐舰曾进入南中国海争议水域航行，并说同类行动将会继续。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_us_china_sea_zoellick" target="bbc-mirror">佐立克谈南海：美国需要对中国直截了当</a>
-</h2>
-<p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
