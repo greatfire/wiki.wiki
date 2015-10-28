@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151028_press_south_china_sea" target="bbc-mirror">英媒：南中国海令人揪心 最需头脑冷静</a>
+</h2>
+<p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
 <p>伊朗外交部长扎里夫全称穆罕默德·贾瓦德·扎里夫将参加本周在维也纳举行的国际会谈讨论叙利亚危机。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域，日本政府对此举持欢迎态度。日本期待美国对中国起到遏制作用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_taiwan_hk_huang_kinap" target="bbc-mirror">香港富商黄坤在台遭绑架逾月后获救</a>
-</h2>
-<p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
