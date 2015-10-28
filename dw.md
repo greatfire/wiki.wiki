@@ -17,6 +17,212 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GvJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华 经贸是个大问题</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)中国经济在降温。今年第三季度的GDP同比增长率只有6.9%，是
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%88%9B%E5%85%AD%E5%B9%B4%E6%9D%A5%E6%9C%80%E4%BD%8E%E6%B0%B4%E5%B9%B3/a-18790342">多年来的最低值</a>
+；自从今年2月以来，
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%BF%9B%E5%87%BA%E5%8F%A3%E6%95%B0%E6%8D%AE%E7%BB%AD%E5%91%88%E5%BC%B1%E5%8A%BF/a-18778058">中国的对外贸易额也在逐月下挫</a>
+。远在万里之外的
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8D%B1%E6%9C%BA%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-18787034">德国也能感受到中国经济的不景气</a>
+：根据德国联邦统计局的数字，德中两国2014年的双边贸易额达1540亿欧元，中国早已成为了德国在欧洲以外最为重要的贸易伙伴；而根据欧盟统计局的数据，今年上半年，两国双边贸易额已经比去年同期下滑了11.8%。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18809901/18809977" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18809977_404,00.jpg" alt="Joerg Wuttke Peking China " title="欧盟驻华商会主席武特克：中国政府应落实改革措施。"></a>
+<p>欧盟驻华商会主席武特克：中国政府应落实改革措施。</p>
+</div> <p>
+<b>事实上的危机</b></p>
+<p>
+"整个经济界都受到了波及！"中国欧盟商会主席、来自德国的武特克(Jörg Wuttke)担忧地说，不仅仅是中国企业，"德国企业、欧洲企业都受到了影响。"他对德国之声表示，目前，在华德国企业之间弥漫着强烈的悲观情绪，"整个夏天有太多的坏消息：人民币贬值、股市狂跌，而第二、第三季度的汽车销售数字也很不好看。"</p>
+<p>
+武特克估计，在今后一两年内，中国经济增长还将进一步放缓，"事实上这就是一场危机，德国汽车业等不少行业都会受波及。"他预计默克尔总理将在与中国总理李克强等人会晤时重点讨论当前中国经济遇到的问题。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18809901/18809950" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18809950_404,00.jpg" alt="China Dr. Shen Ling" title="宏观经济学家沈凌：中国经济面临转型压力其实也是德国的机遇。"></a>
+<p>宏观经济学家沈凌：中国经济面临转型压力其实也是德国的机遇。</p>
+</div> <p>
+<b>危机当前莫慌张</b></p>
+<p>
+华东理工大学的宏观经济学者沈凌却不愿意将经济增速放缓称为一场危机。"毕竟依然还有6.9%的增长率，这不论放到全球的哪个国家都是很突出的一个数字。"这位早年间在德国波恩大学求学的中国学者分析说，中国经济如今正面临着结构转型的压力，30多年来的旧有发展模式已然是不可持续的。他对德国之声表示，一方面，结构转型会造成增速放缓，而另一方面，这也会给德国这样的国家带来历史性机遇。</p>
+<p>
+"面临结构转型的中国需要德国的技术。"沈凌说，在战略上，中德两国其实并非竞争关系，而是互补关系。"总体而言，中国企业的技术水平比德国低很多，因此他们需要德国比较成熟的技术，这些成熟的技术对不少中国企业而言，依然是比较尖端的。"沈凌强调，只要德国不把真正最为尖端的技术转让给中国，中国企业在技术层面上不会对德国企业构成显著的威胁。</p>
+<p>
+这位中国学者由此认为，转型中的中国经济将为两国关系提供新的增长点，"贸易额下滑只是短期的，长期来看，中国需要更多的高端技术。而我们又能从谁那里得到高端技术呢？美国以及日本可能在外交、政治层面有些麻烦，那剩下的就只有德国了。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18809901/16088714" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16088714_404,00.jpg" alt="Deutschland China Politikwissenschaftler Eberhard Sandschneider " title="中国问题专家桑德施耐德：令人不快的话题不会影响德中关系。"></a>
+<p>中国问题专家桑德施耐德：令人不快的话题不会影响德中关系。</p>
+</div> <p>
+欧盟驻华商会主席武特克则再次强调，中国政府应当切实落实早先作出的改革承诺，从长远着手，真正推动转型。他说："就目前来看，中国政府应对经济疲软的方法不外乎加大投资、投入更多的钱用于大型基础设施建设等短期手段。"</p>
+<p>
+而德国对外关系研究所所长、中国问题专家桑德施耐德(Prof. Eberhard Sandschneider)认为，欧洲经济界的这些呼吁可能并不能对中国的改革产生真正的影响。但他同时也表示，尽管有着一些矛盾，德中关系依然处于最好的时期，"两国经济依然紧密相连，那些令人不快的话题也不再能够直接左右德中关系。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18809901/17759022" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17759022_404,00.jpg" alt="Sebastian Heilmann" title="韩博天：英国会取代德国成为中国在欧洲的首要伙伴。"></a>
+<p>韩博天：英国会取代德国成为中国在欧洲的首要伙伴。</p>
+</div> <p>
+<b>德国依然是中国在欧洲的最重要伙伴</b></p>
+<p>
+桑德施耐德教授所指的"令人不快的话题"，其中就包括
+<a href="http://dw.com/zh/%E5%A4%A7%E8%B5%A6%E5%9B%BD%E9%99%85%E5%91%BC%E5%90%81%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E7%9B%B4%E9%9D%A2%E4%BA%BA%E6%9D%83/a-18807494">中国人权问题</a>
+。他对德国之声表示，此次默克尔访华，很有可能再次提及这一话题。"这是德中两国战略对话的一部分。经济话题是会谈重点，但这一事实并不会让其他重要话题就此消失。"</p>
+<p>
+不过，至少在上周的伦敦，
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9B%9B%E8%B5%9E%E4%B8%AD%E8%8B%B1%E5%85%89%E6%98%8E%E6%9C%AA%E6%9D%A5/a-18794209">习近平访问英国</a>
+期间，这些"令人不快的话题"就仿佛消失了一般。德国墨卡托中国研究中心(MERICS)主任韩博天(Sebastian Heilmann)认为，这会给默克尔的中国之行
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E-%E5%8E%8B%E5%8A%9B%E9%87%8D%E9%87%8D/a-18808712">增添压力</a>
+，"中国政府会希望德国也像英国那样向中国表现出友善和重视。"韩博天说，即便默克尔总理能够在一些敏感话题上进行批评，中方也不太可能再像前些年那样耐心倾听。这位德国智库主任担忧地指出，
+<a href="http://dw.com/zh/%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%BE%B7%E5%9B%BD%E4%BD%95%E4%BB%A5%E8%A2%AB%E8%8B%B1%E5%9B%BD%E6%8C%A4%E5%88%B0%E4%B8%80%E8%BE%B9/a-18806516">今后英国可能会取代德国，成为中国在欧洲最主要的合作伙伴</a>
+。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18809901/18794345" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18794345_404,00.jpg" alt="London: Chinas Präsident Xi Jinping auf Kutschfahrt mit Königin Elizabeth II. " title="习近平访英，“令人不快的话题”几无踪迹。"></a>
+<p>习近平访英，“令人不快的话题”几无踪迹。</p>
+</div> <p>
+欧盟驻华商会主席武特克则认为这种担心是杞人忧天。"中国人都是实用主义者。他们很清楚德国是欧洲最大经济体。德国有着巨大的对华出口贸易额，欧盟对华出口额的一半都是来自德国；德国还有掌握着高端技术的制造业，这也是其他欧盟国家所不能提供的。习近平不过就是去伦敦坐了一趟女王的马车而已，上述事实是改变不了的。"</p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GvGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界那么大，快点去看看</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）今年春天，中国河南一所中学的一名女教师向校方递交了一封辞职信。辞职的理由仅有10个字："世界那么大，我想去看看。"</p>
+<p>
+是啊，世界那么大，为什么不去看看？对于背包客们来说，《孤独星球》可谓是迈腿看世界的"圣经"。该出版社近日推出新书《2016年最佳旅游目的地》（Lonely Planet Best in Travel 2016），为背包客们2016年的出行"指引方向"。</p>
+<p>
+在这份最佳出行目的地列表中排名前10位的国家分别为博茨瓦纳、日本、美国、帕劳、拉脱维亚、澳大利亚、波兰、乌拉圭、格陵兰和斐济。</p>
+<p>
+最受推荐的十大旅游城市则为：第10名，意大利罗马。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18561232" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18561232_401,00.jpg" alt="Bildergalerie Hitzewelle in Europa Italien"></a>
+
+</div> 
+<p>
+第9名，美国纳什维尔。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809808" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809808_401,00.jpg" alt="USA Tennessee Nashville Stadtansicht"></a>
+
+</div> 
+<p>
+第8名，英国曼彻斯特。</p>
+
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6384653_4,00.jpg" alt="Manchester">
+</div> 
+<p>
+第7名，澳大利亚弗里曼特尔。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809831" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809831_401,00.jpg" alt="Australien Fremantle"></a>
+
+</div> 
+<p>
+第6名，印度孟买。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18684158" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18684158_401,00.jpg" alt="Indien Gateway in Mumbai"></a>
+
+</div> 
+<p>
+第5名，荷兰鹿特丹。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/15780559" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15780559_401,00.jpg" alt="Rotterdam Niederlande Grachten Gracht Kanal Boot"></a>
+
+</div> 
+<p>
+第4名，马来西亚乔治市。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809854" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809854_401,00.jpg" alt="Malaysia George Town Stadtansicht"></a>
+
+</div> 
+<p>
+第3名，爱尔兰都柏林。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18466734" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18466734_401,00.jpg" alt="Irland Referendum zur Homo-Ehe "></a>
+
+</div> 
+<p>
+第2名，厄瓜多尔基多。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809877" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809877_401,00.jpg" alt="Ecuador Quito Stadtansicht"></a>
+
+</div> 
+<p>
+第1名，黑山科托。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/15796474" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15796474_401,00.jpg" alt="Montenegrinische Stadt Kotor"></a>
+
+</div> 
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gv93?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中美在进行一场危险的游戏”</a>
 </h2>
 <p>
@@ -730,75 +936,6 @@ rechts
 1978年，在日元迅速强劲、日本通货膨胀加剧、美国财政状况恶化的背景下，日本开始向驻日美军提供"体贴预算"。</p>
 <p>
 日美两国每五年都会审视一次这笔预算，并就预算金额达成一致。按计划，他们将于今年年底前达成新的协议，以取代明年3月到期的旧协议。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GuMw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">丰田汽车翻身 销售额再超大众</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据日本丰田汽车公司10月26日公布的消息，今年头9个月，丰田公司共销售旗下品牌丰田、大发和日野汽车750万辆。尽管销售量同比下降1.5%,仍然再次以全球最高销售额名列第一。德国
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7-%E5%9C%A8%E6%AC%A7%E5%8F%AC%E5%9B%9E850%E4%B8%87%E8%BE%86%E6%9F%B4%E6%B2%B9%E8%BD%A6/a-18785189">大众汽车</a>
-公司同期销售汽车743万辆，同比下降1.5%。而在今年头半年，大众汽车销售量还领先于日本丰田。</p>
-<p>
-<b>有史以来最严重危机</b></p>
-<p>
-大众汽车因尾气排放值作假陷入有史以来最严重危机。大众公司承认对上百万辆柴油车安装了可以操纵尾气排放达标的软件。9月中旬大众的这一
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%86%8D%E6%B7%BB%E7%83%AD%E9%97%B9-%E5%B0%BE%E6%B0%94%E9%97%A8%E5%B0%86%E8%A2%AB%E6%90%AC%E4%B8%8A%E8%8D%A7%E5%B9%95/a-18778459">造假丑闻</a>
-曝光。</p>
-<p>
-不过，大众的竞争对手日本丰田上周也不得不从全球市场上重新召回650万辆汽车。据丰田汽车公司公布的消息，
-<a href="http://dw.com/zh/%E4%B8%B0%E7%94%B0%E5%9B%A0%E5%AD%98%E5%9C%A8%E7%81%AB%E7%81%BE%E5%8D%B1%E9%99%A9%E5%8F%AC%E5%9B%9E7%E7%99%BE%E4%B8%87%E8%BE%86%E8%BD%A6/a-16296495">汽车被大规模召回</a>
-的原因是电动车窗存在缺陷。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GuL3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际邮轮公司的“中国化”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）挪威邮轮公司、皇家加勒比邮轮公司，瑞士地中海航运公司，美国嘉年华邮轮公司及其德国子公司爱达邮轮都开始进军亚洲市场。这并不奇怪，因为中国市场近年来正以每年80%的速度增长。</p>
-<p>
-挪威邮轮公司最近宣布2017年将把一艘崭新的邮轮送往中国运营。位于北德帕彭伯格（Papenburg）的迈尔造船厂（Meyer Werft shipyard) 正为中国市场量身打造这艘邮轮，不过轮船什么样子迄今尚对外界保密。挪威邮轮公司只介绍了服务、烹饪、娱乐方面的内容。</p>
-<p>
-功夫熊猫商店代替汉堡餐厅</p>
-<p>
-服务于中国市场的大型邮轮是什么样子的，人们可以到皇家加勒比邮轮公司的海洋量子号（Quantum of the Seas）上一探究竟。该邮轮2014年投放亚洲市场，它原本并非为亚洲顾客设计，但现已进行了相应调整。船上原来是美式Johnny Rockets汉堡餐厅，现在则改成了功夫熊猫商店。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18806153/17849622" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17849622_404,00.jpg" alt="Kreuzfahrtschiff Quantum of the Seas 02.06.2014" title="迈尔造船厂2014年建成海洋量子号"></a>
-<p>迈尔造船厂2014年建成海洋量子号</p>
-</div> 
-<p>
-皇家加勒比邮轮公司还改变了以前客人可以更灵活地选择用餐时间的方案，因为他们注意到，中国客人喜欢和导游和一大群人一起用餐。</p>
-<p>
-船上还进行了一系列"中国化"革新，比如增设了中国商店和中国人喜爱的娱乐项目。</p>
-<p>
-除了"海洋量子"号外，皇家加勒比邮轮公司明年还将面向亚洲增加一艘大型邮轮-"海洋赞礼"号（Ovation of the Seas）。它将在开始服役后立即驶往天津。</p>
-<p>
-各大航运公司纷纷加入</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-18806153/18005216" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18005216_404,00.jpg" alt="Ebola, Karibik, Carnival Magic" title="越来越多大型邮轮公司把目光瞄准中国市场"></a>
-<p>越来越多大型邮轮公司把目光瞄准中国市场</p>
-</div> 
-<p>
-瑞士地中海航运公司（MSC) 也加入了进军中国的行列。2016年5月，MSC公司的抒情号邮轮（Lirica）将开往上海。之后，该公司此外还有一艘在建邮轮将投放中国市场。</p>
-<p>
-新趋势还有一大特点：邮轮的宾客几乎全都是中国人。邮轮公司甚至根本不再向亚洲其它国家继续推销服务。</p>
-<p>
-爱达邮轮公司宣布将于2017年春将一艘邮轮投放中国市场运营。该公司在上海举行的中国邮轮会议年会上表示，这艘邮轮将以上海为基地，面向中国游客。</p>
-
 
 </p>
 <p>
