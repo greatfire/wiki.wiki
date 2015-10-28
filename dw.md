@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv90?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：默克尔正是问题的一部分</a>
 </h2>
@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv1L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国央行何时加息？</a>
 </h2>
@@ -141,7 +141,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Guzr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：用消费取代共产主义</a>
 </h2>
