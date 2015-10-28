@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_china_navy_talk" target="bbc-mirror">美中军方周四举行视讯通话讨论南海局势</a>
+</h2>
+<p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_germany_migrants_deportation" target="bbc-mirror">德国称将大批遣返来自巴尔干不合格难民</a>
+</h2>
+<p>德国内政部长德梅齐埃发表谈话说，未来几周自愿返回和强行遣返的人数将会大幅增加。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_defectors" target="bbc-mirror">视频：脱北者在韩国面临的严峻现实</a>
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>以美国为基地的《自由之家》发表了2015年度全球网络自由度报告，中国在65个受调查的国家中位居榜末。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离网控制难民涌入</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>国际救援组织警告，阿富汗—巴基斯坦地震的成千上万灾民恐因无家可归而难以熬过严冬，甚至冻死。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hongkong_hku_leaked_recording" target="bbc-mirror">港大校委会议录音外泄  李国章指政党干预</a>
-</h2>
-<p>香港商业电台周三公布一段香港大学校委会讨论陈文敏担任副校长的任命的会议录音，其中校委会成员李国章指有些政党极力维护陈文敏，是希望在香港大学设立“党委书记”。</p>
-<p>
-	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_taiwan_hongkong_documentary_song_reed" target="bbc-mirror">台湾慰安妇纪录片将在香港人权影展上映</a>
-</h2>
-<p>纪录二战时期台籍慰安妇晚年生命历程的台湾纪录片《芦苇之歌》即将在香港的人权纪录片电影节做为闭幕片放映。BBC中文网专访导演吴秀菁及相关工作人员，谈纪录片也谈人权、谈人生。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
