@@ -39,7 +39,7 @@
 </h2>
 <p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
