@@ -63,7 +63,7 @@
 </h2>
 <p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
