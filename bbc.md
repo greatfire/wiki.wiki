@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
+</h2>
+<p>美国军方一个用于导弹防御的巨大飞艇，不知什么原因，突然脱离固定缰绳，飘向高空，一路造成破坏和断电。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_china_navy_talk" target="bbc-mirror">美中军方周四举行视讯通话讨论南海局势</a>
 </h2>
 <p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
 <p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_13th_five_year_plan_video" target="bbc-mirror">《十三五之歌》流行 中国外宣新尝试</a>
-</h2>
-<p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
