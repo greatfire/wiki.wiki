@@ -21,7 +21,7 @@
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
