@@ -21,7 +21,7 @@
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hongkong_hku_leaked_recording" target="bbc-mirror">港大校委会议录音外泄  李国章指政党干预</a>
 </h2>
