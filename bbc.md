@@ -63,7 +63,7 @@
 </h2>
 <p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
 </h2>
