@@ -33,13 +33,13 @@
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”有关</a>
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_washington" target="bbc-mirror">南海巡航：美国防长婉转表明将再次行动</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域，日本政府对此举持欢迎态度。日本期待美国对中国起到遏制作用。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_taiwan_hk_huang_kinap" target="bbc-mirror">香港富商黄坤在台遭绑架逾月后获救</a>
 </h2>
