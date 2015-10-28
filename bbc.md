@@ -81,7 +81,7 @@
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
