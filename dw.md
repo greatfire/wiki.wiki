@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gw2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”让大众出现季度财政损失</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）大众公司周三（2015.10.28）宣布今年7月至9月的运营损失额高达35亿欧元，净损失为16.7亿欧元，同此前分析家估算的数字大体吻合。大众一年前的同期税前息前利润为33亿欧元。大众新总裁穆勒说，"柴油门"带来的影响已经显现。</p>
+<p>
+为尾气排放丑闻而召回柴油车的预留费用被略微上调至67亿欧元，今年9月"柴油门"曝光后公司宣布为召回而冻结资金65亿欧元。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%B0%E7%94%B0%E6%B1%BD%E8%BD%A6%E7%BF%BB%E8%BA%AB-%E9%94%80%E5%94%AE%E9%A2%9D%E5%86%8D%E8%B6%85%E5%A4%A7%E4%BC%97/a-18806270" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丰田汽车翻身 销售额再超大众</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本丰田汽车销售量再次超过大众，或许是大众汽车尾气排放值作假丑闻导致的结果。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7-%E5%9C%A8%E6%AC%A7%E5%8F%AC%E5%9B%9E850%E4%B8%87%E8%BE%86%E6%9F%B4%E6%B2%B9%E8%BD%A6/a-18785189" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众"压力山大" 在欧召回850万辆柴油车</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>饱受"尾气门"困扰的大众雪上加霜：继美国国家环境保护局后，美国联邦贸易委员会也宣布将调查大众造假事件。大众在欧洲的日子也不好过，宣布召回约850万柴油车。 (15.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA/a-18776134" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众"尾气门"波及中国市场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>深陷"尾气门"的德国大众集团周一宣布，将召回受尾气排放测试丑闻影响的中国市场中近2000辆柴油车。 (12.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+在此巨大损失的背景下，大众公司新领导层也不得不对今年的营业目标做出更正。数据显示，大众公司的营业额增长至515亿欧元，同比上升了5.3%，但税前盈利将明显降低。</p>
+<p>
+<b>中国业务的特殊性</b></p>
+<p>
+一般认为，大众现在公布的数据不会在税后更糟糕。分析家指出，在大众占有很大份额的中国业务具有很大特殊性。在中国，大众公司是以合作伙伴的形式展开业务，在中国的盈利被看作是一种股份盈利，只被计入财政结果报告。今年9月底前，大众在中国的合资公司按股份比例计算，营业额稳定在38至39亿欧元。</p>
+<p>
+今年9月，大众公司承认在柴油汽车上使用了一种软件，致使测试结果达到良好指标。这种软件可以做出识别，如果发现汽车正在实验室进行检测，发动机便自动进入释放较少氮气的状态。据称全球范围内有大约1100万辆大众轿车、运输车、奥迪、西雅特（Seat）以及斯柯达（Skoda）将会召回，仅在德国它们的数量就高达240万辆，全欧洲850万辆。公司宣布召回程序将于明年1月启动。除召回事宜造成巨大经济负担外，各方的起诉以及连带产生的赔偿都会对大众财政构成严重影响。</p>
+<p>
+股市也密切关注着大众尾气丑闻曝光后首次公布的公司营业数据。大众股票波动很大，虽然公司整体损失严重，但发稿时大众股值上涨了3%，分析家认为，这是因为人们此前担心损失额比公布的还要大。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gvty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外交平衡？-朴槿惠重申愿单独会晤安倍</a>
 </h2>
 <p>
@@ -167,7 +222,7 @@ rechts
 欧盟驻华商会主席武特克则认为这种担心是杞人忧天。"中国人都是实用主义者。他们很清楚德国是欧洲最大经济体。德国有着巨大的对华出口贸易额，欧盟对华出口额的一半都是来自德国；德国还有掌握着高端技术的制造业，这也是其他欧盟国家所不能提供的。习近平不过就是去伦敦坐了一趟女王的马车而已，上述事实是改变不了的。"</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界那么大，快点去看看</a>
 </h2>
@@ -940,49 +995,6 @@ rechts
 <p>
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GuQu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对华合作：德国何以被英国挤到一边？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔此次访华的时机很微妙：中国国家主席习近平刚刚从英国出访回来，两国之间在各领域的合作急剧升温；同时，作为世界经济发展的火车头，中国经济增长逐渐降温，产业结构面临调整改革。在这样的背景下，默克尔该如何为德国经济界争取更多订单？政治领域的合作与批评，力度又该如何拿捏？</p>
-<p>
-<b>德国为什么被英国"抢了风头"？</b></p>
-<p>
-柏林墨卡托中国研究中心（MERICS）主任韩博天（Sebastian Heilmann）在接受该机构杂志"中国亮点（China Flash）"采访时指出，中德关系的"黄金年代"已经过去了，两国之间合作的热度在明显降温。他说："从德国方面来看，的确是有一些领域出现了不利的发展。随着中国经济结构的调整，对工业产品的需求量在逐步降低。与此同时，由于一些过去达成协议的共同项目进展陷入定制，中方对德国的外交热情也在消减：在中国人看来，德国工业界在技术合作方面表现得过于消极，而德国政府也没有对技术革新合作伙伴关系这个话题予以足够的重视。"这位汉学家同时也指出，目前德国政界在对华政策方面鲜有新的推动力，这也不足为奇，因为难民危机和中东问题已经令柏林忙得无暇他顾。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18806516/18800659" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18800659_404,00.jpg" alt="Großbritannien Staatsbesuch von Xi Jinping bei David Cameron" title="卡梅伦亲自陪习近平去酒吧喝一杯"></a>
-<p>卡梅伦亲自陪习近平去酒吧喝一杯</p>
-</div>
-<p>然而就在同时，英国却走在了对华合作的前列。在习近平刚刚结束的英国之行中，不仅女王亲自设宴款待，而且两国还签署了巨额经济合作协议，包括中国在英国承建核电站。在这种背景下，德中关系就有些"相形见绌"。韩博天表示，至少十多年来，德国一直都是欧洲在对华合作方面的标杆国家，默克尔政府也受到中方的频频"示好"。"而英国突然以其极为主动的对华政策超过了德国。我想，这应该可以称作是'换班'吧：伦敦现在接过了发展对中国关系的领导角色。而这也不完全是因为英国猛烈的外交攻势，也和中国的兴趣点转变有关。在对于工业产品的需求量降低的同时，中国现在对于进入国际金融和外汇市场的机会以及与服务业相关的技术看得更重。而在这些方面，英国显然是比德国更有优势，能够更好地满足中国的需求"，这位中国问题研究学者表示。</p>
-<p>
-<b>人权问题还得提</b></p>
-<p>
-从上述背景来看，默克尔总理这次的访华任务应该会比前几年要更艰巨。通常情况下，在每次访问北京之时，舆论界都会关注她是否提及人权议题，有没有替遭到打压的中国民权人士发出呼吁。这次当然也不例外，人权组织"大赦国际"德国分部和国际声援西藏组织（ICT）以及世界维吾尔大会日前联名向默克尔发出了一封公开信，要求这位总理在访华期间提出对中国司法现状的担忧，表达对被打压维权律师的团结支持。</p>
-<p>
-然而，在德中合作明显降温之际，默克尔的"价值观外交"是否还能在北京得到倾听，就很难说了。墨卡托中国研究中心主任韩博天认为："尽管面临压力，默克尔应该还是会找机会表达批评性的立场，比如有关南中国海主权争议，或者对于中国缺乏法治的现状等。但是很有可能中国政府的代表就不会像去年那么有耐心去听了。"</p>
-<p>
-<b>德国企业需调整市场战略</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18806516/17987528" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17987528_404,00.jpg" alt="Deutsch-chinesische Regierungskonsultationen in Berlin MiaoWei Gabriel 10.10.2014" title="2014年10月李克强访德资料照片"></a>
-<p>2014年10月李克强访德资料照片</p>
-</div>
-<p>尽管"黄金年代"已经过去，但是这并不意味着德国企业在中国市场失去机会。韩博天建议德国企业适应时势，做出战略调整。"如今仅仅是把昂贵的高品质产品卖给中国人已经不足以成功了"，他建议，"企业必须拿出更具有竞争力的价格，并且更加注重为客户提供量身定做的产品服务。具体考察中国各省份不同的需求情况，并且对此加以利用变得越来越重要。"他还提醒德国企业不要忘了中国以外的出口市场，包括美国，以及印度和东南亚。</p>
-<p>
-过去德国经济界在中国市场上最吃香的就是机械制造业，但如今随着中国经济机构的调整，这一局面也发生了变化。韩博天指出，在机器人制造、控制技术、节能环保技术、特殊化学品以及新材料等领域存在非常大的发展潜力。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
