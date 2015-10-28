@@ -21,7 +21,7 @@
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>

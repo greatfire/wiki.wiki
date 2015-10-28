@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151028/c28ukraine/" target="nyt-mirror">再见，列宁！乌克兰拆除列宁像摆脱苏联印记</a>
+</h2>
+<p>乌克兰战争硝烟不散，而这个国家正在为摆脱苏联和俄罗斯的历史包袱做出改变。一项要求清除共产主义符号的法律导致乌克兰境内大批列宁雕像被拆除，也引发民众反对。                Brendan Hoffman for The New York Times                乌克兰瑟米诺卡，伊万·帕琴科（中）和列宁像。这座列宁像原本竖立在城镇广场上，后被移动到一个公园的偏僻处。                乌克兰瑟米诺卡——最近一天下午，一名年轻警察敲开了伊万·M·帕琴科(Ivan M. Papchenko)家的大门，手里挥舞着一封来自乌克兰国家记忆研究所(National ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/africa/20151028/cc28lions/" target="nyt-mirror">非洲狮数量面临锐减，人类难辞其咎（英文）</a>
 </h2>
 <p>研究预测，接下来的二十年中非洲中部和西部的非洲狮数量或减少一半。包括天价狩猎旅游在内的人类活动，被认为是罪魁祸首之一。（中文网欢迎读者试译本文。）摘要：过去二十多年里，被称作“丛林之王”的非洲狮经历了数量的锐减。一项最新研究预测，按照现有的环境和保护条件，接下来的二十年中这种情况还将持续，非洲中部和西部的非洲狮数量有可能将减少一半。包括天价狩猎旅游在内的人类活动，被认为是这种局面的罪魁祸首。Lion populations throughout many parts of Africa have declined sharply since the early 1990s and are li...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/business/20151027/cc27kato-tpp-china/" target="nyt-mirror">TPP谈成了，中国怎么办？</a>
 </h2>
 <p>中国应把TPP视为推动改革开放的契机，发挥区域影响力，促进竞争性的双边和多边框架的建立。任何基于民族主义情绪的消极封闭政策，都是与改革开放、和平崛起相悖的。                Jabin Botsford/The New York Times                奥巴马总统及其内阁成员在与民主党州长协会谈话。TPP是奥巴马任内所剩经济议程的基石。                10月5日，美国亚特兰大，“跨太平洋伙伴关系协定”（Trans Pacific Partnership，简称TPP）经过美国、日本、加拿大、澳大利亚，墨西哥等12个国家之间的艰难谈判，包括饱受争议、...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27zuckerberg/" target="nyt-mirror">扎克伯格清华中文演讲引经据典赞扬中国</a>
-</h2>
-<p>Facebook首席执行官扎克伯格在清华大学赞扬中国历史上的创造力，并强调他的公司有决心克服困难，进入中国市场。他说：“只要功夫深，铁杵磨成针。”北京——马克·扎克伯格(Mark Zuckerberg)知道怎样取悦中国用户：他周末在北京清华大学的演讲中，充满了对中国历史的颂扬之词，还用了体现中国传统智慧的成语。Facebook首席执行官扎克伯格称中国是历史上有名的创新国家，他用带着浓重口音的普通话，在讲演中与学生分享了他如何在哈佛大学校园创办自己的公司这个人们已经熟悉了的故事。扎克伯格会说普通话已不再是新闻。他的演讲凸显了Facebook希望进入中国的渴望，目前Facebook仍被中国政府屏蔽...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
