@@ -141,7 +141,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Guzr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：用消费取代共产主义</a>
 </h2>
@@ -274,7 +274,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GutF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾国防报告书警告"中共军力威胁"</a>
 </h2>
@@ -319,7 +319,7 @@ rechts
 美国是台湾最重要的盟友，并向台湾出售武器，这也是引发中国不满的原因之一。</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GulV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚应对乏力 德国警察来救急</a>
 </h2>
@@ -755,7 +755,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GuL3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际邮轮公司的“中国化”</a>
 </h2>
