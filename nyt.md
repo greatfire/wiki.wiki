@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/science/20151028/c28greenland/" target="nyt-mirror">消融的格陵兰</a>
+</h2>
+<p>格陵兰冰盖是全世界消融速度最快的冰盖之一，如果这里的冰雪全部消融，海平面将会升高20英尺。一个科学团队在极地荒原上扎营，希望收集到关键数据。格陵兰冰盖——凌晨1点，子夜太阳仍在照射着广阔的格陵兰冰盖。怀俄明大学(University of Wyoming)水文学博士研究生布兰登·奥弗斯特里特(Brandon Overstreet)在这片冰面上小心翼翼，将他的安全带系到冰层中的一个锚上，朝着一条向下流入巨大深坑的河流的边缘徐徐前进。奥弗斯特里特的朋友、同为研究员的林肯·皮彻(Lincoln Pitcher)说，如果他掉进去了，“百分之百会死。”奥弗斯特里特的任务是从水中收集重要数据，这对了解全球...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151028/c28binladen3/" target="nyt-mirror">拉登死亡之谜（三）：记者挑战官方叙事</a>
 </h2>
 <p>78岁的调查记者赫什全盘推翻了美国政府关于突袭拉登的叙事：行动不是基于多年扎实的情报工作，美国没有瞒着巴基斯坦神兵天降，拉登也没有得到海葬......                    Warrick Page for The New York Times                    奥萨马·本·拉登2011年被击毙时所在的院子。参议院的一份报告称，追查本·拉登的线索并非来自通过酷刑取得的口供。                                        Gabriella Demczuk for The New York Times              ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27wealth/" target="nyt-mirror">“网络遗嘱”，电子留言跨越生死</a>
 </h2>
 <p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151027/c27quake/" target="nyt-mirror">阿富汗巴基斯坦发生7.5级强震，逾200人丧生</a>
-</h2>
-<p>至少208人丧生，死亡人数仍可能大幅度上升。初步测定震级为7.5级，阿富汗首都喀布尔、巴基斯坦的白沙瓦和伊斯兰堡均在地震中受损，震感远至印度新德里。阿富汗喀布尔——本周一下午，阿富汗和巴基斯坦北部地区发生地震，造成重大损失，也在世界上最贫穷、最饱受战争蹂躏的地区之一引发了恐慌。据报道至少有208人丧生，其中逾131人在巴基斯坦。两国官员都说，这一数字很有可能大幅上升。地震发生时，在巴基斯坦的白沙瓦和伊斯兰堡，以及阿富汗首都喀布尔，建筑物在地震中发生了晃动和破裂，人们纷纷涌上街道。“我一直在盯着这座高楼大厦，担心它随时会崩塌，把我压在下面，”白沙瓦一座购物区的商贩穆哈默德·阿里(Muhammad...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
