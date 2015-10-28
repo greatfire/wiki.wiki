@@ -21,7 +21,7 @@
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hongkong_hku_leaked_recording" target="bbc-mirror">港大校委会议录音外泄  李国章指政党干预</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>纪录二战时期台籍慰安妇晚年生命历程的台湾纪录片《芦苇之歌》即将在香港的人权纪录片电影节做为闭幕片放映。BBC中文网专访导演吴秀菁及相关工作人员，谈纪录片也谈人权、谈人生。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_china_embassador" target="bbc-mirror">中国驻美大使：美舰巡航是严重政治军事挑衅</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
 <p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
 </h2>
