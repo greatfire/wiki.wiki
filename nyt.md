@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151028/c28apple/" target="nyt-mirror">iPhone销量强劲，苹果财报超预期</a>
+</h2>
+<p>苹果本财年第四季度利润上涨31%，4800万部iPhone的销量支撑了其业绩表现。大中华区市场表现依旧强劲，贡献了24%的销量。iPad连续7个季度销量下跌。                Sam Hodgson for The New York Times                纽约的一处苹果店。该公司的季度业绩超出了华尔街的预测。                在iPhone销量的帮助下，苹果再次交出令人羡慕的营收和利润成绩。但该公司未来的业绩可能会相对逊色。作为全世界市值最高的公司，苹果周二公布，第四财务季度利润111亿美元，同比上涨31%。营收515亿美元，同比增加22%。这样...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151028/c28islands/" target="nyt-mirror">中国称美国军舰南沙巡航是蓄意挑衅</a>
 </h2>
 <p>中国外交部发言人周二称美军舰艇驶近南海渚碧礁是蓄意挑衅，重申中国在南沙争议海域拥有主权，并说美国的行动将迫使中国加快南海岛礁的建设。                    By The New York Times                                        北京——中国周二指责美国派海军驱逐舰驶入中国称之为领海的水域是“蓄意挑衅”，并表示美国的行为将迫使中国加快南海人工岛的建设。“对于任何蓄意挑衅，中方都会坚决予以应对，”中国外交部发言人陆慷在例行记者会上说。他补充说，“中方不会容忍自己的安全权益遭到破坏和危害。”这番评论发表在“拉森号”(Lassen)导弹...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/usa/20151026/c26binladen1/" target="nyt-mirror">拉登死亡之谜（一）：未终结的历史疑案</a>
 </h2>
 <p>本·拉登之死不仅是美军的胜利，也是一场美国叙事的胜利。对历史的构建从拉登尸体倒地的那一刻便启动。只不过，历史并未终结，刺杀拉登整个事件的真实性正受到质疑。                    Doug Mills/The New York Times                    奥巴马在白宫宣布，美军已经击毙奥萨玛·本·拉登。                    2011年5月1日那天晚上，马克·鲍登(Mark Bowden)正在观看费城人队与大都会队的一场棒球比赛，电视台却突然切换到奥巴马总统在白宫东厅的画面。总统说，“今晚，我可以向美国人民和全世界宣布，美国发起的一次行动已经...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151026/c26facebook/" target="nyt-mirror">Facebook推免费网络，让印度人买账不容易</a>
-</h2>
-<p>Facebook今年2月开始联合印度电信商，为贫困偏远的民众提供带有免费网络的套餐，但进展并不顺利。批评者质疑免费的真实性，称这是其想成为互联网守门人的举措。                Asmita Parelkar for The New York Times                 “信实的信号时断时续，”“我得费很大劲向顾客推销。”绍义卜·汗说，他的香水和手机店开在孟买的贫民窟里。                                    Poulomi Basu for The New York Times                    位于印度北阿坎德...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
