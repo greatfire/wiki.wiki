@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
+</h2>
+<p>首次亮相的中国大陆国台办发言人安锋山周三（28日）表示，北京官方不会干预即将在明年一月举行的台湾大选。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151028_fooc_jp_hidden_caste" target="bbc-mirror">记者来鸿：日本隐形“贱民”的苦与涩</a>
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_boris_poppy" target="bbc-mirror">视频：泰晤士河畔拔河赛 市长亲自上阵</a>
 </h2>
 <p>伦敦市长约翰逊率军方代表参加泰晤士河边的一场拔河赛，宣告伦敦阵亡将士纪念日活动开始。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
-</h2>
-<p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
