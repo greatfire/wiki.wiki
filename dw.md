@@ -178,7 +178,7 @@ rechts
 布里南表示，他认为，俄罗斯9月30日启动的军事行动迄今未能实现普京总统的设想。这位中情局负责人指出，俄罗斯军队起先攻击了分别位于叙利亚西北部和中部的伊德利布（Idlib）和哈马（Hama）地区的反对派武装，以期减少大马士革政权所受的压力，"但俄罗斯人不久便感觉到了，对付反对派要比所设想的困难得多"。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”让大众出现季度财政损失</a>
 </h2>
@@ -946,7 +946,7 @@ TPP签订后，《纽约时报》曾发表文章称，"TPP被视为对中国的�
 维多多说，印尼国内发生的森林大火是气候变化的直接后果。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Guga?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美舰巡南海 新华社评“有人想搞事”</a>
 </h2>
