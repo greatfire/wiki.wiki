@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hk_mcdonalds_sleepers" target="bbc-mirror">特写：香港“麦难民”现象</a>
+</h2>
+<p>在香港一家麦当奴餐厅发现伏尸多个小时的事件，引起广泛议论。BBC记者记者刘林到一家24小时营业的麦当奴餐厅看个究竟。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
 <p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
@@ -105,7 +111,7 @@
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_afghanistan_pakistan_quake" target="bbc-mirror">阿富汗—巴基斯坦地震：无数灾民难度寒冬</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_china_embassador" target="bbc-mirror">中国驻美大使：美舰巡航是严重政治军事挑衅</a>
 </h2>
 <p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”无关</a>
-</h2>
-<p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>

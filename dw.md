@@ -57,7 +57,7 @@ rechts
 布里南表示，他认为，俄罗斯9月30日启动的军事行动迄今未能实现普京总统的设想。这位中情局负责人指出，俄罗斯军队起先攻击了分别位于叙利亚西北部和中部的伊德利布（Idlib）和哈马（Hama）地区的反对派武装，以期减少大马士革政权所受的压力，"但俄罗斯人不久便感觉到了，对付反对派要比所设想的困难得多"。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”让大众出现季度财政损失</a>
 </h2>
@@ -112,7 +112,7 @@ rechts
 股市也密切关注着大众尾气丑闻曝光后首次公布的公司营业数据。大众股票波动很大，虽然公司整体损失严重，但发稿时大众股值上涨了3%，分析家认为，这是因为人们此前担心损失额比公布的还要大。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gvty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外交平衡？-朴槿惠重申愿单独会晤安倍</a>
 </h2>
@@ -180,7 +180,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华 经贸是个大问题</a>
 </h2>
