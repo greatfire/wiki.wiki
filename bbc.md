@@ -27,13 +27,13 @@
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离网。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离栏控制难民涌入</a>
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离栏。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_nepal_woman_president" target="bbc-mirror">尼泊尔首位女总统：左翼领袖、倡导女权</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>在香港一家麦当奴餐厅发现伏尸多个小时的事件，引起广泛议论。BBC记者记者刘林到一家24小时营业的麦当奴餐厅看个究竟。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
