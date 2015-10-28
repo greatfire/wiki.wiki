@@ -21,7 +21,7 @@
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>
@@ -105,13 +105,13 @@
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”有关</a>
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_washington" target="bbc-mirror">南海巡航：美国防长婉转表明将再次行动</a>
 </h2>
