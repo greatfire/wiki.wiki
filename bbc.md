@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
+</h2>
+<p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151028_press_south_china_sea" target="bbc-mirror">英媒：南中国海令人揪心 最需头脑冷静</a>
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
 <p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
-</h2>
-<p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域，日本政府对此举持欢迎态度。日本期待美国对中国起到遏制作用。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
