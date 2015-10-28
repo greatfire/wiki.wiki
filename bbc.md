@@ -21,7 +21,7 @@
 </h2>
 <p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151028_press_south_china_sea" target="bbc-mirror">英媒：南中国海令人揪心 最需头脑冷静</a>
 </h2>
@@ -39,19 +39,19 @@
 </h2>
 <p>大众汽车公布丑闻曝光以来的首份财政报告，营运损失达34.8亿欧元；税前亏蚀25.2亿欧元。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_shift_strategy_is" target="bbc-mirror">美国将改变在伊拉克叙利亚对伊斯兰国作战策略</a>
 </h2>
 <p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾乐亭誓言将打破苹果封闭模式</a>
 </h2>
 <p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
 </h2>
