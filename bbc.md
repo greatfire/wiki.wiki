@@ -87,7 +87,7 @@
 </h2>
 <p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
