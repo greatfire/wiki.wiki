@@ -21,7 +21,7 @@
 </h2>
 <p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
 </h2>
