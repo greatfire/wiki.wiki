@@ -69,7 +69,7 @@
 </h2>
 <p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_us_police" target="bbc-mirror">视频：美国高中生“被警察又拽又抛”</a>
 </h2>
