@@ -63,7 +63,7 @@
 </h2>
 <p>尼泊尔议会周三（10月28日）选出该国历史上首位女性总统：联合马列党副主席，前国防部长。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hk_mcdonalds_sleepers" target="bbc-mirror">特写：香港“麦难民”现象</a>
 </h2>
