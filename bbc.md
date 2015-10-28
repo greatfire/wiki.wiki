@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_defectors" target="bbc-mirror">视频：脱北者在韩国面临的严峻现实</a>
+</h2>
+<p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
 <p>以美国为基地的《自由之家》发表了2015年度全球网络自由度报告，中国在65个受调查的国家中位居榜末。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
@@ -105,7 +111,7 @@
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>
@@ -130,12 +136,6 @@
 <p>纪录二战时期台籍慰安妇晚年生命历程的台湾纪录片《芦苇之歌》即将在香港的人权纪录片电影节做为闭幕片放映。BBC中文网专访导演吴秀菁及相关工作人员，谈纪录片也谈人权、谈人生。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_china_embassador" target="bbc-mirror">中国驻美大使：美舰巡航是严重政治军事挑衅</a>
-</h2>
-<p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
