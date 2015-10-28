@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151028_fooc_jp_hidden_caste" target="bbc-mirror">记者来鸿：日本隐形“贱民”的苦与涩</a>
+</h2>
+<p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
 <p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_holloween_walmart" target="bbc-mirror">美国沃尔玛超市万圣节服装引发争议挨批</a>
 </h2>
 <p>美国零售超市龙头--沃尔玛为万圣节准备的商品令网友们在社交媒体上发文抨击，其中有服装和装饰。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_us_police" target="bbc-mirror">视频：美国高中生“被警察又拽又抛”</a>
-</h2>
-<p>美国南卡罗来纳州斯普林谷高中一名学生多次被教师下令离开教室而拒绝从命，校方叫来警察，结果发生了视频里那样的情况。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
