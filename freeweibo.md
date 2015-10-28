@@ -78,7 +78,7 @@
 </h2>
 <p>SPAM 包子，啪啪啪，啪啪啪</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902832727760787" target="freeweibo-mirror">中远集团新任纪检组长火啦：他的内部讲话前几天曝光，今天又上了…</a>
 </h2>
@@ -90,17 +90,23 @@
 </h2>
 <p>//@演员孙海英:转发微博</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902723680147416" target="freeweibo-mirror">陈里主任，我是真的被你吓到了！[挖鼻]</a>
 </h2>
 <p>陈里主任，我是真的被你吓到了！[挖鼻]<br><img src="http://ww4.sinaimg.cn/large/e215ddf6jw1exg6p2uc1oj20f00qomyj.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902718051093906" target="freeweibo-mirror">SPAM 传说中的水震！[哆啦A梦微笑][哆啦A梦微笑]</a>
 </h2>
 <p>SPAM 传说中的水震！[哆啦A梦微笑][哆啦A梦微笑]<br><br>RE: #线上电影少女#水下也能这样玩儿？还是韩国情侣会玩儿[阴险][阴险] http://t.cn/RUbcg0S</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://freeweibo.com/weibo/3902717409611247" target="freeweibo-mirror">第一波文章三小时内全网清空与两小时内全网推广有什么区别？没有…</a>
+</h2>
+<p>第一波文章三小时内全网清空与两小时内全网推广有什么区别？没有任何区别。足以说明对网络传播渠道的掌控力之强。只是，抹黑维尼、抹黑我党造谣搞历史虚无主义的帖子都清理的没这么干净，为了个人就可以有这么大的能量……这喉舌，在谁手里？公权，是这么用的么？群众路线没走好，形式主义又抬头咯。<br><img src="http://ww2.sinaimg.cn/large/62c63551gw1exg5zn6r17j20k00zk41b.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3902700686870481" target="freeweibo-mirror">2015年10月27日,中国人应该记住这个耻辱的日子,国耻日…</a>
 </h2>
 <p>2015年10月27日,中国人应该记住这个耻辱的日子,国耻日!中国人的国耻日!本以为从毛泽东主席宣告中国人民从此站起来了那时起,中国人就永远结束了屈辱的日子,中国人可以挺直腰杆做人了.可是,30年的改革开放，又把列强引到了中国,中国人又要重新面对外国人强加于我们的屈辱！[泪][泪][泪][怒][怒][怒]<br><img src="http://ww4.sinaimg.cn/large/c1b36be3gw1exg3tzb2eij20cc07t74t.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3902699986878923" target="freeweibo-mirror">//@法治路由器: 转发微博</a>
-</h2>
-<p>//@法治路由器: 转发微博<br><br>RE: 【奥巴马怒了？】据多名美国政府相关人士透露，奥巴马在私人晚宴上用了很长时间来游说中国停止建设军事设施。但习近平根本不买账，软硬不吃。据称，晚宴结束后愤怒的奥巴马指示亲信立刻联络美国太平洋司令部司令哈里·哈里斯，并下达了这样的通知“允许在南海作战”……http://t.cn/RU43RgY<br><img src="http://ww4.sinaimg.cn/large/93b5c4bbjw1exfs1g2t2zj204c03caa0.jpg"></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
