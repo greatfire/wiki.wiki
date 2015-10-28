@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151028_uk_mi6_jobs_women" target="bbc-mirror">胜过邦德女 英情报机构“妈妈网”招间谍</a>
+</h2>
+<p>重视中年妈妈们的“宝贵的生活经验”，英国间谍机构军情六处开始在全国最大育儿网站“妈妈网”刊登广告招聘特工人才。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_defectors" target="bbc-mirror">视频：脱北者在韩国面临的严峻现实</a>
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
@@ -87,19 +93,19 @@
 </h2>
 <p>大众汽车公布丑闻曝光以来的首份财政报告，营运损失达34.8亿欧元；税前亏蚀25.2亿欧元。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_shift_strategy_is" target="bbc-mirror">美国将改变在伊拉克叙利亚对伊斯兰国作战策略</a>
 </h2>
 <p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾乐亭誓言将打破苹果封闭模式</a>
 </h2>
 <p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_afghanistan_pakistan_quake" target="bbc-mirror">阿富汗—巴基斯坦地震：无数灾民难度寒冬</a>
-</h2>
-<p>国际救援组织警告，阿富汗—巴基斯坦地震的成千上万灾民恐因无家可归而难以熬过严冬，甚至冻死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
