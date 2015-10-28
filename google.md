@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://www.dodosou.com/">http://www.dodosou.com/</a></li>
-    <li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+<li><a href="https://g.weme.so/imghp">https://g.weme.so/imghp</a></li>
+    <li><a href="https://find.8090st.com/">https://find.8090st.com/</a></li>
     <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
-    <li><a href="http://www.258369.cn/">http://www.258369.cn/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
+    <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://www.wesou.org/">http://www.wesou.org/</a></li>
     </ul>
