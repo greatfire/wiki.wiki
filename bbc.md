@@ -93,7 +93,7 @@
 </h2>
 <p>香港商业电台周三公布一段香港大学校委会讨论陈文敏担任副校长的任命的会议录音，其中校委会成员李国章指有些政党极力维护陈文敏，是希望在香港大学设立“党委书记”。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_taiwan_hongkong_documentary_song_reed" target="bbc-mirror">台湾慰安妇纪录片将在香港人权影展上映</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”无关</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>美国国防部长卡特婉转地向国会议员证实拉森号驱逐舰曾进入南中国海争议水域航行，并说同类行动将会继续。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_us_china_sea_zoellick" target="bbc-mirror">佐立克谈南海：美国需要对中国直截了当</a>
 </h2>

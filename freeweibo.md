@@ -24,7 +24,7 @@
 </h2>
 <p>访美屁都没有带回来，最失败的案例。对话没问题，比如警告 美国是想挑起战争吗？如果再度闯入中国领海，将无法保证不发生不测事件，美国乐见吧？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902992182526536" target="freeweibo-mirror">去做美国跟班是毫无前途的，死路一条。邓后来不也和老美翻脸了，…</a>
 </h2>
@@ -50,6 +50,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://freeweibo.com/weibo/3902962290598721" target="freeweibo-mirror">【沉默+调动=最大威慑】美帝军舰27日蛮闯我国南海岛礁12海…</a>
+</h2>
+<p>【沉默+调动=最大威慑】美帝军舰27日蛮闯我国南海岛礁12海里，世界舆论一片哗然。我国相关部门嘴未张开，世界人民都知道要说的内容----已经被规范化、格式化了几十年的老调.....微评：美帝羞辱他国是霸权本性。下次面对类似挑衅，干脆保持沉默，起码能给美帝造成揣测的困扰，而困扰就是最有效的威慑。<br><img src="http://ww4.sinaimg.cn/large/db1747fcgw1exgy4j8kkij20kg0bcjt7.jpg"></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="https://freeweibo.com/weibo/3902955218651078" target="freeweibo-mirror">兵也阅了，实力也展示了，人心也振奋了，外国人也震慑了，美国也…</a>
 </h2>
 <p>兵也阅了，实力也展示了，人心也振奋了，外国人也震慑了，美国也去了，美元也送了，该做的我们都做了，但是，为什么美国的舰艇咋还是进入12海里以内呢？估计这是高层百思不得其解的吧！外媒：美军将再派航母驶近南海岛礁|美国军舰进入南海|南沙群岛_新浪新闻 http://t.cn/RUGzABW<br><img src="http://ww2.sinaimg.cn/large/c1b36be3gw1exgx3tduevj20sg0q9dll.jpg"></p>
@@ -72,13 +78,13 @@
 </h2>
 <p>【日本明确表示支持美军南海行动】日本内阁官房长官菅义伟在今上午的记者会见中表示，日本政府支持美国派军舰赴南海的中国岛礁12海里海域内巡航。他还表示：“在南海实施大规模的填埋作业并构筑设施，这种改变现状并导致紧张局势的单方面行动，是国际社会共同担忧的问题。” http://t.cn/RUqPi56<br><img src="http://ww4.sinaimg.cn/large/6298156bgw1exgvhmp1vjj21kw14ojyx.jpg"></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902924629054872" target="freeweibo-mirror">//@鲁迅民族魂:主要是武大们太蛋定了//@踏雪全是脚印冉:…</a>
 </h2>
 <p>//@鲁迅民族魂:主要是武大们太蛋定了//@踏雪全是脚印冉:是否武大有隐私被西门庆拿住七寸所以腿软手软连嘴也硬不起来<br><br>RE: 【武大郎记者发布会】自从娘子被霸占以来，我一直密切关注事态的进展。众所周知，潘金莲自古以来就是我的老婆，我对金莲拥有无可争议的主权。希望西门先生认清形势，不要做破坏武西双方世代友好的事情，尽快无条件释放我家金莲，搁置争议，共同开发。即使在进入“十二厘米”的领域，我也决不会诉诸醋意<br><img src="http://ww1.sinaimg.cn/large/006deVnMgw1exgmk29rraj306p064aa1.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3902908321961355" target="freeweibo-mirror">[拍照][拍照] //@陈晶晶C://@大圣统计:转发微博</a>
 </h2>
@@ -131,12 +137,6 @@
 	<a href="https://freeweibo.com/weibo/3902846451665059" target="freeweibo-mirror">SPAM 宝华姐给你们一点人生的经验[doge]</a>
 </h2>
 <p>SPAM 宝华姐给你们一点人生的经验[doge]<br><br>RE: 看你們這樣熱 情，我一句話都不説也不好 十五年前，你們年紀還小， 問來問去的問題都是too simple, sometimes naive 長大了，要好好進修自己 識唔識得呀！<br><img src="http://ww3.sinaimg.cn/large/6e240b98jw1exgjv7daiwj20go0go3zb.jpg"></p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://freeweibo.com/weibo/3902846065540516" target="freeweibo-mirror">//@海宁草根微评论:转发微博</a>
-</h2>
-<p>//@海宁草根微评论:转发微博</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
