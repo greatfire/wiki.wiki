@@ -21,7 +21,7 @@
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
