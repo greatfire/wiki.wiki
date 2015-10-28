@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
+</h2>
+<p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_13th_five_year_plan_video" target="bbc-mirror">《十三五之歌》流行 中国外宣新尝试</a>
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
@@ -28,6 +34,12 @@
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_afghanistan_pakistan_quake" target="bbc-mirror">阿富汗—巴基斯坦地震：无数灾民难度寒冬</a>
+</h2>
+<p>国际救援组织警告，阿富汗—巴基斯坦地震的成千上万灾民恐因无家可归而难以熬过严冬，甚至冻死。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hongkong_hku_leaked_recording" target="bbc-mirror">港大校委会议录音外泄  李国章指政党干预</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151027_vid_us_police" target="bbc-mirror">视频：美国高中生“被警察又拽又抛”</a>
 </h2>
 <p>美国南卡罗来纳州斯普林谷高中一名学生多次被教师下令离开教室而拒绝从命，校方叫来警察，结果发生了视频里那样的情况。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151027_press_review" target="bbc-mirror">英媒：拉森舰拉开中美在南沙较量的序幕</a>
-</h2>
-<p>美国官员称，这并不是一时冲动所做出的一次性行为，华盛顿是经过数月的酝酿才做出这一决定的.这只是一个开始，今后美国还将多次巡航该海域。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_china_writer_western" target="bbc-mirror">特写：中国作家如何叩开西方市场？</a>
-</h2>
-<p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
