@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
+</h2>
+<p>伊朗外交部长扎里夫全称穆罕默德·贾瓦德·扎里夫将参加本周在维也纳举行的国际会谈讨论叙利亚危机。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_vw_loss" target="bbc-mirror">排放测试丑闻赔偿导致大众第三季度亏损</a>
+</h2>
+<p>大众汽车公布丑闻曝光以来的首份财政报告，营运损失达34.8亿欧元；税前亏蚀25.2亿欧元。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_shift_strategy_is" target="bbc-mirror">美国将改变在伊拉克叙利亚对伊斯兰国作战策略</a>
 </h2>
 <p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_taiwan_hk_huang_kinap" target="bbc-mirror">香港富商黄坤在台遭绑架逾月后获救</a>
 </h2>
 <p>日前在台湾遭绑架而失踪超过一个月的东方明珠石油集团主席黄坤（又名黄煜坤）周二深夜在台湾云林县一座寺庙内获救。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_us_navy_sea" target="bbc-mirror">中国派两艘军舰监视警告美舰南海巡航</a>
-</h2>
-<p>美军派遣“拉森”号导弹驱逐舰巡航南中国海人工岛礁12海浬海域后，中国国防部披露，派出“兰州”号导弹驱逐舰和“台州”号护卫舰实施监视警告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151027_coc_numerous_marriage_certifications" target="bbc-mirror">大家谈中国：结婚证不能证明婚姻状况？</a>
-</h2>
-<p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
