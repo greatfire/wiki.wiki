@@ -27,7 +27,7 @@
 </h2>
 <p>首次亮相的中国大陆国台办发言人安锋山周三（28日）表示，北京官方不会干预即将在明年一月举行的台湾大选。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151028_fooc_jp_hidden_caste" target="bbc-mirror">记者来鸿：日本隐形“贱民”的苦与涩</a>
 </h2>
