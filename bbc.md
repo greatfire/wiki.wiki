@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾乐亭誓言将打破苹果封闭模式</a>
+</h2>
+<p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
 </h2>
 <p>首次亮相的中国大陆国台办发言人安锋山周三（28日）表示，北京官方不会干预即将在明年一月举行的台湾大选。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>
@@ -81,13 +87,13 @@
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”有关</a>
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_washington" target="bbc-mirror">南海巡航：美国防长婉转表明将再次行动</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151027_coc_numerous_marriage_certifications" target="bbc-mirror">大家谈中国：结婚证不能证明婚姻状况？</a>
 </h2>
 <p>奇葩证明的出现，其实是政府办事部门人为设置了障碍，诸如此类证明，早就应该取消了。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_migrant_crisis_threaten_eu" target="bbc-mirror">移民危机“威胁欧盟凝聚力”</a>
-</h2>
-<p>欧洲理事会主席图斯克对欧洲议会说，移民危机也是欧盟在10年来面临的最大挑战。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
