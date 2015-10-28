@@ -146,7 +146,7 @@
 </h2>
 <p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
