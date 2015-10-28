@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151028/c28quantum-reader/" target="nyt-mirror">对不起，爱因斯坦。你错了</a>
+</h2>
+<p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。荷兰代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。在一份里程碑式的研究报告中，荷兰代尔夫特理工大学的科学家们指出，他们完成了一个实验，证实了量子理论中最为重要的假说之一－相距遥远的物体之间可以同时相互影响。这项发现对经典物理学上一条被称为“定域性”的基本定律也是一个打击。“定域性原理”认为，物体只受最靠近的环境直接的影响。本周三发表在《自然》杂志上的“代尔夫特研究”对爱因斯坦公开反对的一个观点提供了进一步的论证。爱因斯坦认为，量子理论有幽灵般的远距作用, 但他拒绝接受宇宙是以怪异又明显随意的模式运行的观点。 爱...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151028/c28cuba/" target="nyt-mirror">生育率太低，古巴人也未富先老？</a>
 </h2>
 <p>收入太低，育儿成本太高，很多古巴人选择推迟生育或者不要孩子。古巴还面临人口外流的问题，很多人希望赶在政策变化前移民美国。这些因素共同造成老龄化问题严峻。                Daniel Berehulak for The New York Times                哈瓦那，一名孕妇等在一家医院外面。古巴出生率低这个问题在富裕的工业化国家更普遍。                                    Daniel Berehulak for The New York Times                    哈瓦那，一名女子抱着孩子。古巴是世界...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27wealth/" target="nyt-mirror">“网络遗嘱”引发法律界争议</a>
 </h2>
 <p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151027/c27global/" target="nyt-mirror">惩戒毒品还是抗击艾滋？联合国面临两难考验</a>
-</h2>
-<p>为减少HIV通过针头传播的几率，有的国家减少或免除了对吸毒者的刑罚，以让他们接受预防或治疗措施。联合国开始考虑以其他方式取代对吸毒者的刑罚以抗击艾滋。                Adam Dean for The New York Times                在缅甸克钦邦，一名男子正在注射海洛因。就对吸毒行为采取刑事处罚展开的争论之所以转换了方向，有部分原因在于艾滋病毒(HIV)的传播。                打击毒品的斗争会妨碍抗击艾滋病(AIDS)吗？艾滋病疫情的问题，有可能令政府更愿意把吸毒者视为承受痛苦的患者，而不是不知悔改的罪犯吗？上周，一则失实的新闻报道让...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
