@@ -34,7 +34,7 @@
 </div>
 <p>作者Günter Bannas接着写道："自从施罗德（Gerhard Schröder）时代，德国总理访华之旅总是有些特殊：政府首脑要兼职旅行推销员。施罗德的计划是每年去一次北京。这一点他几乎做到了。每次，除了北京之外，他还会再拜访一个工业城市。默克尔继承了这个传统。10年前她当选德国总理。这次访华，是她第8次访问中国。除了北京之外，她之前已经选择了上海、南京、西安、广州、成都这几个目的地。这次旅行，她将会去北京和合肥。拥有汽车、纺织、钢铁、化工等行业的合肥市是安徽省省会。默克尔每次访问中国，都有一个庞大的高级商务代表团随行。根据德国政府的数据，5000家德企已进军中国，与之相比，在印度的德企数字是1600。"</p></p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw7L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔十年七次访华的变迁</a>
 </h2>
@@ -102,7 +102,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw26?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊朗将首次亮相国际叙利亚问题会议</a>
 </h2>
@@ -473,7 +473,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv93?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中美在进行一场危险的游戏”</a>
 </h2>
