@@ -33,7 +33,7 @@
 </h2>
 <p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_13th_five_year_plan_video" target="bbc-mirror">《十三五之歌》流行 中国外宣新尝试</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>纪录二战时期台籍慰安妇晚年生命历程的台湾纪录片《芦苇之歌》即将在香港的人权纪录片电影节做为闭幕片放映。BBC中文网专访导演吴秀菁及相关工作人员，谈纪录片也谈人权、谈人生。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_china_embassador" target="bbc-mirror">中国驻美大使：美舰巡航是严重政治军事挑衅</a>
 </h2>
