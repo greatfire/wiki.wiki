@@ -27,7 +27,7 @@
 </h2>
 <p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”无关</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国国防部长卡特婉转地向国会议员证实拉森号驱逐舰曾进入南中国海争议水域航行，并说同类行动将会继续。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_us_china_sea_zoellick" target="bbc-mirror">佐立克谈南海：美国需要对中国直截了当</a>
 </h2>
