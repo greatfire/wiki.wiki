@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151028/c28iht-edchappatte/" target="nyt-mirror">阿富汗的美军该怎样全身而退？</a>
+</h2>
+<p>奥巴马改变原定计划，推迟了美军从阿富汗彻底撤离的期限。阿富汗的战略意义远胜于伊拉克，美军该怎样全身而退？奥巴马改变原定计划，推迟了美军从阿富汗彻底撤离的期限。阿富汗的战略意义远胜于伊拉克，美军该怎样全身而退？相关文章:伊拉克的教训影响奥巴马阿富汗决策美国暂停阿富汗撤军计划纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151028/c28islands/" target="nyt-mirror">中国称美国军舰南沙巡航是蓄意挑衅</a>
 </h2>
 <p>中国外交部发言人周二称美军舰艇驶近南海渚碧礁是蓄意挑衅，重申中国在南沙争议海域拥有主权，并说美国的行动将迫使中国加快南海岛礁的建设。                    By The New York Times                                        北京——中国周二指责美国派海军驱逐舰驶入中国称之为领海的水域是“蓄意挑衅”，并表示美国的行为将迫使中国加快南海人工岛的建设。“对于任何蓄意挑衅，中方都会坚决予以应对，”中国外交部发言人陆慷在例行记者会上说。他补充说，“中方不会容忍自己的安全权益遭到破坏和危害。”这番评论发表在“拉森号”(Lassen)导弹...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151027/c27amazon-reader/" target="nyt-mirror">亚马逊的残酷丛林法则</a>
 </h2>
 <p>时报采访了超过100名亚马逊的员工或前员工，深入探讨了这个零售电商巨头的公司文化和管理风格。在亚马逊工作，员工承受着巨大的压力，不得不适应残酷的丛林法则。                Ruth Fremson/The New York Times                一位亚马逊员工走进公司位于西雅图的办公楼大门。亚马逊如今是全美最有价值的零售企业。                                    Ruth Fremson/The New York Times                    亚马逊为员工和家人举办的野餐会。但一些做了父亲的员工表示，由于受...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/technology/20151027/c27wealth/" target="nyt-mirror">“网络遗嘱”，电子留言跨越生死</a>
-</h2>
-<p>SafeBeyond用户可以留下书面或视频遗嘱，直到指定时间或用户去世，如同一个遗嘱的Dropbox，成为亲友间的情感纽带。但网络遗嘱的可操作性在法律界遭受质疑。                Matthew Ryan Williams for The New York Times                阿米拉姆·哈亚尔德尼和妻子多里特及孩子在位于华盛顿州雷德蒙德的家中。                阿米拉姆·哈亚尔德尼(Amiram Hayardeny)的父亲身体强健，声如洪钟，直到他得了肌萎缩性脊髓侧索硬化症(amyotrophic lateral sclerosis)——通常称...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
