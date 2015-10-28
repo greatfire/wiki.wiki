@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv90?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：默克尔正是问题的一部分</a>
 </h2>
@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv1L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国央行何时加息？</a>
 </h2>
