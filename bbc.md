@@ -81,7 +81,7 @@
 </h2>
 <p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
 </h2>
