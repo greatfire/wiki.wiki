@@ -99,7 +99,7 @@
 </h2>
 <p>伊朗外交部长扎里夫全称穆罕默德·贾瓦德·扎里夫将参加本周在维也纳举行的国际会谈讨论叙利亚危机。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_vw_loss" target="bbc-mirror">排放测试丑闻赔偿导致大众第三季度亏损</a>
 </h2>
