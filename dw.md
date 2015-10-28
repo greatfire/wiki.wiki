@@ -99,7 +99,7 @@ rechts
 欧盟驻华商会主席武特克则认为这种担心是杞人忧天。"中国人都是实用主义者。他们很清楚德国是欧洲最大经济体。德国有着巨大的对华出口贸易额，欧盟对华出口额的一半都是来自德国；德国还有掌握着高端技术的制造业，这也是其他欧盟国家所不能提供的。习近平不过就是去伦敦坐了一趟女王的马车而已，上述事实是改变不了的。"</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界那么大，快点去看看</a>
 </h2>
@@ -221,7 +221,7 @@ rechts
 </div> 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gv93?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中美在进行一场危险的游戏”</a>
 </h2>
