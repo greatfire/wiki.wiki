@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
+</h2>
+<p>以美国为基地的《自由之家》发表了2015年度全球网络自由度报告，中国在65个受调查的国家中位居榜末。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离网控制难民涌入</a>
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离网。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离栏控制难民涌入</a>
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离栏。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_nepal_woman_president" target="bbc-mirror">尼泊尔首位女总统：左翼领袖、倡导女权</a>
+</h2>
+<p>尼泊尔议会周三（10月28日）选出该国历史上首位女性总统：联合马列党副主席，前国防部长。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -105,7 +117,7 @@
 </h2>
 <p>香港商业电台周三公布一段香港大学校委会讨论陈文敏担任副校长的任命的会议录音，其中校委会成员李国章指有些政党极力维护陈文敏，是希望在香港大学设立“党委书记”。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_taiwan_hongkong_documentary_song_reed" target="bbc-mirror">台湾慰安妇纪录片将在香港人权影展上映</a>
 </h2>
@@ -117,23 +129,11 @@
 </h2>
 <p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”无关</a>
 </h2>
 <p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”有关</a>
-</h2>
-<p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
-<p>
-	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_washington" target="bbc-mirror">南海巡航：美国防长婉转表明将再次行动</a>
-</h2>
-<p>美国国防部长卡特婉转地向国会议员证实拉森号驱逐舰曾进入南中国海争议水域航行，并说同类行动将会继续。</p>
 <p>
 	<small> ============== 11小时前</small>
 </p>
