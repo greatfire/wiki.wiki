@@ -21,7 +21,7 @@
 </h2>
 <p>伊朗外交部长扎里夫全称穆罕默德·贾瓦德·扎里夫将参加本周在维也纳举行的国际会谈讨论叙利亚危机。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_vw_loss" target="bbc-mirror">排放测试丑闻赔偿导致大众第三季度亏损</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>国际救援组织警告，阿富汗—巴基斯坦地震的成千上万灾民恐因无家可归而难以熬过严冬，甚至冻死。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hongkong_hku_leaked_recording" target="bbc-mirror">港大校委会议录音外泄  李国章指政党干预</a>
 </h2>
