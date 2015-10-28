@@ -233,7 +233,7 @@ rechts
 股市也密切关注着大众尾气丑闻曝光后首次公布的公司营业数据。大众股票波动很大，虽然公司整体损失严重，但发稿时大众股值上涨了3%，分析家认为，这是因为人们此前担心损失额比公布的还要大。</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gvty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外交平衡？-朴槿惠重申愿单独会晤安倍</a>
 </h2>
@@ -301,7 +301,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华 经贸是个大问题</a>
 </h2>
