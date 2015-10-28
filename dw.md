@@ -233,7 +233,7 @@ rechts
 股市也密切关注着大众尾气丑闻曝光后首次公布的公司营业数据。大众股票波动很大，虽然公司整体损失严重，但发稿时大众股值上涨了3%，分析家认为，这是因为人们此前担心损失额比公布的还要大。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gvty?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外交平衡？-朴槿惠重申愿单独会晤安倍</a>
 </h2>
@@ -301,7 +301,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华 经贸是个大问题</a>
 </h2>
@@ -843,7 +843,7 @@ rechts
 救援组织"无国界医生"敦促各方为身在斯洛文尼亚的难民提供更多帮助。该机构在柏林表示，成千上万人"处在惨不忍睹的状况下，或者挤在布雷日采（Brezice，靠近克罗地亚边境的城镇）人满为患的收容中心，或露宿在东部边境城镇里贡茨（Rigonce）和多巴瓦（Dobava）的田野上"。这些难民无法获得遮风挡雨的住所，也没有食物和医疗。"随着冬季即将来临，气温不断下降，那里的局面还会继续恶化。"无国界医生表示，该组织的医疗团队从上周起开始在当地对难民进行救治，其中最常见的病症包括疲劳过度、体温过低、呼吸道疾病和流感等。</p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gukx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北极航道——"贸易、野心"两手抓？</a>
 </h2>
