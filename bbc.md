@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_taiwan_hongkong_documentary_song_reed" target="bbc-mirror">台湾慰安妇纪录片将在香港人权影展上映</a>
+</h2>
+<p>纪录二战时期台籍慰安妇晚年生命历程的台湾纪录片《芦苇之歌》即将在香港的人权纪录片电影节做为闭幕片放映。BBC中文网专访导演吴秀菁及相关工作人员，谈纪录片也谈人权、谈人生。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_china_embassador" target="bbc-mirror">中国驻美大使：美舰巡航是严重政治军事挑衅</a>
 </h2>
 <p>崔天凯称，美国军舰进入南海巡航显然是严重的政治和军事挑衅。美国正试图令该地区局势军事化和紧张升级。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_background_south_china_sea_reefs" target="bbc-mirror">新闻焦点：中国南海主权争议岛礁</a>
 </h2>
 <p>美国海军拉森号周二（27日）在南沙群岛渚碧礁与美济礁附近12海里水域航行。中方批评美方“非法进入”有关海域，南海紧张情势再度升高。BBC中文网整理南海主权有争议的岛礁档案。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_nsa_bbc_int" target="bbc-mirror">美国国安局就网络安全发出新警告</a>
-</h2>
-<p>在接受BBC专访的时候，美国国安局副局长莱杰特警告说，由国家层级执行的网路攻击危险越来越大。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
