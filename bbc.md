@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_13th_five_year_plan_video" target="bbc-mirror">《十三五之歌》流行 中国外宣新尝试</a>
+</h2>
+<p>正在召开的中共十八届五中全会的中国经济和高层人事议题成为了各界关注的焦点。而近日中国社交网络流行的视频《十三五之歌》则吸引了不少眼球。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china_watch/2015/10/151028_china_watch_xi_jinping_nixon" target="bbc-mirror">透视中国：习近平访英与“尼克松去中国”</a>
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151027_china_writer_western" target="bbc-mirror">特写：中国作家如何叩开西方市场？</a>
 </h2>
 <p>英国国际文学代理托笔·伊迪（Toby Eady）是张戎成为西方著名作家的幕后功臣，并成功将中国作家于丹营销至全球二十几个国家；欣然的作品亦被译成二十几国文字。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_usa_lab_shots" target="bbc-mirror">美国奇谈：“板机”居然会开枪打伤主人</a>
-</h2>
-<p>在美国印第安那州，一名25岁的女子到野外打猎，原本打猎的对象是野鸭，不过却发生令人发窘的意外，进了医院。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
