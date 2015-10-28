@@ -21,7 +21,7 @@
 </h2>
 <p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_germany_migrants_deportation" target="bbc-mirror">德国称将大批遣返来自巴尔干不合格难民</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_13th_five_year_plan_video" target="bbc-mirror">《十三五之歌》流行 中国外宣新尝试</a>
 </h2>
