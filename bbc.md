@@ -129,7 +129,7 @@
 </h2>
 <p>香港商业电台周三公布一段香港大学校委会讨论陈文敏担任副校长的任命的会议录音，其中校委会成员李国章指有些政党极力维护陈文敏，是希望在香港大学设立“党委书记”。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_taiwan_hongkong_documentary_song_reed" target="bbc-mirror">台湾慰安妇纪录片将在香港人权影展上映</a>
 </h2>
