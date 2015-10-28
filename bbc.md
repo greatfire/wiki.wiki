@@ -21,7 +21,7 @@
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离网。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
