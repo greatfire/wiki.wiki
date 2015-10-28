@@ -117,7 +117,7 @@
 </h2>
 <p>“尼克松去中国”成了固定的政治词汇，意思是只有尼克松这种具有反共声誉的政客才敢于和能够同共产党政权打交道而不付出政治代价。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_afghanistan_pakistan_quake" target="bbc-mirror">阿富汗—巴基斯坦地震：无数灾民难度寒冬</a>
 </h2>
