@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_china_confucius_prize_media_contraversy" target="bbc-mirror">中国官媒再次否认与“孔子和平奖”无关</a>
+</h2>
+<p>几年前曾引起巨大争议的“孔子和平奖”的主办者，近日宣布把该奖授予津巴布韦总统穆加贝而再次引发争议。中国官媒发表社评，称“冒用孔子的名义”的这个奖项与中国政府无关。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_washington" target="bbc-mirror">南海巡航：美国防长婉转表明将再次行动</a>
 </h2>
 <p>美国国防部长卡特婉转地向国会议员证实拉森号驱逐舰曾进入南中国海争议水域航行，并说同类行动将会继续。</p>
@@ -33,13 +39,13 @@
 </h2>
 <p>美国前副国务卿佐立克表示，美国派出军舰驶入中国南海岛礁12海里范围内，说明美国需要对中国更直接地表达立场。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_us_central_asia" target="bbc-mirror">美国国务卿克里将首次出访中亚五国</a>
 </h2>
 <p>美国国务卿克里将首次对中亚5国进行访问，并与5国外长一同讨论地区和全球面临的机遇和挑战。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151027_japan_us_china_sea" target="bbc-mirror">日媒：东京期待美舰进南中国海对华遏制</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_hkreview_property_dream" target="bbc-mirror">香港观察：港人买楼梦难圆，政府何不创多羸？</a>
 </h2>
 <p>在新加坡，只要安分守己勤肯做工，买楼是理所当然的；在香港，竟然如此艰难。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151027_china_sichuan_aba_tibetan" target="bbc-mirror">特稿：四川省阿坝州藏区的大骨节病</a>
-</h2>
-<p>四川省阿坝藏族羌族自治州属于中国典型的经济欠发达地区，也是一种罕见的疾病——大骨节病的重病区。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
