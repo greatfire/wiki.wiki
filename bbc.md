@@ -33,7 +33,7 @@
 </h2>
 <p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_germany_migrants_deportation" target="bbc-mirror">德国称将大批遣返来自巴尔干不合格难民</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
