@@ -21,7 +21,7 @@
 </h2>
 <p>美联储会议周三决定保持现有利率，暂不加息，同时将收紧货币政策的悬念保持到今年年底的最后一次会议。大多数美联储成员已表态预测年内加息。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外强迫劳动</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
 </h2>
