@@ -75,13 +75,13 @@
 </h2>
 <p>尼泊尔议会周三（10月28日）选出该国历史上首位女性总统：联合马列党副主席，前国防部长。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hk_mcdonalds_sleepers" target="bbc-mirror">特写：香港“麦难民”现象</a>
 </h2>
 <p>在香港一家麦当奴餐厅发现伏尸多个小时的事件，引起广泛议论。BBC记者记者刘林到一家24小时营业的麦当奴餐厅看个究竟。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
