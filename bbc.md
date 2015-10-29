@@ -33,7 +33,7 @@
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
 </h2>
