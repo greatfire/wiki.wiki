@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
+</h2>
+<p>中共十八届五中全会决定取消实施30多年的独生子女政策，改为全面允许生两个孩子，美国白宫对此举表示欢迎。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
 </h2>
 <p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
@@ -39,13 +45,13 @@
 </h2>
 <p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_republican_debate_cnbc" target="bbc-mirror">美国共和党第三次辩论　众人针锋相对</a>
 </h2>
 <p>美国共和党总统候选人周三举行第三次辩论，众人唇枪舌剑，甚有火药味。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_australia_ai_weiwei_lego" target="bbc-mirror">澳大利亚艺术馆启动艾未未乐高积木捐献点</a>
-</h2>
-<p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
