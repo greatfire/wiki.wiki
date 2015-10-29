@@ -59,7 +59,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华首日：谈难民、签合同</a>
 </h2>
@@ -244,7 +244,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw7h?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：第8次</a>
 </h2>
