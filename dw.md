@@ -437,7 +437,7 @@ rechts
 在这次访问前，不少分析人士曾经担心，由于中国经济降温，德中两国可能无法像以往那样在首脑互访期间签署巨额经济协议。还有人担心，德国今后可能不再是中国在欧盟的首要经济合作伙伴。面对这类担心，两国总理纷纷予以明确否认。默克尔强调，德国在中国有着良好的布局，而且充满自信。而李克强则说，在这个问题上中方并无意去美化事实，重要的是寻找新的合作机遇。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gw7L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔十年八次访华的变迁</a>
 </h2>
@@ -505,7 +505,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gvy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">歌德学院落户北京798 ：激发讨论 促进交流</a>
 </h2>

@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博客作者获得欧洲最高人权奖</a>
+</h2>
+<p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
@@ -123,17 +129,11 @@
 </h2>
 <p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_corruption_hebei" target="bbc-mirror">中国反腐败：最高检立案调查原河北省委书记周本顺</a>
 </h2>
 <p>中国最高检察院宣布立案调查曾担任周永康秘书的中共河北省委原书记周本顺，具体罪名是受贿。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_merkel_visit" target="bbc-mirror">默克尔访华  中国总理邀其访问家乡</a>
-</h2>
-<p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
