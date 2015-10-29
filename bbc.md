@@ -57,7 +57,7 @@
 </h2>
 <p>在德国总理默克尔访问北京期间，中国同意向欧洲飞机制造商空中客车购买130架喷气客机。德国努力捍卫中国在欧洲最大贸易伙伴国的地位。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国正式宣布结束30多年的一胎政策</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>美国共和党总统候选人周三举行第三次辩论，众人唇枪舌剑，甚有火药味。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_australia_ai_weiwei_lego" target="bbc-mirror">澳大利亚艺术馆启动艾未未乐高积木捐献点</a>
 </h2>
