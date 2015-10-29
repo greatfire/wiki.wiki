@@ -21,7 +21,7 @@
 </h2>
 <p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
 </h2>
