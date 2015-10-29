@@ -33,7 +33,7 @@
 </h2>
 <p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_corruption_hebei" target="bbc-mirror">中国反腐败：最高检立案调查原河北省委书记周本顺</a>
 </h2>
