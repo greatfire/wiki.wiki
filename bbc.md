@@ -21,7 +21,7 @@
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
 </h2>
