@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_fed_interest_rate_unchanged" target="bbc-mirror">美联储暂不加息将继续保持加息悬念</a>
+</h2>
+<p>美联储会议周三决定保持现有利率，暂不加息，同时将收紧货币政策的悬念保持到今年年底的最后一次会议。大多数美联储成员已表态预测年内加息。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外强迫劳动</a>
+</h2>
+<p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事强迫劳动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_us_china_south_sea" target="bbc-mirror">英媒：美国高层拖延南海巡航引军方不满</a>
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾跃亭誓言将打破苹果封闭模式</a>
 </h2>
 <p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
-</h2>
-<p>首次亮相的中国大陆国台办发言人安锋山周三（28日）表示，北京官方不会干预即将在明年一月举行的台湾大选。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151028_fooc_jp_hidden_caste" target="bbc-mirror">记者来鸿：日本隐形“贱民”的苦与涩</a>
-</h2>
-<p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
