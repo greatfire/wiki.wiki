@@ -27,7 +27,7 @@
 </h2>
 <p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事强迫劳动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_us_china_south_sea" target="bbc-mirror">英媒：美国高层拖延南海巡航引军方不满</a>
 </h2>
