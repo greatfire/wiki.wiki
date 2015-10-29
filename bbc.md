@@ -27,7 +27,7 @@
 </h2>
 <p>中国八九民运人士邵江上周习近平访问英国期间被警方拘捕，英国警方指不会再对邵江有其他行动。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_fed_interest_rate_unchanged" target="bbc-mirror">美联储暂不加息将继续保持加息悬念</a>
 </h2>
