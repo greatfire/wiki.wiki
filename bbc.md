@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中海军将领举行视频通话谈南海局势</a>
+</h2>
+<p>美军派遣驱逐舰巡航南中国海人工岛礁12海浬海域引发两国争吵之际，美中两国海军将领进行视频通话，讨论南海局势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
@@ -63,19 +69,19 @@
 </h2>
 <p>刚刚结束的中共十八届五中全会决定，将全面实施一对夫妇可生育两个孩子政策，并积极开展应对人口老龄化行动。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国全面放开二胎政策以扭转人口老化趋势</a>
 </h2>
 <p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中共十八届五中全通过第十三个五年规划</a>
 </h2>
 <p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_shouth_china_sea" target="bbc-mirror">中国证实中美军方将视频通话谈南海局势</a>
 </h2>
@@ -123,17 +129,11 @@
 </h2>
 <p>中国最高检察院宣布立案调查曾担任周永康秘书的中共河北省委原书记周本顺，具体罪名是受贿。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_merkel_visit" target="bbc-mirror">默克尔访华  中国总理邀其访问家乡</a>
 </h2>
 <p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151029_uk_shao_jiang_protesters" target="bbc-mirror">抗议习近平访英的民运人士邵江不会被起诉</a>
-</h2>
-<p>中国八九民运人士邵江上周习近平访问英国期间被警方拘捕，英国警方指不会再对邵江有其他行动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
