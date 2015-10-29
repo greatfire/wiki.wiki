@@ -21,7 +21,7 @@
 </h2>
 <p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151029_uk_shao_jiang_protesters" target="bbc-mirror">抗议习近平访英的民运人士邵江不会被起诉</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国军方一个用于导弹防御的巨大飞艇，不知什么原因，突然脱离固定缰绳，飘向高空，一路造成破坏和断电。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_china_navy_talk" target="bbc-mirror">美中军方周四举行视讯通话讨论南海局势</a>
 </h2>
