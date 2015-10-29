@@ -39,7 +39,7 @@
 </h2>
 <p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151029_uk_shao_jiang_protesters" target="bbc-mirror">抗议习近平访英的民运人士邵江不会被起诉</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
 </h2>
