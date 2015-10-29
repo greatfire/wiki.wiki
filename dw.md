@@ -17,6 +17,87 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gwrq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国不“磕头” 照样很重要</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国几十年来都奉行"熊猫外交"。把中国独有的熊猫送给或者借给他国是中国表达特殊友好关系的方式。所以说，当默克尔和李克强在召开新闻发布会时宣布柏林动物园将得到一对大熊猫的时候，人们能够从她的脸上看到满意的表情。因为，自从习近平结束了对英国为期四天的访问，和英方签署了超过550亿欧元的合同后，人们就开始讨论德中时代的黄金期是否已经过去。</p>
+<p>
+从默克尔此次访华中反正是看不到这种迹象。因为，除了大熊猫以外。中德两国经济界本周四（10月29日）签署了价值186亿欧元的合同。当记者问到，德国和英国是否都在争相成为中国在欧盟的"最爱"时，李克强总理强调，他本周五将要做的事情是从来没有过的。李克强将用一整天的时间陪默克尔拜访他的家乡安徽。</p>
+<p>
+<b>德国靠工业优势加分</b></p>
+<p>
+所以，德国的中国问题专家德施耐德(Prof. Eberhard Sandschneider)极力反驳了德国墨卡托中国研究中心(MERICS)主任韩博天(Sebastian Heilmann)的说法。后者表示，在中欧关系中，英国和德国已经完成了"换岗"。但德国对外关系研究所所长桑德施耐德认为，这是一种错误的判断。因为德国从经济实力以及从欧元地区主导国家的地位来说对北京意义重大，而英国则不具备这样的实力。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18815874/18814609" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18814609_401,00.jpg" alt="China Bundekanzlerin Merkel in Peking" title="站在习近平旁边，默克尔的手亮出了平稳情绪的习惯动作：“默氏三角”"></a>
+<p>站在习近平旁边，默克尔的手亮出了平稳情绪的习惯动作：“默氏三角”</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E9%A6%96%E6%97%A5%E8%B0%88%E9%9A%BE%E6%B0%91%E7%AD%BE%E5%90%88%E5%90%8C/a-18813872" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华首日：谈难民、签合同</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在默克尔启程访华之前，德国国内还有不少人担心，面临经济转型压力的中国可能会冷落德国。不过，在访问的首日，双方经济界代表就在两国首脑的见证下签署了数十亿欧元的合同，中方还表态支持默克尔的难民政策。 (29.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8D%81%E5%B9%B4%E5%85%AB%E6%AC%A1%E8%AE%BF%E5%8D%8E%E7%9A%84%E5%8F%98%E8%BF%81/a-18812991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔十年八次访华的变迁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔2005年11月上任以来，迄今已经是第8次访华。德国之声为您盘点她过去7次访华的经历，以及德语媒体十年来对默克尔评价的变迁。 (29.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%8D%B1%E6%9C%BA%E7%9B%B8%E4%BC%B4%E9%9A%8F%E8%A1%8C/a-18813577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔在中国--危机相伴随行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德新社指出，难民危机、叙利亚、与中国经济往来上的问题--默克尔这次访华的确"压力山大"。中国领导人将会如何应对这位从远方而来的客人呢？ (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E7%AC%AC8%E6%AC%A1/a-18813013" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：第8次</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联邦德国总理默克尔本周四起访华。德国之声专栏作者泽林（Frank Sieren）认为，这是对这个重要国家的一次短暂的例行访问。
+(28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E-%E7%BB%8F%E8%B4%B8%E6%98%AF%E4%B8%AA%E5%A4%A7%E9%97%AE%E9%A2%98/a-18809901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华 经贸是个大问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是德国在欧洲以外最大的贸易伙伴。而当前的中国经济走势疲软，会对两国关系产生怎样的影响？本周四开始访华的德国总理默克尔，也将重点关注这一议题。 (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>有人指出，由于英国在接待从共产主义国家来访的客人时没有提及批判性问题，这样的做法会给英国加分。但德国政府却完全不赞同这种说法。默克尔显露出的自信表明，德国就算不给中国磕头，也照样能够继续是中国在欧洲最重要的伙伴。中德两国的贸易额是中法和中英贸易额的总合。默克尔在与李克强联合出席记者会时公开批评了中国一部备受争议的，加强对非政府组织监管力度的法律。默克尔警告称，非政府组织在社会发展过程中的意义重大。她强烈要求德国基金会在中国的工作不能受到限制。另据德国总理府发言人公布的消息，默克尔还在到访中国的第一天晚上就和中国的人权人士、维权律师、博客作家以及公民社会代表举行了会晤。</p>
+<p>
+<b>只是德国没有女王</b></p>
+<p>
+默克尔用友好，但坚决地口气表达了她的态度。一方面，她赞扬了中国的长期规划，并为德国加入亚投行的决定作出辩护。她表示，中国在国际货币基金组织或世界银行中的地位与其全球第二大经济体的地位并不相符。但同时她也向中国在南中国海领土权争端中的做法提出警告，表示中国应该承认国际法庭的审判结果，不应该采取单边行动。</p>
+<p>
+但不管默克尔表现的如何自信，人们能够感觉到英国人对习近平到访的欢呼雀跃还是让德国感觉不快。默克尔承认，中国当然愿意挑选接触某一个欧盟成员国，不愿意和大欧盟打交道。对此，她表态称："如果我们自己在欧洲不统一发声，那这就是我们自己的错"。默克尔当着李克强的面表示："我们也能给来自中国的客人安排漂亮的排场……只是我们德国没有女王。"</p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GwrW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：谁更需要谁？</a>
 </h2>
 <p>
@@ -325,7 +406,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwUn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独生子女政策宣告终结 中国全面放开二胎</a>
 </h2>
@@ -447,7 +528,7 @@ rechts
 欧盟议员索默尔（Renate Sommer）对德国电视一台表示，"希望土耳其在难民事务有所作为，当然就得作出努力不要让土耳其总统不高兴。"而这份评估进步的报告则会让土耳其不高兴。她还说，从各方传出的消息看，埃尔多安知道这份报告的内容，并对此表达了不满，"我可以理解，因为报告的确批评性很强。"她总结表示，该报告不是描绘进步的报告，恰恰相反，它是一份"退步报告"。</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwT2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亏损惨重 德意志银行被迫大量裁员</a>
 </h2>
@@ -1169,42 +1250,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gv93?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“中美在进行一场危险的游戏”</a>
-</h2>
-<p>
-<p>
-<b><i>德国之声：这是美国设计好的、旨在激怒中国的一步吗？美国为什么会这样做？</i></b></p>
-<p>
-胡谧空：这当然是为了要引起反响，而最好的结果是中方不做回应。美国想要摆明这个基本立场：自由通航对于华盛顿而言非常重要。他们想要让中方接受这一点，不对这些近来人工建成的岛礁以外的区域提出领土要求。</p>
-<p>
-<b><i>德国之声：这似乎是一种危险的外交角力。如果是这样，那么是哪一方先开始的？</i></b></p>
-<p>
-胡谧空：这恐怕不是关于谁先开始的，而是更多关于其将如何发展。中方作出强烈的反应，将不仅局限于口头上的表示，虽然应该不会发展为直接的军事对立，但可能会是间接要求美国承认其领土主张，或者在其他领域挑起冲突。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18809253/18809212" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18809212_404,00.jpg" alt=" Mikko Huotari DW TV Screenshot " title="胡谧空 (Mikko Huotari)10月27日接受了德国之声的电视采访"></a>
-<p>胡谧空 (Mikko Huotari)10月27日接受了德国之声的电视采访</p>
-</div> <p>
-<b><i>德国之声：该事件将给本来已经局势颇为紧张的该区域带来哪些后续影响？毕竟，多国都对南中国海提出了主权要求。</i></b></p>
-<p>
-胡谧空：从当前的冲突中，我们了解到，中美之间大规模的、亢进的冲突没有缓解。实际上，我们看到紧张正在加剧。该地区的各国或者选择站在中国一边，或者选择站在美国一边。我们将看到紧张的进一步加剧，以及中国方面的反应，看看该事件究竟会发展到哪一步。</p>
-<p>
-<b><i>德国之声：从局外者的角度看，这似乎是非常危险的举动：两个军事大国在进行猫鼠游戏。这确实像听起来这么可怕吗？</i></b></p>
-<p>
-胡谧空：这是一场危险的游戏，双方对此都心知肚明，并将其放入了考虑之中。可怕的是大规模冲突没有平息，双方都有自己的基本立场，而没有任何解决问题的办法。因此，现在的局势不容乐观。</p>
-<p>
-<i>胡谧空 (Mikko Huotari)是墨卡托中国研究所技术创新、环境保护、经济课题研究部的副主任、对外政策与经济项目的首席研究员。他在10月27日接受了德国之声的电视采访。</i></p>
-<p>
-<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>

@@ -87,7 +87,7 @@
 </h2>
 <p>在德国总理默克尔访问北京期间，中国同意向欧洲飞机制造商空中客车购买130架喷气客机。德国努力捍卫中国在欧洲最大贸易伙伴国的地位。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国正式宣布结束30多年的一胎政策</a>
 </h2>
