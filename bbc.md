@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
+</h2>
+<p>德意志银行透露将裁员15,000人，裁员与其宣布的第三季度60亿欧元的亏损有关。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_taiwan_female_prostitution" target="bbc-mirror">台湾侦办台女跨国卖淫集团</a>
+</h2>
+<p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
+</h2>
+<p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
 <p>中共决定放宽现行的人口政策，未来将允许所有的夫妻生育两个子女，等于宣告终结了实行三十多年的一胎化政策。</p>
@@ -118,24 +136,6 @@
 <p>美联储会议周三决定保持现有利率，暂不加息，同时将收紧货币政策的悬念保持到今年年底的最后一次会议。大多数美联储成员已表态预测年内加息。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外“强迫劳动”</a>
-</h2>
-<p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事“强迫劳动”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外强迫劳动</a>
-</h2>
-<p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事强迫劳动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_us_china_south_sea" target="bbc-mirror">英媒：美国高层拖延南海巡航引军方不满</a>
-</h2>
-<p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
