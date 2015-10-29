@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_shouth_china_sea" target="bbc-mirror">中国证实中美军方将视频通话谈南海局势</a>
+</h2>
+<p>中国国防部发言人杨宇军证实。中国海军吴胜利司令员将于10月29日（周四）与美国海军作战部长理查德森进行视频通话，讨论南海局势。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_china_japan_spy" target="bbc-mirror">中国首次证实扣押日本间谍嫌疑人</a>
+</h2>
+<p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
+</h2>
+<p>在如何改掉孩子“拖拉”毛病的问题上，希望学校和家长能够齐心协力，拧成一股绳，争取让孩子加快速度，早点儿写完作业，有更多的时间去休息、玩耍。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151029_fooc_drama_in_a_chinese_hospital" target="bbc-mirror">记者来鸿：老外在中国看急诊之感悟</a>
 </h2>
 <p>先交钱后看病？打上一剂实验针？在中国度假摔了一跤，头破血流，有机会体验中国医院之急诊、感悟陌生人之善良……</p>
@@ -39,7 +57,7 @@
 </h2>
 <p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_corruption_hebei" target="bbc-mirror">中国反腐败：最高检立案调查原河北省委书记周本顺</a>
 </h2>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
 <p>以美国为基地的《自由之家》发表了2015年度全球网络自由度报告，中国在65个受调查的国家中位居榜末。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151028_tw_letter_kmt_elder" target="bbc-mirror">台湾来鸿：生气出走的老先生会回家吗？</a>
-</h2>
-<p>话说去年年底的九合一选举，一个自认超级深蓝的老先生告诉我“这次不投票了”，那么两个多月之后举行的总统选举呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离网控制难民涌入</a>
-</h2>
-<p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离网。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离栏控制难民涌入</a>
-</h2>
-<p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离栏。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
