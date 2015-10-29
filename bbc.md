@@ -21,7 +21,7 @@
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
 </h2>
 <p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>先交钱后看病？打上一剂实验针？在中国度假摔了一跤，头破血流，有机会体验中国医院之急诊、感悟陌生人之善良……</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
