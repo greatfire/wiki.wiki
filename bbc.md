@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_corruption_hebei" target="bbc-mirror">中国反腐败：最高检立案调查原河北省委书记周本顺</a>
+</h2>
+<p>中国最高检察院宣布立案调查曾担任周永康秘书的中共河北省委原书记周本顺，具体罪名是受贿。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_merkel_visit" target="bbc-mirror">默克尔访华  中国总理邀其访问家乡</a>
 </h2>
 <p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>美联储会议周三决定保持现有利率，暂不加息，同时将收紧货币政策的悬念保持到今年年底的最后一次会议。大多数美联储成员已表态预测年内加息。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外“强迫劳动”</a>
 </h2>
@@ -69,13 +75,13 @@
 </h2>
 <p>德国内政部长德梅齐埃发表谈话说，未来几周自愿返回和强行遣返的人数将会大幅增加。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151028_uk_mi6_jobs_women" target="bbc-mirror">胜过邦德女 英情报机构“妈妈网”招间谍</a>
 </h2>
 <p>重视中年妈妈们的“宝贵的生活经验”，英国间谍机构军情六处开始在全国最大育儿网站“妈妈网”刊登广告招聘特工人才。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_defectors" target="bbc-mirror">视频：脱北者在韩国面临的严峻现实</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_iran_syria_viena" target="bbc-mirror">伊朗将参加维也纳会议讨论叙利亚危机</a>
 </h2>
 <p>伊朗外交部长扎里夫全称穆罕默德·贾瓦德·扎里夫将参加本周在维也纳举行的国际会谈讨论叙利亚危机。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_vw_loss" target="bbc-mirror">排放测试丑闻赔偿导致大众第三季度亏损</a>
-</h2>
-<p>大众汽车公布丑闻曝光以来的首份财政报告，营运损失达34.8亿欧元；税前亏蚀25.2亿欧元。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
