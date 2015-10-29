@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151029_fooc_drama_in_a_chinese_hospital" target="bbc-mirror">记者来鸿：老外在中国看急诊之感悟</a>
+</h2>
+<p>先交钱后看病？打上一剂实验针？在中国度假摔了一跤，头破血流，有机会体验中国医院之急诊、感悟陌生人之善良……</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_republican_debate_cnbc" target="bbc-mirror">美国共和党第三次辩论　众人针锋相对</a>
 </h2>
 <p>美国共和党总统候选人周三举行第三次辩论，众人唇枪舌剑，甚有火药味。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_australia_ai_weiwei_lego" target="bbc-mirror">澳大利亚艺术馆启动艾未未乐高积木捐献点</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>中国八九民运人士邵江上周习近平访问英国期间被警方拘捕，英国警方指不会再对邵江有其他行动。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_fed_interest_rate_unchanged" target="bbc-mirror">美联储暂不加息将继续保持加息悬念</a>
 </h2>
@@ -113,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/taiwan_letters/2015/10/151028_tw_letter_kmt_elder" target="bbc-mirror">台湾来鸿：生气出走的老先生会回家吗？</a>
+</h2>
+<p>话说去年年底的九合一选举，一个自认超级深蓝的老先生告诉我“这次不投票了”，那么两个多月之后举行的总统选举呢？</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离网控制难民涌入</a>
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离网。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_slovenia_border_refugee" target="bbc-mirror">斯洛文尼亚威胁建隔离栏控制难民涌入</a>
 </h2>
 <p>斯洛文尼亚也威胁说，如果欧盟周日达成的协议得不到实施，就要沿克罗地亚边境修建隔离栏。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_nepal_woman_president" target="bbc-mirror">尼泊尔首位女总统：左翼领袖、倡导女权</a>
-</h2>
-<p>尼泊尔议会周三（10月28日）选出该国历史上首位女性总统：联合马列党副主席，前国防部长。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hk_mcdonalds_sleepers" target="bbc-mirror">特写：香港“麦难民”现象</a>
-</h2>
-<p>在香港一家麦当奴餐厅发现伏尸多个小时的事件，引起广泛议论。BBC记者记者刘林到一家24小时营业的麦当奴餐厅看个究竟。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

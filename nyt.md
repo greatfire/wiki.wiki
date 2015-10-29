@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151029/c29float-reader/" target="nyt-mirror">卷土重来的盐水漂浮疗法</a>
+</h2>
+<p>风靡一时的盐水漂浮舱在美国各大城市回潮。漂浮舱据称可缓解抑郁、焦虑、药物上瘾等问题，但刺鼻的气味和被夸大的治疗作用也受到质疑。（翻译：高翔）                Theo Stroomer for The New York Times                Amela Corbadzic在漂浮馆内体验漂浮舱。                                    Theo Stroomer for The New York Times                    漂浮馆一处令人放松下来的灯饰。                             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151029/c29nkorea/" target="nyt-mirror">联合国报告：五万余朝鲜人被送往国外强制劳动</a>
 </h2>
 <p>联合国人权官员评估，朝鲜目前有5万余人在海外工作，主要在中国和俄罗斯。朝鲜当局每年从他们身上赚取12亿-23亿美元。劳工境遇悲惨，时刻受安全人员监视，遭受虐待。                Jean Chung for The New York Times                林日（音译）曾是科威特的一名朝鲜劳工，后逃到韩国首尔。                周三，受命调查朝鲜侵犯人权情况的联合国特别报告员称，该国系统性地在海外部署工作人员构成了强制劳动，并表示深感担忧。名为马祖基·达鲁斯曼(Marzuki Darusman)的这位报告员是印度尼西亚的一名律师，曾担任总检察长。2...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151028/c28quantum-reader/" target="nyt-mirror">对不起，爱因斯坦。你错了</a>
 </h2>
 <p>爱因斯坦提出著名的“上帝不掷骰子”，驳斥量子理论中的量子纠缠假说。荷兰代尔夫特理工大学的最新实验证明，物质的确可以远隔万里却相互作用。在一份里程碑式的研究报告中，荷兰代尔夫特理工大学的科学家们指出，他们完成了一个实验，证实了量子理论中最为重要的假说之一－相距遥远的物体之间可以同时相互影响。这项发现对经典物理学上一条被称为“定域性”的基本定律也是一个打击。“定域性原理”认为，物体只受最靠近的环境直接的影响。本周三发表在《自然》杂志上的“代尔夫特研究”对爱因斯坦公开反对的一个观点提供了进一步的论证。爱因斯坦认为，量子理论有幽灵般的远距作用, 但他拒绝接受宇宙是以怪异又明显随意的模式运行的观点。 爱...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151028/c28cuba/" target="nyt-mirror">生育率太低，古巴人也未富先老？</a>
-</h2>
-<p>收入太低，育儿成本太高，很多古巴人选择推迟生育或者不要孩子。古巴还面临人口外流的问题，很多人希望赶在政策变化前移民美国。这些因素共同造成老龄化问题严峻。                Daniel Berehulak for The New York Times                哈瓦那，一名孕妇等在一家医院外面。古巴出生率低这个问题在富裕的工业化国家更普遍。                                    Daniel Berehulak for The New York Times                    哈瓦那，一名女子抱着孩子。古巴是世界...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
