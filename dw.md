@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwUn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独生子女政策宣告终结 中国全面放开二胎</a>
 </h2>
