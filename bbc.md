@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_australia_ai_weiwei_lego" target="bbc-mirror">澳大利亚艺术馆启动艾未未乐高积木捐献点</a>
+</h2>
+<p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_japan_china_skorea_summit" target="bbc-mirror">中日韩高官聚首尔磋商峰会联合文件</a>
 </h2>
 <p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_hk_mcdonalds_sleepers" target="bbc-mirror">特写：香港“麦难民”现象</a>
 </h2>
 <p>在香港一家麦当奴餐厅发现伏尸多个小时的事件，引起广泛议论。BBC记者记者刘林到一家24小时营业的麦当奴餐厅看个究竟。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
-</h2>
-<p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
