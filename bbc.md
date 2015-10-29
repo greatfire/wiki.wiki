@@ -57,7 +57,7 @@
 </h2>
 <p>美国共和党总统候选人周三举行第三次辩论，众人唇枪舌剑，甚有火药味。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_australia_ai_weiwei_lego" target="bbc-mirror">澳大利亚艺术馆启动艾未未乐高积木捐献点</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国八九民运人士邵江上周习近平访问英国期间被警方拘捕，英国警方指不会再对邵江有其他行动。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_fed_interest_rate_unchanged" target="bbc-mirror">美联储暂不加息将继续保持加息悬念</a>
 </h2>
