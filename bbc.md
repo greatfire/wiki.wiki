@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_merkel_visit" target="bbc-mirror">默克尔访华  中国总理邀其访问家乡</a>
+</h2>
+<p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151029_uk_shao_jiang_protesters" target="bbc-mirror">抗议习近平访英的民运人士邵江不会被起诉</a>
+</h2>
+<p>中国八九民运人士邵江上周习近平访问英国期间被警方拘捕，英国警方指不会再对邵江有其他行动。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_fed_interest_rate_unchanged" target="bbc-mirror">美联储暂不加息将继续保持加息悬念</a>
 </h2>
 <p>美联储会议周三决定保持现有利率，暂不加息，同时将收紧货币政策的悬念保持到今年年底的最后一次会议。大多数美联储成员已表态预测年内加息。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_shift_strategy_is" target="bbc-mirror">美国将改变在伊拉克叙利亚对伊斯兰国作战策略</a>
 </h2>
 <p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾乐亭誓言将打破苹果封闭模式</a>
-</h2>
-<p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾跃亭誓言将打破苹果封闭模式</a>
-</h2>
-<p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
