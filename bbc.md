@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_republican_debate_cnbc" target="bbc-mirror">美国共和党第三次辩论　众人针锋相对</a>
+</h2>
+<p>美国共和党总统候选人周三举行第三次辩论，众人唇枪舌剑，甚有火药味。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_japan_china_skorea_summit" target="bbc-mirror">中日韩高官聚首尔磋商峰会联合文件</a>
 </h2>
 <p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_south_china_sea_us_visit" target="bbc-mirror">南海局势紧张之际 传美太平洋司令将访华</a>
 </h2>
 <p>日本及中国媒体根据不同消息来源报道。美军太平洋司令部司令哈里斯将于11月2日到访北京并参观军事设施。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151028_press_south_china_sea" target="bbc-mirror">英媒：南中国海令人揪心 最需头脑冷静</a>
-</h2>
-<p>《卫报》敦促美中双方冷静、克制，《经济学人》觉得两边的说辞都有点奇怪。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

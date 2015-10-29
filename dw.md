@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GwLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华首日：谈难民、签合同</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%8D%B1%E6%9C%BA%E7%9B%B8%E4%BC%B4%E9%9A%8F%E8%A1%8C/a-18813577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔在中国--危机相伴随行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德新社指出，难民危机、叙利亚、与中国经济往来上的问题--默克尔这次访华的确"压力山大"。中国领导人将会如何应对这位从远方而来的客人呢？ (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8D%81%E5%B9%B4%E4%B8%83%E6%AC%A1%E8%AE%BF%E5%8D%8E%E7%9A%84%E5%8F%98%E8%BF%81/a-18812991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔十年七次访华的变迁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔2005年11月上任以来，已经有过7次访华。在默克尔第8次访华前夕，德国之声为您盘点她过去7次访华的经历，以及德语媒体十年来对默克尔评价的变迁。 (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E-%E7%BB%8F%E8%B4%B8%E6%98%AF%E4%B8%AA%E5%A4%A7%E9%97%AE%E9%A2%98/a-18809901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华 经贸是个大问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是德国在欧洲以外最大的贸易伙伴。而当前的中国经济走势疲软，会对两国关系产生怎样的影响？本周四开始访华的德国总理默克尔，也将重点关注这一议题。 (28.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%BE%B7%E5%9B%BD%E4%BD%95%E4%BB%A5%E8%A2%AB%E8%8B%B1%E5%9B%BD%E6%8C%A4%E5%88%B0%E4%B8%80%E8%BE%B9/a-18806516" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对华合作：德国何以被英国挤到一边？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔此次访华可谓“压力山大”：既要在中国经济增长冷却时期为德国经济赢得更多机会，又要接受英国目前在对华合作方面拔了头筹的现实。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网)中德两国有望在当前的难民危机中开展合作。周四(10月29日)，中国总理李克强在人民大会堂会晤到访的德国总理默克尔时许诺，中方将向接济难民的相关地区国家提供更多的人道主义援助。李克强还强调，联合国框架也是解决眼下问题的一条良好途径。他确信国际社会、欧盟、德国能够团结一致共同克服危机。中国总理说"我们也将为解决叙利亚危机作出贡献。"本周五(10月30日)，中国也将出席在维也纳举行的国际会议，讨论叙利亚问题。</p>
+<p>
+默克尔则说，帮助叙利亚民众"越快越好"。她指出，鉴于多年来的叙利亚冲突已经导致30万人丧生、数百万人流离失所成为难民，因此现在的时间已经非常紧迫。默克尔强调，德国寄希望于外交及政治解决方案。李克强则回应说，面对大量难民，现在务必要尽快掌控局势。他还指出，为了恢复地区的稳定局势，必须要推动危机国家的经济与社会发展、努力消除贫困。中方还表示将为难民来源国提供援助。而对涌入欧洲、德国的难民潮，李克强则表示了"痛心"；中方愿意在冬季到来前提供新一轮的援助。</p>
+<p>
+此次会谈，难民问题是双方讨论的核心。在此之外，经济也依然是两国关系的重点。两国总理就深化德中经济合作达成了一致。今后，法兰克福证券交易所将与上海证券交易所合作，共同成立一家合资公司。双方经济界代表还签署了价值数百亿欧元的协议。仅空客公司就获得了价值155亿欧元(目录价格)的巨额订单，向中国出售130架飞机。空客一名发言人对德新社表示，这是公司与中国迄今签署的最大额订单之一，总共100架A320以及30架A330客机将在2016至2018年间交付。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18813872/16056452" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16056452_404,00.jpg" alt="Airbus A320 " title="中国再买100架A320"></a>
+<p>中国再买100架A320</p>
+</div> <p>
+在这次访问前，不少分析人士曾经担心，由于中国经济降温，德中两国可能无法像以往那样在首脑互访期间签署巨额经济协议。还有人担心，德国今后可能不再是中国在欧盟的首要经济合作伙伴。面对这类担心，两国总理纷纷予以明确否认。默克尔强调，德国在中国有着良好的布局，而且充满自信。而李克强则说，在这个问题上中方并无意去美化事实，重要的是寻找新的合作机遇。</p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gvy9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">歌德学院落户北京798 ：激发讨论 促进交流</a>
 </h2>
 <p>
@@ -971,33 +1034,6 @@ rechts
 中远集团声明中还称，"随着全球气候变暖，北极部分海域融冰加速，使夏季北极东北航道海上通航成为可能。该区域的商业发展和环境保护议题也持续引起国际社会的关注。"</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GujL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼有意加入美国主导的TPP</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）维多多在会晤后表示："我们是东南亚最大的经济体，印尼有意加入跨太平洋伙伴关系协定(TPP)。"</p>
-<p>
-跨太平洋伙伴关系协议是指2006年由新加坡、文莱、智利与新西兰启动的自由贸易协定。之后美国、澳大利亚、越南、马来西亚、秘鲁、墨西哥、加拿大、日本先后加入谈判。今年9月底至10月初，跨太平洋伙伴关系协定部长级闭门谈判在美国亚特兰大举行，美国、日本、加拿大、澳大利亚等12国最终达成基本协议，TPP取得实质性进展。</p>
-<p>
-TPP签订后，《纽约时报》曾发表文章称，"TPP被视为对中国的一种制衡，因为中国正力图在贸易和其他领域扩大其影响力，包括在有争议的南海修建海岛，以及成立一个新的区域发展银行，与西方主导的银行开展竞争" 。</p>
-<p>
-美国贸易代表弗罗曼(Michael Froman)表示，美国将继续分享有关TPP的信息。该协议将确定从工人权益到知识产权保护等问题的共同标准。</p>
-<p>
-弗罗曼在美国商会举办的一次商业峰会上说："正如我们在最开始就强调过的，TPP希望能成为一个开放的平台，任何有能力并且愿意达到相关标准的国家都可以加入。"</p>
-<p>
-弗罗曼还表示，为了加入TPP印尼还有一些工作需要完成，例如简化复杂的手续、消除贸易壁垒、取消进出口限制、保护知识产权等等。</p>
-<p>
-印尼驻美使馆方面表示，维多多此次访美在印美两国间达成总值超过200亿美元的投资合同，其中包括来自可口可乐公司在印尼基础设施建设方面总额达到5亿美元的投资，以及通用公司对印尼能源和医疗卫生领域做出的高达10亿美元的投资。这两项投资的周期均为5年。</p>
-<p>
-维多多访美期间还同美国总统奥巴马就气候变化、加强印尼海军安全力量以及预防森林大火等问题交换了意见。</p>
-<p>
-周一（10月26日）早些时间，维多多因为需要解决国内森林大火引发的严峻后果而临时中断访美。</p>
-<p>
-维多多说，印尼国内发生的森林大火是气候变化的直接后果。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
