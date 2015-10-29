@@ -45,7 +45,7 @@
 </h2>
 <p>在如何改掉孩子“拖拉”毛病的问题上，希望学校和家长能够齐心协力，拧成一股绳，争取让孩子加快速度，早点儿写完作业，有更多的时间去休息、玩耍。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151029_fooc_drama_in_a_chinese_hospital" target="bbc-mirror">记者来鸿：老外在中国看急诊之感悟</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_japan_china_skorea_summit" target="bbc-mirror">中日韩高官聚首尔磋商峰会联合文件</a>
 </h2>
