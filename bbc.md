@@ -21,7 +21,7 @@
 </h2>
 <p>中国最高检察院宣布立案调查曾担任周永康秘书的中共河北省委原书记周本顺，具体罪名是受贿。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_merkel_visit" target="bbc-mirror">默克尔访华  中国总理邀其访问家乡</a>
 </h2>
@@ -45,13 +45,13 @@
 </h2>
 <p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事“强迫劳动”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外强迫劳动</a>
 </h2>
 <p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事强迫劳动。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_us_china_south_sea" target="bbc-mirror">英媒：美国高层拖延南海巡航引军方不满</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_germany_migrants_deportation" target="bbc-mirror">德国称将大批遣返来自巴尔干不合格难民</a>
 </h2>
