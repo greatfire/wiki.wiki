@@ -62,7 +62,7 @@ rechts
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GvDx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">寻求解决南海争议 中美海军领导人将视频会议</a>
 </h2>
