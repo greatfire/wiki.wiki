@@ -39,13 +39,13 @@
 </h2>
 <p>德国内政部长德梅齐埃发表谈话说，未来几周自愿返回和强行遣返的人数将会大幅增加。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151028_uk_mi6_jobs_women" target="bbc-mirror">胜过邦德女 英情报机构“妈妈网”招间谍</a>
 </h2>
 <p>重视中年妈妈们的“宝贵的生活经验”，英国间谍机构军情六处开始在全国最大育儿网站“妈妈网”刊登广告招聘特工人才。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_defectors" target="bbc-mirror">视频：脱北者在韩国面临的严峻现实</a>
 </h2>
