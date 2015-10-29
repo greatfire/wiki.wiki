@@ -39,13 +39,13 @@
 </h2>
 <p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
 </h2>
@@ -135,7 +135,7 @@
 </h2>
 <p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
