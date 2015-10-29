@@ -21,7 +21,7 @@
 </h2>
 <p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>在德国总理默克尔访问北京期间，中国同意向欧洲飞机制造商空中客车购买130架喷气客机。德国努力捍卫中国在欧洲最大贸易伙伴国的地位。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国正式宣布结束30多年的一胎政策</a>
 </h2>
