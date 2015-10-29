@@ -21,7 +21,7 @@
 </h2>
 <p>默克尔此次访华正值中共十八届五中全会闭幕。第八次访华的德国女总理将应邀访问中国总理李克强的家乡中国安徽省，这一行程被外界解读为“家乡外交”。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151029_uk_shao_jiang_protesters" target="bbc-mirror">抗议习近平访英的民运人士邵江不会被起诉</a>
 </h2>
@@ -35,6 +35,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外“强迫劳动”</a>
+</h2>
+<p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事“强迫劳动”。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_un_north_korea_rights" target="bbc-mirror">联合国称五万朝鲜人被送往国外强迫劳动</a>
 </h2>
 <p>联合国调查员报告说，约有五万多朝鲜人被送往俄罗斯和中国等国家从事强迫劳动。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>有消息显示，美国五角大楼和军方早在几个月前就为在南中国海中国人工岛礁附近巡航做好准备，但计划的执行屡屡受到白宫和国务院的拖延。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_us_military_blimp" target="bbc-mirror">美军巨大飞艇脱逃 F16战机升空监视</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_vw_loss" target="bbc-mirror">排放测试丑闻赔偿导致大众第三季度亏损</a>
 </h2>
 <p>大众汽车公布丑闻曝光以来的首份财政报告，营运损失达34.8亿欧元；税前亏蚀25.2亿欧元。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_shift_strategy_is" target="bbc-mirror">美国将改变在伊拉克叙利亚对伊斯兰国作战策略</a>
-</h2>
-<p>美国表示将改变在伊拉克及叙利亚打击伊斯兰国武装分子的战略，包括直接地面攻击的使用。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
