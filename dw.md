@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GwTc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大选前土耳其高压管制媒体</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周三(2015.10.28)土耳其大都市伊斯坦布尔市中心突然出现了全副武装的武警特别行动队，他们冲进媒体公司克查-伊佩克（Koza-Ipek）大楼，强行关掉了Bugün 电视台正在直播的节目。记者和其他工作人员对这一突发事件丝毫没有心理准备，他们撑起雨伞进行低档，警方与记者搏斗的场面由电视传播出去，直至直播被掐断。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9B%B4%E5%A4%9A%E8%B5%84%E9%87%91%E6%94%BE%E5%AE%BD%E7%AD%BE%E8%AF%81%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%97%AE%E5%9C%9F%E8%80%B3%E5%85%B6/a-18789666" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">更多资金、放宽签证——默克尔访问土耳其</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔与土耳其总理达武特奥卢会晤后承诺，将支持土耳其公民申请欧盟签证加速。此外，土耳其加入欧盟的谈判也将掀开新的篇章。 (18.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%86%B3%E5%BF%83%E7%BB%88%E7%BB%93%E8%A5%BF%E5%B7%B4%E5%B0%94%E5%B9%B2%E9%9A%BE%E6%B0%91%E6%BD%AE%E7%9A%84%E6%B7%B7%E4%B9%B1%E5%B1%80%E9%9D%A2/a-18805348" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟决心终结西巴尔干难民潮的混乱局面</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>至少原本争吵不休的巴尔干国家愿意坐在一起谈判了，而且欧盟还许诺在难民潮沿线增设10万个收容所。这就是周日晚欧盟特别峰会的主要收获。 (26.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%99%E5%8D%B1%E6%9C%BA%E5%9B%9B%E5%9B%BD%E4%BC%9A%E6%9C%AA%E8%A7%81%E5%AE%9E%E8%B4%A8%E6%80%A7%E7%BB%93%E6%9E%9C/a-18802800" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙危机四国会未见实质性结果 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国、俄罗斯、土耳其和沙特四国外长周五在维也纳就叙利亚问题举行了会谈。法新社报道指出，这场会晤并未取得实质性的结果。美国国务卿克里希望，下个星期几国代表能够再次举行会晤。 (23.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+警方以及土耳其国家机器目前进入戒备状态，神经高度紧张，因为本周日土耳其将举行议会大选。执政的正义与发展党（AKP）希望在选举中获得绝对优势，上次因为这一目标未能实现，之后同各方派的组阁谈判纷纷搁浅，才不得已宣布本次的提前大选。为达到绝对多数这一目标，政府对其敌人发动猛烈进攻。在安卡拉看来，"敌人"的势力不容忽视，他们包括土耳其工人党、"伊斯兰国"以及对政府持批评观点的媒体。</p>
+<p>
+其实，受到警方攻击的Bugün TV 称不上独立的新闻机构，它属于Ipek控股集团，而该集团掌控在穆斯林主义"葛兰运动"手中。该运动涉及宗教、社会以及政治结构的各个方面，信众人数众多，甚至在土耳其司法领域也活跃着很多葛兰运动成员。土耳其现总统埃尔多安（Recep Tayyip Erdogan）曾谴责该运动领袖、现流亡美国的费图拉·葛兰（Fetullah Gülen）企图渗透土耳其的司法与执法部门。</p>
+<p>
+过去一段时间来，土耳其的新闻自由可谓名存实亡。德国亲绿党的伯尔基金会驻伊斯坦布尔负责人对德国之声表示，"民族主义者以及执政党支持者鼓动那些煽动性媒体，对批评性记者进行任意的迫害。" 记者无疆界组织在今年的新闻自由度排名榜上，将土耳其排在了共有180个国家与地区的第149位，只略强于刚果民主共和国和俄罗斯。</p>
+<p>
+<b>欧盟推迟发表土耳其入盟报告，旨在取悦埃尔多安？</b></p>
+<p>
+但另一方面，土耳其是加入欧盟的申请国，欧盟每年定期公布该国在入盟道路上取得的进步。一般而言，这份报告发表于10月中旬。一名欧盟议会议员批评表示，最近一期的相关报告被欧盟方面"因政治原因"暂时扣押，发表的日期推迟到土耳其议会选举过后。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18814372/18762564" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762564_404,00.jpg" alt="Brüssel Treffen mit türkischem Präsidenten Tayyip Erdogan" title="欧盟不想让土耳其总统埃尔多安不高兴"></a>
+<p>欧盟不想让土耳其总统埃尔多安不高兴</p>
+</div> <p>
+德国媒体对此评论认为，看来欧盟方面不想同土耳其之间发生"不必要的冲突"，因为在目前让各方焦头烂额的难民危机中，欧洲需要土耳其总统埃尔多安的大力协助。为得到埃尔多安的协助，德国总理默克尔10天前也访问了土耳其，并承诺不仅向该国提供解决难民危机的经济援助，更在前往欧盟国家的签证问题上做出让步。</p>
+<p>
+欧盟议员索默尔（Renate Sommer）对德国电视一台表示，"希望土耳其在难民事务有所作为，当然就得作出努力不要让土耳其总统不高兴。"而这份评估进步的报告则会让土耳其不高兴。她还说，从各方传出的消息看，埃尔多安知道这份报告的内容，并对此表达了不满，"我可以理解，因为报告的确批评性很强。"她总结表示，该报告不是描绘进步的报告，恰恰相反，它是一份"退步报告"。</p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GwT2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亏损惨重 德意志银行被迫大量裁员</a>
 </h2>
 <p>
@@ -59,7 +122,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华首日：谈难民、签合同</a>
 </h2>
@@ -1038,38 +1101,6 @@ rechts
 国防报告书还对中国公布的军费开支提出质疑，认为中共的军费开支显然被低估，实际数字至少是中共官方公布的2到3倍，已和美国及俄罗斯不相上下。</p>
 <p>
 美国是台湾最重要的盟友，并向台湾出售武器，这也是引发中国不满的原因之一。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GulV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">斯洛文尼亚应对乏力 德国警察来救急</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国警察即将赴斯洛文尼亚帮助当地安全力量在应对难民潮。德国内政部一名发言人对《中德意志报》（Mitteldeutsche Zeitung）证实了上述消息。德国和其它十个国家在上周末的欧盟紧急峰会上达成一致，在一个星期之内从各成员国抽调警力，对斯洛文尼亚提供增援。"我们肯定是会参与这一行动的"，德国内政部发言人表示，"但我还不太清楚德国将派多少人去。"</p>
-<p>
-媒体还援引内政部报道称，德国也将向希腊增派警力。据悉，柏林政府已经对欧盟边境管理局（Frontex）派驻希腊的安全使命团提出，可以增派50名德国联邦警员。</p>
-<p>
-在匈牙利修建隔离墙，封锁了该国与塞尔维亚和克罗地亚之间的边界之后，有数以万计的难民涌入了斯洛文尼亚。德国政府发言人塞伯特（Steffen Seibert）对此表示，欧盟边境管理局将会积极参与到对斯洛文尼亚的援助中去。"但是也会有一些国家政府愿意为那里提供人力增援"，塞伯特补充道。他没有提供有关德国参与的具体信息，"未来几天内，欧洲内部将会沟通协调，敲定具体细节。"</p>
-<p>
-<b>德国警力也吃紧</b></p>
-<p>
-德国警察工会副主席拉德克（Jörg Radek）在接受《中德意志报》采访时警告道，德国联邦警察可能会因此而不堪重负。"联邦警察已经接近超负荷运转了"，拉德克说，"我们没有多余的警力。如果要派到海外增援的话，我们在国内就会缺人了。"全德国大约3万8千名联邦警员被派遣执行边境保护任务，以及在火车站、机场的安保执勤。这些人当中，目前有2200人正在德国奥地利边境执勤--这个人数是平时正常状态下的四倍。40名警员目前参加欧盟边境管理局的任务，还有10人被分别派到了阿尔巴尼亚和塞尔维亚。</p>
-<p>
-据福音教新闻社报道，今年德国一共向欧盟伙伴国派出超过240名警官和65名专家参与边境保护工作。这些人当中的一部分是在欧盟边境管理局执行任务。</p>
-<p>
-德国基民盟/基社盟内政事务发言人麦耶尔（Stephan Mayer）表示，德国联邦警察目前在内部边境保护方面工作成绩卓著，为了加强警察队伍力量，计划额外增设3000个警察岗位。"这也能够为德国在欧盟边境管理局的参与工作提供增援"，麦耶尔说。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18807793/18799005" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18799005_401,00.jpg" alt="Slowenien Flüchtlinge bei Rigonce" title="生火取暖的难民"></a>
-<p>生火取暖的难民</p>
-</div> 
-<p>
-救援组织"无国界医生"敦促各方为身在斯洛文尼亚的难民提供更多帮助。该机构在柏林表示，成千上万人"处在惨不忍睹的状况下，或者挤在布雷日采（Brezice，靠近克罗地亚边境的城镇）人满为患的收容中心，或露宿在东部边境城镇里贡茨（Rigonce）和多巴瓦（Dobava）的田野上"。这些难民无法获得遮风挡雨的住所，也没有食物和医疗。"随着冬季即将来临，气温不断下降，那里的局面还会继续恶化。"无国界医生表示，该组织的医疗团队从上周起开始在当地对难民进行救治，其中最常见的病症包括疲劳过度、体温过低、呼吸道疾病和流感等。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
