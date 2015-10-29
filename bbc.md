@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
+</h2>
+<p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
@@ -93,7 +99,7 @@
 </h2>
 <p>在德国总理默克尔访问北京期间，中国同意向欧洲飞机制造商空中客车购买130架喷气客机。德国努力捍卫中国在欧洲最大贸易伙伴国的地位。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国正式宣布结束30多年的一胎政策</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
 </h2>
 <p>在如何改掉孩子“拖拉”毛病的问题上，希望学校和家长能够齐心协力，拧成一股绳，争取让孩子加快速度，早点儿写完作业，有更多的时间去休息、玩耍。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151029_fooc_drama_in_a_chinese_hospital" target="bbc-mirror">记者来鸿：老外在中国看急诊之感悟</a>
-</h2>
-<p>先交钱后看病？打上一剂实验针？在中国度假摔了一跤，头破血流，有机会体验中国医院之急诊、感悟陌生人之善良……</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
