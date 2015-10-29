@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151029/c29sino-meat/" target="nyt-mirror">中国百姓担忧红肉致癌，更担心食品安全</a>
+</h2>
+<p>世卫组织近日发布报告，称未加工红肉可能致癌。中国肉制品业反击称该报告“不科学”，不代表全球共识。中国网民则将批评矛头转向肉品行业和饱受诟病的食品安全问题。                Adam Dean for The New York Times                在中国南方城市广州，一位女士在买肉。                周一，世界卫生组织(World Health Organization)报告指，加工食物“对人类致癌”，而未加工红肉则“较可能对人类致癌”。因此在美国和欧洲国家，人们在思考要不要继续食用他们最爱的培根、德国油煎香肠和意大利火腿。2013年，中国食品公...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151029/c29beijing/" target="nyt-mirror">除了朝阳群众和西城大妈，北京还有永善劝导队</a>
 </h2>
 <p>北京有数以千计的志愿者队伍，除了著名的“朝阳群众”和“西城大妈”，退休老人组成的“永善劝导队”也是中坚力量。他们在大街小巷巡逻劝阻违规行为，眼中容不下一颗沙子。                Gilles Sabrie for The New York Times                10月1日国庆节时，带着红袖章的志愿者在北京丰台附近的一个清真寺附近巡逻。                北京——他们行走在北京的大街小巷，寻找不法商贩、火灾隐患和垃圾。他们调停邻里争吵，叮嘱狗主人清理宠物粪便，并试图疏导交通堵塞。有时候，他们还会协助抓捕罪犯。这是北京西南部丰台区的“永善劝导队”，由一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151028/c28ukraine/" target="nyt-mirror">再见，列宁！乌克兰拆除列宁像摆脱苏联印记</a>
 </h2>
 <p>乌克兰战争硝烟不散，而这个国家正在为摆脱苏联和俄罗斯的历史包袱做出改变。一项要求清除共产主义符号的法律导致乌克兰境内大批列宁雕像被拆除，也引发民众反对。                Brendan Hoffman for The New York Times                乌克兰瑟米诺卡，伊万·帕琴科（中）和列宁像。这座列宁像原本竖立在城镇广场上，后被移动到一个公园的偏僻处。                乌克兰瑟米诺卡——最近一天下午，一名年轻警察敲开了伊万·M·帕琴科(Ivan M. Papchenko)家的大门，手里挥舞着一封来自乌克兰国家记忆研究所(National ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/africa/20151028/cc28lions/" target="nyt-mirror">非洲狮数量面临锐减，人类难辞其咎（英文）</a>
-</h2>
-<p>研究预测，接下来的二十年中非洲中部和西部的非洲狮数量或减少一半。包括天价狩猎旅游在内的人类活动，被认为是罪魁祸首之一。（中文网欢迎读者试译本文。）摘要：过去二十多年里，被称作“丛林之王”的非洲狮经历了数量的锐减。一项最新研究预测，按照现有的环境和保护条件，接下来的二十年中这种情况还将持续，非洲中部和西部的非洲狮数量有可能将减少一半。包括天价狩猎旅游在内的人类活动，被认为是这种局面的罪魁祸首。Lion populations throughout many parts of Africa have declined sharply since the early 1990s and are li...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
