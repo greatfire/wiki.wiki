@@ -21,7 +21,7 @@
 </h2>
 <p>先交钱后看病？打上一剂实验针？在中国度假摔了一跤，头破血流，有机会体验中国医院之急诊、感悟陌生人之善良……</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_republican_debate_cnbc" target="bbc-mirror">美国共和党第三次辩论　众人针锋相对</a>
 </h2>
