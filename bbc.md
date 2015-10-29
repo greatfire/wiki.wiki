@@ -27,19 +27,19 @@
 </h2>
 <p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中军方视频通话 美方称“富有成效”</a>
 </h2>
 <p>美海军发言人说，两位将领讨论了两国海军的关系，其中包括军舰互访和两军高层接触。他说，“通话很专业，富有成效。”</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中海军将领举行视频通话谈南海局势</a>
 </h2>
 <p>美军派遣驱逐舰巡航南中国海人工岛礁12海浬海域引发两国争吵之际，美中两国海军将领进行视频通话，讨论南海局势。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博客作者获得欧洲最高人权奖</a>
 </h2>
