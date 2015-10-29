@@ -27,7 +27,7 @@
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
 </h2>
