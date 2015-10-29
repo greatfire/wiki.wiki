@@ -33,7 +33,7 @@
 </h2>
 <p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_japan_china_skorea_summit" target="bbc-mirror">中日韩高官聚首尔磋商峰会联合文件</a>
 </h2>
