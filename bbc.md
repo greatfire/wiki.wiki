@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
+</h2>
+<p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中军方视频通话 美方称“富有成效”</a>
+</h2>
+<p>美海军发言人说，两位将领讨论了两国海军的关系，其中包括军舰互访和两军高层接触。他说，“通话很专业，富有成效。”</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中海军将领举行视频通话谈南海局势</a>
 </h2>
 <p>美军派遣驱逐舰巡航南中国海人工岛礁12海浬海域引发两国争吵之际，美中两国海军将领进行视频通话，讨论南海局势。</p>
@@ -45,13 +57,13 @@
 </h2>
 <p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
 </h2>
 <p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
@@ -99,7 +111,7 @@
 </h2>
 <p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
 </h2>
@@ -124,18 +136,6 @@
 <p>中国异议艺术家艾未未遭丹麦乐高公司拒绝供应积木后，澳大利亚维多利亚省国立美术馆启动了积木捐献点。</p>
 <p>
 	<small> ============== 12小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_japan_china_skorea_summit" target="bbc-mirror">中日韩高官聚首尔磋商峰会联合文件</a>
-</h2>
-<p>中日韩三国外交副部长级官员周四（10月29日）在韩国首尔为预定11月1日当地举行的三国峰会发表联合文件做最后磋商。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_corruption_hebei" target="bbc-mirror">中国反腐败：最高检立案调查原河北省委书记周本顺</a>
-</h2>
-<p>中国最高检察院宣布立案调查曾担任周永康秘书的中共河北省委原书记周本顺，具体罪名是受贿。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
