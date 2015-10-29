@@ -69,7 +69,7 @@
 </h2>
 <p>美国军方一个用于导弹防御的巨大飞艇，不知什么原因，突然脱离固定缰绳，飘向高空，一路造成破坏和断电。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_us_china_navy_talk" target="bbc-mirror">美中军方周四举行视讯通话讨论南海局势</a>
 </h2>
