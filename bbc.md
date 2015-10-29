@@ -27,7 +27,7 @@
 </h2>
 <p>中共十八届五中全会决定取消实施30多年的独生子女政策，改为全面允许生两个孩子，美国白宫对此举表示欢迎。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
 </h2>
@@ -51,13 +51,13 @@
 </h2>
 <p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>在如何改掉孩子“拖拉”毛病的问题上，希望学校和家长能够齐心协力，拧成一股绳，争取让孩子加快速度，早点儿写完作业，有更多的时间去休息、玩耍。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151029_fooc_drama_in_a_chinese_hospital" target="bbc-mirror">记者来鸿：老外在中国看急诊之感悟</a>
 </h2>
