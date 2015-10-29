@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GwUn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独生子女政策宣告终结 中国全面放开二胎</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%A7%B0%E5%B9%B4%E5%86%85%E5%8F%AF%E8%83%BD%E6%94%BE%E5%BC%80%E4%BA%8C%E8%83%8E%E7%94%9F%E8%82%B2/a-18599399" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体称年内可能放开二胎生育</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>几天前，中国国内媒体登出东北人口出生率已低于日本的消息，未富已先老的话题随之再次进入人们关注的视野。这一背景下，2015年中国全面放开二胎的最新消息不胫而走。 (22.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9F%8E%E5%B8%82%E5%8C%96%E7%9A%84%E6%A0%B8%E5%BF%83%E6%8C%91%E6%88%98/a-18407211" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国城市化的核心挑战</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>经济合作与发展组织首次为非会员国家撰写评估报告，集中关注中国的城市化进程。报告作者指出，中国的城市化急需新的发展模式。 (24.04.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%BF%E5%8D%8F%E5%B8%B8%E5%A7%94%E6%8F%90%E8%AE%AE%E4%B8%80%E5%AF%B9%E5%A4%AB%E5%A6%BB%E5%BF%85%E7%94%9F%E4%BF%A9%E5%AD%A9/a-18251155" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政协常委提议"一对夫妻必生俩孩"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>山西省政协常委梅志强提出建议，应从政策和机制上让夫妻生二胎而且"一定要生两个"。此番表态立即引起网友和专家的热议和关注。有专家表示，在"计划生育"问题上政府一错再错，当局根本无权干预公民生育的权利。 (12.02.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%95%E7%8B%AC%E4%B8%A4%E5%AD%A9%E6%9C%AA%E7%8E%B0%E4%BA%95%E5%96%B7-%E7%94%B3%E8%AF%B7%E5%AE%B6%E5%BA%AD%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F/a-18185501" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"单独两孩"未现井喷 申请家庭低于预期</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国"单独两孩"政策实施一年后，申请生育二胎的夫妇人数比预期要少。周一（1月12日）中国官媒称，即便政策放开，中国也可能面临低生育率的危机。 (12.01.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p> (德国之声中文网) 中共中央十八届五中全会公报指出：促进人口均衡发展，坚持计划生育的基本国策，完善人口发展战略，全面实施一对夫妇可生育两个孩子政策，积极开展应对人口老龄化行动。</p>
+<p>
+早在1982年，计划生育就已经成为了基本国策；而近年来，随着"单独二胎"等政策的推行，独生子女政策已经逐步松动。</p>
+<p>
+一些官方的研究机构数据显示，中国已经多年处于低生育率水平；之前的"单独二胎"政策，影响面也并不大，只是允许少部分城市人群生育第二胎。</p>
+<p>
+而就在之前一天，国家卫生计生委新闻发言人毛群安还对媒体表示，几十年的计划生育政策让中国"累计少生了4亿多人，大大减轻了人口过快增长对资源环境带来的压力……如果当初不实行计划生育政策，现在我国人口恐怕要达到17亿至18亿。"</p>
+<p>
+近期，已经有诸多中国内外媒体猜测十八届五中全会将全面放开二胎。党报《人民日报》本周二(10月27日)则发文称"计生政策被废止？你想多了！"</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GwTc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大选前土耳其高压管制媒体</a>
 </h2>
 <p>
@@ -78,7 +137,7 @@
 欧盟议员索默尔（Renate Sommer）对德国电视一台表示，"希望土耳其在难民事务有所作为，当然就得作出努力不要让土耳其总统不高兴。"而这份评估进步的报告则会让土耳其不高兴。她还说，从各方传出的消息看，埃尔多安知道这份报告的内容，并对此表达了不满，"我可以理解，因为报告的确批评性很强。"她总结表示，该报告不是描绘进步的报告，恰恰相反，它是一份"退步报告"。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwT2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亏损惨重 德意志银行被迫大量裁员</a>
 </h2>
@@ -1056,51 +1115,6 @@ rechts
 <p>
 <em><strong>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</strong></em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GutF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾国防报告书警告"中共军力威胁"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年台湾"国防报告书"中指出，尽管中共与台湾有较密切的政治关系，"但共军近年来陆续换装多项主战装备，两岸军事冲突的威胁始终存在。"在中共更换的军事装备中，重点提升远程投射力量，规划2020年前完备攻台作战能力。</p>
-<p>
-报告指出，过去十年，中共每年的军费开支增幅均超过两位数，仅次于美国。</p>
-<p>
-台湾两年一度的国防报告书中还提出，中共正加强在该区域的海空战斗力，阻止任何外国势力的干预。</p>
-<p>
-报告书还说，"中共最大的担心是，如果进攻台湾，会引发外国势力介入。"</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,592626_4,00.jpg" alt="Chinesische Armee" title="中国军力远超台湾"><p>中国军力远超台湾</p>
-</div> 
-<p>
-<strong>“拒绝放弃武力统一台湾”</strong></p>
-<p>
-2008年马英九担任台湾总统以来，台湾与大陆关系出现回暖。</p>
-<p>
-但中国始终把台湾视为中国领土的一部分，拒绝放弃以武力统一台湾的政治宣示。</p>
-<p>
-在台湾受到的安全挑战议题上，国防报告书中提及，中共虽一再宣称期望和平解决台海争议，但从中共利用发展战略机遇期，持续加强对台军事整备，中共谋台野心未随两岸关系改善而有调整。</p>
-<p>
-报告指出，中共运用各类卫星，结合空中预警机，无人侦察机及组建数位化数据链路系统，大幅提升早期预警、指挥控制、战场侦搜、机舰导航，通讯保密和武器精准打击效能。现已具备第一岛链以西海空域全时段监察能力。</p>
-<p>
-报告书还指，为应对中共威胁，台军方要加速国防转型，提升联合作战效能。"持续强化东沙岛、太平岛防务和海上巡防能量，以维护岛屿主权、海洋权益及保障公海航行自由。"</p>
-<p>
-<strong>蔡英文和其“维持现状”的承诺</strong></p>
-<p>
-明年一月，台湾将举行总统大选。主张台湾独立的民进党候选人蔡英文将参选总统。</p>
-<p>
-蔡英文已承诺，如果其赢得大选，将"维持台湾现状"，但一些分析者质疑她是否能维持两岸和平。</p>
-<p>
-国防报告书还对中国公布的军费开支提出质疑，认为中共的军费开支显然被低估，实际数字至少是中共官方公布的2到3倍，已和美国及俄罗斯不相上下。</p>
-<p>
-美国是台湾最重要的盟友，并向台湾出售武器，这也是引发中国不满的原因之一。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
