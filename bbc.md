@@ -21,7 +21,7 @@
 </h2>
 <p>文章说，中美两国任何有关动武的暗示都不应该被忽视，双方都有责任小心行事。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_airbus_merkel_china" target="bbc-mirror">默克尔访华：空客大单 促进德中经贸</a>
 </h2>
