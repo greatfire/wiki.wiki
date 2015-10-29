@@ -146,7 +146,7 @@
 </h2>
 <p>78岁的调查记者赫什全盘推翻了美国政府关于突袭拉登的叙事：行动不是基于多年扎实的情报工作，美国没有瞒着巴基斯坦神兵天降，拉登也没有得到海葬......                    Warrick Page for The New York Times                    奥萨马·本·拉登2011年被击毙时所在的院子。参议院的一份报告称，追查本·拉登的线索并非来自通过酷刑取得的口供。                                        Gabriella Demczuk for The New York Times              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
