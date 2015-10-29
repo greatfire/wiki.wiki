@@ -57,7 +57,7 @@
 </h2>
 <p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/comments_on_china/2015/10/151029_coc_school_homework" target="bbc-mirror">大家谈中国：家校“互掐”掐不出“中国好作业”</a>
 </h2>
