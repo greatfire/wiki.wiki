@@ -33,7 +33,7 @@
 </h2>
 <p>美军派导弹驱逐舰巡航南中国海人工岛礁12海浬海域引发争吵之际，美海军作战部长理查森将与中国海军司令员吴胜利举行视讯通话。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151028_germany_migrants_deportation" target="bbc-mirror">德国称将大批遣返来自巴尔干不合格难民</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>朝鲜脱北者在经历千辛万苦逃到韩国后，却发现新生活同样充满艰辛。他们从语言到文化、适应新生活以及找工作都面临重重困难。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/science/2015/10/151028_china_internet_freedom" target="bbc-mirror">中国网络自由度全球排名倒数第一</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151028_video_letv_promise" target="bbc-mirror">视频：乐视董事长贾跃亭誓言将打破苹果封闭模式</a>
+</h2>
+<p>乐事控股集团创始人，董事长兼CEO贾跃亭先生在接受bbc采访时表示，乐视将成为新技术的变革者和颠覆者。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151028_new_spokesman_an_dengshan" target="bbc-mirror">国台办新任发言人：北京不会干预台湾大选</a>
 </h2>
 <p>首次亮相的中国大陆国台办发言人安锋山周三（28日）表示，北京官方不会干预即将在明年一月举行的台湾大选。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151028_fooc_jp_hidden_caste" target="bbc-mirror">记者来鸿：日本隐形“贱民”的苦与涩</a>
 </h2>
 <p>日本至今仍有一群人受歧视、鄙夷，特别是在就业及婚姻方面，无力摆脱低下的社会地位。出身，难道真要让他们永世难以翻身？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151028_ana_pakistan_steel_antidumping" target="bbc-mirror">分析：亚洲钢铁贸易战背后的产能困境</a>
-</h2>
-<p>今年以来在亚洲范围内此起彼伏的钢铁贸易摩擦，反衬出钢铁产业在全球经济增长放缓尤其是中国需求放缓背景下面临的困境。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
