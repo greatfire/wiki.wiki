@@ -123,7 +123,7 @@
 </h2>
 <p>中国国防部发言人杨宇军证实。中国海军吴胜利司令员将于10月29日（周四）与美国海军作战部长理查德森进行视频通话，讨论南海局势。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_china_japan_spy" target="bbc-mirror">中国首次证实扣押日本间谍嫌疑人</a>
 </h2>
