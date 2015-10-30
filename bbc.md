@@ -105,7 +105,7 @@
 </h2>
 <p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_second_child_policy_reax" target="bbc-mirror">观察：中国“全面二孩”新政如何落地</a>
 </h2>
