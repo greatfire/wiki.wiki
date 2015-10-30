@@ -44,7 +44,13 @@
 </h2>
 <p>周四闭幕的中共十八届五中全会宣布，全面放开二孩政策，以改善不断加剧的老龄化问题。但养育子女的经济压力可能意味着很多人不会因此而选择多生。                Adam Dean for The New York Times                中国全面放开二孩政策。                北京——中国共产党周四结束了几十年的“独生子女”政策，国家领导人宣布，所有已婚夫妇将被允许生两个孩子，以扭转劳动力迅速老龄化的问题。这是在中共中央委员会为期四天的全体会议结束之后宣布的，会议在北京西郊一个守卫森严的宾馆举行，委员们在会上批准了明年开始的中国下一个五年发展计划。新华社...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151030/c30hack-reader/" target="nyt-mirror">约会网站Ashley Madison遭黑客攻击</a>
+</h2>
+<p>成人交友网站Ashley Madison周一称他们遭到了黑客攻击。黑客称将泄露3700万用户的个人信息，除非该公司将网站彻底关闭。(翻译：Tom Shuan)Please reajust this content below, and remove the part which doesn't belong to you.--------- Paragraph(all) start ---------- 阿什利∙麦迪逊，一个受欢迎的向企图欺骗自己配偶者销售约会服务的网站，其背后的公司周一表示，该网站被黑客侵入，他们可能获取了受到服务的数百万成员的个人资料。这支被称为撞击队的参与攻击的黑客们说，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151030/c30chinaweb/" target="nyt-mirror">65国网络自由度排行，中国倒数第一</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151029/c29nkorea/" target="nyt-mirror">联合国报告：五万余朝鲜人被送往国外强制劳动</a>
 </h2>
 <p>联合国人权官员评估，朝鲜目前有5万余人在海外工作，主要在中国和俄罗斯。朝鲜当局每年从他们身上赚取12亿-23亿美元。劳工境遇悲惨，时刻受安全人员监视，遭受虐待。                Jean Chung for The New York Times                林日（音译）曾是科威特的一名朝鲜劳工，后逃到韩国首尔。                周三，受命调查朝鲜侵犯人权情况的联合国特别报告员称，该国系统性地在海外部署工作人员构成了强制劳动，并表示深感担忧。名为马祖基·达鲁斯曼(Marzuki Darusman)的这位报告员是印度尼西亚的一名律师，曾担任总检察长。2...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/world/20151029/cc29nzflag/" target="nyt-mirror">新西兰拟更换国旗，摆脱殖民痕迹（英文）</a>
-</h2>
-<p>新西兰政府面向全国民众征求新国旗设计稿，希望借此摆脱英国殖民痕迹。目前已收到超过一万份作品，大部分作品融入本土特色元素。（中文网欢迎读者试译本文。）摘要：为摆脱殖民痕迹，新西兰近几十年一直考虑更换米字旗。政府最近面向民众征求新国旗设计稿，目前已有超过一万份作品递交，大部分作品融入了新西兰的本土植物银蕨图案。民众将在五个候选方案中投票选出一个最终方案，再决定这个方案是否正式替代现在的国旗。部分人称更换国旗毫无必要。WELLINGTON, New Zealand — The flightless kiwi bird with green lasers shooting from its eyes ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
