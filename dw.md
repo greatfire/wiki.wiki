@@ -73,7 +73,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梵蒂冈证实圣座代表团本月曾访京</a>
 </h2>
