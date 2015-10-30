@@ -21,7 +21,7 @@
 </h2>
 <p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
