@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
+</h2>
+<p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_myanmar_election_attack" target="bbc-mirror">缅甸大选：反对党竞选集会受到刀剑攻击</a>
 </h2>
 <p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_russia_bomber_carrier" target="bbc-mirror">俄两军机接近美航母 美战机升空拦截</a>
+</h2>
+<p>美国海军称，两架俄罗斯远程海上巡逻机飞临“里根”号航空母舰上空。美海军出动4架战斗机伴飞。俄战机最终“安全”飞离。</p>
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
@@ -27,7 +39,7 @@
 </h2>
 <p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中共十八届五中全通过第十三个五年规划</a>
 </h2>
 <p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_shouth_china_sea" target="bbc-mirror">中国证实中美军方将视频通话谈南海局势</a>
-</h2>
-<p>中国国防部发言人杨宇军证实。中国海军吴胜利司令员将于10月29日（周四）与美国海军作战部长理查德森进行视频通话，讨论南海局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_china_japan_spy" target="bbc-mirror">中国首次证实扣押日本间谍嫌疑人</a>
-</h2>
-<p>中国官方首次证实正在调查4名涉嫌间谍活动的日本人。日本媒体则认为，中国的举动是在设外交新筹码。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
