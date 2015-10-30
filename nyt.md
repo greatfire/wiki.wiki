@@ -128,7 +128,7 @@
 </h2>
 <p>风靡一时的盐水漂浮舱在美国各大城市回潮。漂浮舱据称可缓解抑郁、焦虑、药物上瘾等问题，但刺鼻的气味和被夸大的治疗作用也受到质疑。（翻译：高翔）                Theo Stroomer for The New York Times                Amela Corbadzic在漂浮馆内体验漂浮舱。                                    Theo Stroomer for The New York Times                    漂浮馆一处令人放松下来的灯饰。                             ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/asia-pacific/20151029/c29nkorea/" target="nyt-mirror">联合国报告：五万余朝鲜人被送往国外强制劳动</a>
 </h2>
