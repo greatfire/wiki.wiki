@@ -21,7 +21,7 @@
 </h2>
 <p>中国独生子女政策造成的后果</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
