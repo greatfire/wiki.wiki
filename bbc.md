@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜劳动党时隔36年再次宣布召开全国代表大会；金正恩或宣示新的大政方针。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_impact" target="bbc-mirror">视频：中国独生子女政策造成的后果</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_second_child_policy_reax" target="bbc-mirror">观察：中国“全面二孩”新政如何落地</a>
 </h2>
@@ -129,7 +129,7 @@
 </h2>
 <p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_japanese_shunga_exhibition_taboos" target="bbc-mirror">特写：东京春画展意外引发日本“春画潮”</a>
 </h2>
