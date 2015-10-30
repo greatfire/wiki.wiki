@@ -21,7 +21,7 @@
 </h2>
 <p>帮助缅甸政党大选的助选音乐</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>瑞银（UBS）警告，香港和伦敦等全球主要都市房地产市场面临泡沫破灭风险。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
