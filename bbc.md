@@ -57,7 +57,7 @@
 </h2>
 <p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中军方视频通话 美方称“富有成效”</a>
 </h2>
