@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1Gx49?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美保持海军对话机制</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）在美国派遣"拉森"号导弹驱逐舰在南中国海主权有争议海域巡逻、引发中方强烈反应后，两国海军领导人周四（10月29日）按计划举行了为期一小时视频通话。美方称，美国海军作战部长理查德森（John Richardson）和中国海军司令吴胜利在通话中均同意，保持现有对话机制，避免冲突。双方达成协议，不改变原定海军互访计划。一名美国海军军官对路透社表示，"没有取消任何东西"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18816637/18807310" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18807310_404,00.jpg" alt="USA Zerstörer USS Lassen" title="美国战舰在南中国海“巡逻”，引发北京强烈反应。"></a>
+<p>美国战舰在南中国海“巡逻”，引发北京强烈反应。</p>
+</div>
+<p>五角大楼发言人戴维斯（Jeff Davis）通报说，两人讨论了航行自由、包括领导人和舰艇互访在内的两国海军关系、保持对话重要性等议题。美国海军发言人霍金斯（Tim Hawkins）称，此次通话具有专业性且富成果。双方同意严格遵守《海上意外相遇规则》。他透露，理查德森和吴胜利都认为，双方继续执行《海上意外相遇规则》,避免发生误会、避免任何形式的挑衅，极其重要。</p>
+<p>
+一名不愿透露姓名的五角大楼官员透露说，中方没有急于取消原定下周中国战舰访问佛罗里达港计划的表态；美国太平洋舰队司令哈里斯（Harry Harris）也将按预定计划访华。这位官员表示，"我们期待着继续这样的对话"。</p>
+<p>
+<b>紧张氛围消减</b></p>
+<p>
+美国太平洋舰队司令部在一份声明中宣布，哈里斯海军上将定于下周一起对中国进行为期三天访问，会晤中国军方领导人。声明称，阐明并处理不同观点是会晤的议题之一。</p>
+<p>
+据法新社报道，吴胜利和理查德森同意今年晚些时候再度举行视频通话。</p>
+<p>
+本周二，美国"拉森号"导弹驱逐舰在南中国海中方所建的一个人工岛礁12海里范围内首次"巡航"数小时。中方对此作出强烈反应。中国外交部紧急召见美国驻华大使，指控美国此举是对中国主权与安全的威胁，损害了地区和平稳定，极具危险性、挑衅性。中国军界也表示，将采取一切必要措施，维护中国主权与自身安全。美方则声明，将继续向有争议海域派遣战舰。五角大楼发言人戴维斯重申了华盛顿的立场：美国海上自由行动旨在保护所有国家基于国际法的利用海、空的自由权利。他强调说，派遣战舰巡逻不是对相关国家主权诉求的"挑战"，"美国在相关主权争议中不偏袒某一方"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18816637/18690445" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690445_404,00.jpg" alt="Chinesisches Kriegsgerät Liaoning Flugzeugträger" title="中国首艘航母“辽宁”号"></a>
+<p>中国首艘航母“辽宁”号</p>
+</div> 
+<p>
+此次视频通话是两国海军避免事态激化而临时紧急安排举行的。</p>
+<p>
+中方尚未对此次视频通话作出评论。不过，新华社在显著地位作了相关报道，突出了吴胜利的强硬表态。报道称，吴胜利在视频通话时强调，中国对南沙群岛及其附近海域拥有无可争辩的主权，中方在南沙进行岛礁建设，是在自己的领土上开展的，是主权范围内的事，完全合情、合理、合法，不针对、不影响任何国家，不会对各国在南海享有的航行和飞越自由造成任何影响，美方不应将自己的主张强加给他国，不能借维护航行自由之名，行侵害他国权益之实。如果美方一意孤行，继续无视中方关切，中方将不得不采取必要措施，维护中国主权和自身安全。新华社的报道称，吴胜利警告说，如果美方继续进行危险的挑衅行动，双方海空一线兵力之间极有可能发生严重紧迫局面，甚至擦枪走火，希望美方珍惜中美海军之间来之不易的良好局面，避免类似事件再次发生。</p>
+<p>
+中国国防部一名发言人也表示，中方奉劝美方不要继续走在错误的道路上，否则，中方将根据需要采取一切必要措施。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18816637/18774460" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774460_404,00.jpg" alt="Spratly Islands Inseln" title="斯普拉特利岛（中方称“南沙群岛”）航拍照"></a>
+<p>斯普拉特利岛（中方称“南沙群岛”）航拍照</p>
+</div>
+<p>根据新华社的报道，理查德森在视频通话中表示，美国舰艇在南海海域的和平通过，是其全球"航行自由"行动的一部分，是遵循国际法和国际惯例的，不针对任何一个国家，更不针对中国。美方在南海的立场是一贯的、明确的，不选边站队。中美海军高层沟通很有必要，希望未来能够继续推动两国海军关系进一步发展。</p>
+<p>
+中国近年来在其它邻国也对之有部分主权要求的南海建造人工岛礁，扩大对其军事设施的支持能力，导致相关争议加剧，美国视中方的行为对海运自由构成威胁。华盛顿一再表示，不承认中国对人工岛礁周围海域的主权声索。美国一军方人士周四对法新社表示，美国海军将继续派遣战舰在有争议岛屿的近海巡逻。</p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gx3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梵蒂冈证实圣座代表团本月曾访京</a>
 </h2>
 <p>
@@ -1032,61 +1090,6 @@ rechts
 <p>美国中央情报局局长布里南（John Brennan）称，他确信，俄罗斯最终也会致力于让阿萨德下台。布里南在华盛顿的一次安全会议上表示，不管俄罗斯方面怎么说，他都相信，俄罗斯人不认为阿萨德在叙利亚会有任何出路。他补充说，俄罗斯最高层知道，叙利亚问题无法军事解决，需要有一种政治进程。</p>
 <p>
 布里南表示，他认为，俄罗斯9月30日启动的军事行动迄今未能实现普京总统的设想。这位中情局负责人指出，俄罗斯军队起先攻击了分别位于叙利亚西北部和中部的伊德利布（Idlib）和哈马（Hama）地区的反对派武装，以期减少大马士革政权所受的压力，"但俄罗斯人不久便感觉到了，对付反对派要比所设想的困难得多"。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gw2g?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“尾气门”让大众出现季度财政损失</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）大众公司周三（2015.10.28）宣布今年7月至9月的运营损失额高达35亿欧元，净损失为16.7亿欧元，同此前分析家估算的数字大体吻合。大众一年前的同期税前息前利润为33亿欧元。大众新总裁穆勒说，"柴油门"带来的影响已经显现。</p>
-<p>
-为尾气排放丑闻而召回柴油车的预留费用被略微上调至67亿欧元，今年9月"柴油门"曝光后公司宣布为召回而冻结资金65亿欧元。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%B0%E7%94%B0%E6%B1%BD%E8%BD%A6%E7%BF%BB%E8%BA%AB-%E9%94%80%E5%94%AE%E9%A2%9D%E5%86%8D%E8%B6%85%E5%A4%A7%E4%BC%97/a-18806270" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">丰田汽车翻身 销售额再超大众</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本丰田汽车销售量再次超过大众，或许是大众汽车尾气排放值作假丑闻导致的结果。 (26.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%8E%8B%E5%8A%9B%E5%B1%B1%E5%A4%A7-%E5%9C%A8%E6%AC%A7%E5%8F%AC%E5%9B%9E850%E4%B8%87%E8%BE%86%E6%9F%B4%E6%B2%B9%E8%BD%A6/a-18785189" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众"压力山大" 在欧召回850万辆柴油车</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>饱受"尾气门"困扰的大众雪上加霜：继美国国家环境保护局后，美国联邦贸易委员会也宣布将调查大众造假事件。大众在欧洲的日子也不好过，宣布召回约850万柴油车。 (15.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%A7%E4%BC%97%E5%B0%BE%E6%B0%94%E9%97%A8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA/a-18776134" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">大众"尾气门"波及中国市场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>深陷"尾气门"的德国大众集团周一宣布，将召回受尾气排放测试丑闻影响的中国市场中近2000辆柴油车。 (12.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-在此巨大损失的背景下，大众公司新领导层也不得不对今年的营业目标做出更正。数据显示，大众公司的营业额增长至515亿欧元，同比上升了5.3%，但税前盈利将明显降低。</p>
-<p>
-<b>中国业务的特殊性</b></p>
-<p>
-一般认为，大众现在公布的数据不会在税后更糟糕。分析家指出，在大众占有很大份额的中国业务具有很大特殊性。在中国，大众公司是以合作伙伴的形式展开业务，在中国的盈利被看作是一种股份盈利，只被计入财政结果报告。今年9月底前，大众在中国的合资公司按股份比例计算，营业额稳定在38至39亿欧元。</p>
-<p>
-今年9月，大众公司承认在柴油汽车上使用了一种软件，致使测试结果达到良好指标。这种软件可以做出识别，如果发现汽车正在实验室进行检测，发动机便自动进入释放较少氮气的状态。据称全球范围内有大约1100万辆大众轿车、运输车、奥迪、西雅特（Seat）以及斯柯达（Skoda）将会召回，仅在德国它们的数量就高达240万辆，全欧洲850万辆。公司宣布召回程序将于明年1月启动。除召回事宜造成巨大经济负担外，各方的起诉以及连带产生的赔偿都会对大众财政构成严重影响。</p>
-<p>
-股市也密切关注着大众尾气丑闻曝光后首次公布的公司营业数据。大众股票波动很大，虽然公司整体损失严重，但发稿时大众股值上涨了3%，分析家认为，这是因为人们此前担心损失额比公布的还要大。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
