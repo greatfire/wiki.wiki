@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
+</h2>
+<p>北京市民对二台政策的期待和看法</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
 <p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
 </h2>
 <p>中共十八届五中全会决定取消实施30多年的独生子女政策，改为全面允许生两个孩子，美国白宫对此举表示欢迎。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
-</h2>
-<p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
