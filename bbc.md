@@ -93,13 +93,13 @@
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国独生子女政策转向未必能解决问题</a>
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
 </h2>
