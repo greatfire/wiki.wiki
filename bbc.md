@@ -21,7 +21,7 @@
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_russia_bomber_carrier" target="bbc-mirror">俄两军机接近美航母 美战机升空拦截</a>
 </h2>
