@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_un_sack_porn_users" target="bbc-mirror">联合国人员因传播儿童色情信息被开除</a>
+</h2>
+<p>联合国内部文件叙述违反操守的四万多名人员遭受的处分，但文件没有公开人员身份、所在地或是否被检控。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_syria_un_vienna" target="bbc-mirror">联合国吁维也纳谈判各方显示灵活性</a>
 </h2>
 <p>力争结束叙利亚内战僵局的维也纳谈判开始；联合国秘书长潘基文呼吁各方勿固执己见。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
-</h2>
-<p>面对中共刚宣布的“二孩政策”，中国民间的反应“不冷不热”。在中国的社交平台上，关于是否生养“二孩”的讨论成为热点。而作为受政策影响最大的中国“80后”，更是表达了“孤独”感和生“二孩”的压力。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
