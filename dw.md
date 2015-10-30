@@ -40,7 +40,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4岁难民儿童在德国遭杀害</a>
 </h2>
@@ -186,7 +186,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部传出不谐音</a>
 </h2>
@@ -232,7 +232,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">36年头一遭 朝鲜劳动党明年召开全代会</a>
 </h2>
@@ -307,7 +307,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx3N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梵蒂冈证实圣座代表团本月曾访京</a>
 </h2>
