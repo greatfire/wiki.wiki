@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
+</h2>
+<p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151030_fooc_french_alps_wolf" target="bbc-mirror">记者来鸿：阿尔卑斯山猎狼记</a>
+</h2>
+<p>狼来了，法国政府派专业小分队追杀。记者跟随经验丰富的猎人走进深山老林，大开眼界。与狼对视，又是种怎样的感觉呢？</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_britain_focus_degrees_jobs" target="bbc-mirror">漫话英伦：就业前景最好与最差的专业和大学</a>
 </h2>
 <p>你想知道英国哪些大学和专业毕业生就业率最高吗？那你一定同样想知道就业前景最差的大学和专业是哪些。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中军方视频通话 美方称“富有成效”</a>
 </h2>
 <p>美海军发言人说，两位将领讨论了两国海军的关系，其中包括军舰互访和两军高层接触。他说，“通话很专业，富有成效。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中海军将领举行视频通话谈南海局势</a>
-</h2>
-<p>美军派遣驱逐舰巡航南中国海人工岛礁12海浬海域引发两国争吵之际，美中两国海军将领进行视频通话，讨论南海局势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博客作者获得欧洲最高人权奖</a>
-</h2>
-<p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
