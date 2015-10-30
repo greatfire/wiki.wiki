@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GxD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王健林哈佛演讲 "澄清"习近平亲属与万达商业关系</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）被《胡润》财富杂志评为全球第15富、中国首富的中国万达集团董事长王健林美国时间周四（10月29日）在著名学府哈佛商学院公开课上演讲时证实，万达集团与国家主席习近平家族曾有直接经济关系，不过，这一关系持续时间不长。据报道，演讲会主持人、哈佛教授史兆威（Willy Shih）在王健林演讲时指出，《纽约时报》曾报道说，万达之所以发展快，关键是有背景，包括习近平等领导人的亲属都是万达股东，望王健林澄清。王健林就此表示，习近平姐夫邓家贵曾于2009年参与万达旗下的商业地产股份有限公司筹资私募，认购股份，但已于2014年以"低价"出售退股。 万达集团周五发表声明称，持股人在这一退股行为中有意放弃了高额利润。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6115529_4,00.jpg" alt="Universität Harvard" title="哈佛大学校区一景"><p>哈佛大学校区一景</p>
+</div> <p>
+王健林指出，万达商业地产股份公司直到2014年底才在香港挂牌上市，邓加贵在上市前两个月以低价全部转让所持股份，邓氏夫妇已不是该公司的股东。他强调，"这件事，邓加贵先生是牺牲了巨大利益的，投资熬了6年，眼看可以赚大钱而不赚。其实，这件事证明的不是腐败，而是恰恰证明，习近平主席治国严，治家更严"。</p>
+<p>
+《纽约时报》曾报道说，中国领导人的家人、朋友通过入股万达获利超过10亿美元。报道称，除习近平亲属外，其前任胡锦涛、前总理温家宝和其他一些高层领导人的亲友都与万达有经济关系。</p>
+<p>
+习近平2012年执政以来，要求严厉反腐，迄今，有大批官员因涉嫌腐败被解职。</p>
+<p>
+中国外交部周五拒绝对相关提问表示态度。外交部一名发言人在例行记者会上称，传闻甚多，不着边际，不值得置评。</p>
+<p>
+凝炼/叶宣（法新社/路透社）</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1GxFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4岁难民儿童在德国遭杀害</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）柏林检察院方面表示，32岁的犯罪嫌疑人Silvio S.承认，他拐骗4岁男童莫罕默德的第二天，因为嫌弃男童"哭闹不止"，而且"想跑掉"，因此就用一条皮带将这名男童勒死。</p>
+<p>
+他还供认，此前还杀害过一名名叫Elias来自波茨坦的6岁男童并将男童的尸体掩埋。警方目前正在寻找埃利亚斯的尸体。</p>
+<p>
+今年7月初，埃利亚斯在波茨坦玩耍时失踪。10月1日，莫罕默德的母亲带着三个孩子前往柏林地方民政部门，莫罕默德在拥挤的人潮中消失无踪。据调查人员表示，莫罕默德一家人来自波黑，一年前开始生活在德国。</p>
+<div>
+监控摄像头拍到嫌疑人的面孔。此后警方在嫌疑人驾驶的汽车的车厢里找到莫罕默德的尸体。 </div>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GxEn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：一年去一次中国很好</a>
 </h2>
 <p>
@@ -69,7 +110,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxF4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：熊猫与礼炮</a>
 </h2>
@@ -208,7 +249,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx49?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美保持海军对话机制</a>
 </h2>
@@ -308,7 +349,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gwvi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔到访李克强家乡</a>
 </h2>
@@ -934,137 +975,6 @@ rechts
 <p>
 今年7月初，克赖恩履新，与原双行长之一的菲辰（Jürgen Fitschen）暂时构成双重领导。明年5月起，克赖恩就将独当一面，成为这家德国最大金融机构的唯一行长。这位剑桥出身的英国银行家被认为高效、缜密，同德意志银行的旧日丑闻无关。很多持股人和观察家希望，他能使德意志银行重获新生。</p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GwLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华首日：谈难民、签合同</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%8D%B1%E6%9C%BA%E7%9B%B8%E4%BC%B4%E9%9A%8F%E8%A1%8C/a-18813577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔在中国--危机相伴随行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德新社指出，难民危机、叙利亚、与中国经济往来上的问题--默克尔这次访华的确"压力山大"。中国领导人将会如何应对这位从远方而来的客人呢？ (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8D%81%E5%B9%B4%E4%B8%83%E6%AC%A1%E8%AE%BF%E5%8D%8E%E7%9A%84%E5%8F%98%E8%BF%81/a-18812991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔十年七次访华的变迁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔2005年11月上任以来，已经有过7次访华。在默克尔第8次访华前夕，德国之声为您盘点她过去7次访华的经历，以及德语媒体十年来对默克尔评价的变迁。 (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E-%E7%BB%8F%E8%B4%B8%E6%98%AF%E4%B8%AA%E5%A4%A7%E9%97%AE%E9%A2%98/a-18809901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华 经贸是个大问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是德国在欧洲以外最大的贸易伙伴。而当前的中国经济走势疲软，会对两国关系产生怎样的影响？本周四开始访华的德国总理默克尔，也将重点关注这一议题。 (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E5%BE%B7%E5%9B%BD%E4%BD%95%E4%BB%A5%E8%A2%AB%E8%8B%B1%E5%9B%BD%E6%8C%A4%E5%88%B0%E4%B8%80%E8%BE%B9/a-18806516" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">对华合作：德国何以被英国挤到一边？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔此次访华可谓“压力山大”：既要在中国经济增长冷却时期为德国经济赢得更多机会，又要接受英国目前在对华合作方面拔了头筹的现实。 (26.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网)中德两国有望在当前的难民危机中开展合作。周四(10月29日)，中国总理李克强在人民大会堂会晤到访的德国总理默克尔时许诺，中方将向接济难民的相关地区国家提供更多的人道主义援助。李克强还强调，联合国框架也是解决眼下问题的一条良好途径。他确信国际社会、欧盟、德国能够团结一致共同克服危机。中国总理说"我们也将为解决叙利亚危机作出贡献。"本周五(10月30日)，中国也将出席在维也纳举行的国际会议，讨论叙利亚问题。</p>
-<p>
-默克尔则说，帮助叙利亚民众"越快越好"。她指出，鉴于多年来的叙利亚冲突已经导致30万人丧生、数百万人流离失所成为难民，因此现在的时间已经非常紧迫。默克尔强调，德国寄希望于外交及政治解决方案。李克强则回应说，面对大量难民，现在务必要尽快掌控局势。他还指出，为了恢复地区的稳定局势，必须要推动危机国家的经济与社会发展、努力消除贫困。中方还表示将为难民来源国提供援助。而对涌入欧洲、德国的难民潮，李克强则表示了"痛心"；中方愿意在冬季到来前提供新一轮的援助。</p>
-<p>
-此次会谈，难民问题是双方讨论的核心。在此之外，经济也依然是两国关系的重点。两国总理就深化德中经济合作达成了一致。今后，法兰克福证券交易所将与上海证券交易所合作，共同成立一家合资公司。双方经济界代表还签署了价值数百亿欧元的协议。仅空客公司就获得了价值155亿欧元(目录价格)的巨额订单，向中国出售130架飞机。空客一名发言人对德新社表示，这是公司与中国迄今签署的最大额订单之一，总共100架A320以及30架A330客机将在2016至2018年间交付。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18813872/16056452" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16056452_404,00.jpg" alt="Airbus A320 " title="中国再买100架A320"></a>
-<p>中国再买100架A320</p>
-</div> <p>
-在这次访问前，不少分析人士曾经担心，由于中国经济降温，德中两国可能无法像以往那样在首脑互访期间签署巨额经济协议。还有人担心，德国今后可能不再是中国在欧盟的首要经济合作伙伴。面对这类担心，两国总理纷纷予以明确否认。默克尔强调，德国在中国有着良好的布局，而且充满自信。而李克强则说，在这个问题上中方并无意去美化事实，重要的是寻找新的合作机遇。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gw7L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔十年八次访华的变迁</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)</p>
-<p>
-<b>第一次访华：</b><b>2006</b><b>年</b><b>5</b><b>月</b></p>
-<p>
-在此之前的施罗德政府(1998年~2005年)被德国媒体认为是"不加批评地一味奉承中国"。而默克尔则在会晤胡锦涛以及温家宝时明确谈及西藏问题、抨击中国的劳教制度、强调互联网自由开放的重要性，还旗帜鲜明地表示"人权不可分割"。尽管此次访华有着庞大的经济代表团随行，但是默克尔却敢于讨论在施罗德甚至科尔时期(1982~1998)避谈的德中分歧。此次访问过后，《南德意志报》、《法兰克福汇报》纷纷对默克尔表示赞扬，认为德国终于找到了和中国打交道的正确声调：求实、友好、坚定、冷静。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,2028113_4,00.jpg" alt="Merkel in China" title="2006年5月"><p>2006年5月</p>
-</div> <p>
-<b>第二次访华：</b><b>2007</b><b>年</b><b>8</b><b>月</b></p>
-<p>
-默克尔此行基调依然和第一次相似。在经济代表团随行的同时，德国总理再次直率地谈及人权问题，并且会晤了宗教界、维权人士等非官方的代表。默克尔还谈及了知识产权保护问题。值得注意的是，2007年时，中国尚未取代德国成为全球出口冠军，暂时位列第二；但德国总理府已经在对外界表示，中国在多个工业领域成为了必须认真对待的竞争对手。此外，默克尔还试图说服中方更多地投入气候保护，接受《京都议定书》所规定的减排义务。德语媒体对此次访华同样持总体赞扬的态度，称默克尔"没有把生意放在良知之前"。</p>
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,2793574_4,00.jpg" alt="Bundeskanzlerin Angela Merkel empfängt am Sonntag, 23. Sept. 2007, im Bundeskanzleramt in Berlin den Dalai Lama" title="2007年9月底，默克尔和达赖喇嘛在柏林会晤，引发中方的强烈不满"><p>2007年9月底，默克尔和达赖喇嘛在柏林会晤，引发中方的强烈不满</p>
-</div> <p>
-<b>第三次访华：</b><b>2008</b><b>年</b><b>10</b><b>月</b></p>
-<p>
-在此次访问一年前，即2007年9月底，默克尔和达赖喇嘛在柏林会晤，引发中方的强烈不满，导致两国关系一度降温。而就在访问之前几周，全球金融危机爆发。在这一背景下，默克尔飞赴北京进行访问，并参加第7届亚欧峰会。默克尔在峰会上指出，中国和印度这两个正在崛起的亚洲国家对解决危机具有十分重要的作用。中国总理温家宝则明确欢迎德国经济界前往中国投资。除了经济危机，默克尔也依然提及了人权问题，并且会见了一些中国公民社会的代表。德语媒体则普遍认为，默克尔此行重点谈及全球金融危机，说明中国在国际社会中的地位越来越重要。</p>
-<div class="picBox	medium
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,5811840_4,00.jpg" alt="Flash-Galerie Merkel in China Terrakottaarmee Xian" title="2010年7月"><p>2010年7月</p>
-</div> <p>
-<b>第四次访华：</b><b>2010</b><b>年</b><b>7</b><b>月</b></p>
-<p>
-2009年秋天，德国举行联邦议会大选，默克尔所在的基民盟甩开了此前的执政伙伴社民党，得以和自民党联合执政，默克尔则继续出任总理。此次访问，除了和温家宝讨论经贸问题、就加强德中合作达成共识，默克尔还前往中共中央党校同学员进行了45分钟的座谈，共同讨论不同政治制度的问题。在与温家宝的联合新闻发布会上，默克尔强调两国在打击假冒产品问题的分歧，并要求中国改善外企的投资环境。她还以人权状况不如意为由，表示欧盟不会立即解除对华武器禁运。而在次日于西安举行的德中企业界代表座谈会上，两国商界人士互相指责对方设置市场壁垒；默克尔则对这一座谈的开放性讨论表示赞赏。</p>
-<p>
-<b>第五次访华：</b><b>2012</b><b>年</b><b>2</b><b>月</b></p>
-<p>
-在这次访问前夕，欧元区正饱受希腊危机的困扰。也因此，众多德语报刊认为，此行默克尔的重点必然是经济问题，力争中国在欧元危机中能够有所帮助。德国经济界则希望默克尔能够敦促中国进一步开放市场、保护公平竞争。人权组织则呼吁默克尔切勿忽视中国的人权。默克尔在中国社科院发表演讲，要求中国平等对待前往投资的德国企业，并呼吁中国在国际金融、政治层面发挥更大作用。而中国总理温家宝则在联合新闻发布会上表示，中方对欧元区保持信心，但同时也说，解决欧债问题，欧方自身努力是基础、也是关键。而原定和《南方周末》编辑的会面则被临时取消，与维权律师莫少平的会晤也受到中国当局的阻挠。德语媒体在事后点评称，中国当局在高规格礼遇默克尔的同时，也无法掩盖对于中国维权人士的紧张不安。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18812991/16206245" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16206245_404,00.jpg" alt="China Deutschland Angela Merkel bei Wen Jiabao in Peking" title="2012年8月"></a>
-<p>2012年8月</p>
-</div> <p>
-<b>第六次访华：2012年8月</b></p>
-<p>
-仅仅时隔半年，默克尔再次访华，率团参加德中政府间磋商会议。由于欧元区债务危机依然严峻，因此舆论认为人权问题并不是此次访问的核心议题。双方在会谈中决定建立一个中德经济咨询委员会，并希望能够通过谈判的方式来处理太阳能电池倾销等纠纷。中德两国签署了达成了总价值高达60多亿美元的经济合同。与早年间的访问不同，默克尔的此次访问遭到了德国国内的一些批评。联邦议会人权委员会主席柯尼希斯(Tom Koenigs)就说，默克尔过于专注于经济问题。德语媒体事后也点评称，德中关系还从来没有那么好过，但德中之间只求"和谐"并非好事。德语媒体批评默克尔的妥协与转变，呼吁她切莫忽视中国人权问题。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18812991/17761672" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17761672_404,00.jpg" alt="Angela Merkel in China" title="2014年7月"></a>
-<p>2014年7月</p>
-</div> <p>
-<b>第七次访华：2014年7月</b></p>
-<p>
-默克尔此行重点依然是德中经济合作。而中国经济此时已经出现了疲软迹象，同样也是两国领导人在会谈中所关心的。两国经济界再次签署价值数十亿欧元的经济合同，法兰克福还获得了中国授权的800亿元人民币的RQFII额度，用以开展双方货币直接交易。默克尔同时也低调地指出，成功的经济合作与人权对话、法治国家建设不可分割；李克强则回应说，愿在相互尊重的前提下开展人权对话，并许诺中国在经济发展的同时，将继续推动人权事业的发展。此次访问期间，中德经济咨询委员会也在人民大会堂首次召开会议，并将建议书提交两国总理。但这份建议书却引发了不小争议。德新社等媒体爆料称，建议书草案中曾经批评德国媒体"对中国的人权、政治问题进行了不负责任的失实报道"，但在正式文本中又被删除。《南德意志报》事后刊发社论，强烈批评西方经济界以及政界在同中国打交道时过于盲目天真，"跟着北京的宣传鹦鹉学舌或者是听从于北京的吩咐"，并问道："究竟什么样的政府能够为了做生意而出卖自己的价值观？"</p>
 
 </p>
 <p>
