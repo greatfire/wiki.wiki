@@ -81,7 +81,7 @@
 </h2>
 <p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_myanmar_election_attack" target="bbc-mirror">缅甸大选：反对党竞选集会受到刀剑攻击</a>
 </h2>
