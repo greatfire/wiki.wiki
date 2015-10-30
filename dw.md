@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部的不谐音</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）针对姐妹党派基民盟（CDU）、基社盟（CSU）近来鉴于难民问题的分歧加剧，社民党主席、德国副总理加布里尔（Sigmar Gabriel）提出了严厉批评。"鉴于大量难民到来、我们的国家正面临巨大挑战，CDU与CSU之间的争执已经让政府行动能力受到威胁"，他对德国媒体"明镜在线"说。这种"互相之间的勒索和辱骂"是"有失尊严、不负责任的"。</p>
+<p>
+<b>泽霍费尔下最后通牒</b></p>
+<p>
+巴伐利亚州州长、基社盟主席泽霍费尔（Horst Seehofer）强硬地表示，要尽快对难民来德数量进行限制，并以政治和司法后果相威胁。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18817223/18815900" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18815900_404,00.jpg" alt="Flüchtlinge an der deutsch-österreichischen Grenze" title="德奥边境的难民"></a>
+<p>德奥边境的难民</p>
+</div> <p>
+不过对于外界就大联合政府面临破裂风险的猜测，社民党予以驳回。基社盟州党团主席哈瑟尔费尔特（Gerda Hasselfeldt）强调，无论议会党团联盟解散还是来自基社盟的部长离职都无济于问题解决，因此也没有人考虑这些。</p>
+<p>
+<b>加布里尔的警告</b></p>
+<p>
+对于泽霍费尔的最后通牒，德国总理、基民盟主席默克尔并没有给出积极回应。而社民党的加布里尔则警告，联盟党内部的争执时间越长，将越多失去民心，而右翼也将越发得势。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-18817223/18816966" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18816966_404,00.jpg" alt="Deutschland Flüchtlinge in Passau" title="抵达德国巴伐利亚帕绍的难民"></a>
+<p>抵达德国巴伐利亚帕绍的难民</p>
+</div> <p>
+与此同时，默克尔所面对的来自党内的压力也逐渐增加。基民盟议会党团已经开始准备要求限制难民继续来德的提案，基民盟的政治家冯-施泰滕（Christian von Stetten）对《商报》说。"我们在观望，政府在周末将做出怎样的决议。"</p>
+<p>
+<b>难民问题：下一步怎么办？</b></p>
+<p>
+据估计，周四（10月29日）一天有近6千人穿过德奥边境，这与之前几天相比减少了几百人。德国警方发言人称，人数的下降以及奥地利方面更规律的输送让抵德难民更快得到安置。不过，前往德国的难民潮没有丝毫停止的迹象。</p>
+<p>
+周日，大联盟政府代表将在柏林就难民问题展开新一轮的会议。各方将在会议上互相靠拢、还是继续争吵，外界正拭目以待。</p>
+
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部传出不谐音</a>
 </h2>
 <p>
@@ -61,7 +105,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">36年头一遭 朝鲜劳动党明年召开全代会</a>
 </h2>
@@ -1025,25 +1069,6 @@ rechts
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gw7l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：谁是北京的好朋友？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周三启程前往中国，于周四抵达北京，有一个庞大的商业代表团随行。《法兰克福汇报》周三（10月28日）一篇文章开篇指出，时过境迁，逾一年前，默克尔上次在中国访问的时候，
-<a href="http://dw.com/zh/%E9%87%8D%E5%8E%8B%E4%B9%8B%E4%B8%8B-%E6%96%87%E5%BE%B7%E6%81%A9%E5%91%8A%E5%88%AB%E4%BF%9D%E6%97%B6%E6%8D%B7%E9%A2%86%E5%AF%BC%E8%81%8C%E5%8A%A1/a-18789083">文德恩</a>
-（Martin Winterkorn）以大众总裁的身份左右随行，而今，陪同默克尔一同访问的是新的大众掌门人穆勒（Matthias Müller）："德国政府方面如今的评估是，大众丑闻不会给中国的业务带来影响。理由在于：柴油车在中国鲜有销售。对大众来说，中国是最重要的销售市场。不仅是大众，对其他德国汽车制造商来说，情况也是如此。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-18813017/18742670" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18742670_404,00.jpg" alt="Matthias Müller Nachfolger Winterkorn Volkswagen" title="有知情人士向路透社透露，大众新总裁穆勒将随同默克尔此次访华，并向后者报告有关该集团尾气丑闻内部调查的最新进展。"></a>
-<p>有知情人士向路透社透露，大众新总裁穆勒将随同默克尔此次访华，并向后者报告有关该集团尾气丑闻内部调查的最新进展。</p>
-</div>
-<p>作者Günter Bannas接着写道："自从施罗德（Gerhard Schröder）时代，德国总理访华之旅总是有些特殊：政府首脑要兼职旅行推销员。施罗德的计划是每年去一次北京。这一点他几乎做到了。每次，除了北京之外，他还会再拜访一个工业城市。默克尔继承了这个传统。10年前她当选德国总理。这次访华，是她第8次访问中国。除了北京之外，她之前已经选择了上海、南京、西安、广州、成都这几个目的地。这次旅行，她将会去北京和合肥。拥有汽车、纺织、钢铁、化工等行业的合肥市是安徽省省会。默克尔每次访问中国，都有一个庞大的高级商务代表团随行。根据德国政府的数据，5000家德企已进军中国，与之相比，在印度的德企数字是1600。"</p></p>
 <p>
 	<small> ============== 2天前</small>
 </p>
