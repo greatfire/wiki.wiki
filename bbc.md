@@ -51,7 +51,7 @@
 </h2>
 <p>美国海军称，两架俄罗斯远程海上巡逻机飞临“里根”号航空母舰上空。美海军出动4架战斗机伴飞。俄战机最终“安全”飞离。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
 </h2>
