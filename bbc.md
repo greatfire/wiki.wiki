@@ -27,7 +27,7 @@
 </h2>
 <p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
 </h2>
 <p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
