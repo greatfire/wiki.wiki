@@ -21,7 +21,7 @@
 </h2>
 <p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
 </h2>
 <p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
