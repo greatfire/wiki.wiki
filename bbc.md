@@ -21,7 +21,7 @@
 </h2>
 <p>浮世绘是江户时代265年期间最具代表性的日本画鼎盛期。当时畅销的除了名师作品，就是法规禁止、黑市流通的“笑绘”（夸张地描绘性器官等博人一笑），后来称“春画”。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_south-china-sea_china_us_arbitration" target="bbc-mirror">吴胜利：“美方挑衅行动可能导致擦枪走火”</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
