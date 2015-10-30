@@ -41,6 +41,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二胎政策的期待和看法</a>
+</h2>
+<p>北京市民对二胎政策的期待和看法</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151030_press" target="bbc-mirror">英媒：松绑未必促多生 计生仍然是国策</a>
 </h2>
 <p>中共十八届五中全会上宣布，放弃“独生子女”政策，全面实施一对夫妇可生育两个孩子的“新政”。英国大报议论纷纷。</p>
@@ -130,12 +136,6 @@
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
-</h2>
-<p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
-<p>
-	<small> ============== 12小时前</small>
 </p>
 <table>
     <tr>
