@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_health_who_statement" target="bbc-mirror">世卫：没有呼吁公众禁止吃加工肉类</a>
+</h2>
+<p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_japanese_shunga_exhibition_taboos" target="bbc-mirror">特写：东京春画展意外引发日本“春画潮”</a>
 </h2>
 <p>浮世绘是江户时代265年期间最具代表性的日本画鼎盛期。当时畅销的除了名师作品，就是法规禁止、黑市流通的“笑绘”（夸张地描绘性器官等博人一笑），后来称“春画”。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>美国海军称，两架俄罗斯远程海上巡逻机飞临“里根”号航空母舰上空。美海军出动4架战斗机伴飞。俄战机最终“安全”飞离。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
 </h2>
 <p>中共决定放宽现行的人口政策，未来将允许所有的夫妻生育两个子女，等于宣告终结了实行三十多年的一胎化政策。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151029_press_review" target="bbc-mirror">英媒：中国在南沙群岛修人工岛缺乏战略逻辑</a>
-</h2>
-<p>文章说，中美两国任何有关动武的暗示都不应该被忽视，双方都有责任小心行事。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
