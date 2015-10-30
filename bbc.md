@@ -57,7 +57,7 @@
 </h2>
 <p>中共十八届五中全会决定取消实施30多年的独生子女政策，改为全面允许生两个孩子，美国白宫对此举表示欢迎。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
 </h2>
