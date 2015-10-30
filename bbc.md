@@ -75,7 +75,7 @@
 </h2>
 <p>瑞银（UBS）警告，香港和伦敦等全球主要都市房地产市场面临泡沫破灭风险。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>你想知道英国哪些大学和专业毕业生就业率最高吗？那你一定同样想知道就业前景最差的大学和专业是哪些。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_wang-jianlin_first_responses" target="bbc-mirror">王健林首次回应习近平家人入股万达传闻</a>
 </h2>
