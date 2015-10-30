@@ -17,7 +17,19 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_south-china-sea_china_us_arbitration" target="bbc-mirror">吴胜利：“美方挑衅行动可能导致擦枪走火”</a>
+</h2>
+<p>中国海军司令员吴胜利对美国海军作战部长理查德森表示，如果美国继续在南中国海争议海域“进行危险的挑衅行动”，双方海空一线兵力之间极有可能“发生严重紧迫局面，甚至擦枪走火”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国一孩政策转向未必能解决问题</a>
+</h2>
+<p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国独生子女政策转向未必能解决问题</a>
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
@@ -27,7 +39,7 @@
 </h2>
 <p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_myanmar_election_attack" target="bbc-mirror">缅甸大选：反对党竞选集会受到刀剑攻击</a>
 </h2>
@@ -51,7 +63,7 @@
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_airbus_merkel_china" target="bbc-mirror">默克尔访华：空客大单 促进德中经贸</a>
 </h2>
 <p>在德国总理默克尔访问北京期间，中国同意向欧洲飞机制造商空中客车购买130架喷气客机。德国努力捍卫中国在欧洲最大贸易伙伴国的地位。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国正式宣布结束30多年的一胎政策</a>
-</h2>
-<p>刚刚结束的中共十八届五中全会决定，将全面实施一对夫妇可生育两个孩子政策，并积极开展应对人口老龄化行动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国全面放开二胎政策以扭转人口老化趋势</a>
-</h2>
-<p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
