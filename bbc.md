@@ -33,7 +33,7 @@
 </h2>
 <p>你想知道英国哪些大学和专业毕业生就业率最高吗？那你一定同样想知道就业前景最差的大学和专业是哪些。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_wang-jianlin_first_responses" target="bbc-mirror">王健林首次回应习近平家人入股万达传闻</a>
 </h2>
