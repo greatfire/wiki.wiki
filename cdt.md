@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25q7jt91m0aw8.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,127 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E7%8E%8B%E5%81%A5%E6%9E%97%E9%81%93%E7%A0%B4%E5%A4%A9%E6%9C%BA%EF%BC%9A%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AE%B6%E6%97%8F%E4%B8%87%E8%BE%BE%E6%8C%81%E8%82%A1/" target="cdt-mirror">美国之音 | 王健林道破天机：习近平家族万达持股真相</a>
+</h2>
+<p><p>作者：方冰</p>
+<p>纽约—中国财新传媒旗下财经网10月30日报道，中国首富、万达集团董事长王健林头一天在美国哈佛大学公开演讲时，回应主持人就中国最高领导人习近平姐姐、姐夫控股的公司曾入股万达旗下的万达商业地产提出的问题，一语道破天机，直接证实了美国之音和纽约时报等媒体先前报道的习近平家族万达持股真相。</p>
+<p>经过多年深入调查并首先揭示习近平家族财富的纽约时报记者傅才德，星期五接受美国之音采访时指出，王健林星期四关于习近平家族财富的公开讲话可能犯了一个错误，以至于给了外界一个窗口，让人们看到在中国有权优势的人可以把股权在名义上转让给别人，让自己变成一隐藏在幕后的实际股东。</p>
+<p>财新网星期五报道，中国地产大亨王健林星期四在哈佛大学主讲“公开课”，在回应有关纽约时报报道时，他说，齐桥桥和邓家贵在万达上市前两个月就已经把万达的股票全部转让，并说 “这件事邓家贵先生是牺牲了巨大利益的”。齐桥桥和邓家贵是中国国家主席、中共总书记习近平的姐姐和姐夫。</p>
+<p>但是，财新这篇报道王健林赞扬习近平“治国严，治家更严”的文章几个小时后就从财新网上被撤下。</p>
+<p><strong>习家族仍是股权主人</strong></p>
+<p>傅才德告诉美国之音说，“奇怪的是，邓家贵和齐桥桥那个时候（2014年12月）已经没有万达的股票了，因为根据工商局的材料，2013年10月份，他们已经把他们万达的股权转让给他们的一个长期职工徐再生。”</p>
+<p>傅才德说，王健林在哈佛演讲中可能无意中说出了邓家贵和齐桥桥实际上仍然是股权主人的事实， “虽然那个时候齐桥桥和邓家贵已经没有万达的股票，但实际上他们有。王健林有可能犯了个错误，但这给了我们一个窗户，看到中国很有权力的人有办法把他们的股权名义上让给别人，这就是所谓的‘白手套’现象。”</p>
+<p>星期五，傅才德就此在纽约时报发表报道说，“在为他（王健林）的公司与习近平家族的关系辩护时，王健林先生可能无意中在提醒大家有关中国权贵之间的通常做法：为掩盖商业利益，有时要把股份转让给亲戚或商业伙伴。”</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/D0DF79CF-68F4-42ED-94E4-40996754F77A_w640_s.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/D0DF79CF-68F4-42ED-94E4-40996754F77A_w640_s.jpg" alt="D0DF79CF-68F4-42ED-94E4-40996754F77A_w640_s" width="640" height="280"></a><br>
+秦川大地投资公司2014年年度报告中没有列出任何投资(傅才德提供）</p>
+<p>傅才德说，截止星期五，秦川大地投资有限公司现在仍只有一个股东，就是徐再生。</p>
+<p>今年4月28日，傅才德在纽约时报发表《万达帝国王健林：游刃于商业与权贵之间》后告诉美国之音，“2013年10月8日，齐桥桥把她在秦川大地公司的股权转让给一个人，徐再生，这个人是他们的职员，公司副经理。”</p>
+<p>他说，从工商局内部档案查获的信息显示，“徐再生从2000年开始就在齐桥桥和邓家贵持股的深圳远为投资有限公司工作，到2013年他已经跟齐桥桥、邓家贵工作了13年了。所以，我们虽然不能说这些股份还是齐桥桥的，但是应该有一点怀疑。”</p>
+<p><strong>怀疑被王健林证实</strong></p>
+<p>显然，半年前傅才德的怀疑，半年后让王健林在哈佛证实了。这也许是当局立刻撤下这篇文章的主要原因之一。傅才德在报道中说，“中国商人对最高领导人的股权持有作出评论是极为罕见的”。</p>
+<p><strong>公共记录无法证实已经卖掉万达股份</strong></p>
+<p>傅才德在星期五的报道中说，万达上市前的文件显示，秦川大地投资有限公司在2014年8月中旬仍是万达股权持有公司。</p>
+<p>报道说，从公共记录看不到秦川大地是不是已经卖掉了万达的股份。他还说，2013年底秦川大地持有3家公司股份，其中包括万达。而在该公司2014年的年度报告中，没有列出任何投资。</p>
+<p>财新网的报道说，王健林是首位在美国哈佛大学“公开课”上演讲的中国企业家，王健林在演讲中还说，万达“没有背景”，“公司发展靠的是商业模式和企业管理”。</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/F0785891-4563-4758-8F9E-4C2F9D8F8561_w640_s.png"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/F0785891-4563-4758-8F9E-4C2F9D8F8561_w640_s.png" alt="F0785891-4563-4758-8F9E-4C2F9D8F8561_w640_s" width="550" height="309"></a></p>
+<p><strong>万达的高层背景已被证明</strong></p>
+<p>傅才德说，纽约时报的调查已经证明了王健林不仅有背景，而且有很大的背景。“当然，很多人说王健林很有能力，很聪明，是个非常好的商人，但是，我们已经证明了他有背景，他有这么多强有力的领导人跟他有金融方面的关系。”</p>
+<p>傅才德说，万达上市前的20个最大股东中有4个是中共政治局委员以上领导人的亲戚和商业伙伴。</p>
+<p>傅才德说，王健林星期四在的演讲已经公开承认了万达与习近平家族的关系。“还有贾庆林、温家宝家族，第四个，最大的是王兆国家族。这是我们已经证明了的，有可能还有一些人，但是我们没有证明，所以只能说这4个。他们4个家庭的股票价格现在一共是12亿美金。而王兆国的亲属，他们最初花了50万美金，现在的价格大概是5亿美金，增加了1000倍。”</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E7%8E%8B%E5%81%A5%E6%9E%97%E9%81%93%E7%A0%B4%E5%A4%A9%E6%9C%BA%EF%BC%9A%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AE%B6%E6%97%8F%E4%B8%87%E8%BE%BE%E6%8C%81%E8%82%A1/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%87%E8%BE%BE/?category=18271" rel="tag">万达</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%A1%A5%E6%A1%A5/?category=18271" rel="tag">习桥桥</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%82%85%E6%89%8D%E5%BE%B7/?category=18271" rel="tag">傅才德</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BE%90%E5%86%8D%E7%94%9F/?category=18271" rel="tag">徐再生</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E8%B4%B5%E8%B5%84%E4%BA%A7%E9%98%B6%E7%BA%A7/?category=18271" rel="tag">权贵资产阶级</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E8%B4%B5%E9%9B%86%E5%9B%A2/?category=18271" rel="tag">权贵集团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E5%81%A5%E6%9E%97/?category=18271" rel="tag">王健林</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A7%A6%E5%B7%9D%E5%A4%A7%E5%9C%B0/?category=18271" rel="tag">秦川大地</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3/?category=18271" rel="tag">美国之音</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A3%99%E5%B8%A6%E5%85%B3%E7%B3%BB/?category=18271" rel="tag">裙带关系</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%93%E5%AE%B6%E8%B4%B5/?category=18271" rel="tag">邓家贵</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BD%90%E6%A1%A5%E6%A1%A5/?category=18271" rel="tag">齐桥桥</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2-%E4%B8%BA%E7%8E%8B%E5%AE%87%E5%8F%91%E5%A3%B0%E6%8E%A5%E5%8F%97%E5%A4%96%E5%AA%92%E8%AE%BF%E9%97%AE-%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%88%98%E5%A3%AB/" target="cdt-mirror">自由亚洲 | 为王宇发声接受外媒访问 维权律师刘士辉遭警方讯问</a>
+</h2>
+<p><p>中国维权律师刘士辉周四下午突遭警方带走，警方针对其为王宇律师儿子联署声援及接受外媒采访等问题进行询问，其后获释。因事件敏感，刘士辉接受本台采访时表示不便多说。另一联署人余文生律师称，已经做好被警方讯问的准备，而相关联署文件已经做好安全备份。</p>
+<p>中国维权律师刘士辉周四下午在其友人丁德元位于上海浦东新区合庆镇的家中，被浦东公安分局合庆派出所警员带走。警方讯问刘士辉三个小时，内容主要围绕联署声援遭当局以“煽动颠覆国家政权罪”拘捕的维权律师王宇，和其儿子包卓轩境外被捕事件，以及接受外媒采访。</p>
+<p>记者周五致电刘士辉，他表示鉴于目前处境，不能多说：“这个事情算了，反正他也把我放回来了。”</p>
+<p>记者：“这个孩子的事情现在是不是比较敏感？”</p>
+<p>刘士辉：“我毕竟是临时住在上海这里，考虑到现实的这种处境，这件事情可以是说已经过去了。”</p>
+<p>记者：“你以后还会不会再被他们叫去呢？”</p>
+<p>刘士辉：“这是可想而知的，毕竟我要在这个地方继续住下去。”</p>
+<p>事发时目睹刘士辉遭警方强制带走的丁德元周五告诉本台：“警察带刘士辉走，我问他，你们是不是让他过夜？他们说这是上头安排的，我也不清楚。我说刘士辉在这 里是我作为他的朋友要对他负责，如果今天晚上他不回来的话,我就去派出所找他，他后来说，这是领导要和他谈谈话，当天六点不到刘士辉就回来了。这样无缘无 故的带他走确实是很不公平，如果刘律师不去的话，他们肯定要强制。后来刘律师跟我说了，是因为为王宇律师的儿子签名联署的事情。”</p>
+<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/c62f7c25-7618-478e-b265-c54b9bb790bc.jpeg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/c62f7c25-7618-478e-b265-c54b9bb790bc.jpeg" alt="c62f7c25-7618-478e-b265-c54b9bb790bc" width="550" height="413"></a></p>
+<p>本月11日，近百名维权律师就王宇与包龙军的独子包卓轩于缅甸境内遭强迫失踪事件发布紧急联署声明，敦促中国当局立即停止对包卓轩及其他“709事件”被失踪律师家属的骚扰。</p>
+<p>声 明指出，今年7月9日开始，中国维权律师遭中国警方残酷打压，被软禁的包卓轩与其父母的朋友幸清贤和唐志顺在出逃中国后于缅中交界区域遭强迫失踪。种种迹 象表明，中国警方对包卓轩等人的失踪具有无法推卸的责任。要求中国当局保障未成年人包卓轩的人身安全，协同缅甸政府及时查找上述人士的下落并停止打压维权 律师及家属，保障中国公民的出国权和回国权。</p>
+<p>另一名参与联署的维权律师余文生告诉本台，已经做好了被警方带走讯问的准备，有关联署的相关文件均已安全备份。</p>
+<p>余文生：“我还没有被约谈，被讯问的准备我有，但是我感觉无所谓，他们找我也没有什么意义，因为他们每次找我我都不会屈服的。我已经做好了很多的备份准备，如果他们找我，我会采取一些其他的反制措施。709事件以来，他们打压律师,希望律师在很多问题上沉寂，等于是全面退缩，现在律师用一种反击的方式，不再屈服于他们这种打压，这种势头是当局不能容忍的。”</p>
+<p>据报道，包卓轩目前已由中国警方押送回内蒙古老家监视居住，而中国当局播出的有关包卓轩的消息目前未能得到独立证实。此外，为营救包卓轩遭中国警方逮捕的唐志顺和幸清贤目前仍下落不明。</p>
+<p>特约记者：忻霖   责编：胡汉强/寇天力</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2-%E4%B8%BA%E7%8E%8B%E5%AE%87%E5%8F%91%E5%A3%B0%E6%8E%A5%E5%8F%97%E5%A4%96%E5%AA%92%E8%AE%BF%E9%97%AE-%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%88%98%E5%A3%AB/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%85%E5%8D%93%E8%BD%A9/?category=18271" rel="tag">包卓轩</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%85%E8%92%99%E8%92%99/?category=18271" rel="tag">包蒙蒙</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%85%E9%BE%99%E5%86%9B/?category=18271" rel="tag">包龙军</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E5%AE%87/?category=18271" rel="tag">王宇</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A4%A7%E6%8A%93%E6%8D%95/?category=18271" rel="tag">维权律师大抓捕</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%8F%B0/?category=18271" rel="tag">自由亚洲电台</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E9%83%AD%E5%BB%BA%E9%BE%99%EF%BC%9A%E4%B8%80%E8%83%8E%E5%8C%96%E7%9A%84%E6%8E%A8%E6%89%8B%E4%B8%8E%E5%8A%9F%E8%87%A3/" target="cdt-mirror">三剑客 | 郭建龙：一胎化的推手与“功臣”</a>
+</h2>
+<p><div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%AE%A1%E5%88%92%E7%94%9F%E8%82%B2.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%AE%A1%E5%88%92%E7%94%9F%E8%82%B2.jpg" alt="张晓刚作品《血缘：大家庭2号》 " width="600" height="463"></a><p>张晓刚作品《血缘：大家庭2号》</p></div>
+<p>随着一胎化政策终结，曾经的计生功臣们纷纷跳出来，否认自己和一胎化政策有关。</p>
+<p>比如，曾经从1988年开始任职国家计生委主任十年之久的彭佩芸就称不赞成一胎化政策，虽然在她当政的时候，计生罚款在地方愈演愈烈。而有“计划生育之父”之称的田雪原虽然在计生工作的资料化、模型化问题上举足轻重，却早就改弦更张，宣称不赞成一胎化。此外，还有前国家计生委宣传处处长陈剑也着书反思一胎化政策。主掌全国妇女肚子问题的前计生官员们，纷纷成了维护家庭生育权利的守护神，让人感到事态变化之迅速。</p>
+<p>我一贯主张，任何一个政策，不管是好是坏，必须找出一个或者几个负主要责任的人，以便於将来论功行赏或者钉上耻辱柱。作为影响了中国数代人的计生一胎化政策，我们显然不能满足於找到那些“不赞成”的人，而更应该找到当年的推手与功臣，才能更好地理解计划生育政策产生和出炉的经过。</p>
+<p><strong>早期推手：从计划经济到计划生育</strong></p>
+<p>人们很少注意到，计划生育政策其实是中国乃至世界历史上最大规模的计划经济试验。当中国逐步废除大部分计划经济政策的时候，计划生育不仅保留了下来，还成为了影响每个人的国策。</p>
+<p>之所以说计划生育其实是经济试验，与早期推手的经济理论有关。这就不得不谈到以马寅初为首的计划经济学家们。</p>
+<p>现在人们只知道，是马寅初提出了中国最早的计划生育思想，却很少理解马寅初之所以提出这种思想的理论依据。实际上，马寅初是个不折不扣的计划经济学家，他的生育理论是与经济学相关的。</p>
+<p>在1949年之後计划经济发达的年份里，人并不被看做人，而只是社会主义计划经济中的一种要素而已，他提供生产力，同时要消费产品。</p>
+<p>由於上世纪五十年代初实施计划经济造成的极大萧条，社会无法生产出足够的产品。现代经济学者都会知道，只要市场发挥足够的作用，就能够把人力和资本都进行优化，从而生产出足够的产品。但在当时，经济学家只能在计划经济的框架内，为这个注定无解的问题寻找答案。</p>
+<p>在反思这个问题时，马寅初等人认为，既然短期内无法生产更多的产品，也无法把更多的人组织到生产中，那麽，只有减少人口这一条路可以走。这就是计划生育的理论基础。</p>
+<p>翻开马寅初的《新人口论》，通篇都是计划经济思维，其核心是，只有减少人这个消费要素，才能增加物资积累，把这些物资用到社会主义建设之中。</p>
+<p>“我国的国民收入在1956年将近900亿元，其中消费部分约为79%，积累部分约为21%。因人口多，所以消费大，积累小，而这点积累又要分摊在这许多生产部门之中，觉得更小了。我要研究的就是如何把人口控制起来，使消费的比例降低，同时就可以把资金多积累一些。”[1]</p>
+<p>由於理论基础是计划经济的，马寅初也得到了中国计划经济之父陈云的大力支持[2]。另外，一批民主人士紧跟风潮，也纷纷献计献策，比如，最得力的鼓吹者之一邵力子，在1955年提出了着名的蝌蚪避孕法，即妇女通过服食生蝌蚪，来达到避孕的效果[3]。</p>
+<p>不过，幸运的是，早期的推手仍无法通过计算得出到底要把人口控制到什麽程度，缺乏数学上的依据，形不成具体政策。以马寅初为例，他个人计算50年後，中国人口将达到26亿[4]，这种计算非常初步，能形成方向，却形不成模型。这个时期，虽然计生言论已经甚嚣尘上，却还不至於形成一胎化这种极端性强制措施。</p>
+<p>而下一代推手，则把数学和模型上的工具授予了执政者。</p>
+<p><strong>第二代推手：拿模型说事儿</strong></p>
+<p>由於“文革”前和“文革”中的经济政策失败，大量劳动力无法找到工作，中共一方面组织青年人上山下乡，另一方面重拾法宝，开始控制人口。而最有效的解决人口失业问题的做法：实行资本主义和市场经济，却被彻底忽略。计划生育的做法，是用另一个错误来修正前面错误带来的恶果。</p>
+<p>1968年，国务院计划生育领导小组成立。在未来的十年里，中国在计划生育问题上开展了一系列的措施，比如，提倡少生、稀生、晚生，发放避孕药具，加强宣传力度，并开展了几次计划生育工作会议。</p>
+<p>然而，由於缺乏具体的资料，计划生育工作只能停留在宣传鼓励阶段，缺乏执行目标。</p>
+<p>1978年，随着“文革”的结束，中国政策出现了一系列的调整。与人们现在的认知相反，不管是工业还是农业，当时的执政者并没有以市场化改革作为目标，只是走一步看一步，被动地改革。在这样的背景下，计划生育这个带着严重计划经济色彩的政策，不仅没有被取消，反而得到了加强。这一年，随着陈慕华成为了计划生育领导小组的头儿，政策力度也随之加码。</p>
+<p>此刻的政府意识到，由於中国是一个口号和指标社会，就连抓右派和杀人都要订立指标，如果要想让计划生育更有效果，必须在指标上得到保证。但如果要制定指标，必须有一定的计算依据。最初，人们把目标定为2000年控制在12亿以内。但是，每对夫妇生育多少，才能控制在12亿以内呢？这是陈慕华无法回答的，必须依靠其他能说会算的人来回答。</p>
+<p>这并不用等太久。1980年，善於把握风向标的人已经开始提出自己的学术成果。一位叫做田雪原的人在宋健的支持下，提出了一个粗糙的模型，对中国未来的人口数量进行估计。在世界范围内，人们的确把数学模型运用於社会学研究，并成为制定政策的参考。然而，没有国家敢於依靠一两个粗糙的模型来干涉公民的权利。这是因为，相对於人类社会的复杂程度，任何的模型都无法做到准确，更无法形成精确的计算，任何小的偏差都可能酿成大祸。对於人权的忌惮，让社会学家仅仅停留在研究层面，但要把研究成果运用於实际，都慎之又慎。</p>
+<p>田雪原的模型极为粗糙，从後来的结果看，计算与实际情况偏差极大。但他敢於说话和论断，提出了每对夫妇生育数分别为1、1.5和2时，全国人口未来的走势[5]。这种数学化的做法很快影响了高层。</p>
+<p>田雪原走通的这条以学术讨好执政者的道路被人们纷纷效仿，一时间，各类高校纷纷展开人口政策研究，各种“人口专家”辈出，计划生育学会、杂志如同雨後春笋，争当走马。即便在今天，一胎化政策废除的前夜，仍有各种专家认为不应该放开人口控制，比如中国人民大学的廖振武就是其中最活跃的一个。</p>
+<p>根据田雪原计算，为了在2000年控制人口在12亿，那麽每对夫妇只能生育1.7个孩子[6]。於是，1.7个孩子就成了政策制定者的梦靥。1.7意味着有的人可以生育两个，有的人只能生育一个，到底谁能生两个，谁只能生一个？</p>
+<p>在中国，这种难题只有一个解决方案：宁左勿右。</p>
+<p><strong>第三代推手：宁左勿右</strong></p>
+<p>1979年3月，山东省烟台地区荣成县农民鞠洪泽、鞠荣芬等136对夫妇向全公社、全县育龄夫妇发出倡议书《为革命只生一个孩子》,“通过学习党中央的指示，决心听党的话，只生一个孩子，不再生二胎。我们少生一个孩子，就是为四化多做一份贡献。因为，我们个人的幸福是和整个社会联系在一起的。只有实现了四个现代化，我们的晚年生活才有保障。[7]”</p>
+<p>这其实是一次变相的大跃进。此刻，中央对计划生育的提法仍然是最好一个、最多两个。山东省在大跃进和“文革”中都善於放卫星、获得政治优势，此次计划生育卫星果然也获得了上级的重视，并迅速成为典型。</p>
+<p>在计划生育典型的带动下，各个省份都意识到了其中蕴含的政治意味，纷纷推出了甯左勿右的政策。上海、北京、天津、江苏、吉林、山西等纷纷要求只生一个孩子。</p>
+<p>随着省级政府的热情高涨，以及田雪原、宋健等人研究成果的出台，中央政府在1980年上半年连续召开了数次人口问题座谈会。这些座谈会最终的领导权，被陈慕华领导的计划生育领导小组所掌握，并最後出台了由田雪原起草的《人口问题汇报提纲》。在提纲中，将人口问题尽情渲染，成为了中央政府制定政策的依据[8]。</p>
+<p>此刻的政策已经抛弃了1.7的替代水准，而是采取了更加严厉的一胎化政策。根据後来的实际情况，其实1.7也是一个错误的结论，实际替代水准必须在2以上，将政策极端化到1，必将造成严重的老龄化问题。</p>
+<p>在整个制定的过程中，陈慕华为首的计划生育领导小组，成了最积极推行极端计划生育政策的推手，田雪原等人则用不完善的理论作为工具，成为了计划生育政策的既得利益者。加上各个地方政府甯左勿右的作风，并反作用于中央政府，形成了影响中国上百年的决策。</p>
+<p><strong>废除一胎化：计划经济思维并未死亡</strong></p>
+<p>如今，虽然一胎化政策已经废除，但我们需要看到，其实计划生育并没有死亡。我们说过，计划生育是最大的计划经济项目，首先出发点：人不是人，只是生产要素。</p>
+<p>即便计划生育已经酿成大祸，可是处於这个庞大组织上的众多蝨子仍然要让人相信，计划生育是没有错的，政府仍然有权力根据具体情况调整妇女的肚皮。以前生一胎是对的，现在让生两胎也是对的，一句话，羊群终究需要一个上帝，而有的人总是认为自己就是上帝。</p>
+<p>计划生育可以视为典型的组织绑架社会的例子。按照社会学理论，一个组织不管多没用，甚至邪恶，可是一旦它创立出来，就迟早会扩张，改变社会和人们的生活。现在，中国的每个人，不管如何不情愿，都已经被计划生育政策所影响，他们不管结婚、生子，还是上学、找工作、买房子，都不得不直接或者间接地与计划生育部门打交道。</p>
+<p>未来如何摆脱这个庞然大物的挟持，如何处理那些吸附在组织上的蝨子们，是将来每个人都必须关注的问题。</p>
+<p>——————</p>
+<p>注引：<br>
+[1]马寅初《新人口论》<br>
+[2]李文，《陈云、马寅初与中国二十世纪五十年代的计划生育》，《中共党史研究》2009年第5期。<br>
+[3]史成礼《中国计划生育活动史》<br>
+[4]马寅初《我国人口问题与发展生产力的关系》<br>
+[5]宋健、田雪原、于景元、李广元《人口预测和人口控制》<br>
+[6]、[8]田雪原《中国人口政策60年》<br>
+[7]《中国人口和计划生育史》</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
+<a href="https://chinadigitaltimes.net/chinese/2015/10/%E9%83%AD%E5%BB%BA%E9%BE%99%EF%BC%9A%E4%B8%80%E8%83%8E%E5%8C%96%E7%9A%84%E6%8E%A8%E6%89%8B%E4%B8%8E%E5%8A%9F%E8%87%A3/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%A8%E9%9D%A2%E5%BC%80%E6%94%BE%E4%BA%8C%E5%AD%A9/?category=18271" rel="tag">全面开放二孩</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AB%E9%9B%B6%E5%90%8E/?category=18271" rel="tag">八零后</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E4%B8%89%E4%BA%94/?category=18271" rel="tag">十三五</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E5%85%AB%E5%B1%8A%E4%BA%94%E4%B8%AD%E5%85%A8%E4%BC%9A/?category=18271" rel="tag">十八届五中全会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%8E%E4%B9%A1%E5%B7%AE%E8%B7%9D/?category=18271" rel="tag">城乡差距</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%B3%E6%9D%83%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">女权主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%80%A7%E5%88%AB%E5%B9%B3%E7%AD%89/?category=18271" rel="tag">性别平等</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%80%A7%E5%88%AB%E6%AD%A7%E8%A7%86/?category=18271" rel="tag">性别歧视</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%94%B7%E5%A5%B3%E6%AF%94%E4%BE%8B/?category=18271" rel="tag">男女比例</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%A1%E5%88%92%E7%94%9F%E8%82%B2/?category=18271" rel="tag">计划生育</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E9%83%AD%E5%BB%BA%E9%BE%99%EF%BC%9A%E4%B8%80%E8%83%8E%E5%8C%96%E7%9A%84%E6%8E%A8%E6%89%8B%E4%B8%8E%E5%8A%9F%E8%87%A3/" target="cdt-mirror">郭建龙：一胎化的推手与“功臣”</a>
 </h2>
 <p><div><a href="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%AE%A1%E5%88%92%E7%94%9F%E8%82%B2.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/%E8%AE%A1%E5%88%92%E7%94%9F%E8%82%B2.jpg" alt="张晓刚作品《血缘：大家庭2号》 " width="600" height="463"></a><p>张晓刚作品《血缘：大家庭2号》</p></div>
@@ -723,118 +841,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B2%99
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E6%BB%95%E5%BD%AA%EF%BC%9A%E4%B8%AD%E5%85%B1%E6%94%BF%E6%B2%BB%E6%A0%AA%E8%BF%9E%E8%B6%8A%E6%BC%94%E8%B6%8A%E7%83%88/" target="cdt-mirror">滕彪：中共政治株连越演越烈</a>
-</h2>
-<p><p>中国维权律师王宇的16岁儿子，被中共当局从缅甸跨国追捕，抓回内蒙，令中共的政治株连再受关注。一人犯罪，家族成员也受牵连、受惩罚的制度，在中国传统的皇权专制体制下长期盛行。令人愤怒的是，中共近年的株连邪风有越演越烈之势。</p>
-<p>秦始皇的《焚书令》中就有“以古非今者族”的规定，“族”就是满门抄斩的族刑。族刑有三族、九族之分，解释不一，具体适用时相当随意。至明初，方孝孺因拒绝为朱棣草拟即位诏书，被灭了十族，株连九族之外，另加弟子门生，罹难者达870多人。族刑连坐制直到清末变法时才被废止。</p>
-<p>但好景不长，中共建政之前就常常采取株连做法，1949年建立远超传统专制的极权主义政权之后，在镇反、反右、土改、文革等历次屠杀和政治运动中，把株连做法发挥到登峰造极的程度，制造了空前的人间惨祸。文革结束之后，阶级斗争思维、蔑视法治人权的一贯手段并未结束，尤其针对被列为政治敌人的民主人士、维权人士，株连亲友甚至未成年亲属的做法，数不胜数，进入21世纪后更越演越烈。</p>
-<p>2005年我与盲人维权人士陈光诚去调查山东临沂暴力计生事件，发现存在极其普遍的株连。费县村民房钟霞因躲避强制流产，她的亲戚被抓了22人，包括三个孩子、一个孕妇和一个70多岁的婆婆。有的乡镇不仅株连亲属，而且株连邻居，甚至实行全村连坐。在全国各地执行计生政策的过程中都普遍使用株连手段。挺身而出揭露计生暴行的陈光诚被构陷入狱，他的妻子袁伟静和孩子被软禁在家多年，与外界彻底隔绝，并多次受到野蛮的殴打。</p>
-<p>著名人权律师高智晟，全家人经常受到软禁、人格侮辱、强制带离、跟踪和骚扰。实施非法监控的秘密警察甚至住到他的家里。有一次，高智晟妻子耿和到市场买菜，国保们跟踪得很近，稍一理论，国保就一巴掌打过来。耿和后来又遭殴打，她的衣服被扯破，牙被打掉一颗，满脸是血。</p>
-<p><strong>以家人作要胁</strong></p>
-<p>2010年狱中的刘晓波获诺贝尔奖之后，摄影家、画家刘霞就一直被中共软禁，与外界隔绝，每周只准在监控下外出一次购买生活必需品，长期的软禁、威胁给刘霞造成了严重的心理创伤。而中共如此虐待刘霞的唯一理由就是刘霞是刘晓波的妻子。即使在国内国际持续的抗议之下，当局至今仍未解除对刘霞的非法软禁。</p>
-<p>著名维权人士胡佳的妻子和女儿也经常受到软禁、跟踪和骚扰。饱受酷刑的湖南民主人士李旺阳离奇死亡后，他的妹妹李旺玲和妹夫赵宝珠至少三次遭到强迫失踪。内蒙古异见人士哈达的妻子新娜和儿子威勒斯多年来一直受到国保的跟踪、监控、拘捕和关押。71岁的资深记者高瑜被指控泄漏九号文件而获刑七年，当局同时逮捕了他的儿子赵萌用以威胁高瑜，在儿子被当作人质的情况下，高瑜被迫违心地认罪悔过，并上央视受辱。</p>
-<p>身在美国的自由亚洲电台维族记者肖赫来提·霍休，其在新疆的家人遭到当局报复，三个兄弟均被关押，三弟已因被控危害国家安全罪被判刑五年。多次获诺奖提名的维族民主人士热比娅，流亡海外后，她的两个儿子被抓。中共曾托人向她警告说，如果她不担任世维会主席，她的儿子会轻判，否则将重判。结果，2006年11月26日热比娅被选为主席，第二天她的一个儿子就被判刑七年。</p>
-<p>中共在西藏同样采取了野蛮的株连手段。2009年至今，境内至少有142名藏人自焚，要求基本自由和人权，要求当局准许达赖喇嘛回家。而很多自焚者的家属被捕、受酷刑、被安以罪名投入监狱。2012年8月7日，27岁的卓嘎措在甘肃合作市合作寺自焚身亡后，当局强迫他的丈夫承认是夫妻纠纷问题，但卓嘎措的丈夫拒绝接受，被当局拘捕。四川阿坝州若尔盖县达扎寺镇妇女贡觉旺姆于2013年3月13号自焚身亡，当局要求她的丈夫卓玛嘉向外公布他妻子是因夫妻不和才选择自焚，被拒绝后，当局立即将卓玛嘉拘捕，后来竟以“故意杀人罪”将其判处死刑。</p>
-<p>未成年人也未能逃脱中共政治株连的魔掌。郭飞雄、陈光诚、高智晟的未成年孩子都曾受到不让入学或者在监控下上学等骚扰。安徽的政治犯张林1989年之后五次入狱，至今仍在狱中。而最近一次入狱，直接原因竟是为女儿争取教育权利。10岁的张安妮2013年2月27日下午放学时被四个不明身份的强壮男子从小学带走，在合肥市琥珀山庄公安派出所单独关押3小时，其间遭警方不人道对待，其后不准她回该学校上课。这引发了众多维权人士前往关注的“小安妮事件”。</p>
-<p>位于香港的中国维权律师关注组2015年10月发布报告《维权律师的子女究竟遭遇了什么？》，列举了一些维权律师的孩子受株连的事件。报告总结说：“就施害手段而言，在人身自由方面，包括绑架、强迫失踪、拘禁、殴打、禁止入学、单独讯问、贴身监控（如押送上学）、禁止与外界通讯、骚扰（如重复传唤）、禁止出境等。在心理和精神打击方面，则包括辱骂、恐吓、威胁、污名化其父母、孤立、当众羞辱、被迫目睹父母被殴打或被警方带走等。”高智晟、李春富、江天勇、余文生等律师的未成年孩子都亲眼目睹父亲被殴打、被辱骂。</p>
-<p><strong>骨肉分离剥夺自由</strong></p>
-<p>著名人权律师王宇之子——年仅16岁的包卓轩，在父亲陪同下准备前往澳洲留学时，在北京首都机场被绑架，其护照被没收、电话被抢走。包卓轩被强行带到天津后，数次遭到国保的暴力殴打。10月初，包卓轩因无法忍受当局持续的监控、恐吓及骚扰，在另外两名维权人士的协助下试图离开中国，被中国当局从缅甸带回内蒙严密禁控。锋锐律师事务所另外两名律师的孩子出国留学的计划同样被破坏：于合金律师的儿子、刘晓原律师的儿子都被拒绝给予护照。目前仍处被失踪的人权律师李和平，其15岁的儿子、5岁的女儿被禁止离境。</p>
-<p>我个人也有类似遭遇。2014年哈佛大学法学院邀请我做访问学者，我准备全家一同前往。但临出发前，太太和女儿从深圳前往香港时被阻拦，无法出境，后来从天津试图离境，再次在机场被阻。问原因，回答是：“你们自己清楚。”数次交涉无果，家人团聚看起来遥遥无期。无奈之下，只能选择冒险偷渡。这事叙述起来很简单，但8个月的骨肉分离、毫无预期的等待、被剥夺自由的羞辱、偷渡的惊险以及给孩子造成的伤害，非亲历者难以体会其中的痛楚。</p>
-<p>中国拿政治犯、良心犯的亲人甚至拿未成年人家属做人质进行要胁，实在下流。它的喉舌们反诬海外势力拿未成年人家属做政治筹码，岂非无耻之尤？</p>
-<p><strong>野蛮极权体制标志</strong></p>
-<p>一般来说，在专制体制下选择成为民主人士或人权捍卫者，应该清楚从事这一事业的风险，并且对此有所准备。和其他多数维权者一样，我经历了被吊销律师证、被停课、被开除、被软禁、被绑架、被酷刑和被关押，每次越挫越勇，即使连续两个多月遭受肉体和精神酷刑，也未崩溃。但当国保拿我的两个年幼的女儿来威胁我的时候，我就面临极大压力，被迫写下悔过书、保证书之类。</p>
-<p>在我的经验里，争取自由的公民们最难以平衡的，就是社会责任和家庭责任的冲突了。很多妥协、屈服、沉默，甚至放弃，是在害怕父母、孩子等家人遭到迫害或者已经遭到迫害之后而不得已做出的选择。中共特务们也自然清楚这一点。当喝茶、软禁、劳教、关押和酷刑都无法让我们屈服、无法让我们停止抗争的时候，为了达到最大的威慑目的，将种种痛苦施加到我们的亲人身上，就成为他们常常采用、熟练运用的手段。至于法律、程序、人性、尊严，统统都不在他们考虑之列。这种政治株连，也是中国至今仍未脱离野蛮的极权体制的标志之一。</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请点击<a href="https://link.getsync.com/#f=CDTD-ChinaDigitalTimesDaily&sz=64E6&t=2&s=23CO2BME4HIWOMDT6RDKZ3LZZ4WBKS6IAGIQNXW2ICSRK576TILA&i=CPFG6S6GPCWYK6BFRIZISD4M73AXZIVQ4&v=2.0">这里</a>，使用SYNC分享软件穿墙阅读数字时代。</p>
-<hr><p><small>© 翻翻更健康 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E6%BB%95%E5%BD%AA%EF%BC%9A%E4%B8%AD%E5%85%B1%E6%94%BF%E6%B2%BB%E6%A0%AA%E8%BF%9E%E8%B6%8A%E6%BC%94%E8%B6%8A%E7%83%88/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BE%AE%E8%BE%B1/?category=18271" rel="tag">侮辱</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BD%93%E5%B1%80/?category=18271" rel="tag">当局</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E6%A0%AA%E8%BF%9E/?category=18271" rel="tag">政治株连</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E6%9D%83%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">维权人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%89%AF%E5%BF%83%E7%8A%AF/?category=18271" rel="tag">良心犯</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BD%AF%E7%A6%81/?category=18271" rel="tag">软禁</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%8D%97%E6%96%B9%E9%83%BD%E5%B8%82%E6%8A%A5-%E5%A4%8D%E5%85%B4%E8%B7%AF%E4%B8%8A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%B8%83%E5%8D%81%E4%B8%89%E4%BA%94%E7%A5%9E%E6%9B%B2/" target="cdt-mirror">南方都市报 | 复兴路上工作室发布“十三五”神曲</a>
-</h2>
-<p><p>“要了解中国的下一步，你最好关注十三五”，10月27日上午，一个名为“十三五之歌”的短片在网上悄然流传，被誉为“神曲”，甚至有网友表示“一连听了好多遍停不下来”，感叹“十三五”都可以这么唱出来。发布5小时后，该短片在国内主要视频网站上的点击量已破500万。</p>
-<p>这是复兴路上工作室本年度发布的第七个短片，与此前聚焦中国领导人外事活动的“跟着大大走”系列短片不同，最新短片的主题是“十三五”规划，和该工作室两年前发布的第一个动漫短片“中国领导人是怎样炼成的”有一定相似之处。</p>
-<p><a href="http://chinadigitaltimes.net/chinese/files/2015/10/LL3z-fxizwsf8928518.jpg"><img src="http://chinadigitaltimes.net/chinese/files/2015/10/LL3z-fxizwsf8928518.jpg" alt="LL3z-fxizwsf8928518" width="545" height="333"></a></p>
-<p>短片时长3分钟，没有重复“复兴路上”擅长的动漫、微电影等制片形式，而是紧跟潮流，尝试“民谣加拼贴画”的方式，画面立体，配乐欢快，歌词浅白，还唱到了“习大大”：“上至中央领导，下到普通干部，实现十三五，每个人都得好好忙碌”“规划执行从上到下，习大大领着人民天天向上”。</p>
-<p>南都记者注意到，这首英文版的“十三五之歌”最大的特点是反复吟唱“十三五”，在短短的歌词中出现了28次之多，画面也以多种形式反复出现“135”三个数字，一次次加深对“十三五”的印象。</p>
-<p>针对十三五规划是什么、由谁制定、怎么制定、怎么执行等基本问题，歌中分别给出“一句话简答”。有网友感慨“原来十三五都可以这么唱出来的！酷酷的范儿，好看好玩好听”，还有有网友听后评价说：“这才是属于现代年轻人的红歌”。</p>
-<p>墙内视频<a href="http://video.sina.com.cn/p/news/c/v/2015-10-28/115265106487.html" target="_blank">地址</a></p>
-<p>复兴路上工作室发布的短片，始终致力于“对外传播”。南都记者从制作团队了解到，片子“出炉”前曾做过小范围调研，发现多数老外不知道中国的五年规划是什么，更不了解这个规划是怎么出台的。</p>
-<p>一名制作人员对南都记者表示，“十三五”这个主题本身就很“高大上”，因此短片的定位是“接地气”，希望用轻松、欢快方式来呈现，符合对方的语言和表达习惯，才能获得亲切感和好感，进而引起外界对中国十三五规划的关注与兴趣。</p>
-<p><a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%8D%97%E6%96%B9%E9%83%BD%E5%B8%82%E6%8A%A5-%E5%A4%8D%E5%85%B4%E8%B7%AF%E4%B8%8A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%B8%83%E5%8D%81%E4%B8%89%E4%BA%94%E7%A5%9E%E6%9B%B2/"><em>点击这里查看嵌入的视频。</em></a></p>
-<p>短片并没有介绍十三五规划具体包括哪些内容，而是侧重体现十三五规划制定的“民主集中制”过程，比如在由谁制定、怎么制定问题上，歌中唱道：“党中央，国务院还有各级部委办，工人农民企业家，专家教授你我他，中国的十三五，大伙儿来做主”“先分散调研，听听大伙儿有啥话要说，再集中讨论，看看大伙儿的事儿咋做，来来回回，上上下下，上百轮”。</p>
-<p>五年规划被认为是中国执政的独特方式，保证发展的可持续性和稳定性。有老外看完片子后才知道，中国对每个未来五年的发展都有十分明确的路径，感到很神奇有趣，“中国这么大一个国家发展的奥秘，原来可以在五年规划中找到”。</p>
-<p><strong>以下为数字时代编辑摘自网友评论：</strong></p>
-<p>Hieronymus_Bosch：包子吃多了吧。</p>
-<p>alex丶华易逝：广电总局 还不来禁 英文歌曲呢</p>
-<p>Die_Flugel_der_Freiheit： …………无产阶级文化大革命就是好！就是好呀就是好！</p>
-<p>李慧河李彘：佬美都要在派航母来了，亏你们还有心情在这。自我陶醉～</p>
-<p>jeffrey0705：尴尬癌已加入大病医保 筒子们放心点开</p>
-<p>Kyrie_Eleison：啧啧，自从《东方红》之后长达半个世纪已经没有用音乐做宣传的成功案例了，加油哦大大！</p>
-<p>第一个远：请来外国友人帮忙忽悠民主了。</p>
-<p>ready飞：宣传工作越来越渗透网络了，不寒而栗。</p>
-<p>-西门吹股-：就这种自我YY的功力，果然是宇宙无敌，醉人啊。</p>
-<p>DrLisg：旋律不错。</p>
-<p>1128一切安好：表示已听过，动感超强。</p>
-<p>零度山海关：在海外已经是大笑话了，找了群国际破落户做的视频，恶俗当有趣。</p>
-<p>寂静的海2011：三胖，你还是太年轻了。哥咋样？！</p>
-<p>乌云2999：自我感觉良好。</p>
-<p>萌萌的发仔：希望135能全部得到执行。以前说2000年教育投入占GDP4%，到了2013年才实现的。</p>
-<p>郭策Charles：看到1分钟的时候尴尬症发作，浑身鸡皮疙瘩，没敢往下看。</p>
-<p>达亘达：讲真，制作精良。</p>
-<p>期货师：三个字，假大空。</p>
-<p>失足青年罗伟光：看评论都没有一致拍马屁我就放心了，果然微博还是比较启发民智舆论的地方，比那些微信朋友圈里的｛惊，XI重走毛路线，吓坏日美｝之类的好多了。</p>
-<p>臭流氓老孟：你支除了吹牛逼yy也不会别的吧？</p>
-<p>醍虎冠頂：唱的永远比做的好……</p>
-<p><small>本文由自动聚合程序取自网络，内容和观点不代表数字时代立场</small></p>
-<p>请在<a href="https://github.com/yinghuocho/download/blob/master/firefly-proxy-win-latest.zip?raw=true">这里</a>下载最新翻墙利器萤火虫代理。</p>
-<hr><p><small>© 翻翻更健康 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E5%8D%97%E6%96%B9%E9%83%BD%E5%B8%82%E6%8A%A5-%E5%A4%8D%E5%85%B4%E8%B7%AF%E4%B8%8A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%B8%83%E5%8D%81%E4%B8%89%E4%BA%94%E7%A5%9E%E6%9B%B2/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E5%A4%A7%E5%A4%A7/?category=18271" rel="tag">习大大</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E4%BA%A7%E5%85%9A/?category=18271" rel="tag">共产党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E4%B8%89%E4%BA%94/?category=18271" rel="tag">十三五</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%8D%E5%85%B4%E5%B7%A5%E4%BD%9C%E5%AE%A4/?category=18271" rel="tag">复兴工作室</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A7%E5%A4%96%E5%AE%A3/?category=18271" rel="tag">大外宣</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AC%AC%E5%8D%81%E4%B8%89%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%A7%84%E5%88%92/?category=18271" rel="tag">第十三个五年规划</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2015/10/%E3%80%90%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0%E3%80%91-%E5%86%9B%E5%A7%94%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE%E5%95%86%E8%AE%A8%E7%BE%8E%E5%85%A5%E4%BE%B5%E6%88%91%E9%A2%86%E6%B5%B7/" target="cdt-mirror">【习总日记】 军委紧急会议商讨美入侵我领海</a>
-</h2>
-<p><p><img src="http://chinadigitaltimes.net/chinese/files/2015/10/24_avatar_big.jpg" alt="习总日记" width="232" height="174">（2015，10，27）<br>
-五角大楼作出美军在24小时入侵我领海的决定时，我正在五中全会上发表重要讲话。半小时后，解放军卫星雷达发现美军一艘名叫拉森号的宙斯盾舰正驶入我南海人工岛礁周边12海哩内。解放军总参谋部马上向我报告，请求下达攻击命令。</p>
-<p>我担心出事，把自毛主席开始下的一盘大棋毁了，急忙离开五中全会会场，赶赴中央军委总参谋部召开临时紧急会议。李克强等六常委关心询问，要不要一起讨论？我说军事方面你们是外行，少给我添堵已经谢天谢地了。张德江刘云山不买账，说党指挥枪。我说我代表党去指挥，够资格吧。他们只好无语问苍天，垂泪悼江湖。</p>
-<p>来到总参谋部马上开会。</p>
-<p>新任军委副主席刘源急于立功，说打他娘的。我说他娘在美国本土，用什么打，海浪二号潜射导弹？再说，他儿子犯我领海与他娘有啥关系，你干嘛打他娘？第三，他儿子打不打，是只打他娘不打儿子，还是儿子和他娘一起打？刘源低头不语。</p>
-<p>军委参谋张召忠提议，渔船包围。放他进来不让他走。我说留他吃饭怎的？还有军舰要油。咱还要管他吃油。张召忠涨红了脸赶紧摆弄衣角。</p>
-<p>另一参谋罗援献计，化悲痛为力量，把悲剧唱成喜剧。我问怎么唱法？没想到罗张口就唱：若是那美舰来了，迎接他的有猎枪。我问，啥时解放军配备猎枪了？罗援说可以赶紧造。我说有猎枪之后开不开火？罗援说开火，为什么不开？反正打不到。我夸奖罗援，此计甚妙。对老百姓有交代，咱们动手了。对解放军也有交代，咱开火了。对美军也有交代，自由航行不受侵犯。</p>
-<p>我征求意见说，罗援将军的战略计划，各位还有什么要补充的？</p>
-<p>刘源见罗援立功于心不甘，要鸡蛋里挑骨头。他问罗援，要是猎枪造好了，发给海军还是陆军还是空军？罗援支支吾吾答不上来。我替罗援解围道：发给海军，舰对舰猎枪；发给空军，空对舰猎枪；发给陆军，岸对舰猎枪。遇见我这个军事天才，刘源没招了。</p>
-<p>张召忠插一杠子。他问罗援，等猎枪造好，他美舰早就溜了。他会等着你造猎枪，造完猎枪从海陆空三方面同时开火？你傻啊！罗援又支支吾吾。我二度拍马解围。我说，我与美国总统奥巴马有热线，猎枪造好后，先演习几次，等条件成熟的时候，我打电话给奥总，请他帮帮忙，派军舰再来一次。张召忠无话可说。</p>
-<p>没想到把罗援搞兴奋了。</p>
-<p>他激动地向我请求道：“请习总好人做到底。”</p>
-<p>我被搞糊涂了：“你还想干嘛？”</p>
-<p>他喜形于色道：“请奥总派一艘航母过来。”</p>
-<p>我被气死了。</p>
-<p>我调侃道：“这个么，动静有点大。不过根据我与奥巴马的交情不是不可能。只是费用可能要我方负担。”</p>
-<p>罗援高兴得跳起来了。</p>
-<p>另一位军委副主席范长龙一直忍着，最后实在忍不住了：“报告习主席，我还没说话。”</p>
-<p>我安慰道：“你请。”</p>
-<p>范长龙道：“美舰犯我领海好比小三怀孕，到底打不打？打有打的问题，不打有不打的问题。”</p>
-<p>我感觉奇怪，怎么和小三怀孕联系起来。</p>
-<p>范长龙继续讲道：“打，有违人道。毕竟与生命有关。不打，今后怎么办？两难啊！”</p>
-<p>最后我决定，造猎枪。同时指示中宣部在所有媒体上反复播放丽媛版《一条大河波浪宽》。顷刻间，“若是那豺狼来了，迎接他的有猎枪”的歌声响彻五湖四海，回荡神州大地。</p>
-<p><img src="http://chinadigitaltimes.net/chinese/files/2015/10/102715.jpg" alt="102715" width="551" height="254"></p>
-<p>（習總很忙，沒時間寫日記，已經成為共識。本人受黨教育多年，決挺身而出，替習總寫《習總日記》，以效自乾五之勞。作者：何岸泉）</p>
-<hr><p><small>© 这个事不好说太细 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, 2015. |
-<a href="https://chinadigitaltimes.net/chinese/2015/10/%E3%80%90%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0%E3%80%91-%E5%86%9B%E5%A7%94%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE%E5%95%86%E8%AE%A8%E7%BE%8E%E5%85%A5%E4%BE%B5%E6%88%91%E9%A2%86%E6%B5%B7/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0/?category=18271" rel="tag">习总日记</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%95%E5%B2%B8%E6%B3%89/?category=18271" rel="tag">何岸泉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%98%E6%BA%90/?category=18271" rel="tag">刘源</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF/?category=18271" rel="tag">南海争端</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%A0%E5%8F%AC%E5%BF%A0/?category=18271" rel="tag">张召忠</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8B%89%E6%A3%AE%E5%8F%B7/?category=18271" rel="tag">拉森号</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%97%E6%8F%B4/?category=18271" rel="tag">罗援</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%8C%83%E9%95%BF%E9%BE%99/?category=18271" rel="tag">范长龙</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -846,7 +852,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%80%BB
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1rajlu05raxl4.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -856,5 +862,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%80%BB
                 <td></td>
                 
         
-        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
