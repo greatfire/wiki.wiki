@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_wang-jianlin_first_responses" target="bbc-mirror">王健林首次回应习近平家人入股万达传闻</a>
+</h2>
+<p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
+</h2>
+<p>面对中共刚宣布的“二孩政策”，中国民间的反应“不冷不热”。在中国的社交平台上，关于是否生养“二孩”的讨论成为热点。而作为受政策影响最大的中国“80后”，更是表达了“孤独”感和生“二孩”的压力。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_health_who_statement" target="bbc-mirror">世卫：没有呼吁公众禁止吃加工肉类</a>
 </h2>
 <p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
@@ -27,7 +39,7 @@
 </h2>
 <p>浮世绘是江户时代265年期间最具代表性的日本画鼎盛期。当时畅销的除了名师作品，就是法规禁止、黑市流通的“笑绘”（夸张地描绘性器官等博人一笑），后来称“春画”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_south-china-sea_china_us_arbitration" target="bbc-mirror">吴胜利：“美方挑衅行动可能导致擦枪走火”</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_taiwan_female_prostitution" target="bbc-mirror">台湾侦办台女跨国卖淫集团</a>
 </h2>
 <p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151029_vid_gracie_one_child_analysis" target="bbc-mirror">视频：BBC中国编辑凯瑞评论中国结束一胎政策</a>
-</h2>
-<p>BBC中国编辑凯瑞指出，中国结束一胎政策是否会令城市人多生孩子仍有待观察。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_ana_china_birth_rule" target="bbc-mirror">分析：中国新版计划生育终结一胎化政策</a>
-</h2>
-<p>中共决定放宽现行的人口政策，未来将允许所有的夫妻生育两个子女，等于宣告终结了实行三十多年的一胎化政策。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
