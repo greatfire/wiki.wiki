@@ -39,7 +39,7 @@
 </h2>
 <p>已完全以女性身份生活的塔拉·哈德逊因袭击罪被判入男子监狱，她上诉失败但获转送到女性监狱。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
 </h2>
