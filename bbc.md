@@ -21,7 +21,7 @@
 </h2>
 <p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
@@ -69,13 +69,13 @@
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二胎政策的期待和看法</a>
 </h2>
 <p>北京市民对二胎政策的期待和看法</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151030_press" target="bbc-mirror">英媒：松绑未必促多生 计生仍然是国策</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>瑞银（UBS）警告，香港和伦敦等全球主要都市房地产市场面临泡沫破灭风险。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
