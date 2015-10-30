@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
+</h2>
+<p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
 <p>
 	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_tara_hudson_prison" target="bbc-mirror">法内有情：英国变性人转送女性监狱服刑</a>
+</h2>
+<p>已完全以女性身份生活的塔拉·哈德逊因袭击罪被判入男子监狱，她上诉失败但获转送到女性监狱。</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
 </h2>
 <p>面对中共刚宣布的“二孩政策”，中国民间的反应“不冷不热”。在中国的社交平台上，关于是否生养“二孩”的讨论成为热点。而作为受政策影响最大的中国“80后”，更是表达了“孤独”感和生“二孩”的压力。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_health_who_statement" target="bbc-mirror">世卫：没有呼吁公众禁止吃加工肉类</a>
-</h2>
-<p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_japanese_shunga_exhibition_taboos" target="bbc-mirror">特写：东京春画展意外引发日本“春画潮”</a>
-</h2>
-<p>浮世绘是江户时代265年期间最具代表性的日本画鼎盛期。当时畅销的除了名师作品，就是法规禁止、黑市流通的“笑绘”（夸张地描绘性器官等博人一笑），后来称“春画”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
