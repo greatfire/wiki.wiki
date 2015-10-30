@@ -87,7 +87,7 @@
 </h2>
 <p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151030_fooc_french_alps_wolf" target="bbc-mirror">记者来鸿：阿尔卑斯山猎狼记</a>
 </h2>
