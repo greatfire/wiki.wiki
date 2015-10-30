@@ -21,7 +21,7 @@
 </h2>
 <p>帮助缅甸政党大选的助选音乐</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>中国独生子女政策造成的后果</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151030_fooc_french_alps_wolf" target="bbc-mirror">记者来鸿：阿尔卑斯山猎狼记</a>
 </h2>
