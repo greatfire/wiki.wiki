@@ -21,13 +21,13 @@
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
 </h2>
 <p>美国官员说，将派遣“不到五十人”的特别部队部署在叙利亚境内叛军占领区，协助叛军对抗伊斯兰国。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
 </h2>
