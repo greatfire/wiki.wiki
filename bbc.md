@@ -33,7 +33,7 @@
 </h2>
 <p>香港商业电台日前播出“港大校委会成员录音”后，港大获法庭发出禁制令。录音据称披露校委会成员反对陈文敏任命。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>中共十八届五中全会上宣布，放弃“独生子女”政策，全面实施一对夫妇可生育两个孩子的“新政”。英国大报议论纷纷。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_london_hk_housing_bubble" target="bbc-mirror">瑞银警告伦敦：房市进入泡沫区</a>
 </h2>
