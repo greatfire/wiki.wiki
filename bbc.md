@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
+</h2>
+<p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
 </h2>
 <p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
@@ -81,13 +87,13 @@
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国独生子女政策转向未必能解决问题</a>
 </h2>
 <p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_uk_steel_corbyn" target="bbc-mirror">英工党领袖科尔宾称将去中国谈钢铁倾销</a>
 </h2>
 <p>科尔宾访问英格兰斯肯索普塔塔钢铁厂时说，中国对英国的钢铁“倾销”，给英国的钢铁行业带来“毁灭性”的影响。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_navy_talk_sea" target="bbc-mirror">美中军方视频通话 美方称“富有成效”</a>
-</h2>
-<p>美海军发言人说，两位将领讨论了两国海军的关系，其中包括军舰互访和两军高层接触。他说，“通话很专业，富有成效。”</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
