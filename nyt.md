@@ -122,7 +122,7 @@
 </h2>
 <p>新西兰政府面向全国民众征求新国旗设计稿，希望借此摆脱英国殖民痕迹。目前已收到超过一万份作品，大部分作品融入本土特色元素。（中文网欢迎读者试译本文。）摘要：为摆脱殖民痕迹，新西兰近几十年一直考虑更换米字旗。政府最近面向民众征求新国旗设计稿，目前已有超过一万份作品递交，大部分作品融入了新西兰的本土植物银蕨图案。民众将在五个候选方案中投票选出一个最终方案，再决定这个方案是否正式替代现在的国旗。部分人称更换国旗毫无必要。WELLINGTON, New Zealand — The flightless kiwi bird with green lasers shooting from its eyes ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151029/c29sino-meat/" target="nyt-mirror">中国百姓担忧红肉致癌，更担心食品安全</a>
 </h2>
