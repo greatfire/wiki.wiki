@@ -129,7 +129,7 @@
 </h2>
 <p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_japanese_shunga_exhibition_taboos" target="bbc-mirror">特写：东京春画展意外引发日本“春画潮”</a>
 </h2>
