@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_britain_focus_degrees_jobs" target="bbc-mirror">漫话英伦：就业前景最好与最差的专业和大学</a>
+</h2>
+<p>你想知道英国哪些大学和专业毕业生就业率最高吗？那你一定同样想知道就业前景最差的大学和专业是哪些。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_wang-jianlin_first_responses" target="bbc-mirror">王健林首次回应习近平家人入股万达传闻</a>
 </h2>
 <p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
@@ -26,6 +32,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_second_child_policy_reax" target="bbc-mirror">观察：中国“全面二孩”新政如何落地</a>
 </h2>
 <p>中国民众更关心二孩政策全面实施后，教育、医疗等政策配套的问题。一些民众就“抢生”、超生未上户等遗留问题提出疑问。一些法律专家呼吁，应该尽快修改以《人口与计划生育法》为代表的相关法律。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_syria_un_vienna" target="bbc-mirror">联合国吁维也纳谈判各方显示灵活性</a>
+</h2>
+<p>力争结束叙利亚内战僵局的维也纳谈判开始；联合国秘书长潘基文呼吁各方勿固执己见。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博客作者获得欧洲最高人权奖</a>
 </h2>
 <p>沙特博客作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_badawi_human_rights_award" target="bbc-mirror">沙特博克作者获得欧洲最高人权奖</a>
-</h2>
-<p>沙特博克作者巴达维获得了2015年度的欧洲议会萨哈罗夫人权奖。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
-</h2>
-<p>德意志银行透露将裁员15,000人，裁员与其宣布的第三季度60亿欧元的亏损有关。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
