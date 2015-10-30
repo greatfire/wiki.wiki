@@ -33,7 +33,7 @@
 </h2>
 <p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
 </h2>
