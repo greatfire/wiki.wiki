@@ -40,7 +40,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4岁难民儿童在德国遭杀害</a>
 </h2>
@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxEn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：一年去一次中国很好</a>
 </h2>

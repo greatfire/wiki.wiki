@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
+</h2>
+<p>帮助缅甸政党大选的助选音乐</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
+</h2>
+<p>朝鲜劳动党时隔36年再次宣布召开全国代表大会；金正恩或宣示新的大政方针。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_impact" target="bbc-mirror">视频：中国独生子女政策造成的后果</a>
 </h2>
 <p>中国独生子女政策造成的后果</p>
@@ -26,6 +38,18 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151030_press" target="bbc-mirror">英媒：松绑未必促多生 计生仍然是国策</a>
+</h2>
+<p>中共十八届五中全会上宣布，放弃“独生子女”政策，全面实施一对夫妇可生育两个孩子的“新政”。英国大报议论纷纷。</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_london_hk_housing_bubble" target="bbc-mirror">瑞银警告伦敦：房市进入泡沫区</a>
+</h2>
+<p>瑞银（UBS）警告，香港和伦敦等全球主要都市房地产市场面临泡沫破灭风险。</p>
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
@@ -112,30 +136,6 @@
 <p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
 <p>
 	<small> ============== 11小时前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_myanmar_election_attack" target="bbc-mirror">缅甸大选：反对党竞选集会受到刀剑攻击</a>
-</h2>
-<p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_russia_bomber_carrier" target="bbc-mirror">俄两军机接近美航母 美战机升空拦截</a>
-</h2>
-<p>美国海军称，两架俄罗斯远程海上巡逻机飞临“里根”号航空母舰上空。美海军出动4架战斗机伴飞。俄战机最终“安全”飞离。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
-</h2>
-<p>海牙常设仲裁法院发表声明说，经过审查菲律宾提出的诉讼，法庭拒绝了中国有关争执超出法庭司法权限的陈述。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
-</h2>
-<p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
