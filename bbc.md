@@ -51,7 +51,7 @@
 </h2>
 <p>香港商业电台日前播出“港大校委会成员录音”后，港大获法庭发出禁制令。录音据称披露校委会成员反对陈文敏任命。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
 </h2>
