@@ -51,7 +51,7 @@
 </h2>
 <p>中国海军司令员吴胜利对美国海军作战部长理查德森表示，如果美国继续在南中国海争议海域“进行危险的挑衅行动”，双方海空一线兵力之间极有可能“发生严重紧迫局面，甚至擦枪走火”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国一孩政策转向未必能解决问题</a>
 </h2>
