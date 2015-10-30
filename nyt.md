@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151030/c30kristof/" target="nyt-mirror">美国怎能容忍十字架酷刑</a>
+</h2>
+<p>沙特阿拉伯至今还有斩首示众、鞭刑等残酷的刑罚。它还公然推行伊斯兰原教旨主义。美国对这个中东地区的盟友的劣迹却假装看不见。                    Damon Winter/The New York Times                    纪思道                    我们的沙特阿拉伯盟友随时都可能会斩首一个名叫阿里·尼米尔(Ali al-Nimr)的年轻人，并把他的遗体钉在十字架上。法庭做出这个骇人听闻的死刑判决后，他已经用尽了所有上诉途径。因此，狱卒可能会把他带去一处公共广场，在旁观者的嘲弄声中，用大刀砍下他的头颅。然后，按照沙特将遗体钉在十字架上的规...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/health/20151030/cc30letter/" target="nyt-mirror">英国人难舍培根，就算它致癌（英文）</a>
 </h2>
 <p>饕餮难厌的英国人用幽默回应WHO关于腌制肉类的健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！（中文网欢迎读者试译本文。）摘要：世卫组织关于腌制肉类致癌的报告并不能打动英国人。是啊，热爱美食的人，怎么会舍弃培根香肠煎蛋的经典英式早餐呢？饕餮难厌的英国人用幽默回应健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！LONDON — It has been a staple for as long as anyone can remember at bed-and-breakfast establishments and greasy spoon cafes, offered al...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151029/c29sino-meat/" target="nyt-mirror">中国百姓担忧红肉致癌，更担心食品安全</a>
 </h2>
 <p>世卫组织近日发布报告，称未加工红肉可能致癌。中国肉制品业反击称该报告“不科学”，不代表全球共识。中国网民则将批评矛头转向肉品行业和饱受诟病的食品安全问题。                Adam Dean for The New York Times                在中国南方城市广州，一位女士在买肉。                周一，世界卫生组织(World Health Organization)报告指，加工食物“对人类致癌”，而未加工红肉则“较可能对人类致癌”。因此在美国和欧洲国家，人们在思考要不要继续食用他们最爱的培根、德国油煎香肠和意大利火腿。2013年，中国食品公...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151029/c29beijing/" target="nyt-mirror">除了朝阳群众和西城大妈，北京还有永善劝导队</a>
-</h2>
-<p>北京有数以千计的志愿者队伍，除了著名的“朝阳群众”和“西城大妈”，退休老人组成的“永善劝导队”也是中坚力量。他们在大街小巷巡逻劝阻违规行为，眼中容不下一颗沙子。                Gilles Sabrie for The New York Times                10月1日国庆节时，带着红袖章的志愿者在北京丰台附近的一个清真寺附近巡逻。                北京——他们行走在北京的大街小巷，寻找不法商贩、火灾隐患和垃圾。他们调停邻里争吵，叮嘱狗主人清理宠物粪便，并试图疏导交通堵塞。有时候，他们还会协助抓捕罪犯。这是北京西南部丰台区的“永善劝导队”，由一...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
