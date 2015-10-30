@@ -27,7 +27,7 @@
 </h2>
 <p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_myanmar_election_attack" target="bbc-mirror">缅甸大选：反对党竞选集会受到刀剑攻击</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
 </h2>
