@@ -21,7 +21,7 @@
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
@@ -57,19 +57,19 @@
 </h2>
 <p>中国民众更关心二孩政策全面实施后，教育、医疗等政策配套的问题。一些民众就“抢生”、超生未上户等遗留问题提出疑问。一些法律专家呼吁，应该尽快修改以《人口与计划生育法》为代表的相关法律。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_syria_un_vienna" target="bbc-mirror">联合国吁维也纳谈判各方显示灵活性</a>
 </h2>
 <p>力争结束叙利亚内战僵局的维也纳谈判开始；联合国秘书长潘基文呼吁各方勿固执己见。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
 </h2>
 <p>面对中共刚宣布的“二孩政策”，中国民间的反应“不冷不热”。在中国的社交平台上，关于是否生养“二孩”的讨论成为热点。而作为受政策影响最大的中国“80后”，更是表达了“孤独”感和生“二孩”的压力。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_health_who_statement" target="bbc-mirror">世卫：没有呼吁公众禁止吃加工肉类</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>浮世绘是江户时代265年期间最具代表性的日本画鼎盛期。当时畅销的除了名师作品，就是法规禁止、黑市流通的“笑绘”（夸张地描绘性器官等博人一笑），后来称“春画”。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_south-china-sea_china_us_arbitration" target="bbc-mirror">吴胜利：“美方挑衅行动可能导致擦枪走火”</a>
 </h2>
