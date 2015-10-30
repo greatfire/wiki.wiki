@@ -21,7 +21,7 @@
 </h2>
 <p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>世界卫生组织（世卫）周四发表声明澄清，指没有建议大众禁止吃加工肉类。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_japanese_shunga_exhibition_taboos" target="bbc-mirror">特写：东京春画展意外引发日本“春画潮”</a>
 </h2>
