@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_second_child_policy_reax" target="bbc-mirror">观察：中国“全面二孩”新政如何落地</a>
+</h2>
+<p>中国民众更关心二孩政策全面实施后，教育、医疗等政策配套的问题。一些民众就“抢生”、超生未上户等遗留问题提出疑问。一些法律专家呼吁，应该尽快修改以《人口与计划生育法》为代表的相关法律。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_after80s_one_child_policy" target="bbc-mirror">中国“80后”热议“二孩政策” 称“养不起”</a>
 </h2>
 <p>面对中共刚宣布的“二孩政策”，中国民间的反应“不冷不热”。在中国的社交平台上，关于是否生养“二孩”的讨论成为热点。而作为受政策影响最大的中国“80后”，更是表达了“孤独”感和生“二孩”的压力。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>美国海军称，两架俄罗斯远程海上巡逻机飞临“里根”号航空母舰上空。美海军出动4架战斗机伴飞。俄战机最终“安全”飞离。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_philippines_court" target="bbc-mirror">海牙仲裁法院声称有权仲裁中菲南海纷争</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151029_deutsche_cut" target="bbc-mirror">德意志银行亏损将裁员15,000人</a>
 </h2>
 <p>德意志银行透露将裁员15,000人，裁员与其宣布的第三季度60亿欧元的亏损有关。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_taiwan_female_prostitution" target="bbc-mirror">台湾侦办台女跨国卖淫集团</a>
-</h2>
-<p>台湾检方连日持续侦办一个跨国卖淫集团，此案据指出是被美国国土安全部发现而通报台湾，且据称卷入者包括女艺人及小模等台湾女子而颇受瞩目。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
