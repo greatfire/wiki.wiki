@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_impact" target="bbc-mirror">视频：中国独生子女政策造成的后果</a>
+</h2>
+<p>中国独生子女政策造成的后果</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_plane_fire" target="bbc-mirror">美佛州机场一波音客机起火数人受伤</a>
 </h2>
 <p>美国航空管理当局表示，一架波音767飞机在佛罗里达州的机场滑行准备起飞时，引擎起火，数人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_us_china_child_policy" target="bbc-mirror">中国实施二孩政策 美促北京废生育限制</a>
-</h2>
-<p>中共十八届五中全会决定取消实施30多年的独生子女政策，改为全面允许生两个孩子，美国白宫对此举表示欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
