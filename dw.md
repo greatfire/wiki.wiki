@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GwvG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙同意接手中菲南海主权纠纷案</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）海牙国际仲裁法院周四（10月29日）表示，该案反映出"两国在对联合国海洋法公约的解读、实施方面的纠纷"，
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%98%AF%E5%90%A6%E5%B1%9E%E4%BA%8E%E6%B5%B7%E7%89%99%E4%BB%B2%E8%A3%81%E6%B3%95%E9%99%A2%E7%AE%A1%E8%BE%96%E8%8C%83%E5%9B%B4/a-18655887">属于该法庭的管辖范围</a>
+。</p>
+<p>
+中国和菲律宾都是联合国海洋法公约的签署国。此前，菲律宾要求海牙裁定中国就南海提出的"九段线"主权要求无效。</p>
+<p>
+海牙表示，在对菲律宾方面提交的诉讼进行审查后，决定拒绝中方"纠纷涉及南海岛礁主权归属、超出国际仲裁法院司法权限"的说法。不过海牙也强调，这并不是要求调解人对于南中国海主权问题做出仲裁或者划定该地区的海上边界。</p>
+<p>
+目前，海牙将针对此案举行一场新的闭门听证会，预计明年以前不会做出最后决定。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18816086/18570509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国针对南海主权提出了“九段线”的要求"></a>
+<p>中国针对南海主权提出了“九段线”的要求</p>
+</div> <p>
+对于海牙宣布接手审理诉讼，中国外交部副部长刘振民对媒体表示，中国不会涉入该案，此事不会影响北京伸张其南海主权。</p>
+<p>
+“我们不会参与，也不会接受仲裁。这项裁定、仲裁结果都不会改变中方的立场”，刘振民在北京周五（10月30日）说。此前，中国就曾拒绝参与在海牙举行的听审，称国际仲裁法院对此没有裁判权。</p>
+<p>
+近来，南中国海上紧张升级。本周早些时候，美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航，引发中美外交冲突。</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gwrq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国不“磕头” 照样很重要</a>
 </h2>
 <p>
@@ -1125,128 +1157,6 @@ rechts
 <p>习近平访英，“令人不快的话题”几无踪迹。</p>
 </div> <p>
 欧盟驻华商会主席武特克则认为这种担心是杞人忧天。"中国人都是实用主义者。他们很清楚德国是欧洲最大经济体。德国有着巨大的对华出口贸易额，欧盟对华出口额的一半都是来自德国；德国还有掌握着高端技术的制造业，这也是其他欧盟国家所不能提供的。习近平不过就是去伦敦坐了一趟女王的马车而已，上述事实是改变不了的。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GvGy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世界那么大，快点去看看</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）今年春天，中国河南一所中学的一名女教师向校方递交了一封辞职信。辞职的理由仅有10个字："世界那么大，我想去看看。"</p>
-<p>
-是啊，世界那么大，为什么不去看看？对于背包客们来说，《孤独星球》可谓是迈腿看世界的"圣经"。该出版社近日推出新书《2016年最佳旅游目的地》（Lonely Planet Best in Travel 2016），为背包客们2016年的出行"指引方向"。</p>
-<p>
-在这份最佳出行目的地列表中排名前10位的国家分别为博茨瓦纳、日本、美国、帕劳、拉脱维亚、澳大利亚、波兰、乌拉圭、格陵兰和斐济。</p>
-<p>
-最受推荐的十大旅游城市则为：第10名，意大利罗马。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18561232" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18561232_401,00.jpg" alt="Bildergalerie Hitzewelle in Europa Italien"></a>
-
-</div> 
-<p>
-第9名，美国纳什维尔。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809808" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809808_401,00.jpg" alt="USA Tennessee Nashville Stadtansicht"></a>
-
-</div> 
-<p>
-第8名，英国曼彻斯特。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,6384653_4,00.jpg" alt="Manchester">
-</div> 
-<p>
-第7名，澳大利亚弗里曼特尔。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809831" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809831_401,00.jpg" alt="Australien Fremantle"></a>
-
-</div> 
-<p>
-第6名，印度孟买。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18684158" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18684158_401,00.jpg" alt="Indien Gateway in Mumbai"></a>
-
-</div> 
-<p>
-第5名，荷兰鹿特丹。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/15780559" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15780559_401,00.jpg" alt="Rotterdam Niederlande Grachten Gracht Kanal Boot"></a>
-
-</div> 
-<p>
-第4名，马来西亚乔治市。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809854" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809854_401,00.jpg" alt="Malaysia George Town Stadtansicht"></a>
-
-</div> 
-<p>
-第3名，爱尔兰都柏林。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18466734" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18466734_401,00.jpg" alt="Irland Referendum zur Homo-Ehe "></a>
-
-</div> 
-<p>
-第2名，厄瓜多尔基多。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/18809877" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18809877_401,00.jpg" alt="Ecuador Quito Stadtansicht"></a>
-
-</div> 
-<p>
-第1名，黑山科托。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-18809744/15796474" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15796474_401,00.jpg" alt="Montenegrinische Stadt Kotor"></a>
-
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
