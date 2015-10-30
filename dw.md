@@ -32,7 +32,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx49?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美保持海军对话机制</a>
 </h2>
@@ -132,7 +132,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gwvi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔到访李克强家乡</a>
 </h2>
