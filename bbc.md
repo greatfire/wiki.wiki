@@ -27,7 +27,7 @@
 </h2>
 <p>在距离缅甸历史性的大选仅仅10天之际，反对党全国民主联盟的一个竞选集会遭到刀剑攻击。该党候选人受伤被送往医院。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151029_us_russia_bomber_carrier" target="bbc-mirror">俄两军机接近美航母 美战机升空拦截</a>
 </h2>
