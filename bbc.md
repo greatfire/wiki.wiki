@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_one_child_policy_review" target="bbc-mirror">BBC记者博客：中国一孩政策转向未必能解决问题</a>
+</h2>
+<p>自1979年中国推行一孩政策后，中国政府掌控人民最私密的个人资料、操纵他们的生育决定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_china_us_asylum" target="bbc-mirror">法律专家：“二孩政策”或减少中国人在美申请庇护</a>
 </h2>
 <p>路透社报道引述法律专家说，中共十八届五中全会全面允许生两个孩子的决定，可能减少在美国申请政治庇护的难民申请人数。</p>
@@ -126,12 +132,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中国全面放开二胎政策以扭转人口老化趋势</a>
-</h2>
-<p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151029_china_plenary_meeting" target="bbc-mirror">中共十八届五中全通过第十三个五年规划</a>
 </h2>
 <p>本周一到周四召开的中共十八届五中全会通过了国民经济和社会发展第十三个五年规划。会议决定全面放开二胎政策，以扭转人口老化趋势。</p>
 <p>
