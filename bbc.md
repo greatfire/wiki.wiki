@@ -21,7 +21,7 @@
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
 </h2>
