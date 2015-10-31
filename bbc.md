@@ -21,7 +21,7 @@
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>香港大学校委会主席梁智鸿周六承认，个人决定向法庭申请禁制令，事前未咨询校委会成员。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
 </h2>
