@@ -33,7 +33,7 @@
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_tara_hudson_prison" target="bbc-mirror">法内有情：英国变性人转送女性监狱服刑</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>美国官员说，将派遣“不到五十人”的特别部队部署在叙利亚境内叛军占领区，协助叛军对抗伊斯兰国。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
 </h2>
