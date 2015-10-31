@@ -21,7 +21,7 @@
 </h2>
 <p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_tara_hudson_prison" target="bbc-mirror">法内有情：英国变性人转送女性监狱服刑</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>美国官员说，将派遣“不到五十人”的特别部队部署在叙利亚境内叛军占领区，协助叛军对抗伊斯兰国。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
 </h2>
 <p>香港商业电台日前播出“港大校委会成员录音”后，港大获法庭发出禁制令。录音据称披露校委会成员反对陈文敏任命。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
 </h2>
