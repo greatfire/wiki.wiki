@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
 </h2>
@@ -119,6 +119,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_outlook_china_new_zealand_farmland" target="bbc-mirror">中国公司在新西兰投资购买农场受挫</a>
+</h2>
+<p>中国公司在新西兰投资购买农场意外受挫；是否应该允许中国公司大量买地引争议。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二胎政策的期待和看法</a>
 </h2>
 <p>北京市民对二胎政策的期待和看法</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2015/10/151030_press" target="bbc-mirror">英媒：松绑未必促多生 计生仍然是国策</a>
-</h2>
-<p>中共十八届五中全会上宣布，放弃“独生子女”政策，全面实施一对夫妇可生育两个孩子的“新政”。英国大报议论纷纷。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
