@@ -75,7 +75,7 @@
 </h2>
 <p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
 </h2>
