@@ -48,7 +48,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王健林哈佛演讲 "澄清"习近平亲属与万达商业关系</a>
 </h2>
@@ -175,7 +175,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部的不谐音</a>
 </h2>
@@ -219,7 +219,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部传出不谐音</a>
 </h2>
@@ -265,7 +265,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gx87?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">36年头一遭 朝鲜劳动党明年召开全代会</a>
 </h2>
