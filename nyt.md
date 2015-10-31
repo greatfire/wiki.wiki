@@ -116,7 +116,7 @@
 </h2>
 <p>饕餮难厌的英国人用幽默回应WHO关于腌制肉类的健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！（中文网欢迎读者试译本文。）摘要：世卫组织关于腌制肉类致癌的报告并不能打动英国人。是啊，热爱美食的人，怎么会舍弃培根香肠煎蛋的经典英式早餐呢？饕餮难厌的英国人用幽默回应健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！LONDON — It has been a staple for as long as anyone can remember at bed-and-breakfast establishments and greasy spoon cafes, offered al...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151030/c30apple/" target="nyt-mirror">万圣节搞怪指南</a>
 </h2>
