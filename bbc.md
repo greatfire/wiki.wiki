@@ -21,7 +21,7 @@
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国宣布将向叙利亚派遣特种部队之后，俄罗斯警告中东陷入“代理人”战争危险。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">埃及：坠机二百多乘客均为俄国人</a>
 </h2>
