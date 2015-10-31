@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
+</h2>
+<p>埃及官员说，在埃及西奈半岛中部坠毁的俄罗斯客机，机上所有224人全部身亡。</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_visa_rules" target="bbc-mirror">英国11月将出台移民签证新规</a>
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
 </h2>
 <p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_un_sack_porn_users" target="bbc-mirror">联合国人员因传播儿童色情信息被开除</a>
-</h2>
-<p>联合国内部文件叙述违反操守的四万多名人员遭受的处分，但文件没有公开人员身份、所在地或是否被检控。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

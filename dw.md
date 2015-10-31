@@ -79,7 +79,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxcL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国务卿克里到访中亚五国</a>
 </h2>
@@ -211,7 +211,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访瓦鲁法克斯：我为默克尔感到骄傲</a>
 </h2>
@@ -289,7 +289,7 @@ rechts
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxbt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马政府刺激消费，蔡英文质疑买票</a>
 </h2>
