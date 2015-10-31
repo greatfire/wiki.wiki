@@ -23,6 +23,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">埃及：坠机二百多乘客均为俄国人</a>
+</h2>
+<p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
 <p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
 </h2>
 <p>朝鲜劳动党时隔36年再次宣布召开全国代表大会；金正恩或宣示新的大政方针。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_impact" target="bbc-mirror">视频：中国独生子女政策造成的后果</a>
-</h2>
-<p>中国独生子女政策造成的后果</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
