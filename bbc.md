@@ -51,7 +51,7 @@
 </h2>
 <p>中国总理李克强与韩国总统朴槿惠会晤，经贸合作仍是中讨论重点。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_nhs_charges_migrants" target="bbc-mirror">英拟向使用急诊服务非欧盟人士收费</a>
 </h2>
@@ -81,13 +81,13 @@
 </h2>
 <p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
 <p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010以来俄国主要空难</a>
 </h2>
