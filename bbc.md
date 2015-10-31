@@ -21,7 +21,7 @@
 </h2>
 <p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
@@ -38,6 +38,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
 <p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010以来俄国主要空难</a>
+</h2>
+<p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
 </h2>
 <p>香港商业电台日前播出“港大校委会成员录音”后，港大获法庭发出禁制令。录音据称披露校委会成员反对陈文敏任命。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
-</h2>
-<p>帮助缅甸政党大选的助选音乐</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
