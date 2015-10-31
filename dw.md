@@ -133,7 +133,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访瓦鲁法基斯：我为默克尔感到骄傲</a>
 </h2>
@@ -363,7 +363,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxXy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电影法初审：简化剧本审查 无龙标不参展</a>
 </h2>
@@ -406,7 +406,7 @@ rechts
 相关草案仍然没有关于电影分级制度的内容，也有不少网友对此感到失望。"没有分级制度，注定国产片都是脑残片"，一位网友评论道。分级制度源于美国，指的就是根据影片中涉及到的色情、暴力和粗口等内容进行分类，判定影片是否适合儿童和/或成人观看。世界上不少国家都实行这一制度，但中国始终没有引入。对此当局的说法是，中国对电影的审查实际上是通过对电影中某些镜头的删减以达到让所有年龄观众都可以观赏的目的。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gwgc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一名朝鲜强制劳工的故事</a>
 </h2>
