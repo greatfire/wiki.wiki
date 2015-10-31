@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_hongkong_hku_recording_injunction" target="bbc-mirror">港大校委会主席个人决定申请禁制令</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
 </h2>
