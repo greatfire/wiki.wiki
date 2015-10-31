@@ -635,7 +635,7 @@
       
       </p>
 <p>
-	<small> ============== 32天前</small>
+	<small> ============== 33天前</small>
 </p><h2>
 	<a href="http://www.rmjdw.com//zhengyizhijian/20150926/15203.html" target="rmjd-mirror">美国众议院议长博纳宣布辞职 </a>
 </h2>
