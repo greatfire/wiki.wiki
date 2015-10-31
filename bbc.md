@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
+</h2>
+<p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
 </h2>
 <p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
@@ -56,6 +62,12 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_tara_hudson_prison" target="bbc-mirror">法内有情：英国变性人转送女性监狱服刑</a>
 </h2>
 <p>已完全以女性身份生活的塔拉·哈德逊因袭击罪被判入男子监狱，她上诉失败但获转送到女性监狱。</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_video_hongkong_mcrefugee" target="bbc-mirror">视频：香港“麦难民”的生活</a>
+</h2>
+<p>繁华香港，夜幕降临，一群人他们来到麦当劳餐厅，不是用餐，而是寻找片刻的安宁和安逸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
 </h2>
 <p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2015/10/151030_fooc_french_alps_wolf" target="bbc-mirror">记者来鸿：阿尔卑斯山猎狼记</a>
-</h2>
-<p>狼来了，法国政府派专业小分队追杀。记者跟随经验丰富的猎人走进深山老林，大开眼界。与狼对视，又是种怎样的感觉呢？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_britain_focus_degrees_jobs" target="bbc-mirror">漫话英伦：就业前景最好与最差的专业和大学</a>
-</h2>
-<p>你想知道英国哪些大学和专业毕业生就业率最高吗？那你一定同样想知道就业前景最差的大学和专业是哪些。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
