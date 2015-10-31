@@ -21,7 +21,7 @@
 </h2>
 <p>美国宣布将向叙利亚派遣特种部队之后，俄罗斯警告中东陷入“代理人”战争危险。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
