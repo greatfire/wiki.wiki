@@ -160,7 +160,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访瓦鲁法基斯：我为默克尔感到骄傲</a>
 </h2>
@@ -390,7 +390,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxXy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">电影法初审：简化剧本审查 无龙标不参展</a>
 </h2>
