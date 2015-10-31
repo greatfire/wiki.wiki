@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_aiweiwei_lego_point" target="bbc-mirror">英国皇家艺术学院为艾未未收集乐高积木</a>
+</h2>
+<p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>联合国内部文件叙述违反操守的四万多名人员遭受的处分，但文件没有公开人员身份、所在地或是否被检控。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_wang-jianlin_first_responses" target="bbc-mirror">王健林首次回应习近平家人入股万达传闻</a>
 </h2>
 <p>万达集团董事长王健林哈佛大学发表演讲时，首次回应美国《纽约时报》今年4月28日有关中国领导人习近平的姐姐和姐夫曾入股万达的报道。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_china_second_child_policy_reax" target="bbc-mirror">观察：中国“全面二孩”新政如何落地</a>
-</h2>
-<p>中国民众更关心二孩政策全面实施后，教育、医疗等政策配套的问题。一些民众就“抢生”、超生未上户等遗留问题提出疑问。一些法律专家呼吁，应该尽快修改以《人口与计划生育法》为代表的相关法律。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
