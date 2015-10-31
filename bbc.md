@@ -57,7 +57,7 @@
 </h2>
 <p>帮助缅甸政党大选的助选音乐</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
 </h2>

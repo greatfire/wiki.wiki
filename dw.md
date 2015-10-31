@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxFK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">4岁难民儿童在德国遭杀害</a>
 </h2>
@@ -175,7 +175,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxDb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：执政联盟内部的不谐音</a>
 </h2>
