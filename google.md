@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://whatsoo.com/"
+                <!-- <td><a href="http://www.g363.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
