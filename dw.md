@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GupM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么越来越多的难民重返家乡？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）官方落实具有法律约束力的决定往往效果不佳。如果一份避难申请被拒，当局只提前几天时间通知申请避难当事人，在某日某时将有工作人员登门，护送其登机离境。但是，移民局官员和警察在预定的时间到来，却没有人开门的情况经常发生，原因是申请庇护被拒者早已不知去向。如今，当局不再告知强行遣返的具体时间。令人惊奇的是，自此许多避难申请被拒者在当局派来的人到达之前便已自行返回家乡。出现这种现象是有其原因的。</p>
+<p>
+<b>具有威慑作用的印章</b></p>
+<p>
+德国北威州内政部一位发言人证实，现在80%至90%的申请庇护者遭到拒绝后主动返回家乡。特别是来自西巴尔干国家的庇护申请者在申请庇护无望的情况下，会慎重权衡利弊。如果他们不惜冒被遣送的风险，结果将是旅行护照上被盖上一个
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%AD%A3%E5%BC%8F%E5%AE%9E%E6%96%BD%E6%9B%B4%E4%B8%A5%E5%8E%89%E9%9A%BE%E6%B0%91%E6%B3%95/a-18803098">永远禁止入境德国</a>
+的印章。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18808032/18756689" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18756689_404,00.jpg" alt="Symbolbild Flüchtlinge Polizei Kontrolle Abschiebung" title="被强行遣返的难民护照盖有永远不得入境德国的印章"></a>
+<p>被强行遣返的难民护照盖有永远不得入境德国的印章</p>
+</div> <p>
+来自阿尔巴尼亚、科索沃和波黑的申请避难者被拒后自愿返乡，就可以避免护照上被盖上这样一个印章。斯图加特难民返乡咨询站的利尼希（Gerd Lienig）说，这是他们自愿返乡的一个最重要原因。仅在德国巴符州首府斯图加特，就已经有近250名难民离开了德国，而且人数呈不断增加的趋势。原因是
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E4%B8%8E%E7%A7%91%E7%B4%A2%E6%B2%83%E7%AD%BE%E7%BD%B2%E9%9A%BE%E6%B0%91%E8%BF%94%E4%B9%A1%E5%8D%8F%E8%AE%AE/a-5468074">来自西巴尔干国家的人，在德国没有获得庇护的机会。</a>
+</p>
+<p>
+<b>鼓励返乡的措施</b></p>
+<p>
+据德国政府的估计，目前抵达德国的难民中，大约20万人必须离开德国。然而将其遣送回乡的费用太高。例如今年7月，97位难民在89名移民局和警方人员的护送下，乘坐
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%A1%E5%88%92%E5%8A%A8%E7%94%A8%E5%86%9B%E6%9C%BA%E9%81%A3%E8%BF%94%E9%9A%BE%E6%B0%91/a-18799017">一架包机</a>
+从汉堡飞往科索沃的普里什蒂纳，耗资将近10万欧元。鉴于这种巨大的人力和财力消耗，联邦、各州和乡镇政府决定采取鼓励措施，促使难民自动返乡。</p>
+<p>
+现在，国际移民组织（IOM）提出了一个具体的返乡促进方案，由联邦，州和乡镇政府出资提供机票，车票和回乡安家费。</p>
+<p>
+每个难民家庭最多可以获得900欧元的资助费用。但是对来自西巴尔干免签国家的人不提供任何返乡资助。从今年1月至9月，已经有22400位难民领取资助费返回家乡。据来自各联邦州的消息，自愿返乡者人数甚至是被遣送人数的4倍。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18808032/18803166" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18803166_404,00.jpg" alt="Deutschland Flüchtlinge Essensausgabe" title="德国一难民收容所的难民"></a>
+<p>德国一难民收容所的难民</p>
+</div> <p>
+<b>支付全月补助金 行李免费运回乡</b></p>
+<p>
+绝大多数人在当局尚未就其庇护申请做出决定之前便决定自愿返乡。德国西南部奥尔滕瑙（Ortenau）县主管难民事务的罗利茨（Michael Loritz）说，因为谁要是等到获得了避难申请被拒的通知，就无权再领取自愿返乡资助费。罗利茨所在的奥尔滕瑙县有居民412000人，几乎每周增加250位难民，现在已经有难民近2500人。为了鼓励他们重返家乡，县里决定为每一位自愿返乡者支付当月全月的福利补贴，而此前是按实际天数支付。除此之外，还免费将其行李家当运回家乡。</p>
+<p>
+罗利茨说，有了这些鼓励措施，再加上不被遣返就还会有机会再来德国的希望，成为促使难民下最后决心踏上归途的原因。他说，这些人消息非常灵通，对德国有关难民福利待遇的讨论情况很了解。</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GxSW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">叙利亚问题会议：共识有、分歧在、两周内再约</a>
 </h2>
 <p>
@@ -902,69 +952,6 @@ rechts
 <p>
 近期，已经有诸多中国内外媒体猜测十八届五中全会将全面放开二胎。党报《人民日报》本周二(10月27日)则发文称"计生政策被废止？你想多了！"</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GwTc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大选前土耳其高压管制媒体</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三(2015.10.28)土耳其大都市伊斯坦布尔市中心突然出现了全副武装的武警特别行动队，他们冲进媒体公司克查-伊佩克（Koza-Ipek）大楼，强行关掉了Bugün 电视台正在直播的节目。记者和其他工作人员对这一突发事件丝毫没有心理准备，他们撑起雨伞进行低档，警方与记者搏斗的场面由电视传播出去，直至直播被掐断。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9B%B4%E5%A4%9A%E8%B5%84%E9%87%91%E6%94%BE%E5%AE%BD%E7%AD%BE%E8%AF%81%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E9%97%AE%E5%9C%9F%E8%80%B3%E5%85%B6/a-18789666" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">更多资金、放宽签证——默克尔访问土耳其</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔与土耳其总理达武特奥卢会晤后承诺，将支持土耳其公民申请欧盟签证加速。此外，土耳其加入欧盟的谈判也将掀开新的篇章。 (18.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%86%B3%E5%BF%83%E7%BB%88%E7%BB%93%E8%A5%BF%E5%B7%B4%E5%B0%94%E5%B9%B2%E9%9A%BE%E6%B0%91%E6%BD%AE%E7%9A%84%E6%B7%B7%E4%B9%B1%E5%B1%80%E9%9D%A2/a-18805348" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟决心终结西巴尔干难民潮的混乱局面</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>至少原本争吵不休的巴尔干国家愿意坐在一起谈判了，而且欧盟还许诺在难民潮沿线增设10万个收容所。这就是周日晚欧盟特别峰会的主要收获。 (26.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%99%E5%8D%B1%E6%9C%BA%E5%9B%9B%E5%9B%BD%E4%BC%9A%E6%9C%AA%E8%A7%81%E5%AE%9E%E8%B4%A8%E6%80%A7%E7%BB%93%E6%9E%9C/a-18802800" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">叙危机四国会未见实质性结果 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国、俄罗斯、土耳其和沙特四国外长周五在维也纳就叙利亚问题举行了会谈。法新社报道指出，这场会晤并未取得实质性的结果。美国国务卿克里希望，下个星期几国代表能够再次举行会晤。 (23.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-警方以及土耳其国家机器目前进入戒备状态，神经高度紧张，因为本周日土耳其将举行议会大选。执政的正义与发展党（AKP）希望在选举中获得绝对优势，上次因为这一目标未能实现，之后同各方派的组阁谈判纷纷搁浅，才不得已宣布本次的提前大选。为达到绝对多数这一目标，政府对其敌人发动猛烈进攻。在安卡拉看来，"敌人"的势力不容忽视，他们包括土耳其工人党、"伊斯兰国"以及对政府持批评观点的媒体。</p>
-<p>
-其实，受到警方攻击的Bugün TV 称不上独立的新闻机构，它属于Ipek控股集团，而该集团掌控在穆斯林主义"葛兰运动"手中。该运动涉及宗教、社会以及政治结构的各个方面，信众人数众多，甚至在土耳其司法领域也活跃着很多葛兰运动成员。土耳其现总统埃尔多安（Recep Tayyip Erdogan）曾谴责该运动领袖、现流亡美国的费图拉·葛兰（Fetullah Gülen）企图渗透土耳其的司法与执法部门。</p>
-<p>
-过去一段时间来，土耳其的新闻自由可谓名存实亡。德国亲绿党的伯尔基金会驻伊斯坦布尔负责人对德国之声表示，"民族主义者以及执政党支持者鼓动那些煽动性媒体，对批评性记者进行任意的迫害。" 记者无疆界组织在今年的新闻自由度排名榜上，将土耳其排在了共有180个国家与地区的第149位，只略强于刚果民主共和国和俄罗斯。</p>
-<p>
-<b>欧盟推迟发表土耳其入盟报告，旨在取悦埃尔多安？</b></p>
-<p>
-但另一方面，土耳其是加入欧盟的申请国，欧盟每年定期公布该国在入盟道路上取得的进步。一般而言，这份报告发表于10月中旬。一名欧盟议会议员批评表示，最近一期的相关报告被欧盟方面"因政治原因"暂时扣押，发表的日期推迟到土耳其议会选举过后。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18814372/18762564" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18762564_404,00.jpg" alt="Brüssel Treffen mit türkischem Präsidenten Tayyip Erdogan" title="欧盟不想让土耳其总统埃尔多安不高兴"></a>
-<p>欧盟不想让土耳其总统埃尔多安不高兴</p>
-</div> <p>
-德国媒体对此评论认为，看来欧盟方面不想同土耳其之间发生"不必要的冲突"，因为在目前让各方焦头烂额的难民危机中，欧洲需要土耳其总统埃尔多安的大力协助。为得到埃尔多安的协助，德国总理默克尔10天前也访问了土耳其，并承诺不仅向该国提供解决难民危机的经济援助，更在前往欧盟国家的签证问题上做出让步。</p>
-<p>
-欧盟议员索默尔（Renate Sommer）对德国电视一台表示，"希望土耳其在难民事务有所作为，当然就得作出努力不要让土耳其总统不高兴。"而这份评估进步的报告则会让土耳其不高兴。她还说，从各方传出的消息看，埃尔多安知道这份报告的内容，并对此表达了不满，"我可以理解，因为报告的确批评性很强。"她总结表示，该报告不是描绘进步的报告，恰恰相反，它是一份"退步报告"。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
