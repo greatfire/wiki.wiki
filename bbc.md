@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
+</h2>
+<p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
 <p>美国宣布将向叙利亚派遣特种部队之后，俄罗斯警告中东陷入“代理人”战争危险。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">埃及：坠机二百多乘客均为俄国人</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_burma_election" target="bbc-mirror">视频：帮助缅甸政党大选的助选音乐</a>
 </h2>
 <p>帮助缅甸政党大选的助选音乐</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_world_nkorea_party_conference" target="bbc-mirror">朝鲜时隔36年再开党代会或有重大宣示</a>
-</h2>
-<p>朝鲜劳动党时隔36年再次宣布召开全国代表大会；金正恩或宣示新的大政方针。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
