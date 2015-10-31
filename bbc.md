@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_nhs_charges_migrants" target="bbc-mirror">英拟向使用急诊服务非欧盟人士收费</a>
+</h2>
+<p>英国计划，在英格兰使用急诊服务或者救护车服务的非欧盟患者应该交付费用。</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_charge" target="bbc-mirror">俄国将刑事起诉失事客机所属公司</a>
+</h2>
+<p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
 </h2>
 <p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_video_hongkong_mcrefugee" target="bbc-mirror">视频：香港“麦难民”的生活</a>
 </h2>
 <p>繁华香港，夜幕降临，一群人他们来到麦当劳餐厅，不是用餐，而是寻找片刻的安宁和安逸。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
-</h2>
-<p>美国官员说，将派遣“不到五十人”的特别部队部署在叙利亚境内叛军占领区，协助叛军对抗伊斯兰国。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
-</h2>
-<p>香港商业电台日前播出“港大校委会成员录音”后，港大获法庭发出禁制令。录音据称披露校委会成员反对陈文敏任命。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
