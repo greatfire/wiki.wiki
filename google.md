@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://scholar.searcher.top/"
+                <!-- <td><a href="http://www.hxgoogle.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
-    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+<li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
-    <li><a href="http://www.gfsousou.cn/">http://www.gfsousou.cn/</a></li>
-    <li><a href="http://www.scholarnet.cn/">http://www.scholarnet.cn/</a></li>
+    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
+    <li><a href="http://scholar.ppx.pw/">http://scholar.ppx.pw/</a></li>
     </ul>
