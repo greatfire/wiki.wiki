@@ -29,6 +29,12 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人俄罗斯客机在埃及坠毁</a>
+</h2>
+<p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
 </h2>
 <p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_london_hk_housing_bubble" target="bbc-mirror">瑞银警告伦敦：房市进入泡沫区</a>
 </h2>
 <p>瑞银（UBS）警告，香港和伦敦等全球主要都市房地产市场面临泡沫破灭风险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
-</h2>
-<p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
