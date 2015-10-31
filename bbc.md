@@ -69,7 +69,7 @@
 </h2>
 <p>香港大学校委会主席梁智鸿周六承认，个人决定向法庭申请禁制令，事前未咨询校委会成员。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
 </h2>
