@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_halloween" target="bbc-mirror">英国万圣节：扮鬼怪吃糖果放烟花</a>
+</h2>
+<p>每年到万圣节的时候，许多儿童都穿扮成巫婆和鬼怪去敲门，讨要糖果。周六晚上英国许多地方的人们都去参加万圣节的各种活动，酒吧的庆祝，家庭晚会等。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_sofa_falls_from_building" target="bbc-mirror">祸从天降：伦敦中国城沙发砸落男子重伤</a>
 </h2>
 <p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
@@ -33,7 +39,7 @@
 </h2>
 <p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
 </h2>
@@ -51,7 +57,7 @@
 </h2>
 <p>原以温和包容知名的孟加拉伊斯兰极端主义猖獗，又有一名出版商被人当街乱刀砍死。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_china_south_korea" target="bbc-mirror">李克强与朴槿惠会谈 聚焦经贸合作</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人俄罗斯客机在埃及坠毁</a>
 </h2>
 <p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
-</h2>
-<p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
