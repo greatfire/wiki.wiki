@@ -45,13 +45,13 @@
 </h2>
 <p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
 <p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010以来俄国主要空难</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_aiweiwei_lego_point" target="bbc-mirror">英国皇家艺术学院为艾未未收集乐高积木</a>
 </h2>
@@ -105,7 +105,7 @@
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
 </h2>
