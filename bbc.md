@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
+</h2>
+<p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
 </h2>
 <p>埃及官员说，在埃及西奈半岛中部坠毁的俄罗斯客机，机上所有224人全部身亡。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_visa_rules" target="bbc-mirror">英国11月将出台移民签证新规</a>
 </h2>
@@ -51,13 +57,13 @@
 </h2>
 <p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
 </h2>
 <p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
-</h2>
-<p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
