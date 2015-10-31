@@ -17,6 +17,138 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GxcL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国务卿克里到访中亚五国</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国国务卿克里周六（10月31日）抵达中亚国家吉尔吉斯斯坦首都比什凯克，拉开中亚之行帷幕，这向吉尔吉斯斯坦、哈萨克斯坦、塔吉克斯坦、乌兹别克斯坦和土库曼斯坦五国传递了这样的信息：它们没有被忘记。</p>
+<p>
+<strong>“及时之举”</strong></p>
+<p>
+中亚国家曾担心，随着美国逐步结束在阿富汗军事使命，华盛顿可能会失去对位于阿富汗北部的这些中亚邻国的兴趣。 </p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18818757/18818695" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18818695_404,00.jpg" alt="Kirgisistan US Außenminister John Kerry mit Erlan Abdyldaev" title="克里和吉尔吉斯坦外长阿布德尔达耶夫（2015.10.31）"></a>
+<p>克里和吉尔吉斯坦外长阿布德尔达耶夫（2015.10.31）</p>
+</div>
+<p>克里国务卿抵达玛纳斯空军基地后，前往位于附近的吉尔吉斯斯坦首都比什凯克，会晤该国总统阿坦巴耶夫（Almazbek Atambayev）和外长阿布德尔达耶夫（Abdyldaev Erlan Bekeshovich）。</p>
+<p>
+一名美国政府高官指出，中亚五国正寻求外部的"再担保"，克里此行"非常及时"。</p>
+<p>
+中亚五国都曾是前苏联加盟共和国成员。近年来，这些与俄罗斯有密切联系的国家因为石油价格暴跌和国际社会对俄罗斯的制裁而经济受重创。与此同时，极端组织伊斯兰国在该地区招募圣战者，一名受过美方训练的特种警察部队负责人也被招募，更增添了中亚各国政府对极端分子暴力浪潮的忧虑。</p>
+<p>
+华盛顿则担心，中亚这些从来不是自由民主表率的年轻共和国会在危机处理上作出过度反应，及至压制本国民众，从而反过来引发穆斯林为主的该地区的宗教暴力，并导致邻国巴基斯坦和阿富汗也参与暴力冲突。</p>
+<p>
+<strong>人权纪录不佳</strong></p>
+<p>
+塔吉克斯坦总统拉赫蒙（Emomali Rahmon）当局就对该国主要反对党下了禁令，并关押了该党的多数领导成员，指控他们收容伊斯兰极端分子。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18818757/18818698" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18818698_404,00.jpg" alt="Kirgisistan US Außenminister John Kerry Einweihung Botschaft" title="克里国务卿出席美国大使馆开馆剪彩典礼（2015.10.31）"></a>
+<p>克里国务卿出席美国大使馆开馆剪彩典礼（2015.10.31）</p>
+</div> 
+
+<p>
+一些中亚国家政府已经采取措施，对现实或设想中的极端主义威胁作出反应，对该国穆斯林团体进行更严格的管控。</p>
+<p>
+在塔吉克斯坦，18岁以下青少年被禁入清真寺、禁止参加伊斯兰布道活动，蓄胡被视为伊斯兰信仰的象征，蓄胡男子受到追究。</p>
+<p>
+人权组织大赦国际指出，酷刑和失踪在该地区司空见惯。美国国务院发表的年度人权报告中也指出了情况的严重。</p>
+<p>
+美国政府官员称，克里国务卿在此次中亚之行的每一站都将强调法治问题，也将强调美国愿与中亚五国继续进行安全合作的意向，并表示美国对其主权的支持。</p>
+<p>
+在比什凯克，克里将主持中亚美国大学开学典礼。吉尔吉斯斯坦之后，他将继续访问其它四国。在乌兹别克斯坦第二大城市撒马尔罕（Samarkand），他将主持美国和中亚五国之间的首次外长会议。</p>
+
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1Gxce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访瓦鲁法基斯：我为默克尔感到骄傲</a>
+</h2>
+<p>
+<p>
+<b>德国之声：瓦鲁法基斯先生，你写了一本名为《是时候改变了》（</b><b>Time for Change</b><b>）的书，在书中向你十几岁的女儿讲解经济学知识。为什么要这样做？</b></p>
+<p>
+瓦鲁法基斯：完全坦诚地说，这是我的出版商建议的，听起来像是一个不错的主意。如果你不能以一种信息详尽、引人入胜的方式向一个青少年解释复杂的道理，那么很可能你自己对这些道理也没有理解透彻。因此，这对于我来说有点像是一个试验，测试我是否能够胜任，也让成年人用一种年轻人的视角来了解很大的、很重要的话题。</p>
+<p>
+<b>德国之声：在希腊，情况似乎又开始变得复杂。欧元区国家对于希腊的改革速度不满，威胁要延迟发放经济援助款项。你如何向女儿解释，尽管有很多危机峰会，但希腊的情况没发生太大变化？</b></p>
+<p>
+瓦鲁法基斯：哦，这并不难。我们都可以向孩子以及我们自己解释这一点。如果有些人破产了，而你假装没这回事发生，然后继续借给他们更多钱，以便他们能用新债还旧债。此外，你还要求他们减少收入，即便是一个8岁的孩子也知道，这样的结果恐怕不会好。</p>
+<p>
+<b>"齐普拉斯不会成功"</b></p>
+<p>
+<b>德国之声：希腊总理齐普拉斯许诺，将会实施援助协议中承诺的改革。你预计，未来几个月、几年的情况会怎样？</b></p>
+<p>
+瓦鲁法基斯：齐普拉斯不会成功，而且他深知这一点。我辞职，是因为我不打算签署一个不可能实施的改革项目。齐普拉斯明确表示，他是被强迫接受该项目的，尽管他并不相信这能够得到落实。我们现在面对滑稽的一幕：欧洲权力所在地--也就是国际货币基金组织、欧洲央行、德国和希腊政府等，都假装要落实一个他们明知无法实施的项目。我不愿意参与这个可笑的把戏，因此我辞职了。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18818776/18457857" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18457857_401,00.jpg" alt="Griechenland Yanis Varoufakis und Alexis Tsipras" title="曾经是同道之人，如今分道扬镳"></a>
+<p>曾经是同道之人，如今分道扬镳</p>
+</div> <p>
+<b>德国之声：你和齐普拉斯曾经观点一致。然而在7月针对希腊援助计划的公投后，齐普拉斯180度大转弯，接受了债权方的要求，而你退了下来。你肯定会感到失望，你如何向女儿解释这种情绪？</b></p>
+<p>
+瓦鲁法基斯：她应该已经知道（我的这种失望）了。毕竟辞职让好朋友、好伙伴分道扬镳，这对于我来说不是一个容易的抉择，对齐普拉斯来说也同样不易。要接受投降从来都不容易。那是一个真心让人难过的一刻。然而我并不为自己的行为后悔，因为，我参与政治不是为了成为一个职业政客，而是要做自己认为正确的事情。当这不再可能的时候，我离开了。</p>
+<p>
+<b>德国之声：你现在和齐普拉斯的关系怎么样？</b></p>
+<p>
+瓦鲁法基斯：阿莱克斯（齐普拉斯的名）和我从没有言语争执，也从没有互相攻击。即便是我辞职的那个晚上，一切都是在一种同志的气氛下完成的。我们各自保留不同意见。我们之后又在一些场合见过数面，但是没有深入交谈。让我们面对现实--当他坚持这个被我看作是灾难性的项目时，（我们之间）也没什么可谈的了。</p>
+<p>
+<b>德国之声：你能理解他的决定吗？</b></p>
+<p>
+瓦鲁法基斯：我能理解他在做出这个决定时所面临的那种强度和压力。我理解，当一个央行关闭你的银行系统、逼你屈服时，当一名总理有多难。我理解，当退休人员无法从自己银行账户取钱时，作出这些决定的痛楚。因此我理解，这是一个艰难的决定，但是我无法赞同。</p>
+<p>
+<b>德国之声：你认为当下的希腊政府还能撑多久？</b></p>
+<p>
+瓦鲁法基斯：这真的没有关系。在过去5年，我们有三个政府，都试图落实一个无法施行的计划。如今，我曾经的同事和战友们也走上了这条不符合逻辑的路，结果将是一样的。</p>
+<p>
+<b>德国之声：当你回顾自己作为财长的那段经历，是否有一些事情你如今会做的不一样？</b></p>
+<p>
+瓦鲁法基斯：如果我说"没有"，那么我就是一个狂妄的傻瓜、一个非常危险的人。当然有些事情，我希望自己当初作出了不同的表现。然而我的基本立场是对的：我不会在希腊债务和希腊社会经济有效地结构改革前，代表希腊人民签署另一份借贷协议，只有这样我们才能再次拥有清还债务的能力。</p>
+<p>
+
+</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-18818776/18814304" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18814304_401,00.jpg" alt="Griechenland Flüchtlingsboot vor Lesbos" title="瓦鲁法基斯将接收难民称作是“道德责任”"></a>
+<p>瓦鲁法基斯将接收难民称作是“道德责任”</p>
+</div> 
+<p>
+<b>"欧洲需要改变"</b></p>
+<p>
+<b>德国之声：你的书名叫做《是时候改变了》，而一些你近来参加的会议也以"另一个欧洲的可能"为口号。你当政时没有能做到这一点。是什么让你觉得你现在能够实现改变呢？</b></p>
+<p>
+瓦鲁法基斯：我们曾经有一个机会，我们没有好好抓住它。但是欧洲比我们--齐普拉斯、我、希腊民众--要大得多，而欧洲需要改变。目前的欧洲机构、特别是欧元区的机构是无法长期繁荣发展的。我们建立了一个没有政府的货币联盟，一个没有联邦政府支持的央行。此外，我们还有一些没有国家央行支持的政府。这是一个糟糕的结构。</p>
+<p>
+在欧洲层面上，唯一具有决定权的平台是欧元集团，而这个集团--至少我是这样被清楚告知的，是一个非正式集团，不受欧盟条约制约。因此，这急需根本上的改变。如果我们不以民主、对话的方式引导这种变化，这种变化会找上门来，而到时将是一种可怕的恶化。</p>
+<p>
+<b>德国之声：由于目前在难民危机上的开销上升，德国恐怕无法实现财政收支平衡的目标。考虑到德国今夏与希腊谈判中的强硬立场，你如何看待德国政府当前的难民政策？</b></p>
+<p>
+瓦鲁法基斯：作为一名欧洲人，我特别为默克尔总理在难民问题上具有原则性的立场感到骄傲。这显示了，有关德国是欧洲问题源头的批评是多么地误导，而这种批评声不仅在希腊，也在法国、意大利、西班牙盛行。</p>
+<p>
+我认为，默克尔总理的立场可能是欧洲幸运的预兆。当一个饥饿的、被枪击的、受伤的人敲你家门时，你有一种道德义务，不惜代价地开门、接他们进去。我相信默克尔总理理解这一点。通过这个表现，我们重新证明我们欧洲的人道主义精神。</p>
+<p>
+<i>经济学家瓦鲁法基斯（</i><i>Yanis Varoufakis</i><i>）在2015年1月25日至7月6日期间担任希腊财政部长，他刚刚出版了新书《是时候改变了--与我的女儿谈经济》。</i></p>
+<p>
+<b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1Gxce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访瓦鲁法克斯：我为默克尔感到骄傲</a>
 </h2>
 <p>
@@ -93,7 +225,7 @@
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxbt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马政府刺激消费，蔡英文质疑买票</a>
 </h2>
@@ -302,7 +434,7 @@ rechts
 据悉，就在10天前，警方还刚刚对这家夜总会进行了检查，指出其缺乏有资质的工作人员，并实施了罚款。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GupM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么越来越多的难民重返家乡？</a>
 </h2>
@@ -760,119 +892,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GwvG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙同意接手中菲南海主权纠纷案</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）海牙国际仲裁法院周四（10月29日）表示，该案反映出"两国在对联合国海洋法公约的解读、实施方面的纠纷"，
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%89%E8%AE%AE%E6%98%AF%E5%90%A6%E5%B1%9E%E4%BA%8E%E6%B5%B7%E7%89%99%E4%BB%B2%E8%A3%81%E6%B3%95%E9%99%A2%E7%AE%A1%E8%BE%96%E8%8C%83%E5%9B%B4/a-18655887">属于该法庭的管辖范围</a>
-。</p>
-<p>
-中国和菲律宾都是联合国海洋法公约的签署国。此前，菲律宾要求海牙裁定中国就南海提出的"九段线"主权要求无效。</p>
-<p>
-海牙表示，在对菲律宾方面提交的诉讼进行审查后，决定拒绝中方"纠纷涉及南海岛礁主权归属、超出国际仲裁法院司法权限"的说法。不过海牙也强调，这并不是要求调解人对于南中国海主权问题做出仲裁或者划定该地区的海上边界。</p>
-<p>
-目前，海牙将针对此案举行一场新的闭门听证会，预计明年以前不会做出最后决定。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18816086/18570509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18570509_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China Englisch" title="中国针对南海主权提出了“九段线”的要求"></a>
-<p>中国针对南海主权提出了“九段线”的要求</p>
-</div> <p>
-对于海牙宣布接手审理诉讼，中国外交部副部长刘振民对媒体表示，中国不会涉入该案，此事不会影响北京伸张其南海主权。</p>
-<p>
-“我们不会参与，也不会接受仲裁。这项裁定、仲裁结果都不会改变中方的立场”，刘振民在北京周五（10月30日）说。此前，中国就曾拒绝参与在海牙举行的听审，称国际仲裁法院对此没有裁判权。</p>
-<p>
-近来，南中国海上紧张升级。本周早些时候，美国派遣导弹驱逐舰进入中国人工岛礁附近12海里内水域巡航，引发中美外交冲突。</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1Gwrq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国不“磕头” 照样很重要</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国几十年来都奉行"熊猫外交"。把中国独有的熊猫送给或者借给他国是中国表达特殊友好关系的方式。所以说，当默克尔和李克强在召开新闻发布会时宣布柏林动物园将得到一对大熊猫的时候，人们能够从她的脸上看到满意的表情。因为，自从习近平结束了对英国为期四天的访问，和英方签署了超过550亿欧元的合同后，人们就开始讨论德中时代的黄金期是否已经过去。</p>
-<p>
-从默克尔此次访华中反正是看不到这种迹象。因为，除了大熊猫以外。中德两国经济界本周四（10月29日）签署了价值186亿欧元的合同。当记者问到，德国和英国是否都在争相成为中国在欧盟的"最爱"时，李克强总理强调，他本周五将要做的事情是从来没有过的。李克强将用一整天的时间陪默克尔拜访他的家乡安徽。</p>
-<p>
-<b>德国靠工业优势加分</b></p>
-<p>
-所以，德国的中国问题专家德施耐德(Prof. Eberhard Sandschneider)极力反驳了德国墨卡托中国研究中心(MERICS)主任韩博天(Sebastian Heilmann)的说法。后者表示，在中欧关系中，英国和德国已经完成了"换岗"。但德国对外关系研究所所长桑德施耐德认为，这是一种错误的判断。因为德国从经济实力以及从欧元地区主导国家的地位来说对北京意义重大，而英国则不具备这样的实力。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18815874/18814609" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18814609_401,00.jpg" alt="China Bundekanzlerin Merkel in Peking" title="站在习近平旁边，默克尔的手亮出了平稳情绪的习惯动作：“默氏三角”"></a>
-<p>站在习近平旁边，默克尔的手亮出了平稳情绪的习惯动作：“默氏三角”</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E9%A6%96%E6%97%A5%E8%B0%88%E9%9A%BE%E6%B0%91%E7%AD%BE%E5%90%88%E5%90%8C/a-18813872" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华首日：谈难民、签合同</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在默克尔启程访华之前，德国国内还有不少人担心，面临经济转型压力的中国可能会冷落德国。不过，在访问的首日，双方经济界代表就在两国首脑的见证下签署了数十亿欧元的合同，中方还表态支持默克尔的难民政策。 (29.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8D%81%E5%B9%B4%E5%85%AB%E6%AC%A1%E8%AE%BF%E5%8D%8E%E7%9A%84%E5%8F%98%E8%BF%81/a-18812991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔十年八次访华的变迁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔2005年11月上任以来，迄今已经是第8次访华。德国之声为您盘点她过去7次访华的经历，以及德语媒体十年来对默克尔评价的变迁。 (29.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%8D%B1%E6%9C%BA%E7%9B%B8%E4%BC%B4%E9%9A%8F%E8%A1%8C/a-18813577" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔在中国--危机相伴随行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德新社指出，难民危机、叙利亚、与中国经济往来上的问题--默克尔这次访华的确"压力山大"。中国领导人将会如何应对这位从远方而来的客人呢？ (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E7%AC%AC8%E6%AC%A1/a-18813013" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：第8次</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联邦德国总理默克尔本周四起访华。德国之声专栏作者泽林（Frank Sieren）认为，这是对这个重要国家的一次短暂的例行访问。
-(28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E-%E7%BB%8F%E8%B4%B8%E6%98%AF%E4%B8%AA%E5%A4%A7%E9%97%AE%E9%A2%98/a-18809901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华 经贸是个大问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是德国在欧洲以外最大的贸易伙伴。而当前的中国经济走势疲软，会对两国关系产生怎样的影响？本周四开始访华的德国总理默克尔，也将重点关注这一议题。 (28.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>有人指出，由于英国在接待从共产主义国家来访的客人时没有提及批判性问题，这样的做法会给英国加分。但德国政府却完全不赞同这种说法。默克尔显露出的自信表明，德国就算不给中国磕头，也照样能够继续是中国在欧洲最重要的伙伴。中德两国的贸易额是中法和中英贸易额的总合。默克尔在与李克强联合出席记者会时公开批评了中国一部备受争议的，加强对非政府组织监管力度的法律。默克尔警告称，非政府组织在社会发展过程中的意义重大。她强烈要求德国基金会在中国的工作不能受到限制。另据德国总理府发言人公布的消息，默克尔还在到访中国的第一天晚上就和中国的人权人士、维权律师、博客作家以及公民社会代表举行了会晤。</p>
-<p>
-<b>只是德国没有女王</b></p>
-<p>
-默克尔用友好，但坚决地口气表达了她的态度。一方面，她赞扬了中国的长期规划，并为德国加入亚投行的决定作出辩护。她表示，中国在国际货币基金组织或世界银行中的地位与其全球第二大经济体的地位并不相符。但同时她也向中国在南中国海领土权争端中的做法提出警告，表示中国应该承认国际法庭的审判结果，不应该采取单边行动。</p>
-<p>
-但不管默克尔表现的如何自信，人们能够感觉到英国人对习近平到访的欢呼雀跃还是让德国感觉不快。默克尔承认，中国当然愿意挑选接触某一个欧盟成员国，不愿意和大欧盟打交道。对此，她表态称："如果我们自己在欧洲不统一发声，那这就是我们自己的错"。默克尔当着李克强的面表示："我们也能给来自中国的客人安排漂亮的排场……只是我们德国没有女王。"</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
