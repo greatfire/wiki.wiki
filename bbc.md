@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
+</h2>
+<p>原以温和包容知名的孟加拉伊斯兰极端主义猖獗，又有一名出版商被人当街乱刀砍死。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_china_south_korea" target="bbc-mirror">李克强与朴槿惠会谈 聚焦经贸合作</a>
+</h2>
+<p>中国总理李克强与韩国总统朴槿惠会晤，经贸合作仍是中讨论重点。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_nhs_charges_migrants" target="bbc-mirror">英拟向使用急诊服务非欧盟人士收费</a>
 </h2>
 <p>英国计划，在英格兰使用急诊服务或者救护车服务的非欧盟患者应该交付费用。</p>
@@ -57,13 +69,13 @@
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010年以来俄罗斯主要空难</a>
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_hongkong_hku_recording_injunction" target="bbc-mirror">港大校委会主席个人决定申请禁制令</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/10/151030_uk_design_taiwan_airport" target="bbc-mirror">英国建筑师事务所夺得台湾机场航站首奖</a>
 </h2>
 <p>台湾总值700多亿新台币（20余亿美元）的桃园机场第三航站工程设计首奖，由英国一家建筑师事务所拿下。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_tara_hudson_prison" target="bbc-mirror">法内有情：英国变性人转送女性监狱服刑</a>
-</h2>
-<p>已完全以女性身份生活的塔拉·哈德逊因袭击罪被判入男子监狱，她上诉失败但获转送到女性监狱。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_video_hongkong_mcrefugee" target="bbc-mirror">视频：香港“麦难民”的生活</a>
-</h2>
-<p>繁华香港，夜幕降临，一群人他们来到麦当劳餐厅，不是用餐，而是寻找片刻的安宁和安逸。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
