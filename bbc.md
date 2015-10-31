@@ -81,7 +81,7 @@
 </h2>
 <p>香港大学校委会主席梁智鸿周六承认，个人决定向法庭申请禁制令，事前未咨询校委会成员。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
