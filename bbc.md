@@ -21,7 +21,7 @@
 </h2>
 <p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
