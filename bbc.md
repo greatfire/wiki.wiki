@@ -33,7 +33,7 @@
 </h2>
 <p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_sp_taiwan_gay_pride" target="bbc-mirror">特稿：当同志大游行的彩虹旗在台北飘扬</a>
 </h2>
