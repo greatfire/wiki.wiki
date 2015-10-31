@@ -21,7 +21,7 @@
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
@@ -63,13 +63,13 @@
 </h2>
 <p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
 </h2>
 <p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010以来俄国主要空难</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_aiweiwei_lego_point" target="bbc-mirror">英国皇家艺术学院为艾未未收集乐高积木</a>
 </h2>
