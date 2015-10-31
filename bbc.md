@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
+</h2>
+<p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010年以来俄罗斯主要空难</a>
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二台政策的期待和看法</a>
 </h2>
 <p>北京市民对二台政策的期待和看法</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_vid_one_child_vox_pop" target="bbc-mirror">视频：北京市民对二胎政策的期待和看法</a>
-</h2>
-<p>北京市民对二胎政策的期待和看法</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
