@@ -21,7 +21,7 @@
 </h2>
 <p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
