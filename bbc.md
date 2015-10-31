@@ -33,7 +33,7 @@
 </h2>
 <p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_un_sack_porn_users" target="bbc-mirror">联合国人员因传播儿童色情信息被开除</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>已完全以女性身份生活的塔拉·哈德逊因袭击罪被判入男子监狱，她上诉失败但获转送到女性监狱。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_us_sf_syria" target="bbc-mirror">美国特种部队将协助叙叛军对抗伊斯兰国</a>
 </h2>
