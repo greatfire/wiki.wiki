@@ -69,7 +69,7 @@
 </h2>
 <p>英国计划，在英格兰使用急诊服务或者救护车服务的非欧盟患者应该交付费用。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_charge" target="bbc-mirror">俄国将刑事起诉失事客机所属公司</a>
 </h2>
