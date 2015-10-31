@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
+</h2>
+<p>联合国秘书长和红十字会国际委员会的负责人发布了前所未有的联合声明反驳世界领导人，批评他们面对人类苦难无所作为。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
 </h2>
 <p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_aiweiwei_lego_point" target="bbc-mirror">英国皇家艺术学院为艾未未收集乐高积木</a>
 </h2>
 <p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
-</h2>
-<p>罗马尼亚政府说，首都布加勒斯特一家夜总会发生大火，导致至少27人丧生。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
