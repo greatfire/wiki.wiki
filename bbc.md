@@ -57,7 +57,7 @@
 </h2>
 <p>美国官员说，将派遣“不到五十人”的特别部队部署在叙利亚境内叛军占领区，协助叛军对抗伊斯兰国。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151030_hku_recording_injunction" target="bbc-mirror">香港大学获法庭颁令禁制商台争议性录音</a>
 </h2>
