@@ -93,13 +93,13 @@
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010年以来俄罗斯主要空难</a>
 </h2>
 <p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_hongkong_hku_recording_injunction" target="bbc-mirror">港大校委会主席个人决定申请禁制令</a>
 </h2>
