@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.fcczp.com/imghp"
+                <!-- <td><a href="http://whatsoo.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
-    <li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://www.geiso.cn/">http://www.geiso.cn/</a></li>
-    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+<li><a href="https://gtlds.me/imghp">https://gtlds.me/imghp</a></li>
+    <li><a href="https://google.xface.me/imghp">https://google.xface.me/imghp</a></li>
+    <li><a href="http://www.ose.cc/">http://www.ose.cc/</a></li>
+    <li><a href="http://scholar.searcher.top/">http://scholar.searcher.top/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
     </ul>

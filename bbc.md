@@ -21,7 +21,13 @@
 </h2>
 <p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人客机在埃及西奈半岛坠毁</a>
+</h2>
+<p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
+<p>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151030_uk_guantanamo_last_return" target="bbc-mirror">关塔那摩最后一英国居民获释遣返</a>
 </h2>
 <p>被美军囚禁于关塔那摩基地长达13年的最后一名英国居民早间获释被遣返。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/10/151030_google_hangout_one_child_policy" target="bbc-mirror">视频讨论：如何看中国取消独生子女政策？</a>
-</h2>
-<p>中共十八届五中全会宣告一胎政策结束。BBC中文网邀请来自美国、英国及中国大陆的专家学者就中国一胎政策的成败以及中国人口老龄化的问题进行分析讨论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
