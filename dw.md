@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GxWA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">布加勒斯特夜总会爆炸火灾造成严重伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据罗马尼亚内政部通报，超过180人被送往附近医院接受紧急救治。政府担心，死亡人数还会继续上升。卫生部已经向民众发起了献血的呼吁。</p>
+<p>
+爆炸发生时，数百人正聚集在这家名为"Colectiv"的夜总会参加摇滚音乐会。目前有关爆炸发生的原因尚无官方正式说法。</p>
+<p>
+<b>有可能是燃放烟花引起</b></p>
+<p>
+现有的目击者证词存在互相矛盾的问题。一位音乐会观众对罗马尼亚Mediafax通讯社表示，是烟花秀引起了火灾，而火势立刻蔓延到夜总会的一面隔音墙上。一开始客人们还都以为这就是烟花秀的一部分，没有意识到灾难已经降临。</p>
+<p>
+"不少人相继被烟熏倒，不省人事"，一位幸存者对Antena 3电视台记者描述道。另一名目击者则对新闻平台Hotnews表示："火势在几秒钟之内就迅速蔓延。因为只有一个紧急出口开放，所以人们逃不出去，就引起了恐慌。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18818374/18818262" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18818262_401,00.jpg" alt="Rumänien / Explosion / Nachtclub" title="romaniatv.net网站发布的视频消息截屏图像"></a>
+<p>romaniatv.net网站发布的视频消息截屏图像</p>
+</div> <p>
+<b>死者身份辨认困难</b></p>
+<p>
+警方在深夜就开始了调查工作。在天亮之前，警员还在已经被烧毁的夜总会废墟内寻找线索。对遇难者的身份辨认成了难题，因为只有很少的人随身携带证件。音乐网站Metallhead在其网页上公布了部分可以自报身份的受伤者的姓名。在社交媒体上，人们发起了献血的倡议。"今天还有足够的血液库存可以供应，但明天就要靠大家了"，倡议书中写道。</p>
+<p>
+罗马尼亚总统约翰尼斯（Klaus Iohannis）在脸书上发文表示对此事件感到"震惊"，并称这是"对我们国家来说极为悲痛的时刻"。内政部国务秘书阿拉法特（Raed Arafat）称此事件为"类似悲剧中最严重的一次"。内政部长奥普雷亚（Gabriel Oprea）在事发后已经迅速赶往事发地。罗马尼亚政府已经召集内阁成员举行紧急会议。</p>
+<p>
+据悉，就在10天前，警方还刚刚对这家夜总会进行了检查，指出其缺乏有资质的工作人员，并实施了罚款。</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GupM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为什么越来越多的难民重返家乡？</a>
 </h2>
 <p>
@@ -98,7 +131,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxD3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王健林哈佛演讲 "澄清"习近平亲属与万达商业关系</a>
 </h2>
@@ -892,65 +925,6 @@ rechts
 <p>
 明年3月中国全国人大将通过最终版本的"十三五规划纲要"全文。</p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GwUn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独生子女政策宣告终结 中国全面放开二胎</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%A7%B0%E5%B9%B4%E5%86%85%E5%8F%AF%E8%83%BD%E6%94%BE%E5%BC%80%E4%BA%8C%E8%83%8E%E7%94%9F%E8%82%B2/a-18599399" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体称年内可能放开二胎生育</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>几天前，中国国内媒体登出东北人口出生率已低于日本的消息，未富已先老的话题随之再次进入人们关注的视野。这一背景下，2015年中国全面放开二胎的最新消息不胫而走。 (22.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%9F%8E%E5%B8%82%E5%8C%96%E7%9A%84%E6%A0%B8%E5%BF%83%E6%8C%91%E6%88%98/a-18407211" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：中国城市化的核心挑战</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>经济合作与发展组织首次为非会员国家撰写评估报告，集中关注中国的城市化进程。报告作者指出，中国的城市化急需新的发展模式。 (24.04.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E5%8D%8F%E5%B8%B8%E5%A7%94%E6%8F%90%E8%AE%AE%E4%B8%80%E5%AF%B9%E5%A4%AB%E5%A6%BB%E5%BF%85%E7%94%9F%E4%BF%A9%E5%AD%A9/a-18251155" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政协常委提议"一对夫妻必生俩孩"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>山西省政协常委梅志强提出建议，应从政策和机制上让夫妻生二胎而且"一定要生两个"。此番表态立即引起网友和专家的热议和关注。有专家表示，在"计划生育"问题上政府一错再错，当局根本无权干预公民生育的权利。 (12.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%95%E7%8B%AC%E4%B8%A4%E5%AD%A9%E6%9C%AA%E7%8E%B0%E4%BA%95%E5%96%B7-%E7%94%B3%E8%AF%B7%E5%AE%B6%E5%BA%AD%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F/a-18185501" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"单独两孩"未现井喷 申请家庭低于预期</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国"单独两孩"政策实施一年后，申请生育二胎的夫妇人数比预期要少。周一（1月12日）中国官媒称，即便政策放开，中国也可能面临低生育率的危机。 (12.01.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p> (德国之声中文网) 中共中央十八届五中全会公报指出：促进人口均衡发展，坚持计划生育的基本国策，完善人口发展战略，全面实施一对夫妇可生育两个孩子政策，积极开展应对人口老龄化行动。</p>
-<p>
-早在1982年，计划生育就已经成为了基本国策；而近年来，随着"单独二胎"等政策的推行，独生子女政策已经逐步松动。</p>
-<p>
-一些官方的研究机构数据显示，中国已经多年处于低生育率水平；之前的"单独二胎"政策，影响面也并不大，只是允许少部分城市人群生育第二胎。</p>
-<p>
-而就在之前一天，国家卫生计生委新闻发言人毛群安还对媒体表示，几十年的计划生育政策让中国"累计少生了4亿多人，大大减轻了人口过快增长对资源环境带来的压力……如果当初不实行计划生育政策，现在我国人口恐怕要达到17亿至18亿。"</p>
-<p>
-近期，已经有诸多中国内外媒体猜测十八届五中全会将全面放开二胎。党报《人民日报》本周二(10月27日)则发文称"计生政策被废止？你想多了！"</p>
 
 </p>
 <p>
