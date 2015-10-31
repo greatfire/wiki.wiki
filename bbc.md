@@ -105,19 +105,19 @@
 </h2>
 <p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人客机在埃及西奈半岛坠毁</a>
 </h2>
 <p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人俄罗斯客机在埃及坠毁</a>
 </h2>
 <p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_skorea_china_li-keqiang" target="bbc-mirror">中国总理李克强抵韩 将与朴槿惠总统会谈</a>
 </h2>
