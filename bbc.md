@@ -21,7 +21,7 @@
 </h2>
 <p>中国总理李克强31日抵达首尔，预定与韩国总统朴槿惠见面，也将参加韩中日高峰会谈。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_aiweiwei_lego_point" target="bbc-mirror">英国皇家艺术学院为艾未未收集乐高积木</a>
 </h2>
