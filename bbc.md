@@ -27,13 +27,13 @@
 </h2>
 <p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
 </h2>
 <p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
