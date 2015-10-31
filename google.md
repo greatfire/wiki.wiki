@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://hk.kuaiso.com/"
+                <!-- <td><a href="http://www.wanzi138.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="http://m.wcuckoo.com/search/">http://m.wcuckoo.com/search/</a></li>
-    <li><a href="https://xueshu.tk/scholar/">https://xueshu.tk/scholar/</a></li>
-    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
-    <li><a href="http://www.jiuminghu.com/">http://www.jiuminghu.com/</a></li>
-    <li><a href="http://www.gugebiao.com/">http://www.gugebiao.com/</a></li>
+<li><a href="http://home.tb.ask.com/">http://home.tb.ask.com/</a></li>
+    <li><a href="http://www.fcczp.com/imghp">http://www.fcczp.com/imghp</a></li>
+    <li><a href="http://www.googfen.com/">http://www.googfen.com/</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://sogg.sinaapp.com/">http://sogg.sinaapp.com/</a></li>
     </ul>
