@@ -21,7 +21,7 @@
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>英国计划，在英格兰使用急诊服务或者救护车服务的非欧盟患者应该交付费用。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_charge" target="bbc-mirror">俄国将刑事起诉失事客机所属公司</a>
 </h2>
