@@ -21,7 +21,7 @@
 </h2>
 <p>英国皇家艺术学院周五放置一架汽车，为中国艺术家艾未未收集乐高积木，供他创作艺术作品。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_romania_bucharest_nightclub_fire" target="bbc-mirror">布加勒斯特夜总会大火至少27人丧生</a>
 </h2>
@@ -33,7 +33,7 @@
 </h2>
 <p>台北在周六举办号称是亚洲规模最大的同性恋者大游行，但是台湾同志运动所面临的困难与障碍并没有减少。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151030_un_sack_porn_users" target="bbc-mirror">联合国人员因传播儿童色情信息被开除</a>
 </h2>
