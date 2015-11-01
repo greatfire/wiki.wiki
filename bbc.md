@@ -63,7 +63,7 @@
 </h2>
 <p>中国总理李克强与韩国总统朴槿惠会晤，经贸合作仍是中讨论重点。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_nhs_charges_migrants" target="bbc-mirror">英拟向使用急诊服务非欧盟人士收费</a>
 </h2>
