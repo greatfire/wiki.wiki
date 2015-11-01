@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
+</h2>
+<p>除了三方会议受人关注外，中日韩三国领导人双边会谈也因人注意。据日本共同社报道，日本首相安倍晋三将在周日下午与中国国务院总理李克强举行会谈。</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_zhulilun_taiwan_campaign" target="bbc-mirror">台国民党参选人朱立伦脸书公布竞选口号</a>
 </h2>
 <p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
 </h2>
 <p>美国宣布将向叙利亚派遣特种部队之后，俄罗斯警告中东陷入“代理人”战争危险。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">埃及：坠机二百多乘客均为俄国人</a>
-</h2>
-<p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
