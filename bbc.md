@@ -33,7 +33,7 @@
 </h2>
 <p>俄罗斯周日（11月1日）举国哀悼周六在埃及失事的客机乘客。机上224人全部罹难，其中包括17名儿童。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
 </h2>
