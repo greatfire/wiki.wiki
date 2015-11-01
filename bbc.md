@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151101_pic_russia_crash_mourning" target="bbc-mirror">图辑：俄罗斯沉痛哀悼空难遇难者</a>
+</h2>
+<p>俄罗斯周日（11月1日）举国哀悼周六在埃及失事的客机乘客。机上224人全部罹难，其中包括17名儿童。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
 </h2>
 <p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>韩日中首脑会谈在首尔展开。三方达成协议，将加速韩日中FTA协商，并针对电子金融交易、能源与气候议题达成合作共识。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
 </h2>
@@ -93,7 +99,7 @@
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
 </h2>
 <p>埃及官员说，在埃及西奈半岛中部坠毁的俄罗斯客机，机上所有224人全部身亡。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_visa_rules" target="bbc-mirror">英国11月将出台移民签证新规</a>
-</h2>
-<p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

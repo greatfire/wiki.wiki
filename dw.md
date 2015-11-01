@@ -40,7 +40,7 @@
 1990年，记者出身的沙博夫斯基被社会统一党的后续党派民主社会主义党（PDS）开除党籍。与其他大多数前东德政要不同的是，沙博夫斯基曾公开表示对社会统一党的独裁统治负有连带责任，并承认自己犯了道德上的错误。</p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxvK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：从政不讲政治，强硬不敢动武？</a>
 </h2>
