@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_schabowski_death" target="bbc-mirror">“意外推倒”柏林墙功臣沙博夫斯基逝世</a>
 </h2>
