@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家航空宣布绕飞西奈半岛</a>
+</h2>
+<p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯的航空公司客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_hongkong_hku_recording_injunction" target="bbc-mirror">港大校委会主席个人决定申请禁制令</a>
 </h2>
 <p>香港大学校委会主席梁智鸿周六承认，个人决定向法庭申请禁制令，事前未咨询校委会成员。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
-</h2>
-<p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
