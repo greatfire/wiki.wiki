@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_missing_ship_found" target="bbc-mirror">美国海军据信找到一个月前失踪货轮残骸</a>
+</h2>
+<p>美国注册的“埃尔法罗号”货轮在10月1日从佛罗里达开往波多黎各时遭遇热带风暴袭击，随后失踪。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/11/151101_uk_guantanamo_us_apology" target="bbc-mirror">关塔那摩最后一名英国居民要求美国道歉</a>
 </h2>
 <p>律师告诉BBC，曾被美军囚禁于关塔那摩基地、日前获释的最后一名英国居民将要求美国道歉。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election_akp_victory" target="bbc-mirror">土耳其大选：执政党赢得议会多数席位</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
-</h2>
-<p>中国10月官方制造业PMI与9月持平，但仍处于警戒线以下。中国制造业已连续3个月处于收缩状态。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
