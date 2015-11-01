@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="https://xueshu.tk/scholar/"
+                <!-- <td><a href="http://gg.cellmean.com/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="https://g.eeload.com/imghp">https://g.eeload.com/imghp</a></li>
-    <li><a href="https://www.guge.click/imghp">https://www.guge.click/imghp</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
-    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
+    <li><a href="http://www.hxgoogle.com/">http://www.hxgoogle.com/</a></li>
+    <li><a href="http://whatsoo.com/">http://whatsoo.com/</a></li>
+    <li><a href="http://webwebweb.com/">http://webwebweb.com/</a></li>
     </ul>
