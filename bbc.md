@@ -69,7 +69,7 @@
 </h2>
 <p>韩日中首脑会谈在首尔展开。三方达成协议，将加速韩日中FTA协商，并针对电子金融交易、能源与气候议题达成合作共识。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
 </h2>
