@@ -57,7 +57,7 @@
 </h2>
 <p>埃及官员说，在埃及西奈半岛中部坠毁的俄罗斯客机，机上所有224人全部身亡。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_visa_rules" target="bbc-mirror">英国11月将出台移民签证新规</a>
 </h2>
