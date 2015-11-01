@@ -137,7 +137,7 @@
 乐然／雨涵 （法新社）</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃尔多安 你要的大选</a>
 </h2>
