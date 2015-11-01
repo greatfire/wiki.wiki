@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
+</h2>
+<p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_schabowski_death" target="bbc-mirror">“意外推倒”柏林墙功臣沙博夫斯基逝世</a>
 </h2>
 <p>前东德高官沙博夫斯基在柏林逝世，享年86岁。当年，他“意外”宣布东德人恢复出行自由，引发随后的柏林墙被推倒。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
 </h2>
 <p>联合国秘书长和红十字会国际委员会的负责人发布了前所未有的联合声明反驳世界领导人，批评他们面对人类苦难无所作为。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
-</h2>
-<p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
