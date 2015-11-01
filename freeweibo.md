@@ -24,7 +24,7 @@
 </h2>
 <p>[吃惊]//@笑岔气了:转发微博<br><br>RE: 腾讯新闻的这条新闻配图注定要火一把！它的意思一是让孩子们穿上红军服装，接受革命历史和爱国主义教育属于犯罪。二是红军军装是恐怖主义、极端主义服饰，意图否定红军的历史功绩。其根本目的就是丑化共产党及其领导的人民军队，进而颠覆共和国。腾讯既然浮出水面公开叫嚣，那么看你如何走下去火起来！<br><img src="http://ww4.sinaimg.cn/large/a7902ee4jw1exkse248jxj20c80bqabf.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3904250117261238" target="freeweibo-mirror">//@南街村de人://@小朋友家族族长: 社会主义中国的法…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>中国新增20个罪名，强制穿戴极端主义服饰入罪 [doge]<br><img src="http://ww3.sinaimg.cn/large/947145fejw1exkkoz86i3j20ij0hsjul.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3904088011497669" target="freeweibo-mirror">来一大哄[顶]</a>
 </h2>
