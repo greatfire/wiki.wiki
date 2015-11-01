@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
+</h2>
+<p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
+</h2>
+<p>中国10月官方制造业PMI与9月持平，但仍处于警戒线以下。中国制造业已连续3个月处于收缩状态。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_halloween" target="bbc-mirror">英国万圣节：扮鬼怪吃糖果放烟花</a>
 </h2>
 <p>每年到万圣节的时候，许多儿童都穿扮成巫婆和鬼怪去敲门，讨要糖果。周六晚上英国许多地方的人们都去参加万圣节的各种活动，酒吧的庆祝，家庭晚会等。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">俄罗斯一架客机在西奈半岛上空失联</a>
 </h2>
 <p>据俄罗斯媒体报道，一架载有200多人的俄罗斯客机在埃及西奈半岛上空失联。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人客机在埃及西奈半岛坠毁</a>
-</h2>
-<p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_breaking_news_russian_airliner_missing" target="bbc-mirror">一架载有224人俄罗斯客机在埃及坠毁</a>
-</h2>
-<p>埃及总理办公室证实，一架载有200多人的俄罗斯客机在西奈半岛中部坠毁。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
