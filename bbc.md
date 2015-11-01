@@ -63,7 +63,7 @@
 </h2>
 <p>美国国防部长卡特在前往韩国途中向媒体表示，南海主权争议使得该地区国家提高对美国维安部署的要求。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_uk_bahrain_base" target="bbc-mirror">重返中东 英国在巴林兴建永久军事基地</a>
 </h2>
