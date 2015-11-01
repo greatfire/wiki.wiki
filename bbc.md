@@ -75,7 +75,7 @@
 </h2>
 <p>相关调查正在展开。但目前各方对于空难的原因众说纷纭。埃及总理伊斯梅尔表示，最有可能导致此次空难的是技术失误，而非来自伊斯兰国（IS）势力的恐怖袭击。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election" target="bbc-mirror">安全问题主导土耳其新一轮大选</a>
 </h2>
