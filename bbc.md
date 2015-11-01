@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
+</h2>
+<p>美国国防部长卡特在前往韩国途中向媒体表示，南海主权争议使得该地区国家提高对美国维安部署的要求。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_uk_bahrain_base" target="bbc-mirror">重返中东 英国在巴林兴建永久军事基地</a>
+</h2>
+<p>英国在中东国家巴林米纳萨尔曼港的军事基地已经开土动工，这是自1971年以来英国在中东兴建的第一个永久军事基地。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
 </h2>
 <p>除了三方会议受人关注外，中日韩三国领导人双边会谈也因人注意。据日本共同社报道，日本首相安倍晋三将在周日下午与中国国务院总理李克强举行会谈。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_charge" target="bbc-mirror">俄国将刑事起诉失事客机所属公司</a>
 </h2>
 <p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2015/10/151031_henan_collapse" target="bbc-mirror">中国河南舞阳民房倒塌17人丧生</a>
-</h2>
-<p>中国河南10月30日发生在建房屋倒塌事故，造成17名工人死亡，23人受伤。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_syria_russia_us" target="bbc-mirror">俄警美：叙利亚面临“代理人”战争危险</a>
-</h2>
-<p>美国宣布将向叙利亚派遣特种部队之后，俄罗斯警告中东陷入“代理人”战争危险。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
