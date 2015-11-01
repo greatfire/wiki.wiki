@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
+</h2>
+<p>韩日中首脑会谈在首尔展开。三方达成协议，将加速韩日中FTA协商，并针对电子金融交易、能源与气候议题达成合作共识。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
 </h2>
 <p>美国国防部长卡特在前往韩国途中向媒体表示，南海主权争议使得该地区国家提高对美国维安部署的要求。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_nhs_charges_migrants" target="bbc-mirror">英拟向使用急诊服务非欧盟人士收费</a>
 </h2>
 <p>英国计划，在英格兰使用急诊服务或者救护车服务的非欧盟患者应该交付费用。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_charge" target="bbc-mirror">俄国将刑事起诉失事客机所属公司</a>
-</h2>
-<p>俄国政府在宣布对西奈失事航班事件展开调查同时，也表示将刑事起诉航班所属公司。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
