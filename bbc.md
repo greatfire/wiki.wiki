@@ -87,13 +87,13 @@
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家航空宣布绕飞西奈半岛</a>
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯的航空公司客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
 </h2>
