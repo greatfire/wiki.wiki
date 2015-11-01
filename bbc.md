@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_zhulilun_taiwan_campaign" target="bbc-mirror">台国民党参选人朱立伦脸书公布竞选口号</a>
+</h2>
+<p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
+</h2>
+<p>相关调查正在展开。但目前各方对于空难的原因众说纷纭。埃及总理伊斯梅尔表示，最有可能导致此次空难的是技术失误，而非来自伊斯兰国（IS）势力的恐怖袭击。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election" target="bbc-mirror">安全问题主导土耳其新一轮大选</a>
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
@@ -27,13 +39,13 @@
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家航空宣布绕飞西奈半岛</a>
 </h2>
 <p>汉莎航空、法国航空、阿联酋航空宣布，在俄罗斯的航空公司客机于埃及西奈半岛坠机原因未查明前，将改变航线绕过该区。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_mourning" target="bbc-mirror">俄罗斯进入全国哀悼日 埃及称未收到求救信号</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">埃及：坠机二百多乘客均为俄国人</a>
 </h2>
 <p>埃及总理办公室证实，一架载200多人的俄国客机在西奈半岛中部坠毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_russian_plane_sinai" target="bbc-mirror">俄国客机坠毁西奈200多人罹难</a>
-</h2>
-<p>埃及总理办公室证实，载有200多人的俄国客机在西奈半岛中部坠毁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_plane_crash_explainer" target="bbc-mirror">新闻焦点：2010以来俄国主要空难</a>
-</h2>
-<p>俄罗斯航空公司近年来频频发生空难，BBC中文网为您盘点过去5年来涉及俄罗斯航空公司的空难事故。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
