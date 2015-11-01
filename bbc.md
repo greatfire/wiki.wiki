@@ -63,7 +63,7 @@
 </h2>
 <p>中国10月官方制造业PMI与9月持平，但仍处于警戒线以下。中国制造业已连续3个月处于收缩状态。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_halloween" target="bbc-mirror">英国万圣节：扮鬼怪吃糖果放烟花</a>
 </h2>
