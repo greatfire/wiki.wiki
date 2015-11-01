@@ -33,7 +33,7 @@
 </h2>
 <p>英国在中东国家巴林米纳萨尔曼港的军事基地已经开土动工，这是自1971年以来英国在中东兴建的第一个永久军事基地。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
 </h2>
