@@ -69,7 +69,7 @@
 </h2>
 <p>中国从周日（11月1日）开始实施《刑法修正案（九）》，增加了造谣、替考、医闹、袭警等九种行为入罪的规定。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
 </h2>
