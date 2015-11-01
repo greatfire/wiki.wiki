@@ -35,7 +35,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwfB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民青年弹奏出“自由之声”</a>
 </h2>
@@ -98,7 +98,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxn3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">保加利亚警方在冷藏车中发现129名难民</a>
 </h2>
