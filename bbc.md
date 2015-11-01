@@ -27,7 +27,7 @@
 </h2>
 <p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>每年到万圣节的时候，许多儿童都穿扮成巫婆和鬼怪去敲门，讨要糖果。周六晚上英国许多地方的人们都去参加万圣节的各种活动，酒吧的庆祝，家庭晚会等。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_sofa_falls_from_building" target="bbc-mirror">祸从天降：伦敦中国城沙发砸落男子重伤</a>
 </h2>
