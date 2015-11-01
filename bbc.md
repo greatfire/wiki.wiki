@@ -21,7 +21,7 @@
 </h2>
 <p>前东德高官沙博夫斯基在柏林逝世，享年86岁。当年，他“意外”宣布东德人恢复出行自由，引发随后的柏林墙被推倒。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151101_pic_russia_crash_mourning" target="bbc-mirror">图辑：俄罗斯沉痛哀悼空难遇难者</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_law_revised" target="bbc-mirror">中国实施刑法修正案 九种行为入罪</a>
 </h2>
