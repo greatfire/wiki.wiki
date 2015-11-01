@@ -21,7 +21,7 @@
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
 </h2>
