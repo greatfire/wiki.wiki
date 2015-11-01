@@ -40,7 +40,7 @@
 1990年，记者出身的沙博夫斯基被社会统一党的后续党派民主社会主义党（PDS）开除党籍。与其他大多数前东德政要不同的是，沙博夫斯基曾公开表示对社会统一党的独裁统治负有连带责任，并承认自己犯了道德上的错误。</p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxvK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：从政不讲政治，强硬不敢动武？</a>
 </h2>
@@ -139,7 +139,7 @@
 此外，由于增长放缓，该国的经济也面临压力。包括邻国叙利亚的战争也带来了巨大的阴影。目前已经有超过200万叙利亚人在土耳其避难。</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GxrL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中断三年重启的峰会 象征意义大于实质</a>
 </h2>
