@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM →_→投一票//@LifeTime: 投你一票。→_→//@红海一粟易水寒：如果我坐当包子的位置，首先说话得小心，不是什么话都能讲的，第一否定文革，第二设立政治特区走体制改革的道路，第三重视教育，第四重视人权，给国际社会一个明确的信号，像他这样胡搞，早晚完蛋，坐等2023年<br><br>RE: 包治下，中国债务占GDP的比例直线上升。<br><img src="http://ww2.sinaimg.cn/large/dd816182gw1exkqvwwc59j20sg0e8q4k.jpg"></p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3904370858908253" target="freeweibo-mirror">SPAM 这种做法很不地道！很不光磊落！十分龌龊！[弱]//…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>//@红岛渔民:腾讯说的对，支持！<br><br>RE: 腾讯新闻的这条新闻配图注定要火一把！它的意思一是让孩子们穿上红军服装，接受革命历史和爱国主义教育属于犯罪。二是红军军装是恐怖主义、极端主义服饰，意图否定红军的历史功绩。其根本目的就是丑化共产党及其领导的人民军队，进而颠覆共和国。腾讯既然浮出水面公开叫嚣，那么看你如何走下去火起来！<br><img src="http://ww4.sinaimg.cn/large/a7902ee4jw1exkse248jxj20c80bqabf.jpg"></p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3904250117261238" target="freeweibo-mirror">//@南街村de人://@小朋友家族族长: 社会主义中国的法…</a>
 </h2>
