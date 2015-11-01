@@ -21,7 +21,7 @@
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
 </h2>
@@ -57,13 +57,13 @@
 </h2>
 <p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
 </h2>
 <p>联合国秘书长和红十字会国际委员会的负责人发布了前所未有的联合声明反驳世界领导人，批评他们面对人类苦难无所作为。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
 </h2>
