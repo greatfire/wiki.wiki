@@ -21,7 +21,7 @@
 </h2>
 <p>除了三方会议受人关注外，中日韩三国领导人双边会谈也因人注意。据日本共同社报道，日本首相安倍晋三将在周日下午与中国国务院总理李克强举行会谈。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_zhulilun_taiwan_campaign" target="bbc-mirror">台国民党参选人朱立伦脸书公布竞选口号</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
 </h2>
