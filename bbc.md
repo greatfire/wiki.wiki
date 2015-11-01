@@ -45,7 +45,7 @@
 </h2>
 <p>中国从周日（11月1日）开始实施《刑法修正案（九）》，增加了造谣、替考、医闹、袭警等九种行为入罪的规定。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>英国在中东国家巴林米纳萨尔曼港的军事基地已经开土动工，这是自1971年以来英国在中东兴建的第一个永久军事基地。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_china_japan_korea_leader_meeting_resume" target="bbc-mirror">中日韩三国领导人在首尔再度会谈</a>
 </h2>
