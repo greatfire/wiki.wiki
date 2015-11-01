@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_law_revised" target="bbc-mirror">中国实施刑法修正案 九种行为入罪</a>
 </h2>
