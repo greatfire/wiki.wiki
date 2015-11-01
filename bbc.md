@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_schabowski_death" target="bbc-mirror">“意外推倒”柏林墙功臣沙博夫斯基逝世</a>
+</h2>
+<p>前东德高官沙博夫斯基在柏林逝世，享年86岁。当年，他“意外”宣布东德人恢复出行自由，引发随后的柏林墙被推倒。</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2015/11/151101_pic_russia_crash_mourning" target="bbc-mirror">图辑：俄罗斯沉痛哀悼空难遇难者</a>
 </h2>
 <p>俄罗斯周日（11月1日）举国哀悼周六在埃及失事的客机乘客。机上224人全部罹难，其中包括17名儿童。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
 </h2>
 <p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
-</h2>
-<p>埃及官员说，在埃及西奈半岛中部坠毁的俄罗斯客机，机上所有224人全部身亡。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
