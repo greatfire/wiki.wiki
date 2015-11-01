@@ -39,7 +39,7 @@
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
 </h2>
