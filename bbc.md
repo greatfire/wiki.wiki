@@ -51,7 +51,7 @@
 </h2>
 <p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
 </h2>
