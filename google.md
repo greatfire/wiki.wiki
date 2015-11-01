@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://www.guge.link/imghp"
+                <!-- <td><a href="http://jiuweisoso.wallpai.com/"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -18,8 +18,8 @@
 
 <ul>
 <li><a href="http://guge.pro/">http://guge.pro/</a></li>
-    <li><a href="http://gfsoso.hao136.com/">http://gfsoso.hao136.com/</a></li>
-    <li><a href="http://m.search.aol.com/">http://m.search.aol.com/</a></li>
-    <li><a href="http://hisbig.com/imghp">http://hisbig.com/imghp</a></li>
+    <li><a href="http://www.g363.com/">http://www.g363.com/</a></li>
+    <li><a href="https://www.guge.date/imghp">https://www.guge.date/imghp</a></li>
+    <li><a href="http://www.guge.link/imghp">http://www.guge.link/imghp</a></li>
     <li><a href="http://www.wanzi163.com/">http://www.wanzi163.com/</a></li>
     </ul>
