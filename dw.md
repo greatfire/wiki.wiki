@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gxvx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林墙倒塌“功臣”沙博夫斯基逝世</a>
 </h2>
@@ -212,7 +212,7 @@
 这位韩国女总统还将在周一单独会晤安倍，这将是她2013年初上任以来首次与这位日本首相举行一对一的会谈。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwYL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁说瘦才是美？大尺码也能展现好身材</a>
 </h2>
