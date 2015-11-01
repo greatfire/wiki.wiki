@@ -6,7 +6,7 @@
                 
         
         
-                <!-- <td><a href="http://home.tb.ask.com/"
+                <!-- <td><a href="http://hisbig.com/imghp"
         target="google-mirror">免翻墙网页版</a></td> -->
     </tr>
     
@@ -17,9 +17,9 @@
 ## 免翻墙镜像:
 
 <ul>
-<li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
-    <li><a href="https://gtlds.me/imghp">https://gtlds.me/imghp</a></li>
-    <li><a href="http://jiuweisoso.wallpai.com/">http://jiuweisoso.wallpai.com/</a></li>
-    <li><a href="http://gg.cytbj.com/scholar/">http://gg.cytbj.com/scholar/</a></li>
-    <li><a href="http://xueshu.cytbj.com/scholar/">http://xueshu.cytbj.com/scholar/</a></li>
+<li><a href="https://g.eeload.com/imghp">https://g.eeload.com/imghp</a></li>
+    <li><a href="https://google-hk.wewell.net/imghp">https://google-hk.wewell.net/imghp</a></li>
+    <li><a href="http://guge.pro/">http://guge.pro/</a></li>
+    <li><a href="http://gg.cytbj.com/imghp">http://gg.cytbj.com/imghp</a></li>
+    <li><a href="http://hk.kuaiso.com/">http://hk.kuaiso.com/</a></li>
     </ul>
