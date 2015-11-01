@@ -21,7 +21,7 @@
 </h2>
 <p>朱立伦在其脸书上宣布，他的竞选口号是“ONE Taiwan 台湾就是力量”。他强调，“团结就是力量，行动就是力量，台湾就是力量！”</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_egypt_deny_terrorist_attack" target="bbc-mirror">俄埃政府均否认恐怖袭击 空难原因众说纷纭</a>
 </h2>
