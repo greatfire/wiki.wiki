@@ -23,11 +23,17 @@
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_law_revised" target="bbc-mirror">中国实施刑法修正案 九种行为入罪</a>
+</h2>
+<p>中国从周日（11月1日）开始实施《刑法修正案（九）》，增加了造谣、替考、医闹、袭警等九种行为入罪的规定。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
 </h2>
 <p>韩日中首脑会谈在首尔展开。三方达成协议，将加速韩日中FTA协商，并针对电子金融交易、能源与气候议题达成合作共识。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
 </h2>
@@ -63,7 +69,7 @@
 </h2>
 <p>土耳其周日开始了5个月来的第二次议会大选投票。上一次大选结束后，组成联合政府的尝试最终宣告失败，执政党没能赢得单独执政地位。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_plane_crash_alter_routes" target="bbc-mirror">俄罗斯客机空难：多家公司宣布绕飞西奈半岛</a>
 </h2>
@@ -81,7 +87,7 @@
 </h2>
 <p>俄罗斯总统普京宣布周日（1日）为全国哀悼日，哀悼这起俄罗斯史上最严重的空难事件，一共有224人死亡，年纪最小的死者年仅10个月。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_china_pmi_oct" target="bbc-mirror">中国10月官方制造业PMI与上月持平</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
 <p>原以温和包容知名的孟加拉伊斯兰极端主义猖獗，又有一名出版商被人当街乱刀砍死。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_china_south_korea" target="bbc-mirror">李克强与朴槿惠会谈 聚焦经贸合作</a>
-</h2>
-<p>中国总理李克强与韩国总统朴槿惠会晤，经贸合作仍是中讨论重点。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
