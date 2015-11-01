@@ -39,7 +39,7 @@
 </h2>
 <p>中国10月官方制造业PMI与9月持平，但仍处于警戒线以下。中国制造业已连续3个月处于收缩状态。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_halloween" target="bbc-mirror">英国万圣节：扮鬼怪吃糖果放烟花</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>与伊斯兰国有联系的极端组织宣称，坠毁的俄罗斯客机是被他们击落的，但是俄罗斯和埃及表示，对上述说法感到怀疑。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_air_crash" target="bbc-mirror">俄罗斯客机埃及坠毁：机上224人全部罹难</a>
 </h2>
