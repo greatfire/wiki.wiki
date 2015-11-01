@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election_akp_victory" target="bbc-mirror">土耳其大选：执政党赢得议会多数席位</a>
+</h2>
+<p>土耳其执政党“正义与发展党”在议会选举中胜出，赢得六月大选中失去的单独执政地位。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_myanmar_elections_weifeng" target="bbc-mirror">昂山素季选前一周举行盛大竞选活动</a>
+</h2>
+<p>距离缅甸历史性的大选还剩一周，反对派领袖昂山素季和其所在的全国民主联盟（NLD）举行此次大选开始以来规模最大的竞选活动。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_russia_airliner_kgl9268" target="bbc-mirror">俄国官员称在埃及失事航班发生空中解体</a>
 </h2>
 <p>俄罗斯州际航空委员会负责人索罗琴科说，星期六在埃及西奈半岛坠毁的俄罗斯科加雷姆航空公司KGL9268航班发生了空中解体。</p>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_halloween" target="bbc-mirror">英国万圣节：扮鬼怪吃糖果放烟花</a>
 </h2>
 <p>每年到万圣节的时候，许多儿童都穿扮成巫婆和鬼怪去敲门，讨要糖果。周六晚上英国许多地方的人们都去参加万圣节的各种活动，酒吧的庆祝，家庭晚会等。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_sofa_falls_from_building" target="bbc-mirror">祸从天降：伦敦中国城沙发砸落男子重伤</a>
-</h2>
-<p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
-</h2>
-<p>联合国秘书长和红十字会国际委员会的负责人发布了前所未有的联合声明反驳世界领导人，批评他们面对人类苦难无所作为。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
