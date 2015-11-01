@@ -32,7 +32,7 @@
 </h2>
 <p>机上共载有224人。ISIS在西奈半岛的分支组织宣称对此事负责，但俄方予以否认。该组织是否拥有能够击落飞机的武器也存疑。法航及汉莎航空决定暂时停止飞越西奈半岛。莫斯科——埃及及俄罗斯官员称，周六在西奈半岛坠毁的俄罗斯客机机上224人无人生还。这架客机原定从红海度假圣地沙姆沙伊赫飞往圣彼得堡，在起飞后不久坠毁。官员表示这架机龄18年的空中客车A321-200客机，在起飞25分钟后就从雷达上消失了。此前埃及有媒体报道援引当地官员称，该客机的飞行员曾与地面联络，称飞机有技术故障，并请求紧急降落。埃及交通部长霍萨姆·卡马尔(Hossam Kamal)否认了这一说法，称在飞机失联前没有任何不正常的迹象。...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20151101/cc01retiring/" target="nyt-mirror">谁说一定要执子之手，与子偕老？（英文）</a>
 </h2>
@@ -134,7 +134,7 @@
 </h2>
 <p>饕餮难厌的英国人用幽默回应WHO关于腌制肉类的健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！（中文网欢迎读者试译本文。）摘要：世卫组织关于腌制肉类致癌的报告并不能打动英国人。是啊，热爱美食的人，怎么会舍弃培根香肠煎蛋的经典英式早餐呢？饕餮难厌的英国人用幽默回应健康忠告：早知道吸烟和吃香肠一样危险，我还不如继续吸烟呢！LONDON — It has been a staple for as long as anyone can remember at bed-and-breakfast establishments and greasy spoon cafes, offered al...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151030/c30apple/" target="nyt-mirror">万圣节搞怪指南</a>
 </h2>
