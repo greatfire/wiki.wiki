@@ -122,7 +122,7 @@
 </h2>
 <p>成人交友网站Ashley Madison周一称他们遭到了黑客攻击。黑客称将泄露3700万用户的个人信息，除非该公司将网站彻底关闭。(翻译：Tom Shuan)Please reajust this content below, and remove the part which doesn't belong to you.--------- Paragraph(all) start ---------- 阿什利∙麦迪逊，一个受欢迎的向企图欺骗自己配偶者销售约会服务的网站，其背后的公司周一表示，该网站被黑客侵入，他们可能获取了受到服务的数百万成员的个人资料。这支被称为撞击队的参与攻击的黑客们说，...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/china/20151030/c30chinaweb/" target="nyt-mirror">65国网络自由度排行，中国倒数第一</a>
 </h2>
