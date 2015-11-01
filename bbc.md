@@ -21,7 +21,7 @@
 </h2>
 <p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_korea_china_japan_summit" target="bbc-mirror">首尔韩中日峰会结束 三国达成多项共识</a>
 </h2>
