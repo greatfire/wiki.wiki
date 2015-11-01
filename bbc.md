@@ -51,7 +51,7 @@
 </h2>
 <p>每年到万圣节的时候，许多儿童都穿扮成巫婆和鬼怪去敲门，讨要糖果。周六晚上英国许多地方的人们都去参加万圣节的各种活动，酒吧的庆祝，家庭晚会等。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_sofa_falls_from_building" target="bbc-mirror">祸从天降：伦敦中国城沙发砸落男子重伤</a>
 </h2>
