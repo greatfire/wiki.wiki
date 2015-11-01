@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
+</h2>
+<p>上海警方破获特大操纵期货案件，涉及交易金额超过113亿元人民币。案件正在进一步侦办。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_japan_china_summit" target="bbc-mirror">中日首脑首尔会谈 两国关系官冷民热</a>
 </h2>
 <p>日本首相安倍晋三在首尔与中国总理李克强举行了双边会谈，达成了基于战略互惠关系，继续推动两国改善关系的共识。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2015/10/151031_uk_visa_rules" target="bbc-mirror">英国11月将出台移民签证新规</a>
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
-</h2>
-<p>原以温和包容知名的孟加拉伊斯兰极端主义猖獗，又有一名出版商被人当街乱刀砍死。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
