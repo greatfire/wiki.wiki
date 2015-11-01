@@ -57,7 +57,7 @@
 </h2>
 <p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
 </h2>
