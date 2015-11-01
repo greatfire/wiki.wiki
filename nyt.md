@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d3qlz4p8smvoli.cloudfront.net/style/20151101/cc01retiring/" target="nyt-mirror">谁说一定要执子之手，与子偕老？（英文）</a>
+</h2>
+<p>女性成为如今美国“银发离婚”潮的主因。女性不断提升的社会地位、更高的情感需求及经济独立，让她们无惧走出婚姻，寻求更好的人生。（中文网欢迎读者试译本文。）                Jessica Kourkounis for The New York Times                Hilary Stephens在结束了28年的婚姻生活后，重新开始骑马。                摘要：据统计，美国的“银发离婚”比十几年增加了至少2倍。女性社会地位的不断提升是引发离婚潮的重要原因。女性更高的情感需求，经济上的独立，让她们无惧走出婚姻，去寻求新的人生。HILARY STEPHE...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/inyt-monthly/20151030/c30binladen5/" target="nyt-mirror">拉登死亡之谜（五）：巴基斯坦扮演了什么角色</a>
 </h2>
 <p>赫什并非第一个认为巴基斯塔政府暗中知情的人，但关于巴基斯坦在刺杀拉登的过程中到底扮演了怎样的角色，一直众说纷纭。和赫什一样，许多调查记者曾经试图挖掘背后的真相。                Warrick Page for The New York Times                                是一名秘密线人提供的线索将美国引至本·拉登所在院落这种说法，可能是由赫什(Hersh)第一个报道，但他绝不是唯一一个听到过这一传言的人。科尔(Coll)也听说过。“我所知道的是，有人向我形容了巴基斯坦情报机构一个有名有姓的官员，”一天下午科尔在他位于哥伦比亚市的办公室里对我...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d3qlz4p8smvoli.cloudfront.net/readers-translation/20151030/c30mars-reader/" target="nyt-mirror">地球微生物或影响火星环境</a>
 </h2>
 <p>来自地球的微生物可能通过探测器被带上火星。但这些微生物多处于休眠状态，目前火星尚保持洁净。（翻译：高翔）|1| 在美国国家航空航天管理局工作的Catharine A.Conley有着一个听起来挺玄乎的职务：星球保护职员。这让人联想到电影《黑衣人》中戴着墨镜的Will Smith, Tommy Lee Jones，两人一副让人捉摸不定的形象。巧合的是Catharine在九年前上班的头一天也戴着一副太阳镜。然而外太空生物并没有入侵地球，Conley博士的工作也不是保护地球免受外星生物入侵，而是避免外星球被地球生物污染。尤其是火星。Conley博士说“如果我们要去火星去寻找外星生物，但最后发现那些生...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d3qlz4p8smvoli.cloudfront.net/opinion/20151030/c30kristof/" target="nyt-mirror">美国怎能容忍钉十字架的酷刑</a>
-</h2>
-<p>沙特阿拉伯至今还有斩首示众、鞭刑等残酷的刑罚。它还公然推行伊斯兰原教旨主义。美国对这个中东地区的盟友的劣迹却假装看不见。                    Damon Winter/The New York Times                    纪思道                    我们的沙特阿拉伯盟友随时都可能会斩首一个名叫阿里·尼米尔(Ali al-Nimr)的年轻人，并把他的遗体钉在十字架上。法庭做出这个骇人听闻的死刑判决后，他已经用尽了所有上诉途径。因此，狱卒可能会把他带去一处公共广场，在旁观者的嘲弄声中，用大刀砍下他的头颅。然后，按照沙特将遗体钉在十字架上的规...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
