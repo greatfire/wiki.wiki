@@ -271,7 +271,7 @@
 这位韩国女总统还将在周一单独会晤安倍，这将是她2013年初上任以来首次与这位日本首相举行一对一的会谈。</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwYL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">谁说瘦才是美？大尺码也能展现好身材</a>
 </h2>
@@ -291,7 +291,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1GwfB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民青年弹奏出“自由之声”</a>
 </h2>
