@@ -27,13 +27,13 @@
 </h2>
 <p>英国伦敦中国城附近一条街上，一个沙发从高楼坠落，砸中下面的一名男子，该名男子伤势严重。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_un_red_cross_criticism" target="bbc-mirror">联合国和国际红十字会批评世界领导人不作为</a>
 </h2>
 <p>联合国秘书长和红十字会国际委员会的负责人发布了前所未有的联合声明反驳世界领导人，批评他们面对人类苦难无所作为。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_russia_egypt_dismissal_is_claims" target="bbc-mirror">极端组织宣称击落客机 俄罗斯埃及对此存疑</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>英国移民局本周发布了最新的英国移民政策调整草案，并将在11月通过议会审核后，进入具体实施阶段。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/10/151031_world_bangela_death" target="bbc-mirror">孟加拉极端主义者当街砍死出版商</a>
 </h2>
