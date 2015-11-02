@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1GyHF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄失事客机公司称“外部因素”导致空难</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）俄罗斯航空公司Metrojet的一家客机上周六在埃及西奈半岛失事坠毁。Metrojet周一排除技术故障或驾驶员失误导致飞机失事的可能性。Metrojet航空公司负责人斯米尔诺夫（Alexander Smirnow）在莫斯科的一场记者会上表示，该架客机的"技术状况优良"，坠毁只可能是"外部原因"造成。</p>
+<p>
+斯米尔诺夫称，飞行员在飞机失事前完全失去对飞行器的控制，而且没有试图通过无线电呼救，"显然机组人员在事发时已经完全无法继续操作"。</p>
+<p>
+埃及空中管制机构上周六则表示，失事飞机的机长最后一次与塔台联系失曾声称无线电通讯系统出现了问题。</p>
+<p>
+Metrojet航空公司编号KGL9268的A321机型客机上周六从埃及度假胜地沙姆沙伊赫（Sharm el-Sheikh）起飞不久后，在西奈半岛失事坠毁。该架客机原定飞往俄罗斯圣彼得堡，机上224名乘客及机组人员全数罹难，乘客中多数为俄罗斯游客。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18821293/18821098" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18821098_404,00.jpg" alt="Russland Ägypten Flugzeug-Katastrophe Alexander Smirnov Kogalymavia Airline" title="Metrojet航空公司负责人斯米尔诺夫认为飞机是因外部因素坠毁"></a>
+<p>Metrojet航空公司负责人斯米尔诺夫认为飞机是因外部因素坠毁</p>
+</div>
+<p>造成客机失事的原因暂时不明。据俄罗斯调查人员表示，飞机是在空中解体。极端组织"伊斯兰国"（IS）在埃及的分支则声称击落这架飞机，但俄罗斯及埃及的有关当局皆认为可能性甚微。</p>
+<p>
+克里姆林宫发言人佩斯科夫(Dmitri Peskow)周一警告勿过早下定论。他强调，无论是恐怖袭击或意外，目前不应排除任何可能性，必须等待调查结果出炉。</p>
+<p>
+俄罗斯总统普京周一形容这起坠机意外是一起严重悲剧，并再次向罹难者家属致哀。</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1GyB2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强首尔会安倍 吁日本正视和反省历史</a>
 </h2>
 <p>
@@ -228,7 +258,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1Gy4n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥朗德抵重庆谈气候保护</a>
 </h2>
@@ -713,60 +743,6 @@ rechts
 <p>
 首尔亚洲政治研究所一名资深分析员表示，虽不能期待此次首尔三方峰会会形成具体解决方案，但东北亚三邻居走出朝向消除严重分歧的第一步，创造高层对话环境，意义重大。</p>
 
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1GxcL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国务卿克里到访中亚五国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国务卿克里周六（10月31日）抵达中亚国家吉尔吉斯斯坦首都比什凯克，拉开中亚之行帷幕，这向吉尔吉斯斯坦、哈萨克斯坦、塔吉克斯坦、乌兹别克斯坦和土库曼斯坦五国传递了这样的信息：它们没有被忘记。</p>
-<p>
-<strong>“及时之举”</strong></p>
-<p>
-中亚国家曾担心，随着美国逐步结束在阿富汗军事使命，华盛顿可能会失去对位于阿富汗北部的这些中亚邻国的兴趣。 </p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18818757/18818695" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18818695_404,00.jpg" alt="Kirgisistan US Außenminister John Kerry mit Erlan Abdyldaev" title="克里和吉尔吉斯坦外长阿布德尔达耶夫（2015.10.31）"></a>
-<p>克里和吉尔吉斯坦外长阿布德尔达耶夫（2015.10.31）</p>
-</div>
-<p>克里国务卿抵达玛纳斯空军基地后，前往位于附近的吉尔吉斯斯坦首都比什凯克，会晤该国总统阿坦巴耶夫（Almazbek Atambayev）和外长阿布德尔达耶夫（Abdyldaev Erlan Bekeshovich）。</p>
-<p>
-一名美国政府高官指出，中亚五国正寻求外部的"再担保"，克里此行"非常及时"。</p>
-<p>
-中亚五国都曾是前苏联加盟共和国成员。近年来，这些与俄罗斯有密切联系的国家因为石油价格暴跌和国际社会对俄罗斯的制裁而经济受重创。与此同时，极端组织伊斯兰国在该地区招募圣战者，一名受过美方训练的特种警察部队负责人也被招募，更增添了中亚各国政府对极端分子暴力浪潮的忧虑。</p>
-<p>
-华盛顿则担心，中亚这些从来不是自由民主表率的年轻共和国会在危机处理上作出过度反应，及至压制本国民众，从而反过来引发穆斯林为主的该地区的宗教暴力，并导致邻国巴基斯坦和阿富汗也参与暴力冲突。</p>
-<p>
-<strong>人权纪录不佳</strong></p>
-<p>
-塔吉克斯坦总统拉赫蒙（Emomali Rahmon）当局就对该国主要反对党下了禁令，并关押了该党的多数领导成员，指控他们收容伊斯兰极端分子。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-18818757/18818698" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18818698_404,00.jpg" alt="Kirgisistan US Außenminister John Kerry Einweihung Botschaft" title="克里国务卿出席美国大使馆开馆剪彩典礼（2015.10.31）"></a>
-<p>克里国务卿出席美国大使馆开馆剪彩典礼（2015.10.31）</p>
-</div> 
-
-<p>
-一些中亚国家政府已经采取措施，对现实或设想中的极端主义威胁作出反应，对该国穆斯林团体进行更严格的管控。</p>
-<p>
-在塔吉克斯坦，18岁以下青少年被禁入清真寺、禁止参加伊斯兰布道活动，蓄胡被视为伊斯兰信仰的象征，蓄胡男子受到追究。</p>
-<p>
-人权组织大赦国际指出，酷刑和失踪在该地区司空见惯。美国国务院发表的年度人权报告中也指出了情况的严重。</p>
-<p>
-美国政府官员称，克里国务卿在此次中亚之行的每一站都将强调法治问题，也将强调美国愿与中亚五国继续进行安全合作的意向，并表示美国对其主权的支持。</p>
-<p>
-在比什凯克，克里将主持中亚美国大学开学典礼。吉尔吉斯斯坦之后，他将继续访问其它四国。在乌兹别克斯坦第二大城市撒马尔罕（Samarkand），他将主持美国和中亚五国之间的首次外长会议。</p>
 
 
 </p>
