@@ -33,7 +33,7 @@
 </h2>
 <p>律师告诉BBC，曾被美军囚禁于关塔那摩基地、日前获释的最后一名英国居民将要求美国道歉。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_turkey_election_akp_victory" target="bbc-mirror">土耳其大选：执政党赢得议会多数席位</a>
 </h2>
