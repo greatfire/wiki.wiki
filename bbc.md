@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_hkja_chenwenmin_petition" target="bbc-mirror">港记协递交请愿信 称港大禁制令妨碍新闻自由</a>
+</h2>
+<p>香港记者协会等7个团体周一（2日）向港大提交请愿信，要求香港大学撤回禁止商业电台及任何人士发布会议录音、文件及内容的禁制令。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_big_airplane" target="bbc-mirror">中国造首款干线客机计划2016年实现首飞</a>
 </h2>
 <p>这款150座级以上中短程单通道窄体客机标准航程4075公里，增大航程5555公里。在市场上的主要竞争对手包括畅销的空客320系列和波音737系列。</p>
@@ -39,7 +45,7 @@
 </h2>
 <p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151101_us_china_carter_sea" target="bbc-mirror">卡特：南海周边多国欲与美加强安保合作</a>
 </h2>
 <p>美国国防部长卡特在前往韩国途中向媒体表示，南海主权争议使得该地区国家提高对美国维安部署的要求。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151101_uk_bahrain_base" target="bbc-mirror">重返中东 英国在巴林兴建永久军事基地</a>
-</h2>
-<p>英国在中东国家巴林米纳萨尔曼港的军事基地已经开土动工，这是自1971年以来英国在中东兴建的第一个永久军事基地。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
