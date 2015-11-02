@@ -57,7 +57,7 @@
 </h2>
 <p>俄罗斯周日（11月1日）举国哀悼周六在埃及失事的客机乘客。机上224人全部罹难，其中包括17名儿童。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151101_china_stock_crime" target="bbc-mirror">上海破特大操纵期货案 涉逾百亿人民币</a>
 </h2>
