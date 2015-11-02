@@ -21,7 +21,7 @@
 </h2>
 <p>中国卫计委表示，全面落实两胎政策必须在《人口与计划生育法》相关条款经全国人大常委会修订后，才会正式实施。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2015/11/151102_sinai_plane_crash" target="bbc-mirror">俄罗斯西奈坠机是“外部活动”导致</a>
 </h2>
@@ -93,7 +93,7 @@
 </h2>
 <p>香港记者协会等7个团体周一（2日）向港大提交请愿信，要求香港大学撤回禁止商业电台及任何人士发布会议录音、文件及内容的禁制令。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2015/11/151102_china_big_airplane" target="bbc-mirror">中国造首款干线客机计划2016年实现首飞</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>法国总统奥朗德周一抵达中国，进行两天国事访问，主要议题包括，争取中国在月底的联合国气候变化大会上表态支持减缓气候变迁方案。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2015/11/151102_china_gdp_six_point_five" target="bbc-mirror">李克强定调中国“十三五”经济增速：6.5%以上</a>
 </h2>
